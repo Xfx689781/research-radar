@@ -1,7 +1,75 @@
 {
  "slug": "infectious-diseases",
- "updated": "2026-12-12",
+ "updated": "2026-12-13",
  "papers": [
+  {
+   "uid": "medrxiv:10.64898/2026.12.08.26369931",
+   "title": "Innate-like mucosal-associated invariant T cell activation and enhanced granzyme B effector potential characterise pediatric dengue infection",
+   "url": "https://www.medrxiv.org/content/10.64898/2026.12.08.26369931v1",
+   "authors": [
+    "Anshad, A. R.",
+    "Murugesan, A.",
+    "Muthuvel, A.",
+    "Saravanan, S.",
+    "Balakrishnan, P.",
+    "Yong, Y. K.",
+    "Sounderrajan, V.",
+    "T, T.",
+    "Rajinikanth, S. P.",
+    "Balaji, H.",
+    "Raju, S.",
+    "Govindaraj, S.",
+    "Ponnan, S. M.",
+    "Velu, V.",
+    "Parthasarathy, K.",
+    "Larsson, M.",
+    "Esaki Muthu, S."
+   ],
+   "label": "medRxiv doi:10.64898/2026.12.08.26369931 v1",
+   "primary_category": "infectious diseases",
+   "date": "2026-12-13",
+   "summary": {
+    "one_liner": "In a cross-sectional study of 22 children with acute dengue and 12 healthy controls, dengue was associated with higher CD38+CD69+ activation and higher granzyme B expression in CD8+ MAIT cells, with no clear link to warning signs of severity.",
+    "plain": "Dengue is a mosquito-borne virus that can make children seriously ill. This study looked at a specialised group of immune cells, called MAIT cells, in the blood of children with dengue and compared them with healthy children. The sick children's MAIT cells showed more signs of activation and more of a protein (granzyme B) that helps kill infected cells, whether or not they had caught dengue before.",
+    "why": "It adds detail to the small but growing evidence that MAIT cells respond to dengue in children, a group where the disease can become severe. The study does not show whether these cells help or harm patients, and it found no link to warning signs, so its clinical meaning is still open.",
+    "background": "- Dengue: a viral infection spread by mosquitoes; a second infection with a different dengue strain can be more dangerous than a first.\n- T cells: white blood cells that find and destroy infected or abnormal cells. CD8+ T cells are a main \"killer\" type.\n- MAIT cells: innate-like T cells that respond quickly to threats, without needing long prior training.\n- Flow cytometry: a lab method that tags cells with coloured markers and counts them one by one.\n- Markers used: CD38 and CD69 (signs of activation), PD-1 (a brake marker), granzyme B (a killing enzyme), TNF-alpha (an inflammatory signalling molecule).\n- PMA/ionomycin: chemicals that strongly stimulate cells in the lab to see what they can produce.\n- Warning signs: clinical symptoms such as abdominal pain or bleeding that flag higher risk of severe dengue.\n- Cross-sectional: a snapshot at one point in time, so it cannot show cause and effect.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "BackgroundMucosal-associated invariant T (MAIT) cells are innate-like lymphocytes involved in early immune responses. Although MAIT-cell activation has been reported in dengue virus infection, their phenotype and function in children with primary or secondary dengue remain poorly characterised. MethodsWe investigated peripheral blood mononuclear cells from 22 children with dengue (nine primary and 13 secondary infections) and 12 age-matched healthy controls using multiparametric flow cytometry. CD8+ MAIT cells were identified by CD3, CD4, CD8, CD161 and TCR iV7.2 expression. CD38 and CD69 co-expression and PD-1 expression were assessed. Granzyme B (GZB) and TNF- expression were evaluated following polyclonal stimulation with PMA/ionomycin. ResultsThe frequency of CD38+CD69+ MAIT cells was significantly higher in both primary and secondary dengue infections compared with healthy controls. PD-1 expression in MAIT cells was not significantly different between groups. Following PMA/ionomycin stimulation, the frequencies of GZB-expressing MAIT cells were significantly higher in both primary and secondary dengue compared with healthy controls, whereas TNF- expression remained comparable. Conventional CD8+ T cells also exhibited increased GZB expression. No significant differences in the investigated MAIT-cell parameters were observed between children with and without dengue warning signs. ConclusionIn this cross-sectional pediatric cohort, acute dengue infection is associated with greater activation of phenotypically defined CD8+ MAIT cells and a higher frequency of granzyme B+ cells after PMA/ionomycin stimulation in both primary and secondary infection. These responses were observed in both primary and secondary infections. However, their relationship with clinical severity remains undetermined. Further longitudinal and antigen-specific investigations are warranted to clarify the functional contribution of MAIT cells to dengue-associated immune responses.",
+   "source": "medrxiv"
+  },
+  {
+   "uid": "medrxiv:10.64898/2026.12.07.26369896",
+   "title": "Gut microbiota diversity and community structure associated with intestinal parasitic infections in school-age children in the Ahanta West municipality, Ghana",
+   "url": "https://www.medrxiv.org/content/10.64898/2026.12.07.26369896v1",
+   "authors": [
+    "Boakye Agyemang, E.",
+    "Etsey, M.",
+    "Wiafe, E.",
+    "Yeboah, S. M. A.",
+    "Ofori Amanfo, D.",
+    "Okyere, K. A. B.",
+    "Mawuenyega, R. E.",
+    "Amewu, E. K. A.",
+    "Boampong, K.",
+    "Kwarteng, A.",
+    "Larbi, A. A."
+   ],
+   "label": "medRxiv doi:10.64898/2026.12.07.26369896 v1",
+   "primary_category": "infectious diseases",
+   "date": "2026-12-13",
+   "summary": {
+    "one_liner": "A 16S rRNA sequencing study of gut bacterial diversity and community structure in Ghanaian school-age children, comparing parasite-positive, parasite-negative, and externally recruited control groups, finding no overall community shift associated with intestinal parasite infection.",
+    "plain": "Intestinal worms and the bacteria living in our gut may affect each other, so researchers asked whether children carrying gut parasites have a different mix of gut bacteria. They tested stool samples from school-age children in Ghana, mainly for roundworm (Ascaris), and read the bacterial DNA in each sample. Overall, the bacterial communities of infected and uninfected children looked broadly similar, though some measures of how spread out the samples were did differ.",
+    "why": "Gut parasites are common in low-resource settings and may influence the gut bacteria that affect health, so this is a useful data point. The study is modest in size, and its main finding is a null result, so it should be read as evidence that a clear community-wide link was not detected here rather than as proof of no effect.",
+    "background": "- Gut microbiota: the trillions of bacteria living in the intestines, often studied by sequencing a marker gene (16S rRNA) to identify which bacteria are present.\n- Alpha diversity: how many different kinds of bacteria are in one sample (richness and evenness).\n- Beta diversity: how much the bacterial makeup differs between samples; PERMANOVA tests for group differences in this, and PERMDISP tests whether groups differ in how spread out their samples are.\n- ASV (amplicon sequence variant): a distinct bacterial sequence variant used as a unit of counting.\n- Ascaris: a common intestinal roundworm.\n- False discovery rate (FDR) correction: an adjustment for running many statistical tests at once.\n- Wet mount: a basic microscope method for spotting parasite eggs or cysts in stool.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Intestinal parasites and the gut microbiota coexist within the gastrointestinal tract and may interact through host immune responses, nutrient availability, mucosal function and microbial metabolism. This study examined how gut microbial diversity and community structure is associated to intestinal parasitic infection status and intensity. Stool samples were examined using the wet mount technique. Then, 16S rRNA gene sequencing was performed on 43 parasite-positive and 33 parasite-negative samples. Six additional parasite-negative children recruited outside of the study population were included as an exploratory healthy-control group. The V4 region of the bacterial 16S rRNA gene was sequenced and processed. Alpha-diversity and beta-diversity were assessed using various metrics, combined with principal coordinates analysis, and differential-abundance testing with false-discovery-rate correction. The predominant intestinal parasite was Ascaris spp., and the gut microbiota was dominated by the phyla Bacteroidota and Bacillota, with Segatella as the most abundant genus. Parasite-positive participants had a higher descriptive median richness than parasite-negative participants (353 versus 309 observed ASVs), but this difference was not statistically significant (Mann-Whitney p = 0.2922). No phylum or genus was significantly differentially abundant between parasite-positive and parasite-negative participants after FDR correction. PERMANOVA detected no overall community-composition difference between parasite-positive and parasite-negative participants; however, PERMDISP indicated differences in dispersion for Bray-Curtis (FDR q = 0.039) and weighted UniFrac (q = 0.0327). Alpha diversity and PERMANOVA did not differ significantly across infection-intensity groups, although unweighted UniFrac PERMDISP indicated unequal dispersion (BH-adjusted q = 0.0474). PERMANOVA comparisons found differences between the external controls and both study groups (adjusted q [&le;] 0.0006), but these differences cannot be attributed specifically to infection because the controls were recruited outside the study population. These findings indicate that intestinal parasitism was not associated with a detectable whole-community shift in this population, while emphasizing the importance of using an appropriately matched internal control.",
+   "source": "medrxiv"
+  },
   {
    "uid": "medrxiv:10.64898/2026.12.07.26369621",
    "title": "seropredictor: an open-source tool for the joint estimation of antibody kinetics and time-since-infection from serological data",
@@ -19,12 +87,12 @@
    "primary_category": "infectious diseases",
    "date": "2026-12-12",
    "summary": {
-    "one_liner": "The paper introduces seropredictor, an open-source R package that uses a hierarchical Bayesian model in Stan with a bi-phasic antibody decay model to jointly estimate antibody kinetics and time-since-infection from serological data, tested on Plasmodium falciparum and typhoidal Salmonella samples and simulated data.",
-    "plain": "Antibody levels in a blood sample can hint at when a person was last infected with a germ. This paper presents a free software tool, seropredictor, that estimates how long ago infection happened from such antibody measurements, while also modelling how antibody levels rise and fall over time. The authors report that it recovered infection timing reasonably well on two patient datasets (malaria and typhoid) and on simulated data, and they list factors such as sample timing and the choice of prior that can bias the estimates.",
-    "why": "Estimating past infection timing from antibodies could help public health teams work out incidence and attack rates, and inform vaccine timing, without needing large follow-up studies. The text describes the tool as flexible across diseases, but the evidence shown is limited to two pathogens and simulations, so its wider usefulness is not yet established.",
+    "ai": true,
     "background": "- Antibodies are proteins the immune system makes after exposure to a germ; their level in blood is measured as a \"titre\".\n- Antibody levels typically rise after infection and then fall over months or years, often in two phases: a fast early drop and a slower later one (the \"bi-phasic decay\" model).\n- Time-since-infection (TSI) is how long ago someone was infected, inferred backwards from current antibody levels.\n- Hierarchical Bayesian modelling is a statistical approach that estimates individual-level patterns while sharing information across a group, and uses prior assumptions that are updated by data.\n- Stan is a widely used open-source software language for running such models.\n- Plasmodium falciparum causes malaria; typhoidal Salmonella causes typhoid fever.\n- Attack rate is the proportion of a population that becomes infected during an outbreak.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The paper introduces seropredictor, an open-source R package that uses a hierarchical Bayesian model in Stan with a bi-phasic antibody decay model to jointly estimate antibody kinetics and time-since-infection from serological data, tested on Plasmodium falciparum and typhoidal Salmonella samples and simulated data.",
+    "plain": "Antibody levels in a blood sample can hint at when a person was last infected with a germ. This paper presents a free software tool, seropredictor, that estimates how long ago infection happened from such antibody measurements, while also modelling how antibody levels rise and fall over time. The authors report that it recovered infection timing reasonably well on two patient datasets (malaria and typhoid) and on simulated data, and they list factors such as sample timing and the choice of prior that can bias the estimates.",
+    "why": "Estimating past infection timing from antibodies could help public health teams work out incidence and attack rates, and inform vaccine timing, without needing large follow-up studies. The text describes the tool as flexible across diseases, but the evidence shown is limited to two pathogens and simulations, so its wider usefulness is not yet established."
    },
    "abstract": "Serological measures of antibody titres can provide information on immunity to disease and allow for inference of time-since-infection (TSI). Traditional serological methods for characterising infection history do not account for individual variation in antibody titres, while current, more advanced methods can be less accessible because of complex algorithms or designs tailored to specific datasets and diseases. To address these challenges, we created an open-source R package called seropredictor that uses a hierarchical Bayesian framework in Stan, built on a mechanistic bi-phasic decay model to both infer antibody kinetic dynamics and estimate TSI for a cohort of individuals. Using two serological samples from patients with Plasmodium falciparum and typhoidal Salmonella infections, together with simulated data, we show that seropredictor reliably recovers TSI across pathogen types and different types of antibody measurement. Additionally, we outline potential sources of bias in estimates, such as sample timing, intervals between samples, and the choice of prior when predicting TSI. Our analysis outlines key considerations for users of seropredictor to ensure reliable TSI estimation. Our study highlights seropredictor as a robust and flexible tool adaptable to different diseases for accurately inferring infections even with limited serological data. This open-source framework helps users extract information on immune responses and the relationship between antibody levels and infection time, with potential applications for calculating epidemiological measures such as incidence and attack rate. Author summaryAntibody levels in the blood indicate past exposure to a pathogen. By understanding the expected trajectory of antibodies over time, we can estimate, based on antibody measurements, how long ago an individual was infected. Several tools already exist to do this; however, most are tailored to specific diseases or use complex algorithms that make them less accessible. These features limit their widespread use and potential adoption in public health and infectious disease research. With this in mind, we developed an advanced statistical framework built using an industry-standard tool: Stan. Our open-source R package seropredictor includes this framework, along with detailed user guides, to improve access to tools that reliably estimate infection time based on antibody levels. We show that our tool is flexible and can be applied to different diseases to predict time since infection with limited data. Our framework can help researchers better understand antibody responses over time, potentially supporting vaccine scheduling, and can provide insight into disease prevalence in a population by estimating time-since-infection.",
    "source": "medrxiv"
@@ -45,12 +113,12 @@
    "primary_category": "infectious diseases",
    "date": "2026-12-12",
    "summary": {
-    "one_liner": "A carrageenan-based multiphase reaction system that delays premature Cas12a activity in a one-pot RPA-CRISPR assay, read out on a 3D-printed microfluidic chip and smartphone device, detects five pediatric respiratory pathogens in 40 minutes.",
-    "plain": "Quick molecular tests can find viruses and bacteria from a swab, but combining the steps into one tube often makes the test fire too early and give false signals. This paper reports a way to fix that using carrageenan, a seaweed-derived thickening agent, which both separates the steps by viscosity and temporarily holds back the detection enzyme until enough target DNA has built up. The authors used it on a small chip with a phone reader to test for five childhood respiratory infections at once.",
-    "why": "Simple, equipment-light tests that can be run at the bedside or in low-resource clinics are useful for diagnosis and outbreak monitoring. The text reports 96.97% sensitivity and 100% specificity against qPCR on 124 samples, but that is a single-study validation on a modest sample size, and independent replication and performance in real clinical settings are not shown here.",
+    "ai": true,
     "background": "- RPA (recombinase polymerase amplification): a method that copies DNA or RNA at a single steady temperature, without a thermal cycler.\n- CRISPR-Cas12a: an enzyme system that, once guided to a matching DNA sequence, cuts nearby reporter molecules so a signal appears.\n- One-pot assay: all steps run in a single closed tube, reducing contamination and handling.\n- Premature activation: the detection enzyme starts working before the target has been amplified, causing false positives.\n- Viscosity gradient / multiphase system: layers of liquids of different thickness that keep reaction components apart until wanted.\n- qPCR: the standard laboratory reference method for detecting pathogen genetic material.\n- Sensitivity / specificity: the share of true positives detected and the share of true negatives correctly cleared.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "A carrageenan-based multiphase reaction system that delays premature Cas12a activity in a one-pot RPA-CRISPR assay, read out on a 3D-printed microfluidic chip and smartphone device, detects five pediatric respiratory pathogens in 40 minutes.",
+    "plain": "Quick molecular tests can find viruses and bacteria from a swab, but combining the steps into one tube often makes the test fire too early and give false signals. This paper reports a way to fix that using carrageenan, a seaweed-derived thickening agent, which both separates the steps by viscosity and temporarily holds back the detection enzyme until enough target DNA has built up. The authors used it on a small chip with a phone reader to test for five childhood respiratory infections at once.",
+    "why": "Simple, equipment-light tests that can be run at the bedside or in low-resource clinics are useful for diagnosis and outbreak monitoring. The text reports 96.97% sensitivity and 100% specificity against qPCR on 124 samples, but that is a single-study validation on a modest sample size, and independent replication and performance in real clinical settings are not shown here."
    },
    "abstract": "Integrating isothermal amplification with CRISPR systems offers immense potential for point-of-care testing (POCT), yet one-pot assays are frequently compromised by premature Cas activation. Herein, this study reports a carrageenan-enabled dynamic multiphase reaction system (DMRS) that resolves this incompatibility through a spatiotemporal dual safeguard mechanism. Spatially, carrageenan-induced viscosity gradient establishes a flexible phase separation between amplification and CRISPR phases. Temporally, carrageenan's anionic polymer chains reversibly block the LbCas12a catalytic site, suppressing early cleavage until accumulating amplicons dynamically restore Cas12a activity. Integrating DMRS into a 3D-printed multi-channel microfluidic chip paired with a handheld smartphone-based device enables closed-tube, simultaneous detection of five pediatric respiratory pathogens within 40 min, namely, Respiratory Syncytial Virus (RSV), human rhinovirus (HRV), adenovirus (ADV), Mycoplasma pneumoniae (MP), and Streptococcus pneumoniae (SP). Clinical validation using 124 samples demonstrated a sensitivity of 96.97% and a specificity of 100% relative to standard qPCR. This simple, cost-effective, and sequence-independent platform provides a versatile solution for decentralized point-of-care diagnostics and epidemic surveillance in resource-limited settings.",
    "source": "medrxiv"

@@ -1,7 +1,88 @@
 {
  "slug": "genetics-genomics",
- "updated": "2026-12-12",
+ "updated": "2026-12-13",
  "papers": [
+  {
+   "uid": "biorxiv:10.64898/2026.12.09.772700",
+   "title": "Genetic drivers of chromatin variation across the human pangenome",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.09.772700v1",
+   "authors": [
+    "Minkina, A.",
+    "Mah-Som, A. Y.",
+    "Mallory, B. J.",
+    "Sedeno-Cortes, A. E.",
+    "Tu, T.",
+    "LaFlamme, C. W.",
+    "Neph, S. J.",
+    "Ranchalis, J.",
+    "Hickey, G.",
+    "Novak, A. M.",
+    "Munson, K. M.",
+    "Padilla-Galvez, M.",
+    "McNulty, B. M.",
+    "Smith, G.",
+    "Chawla, H.",
+    "Scheinfeldt, L. B.",
+    "Mitchell, M. W.",
+    "Fulton, R. S.",
+    "Miga, K. H.",
+    "Starita, L. M.",
+    "Sakaue, S.",
+    "Human Pangenome Reference Consortium,",
+    "Vollger, M. R.",
+    "Stergachis, A. B."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.12.09.772700 v1",
+   "primary_category": "genomics",
+   "date": "2026-12-13",
+   "summary": {
+    "one_liner": "Fiber-seq profiling of chromatin accessibility and protein occupancy across 78 donor-specific diploid haplotypes, analysed on a pangenome graph, identifies structural variants and driver alleles that shape regulatory elements, with a focus on the MHC class II region.",
+    "plain": "Most studies of how DNA controls gene activity compare everyone against one standard reference genome, so regions that differ from that reference are effectively missed. This study measured how open and how occupied DNA is along each person's own two copies of the genome, using long-read sequencing, and compared them across many people. It reports that structural variation (large rearrangements and insertions) is the main genetic factor behind differences in which regions are open, and that the immune gene area MHC class II contains several such variants.",
+    "why": "Reference-absent sequence makes up a meaningful share of accessible regulatory DNA according to the authors, so standard analyses may be missing relevant variants. The MHC region is tied to immune function and disease, and the paper suggests that its diversity affects regulation as well as protein sequence; the wider health relevance is not established by this text alone.",
+    "background": "- Chromatin: DNA wrapped around proteins in the nucleus; whether a stretch is \"open\" or \"occupied\" affects whether nearby genes can be switched on.\n- Regulatory element: a DNA segment that controls when and how much a gene is expressed.\n- Reference genome (GRCh38): a single consensus human sequence used as the baseline for most genetic analyses.\n- Haplotype: the set of variants on one of a person's two chromosome copies.\n- Pangenome graph: a representation combining many genome assemblies so that variation across people can be shown together.\n- Fiber-seq: a long-read sequencing method that marks open and bound DNA on individual molecules.\n- Structural variation: large DNA changes such as deletions, duplications or inserted sequences.\n- CTCF and insulators: CTCF is a protein that binds DNA and helps organise gene neighbourhoods; insulator elements block unwanted regulatory crosstalk.\n- MHC class II / HLA-DQB1: a region of immune-system genes that helps present foreign peptides to immune cells.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Non-coding genetic variation shapes human traits and disease risk largely by altering gene regulatory elements, yet the framework used to interpret it predates complete genome assemblies and long-read epigenomics. Currently, chromatin is measured against a single linear haploid reference, so any regulatory element or genetic variant that cannot be placed on that reference is invisible. Here, we measured chromatin accessibility and protein occupancy using Fiber-seq across 78 human haplotypes within each donor's own diploid assembly and compared these measurements using a pangenome graph. Nine percent of accessible regulatory elements fall within sequence absent from GRCh38, and structural variation is the leading genetic contributor to haplotype-selective accessibility across the pangenome. We resolved driver variants at 3,233 elements and experimentally tested 5,204 alleles, finding that at 79% of peaks whose haplotypes differed at additional variants, the driver variant acts independently of the surrounding haplotype. Driver variants concentrate within the MHC class II region, where distinct variants within the XL9 insulator act non-additively to control occupancy at a CTCF element, and where a reference-absent retroviral insertion creates a second occupied CTCF element associated with reduced HLA-DQB1 expression. Genetic diversity across the MHC region therefore reshapes regulatory architecture as well as peptide-binding sequence.",
+   "source": "biorxiv"
+  },
+  {
+   "uid": "biorxiv:10.64898/2026.12.07.772082",
+   "title": "A genome-scale cis-regulatory atlas of human endoderm development",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.07.772082v1",
+   "authors": [
+    "Luo, R.",
+    "Turhan, B.",
+    "Yang, Y.",
+    "Torre, D.",
+    "Wang, X.",
+    "Hu, N.",
+    "Fabiha, T.",
+    "Yan, J.",
+    "Cho, H.",
+    "Guruvayurappan, K.",
+    "Zhong, A.",
+    "Vierbuchen, T.",
+    "Studer, L.",
+    "Zhou, T.",
+    "Dey, K. K.",
+    "Beer, M. A.",
+    "Huangfu, D."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.12.07.772082 v1",
+   "primary_category": "genomics",
+   "date": "2026-12-13",
+   "summary": {
+    "one_liner": "A CRISPRi Perturb-seq screen of more than 10,000 candidate regulatory elements during human definitive endoderm differentiation yields 1,770 element-to-gene links, which are used to train and benchmark a predictive model (egNexus) and to link perturbations to developmental programs (CRISProg).",
+    "plain": "Genes are switched on and off by stretches of DNA that do not code for proteins, called regulatory elements. This paper maps which of these elements control which genes while human stem cells turn into definitive endoderm, the early tissue that gives rise to organs such as the gut and liver. The researchers switched off over 10,000 candidate elements one at a time, read out the effect on gene activity, and combined this with other data and a computer model.",
+    "why": "Most existing maps of these links come from steady-state cell lines, so they can miss what happens during development. The authors report that their developmental-context screen found far more links than a comparable existing benchmark from a cancer cell line, and that their model outperformed scE2G and AlphaGenome on distal links, which may help in interpreting noncoding genetic variants; the wider impact remains to be tested.",
+    "background": "- Cis-regulatory element (CRE): a stretch of non-coding DNA that controls when and how strongly a nearby or distant gene is active.\n- Enhancer-to-gene (E2G) link: a predicted or tested pairing of a regulatory element with the gene it influences.\n- CRISPRi: a method using a modified, switched-off Cas9 protein to block activity at a chosen DNA site without cutting it.\n- Perturb-seq: pooled perturbations read out by single-cell RNA sequencing, so each cell shows which perturbation it received and the resulting gene activity.\n- Definitive endoderm: an early embryonic cell layer that becomes gut, lung, liver and pancreas tissues.\n- eQTL (expression quantitative trait locus): a genetic variant linked to differences in how much a gene is expressed across individuals.\n- Distal interaction: a regulatory link where the element sits far from the gene along the DNA.\n- ENCODE: a public consortium that catalogs functional DNA elements; K562 is a common leukemia-derived cell line used in such work.\n- AlphaGenome and scE2G: existing computational models that predict regulatory links or gene regulation from sequence and data.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Reconstructing gene regulatory networks during human development requires identifying functional cis-regulatory elements (CREs) and their target genes, yet current large-scale regulatory maps derive largely from steady-state cell lines and miss dynamic interactions that emerge during developmental transitions. Here, we establish a cis-regulatory atlas of human definitive endoderm differentiation by integrating the largest CRE CRISPRi Perturb-seq screen to date in a human developmental system with single-cell multiomics, natural genetic variation, and predictive modeling. Perturbation of more than 10,000 candidate CREs identified 1,770 cis-element-to-gene (cis-E2G) links, compared with 471 in the current ENCODE CRISPR benchmark aggregated from multiple studies in a cancer cell line (K562). Expression quantitative trait locus mapping in a village of 44 genetically diverse human pluripotent stem cell lines provided independent genetic support for these links. We developed egNexus, trained on these perturbation data, which predicted more than 20,000 cis-E2G links and outperformed scE2G and AlphaGenome, particularly for distal interactions, highlighting the importance of context-matched training data, particularly perturbation data. Finally, we developed CRISProg to link CRE perturbations through their target genes to downstream developmental programs. This study provides a foundation for reconstructing developmental regulatory networks, interpreting noncoding variation, and training AI models of gene regulation.",
+   "source": "biorxiv"
+  },
   {
    "uid": "biorxiv:10.64898/2026.12.09.772496",
    "title": "Long-read sequencing reveals recurrent and tissue-specific somatic variants in adult mouse tissues",
@@ -24,12 +105,12 @@
    "primary_category": "genomics",
    "date": "2026-12-12",
    "summary": {
-    "one_liner": "Long-read whole-genome sequencing of cortex, hippocampus and kidney from five adult C57BL/6N mice identifies two classes of somatic structural variants, including recurrent short nano-deletions enriched in simple repeats.",
-    "plain": "Every cell in a body can pick up small genetic changes after birth, so tissues are a patchwork of slightly different genomes. This study read the complete DNA of brain regions and kidney from five adult mice using long-read sequencing, which captures longer stretches of DNA than older methods. The authors found about 124,000 candidate changes, sorted into those unique to a single animal and tissue, and those shared across all tissues, with some repeated in every mouse.",
-    "why": "The text suggests that somatic changes are poorly mapped beyond single-letter DNA edits, so this work extends the picture to larger rearrangements. The finding that repetitive DNA sequences seem prone to recurrent changes may matter for understanding how tissues diversify, but the text does not show what functional consequences, if any, these variants have.",
+    "ai": true,
     "background": "- Somatic variants: DNA changes that arise in body cells after conception and are not inherited by offspring.\n- Mosaicism: a body made of cells with different genomes.\n- Long-read sequencing: a method that reads long DNA fragments, making it easier to detect large rearrangements than short-read methods.\n- Structural variants: changes such as deletions or rearrangements of larger DNA segments, as opposed to single-letter substitutions.\n- Simple repeats: short DNA sequences repeated many times in a row, which are often unstable.\n- Gene ontology enrichment: a statistical check of whether genes share a common biological function, here neuronal functions.\n- C57BL/6N: a standard inbred laboratory mouse strain.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "Long-read whole-genome sequencing of cortex, hippocampus and kidney from five adult C57BL/6N mice identifies two classes of somatic structural variants, including recurrent short nano-deletions enriched in simple repeats.",
+    "plain": "Every cell in a body can pick up small genetic changes after birth, so tissues are a patchwork of slightly different genomes. This study read the complete DNA of brain regions and kidney from five adult mice using long-read sequencing, which captures longer stretches of DNA than older methods. The authors found about 124,000 candidate changes, sorted into those unique to a single animal and tissue, and those shared across all tissues, with some repeated in every mouse.",
+    "why": "The text suggests that somatic changes are poorly mapped beyond single-letter DNA edits, so this work extends the picture to larger rearrangements. The finding that repetitive DNA sequences seem prone to recurrent changes may matter for understanding how tissues diversify, but the text does not show what functional consequences, if any, these variants have."
    },
    "abstract": "Somatic mosaicism in non-tumor cells has been suggested to play a major role in driving cellular diversity. Yet, most studies have focused on single-nucleotide variants and have relied on short-read sequencing technologies. As such, the landscape of somatic variation across tissues and individuals remains poorly characterized. Here, by using long-read whole-genome sequencing, we investigated somatic variants across neural (cortex and hippocampus) and non-neural (kidney) tissues from adult C57BL/6N mice. We identified a total of 124,049 candidate somatic variant loci across our cohort of five mice and found that these segregate into two major classes. The first class consisted of 82,641 tissue-specific variants that were largely private to individual animals and predominantly represented by break-end rearrangements. The second class consisted of 33,637 variants shared across all the analyzed tissues and mostly composed of 20-30 bp nano-deletions. Notably, 8,164 of these common somatic variants were detected recurrently in all mice and were enriched in simple repeat sequences, supporting the existence of genomic regions that are particularly prone to somatic variation. Genes associated with both tissue-specific and recurrent variants were enriched for neuronal gene ontology terms, irrespective of the tissue in which the variants were detected. These results reveal distinct patterns of somatic variation in adult mouse tissues and identify simple repeats as candidate hotspots of recurrent somatic variability.",
    "source": "biorxiv"
@@ -48,12 +129,12 @@
    "primary_category": "genomics",
    "date": "2026-12-12",
    "summary": {
-    "one_liner": "A genomic study of 18,039 Red Angus heifers that estimates heritability and genetic correlations for three fertility traits (heifer pregnancy, days open, days to conception) and maps genome regions linked to heifer pregnancy.",
-    "plain": "This paper looks at how well cattle breeders can select for heifers (young females) that become pregnant early in the breeding season. The researchers used records from about 18,000 Red Angus heifers, measured three simple fertility traits, and scanned their DNA for markers linked to them. They found that the traits are only moderately inherited (low heritability), that heifer pregnancy showed a clear genetic link to days open, and that 109 genes were associated with heifer pregnancy but none reached significance for the other two traits.",
-    "why": "Fertility strongly affects how profitable a beef herd is, and traits that are easy to record could make breeding programs more effective. The named genes (such as BSCL2, ABCG2 and GRID2) are candidates for future work, but the text only suggests they may affect fertility and does not show it directly.",
+    "ai": true,
     "background": "- Heritability: the share of trait variation among animals that is due to genetic differences rather than environment; low values mean genetics explains little, so progress by selection is slow.\n- Genetic correlation: how much two traits share genetic influences; a negative value means one tends to rise as the other falls.\n- Genomic prediction: estimating an animal's breeding value from its DNA markers (SNPs, single-letter genetic variants).\n- GWAS (genome-wide association study): scanning many DNA markers to find those statistically tied to a trait.\n- Deregressed EBV: a adjusted breeding value used as the input to a GWAS.\n- FDR (false discovery rate) cutoff: a statistical threshold that limits the share of false positives among reported hits.\n- Liability scale: a way to handle yes/no traits, such as pregnant or not, as if an underlying continuous scale sits behind them.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "A genomic study of 18,039 Red Angus heifers that estimates heritability and genetic correlations for three fertility traits (heifer pregnancy, days open, days to conception) and maps genome regions linked to heifer pregnancy.",
+    "plain": "This paper looks at how well cattle breeders can select for heifers (young females) that become pregnant early in the breeding season. The researchers used records from about 18,000 Red Angus heifers, measured three simple fertility traits, and scanned their DNA for markers linked to them. They found that the traits are only moderately inherited (low heritability), that heifer pregnancy showed a clear genetic link to days open, and that 109 genes were associated with heifer pregnancy but none reached significance for the other two traits.",
+    "why": "Fertility strongly affects how profitable a beef herd is, and traits that are easy to record could make breeding programs more effective. The named genes (such as BSCL2, ABCG2 and GRID2) are candidates for future work, but the text only suggests they may affect fertility and does not show it directly."
    },
    "abstract": "Background: Although genetic predictions of reproductive traits have historically been lacking in beef industry, fertility traits significantly affect profitability of producers. Genetic predictions of fertility traits can be less accurate due to scarce records and the traits' low heritability. Some breed associations have become more conscientious about collecting reproductive data; however, quantitative measures rather than more difficult binary measures, are still needed. Heifer Pregnancy--the ability of a heifer to conceive by the end of the breeding season and remain pregnant; Days Open--days of breeding season a heifer remained open; and Days to Conception--the number of days it took to become pregnant, are easy to measure fertility traits with enough information to make genetic improvement of reproduction in the beef industry. The current study aims to find the genetic relationship among the three traits in 18,039 Red Angus heifers, to create genomic predictions, and to identify DNA markers tagging genes influencing these traits. Results: Heritability estimates were low ranging from 0.119 to 0.131, 0.10 to 0.102, and 0.0749 to 0.112 for Heifer Pregnancy, Days Open, and Days to Conception, respectively. Heifer Pregnancy and Days Open were strongly correlated (rg = - 0.61 and 0.85 from a linear model and a liability scale model, respectively). Days to Conception model resulted in higher model accuracy than other traits. However, Days Open provided the largest estimated breeding value reliabilities. The de-regressed estimated breeding value genome-wide association yielded 185 significant SNPs at the cutoff of 5% FDR for Heifer Pregnancy, while there were no significant SNPs for Days Open and Days to Conception. This study found 109 genes from de-regressed GWAS to be associated with heifer pregnancy in which some of those influence body mass index and hip growth, however BSCL2, ABCG2, and GRID2 genes likely have a direct influence on fertility. Conclusion: The present study confirms the low heritability status of fertility traits and shows the potential of genetic selection based on the obtained accuracies. The identified genes will pave the way for future studies of fertility traits.",
    "source": "biorxiv"

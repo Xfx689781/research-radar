@@ -1,7 +1,83 @@
 {
  "slug": "immunology-microbiology",
- "updated": "2026-12-12",
+ "updated": "2026-12-13",
  "papers": [
+  {
+   "uid": "biorxiv:10.64898/2026.12.09.772554",
+   "title": "Indoleamine-2,3-dioxygenase (IDO1) restricts protective immunity and reprograms lung lipid metabolic pathways during M. tuberculosis infection",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.09.772554v1",
+   "authors": [
+    "Devi, A.",
+    "Singh, B.",
+    "No Last Name, P.",
+    "Shivanna, V.",
+    "Antony, B.",
+    "Munson, C. W.",
+    "Mercado-Marquez, F.",
+    "Martinez, A.",
+    "Escobedo, R.",
+    "Ul Bashar, H.",
+    "Akter, S.",
+    "Khader, S. A.",
+    "Kaushal, D.",
+    "Mehra, S."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.12.09.772554 v1",
+   "primary_category": "immunology",
+   "date": "2026-12-13",
+   "summary": {
+    "one_liner": "In a mouse model using C3HeB/FeJ background IDO1-knockout animals, the authors report that IDO1 deficiency lowered lung Mycobacterium tuberculosis burden during chronic infection, raised splenic cellular immune responses, and was linked to higher lung expression of cholesterol biosynthesis genes in wild-type mice.",
+    "plain": "Tuberculosis bacteria can survive inside lung nodules called granulomas, and this paper asks how the host's own chemistry helps them do so. The researchers studied mice lacking an enzyme called IDO1, which breaks down the amino acid tryptophan, after infecting them with a low dose of TB through the air. Mice without IDO1 had fewer bacteria in the lungs during the long-term phase of infection and stronger immune activity in the spleen.",
+    "why": "Host-directed therapies, which aim to change the body's own response rather than kill bacteria directly, are an active area in TB research, and IDO1 is a candidate target. The paper's proposed link between immune suppression and cholesterol, a nutrient TB bacteria use, is a plausible mechanism but is inferred from gene expression in this text rather than shown directly, so it should be treated as a hypothesis.",
+    "background": "- Mycobacterium tuberculosis (Mtb) is the bacterium that causes tuberculosis.\n- Granulomas are organized clusters of immune cells that wall off infection in the lung; in some mice and humans they become necrotic (dead tissue at the center).\n- IDO1 is an enzyme that breaks down tryptophan; its activity can dampen immune responses.\n- Macrophages are immune cells that engulf microbes; the bacteria can live inside them.\n- Cholesterol is a fat-like molecule that Mtb can use as a carbon source to persist.\n- Knockout mice are genetically engineered to lack a specific gene, used to test that gene's role.\n- Non-human primate (NHP) studies earlier in the field showed IDO inhibition helped, per the authors; this paper is a mouse study.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "The immunometabolic mechanisms enabling Mycobacterium tuberculosis (Mtb) to persist within granulomas remain incompletely understood. Indoleamine 2,3-dioxygenase 1 (IDO1, IDO), a tryptophan-catabolizing enzyme induced during Mtb infection has emerged as a potential regulator. IDO is highly induced in macrophages after Mtb infection, in mouse, nonhuman primate (NHP), and human lung granulomas. In NHPs, pharmacologic inhibition of IDO reduces bacterial burden and lung pathology while enhancing protective immune responses, including CD8? T cell recruitment with improved lymphocyte-myeloid interactions. To mechanistically define the role of IDO in TB, we generated IDO?/? mice on the C3HeB/FeJ background, which develop human-like necrotic lung granulomas. Following low dose aerosol challenge, IDO deficiency significantly reduced pulmonary Mtb burdens and enhanced cellular immune responses in the spleen during the chronic stage of infection. Notably, this coincided with enhanced expression of genes of cholesterol biosynthetic pathways in the lungs of wild-type vs in IDO?/? mice. Our results suggest that the immune dysfunction associated with IDO induction during Mtb infection, impairs the ability of macrophages to potentially process cholesterol, a critical carbon source for Mtb persistence. Thus, IDO likely promotes a metabolic environment favorable for bacterial survival while suppressing protective immunity. Together, our novel results identify IDO as a key immunometabolic regulator of TB granuloma biology and potentially support therapeutic targeting of IDO as a host-directed strategy for TB control.",
+   "source": "biorxiv"
+  },
+  {
+   "uid": "biorxiv:10.64898/2026.12.09.771944",
+   "title": "Macrophage factors that restrict Staphylococcus aureus growth identified through an image-based CRISPR screen.",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.09.771944v1",
+   "authors": [
+    "Reyes Ruiz, V. M.",
+    "Barraza, J. P.",
+    "Valtierra, C. B.",
+    "Freiberg, J. A.",
+    "Bauer, J. A.",
+    "Hasaka, T. P.",
+    "Hunter, M.",
+    "Burroughs, O.",
+    "Miquelon, S. D.",
+    "Akin, B. E.",
+    "Stevens, L.",
+    "Vadakkan, T.",
+    "Tapia, R.",
+    "Leasure, C. S.",
+    "Ma, S.",
+    "Kneussel, M.",
+    "Jonker, J. W.",
+    "Olive, A.",
+    "Martinez-Barricarte, R.",
+    "Markle, J. G.",
+    "Tyska, M.",
+    "Skaar, E. P."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.12.09.771944 v1",
+   "primary_category": "microbiology",
+   "date": "2026-12-13",
+   "summary": {
+    "one_liner": "A genome-wide CRISPR-Cas9 knockout screen in macrophages, read out by high-content imaging and machine learning, identifies host genes that limit intracellular Staphylococcus aureus and reports on bacterial two-component stress-signalling activity during infection.",
+    "plain": "Staphylococcus aureus is a common and deadly bacterium that can hide inside immune cells called macrophages, where many antibiotics struggle to reach it. The researchers built a large, automated experiment that switched off host genes one at a time in macrophages and used cameras and software to see how many bacteria survived inside each cell and which bacterial stress-sensing systems switched on. Their screen recovered some known immune defenses and some genes not previously linked to host defense, and mice lacking some of the identified genes were more susceptible to infection.",
+    "why": "Bacteria sheltering inside immune cells are hard to clear, so knowing which host factors restrict them could point toward new host-directed approaches. The text does not establish how far the newly found genes would translate to treatment in people, so that link remains open.",
+    "background": "- Staphylococcus aureus: a bacterium that causes serious infections and is a leading cause of death from infection.\n- Macrophages: immune cells that engulf and normally destroy microbes, but which S. aureus can survive inside.\n- Intracellular reservoir: a hiding place within host cells where bacteria persist and are poorly reached by antibiotics.\n- Two-component systems (TCSs): paired sensor and regulator proteins that let bacteria detect conditions and adjust gene activity; here, reporters for 15 of them were built to show which were active during infection.\n- CRISPR-Cas9: a gene-editing tool used here to knock out host genes one at a time across the genome in an arrayed (well-by-well) format.\n- High-content imaging and machine learning: automated microscopy plus software that counts and classifies cells and bacteria at scale.\n- Knockout mice: animals engineered to lack a specific gene, used to test whether that gene matters for infection in a living organism.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Staphylococcus aureus is a leading cause of mortality. Although considered an extracellular pathogen, S. aureus establishes an intracellular reservoir in macrophages poorly accessible to antibiotics. Bacterial and host factors regulating this reservoir remain unknown. Two-component signal transduction systems (TCSs) are regulatory networks enabling S. aureus to adapt to the host. Reporter constructs for 15 S. aureus TCSs were engineered to identify systems activated during infection. An arrayed, genome-wide CRISPR-Cas9 screen combining robotics, high-content imaging, and machine learning was developed to simultaneously identify macrophage factors that control intracellular burden and trigger bacterial TCS activation. This screen uncovered established immune effectors and genes not previously associated with host defense. Genetic inactivation of identified host factors in mice increased susceptibility to S. aureus, demonstrating the ability of this strategy to discover new antibacterial factors. These findings define intracellular bacterial stress responses and macrophage factors restricting S. aureus, advancing our understanding of host-pathogen interactions.",
+   "source": "biorxiv"
+  },
   {
    "uid": "biorxiv:10.64898/2026.12.10.772943",
    "title": "Host-specific variation in the faecal culturome and microbiome of healthy cats and dogs.",
@@ -20,12 +96,12 @@
    "primary_category": "microbiology",
    "date": "2026-12-12",
    "summary": {
-    "one_liner": "A study comparing faecal culturomics (growing gut bacteria in the lab) and 16S rRNA amplicon sequencing across healthy cats and dogs, reporting host-specific differences in beta and alpha diversity and showing that the choice of 16S hypervariable region (V4 vs V1-V2) changes taxon assignments and diversity estimates.",
-    "plain": "Cats and dogs are often treated as if their gut bacteria are alike, but this study tested that assumption in healthy animals. The researchers combined two approaches: growing bacteria from faeces in the lab and sequencing the bacterial DNA in the faeces. They found clear differences between the two species, and also found that the DNA region chosen for sequencing changed what bacteria were detected.",
-    "why": "The result bears on whether cats and dogs should be managed with the same veterinary and dietary approaches, which the authors suggest may not be appropriate. It also shows that the sequencing method itself can shape the picture, which matters for comparing microbiome studies; the text does not report clinical outcomes, so direct practical impact is not shown.",
+    "ai": true,
     "background": "- The gut microbiome: the community of bacteria and other microbes living in the intestine.\n- Culturomics: identifying bacteria by growing them on many different lab media, rather than only by their DNA.\n- 16S rRNA sequencing: a method that reads a specific bacterial gene to identify which types of bacteria are present; the gene has variable regions (such as V4 or V1-V2) that give different results.\n- Alpha diversity: how many different kinds of bacteria are in one sample.\n- Beta diversity: how much the bacterial communities differ between samples or groups.\n- Genus level: a taxonomic rank grouping closely related bacteria, above species.",
     "difficulty": "intermediate",
-    "ai": true
+    "one_liner": "A study comparing faecal culturomics (growing gut bacteria in the lab) and 16S rRNA amplicon sequencing across healthy cats and dogs, reporting host-specific differences in beta and alpha diversity and showing that the choice of 16S hypervariable region (V4 vs V1-V2) changes taxon assignments and diversity estimates.",
+    "plain": "Cats and dogs are often treated as if their gut bacteria are alike, but this study tested that assumption in healthy animals. The researchers combined two approaches: growing bacteria from faeces in the lab and sequencing the bacterial DNA in the faeces. They found clear differences between the two species, and also found that the DNA region chosen for sequencing changed what bacteria were detected.",
+    "why": "The result bears on whether cats and dogs should be managed with the same veterinary and dietary approaches, which the authors suggest may not be appropriate. It also shows that the sequencing method itself can shape the picture, which matters for comparing microbiome studies; the text does not report clinical outcomes, so direct practical impact is not shown."
    },
    "abstract": "The gut microbiome plays a critical role in host health, digestion and immunity amongst other things. Currently, cats and dogs are widely assumed to have similar gut microbiome compositions and therefore often receive similar veterinary care. This study, therefore, aimed at characterising the healthy canine and feline gut microbiome. This was achieved by implementing a combined approach of culturomics and microbiome analysis. Significant host-specific differences in the gut microbiome were found using both approaches. Notably, there was no overlap between the gut microbiome composition of either host species when assessing beta diversity measures. Feline faecal samples showed greater variation within alpha diversity measures, than canine faecal samples. This study also uncovered the influence of 16S rRNA hypervariable region selection for microbiome analysis of canine and feline faeces. Comparing hypervariable regions V4 and V1-V2 resulted in considerable differences in the number of genus-level assignments made and alpha diversity measures, with the V1-V2 reads identifying more taxa and elucidating more variation in diversity estimates. This study revealed substantial host-specific differences in the canine and feline gut microbiome. Through the amalgamation of findings resulting from culturomics and microbiome analysis, this study provides a comprehensive insight into the complexity of the companion animal gut microbiome and provides a better understanding of the requirements for host-specific veterinary care.",
    "source": "biorxiv"
@@ -51,12 +127,12 @@
    "primary_category": "immunology",
    "date": "2026-12-12",
    "summary": {
-    "one_liner": "A mouse-style preclinical-type study reports an evolution-guided SARS-CoV-2 receptor-binding domain antigen, delivered orally/nasally via engineered Lactococcus lactis, that induced mucosal IgA and systemic IgG and neutralized both the ancestral Wuhan strain and Omicron JN.1 in the tested conditions.",
-    "plain": "Current COVID vaccines are based on older virus versions and lose effectiveness as the virus keeps changing. This study designed a new version of the virus's key spike-tip piece (the receptor-binding domain) using a computer method that combines how often mutations occur naturally with how well they help the virus escape immunity. The designed piece was carried by a harmless food-grade bacterium given through the nose and mouth, and the resulting antibodies blocked both the original virus and the Omicron JN.1 variant.",
-    "why": "Vaccines that work at the nose and throat surface, where the virus enters, and that stay effective against drifting variants are a long-standing goal, so the approach is worth watching. The text does not show how long protection lasts or how it compares with existing vaccines, so its broader promise is unconfirmed.",
+    "ai": true,
     "background": "- Receptor-binding domain (RBD): the part of the SARS-CoV-2 spike protein that attaches to human cells and is a main target for neutralizing antibodies.\n- Neutralizing antibodies: immune proteins that block a virus from infecting cells.\n- Omicron JN.1: a later, heavily mutated SARS-CoV-2 variant.\n- IgA vs IgG: IgA is the antibody type found on mucosal surfaces such as the nose and airways; IgG is the main type circulating in the blood.\n- Mucosal vaccination: giving the vaccine through nose or mouth to trigger immunity where infection starts.\n- Lactococcus lactis: a lactic acid bacterium used in food, recognized as safe (GRAS), here used as a carrier for the antigen.\n- Preclinical: tested in lab or animal studies, not yet in people.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "A mouse-style preclinical-type study reports an evolution-guided SARS-CoV-2 receptor-binding domain antigen, delivered orally/nasally via engineered Lactococcus lactis, that induced mucosal IgA and systemic IgG and neutralized both the ancestral Wuhan strain and Omicron JN.1 in the tested conditions.",
+    "plain": "Current COVID vaccines are based on older virus versions and lose effectiveness as the virus keeps changing. This study designed a new version of the virus's key spike-tip piece (the receptor-binding domain) using a computer method that combines how often mutations occur naturally with how well they help the virus escape immunity. The designed piece was carried by a harmless food-grade bacterium given through the nose and mouth, and the resulting antibodies blocked both the original virus and the Omicron JN.1 variant.",
+    "why": "Vaccines that work at the nose and throat surface, where the virus enters, and that stay effective against drifting variants are a long-standing goal, so the approach is worth watching. The text does not show how long protection lasts or how it compares with existing vaccines, so its broader promise is unconfirmed."
    },
    "abstract": "Highly transmissible respiratory viruses remain a major global health challenge, highlighting the need for effective and durable vaccine strategies. Rapid and convergent evolution of SARS-CoV-2 has reduced the effectiveness of strain-matched and ancestral vaccines against emerging variants. Here, we developed a next-generation SARS-CoV-2 receptor-binding domain (RBD)-based vaccine using the Evolutionary Pressure and Immune Constraint-Translational (EPIC-T) approach. This framework generated an evolutionarily plausible master RBD (mRBD) sequence by integrating natural mutation frequency and immune-escape propensity while preserving key B- and T-cell epitopes. Given the respiratory route of SARS-CoV-2 transmission, we employed the GRAS category lactic acid bacterium Lactococcus lactis as a mucosal delivery vehicle. Oronasal administration of recombinant L. lactis expressing mRBD induced robust local secretory IgA and systemic IgG responses. Importantly, antibodies generated against mRBD demonstrated neutralizing activity against both the ancestral Wuhan strain and the Omicron JN.1 variant. These findings highlight the potential of combining evolution-informed antigen design with mucosal vaccination to develop broadly protective, variant-resilient SARS-CoV-2 vaccines.",
    "source": "biorxiv"

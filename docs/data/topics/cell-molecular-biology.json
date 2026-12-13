@@ -1,7 +1,59 @@
 {
  "slug": "cell-molecular-biology",
- "updated": "2026-12-12",
+ "updated": "2026-12-13",
  "papers": [
+  {
+   "uid": "biorxiv:10.64898/2026.12.09.772397",
+   "title": "Translation Stress Tolerance Shapes Haematopoietic Stem Cell Clonal Fitness",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.09.772397v1",
+   "authors": [
+    "Rubio-Lara, J. A.",
+    "Harimoto, H.",
+    "Haltalli, M. L.",
+    "Kucinski, I.",
+    "Beechey-Newman, O.",
+    "Kent, D. G.",
+    "Barile, M.",
+    "Wilson, N. K.",
+    "Gottgens, B."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.12.09.772397 v1",
+   "primary_category": "cell biology",
+   "date": "2026-12-13",
+   "summary": {
+    "one_liner": "Single-cell transcriptomics and longitudinal clonal barcoding in matched split cultures show that haematopoietic stem cell clones divide into translation-stress-tolerant and translation-stress-affected groups, a resilience axis the authors report is conserved in mouse and human and enriched in pre-leukemic stem cells.",
+    "plain": "Blood-forming stem cells are a population of cells that produce all blood cell types, and each one's descendants form a \"clone.\" This paper asks how well different stem cell clones cope with a mild, long-lasting disruption to protein-building, and whether that coping ability predicts how the clones behave. The authors found that the average population looked normal, but individual clones split into those that tolerated the stress and those that were affected, with the affected ones changing how quickly they matured.",
+    "why": "If the tolerance trait is real, it could help explain why some stem cell clones gain an advantage over others, which is relevant to how pre-leukemic cells emerge. The text does not establish mechanisms or clinical implications, so the link to malignancy remains a hypothesis to be tested further.",
+    "background": "- Haematopoietic stem cells (HSCs): rare cells in bone marrow that generate all blood and immune cells.\n- Clone: the family of cells descended from one original stem cell; clonal fitness means how well such a family grows and persists.\n- Transcriptomics: measuring which genes are active in cells, here at single-cell resolution.\n- Clonal barcoding: tagging each stem cell with a unique DNA label so its descendants can be followed over time.\n- Translation elongation: the step in which cells build proteins from a messenger RNA template; \"sublethal\" means the stress is mild enough not to kill cells.\n- Pre-leukemic stem cells: stem cells carrying changes that may precede, but do not yet amount to, leukaemia.\n- Dormancy and stemness: states of resting and of self-renewal capacity, which the authors say their signature is independent of.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Molecular heterogeneity within the haematopoietic stem cell (HSC) compartment is well-documented, yet how baseline transcriptomic states dictate clonal fitness under physiological stress remains obscure. Here, we couple single-cell transcriptomics with longitudinal clonal barcoding in a matched-pair split-culture system to trace clonal HSC trajectories under chronic, sublethal translation elongation stress. Although growth and differentiation remain largely unchanged at population level under translation stress, high-resolution clonal tracking reveals a striking divergence into Translation Stress Tolerant (TST) and Translation Stress Affected (TSA) clones, the latter exhibiting either accelerated or delayed differentiation compared to their matched control counterparts. Molecular profiling shows that this previously unrecognised TSA/TST dichotomy represents a lineage-transcendent axis of resilience that operates independently of classical stemness or dormancy signatures. We further demonstrate that this translation resilience program is evolutionarily conserved across mouse and human primary haematopoiesis, and that the TST state is enriched in pre-leukemic stem cells. Together, our findings identify tolerance of translation stress as a fundamental determinant of clonal behaviour, uncovering a molecular axis where physiological stress adaptation intersects with malignant transformation.",
+   "source": "biorxiv"
+  },
+  {
+   "uid": "biorxiv:10.64898/2026.12.10.772796",
+   "title": "The level of Wnt signalling modulates notochord cell fate decisions in mouse gastruloids: the Wnt Goldilocks effect on Eomes expression",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.10.772796v1",
+   "authors": [
+    "Park, S.",
+    "Martinez Arias, A.",
+    "Torregrosa Cortes, G."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.12.10.772796 v1",
+   "primary_category": "developmental biology",
+   "date": "2026-12-13",
+   "summary": {
+    "one_liner": "In mouse gastruloids (embryo-like stem cell aggregates), lowering the dose of the Wnt activator Chiron shifts cells toward notochord fate, with Eomes and Noto expression tracking Wnt level in a biphasic, \"Goldilocks\" pattern that hints at Wnt–Nodal crosstalk.",
+    "plain": "The notochord is a temporary rod-shaped structure in early embryos that guides nearby tissues and supports the body, and scientists still don't fully understand how its cells are assigned. This study used small clusters of mouse stem cells, grown in a dish to mimic early embryo development, and varied how strongly the Wnt signalling pathway was switched on. Lower-to-moderate Wnt activity increased notochord-type cells, and a key gene for early mesoderm, Eomes, peaked at an intermediate level of Wnt signalling rather than at the highest.",
+    "why": "It suggests a way to use gastruloids to study notochord formation and how two signalling pathways (Wnt and Nodal) interact during early development. The text reports correlations and a proposed threshold range, so the mechanism is not established; the link to Nodal is an inference from the known downstream roles of Eomes and the notochord.",
+    "background": "- Gastrulation: the early embryo stage when the three basic tissue layers form.\n- Notochord: a transient midline rod that signals to and supports surrounding tissues; it is a precursor of the spine's central core.\n- Gastruloids: three-dimensional aggregates of embryonic stem cells that mimic some early embryo patterning in vitro.\n- Wnt and Nodal: signalling pathways (chemical messages between cells) that direct cell fate; Chiron is a drug that activates Wnt.\n- Gene expression: how actively a gene is turned on, often measured by the amount of its messenger RNA.\n- Transcription factors (Eomes, Noto): proteins that switch other genes on or off; Eomes is linked to mesoderm, Noto to notochord.\n- Biphasic response: an effect that rises and then falls as the input increases.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "The notochord, a transient cellular midline structure, emerging from the axial mesoderm in the anterior primitive streak, provides signalling cues to the surrounding tissues and structural support to the developing embryo. While several genes important for notochord formation have been identified, the underlying mechanisms for notochord cell fate specification remain elusive. In this context, we explore and establish the conditions for notochord formation from the perspective of Wnt and Nodal interaction. Gastruloids, three-dimensional in vitro embryonic stem cell models, induced with a Wnt agonist Chiron, have been shown to recapitulate mainly the posterior region of the gastrulating embryo but lack the notochord. We show that decreasing Wnt activation by altering the dose of Chiron treatment increases notochord cell fate specification in gastruloids. Similar to the embryo, we observe that gastruloids sequentially upregulate genes involved in gastrulation, primitive streak, and notochord. We also demonstrate that the level of Wnt signalling modulates the anterior mesoderm transcription factor Eomes and notochord-related gene expression, including the notochord-specific transcription factor Noto. In particular, we discern a positive correlation between the gene expression of Eomes and Noto in gastruloids. We observe Eomes expression at 72 hours exhibits a biphasic response to the level of Wnt activation and identify a potential Eomes-inhibitory threshold range of the level of Wnt signalling. The optimal conditions for Eomes gene expression fall within a specific, moderate range of Wnt signalling, hence the Wnt Goldilocks effect on Eomes expression. As Eomes and notochord formation are downstream of Nodal signalling, this suggests crosstalk between Wnt and Nodal signalling. Our study illustrates the potential of gastruloids as powerful models to study the formation of the notochord, to understand the role of signalling pathways on gene expression, and to probe into intricate interactions between signalling pathways.",
+   "source": "biorxiv"
+  },
   {
    "uid": "biorxiv:10.64898/2026.12.10.772980",
    "title": "Epithelial stem cells spatiotemporally orchestrate fibroblast remodeling and glial-axonal homing in tissue repair",
@@ -33,12 +85,12 @@
    "primary_category": "cell biology",
    "date": "2026-12-12",
    "summary": {
-    "one_liner": "A mouse skin-wound study using the uLIPSTIC lineage-interaction tool and single-cell transcriptomics reports that epidermal stem cells at the migrating wound edge recruit GFRA1+ fibroblasts and Schwann cells in a GDNF-linked signaling axis that coordinates re-epithelialization with nerve re-innervation.",
-    "plain": "When skin is injured, the outer layer has to regrow while the layer beneath it, which contains connective-tissue cells and nerve endings, is also repaired. This paper follows how stem cells at the advancing edge of a wound signal to nearby connective-tissue cells and to glial cells (the support cells that guide nerve fibers). The authors report that these cells arrive in a set order, with connective-tissue cells first reshaping the surrounding scaffolding and glial cells later helping nerves grow back.",
-    "why": "Coordinating skin surface repair with nerve regrowth matters for wounds such as burns, where both function and sensation are lost. The text says the same markers and cell types were also found in human wounds, which suggests possible relevance to burn healing, but the text does not show any clinical test or outcome, so that link remains a proposal.",
+    "ai": true,
     "background": "- Epidermis: the outer layer of skin, which forms a protective barrier.\n- Dermis: the layer beneath it, rich in fibroblasts (cells that build connective tissue) and sensory nerve endings.\n- Epithelial stem cells: cells that produce new skin cells and drive regrowth after injury.\n- Re-epithelialization: the process of new skin covering a wound.\n- Extracellular matrix: the scaffolding around cells that gives tissue structure.\n- Schwann cells: glial cells that wrap and guide nerve fibers (axons).\n- GDNF and GFRA1: a signaling molecule and its receptor, used here as markers for the cell types involved.\n- Single-cell transcriptomics: measuring which genes are active in individual cells.\n- uLIPSTIC: a lineage-tracing method that labels cells that directly contact stem cells, as described in the text.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "A mouse skin-wound study using the uLIPSTIC lineage-interaction tool and single-cell transcriptomics reports that epidermal stem cells at the migrating wound edge recruit GFRA1+ fibroblasts and Schwann cells in a GDNF-linked signaling axis that coordinates re-epithelialization with nerve re-innervation.",
+    "plain": "When skin is injured, the outer layer has to regrow while the layer beneath it, which contains connective-tissue cells and nerve endings, is also repaired. This paper follows how stem cells at the advancing edge of a wound signal to nearby connective-tissue cells and to glial cells (the support cells that guide nerve fibers). The authors report that these cells arrive in a set order, with connective-tissue cells first reshaping the surrounding scaffolding and glial cells later helping nerves grow back.",
+    "why": "Coordinating skin surface repair with nerve regrowth matters for wounds such as burns, where both function and sensation are lost. The text says the same markers and cell types were also found in human wounds, which suggests possible relevance to burn healing, but the text does not show any clinical test or outcome, so that link remains a proposal."
    },
    "abstract": "At the skin surface, the epidermis produces and maintains the physical barrier of the body. Following injury, epidermal repair must be coordinated with the underlying dermis rich in fibroblasts and sensory nerve endings. To understand how, we use uLIPSTIC, a powerful technology to spatiotemporally monitor direct interactions with epithelial stem cells during mobilization and repair. Adding single cell transcriptomics and functional genetics, we show that stem cells at the migrating wound front activate a multicellular signaling axis between stem cells, neighboring fibroblasts and axon-guiding Schwann cells. We demonstrate that GFRA1+ fibroblasts are recruited early to a GDNF+ re-epithelializing front, where they remodel the local extracellular matrix. As neo-epidermis forms, GFRA1+ Schwann cells come into contact, coupling repair with glial-neuronal re-innervation. Notably, these same markers and cell types appear in human wounds, opening new avenues for healing burn patients. Altogether, our findings provide a conceptual framework for how tissues couple disparate programs to ensure that fidelity and function are re-established in tandem.",
    "source": "biorxiv"
@@ -75,12 +127,12 @@
    "primary_category": "molecular biology",
    "date": "2026-12-12",
    "summary": {
-    "one_liner": "The paper reports that the protein HMGB2 binds to and stabilizes the MEG3-TGFBR1 RNA-DNA triplex in human endothelial cells, and that HMGB2 depletion raises expression of the triplex target genes TGFBR1 and TGFB2.",
-    "plain": "Cells sometimes pair a strand of RNA with a DNA double helix, forming a three-stranded structure called a triplex that can switch genes on or off. These triplexes are fragile on their own, so the authors asked whether proteins help hold them together. They found that a protein called HMGB2 binds the MEG3-TGFBR1 triplex, raises its melting temperature from 43 to 47 degrees Celsius, and, when removed, changes the levels of the genes the triplex controls.",
-    "why": "It offers a possible mechanism for how RNA-DNA triplexes act inside cells, where they would otherwise be expected to be unstable. The claim that proteins generally help triplexes function in vivo is a broader idea that the text presents as a hypothesis pointing to future work; the evidence shown is for one triplex and one protein.",
+    "ai": true,
     "background": "- DNA is normally a double helix; a triplex adds a third strand (here an RNA) into the major groove of DNA.\n- Melting temperature is the temperature at which a structure falls apart; a higher value means a more stable structure.\n- HMGB2 is a abundant architectural protein that bends and organizes DNA and chromatin.\n- MEG3 is a long non-coding RNA that forms a triplex with the TGFBR1 gene region; TGFBR1 and TGFB2 are genes involved in cell signaling.\n- Methods named in the text: EMSA and MST (binding assays), proximity ligation (detects proteins close together in cells), CD and thermal melting (biophysical measurements of structure).\n- Human endothelial cells line blood vessels.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The paper reports that the protein HMGB2 binds to and stabilizes the MEG3-TGFBR1 RNA-DNA triplex in human endothelial cells, and that HMGB2 depletion raises expression of the triplex target genes TGFBR1 and TGFB2.",
+    "plain": "Cells sometimes pair a strand of RNA with a DNA double helix, forming a three-stranded structure called a triplex that can switch genes on or off. These triplexes are fragile on their own, so the authors asked whether proteins help hold them together. They found that a protein called HMGB2 binds the MEG3-TGFBR1 triplex, raises its melting temperature from 43 to 47 degrees Celsius, and, when removed, changes the levels of the genes the triplex controls.",
+    "why": "It offers a possible mechanism for how RNA-DNA triplexes act inside cells, where they would otherwise be expected to be unstable. The claim that proteins generally help triplexes function in vivo is a broader idea that the text presents as a hypothesis pointing to future work; the evidence shown is for one triplex and one protein."
    },
    "abstract": "RNA-DNA triplexes impact gene expression despite low melting temperatures ex vivo. We hypothesize that in cellular systems, proteins might facilitate triplex-dependent gene expression. By proteomic screening, genomic co-localization and affinity purification, numerous potential triplex-interacting proteins were identified in human endothelial cells. As a particularly strong interacting candidate, subsequent analyses focused on the high mobility group box 2 (HMGB2) protein. HMGB2 associated with the well-studied MEG3-TGFBR1 triplex. Biochemical (EMSA, MST, proximity ligation assays) and biophysical assays (CD and thermal melting) support direct binding. Importantly, HMGB2 increases the melting temperature of the MEG3-TGFBR1 RNA-DNA triplex from 43 to 47 degrees Celsius, suggesting a triplex stabilizing function. Importantly, depletion of HMGB2 had the same effect on target gene expression as depletion of the triplex forming RNA MEG3: It increased the expression of TGFBR1 and TGFB2 in human endothelial cells. Deletion of the HMG-box 2 domain of HMGB2 not only impaired triplex association but also blocked the effect on the expression of the triplex target genes. These findings identify HMGB2 as a triplex-stabilizing architectural factor pointing at a general function of proteins to affect triplex biology in vivo.",
    "source": "biorxiv"

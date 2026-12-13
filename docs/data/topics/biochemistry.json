@@ -1,7 +1,68 @@
 {
  "slug": "biochemistry",
- "updated": "2026-12-12",
+ "updated": "2026-12-13",
  "papers": [
+  {
+   "uid": "biorxiv:10.64898/2026.12.08.772178",
+   "title": "One Binding Site, Two Diastereomers: Structural Insights into the Gating Loop of Methionine Adenosyltransferases",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.08.772178v1",
+   "authors": [
+    "Gericke, L.",
+    "Bolz, M.",
+    "Germer, P.",
+    "Jockmann, E.",
+    "Haeussler, M.",
+    "Lukat, P.",
+    "Kind, K.",
+    "Brenneisen, J.",
+    "Nagel, A.",
+    "Pleiss, J.",
+    "Blankenfeldt, W.",
+    "Andexer, J. N."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.12.08.772178 v1",
+   "primary_category": "biochemistry",
+   "date": "2026-12-13",
+   "summary": {
+    "one_liner": "Enzymatic screening and crystal structures of methionine adenosyltransferases show how the stereochemistry of methionine and a flexible active-site gating loop shape acceptance of S-adenosyl-D-methionine diastereomers.",
+    "plain": "Cells make a molecule called S-adenosylmethionine, a common chemical helper, using enzymes that join methionine to a sugar-like carrier. This study tested ten such enzymes from all three branches of life with the mirror-image form of methionine (D- rather than L-) to see which ones would still work. Most worked poorly with the D-form, and one from Ureaplasma urealyticum actually made more product from D-methionine than from L-methionine; structures of two enzymes showed that a flexible loop over the active site changes shape depending on which form is bound.",
+    "why": "The work suggests a possible route to making mirror-image versions of a widely used cofactor that could run in separate chemical pathways without interfering with natural ones, though the text does not test any such application. It mainly adds structural detail on how enzymes tell the two forms apart.",
+    "background": "- Cofactor: a small helper molecule that enzymes need to carry out reactions.\n- S-adenosylmethionine (SAM): a common methyl-donor cofactor made from methionine and ATP.\n- Stereochemistry / diastereomers: molecules with the same atoms joined the same way but arranged in different 3D orientations, like left and right hands.\n- L- vs D-methionine: the two mirror-image forms; living enzymes mostly use the L-form.\n- Methionine adenosyltransferase (MAT): the enzyme family that builds SAM from methionine.\n- Gating loop: a flexible protein segment that can close over or open from the active site, controlling what enters.\n- Crystal structure: a 3D atomic map of a protein, obtained by X-ray diffraction, used to see how a molecule sits in an enzyme.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "S-Adenosyl-L-methionine is a key cofactor in many enzymatic reactions. Its chemical diversity can be further expanded by substituting the sulfonium methyl group with other alkyl groups or by exchanging the adenosine moiety with alternative nucleobases. S-Adenosylmethionine diastereomers are a less investigated class of cofactor analogues, potentially offering a strategy for orthogonal pathways. Here, we investigate the influence of the methionine carbon stereogenic centre on substrate acceptance by methionine adenosyltransferases. Ten enzymes from all three domains of life were screened for their acceptance of L- and D-methionine by comparing relative 5'-methylthioadenosine formation after 20 h. The enzymes showed considerable differences in their acceptance of D-methionine, with the enzyme from Ureaplasma urealyticum being the only candidate with higher product formation from D-methionine than from L-methionine under the investigated conditions. Replacing a hydrophobic residue in the active site gating loop with alanine in enzymes from Homo sapiens, Escherichia coli, and Methanocaldococcus jannaschii substantially reduced relative product formation from D-methionine. Crystal structures of the enzymes from Thermococcus kodakarensis and Escherichia coli (I103A variant) in complex with the corresponding S-adenosylmethionine diastereomers revealed different gating-loop conformations despite similar product binding modes. In particular, the gating loop remained open or partially disordered in complexes with S-adenosyl-D-methionine, providing a structural rationale for the observed differences in D-methionine acceptance. Together, these findings highlight the importance of the gating loop in stereochemical substrate recognition by methionine adenosyltransferases.",
+   "source": "biorxiv"
+  },
+  {
+   "uid": "biorxiv:10.64898/2026.12.10.772702",
+   "title": "Unveiling structurally diverse and dose-dependent human NSUN2 mRNA targets",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.10.772702v1",
+   "authors": [
+    "Hong, H. J.",
+    "Zhu, M.",
+    "Yang, R.",
+    "Kim, J.",
+    "Abdallah, K. S.",
+    "Jin, D.",
+    "Krishna, S.",
+    "Bleichert, F.",
+    "Gilbert, W. V."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.12.10.772702 v1",
+   "primary_category": "biochemistry",
+   "date": "2026-12-13",
+   "summary": {
+    "one_liner": "Using purified NSUN2 enzyme and mRNA fragment libraries, the authors map thousands of NSUN2-dependent m5C sites on mRNA and show, via chemical probing, mutagenesis and cryo-EM, that NSUN2 recognizes a short base-paired region downstream of its target cytosine, with higher enzyme levels methylating a wider range of RNA structures.",
+    "plain": "Cells make chemical tags on their messenger RNA, the molecules that carry instructions for making proteins. This paper looks at NSUN2, an enzyme that adds one such tag (a methyl group to a cytosine building block), and asks what happens when the enzyme is present at higher levels, as it often is in aggressive cancers. The researchers used purified enzyme on libraries of mRNA fragments to find thousands of sites it tags, and they worked out how the enzyme recognizes its targets.",
+    "why": "Overproduction of RNA-modifying enzymes is common in cancer, and this work suggests that higher NSUN2 levels change which mRNAs get tagged, not just how many. The text does not show any link to specific cancer outcomes, so the connection to disease remains a hypothesis that the paper itself does not test.",
+    "background": "- mRNA: a temporary copy of a gene's instructions that cells read to build proteins.\n- Methylation (m5C): adding a methyl group, a small carbon-hydrogen unit, to a cytosine, one of the four letters of RNA; this can change how RNA is handled.\n- Methyltransferase: an enzyme that transfers methyl groups onto other molecules; NSUN2 is one of this family.\n- RNA secondary structure: the folded shapes RNA takes when parts of it pair up with each other, like a hairpin.\n- Cryo-EM: a microscopy method that images molecules frozen in ice to reveal their 3D shape.\n- Dose-dependent: the effect changes with the amount of enzyme present.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "RNA modifying enzymes are frequently overexpressed in cancer, disrupting gene expression and cellular homeostasis. The NOL1/NOP2/SUN (NSUN) family methyltransferase NSUN2 is a major 5-methylcytosine (m5C) writer that targets diverse RNA species, and its elevated expression is often associated with aggressive cancer progression. However, how elevated NSUN2 levels influence mRNA recognition and reshape the mRNA methylation landscape remains unknown. Here, we used purified enzyme and libraries of mRNA fragments to characterize thousands of mRNA methylation sites that are sensitive to physiological variation in NSUN2. We demonstrated that NSUN2 recognizes mRNA substrates by binding a short base-paired region downstream of the accessible target cytosine based on chemical probing, systematic substrate mutagenesis, and cryo-EM. Furthermore, higher NSUN2 level drove methylation of a broader spectrum of RNA secondary structures. Together, these findings provide mechanistic insight into diverse mRNA target recognition when NSUN2 is abundant.",
+   "source": "biorxiv"
+  },
   {
    "uid": "biorxiv:10.64898/2026.12.09.772666",
    "title": "A glycation-sensitive DJ-1-CYB5B axis drives steatotic liver disease",
@@ -31,12 +92,12 @@
    "primary_category": "biochemistry",
    "date": "2026-12-12",
    "summary": {
-    "one_liner": "In mice, loss of the protein DJ-1, which normally clears the reactive sugar-derived molecule methylglyoxal, protects against diet-induced fatty liver by destabilizing a small set of glycated lipid-handling proteins, most notably CYB5B, an electron donor for the mARC1 enzyme.",
-    "plain": "Fatty liver disease is a growing problem linked to obesity. This paper looks at a counterintuitive finding: a protein called DJ-1, which normally cleans up a harmful reactive molecule (methylglyoxal) that sticks to other proteins, turns out to promote fatty liver when it is present. When mice lacked DJ-1, they were protected from weight gain on a Western-style diet, fat build-up in the liver, scarring, and liver tumours linked to fatty liver.",
-    "why": "The work suggests a new way to think about fatty liver disease: rather than simply removing harmful sugar-derived damage, the damage may disable specific proteins that help the liver store fat. It also points to DJ-1 as a possible drug target, since a covalent inhibitor reduced CYB5B and fat build-up in liver cells in the study. Whether this carries over to humans is not shown in the text.",
+    "ai": true,
     "background": "- Methylglyoxal (MGO): a reactive small molecule produced as a byproduct of sugar metabolism; it attaches to proteins in a process called glycation, which can change their function.\n- DJ-1: a protein that helps detoxify MGO and protect against glycation.\n- Steatotic liver disease (MASLD): fatty liver disease not caused mainly by alcohol; excess fat builds up in liver cells.\n- CYB5B and mARC1: CYB5B is a small heme-containing protein that acts as an electron donor to the enzyme mARC1, which has been genetically linked to liver disease but is hard to target with drugs.\n- Covalent inhibitor: a drug that forms a permanent chemical bond with its target protein.\n- Knockout/silencing: experiments that remove or reduce a gene's activity to see what it does.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "In mice, loss of the protein DJ-1, which normally clears the reactive sugar-derived molecule methylglyoxal, protects against diet-induced fatty liver by destabilizing a small set of glycated lipid-handling proteins, most notably CYB5B, an electron donor for the mARC1 enzyme.",
+    "plain": "Fatty liver disease is a growing problem linked to obesity. This paper looks at a counterintuitive finding: a protein called DJ-1, which normally cleans up a harmful reactive molecule (methylglyoxal) that sticks to other proteins, turns out to promote fatty liver when it is present. When mice lacked DJ-1, they were protected from weight gain on a Western-style diet, fat build-up in the liver, scarring, and liver tumours linked to fatty liver.",
+    "why": "The work suggests a new way to think about fatty liver disease: rather than simply removing harmful sugar-derived damage, the damage may disable specific proteins that help the liver store fat. It also points to DJ-1 as a possible drug target, since a covalent inhibitor reduced CYB5B and fat build-up in liver cells in the study. Whether this carries over to humans is not shown in the text."
    },
    "abstract": "Methylglyoxal (MGO) drives non-enzymatic protein glycation, accumulates in obesity, and worsens metabolic disease - predicting that impairing MGO detoxification should aggravate it further. We find the opposite for DJ-1, which guards against MGO adduction: its loss protects mice from Western diet-induced obesity, hepatic steatosis, fibrosis, and steatosis-driven hepatocarcinogenesis. Protection is hepatocyte-autonomous and reflects destabilization of a small set of MGO client proteins rather than global glycative stress. These clients are enriched for lipid uptake and storage, and germline Dj-1 loss reduces intestinal lipid assimilation while its hepatic loss selectively depletes triglycerides - predominantly mono- and polyunsaturated long-chain species. Foremost, however, is CYB5B, the obligate electron donor for the MASLD determinant mARC1: MGO adducts R28 and R35 within its heme-binding region, driving cross-linking at the expense of the functional monomer and impairing mARC1 activity. Glycation-resistant CYB5B restores lipid accumulation in DJ-1-deficient hepatocytes, whereas a glycation-mimetic mutant does not, and hepatic Cyb5b silencing phenocopies Dj-1 loss. A covalent DJ-1 inhibitor depletes CYB5B and blocks hepatocyte triglyceride accumulation, offering druggable access to the genetically validated but intractable mARC1 axis.",
    "source": "biorxiv"
@@ -59,12 +120,12 @@
    "primary_category": "biochemistry",
    "date": "2026-12-12",
    "summary": {
-    "one_liner": "Untargeted metabolomics and biochemical assays of 88 cystic fibrosis sputum samples from 64 people, comparing lung function and elexacaftor-tezacaftor-ivacaftor (ETI) treatment status, with tracing of odd-chain fatty acid origins in neutrophils, plasma and airway bacteria.",
-    "plain": "Cystic fibrosis makes the airways fill with thick mucus that traps germs, and doctors need better ways to see what that mucus contains. The authors measured the chemical makeup of coughed-up mucus (sputum) from people with the disease, both those taking a newer highly effective drug combination and those not taking it. They found that sputum protein and amino acid levels tracked with worse lung function, while certain fat molecules containing odd-chain fatty acids tracked with better lung function.",
-    "why": "The link between odd-chain fatty acids and better lung function is an association in a modest sample, not proof of cause, but it points to a possible biological signal worth following up. It also suggests that the chemistry of sputum still reflects lung health even when most patients are on modern CFTR modulator drugs.",
+    "ai": true,
     "background": "- Cystic fibrosis is a genetic disease that causes thick, sticky mucus in the airways, which favors chronic infection.\n- CFTR modulators are drugs that partly correct the faulty protein behind the disease; ETI is a three-drug combination.\n- Sputum is mucus coughed up from the lungs and is used to study airway chemistry.\n- Metabolomics is a method that measures many small molecules (metabolites) at once; \"untargeted\" means it scans broadly without choosing specific targets, so many signals remain unidentified.\n- Lipids are fat-like molecules; fatty acids with an odd number of carbon atoms (odd-chain fatty acids) are less common than even-chain ones and are linked in the literature to diet and some microbes.\n- Stable isotope tracing uses heavy carbon-13 labelled glucose to follow where carbon atoms end up, helping to tell whether a molecule is made from scratch or rebuilt from existing parts.\n- Lung function is typically measured by how much air a person can breathe out in one second (FEV1).",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "Untargeted metabolomics and biochemical assays of 88 cystic fibrosis sputum samples from 64 people, comparing lung function and elexacaftor-tezacaftor-ivacaftor (ETI) treatment status, with tracing of odd-chain fatty acid origins in neutrophils, plasma and airway bacteria.",
+    "plain": "Cystic fibrosis makes the airways fill with thick mucus that traps germs, and doctors need better ways to see what that mucus contains. The authors measured the chemical makeup of coughed-up mucus (sputum) from people with the disease, both those taking a newer highly effective drug combination and those not taking it. They found that sputum protein and amino acid levels tracked with worse lung function, while certain fat molecules containing odd-chain fatty acids tracked with better lung function.",
+    "why": "The link between odd-chain fatty acids and better lung function is an association in a modest sample, not proof of cause, but it points to a possible biological signal worth following up. It also suggests that the chemistry of sputum still reflects lung health even when most patients are on modern CFTR modulator drugs."
    },
    "abstract": "Cystic fibrosis (CF) causes buildup of thick airway mucus that promotes chronic microbial infection. Sputum biochemical composition remains poorly characterized, particularly in the era of highly effective CFTR modulator therapies. Here, we combined biochemical assays and untargeted metabolomics to characterize CF sputum composition and its associations with lung function and CFTR modulators. We analyzed 88 sputum samples from 64 individuals receiving elexacaftor-tezacaftor-ivacaftor (ETI; n=51 samples) or not receiving ETI (n=37 samples). Sputum protein and amino acid concentrations negatively correlated with lung function, whereas DNA content showed no association. The overall biochemical measurements showed little effect of ETI treatment status and machine learning identified ETI-related pharmaceuticals and unannotated features being the strongest discriminators. In contrast, sputum metabolomic profiles were strongly associated with lung function. Poorer lung function was associated with elevated amino acid concentrations, whereas better lung function was associated with phospholipids containing odd-chain fatty acids (OCFAs), commonly linked to dietary and microbial sources. To investigate their potential origins, we examined OCFA-containing lipids in human neutrophils, blood plasma, and diverse airway bacteria, detecting these lipids across all three. Stable isotope tracing with 13C-labeled glucose demonstrated incorporation into OCFA-containing lipids, but without clear evidence of labelling in the fatty acids, consistent with lipid remodeling rather than de novo OCFA synthesis. Together, these findings demonstrate that sputum biochemical composition is strongly associated with lung function, largely independent of ETI treatment status, and highlight a potentially important relationship between OCFAs and lung health that warrants further investigation.",
    "source": "biorxiv"

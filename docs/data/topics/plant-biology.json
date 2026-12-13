@@ -1,7 +1,55 @@
 {
  "slug": "plant-biology",
- "updated": "2026-12-12",
+ "updated": "2026-12-13",
  "papers": [
+  {
+   "uid": "biorxiv:10.64898/2026.12.07.772145",
+   "title": "A shared DNA damage response but divergent hormone and oxidative stress regulation of the MRN complex genes in Physcomitrium patens",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.07.772145v1",
+   "authors": [
+    "Das, A.",
+    "Ray, S."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.12.07.772145 v1",
+   "primary_category": "plant biology",
+   "date": "2026-12-13",
+   "summary": {
+    "one_liner": "In the moss Physcomitrium patens, the three MRN complex genes (MRE11, RAD50, NBS1) share a common transcriptional response to DNA-damaging agents and cold, but respond differently to hormones and oxidative stress, as measured by transcript levels.",
+    "plain": "Cells constantly have to repair broken DNA, and a protein team called the MRN complex helps find and trim those breaks. This study asked whether the three genes that build this team switch on together when a plant is stressed. In a moss, they mostly did for DNA-damaging chemicals and cold, but each gene reacted differently to plant hormones and to oxidative (reactive-oxygen) stress.",
+    "why": "It suggests the genes for a repair complex are controlled as a shared core plus gene-specific add-ons, which is a useful starting point for understanding how plants link DNA repair to their wider stress signals. The text does not show whether these transcript changes translate into changes in repair activity or survival, so the functional link remains a proposal.",
+    "background": "- DNA double-strand breaks are severe breaks in both strands of the DNA; cells repair them by homologous recombination, which uses an intact copy as a template.\n- The MRN complex (MRE11, RAD50, NBS1) detects and processes these breaks; MRE11 and RAD50 are found across life, while NBS1 is found only in eukaryotes (organisms with cell nuclei).\n- Physcomitrium patens is a moss, a bryophyte, used as a model because it repairs DNA by homologous recombination very efficiently.\n- Transcript levels measure how much messenger RNA a gene is producing, a proxy for how actively it is switched on.\n- Stressors used: zeocin and mitomycin C (DNA-damaging agents), dehydration, heat, cold, methyl viologen (generates oxidative stress), and the hormones abscisic acid, salicylic acid and methyl jasmonate.\n- Cis-elements are short DNA sequence motifs in a gene's promoter (its switch region) that can bind regulatory proteins.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "The MRN complex (MRE11-RAD50-NBS1) detects and processes DNA double-strand breaks. MRE11 and RAD50 form a conserved nuclease-ATPase core, whereas NBS1 is found only in eukaryotes; however, how plants regulate the genes encoding the complex, and whether they respond to stress as a unit, remains unclear. We measured transcript levels of PpMRE11, PpRAD50 and PpNBS1 in the moss Physcomitrium patens, a bryophyte with highly efficient homologous recombination, after treatment with the genotoxic agents zeocin and mitomycin C (MMC), or after dehydration, heat, cold, methyl viologen, abscisic acid, salicylic acid or methyl jasmonate. Zeocin and MMC induced all three genes, peaking at 6 h and returning to basal levels after agent removal; cold also induced all three. Beyond this shared core response, the genes displayed distinct expression patterns. PpNBS1 was most strongly induced by methyl viologen and remained modestly elevated 24 h after MMC removal. PpMRE11 and PpRAD50 were selectively induced by salicylic acid and methyl jasmonate, to which PpNBS1 did not respond. Abscisic acid induced all three genes, with PpNBS1 responding to a lesser extent. The number of putative cis-elements in the promoters did not predict response size across conditions. We propose a working model in which a shared DNA damage-responsive core is combined with gene-specific hormone and oxidative inputs, consistent with NBS1 being the eukaryote-specific regulatory subunit of a conserved core.",
+   "source": "biorxiv"
+  },
+  {
+   "uid": "biorxiv:10.64898/2026.12.09.772589",
+   "title": "Emergent plant-microbiome interactions impact plant health at elevated temperature",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.09.772589v1",
+   "authors": [
+    "McMillan, H. M.",
+    "Wu, N.",
+    "Wang, L.",
+    "Gilmer, J.",
+    "Reeves, R. J.",
+    "He, S. Y."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.12.09.772589 v1",
+   "primary_category": "plant biology",
+   "date": "2026-12-13",
+   "summary": {
+    "one_liner": "At elevated temperature, interactions among a plant, its leaf-associated microbiota and the environment increase cuticle permeability and rosette biomass, and some bacteria produce cutinase enzymes that degrade the cuticle and trigger wound-like immune responses.",
+    "plain": "Plants in a warmer world may be affected not only by heat itself but by the microbes living on their surfaces. This paper reports that at higher temperature, the plant, its microbes and the environment together make the plant's outer waxy protective layer more leaky and change plant growth. The authors traced part of this to some bacteria that make enzymes which break down that outer layer directly.",
+    "why": "It suggests that microbes can turn a temperature change into a plant health problem, which could matter for crop resilience under warming. The text does not show how far these findings extend beyond the plant system studied, so their wider importance is still uncertain.",
+    "background": "- Plant cuticle: a waxy, thin outer layer on leaves that acts as a waterproof, protective barrier.\n- Microbiota: the community of bacteria and other microbes living on or in a plant.\n- Cutinase: an enzyme that breaks down cutin, the main structural polymer of the cuticle.\n- Rosette biomass: the total plant mass of a compact cluster of leaves growing from the base, used here as a measure of growth.\n- Surfactant: a soap-like substance that lowers surface tension; plants with a leaky cuticle are more affected by it.\n- Wounding-related immune response: the defensive signals a plant produces when its tissue is damaged.\n- Three-way interaction: an effect that depends on the combined presence of plant, microbes and environment, not on any one alone.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Elevated temperature impacts plant performance and microbial function. However, we have little understanding of how temperature impacts the interaction between plants and microbiota or how changes in these interactions influence plant health. Here, we show that changes in three-way plant-microbiota-environment interactions at elevated temperature significantly increase plant cuticle permeability and plant rosette biomass. We reveal one bacterial mechanism for these emergent properties, showing that some microbiota members produce novel cutinase enzymes that directly break down the outermost plant barrier. This activity causes hypersusceptibility to surfactant application and elicits wounding-related immune responses in plants, which could establish a signaling feedback loop to impact microbiota function. Our findings highlight the role of microbiota in the appearance of emergent three-way interaction phenotypes and plant performance at elevated temperature, revealing new targets to improve plant resilience in a warming climate.",
+   "source": "biorxiv"
+  },
   {
    "uid": "biorxiv:10.64898/2026.12.10.769399",
    "title": "Geometric control of cell division patterns during early embryogenesis in Marchantia polymorpha",
@@ -19,12 +67,12 @@
    "primary_category": "plant biology",
    "date": "2026-12-12",
    "summary": {
-    "one_liner": "Using two-photon imaging and 3D reconstruction of early Marchantia polymorpha embryos, this study tests whether the minimum-area division-plane rule seen in Arabidopsis embryos also governs cell division orientation in a non-seed land plant, and finds a stage- and shape-dependent variant of it.",
-    "plain": "Plants build their bodies by deciding, each time a cell splits, which direction the new wall should run. This study looked at very young embryos of a liverwort, a simple land plant without seeds, and tracked where each cell divided in three dimensions. The researchers found that the embryo follows a \"cut the smallest area\" rule only loosely at first and more strictly later, and that cells with an inward-pointed shape split inward of their center to form inner and outer cells.",
-    "why": "It asks whether a division-plane strategy known from flowering plants is shared across land plants, and the text reports that Marchantia uses a different approach from Arabidopsis for inner-outer divisions. The text does not say how widely these findings apply beyond this species, so their broader significance is uncertain.",
+    "ai": true,
     "background": "- Plant cells are walled and cannot move, so the direction of each cell division sets the shape and layout of tissues.\n- Apical-basal axis: the head-to-root (top-to-bottom) orientation of an embryo.\n- Inner-outer axis: the split between cells on the inside and outside of the developing embryo.\n- Centroid: the geometric center of a cell.\n- Minimum-area plane: the cutting surface through a cell that has the smallest possible area. The \"geometric rule\" predicts that cells divide along it.\n- Marchantia polymorpha: a liverwort, a non-seed land plant often used as a model for early land plant evolution.\n- Arabidopsis thaliana: a flowering plant widely used as a lab model.\n- Two-photon imaging: a microscope method that images living tissue deep inside samples using pulsed infrared light.",
     "difficulty": "intermediate",
-    "ai": true
+    "one_liner": "Using two-photon imaging and 3D reconstruction of early Marchantia polymorpha embryos, this study tests whether the minimum-area division-plane rule seen in Arabidopsis embryos also governs cell division orientation in a non-seed land plant, and finds a stage- and shape-dependent variant of it.",
+    "plain": "Plants build their bodies by deciding, each time a cell splits, which direction the new wall should run. This study looked at very young embryos of a liverwort, a simple land plant without seeds, and tracked where each cell divided in three dimensions. The researchers found that the embryo follows a \"cut the smallest area\" rule only loosely at first and more strictly later, and that cells with an inward-pointed shape split inward of their center to form inner and outer cells.",
+    "why": "It asks whether a division-plane strategy known from flowering plants is shared across land plants, and the text reports that Marchantia uses a different approach from Arabidopsis for inner-outer divisions. The text does not say how widely these findings apply beyond this species, so their broader significance is uncertain."
    },
    "abstract": "Division-plane determination is fundamental to plant development. In embryos of the seed plant Arabidopsis thaliana, after the apical-basal axis is established, division planes follow the geometric rule, dividing along the minimum-area plane through the mother-cell centroid, and deviations from this rule form the inner-outer axis; whether this strategy is shared among diverse land plants remains unclear. We used two-photon imaging and three-dimensional reconstruction of early embryos of the liverwort Marchantia polymorpha, a non-seed plant, to quantify division-plane orientation from the first zygotic division to inner-outer layer formation, and compared actual division planes with minimum-area planes predicted by a minimum plane model based on the shape and centroid of each mother cell. The zygote divided weakly following the geometric rule and roughly set the apical-basal axis, whereas the second division followed it more strongly. Cells that consequently had an inwardly pointed shape divided along a minimum-area plane passing not through the centroid but inward of it, producing inner and outer cells. By contrast, inner-outer divisions in Arabidopsis deviate from both criteria. Marchantia embryos achieve apical-basal and inner-outer axis formation through a distinct strategy of changing the degree of geometric-rule constraint according to developmental stage and mother-cell shape.",
    "source": "biorxiv"
@@ -43,12 +91,12 @@
    "primary_category": "plant biology",
    "date": "2026-12-12",
    "summary": {
-    "one_liner": "A label-free BoxCarDIA proteomics study of leaf responses in field-grown pea to five rates (0–800 kg/ha) of the humic-rich amendment Humalite across two sites with different soils and rainfall.",
-    "plain": "Farmers and researchers are testing humic substances, dark carbon-rich materials derived from decayed organic matter, as plant boosters. This paper asks what happens inside field pea plants when they are treated with Humalite, a low-heavy-metal humic material. The team measured crop yield and counted proteins in the leaves at two field sites.",
-    "why": "Yield, seed weight and nodule number did not change with Humalite at either site, yet over 2,000 leaf proteins shifted at each site, so molecular effects can occur without a visible harvest difference. The authors also link the leaf changes to abscisic acid (a plant stress hormone) and drought signalling, though the text does not show how strong that link is.",
+    "ai": true,
     "background": "- Humic substances: carbon-rich compounds from decayed organic matter, sold as soil or plant biostimulants.\n- Biostimulant: a material meant to boost plant growth or stress tolerance, not a fertilizer or pesticide.\n- Proteome: the full set of proteins in a tissue at a given time; proteins do much of the work in cells, so changes in them show how a plant is responding.\n- Label-free quantitative proteomics: a mass-spectrometry method that measures how much of each protein is present, without chemical tags.\n- Field pea (Pisum sativum): a legume grown for protein; legumes host nodules containing nitrogen-fixing bacteria.\n- Abscisic acid (ABA): a plant hormone involved in stress responses such as drought.\n- Up- vs down-regulation: proteins becoming more or less abundant under a treatment.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "A label-free BoxCarDIA proteomics study of leaf responses in field-grown pea to five rates (0–800 kg/ha) of the humic-rich amendment Humalite across two sites with different soils and rainfall.",
+    "plain": "Farmers and researchers are testing humic substances, dark carbon-rich materials derived from decayed organic matter, as plant boosters. This paper asks what happens inside field pea plants when they are treated with Humalite, a low-heavy-metal humic material. The team measured crop yield and counted proteins in the leaves at two field sites.",
+    "why": "Yield, seed weight and nodule number did not change with Humalite at either site, yet over 2,000 leaf proteins shifted at each site, so molecular effects can occur without a visible harvest difference. The authors also link the leaf changes to abscisic acid (a plant stress hormone) and drought signalling, though the text does not show how strong that link is."
    },
    "abstract": "Humic substances are increasingly being used as biostimulants to improve crop productivity and nutrient use efficiency, yet the molecular responses underpinning the effects they elicit in field-grown crops, especially leguminous crops, remains poorly resolved from a field perspective. Humalite is a naturally oxidized, humic acid-rich substance low in heavy metals. Under controlled conditions it has been shown to enhance the growth and yield of several crops, but its molecular effects on field-grown pulse crops remains unresolved. Here, we combine agronomic measurements with label-free BoxCarDIA quantitative proteomics to examine field pea (Pisum sativum) responses to five Humalite application rates ranging from 0 - 800 kg ha-1 across two field sites differing in soil properties and growing-season precipitation. Although yield, seed weight and nodule number differed between sites, Humalite was found to have no significant effect on these growth traits at either site. However, Humalite was found to have a substantial effect on the leaf proteome, where a total of 2,081 and 2,154 of the 7,327 quantified proteins significantly changed at each site, respectively. Proteome changes were largely balanced at the site experiencing more precipitation, with Humalite inducing more growth- and development-related processes, whereas at the drier site there was an overall trend of proteome down-regulation, with up-regulated processes having more to do with stress response priming. Additionally, we uncover a general role for Humalite in ABA- and drought-response signaling when comparing data acquired here to that previously acquired as part of a wheat field study. Overall, our findings suggest that Humalite reprograms the pea proteome in a site-dependent manner without a measurable difference in yield, underscoring the importance of evaluating soil amendments using different crops and under field conditions.",
    "source": "biorxiv"

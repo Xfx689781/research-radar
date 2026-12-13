@@ -1,7 +1,62 @@
 {
  "slug": "biology",
- "updated": "2026-12-12",
+ "updated": "2026-12-13",
  "papers": [
+  {
+   "uid": "biorxiv:10.64898/2026.12.07.772103",
+   "title": "Peptide-pocket concordance identifies protein targets from widespread proteomic responses to small molecules",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.07.772103v1",
+   "authors": [
+    "Zeng, L.",
+    "Wang, J.",
+    "Tian, L.",
+    "Chen, J.",
+    "Wang, K.",
+    "Hu, Y.",
+    "Yu, X.",
+    "Lu, M.",
+    "Hong, J.",
+    "Hong, W.",
+    "Zhou, F."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.12.07.772103 v1",
+   "primary_category": "biophysics",
+   "date": "2026-12-13",
+   "summary": {
+    "one_liner": "Pocket-TID scores how well responsive peptides from proteomic screens converge on predicted small-molecule binding pockets of protein structures, using this structural convergence to separate likely drug targets from proteins with dispersed, possibly non-specific responses.",
+    "plain": "Drug candidates often bind many proteins by accident, and standard lab screens that measure which protein fragments change after exposure can flag these accidental hits as real targets. This paper proposes checking whether the changed fragments cluster on a single spot of a protein's 3D structure where a small molecule could fit, and reports this on quercetin, a common promiscuous plant compound. The authors report that one candidate, the kinase IRAK4, showed footprints from five cell lines converging on one pocket, and that direct binding was confirmed by a separate lab test.",
+    "why": "Mistaken target assignments waste effort in drug discovery and chemical biology, so a structure-based filter that cuts false positives could make these screens more reliable. The text reports that the approach works on quercetin and staurosporine data, but it is a single set of examples described in the text alone, so broader validation is not shown here.",
+    "background": "- Proteomics: measuring thousands of proteins in cells, here via which peptide fragments respond to a compound.\n- Small-molecule target: a protein a drug or compound physically binds to, usually in a pocket on its surface.\n- Promiscuous / aggregation-prone compound: one that hits many proteins or clumps together, producing non-specific effects.\n- Predicted binding pocket: a likely binding site inferred from a protein's 3D structure.\n- Surface plasmon resonance (SPR): a lab method that measures direct binding between two molecules in real time.\n- Dose response: how an effect changes across a range of concentrations; stronger evidence than a single concentration.\n- Kinase: a class of enzymes that add phosphate groups to other proteins; staurosporine is a broad kinase inhibitor used as a test case.\n- THP-1, 17 human cell lines: the cell types used in the experiments.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "False-positive target assignments remain a major problem in proteomic screens for small-molecule binding partners. Peptide-resolved assays identify targets from response statistics alone, yet non-specific interactions also produce reproducible responses. Pocket-TID maps responsive peptides onto protein structures and scores their distance-weighted coverage of predicted binding pockets. Convergence on a pocket helps distinguish likely targets from proteins with dispersed, potentially non-specific responses. Pocket-TID recovers supported targets even where extensive non-specific interactions are documented. At metabolite concentrations reported to cause proteome-wide non-specific changes, candidates increase up to sevenfold, yet known targets remain enriched above the structural threshold. Quercetin, a promiscuous, aggregation-prone compound, elicits responses from 1,802 proteins across 17 human cell lines, of which 101 pass. Independent dose responses are 6.4-fold more frequent among THP-1 candidates above the threshold than below, and footprints from five cell lines converge on a pocket of interleukin-1 receptor-associated kinase 4 (IRAK4), with direct binding confirmed by surface plasmon resonance. Without additional experiments, kinases among single-concentration staurosporine candidates rise from 24% to 88%, comparable to a full dose series (89%). Two such screens recover 139 kinases in 18 injections, versus 140 in 67 for two dose series. Protein structure thus becomes a criterion for target identification.",
+   "source": "biorxiv"
+  },
+  {
+   "uid": "biorxiv:10.64898/2026.12.07.771887",
+   "title": "Closing the Loop: Enabling Cyclization in AlphaFold 3 for Protein-Cyclic Peptide Complex Modeling",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.07.771887v1",
+   "authors": [
+    "Niu, K.",
+    "Zhan, R.",
+    "Xu, Y.",
+    "Huang, J."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.12.07.771887 v1",
+   "primary_category": "biophysics",
+   "date": "2026-12-13",
+   "summary": {
+    "one_liner": "A systematic comparison of five training-free AlphaFold 3 strategies for modeling cyclic peptides bound to proteins, on a 40-complex post-cutoff benchmark (cp40), showing that residue-level input information matters alongside cyclization chemistry and proposing two input-design strategies that improve prediction.",
+    "plain": "Cyclic peptides are short chains of building blocks whose ends are joined into a ring, which can make them better drugs. This paper asks how best to describe such rings to AlphaFold 3, an AI tool that predicts the 3D shape of molecules and how they bind to proteins. The authors tested five input approaches on 40 known protein-cyclic peptide structures and found that describing the ring only as a chemical formula gave worse shapes and binding poses than approaches that kept the individual amino acids, and they introduced two input designs that combine ring chemistry with amino-acid information to improve results.",
+    "why": "Predicting how cyclic peptides fold and bind is useful for designing peptide therapeutics, and this gives practical guidance on how to feed such molecules into a widely used structure predictor. The text reports improvements over baseline approaches, but the magnitude and scope of gains are not given in the summary, and the work is a benchmark study rather than a validated drug-discovery result.",
+    "background": "- Cyclic peptide: a short chain of amino acids whose ends are chemically linked to form a ring; rings can stabilize shape and resist breakdown.\n- AlphaFold 3: an AI model that predicts 3D structures of proteins, small molecules, and their complexes from sequence and chemical descriptions.\n- Training-free: the strategies use the existing model without retraining it.\n- SMILES: a text string that encodes a molecule's chemical structure, used here to describe the ring as a generic chemical ligate.\n- Residue-level information: details about each individual amino acid building block and its preferred local shape.\n- Conformation and binding pose: the peptide's 3D shape and how it sits on its protein target.\n- Post-cutoff dataset: structures released after the model's training data cutoff, so the model could not have memorized them.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Cyclization expands the therapeutic potential of peptides by reshaping their conformational landscapes through diverse covalent constraints. Although diffusion-based structural prediction methods such as AlphaFold 3 (AF3) enable unified all-atom complex modeling, how best to represent cyclic peptides for accurate prediction of their conformation and target recognition remains unclear. Here, we systematically compare five training-free AF3 modeling strategies on cp40, a post-cutoff dataset of 40 protein-cyclic peptide complex structures spanning diverse cyclization chemistries. Modeling cyclic peptides as SMILES-defined ligands recovered the intended cyclization bonds but yielded generally poorer peptide conformations and binding poses than approaches retaining amino-acid information. Analyses of internal geometry and backbone conformational preferences highlight the importance of residue-level structural priors for peptide conformational sampling. We introduce two modeling strategies that combine cyclization chemistry with residue-level information through input design, improving prediction performance over baseline approaches. Together, these results establish that closure topology and conformational organization impose complementary requirements for accurate structure prediction and provide practical strategies and benchmarks to advance cyclic peptide modeling and design.",
+   "source": "biorxiv"
+  },
   {
    "uid": "biorxiv:10.64898/2026.12.07.771916",
    "title": "Deep Connectivity of Unproductive Splicing Networks Shapes Gene Expression in Cancer",
@@ -18,12 +73,12 @@
    "primary_category": "bioinformatics",
    "date": "2026-12-12",
    "summary": {
-    "one_liner": "Using TCGA cancer data and RBP knockdown RNA-seq, this paper builds a coexpression network of RNA-binding proteins and reports that unproductive (NMD-targeted) splicing in cancer is shaped by densely connected, hub-less regulatory interactions.",
-    "plain": "Cells sometimes cut and join their gene messages in ways that produce faulty copies, which the cell then destroys. This paper studies that process in cancer, focusing on a group of proteins that control how messages are cut and handled. The authors map how these proteins' activity levels move together across tumour samples and test what happens when six of them are switched off.",
-    "why": "The authors argue that cancer may be better seen as many related disruptions spreading through a tightly connected network, rather than a few single causes. The text presents this as a model supported by their data, so it is a hypothesis to weigh rather than a settled finding. Its relevance to treatment is not shown in the text.",
+    "ai": true,
     "background": "- Alternative splicing: a cell can cut a gene's RNA in different ways, producing different versions.\n- Unproductive splicing: some versions contain a premature stop signal and are normally destroyed.\n- Nonsense-mediated mRNA decay (NMD): the cell's quality-control pathway that degrades those faulty messages.\n- RNA-binding proteins (RBPs): proteins that attach to RNA and influence how it is processed; they often regulate themselves and each other.\n- Coexpression network: a map linking genes or proteins whose activity levels rise and fall together.\n- Hub: a node with many more connections than others; the authors say the RBP network lacks distinct hubs.\n- TCGA: The Cancer Genome Atlas, a large public database of tumour sequencing data.\n- RNA-seq: a method for measuring how much of each RNA a cell contains.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "Using TCGA cancer data and RBP knockdown RNA-seq, this paper builds a coexpression network of RNA-binding proteins and reports that unproductive (NMD-targeted) splicing in cancer is shaped by densely connected, hub-less regulatory interactions.",
+    "plain": "Cells sometimes cut and join their gene messages in ways that produce faulty copies, which the cell then destroys. This paper studies that process in cancer, focusing on a group of proteins that control how messages are cut and handled. The authors map how these proteins' activity levels move together across tumour samples and test what happens when six of them are switched off.",
+    "why": "The authors argue that cancer may be better seen as many related disruptions spreading through a tightly connected network, rather than a few single causes. The text presents this as a model supported by their data, so it is a hypothesis to weigh rather than a settled finding. Its relevance to treatment is not shown in the text."
    },
    "abstract": "Unproductive splicing is a form of post-transcriptional gene regulation in which alternative splicing generates transcripts containing premature stop codons, leading to their degradation by nonsense-mediated mRNA decay (NMD) pathway. It plays diverse roles in cancer due to global changes in NMD activity, altered RNA-binding protein (RBP) expression, and disruption of auto- and cross-regulatory loops. Coordinated upregulation of multiple RBPs is a frequently observed hallmark of cancer. Here, we characterize unproductive splicing by leveraging TCGA datasets and large panels of RBP perturbation assays to construct a coexpression network involving RBPs. Its architecture differs markedly from that described for transcriptional regulatory networks, in which RBPs form a densely coexpressed core with no distinct hubs. Knockdown experiments followed by RNA-seq under NMD active and inhibited conditions for six RBP revealed a non-random set of recurrently dysregulated genes that respond to perturbations of multiple RBPs. These findings are consistent with the model, in which disruptions of individual autoregulatory feedback loops propagate through a highly interconnected regulatory network, causing reduced production of NMD-sensitive isoforms and producing widespread upregulation of RBPs. This study offers an alternative view of cancer as a collection of convergent pathological phenotypes emerging from small disruptions amplified by transitive network effects.",
    "source": "biorxiv"
@@ -44,12 +99,12 @@
    "primary_category": "biophysics",
    "date": "2026-12-12",
    "summary": {
-    "one_liner": "MasifWater is a generative model that predicts crystallographic ordered water sites on protein surfaces from surface shape and atom-type information alone, using a drifting training objective followed by a ranker and two site-level refinement models.",
-    "plain": "Water molecules that stay fixed in place on proteins matter for how proteins fold, bind drugs, and pair with partners, but they only show up in very high-resolution crystal structures and are missing from computer-predicted protein models. This paper introduces MasifWater, a model that guesses where these fixed water molecules sit using only the protein's surface shape and the types of atoms beneath it, without using the amino acid sequence. The authors report that it beats existing learned predictors when given the same setup, including on structures released after its training data, and that it also picks out water at protein-protein interfaces.",
-    "why": "Predicting where water sits could help structural analysis and the design of new molecules that bind proteins, since predicted models currently leave water out. The text does not show how large the practical gain is or how it performs on tasks beyond the benchmarks described, so its usefulness in real design work remains to be tested.",
+    "ai": true,
     "background": "- Ordered water: water molecules held in fixed positions on a protein by its shape and by hydrogen bonds (weak attractions between atoms that share a hydrogen).\n- Crystal structure: a protein's 3D atomic arrangement measured by X-ray diffraction; only high-resolution ones reliably show water.\n- Molecular surface: the outer boundary of a protein's atoms, where water and binding partners meet it.\n- Generative model: a machine learning model that produces new candidate outputs (here, candidate water positions) rather than only classifying inputs.\n- Protein-protein interface: the contact region where two proteins bind each other.\n- Sequence identity: how similar a protein's amino acid sequence is to others; used to test whether a model only memorizes near-copies of training data.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "MasifWater is a generative model that predicts crystallographic ordered water sites on protein surfaces from surface shape and atom-type information alone, using a drifting training objective followed by a ranker and two site-level refinement models.",
+    "plain": "Water molecules that stay fixed in place on proteins matter for how proteins fold, bind drugs, and pair with partners, but they only show up in very high-resolution crystal structures and are missing from computer-predicted protein models. This paper introduces MasifWater, a model that guesses where these fixed water molecules sit using only the protein's surface shape and the types of atoms beneath it, without using the amino acid sequence. The authors report that it beats existing learned predictors when given the same setup, including on structures released after its training data, and that it also picks out water at protein-protein interfaces.",
+    "why": "Predicting where water sits could help structural analysis and the design of new molecules that bind proteins, since predicted models currently leave water out. The text does not show how large the practical gain is or how it performs on tasks beyond the benchmarks described, so its usefulness in real design work remains to be tested."
    },
    "abstract": "Ordered water molecules are part of protein structure and of every binding interface, yet they are resolved only in high-resolution crystal structures and are absent from predicted models. Here we present MasifWater, a generative model that predicts ordered water from the molecular surface of a protein and an element-level description of the atoms beneath it, without sequence information. Candidate water positions are generated in a single step by a network trained with a drifting objective, which attracts generated points to crystallographic waters and repels them from one another; a ranker and two site-level models then select, refine and order the predicted sites. When every method is given the same asymmetric unit, MasifWater places ordered water more accurately than existing learned predictors, both on structures outside their training data and on structures released after it, and its advantage holds across levels of sequence identity to the training data. Its confidence recovers the physical determinants of ordered hydration, confinement by the concavity of the surface and anchoring by hydrogen-bond partners, on the energy scale of the crystallographic waters themselves. At protein-protein interfaces, MasifWater identifies the water that is already in place before the partner binds and places most of the bridging waters once the complex is formed. MasifWater thus provides a physically interpretable map of protein hydration for structural analysis and molecular design.",
    "source": "biorxiv"

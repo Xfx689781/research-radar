@@ -1,7 +1,60 @@
 {
  "slug": "ecology-evolution",
- "updated": "2026-12-12",
+ "updated": "2026-12-13",
  "papers": [
+  {
+   "uid": "biorxiv:10.64898/2026.12.10.772852",
+   "title": "Vertical microclimate diversity shapes thermal refugia in Congolese rainforests",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.10.772852v1",
+   "authors": [
+    "Trew, B. T.",
+    "Senior, R.",
+    "Hockridge, E. G.",
+    "Bishop, T. R.",
+    "Janion-Scheepers, C.",
+    "Baltus, G.",
+    "Gibbon, G.",
+    "Davies, A. B."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.12.10.772852 v1",
+   "primary_category": "ecology",
+   "date": "2026-12-13",
+   "summary": {
+    "one_liner": "Using drone-mounted LiDAR vegetation data and a mechanistic microclimate model, this paper reconstructs hourly three-dimensional temperature gradients in Congolese rainforest and links vertical thermal differentiation to vegetation structure and long-term warming rates.",
+    "plain": "Forests are not the same temperature from the ground to the canopy, and those layers can offer cooler or warmer places for animals and plants to move between. This paper rebuilds how temperature changes up and down Congolese rainforests over time, using laser scans from drones combined with a physics-based computer model. The authors report that these vertical temperature differences follow the forest's structure, and that layers with more difference between them warmed more slowly over the long term.",
+    "why": "If forest layers with more temperature variety warm more slowly, that suggests vertical structure may help buffer rainforests against climate change, which matters for conservation planning. The text does not show how far these patterns hold outside the study area, so the broader significance remains to be tested.",
+    "background": "- Microclimate: the local temperature and humidity conditions near the ground or within a forest, which can differ sharply from the regional weather station reading.\n- Thermal refugia: small places where conditions stay cooler or warmer than the surrounding area, letting organisms escape extreme heat.\n- LiDAR: a laser-ranging method that maps the three-dimensional shape of vegetation, here collected by an uncrewed aerial vehicle (drone).\n- Mechanistic model: a model built from physical rules (heat exchange, radiation, airflow) rather than only from statistical fitting.\n- Strata: the vertical layers of a forest, such as understorey, midstorey and canopy.\n- Macroclimate: the broad regional climate, as measured by standard weather stations.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Fine-scale microclimatic heterogeneity can reduce the vulnerability of ecosystems to climate change by providing thermal refugia where conditions differ markedly to the macroclimate. In forests, temperature can vary substantially over a short vertical distance, allowing organisms to track preferred conditions through vertical movement. Nevertheless, discrete observations of forest temperature profiles and limited vegetation data for microclimate modelling have left three-dimensional forest microclimates unresolved in space and time. We combine high-resolution UAV LiDAR-derived measurements of vegetation structure with mechanistic microclimate modelling to reconstruct three-dimensional hourly temperature gradients in Congolese rainforests. Over 4 trillion temperature estimates revealed that vertical microclimate diversity is strongly organised by vegetation structure. Forest strata with greater thermal differentiation also experienced slower long-term warming. These results identify vertical vegetation structure as a key control on rainforest microclimates and underscore the importance of vertical microclimate diversity for mitigating the impacts of climate change.",
+   "source": "biorxiv"
+  },
+  {
+   "uid": "biorxiv:10.64898/2026.12.07.772083",
+   "title": "Mitochondrial gene rearrangements in Strepsiptera and phylogeny of the family Stylopidae",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.07.772083v1",
+   "authors": [
+    "Leyton, C.",
+    "Lahteenaro, M.",
+    "Benda, D.",
+    "Straka, J.",
+    "Bergsten, J."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.12.07.772083 v1",
+   "primary_category": "evolutionary biology",
+   "date": "2026-12-13",
+   "summary": {
+    "one_liner": "Mitogenome sequencing of seven Stylopidae genera and 44 Stylops species reveals genus-specific mitochondrial gene orders, four supported clades of synapomorphic rearrangements within Strepsiptera, and a mitochondrial-gene phylogeny of the family.",
+    "plain": "This paper looks at the small \"power plant\" genomes (mitochondrial DNA) of strepsipterans, a group of insects that live as parasites inside other insects. The researchers sequenced these genomes from seven of the nine Stylopidae genera and from 44 Stylops species, and compared how the genes are ordered along the DNA. Each genus turned out to have its own gene order, and Stylops was the most rearranged of all.",
+    "why": "Gene order changes in mitochondrial DNA can serve as shared markers that show which species are closely related, so this adds a more complete family tree for these parasitic insects. The text does not go further than this, and it does not say how the findings bear on wider questions about parasite evolution.",
+    "background": "- Mitochondria are structures inside cells that have their own small circular DNA, which usually carries 37 genes.\n- Gene \"arrangement\" or \"order\" means the sequence in which these genes sit along that DNA; biologists compare orders across species.\n- A \"synapomorphy\" is a shared, derived trait that suggests a group of species descends from a common ancestor.\n- Strepsiptera are insects whose adult males are free-living but whose females live as parasites inside other insects, such as bees and wasps; Stylopidae is the largest family in the order.\n- Phylogeny means the branching family tree of evolutionary relationships, often built from DNA sequences.\n- Nuclear data (DNA from the cell's main nucleus) were used in earlier work; this paper's results are described as supporting those earlier conclusions.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Due to its unique features, the mitochondrial genome has been widely used to investigate evolutionary relationships. While mtDNA gene arrangements are generally conserved in arthropods, particular groups such as some parasitic taxa, can exhibit high variability in gene order. Previous research has shown that Strepsiptera, an insect order characterised by a parasitic lifestyle, displays some mtDNA rearrangements. We obtained newly assembled mitogenomes from seven of the nine different Stylopidae genera (Crawfordia, Eurystylops, Halictoxenos, Hylecthrus, Kinzelbachus, Melittostylops, and Stylops) and demonstrate that each genus has a distinct gene order. Four clades with synapomorphic gene rearrangements are inferred within Strepsiptera: one rearrangement shared across all analysed Strepsiptera, two shared by Stylopidae, Xenidae, and Halictophagidae, one shared between Stylops and Eurystylops, and three rearrangements shared by all Stylops. The genus Stylops exhibits the most highly rearranged mitochondrial genome within Strepsiptera, including rearrangements of several protein-coding genes, patterns not documented previously in the order. Furthermore, newly assembled mitochondrial genomes from 44 different Stylops species reveal that all share the same highly rearranged gene order. Phylogenetic analyses, using all 37 mitochondrial genes, provide the most comprehensive molecular phylogenetic hypothesis on Stylopidae to date and further support for previous intrageneric phylogenetic conclusions on Stylops based on nuclear data.",
+   "source": "biorxiv"
+  },
   {
    "uid": "biorxiv:10.64898/2026.12.09.772408",
    "title": "MOLA and bl-toolkit: an integrated human-in-the-loop system for efficient labelling of multimodal animal bio-logging data",
@@ -21,12 +74,12 @@
    "primary_category": "animal behavior and cognition",
    "date": "2026-12-12",
    "summary": {
-    "one_liner": "MOLA and bl-toolkit is an open-source labelling interface and human-in-the-loop workflow that synchronises video, sensor, GPS and behaviour labels to speed up annotation of animal bio-logger data.",
-    "plain": "Scientists who attach sensors to wild animals often need people to watch video and mark what the animal is doing at each moment, which is slow. This paper presents a software tool that lines up video, sensor readings and GPS on one timeline, and uses the labels already made to suggest new ones. The authors tested these helpers on retrospective simulations using a Japanese macaque dataset.",
-    "why": "Labelling is a main bottleneck in building behaviour classifiers from animal sensor data, so a tool that reduces this work could matter for movement and behavioural ecology. The evidence shown is limited to simulations on one dataset, and the text does not report how much time the tool saves in practice.",
+    "ai": true,
     "background": "- Bio-logger: a small sensor (e.g., accelerometer, GPS) attached to a wild animal to record its movement.\n- Supervised machine learning: a method where a computer learns to recognise categories from examples that people have labelled.\n- Labels / annotation: human-marked tags saying what behaviour occurs at each time.\n- Human-in-the-loop: a workflow where people and software take turns, with the software's output checked and fed back to improve it.\n- Macro-F1: an accuracy score that weights all behaviour categories equally, so rare behaviours count as much as common ones.\n- Rare behaviours are hard to learn because few examples exist.",
     "difficulty": "intermediate",
-    "ai": true
+    "one_liner": "MOLA and bl-toolkit is an open-source labelling interface and human-in-the-loop workflow that synchronises video, sensor, GPS and behaviour labels to speed up annotation of animal bio-logger data.",
+    "plain": "Scientists who attach sensors to wild animals often need people to watch video and mark what the animal is doing at each moment, which is slow. This paper presents a software tool that lines up video, sensor readings and GPS on one timeline, and uses the labels already made to suggest new ones. The authors tested these helpers on retrospective simulations using a Japanese macaque dataset.",
+    "why": "Labelling is a main bottleneck in building behaviour classifiers from animal sensor data, so a tool that reduces this work could matter for movement and behavioural ecology. The evidence shown is limited to simulations on one dataset, and the text does not report how much time the tool saves in practice."
    },
    "abstract": "Classifying animal behaviour from bio-logger data using supervised machine learning is increasingly common in movement and behavioural ecology, but its performance depends critically on the availability of high-quality labelled data. Manual annotation of synchronised video and sensor data is time-consuming, and rare but ecologically important behaviours may be poorly represented. Efficient production of reliable behavioural labels therefore remains a major bottleneck. We present MOLA (Multimodal Observation and Labelling Application) and bl-toolkit, an open-source system for annotating multimodal bio-logging data. MOLA provides a labeller-centred interface in which video, sensor data, behavioural labels, and GPS are synchronised on a shared timeline, with support for multiple cameras. It also supports efficient and flexible label editing and navigation of long recordings, reducing friction during extended annotation sessions. Example datasets from streaked shearwaters and a Hokkaido sika deer showcase MOLA's multimodal and multi-camera annotation capabilities. A key feature of the system is an iterative human-in-the-loop (HITL) workflow in which bl-toolkit acts as the computational backend and accumulated labels are repeatedly used to support subsequent annotation. Within this HITL workflow, three complementary annotation-support functions use existing labels to support the labeller. Prediction assist trains a behaviour classifier from the accumulated labels and returns its predictions that can be viewed, copied, or edited during subsequent annotation. Candidate retrieval uses labelled examples of a target behaviour to rank similar unlabelled segments, helping locate rare behaviours. Consistency alerts use patterns learned from the labelled data to prioritise potentially inconsistent labels for review. We evaluated these functions using retrospective simulations on a Japanese macaque dataset. Prediction assist achieved high accuracy for several common or easy behaviours even with a small initial set of labels. As additional labels accumulated, macro-F1 increased, indicating improved prediction for at least some rarer or more difficult behaviours. Candidate retrieval successfully prioritised several rare behaviours, while consistency alerts recovered many deliberately introduced label errors under favourable conditions. These results show how accumulated labels can be iteratively reused to support prediction, targeted retrieval, and quality control as annotation progresses, providing a practical framework for constructing high-quality behavioural datasets from complex bio-logging data.",
    "source": "biorxiv"
@@ -51,12 +104,12 @@
    "primary_category": "animal behavior and cognition",
    "date": "2026-12-12",
    "summary": {
-    "one_liner": "A large mouse study (104 animals, 52 female) that uses manifold-based geometry to compare how much male and female mice vary in a repeated sequential decision-making task, across individuals, sessions, and learning.",
-    "plain": "Researchers asked whether male and female mice differ not only in their average behaviour but in how much their decisions vary. They trained 104 mice, half of them female, on the same uncertain multi-step decision task over repeated sessions. They report that male mice were more variable across all the measures they examined, which they interpret as female decision-making being more tightly constrained and more resistant to disruption.",
-    "why": "Most sex-difference studies compare averages, and their results are often mixed; this work suggests variability itself may be a missing piece that could help explain those inconsistencies. The link to human mental health conditions is only suggested in the text and has not been shown here.",
+    "ai": true,
     "background": "- Mice performed a decision task with uncertain outcomes over several steps.\n- \"Manifold-based analysis\" means describing the pattern of many behaviour measurements as a shape or low-dimensional space, then comparing shapes.\n- \"State variability\" is change from moment to moment or day to day; \"trait variability\" is stable differences between individuals; \"learning variability\" is differences in how animals improve over time.\n- Prior sex-difference research mostly compared group averages (differences in mean), not spread (variability).\n- The summary relies only on the abstract; details of the methods and statistics were not available.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "A large mouse study (104 animals, 52 female) that uses manifold-based geometry to compare how much male and female mice vary in a repeated sequential decision-making task, across individuals, sessions, and learning.",
+    "plain": "Researchers asked whether male and female mice differ not only in their average behaviour but in how much their decisions vary. They trained 104 mice, half of them female, on the same uncertain multi-step decision task over repeated sessions. They report that male mice were more variable across all the measures they examined, which they interpret as female decision-making being more tightly constrained and more resistant to disruption.",
+    "why": "Most sex-difference studies compare averages, and their results are often mixed; this work suggests variability itself may be a missing piece that could help explain those inconsistencies. The link to human mental health conditions is only suggested in the text and has not been shown here."
    },
    "abstract": "Sex differences in decision-making could help explain broader sex differences in behaviour and/or biases in mental health conditions. Most sex differences research focuses on differences in kind or of degree, looking for first-order differences between the average male and female mouse. However, there are many reasons to suspect that sex could also shape variability, leading to differences in variability between animals, within animals between sessions or over time, or in how animals respond to a changing environment. To understand how decision-making variability differs between male and female mice, we collected and analyzed a large dataset of 104 animals (52 female) who repeatedly performed the same uncertain sequential-decision-making task. We used manifold-based analyses to characterize the geometry of state, trait, and learning variability within and between the sexes. Male mice were more variable across all axes. Together, these results suggest a model in which decision-making is more tightly constrained and robust to perturbation in females than in males, perhaps explaining the mixed results seen in prior studies that focused only on mean differences.",
    "source": "biorxiv"
