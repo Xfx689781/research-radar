@@ -1,7 +1,55 @@
 {
  "slug": "ecology-evolution",
- "updated": "2026-12-13",
+ "updated": "2026-12-14",
  "papers": [
+  {
+   "uid": "biorxiv:10.64898/2026.12.08.772403",
+   "title": "Incorporating structural information into models of protein evolution",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.08.772403v1",
+   "authors": [
+    "Seo, T.-K.",
+    "Thorne, J. L."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.12.08.772403 v1",
+   "primary_category": "evolutionary biology",
+   "date": "2026-12-14",
+   "summary": {
+    "one_liner": "The paper proposes a 400-state continuous-time Markov model that jointly tracks amino acid identity and a structural state at each protein site, and relates it to existing 20-state amino acid and 20-state structural models.",
+    "plain": "Scientists use mathematical models to describe how protein sequences change over evolutionary time, which helps reconstruct family trees of species. This paper combines two views of each position in a protein: which amino acid sits there and what structural role it plays in the folded protein. The authors show, through theory and analysis of real data, how the existing amino-acid-only models and the newer structure-only models can be seen as parts of one larger 400-state framework.",
+    "why": "Protein structure is more conserved than sequence in many cases, so models that use both may improve phylogenetic inference. The text does not report how much the combined model improves results, so its practical value is not yet established from this summary alone.",
+    "background": "- Phylogenetics: reconstructing evolutionary trees from molecular data.\n- Amino acids: the 20 building blocks that make up proteins; a protein sequence is a string of them.\n- Protein tertiary structure: the 3D shape a protein folds into.\n- Continuous-time Markov process: a model where each site switches between possible states over time at specified rates.\n- State space: the set of all possible labels a site can take; here 20 x 20 = 400 combinations of amino acid and structural state.\n- Empirical data analysis: testing the model against real protein datasets.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Probabilistic models of molecular sequence change have long played important roles in phylogenetic analysis. Recently, probabilistic models that incorporate information from protein tertiary structure but that do not directly represent amino acid sequence data have shown promise for phylogenetic inference. Here, we suggest new models of protein change in which structural information is combined with amino acid sequence information. By combining 20 amino acid states and 20 structural states, we represent each position in a protein sequence with one of 400 ($20^2$) possible character states and model the changes between these 400 states via a continuous-time Markov process. Through theoretical investigation and empirical data analysis, we show how conventional 20-state amino acid models and recently proposed 20 state structural models can be related within a 400-state framework.",
+   "source": "biorxiv"
+  },
+  {
+   "uid": "biorxiv:10.64898/2026.12.08.772359",
+   "title": "Phylogenies capture functional diversity when branch lengths measure phenotypic change",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.08.772359v1",
+   "authors": [
+    "Maitner, B. S.",
+    "Pearse, W. D.",
+    "Roehrdanz, P. R.",
+    "Roman-Palacios, C.",
+    "Violle, C.",
+    "Enquist, B. J."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.12.08.772359 v1",
+   "primary_category": "ecology",
+   "date": "2026-12-14",
+   "summary": {
+    "one_liner": "The paper argues that phylogenies (family trees of species) predict functional trait differences better when branch lengths are rescaled to inferred phenotypic change rather than divergence time, and that this shifts conservation priorities.",
+    "plain": "Biologists often use family trees of species as a stand-in for how different species are in their traits, which matters when deciding which species to protect. This paper asks whether the problem lies in the tree itself or in how its branches are measured, and reports that measuring branches by how much traits have changed, rather than by elapsed time, makes the tree a better guide. The text claims this holds across varying rates of change and, where trait measurements are sparse, does better than the measured traits themselves.",
+    "why": "The debate over whether phylogenetic diversity is a sound currency for conservation has been unresolved, so a change in how trees are scaled could affect which species get priority. The abstract alone does not show how general the result is, and the full methods and datasets would be needed to judge it.</why>\n<parameter name=\"background\">- Phylogeny: a branching tree showing how species are related by shared ancestry.\n- Branch length: the length of each line in the tree; usually set to elapsed time (dated tree), but here set to amount of trait change (rescaled tree).\n- Phylogenetic diversity: a conservation measure summing the branch lengths of the tree needed to link a set of species; it is used as a proxy for the unique features that would be lost.\n- Functional diversity: the spread of ecologically relevant traits (body size, diet, and so on) among species.\n- Rate variation: traits and lineages change at different speeds, so equal time does not mean equal change.\n- Trait coverage: the fraction of species for which trait measurements actually exist.</background>\n<parameter name=\"difficulty\">research-level",
+    "background": "",
+    "difficulty": "",
+    "ai": true
+   },
+   "abstract": "Phylogenies are central to modern conservation biology, yet whether a phylogeny can stand in for unmeasured traits has been argued, without resolution, since phylogenetic diversity was proposed as a conservation currency. That debate has analysed phylogenetic data from the perspective of its topology (shared ancestry), largely disregarding branch lengths, which encode how much difference that ancestry implies. Time is a poor currency for phenotypic difference, because distance is not linear in time even at constant rates. Rates also vary among traits and branches. Measuring branches in inferred phenotypic change leaves the topology untouched, so any difference in performance belongs to the units alone. Here, we show that the shortcoming long attributed to phylogeny belongs to its branch lengths: rescaled trees describe functional difference better than dated trees throughout the rate variation real clades show, better than the measured traits themselves wherever trait coverage is sparse, and they change which species conservation would prioritize.",
+   "source": "biorxiv"
+  },
   {
    "uid": "biorxiv:10.64898/2026.12.10.772852",
    "title": "Vertical microclimate diversity shapes thermal refugia in Congolese rainforests",
@@ -20,12 +68,12 @@
    "primary_category": "ecology",
    "date": "2026-12-13",
    "summary": {
-    "one_liner": "Using drone-mounted LiDAR vegetation measurements combined with a mechanistic microclimate model, this paper reconstructs hourly three-dimensional temperature gradients in Congolese rainforest and links vertical vegetation structure to thermal differentiation and long-term warming.",
-    "plain": "Forests are not the same temperature from the ground to the canopy, and those differences may give plants and animals cooler or warmer places to move to as the climate changes. The authors mapped how temperature changes with height in Congolese rainforests by combining detailed drone laser scans of the vegetation with a computer model of local weather. They report that these vertical temperature differences are strongly shaped by how the forest is layered.",
-    "why": "Places that stay cooler than the surrounding climate could help organisms survive warming, so knowing where such refuges are matters for conservation planning. The text reports that layers with greater temperature differences warmed more slowly over the long term, which suggests a possible link to climate resilience, though the text alone does not show how far this generalises beyond the study area.",
+    "ai": true,
     "background": "- Microclimate: the local temperature and humidity conditions in a small area, which can differ greatly from regional weather station readings.\n- Thermal refugia: spots where conditions stay cooler or more stable than the wider climate, allowing organisms to escape heat stress.\n- LiDAR: a laser-based remote sensing method that measures the three-dimensional structure of vegetation; UAV means it is carried by a drone.\n- Mechanistic modelling: a model that calculates temperature from physical processes such as sunlight, wind and heat exchange, rather than only fitting past data.\n- Forest strata: the vertical layers of a forest, such as the floor, understorey and canopy.\n- Hourly, three-dimensional temperature gradients: temperature estimates taken at many heights and locations across each hour, showing how temperature changes with height.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "Using drone-mounted LiDAR vegetation measurements combined with a mechanistic microclimate model, this paper reconstructs hourly three-dimensional temperature gradients in Congolese rainforest and links vertical vegetation structure to thermal differentiation and long-term warming.",
+    "plain": "Forests are not the same temperature from the ground to the canopy, and those differences may give plants and animals cooler or warmer places to move to as the climate changes. The authors mapped how temperature changes with height in Congolese rainforests by combining detailed drone laser scans of the vegetation with a computer model of local weather. They report that these vertical temperature differences are strongly shaped by how the forest is layered.",
+    "why": "Places that stay cooler than the surrounding climate could help organisms survive warming, so knowing where such refuges are matters for conservation planning. The text reports that layers with greater temperature differences warmed more slowly over the long term, which suggests a possible link to climate resilience, though the text alone does not show how far this generalises beyond the study area."
    },
    "abstract": "Fine-scale microclimatic heterogeneity can reduce the vulnerability of ecosystems to climate change by providing thermal refugia where conditions differ markedly to the macroclimate. In forests, temperature can vary substantially over a short vertical distance, allowing organisms to track preferred conditions through vertical movement. Nevertheless, discrete observations of forest temperature profiles and limited vegetation data for microclimate modelling have left three-dimensional forest microclimates unresolved in space and time. We combine high-resolution UAV LiDAR-derived measurements of vegetation structure with mechanistic microclimate modelling to reconstruct three-dimensional hourly temperature gradients in Congolese rainforests. Over 4 trillion temperature estimates revealed that vertical microclimate diversity is strongly organised by vegetation structure. Forest strata with greater thermal differentiation also experienced slower long-term warming. These results identify vertical vegetation structure as a key control on rainforest microclimates and underscore the importance of vertical microclimate diversity for mitigating the impacts of climate change.",
    "source": "biorxiv"
@@ -45,12 +93,12 @@
    "primary_category": "evolutionary biology",
    "date": "2026-12-13",
    "summary": {
-    "one_liner": "Mitogenome sequencing of seven Stylopidae genera (and 44 Stylops species) reveals genus-specific mitochondrial gene orders, four synapomorphic rearrangement clades within Strepsiptera, and a 37-gene phylogeny for the family.",
-    "plain": "This paper looks at the small circular set of genes inside the cells of twisted-wing insects (Strepsiptera), which are parasites of other insects. The researchers sequenced the mitochondrial DNA of many species from seven of the nine genera in the family Stylopidae and compared how the genes are ordered. Each genus had its own gene order, and the genus Stylops was the most rearranged, with all 44 of its sampled species sharing the same scrambled order.",
-    "why": "The text reports that gene order changes in Strepsiptera are unusually strong, and it gives a new family-wide molecular family tree that agrees with earlier nuclear-DNA results for Stylops. The text does not say how these rearrangements affect the biology of the parasites, so any wider significance is unclear from this abstract alone.",
+    "ai": true,
     "background": "- Mitochondria: small energy-producing structures in cells, each with its own circular DNA carrying about 37 genes.\n- Gene order (arrangement): the sequence in which those genes sit around the circle; it is usually stable across many animal groups but can change in some lineages, especially parasites.\n- Rearrangement: a reshuffling or moving of genes in that circle, which can be shared by related species and so act as a marker of shared ancestry (a synapomorphy).\n- Phylogeny: a family tree showing how species or groups are related.\n- Strepsiptera: a small insect order whose members are parasites, mostly of bees, wasps and other insects.\n- Stylopidae: the family of Strepsiptera that includes the genus Stylops, which is studied here.\n- Nuclear data: genetic information from the cell nucleus, as opposed to the mitochondria; used in earlier work on Stylops.",
     "difficulty": "intermediate",
-    "ai": true
+    "one_liner": "Mitogenome sequencing of seven Stylopidae genera (and 44 Stylops species) reveals genus-specific mitochondrial gene orders, four synapomorphic rearrangement clades within Strepsiptera, and a 37-gene phylogeny for the family.",
+    "plain": "This paper looks at the small circular set of genes inside the cells of twisted-wing insects (Strepsiptera), which are parasites of other insects. The researchers sequenced the mitochondrial DNA of many species from seven of the nine genera in the family Stylopidae and compared how the genes are ordered. Each genus had its own gene order, and the genus Stylops was the most rearranged, with all 44 of its sampled species sharing the same scrambled order.",
+    "why": "The text reports that gene order changes in Strepsiptera are unusually strong, and it gives a new family-wide molecular family tree that agrees with earlier nuclear-DNA results for Stylops. The text does not say how these rearrangements affect the biology of the parasites, so any wider significance is unclear from this abstract alone."
    },
    "abstract": "Due to its unique features, the mitochondrial genome has been widely used to investigate evolutionary relationships. While mtDNA gene arrangements are generally conserved in arthropods, particular groups such as some parasitic taxa, can exhibit high variability in gene order. Previous research has shown that Strepsiptera, an insect order characterised by a parasitic lifestyle, displays some mtDNA rearrangements. We obtained newly assembled mitogenomes from seven of the nine different Stylopidae genera (Crawfordia, Eurystylops, Halictoxenos, Hylecthrus, Kinzelbachus, Melittostylops, and Stylops) and demonstrate that each genus has a distinct gene order. Four clades with synapomorphic gene rearrangements are inferred within Strepsiptera: one rearrangement shared across all analysed Strepsiptera, two shared by Stylopidae, Xenidae, and Halictophagidae, one shared between Stylops and Eurystylops, and three rearrangements shared by all Stylops. The genus Stylops exhibits the most highly rearranged mitochondrial genome within Strepsiptera, including rearrangements of several protein-coding genes, patterns not documented previously in the order. Furthermore, newly assembled mitochondrial genomes from 44 different Stylops species reveal that all share the same highly rearranged gene order. Phylogenetic analyses, using all 37 mitochondrial genes, provide the most comprehensive molecular phylogenetic hypothesis on Stylopidae to date and further support for previous intrageneric phylogenetic conclusions on Stylops based on nuclear data.",
    "source": "biorxiv"

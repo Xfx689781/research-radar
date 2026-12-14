@@ -1,7 +1,66 @@
 {
  "slug": "infectious-diseases",
- "updated": "2026-12-13",
+ "updated": "2026-12-14",
  "papers": [
+  {
+   "uid": "medrxiv:10.64898/2026.12.10.26370143",
+   "title": "Gut profiles of asymptomatic Salmonella carriers suggest that microbiota composition may prevent disease",
+   "url": "https://www.medrxiv.org/content/10.64898/2026.12.10.26370143v1",
+   "authors": [
+    "Chen, C.",
+    "Herzog, M.",
+    "Nguyen, B.",
+    "Biggel, M.",
+    "Teo, Y.",
+    "Barmettler, K.",
+    "Barthel, M.",
+    "Vonaesch, P.",
+    "Greub, G.",
+    "Galperine, T.",
+    "Stephan, R.",
+    "Hardt, W.",
+    "Bertelli, C.",
+    "Guery, B."
+   ],
+   "label": "medRxiv doi:10.64898/2026.12.10.26370143 v1",
+   "primary_category": "infectious diseases",
+   "date": "2026-12-14",
+   "summary": {
+    "one_liner": "Small case-comparison study (9 symptomatic patients, 23 asymptomatic carriers, 11 donors, 9 healthy controls) finding that Salmonella isolates from both groups looked similarly virulent in mice, while symptomatic patients had less diverse gut microbiota lacking Lachnospiraceae and Ruminococcaceae.",
+    "plain": "Most people who swallow Salmonella bacteria get a stomach upset, but a small fraction carry it with no symptoms. This study asked whether the bacteria themselves or the gut microbes of the host explain the difference. The authors found the Salmonella strains looked about equally harmful in mice, while the gut communities of sick people had less variety and fewer of certain bacterial families.",
+    "why": "It suggests the makeup of the gut's microbial community, rather than the germ's genes, may influence whether an infection causes disease, which could point toward protective strategies. The sample is very small, however, and the study shows association rather than cause, so the protective role of these bacteria remains unproven.",
+    "background": "- Salmonella: a food-borne bacterium that commonly causes diarrhoea and fever (gastroenteritis).\n- Asymptomatic carriers: people who harbour the bacteria without becoming ill.\n- Gut microbiota: the community of microbes living in the intestine.\n- 16S rRNA sequencing: a method that identifies which bacterial groups are present from a marker gene, without culturing them.\n- Alpha diversity: how many different kinds of microbes are present in one sample.\n- Lachnospiraceae and Ruminococcaceae: bacterial families often linked to gut health; the link is observational here.\n- Enterotype: a broad grouping of gut communities into types.\n- Fecal microbiota transplant (FMT): transferring stool from a donor to a patient to restore gut microbes.",
+    "difficulty": "intermediate",
+    "ai": true
+   },
+   "abstract": "Background: While most persons exposed to Salmonella develop gastroenteritis, less than 1% of the general population is asymptomatically colonized. To identify mechanisms protecting against symptomatic infection, we characterized the gut microbiota of asymptomatic Salmonella carriers, symptomatic patients and healthy controls. Methods: Fecal samples were collected from 9 symptomatic Salmonella patients, 23 asymptomatic carriers, 11 fecal microbiota transplant donors and 9 healthy individuals. Isolate virulence was assessed by genome analysis and mouse infection, and the microbiota was profiled by 16S rRNA amplicon sequencing with inferred functions. Results: No genomic feature of Salmonella isolates was associated with symptomatic infection. Mice infected with S. Typhimurium or Enteritidis strains from symptomatic and asymptomatic individuals showed comparable colonization and pathology. Symptomatic and asymptomatic carriers showed similar but markedly reduced alpha diversity compared to donors and healthy individuals. Multivariate analysis distinguished all groups except donors from healthy individuals, although significantly heterogeneous group dispersions may contribute to these differences. Symptomatic profiles showed reduced prevalence of Lachnospiraceae and Ruminococcaceae, and of predicted degradation and biosynthesis functions. Community profiling identified three enterotypes resembling eubiotic-like, dysbiotic-like and intermediary profiles, with the dysbiotic profile similarly depleted in these families. Discussion: The comparable virulence of symptomatic and asymptomatic isolates suggests that strain virulence does not determine whether the host develops disease. Symptomatic patients instead lacked Lachnospiraceae and Ruminococcaceae, families reported to be positively associated with gut health, while several beneficial species were enriched in non-symptomatic profiles. Future studies should investigate the protective potential of these taxa.",
+   "source": "medrxiv"
+  },
+  {
+   "uid": "medrxiv:10.64898/2026.12.09.26369998",
+   "title": "Leveraging Electronic Health Data to Map West Nile Neuroinvasive Disease Risk in Maryland and Washington DC",
+   "url": "https://www.medrxiv.org/content/10.64898/2026.12.09.26369998v1",
+   "authors": [
+    "Judson, S.",
+    "Stephan, N.",
+    "Biche, P.",
+    "Auwaerter, P.",
+    "Dowdy, D."
+   ],
+   "label": "medRxiv doi:10.64898/2026.12.09.26369998 v1",
+   "primary_category": "infectious diseases",
+   "date": "2026-12-14",
+   "summary": {
+    "one_liner": "This paper uses granular electronic health records, high-resolution eco-epidemiological covariates, and ecological niche modeling to map 1 km² risk of West Nile neuroinvasive disease in Maryland and Washington, DC, and compares three methods for correcting healthcare surveillance bias.",
+    "plain": "West Nile virus, spread by mosquitoes, can cause a serious brain and nervous system illness. This study used patient medical records from Maryland and Washington, DC, together with local environmental data, to estimate which small areas (about 1 km² each) face higher risk of this illness. The authors also tested three ways to account for the fact that sick people are only counted when they reach a healthcare system.",
+    "why": "Fine-grained risk maps could help local health officials target mosquito control and prevention where they are most needed. The text does not report how much better these maps are than existing coarser ones, so the practical benefit is still to be shown.",
+    "background": "- West Nile virus is spread to people mainly by mosquito bites; most infections cause no or mild symptoms, but a minority develop neuroinvasive disease (affecting the brain or nerves), which is severe.\n- Electronic health records (EHR) are digital medical records from clinics and hospitals; their detail allows location-level analysis.\n- Eco-epidemiological covariates are environmental and ecological factors (such as land cover or climate) linked to disease transmission.\n- Ecological niche modeling estimates where conditions suit a disease or its carriers, based on where cases occur and on environmental data.\n- Healthcare surveillance bias means cases are found unevenly, for example where people have more access to testing or care, so raw case counts can mislead.\n- The abstract does not give the specific covariates, model details, or results beyond its general claim.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "West Nile virus (WNV) is a mosquito-transmitted virus that can cause West Nile neuroinvasive disease (WNND), a highly morbid condition. Identifying communities at greatest risk for WNND could support targeted interventions. While spatial predictions for WNND have been created, these are often at coarse spatial resolution and rarely at the level representing the human-animal-environmental interface. Using granular electronic health record (EHR) data, high-resolution eco-epidemiological covariates, and ecological niche modeling, we predict areas at increased risk for WNND in Maryland and Washington, DC at a 1 km2 resolution. We also compare the performance of three methods to adjust for healthcare surveillance bias. Our findings show that high-resolution EHR and eco-epidemiological data predict spatial risk for WNND, which could inform local preventive measures.",
+   "source": "medrxiv"
+  },
   {
    "uid": "medrxiv:10.64898/2026.12.08.26369931",
    "title": "Innate-like mucosal-associated invariant T cell activation and enhanced granzyme B effector potential characterise pediatric dengue infection",
@@ -29,12 +88,12 @@
    "primary_category": "infectious diseases",
    "date": "2026-12-13",
    "summary": {
-    "one_liner": "In a cross-sectional study of 22 children with acute dengue and 12 healthy controls, CD8+ MAIT cells showed higher CD38+CD69+ activation and granzyme B expression after PMA/ionomycin stimulation, with no clear link to warning signs of severe disease.",
-    "plain": "Dengue is a mosquito-borne virus that can make children seriously ill. This study looked at a small group of innate-like immune cells, called MAIT cells, in the blood of children with dengue compared with healthy children. The researchers found that these cells were more activated and produced more granzyme B, a substance that helps kill infected cells, in both first-time and repeat infections.",
-    "why": "It adds detail to how the immune system responds to dengue in children, a group where the disease can become severe. The study does not show whether these cell changes help or harm patients, so its link to clinical severity remains unknown.",
+    "ai": true,
     "background": "- Dengue: a viral infection spread by mosquitoes; a second infection with a different virus type can carry higher risk of severe disease.\n- Primary vs secondary infection: first-time versus repeat dengue infection.\n- T cells: white blood cells that find and kill infected cells; CD8+ T cells are one main type.\n- MAIT cells: innate-like T cells that respond quickly, without needing prior specific exposure, and are found mostly in blood and mucosal tissue.\n- Flow cytometry: a lab method that counts and measures marker proteins on individual cells.\n- Markers used: CD38 and CD69 (signs of activation), PD-1 (a marker linked to exhaustion or regulation), granzyme B (a cell-killing molecule), TNF-alpha (an inflammatory signal).\n- PMA/ionomycin: a chemical mix that strongly stimulates cells in the lab.\n- Cross-sectional: a snapshot at one point in time, so it cannot show cause and effect.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "In a cross-sectional study of 22 children with acute dengue and 12 healthy controls, CD8+ MAIT cells showed higher CD38+CD69+ activation and granzyme B expression after PMA/ionomycin stimulation, with no clear link to warning signs of severe disease.",
+    "plain": "Dengue is a mosquito-borne virus that can make children seriously ill. This study looked at a small group of innate-like immune cells, called MAIT cells, in the blood of children with dengue compared with healthy children. The researchers found that these cells were more activated and produced more granzyme B, a substance that helps kill infected cells, in both first-time and repeat infections.",
+    "why": "It adds detail to how the immune system responds to dengue in children, a group where the disease can become severe. The study does not show whether these cell changes help or harm patients, so its link to clinical severity remains unknown."
    },
    "abstract": "BackgroundMucosal-associated invariant T (MAIT) cells are innate-like lymphocytes involved in early immune responses. Although MAIT-cell activation has been reported in dengue virus infection, their phenotype and function in children with primary or secondary dengue remain poorly characterised. MethodsWe investigated peripheral blood mononuclear cells from 22 children with dengue (nine primary and 13 secondary infections) and 12 age-matched healthy controls using multiparametric flow cytometry. CD8+ MAIT cells were identified by CD3, CD4, CD8, CD161 and TCR iV7.2 expression. CD38 and CD69 co-expression and PD-1 expression were assessed. Granzyme B (GZB) and TNF- expression were evaluated following polyclonal stimulation with PMA/ionomycin. ResultsThe frequency of CD38+CD69+ MAIT cells was significantly higher in both primary and secondary dengue infections compared with healthy controls. PD-1 expression in MAIT cells was not significantly different between groups. Following PMA/ionomycin stimulation, the frequencies of GZB-expressing MAIT cells were significantly higher in both primary and secondary dengue compared with healthy controls, whereas TNF- expression remained comparable. Conventional CD8+ T cells also exhibited increased GZB expression. No significant differences in the investigated MAIT-cell parameters were observed between children with and without dengue warning signs. ConclusionIn this cross-sectional pediatric cohort, acute dengue infection is associated with greater activation of phenotypically defined CD8+ MAIT cells and a higher frequency of granzyme B+ cells after PMA/ionomycin stimulation in both primary and secondary infection. These responses were observed in both primary and secondary infections. However, their relationship with clinical severity remains undetermined. Further longitudinal and antigen-specific investigations are warranted to clarify the functional contribution of MAIT cells to dengue-associated immune responses.",
    "source": "medrxiv"
@@ -60,12 +119,12 @@
    "primary_category": "infectious diseases",
    "date": "2026-12-13",
    "summary": {
-    "one_liner": "In 76 school-age children in Ghana (43 parasite-positive, 33 parasite-negative, plus 6 outside controls), 16S rRNA sequencing found no overall gut bacterial community shift linked to intestinal parasite infection, though dispersion differences and control-group differences were observed.",
-    "plain": "Intestinal worms and the community of bacteria living in the gut may affect each other, but how much is unclear. This study compared stool samples from Ghanaian schoolchildren with and without intestinal parasites, mostly roundworm (Ascaris), by sequencing the bacterial DNA in each sample. The researchers found no clear overall difference in the bacterial communities between the two groups.",
-    "why": "Parasites are common in children in low-resource settings, and their interaction with gut bacteria could influence health, so checking for this link matters. The paper also stresses that comparing against controls from outside the study population can produce misleading differences, which is a useful lesson for similar studies.",
+    "ai": true,
     "background": "- The gut microbiota is the large community of bacteria living in the intestine; researchers often summarize it by how many kinds are present (diversity) and which kinds dominate (community structure).\n- 16S rRNA sequencing reads a bacterial marker gene to identify which bacteria are in a sample; results are grouped into ASVs (sequence variants) and taxa such as phyla and genera.\n- Alpha diversity measures variety within one sample; beta diversity compares overall community make-up between samples.\n- PERMANOVA tests whether group communities differ; PERMDISP tests whether groups differ in how spread out their samples are, which can affect PERMANOVA results.\n- False discovery rate (FDR) correction adjusts p-values when many tests are run at once.\n- Intestinal parasites were identified by wet mount microscopy of stool; Ascaris is a roundworm.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "In 76 school-age children in Ghana (43 parasite-positive, 33 parasite-negative, plus 6 outside controls), 16S rRNA sequencing found no overall gut bacterial community shift linked to intestinal parasite infection, though dispersion differences and control-group differences were observed.",
+    "plain": "Intestinal worms and the community of bacteria living in the gut may affect each other, but how much is unclear. This study compared stool samples from Ghanaian schoolchildren with and without intestinal parasites, mostly roundworm (Ascaris), by sequencing the bacterial DNA in each sample. The researchers found no clear overall difference in the bacterial communities between the two groups.",
+    "why": "Parasites are common in children in low-resource settings, and their interaction with gut bacteria could influence health, so checking for this link matters. The paper also stresses that comparing against controls from outside the study population can produce misleading differences, which is a useful lesson for similar studies."
    },
    "abstract": "Intestinal parasites and the gut microbiota coexist within the gastrointestinal tract and may interact through host immune responses, nutrient availability, mucosal function and microbial metabolism. This study examined how gut microbial diversity and community structure is associated to intestinal parasitic infection status and intensity. Stool samples were examined using the wet mount technique. Then, 16S rRNA gene sequencing was performed on 43 parasite-positive and 33 parasite-negative samples. Six additional parasite-negative children recruited outside of the study population were included as an exploratory healthy-control group. The V4 region of the bacterial 16S rRNA gene was sequenced and processed. Alpha-diversity and beta-diversity were assessed using various metrics, combined with principal coordinates analysis, and differential-abundance testing with false-discovery-rate correction. The predominant intestinal parasite was Ascaris spp., and the gut microbiota was dominated by the phyla Bacteroidota and Bacillota, with Segatella as the most abundant genus. Parasite-positive participants had a higher descriptive median richness than parasite-negative participants (353 versus 309 observed ASVs), but this difference was not statistically significant (Mann-Whitney p = 0.2922). No phylum or genus was significantly differentially abundant between parasite-positive and parasite-negative participants after FDR correction. PERMANOVA detected no overall community-composition difference between parasite-positive and parasite-negative participants; however, PERMDISP indicated differences in dispersion for Bray-Curtis (FDR q = 0.039) and weighted UniFrac (q = 0.0327). Alpha diversity and PERMANOVA did not differ significantly across infection-intensity groups, although unweighted UniFrac PERMDISP indicated unequal dispersion (BH-adjusted q = 0.0474). PERMANOVA comparisons found differences between the external controls and both study groups (adjusted q [&le;] 0.0006), but these differences cannot be attributed specifically to infection because the controls were recruited outside the study population. These findings indicate that intestinal parasitism was not associated with a detectable whole-community shift in this population, while emphasizing the importance of using an appropriately matched internal control.",
    "source": "medrxiv"

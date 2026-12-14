@@ -1,7 +1,80 @@
 {
  "slug": "cell-molecular-biology",
- "updated": "2026-12-13",
+ "updated": "2026-12-14",
  "papers": [
+  {
+   "uid": "biorxiv:10.64898/2026.12.10.772984",
+   "title": "Mapping Stem Cell Extracellular Vesicle Recipients Reveals Age-Dependent Retargeting",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.10.772984v1",
+   "authors": [
+    "Thomas, N. T.",
+    "Saliu, T. P.",
+    "Walton, B. J.",
+    "Goh, J.",
+    "Williams, J. G.",
+    "Burke, B. I.",
+    "Depa, L. A.",
+    "Murach, K. A.",
+    "Fry, C. S.",
+    "Peterson, C. A.",
+    "McCarthy, J. J.",
+    "Ismaeel, A.",
+    "Wen, Y."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.12.10.772984 v1",
+   "primary_category": "cell biology",
+   "date": "2026-12-14",
+   "summary": {
+    "one_liner": "A computational framework maps in vivo recipient cells of muscle stem cell extracellular vesicles at single-cell resolution, showing that aging alters where these vesicles are delivered rather than how many are produced.",
+    "plain": "Muscle stem cells release tiny bubbles called extracellular vesicles that carry signals to nearby cells. This paper asks whether muscle aging weakens this messaging because the stem cells make fewer bubbles, or because the bubbles end up going to the wrong cells. The authors built a method that corrects for how common each cell type is, and found that aged muscle still makes vesicles but sends them mostly to immune cells such as monocytes and macrophages.",
+    "why": "It suggests that aging of stem cells may involve misdirected intercellular communication rather than simply less signaling, which reframes a common explanation for declining tissue repair. The text does not show whether this targeting shift causes the loss of muscle function, so that link remains open.",
+    "background": "- Stem cells: cells that can renew themselves and produce specialized cells for tissue repair.\n- Extracellular vesicles (EVs): small membrane-wrapped packets released by cells that carry proteins, RNA and other molecules to other cells.\n- Recipient cells: the cells that take up or receive a given EV population.\n- Single-cell atlas: a map that profiles gene activity in individual cells, here used to identify which cell types receive EVs.\n- Monocytes and macrophages: immune cells; macrophages engulf debris (phagocytosis) and can drive inflammation.\n- Mechanical overload (MOV): a model in which muscle is loaded to mimic the effects of exercise.\n- Targeting preference: whether EVs reach a cell type more often than its share of the tissue would predict; the framework accounts for cell abundance to separate this from simple cell counts.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Aged stem cells show impaired tissue maintenance, potentially reflecting disruptions in the intercellular communication that coordinates tissue homeostasis. Extracellular vesicles (EVs) are important mediators of this communication, carrying molecular signals from stem cells to surrounding recipient cells to influence tissue function. However, whether age-related changes in EV communication arise from reduced EV production or altered delivery to recipient cell populations remains unclear. We developed a computational framework that distinguishes genuine EV targeting preferences by accounting for cell abundance, generating a single-cell atlas of stem cell EV recipients in vivo. Applying this to muscle stem cells, we reveal that aged tissue maintains EV production while recipient targeting becomes corrupted. Monocytes and macrophages become the dominant EV recipients in aged muscle, and recipients in aged exercise-mimicking mechanically overloaded (MOV) muscle are enriched for phagocytic and inflammatory programs. MOV partially corrects mistargeting in select populations. These findings reframe stem cell aging from reduced EV production to corrupted targeting and provide a quantitative approach for mapping EV communication across stem cell systems.",
+   "source": "biorxiv"
+  },
+  {
+   "uid": "biorxiv:10.64898/2026.12.10.772909",
+   "title": "CD82 assembles a cell polarity protein complex that enhances myofiber repair and protects dystrophic muscle from damage",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.10.772909v1",
+   "authors": [
+    "Zhu, K.",
+    "Voshall, A.",
+    "Zhao, V.",
+    "Ng, N.",
+    "Widrick, J. J.",
+    "Brown, J.",
+    "Barraza-Flores, P. J.",
+    "Wright, A.",
+    "Estrella, E.",
+    "Ghosh, P.",
+    "Darras, B. T.",
+    "Mahan, S.",
+    "Lee, E. A.",
+    "Kasai, T.",
+    "Singh, S. A.",
+    "Aikawa, E.",
+    "Yang, Y.",
+    "Granet, J.",
+    "Chang, N. C.",
+    "Gussoni, E."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.12.10.772909 v1",
+   "primary_category": "cell biology",
+   "date": "2026-12-14",
+   "summary": {
+    "one_liner": "In mouse and human muscle stem cells, the tetraspanin CD82 forms a polarized protein complex with dystrophin, PTPN4, p38γ and PARD3, and overexpressing CD82 in dystrophic mdx5cv mice improved muscle repair and pathology.",
+    "plain": "Duchenne muscular dystrophy is a severe inherited disease in which muscles progressively weaken because they lack the protein dystrophin. This paper looks at a different protein, CD82, and finds that it helps assemble a group of molecules that guide how muscle stem cells divide and mature into new muscle fibers. In mice with a dystrophy-like condition, boosting CD82 in the stem cells made their muscle fibers more resistant to damage from contraction and improved muscle pathology.",
+    "why": "The work suggests a possible route to improve muscle regeneration in Duchenne that does not depend on replacing dystrophin, which is a notable angle for a disease where gene-replacement approaches are hard. The text does not show whether CD82 would be safe or effective in patients, so its therapeutic relevance remains an open question.",
+    "background": "- Duchenne muscular dystrophy (DMD) is caused by mutations in the dystrophin gene, leading to fragile muscle fibers.\n- Muscle stem cells (satellite cells) repair muscle by dividing into progenitors that fuse into fibers.\n- Asymmetric division: a stem cell splits unequally, so one daughter keeps stem identity and the other commits to becoming muscle; cell polarity proteins such as PARD3 help control this.\n- Tetraspanins are membrane proteins that organize other proteins into clusters on the cell surface; CD82 is one such protein.\n- Phosphatases remove chemical tags (phosphate groups) from proteins, and kinases add them; these switch cell signals on and off.\n- mdx5cv mice are a mouse model of dystrophin deficiency used to test treatments.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Duchenne muscular dystrophy (DMD) originates from mutations in the dystrophin gene. The dystrophin protein is known to stabilize mature muscle fibers, but in muscle stem cells it has been associated with polarity establishment, a process which is severely affected in dystrophic muscle. Here we identify a previously unrecognized protein complex, including the tetraspanin CD82, that enhances dystrophic progenitor differentiation and myofiber stability in vivo. In unaffected mouse and human muscle stem cells, CD82 binds dystrophin, the phosphatase PTPN4 and the kinase p38 {gamma} through polarized interactions, which are all altered in human DMD progenitors. CD82 also binds the polarity protein PARD3, which segregates with committed progenitors during asymmetric muscle stem cell division and are conducive with enhancing muscle repair. Binding of CD82 with PARD3 is unaltered in human DMD muscle cells. Overexpression of CD82 in dystrophic muscle stem cells in vivo enhances myogenic differentiation and fusion into myofibers, increases resistance to contraction-induced injury, and improves muscle pathology in mdx5cv mice. These findings support CD82 as a potential therapeutic target for improving muscle regeneration in DMD, independent of dystrophin replacement.",
+   "source": "biorxiv"
+  },
   {
    "uid": "biorxiv:10.64898/2026.12.09.772397",
    "title": "Translation Stress Tolerance Shapes Haematopoietic Stem Cell Clonal Fitness",
@@ -21,12 +94,12 @@
    "primary_category": "cell biology",
    "date": "2026-12-13",
    "summary": {
-    "one_liner": "Single-cell transcriptomics and longitudinal clonal barcoding in matched split cultures show that haematopoietic stem cell clones divide into translation-stress-tolerant and translation-stress-affected groups, with the tolerant state also reported in mouse and human cells and enriched in pre-leukaemic stem cells.",
-    "plain": "Blood-forming stem cells make all our blood, and this paper asks why some of them cope better than others when the cell's protein-building machinery is mildly and persistently disrupted. The researchers grew matched pairs of cultures, one under this mild stress and one as a control, and followed individual stem-cell families over time using genetic barcodes. At the population level little changed, but individual clones split into tolerant ones and affected ones, which either sped up or slowed down their maturing into specialised cells.",
-    "why": "The authors suggest that tolerance of protein-synthesis stress is a basic factor in how stem-cell clones behave, and that the same program appears in mouse and human cells and is more common in pre-leukaemic stem cells. This may link normal stress adaptation to the early steps of blood cancer, but the text alone does not show how strong or direct that link is.",
+    "ai": true,
     "background": "- Haematopoietic stem cells (HSCs): rare cells in bone marrow that renew themselves and produce all blood cell types.\n- Clone: a family of cells descended from one original cell; clonal barcoding tags cells so their descendants can be tracked.\n- Transcriptomics: measuring which genes a cell is actively using (its RNA), here at single-cell resolution.\n- Translation elongation: the step where a cell builds proteins from RNA instructions; stress here means the protein-making process is slowed but not stopped.\n- Split-culture, matched-pair design: the same starting cells are divided, with one half treated and one half kept as control.\n- Pre-leukaemic stem cells: stem cells carrying early changes that may lead to leukaemia, but not yet malignant.\n- Stemness and dormancy: the stem-cell properties of self-renewal and resting quiescence, which the authors say this axis is independent of.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "Single-cell transcriptomics and longitudinal clonal barcoding in matched split cultures show that haematopoietic stem cell clones divide into translation-stress-tolerant and translation-stress-affected groups, with the tolerant state also reported in mouse and human cells and enriched in pre-leukaemic stem cells.",
+    "plain": "Blood-forming stem cells make all our blood, and this paper asks why some of them cope better than others when the cell's protein-building machinery is mildly and persistently disrupted. The researchers grew matched pairs of cultures, one under this mild stress and one as a control, and followed individual stem-cell families over time using genetic barcodes. At the population level little changed, but individual clones split into tolerant ones and affected ones, which either sped up or slowed down their maturing into specialised cells.",
+    "why": "The authors suggest that tolerance of protein-synthesis stress is a basic factor in how stem-cell clones behave, and that the same program appears in mouse and human cells and is more common in pre-leukaemic stem cells. This may link normal stress adaptation to the early steps of blood cancer, but the text alone does not show how strong or direct that link is."
    },
    "abstract": "Molecular heterogeneity within the haematopoietic stem cell (HSC) compartment is well-documented, yet how baseline transcriptomic states dictate clonal fitness under physiological stress remains obscure. Here, we couple single-cell transcriptomics with longitudinal clonal barcoding in a matched-pair split-culture system to trace clonal HSC trajectories under chronic, sublethal translation elongation stress. Although growth and differentiation remain largely unchanged at population level under translation stress, high-resolution clonal tracking reveals a striking divergence into Translation Stress Tolerant (TST) and Translation Stress Affected (TSA) clones, the latter exhibiting either accelerated or delayed differentiation compared to their matched control counterparts. Molecular profiling shows that this previously unrecognised TSA/TST dichotomy represents a lineage-transcendent axis of resilience that operates independently of classical stemness or dormancy signatures. We further demonstrate that this translation resilience program is evolutionarily conserved across mouse and human primary haematopoiesis, and that the TST state is enriched in pre-leukemic stem cells. Together, our findings identify tolerance of translation stress as a fundamental determinant of clonal behaviour, uncovering a molecular axis where physiological stress adaptation intersects with malignant transformation.",
    "source": "biorxiv"
@@ -44,12 +117,12 @@
    "primary_category": "developmental biology",
    "date": "2026-12-13",
    "summary": {
-    "one_liner": "In mouse gastruloids (3D embryonic stem cell aggregates) induced with the Wnt agonist Chiron, lower Wnt activation increased notochord-type cell fate, with Eomes and Noto expression showing a biphasic, \"Goldilocks\" dependence on Wnt level that suggests Wnt–Nodal crosstalk.",
-    "plain": "The notochord is a short-lived rod of cells along the midline of an early embryo that guides the surrounding tissue and gives it support. This study used small clumps of mouse stem cells, called gastruloids, that mimic some early embryo development, and varied how strongly the Wnt signalling pathway was switched on. They found that weaker Wnt activation favoured notochord-type cells, and that a moderate level gave the best expression of the gene Eomes.",
-    "why": "It suggests gastruloids could be a useful lab model for studying how notochord cells are specified and how two signalling pathways (Wnt and Nodal) interact. The text does not show how far these findings extend beyond this model system, so the link to real embryos is a plausible reading rather than a demonstrated one.",
+    "ai": true,
     "background": "- Gastruloids: three-dimensional clusters grown from embryonic stem cells that partly copy early embryo patterning, mainly the posterior (tail-end) region, but lack a notochord.\n- Notochord: a transient midline structure that signals to and supports the developing embryo; it forms from axial mesoderm during gastrulation.\n- Wnt and Nodal: signalling pathways that direct cell fate during early development. Chiron is a drug that activates Wnt signalling.\n- Gene expression: how strongly a gene is switched on, often measured by the amount of its RNA.\n- Eomes and Noto: transcription factors (proteins that switch other genes on or off); Noto is specific to the notochord.\n- Biphasic response: an effect that rises and then falls as the input increases, so the best result is at a middle dose.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "In mouse gastruloids (3D embryonic stem cell aggregates) induced with the Wnt agonist Chiron, lower Wnt activation increased notochord-type cell fate, with Eomes and Noto expression showing a biphasic, \"Goldilocks\" dependence on Wnt level that suggests Wnt–Nodal crosstalk.",
+    "plain": "The notochord is a short-lived rod of cells along the midline of an early embryo that guides the surrounding tissue and gives it support. This study used small clumps of mouse stem cells, called gastruloids, that mimic some early embryo development, and varied how strongly the Wnt signalling pathway was switched on. They found that weaker Wnt activation favoured notochord-type cells, and that a moderate level gave the best expression of the gene Eomes.",
+    "why": "It suggests gastruloids could be a useful lab model for studying how notochord cells are specified and how two signalling pathways (Wnt and Nodal) interact. The text does not show how far these findings extend beyond this model system, so the link to real embryos is a plausible reading rather than a demonstrated one."
    },
    "abstract": "The notochord, a transient cellular midline structure, emerging from the axial mesoderm in the anterior primitive streak, provides signalling cues to the surrounding tissues and structural support to the developing embryo. While several genes important for notochord formation have been identified, the underlying mechanisms for notochord cell fate specification remain elusive. In this context, we explore and establish the conditions for notochord formation from the perspective of Wnt and Nodal interaction. Gastruloids, three-dimensional in vitro embryonic stem cell models, induced with a Wnt agonist Chiron, have been shown to recapitulate mainly the posterior region of the gastrulating embryo but lack the notochord. We show that decreasing Wnt activation by altering the dose of Chiron treatment increases notochord cell fate specification in gastruloids. Similar to the embryo, we observe that gastruloids sequentially upregulate genes involved in gastrulation, primitive streak, and notochord. We also demonstrate that the level of Wnt signalling modulates the anterior mesoderm transcription factor Eomes and notochord-related gene expression, including the notochord-specific transcription factor Noto. In particular, we discern a positive correlation between the gene expression of Eomes and Noto in gastruloids. We observe Eomes expression at 72 hours exhibits a biphasic response to the level of Wnt activation and identify a potential Eomes-inhibitory threshold range of the level of Wnt signalling. The optimal conditions for Eomes gene expression fall within a specific, moderate range of Wnt signalling, hence the Wnt Goldilocks effect on Eomes expression. As Eomes and notochord formation are downstream of Nodal signalling, this suggests crosstalk between Wnt and Nodal signalling. Our study illustrates the potential of gastruloids as powerful models to study the formation of the notochord, to understand the role of signalling pathways on gene expression, and to probe into intricate interactions between signalling pathways.",
    "source": "biorxiv"

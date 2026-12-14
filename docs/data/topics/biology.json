@@ -1,7 +1,74 @@
 {
  "slug": "biology",
- "updated": "2026-12-13",
+ "updated": "2026-12-14",
  "papers": [
+  {
+   "uid": "biorxiv:10.64898/2026.12.10.772986",
+   "title": "Leveraging Canopy Position to Reveal Regulators of Photosynthesis in Energy Sorghum",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.10.772986v1",
+   "authors": [
+    "DeSilva, K. K.",
+    "Pelech, E. A.",
+    "Singh, A.",
+    "Maodzeka, A.",
+    "Xin, Z.",
+    "Long, S.",
+    "Lawson, T.",
+    "Brooks, M. D.",
+    "Leonelli, L. B."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.12.10.772986 v1",
+   "primary_category": "systems biology",
+   "date": "2026-12-14",
+   "summary": {
+    "one_liner": "Field study of five energy sorghum accessions that separates light exposure from leaf age, then builds a gene regulatory network to rank transcription factors predicted to influence photosynthetic traits across the canopy.",
+    "plain": "Energy sorghum is a tall crop grown for biomass fuel, and its yield depends on how well each leaf makes sugar from sunlight. The authors sampled leaves from the top and bottom of the plant canopy, in sunny and shaded rows, to tell apart the effects of light and leaf age. They then mapped which regulatory genes are likely to control photosynthesis-related traits.",
+    "why": "Understanding which regulatory genes control photosynthesis in shaded leaves could point to targets for improving crop productivity. The text reports some supporting lab tests and mutant results, but it does not show that these genes would raise yield, so the practical payoff remains unproven.",
+    "background": "- Photosynthesis: the process by which plants turn light, water and carbon dioxide into sugar.\n- Canopy: the layered leaf cover of a crop; lower leaves are often shaded by upper ones.\n- Stomatal conductance: how widely leaf pores open to let in carbon dioxide and let out water vapour.\n- Gene expression: how actively a gene is switched on, measured here from RNA in leaves.\n- Transcription factor (TF): a protein that switches other genes on or off.\n- Gene regulatory network: a map of which regulators act on which genes and traits, built from data.\n- DAP-seq: a lab assay that tests which DNA sites a transcription factor binds to in vitro.\n- Mutant: a plant with a altered gene, used to test that gene's role.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Energy sorghum (Sorghum bicolor) is a C bioenergy crop whose productivity relies on photosynthesis throughout the canopy. Yet the regulatory networks coordinating photosynthesis across canopy positions remain largely unknown. In five accessions of field-grown energy sorghum, we sampled upper and lower canopy leaves from shaded and sunlit rows to separate the effects of light and leaf age on photosynthesis. Photosynthetic efficiency was jointly shaped by light and leaf age, whereas stomatal conductance was primarily driven by genotype. Likewise, gene expression was governed by both light and leaf age, with photosynthesis-related genes downregulated in shaded leaves. Integrating gene expression and physiology, we built a gene regulatory network and ranked transcription factors (TFs) by their predicted influence on photosynthetic traits. In vitro TF-binding assays (DAP-seq) supported network-predicted targets of SbEREB109, SbbHLH102 and SbMYB103 within trait subnetworks, and mutants of SbARR29, SbWHIRLY2, SbC3H27 and SbGLK14 were altered in traits they were predicted to regulate. Together, our work maps the regulatory network underlying light-limited photosynthesis across the sorghum canopy and illustrates how trait-focused network analysis can identify putative regulators of complex photosynthetic traits to target for improving productivity.",
+   "source": "biorxiv"
+  },
+  {
+   "uid": "biorxiv:10.64898/2026.12.10.772706",
+   "title": "Structure-based prediction of kinase signalling across evolution",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.10.772706v1",
+   "authors": [
+    "Basu, S.",
+    "Zielinski, M.",
+    "Assael, Y.",
+    "Curran, J.",
+    "Mottram, A.",
+    "Latysheva, N.",
+    "Abramson, J.",
+    "Taylor, C.",
+    "Cowie, A.",
+    "Zemgulyte, A.",
+    "Willmore, L.",
+    "Leung, N.",
+    "Tsangalidou, Z.",
+    "Nowozin, S.",
+    "Jumper, J.",
+    "Hassabis, D.",
+    "Nurse, P.",
+    "Kohli, P."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.12.10.772706 v1",
+   "primary_category": "bioinformatics",
+   "date": "2026-12-14",
+   "summary": {
+    "one_liner": "AlphaFold Kinome (AFK) is an AlphaFold 3-derived model that predicts which protein kinases act on which phosphorylation sites, using 3D structure rather than short sequence motifs, with calibrated probabilities and site-level trust scores.",
+    "plain": "Cells pass messages by attaching phosphate tags to proteins using enzymes called kinases, but for most of these tag sites nobody knows which kinase is responsible, because testing them in the lab is slow. This paper presents a computer model that predicts kinase-target pairs from the three-dimensional shapes of the proteins involved, rather than from short sequence patterns alone. The authors report that it beats older peptide-based screens and sequence-based deep-learning models on serine/threonine kinase targets, and that its predictions carry reliability scores and transfer across distantly related species.",
+    "why": "Most phosphosites in cell signalling still lack an assigned kinase, so a structure-based predictor with reliability scores could help prioritise experiments and map signalling in many organisms. The text reports a few in vivo checks (fission yeast pathways and mitotic substrates), but the wider practical impact is not yet established from this summary alone.",
+    "background": "- Protein kinases add phosphate groups to other proteins, switching their activity, location or interactions.\n- A phosphosite is the specific amino acid (often serine, threonine or tyrosine) that gets tagged; a kinase-substrate interaction (KSI) is a kinase paired with a site it acts on.\n- Older predictors use position-specific scoring matrices: tables that score each position in a short sequence motif independently.\n- AlphaFold is an AI tool that predicts 3D protein structures; AFK adapts its architecture to score kinase-substrate pairs.\n- \"Zero-shot\" means the model is applied to species it was not trained on, without extra training.\n- Fission yeast is a model single-celled organism; mitotic refers to cell division.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Cellular signalling networks enable eukaryotic cells to process information and coordinate decisions. Central to these networks are protein kinases, enzymes that phosphorylate specific substrates to modulate their activity, localisation and interactions in response to stimuli. Mapping kinase-substrate interactions (KSIs) remains challenging because experimental characterisation is laborious. This has left most phosphosites without a known kinase. Existing predictors rely largely on experimentally derived position-specific scoring matrices, which assume positional independence within short motifs, cannot score kinases without experimental profiling and lack reliability scores. Here we present AlphaFold Kinome (AFK), an AlphaFold 3-derived architecture that predicts KSIs from 3D structural representations. By capturing active-site complementarity and distal selectivity determinants, AFK outperforms peptide-specificity screens and sequence-based deep-learning models in recovering serine/threonine KSIs. Alongside calibrated interaction probabilities, AFK provides site-level trust scores separating high-confidence from uncertain phosphosites. Integrating AFK predictions into agentic analyses can help interpret signalling associations in vivo. Cross-species predictions transfer zero-shot across divergent eukaryotes, recovering canonical pathways in fission yeast and identifying unannotated mitotic substrates validated in vivo. We release kinome-wide predictions across human and five model organisms in the AlphaFold Protein Structure Database for systematic interrogation of eukaryotic signalling.",
+   "source": "biorxiv"
+  },
   {
    "uid": "biorxiv:10.64898/2026.12.07.772103",
    "title": "Peptide-pocket concordance identifies protein targets from widespread proteomic responses to small molecules",
@@ -23,12 +90,12 @@
    "primary_category": "biophysics",
    "date": "2026-12-13",
    "summary": {
-    "one_liner": "Pocket-TID scores how well responsive peptides from proteomic screens converge on predicted small-molecule binding pockets of protein structures, using this structural convergence to separate likely direct targets from proteins with dispersed, possibly non-specific responses.",
-    "plain": "Drug-discovery labs often treat cells with a small molecule and then measure which proteins change, but many of those changes are side effects rather than true binding partners. This paper proposes checking whether the changed pieces of a protein cluster in one spot that looks like a binding pocket on the protein's 3D structure. In the examples given, the method was applied to quercetin, a promiscuous plant compound, across 17 human cell lines.",
-    "why": "False target assignments are a well-known problem in this kind of screening, so a structure-based filter that reduces them could be useful for drug discovery. The text reports that candidates pass the threshold more often when confirmed by dose-response experiments and that IRAK4 binding was confirmed by surface plasmon resonance, but how far the approach generalises beyond these examples is not shown in the text.",
+    "ai": true,
     "background": "- Proteomics: measuring thousands of proteins in cells, here at the level of individual peptide fragments.\n- Small-molecule target identification: finding which proteins a drug or compound physically binds to.\n- Promiscuous and aggregation-prone compounds: molecules that hit many proteins or clump together, causing non-specific effects.\n- Binding pocket: a cavity on a protein's surface where a small molecule can fit; structure predictions can locate these.\n- Dose response: measuring effects at several concentrations; a stronger check than a single concentration.\n- Surface plasmon resonance (SPR): a lab technique that detects molecules binding in real time.\n- IRAK4 and kinases: IRAK4 is an immune-signalling enzyme (a kinase, a class of enzymes that add phosphate groups to other proteins).",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "Pocket-TID scores how well responsive peptides from proteomic screens converge on predicted small-molecule binding pockets of protein structures, using this structural convergence to separate likely direct targets from proteins with dispersed, possibly non-specific responses.",
+    "plain": "Drug-discovery labs often treat cells with a small molecule and then measure which proteins change, but many of those changes are side effects rather than true binding partners. This paper proposes checking whether the changed pieces of a protein cluster in one spot that looks like a binding pocket on the protein's 3D structure. In the examples given, the method was applied to quercetin, a promiscuous plant compound, across 17 human cell lines.",
+    "why": "False target assignments are a well-known problem in this kind of screening, so a structure-based filter that reduces them could be useful for drug discovery. The text reports that candidates pass the threshold more often when confirmed by dose-response experiments and that IRAK4 binding was confirmed by surface plasmon resonance, but how far the approach generalises beyond these examples is not shown in the text."
    },
    "abstract": "False-positive target assignments remain a major problem in proteomic screens for small-molecule binding partners. Peptide-resolved assays identify targets from response statistics alone, yet non-specific interactions also produce reproducible responses. Pocket-TID maps responsive peptides onto protein structures and scores their distance-weighted coverage of predicted binding pockets. Convergence on a pocket helps distinguish likely targets from proteins with dispersed, potentially non-specific responses. Pocket-TID recovers supported targets even where extensive non-specific interactions are documented. At metabolite concentrations reported to cause proteome-wide non-specific changes, candidates increase up to sevenfold, yet known targets remain enriched above the structural threshold. Quercetin, a promiscuous, aggregation-prone compound, elicits responses from 1,802 proteins across 17 human cell lines, of which 101 pass. Independent dose responses are 6.4-fold more frequent among THP-1 candidates above the threshold than below, and footprints from five cell lines converge on a pocket of interleukin-1 receptor-associated kinase 4 (IRAK4), with direct binding confirmed by surface plasmon resonance. Without additional experiments, kinases among single-concentration staurosporine candidates rise from 24% to 88%, comparable to a full dose series (89%). Two such screens recover 139 kinases in 18 injections, versus 140 in 67 for two dose series. Protein structure thus becomes a criterion for target identification.",
    "source": "biorxiv"
@@ -47,12 +114,12 @@
    "primary_category": "biophysics",
    "date": "2026-12-13",
    "summary": {
-    "one_liner": "A systematic comparison of five training-free AlphaFold 3 strategies for modeling protein–cyclic peptide complexes on a new 40-structure benchmark (cp40), finding that SMILES-based ligand input recovers cyclization bonds but gives poorer peptide conformations and binding poses than residue-aware input, and proposing two input designs that combine cyclization chemistry with residue-level information.</one_liner>\n<parameter name=\"plain\">Cyclic peptides are short chains of amino acids whose ends are joined into a loop, which can make them more stable and better at binding drug targets. This paper asks how best to tell an AI structure-prediction tool (AlphaFold 3) about such loops so it predicts their shape and how they grip a protein. The authors tested five input approaches on 40 known protein–cyclic peptide structures and found that describing the peptide only as a chemical formula kept the loop bonds but gave worse shapes and binding poses than approaches that kept the individual amino acids; two new input designs that combine both kinds of information did better than the baseline.",
-    "plain": "",
-    "why": "Cyclic peptides are a growing area of drug design, and accurate structure prediction is a practical bottleneck for designing them. The work offers concrete, testable input guidelines and a benchmark, though it is limited to one model and 40 structures, so how far the gains generalize is not established by the text.",
+    "ai": true,
     "background": "- Peptides: short chains of amino acids; drugs made from them can bind protein targets.\n- Cyclization: joining the ends (or side chains) of a peptide into a ring, which constrains its shape.\n- AlphaFold 3: an AI model that predicts 3D structures of molecular complexes, including proteins, small molecules and peptides, from sequence/chemical input.\n- SMILES: a text string that encodes a molecule's chemical structure as atoms and bonds, without amino-acid labels.\n- Training-free: the methods use the existing model as-is, with no extra retraining.\n- Benchmark: a fixed set of known structures used to compare methods; cp40 is a post-training-cutoff set, so the model likely had not seen these structures.\n- Backbone conformation: the overall path of the peptide's main chain, which determines its shape.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "A systematic comparison of five training-free AlphaFold 3 strategies for modeling protein–cyclic peptide complexes on a new 40-structure benchmark (cp40), finding that SMILES-based ligand input recovers cyclization bonds but gives poorer peptide conformations and binding poses than residue-aware input, and proposing two input designs that combine cyclization chemistry with residue-level information.</one_liner>\n<parameter name=\"plain\">Cyclic peptides are short chains of amino acids whose ends are joined into a loop, which can make them more stable and better at binding drug targets. This paper asks how best to tell an AI structure-prediction tool (AlphaFold 3) about such loops so it predicts their shape and how they grip a protein. The authors tested five input approaches on 40 known protein–cyclic peptide structures and found that describing the peptide only as a chemical formula kept the loop bonds but gave worse shapes and binding poses than approaches that kept the individual amino acids; two new input designs that combine both kinds of information did better than the baseline.",
+    "plain": "",
+    "why": "Cyclic peptides are a growing area of drug design, and accurate structure prediction is a practical bottleneck for designing them. The work offers concrete, testable input guidelines and a benchmark, though it is limited to one model and 40 structures, so how far the gains generalize is not established by the text."
    },
    "abstract": "Cyclization expands the therapeutic potential of peptides by reshaping their conformational landscapes through diverse covalent constraints. Although diffusion-based structural prediction methods such as AlphaFold 3 (AF3) enable unified all-atom complex modeling, how best to represent cyclic peptides for accurate prediction of their conformation and target recognition remains unclear. Here, we systematically compare five training-free AF3 modeling strategies on cp40, a post-cutoff dataset of 40 protein-cyclic peptide complex structures spanning diverse cyclization chemistries. Modeling cyclic peptides as SMILES-defined ligands recovered the intended cyclization bonds but yielded generally poorer peptide conformations and binding poses than approaches retaining amino-acid information. Analyses of internal geometry and backbone conformational preferences highlight the importance of residue-level structural priors for peptide conformational sampling. We introduce two modeling strategies that combine cyclization chemistry with residue-level information through input design, improving prediction performance over baseline approaches. Together, these results establish that closure topology and conformational organization impose complementary requirements for accurate structure prediction and provide practical strategies and benchmarks to advance cyclic peptide modeling and design.",
    "source": "biorxiv"

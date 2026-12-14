@@ -1,7 +1,71 @@
 {
  "slug": "biochemistry",
- "updated": "2026-12-13",
+ "updated": "2026-12-14",
  "papers": [
+  {
+   "uid": "biorxiv:10.64898/2026.12.10.773018",
+   "title": "Discovery of BRD1535 as a novel EfpA inhibitor and molecular insight into its mechanism of inhibition in Mycobacterium tuberculosis",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.10.773018v1",
+   "authors": [
+    "Khandelwal, N. K.",
+    "Seka, D. J.",
+    "Ulrich, R. J.",
+    "Bond, A. N.",
+    "Gomez, J. E.",
+    "Hunt, D. K.",
+    "Balasubramani, S. G.",
+    "Echeverria, I.",
+    "Gupta, M.",
+    "Hung, D. T.",
+    "Stroud, R. M."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.12.10.773018 v1",
+   "primary_category": "biochemistry",
+   "date": "2026-12-14",
+   "summary": {
+    "one_liner": "This paper identifies BRD1535, a 4-amino 5-azaindole, as an inhibitor of the essential Mycobacterium tuberculosis membrane transporter EfpA, and reports a 3.1 Å cryo-EM structure showing it binds the transporter's outer vestibule to block substrate exit.",
+    "plain": "Tuberculosis is a major infectious killer, and new drugs are needed. The researchers screened compounds against the tuberculosis bacterium and used chemical-genetic profiling to find BRD1535, which appears to shut down a protein pump called EfpA that the bacterium needs to survive. Using genetics, biochemistry and a detailed 3D structure, they show that the compound sits in the pump's opening and physically blocks the path that molecules take to leave the cell.",
+    "why": "Tuberculosis drug resistance makes new antibacterial targets and chemical starting points valuable, and this work adds a new chemical class that binds EfpA differently from earlier EfpA inhibitors. The text does not report efficacy in animals or clinical relevance, so its practical impact is uncertain at this stage.",
+    "background": "- Mycobacterium tuberculosis (Mtb): the bacterium that causes tuberculosis.\n- Membrane transporter: a protein embedded in the cell wall that moves molecules in or out of the cell, like a gated pump.\n- Chemical-genetic profiling (PROSPECT): testing many compounds against bacterial strains with different gene levels to see which genes a compound affects, hinting at its target.\n- Perturbagen Class (PCL) analysis: a way of grouping compounds by their characteristic profiles to infer how they act.\n- Cryo-EM: a method that freezes molecules and uses electron microscopy to build near-atomic 3D structures; 3.1 Å means about 3.1 ten-billionths of a metre resolution.\n- Azaindole: a class of small, nitrogen-containing ring molecules used in drug design.\n- Outer vestibule: the entrance chamber of a transporter on the outside of the cell.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Tuberculosis remains a leading cause of death from a single infectious agent, and new small molecules directed against Mycobacterium tuberculosis (Mtb) are urgently needed. Chemical-genetic interaction profiling using the PROSPECT (PRimary Screening Of Strains to Prioritize Expanded Chemistry and Targets) platform, combined with Perturbagen Class (PCL) analysis of PROSPECT signatures, provides a systematic route to identifying novel chemical scaffolds against established targets, with mechanism of action (MOA) encoded within the profiles. Here we applied this approach to identify BRD1535, a 4-amino 5-azaindole and novel inhibitor of the essential membrane transporter EfpA in Mtb. Using genetic, biochemical, and structural approaches, we confirmed EfpA as the cellular target of BRD1535. We further defined the mechanism of inhibition and determined a 3.1 [A] cryo-EM structure of the BRD1535-EfpA complex, revealing that BRD1535 binds within the outer vestibule of the transporter, thereby blocking the substrate translocation path to the extracellular side. This structure provides a molecular explanation for BRD1535 recognition and inhibition of EfpA and distinguishes its binding mode from that of previously described EfpA inhibitors. Together, these findings expand the chemical space available for targeting EfpA and illustrate how chemical-genetic profiling, integrated with structural biology, can accelerate the discovery and mechanistic characterization of new antibacterial agents against essential novel bacterial targets.",
+   "source": "biorxiv"
+  },
+  {
+   "uid": "biorxiv:10.64898/2026.12.08.772240",
+   "title": "Cholesterol deficiency in C. elegans activates MAPKmt signaling to preserve mitochondrial homeostasis",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.08.772240v1",
+   "authors": [
+    "Ben Hamo, O.",
+    "Trabelcy, B.",
+    "Rani, R.",
+    "Zaidan, H.",
+    "Ofek-Lalzar, M.",
+    "Abramovich, I.",
+    "Agranovic, B.",
+    "Simchi, L.",
+    "Shklyar, B.",
+    "Saini, R.",
+    "Knolker, H.-J.",
+    "Gerchman, Y.",
+    "Sapir, A."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.12.08.772240 v1",
+   "primary_category": "biochemistry",
+   "date": "2026-12-14",
+   "summary": {
+    "one_liner": "In C. elegans, low cholesterol activates the mitochondrial p38 MAPK stress pathway (MAPKmt) via the transcription factor KLF-2, with accompanying cardiolipin increases, a succinate-to-fumarate bottleneck, and HIF-1-dependent responses.",
+    "plain": "Cells rely on cholesterol and on their mitochondria, the parts that make energy. This study used the small roundworm C. elegans to ask how a shortage of cholesterol affects mitochondria. The authors found that low cholesterol switches on a protective stress pathway in the mitochondria, and they report changes in fats and metabolites that point to a backup in the cell's energy cycle.",
+    "why": "Cholesterol shortage affects many body processes, and this work proposes a specific link to mitochondrial stress signaling and energy metabolism. The text does not show whether these findings apply to mammals or to human disease, so that connection remains open.",
+    "background": "- C. elegans: a microscopic roundworm widely used as a genetic model organism.\n- Cholesterol: a fat-like molecule in cell membranes; it also gives rise to steroid hormones, and the paper distinguishes its hormone role from its metabolic role.\n- Mitochondria: structures inside cells that produce most of their energy; they have an inner membrane.\n- p38 MAPK pathway: a chain of signaling proteins that relays stress signals to the cell's genes; MAPKmt is its mitochondrial version.\n- Transcription factor: a protein that switches genes on or off (here KLF-2 and HIF-1).\n- Cardiolipin: a fat found mainly in the inner mitochondrial membrane.\n- TCA cycle: a series of chemical reactions in mitochondria that releases energy; succinate and fumarate are intermediates in it.\n- Lipidomic and metabolomic profiling: measuring the full sets of fats and small metabolites in an organism.\n- HIF-1: a protein that helps cells respond to low oxygen or metabolic stress.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Cholesterol deficiency (CD) elicits broad physiological responses, yet the mechanisms underlying these responses remain poorly understood. By combining transcriptomic and genetic analyses in C. elegans, we found that CD activates the protective mitochondrial p38 MAPK stress pathway, MAPKmt, and identified KLF-2 as a previously unrecognized downstream transcription factor in this pathway. A targeted chemical screen revealed that the C4-methyl sterol branch of cholesterol metabolism regulates MAPKmt activation independently of steroid hormone function. Lipidomic profiling of CD animals showed increased cardiolipin, suggesting inner mitochondrial membrane remodeling, while metabolomic profiling identified a TCA-cycle signature consistent with a bottleneck at the succinate-to-fumarate step. HIF-1 target gene induction and increased sensitivity of hif-1 mutants to cholesterol deficiency suggest that succinate accumulation activates a protective HIF-1 response. Together, these findings define a mitochondrial stress-response mechanism linking cholesterol availability to mitochondrial homeostasis, as reflected in the metabolic and energetic state of animals.",
+   "source": "biorxiv"
+  },
   {
    "uid": "biorxiv:10.64898/2026.12.08.772178",
    "title": "One Binding Site, Two Diastereomers: Structural Insights into the Gating Loop of Methionine Adenosyltransferases",
@@ -24,12 +88,12 @@
    "primary_category": "biochemistry",
    "date": "2026-12-13",
    "summary": {
-    "one_liner": "Enzymes called methionine adenosyltransferases were screened for how they handle the D- versus L-form of methionine, and crystal structures of two of them bound to the corresponding S-adenosylmethionine diastereomers were used to link a flexible \"gating loop\" to that stereochemical preference.",
-    "plain": "Cells use an enzyme family to attach a small chemical group to methionine, an amino acid, making a molecule called S-adenosylmethionine that many reactions rely on. This study asked whether these enzymes accept the mirror-image form of methionine (D-methionine) as well as the usual L-form. Most of the ten enzymes tested preferred L-methionine, with one from Ureaplasma urealyticum the only one that made more product from D-methionine.",
-    "why": "The work suggests that a flexible loop near the active site controls whether the enzyme can handle the mirror-image starting material, which may help in designing alternative cofactor molecules for separate chemical pathways. The text does not show any practical application, so this is best read as a structural insight into enzyme specificity.",
+    "ai": true,
     "background": "- Methionine is an amino acid; it exists in L- and D- forms that are mirror images (stereoisomers), and enzymes usually recognise only one.\n- S-adenosylmethionine (SAM) is a common cofactor, a helper molecule that donates chemical groups in many enzymatic reactions.\n- Diastereomers are stereoisomers that are not mirror images of each other; the SAM variants here differ in the configuration at one carbon.\n- Methionine adenosyltransferases are enzymes that build SAM from methionine and ATP.\n- The \"gating loop\" is a flexible stretch of the protein that can open or close over the active site.\n- Crystal structures are 3D atomic models obtained by X-ray diffraction, showing how a molecule sits in a protein.\n- The enzymes were tested across all three domains of life (bacteria, archaea, eukaryotes).",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "Enzymes called methionine adenosyltransferases were screened for how they handle the D- versus L-form of methionine, and crystal structures of two of them bound to the corresponding S-adenosylmethionine diastereomers were used to link a flexible \"gating loop\" to that stereochemical preference.",
+    "plain": "Cells use an enzyme family to attach a small chemical group to methionine, an amino acid, making a molecule called S-adenosylmethionine that many reactions rely on. This study asked whether these enzymes accept the mirror-image form of methionine (D-methionine) as well as the usual L-form. Most of the ten enzymes tested preferred L-methionine, with one from Ureaplasma urealyticum the only one that made more product from D-methionine.",
+    "why": "The work suggests that a flexible loop near the active site controls whether the enzyme can handle the mirror-image starting material, which may help in designing alternative cofactor molecules for separate chemical pathways. The text does not show any practical application, so this is best read as a structural insight into enzyme specificity."
    },
    "abstract": "S-Adenosyl-L-methionine is a key cofactor in many enzymatic reactions. Its chemical diversity can be further expanded by substituting the sulfonium methyl group with other alkyl groups or by exchanging the adenosine moiety with alternative nucleobases. S-Adenosylmethionine diastereomers are a less investigated class of cofactor analogues, potentially offering a strategy for orthogonal pathways. Here, we investigate the influence of the methionine carbon stereogenic centre on substrate acceptance by methionine adenosyltransferases. Ten enzymes from all three domains of life were screened for their acceptance of L- and D-methionine by comparing relative 5'-methylthioadenosine formation after 20 h. The enzymes showed considerable differences in their acceptance of D-methionine, with the enzyme from Ureaplasma urealyticum being the only candidate with higher product formation from D-methionine than from L-methionine under the investigated conditions. Replacing a hydrophobic residue in the active site gating loop with alanine in enzymes from Homo sapiens, Escherichia coli, and Methanocaldococcus jannaschii substantially reduced relative product formation from D-methionine. Crystal structures of the enzymes from Thermococcus kodakarensis and Escherichia coli (I103A variant) in complex with the corresponding S-adenosylmethionine diastereomers revealed different gating-loop conformations despite similar product binding modes. In particular, the gating loop remained open or partially disordered in complexes with S-adenosyl-D-methionine, providing a structural rationale for the observed differences in D-methionine acceptance. Together, these findings highlight the importance of the gating loop in stereochemical substrate recognition by methionine adenosyltransferases.",
    "source": "biorxiv"
@@ -53,12 +117,12 @@
    "primary_category": "biochemistry",
    "date": "2026-12-13",
    "summary": {
-    "one_liner": "Using purified NSUN2 enzyme and mRNA fragment libraries, this study maps thousands of NSUN2-dependent m5C methylation sites in human mRNA and proposes how the enzyme recognizes its targets (a base-paired region downstream of the target cytosine), with cryo-EM support, and shows that higher enzyme levels methylate a wider range of RNA structures.",
-    "plain": "Cells use chemical tags on their genetic messenger molecules (mRNA) to control how those messages are read. This paper looks at NSUN2, an enzyme that adds one such tag, 5-methylcytosine, and that is often overproduced in aggressive cancers. The authors found that NSUN2 recognizes its targets by binding a short folded-back stretch of RNA near the tagged site, and that when the enzyme is more abundant it tags a broader range of RNA shapes.",
-    "why": "Cancers that overproduce NSUN2 may be reshaping their mRNA tagging patterns, which could affect gene expression. The text does not show any direct link to patient outcomes or treatments, so that connection remains a possibility rather than a finding.",
+    "ai": true,
     "background": "- mRNA is the temporary copy of genes that cells use to make proteins.\n- Methylation here means adding a small chemical group (a methyl) to a base; 5-methylcytosine (m5C) is a modified form of the letter C in RNA.\n- NSUN2 is a \"writer\" enzyme that places m5C marks on RNA.\n- Base-paired region: a stretch of RNA that folds back and pairs with itself, forming a stem-like shape; RNA secondary structure refers to these folded shapes.\n- Cryo-EM: a microscopy method that images molecules frozen in thin ice, used here to see how the enzyme and RNA fit together.\n- Dose-dependent: the effect changes with the amount of enzyme present.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "Using purified NSUN2 enzyme and mRNA fragment libraries, this study maps thousands of NSUN2-dependent m5C methylation sites in human mRNA and proposes how the enzyme recognizes its targets (a base-paired region downstream of the target cytosine), with cryo-EM support, and shows that higher enzyme levels methylate a wider range of RNA structures.",
+    "plain": "Cells use chemical tags on their genetic messenger molecules (mRNA) to control how those messages are read. This paper looks at NSUN2, an enzyme that adds one such tag, 5-methylcytosine, and that is often overproduced in aggressive cancers. The authors found that NSUN2 recognizes its targets by binding a short folded-back stretch of RNA near the tagged site, and that when the enzyme is more abundant it tags a broader range of RNA shapes.",
+    "why": "Cancers that overproduce NSUN2 may be reshaping their mRNA tagging patterns, which could affect gene expression. The text does not show any direct link to patient outcomes or treatments, so that connection remains a possibility rather than a finding."
    },
    "abstract": "RNA modifying enzymes are frequently overexpressed in cancer, disrupting gene expression and cellular homeostasis. The NOL1/NOP2/SUN (NSUN) family methyltransferase NSUN2 is a major 5-methylcytosine (m5C) writer that targets diverse RNA species, and its elevated expression is often associated with aggressive cancer progression. However, how elevated NSUN2 levels influence mRNA recognition and reshape the mRNA methylation landscape remains unknown. Here, we used purified enzyme and libraries of mRNA fragments to characterize thousands of mRNA methylation sites that are sensitive to physiological variation in NSUN2. We demonstrated that NSUN2 recognizes mRNA substrates by binding a short base-paired region downstream of the accessible target cytosine based on chemical probing, systematic substrate mutagenesis, and cryo-EM. Furthermore, higher NSUN2 level drove methylation of a broader spectrum of RNA secondary structures. Together, these findings provide mechanistic insight into diverse mRNA target recognition when NSUN2 is abundant.",
    "source": "biorxiv"

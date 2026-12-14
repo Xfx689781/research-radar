@@ -1,7 +1,61 @@
 {
  "slug": "mental-health",
- "updated": "2026-12-13",
+ "updated": "2026-12-14",
  "papers": [
+  {
+   "uid": "medrxiv:10.64898/2026.12.11.26370063",
+   "title": "Greater OFF Burden Is Associated with Faster Decline in Balance and Freezing in Parkinsons Disease",
+   "url": "https://www.medrxiv.org/content/10.64898/2026.12.11.26370063v1",
+   "authors": [
+    "Ledingham, D.",
+    "Sathyanarayana, S.",
+    "Iredale, R.",
+    "Foster, V.",
+    "Galley, D.",
+    "Baker, M. R.",
+    "Pavese, N."
+   ],
+   "label": "medRxiv doi:10.64898/2026.12.11.26370063 v1",
+   "primary_category": "neurology",
+   "date": "2026-12-14",
+   "summary": {
+    "one_liner": "In 723 people with sporadic Parkinson's disease, mixed-model analyses found that overall motor score did not detectably accelerate after first OFF period, whereas greater average and accumulated OFF burden was associated with faster decline in postural instability and gait difficulty (PIGD), mainly balance and freezing.",
+    "plain": "This study looks at the \"OFF\" periods that people with Parkinson's disease experience, when medication wears off and movement stiffens or slows again. The researchers asked whether these episodes, and how much time people spend in them, go along with worsening movement over time. They found that overall motor scores did not clearly speed up once OFF periods began, but people who spent more time in OFF had faster worsening of balance and freezing of gait.",
+    "why": "Trouble with balance and freezing is a major source of falls and loss of independence, so a measurable link to OFF time could help identify who may need closer monitoring or device-aided therapy. The text suggests this but does not test treatment outcomes, and it is an observational association, so it does not show that OFF time causes decline.",
+    "background": "- Parkinson's disease is a brain condition that reduces dopamine, a chemical that helps control movement.\n- Levodopa is the main medication; \"ON\" means it is working well, \"OFF\" means its effect has worn off and symptoms return.\n- \"Motor fluctuations\" are swings between ON and OFF over the day.\n- Items 4.3 and 4.4 are parts of the MDS-UPDRS clinical rating scale that record time spent in OFF.\n- PIGD (postural instability and gait difficulty) is a subscore covering balance, walking and freezing.\n- Mixed models are statistics that track change over time across many people with repeated visits.\n- Dopamine-transporter binding is a brain scan measure used as a marker of disease stage.\n- Device-aided therapy means treatments such as infusion pumps or deep brain stimulation.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Background: Motor fluctuations develop concurrently with worsening balance and freezing of gait in Parkinson's disease. Objectives: To test whether OFF onset or OFF burden is associated with motor decline. Methods: In 723 participants with sporadic Parkinson's disease from the Parkinson's Precision Medicine Initiative, mixed models tested whether total motor examination and postural instability and gait difficulty (PIGD) slopes changed after first OFF, beyond disease duration. We then tested associations of average and accumulated OFF burden (items 4.3 + 4.4) with PIGD decline, adjusting for disease duration, dopamine-transporter binding and non-motor features. ON and practically defined OFF examinations were analysed separately. Results: First OFF occurred in 452 participants (62.5%). There was no evidence that the total-score slope changed after first OFF (ON +0.30 points/year, p=0.080; OFF +0.10, p=0.51). Each standard deviation of average OFF burden was associated with faster PIGD decline (ON 0.071 points/year, 95% CI 0.033-0.108; OFF 0.095, 0.058-0.133; both p<0.001), unattenuated by non-motor adjustment. In the ON state, early burden preceded later decline, and accumulated burden supported the association. Postural stability and freezing accounted for most of the association. Conclusions: Overall motor decline did not detectably accelerate when OFF periods began. Greater OFF burden was associated with faster decline in balance and freezing, independent of measured markers of disease stage. OFF burden may identify people at risk of mobility decline, including candidates for device-aided therapy. Trials assessing motor progression should measure OFF burden and prespecify its analysis.",
+   "source": "medrxiv"
+  },
+  {
+   "uid": "medrxiv:10.64898/2026.12.10.26370184",
+   "title": "Subthalamic Deep Brain Stimulation Modulates Disparity-Driven but not Blur-Driven Vergence in Parkinsons Disease",
+   "url": "https://www.medrxiv.org/content/10.64898/2026.12.10.26370184v1",
+   "authors": [
+    "Quagraine, I.",
+    "Gupta, P.",
+    "Nambiar, P.",
+    "Agharazi, H.",
+    "Kilbane, C. W.",
+    "Shaikh, A. G.",
+    "Ghasia, F. F."
+   ],
+   "label": "medRxiv doi:10.64898/2026.12.10.26370184 v1",
+   "primary_category": "neurology",
+   "date": "2026-12-14",
+   "summary": {
+    "one_liner": "In 28 people with Parkinson's disease and bilateral subthalamic deep brain stimulation (STN DBS), stimulation ON versus OFF was compared for binocular (disparity plus blur) and monocular (blur-only) vergence, with exploratory leave-one-patient-out prediction of DBS effects from baseline measures.",
+    "plain": "This study looks at how a brain implant used for Parkinson's disease affects the way the two eyes turn inward to focus on near objects. Researchers recorded eye movements in 28 patients with the stimulator switched on and off, using targets that moved between about 30 and 244 cm away. They found that stimulation changed eye-turning responses more when both eyes could see the target than when only one eye could.",
+    "why": "Eye coordination problems are common in Parkinson's and can affect reading and daily tasks, so understanding which stimulation effects are specific to depth cues from two eyes is clinically relevant. The paper suggests the stimulator may mainly act on disparity-driven vergence, but the baseline predictors were exploratory and no clinical measure survived correction for multiple comparisons, so these findings should be treated as preliminary.",
+    "background": "- Vergence: the inward turning of the two eyes when looking at something near; it is one of the systems that keeps near objects seen clearly and single.\n- Disparity: the slight difference between the images in the two eyes, which the brain uses to judge depth.\n- Blur: the fuzziness of an image out of focus, which also gives a cue for focusing distance; monocular viewing removes the disparity cue.\n- Gain: how closely the eye movement matches the size of the target's change; latency: the delay before the eye starts moving.\n- Near point of convergence: the closest distance at which the eyes can keep turning inward to fixate a target.\n- Subthalamic deep brain stimulation: an implanted electrode in a deep brain region that delivers electrical pulses; it is a standard treatment for Parkinson's motor symptoms.\n- Leave-one-patient-out cross validation: a test where a model is trained on all patients but one and then predicts the held-out patient, repeated for each patient.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Purpose: We examined whether subthalamic deep brain stimulation (STN DBS) modulates disparity plus blur and blur-only vergence in Parkinsons disease (PD) and whether baseline measures predict DBS responses. Methods: We studied 28 participants with PD and bilateral STN DBS with stimulation ON and OFF. Near point of convergence was measured with a pen target. Video oculography recorded responses to target steps between 30 and 244 cm during binocular (disparity plus blur) and monocular (blur only) viewing. Exploratory predictor analyses adjusted for DBS off outcomes and used leave one patient out cross validation. Results: Under binocular viewing, DBS increased vergence gain, shortened latency, and improved post vergence gaze stability. DBS also improved the pen target near point of convergence. Under monocular viewing, DBS reduced post vergence eye velocity, with no change in gain or latency. Vergence gain was lower for divergence than for convergence across viewing and stimulation conditions. Baseline divergence gain improved prediction of the proportions of combined saccade vergence and wrong direction responses during stimulation, reducing held out mean squared error by 31.4% to 50.6%. No baseline clinical measure was significantly associated with DBS related changes after correction for multiple comparisons. Conclusions: STN DBS had broader effects on binocular vergence than on blur only vergence, suggesting preferential modulation of disparity driven vergence in PD.",
+   "source": "medrxiv"
+  },
   {
    "uid": "medrxiv:10.64898/2026.12.08.26369911",
    "title": "Ground truth comparison of connectivity methods reveals contradictory directions of seizure propagation",
@@ -16,12 +70,12 @@
    "primary_category": "neurology",
    "date": "2026-12-13",
    "summary": {
-    "one_liner": "Benchmarks 13 directed connectivity estimators against simulated seizures with known onset zones and in real stereo-EEG patients, finding that estimators disagree on whether the seizure onset zone acts as a source or a sink.",
-    "plain": "Surgery for drug-resistant epilepsy depends on finding the brain area where seizures start and how they spread. Researchers compared many mathematical tools that estimate the direction of signal flow between brain regions, using simulated seizures where the true answer was known as well as recordings from patients. They found that different tools often give opposite answers about the flow direction, and that the choice of tool strongly affects the results.",
-    "why": "The paper suggests that tool choice alone can change conclusions about seizure networks, which matters for any clinical biomarker built on these measures. Its link to surgical planning is implied by the framing, but the text does not show that any tool improves patient outcomes.",
+    "ai": true,
     "background": "- Seizure onset zone (SOZ): the brain region where seizures begin, the usual target of surgery.\n- Directed connectivity: estimates of which brain region drives which, based on the timing of recorded signals.\n- Source vs. sink: a source sends activity out to other regions; a sink receives it.\n- Ground-truth simulation: a computer model where the true answer is set in advance, so estimator accuracy can be checked.\n- Stereo-EEG (SEEG): electrodes placed inside the brain to record activity.\n- Leave-one-patient-out classification: a test where the model is trained on all patients but one and then tried on the held-out one.\n- Graph features and frequency bands: summary measures of the network and the brain-wave ranges (e.g., beta, gamma) analysed.\n- Correlation (r): a measure of how strongly two quantities move together, from -1 to 1. The abstract reports these without sample details beyond patient counts.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "Benchmarks 13 directed connectivity estimators against simulated seizures with known onset zones and in real stereo-EEG patients, finding that estimators disagree on whether the seizure onset zone acts as a source or a sink.",
+    "plain": "Surgery for drug-resistant epilepsy depends on finding the brain area where seizures start and how they spread. Researchers compared many mathematical tools that estimate the direction of signal flow between brain regions, using simulated seizures where the true answer was known as well as recordings from patients. They found that different tools often give opposite answers about the flow direction, and that the choice of tool strongly affects the results.",
+    "why": "The paper suggests that tool choice alone can change conclusions about seizure networks, which matters for any clinical biomarker built on these measures. Its link to surgical planning is implied by the framing, but the text does not show that any tool improves patient outcomes."
    },
    "abstract": "Disentangling seizure onset and propagation in drug-resistant focal epilepsy requires reliable, directed connectivity estimates, yet contradictory findings across estimators obscure whether the seizure onset zone (SOZ) acts as a source or sink. We evaluated 13 directed connectivity estimators across simulated seizures with known SOZ ground truth, 56 Hospital of the University of Pennsylvania (HUP) patients, and 10 Mater Hospital stereo-electroencephalography patients using leave-one-patient-out classification of five graph features across six frequency bands. Ground-truth simulations enabled direct benchmarking of estimator accuracy, noise robustness, and directional fidelity-revealing which metrics recover true propagation direction versus opposing or spurious flows. Estimators inferred contradictory SOZ net flow directions both in simulation and within individual patients (e.g., an inverse correlation between ANM and LMFIT across 66 patients, r=-0.94). Stronger SOZ-non-SOZ net-flow separation predicted higher classification accuracy regardless of flow direction (r=0.79), with higher frequencies (beta/gamma) outperforming lower bands. Cross-patient validation confirmed generalisability across unseen patients and datasets. Finally, testing whether chronic network reorganisation erodes localisation precision, longer epilepsy duration correlated with lower accuracy (r=-0.30), suggesting progressive network blurring. Estimator choice critically shapes inferred seizure network organisation and clinical biomarker reliability.",
    "source": "medrxiv"
@@ -39,12 +93,12 @@
    "primary_category": "neurology",
    "date": "2026-12-13",
    "summary": {
-    "one_liner": "A retrospective cohort of 54 adult inpatients treated with therapeutic plasma exchange under direct neurology supervision at two affiliated academic centers (2019–2024), reporting indications, recovery, complications, and discharge destinations.",
-    "plain": "Doctors sometimes need to filter a patient's blood to remove harmful immune molecules, a procedure called plasma exchange or plasmapheresis. This study looked at six years of cases in which neurologists (brain and nerve specialists) ran this procedure themselves at two hospitals. Most patients improved or returned to their baseline, complications were uncommon, and most went home afterward.",
-    "why": "The paper addresses who should be responsible for a treatment that neurologists often order but rarely manage, and it suggests that neurology training could include it. The text reports only a single institutional group without a comparison group, so it shows feasibility and safety in this setting rather than proving that neurologist-led care is better.",
+    "ai": true,
     "background": "- Plasma exchange: removing a patient's blood plasma (the liquid part of blood) and replacing it with fluid or donor plasma, to clear antibodies or other immune factors.\n- Immune-mediated neurologic disorders: conditions where the immune system attacks the nervous system, such as myasthenia gravis (muscle weakness), neuromyelitis optica spectrum disorder, autoimmune encephalitis (brain inflammation), and multiple sclerosis.\n- Retrospective cohort study: a look back at records of a defined group of patients, without a control group.\n- Acute rehabilitation: intensive inpatient therapy after a hospital stay.\n- Baseline: the patient's condition before the illness or treatment.",
     "difficulty": "intermediate",
-    "ai": true
+    "one_liner": "A retrospective cohort of 54 adult inpatients treated with therapeutic plasma exchange under direct neurology supervision at two affiliated academic centers (2019–2024), reporting indications, recovery, complications, and discharge destinations.",
+    "plain": "Doctors sometimes need to filter a patient's blood to remove harmful immune molecules, a procedure called plasma exchange or plasmapheresis. This study looked at six years of cases in which neurologists (brain and nerve specialists) ran this procedure themselves at two hospitals. Most patients improved or returned to their baseline, complications were uncommon, and most went home afterward.",
+    "why": "The paper addresses who should be responsible for a treatment that neurologists often order but rarely manage, and it suggests that neurology training could include it. The text reports only a single institutional group without a comparison group, so it shows feasibility and safety in this setting rather than proving that neurologist-led care is better."
    },
    "abstract": "BackgroundTherapeutic plasma exchange (TPE, or plasmapheresis) is an effective treatment for various immune-mediated neurologic disorders, yet neurologists infrequently oversee TPE as part of routine neurologic care. The safety and feasibility of a neurologist-led TPE program have not been well described. ObjectiveThe aim of this cohort study is to describe a six-year institutional experience with a neurologist-led TPE program at two academic medical centers. MethodsWe reviewed adult patients who underwent TPE under direct neurology service supervision as inpatients at two affiliated academic medical centers between January 201 9 and December 2024. ResultsA total of 54 patients treated with TPE were included in the study. The most common indications for TPE included myasthenia gravis, neuromyelitis optica spectrum disorder, autoimmune encephalitis, and multiple sclerosis. Most patients demonstrated partial or complete clinical recovery to baseline following treatment. Complications were uncommon, and most patients experienced no discharge delays related to plasmapheresis complications. Following treatment, most patients were discharged home, while a smaller number were transferred to acute rehabilitation or long-term care facilities/hospice. ConclusionsThis study demonstrates that therapeutic plasma exchange (TPE) can be safely managed by neurologists for patients with immune-mediated neurologic diseases. Integrating TPE into neurology practice may improve access to care and support the development of neurology-based expertise in this procedure. These findings support broader adoption of neurologist-led TPE programs. What is already known on this topicPlasmapheresis is frequently ordered by neurologists but rarely managed by them What this study addsNeurologists can safely and effectively manage plasmapheresis for their patients. How this study might affect research, practice or policyNeurology training programs should add this skill to their curriculum to expand use by neurologists.",
    "source": "medrxiv"

@@ -1,7 +1,54 @@
 {
  "slug": "immunology-microbiology",
- "updated": "2026-12-13",
+ "updated": "2026-12-14",
  "papers": [
+  {
+   "uid": "biorxiv:10.64898/2026.12.09.772542",
+   "title": "Ligation of Wall Teichoic Acids into the Staphylococcus aureus cell envelope, and the role of TcaA.",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.09.772542v1",
+   "authors": [
+    "Fenn, S.",
+    "Palk, N.",
+    "Massey, R. C."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.12.09.772542 v1",
+   "primary_category": "microbiology",
+   "date": "2026-12-14",
+   "summary": {
+    "one_liner": "The paper shows that the Staphylococcus aureus protein TcaA attaches wall teichoic acids to peptidoglycan through a magnesium-dependent pyrophosphatase activity that works independently of the LCP enzyme family.",
+    "plain": "Bacteria like Staphylococcus aureus build a tough outer wall made of a sugar mesh (peptidoglycan) with chains called wall teichoic acids hanging off it. This study looks at how those chains get attached to the mesh, and at a protein called TcaA that helps do it. The authors found that TcaA binds both parts of the wall and has an enzyme activity that depends on magnesium, and that removing it stops attachment entirely in bacteria already missing the usual attachment enzymes.",
+    "why": "Wall teichoic acids support the bacterium's structure, its resistance to antibiotics, and its ability to cause disease, so a protein needed for them could be a drug target. The text suggests TcaA might be a narrow-spectrum target, but this is only a proposal from the authors and has not been tested as a drug.",
+    "background": "- Staphylococcus aureus is a bacterium that can cause serious infections, including antibiotic-resistant strains.\n- Peptidoglycan is a mesh-like sugar and peptide layer that forms the bacterial cell wall.\n- Wall teichoic acids (WTA) are sugar-phosphate chains anchored in that wall; they help with shape, stress tolerance, and virulence.\n- LCP enzymes (LytR-CpsA-Psr family) are the enzymes traditionally thought to link WTA to peptidoglycan.\n- A pyrophosphatase is an enzyme that breaks apart pyrophosphate, a molecule with two linked phosphate groups; magnesium is a metal ion that many such enzymes need.\n- Mutagenesis means changing specific amino acids in a protein to test which ones matter.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Staphylococcus aureus relies on a complex cell envelope containing peptidoglycan (PG) and wall teichoic acids (WTA) that are essential for structural integrity, antimicrobial resistance, and virulence. While WTA ligation to PG is traditionally attributed to the LytR-CpsA-Psr (LCP) enzyme family, loss of the TcaA protein also reduces WTA incorporation through an unknown mechanism, impairing pathogenicity. Here, we show that TcaA promotes WTA ligation independently of LCP enzymes. Protein interaction and binding assays demonstrate that TcaA binds both PG and WTA and associates with late-stage WTA/PG biosynthetic machinery, including Tar enzymes, LCPs, and penicillin-binding proteins. Structural modelling and mutagenesis identified a magnesium-binding pocket (Asn104, Asp107, Glu110, Phe216) required for function. Recombinant TcaA displays magnesium-dependent pyrophosphatase activity that is markedly reduced by mutations in this pocket. Importantly, although an lcpABC triple mutant retains residual envelope WTA, deletion of tcaA in an LCP-null background completely abolishes WTA ligation and intensifies cell-wall stress responses. These findings identify TcaA as an LCP-independent pyrophosphatase required for WTA ligation and a potential narrow-spectrum antimicrobial target.",
+   "source": "biorxiv"
+  },
+  {
+   "uid": "biorxiv:10.64898/2026.12.08.772343",
+   "title": "The nuclear speckle scaffold SRRM2 controls STAT2 splicing and innate immune gene expression during viral infection",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.08.772343v1",
+   "authors": [
+    "Tokamov, S. A.",
+    "Sarkar, R.",
+    "Jeltema, D.",
+    "Glaunsinger, B."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.12.08.772343 v1",
+   "primary_category": "immunology",
+   "date": "2026-12-14",
+   "summary": {
+    "one_liner": "Depleting the nuclear speckle scaffold protein SRRM2 in interferon-treated and KSHV-infected cells reduces interferon-stimulated gene expression via increased retention of the STAT2 terminal intron, producing a dominant-negative STAT2 variant, and identifies UBA7 as a key antiviral factor limiting KSHV virion production.",
+    "plain": "Cells contain small non-membrane compartments in their nucleus called nuclear speckles, which help control how genes are read and processed. This paper tests what happens to the immune response when a core speckle protein, SRRM2, is rapidly removed during interferon signaling and during infection with the herpesvirus KSHV. The authors report that losing SRRM2 weakens the expression of many antiviral genes and lets the virus replicate more, partly because a STAT2 gene keeps a piece of RNA that should have been cut out.",
+    "why": "It links a structural feature of the cell nucleus to the control of innate antiviral immunity, pointing to RNA splicing of STAT2 as a possible control point. The text does not show whether this applies beyond the cell and virus systems studied, so its wider significance is unclear.",
+    "background": "- Innate immunity: the body's first-line defense; interferons are signaling proteins that switch on hundreds of interferon-stimulated genes (ISGs) to fight viruses.\n- STAT2: a signaling protein that relays the interferon signal into the nucleus to turn on ISGs.\n- Splicing: the cell's process of cutting introns (non-coding pieces) out of RNA copies of genes; retaining an intron can produce a faulty protein.\n- Dominant-negative: a faulty protein variant that interferes with the normal version it works alongside.\n- Nuclear speckles: membraneless droplets inside the nucleus that organize RNA processing.\n- ISG15 and UBA7: ISG15 is an antiviral small protein that tags other proteins; UBA7 is the enzyme that starts this tagging process.\n- KSHV: Kaposi's sarcoma-associated herpesvirus, a human herpesvirus; lytic infection is its active replication phase.\n- Degron tag: a label added to a protein that lets researchers degrade it quickly on demand.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Nuclear speckles are dynamic membraneless organelles that integrate multiple gene regulatory activities. During infection, they undergo dramatic remodeling and localize near viral replication compartments. Here, we investigated their role in the innate immune response by fusing a degron tag to SRRM2, a core nuclear speckle scaffold protein, at its endogenous locus to enable rapid depletion. Loss of SRRM2 during interferon treatment or lytic Kaposi's sarcoma-associated herpesvirus (KSHV) infection significantly downregulated interferon-stimulated genes (ISGs) and enhanced viral replication. This resulted from increased retention of the terminal intron in STAT2, generating a truncated, dominant-negative STAT2 variant. One of the most strongly downregulated ISGs was UBA7, the E1 enzyme required for ISG15 conjugation to substrate proteins as part of the antiviral response, which played a prominent role in restricting KSHV virion production. These findings link nuclear speckles to innate immunity and highlight STAT2 splicing as a critical point of immune control.",
+   "source": "biorxiv"
+  },
   {
    "uid": "biorxiv:10.64898/2026.12.09.772554",
    "title": "Indoleamine-2,3-dioxygenase (IDO1) restricts protective immunity and reprograms lung lipid metabolic pathways during M. tuberculosis infection",
@@ -26,12 +73,12 @@
    "primary_category": "immunology",
    "date": "2026-12-13",
    "summary": {
-    "one_liner": "In a mouse model on the C3HeB/FeJ background that develops human-like necrotic lung granulomas, IDO1 deficiency lowered lung Mtb burden, boosted spleen cellular immunity in chronic infection, and coincided with higher lung expression of cholesterol biosynthesis genes in wild-type mice.",
-    "plain": "Tuberculosis bacteria can survive for long periods inside lung nodules called granulomas, and this study asks whether a host enzyme called IDO1 helps them do so. The researchers bred mice that lack the IDO1 gene, infected them with a low dose of TB through the air, and compared them with normal mice. The mice without IDO1 had fewer bacteria in their lungs and stronger immune responses in the spleen during the chronic stage.",
-    "why": "It suggests that a host enzyme could be a target for host-directed TB treatments that work by weakening the bacteria's hiding places rather than killing them directly. The link to cholesterol, a food source TB bacteria use, is proposed in the text but is a suggestion from gene expression data rather than a demonstrated mechanism, so the case is still early.",
+    "ai": true,
     "background": "- Mycobacterium tuberculosis (Mtb) is the bacterium that causes tuberculosis (TB).\n- Granulomas are organized clusters of immune cells that wall off infection in the lung; in some cases they become necrotic (tissue dies in the center).\n- IDO1 is an enzyme that breaks down the amino acid tryptophan; it is switched on during infection and can dampen immune responses.\n- Macrophages are immune cells that engulf bacteria; cholesterol is a fat-like molecule that Mtb can use as fuel.\n- Host-directed therapy aims to help the body's own defenses or change its environment instead of targeting the pathogen directly.\n- Knockout mice are genetically engineered to lack a specific gene, used to test that gene's role.\n- Nonhuman primate (NHP) studies are cited as earlier work in which IDO inhibition helped.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "In a mouse model on the C3HeB/FeJ background that develops human-like necrotic lung granulomas, IDO1 deficiency lowered lung Mtb burden, boosted spleen cellular immunity in chronic infection, and coincided with higher lung expression of cholesterol biosynthesis genes in wild-type mice.",
+    "plain": "Tuberculosis bacteria can survive for long periods inside lung nodules called granulomas, and this study asks whether a host enzyme called IDO1 helps them do so. The researchers bred mice that lack the IDO1 gene, infected them with a low dose of TB through the air, and compared them with normal mice. The mice without IDO1 had fewer bacteria in their lungs and stronger immune responses in the spleen during the chronic stage.",
+    "why": "It suggests that a host enzyme could be a target for host-directed TB treatments that work by weakening the bacteria's hiding places rather than killing them directly. The link to cholesterol, a food source TB bacteria use, is proposed in the text but is a suggestion from gene expression data rather than a demonstrated mechanism, so the case is still early."
    },
    "abstract": "The immunometabolic mechanisms enabling Mycobacterium tuberculosis (Mtb) to persist within granulomas remain incompletely understood. Indoleamine 2,3-dioxygenase 1 (IDO1, IDO), a tryptophan-catabolizing enzyme induced during Mtb infection has emerged as a potential regulator. IDO is highly induced in macrophages after Mtb infection, in mouse, nonhuman primate (NHP), and human lung granulomas. In NHPs, pharmacologic inhibition of IDO reduces bacterial burden and lung pathology while enhancing protective immune responses, including CD8? T cell recruitment with improved lymphocyte-myeloid interactions. To mechanistically define the role of IDO in TB, we generated IDO?/? mice on the C3HeB/FeJ background, which develop human-like necrotic lung granulomas. Following low dose aerosol challenge, IDO deficiency significantly reduced pulmonary Mtb burdens and enhanced cellular immune responses in the spleen during the chronic stage of infection. Notably, this coincided with enhanced expression of genes of cholesterol biosynthetic pathways in the lungs of wild-type vs in IDO?/? mice. Our results suggest that the immune dysfunction associated with IDO induction during Mtb infection, impairs the ability of macrophages to potentially process cholesterol, a critical carbon source for Mtb persistence. Thus, IDO likely promotes a metabolic environment favorable for bacterial survival while suppressing protective immunity. Together, our novel results identify IDO as a key immunometabolic regulator of TB granuloma biology and potentially support therapeutic targeting of IDO as a host-directed strategy for TB control.",
    "source": "biorxiv"
@@ -68,12 +115,12 @@
    "primary_category": "microbiology",
    "date": "2026-12-13",
    "summary": {
-    "one_liner": "A genome-wide, image-based CRISPR knockout screen in macrophages, paired with bacterial two-component reporter constructs, identifies host factors that restrict intracellular Staphylococcus aureus and triggers bacterial stress-response activation, with some hits validated in mice.",
-    "plain": "Staphylococcus aureus is a common, dangerous bacterium that can hide inside immune cells called macrophages, where many antibiotics struggle to reach it. The researchers used gene-editing tools on macrophages, one gene at a time across the genome, and used automated microscopy and machine learning to see which host genes changed how many bacteria grew inside the cells. They also tracked which bacterial signalling systems switched on during infection.",
-    "why": "Bacteria hiding inside host cells are harder to clear, so knowing which host genes limit them could suggest new ways to support immune defence. The text reports that mice lacking some identified host genes were more susceptible to S. aureus, but it does not give details of the size or nature of those effects, so the practical significance is still to be established.",
+    "ai": true,
     "background": "- Staphylococcus aureus is a bacterium that causes serious infections and is a leading cause of death from infection.\n- Macrophages are immune cells that engulf and destroy microbes; S. aureus can survive inside them.\n- CRISPR-Cas9 is a gene-editing method; an \"arrayed\" screen tests each gene knockout separately in its own well rather than mixing them.\n- Two-component systems are paired sensor and response proteins that let bacteria detect and react to their environment, here used as reporters of activity during infection.\n- High-content imaging and machine learning are automated ways of measuring many cell features from microscope images at scale.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "A genome-wide, image-based CRISPR knockout screen in macrophages, paired with bacterial two-component reporter constructs, identifies host factors that restrict intracellular Staphylococcus aureus and triggers bacterial stress-response activation, with some hits validated in mice.",
+    "plain": "Staphylococcus aureus is a common, dangerous bacterium that can hide inside immune cells called macrophages, where many antibiotics struggle to reach it. The researchers used gene-editing tools on macrophages, one gene at a time across the genome, and used automated microscopy and machine learning to see which host genes changed how many bacteria grew inside the cells. They also tracked which bacterial signalling systems switched on during infection.",
+    "why": "Bacteria hiding inside host cells are harder to clear, so knowing which host genes limit them could suggest new ways to support immune defence. The text reports that mice lacking some identified host genes were more susceptible to S. aureus, but it does not give details of the size or nature of those effects, so the practical significance is still to be established."
    },
    "abstract": "Staphylococcus aureus is a leading cause of mortality. Although considered an extracellular pathogen, S. aureus establishes an intracellular reservoir in macrophages poorly accessible to antibiotics. Bacterial and host factors regulating this reservoir remain unknown. Two-component signal transduction systems (TCSs) are regulatory networks enabling S. aureus to adapt to the host. Reporter constructs for 15 S. aureus TCSs were engineered to identify systems activated during infection. An arrayed, genome-wide CRISPR-Cas9 screen combining robotics, high-content imaging, and machine learning was developed to simultaneously identify macrophage factors that control intracellular burden and trigger bacterial TCS activation. This screen uncovered established immune effectors and genes not previously associated with host defense. Genetic inactivation of identified host factors in mice increased susceptibility to S. aureus, demonstrating the ability of this strategy to discover new antibacterial factors. These findings define intracellular bacterial stress responses and macrophage factors restricting S. aureus, advancing our understanding of host-pathogen interactions.",
    "source": "biorxiv"

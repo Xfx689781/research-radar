@@ -1,7 +1,55 @@
 {
  "slug": "bioengineering",
- "updated": "2026-12-13",
+ "updated": "2026-12-14",
  "papers": [
+  {
+   "uid": "biorxiv:10.64898/2026.12.10.773038",
+   "title": "Calcium-activated protein secretion for controlled delivery with synthetic cells",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.10.773038v1",
+   "authors": [
+    "Chen, S. J.",
+    "Parvizian, P.",
+    "Huang, A. J.",
+    "Liu, A. P."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.12.10.773038 v1",
+   "primary_category": "synthetic biology",
+   "date": "2026-12-14",
+   "summary": {
+    "one_liner": "The paper introduces calcium-activated protein secretion (CAPS), in which calcium triggers calpain-1 to cleave tethered protein cargo from lipid membranes of synthetic cells, freeing a penetratin-tagged cargo to cross the membrane and be released.",
+    "plain": "Synthetic cells are man-made, non-living bubbles built from lipid membranes that copy some features of real cells, and one goal is to have them release drugs on demand. This paper describes a way to do that: protein cargo is held on the membrane by a tether, and a rise in calcium switches on an enzyme that cuts the cargo loose so it can pass through the membrane. The authors show the cutting works on model membrane surfaces and that calcium influx into synthetic cells moves a fluorescent protein from the membrane into the interior, and they report release of a tagged protein and a small peptide outside the cells.",
+    "why": "A controllable release switch is a basic part needed if synthetic cells are to act as programmable therapeutics, and calcium is a natural signal to connect to upstream sensors. The text does not report release amounts, timing, or performance in any biological or therapeutic setting, so its practical reach is uncertain beyond this proof-of-concept platform.",
+    "background": "- Synthetic cells: non-living compartments, often built from lipid membranes, that mimic parts of living cells.\n- Lipid membrane: a thin fatty layer that forms the wall of a cell or synthetic cell.\n- Calcium as a second messenger: in living cells, calcium ions act as an internal signal that relays messages after an initial stimulus.\n- Calcium ionophore: a molecule that carries calcium ions across a membrane, used here to raise calcium inside synthetic cells.\n- Calpain-1: a protease, an enzyme that cuts proteins, activated by calcium.\n- Penetratin: a short cell-penetrating peptide that helps molecules cross membranes.\n- His6-Ni-NTA and SNAP-tag: chemical tethers that attach a protein to a membrane.\n- Supported lipid bilayer (SUPER template): a flat membrane on a solid support used as a test surface.\n- HiBiT and FLAG tags: short peptide labels used to detect or identify proteins.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Synthetic cells are nonliving structures that mimic biological cells and hold promise for stimuli-responsive drug delivery. A key design challenge is coupling different sensing systems to a robust release mechanism. Here, we introduce calcium-activated protein secretion (CAPS), a system that releases purified, preloaded protein and peptide cargo from synthetic cells via a calcium-activated protease. Inspired by calcium's role as a second messenger in living cells, we chose it as a trigger to link upstream sensing modules, such as gated ion channels or pores, to cargo release. Cargo fused to the cell-penetrating peptide penetratin is tethered to lipid membranes through His6-Ni-NTA or SNAP-tag-benzylguanine interactions. Calcium activates calpain-1, which cleaves the cargo from its membrane tether, allowing penetratin to mediate its passage across the synthetic cell membrane. We demonstrate calpain-mediated cleavage using supported lipid bilayers with excess membrane reservoir (SUPER) templates. In synthetic cells, calcium influx mediated by a calcium ionophore triggered redistribution of CAPS-mCherry from the membrane to the lumen. We further demonstrate extracellular release of a mCherry-FLAG-tag protein and HiBiT peptide. This platform provides a useful tool for future integration with sensing systems to develop synthetic cells for programmable, stimuli-responsive therapeutics.",
+   "source": "biorxiv"
+  },
+  {
+   "uid": "biorxiv:10.64898/2026.12.09.772657",
+   "title": "RNA Hexamer Motifs Promote RNA-Binding Protein-Mediated Nuclear Shuttling of Oligonucleotide Therapeutics",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.09.772657v1",
+   "authors": [
+    "Chang, R.",
+    "Li, Y.",
+    "Fang, Y.",
+    "Zhang, K."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.12.09.772657 v1",
+   "primary_category": "bioengineering",
+   "date": "2026-12-14",
+   "summary": {
+    "one_liner": "The paper reports short RNA hexamer motifs that recruit nucleocytoplasmic shuttling RNA-binding proteins (hnRNPA1 and hnRNPA2B1) to raise nuclear accumulation of antisense oligonucleotides and siRNAs, and shows a roughly threefold increase in exon 53 skipping in a DMD mouse model when combined with a bottlebrush polymer delivery platform.",
+    "plain": "Many drugs made of short genetic strands (oligonucleotides) need to get into a cell's nucleus to act on RNA there, but they often get stuck outside it. The authors attached short RNA \"address tags\" that bind proteins which naturally carry RNA in and out of the nucleus, and found that these tags helped drugs build up in the nucleus. In a mouse model of Duchenne muscular dystrophy, the tagged drug combined with a delivery polymer produced about three times more exon 53 skipping in muscle than the untagged version.",
+    "why": "Getting therapeutic oligonucleotides to the right place inside cells is a recognized bottleneck, and this work proposes a sequence-based way to address that rather than relying only on chemistry or carriers. Its significance rests on the reported in vitro and in vivo data; the text gives no information on long-term safety, human relevance, or how general the approach is beyond the cases tested.",
+    "background": "- Oligonucleotide therapeutics: short synthetic strands of DNA/RNA-like material that bind a target RNA to change its production or processing.\n- Antisense oligonucleotide (ASO) and siRNA: two types of such drugs; ASOs can skip or alter splicing, siRNAs trigger degradation of a target RNA.\n- Nuclear RNA: RNA made and processed inside the cell's nucleus; many drugs must reach it to work.\n- RNA-binding proteins (RBPs): proteins that attach to specific RNA sequences and help control where RNA goes; hnRNPA1 and hnRNPA2B1 shuttle between nucleus and cytoplasm.\n- Exon skipping: a splicing change that leaves out a faulty exon; exon 53 skipping is a strategy studied for Duchenne muscular dystrophy.\n- Bottlebrush polymer: a branched polymer used here as a delivery vehicle to help drugs enter tissues.\n- Hexamer: a six-unit sequence motif.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Efficient nuclear delivery remains a key challenge for oligonucleotide therapeutics targeting nuclear RNA. Inspired by naturally occurring RNA localization mechanisms, we developed RNA hexamer motifs that recruit endogenous nucleocytoplasmic shuttling RNA-binding proteins (RBPs) to promote nuclear accumulation. Using hnRNPA1 as a model RBP, we identified a high-affinity RNA hexamer, R1, and generated chemically optimized derivatives. RBP profiling and functional perturbation studies implicated hnRNPA1 and hnRNPA2B1 in R1-mediated nuclear accumulation, while transcriptome-wide analyses revealed limited perturbations in gene expression and alternative splicing. Motif incorporation enhanced antisense oligonucleotide- and small interfering RNA-mediated modulation of nuclear RNA targets in vitro and in vivo. Integration of R1 with a bottlebrush polymer-assisted delivery platform increased exon 53 skipping approximately threefold across muscle tissues in a mouse model of Duchenne muscular dystrophy relative to the corresponding R1-free formulation. These findings establish RNA-based nuclear targeting as a modular delivery strategy, extending the sequence programmability of oligonucleotide therapeutics from molecular target recognition to subcellular localization.",
+   "source": "biorxiv"
+  },
   {
    "uid": "biorxiv:10.64898/2026.12.10.773015",
    "title": "In Vivo Spatiotemporal Reprogramming of Solid Tumors for Targeted CAR-T Therapy",
@@ -33,12 +81,12 @@
    "primary_category": "bioengineering",
    "date": "2026-12-13",
    "summary": {
-    "one_liner": "BEACON is a dual-gated platform in which tumor-targeted viral particles deliver a focused-ultrasound-inducible neoantigen cassette (tCD19) into solid tumor cells, so that synNotch-guided CAR-T cells attack tumors only where ultrasound is applied.",
-    "plain": "Engineered immune cells (CAR-T cells) have worked well against blood cancers but struggle with solid tumors, partly because the targets they need are not uniquely present on tumor cells. This paper describes a two-key approach: a virus engineered to enter tumor cells is given through the bloodstream, and focused ultrasound applied locally switches on a marker on those tumor cells, which then lets nearby immune cells recognize and kill them. The authors report results in cell cultures, tumor spheroids (3D clusters of cells), and mice with human tumor xenografts.",
-    "why": "Solid tumors are a major unmet need for cell therapies, and the idea of using ultrasound as an external switch to limit where immune attack happens could help address toxicity to healthy tissue. The text, however, reports only preclinical work in cells and mice, and does not give quantitative efficacy or safety details in the summary, so its translational promise is unproven.",
+    "ai": true,
     "background": "- CAR-T cells: a patient's immune T cells engineered to carry a receptor that recognizes a specific surface target on cancer cells.\n- On-target off-tumor toxicity: attack on healthy tissue that shares the same target as the tumor.\n- Synthetic neoantigen: an artificial marker engineered onto cells so that immune cells can recognize them.\n- synNotch: a synthetic receptor circuit that, once a specific signal is detected, switches on another gene such as a CAR.\n- Viral delivery: using modified viruses as carriers to insert genetic instructions into cells.\n- Focused ultrasound: sound waves concentrated on a small spot, used here as a non-invasive trigger.\n- AND-gate: a control logic in which two conditions must both be met before an action occurs.\n- Xenograft: human tumor tissue grown in a mouse model.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "BEACON is a dual-gated platform in which tumor-targeted viral particles deliver a focused-ultrasound-inducible neoantigen cassette (tCD19) into solid tumor cells, so that synNotch-guided CAR-T cells attack tumors only where ultrasound is applied.",
+    "plain": "Engineered immune cells (CAR-T cells) have worked well against blood cancers but struggle with solid tumors, partly because the targets they need are not uniquely present on tumor cells. This paper describes a two-key approach: a virus engineered to enter tumor cells is given through the bloodstream, and focused ultrasound applied locally switches on a marker on those tumor cells, which then lets nearby immune cells recognize and kill them. The authors report results in cell cultures, tumor spheroids (3D clusters of cells), and mice with human tumor xenografts.",
+    "why": "Solid tumors are a major unmet need for cell therapies, and the idea of using ultrasound as an external switch to limit where immune attack happens could help address toxicity to healthy tissue. The text, however, reports only preclinical work in cells and mice, and does not give quantitative efficacy or safety details in the summary, so its translational promise is unproven."
    },
    "abstract": "Chimeric antigen receptor (CAR) T-cell therapy has transformed the treatment of hematological malignancies, yet solid tumors remain difficult to treat due to on-target off-tumor toxicity and heterogeneous antigen expression. Recent efforts to reprogram solid tumors to express synthetic neoantigens enable targeted CAR-T killing. However, in vivo delivery of synthetic circuits to native solid tumors remains unsolved. Here, we developed BEACON, a dual-gated immunotherapy platform that couples engineered tumor-targeted viral delivery (ENTER) with focused ultrasound (FUS) mediated spatiotemporal control of neoantigen expression. Systemically administered ENTER viral particles selectively deliver FUS-responsive truncated CD19 (tCD19) cassette into target tumor cells, establishing a spatiotemporal AND-gate. Local FUS stimulation induces surface expression of tCD19 at tumor site, priming local CD19-sensing synNotch CAR-T cells to induce an expression of CAR directed against a native tumor-associated antigen. Reprogrammed tumor cells hence act as \"training centers,\" where ~10% targeted transduction drives substantial tumor clearance. We validated that BEACON could achieve highly specific tumor-targeted gene delivery, robust FUS-inducible neoantigen expression, and potent anti-tumor efficacy in 2D cell culture, 3D tumor spheroids, and human xenografts in mouse models. By bridging targeted viral engineering and noninvasive ultrasound control, BEACON provides a modular and translatable strategy for precision solid tumor CAR-T therapy.",
    "source": "biorxiv"
@@ -61,12 +109,12 @@
    "primary_category": "synthetic biology",
    "date": "2026-12-13",
    "summary": {
-    "one_liner": "AgenticCRE is a conversational multi-agent system that combines biological priors, sequence-to-function AI oracles, and computational motif and naturalness checks, under human review, to design cell-type-specific cis-regulatory elements, with two designed enhancers validated in zebrafish as a proof of concept.",
-    "plain": "The paper describes a software system that uses several cooperating AI \"agents\" to design short pieces of DNA that switch genes on in specific cell types. Each agent handles one job: one supplies biology knowledge, one picks an AI model and sets the goal, and one checks the design for known sequence motifs and whether it looks natural. A human reviews and approves the plan at each step. As a first test, the authors built two such DNA enhancers and confirmed them experimentally in zebrafish.",
-    "why": "Designing regulatory DNA that works in only one cell type matters for gene therapy and research tools, where off-target activity is a concern. The text reports only a two-enhancer proof of concept, so it is too early to judge how well the approach performs more broadly.",
+    "ai": true,
     "background": "- Cis-regulatory elements (enhancers): stretches of non-coding DNA that control when and where nearby genes are turned on.\n- Cell-type-specific: active in some cell types but not others.\n- Sequence-to-function model (oracle): an AI model that predicts how active a DNA sequence will be from its letters alone.\n- Motif: a short recurring DNA pattern that binds specific regulatory proteins.\n- Multi-agent system: several AI components, each with a defined role, working together on a task.\n- Human-in-the-loop: a person reviews and approves the system's plan before it proceeds.\n- Zebrafish: a small fish widely used in biology to test whether DNA elements work in a living animal.",
     "difficulty": "intermediate",
-    "ai": true
+    "one_liner": "AgenticCRE is a conversational multi-agent system that combines biological priors, sequence-to-function AI oracles, and computational motif and naturalness checks, under human review, to design cell-type-specific cis-regulatory elements, with two designed enhancers validated in zebrafish as a proof of concept.",
+    "plain": "The paper describes a software system that uses several cooperating AI \"agents\" to design short pieces of DNA that switch genes on in specific cell types. Each agent handles one job: one supplies biology knowledge, one picks an AI model and sets the goal, and one checks the design for known sequence motifs and whether it looks natural. A human reviews and approves the plan at each step. As a first test, the authors built two such DNA enhancers and confirmed them experimentally in zebrafish.",
+    "why": "Designing regulatory DNA that works in only one cell type matters for gene therapy and research tools, where off-target activity is a concern. The text reports only a two-enhancer proof of concept, so it is too early to judge how well the approach performs more broadly."
    },
    "abstract": "Designing cell-type-specific cis-regulatory elements draws on three complementary sources of knowledge that are rarely combined: decades of experimental biology, sequence-to-function AI models, and computational biology. We introduce AgenticCRE, a conversational multi-agent system that unites them in one reviewable design loop. It coordinates a Biologist agent that contributes biological priors, an AI/ML Scientist agent that selects an oracle and optimizes an objective, and a Computational Biologist agent that checks motif content and naturalness, with a human-in-the-loop for reviewing and approving the plan. As an initial proof of concept, we experimentally validate two AgenticCRE-designed enhancers in zebrafish; the interchangeable model layer lets this agentic framework easily extend to new and improved data and models.",
    "source": "biorxiv"

@@ -1,7 +1,78 @@
 {
  "slug": "oncology",
- "updated": "2026-12-13",
+ "updated": "2026-12-14",
  "papers": [
+  {
+   "uid": "medrxiv:10.64898/2026.12.10.26370125",
+   "title": "Prospective In-silico Simulation of the LATIFY Trial Using Biomedical Knowledge Graph and Real-World Data-Driven AI Modeling",
+   "url": "https://www.medrxiv.org/content/10.64898/2026.12.10.26370125v1",
+   "authors": [
+    "Perlman, A.",
+    "Shoshan Hazan, M.",
+    "Neuman, H.",
+    "Goldman, M.",
+    "Raveh, T.",
+    "Alskarov, A.",
+    "Shapiro, M.",
+    "Barash, E.",
+    "Tordjman, E.",
+    "Dormont, F.",
+    "Beca, F.",
+    "Matalon, O."
+   ],
+   "label": "medRxiv doi:10.64898/2026.12.10.26370125 v1",
+   "primary_category": "oncology",
+   "date": "2026-12-14",
+   "summary": {
+    "one_liner": "A prospective, prespecified AI simulation built from real-world patient records and a biomedical knowledge graph predicted that the phase III LATIFY trial (ceralasertib plus durvalumab vs docetaxel in progressed NSCLC) would not show significant overall or progression-free survival benefit, and the later reported results agreed.",
+    "plain": "Drug trials are expensive, and many large ones fail. This paper describes a computer model that tried to forecast the result of one lung cancer drug trial before its outcome was made public. The model used patient histories from real-world records to build virtual patients, and it predicted no significant survival benefit, which matched what the trial later reported.",
+    "why": "It is a rare attempt to test a computer simulation of a late-stage trial against an outcome that was not yet known, which is the kind of check that matters if such tools are to inform decisions about which drugs to keep developing. The text reports only one prospective case, though, and the authors' broader claims about cost savings and portfolio decisions are not tested here.",
+    "background": "- Phase III trial: the large, final-stage clinical study that compares a new treatment with a standard one.\n- NSCLC: non-small cell lung cancer, the most common type of lung cancer.\n- Overall survival (OS) and progression-free survival (PFS): time until death from any cause, and time until the disease worsens or the patient dies.\n- Hazard ratio: a single number comparing how quickly events happen in two groups; 1 means no difference, below 1 favors the new treatment.\n- p-value and 95% confidence interval: measures of how likely a difference is to be chance and how precise the estimate is.\n- ROC-AUC: a 0 to 1 score of how well a model separates patients who will have an event from those who will not; 0.5 is chance.\n- In-silico trial: a trial run on a computer using simulated patients.\n- Prospective: the prediction was fixed and recorded before the result was known.\n- Real-world data: patient information collected in routine care rather than in controlled studies.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Background. Reliable prediction of phase III oncology trial outcomes remains an unmet need, and prospective validation of in-silico trial simulation is limited. LATIFY evaluated ceralasertib plus durvalumab versus docetaxel in patients with advanced or metastatic NSCLC whose disease had progressed after anti-PD-(L)1 therapy and platinum-based chemotherapy. We prospectively assessed whether a prespecified, real-world data-driven simulation could predict the trial's overall survival (OS) and progression-free survival (PFS) results before public disclosure. Methods. We developed a semi-mechanistic AI simulation model that integrates patient-level clinical histories with biologically informed drug representations to model OS and PFS. The model's patient-level outcome prediction performance was evaluated against a hold-out set of real-world patients. The model's trial level prediction performance was evaluated against past randomized NSCLC studies. The LATIFY trial was then simulated prospectively using the trial's prespecified eligibility criteria and endpoint definitions, before trial readout and without access to interim or unpublished results. Virtual comparator and investigational cohorts were generated to estimate survival curves, hazard ratios, 95% confidence intervals, p-values, and median survival. Results. Patient-level predictive performance of survival demonstrated sustained discrimination across follow-up, with time-dependent ROC-AUC values ranging between 0.74 and 0.8 across time bins. At the trial level, simulated and observed outcomes were concordant. Across 16 pairwise comparisons from 14 NSCLC trials, the model predicted statistically significant treatment benefit with an F1 score of 0.86 and accuracy of 0.94 for OS, and an F1 score of 0.82 and accuracy of 0.81 for PFS. The prospective LATIFY simulation was completed before trial readout using a virtual cohort of patients based on RWD patients meeting eligibility criteria. For OS, the simulation predicted no significant treatment effect. The predicted hazard ratio was 0.91 (95% CI, 0.74-1.12; p=0.38), and median OS was 10.7 months for docetaxel and 12.8 months for ceralasertib plus durvalumab. The subsequently reported trial result was closely aligned, with an observed hazard ratio of 0.90 (95% CI, 0.75-1.09; p=0.287) and median OS of 10.0 and 11.1 months, respectively. For PFS, the simulation predicted no significant treatment effect. The predicted hazard ratio was 1.07 (95% CI, 0.85-1.33; p=0.58), and the median PFS was 3.8 months (95% CI, 3.4-4.2) for docetaxel and 4 months (95% CI, 3.6-4.4) for ceralasertib plus durvalumab. The observed PFS similarly showed no significant difference between treatment and control with a hazard ratio of 0.87 (95% CI, 0.73-1.04; p=0.133), and median PFS of 4.1 months in both arms. Both analyses indicated no statistically significant OS or PFS benefit. Conclusions. In a fully prospective setting, the prespecified in-silico simulation correctly predicted that LATIFY would fail to demonstrate statistically significant improvements in either OS or PFS. This prospective prediction of phase III trial failure before public readout highlights the potential of in-silico simulation to strengthen go/no-go decision-making, improve portfolio prioritization, and reduce the clinical, financial, and operational costs of advancing unlikely-to-succeed oncology programs.",
+   "source": "medrxiv"
+  },
+  {
+   "uid": "medrxiv:10.64898/2026.12.12.26370016",
+   "title": "Implementation of automated CAR T-cell manufacturing within an ongoing Phase 2 trial of CD19 CAR T: a split-source comparability study",
+   "url": "https://www.medrxiv.org/content/10.64898/2026.12.12.26370016v1",
+   "authors": [
+    "Danis, S.",
+    "Ogen, T.",
+    "Keizer, D.",
+    "Awwad, F.",
+    "Levy, M.",
+    "Meron-Sudai, S.",
+    "Tachlytski, I.",
+    "Siman-Tov, M.",
+    "Meir, A.",
+    "Yakobi, S.",
+    "Itzhaki, O.",
+    "Avigdor, A.",
+    "Marcus, R.",
+    "Jacoby, E.",
+    "Harats, D.",
+    "Zohorsky, K.",
+    "Nevo, I.",
+    "Laskowski, T.",
+    "Esensten, J. H."
+   ],
+   "label": "medRxiv doi:10.64898/2026.12.12.26370016 v1",
+   "primary_category": "oncology",
+   "date": "2026-12-14",
+   "summary": {
+    "one_liner": "A split-source comparability study that adapted a manual CD19 CAR T manufacturing process to the automated Cocoon bioreactor platform within an ongoing phase 2 trial, comparing outcomes and hands-on effort with the manual reference method.",
+    "plain": "CAR T therapy reprograms a patient's own immune cells to attack cancer, but making it is expensive and labor-intensive. This study tested whether a machine-run production system (the Cocoon Platform) could make the same kind of cell product as the usual hand-run method, using 14 patients in a clinical trial. Ten received machine-made cells and four received hand-made cells, and the machine version needed less staff time and fewer clean-room entries.",
+    "why": "Making these therapies closer to the patient and with less manual work could widen access, which is a major stated barrier. The study is small and not randomized, and the text reports outcomes only for the 10 patients who received the machine-made product, so it is an early comparability signal rather than proof of equal or better results.",
+    "background": "- CAR T therapy: a treatment where a patient's T cells (a type of immune cell) are genetically modified to recognize a target, here CD19, found on certain blood cancers.\n- Autologous: made from the patient's own cells.\n- Point-of-care manufacturing: producing the therapy at or near the hospital rather than in a central commercial facility.\n- Bioreactor: an enclosed vessel that grows cells under controlled conditions; \"automated\" means machine-run rather than hand-run.\n- Cleanroom entries: how often staff must enter a sterile room, a proxy for labor and contamination risk.\n- Phase 2 trial: an intermediate clinical study testing whether a treatment works in a larger group.\n- Complete response: disappearance of detectable cancer; partial response: meaningful but incomplete shrinkage.\n- Comparability: showing two production methods yield equivalent products.\n- Note: the abstract reports 6 complete and 3 partial responses among the 10 machine-made patients at 28 days; the 60% and 80% figures in the conclusion are stated without a separate denominator, and the text gives no comparison statistics for the manual group's outcomes.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Background. Point-of-care manufacturing of autologous CAR T therapy using automated bioreactor systems is an emerging solution to the challenges of high cost and limited access to commercial CAR T therapies. However, the complexity of manual manufacturing methods and the lack of comparability data between established manual processes and automated bioreactors remain key barriers to wider adoption of point-of-care manufacturing. To address these challenges, a manual manufacturing method for CAR T production was adapted to a scalable automated bioreactor and incorporated into clinical trial production. Results. We adapted an existing manual CAR T manufacturing process to the Cocoon Platform, an automated end-to-end bioreactor, for an established CD19 CAR T product. We enrolled 14 patients with CD19-positive malignancies in an existing phase 2 clinical trial. We manufactured parallel CD19 CAR batches using the new Cocoon-based method and the reference manual method as a backup. Of the 14 enrolled patients for whom we generated products from parallel Cocoon and manual manufacturing, ten were infused with Cocoon-manufactured products, and four were infused with manual-manufactured products. Clinical outcomes for the Cocoon-manufactured products included six complete responses and three partial responses at 28 days after infusion. Two of the patients with partial response achieved a complete response by three months after infusion. The Cocoon-based process required five cleanroom entries and nine hours of hands-on time per product. By comparison, the reference manual process required eight cleanroom entries and 13 hours of hands-on time. Conclusions. The Cocoon Platform automated manufacturing method produced promising CD19 CAR T clinical outcomes compared to a reference manual method with lower hands-on time and a 60% complete response rate at 28 days and 80% complete response by three months.",
+   "source": "medrxiv"
+  },
   {
    "uid": "medrxiv:10.64898/2026.12.10.26370128",
    "title": "\"What do you feel most impacts your Quality of Life?\". A content analysis of responses to the EUonQoL-Kit open-ended question by sociodemographic and clinical characteristics of people living with and beyond cancer",

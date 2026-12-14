@@ -1,7 +1,63 @@
 {
  "slug": "plant-biology",
- "updated": "2026-12-13",
+ "updated": "2026-12-14",
  "papers": [
+  {
+   "uid": "biorxiv:10.64898/2026.12.08.772382",
+   "title": "Lead (Pb) exposure causes root epidermal-specific twisting associated with microtubule orientation",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.08.772382v1",
+   "authors": [
+    "Zheku, J.",
+    "Mello, S.",
+    "Hazelwood, O.",
+    "Delpit, G.",
+    "Sparks, E.",
+    "Best, N.",
+    "Ashraf, A."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.12.08.772382 v1",
+   "primary_category": "plant biology",
+   "date": "2026-12-14",
+   "summary": {
+    "one_liner": "Reports that Arabidopsis and maize roots twist rightward under lead (Pb) exposure, a twisting confined to root epidermal cells and linked to angled orientation of cortical microtubules and cellulose microfibrils.",
+    "plain": "Plant roots grow through soil that can contain toxic metals such as lead. This study found that when lead is present, roots of the lab plant Arabidopsis and the crop maize twist in a right-handed spiral. The twisting happens in the outer skin layer of the root rather than the inner tissues.",
+    "why": "It suggests roots may have a physical, growth-based way of responding to toxic metals, which has not been widely described. The text does not show how much this matters for plant health or crop yield, and the proposed link to the internal scaffolding of cells is only described, not explained in full.",
+    "background": "- Roots absorb water and nutrients and also take up toxic metals like lead.\n- Epidermis: the outermost cell layer of a root, distinct from inner tissues.\n- Microtubules: thin protein filaments inside cells that guide the direction of cell wall building.\n- Cellulose microfibrils: fibres in the cell wall whose angle controls how a cell stretches and grows.\n- Right-handed twisting: the root coils like a right-handed screw as it grows.\n- Arabidopsis thaliana: a small model plant widely used in laboratory research.",
+    "difficulty": "intermediate",
+    "ai": true
+   },
+   "abstract": "Plants are continuously exposed to changing environments, which must be interpreted and integrated into plant responses. Plant roots, which function to absorb water and nutrients from the soil, are also exposed to toxic metals along with essential minerals. To date, the roots adaptive response to toxic metal has not been reported, although the roots are exposed to distinct toxic metals for a wide range of concentrations throughout plant evolution. In this study, we demonstrated that the model plant Arabidopsis thaliana and the crop plant Zea mays roots twist towards the right-handed direction in presence of toxic metal, lead (Pb), as an adaptive response. The right-handed root twisting is a cell-type specific response of root epidermal, not inner, layers in both species. Furthermore, the microtubule, as well as cellulose microfibril, orientation in the epidermis of Arabidopsis thaliana is angular. This study highlights the multi-scale (cytoskeleton to cell to tissue) twisting as an adaptive response to Pb.",
+   "source": "biorxiv"
+  },
+  {
+   "uid": "biorxiv:10.64898/2026.12.09.772504",
+   "title": "MiniBiosphere: Design and Validation of Laboratory Scale Platform for Controlled Environment Plant Research",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.09.772504v1",
+   "authors": [
+    "Konert, G.",
+    "Nabuti, J.",
+    "Pyytovaara, S.",
+    "Zelioli, L.",
+    "Nevalainen, P.",
+    "Yli-Alho, J.",
+    "Chen, K.-H.",
+    "Heikkonen, J.",
+    "Tikkanen, M."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.12.09.772504 v1",
+   "primary_category": "plant biology",
+   "date": "2026-12-14",
+   "summary": {
+    "one_liner": "MiniBiosphere is a modular laboratory-scale platform for controlled-environment plant experiments, validated with a lettuce study using stepped lighting levels, individual pot irrigation, automated imaging, sealed-chamber CO2 exchange measurements, and illumination power and photon characterization.",
+    "plain": "Growing plants indoors under artificial light needs equipment that can control light, water, and air precisely, and that can measure how plants respond. The authors built a small, multi-part system of this kind and tested it by growing lettuce while the lamp brightness was stepped up and down. The system tracked leaf growth from images and showed that the sealed chamber's carbon dioxide uptake rose with brighter light and fell when brightness was lowered again.",
+    "why": "Controlled-environment agriculture aims to grow food with less energy and resources, and that depends on linking plant responses to the exact conditions and equipment settings used. The text reports that the platform works together as designed, but it is a single lettuce test described in a short abstract, so its broader value remains to be shown by other studies.",
+    "background": "- Controlled environment agriculture (CEA): growing crops indoors or in enclosed spaces where light, water, temperature and air are managed.\n- Lamp duty: the fraction of time or power a lamp runs at, here 30% to 80%.\n- Spectrum and far-red / UV-B: different colours of light outside or at the edges of what human eyes see; plants respond to them differently.\n- Photon flux density: how many light particles reach a surface each second, a standard measure of plant-usable light.\n- Net CO2 exchange: the balance between CO2 taken up by plants and released by soil and respiration, measured by tracking CO2 change in a sealed chamber.\n- Projected leaf area: the area of leaves seen from above, estimated from camera images without harvesting the plant.\n- Substrate background and leakage: CO2 released by the potting soil and air escaping the chamber, which must be corrected for.",
+    "difficulty": "intermediate",
+    "ai": true
+   },
+   "abstract": "Controlled environment agriculture (CEA) requires experimental approaches that connect plant physiological responses with environmental treatments and the technical resources required to generate them. Such integration is important for translating fundamental plant research into the development of more efficient cultivation technologies. Here, we present MiniBiosphere, a modular laboratory scale research platform designed to investigate interactions between equipment operation, environmental conditions, and plant responses. The system combines eight independently programmable illumination spectral types ranging from UV-B to far-red, individual pot irrigation, alternative automated imaging configurations, chamber level CO2 exchange measurements, and centralized experimental control and data acquisition. The platform was evaluated with a lettuce (Lactuca sativa L.) experiment using sequential lamp duties of 30%, 40%, 60%, 80%, and 40%. Automated plant imaging enabled non-destructive monitoring of projected leaf area, while environmental measurements documented actual cultivation conditions relative to programmed setpoints. Sealed-chamber CO2 measurements demonstrated the ability to detect changes in net chamber CO2 exchange, with uptake increasing across the increasing illumination settings and decreasing following the return to 40% lamp duty. Additional measurements characterized substrate-containing background CO2 exchange and physical chamber leakage, supporting the interpretation of the physiological measurements. The illumination system was independently characterized through direct electrical power and photon flux density measurements, complemented by an empirical model for estimating power consumption under different spectral channel combinations. Together, these results demonstrate the coordinated operation of MiniBiosphere's principal experimental functions and provide a basis for investigating plant responses alongside the actual environmental conditions and technical requirements of their treatments. The modular architecture supports laboratory research connecting fundamental plant physiology with the development and evaluation of more resource efficient CEA strategies.",
+   "source": "biorxiv"
+  },
   {
    "uid": "biorxiv:10.64898/2026.12.07.772145",
    "title": "A shared DNA damage response but divergent hormone and oxidative stress regulation of the MRN complex genes in Physcomitrium patens",
@@ -14,12 +70,12 @@
    "primary_category": "plant biology",
    "date": "2026-12-13",
    "summary": {
-    "one_liner": "Transcript-level expression of the three MRN complex genes (PpMRE11, PpRAD50, PpNBS1) in the moss Physcomitrium patens under DNA-damaging agents, dehydration, temperature, oxidative stress and plant hormone treatments, finding a shared DNA-damage response plus gene-specific hormone and oxidative inputs.",
-    "plain": "Cells constantly have to repair breaks in their DNA, and a three-protein team called the MRN complex helps find and process those breaks. This study asked how a moss, Physcomitrium patens, switches the genes for this team on and off when it is hit by DNA-damaging chemicals, drying, temperature changes, or plant stress signals. The authors found that all three genes rise together after DNA damage and cold, but each also responds to other triggers in its own way.",
-    "why": "It suggests the three MRN genes are not always controlled as one unit, and that the NBS1 subunit, found only in eukaryotes, may have its own regulatory role. The text reports the measured patterns and a working model, but it does not test that model directly, so the link to broader stress biology remains a proposal.",
+    "ai": true,
     "background": "- DNA double-strand breaks are severe damage to both strands of the DNA double helix; cells repair them with machinery such as the MRN complex.\n- MRE11, RAD50 and NBS1 are the three protein subunits of the MRN complex; MRE11 and RAD50 are found broadly across life, while NBS1 appears only in eukaryotes (organisms with a nucleus).\n- Physcomitrium patens is a small moss used as a plant model; it repairs DNA by homologous recombination very efficiently.\n- Transcript levels measure how much messenger RNA a gene is producing, a proxy for how active it is.\n- Zeocin and mitomycin C are DNA-damaging agents; methyl viologen generates oxidative stress; abscisic acid, salicylic acid and methyl jasmonate are plant hormones or hormone-like signals involved in stress responses.\n- Cis-elements are short DNA sequences in a gene's promoter region that can bind regulatory proteins.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "Transcript-level expression of the three MRN complex genes (PpMRE11, PpRAD50, PpNBS1) in the moss Physcomitrium patens under DNA-damaging agents, dehydration, temperature, oxidative stress and plant hormone treatments, finding a shared DNA-damage response plus gene-specific hormone and oxidative inputs.",
+    "plain": "Cells constantly have to repair breaks in their DNA, and a three-protein team called the MRN complex helps find and process those breaks. This study asked how a moss, Physcomitrium patens, switches the genes for this team on and off when it is hit by DNA-damaging chemicals, drying, temperature changes, or plant stress signals. The authors found that all three genes rise together after DNA damage and cold, but each also responds to other triggers in its own way.",
+    "why": "It suggests the three MRN genes are not always controlled as one unit, and that the NBS1 subunit, found only in eukaryotes, may have its own regulatory role. The text reports the measured patterns and a working model, but it does not test that model directly, so the link to broader stress biology remains a proposal."
    },
    "abstract": "The MRN complex (MRE11-RAD50-NBS1) detects and processes DNA double-strand breaks. MRE11 and RAD50 form a conserved nuclease-ATPase core, whereas NBS1 is found only in eukaryotes; however, how plants regulate the genes encoding the complex, and whether they respond to stress as a unit, remains unclear. We measured transcript levels of PpMRE11, PpRAD50 and PpNBS1 in the moss Physcomitrium patens, a bryophyte with highly efficient homologous recombination, after treatment with the genotoxic agents zeocin and mitomycin C (MMC), or after dehydration, heat, cold, methyl viologen, abscisic acid, salicylic acid or methyl jasmonate. Zeocin and MMC induced all three genes, peaking at 6 h and returning to basal levels after agent removal; cold also induced all three. Beyond this shared core response, the genes displayed distinct expression patterns. PpNBS1 was most strongly induced by methyl viologen and remained modestly elevated 24 h after MMC removal. PpMRE11 and PpRAD50 were selectively induced by salicylic acid and methyl jasmonate, to which PpNBS1 did not respond. Abscisic acid induced all three genes, with PpNBS1 responding to a lesser extent. The number of putative cis-elements in the promoters did not predict response size across conditions. We propose a working model in which a shared DNA damage-responsive core is combined with gene-specific hormone and oxidative inputs, consistent with NBS1 being the eukaryote-specific regulatory subunit of a conserved core.",
    "source": "biorxiv"
@@ -40,12 +96,12 @@
    "primary_category": "plant biology",
    "date": "2026-12-13",
    "summary": {
-    "one_liner": "At elevated temperature, plant-microbiota-environment interactions increase leaf cuticle permeability and rosette biomass, and some root-associated bacteria produce novel cutinase enzymes that degrade the outer cuticle and trigger wounding-related immune responses.",
-    "plain": "Plants grown in a warmer environment, together with their resident microbes, behaved differently than they do in normal conditions. The study found that some of these microbes make enzymes called cutinases that break down the waxy outer layer of the plant's leaves. This made the plants more easily damaged by soapy-type sprays and set off the plant's injury alarm responses.",
-    "why": "Warming is expected to stress crops, and this suggests that microbes, not only the plant itself, can change how well a plant copes with heat. The text does not show how broadly this applies outside the study system, so its relevance to field crops is uncertain.",
+    "ai": true,
     "background": "- The cuticle is the waxy, protective layer on the outside of leaves that controls water loss and blocks harmful substances.\n- Microbiota means the community of microbes (bacteria and others) living on or in a plant.\n- Cutinases are enzymes that break down cutin, the polymer that forms the structural base of the cuticle.\n- Surfactants are soap-like chemicals that lower surface tension; a plant that is more permeable is more easily harmed by them.\n- Wounding-related immune responses are the defense signals a plant triggers when its tissue is physically damaged.\n- \"Emergent\" means the effect appears only from the combined interaction of plant, microbes and environment, not from any one alone.\n- The text is an abstract only, so methods, sample sizes and specific bacteria are not described here.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "At elevated temperature, plant-microbiota-environment interactions increase leaf cuticle permeability and rosette biomass, and some root-associated bacteria produce novel cutinase enzymes that degrade the outer cuticle and trigger wounding-related immune responses.",
+    "plain": "Plants grown in a warmer environment, together with their resident microbes, behaved differently than they do in normal conditions. The study found that some of these microbes make enzymes called cutinases that break down the waxy outer layer of the plant's leaves. This made the plants more easily damaged by soapy-type sprays and set off the plant's injury alarm responses.",
+    "why": "Warming is expected to stress crops, and this suggests that microbes, not only the plant itself, can change how well a plant copes with heat. The text does not show how broadly this applies outside the study system, so its relevance to field crops is uncertain."
    },
    "abstract": "Elevated temperature impacts plant performance and microbial function. However, we have little understanding of how temperature impacts the interaction between plants and microbiota or how changes in these interactions influence plant health. Here, we show that changes in three-way plant-microbiota-environment interactions at elevated temperature significantly increase plant cuticle permeability and plant rosette biomass. We reveal one bacterial mechanism for these emergent properties, showing that some microbiota members produce novel cutinase enzymes that directly break down the outermost plant barrier. This activity causes hypersusceptibility to surfactant application and elicits wounding-related immune responses in plants, which could establish a signaling feedback loop to impact microbiota function. Our findings highlight the role of microbiota in the appearance of emergent three-way interaction phenotypes and plant performance at elevated temperature, revealing new targets to improve plant resilience in a warming climate.",
    "source": "biorxiv"
