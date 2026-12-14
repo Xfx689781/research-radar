@@ -3,6 +3,35 @@
  "updated": "2026-12-14",
  "papers": [
   {
+   "uid": "biorxiv:10.64898/2026.12.09.772645",
+   "title": "The Conversation: Bidirectional Signaling Between Plants and Microbes under Environmental Stress",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.09.772645v1",
+   "authors": [
+    "Hamek, L.",
+    "Perche, T.",
+    "Peralta, J. M.",
+    "Tadesse, B. D.",
+    "Limongi, A. R.",
+    "Achard, A.",
+    "Oger-Desfeux, C.",
+    "Rodriguez, V. C.",
+    "Sadoine, M."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.12.09.772645 v1",
+   "primary_category": "plant biology",
+   "date": "2026-12-14",
+   "summary": {
+    "one_liner": "A review of signaling between plants and their associated microbes under environmental stress, covering calcium, redox, and microbiome recruitment, plus a reanalysis of four public transcriptomic datasets.",
+    "plain": "This paper is a review of how plants and the microbes living on or in them send each other chemical messages, especially when conditions are harsh. The authors describe how plant signals affect microbial movement, sticking to surfaces, and biofilm formation, and how microbes in turn affect plant growth and defenses. They also reanalyzed four existing gene-activity datasets and report candidate processes that may be involved, though the abstract does not give specific results.",
+    "why": "Plant-microbe communication affects crop resilience to stress, so the framing may matter for agriculture. The abstract only points to candidate processes and proposes future experiments, so its practical impact is not yet established.",
+    "background": "- Transcriptomics: measuring which genes a cell or tissue switches on or off, often across conditions.\n- Microbiome: the community of microbes living in or on a host, such as roots.\n- Calcium and redox signaling: plants use rapid changes in calcium levels and in reactive chemical states as internal messages.\n- Chemotaxis and biofilms: microbes move toward or away from chemicals, and some stick together into protective films on surfaces.\n- Biosensors and live imaging: tools that light up when a signal is present, letting researchers watch signaling in real time.\n- Reanalysis: running new analysis on data someone else already collected; it generates hypotheses rather than proving causes.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Plants and associated microorganisms exchange signals that regulate colonization, immunity, nutrient acquisition, and adaptation to environmental stress. These interactions involve interconnected metabolic, hormonal, electrical, nutritional, redox and ionic regulatory pathways that depend on environmental conditions and the physiological states of both partners. Here, we review how plant-derived cues influence microbial sensing and behavioral transitions including chemotaxis, motility, attachment, and biofilm formation, and how microorganisms reciprocally modulate plant development and defense. Particular emphasis is placed on calcium-associated signaling, redox regulation, and stress-dependent microbiome recruitment. We independently reanalyze four publicly available transcriptomic datasets to investigate context-specific responses associated with plant-microbe interactions and environmental stress. These analyses reveal context-dependent changes in nutrient metabolism, stress responses, microbial motility, and plant immunity, highlighting candidate processes potentially involved in bidirectional signaling. We discuss how integrating comparative transcriptomics with genetically encoded biosensors, live imaging, and controlled perturbations could distinguish reciprocal signaling from parallel adaptive responses. Together, these approaches provide a framework for understanding and engineering resilient plant-microbiome interactions.",
+   "source": "biorxiv"
+  },
+  {
    "uid": "biorxiv:10.64898/2026.12.08.772382",
    "title": "Lead (Pb) exposure causes root epidermal-specific twisting associated with microtubule orientation",
    "url": "https://www.biorxiv.org/content/10.64898/2026.12.08.772382v1",
@@ -19,43 +48,14 @@
    "primary_category": "plant biology",
    "date": "2026-12-14",
    "summary": {
-    "one_liner": "In Arabidopsis thaliana and maize, lead (Pb) exposure makes roots twist right-handed in an epidermis-specific way, with microtubule and cellulose microfibril orientation in the epidermis shown to be angled.",
-    "plain": "Plant roots grow through soil that can contain toxic metals such as lead. This study reports that when lead is present, the roots of a model plant (Arabidopsis) and a crop (maize) coil in a right-handed twist, and that the twisting comes from the outer skin layer of the root rather than the inner tissues. The authors link this to the angled arrangement of internal fibres in the skin cells.",
-    "why": "Root twisting is a visible change in growth under a common soil pollutant, so it could help researchers study how plants sense and respond to toxic metals. The text does not show whether the twisting helps the plant survive lead, so its adaptive value is still a claim to be tested.",
-    "background": "- Roots anchor plants and absorb water and minerals from soil.\n- Lead is a toxic heavy metal that can enter soil from pollution.\n- Epidermis: the outermost cell layer of a root, in contact with soil.\n- Microtubules: thin protein fibres inside cells that guide the direction of cell growth.\n- Cellulose microfibrils: strong fibres in plant cell walls; their orientation shapes how cells expand.\n- Right-handed twisting: a helical coiling of the root, like a right-handed screw, viewed along the root.\n- Arabidopsis thaliana: a small flowering plant widely used as a lab model; Zea mays is maize.",
+    "one_liner": "Reports that Arabidopsis and maize roots twist right-handedly under lead (Pb) exposure, a twisting confined to epidermal cell layers and linked to angled orientation of cortical microtubules and cellulose microfibrils in Arabidopsis epidermis.",
+    "plain": "Plant roots grow through soil that can contain toxic metals such as lead. This study found that roots of a model plant (Arabidopsis) and a crop (maize) coil in a right-handed twist when lead is present, and that the twisting comes from the outer skin layer of the root rather than the inner tissues. The authors also observed that the internal fibres that guide cell wall growth, and the cellulose strands in the wall, are arranged at an angle in that outer layer.",
+    "why": "It is a first report, as described in the text, of a root-level adaptive response to a toxic metal, and it links changes at the scale of cell skeleton, cell and whole organ. The text does not show whether the twisting helps the plant survive lead, so its functional significance remains unclear.",
+    "background": "- Roots absorb water and nutrients from soil and can also take up toxic metals like lead.\n- Microtubules are protein filaments inside plant cells that guide the direction in which cell walls are laid down and cells expand.\n- Cellulose microfibrils are strands of cell-wall material; their angle controls how a cell grows, so changing angles can make an organ twist or coil.\n- The epidermis is the outermost cell layer of the root; the inner layers are tissues beneath it.\n- \"Right-handed twist\" describes a helical coil, like a standard screw thread, seen along the root.\n- Arabidopsis thaliana is a small model plant widely used in lab research; Zea mays is maize.",
     "difficulty": "intermediate",
     "ai": true
    },
    "abstract": "Plants are continuously exposed to changing environments, which must be interpreted and integrated into plant responses. Plant roots, which function to absorb water and nutrients from the soil, are also exposed to toxic metals along with essential minerals. To date, the roots adaptive response to toxic metal has not been reported, although the roots are exposed to distinct toxic metals for a wide range of concentrations throughout plant evolution. In this study, we demonstrated that the model plant Arabidopsis thaliana and the crop plant Zea mays roots twist towards the right-handed direction in presence of toxic metal, lead (Pb), as an adaptive response. The right-handed root twisting is a cell-type specific response of root epidermal, not inner, layers in both species. Furthermore, the microtubule, as well as cellulose microfibril, orientation in the epidermis of Arabidopsis thaliana is angular. This study highlights the multi-scale (cytoskeleton to cell to tissue) twisting as an adaptive response to Pb.",
-   "source": "biorxiv"
-  },
-  {
-   "uid": "biorxiv:10.64898/2026.12.09.772504",
-   "title": "MiniBiosphere: Design and Validation of Laboratory Scale Platform for Controlled Environment Plant Research",
-   "url": "https://www.biorxiv.org/content/10.64898/2026.12.09.772504v1",
-   "authors": [
-    "Konert, G.",
-    "Nabuti, J.",
-    "Pyytovaara, S.",
-    "Zelioli, L.",
-    "Nevalainen, P.",
-    "Yli-Alho, J.",
-    "Chen, K.-H.",
-    "Heikkonen, J.",
-    "Tikkanen, M."
-   ],
-   "label": "bioRxiv doi:10.64898/2026.12.09.772504 v1",
-   "primary_category": "plant biology",
-   "date": "2026-12-14",
-   "summary": {
-    "one_liner": "MiniBiosphere is a modular, laboratory-scale platform with programmable multi-spectrum lighting, per-pot irrigation, automated imaging, sealed-chamber CO2 exchange measurement and centralized data logging, tested in a lettuce experiment with stepped light levels.",
-    "plain": "Growing plants in controlled indoor spaces, such as vertical farms or grow rooms, requires knowing both how plants respond and what the equipment costs in energy and resources. This paper describes a small, self-contained test chamber built to measure both at once. The authors ran a lettuce test in which the light level was stepped through 30%, 40%, 60%, 80% and back to 40%, and the chamber's measurements tracked the plant's carbon dioxide uptake rising and falling with the light.",
-    "why": "Controlled-environment farming depends on balancing plant growth against energy use, and small platforms like this let researchers test ideas before scaling up. The text reports that the system worked together as designed, but it is a validation study with a single crop and a single experiment, so it shows the platform is usable rather than proving any new plant finding.",
-    "background": "- Controlled environment agriculture (CEA): growing crops indoors under managed light, water, temperature and air.\n- Lamp duty: the percentage of time or power a lamp runs at, used to set light intensity.\n- Photon flux density: how many light particles hit a surface each second, a measure of usable light.\n- Far-red and UV-B: parts of the light spectrum outside what human eyes see; plants respond to them differently.\n- Net CO2 exchange: the balance between CO2 a plant takes in during photosynthesis and CO2 it releases; measured here by sealing the chamber and tracking CO2 levels.\n- Projected leaf area: the area of leaves seen from above, estimated from camera images without harming the plant.\n- Validation study: a test showing that a tool or system works as intended, rather than a discovery about plants.",
-    "difficulty": "intermediate",
-    "ai": true
-   },
-   "abstract": "Controlled environment agriculture (CEA) requires experimental approaches that connect plant physiological responses with environmental treatments and the technical resources required to generate them. Such integration is important for translating fundamental plant research into the development of more efficient cultivation technologies. Here, we present MiniBiosphere, a modular laboratory scale research platform designed to investigate interactions between equipment operation, environmental conditions, and plant responses. The system combines eight independently programmable illumination spectral types ranging from UV-B to far-red, individual pot irrigation, alternative automated imaging configurations, chamber level CO2 exchange measurements, and centralized experimental control and data acquisition. The platform was evaluated with a lettuce (Lactuca sativa L.) experiment using sequential lamp duties of 30%, 40%, 60%, 80%, and 40%. Automated plant imaging enabled non-destructive monitoring of projected leaf area, while environmental measurements documented actual cultivation conditions relative to programmed setpoints. Sealed-chamber CO2 measurements demonstrated the ability to detect changes in net chamber CO2 exchange, with uptake increasing across the increasing illumination settings and decreasing following the return to 40% lamp duty. Additional measurements characterized substrate-containing background CO2 exchange and physical chamber leakage, supporting the interpretation of the physiological measurements. The illumination system was independently characterized through direct electrical power and photon flux density measurements, complemented by an empirical model for estimating power consumption under different spectral channel combinations. Together, these results demonstrate the coordinated operation of MiniBiosphere's principal experimental functions and provide a basis for investigating plant responses alongside the actual environmental conditions and technical requirements of their treatments. The modular architecture supports laboratory research connecting fundamental plant physiology with the development and evaluation of more resource efficient CEA strategies.",
    "source": "biorxiv"
   },
   {
