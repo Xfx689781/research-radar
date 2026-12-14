@@ -3,6 +3,55 @@
  "updated": "2026-12-14",
  "papers": [
   {
+   "uid": "arxiv:2612.17720",
+   "title": "Poisoning Preference Learning through Indirect Behavioral Comparisons",
+   "url": "https://arxiv.org/abs/2612.17720",
+   "authors": [
+    "Robin Sieber",
+    "Lukas Fluri",
+    "Xin Chen",
+    "Roberto-Rafael Maura-Rivero"
+   ],
+   "label": "arXiv:2612.17720v1",
+   "primary_category": "cs.LG",
+   "date": "2026-12-14",
+   "summary": {
+    "one_liner": "The paper shows that reward models in RLHF rank behaviors like a Borda count over a tournament of all behaviors, so adding comparisons against irrelevant alternatives can reverse a direct preference, and derives a label-flip poisoning attack on HH-RLHF that raises unsafe responses in a Qwen3-1.7B policy.",
+    "plain": "Companies often train chatbots using large crowdsourced collections of \"which answer do you prefer\" judgments. This paper studies how someone could quietly steer a chatbot's behavior by adding judgments that never directly pit the target behavior against the one they want to beat, so the poisoned data is harder to spot. In controlled tests, the reward models used in one common training method reversed a direct preference in all nine settings, while the alternative pairwise method kept it in eight. Flipping 5% of labels in a standard safety dataset raised unsafe answers from 16% to 28% under that method, and to 23% under the alternative.",
+    "why": "It suggests that auditing preference data by checking only head-to-head pairs may miss manipulation, which matters for safety of deployed models. The text reports results for one dataset, one model and a fixed label-flip setup, so how broadly it generalizes is not established here.",
+    "background": "- RLHF (reinforcement learning from human feedback): training a language model to favor responses people rate higher, using a learned reward model.\n- Preference data: records of which of two responses a human chose for a given prompt.\n- Reward model: a model that assigns a score to each response, learned from preference data.\n- Borda count: a voting method that ranks options by their average wins against all other options.\n- Condorcet/direct preference: an option that beats every other option head-to-head; NLHF (Nash learning from human feedback) selects such an option.\n- Label flip: changing the recorded winner in some comparisons in the dataset.\n- HH-RLHF: a public dataset of helpfulness and harmlessness preference comparisons.\n- Policy: the language model being trained to produce responses.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Preference data for post-training language models increasingly come from crowdsourced datasets. A malicious actor who wants future models to refuse less could contribute comparisons in which users prefer unsafe answers over refusals, but such an attack is easy to detect and filter. We show that the attacker does not necessarily need to poison these comparisons. Building on recent work that connects post-training with social choice theory, we view preference data as a behavioral tournament, in which behaviors recur across prompts and compete against all other behaviors. In this view, the reward model of reinforcement learning from human feedback (RLHF) ranks behaviors like the Borda count, by their average wins against all others, so adding comparisons against irrelevant alternatives can flip the preference between two behaviors. Nash learning from human feedback (NLHF) instead selects the behavior that wins every direct comparison. In controlled experiments on safety, sycophancy, and response language, reward models reverse the direct preference in all nine settings as predicted by the tournament, while pairwise preference models keep it in eight. We then derive a poisoning attack from this view and study it in its simplest form, label flips in a fixed dataset. Flipping 5% of the labels of HH-RLHF, none of them between a refusal and an unsafe answer, raises the share of unsafe responses of a Qwen3-1.7B policy to harmful requests from 16% to 28% after RLHF and from 16% to 23% after NLHF, and lowers refusals after RLHF from 61% to 42%. Auditing preference data therefore requires checking how each target behavior fares against all others, not only against each other.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.18022",
+   "title": "Budget-Distribution Reinforcement Learning (BDRL)",
+   "url": "https://arxiv.org/abs/2612.18022",
+   "authors": [
+    "Xiaomin Li",
+    "Aakash Goel",
+    "Shengjie Ma",
+    "Gaurav Mittal",
+    "Yu Hu"
+   ],
+   "label": "arXiv:2612.18022v1",
+   "primary_category": "cs.LG",
+   "date": "2026-12-14",
+   "summary": {
+    "one_liner": "BDRL trains language models to maximize expected success under a chosen distribution of test-time sampling budgets (how many attempts are drawn per prompt), generalizing pass@1, fixed-budget pass@k, and MaxRL objectives, and is compared against GRPO and MaxRL on math and code benchmarks.",
+    "plain": "Modern AI systems often try a problem several times and keep the best answer, and the number of tries can vary from request to request. This paper proposes a training method, Budget-Distribution Reinforcement Learning (BDRL), that tunes a model for success across a specified mix of such try-counts, rather than only for getting the first attempt right. In experiments on math and coding tests, some BDRL settings raised first-attempt accuracy while also keeping or improving how many problems the model could solve with many attempts, which the standard GRPO method did not always do.",
+    "why": "It addresses a real gap between how models are trained (usually for one attempt) and how they are used (often with multiple samples), and it shows the training mix of attempt-counts works as a tunable trade-off between first-try accuracy and coverage. The results are reported on a limited set of models and benchmarks, so how far they generalize is not established by this text alone.",
+    "background": "- Reinforcement learning from verifiable rewards (RLVR): training a language model by giving it a reward when its answer can be automatically checked, such as a math answer or passing code tests.\n- pass@1: the chance the model's first attempt is correct.\n- pass@k: the chance at least one of k independent attempts is correct; a measure of how many problems the model can solve at all.\n- GRPO: a common reinforcement learning method for fine-tuning language models on rewards.\n- MaxRL: a related objective based on a truncated maximum-likelihood idea, used here as a comparison.\n- Policy gradient: the update rule that nudges a model toward answers that earned higher reward.\n- Benchmarks named: AIME-style math contests (BeyondAIME) and LiveCodeBench for code.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Reinforcement learning from verifiable rewards (RLVR) typically optimizes single-attempt success (pass@1) or likelihood-inspired objectives, yet deployed systems often draw several samples per prompt, and the number varies across requests. We introduce Budget-Distribution Reinforcement Learning (BDRL), which trains for expected success under a specified distribution over test-time sampling budgets. The resulting policy gradient reweights each prompt by its success probability: larger budgets shift learning signal toward hard prompts. BDRL recovers expected-reward RL, fixed-budget pass@k optimization, and the truncated maximum-likelihood objective of MaxRL as special cases, and admits an approximate plug-in implementation for existing RLVR pipelines. We compare BDRL with GRPO and MaxRL on mathematical reasoning (SmolLM2-360M, Qwen3-1.7B, Qwen3-4B; nine model-benchmark pairs) and code generation (Qwen3.5-9B on LiveCodeBench). GRPO improves pass@1 in all nine mathematics pairs but solves fewer problems than the starting model at the largest evaluated budget. In seven pairs, at least one fixed-budget BDRL policy improves pass@1 without this loss of coverage. On Qwen3-4B BeyondAIME, for example, GRPO raises pass@1 from 4.0% to 9.4% but lowers pass@4096 from 65.0% to 55.0%, whereas BDRL-K8 reaches a similar pass@1 (9.6%) while raising pass@4096 to 83.0%. In code generation, the budget distribution acts as a dial: a small-budget mixture (1/2/5) attains the highest pass@1 (46.0%), while a larger-budget mixture (8/16/32) trades 4.8 points of pass@1 for 5.3 points of pass@128. Training on the evaluation budget distribution does not consistently maximize expected success under it, so the training budget distribution is best treated as a tunable design choice in RL post-training.",
+   "source": "arxiv"
+  },
+  {
    "uid": "arxiv:2612.16560",
    "title": "Context-Aware Intrinsic Reward for LLM Exploration",
    "url": "https://arxiv.org/abs/2612.16560",

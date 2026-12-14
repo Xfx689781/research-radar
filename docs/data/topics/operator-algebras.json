@@ -3,6 +3,49 @@
  "updated": "2026-12-14",
  "papers": [
   {
+   "uid": "arxiv:2612.18417",
+   "title": "Gromov-Hausdorff continuity of quantum projective spaces",
+   "url": "https://arxiv.org/abs/2612.18417",
+   "authors": [
+    "Jens Kaad",
+    "David Kyed"
+   ],
+   "label": "arXiv:2612.18417v1",
+   "primary_category": "math.OA",
+   "date": "2026-12-14",
+   "summary": {
+    "one_liner": "The paper shows that the quantum metric structures on quantum projective spaces (as built by Mikkelsen and a co-author) depend continuously on the deformation parameter q in Rieffel's quantum Gromov-Hausdorff distance, and that at q=1 the commutative case recovers the classical Fubini-Study metric.",
+    "plain": "The paper studies a family of \"quantum\" versions of projective spaces, which are geometric shapes used in mathematics and physics, indexed by a number q. It shows that as q changes, these quantum spaces change smoothly rather than jumping, using a way of measuring distance between noncommutative spaces. When q reaches the value one, the construction becomes the ordinary, classical geometry of projective space with its standard Fubini-Study distance.",
+    "why": "It gives a precise sense in which a noncommutative deformation of a familiar space stays close to the classical one, which is the kind of check that makes quantum metric constructions trustworthy. The text does not say more about applications beyond this framework.",
+    "background": "- Projective space: the set of lines through the origin in a vector space, a standard geometric object.\n- Fubini-Study metric: the usual way of measuring distances on projective space.\n- Quantum metric / noncommutative geometry: a generalisation of distance to algebras of operators where the order of multiplication matters.\n- Gromov-Hausdorff distance: a way to measure how far apart two metric spaces are in shape; Rieffel's version extends it to quantum spaces.\n- Deformation parameter q: a number that interpolates between a quantum (noncommutative) case and the classical case at q = 1.\n- Continuity in q: the claim that small changes in q produce small changes in the quantum space, measured by this distance.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "We study the quantum metric structure on the quantum projective spaces discovered by Mikkelsen and the first named author, and prove that these vary continuously in the deformation parameter q with respect to Rieffel's quantum Gromov-Hausdorff distance. In the commutative case, we show that the quantum metric structure agrees with that arising from the classical Fubini-Study metric on the underlying projective space, and thus obtain the classical metric as the limit when the deformation parameter tends to one.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.19007",
+   "title": "Automorphisms of the Calkin algebra preserve the Fredholm index",
+   "url": "https://arxiv.org/abs/2612.19007",
+   "authors": [
+    "Ilijas Farah"
+   ],
+   "label": "arXiv:2612.19007v1",
+   "primary_category": "math.OA",
+   "date": "2026-12-14",
+   "summary": {
+    "one_liner": "The paper shows that every automorphism of the Calkin algebra preserves the Fredholm index, and as a consequence the image of the unilateral shift cannot be mapped to the image of its adjoint, answering a 1973 question of Brown, Douglas and Fillmore.",
+    "plain": "The Calkin algebra is a mathematical structure built from the bounded operators on an infinite-dimensional space, after ignoring the \"compact\" (essentially finite-dimensional) parts. This short paper asks whether structure-preserving relabelings of that algebra must respect a basic integer invariant called the Fredholm index. It finds that they must, and uses this to settle a question posed in 1973 about the shift operator and its adjoint.",
+    "why": "The question goes back to Brown, Douglas and Fillmore's work on extensions of operator algebras, a foundational thread in operator algebra theory. The result is a specific structural constraint on the Calkin algebra's symmetries, and the text does not indicate wider applications beyond that setting.",
+    "background": "- Operator: a linear map acting on an infinite-dimensional space (like a function-transforming machine).\n- Calkin algebra: the operators modulo the compact operators, a quotient algebra.\n- Automorphism: a one-to-one, structure-preserving self-map of an algebra, i.e., a symmetry of it.\n- Fredholm index: an integer measuring how far an operator is from being invertible, counting dimension of kernel minus cokernel.\n- Unilateral shift: the operator that shifts a sequence one step along, and its adjoint, the backward shift.\n- Adjoint: the operator's \"transpose\" with respect to the inner product.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Every automorphism of the Calkin algebra preserves the Fredholm index. In particular, no automorphism sends the image of the unilateral shift to the image of its adjoint, answering a 1973 question of Brown, Douglas and Fillmore.",
+   "source": "arxiv"
+  },
+  {
    "uid": "arxiv:2612.15620",
    "title": "The 2-local derivations of C$^{\\ast}$-algebras and group algebras",
    "url": "https://arxiv.org/abs/2612.15620",

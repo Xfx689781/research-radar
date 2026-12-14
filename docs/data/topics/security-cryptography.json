@@ -3,6 +3,54 @@
  "updated": "2026-12-14",
  "papers": [
   {
+   "uid": "arxiv:2612.17780",
+   "title": "Localizing Post-Quantum TLS Authentication Overhead in TLS 1.3: An Empirical Study for Migration Readiness",
+   "url": "https://arxiv.org/abs/2612.17780",
+   "authors": [
+    "Md Tareq Hasan",
+    "Asif Alif",
+    "Khondokar Fida Hasan"
+   ],
+   "label": "arXiv:2612.17780v1",
+   "primary_category": "cs.CR",
+   "date": "2026-12-14",
+   "summary": {
+    "one_liner": "A measurement study of seven post-quantum TLS 1.3 signature schemes over 802.11ac Wi-Fi and Bluetooth BR/EDR finds that, on the tested links, handshake overhead tracks how many bytes must be sent over the link rather than CPU cost, with a fitted rate of 7.65 ms per kilobyte (R² = 0.999).",
+    "plain": "Secure web connections (TLS) use digital signatures to prove identity, and new quantum-resistant signatures are much larger than today's. This paper measures where the extra time goes when a connection is set up over Wi-Fi and Bluetooth. Most of the added delay comes from pushing the bigger data across a slow wireless link, not from the computer doing the math, except for one very large signature type that also needs noticeable processing time.",
+    "why": "As post-quantum standards are adopted, the main practical question is whether devices on slow or constrained links will slow down, and this paper gives measured evidence that a CPU-only benchmark can miss that. The result is limited to the specific testbed and two link types, so it indicates where to look rather than settling the issue for all deployments.",
+    "background": "- TLS 1.3: the protocol that encrypts web and app connections; a handshake sets up the connection and checks identity.\n- Digital signature: a cryptographic proof of identity; post-quantum versions are designed to resist future quantum computers but are much larger in size.\n- Handshake: the message exchange at connection start, where each message adds delay on a slow link.\n- Round-trip time (RTT): the time for a message to go to the other side and back; here it is treated as a fixed property of the path.\n- Link throughput: the actual data rate a link delivers, which can be below its advertised (nominal) rate; here 0.75 Mb/s measured versus 2.1 Mb/s nominal.\n- R² (coefficient of determination): a measure of how closely a straight-line fit matches the data; 0.999 means a very tight fit.\n- SLH-DSA, ECDSA P-256: signature schemes; ECDSA P-256 is a current classical scheme at 64 bytes, SLH-DSA-192f is a post-quantum scheme at about 35.7 KB.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Over the past few years, post-quantum cryptography has moved from a research agenda into a standardization reality, and the discussion has shifted from whether migration is necessary to how deployed systems will absorb it. Because the replacement signatures are larger by orders of magnitude, migrating TLS authentication is widely assumed to be expensive. But where does that expense actually fall, on cryptographic computation, on baseline network latency, or on carrying the enlarged material across a constrained link? To answer this, this paper presents a measurement study spanning seven signature schemes across a 557-fold single-signature size range, from 64 B for ECDSA P-256 to 35,664 B for SLH-DSA-192f, over 802.11ac Wi-Fi and Classic Bluetooth BR/EDR, with 30 repetitions per configuration and per-handshake packet capture. Client and server CPU stay within 10 ms per handshake except for SLH-DSA-192f (48 ms); over Bluetooth, handshake duration rises from 0.12 s to 1.25 s and the non-client-CPU residual grows from 71% to 95% of the total. Baseline round-trip time cannot account for this, being a fixed property of a path. Instead, the time spent waiting inside the handshake grows by 7.65 ms per kilobyte carried ($R^2 = 0.999$ over all 48 signature-KEM pairings, SLH-DSA-192f included), matching the link's measured 0.75 Mb/s capacity rather than its 2.1 Mb/s nominal rate: the path is limited by serializing the enlarged material. On this testbed, a device can therefore pass a CPU-only readiness benchmark while substantial overhead still appears on its constrained path.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.18849",
+   "title": "Argox: A Framework for Securing Large Language Models from Model Inversion Attacks",
+   "url": "https://arxiv.org/abs/2612.18849",
+   "authors": [
+    "Mansi Krishnakant Modi",
+    "Robert Hortua Leal",
+    "Maryam Tanha",
+    "Hamed Jelodar",
+    "Sajjad Dadkhah"
+   ],
+   "label": "arXiv:2612.18849v1",
+   "primary_category": "cs.CR",
+   "date": "2026-12-14",
+   "summary": {
+    "one_liner": "Argox is an open-source, inference-time guard for LLMs that routes each incoming prompt to a five-model \"council\" of classifiers and aggregates their threat scores with an adaptive consensus rule, evaluated on a new 1,878-prompt multilingual benchmark of attack and benign prompts.",
+    "plain": "Large language models can leak private information or be tricked by specially crafted prompts, and most fixes require retraining the model, which is often impossible for systems already in use. This paper proposes Argox, a filter that sits in front of the model, sends each prompt to five separate AI classifiers, and combines their verdicts to decide whether the prompt is an attack. On the authors' own test set of prompts in six languages, the reported results show benign prompts were mostly accepted (95.58%) and no attack prompts were labeled benign.",
+    "why": "Protecting deployed AI systems without retraining them is a practical concern for anyone running or relying on these models, and the multi-model voting idea is a concrete design to evaluate. The results come from the authors' own benchmark, so how well they hold on other attacks or real traffic is not shown in this text.",
+    "background": "- Model inversion: an attack that tries to recover training data or private details from a model's behavior.\n- Prompt injection and jailbreaks: crafted inputs that try to make a model ignore its rules or reveal hidden instructions.\n- Inference-time defense: protection applied while the model is running, as opposed to changing its training.\n- Ensemble or council classification: several independent classifiers vote or are averaged to reach one decision.\n- Benign vs. adversarial accuracy: the share of harmless prompts correctly passed, and whether attacks slip through.",
+    "difficulty": "intermediate",
+    "ai": true
+   },
+   "abstract": "Large language models are increasingly vulnerable to privacy attacks at inference time, including model inversion, training data extraction, and prompt injection. Prior research on privacy attacks against LLMs has largely emphasized improving attack success, while practical defenses for deployed models remain limited. Existing mitigation approaches mainly rely on training-time techniques such as differential privacy, data filtering, or unlearning, which are often infeasible for proprietary or already deployed systems. This leaves a critical gap in real-world protection, as no unified inference-time framework currently detects privacy leakage by jointly monitoring multiple signals during generation. This paper presents Argox, an opensource framework for real-time protection of LLMs through a multi-evaluator council architecture that intercepts and classifies incoming prompts before they reach the target model. The system dispatches each prompt to a heterogeneous council of five independently trained LLMs, which return structured threat assessments that are aggregated through an adaptive consensus mechanism. When inter-model disagreement is high, the system applies outlier-robust filtering; when agreement is strong, it uses confidence-weighted averaging. To support systematic evaluation, we have created a multilingual benchmark dataset of 1,878 prompts spanning six languages, covering adversarial attack families such as model inversion, data exfiltration, jailbreak attempts, and system prompt extraction, alongside balanced benign samples. Experimental results show clear separation between benign and adversarial inputs, with 95.58% benign accuracy and no malicious prompts misclassified as benign. Performance is consistent across six languages, confirming multilingual robustness, while council disagreement in over 60% of prompts supports the need for multi-model aggregation.",
+   "source": "arxiv"
+  },
+  {
    "uid": "arxiv:2612.16781",
    "title": "Post-quantum cryptography readiness in higher education: Institutional governance, barriers and external prompts",
    "url": "https://arxiv.org/abs/2612.16781",

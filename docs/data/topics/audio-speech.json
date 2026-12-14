@@ -3,6 +3,62 @@
  "updated": "2026-12-14",
  "papers": [
   {
+   "uid": "arxiv:2612.18324",
+   "title": "WaveRL: Reinforcement Learning for Expressive Speech Distillation in Large Audio Language Models",
+   "url": "https://arxiv.org/abs/2612.18324",
+   "authors": [
+    "Tianle Liang",
+    "Chong Deng",
+    "Yifu Chen",
+    "Shengpeng Ji",
+    "Yijun Chen",
+    "Jingyu Lu",
+    "Qian Chen",
+    "Xiangang Li",
+    "Xiaoda Yang",
+    "Changhao Pan",
+    "Yangzhuo Li",
+    "Fan Zhuo",
+    "Zhou Zhao"
+   ],
+   "label": "arXiv:2612.18324v1",
+   "primary_category": "cs.SD",
+   "date": "2026-12-14",
+   "summary": {
+    "one_liner": "WaveRL uses waveforms as a shared interface and GRPO-based reinforcement learning to transfer expressive speech generation from a specialized frozen TTS teacher into large audio language models, without requiring matched speech tokenizers.",
+    "plain": "Large audio language models can understand and answer in speech, but their voices often sound less expressive than dedicated text-to-speech systems. This paper proposes a way to pass the expressive skill from a specialized speech model to these general models: the model's own spoken output is turned into audio, and a frozen TTS system scores how likely that audio is under the target expressive style. The authors report relative gains of about 4 to 9 percent on two expressiveness benchmarks for two models, while general speech benchmark results are reported as largely preserved.",
+    "why": "Expressiveness is a practical gap for voice assistants, and the approach avoids the need for teacher and student to share the same speech vocabulary, which is a hurdle for mixing models with different tokenizers. The reported gains are moderate and come from the authors' own benchmarks, so the value depends on how well those measures reflect real listener preference.",
+    "background": "- Large audio language models (LALMs): AI models that take speech in and produce text or speech out.\n- Text-to-speech (TTS): systems that turn written text into spoken audio.\n- Speech tokenizer / codebook: a way of chopping audio into discrete units that a model predicts, like words for sound; different systems use different ones.\n- On-policy distillation: a student model learns from a teacher's feedback on the student's own outputs.\n- Reinforcement learning with rewards: the model is nudged toward outputs that score well on a defined reward.\n- GRPO (Group Relative Policy Optimization): a reinforcement learning method that compares several sampled answers to the same prompt and favors the better ones.\n- Log likelihood: a score for how probable the teacher considers a given audio clip, given text and style conditions.\n- VoiceBench, VStyle, EchoMind: benchmarks for speech understanding, speaking style, and expressive voice quality.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Large Audio Language Models (LALMs) must not only generate semantically correct responses but also produce natural, appropriate, and expressive speech. However, compared with specialized text-to-speech (TTS) models, current LALMs still lag in acoustic expressiveness. Transferring specialized TTS capabilities to LALMs is therefore an important direction for improving speech expressiveness. On-policy distillation (OPD) offers a promising approach to this transfer by leveraging teacher feedback on the student's outputs. However, conventional token-level OPD relies on compatible output representations between teacher and student models. Since LALMs and specialized TTS models often employ different speech tokenizers and codebook structures, directly matching their output distributions is challenging. We propose WaveRL, a reinforcement learning framework that uses waveforms as a common interface to distill expressive speech generation capabilities from specialized TTS models into LALMs without requiring shared speech vocabularies or explicit token alignment. Specifically, WaveRL decodes student-generated speech into waveforms and encodes them using a frozen TTS teacher. Given the response text and target expressive conditions, the teacher computes the candidate speech's conditional log likelihood as an acoustic reward. We combine this reward with semantic rewards and speech quality constraints, and employ Group Relative Policy Optimization (GRPO) to optimize the student policy. Experiments on Fun-Audio-Chat-8B and StepAudio2-mini show relative improvements of 8.4\\% and 9.1\\% in VStyle Overall, and 5.6\\% and 4.4\\% in EchoMind VES, respectively, over their respective base models. VoiceBench results further show that WaveRL largely preserves general speech understanding and interaction capabilities while improving speech expressiveness.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.18817",
+   "title": "Difference in Task Performance on Sparse Speech Representations",
+   "url": "https://arxiv.org/abs/2612.18817",
+   "authors": [
+    "Wenjie Peng",
+    "Chen Chen",
+    "Thomas Hain"
+   ],
+   "label": "arXiv:2612.18817v1",
+   "primary_category": "eess.AS",
+   "date": "2026-12-14",
+   "summary": {
+    "one_liner": "The paper trains sparse autoencoders on three self-supervised speech features and analyses, through the Information Bottleneck framework, how six SUPERB downstream tasks respond to the sparsity level.",
+    "plain": "Modern speech systems first turn raw sound into internal numerical \"representations\" that can then be reused for many jobs, such as recognising words, identifying speakers, or detecting emotion. This paper asks how forcing those representations to be sparse, meaning only a few values are active at a time, changes how well each job is done. The authors found that different tasks react differently to sparsity, that the best sparsity level varies by task, and that phone recognition is the main case where the choice of input features matters much.",
+    "why": "The work gives a framework for understanding why one compact speech representation may suit some tasks and not others, which bears on the goal of a general-purpose speech representation. The text does not show how far these findings generalise beyond the tested features and tasks, so their wider importance is uncertain.",
+    "background": "- Self-supervised learning (SSL): a model learns from unlabelled audio by predicting parts of the signal itself, producing general-purpose features.\n- SUPERB: a public benchmark that scores speech representations on many downstream tasks.\n- Autoencoder: a network that compresses input into a smaller code and then reconstructs it; sparsity means most code values are kept near zero.\n- Information Bottleneck: a theory that a good representation keeps information relevant to the target label while discarding irrelevant detail.\n- Downstream tasks named: speech enhancement (cleaning noisy audio), speaker identification, emotion recognition, phone recognition (spoken sound units), automatic speech recognition (transcription), slot filling (extracting meaning fields from speech or text).\n- No-free-lunch theorem: no single method is best across all problems.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Learning speech representations that are useful for a variety of downstream tasks has received considerable attention, due to the outstanding properties of Self-Supervised Learning (SSL) trained models. Despite advancements in modelling methods, understanding the difference in task performance on representations is limited. Mainly motivated by the no-free-lunch theorem and speech production, this work investigates changes in task performance in sparse speech representations, providing interpretability analysis under the Information Bottleneck (IB) framework. Autoencoders with varying sparsity levels were trained using three SSL features, and evaluated on six tasks of SUPERB: Speech Enhancement (SE), Speaker Identification (SID), Speech Emotion Recognition (SER), Phone Recognition (PR), Automatic Speech Recognition (ASR) and Slot Filling (SF). Experiments show that: 1) different tasks manifest different degrees of sensitivity to the sparsity levels; 2) the optimal sparsity level for task performance varies; 3) the choice of SSL features has a limited impact on most tasks but with an exception of PR; 4) overall PR and ASR require more preservation of relevant information about the labels, while SID and SER demand more compression of irrelevant information, where the input quality can shift this trade-off to some degree. These findings can contribute to the design of a universal sparse speech representation learner.",
+   "source": "arxiv"
+  },
+  {
    "uid": "arxiv:2612.17066",
    "title": "Adapting Speech Foundation Models for Target-Speaker ASR via Prefix-Based Enrollment-Mixture Attention",
    "url": "https://arxiv.org/abs/2612.17066",

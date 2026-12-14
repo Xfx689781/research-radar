@@ -3,6 +3,52 @@
  "updated": "2026-12-14",
  "papers": [
   {
+   "uid": "arxiv:2612.18575",
+   "title": "From Ecumenical Proof Theory to Automation: A Tribute to Luiz Carlos Pereira",
+   "url": "https://arxiv.org/abs/2612.18575",
+   "authors": [
+    "Elaine Pimentel",
+    "Carlos Olarte",
+    "Joaquim Waddington",
+    "Victor Barroso-Nascimento"
+   ],
+   "label": "arXiv:2612.18575v1",
+   "primary_category": "cs.LO",
+   "date": "2026-12-14",
+   "summary": {
+    "one_liner": "A proof-theoretic framework that unifies classical and intuitionistic logic in one system, building on Prawitz's 2015 work, with polarity-based calculi, modal extensions, a recovered Krauss manuscript, and a lightweight ecumenical proof assistant.",
+    "plain": "This paper is a tribute to the logician Luiz Carlos Pereira and gathers a decade of work on a way of doing logic that lets two rival styles of reasoning live inside one system. The \"classical\" style accepts every statement is either true or false, while the \"intuitionistic\" style insists on actually constructing a proof before accepting a claim. The authors also recover older, unpublished notes by Krauss that anticipate these ideas, and they describe a small software tool for experimenting with such mixed systems.",
+    "why": "The text presents a unified library of proof systems, semantic results and a prototype proof assistant, which may matter for people designing automated reasoning tools that mix logics. The text does not show how widely this framework has been adopted or how it compares in performance with other tools, so its practical reach is unclear.",
+    "background": "- Proof theory: the study of what counts as a valid proof and how proofs are structured.\n- Classical logic: accepts that every statement is true or false, and allows proofs by contradiction.\n- Intuitionistic logic: requires a constructive proof before accepting a claim; rejects some classical shortcuts.\n- Natural deduction and sequent calculi: two standard formal styles for writing proofs.\n- Prawitz (2015): a foundational paper that this work extends.\n- Kripke semantics: a way of giving meaning to logics using possible worlds, used here for modal (necessity/possibility) extensions.\n- Glivenko-type results: relationships showing which classical theorems follow from intuitionistic ones after a double-negation translation.\n- Proof assistant: software that checks formal proofs automatically.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "This paper develops an ecumenical proof-theoretic framework unifying classical and intuitionistic logics within a single system. Building on Prawitz's 2015 seminal work, we consolidate a decade of work on natural deduction, sequent calculi, pure and harmonic systems, semantics, and Glivenko-type results. A key contribution is the recovery and formalisation of unpublished work by Krauss, which anticipates modern ecumenical ideas by distinguishing constructive from non-constructive reasoning. We present a unified library including Prawitz-style systems, polarity-based calculi ensuring non-collapse, modal extensions via Kripke semantics, and a comparison with alternative approaches such as Barroso-Nascimento's system $\\ECI$. Finally, we introduce a lightweight ecumenical proof assistant, supporting experimentation with mixed logical systems and connecting proof-theoretic foundations with practical automation.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.18942",
+   "title": "Lindel\\\"of Spaces of Baire-One Functions: Luzin Sets and Independence",
+   "url": "https://arxiv.org/abs/2612.18942",
+   "authors": [
+    "Alexander V. Osipov",
+    "Evgenii Reznichenko"
+   ],
+   "label": "arXiv:2612.18942v1",
+   "primary_category": "math.GN",
+   "date": "2026-12-14",
+   "summary": {
+    "one_liner": "The paper studies when the space of Baire-one functions on a separable metrizable space is Lindelöf, showing this depends on set-theoretic axioms beyond ZFC, with Borel's conjecture giving one direction and Luzin sets, diamond, and Cohen extensions giving the other.",
+    "plain": "This is about a question in set theory: for a certain kind of space of well-behaved functions (Baire-one functions, which are limits of continuous functions), does a basic \"every open cover can be trimmed to a countable subcover\" property hold? The authors show the answer cannot be settled by the standard axioms of mathematics (ZFC) alone. They tie one side to Borel's conjecture and the other side to other extra set-theoretic assumptions and models.",
+    "why": "The result pins down an independence phenomenon, meaning the question is decided by which extra axioms one adopts, which is of interest to set theorists and topologists. The text does not indicate applications beyond this area, so broader significance is unclear from the abstract alone.",
+    "background": "- Separable metrizable space: a set with a notion of distance and a countable dense subset, generalizing the real line.\n- Baire-one function: a function that is a pointwise limit of continuous functions.\n- Pointwise convergence topology: functions are close when their values are close at each point.\n- Lindelöf property: every open cover has a countable subcover.\n- ZFC: the standard axioms of set theory (with the axiom of choice); \"independent of ZFC\" means neither provable nor refutable from them.\n- Borel's conjecture, Luzin sets, Jensen's diamond principle, Cohen extensions: extra set-theoretic principles or forcing constructions used to build models where the question has different answers.\n- Rothberger property: a strong covering property of the space itself, which the paper shows is implied by Lindelöf-ness of the function space.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "For a separable metrizable space $X$, let $B_1(X)$ be the space of real-valued Baire-one functions with the topology of pointwise convergence. We show that the existence of an uncountable separable metrizable space $X$ with Lindel\\\"of $B_1(X)$ is independent of ZFC. The negative direction follows from Borel's conjecture, since we prove that Lindel\\\"ofness of $B_1(X)$ implies the Rothberger property of $X$. On the positive side, we show that for every Luzin set $X$ and metrizable $Y$, the space $B_1(X,Y)$ is an $F_{\\sigma\\delta}$-subset of $Y^X$, and is $K_{\\sigma\\delta}$ when $Y$ is compact. For dense Luzin sets with no nonempty countable open subsets, we characterize Lindel\\\"ofness through reflection properties of compact sets of colorings and their countable projections. These properties yield examples under Jensen's diamond and in Cohen extensions for which even $B_1(X)^\\omega$ is Lindel\\\"of.",
+   "source": "arxiv"
+  },
+  {
    "uid": "arxiv:2612.16604",
    "title": "When is the Rezk completion of a polynomial closed under $\\Sigma$ and $\\Pi$?",
    "url": "https://arxiv.org/abs/2612.16604",

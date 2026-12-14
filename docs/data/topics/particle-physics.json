@@ -3,6 +3,50 @@
  "updated": "2026-12-14",
  "papers": [
   {
+   "uid": "arxiv:2612.18300",
+   "title": "Exploring the Phase Diagram with Lattice QCD",
+   "url": "https://arxiv.org/abs/2612.18300",
+   "authors": [
+    "Jana N. Guenther"
+   ],
+   "label": "arXiv:2612.18300v1",
+   "primary_category": "hep-lat",
+   "date": "2026-12-14",
+   "summary": {
+    "one_liner": "A review of recent lattice QCD progress on the QCD phase diagram, focusing on finite-density thermodynamics, fluctuations and correlations of conserved charges, and deconfinement observables.",
+    "plain": "This is an overview of computer simulations that study how matter made of quarks and gluons behaves under extreme heat and density, the conditions found in the early universe and in heavy-ion collisions. The text says recent calculations have become more precise, improving understanding of the transition region where matter changes its state. It does not give specific results in the excerpt provided.",
+    "why": "It summarizes where a field that tries to map out how strongly interacting matter changes phase currently stands, which matters for interpreting heavy-ion collision experiments and cosmology. The excerpt is only an abstract, so I cannot say which specific findings are most significant.",
+    "background": "- QCD (quantum chromodynamics): the theory of the strong force that binds quarks into protons and neutrons.\n- Lattice QCD: solving the theory numerically by placing space and time on a grid and running large computer simulations.\n- Phase diagram: a map showing which state matter is in (for example, ordinary hadrons or a quark-gluon plasma) at different temperatures and densities.\n- Finite density: cases with a nonzero amount of matter per unit volume, which is hard for simulations because of a computational sign problem.\n- Conserved charges: quantities such as baryon number that do not change in interactions; their fluctuations serve as probes of the transition.\n- Deconfinement: the point where quarks are no longer bound inside particles.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "The lattice-QCD exploration of the QCD phase diagram has advanced considerably in recent years through increas- ingly precise calculations of thermodynamic observables and fluctuations of conserved charges. These developments have improved our understanding of strongly interacting matter at finite temperature and density and provided new insights into the QCD transition region. This overview summarizes recent progress in lattice-QCD studies of the phase diagram, with emphasis on finite- density thermodynamics, fluctuations and correlations of conserved charges, and deconfinement observables.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.17819",
+   "title": "Dark Matter Polytonality: Signatures of Fractional Self-Interacting Dark Matter on Halo Structure",
+   "url": "https://arxiv.org/abs/2612.17819",
+   "authors": [
+    "Shahed Shayan Arani",
+    "Sandip Roy",
+    "Ethan O. Nadler"
+   ],
+   "label": "arXiv:2612.17819v1",
+   "primary_category": "astro-ph.CO",
+   "date": "2026-12-14",
+   "summary": {
+    "one_liner": "The paper proposes fractional self-interacting dark matter (fSIDM), where only a fraction of the dark matter self-interacts, derives a modified Jeans equation for the two-component system, and checks it against two-species N-body simulations and a Draco dwarf galaxy constraint.",
+    "plain": "Dark matter is thought to make up most of the mass of galaxies, but its particles may or may not bump into each other. This paper asks what happens if only some fraction of the dark matter collides while the rest passes through unaffected. The authors build a mathematical model for this mixed case, test it against computer simulations, and use it to re-examine limits from the core of the Draco dwarf galaxy.",
+    "why": "If only part of dark matter self-interacts, the inner density profile of galaxies can vary smoothly between cored and cuspy shapes, which would weaken the usual bounds on how strongly dark matter particles interact. The text reports the constraint vanishes for fractions below about 0.4 at 95% confidence, but its broader impact depends on whether the model holds beyond the assumptions stated here.",
+    "background": "- Dark matter: unseen matter that makes up most of a galaxy's mass; standard models treat it as collisionless (particles never collide).\n- Self-interacting dark matter (SIDM): a proposal that dark matter particles scatter off each other, characterized by a cross section per unit mass, sigma/m.\n- Cusp vs. core: a cusp is a steeply rising central density; a core is a flatter central region. Logarithmic slope measures how steeply density changes with radius.\n- Gravothermal evolution: over time, self-scattering dark matter in a halo can transfer heat inward, forming a core.\n- Jeans equation: a standard equation relating density, velocity dispersion and gravity in a self-gravitating system.\n- N-body simulation: a computer simulation tracking many particles under gravity.\n- Draco: a small satellite galaxy of the Milky Way used to test dark matter models.\n- Confidence level (95%): a statistical statement about how certain a bound is.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Many dark matter (DM) theories allow for non-gravitational interactions between DM particles. Such self-interacting dark matter (SIDM) models are a compelling alternative to collisionless, cold dark matter (CDM). SIDM models are typically characterized by a cross section per unit mass $\\sigma/m$, which determines whether inner DM halos thermalize into constant-density cores or retain CDM-like cusps. However, theories of multi-component dark sectors motivate a more general formulation. Here, we propose that a fraction $f_{\\rm SIDM}$ of the DM self-interacts appreciably on halo scales, while the remainder is collisionless; we refer to this scenario as fractional self-interacting dark matter (fSIDM). We study the case where the SIDM & CDM species do not appreciably interact with each other and the SIDM component remains in the core-forming phase of gravothermal evolution. We derive the Jeans equation governing fSIDM systems, accounting for the adiabatic gravitational backreaction between the SIDM & CDM components. We validate our predictions against novel two-species $N$-body simulations run with GIZMO, finding that halo density and velocity dispersion profiles agree at the $\\lesssim 10\\%$ level. We show that inner halo structure is sensitive to both $f_{\\rm SIDM}$ and $\\sigma/m$. In particular, for $f_{\\rm SIDM} \\lesssim 0.6$ ($f_{\\rm SIDM} \\gtrsim 0.6$) the logarithmic slope of the total density profile at $100~\\mathrm{pc}$ is steeper (shallower) than $-1/2$; thus, varying $f_{\\rm SIDM}$ yields inner density profiles that smoothly interpolate between cored and cuspy solutions. Using this framework, we recast an SIDM bound from the inner density of the Draco dwarf galaxy into a conservative two-dimensional fSIDM constraint, finding that upper limits on $\\sigma/m$ from core formation vanish for $f_{\\rm SIDM} \\lesssim 0.4$ at $95\\%$ confidence.",
+   "source": "arxiv"
+  },
+  {
    "uid": "arxiv:2612.17281",
    "title": "Delayed soliton formation in fuzzy dark matter",
    "url": "https://arxiv.org/abs/2612.17281",

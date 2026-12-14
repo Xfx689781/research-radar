@@ -3,6 +3,51 @@
  "updated": "2026-12-14",
  "papers": [
   {
+   "uid": "arxiv:2612.17612",
+   "title": "Population Gradient Equilibrium under Distribution Drift",
+   "url": "https://arxiv.org/abs/2612.17612",
+   "authors": [
+    "Jiawei Ge",
+    "Ryan J. Tibshirani"
+   ],
+   "label": "arXiv:2612.17612v1",
+   "primary_category": "stat.ML",
+   "date": "2026-12-14",
+   "summary": {
+    "one_liner": "The paper studies deployment-time population gradient equilibrium under distribution drift, comparing checkpoint sampling from constant-step online gradient descent with rolling-window batch refitting, with exact decompositions, restorativity conditions for logistic, quantile and squared losses, and experiments on conformal prediction and group debiasing.",
+    "plain": "Models are often trained on past data and then used on new data whose pattern may have shifted, so a model can end up biased or miscalibrated at the moment it is used. The paper compares two ways to pick a model for deployment: saving one of the intermediate states of a model that is updated step by step over time, or refitting a model on a recent window of data. It gives exact formulas for the error each method leaves at deployment and conditions under which that error stays under control.",
+    "why": "Balancing errors over past observations does not by itself guarantee good predictions on the next case, and this work addresses that gap directly. The text reports a memory-versus-adaptation tradeoff and shows that gradient balance and prediction risk can favor different choices, which is useful for practitioners choosing how much history to keep. Its broader relevance to online learning and calibration is my inference from the abstract rather than something the text establishes in detail.",
+    "background": "- Gradient: the direction and size of the error signal a model uses to improve; \"gradient equilibrium\" means its average over time goes to zero.\n- Online gradient descent: a procedure that updates a model's parameters one observation at a time.\n- Distribution drift: the gradual change over time in how the data are generated.\n- Calibration: whether predicted probabilities match observed frequencies.\n- Loss functions: logistic, quantile and squared losses are standard ways to score prediction errors.\n- Generalized linear models: a broad class of regression models that includes logistic regression.\n- Conformal prediction and group debiasing: the two experimental settings used to test the methods.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Gradient equilibrium means that the average loss gradient along an online sequence converges to zero, yielding interpretable guarantees on bias and calibration. However, balance over past observations need not translate into accurate predictions at the next time step. Distribution drift can leave a predictor systematically biased or miscalibrated when it is deployed. We study two routes to deployment-time population gradient equilibrium. One route draws an iterate from a trajectory of constant-step online gradient descent (GD), a procedure we call GD checkpoint sampling. The other, rolling batch optimization, fits a model on a recent window of observations. We evaluate both methods on the next observation, which may depend on the training history. For checkpoint sampling, an exact finite-time identity separates the expected deployment gradient into an endpoint term, measuring net movement of the online iterates, and a mismatch term, comparing the fields driving the updates with the deployment time field. We propose weak and strong population restorative conditions that control the endpoint contribution and give sufficient conditions for strong restorativity under logistic, quantile, and squared losses. The rolling batch identity separates the empirical residual, an estimation term, and field mismatch. We bound the estimation term under temporal dependence and derive exact mismatch formulas for both deployment rules under all three losses. For canonical generalized linear models, averaging checkpoint means preserves the residual moments without checkpoint randomization and does not increase loss when the loss is convex in the predicted mean. Experiments on conformal prediction and group debiasing characterize the memory--adaptation tradeoff, show that gradient balance and prediction risk can favor different choices, and illustrate loss reduction through mean averaging.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.18353",
+   "title": "Direct and Indirect Effects of Stochastic Interventions under Unmeasured Confounding",
+   "url": "https://arxiv.org/abs/2612.18353",
+   "authors": [
+    "Yang Bai",
+    "Baoluo Sun",
+    "Yifan Cui"
+   ],
+   "label": "arXiv:2612.18353v1",
+   "primary_category": "stat.ME",
+   "date": "2026-12-14",
+   "summary": {
+    "one_liner": "Proximal identification, influence-function, and cross-fitted debiased machine learning results for total, direct, and indirect effects of stochastic (dose-type) treatment interventions with mediators under unmeasured confounding, using observed proxy variables.",
+    "plain": "The paper studies how to estimate the effect of changing a continuous treatment, such as a dose, when hidden factors affect both the treatment and the outcome. It separates the total effect into a part that goes through a mediator (an intermediate variable on the causal path) and a part that does not. The authors use observed \"proxy\" variables that stand in for the hidden factors, and they build estimators that the text says are asymptotically normal under stated conditions and were tested in simulations and on Job Corps data.",
+    "why": "Many policy and medical questions involve continuous doses and hidden confounding, so a method that handles both while splitting effects into direct and indirect parts could be useful. The text does not report how the methods compare with existing approaches in practice, so its practical reach is not yet clear from this summary alone.",
+    "background": "- Causal effect: how an outcome would change if a treatment were set differently, as opposed to merely correlated with it.\n- Unmeasured confounding: a hidden common cause of treatment and outcome that biases naive comparisons.\n- Proxy variables: observed measurements linked to hidden factors, used to recover causal effects.\n- Stochastic intervention: a rule that assigns treatment randomly according to a distribution, rather than a fixed value.\n- Mediation: splitting a total effect into a direct path and a path through an intermediate variable.\n- Influence function and semiparametric efficiency: tools for judging how precisely a quantity can be estimated.\n- Debiased machine learning with cross-fitting: using flexible machine learning models while correcting their bias and splitting data to avoid overfitting.\n- Root-n consistency: estimates that converge at the usual rate of 1 over the square root of sample size.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Stochastic interventions offer a flexible framework for evaluating changes in continuous treatment assignment, but unmeasured confounding complicates identifying their total, direct, and indirect effects. We develop proximal frameworks for population intervention effects and their mediation decompositions under stochastic treatment policies that may depend on the natural treatment and baseline covariates. This policy class includes deterministic modified treatment policies, randomized modifications, and uniform dose assignment targeting the average of the dose-response curve over a prespecified interval. Our frameworks accommodate unmeasured confounding of the treatment-outcome, treatment-mediator, and mediator-outcome relationships through observed confounding proxies. Under suitable identifying assumptions, we establish outcome regression, weighting, and doubly robust identification representations under bridge-existence conditions, without imposing completeness or uniqueness of bridge solutions. Furthermore, we derive influence functions and establish sufficient conditions for semiparametric efficiency. We construct cross-fitted proximal debiased machine learning estimators and establish joint $\\sqrt{n}$-consistency and asymptotic normality for the total, direct, and indirect effects under projected product-rate conditions. These conditions can hold even when both bridge estimators converge at rates slower than $n^{-1/4}$. We develop regularized minimax bridge estimation and provide sufficient source conditions for the required convergence rates. We evaluate our estimators in simulations and illustrate their use with Job Corps data.",
+   "source": "arxiv"
+  },
+  {
    "uid": "arxiv:2612.16890",
    "title": "Interaction in Private Estimation for Gaussian Time Series: More Pain, No Gain",
    "url": "https://arxiv.org/abs/2612.16890",

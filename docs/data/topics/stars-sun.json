@@ -3,6 +3,52 @@
  "updated": "2026-12-14",
  "papers": [
   {
+   "uid": "arxiv:2612.19019",
+   "title": "Intrinsic multiplicity of OB stars from Gaia DR4 epoch astrometry: binary fraction and period distributions across mass and age",
+   "url": "https://arxiv.org/abs/2612.19019",
+   "authors": [
+    "Jasmine Vrancken",
+    "Hugues Sana"
+   ],
+   "label": "arXiv:2612.19019v1",
+   "primary_category": "astro-ph.SR",
+   "date": "2026-12-14",
+   "summary": {
+    "one_liner": "Uses Gaia DR4 epoch astrometry and an SDSS-V catalogue of OB stars, with simulated binaries for selection corrections, to measure the binary fraction and orbital period distribution of massive stars as a function of mass and age.",
+    "plain": "Many massive stars come in pairs that orbit each other, and knowing how common these pairs are, and how far apart they sit, helps test models of how such stars evolve. This paper uses a large set of precise star-position measurements from the Gaia satellite, combined with mass and age estimates, to find how many massive stars are in pairs with orbits of about 100 to 2,000 days. The authors report a binary fraction of about 22 to 25 percent for stars of roughly 2.8 to 47 times the Sun's mass, based on around 5,500 characterised binaries.",
+    "why": "Pairs with orbits longer than about 100 days have been hard to study because samples were small, so this larger sample fills that gap. The finding that the period distribution needs an exponential cutoff, and the weak hint of age dependence, could feed into binary evolution and population synthesis models, though the text does not show how strongly these will change those models.",
+    "background": "- OB stars: very hot, very massive young stars, typically several times the Sun's mass or more.\n- Binary fraction: the share of stars that have a companion star.\n- Orbital period: the time one star takes to orbit the other; here, roughly 100 to 2,000 days.\n- Astrometry: precise measurement of star positions over time; a star wobbling because of an unseen companion reveals the orbit.\n- Epoch astrometry (Gaia DR4): position measurements at many individual times, which allow orbit fitting.\n- Selection function: a correction for which binaries a survey can actually detect, built here from 10^6 simulated binaries.\n- Power law and exponential cutoff: mathematical shapes describing how likely each orbital period is.\n- Kuiper test: a statistical test for whether two samples come from the same distribution.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Binary statistics of massive stars are crucial input for binary evolution theories and population synthesis models. Nevertheless, massive binaries has so far been constrained by small samples, in particular for periods longer than ~100 d. Gaia DR4 epoch astrometry now enables the analysis of a large, homogenous sample in this period range. We aim to constrain the binary fraction and orbital period distribution of OB stars as a function of primary mass and age, using a large homogenous sample characterized by SDSS-V and Gaia DR4. We fit astrometric orbital solutions to the Gaia DR4 epoch astrometry and combine them with masses and ages from an SDSS-V catalogue of OB stars. We derive our four-dimensional selection function by deploying our binary detection and orbital fitting approach on 10^6 simulated binaries covering the parameter space that we investigate. This allows us to constrain the intrinsic binary fraction and orbital parameter distribution as a function of the stellar masses, orbital periods and sample distances. We search for mass and age dependence of the period distributions with a Kuiper test. Within 100 and ~2 000 d, we obtain bias corrected binary fractions of 21.9--25.4% for primary masses between 2.8 and 47 Msun. Our sample contains ~5 500 characterized binaries, substantially extending the number of massive binaries at long periods and complementing spectroscopic samples at shorter periods. When combined with the short period constraints of previous studies, the period distribution is not well described by a single power law over $\\log P \\in [0.15, 3.5]$; an additional exponential cutoff is required. We find a hint of age dependence in the period distribution and binary fraction of our highest mass bin (15--47 Msun), however, no statistically significant dependence on age, neither at 2--6~Myr for the high mass stars nor up to ~400 Myr for the intermediate mass stars.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.18436",
+   "title": "The synchronized solar dynamo",
+   "url": "https://arxiv.org/abs/2612.18436",
+   "authors": [
+    "F. Stefani",
+    "G. M. Horstmann",
+    "G. Mamatsashvili",
+    "T. Weier"
+   ],
+   "label": "arXiv:2612.18436v1",
+   "primary_category": "astro-ph.SR",
+   "date": "2026-12-14",
+   "summary": {
+    "one_liner": "The paper proposes a solar dynamo model in which tidal forcing from the planets triggers three magneto-Rossby waves in the solar tachocline, with beat periods claimed to match the quasi-biennial, Schwabe, Hale-linked and Suess-de Vries cycles.",
+    "plain": "The Sun's magnetic activity rises and falls on several overlapping timescales, from about two years up to roughly two centuries. This paper proposes that a set of slow waves in a thin layer inside the Sun, pushed by the gravitational pull of the planets, could produce these rhythms together. The authors report that a refined version of the model correlates strongly (up to 0.88) with extreme solar events, and suggest it might also explain why the Sun is quieter than similar stars.",
+    "why": "Explaining many solar cycles with one mechanism would be significant if it holds, and the link to planetary motion is a distinctive claim. However, the text is a short abstract only, so the physics, the statistical tests and the handling of alternative explanations cannot be checked from it; the claims should be treated as unverified.",
+    "background": "- Solar dynamo: the process, thought to occur in the Sun's interior, that generates its magnetic field and drives the roughly 11-year sunspot cycle.\n- Tachocline: a thin transition layer inside the Sun where the rotation pattern changes sharply; the magnetic field is thought to be amplified there.\n- Magneto-Rossby waves: slow waves in a rotating, magnetized fluid, influenced by the rotation and the magnetic field.\n- Tidal triggering: the idea that the gravitational pull of the planets periodically pushes on the Sun's internal motions.\n- Beat period: the slow cycle produced when two close frequencies interfere, like the wobble heard when two nearby tuning forks sound together.\n- Schwabe cycle (about 11 years), Hale cycle (about 22 years, the full magnetic polarity reversal), and Suess-de Vries cycle (about 193 years) are established terms for solar activity rhythms.\n- Quasi-biennial oscillation: an irregular roughly two-year rhythm in solar activity.\n- Correlation of 0.88: a strong statistical association, but the text does not say how it was measured or tested.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "We present a model of the solar dynamo which appears capable of consistently explaining its various periodicities across a wide range of timescales. This model is based on the tidal triggering of three magneto-Rossby waves in the solar tachocline with periods ranging from 100 to 300 days. The first beat period of these three waves corresponds to the quasi-biennial oscillation (QBO) of 1.723 years, while the second beat period of 11.07 years corresponds to the Schwabe cycle. A further beat between the 22.14-year Hale cycle and a 19.86-year period, related to the rosette-like motion of the Sun around the barycenter of the planetary system, leads to a Suess-de Vries cycle of 193 years. A refined version of the model shows a strong correlation of up to 0.88 with extreme solar events. The model may also explain why the Sun is much quieter than other stars of a similar type.",
+   "source": "arxiv"
+  },
+  {
    "uid": "arxiv:2612.17161",
    "title": "Three-dimensional hydrodynamical simulations of an eccentric main-sequence star merger: implications for blue straggler formation",
    "url": "https://arxiv.org/abs/2612.17161",

@@ -3,6 +3,56 @@
  "updated": "2026-12-14",
  "papers": [
   {
+   "uid": "arxiv:2612.18993",
+   "title": "Additive Combinatorics and Quantum Information Theory",
+   "url": "https://arxiv.org/abs/2612.18993",
+   "authors": [
+    "Jop Bri\\\"et",
+    "Davi Castro-Silva",
+    "Arkopal Dutt",
+    "Tom Gur"
+   ],
+   "label": "arXiv:2612.18993v1",
+   "primary_category": "quant-ph",
+   "date": "2026-12-14",
+   "summary": {
+    "one_liner": "A survey of two-way links between quantum information theory and additive combinatorics, covering structural theorems and higher-order Fourier analysis applied to quantum testing and learning, average-case complexity, de-quantization, and structure-versus-randomness decompositions.",
+    "plain": "This is a review paper about how two mathematical fields, one studying quantum computers and information and the other studying patterns in sets of numbers and how they add up, have increasingly borrowed ideas from each other. It describes the connections rather than reporting one new experiment. The text provided is only the abstract, so it does not give the specific results or methods covered in detail.",
+    "why": "The field is growing, and the survey is meant to make these links accessible to researchers in both areas. The text does not say what practical impact these links will have, so that remains open.",
+    "background": "- Quantum information theory: the study of how quantum systems can store, process and transmit information, including quantum computers.\n- Additive combinatorics: a branch of mathematics about how sets of numbers or group elements behave under addition, and what structure forces patterns to appear.\n- Fourier analysis: breaking a function into simple waves or frequencies; higher-order versions apply to more complex patterns.\n- Learning and testing: deciding whether an unknown object has a property, or inferring it from examples, using limited queries.\n- De-quantization: finding classical algorithms that match the speed of a quantum algorithm for a given problem.\n- Structure-versus-randomness: splitting an object into a patterned part and a random-looking part.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "In recent years, deep connections have emerged between quantum information theory and additive combinatorics, yielding new algorithms and mathematical insights in both fields. We survey these bidirectional connections, highlighting the interplay of structural theorems and higher-order Fourier analysis with quantum testing and learning, average-case complexity, de-quantization, and structure-versus-randomness decompositions.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.17800",
+   "title": "PanDEMonium: Parallel Perturbed Detector Error Models for Fast and Accurate Decoding in Quantum Error Correction",
+   "url": "https://arxiv.org/abs/2612.17800",
+   "authors": [
+    "Nicholas S. DiBrita",
+    "Ben Lindenbaum",
+    "Jason Ludmir",
+    "David A. Rom\\'an-Garc\\'ia",
+    "Jack Lange",
+    "Tirthak Patel"
+   ],
+   "label": "arXiv:2612.17800v1",
+   "primary_category": "quant-ph",
+   "date": "2026-12-14",
+   "summary": {
+    "one_liner": "PanDEMonium runs K perturbed, seeded copies of any belief-propagation-family decoder in parallel on the detector error model priors and returns the first correction that satisfies the syndrome, reducing iterations across bivariate-bicycle, surface, and color codes.",
+    "plain": "Quantum computers make errors, and a classical computer has to work out which fixes to apply, fast enough to keep up with the hardware. This paper proposes a way to run several slightly different versions of an existing fast decoding method at the same time, and to accept whichever one first produces a valid fix. The authors report fewer iterations and similar or lower error rates across several code families, including checks on data from two real quantum computers.",
+    "why": "Decoding speed is a practical bottleneck for quantum error correction, since errors build up while the decoder works. The approach is a general wrapper, so it may apply to other decoders in this family, but the text reports only simulations and a small set of hardware syndromes, so its practical impact is not yet established.",
+    "background": "- Quantum error correction: spreading one logical bit of information over many physical qubits and measuring \"syndromes\" (parity checks) to detect errors without reading the data directly.\n- Decoder: the classical algorithm that takes syndromes and outputs a correction.\n- Belief propagation (BP): an iterative message-passing method for estimating likely errors; fast but can converge slowly or loop.\n- Detector error model (DEM): a probabilistic description of which errors trigger which checks; its \"priors\" are the assumed error probabilities.\n- Iterations and logical error rate (LER): iterations measure decoder work; LER is the fraction of rounds where the encoded information is still corrupted after correction.\n- Relay-BP, BP+OSD, GARI: more accurate decoders built on BP, which are slower because they run extra serial steps.\n- Seeded perturbation: slightly changing the assumed error probabilities using a fixed random seed so each parallel copy explores differently.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Quantum error correction needs a classical decoder that keeps pace with the hardware, so that errors do not accumulate while qubits wait for corrections. Belief propagation (BP) decoders are fast, but on many codes they converge slowly or get trapped in cycles, and their accurate variants, Relay-BP and BP+OSD, fix this with serial work that lengthens decoding. This work presents PanDEMonium, which makes any BP-family decoder embarrassingly parallel: it runs K unmodified copies of the decoder, each initialized with its own seeded perturbation of the detector error model (DEM) priors, and returns the first correction that satisfies the syndrome. Across bivariate-bicycle, surface, and color codes, PanDEMonium reduces BP's mean iterations by 65% and its logical error rate from 7% to 3% per round, and it reduces the iterations of Relay-BP and BP+OSD by 47-65% and 64% at an equal or lower logical error rate (LER). It also speeds up GARI, which already races decoders in parallel, by 16% at a similar LER. These gains hold under iteration limits, at reduced precision, and on syndromes measured on IQM and Quantinuum quantum computers. PanDEMonium's code and data are available at https://github.com/positivetechnologylab/PanDEMonium.",
+   "source": "arxiv"
+  },
+  {
    "uid": "arxiv:2612.16200",
    "title": "Optimizing Quantum Error Correction Codes for Biased Noise with Spatial Non-Uniformity and Correlations",
    "url": "https://arxiv.org/abs/2612.16200",

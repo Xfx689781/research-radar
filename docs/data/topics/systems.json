@@ -3,6 +3,54 @@
  "updated": "2026-12-14",
  "papers": [
   {
+   "uid": "arxiv:2612.17672",
+   "title": "ReFlex: Verifying Real-World Distributed Systems in Rust through Refinement",
+   "url": "https://arxiv.org/abs/2612.17672",
+   "authors": [
+    "Zihao Zhang",
+    "Zeyu Yang",
+    "Omar Chowdhury",
+    "Tianyin Xu",
+    "Shuai Mu"
+   ],
+   "label": "arXiv:2612.17672v1",
+   "primary_category": "cs.DC",
+   "date": "2026-12-14",
+   "summary": {
+    "one_liner": "ReFlex is a Verus-based framework that proves optimized Rust distributed systems refine their abstract state-machine specifications by checking a ghost log of execution effects, rather than requiring code to mirror the spec's structure.",
+    "plain": "Software that stores data or passes messages across many machines is often specified in a simple abstract model, then rewritten with speed tricks that make its code look very different from that model. This paper presents ReFlex, a tool that checks such rewritten Rust code still behaves like the simple model. The authors report using it on six real systems, finding 48 bugs (34 of them new), with performance comparable to the originals and only 0.5 to 2.2 percent of proofs needing human review.",
+    "why": "Formal verification of real systems is costly, and this work targets the gap between clean specifications and optimized code that often blocks such proofs. The reported bug counts and audit fractions are the paper's own claims and have not been independently checked from the given text.",
+    "background": "- Formal verification: using mathematical proofs, checked by a computer, to show software meets a specification.\n- State machine refinement: showing that every step of a detailed implementation corresponds to a legal step of a simpler abstract model.\n- Specification: a precise, simplified description of what a system should do.\n- Ghost log: extra bookkeeping that exists only for proofs and is not part of the running program, here recording state changes and messages.\n- Batching, pipelining, asynchronous I/O: performance techniques that group, overlap, or defer work, so one logical action may span several code steps or several actions may share one step.\n- Verus: a verification tool for Rust code.\n- AI-assisted proving: using AI tools to help write or fill in proof steps, with humans auditing the results.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "State machine refinement is a classic approach to formally verifying distributed systems. Existing refinement-based verification techniques typically require implementations under verification to closely mirror the structure of their specifications. Real-world systems, however, routinely break this correspondence: performance optimizations such as batching, pipelining, and asynchronous I/O can spread one specification action across multiple steps in the code or combine multiple actions into one step, making refinement difficult to establish. We present ReFlex, a verification framework for proving that optimized distributed system implementations refine their abstract specifications, without forcing either to mirror the other's structure. ReFlex reasons over an implementation's semantic effects, using a specificational ghost log to record state updates and messages even when the effects of different actions are incomplete and interleaved. ReFlex establishes refinement through two global proof obligations: (1) the ghost log faithfully captures the implementation's execution effects, and (2) the recorded effects can be regrouped into a legal execution of the specification. To make these global obligations locally provable, ReFlex decomposes them into contracts on individual code steps and composes the resulting proofs across an execution. This decomposition enables AI-assisted proving while keeping the human audit surface small. We build ReFlex on Verus and use it to verify six real-world Rust systems across distributed databases, network stacks, peer-to-peer systems, and dataflow systems, where developers only need to audit 0.5-2.2% of proofs. During verification, we found 48 bugs (34 new), and the verified systems perform comparably to the originals.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.17399",
+   "title": "TinyML: Applications, Algorithms, Co-design and Implementations",
+   "url": "https://arxiv.org/abs/2612.17399",
+   "authors": [
+    "Omar Ghazal",
+    "Tousif Rahman",
+    "Rishad Shafik"
+   ],
+   "label": "arXiv:2612.17399v1",
+   "primary_category": "cs.DC",
+   "date": "2026-12-14",
+   "summary": {
+    "one_liner": "This book chapter surveys the TinyML pipeline, from algorithm exploration and hardware-software co-design to custom and commercial edge-device implementations, comparing neural networks with the Tsetlin Machine and reviewing the usability and drawbacks of existing toolchains.",
+    "plain": "This is a review chapter about running machine learning on very small, low-power devices instead of large cloud servers. It covers how such models are chosen, adapted to fit tiny hardware, and built into devices, and it asks whether a newer method called the Tsetlin Machine could be a practical alternative to neural networks. The excerpt describes the scope of the chapter but does not report specific experimental results.",
+    "why": "Running AI on small edge devices can save energy, keep personal data on the device, and reduce network traffic, which matters for sensors and wearables. The text does not give measured outcomes, so its value lies mainly as an overview of the field and its open tools.",
+    "background": "- Machine learning: software that learns patterns from data, usually trained on large cloud computers.\n- Edge device: a small, local gadget such as a sensor, microcontroller, or wearable.\n- Co-design: designing the algorithm and the hardware together so each fits the other.\n- Neural network: a common learning model made of layers of weighted connections.\n- Tsetlin Machine: a newer learning method that uses sets of logical rules rather than weighted connections.\n- Toolchain: a set of software tools that convert a trained model into code for a specific chip.",
+    "difficulty": "intermediate",
+    "ai": true
+   },
+   "abstract": "Tiny Machine Learning (TinyML) is a subset of Machine Learning (ML) application deployment where design focus is placed on transitioning memory and compute intensive ML models, typically trained on the cloud in large data-centres, into resource constrained edge devices. The motivation for this transition is to enable better energy efficiency, preserve user data security and minimize network usage. This article explores the deployment of a TinyML application through a pipeline of algorithm exploration, co-design techniques to optimize these algorithms for edge devices, and custom and commercial implementations of edge device architectures. In particular the chapter focuses on current developments with Neural Network TinyML: Applications, Algorithms, Co-design and Implementations based approaches that offer state of the art performance and functionality as well as an emerging algorithm called the Tsetlin Machine to understand whether this recently proposed method ca be a suitable alternative. This algorithm-to-hardware approach is now developed into popular automation flows, libraries and toolchains; this chapter examines the scope, usability and drawbacks of these tools and platforms.",
+   "source": "arxiv"
+  },
+  {
    "uid": "arxiv:2612.15798",
    "title": "Beyond the Homogeneity Wall: A System-Level Perspective on Emerging Accelerators for Heterogeneous Agent Serving Clusters",
    "url": "https://arxiv.org/abs/2612.15798",

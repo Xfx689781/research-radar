@@ -3,6 +3,50 @@
  "updated": "2026-12-14",
  "papers": [
   {
+   "uid": "arxiv:2612.17299",
+   "title": "Connes-Stormer Bernoulli shifts of same entropy are isomorphic",
+   "url": "https://arxiv.org/abs/2612.17299",
+   "authors": [
+    "Remus Nicoara",
+    "Sorin Popa"
+   ],
+   "label": "arXiv:2612.17299v1",
+   "primary_category": "math.OA",
+   "date": "2026-12-14",
+   "summary": {
+    "one_liner": "The paper proves that Connes–Størmer Bernoulli shifts on the hyperfinite II₁ factor are classified up to conjugacy by entropy alone, with the conjugacy able to carry the canonical Cartan subalgebra of one shift onto the other, and gives the equivalent classical statement for Bernoulli shifts with finite bases.",
+    "plain": "The paper studies a family of random-like symmetric systems, called Bernoulli shifts, which are described by a single number, their entropy (a measure of how much randomness or information they produce per step). The authors show that two such systems with the same entropy can be translated into each other in a structure-preserving way, so entropy is the only thing that distinguishes them. The proof builds this translation step by step, by repeatedly extracting fair coin-flip-like pieces while keeping track of how the systems are generated and how they differ by finitely many changes.",
+    "why": "This settles a classification question for a well-studied family of operator-algebra and ergodic-theory objects, showing that entropy is a complete invariant in this setting. The text does not say how far the method extends beyond these shifts, so any wider connections should be treated as unclear.",
+    "background": "- Bernoulli shift: a process made of repeated independent draws from a fixed set of symbols, viewed as a symmetry (a transformation) acting over time.\n- Entropy: a single number measuring the average randomness or information per symbol; two systems are isomorphic if one can be mapped onto the other preserving their structure.\n- Conjugacy / isomorphism: a structure-preserving bijection between two systems, so they count as the same up to relabeling.\n- Hyperfinite II₁ factor: a standard infinite-dimensional \"noncommutative\" analogue of measure-theoretic probability spaces, built from matrices.\n- Cartan subalgebra: a distinguished maximal commutative piece of such an algebra, playing the role of the underlying classical coordinates.\n- Equal-product equivalence relation: a way of declaring two sequences equivalent if they differ in finitely many coordinates while keeping the product of coordinates equal.\n- Dyadic odometer: a standard model of an adding-machine-like transformation built from binary digits, used as an intermediate step in the construction.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "We prove that the Connes--St{\\o}rmer Bernoulli shifts of the hyperfinite II$_1$ factor are classified up to conjugacy by their entropy. The conjugacy can be chosen to carry the canonical Cartan subalgebra of one shift onto that of the other. Equivalently, two classical Bernoulli shifts with finite bases of equal entropy admit a measurable conjugacy that also identifies their equal-product equivalence relations on finite changes of coordinates. The proof first removes finitely many integer constraints from substitutions of equal weight. It then constructs an isomorphism over a dyadic odometer by successive extraction of fair bits, with simultaneous control of generation and finite changes. A Bernoulli clock and a synchronized variable-length coding remove the auxiliary factors.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.18302",
+   "title": "Reducible Zero Lyapunov Invariant Curves in Strongly Dissipative Quasiperiodically Forced 2D Maps",
+   "url": "https://arxiv.org/abs/2612.18302",
+   "authors": [
+    "Rafael Martinez-Vergara",
+    "Joan Carles Tatjer"
+   ],
+   "label": "arXiv:2612.18302v1",
+   "primary_category": "math.DS",
+   "date": "2026-12-14",
+   "summary": {
+    "one_liner": "The paper studies a family of strongly dissipative quasiperiodically forced 2D maps and establishes existence of attracting compact invariant sets, persistence of reducible analytic invariant curves, a parameter surface with zero normal Lyapunov exponent, and normally attracting invariant surfaces connecting nearby invariant curves.",
+    "plain": "The paper looks at a simple model of a system that is repeatedly nudged by an outside rhythm that never exactly repeats, with a state made of two numbers plus a phase on a circle. For small strength of the coupling, the authors show that certain smooth, orderly invariant curves survive in the two-dimensional version of the model. They also find a surface of parameter values where one such curve has a neutral direction of stability.",
+    "why": "Such quasiperiodically forced systems are a standard test case for how simple, predictable motion can persist under non-repeating external driving, which matters for strange attractors and nonlinear oscillators. The text does not explicitly claim applications beyond this mathematical setting, so broader relevance is unclear from the abstract alone.",
+    "background": "- A discrete dynamical system: a rule that maps a state to a new state at each time step.\n- Quasiperiodic forcing: an external driving with a rhythm that is not a repeating cycle (frequency incommensurate with the circle), so the drive never exactly returns.\n- Invariant curve/set: a shape in state space that orbits starting on it stay on.\n- Reducible: the motion on the curve can be transformed into a simple rotation-like form.\n- Lyapunov exponent: a rate at which nearby orbits diverge or converge; negative means attracting, zero means neutral in that direction.\n- Dissipative: the system loses volume over time, so orbits tend to settle onto attractors.\n- Persistence: a structure that exists in a simple model still exists after a small change to the model.\n- Analytic / smooth: functions that are very regular (infinitely differentiable, or given by convergent power series).",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "In this work we introduce a family of strongly dissipative quasiperiodically forced nonlinear two-dimensional discrete dynamical systems given by $F(x,y,\\theta)=(h(x)+b_0g(\\theta)+y,b_1x,\\theta+\\omega)$ where $(x,y,\\theta)\\in\\mathbb{R}^2\\times\\mathbb{T}$, $\\omega\\not\\in2\\pi\\mathbb{Q}$, $(b_0,b_1)\\in\\mathbb{R}^2$, $h\\colon\\mathbb{R}\\to\\mathbb{R}$ and $g\\colon\\mathbb{T}\\to\\mathbb{R}$ are smooth functions. This family is a natural extension of the quasiperiodically forced one-dimensional family of nonlinear discrete dynamical systems given by $(x,\\theta)\\to(h(x)+b_0g(\\theta),\\theta+\\omega)$. Assuming $|b_0|$ and $|b_1|$ are sufficiently small, we establish the following results. If the map $h$ is constrained in suitable sense by a linear map, then there exists a compact and connected invariant set that attracts every orbit. Under weaker assumptions on $h$, any $\\pi$-antisymmetric analytic reducible invariant curve of the one-dimensional system persists in the two-dimensional system. If $h$ depends on a parameter $a\\in\\mathbb{R}$, we prove that there is a smooth surface $a=a(b_0,b_1)$ in the parameter space on which there exists a $\\pi$-antisymmetric analytic reducible invariant curve with a zero normal Lyapunov exponent. Finally, if two smooth invariant curves are sufficiently close, then there exists a normally attracting invariant surface connecting them.",
+   "source": "arxiv"
+  },
+  {
    "uid": "arxiv:2612.15962",
    "title": "Second-Type Carleman Linearization of equivariant Dynamical Systems with Permutation Symmetry",
    "url": "https://arxiv.org/abs/2612.15962",

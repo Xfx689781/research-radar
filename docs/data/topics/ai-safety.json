@@ -3,6 +3,59 @@
  "updated": "2026-12-14",
  "papers": [
   {
+   "uid": "arxiv:2612.17769",
+   "title": "CALM: Construct Alignment in Language Models",
+   "url": "https://arxiv.org/abs/2612.17769",
+   "authors": [
+    "Jiaee Cheong",
+    "Onur Altay Topalo\\u{g}lu",
+    "Yusuf Meri\\c{c} Karada\\u{g}",
+    "G\\\"ulay Oklan",
+    "\\.Ismail Talaz",
+    "Doruk Berke Yurtsizoglu",
+    "Paul Liang",
+    "Sinan Kalkan"
+   ],
+   "label": "arXiv:2612.17769v1",
+   "primary_category": "cs.AI",
+   "date": "2026-12-14",
+   "summary": {
+    "one_liner": "CALM proposes a framework that tests whether LLM and VLM evaluations actually measure the constructs (fairness, privacy, robustness, safety, truthfulness) they claim to, using atomic semantic interventions that change the target construct while holding other content mostly fixed.",
+    "plain": "Researchers often assume that a test score for an AI model reflects the quality it is named after, such as truthfulness or fairness. This paper checks that assumption by making small, targeted edits to test content and seeing whether the model's behavior and the score change in step. The authors report that the method can detect misalignment, that alignment varies by construct, model, and context, and that model rankings often shift when the same construct is measured in different ways.",
+    "why": "If a benchmark does not measure what it claims, conclusions about which model is safer or more capable may be unreliable. The work connects to ongoing concerns about how AI safety and capability are measured, though the text alone does not show how widely the framework will be adopted.",
+    "background": "- Large language models (LLMs) are AI systems trained on text; vision-language models (VLMs) also process images.\n- A \"construct\" is an abstract quality we want to measure, such as fairness or truthfulness.\n- \"Operationalization\" means the concrete test or metric used to stand in for that quality.\n- \"Black-box\" models can only be queried through inputs and outputs; \"open-source\" models allow inspection of internals.\n- Construct alignment, as defined here, means the target quality, the model's behavior, and the score all agree with each other.\n- A \"model ranking\" is the ordering of models by score; the paper finds these orderings often change across settings.",
+    "difficulty": "intermediate",
+    "ai": true
+   },
+   "abstract": "Evaluation of large language models (LLMs) and vision-language models (VLMs) relies on the assumption that evaluation measures the constructs they claim to assess. Yet, whether these measurements are construct-aligned remains largely un- explored, which may lead to incorrect assumption about model capability. We formalize construct alignment as the consistency between a target construct, model behavior, and its evaluation measurement, and introduce CALM, a framework for evaluating construct alignment across black-box and open-source foundation models. CALM uses atomic semantic interventions that modify a target construct while minimizing changes to non-target content, and evaluates whether model behavior and measurements respond consistently to these interventions. We conduct experiments across multiple constructs (fairness, privacy, robustness, safety and truthfulness), datasets, tasks, models, settings, and metrics. Our results reveal that CALM is effective at detecting construct misalignment and there exists variation in alignment across constructs and models, with alignment often dependent on context and operationalization. We further find that model rankings are largely unpreserved across most settings, suggesting that conclusions about model capability can depend substantially on how constructs are operationalized.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.18001",
+   "title": "Back to Reverse-Time Dynamics: Quantifying Intrinsic Text-Conditioned Jailbreak Sensitivity in Text-to-Image Generative Models",
+   "url": "https://arxiv.org/abs/2612.18001",
+   "authors": [
+    "Yuhan Lyu",
+    "Lu Yu",
+    "Shuofeng Liu",
+    "Shijie Zhang",
+    "Guangdong Bai"
+   ],
+   "label": "arXiv:2612.18001v1",
+   "primary_category": "cs.LG",
+   "date": "2026-12-14",
+   "summary": {
+    "one_liner": "The paper proposes Local Jailbreak Sensitivity, a dynamics-based measure of how small changes to a text-to-image model's text conditioning shift its expected jailbreak risk along the reverse-time generation process, and it derives two-sided bounds on that measure.",
+    "plain": "Text-to-image AI models, which draw pictures from written prompts, can still be tricked into producing harmful content even with safety filters in place. This paper asks whether part of the cause lies in how the image-generation process itself responds to small nudges in the text instructions, rather than only in the specific tricky prompts or the safeguards. The authors build a mathematical measure of that sensitivity, prove bounds on it, and report experiments that link it to real attack success rates.",
+    "why": "If the generation process itself makes some models more sensitive to small changes in text conditioning, that would be a complementary angle to the usual attack-and-patch cycle, which may help explain why jailbreaks persist. The text does not show how far the findings generalize beyond the models tested, so the practical impact is still an open question.",
+    "background": "- Text-to-image (T2I) models generate images from text prompts, often by starting from random noise and gradually denoising it over many steps.\n- \"Jailbreak\" means crafting inputs that get a model to bypass its safety rules and produce disallowed content.\n- \"Reverse-time dynamics\" refers to the denoising process run step by step backward from noise to image, treated as a continuous-time flow.\n- \"Conditioning\" is the text information that steers the generation.\n- \"Sensitivity\" here is a first-order measure: how much the output risk changes for a tiny change in the text conditioning.\n- \"Bounds\" are mathematical upper and lower limits on that quantity.\n- \"Attack success rate\" is the fraction of attempted jailbreaks that succeed.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Text-to-image (T2I) models remain vulnerable to jailbreak attacks despite increasingly sophisticated safeguards. This persistence suggests that jailbreak sensitivity is likely to be inherently tied to the generative process shared across T2I models. Existing studies mainly focus on designing adversarial prompts and safeguard mechanisms, but the role of the generative process in this persistent vulnerability remains underexplored. In this work, we investigate, from an analytical perspective, how text-conditioning perturbations propagate through reverse-time generative dynamics and influence jailbreak-risk sensitivity. We formulate T2I models within a unified continuous-time framework and introduce Local Jailbreak Sensitivity (LJS), which quantifies the first-order sensitivity of a differentiable surrogate for expected jailbreak risk to text-conditioning perturbations. We establish two-sided bounds on LJS, identifying sufficient conditions for non-vanishing sensitivity and characterizing how safeguard regularity and an intrinsic drift amplification factor constrain jailbreak sensitivity through reverse-time latent transport. These bounds provide a dynamics-based characterization of jailbreak-risk sensitivity independently of specific attack strategies. We further examine whether this theoretical link manifests in practical T2I models. Our experiments reveal non-negligible risk-relevant generative responses along adversarial conditioning directions, a positive association between directional generative responses and LJS, and a positive association between average LJS and empirical attack success rates. Together, these findings highlight the role of generative dynamics in shaping jailbreak-risk sensitivity and provide a complementary perspective to existing attack- and defense-oriented studies.",
+   "source": "arxiv"
+  },
+  {
    "uid": "arxiv:2612.16507",
    "title": "Cheap to Adapt, Easy to Attack: Shared Adversarial Vulnerabilities Across Typed Decision Models",
    "url": "https://arxiv.org/abs/2612.16507",

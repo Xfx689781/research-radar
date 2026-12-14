@@ -3,6 +3,29 @@
  "updated": "2026-12-14",
  "papers": [
   {
+   "uid": "medrxiv:10.64898/2026.12.10.26370194",
+   "title": "Childhood Dental Caries and Oral Health Behaviors in a Conflict-Affected Setting: A Cross-Sectional Study Among Children Aged 5-7 Years in Damascus, Syria",
+   "url": "https://www.medrxiv.org/content/10.64898/2026.12.10.26370194v1",
+   "authors": [
+    "Sulaiman, A. R.",
+    "Khalil, P. S.",
+    "Alrashee, D."
+   ],
+   "label": "medRxiv doi:10.64898/2026.12.10.26370194 v1",
+   "primary_category": "public and global health",
+   "date": "2026-12-14",
+   "summary": {
+    "one_liner": "A clinic-based cross-sectional study of 150 children aged 5-7 in Damascus finds very high primary-tooth caries, with less frequent toothbrushing and older age linked to higher caries counts, though the design cannot show causation or population prevalence.",
+    "plain": "Tooth decay in young children is a common problem, and this study looked at it in children attending pediatric dental clinics in Damascus, Syria, during a conflict-affected period. Parents filled in a questionnaire about education, brushing, and diet, and dentists examined the children's teeth using World Health Organization criteria. Nearly all the children had decay in their baby teeth, and children who brushed no more than once a day, and older children, tended to have more decayed teeth.",
+    "why": "Tooth decay is a widespread child health problem that can affect eating, nutrition, and quality of life, so it matters for health inequalities. The findings point toward caregiver-focused prevention, but because the children were clinic attenders rather than a random sample, they should be read as a local snapshot, not a national estimate.",
+    "background": "- Dental caries: tooth decay caused by bacteria acting on sugars, creating holes in teeth.\n- dmft / DMFT: standard counts of decayed, missing, or filled teeth; lowercase is for baby (primary) teeth, uppercase for adult (permanent) teeth.\n- Cross-sectional study: a snapshot of many people at one time; it shows associations, not cause and effect.\n- Clinic-based, nonprobability sample: children were recruited from clinics rather than chosen randomly from the population, so results may not represent all children.\n- Poisson regression with incidence rate ratio (IRR): a statistical method for count data; an IRR of 1.38 means about 38% higher expected decayed-tooth count, after adjusting for other factors.\n- Confidence interval (CI): the range of values consistent with the data.",
+    "difficulty": "intermediate",
+    "ai": true
+   },
+   "abstract": "Background: Dental caries remains a major public health challenge affecting children worldwide and may contribute to broader health inequalities through its impact on well-being, nutrition, and quality of life. This study examined associations between parental educational attainment, oral health behaviors, dietary habits, and dental caries experience among children aged 5-7 years in Damascus, Syria. Methods: This clinic-based cross-sectional study included 150 children aged 5-7 years recruited from pediatric dental clinics between June 1 and November 1, 2025. Parents completed a structured questionnaire, and children underwent clinical examination using World Health Organization criteria. Primary-dentition caries (dmft) was specified as the primary outcome, whereas permanent-dentition caries (DMFT) was summarized separately. Bivariate analyses and multivariable Poisson regression with robust standard errors were performed. Results: Mean dmft was 3.79 {+/-} 1.89, and 145/150 children (96.7%; 95% confidence interval [CI], 92.4-98.6%) had dmft > 0. Mean DMFT was 0.10 {+/-} 0.36, and 12/150 children (8.0%; 95% CI, 4.6-13.5%) had DMFT > 0. In adjusted analyses (n = 149), toothbrushing no more than once daily (incidence rate ratio [IRR] = 1.38; 95% CI, 1.17-1.64; P < 0.001) and age 7 years versus 5 years (IRR = 1.23; 95% CI, 1.04-1.47; P = 0.018) were associated with higher dmft counts. Conclusions: In this clinic-based sample, childhood dental caries was highly prevalent. Less frequent toothbrushing and older age were independently associated with higher primarydentition caries counts. These findings support early caregiver-focused oral health promotion and preventive strategies targeting young children. Because of the cross-sectional design and nonprobability clinic sampling, the findings should not be interpreted as causal or as population prevalence estimates.",
+   "source": "medrxiv"
+  },
+  {
    "uid": "medrxiv:10.64898/2026.12.11.26370208",
    "title": "Inequalities Between Families in Survival and Longevity Are Partially Explained by Socioeconomic Position",
    "url": "https://www.medrxiv.org/content/10.64898/2026.12.11.26370208v1",
@@ -16,60 +39,14 @@
    "primary_category": "public and global health",
    "date": "2026-12-14",
    "summary": {
-    "one_liner": "Using Dutch two-generation register data (N=1,331,995) with up to 28 years of follow-up, this paper examines how familial lifespan and longevity cluster within families, how that clustering relates to offspring income and education, and how much socioeconomic position accounts for the survival link.",
-    "plain": "This study asks whether long or short lives run in families, and how much of that pattern is explained by money and schooling. Using population records from the Netherlands covering over 1.3 million people, the authors tracked deaths for up to 28 years. They found that family lifespan and longevity scores were linked to offspring survival, income and education, and that income and education together accounted for roughly 18% of the parental-family link to offspring survival.",
-    "why": "Socioeconomic gaps in how long people live are large, and this paper suggests they follow family lines across generations, which matters for public health planning and for judging how far such gaps reflect social rather than purely biological inheritance. The text reports that the two newly developed family scores tracked survival better than simpler empirical measures in messy data, but the wider implications depend on results the summary does not fully show.",
-    "background": "- Register data: administrative records from a national statistics office, covering whole populations rather than a survey sample.\n- Socioeconomic position (SEP): a person's social standing, here measured by income and educational attainment.\n- Lifespan vs. longevity: lifespan is total age at death; longevity usually means living unusually long (for example, beyond a high age threshold).\n- Familial clustering: the tendency for relatives to share similar lifespans, beyond what chance would produce.\n- Cox frailty model: a statistical model for time-to-event data (such as death) that allows for unmeasured shared risk within groups such as families.\n- Mediation: the share of an association that passes through an intermediate factor, here income and education.\n- Within-family analyses: comparisons among siblings, which hold shared family background constant.",
+    "one_liner": "A two-generation Dutch register study (N=1,331,995, up to 28 years of follow-up) testing whether family clustering of lifespan and longevity is partly explained by offspring socioeconomic position (income and education), using new family longevity scores.",
+    "plain": "This study looks at why lifespan differs between families and whether money and schooling account for some of that gap. Using population records from the Netherlands covering over 1.3 million people, the researchers measured how long parents and siblings lived and how well those family members did on survival, income and education. They report that income and education explain about 18% of the link between parents' longevity and their children's survival.",
+    "why": "Socioeconomic inequality in how long people live is large and runs in families, so separating family biology from social position matters for public health policy. The authors' new scores appear to outperform simpler measures when mortality follow-up is incomplete and family sizes vary, though the abstract alone does not show how broadly that holds. The mediation share of about 18% suggests that social factors explain only part of the pattern.",
+    "background": "- Longevity: how long a person lives, often judged relative to others of similar age, as opposed to lifespan in general.\n- Socioeconomic position (SEP): a person's social standing, measured here by income and educational attainment.\n- Register data: records kept by national statistics agencies, covering whole populations rather than survey samples.\n- Two-generational design: comparing parents with their adult children and siblings.\n- Familial clustering: the tendency of lifespan to resemble within families.\n- Survival and Cox frailty models: statistical methods for time-to-death data that allow for unobserved shared family risk.\n- Mediation: the share of an association accounted for by an intermediate factor, here income and education.\n- Within-family analysis: comparing siblings with each other to reduce confounding from shared background.",
     "difficulty": "research-level",
     "ai": true
    },
    "abstract": "Socioeconomic inequalities in lifespan and longevity are substantial and cluster within multigenerational families. Yet, the intergenerational dynamic between lifespan, longevity and socioeconomic position (SEP) remains poorly understood. Using two-generational population register data from Statistics Netherlands (N=1,331,995), with up to 28 years of mortality follow-up, we investigated associations of familial lifespan and longevity with offspring SEP, survival, and partner outcomes. To move beyond population-level familial correlations, we quantified lifespan and longevity clustering within families, enabling us to examine how these patterns relate to SEP and survival. First, we compared empirical scores with our recently developed Family Longevity Beta Score (FLBS) and Cox Frailty (CF) score. Both scores showed substantially stronger associations with survival in data with incomplete mortality follow-up and variable family sizes than empirical alternatives. In addition, higher parental and sibling lifespan and longevity scores were associated with greater offspring income and educational attainment. Second, higher individual- and family-level SEP was consistently associated with better survival, with income showing stronger associations than education, particularly in within-family analyses. Associations between sibling lifespan clustering and individual survival were substantially attenuated after accounting for income. Offspring income and education jointly mediated approximately 18% of the association between parental familial lifespan and longevity and offspring survival. Finally, higher familial lifespan and longevity scores were associated with better survival and higher SEP among offspring partners. Overall, these findings reveal a multigenerational and socially embedded pattern of survival and socioeconomic advantage, in which SEP contributes to familial lifespan and longevity inequalities that extend beyond biological relatives.",
-   "source": "medrxiv"
-  },
-  {
-   "uid": "medrxiv:10.64898/2026.12.10.26370155",
-   "title": "Hypertensive disorders of pregnancy and adverse maternal and offspring outcomes: A population-based cohort in five African and Asian countries",
-   "url": "https://www.medrxiv.org/content/10.64898/2026.12.10.26370155v1",
-   "authors": [
-    "Ali, N. B.",
-    "Jadaun, A. S.",
-    "Kaluba, L.",
-    "Wylie, B. J.",
-    "Oakley, E.",
-    "Sharma, N.",
-    "Kumar, A.",
-    "Aweyo, F.",
-    "Owuor, H.",
-    "Yazdani, N.",
-    "Jehan, F.",
-    "Sampa, M.",
-    "Mores, C.",
-    "Benjamin, S. J.",
-    "Kasaro, M. P.",
-    "Nisar, M. I.",
-    "Newton, S.",
-    "Akelo, V.",
-    "Mazumder, S.",
-    "Mutale, W.",
-    "Asante, K. P.",
-    "Spelke, M. B.",
-    "Hoodbhoy, Z.",
-    "Smith, E. R.",
-    "Sudfeld, C.",
-    "Cherian, A. G."
-   ],
-   "label": "medRxiv doi:10.64898/2026.12.10.26370155 v1",
-   "primary_category": "public and global health",
-   "date": "2026-12-14",
-   "summary": {
-    "one_liner": "A multi-country cohort of 15,734 pregnant women in India, Pakistan, Ghana, Kenya and Zambia reports how common hypertensive disorders of pregnancy are and how their severity and timing relate to maternal and newborn outcomes.",
-    "plain": "High blood pressure during pregnancy is a major cause of illness and death for mothers and babies, but there is little data from lower-income countries. Researchers followed pregnant women from early pregnancy at sites in five African and Asian countries and compared outcomes for women with different types and severities of the condition. They found that rates varied a lot between sites, and that the most serious form, preeclampsia with severe features, and early-onset preeclampsia were linked to the worst outcomes.",
-    "why": "The paper adds population-based data from settings where such data are scarce, which matters for planning maternal and newborn care. The associations are observational, so they show links rather than proof that the condition itself causes the harm.",
-    "background": "- Hypertensive disorders of pregnancy (HDP): blood pressure problems that arise in pregnancy, including chronic hypertension (present before pregnancy or early on), gestational hypertension (new high blood pressure after about 20 weeks without protein in urine), and preeclampsia (high blood pressure with signs of organ strain, such as protein in urine).\n- Preeclampsia \"with severe features\" means signs of serious organ involvement; \"early onset\" means diagnosed before 34 weeks, \"late onset\" at 34 weeks or later.\n- Relative risk (RR): how many times more likely an outcome is in one group than another; RR 2 means twice as likely.\n- Perinatal and neonatal mortality: deaths around birth and in the first month of life; stillbirth is a baby born dead.\n- Low- and middle-income countries (LMICs): countries with lower average incomes, where many of these studies have been limited.",
-    "difficulty": "intermediate",
-    "ai": true
-   },
-   "abstract": "Importance: Hypertensive disorders of pregnancy (HDP) are a leading cause of maternal and perinatal morbidity. However, evidence on HDP burden, severity, and timing of onset in low- and middle-income countries (LMICs) is limited. Objective: To estimate the prevalence of HDP and assess associations of HDP severity subtypes and timing of onset with adverse maternal and offspring outcomes in sub-Saharan Africa and South Asia. Design, Setting and Participants: Population-based cohort study of 15,734 pregnant women enrolled <20 weeks' gestation from sites in India, Pakistan, Ghana, Kenya, and Zambia. Exposures: HDP severity subtypes (chronic hypertension, gestational hypertension, preeclampsia with and without severe features) and timing of onset of preeclampsia (early onset (<34 weeks) and late onset ([&ge;]34 weeks)). Main Outcomes and Measures: Maternal outcomes were cesarean delivery, postpartum hemorrhage, anemia, and depression. Offspring outcomes were preterm birth, low birth weight, small for gestational age, stillbirth, and perinatal and neonatal death. Associations were estimated using multivariable-adjusted regression models. Results: The prevalence of any HDP varied substantially across sites, from 4.5% in North India to 20.4% in Zambia. The risks of adverse maternal and perinatal outcomes increased with HDP severity and were highest for preeclampsia with severe features. Compared to no HDP, preeclampsia with severe features was associated nearly all adverse outcomes, including a greater risk of postpartum hemorrhage [RR: 1.89 (95% CI: 1.35, 2.63)], stillbirth [RR: 4.75 (95% CI: 2.56, 8.78)], perinatal mortality [RR: 3.92 (95% CI: 2.70, 5.68] and neonatal mortality [RR: 3.04 (95% CI: 2.10, 4.39)]. The absolute risk of perinatal mortality was 38.5% for early-onset preeclampsia compared with 6.0% with late-onset preeclampsia [RR: 6.36 (95% CI: 3.06, 13.23)]; with stronger magnitude in African [RR: 10.02 (95% CI: 5.06, 19.82)] as compared to Asian sites [RR: 2.64 (95% CI: 1.06, 6.62)]. Conclusions: In this multi-country population-based cohort study, HDP prevalence varied across settings, and all HDP subtypes were associated with adverse maternal and perinatal outcomes, particularly severe and early-onset preeclampsia. Public health approaches to prevent HDPs, identify high-risk pregnancies, slow disease progression, and strengthen care may improve maternal and offspring outcomes.",
    "source": "medrxiv"
   },
   {

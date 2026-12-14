@@ -3,6 +3,50 @@
  "updated": "2026-12-14",
  "papers": [
   {
+   "uid": "arxiv:2612.18089",
+   "title": "Statistical mechanics of the Krebs cycle reversal",
+   "url": "https://arxiv.org/abs/2612.18089",
+   "authors": [
+    "Sahraoui Chaieb",
+    "Romain Attal"
+   ],
+   "label": "arXiv:2612.18089v1",
+   "primary_category": "cond-mat.stat-mech",
+   "date": "2026-12-14",
+   "summary": {
+    "one_liner": "The paper models the Krebs (tricarboxylic acid) cycle as a driven open autocatalytic ring and argues, via large-deviation convexity, a unique steady state and no hysteresis, so that reversal of cycle current is a smooth crossover rather than a nonequilibrium phase transition.",
+    "plain": "The Krebs cycle is a loop of chemical reactions in cells that can run in either direction, and elevated CO2 can flip its direction in a sharp, switch-like way. The authors ask whether this flip is a true phase transition, the kind of sudden change seen when water freezes, using a simplified model of the cycle with feed, leakage and a reducing drive. They report that in this model the reversal is smooth: there is one steady state, no hysteresis (no path dependence when conditions are swept back and forth), and the CO2 level at which the net flow vanishes follows a stated power law in the reducing drive.",
+    "why": "It bears on whether a switch-like metabolic change in living cells needs a special mechanism or can arise from smooth changes in a simple driven network. The text does not say how the model compares with measured data on the real cycle, so its relevance to biology is unconfirmed from this text alone.",
+    "background": "- Krebs (tricarboxylic acid) cycle: a closed loop of reactions in cells that normally burns fuel to make energy; here its net direction can reverse.\n- Autocatalytic ring: a loop in which a product helps make more of the loop's own components.\n- Nonequilibrium steady state: a stable state maintained by a continuous flow of matter or energy, not by balance.\n- Phase transition: an abrupt qualitative change (like melting); a smooth crossover has no such sharp jump.\n- Order parameter: a quantity that is zero on one side of a transition and nonzero on the other; here, the cycle current.\n- Hysteresis: the system's state depends on its history, so sweeping a control up and down gives different results.\n- Large-deviation rate function: a mathematical tool describing how unlikely rare fluctuations are; its convexity is used in the argument.\n- Adiabatic elimination: removing a fast-settling variable from the equations by assuming it follows the others quickly.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "A driven chemical cycle can reverse its direction of circulation. We ask whether this reversal is a nonequilibrium phase transition, with the cycle current as the order parameter. An example is the tricarboxylic acid (Krebs) cycle, whose reversal by elevated \\COtwo{} can appear switch-like. We model the cycle as an open autocatalytic ring with feed, leakage and a reducing drive. At fixed rates, the convexity of the large-deviation rate function excludes the coexistence of states with opposite cycle currents. This conclusion holds at any coupling strength when a stable slow variable is eliminated adiabatically. Each reductive turn adds one intermediate to the ring. At steady state, the cycle therefore runs reductively when leakage exceeds the feed and oxidatively when the feed exceeds leakage. We prove that the steady state is unique at fixed drive, and a numerical parameter sweep finds a single steady state and no hysteresis. In this model, the reversal is a smooth crossover, not a phase transition. The reaction currents change sign in succession, and the \\COtwo{} level at which the cycle current vanishes scales as the $-3/2$ power of the reducing drive.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.18846",
+   "title": "The $\\phi^4$ model with anisotropic quenched disorder",
+   "url": "https://arxiv.org/abs/2612.18846",
+   "authors": [
+    "Asad Mahdi",
+    "Dhrubaditya Mitra"
+   ],
+   "label": "arXiv:2612.18846v1",
+   "primary_category": "cond-mat.dis-nn",
+   "date": "2026-12-14",
+   "summary": {
+    "one_liner": "A replica renormalization-group study of the Landau-Ginzburg φ⁴ model with an anisotropic (direction-dependent) quenched random disorder of finite correlation length, working at one loop and finding a nontrivial fixed point in three dimensions.",
+    "plain": "This paper studies a standard model of how a magnet-like system behaves when it has frozen-in random imperfections that favor certain directions. The authors use a mathematical method that averages over the disorder and tracks how the model's behavior changes at different length scales. They report a set of equations for how the model's parameters flow, and in three physical dimensions they find two stable-or-unstable reference states: a disorder-free one and one where the disorder is nonzero.",
+    "why": "The work extends the well-known theory of phase transitions in disordered systems to a case where the disorder breaks isotropy, and it suggests a first-order transition. The text gives only the abstract-level claims, so the strength of that conclusion (the first-order suggestion is stated as inference, not proven) and its connection to specific materials are unclear from this text alone.</ml:parameter>\n<parameter name=\"background\">- Phase transition: a sudden change in a system's state, such as water freezing or a magnet losing its alignment.\n- φ⁴ (phi-four) model: a standard simplified model of a field with a quartic (fourth-power) self-interaction, used to describe such transitions.\n- Quenched disorder: random imperfections frozen into a material that do not change over time, unlike thermal fluctuations.\n- Anisotropic: having properties that depend on direction.\n- Renormalization group (RG): a method for seeing how a system's description changes when zooming out to larger scales.\n- Replica method: a mathematical trick for averaging over random disorder.\n- One-loop order: the first level of approximation in a perturbative calculation.\n- Fixed point: a set of parameter values where the description no longer changes under zooming out; relevant directions are those that grow away from it.\n- Epsilon expansion: a method that starts from an idealized dimension (here four) and expands in the small difference from it.\n- First-order transition: a transition with an abrupt jump, like boiling, rather than a gradual change.",
+    "background": "",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "We consider the Landau-Ginzburg $\\phi^4$ model with a vector quenched disorder that breaks isotropy, which is statistically restored after self-averaging. We assume that the disorder has a characteristic correlation length. We use replica renormalization group (RG) techniques to study this model. We find that at one loop order additional relevant quartic operators appear. After including these operators in RG scheme, limiting our calculations to one loop, we find a set of beta equations in six dimensional space of parameters. In three physical dimensions these beta equations have two fixed point, one Gaussian, with zero noise and one interacting fixed point where the quenched disorder is non-zero. The interacting fixed point is not accessible by usual epsilon expansion from the Gaussian fixed point in four dimensions. The Gaussian fixed point has three relevant directions while the interacting fixed point has four relevant directions. This suggests that our model has a first order phase transition.",
+   "source": "arxiv"
+  },
+  {
    "uid": "arxiv:2612.16730",
    "title": "Diffusion in systems with quenched random rates: exponential-like tails and log-normal fluctuations",
    "url": "https://arxiv.org/abs/2612.16730",

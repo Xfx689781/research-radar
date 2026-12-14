@@ -3,6 +3,51 @@
  "updated": "2026-12-14",
  "papers": [
   {
+   "uid": "arxiv:2612.18945",
+   "title": "Stability theorems for subsequence sum sets",
+   "url": "https://arxiv.org/abs/2612.18945",
+   "authors": [
+    "Jagannath Bhanja"
+   ],
+   "label": "arXiv:2612.18945v1",
+   "primary_category": "math.CO",
+   "date": "2026-12-14",
+   "summary": {
+    "one_liner": "The paper proves stability results for subsequence sum sets: if the set of subsequence sums of a sequence of natural numbers is only slightly larger than its minimum possible size, the sequence must lie inside a short arithmetic progression, with analogous results for a variant of subset and subsequence sum sets.",
+    "plain": "The paper studies a counting question: given a list of whole numbers, how many distinct totals can you make by adding up some of its entries? It is known that this count is smallest exactly when the list is an evenly spaced progression like 3, 6, 9, 12. The authors show that if the count is only a little above that minimum, the list must still be closely confined to a short evenly spaced progression.",
+    "why": "Stability theorems say that near-extremal cases look like the extremal case, which is a common theme in additive combinatorics. The text does not say how the results connect to other areas, so the wider significance is unclear from this excerpt alone.",
+    "background": "- Sequence of natural numbers: a list of positive whole numbers (repeats allowed).\n- Subsequence sum set: all distinct totals obtained by adding some entries of the list.\n- Arithmetic progression: numbers evenly spaced by a fixed step, e.g. 2, 5, 8, 11 (step 3).\n- Extremal result: a known fact that a quantity is smallest (or largest) only for a specific structure.\n- Stability theorem: a result saying that if a quantity is close to its extreme, the object is close to the extremal structure.\n- Additive combinatorics: the study of how sums of sets of numbers behave.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "It is well known in additive combinatorics that the subsequence sum set of a sequence of natural numbers is minimized if and only if the sequence is an arithmetic progression with the common difference and the initial term being the same. In this paper, we prove that if the subsequence sum set contains a few more terms than the lower bound, then the sequence must be contained in such an arithmetic progression whose length is not large. We also prove similar results for a variant of the subset and subsequence sum sets.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.17979",
+   "title": "Symplectic graphs over finite rings with a unique nonzero proper ideal via affine designs",
+   "url": "https://arxiv.org/abs/2612.17979",
+   "authors": [
+    "Anwita Bhowmik",
+    "Bart De Bruyn",
+    "Sergey Goryainov",
+    "Vladislav V. Kabanov"
+   ],
+   "label": "arXiv:2612.17979v1",
+   "primary_category": "math.CO",
+   "date": "2026-12-14",
+   "summary": {
+    "one_liner": "The paper links symplectic divisible design graphs over finite commutative local rings with a unique nonzero proper ideal to divisible design graphs built from affine designs, classifies those coefficient rings into two families, and distinguishes graphs with identical divisible-design parameters by the existence of an independent transversal of the canonical partition.",
+    "plain": "The paper studies a family of networks (graphs) whose vertices and connections are defined by a special kind of arithmetic over small finite number systems. It shows these networks are tied to a known construction based on affine designs, which are arrangements of points into blocks with regular overlap rules. The authors also sort the underlying number systems into two groups, and find that graphs with the same overall counting pattern can still be told apart by a finer structural test.",
+    "why": "Graphs with matching parameters that differ in structure are a standard way to probe what coarse counts fail to capture, so the result is of interest to specialists in algebraic combinatorics. The text does not say what wider applications it may have, so its reach beyond this area is unclear.",
+    "background": "- Graph: a set of vertices joined by edges, here built from algebra over a finite ring.\n- Finite commutative local ring with a unique nonzero proper ideal: a small finite arithmetic system with a single nontrivial layer of substructure.\n- Affine design: an arrangement of points into blocks where every pair of points lies in a fixed number of blocks.\n- Divisible design graph: a graph whose vertices split into classes with regular connection counts, generalising strongly regular graphs.\n- Symplectic form: a specific kind of bilinear pairing used to decide adjacency.\n- Canonical partition and independent transversal: a split of vertices into classes, and a selection of one vertex per class with no edges among the chosen vertices.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "We establish an explicit connection between symplectic divisible design graphs over finite commutative local rings with a unique nonzero proper ideal and divisible design graphs constructed from affine designs. We also prove that the coefficient rings under consideration belong to exactly two families. The corresponding symplectic graphs have identical divisible-design parameters but distinguished by the existence of an independent transversal of the canonical partition.",
+   "source": "arxiv"
+  },
+  {
    "uid": "arxiv:2612.15984",
    "title": "Proof of the girth conjecture for $D(k,q)$ in characteristic 2",
    "url": "https://arxiv.org/abs/2612.15984",

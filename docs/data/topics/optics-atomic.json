@@ -3,6 +3,53 @@
  "updated": "2026-12-14",
  "papers": [
   {
+   "uid": "arxiv:2612.18968",
+   "title": "Laser Background Suppression in High-NA Resonant Dark-Field Microscopy through Controlled Pupil Underfilling",
+   "url": "https://arxiv.org/abs/2612.18968",
+   "authors": [
+    "Fabian Maier",
+    "Martin Kernbach",
+    "Andreas W. Schell"
+   ],
+   "label": "arXiv:2612.18968v1",
+   "primary_category": "physics.optics",
+   "date": "2026-12-14",
+   "summary": {
+    "one_liner": "A vectorial end-to-end model of a high-NA crossed-polarization resonant dark-field microscope shows that high-angle plane-wave components from the outer objective pupil dominate the cross-polarized laser leakage, and that deliberately underfilling the pupil by decollimating the excitation beam suppresses that leakage, with a reported roughly tenfold gain in fitted peak-to-background ratio for gold nanorods on glass in the authors' alignment.",
+    "plain": "Scientists who study tiny light sources, such as single quantum emitters, often need to see a faint glow at the same colour as the laser that excites it, which is hard because the laser is much brighter. This paper builds a detailed computer model of a microscope that blocks the laser using polarization (the orientation of light's wave), and finds that the sharpest, most steeply angled light rays from the edge of the lens are what leak the laser through. The authors then show that slightly widening the beam so it fills less of the lens reduces that leak, and in their gold-nanorod experiments this gave roughly a tenfold better signal-to-background ratio.",
+    "why": "Cleaner rejection of laser light is a practical bottleneck for resonant optical measurements of solid-state quantum emitters, so a simple alignment change that helps could make these experiments more robust. The reported gain applies to the authors' specific alignment and sample, and the text does not show how well it transfers to other setups or emitters.",
+    "background": "- Resonant excitation: the laser is tuned to the same wavelength the emitter emits at, so the laser must be filtered out from the much weaker signal.\n- Crossed polarization: the excitation and detection light are polarized at right angles, so ideally only light that has been changed by the sample gets through.\n- Numerical aperture (NA): a measure of how steeply a lens collects or focuses light; high NA means steep angles, which tend to scramble polarization.\n- Objective pupil: the circular opening of the lens; \"underfilling\" means the beam covers only part of it, which limits the steepest rays.\n- Decollimation: slightly changing the beam so it is no longer parallel, which alters how it fills the lens.\n- Single-mode vs multimode fiber: the fiber acts as a spatial filter; the paper's gain is reported with multimode-fiber detection.\n- Peak-to-background ratio: how strong the emitter signal is compared with the leftover laser glare.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Resonant spectroscopy of solid-state quantum emitters typically requires rejection of laser light at the same wavelength as the desired optical signal. Polarization-based confocal dark-field microscopy addresses this problem by employing crossed polarizations for excitation and detection. At high numerical aperture, however, part of the excitation laser light is converted into the nominally dark detection polarization and therefore limits laser rejection. Here we develop an end-to-end vectorial model that tracks the excitation laser through the complete high-NA resonant dark-field microscope. The model reproduces the background and identifies high-angle plane-wave components from the outer objective pupil as its dominant source. Guided by the model, we introduce geometric laser suppression by controlled decollimation of the excitation beam. In the optimal operating regime, the objective pupil is underfilled, reducing the effective excitation numerical aperture and suppressing the generation of cross-polarized background before fiber filtering. Experiments with gold nanorods on glass support the predicted operating regime and show an approximately one-order-of-magnitude increase in the fitted peak-to-background ratio with multimode-fiber detection in the present alignment. These results provide a practical route to more robust resonant dark-field operation and a quantitative framework for optimizing high-NA crossed-polarization microscopes.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.18042",
+   "title": "A promising highly charged ion clock based on an orbital crossing in plutonium",
+   "url": "https://arxiv.org/abs/2612.18042",
+   "authors": [
+    "Anastasia Borschevsky",
+    "I. Agust\\'in Aucar",
+    "Ephraim Eliav",
+    "Julian C. Berengut"
+   ],
+   "label": "arXiv:2612.18042v1",
+   "primary_category": "physics.atom-ph",
+   "date": "2026-12-14",
+   "summary": {
+    "one_liner": "A theoretical proposal for an optical clock based on a highly charged plutonium ion (Pu11+), using a narrow transition from an orbital crossing between the 5f5/2 and 6p3/2 levels, with predicted clock and logic transitions at 1012 nm and 637 nm and an extreme-ultraviolet scheme for identifying the transition.",
+    "plain": "Atomic clocks keep time by counting the very fast, very regular frequency of light absorbed by atoms. This paper proposes a new kind of clock using a plutonium ion that has lost 11 of its electrons, chosen because two of its energy levels cross in a useful way. The authors use detailed atomic calculations to predict the light wavelengths involved, examine possible sources of error, and suggest an experiment in an electron-beam ion trap to find the transition first.",
+    "why": "Optical clocks are among the most precise measuring devices, and the text argues that this ion's simple structure, long-lived spin-zero isotopes and low sensitivity to outside disturbances make it a strong candidate. Its enhanced sensitivity to changes in the fine-structure constant and to violations of local Lorentz invariance could, in principle, help test physics beyond the Standard Model; the text presents this as a prediction, not a demonstrated result.",
+    "background": "- Optical clock: a clock that ticks at optical (visible or near-visible) light frequencies, far faster than microwave clocks, so it can resolve much finer time or energy differences.\n- Highly charged ion: an atom stripped of many electrons, which changes its internal energy levels and makes it less affected by stray electric and magnetic fields.\n- Orbital crossing: a situation where two electron energy levels from different orbital shapes come to similar energies, which can produce unusually narrow transitions.\n- Clock and logic transition: the clock transition is the one whose frequency is measured; the logic transition is a second line used to read out the ion's state indirectly.\n- Fine-structure constant: a dimensionless number (about 1/137) setting the strength of electromagnetic interaction; testing whether it changes over time is a probe of new physics.\n- Local Lorentz invariance: the principle that physical laws look the same in all directions and for all constant velocities; violations would signal new physics.\n- Extreme-ultraviolet spectroscopy: measuring very short-wavelength light emitted or absorbed by ions, used here to locate the transition.\n- Electron-beam ion trap: a device that holds highly charged ions using electric and magnetic fields and an electron beam.\n- Theoretical proposal: the results are calculated predictions and have not yet been measured in an experiment, according to the given text.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "We propose a highly charged ion optical clock based on the $5f_{5/2}$-$6p_{3/2}$ orbital crossing in Pu$^{11+}$. Using state-of-the-art atomic theory, we predict a narrow clock transition at 1012 nm and a logic transition at 637 nm, and investigate various possible sources of systematic effects. We also propose a scheme for identifying the clock transition using extreme-ultraviolet spectroscopy in an electron-beam ion trap. Simple electronic structure, availability of long-lived spin-zero isotopes, and low sensitivity to external perturbations, combined with enhanced sensitivity to variations in the fine-structure constant and violations of local Lorentz invariance, make Pu$^{11+}$ a particularly promising candidate for a high-precision optical clock and for searches for physics beyond the Standard Model.",
+   "source": "arxiv"
+  },
+  {
    "uid": "arxiv:2612.15744",
    "title": "Tunable Optical Forces in Anisotropic ENZ Pore Metamaterials",
    "url": "https://arxiv.org/abs/2612.15744",

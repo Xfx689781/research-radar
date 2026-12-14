@@ -3,6 +3,51 @@
  "updated": "2026-12-14",
  "papers": [
   {
+   "uid": "arxiv:2612.18890",
+   "title": "Surfaces with Constant Principal Curvatures in Three-Dimensional Metric Lie Groups",
+   "url": "https://arxiv.org/abs/2612.18890",
+   "authors": [
+    "Tarcios Andrey Ferreira",
+    "Fernando Manfio",
+    "Jo\\~ao Paulo dos Santos"
+   ],
+   "label": "arXiv:2612.18890v1",
+   "primary_category": "math.DG",
+   "date": "2026-12-14",
+   "summary": {
+    "one_liner": "The paper classifies surfaces with constant principal curvatures in three-dimensional metric Lie groups, separately for unimodular and non-unimodular groups, and shows these surfaces are homogeneous.",
+    "plain": "The paper studies curved surfaces sitting inside a family of three-dimensional spaces that have symmetry built into their geometry. The authors sort out exactly which surfaces have a constant \"bend\" in their two main curving directions. They report that these surfaces turn out to be the ones that look the same everywhere, and that in one class of spaces they are all flat-bent in a balanced way, while the other class allows some that are not.",
+    "why": "This is a focused classification result in differential geometry, extending known work on constant-curvature surfaces from simpler spaces to Lie groups. The text is only the abstract, so the broader significance and the methods are not visible here.",
+    "background": "- Lie group: a smooth space that is also a group, such as rotations or translations, whose geometry is the same around every point.\n- Metric Lie group: a Lie group with a way of measuring distances and angles that is consistent with the group structure.\n- Unimodular: a property of the group's invariant measure; roughly, the group does not drift when you translate volumes around.\n- Principal curvatures: the maximum and minimum amounts a surface bends at a point, taken along perpendicular directions.\n- Minimal surface: a surface whose average bending is zero everywhere, like a soap film.\n- Homogeneous surface: one whose symmetries move any point to any other point.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "In this paper, we classify surfaces with constant principal curvatures in tridimensional metric Lie groups, which can be distinguished between being unimodular and non-unimodular, showing that these surfaces are precisely the homogeneous surfaces. Moreover, in the unimodular case, such surfaces are always minimal, while in the non-unimodular case there are non-minimal examples.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.17768",
+   "title": "Para-Hermitian geometry on the Lie group of the real hyperbolic space",
+   "url": "https://arxiv.org/abs/2612.17768",
+   "authors": [
+    "Yamile Godoy",
+    "Silvio Reggiani"
+   ],
+   "label": "arXiv:2612.17768v1",
+   "primary_category": "math.DG",
+   "date": "2026-12-14",
+   "summary": {
+    "one_liner": "The paper classifies left-invariant para-Hermitian structures on the simply connected solvable Lie group that acts simply transitively on real hyperbolic space of dimension 2n, shows they fall in Gadea-Masqué class W4 ⊕ W8 and are conformally flat para-Kähler, and integrates the associated para-magnetic flows.",
+    "plain": "This paper studies a particular symmetric geometric space, a Lie group (a smooth space whose points can be multiplied, like a continuous family of symmetries), and the special geometric structures that can be placed on it. The author(s) sort these structures into families up to a natural notion of sameness, and find that all of them are essentially the same as a flat, simple geometry on an open region of a space with n \"positive\" and n \"negative\" directions. They also use this to solve the equations of motion for certain magnetic-type flows and describe how those flows behave globally.",
+    "why": "The work gives a complete classification in a specific, well-defined setting, and it links a structural classification to explicitly solvable dynamics. Its broader significance is probably limited to the para-complex and pseudo-Riemannian geometry community; the text does not indicate wider applications.",
+    "background": "- Lie group: a smooth space with a compatible group multiplication, used to model continuous symmetries.\n- Left-invariant structure: a geometric object that stays unchanged when the group acts on it from the left.\n- Real hyperbolic space: a curved space of constant negative curvature; here of dimension 2n.\n- Para-Hermitian / para-Kähler geometry: a \"split\" cousin of complex geometry in which the square of the structure map is the identity rather than minus the identity, giving signature (n,n).\n- Pseudo-Riemannian metric: a way of measuring lengths and angles that can be positive in some directions and negative in others.\n- Gadea-Masqué classification: a standard scheme that sorts almost-para-Hermitian structures into classes W1 to W8 by their covariant derivative properties.\n- Conformally equivalent: the two geometries differ only by a positive rescaling of lengths at each point, which preserves angles.\n- Magnetic flow: the motion of a particle on a space under a magnetic field, described by a geodesic-type equation with an extra force term.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Let $G$ be the simply connected solvable Lie group acting simply transitively on the real hyperbolic space of dimension $2n$. In this article, we give the classification of left-invariant para-Hermitian structures on $G$ up to para-holomorphic equivalence. We prove that all these structures belong to Gadea-Masqu\\'e class $\\mathcal W_4 \\oplus \\mathcal W_8$ and are conformally equivalent to the flat para-K\\\"ahler metric on an open set of $\\mathbb R^{n,n}$. As an application, we explicitly integrate the associated para-magnetic flows and study their global dynamics.",
+   "source": "arxiv"
+  },
+  {
    "uid": "arxiv:2612.16103",
    "title": "Minimal surfaces associated with stable harmonic convex mappings",
    "url": "https://arxiv.org/abs/2612.16103",

@@ -3,6 +3,62 @@
  "updated": "2026-12-14",
  "papers": [
   {
+   "uid": "arxiv:2612.17604",
+   "title": "Starved by Attention: Mitigating Silent Expert Death in Sparse MoEs via Transient Language-Modeling Auxiliary Loss",
+   "url": "https://arxiv.org/abs/2612.17604",
+   "authors": [
+    "Hongye Jin",
+    "Linwei Li",
+    "Xiaotian Han",
+    "Xin Liu",
+    "Haoyang Wen",
+    "Sha Li",
+    "Chia-Yuan Chang",
+    "Qingyu Yin",
+    "Tuo Zhao",
+    "Binxuan Huang"
+   ],
+   "label": "arXiv:2612.17604v1",
+   "primary_category": "cs.LG",
+   "date": "2026-12-14",
+   "summary": {
+    "one_liner": "The paper names a failure mode in sparse mixture-of-experts language models, where early-layer routed-expert banks become functionally dead during pretraining, and proposes LLAL, a temporary next-token loss on the first MoE layer that is removed after the early training window.",
+    "plain": "Some large AI language models split their work among many small \"expert\" sub-networks, and the paper reports that in some cases a whole group of these experts in the lower layers stops doing useful work during training, even though the overall training loss looks normal. The authors propose a fix: for a short time at the start of training, they attach an extra prediction objective to the first such layer, then remove it. According to the text, this improves measured efficiency and downstream accuracy at scales up to 180B parameters, at a small extra training cost.",
+    "why": "It points to a hidden way that training can look healthy while parts of a model go unused, which matters for anyone building or auditing large models. The text attributes the cause to attention starvation combined with Pre-Norm gradient dilution, supported by gradient analyses and sliding-window attention probes; how broadly this holds across other architectures is not established in the text.",
+    "background": "- Language model: a neural network trained to predict the next token (word or word-piece) in text.\n- Mixture-of-experts (MoE): a model where a router sends each input to a few specialized sub-networks (\"experts\") out of many, so only part of the model runs per token.\n- Routed experts and router load balance: how evenly the router spreads inputs across experts; a collapsed expert receives little or no traffic.\n- Pretraining: the large initial training run on raw text, before any task-specific tuning.\n- Auxiliary loss: an extra training objective added alongside the main one to shape learning.\n- Attention: the mechanism letting tokens look at other tokens in the sequence.\n- Pre-Norm: a layer arrangement that normalizes inputs before each sublayer; gradient dilution refers to learning signals weakening as they pass back through layers.\n- FLOPs: a count of arithmetic operations, used as a measure of compute cost.\n- Scaling law: a fitted curve relating model size or compute to performance.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Sparse mixture-of-experts (MoE) language models can lose functional use of entire lower-layer routed-expert banks during pretraining behind smooth loss curves and balanced steady-state routing---a failure mode we call silent expert death. Observing that these collapsed early layers receive severely weakened learning signals after a brief initial window, we introduce Language Modeling Loss as an Auxiliary Loss (LLAL), which attaches a temporary next-token prediction loss---reusing the primary output head---to the first MoE layer at the start of training and removes it entirely thereafter. Adding less than 0.4% extra training FLOPs at scale and zero permanent parameters or inference cost, LLAL yields a $1.20\\times$ improvement in computation efficiency according to our fitted scaling law, consistently improves downstream accuracy up to 180B parameters, and also significantly improves router load balance without targeting routing directly. We trace both silent expert death and LLAL's effectiveness to attention starvation coupled with Pre-Norm gradient dilution---a mechanism confirmed by sublayer gradient dissections and temporary narrow sliding-window attention probes.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.18111",
+   "title": "Gordian: Cutting the Knot to Upcycle Transformers into Position-Free Long-Context Hybrids",
+   "url": "https://arxiv.org/abs/2612.18111",
+   "authors": [
+    "Vansh Bhatia",
+    "Mehdi Rezagholizadeh",
+    "Aref Jafari",
+    "Vikram Appia",
+    "Zhenyu Gu",
+    "Emad Barsoum"
+   ],
+   "label": "arXiv:2612.18111v1",
+   "primary_category": "cs.CL",
+   "date": "2026-12-14",
+   "summary": {
+    "one_liner": "Gordian removes rotary positional embeddings (RoPE) from a pretrained transformer while distilling it into a hybrid model that mixes linear-attention or state-space layers with a few softmax-attention layers, and reports results on long-context length generalization.",
+    "plain": "Language models normally track word order using a positional scheme (RoPE), and that scheme stops working reliably beyond the text lengths the model was trained on. This paper describes a way to convert an existing transformer into a faster hybrid model and drop that positional scheme during the conversion, without retraining from scratch. The authors report that the timing of removing it matters, and that two fixes, a memory floor and an attention temperature setting, help the hybrid handle much longer inputs.",
+    "why": "Cheaper hybrid models that stay accurate on very long inputs and need far less memory for their cache would matter for long-document and long-running tasks. The abstract gives specific comparisons (22 of 24 cells within 3 points, parity or better at 256k, 3x faster decoding with 3% of the KV cache), but these are the authors' own claims from the abstract alone, and I have not checked the full experiments.",
+    "background": "- Transformer: a neural network that processes text using attention, where each token looks at other tokens.\n- Positional encoding: a way of telling the model where each word sits in a sequence; RoPE is one common method.\n- NoPE: a model with no positional encoding at all.\n- Linear attention / state-space layers: cheaper layers that summarize history in a fixed-size memory instead of storing everything.\n- Hybrid model: a mix of these cheaper layers with a few full attention layers.\n- Upcycling / distillation: building a new model from a trained one by copying and adjusting its knowledge, rather than training from scratch.\n- KV cache: the stored memory of past tokens that a model reuses while generating text; smaller means less memory use.\n- Trained length: the longest input length the model saw during training; performance often degrades beyond it.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Hybrid language models interleave linear-attention or state-space layers with a few softmax-attention layers. Because the recurrent layers encode token order, hybrids pretrained from scratch can drop positional encodings, but the cheap route to a hybrid, upcycling a pretrained transformer, inherits the teacher's rotary embeddings (RoPE) and their limit at the trained length. Gordian removes RoPE during upcycling, with no pretraining, once two things are right. Timing: removed late in distillation, RoPE costs 7.3 points that the model never recovers; removed on random steps early, it costs little. Memory: past the trained window the hybrid fails not in attention but in the linear layers that now carry position, which keep more history than they saw in training; a training-free memory floor and attention temperature correct this, and CARVE places the attention layers. On eight hybrids from four base models, our NoLo models stay within 3 points of their RoPE twins inside the trained window in 22 of 24 cells and match or beat them at 256k, four times the trained length, while decoding 3x faster than the dense base with 3% of its KV cache. On natively pretrained Qwen3.5, NoPE leads its RoPE twin at 2B and is level at 4B except at 128k; pretrained from scratch, it also beats RoPE. (Code and models will be released soon.)",
+   "source": "arxiv"
+  },
+  {
    "uid": "arxiv:2612.15928",
    "title": "LoopBit: Low-Bit Looped LLMs Whose Loops Learn to Refine",
    "url": "https://arxiv.org/abs/2612.15928",

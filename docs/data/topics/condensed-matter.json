@@ -3,6 +3,53 @@
  "updated": "2026-12-14",
  "papers": [
   {
+   "uid": "arxiv:2612.18105",
+   "title": "Dynamical freezing in static strongly interacting spin systems",
+   "url": "https://arxiv.org/abs/2612.18105",
+   "authors": [
+    "Ling-Zhi Tang",
+    "Rui-Jie Chen",
+    "Qi Xie",
+    "Dan-Wei Zhang"
+   ],
+   "label": "arXiv:2612.18105v1",
+   "primary_category": "quant-ph",
+   "date": "2026-12-14",
+   "summary": {
+    "one_liner": "The paper reports a time-independent form of dynamical freezing in static, strongly interacting one- and two-dimensional spin chains/lattices, where coherent cancellation of tunneling between virtual paths freezes Néel-state magnetization at a tunable field, with a sinc-like resonance that sharpens with integration time and is proposed for local-field sensing.",
+    "plain": "The paper studies a group of tiny magnets (quantum spins) arranged in a line, where a strong interaction between neighbors locks them into alternating up-down patterns. At a specific tuned magnetic field, the tendency of these patterns to flip is cancelled out, so their magnetization stops changing over time, a \"freezing.\" The authors work out where this freezing happens theoretically and check it numerically for a one-dimensional chain, various other spin models, and a two-dimensional case.",
+    "why": "Most interacting many-body systems quickly lose memory of their starting state, so a way to hold or control their dynamics without time-varying drives is of interest for quantum control. The text suggests the freezing could be used to sense weak local fields, but whether that works in practice is not shown beyond the simulations described, and the connection to experiments is not stated.",
+    "background": "- Spin: a tiny quantum magnet that points up or down; a chain is many spins in a row.\n- Néel state: an alternating up-down-up-down pattern of spins.\n- Ising interaction: a strong coupling that favors neighbors pointing opposite ways.\n- Transverse field: an external field that pushes spins to flip, causing tunneling between patterns.\n- Doublet gap: the small energy splitting between two nearly degenerate states; when it closes, the two patterns mix fully.\n- Dynamical freezing: suppression of motion so a quantity stays almost fixed, previously known mainly for systems driven by periodic pulses (Floquet systems).\n- Sinc-like resonance: a peaked response shaped like sin(x)/x, which becomes narrower with longer measurement time.\n- Thermalization: a system settling into a generic, memory-erasing equilibrium.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Interacting quantum many-body systems typically thermalize and erase initial-state memory, making coherent control of their dynamics a central challenge. Here we uncover a type of dynamical freezing phenomenon in static, strongly interacting spin systems, in sharp contrast to the known emergent-symmetry-induced dynamical freezing in Floquet systems. A strong Ising interaction isolates two N\\'eel states, and the coherent destruction of tunneling among virtual paths freezes their magnetization dynamics at a tunable field, where the doublet gap closes. For the one-dimensional transverse-field XXZ chain, we develop an effective perturbation theory on the freezing point and its scaling properties, compared with those determined from the doublet gap and frozen dynamics. Near the freezing point, we demonstrate that a sinc-like resonance in the time-averaged staggered magnetization sharpens with the integration time, enabling the dynamical-freezing-based sensing of local fields. Furthermore, we verify this dynamical freezing phenomenon under various spin Hamiltonians and in two dimensions. These results establish an interaction-assisted, time-independent route to freezing and controlling nonequilibrium quantum many-body dynamics.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.18673",
+   "title": "Anyon-induced magnetic order: magnetization plateau transitions from chiral spin liquids",
+   "url": "https://arxiv.org/abs/2612.18673",
+   "authors": [
+    "Mao Koike",
+    "T. Senthil",
+    "L. Shackleton"
+   ],
+   "label": "arXiv:2612.18673v1",
+   "primary_category": "cond-mat.str-el",
+   "date": "2026-12-14",
+   "summary": {
+    "one_liner": "The paper proposes that a chiral spin liquid in a magnetic field can develop transverse magnetic order once a finite density of its spin-carrying semion excitations forms, modeled by nonrelativistic fermions coupled to a level-two Chern–Simons gauge field, and supports this with DMRG evidence for transverse Néel order on a square-lattice model.",
+    "plain": "The paper asks what happens to an exotic magnetic material, a \"chiral spin liquid,\" when a magnetic field is applied. The field acts like a pressure that fills the material with its spin-carrying particles (called semions), and the authors argue that enough of these particles can make the spins line up in a new ordered pattern. Their evidence comes from a theory model plus large numerical simulations of a square-lattice spin model, which they report as supporting this picture.",
+    "why": "It proposes a magnetic counterpart of anyon-induced superconductivity, linking the physics of exotic particles to the magnetization plateaus seen in real magnets. The text does not show how directly this maps onto specific materials, so its experimental relevance is uncertain.",
+    "background": "- Spin liquid: a magnetic state where the spins stay disordered even at low temperature instead of forming a regular pattern.\n- Chiral spin liquid: a spin liquid that breaks mirror symmetry and carries topological order.\n- Anyons / semions: exotic quasiparticles that are neither bosons nor fermions; semions pick up a phase of a half-turn when exchanged.\n- Chemical potential: the energy cost of adding particles; here a magnetic field plays this role for semions.\n- Chern–Simons gauge field: an effective field theory describing topological order and how anyons interact.\n- Magnetization plateau: a range of applied field where magnetization stays fixed, often tied to ordered states.\n- Transverse Néel order: antiferromagnetic order in which spins alternate direction perpendicular to the field.\n- DMRG (density matrix renormalization group): a numerical method for finding ground states of one- and two-dimensional quantum models.\n- Structure factor: a measured quantity showing which spin patterns and excitations are present; the square-root onset describes how it turns on at a threshold.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "We study the fate of a chiral spin liquid in a magnetic field, which acts as a chemical potential for its spin-carrying semion excitations. We show that a finite density of semions can induce transverse magnetic order, providing a magnetic analogue of anyon-induced superconductivity. The transition is described by two species of nonrelativistic fermions coupled to a level-two Chern--Simons gauge field, and the two-semion continuum gives a square-root onset in the spin structure factor. We examine how lattice symmetries constrain the magnetic ordering pattern and how interlayer couplings affect the transition. Density matrix renormalization group calculations on a square-lattice spin model give evidence for transverse N\\'eel order at finite polarization, supporting anyon-induced antiferromagnetism.",
+   "source": "arxiv"
+  },
+  {
    "uid": "arxiv:2612.16934",
    "title": "Quantum metrology with time-reversed interactions in Rydberg atom arrays",
    "url": "https://arxiv.org/abs/2612.16934",

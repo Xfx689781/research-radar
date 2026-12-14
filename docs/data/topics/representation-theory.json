@@ -3,6 +3,50 @@
  "updated": "2026-12-14",
  "papers": [
   {
+   "uid": "arxiv:2612.18068",
+   "title": "Additive-multiplicative double Poisson vertex algebras",
+   "url": "https://arxiv.org/abs/2612.18068",
+   "authors": [
+    "Zhuyang Li"
+   ],
+   "label": "arXiv:2612.18068v1",
+   "primary_category": "math.QA",
+   "date": "2026-12-14",
+   "summary": {
+    "one_liner": "The paper introduces additive-multiplicative double Poisson vertex algebras and builds a graded Lie algebra whose Maurer–Cartan elements correspond bijectively to their structures.",
+    "plain": "This is an abstract algebra paper about a new kind of algebraic structure that mixes two ways of combining operations, addition and multiplication, in one framework. The authors start from a related algebraic object and construct a new graded Lie algebra, a kind of structured algebra of operations, whose special solutions (Maurer–Cartan elements) match one-to-one with these new structures.",
+    "why": "The work extends a line of research on double Poisson vertex algebras and related variants, so its main interest is in the internal theory of these structures. The text does not say what applications the framework has, so its wider relevance is uncertain.",
+    "background": "- Poisson algebra: an algebra with a bracket operation satisfying rules similar to the commutator of physical quantities.\n- Vertex algebra: an algebraic structure from conformal field theory, with operations indexed by a variable and a derivative.\n- Double Poisson structure: a noncommutative generalization of Poisson brackets, using matrices of elements rather than single numbers.\n- Graded Lie algebra: a Lie algebra whose elements carry a degree label, used to encode structures.\n- Maurer–Cartan element: a special element of such an algebra whose existence is equivalent to a given structure satisfying its defining rules.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Motivated by double Poisson vertex algebras, double multiplicative Poisson vertex algebras and Poisson $H$-pseudoalgebras, we introduce additive-multiplicative double Poisson vertex algebras. Starting from an additive-multiplicative analogue of the graded Lie algebra governing double Lie algebra structures, we construct a graded Lie algebra whose Maurer--Cartan elements correspond bijectively to additive-multiplicative double Poisson vertex algebra structures.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.17567",
+   "title": "Whittaker coefficients of cuspidal representations of symplectic and even orthogonal groups",
+   "url": "https://arxiv.org/abs/2612.17567",
+   "authors": [
+    "Erez Lapid",
+    "Zhengyu Mao",
+    "Kazuki Morimoto"
+   ],
+   "label": "arXiv:2612.17567v1",
+   "primary_category": "math.NT",
+   "date": "2026-12-14",
+   "summary": {
+    "one_liner": "The paper proves Whittaker period formulas for strongly generic cuspidal automorphic representations of symplectic and quasi-split even orthogonal groups over number fields (under temperedness at archimedean places), thereby establishing the Lapid-Mao conjectures in these cases.",
+    "plain": "This work is about the deep symmetry theory of number-theoretic objects called automorphic representations, which are built from groups of matrices. The authors show how a particular kind of coefficient attached to these objects, called a Whittaker coefficient, can be computed exactly in terms of other known quantities, for two families of groups. They prove this for the symplectic groups and for the even orthogonal groups, which together settle a set of predicted formulas for those cases.",
+    "why": "The Lapid-Mao conjectures predict how these coefficients relate to central L-values and a natural pairing, so proving them for these families tests and connects a large body of expected structure. The text does not say how far the results extend beyond the stated assumptions, such as temperedness, so the wider significance is best judged by specialists.",
+    "background": "- Automorphic representations: symmetric, highly structured functions on groups of matrices over number fields, central to modern number theory.\n- Symplectic and orthogonal groups: groups of matrices preserving a bilinear form; \"even orthogonal\" and \"quasi-split\" specify particular variants.\n- Whittaker coefficients: integrals of an automorphic form against a special character, which detect whether a representation is \"generic\" (has a unique linear model of a certain type).\n- Strongly generic and cuspidal: technical restrictions on the representations considered (roughly, generic in a strong sense, and not built from smaller pieces).\n- L-values and adjoint L-value: analytic functions encoding arithmetic data; the formulas express Whittaker coefficients through these.\n- Lapid-Mao conjectures: predicted precise formulas linking Whittaker coefficients to L-values and a Petersson pairing.\n- Local methods: the proof reduces to local constants at each place, computed using test vectors, root exchange, and (archimedean) formal degrees and Plancherel measures.\n- Tempered: a growth condition on representations at infinite places, assumed here.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "We establish Whittaker period formulas for strongly generic cuspidal automorphic representations of symplectic groups and quasi-split even orthogonal groups over number fields, assuming temperedness at every archimedean place. In the orthogonal case, our main result is formulated for the full orthogonal group and allows arbitrary automorphic extensions of the generic character to its reflection stabilizer. We deduce the corresponding formula for the special orthogonal group as a corollary. Together with the symplectic result, this proves the Lapid-Mao conjectures for symplectic and quasi-split even special orthogonal groups under the stated temperedness assumption. The formulas relate Whittaker coefficients to the Petersson pairing, the adjoint L-value, and canonical local Whittaker forms, with the predicted finite factors. The proof combines symplectic automorphic descent with theta correspondence to reduce the global statement to the determination of local constants. At nonarchimedean places, including those of residue characteristic two, these constants are computed using explicit Howe test vectors and root exchange. At archimedean places, an argument using Plancherel density extends the formal-degree method from discrete series to tempered representations.",
+   "source": "arxiv"
+  },
+  {
    "uid": "arxiv:2612.16767",
    "title": "Quantum and $\\imath$quantum dualities for metaplectic Gelfand--Graev spaces",
    "url": "https://arxiv.org/abs/2612.16767",

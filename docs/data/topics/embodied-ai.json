@@ -3,6 +3,66 @@
  "updated": "2026-12-14",
  "papers": [
   {
+   "uid": "arxiv:2612.18668",
+   "title": "Thinker-RSI: A Self-Improving Agentic Harness for Humanoid Robot",
+   "url": "https://arxiv.org/abs/2612.18668",
+   "authors": [
+    "Thinker Team",
+    "Peng Gao",
+    "Jichao Jiao",
+    "Wenhao Li",
+    "Chen Liao",
+    "Daqin Luo",
+    "Baiyu Pan",
+    "Xiao Ren",
+    "Jiyuan Wang",
+    "Yiming Wang",
+    "Xiongwei Zhao",
+    "Yu Zheng"
+   ],
+   "label": "arXiv:2612.18668v1",
+   "primary_category": "cs.AI",
+   "date": "2026-12-14",
+   "summary": {
+    "one_liner": "Thinker-RSI is a three-layer agentic control harness for humanoid robots that pairs a reasoning agent, a library of heterogeneous skills, and a real-time controller, with a dual-loop self-improvement mechanism evaluated in simulation and on a UBTECH humanoid.",
+    "plain": "The paper describes a software framework meant to let a humanoid robot plan tasks, choose and chain its skills, and run them in real time, while getting better from its own experience. The authors tested it on tabletop manipulation and whole-body tasks in several simulators and on a real UBTECH humanoid robot. The summary text reports that the framework was effective at skill orchestration, adaptive execution, and experience-driven improvement, but it gives no specific numbers in the abstract.",
+    "why": "Getting robots to reason about a task and reuse their own experience, rather than running fixed scripts, is a central open problem in robotics. The work may be relevant to efforts that combine large language or vision-language models with robot control, though the abstract alone does not show how far the gains go beyond the authors' own benchmarks.",
+    "background": "- Humanoid robot: a human-shaped robot with arms, legs, and hands that must balance while it works.\n- Vision-language-action model: a neural network that takes camera images and language instructions and outputs robot motor commands.\n- Inverse kinematics: calculating the joint angles needed to place a robot's hand or tool at a target position.\n- Agentic harness: a wrapper that lets a reasoning program call and sequence lower-level tools or skills.\n- Self-improvement loop: the system uses logs of its own attempts to adjust its strategies or retrain its models.\n- Simulation benchmarks: standardized virtual test environments used to compare methods (RoboDojo, RoboColiseum, DexJoCo are named in the text but not described).\n- The three layers (S2, S1, S0) follow a common convention: slow high-level reasoning, mid-level skills, and fast low-level control.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Building autonomous humanoid robots requires not only diverse motor skills but also the ability to reason, coordinate, and improve through experience. We introduce Thinker-RSI, a self-improving agentic robot harness that unifies high-level reasoning, skill orchestration, and real-time control for tabletop manipulation and whole-body loco-manipulation. {Thinker-RSI adopts a three-system architecture, integrating a reasoning agent (S2), a heterogeneous skill library (S1), and a real-time control system (S0). By combining vision-language-action models, world-action models, geometry-conditioned motion generation, and direct inverse kinematics, Thinker-RSI enables predictive action review, geometry-grounded motion planning, and closed-loop execution. At its core is a dual-loop recursive self-improvement mechanism: Harness RSI refines task strategies, skill orchestration, and recovery behaviors through accumulated experience, while Policy RSI improves the underlying models through learning from execution feedback. We evaluate Thinker-RSI across multiple simulation benchmarks, including RoboDojo, RoboColiseum, and DexJoCo, as well as real-world tasks on the UBTECH humanoid robot. Our experiments demonstrate the effectiveness of the framework in skill orchestration, adaptive execution, and experience-driven improvement, paving the way toward general-purpose humanoid robots capable of continuous self-improvement.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.18243",
+   "title": "Imagine Beyond, Plan the Next: Future-Context Planning with Latent World Models",
+   "url": "https://arxiv.org/abs/2612.18243",
+   "authors": [
+    "Zichen Ai",
+    "Shaobo Yang",
+    "Yuhao Sun",
+    "Hongtong Li",
+    "Ziyang Ma",
+    "Jiatong Du",
+    "Shixian Wang",
+    "Bin Fang"
+   ],
+   "label": "arXiv:2612.18243v1",
+   "primary_category": "cs.RO",
+   "date": "2026-12-14",
+   "summary": {
+    "one_liner": "Future Context Planning (FCP) uses a generator that predicts sparse later states to condition a subgoal solver, which then guides a frozen latent world model's action selection for long-horizon manipulation and navigation tasks.",
+    "plain": "Robots often need to plan many steps ahead, but the internal models they use to imagine what an action will do become less accurate the further they look. This paper proposes a planning method that first guesses a few distant future states of the task, then uses those guesses to pick smaller, nearby targets for the robot to aim at. The authors report higher success rates than the baselines they compared against in six simulated manipulation and navigation settings, and 39 of 50 trials on a physical pushing task.",
+    "why": "Long-horizon planning is a central obstacle for robots that learn from video-like predictions, so a way to keep short-term steps aligned with the eventual goal is worth watching. Whether the gains hold beyond these benchmarks and the single physical task is not established by the text, which reports results from specific settings only.",
+    "background": "- A \"world model\" is a learned system that predicts what will happen after an action, here in a compressed \"latent\" representation rather than raw pixels.\n- \"Model-predictive planning\" means imagining candidate action sequences with the model and picking the one that scores best against a target.\n- Errors compound over long imagined rollouts, which is why long-horizon planning is hard.\n- A \"subgoal\" is an intermediate target state that breaks a long task into smaller steps.\n- \"Success rate\" is the fraction of trials in which the task is completed.\n- Baselines named in the text (SAGE, H-JEPA) are other existing planning methods; the paper's own numbers are reported only in the abstract-level summary given.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Latent world models support visual planning by predicting action consequences in compact representation spaces. In long-horizon tasks, longer action-conditioned rollouts accumulate model error, while matching a distant goal over a short horizon provides insufficient guidance for intermediate behavior. To guide planning with latent world models toward long-horizon task completion, we propose Future Context Planning (FCP), which uses predicted future context to generate locally executable subgoals consistent with subsequent task progress. A Future Context Generator jointly predicts sparse later states, and an independent Future-Guided Subgoal Solver holds them fixed to condition every velocity update that generates the next target. The frozen world model scores candidate action sequences against this target to select local actions. Observation feedback updates both stages after execution. Across six simulated manipulation and navigation settings, readout analyses show the predictive utility of future context, structural comparisons support decomposed solving, and executed trajectories connect these improvements to subsequent progress and task completion. For manipulation, FCP-Generated improves Scene2 success from 48.67% with SAGE, the strongest evaluated existing baseline, to 70.67%. For navigation on FourRoom at H = 100, FCP-True achieves 100% success compared with 26% for H-JEPA. FCP completes 39 of 50 physical PushT trials.",
+   "source": "arxiv"
+  },
+  {
    "uid": "arxiv:2607.26579",
    "title": "ContactFlow: A video action conditioning that transfers across embodiments",
    "url": "https://arxiv.org/abs/2607.26579",

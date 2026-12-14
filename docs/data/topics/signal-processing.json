@@ -3,6 +3,55 @@
  "updated": "2026-12-14",
  "papers": [
   {
+   "uid": "arxiv:2612.18719",
+   "title": "Bayesian Learning of Graph-Based Interaction Potentials with Applications to Studying Animal Behavior",
+   "url": "https://arxiv.org/abs/2612.18719",
+   "authors": [
+    "Daniel Waxman",
+    "Matthew Levine",
+    "Kurt Butler",
+    "Petar M. Djuri\\'c",
+    "Emily Mackevicius",
+    "Dmitry Batenkov"
+   ],
+   "label": "arXiv:2612.18719v1",
+   "primary_category": "eess.SP",
+   "date": "2026-12-14",
+   "summary": {
+    "one_liner": "The paper treats learning the rules of interacting agents (such as animal groups) as a Bayesian inverse problem, jointly inferring an interaction graph and the functional form of pairwise messages, and frames this within graph signal processing.",
+    "plain": "The paper is about working backward from observed movements of a group, such as animals, to figure out the rules that govern how each member influences the others. The authors model each individual as a node in a network, with influence passed along the links, and they infer both which links matter and what the influence looks like. They say they tested this on a mix of simulated and real datasets, and that it recovers models already in the literature and suggests some new ones.",
+    "why": "Understanding how groups of animals coordinate is a central question in behavioral ecology, and this offers a probabilistic way to learn such rules from data. The text does not report specific accuracy results or comparisons, so its practical strength is not established from the excerpt alone.",
+    "background": "- Interacting agents: many individuals whose movements depend on their neighbors, such as flocks or schools of animals.\n- Identification problem: inferring the hidden governing equations of a system from its observed behavior.\n- Graph: a set of nodes (individuals) joined by edges (who influences whom); graph signal processing studies signals living on such networks.\n- Bayesian inverse problem: estimating unknown causes from observations while keeping track of uncertainty, by combining prior beliefs with data.\n- Interaction potential: a function describing how strongly and in what way one agent's position affects another's motion.",
+    "difficulty": "intermediate",
+    "ai": true
+   },
+   "abstract": "Systems of interacting agents --- for example, populations of animals --- form a mathematically interesting class of dynamical systems with complex emergent behaviors. We consider the \"identification\" problem, where the underlying dynamics must be recovered from data. We take a graphical approach to this problem, viewing interactions as messages passed over a graph; furthermore, we treat this problem as a Bayesian inverse problem, where the graph structure and the functional form of the messages are jointly inferred. This results in a new graph signal processing (GSP) perspective on the interacting agents problem. We explore how to recover models present in the literature, introduce new models that arise naturally from the GSP framing, and train and evaluate these models on a mix of synthetic and real-world datasets.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.17427",
+   "title": "Attention-based Multi-Anchor Direct-Path Detection for Robust TDoA Localization",
+   "url": "https://arxiv.org/abs/2612.17427",
+   "authors": [
+    "Ali Sourchap",
+    "Omid Esrafilian",
+    "David Gesbert"
+   ],
+   "label": "arXiv:2612.17427v1",
+   "primary_category": "eess.SP",
+   "date": "2026-12-14",
+   "summary": {
+    "one_liner": "A joint attention-based neural network that reads the channel impulse responses of multiple anchors at once to pick the direct radio path and weight TDoA localization without hard NLoS exclusion, evaluated on ray-traced indoor scenes.",
+    "plain": "Indoor positioning often works by timing radio signals sent between a device and several fixed receivers (\"anchors\"). Walls and furniture cause reflected copies of a signal to arrive, and these can be mistaken for the direct path, which skews the position estimate. The authors train a neural network that looks at the signal records from all anchors together, estimates where the direct path most likely is for each one, and scores how likely each anchor has a clear line of sight.",
+    "why": "Most prior work handles each anchor separately and throws away clear-line-of-sight information from others, so using cross-anchor structure is a reasonable new angle for indoor positioning. The reported gains come from simulated, ray-traced scenes only, so how well they carry over to real buildings is not established by this text.",
+    "background": "- TDoA (time difference of arrival): locating a device from differences in signal arrival times at several receivers.\n- Anchor: a fixed receiver with a known position.\n- CIR (channel impulse response): a record of how a radio signal's energy arrives over time, showing the direct path and reflections.\n- Direct path / LoS vs NLoS: the straight, first-arriving signal path versus paths that are blocked and reflected.\n- Multipath: signal copies bouncing off surfaces, which can mislead timing.\n- Attention network: a neural network design that learns which parts of its input to weigh most.\n- Ray-traced scenes: simulated environments where radio propagation is computed geometrically.\n- Soft labels: training targets expressed as probabilities rather than hard yes/no answers.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Accurate indoor localization with time-difference-of-arrival (TDoA) requires reliable direct-path detection in each anchor's channel impulse response (CIR). In multipath-rich environments, reflected components can dominate the direct path, causing peak detectors to select a biased arrival. Most non-line-of-sight (NLoS) identification and mitigation approaches treat this as a per-anchor problem and operate on scalar range measurements, leaving cross-anchor structure unexploited. We propose a joint processing approach using an attention-based neural network operating on the full multi-anchor CIR matrix. For each anchor, the network predicts a direct-path placement distribution and a visibility score, which directly parameterize a residual-weighted TDoA framework without requiring hard NLoS exclusion. Supervised by channel-derived soft labels, the model captures spatial features rather than memorizing environment-specific geometry. Evaluations on ray-traced indoor scenes demonstrate that the proposed system achieves $91.96\\,\\%$ direct-path detection accuracy, $95.68\\,\\%$ LoS/NLoS classification accuracy, and a $2.33$~m mean localization error, outperforming all evaluated baselines in mean localization error. Furthermore, the model retains strong localization performance in an entirely unseen environment, whereas fingerprinting and range-based baselines degrade substantially.",
+   "source": "arxiv"
+  },
+  {
    "uid": "arxiv:2612.16814",
    "title": "Improving Noise Robustness in Frame-Potential-Based Graph Signal Sampling",
    "url": "https://arxiv.org/abs/2612.16814",

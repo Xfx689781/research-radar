@@ -3,6 +3,52 @@
  "updated": "2026-12-14",
  "papers": [
   {
+   "uid": "arxiv:2612.18756",
+   "title": "MechAudit: Mechanistic Auditing of Gender Bias in AI-assisted Asylum Adjudication using Sparse Autoencoders",
+   "url": "https://arxiv.org/abs/2612.18756",
+   "authors": [
+    "Strahinja Klem",
+    "Stergios Aidinlis",
+    "Noura Al Moubayed"
+   ],
+   "label": "arXiv:2612.18756v1",
+   "primary_category": "cs.AI",
+   "date": "2026-12-14",
+   "summary": {
+    "one_liner": "The paper applies Batch Top-K sparse autoencoders to a BERT model trained on the Asylex refugee-status corpus to find and steer gender-related features, and proposes a \"Gender-Neutrality Window\" metric for flagging borderline predictions for human review.",
+    "plain": "The paper looks at whether an AI system used to help decide asylum cases picks up gender bias from past decisions. The authors open up the model's internal workings, find the pieces that carry gender information, and nudge them to see whether the predicted outcome changes. They report that this works on borderline cases while keeping accuracy higher than a comparison method, and they propose a score that marks cases where the outcome flips for human review.",
+    "why": "Automated tools in high-stakes legal processes such as asylum decisions raise fairness and accountability concerns, and the paper links its audit idea to compliance requirements in the EU AI Act. The text does not show how well this would work in real administrative settings, and it gives no details on the size of the effects, so its practical value is still unclear.",
+    "background": "- Asylum adjudication: government or tribunal decisions on whether a person qualifies for refugee status.\n- BERT: a widely used language model that reads text and produces numerical representations.\n- Mechanistic interpretability: studying the internal parts of a neural network to understand how it computes its outputs.\n- Sparse autoencoder: a tool that breaks a model's internal signals into a small set of more readable \"features\".\n- Steering vector: a direction added to the model's internal state to push its behaviour one way, here to change gender signals.\n- Counterfactual baseline: a comparison method that changes inputs to test what would happen under different conditions.\n- EU AI Act: European Union regulation requiring risk management and oversight of high-risk AI systems.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "The integration of automated processing systems into asylum adjudication introduces severe risks of embedding historical prejudices within algorithmic \"black boxes\". Whilst existing mitigation strategies attempt to mask protected characteristics, they frequently fail to disentangle highly non-linear biases from predictive outcomes, leaving vulnerable applicants at risk of procedural harm. To overcome the auditing limitations of current methods, we introduce Mechanistic Interpretability to AI-assisted administrative adjudication. By applying Batch Top-K Sparse Autoencoders to a BERT model applied on the Asylex corpus of refugee status determinations, we extract highly interpretable representations of the model's internal reasoning. This deep decomposition allows us to construct a targeted vector, known as a steering vector, capable of isolating and inverting gender signals on-the-fly, known as steering. On borderline cases where gender disproportionately influences outcomes, our feature-steering intervention successfully alters gender predictions whilst preserving significantly higher task accuracy than counterfactual baselines. Building on these interventions, we define the Gender-Neutrality Window, the probability range between original and steered predictions. It functions as an automated, auditable metric that clearly flags boundary-crossing predictions requiring mandatory human review. Ultimately, this framework bridges the gap between theoretical AI regulation and practical application, offering a concrete mechanism for statutory compliance and continuous bias monitoring under frameworks such as the EU AI Act.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.18644",
+   "title": "A Two-Axis Evaluation Metric for Trustworthiness in Sparse Autoencoders for Mechanistic Interpretability",
+   "url": "https://arxiv.org/abs/2612.18644",
+   "authors": [
+    "Bill Kay",
+    "Bhaskarjit Sarmah",
+    "Stefano Pasquali"
+   ],
+   "label": "arXiv:2612.18644v1",
+   "primary_category": "cs.AI",
+   "date": "2026-12-14",
+   "summary": {
+    "one_liner": "Proposes two source-free checks for whether the explanations a sparse autoencoder (SAE) attaches to automated decisions can be trusted, and audits them on a financial tool-selection agent and a public SAE suite.",
+    "plain": "Some AI systems give a short list of reasons, called reason-codes, for each automated decision, and regulators want someone to check those reasons. This paper proposes two checks that need no access to the vendor's code, data, or a hand-labeled answer key. The first asks whether a given input is the kind of input the explanation tool handles well; the second asks whether the reasons it shows actually carry the concept that drove the decision.",
+    "why": "Model-risk validators in regulated settings need ways to test explanations without vendor cooperation, so a check that works from outside the system may matter for that work. The paper is an early proposal tested on a few cases; its claims about how often the second check fires rest on a single concept, so it should be read as a method proposal rather than a settled finding.",
+    "background": "- Sparse autoencoder (SAE): a tool that re-expresses a model's internal activity as a small set of active \"latent\" features, each meant to track a concept.\n- Reconstruction: rebuilding the original activity from those features; a low error means the SAE represents that input well.\n- Reason-code: the short justification attached to an automated decision.\n- Top-k: the k strongest features chosen to show as the explanation.\n- Decodability: how well a concept can be recovered from a set of features.\n- Permutation test and confidence interval: standard statistical tools for judging whether an observed difference could be chance.\n- Model-risk guidance: US banking-regulator expectations for validating models, including interpretability.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Sparse autoencoders (SAEs) supply \\emph{reason-codes}: the justifications an agentic system attaches to an automated decision, which in regulated settings a model-risk analyst must validate. Current U.S.\\ model-risk guidance asks for \\emph{interpretability measures} in validation and concedes that a deployer may never receive the vendor's code, data, or methodology. We make two axes of reason-code trustworthiness operational and \\emph{source-free}, needing no ground-truth feature dictionary. Axis~1 asks whether an input is \\emph{in scope} for the SAE, read from label-free per-input reconstruction metrics. Axis~2 asks whether the surfaced explanation carries the concept that drove the decision: we introduce the \\emph{recovery-gap}, the drop in decodability from the full latent code to the surfaced top-$k$, measured on matched pairs differing only in the concept. Auditing a deployed financial tool-selection agent and a public SAE suite, we show the checks are non-redundant: reconstruction is computed on the full code and never inspects the surfaced subset, so encoding fidelity does not constrain selection fidelity. That the blindness bites is an existence result, shown on a single concept: its reconstruction is indistinguishable from the in-distribution reference ($\\Delta$ rel\\_err $0.0009$, $95\\%$ CI $[-0.004,+0.006]$, against a scale reaching $4.12$ off-manifold), yet its four-latent surfaced set decodes it no better than four random latents would. Of five concepts admitted by a pre-registered floor criterion, the check fires on one. Every effect we report carries a confidence interval and, where applicable, a permutation test, and every number regenerates from a tagged baseline. Our axes abut two of the three axes of prior work, which requires supervised feature dictionaries; the third is a distinct requirement we scope rather than claim.",
+   "source": "arxiv"
+  },
+  {
    "uid": "arxiv:2612.16837",
    "title": "Opening the Black-Box Operator: Mechanistic Interpretability for LLM-Driven Algorithm Design",
    "url": "https://arxiv.org/abs/2612.16837",

@@ -3,6 +3,48 @@
  "updated": "2026-12-14",
  "papers": [
   {
+   "uid": "arxiv:2612.18104",
+   "title": "The moduli of curves is stably rational for $g\\leq 10$",
+   "url": "https://arxiv.org/abs/2612.18104",
+   "authors": [
+    "\\'Angel David R\\'ios Ortiz"
+   ],
+   "label": "arXiv:2612.18104v1",
+   "primary_category": "math.AG",
+   "date": "2026-12-14",
+   "summary": {
+    "one_liner": "The paper proves that the moduli space of complex genus-g curves is stably rational for all g ≤ 10, extending the known result for g ≤ 6 due to Kollár and Schreyer.",
+    "plain": "The paper studies the space of all curves of a given genus, where genus roughly counts the number of holes a curve has. It asks whether this space is \"stably rational,\" meaning it can be described by coordinates after adding some extra simple dimensions. The authors show this holds for genus up to 10, which goes further than the earlier result covering genus up to 6.",
+    "why": "Knowing whether these spaces are rational is a basic question about their shape and structure, and the range of genera covered has grown. The text gives only the abstract, so I cannot say what methods made the extension possible or how far it may reach beyond this case.",
+    "background": "- Curve: a one-dimensional algebraic object defined by polynomial equations over the complex numbers.\n- Genus: a whole number measuring a curve's \"holes\" (a sphere has genus 0, a donut genus 1).\n- Moduli space: a space whose points each represent one curve (up to isomorphism) of a given type.\n- Rational variety: one whose points can be parametrized by rational functions, roughly, one that is birational to affine or projective space.\n- Stably rational: rational after multiplying by a full projective space, a weaker condition that is easier to satisfy.\n- Kollár and Schreyer: earlier work proving stable rationality for genus up to 6.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "We prove that the moduli space of complex curves of genus $g$ is stably rational for $g\\leq10$, extending the theorem of Koll\\'ar and Schreyer for $g\\leq6$.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.19016",
+   "title": "Algebraic families of non-conjugate maximal tori",
+   "url": "https://arxiv.org/abs/2612.19016",
+   "authors": [
+    "Sergei Gaifullin"
+   ],
+   "label": "arXiv:2612.19016v1",
+   "primary_category": "math.AG",
+   "date": "2026-12-14",
+   "summary": {
+    "one_liner": "The paper constructs a series of smooth affine threefolds X_r whose automorphism groups contain r-parameter algebraic families of non-conjugate maximal tori.",
+    "plain": "The paper studies geometric spaces called affine threefolds, which are three-dimensional shapes defined by polynomial equations. Each space in a family X_r is built so that its symmetry group contains many \"maximal tori\" (the largest kind of simple, rotation-like sub-symmetries) that cannot be transformed into one another by the group's own rearrangements. The number of independent parameters labeling these inequivalent tori is r.",
+    "why": "The work shows that the usual expectation that maximal tori form a single conjugacy class can fail, and that the failure can be controlled by a parameter r. The text is brief, so its wider significance and connections to other areas are not clear from it alone.",
+    "background": "- Affine variety: the set of solutions to polynomial equations, viewed as a geometric space.\n- Threefold: a variety of dimension three.\n- Automorphism group: the group of all structure-preserving self-maps of a variety.\n- Torus: here, a group that looks like a product of copies of the multiplicative group of nonzero numbers; a maximal torus is one not contained in a larger torus.\n- Conjugacy class: a set of objects that can be transformed into each other by conjugation, i.e., changing viewpoint by a group element.\n- Parameter family: a collection of objects varying continuously or algebraically with r independent numbers.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "We introduce a seria of smooth affine threefolds $X_r$ such that the variety $X_r$ admits $r$-parameter family of conjugacy classes of maximal tori in automorphism group.",
+   "source": "arxiv"
+  },
+  {
    "uid": "arxiv:2612.15810",
    "title": "A $(-2)$-shifted symplectic structure for the $PU(r)$ monopole equations",
    "url": "https://arxiv.org/abs/2612.15810",

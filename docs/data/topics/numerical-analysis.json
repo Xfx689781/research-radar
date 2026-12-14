@@ -3,6 +3,51 @@
  "updated": "2026-12-14",
  "papers": [
   {
+   "uid": "arxiv:2612.17618",
+   "title": "An efficient two-grid mixed finite element method for the Swift--Hohenberg equation",
+   "url": "https://arxiv.org/abs/2612.17618",
+   "authors": [
+    "Quan Bui",
+    "Liet Vo"
+   ],
+   "label": "arXiv:2612.17618v1",
+   "primary_category": "math.NA",
+   "date": "2026-12-14",
+   "summary": {
+    "one_liner": "A stability and error analysis of a two-grid mixed finite element scheme, combined with Crank–Nicolson time stepping, for the nonlinear fourth-order Swift–Hohenberg pattern-formation equation.",
+    "plain": "This paper is about a faster way to compute numerical solutions of the Swift–Hohenberg equation, a model used to describe pattern formation such as stripes or spots forming in physical systems. The method first solves the hard nonlinear problem on a coarse grid of points, then solves a simpler linearized problem on a finer grid. The authors report theoretical error bounds and tests showing it matches the accuracy of the standard approach while running much faster.",
+    "why": "Speeding up accurate simulations of pattern-forming equations matters for anyone modeling systems where computation is costly, and the paper gives both proofs and experiments. The reported speedup of about 21.5 on the finest mesh comes from the authors' own numerical tests, and the text does not show how well it transfers to other problems.",
+    "background": "- Partial differential equation (PDE): an equation relating a function to its rates of change in space and time.\n- Swift–Hohenberg equation: a nonlinear PDE used as a simple model of pattern formation.\n- Finite element method: a standard technique that approximates a solution by piecewise simple functions on a mesh of small cells.\n- Mixed finite element method: a variant that introduces an extra unknown so that a higher-order equation can be handled as a system of lower-order ones.\n- Two-grid method: solve a nonlinear problem roughly on a coarse mesh, then correct it cheaply on a fine mesh using a linear solve.\n- Crank–Nicolson: a time-stepping scheme that is second-order accurate in the time step.\n- Error estimate and convergence order: bounds on how far the numerical answer is from the true one, and how quickly this gap shrinks as the mesh is refined.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "This paper is concerned with the stability and error estimates of a two-grid mixed finite element method for the Swift--Hohenberg equation. The proposed method combines the Crank--Nicolson time discretization with a two-grid finite element approximation, in which the nonlinear problem is solved on a coarse grid followed by a linearized problem on a fine grid. A new stability estimate is established for the coarse-grid approximation, and optimal error estimates of order $O(h^{q+1}+H^{2(q+1)}+\\tau^2)$ are derived for the fine-grid approximation. Numerical experiments are also provided to validate the theoretical results and demonstrate the computational efficiency of the proposed method. The numerical results show that the two-grid method achieves the same convergence order as the standard fully implicit mixed finite element method while significantly reducing the CPU time, with a speedup of approximately $21.5$ on the finest mesh.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.17789",
+   "title": "Convergence of ALE interface tracking methods for fluid-structure interaction with a moving interface",
+   "url": "https://arxiv.org/abs/2612.17789",
+   "authors": [
+    "Buyang Li",
+    "Qiqi Rao",
+    "Pengtao Sun"
+   ],
+   "label": "arXiv:2612.17789v1",
+   "primary_category": "math.NA",
+   "date": "2026-12-14",
+   "summary": {
+    "one_liner": "Proves optimal-order error estimates for a fully discrete, monolithic P_k-P_{k-1}-P_k ALE finite element scheme (k≥2) for fluid-structure interaction with a solution-driven moving interface, including geometric errors from the unknown interface motion, and adds an initial correction term to get the rates.",
+    "plain": "This paper is about computer simulations of a fluid interacting with a flexible structure, such as blood moving past a vessel wall, where the boundary between the two moves as part of the solution. The authors prove mathematically how accurate their numerical method is as the computational mesh gets finer and the time steps get smaller. They also run two-dimensional test computations that the text says support the error analysis.</plain>\n<parameter name=\"why\">Reliable numerical methods for moving-boundary fluid-structure problems matter in engineering and biomedical modeling, and proofs of convergence give confidence in such simulations. The abstract does not say how the method compares with other approaches, so its wider practical impact is unclear from this text alone.",
+    "why": "",
+    "background": "- Fluid-structure interaction (FSI): a fluid and a solid deformable body influence each other, e.g. water and an elastic wall.\n- Finite element method: splits a domain into small pieces (a mesh) and approximates the solution on them; \"P_k\" denotes the polynomial degree used for each unknown.\n- ALE (arbitrary Lagrangian-Eulerian) approach: lets the computational mesh move so it can follow a moving interface, with an extra unknown describing mesh motion.\n- Convergence rate: how fast the numerical error shrinks as the mesh is refined; \"optimal\" means it matches the best rate the method can achieve.\n- Monolithic scheme: fluid, structure and mesh are solved together in one system rather than alternately.\n- Sobolev norms (H^1, L^2, L^∞ in time): ways of measuring error in size and smoothness of functions.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "The convergence of arbitrary Lagrangian-Eulerian (ALE) finite element methods for fluid-structure interaction (FSI) problems with a solution-driven moving interface is studied in this paper. In addition to the finite element approximation errors, the geometric approximation errors due to the unknown interface motion and mesh evolution are considered as well within the ALE frame. By adding an initial correction term to the numerical scheme, the optimal convergence rates of fluid velocity, structural displacement and ALE mesh motion in L^\\infty(0,T;H^1) norm, as well as of pressure in L^\\infty(0,T;L^2) norm, are proved for a fully discrete, monolithic P_k-P_{k-1}-P_k finite element method with k>=2 which tracks the unknown moving interface using the ALE approach. Numerical experiments in two dimensions are presented to support the theoretical error analysis.",
+   "source": "arxiv"
+  },
+  {
    "uid": "arxiv:2612.15562",
    "title": "Efficient computation of uncertainty for statistical finite elements using domain decomposition",
    "url": "https://arxiv.org/abs/2612.15562",

@@ -3,6 +3,53 @@
  "updated": "2026-12-14",
  "papers": [
   {
+   "uid": "arxiv:2612.18722",
+   "title": "Mutual Recursion on Values in a First-Order Probabilistic Language",
+   "url": "https://arxiv.org/abs/2612.18722",
+   "authors": [
+    "Guillaume Baudart",
+    "Louis Mandel",
+    "Christine Tasson"
+   ],
+   "label": "arXiv:2612.18722v1",
+   "primary_category": "cs.PL",
+   "date": "2026-12-14",
+   "summary": {
+    "one_liner": "The paper defines call-by-value mutually recursive definitions in a first-order probabilistic language, giving a fixpoint operator over s-finite kernels that samples random variables only once, and proves equivalence to dynamically scheduled let-bindings, formalized in Rocq as a conservative extension of an existing s-finite kernel semantics.",
+    "plain": "The paper looks at how to let a probabilistic program define several functions or values that refer to each other, where each random choice should happen just once. The authors propose a way to give such mutually defined blocks a precise meaning, built on an existing mathematical framework for probabilistic programs. They show that a block of these interlinked definitions behaves the same as a sequence of ordinary definitions evaluated in a suitable order, and they check the framework in the Rocq proof assistant.",
+    "why": "Formal semantics for probabilistic programs need to be precise about when randomness is drawn, and this work addresses recursion in that setting. The text does not say how it compares with other approaches or what practical uses it has, so its wider significance is unclear from the abstract alone.",
+    "background": "- Probabilistic programs: programs that make random draws, so their output is a probability distribution.\n- Call-by-value: arguments are evaluated before a function is called.\n- Mutual recursion: two or more definitions that refer to each other.\n- Fixpoint: a value that a recursive definition is defined to be, as the solution of a self-referring equation.\n- s-finite kernels: a mathematical way of describing random steps that map an input to a distribution over outputs.\n- Let-binding: naming an intermediate result so later steps can use it.\n- Rocq: a proof assistant, a software tool for writing and machine-checking mathematical proofs.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "In this paper we extend a first-order probabilistic language with mutually recursive definitions. Our goal is to define the semantics of this new construct with a call-by-value evaluation strategy. We propose a new recursion operator that naturally extends the s-finite kernel semantics of Staton (2017). The key idea is that the fixpoint is computed under nested integrals and random variables are thus only sampled once. We prove that a block of mutually recursive equations is equivalent to a sequence of dynamically scheduled let-bindings. We formalize our semantics in Rocq as a conservative extension of the formalization of the s-finite kernel semantics by Affeldt, Cohen, and Saito (2023).",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.17901",
+   "title": "Semantics and Hoare Logic for Gas-Aware Recursive Smart Contracts",
+   "url": "https://arxiv.org/abs/2612.17901",
+   "authors": [
+    "Xiang Li",
+    "Xin Sun",
+    "Piotr Kulicki",
+    "Mirek Sopek"
+   ],
+   "label": "arXiv:2612.17901v1",
+   "primary_category": "cs.LO",
+   "date": "2026-12-14",
+   "summary": {
+    "one_liner": "Gas-tracking denotational and operational semantics, plus a soundness- and relative-completeness-proved Hoare logic with separate normal and exceptional postconditions, for a TinySol-style core calculus of Solidity with recursive methods defined by least fixed points.",
+    "plain": "This paper gives a precise mathematical description of how a small core version of Solidity, the language used for Ethereum smart contracts, behaves, including how much \"gas\" (the fee units each computation costs) it uses and whether a run ends normally or with an error. It also builds a formal proof system, a Hoare logic, for checking that a program meets stated before-and-after conditions. The authors show that their two semantics agree with each other for recursive methods, up to any fixed call depth.",
+    "why": "Smart contracts handle real money, and bugs in gas handling or recursive calls can cause failures, so rigorous semantics and verification rules matter for that setting. The text does not report applications or tool implementations, so its practical reach beyond the formal framework is unclear.",
+    "background": "- Smart contract: a program stored on a blockchain that runs when someone calls it.\n- Solidity / TinySol: Solidity is the main smart-contract language; TinySol is a minimal core subset used for formal study.\n- Gas: the fee units that each step of execution consumes, which also limits how long a run can go.\n- Semantics: a precise mathematical meaning for programs; denotational means defined by mathematical functions, operational means defined by step-by-step execution rules.\n- Recursion and least fixed point: a recursive method is defined as the smallest function satisfying its own equation, built up from finite approximations.\n- Hoare logic: a method for proving that if a precondition holds before a program runs, a postcondition holds after it.\n- Soundness and relative completeness: soundness means the logic never proves false claims; relative completeness means it can prove every true claim, given an oracle for side facts.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "We develop denotational and operational semantics and a Hoare logic for a variant of TinySol, a core calculus for Solidity smart contracts. Both semantics track gas consumption and distinguish between normal and exceptional outcomes. Recursive methods are interpreted via the least fixed point of a Scott-continuous functional. A bounded-call correspondence theorem relates finite denotational approximations to operational call depth and establishes operational adequacy. The Hoare logic features separate normal and exceptional postconditions, and we prove its soundness and relative completeness using semantic weakest preconditions.",
+   "source": "arxiv"
+  },
+  {
    "uid": "arxiv:2612.17282",
    "title": "How AI Agents Refactor, and How We Perceive It",
    "url": "https://arxiv.org/abs/2612.17282",

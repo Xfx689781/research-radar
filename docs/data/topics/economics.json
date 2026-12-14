@@ -3,6 +3,54 @@
  "updated": "2026-12-14",
  "papers": [
   {
+   "uid": "arxiv:2612.18562",
+   "title": "Distance Covariance for ICA-based Identification: Asymptotic Theory and Estimation",
+   "url": "https://arxiv.org/abs/2612.18562",
+   "authors": [
+    "Mario Martinoli",
+    "Damiano Di Francesco",
+    "Alessio Moneta",
+    "Raffaello Seri"
+   ],
+   "label": "arXiv:2612.18562v1",
+   "primary_category": "econ.EM",
+   "date": "2026-12-14",
+   "summary": {
+    "one_liner": "The paper derives the asymptotic (large-sample) distribution of a distance-covariance-based estimator for independent component analysis, including the case where the components are recovered from VAR reduced-form innovations while accounting for the uncertainty in those first-stage estimates.",
+    "plain": "The paper studies a statistical tool for separating hidden independent sources that are mixed together in economic time series data, such as shocks that drive several variables at once. The authors work out how precise the estimator is in large samples, including the extra uncertainty that comes from first estimating the VAR model. Simulations are reported as showing the estimator performs well in finite samples compared with other nonparametric alternatives.",
+    "why": "Economists use this kind of method to identify structural shocks and impulse responses without strong assumptions, and the paper aims to provide the theory needed to produce valid confidence intervals for them. The text does not go beyond this, so its practical impact is not established here.",
+    "background": "- Vector autoregression (VAR): a model where each variable is regressed on past values of all variables; its residuals are \"reduced-form innovations.\"\n- Structural shocks and impulse responses: the underlying unobserved disturbances and how they propagate over time through the system.\n- Independent component analysis (ICA): a method that finds a linear mixing of observed signals that makes the recovered components statistically independent.\n- Distance covariance: a measure of dependence that equals zero only when two variables are independent, so it can be used to judge independence.\n- Asymptotic theory: results describing how an estimator behaves as the sample size grows large, used to build confidence intervals and tests.\n- Monte Carlo simulation: artificial data experiments used to check how a method performs in realistic sample sizes.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "We establish the asymptotic properties of the distance covariance estimator for independent component analysis (ICA). We first derive its limiting distribution in a general setting and then extend the analysis to the case in which the independent components are estimated from the vector autoregressive (VAR) reduced-form innovations. Our results account for the estimation uncertainty of the reduced-form parameters and provide the basis for statistical inference on the contemporaneous impact matrix and the associated impulse responses. Monte Carlo simulations show that our estimator performs favorably in finite samples relative to alternative (semi-)nonparametric ICA estimator. Our outcomes provide a theoretical foundation for applications of ICA to models identification.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.17969",
+   "title": "Two Routes to Validity: Nonstandard Standard Errors Are More Robust Than We Think",
+   "url": "https://arxiv.org/abs/2612.17969",
+   "authors": [
+    "Peng Ding",
+    "Lihua Lei",
+    "Zifeng Zhang",
+    "Wen Zhou"
+   ],
+   "label": "arXiv:2612.17969v1",
+   "primary_category": "econ.EM",
+   "date": "2026-12-14",
+   "summary": {
+    "one_liner": "The paper shows that nonstandard standard errors (clustered, HAC, spatial) remain valid for regression t-tests under design-based restrictions, by establishing an approximate symmetry between the regressor of interest and the errors after adjusting for covariates, yielding two routes to validity.",
+    "plain": "Researchers often compute uncertainty measures for statistical estimates in ways that assume the data have certain patterns, such as observations being related within groups or across space and time. This paper asks why those uncertainty measures still tend to work even when the usual assumptions are not met. The authors argue there is a general principle: the test statistic behaves symmetrically in the variable of interest and in the errors, so one can make it valid either by conditioning on the variable of interest and restricting the errors, or the reverse.",
+    "why": "Many applied economists rely on clustered and related standard errors, so a single explanation for when they hold up could guide how they are chosen. The authors also point out that restrictions on the regressor, which comes from a known assignment mechanism, may be easier to justify than restrictions on unobserved errors; the text does not show how widely this changes practice.",
+    "background": "- Regression: a method that estimates how one variable relates to others, with leftover \"errors\" for what the model misses.\n- Standard errors: a measure of how uncertain an estimate is; a t-test uses it to judge whether an effect differs from zero.\n- Standard errors that allow for dependence: adjustments for observations that are correlated within groups (clusters), over time (HAC), or across space.\n- Model-based vs design-based inference: the first treats data as random draws from a model; the second treats randomness as coming from how treatment was assigned.\n- Asymptotic exactness / conservativeness: whether a test's error rate is correct in large samples, or at most the stated level.\n- Heteroskedasticity: error variance that differs across observations.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Nonstandard standard errors, a term coined by Angrist and Pischke (2009), were developed to accommodate heteroskedasticity and dependence in regression errors, yet many works have shown they continue to deliver valid inference without these assumptions when other restrictions are imposed on the regressor of interest, as common in design-based inference. Are these isolated surprises, or do they follow from a general principle? We provide a simple unified explanation for this robustness. Placing model-based and design-based inference in a common framework that does not require the observations to be independent or identically distributed, we establish an approximate symmetry of the regression t-statistic in the regressor of interest and the errors after adjusting for additional covariates. This symmetry yields two routes to validity: conditioning on the regressor and restricting the errors, or conditioning on the errors and imposing analogous restrictions on the regressor. We formalize the validity, in the form of asymptotic exactness or conservativeness, for regression t-tests with one-way clustered, two-way clustered, temporal HAC, and spatial correlation robust standard errors under parallel low-level assumptions. Importantly, the theoretical symmetry reveals a practical asymmetry: restrictions on unobserved errors are often difficult to justify, whereas the observed regressor and institutional knowledge of its assignment mechanism may offer a more transparent basis for choosing standard errors. We illustrate this alternative route in four applications with clustered, temporal, and spatial dependence.",
+   "source": "arxiv"
+  },
+  {
    "uid": "arxiv:2612.17164",
    "title": "Analytical Average Treatment Effect Bounds with Outcome-Dependent Instruments",
    "url": "https://arxiv.org/abs/2612.17164",

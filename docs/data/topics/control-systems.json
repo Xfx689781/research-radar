@@ -3,6 +3,54 @@
  "updated": "2026-12-14",
  "papers": [
   {
+   "uid": "arxiv:2612.18248",
+   "title": "Parameter-Adaptive Value Function Approximation using Differentiable MPC",
+   "url": "https://arxiv.org/abs/2612.18248",
+   "authors": [
+    "Riccardo Zuliani",
+    "Alberto De Luca",
+    "Efe C. Balta",
+    "John Lygeros"
+   ],
+   "label": "arXiv:2612.18248v1",
+   "primary_category": "eess.SY",
+   "date": "2026-12-14",
+   "summary": {
+    "one_liner": "The paper proposes a training-free way to update an existing terminal value function approximation in MPC when system parameters change, using a first-order sensitivity expansion with stated guarantees, validated in simulation for two data-driven constructions.",
+    "plain": "Model Predictive Control is a method that plans a robot's or process's actions over a short window looking ahead, which can make it short-sighted. A common fix is to add a correction term that estimates the cost of everything beyond that window, but building this estimate is costly and has to be redone whenever the system's settings change. This paper proposes a way to cheaply adjust an existing estimate to new settings, and reports simulation tests.",
+    "why": "Re-computing the long-horizon correction every time a parameter shifts is a practical bottleneck for controllers that must adapt on the fly. The text does not say how large the savings are or how it compares with other approaches beyond simulation validation, so its practical reach is uncertain.",
+    "background": "- Model Predictive Control (MPC): at each step, solve a finite-horizon optimization over a short look-ahead window and apply only the first action.\n- Cost-to-go / value function: the total future cost expected from a given state if the best actions are taken afterward.\n- Terminal cost: an added penalty at the end of the planning window that stands in for the cost beyond it, reducing short-sightedness.\n- Sensitivity-based first-order expansion: a linear approximation of how the solution changes when a parameter changes slightly, using derivatives.\n- Training-free: the adaptation needs no new learning run.\n- Differentiable MPC: an MPC solver whose outputs can be differentiated with respect to its inputs or parameters.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Model Predictive Control can be viewed as a finite-horizon, suboptimal approximation of an infinite-horizon optimization problem. A standard way to mitigate the resulting short-sighted behavior is to introduce a terminal cost that approximates the tail of cost-to-go beyond the prediction horizon, thereby capturing the infinite-horizon objective. These value function approximations, however, are expensive to construct and must be recomputed whenever system parameters change. In this paper, we propose a training-free algorithm to efficiently adapt an existing value function approximation to parameter changes with a sensitivity-based first-order expansion. We provide rigorous guarantees for our method and specialize it to two data-driven value function constructions, validating it in simulation.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.18953",
+   "title": "Resilient Planning of Heterogeneous Robot Teams Under Signal Temporal Logic Specifications",
+   "url": "https://arxiv.org/abs/2612.18953",
+   "authors": [
+    "Yibo Zhang",
+    "Naifu Zhang",
+    "Jinting Guan",
+    "Xiao Yu"
+   ],
+   "label": "arXiv:2612.18953v1",
+   "primary_category": "eess.SY",
+   "date": "2026-12-14",
+   "summary": {
+    "one_liner": "A hierarchical framework for heterogeneous multi-robot teams that assigns tasks by lexicographically minimizing temporal-relaxation metrics under STL deadlines, with a CBF-based safety filter enforcing inter-robot collision avoidance during execution.",
+    "plain": "This paper looks at how a team of different kinds of robots can keep handling emergency jobs that arrive and get cancelled at unpredictable times, each with strict timing rules. The authors split the problem in two: a mission-level planner reassigns robot task queues to limit how much each time window has to shrink, and a path-level controller keeps robots from colliding while they move. The text reports simulations in which the approach completes a high share of admissible tasks while avoiding collisions.",
+    "why": "Emergency-response robots must meet timing and safety requirements at the same time, and splitting a hard combined problem into layers is a common way to make it tractable in real time. The text reports only simulation results, so its practical value for real deployments is not yet shown.",
+    "background": "- Heterogeneous robot team: robots with different capabilities working together.\n- Task allocation: deciding which robot does which job and in what order.\n- Signal temporal logic (STL): a formal language for timing rules such as \"finish this within a time window.\"\n- Temporal relaxation: loosening timing constraints by a measured amount when they cannot all be met.\n- Lexicographic minimization: optimizing the most important criterion first, then the next, and so on.\n- Control barrier function (CBF): a mathematical safety condition that a controller is forced to respect, here used to prevent robot collisions.\n- Combinatorial complexity: the number of possible assignments grows so fast that exact solutions become impractical.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Online emergency-response missions necessitate heterogeneous robot teams to adapt to dynamic task arrivals and deletions under stringent temporal constraints while ensuring safety. However, directly solving the coupled task-allocation and trajectory-optimization problem is computationally intractable due to its inherent combinatorial complexity. This paper investigates the resilient planning problem for heterogeneous multi-robot teams subject to signal temporal logic (STL) specifications. We propose a hierarchical two-layer framework: at the mission level, a task planner updates robot queues by lexicographically minimizing temporal-relaxation (TR) metrics for bounded dwell-window shrinkage; at the execution level, a path planner guarantees inter-robot safety via a control barrier function (CBF)-based safety filter. The synergy between these layers enables real-time adaptation to safety-induced delays and dynamic mission updates. Simulation results demonstrate the efficacy and resilience of the proposed framework, achieving high budget-admissible task completion rates while maintaining collision-free execution.",
+   "source": "arxiv"
+  },
+  {
    "uid": "arxiv:2612.15790",
    "title": "Distributed Proximal Parameterized Optimization with Applications to Safe Distributed Control",
    "url": "https://arxiv.org/abs/2612.15790",

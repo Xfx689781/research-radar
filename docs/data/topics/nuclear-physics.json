@@ -3,6 +3,50 @@
  "updated": "2026-12-14",
  "papers": [
   {
+   "uid": "arxiv:2612.18016",
+   "title": "Thermal dilepton production rate at next-to-leading order in the quark-gluon plasma",
+   "url": "https://arxiv.org/abs/2612.18016",
+   "authors": [
+    "Shouxing Zhao",
+    "Min He"
+   ],
+   "label": "arXiv:2612.18016v1",
+   "primary_category": "nucl-th",
+   "date": "2026-12-14",
+   "summary": {
+    "one_liner": "A next-to-leading-order (O(alpha_s)) perturbative calculation of thermal dilepton production at finite spatial momentum in the quark-gluon plasma, recast in a microscopic kinetic scattering picture where virtual corrections are cut into 3-to-2 tree-level amplitudes and infrared divergences cancel against a fictitious gluon mass.",
+    "plain": "The paper studies how a hot soup of quarks and gluons, the quark-gluon plasma that existed in the early universe and is recreated in heavy-ion collisions, emits pairs of leptons (such as electron-positron pairs). The authors compute the next-order correction to this emission rate by treating it as a sequence of elementary particle collisions. Their numerical results agree with earlier calculations made with a different mathematical method, which the authors present as an independent check.",
+    "why": "Dilepton emission is one of few signals that escape the hot plasma unchanged, so accurate rates matter for interpreting heavy-ion experiments. The text presents the work mainly as an independent verification and a more transparent physical picture; it does not claim new physical results beyond agreement with prior work.",
+    "background": "- Quark-gluon plasma: a state of matter where quarks and gluons are not confined inside protons and neutrons, formed at extreme temperatures.\n- Dilepton: a lepton and its antiparticle, e.g. an electron and positron, produced in the plasma; leptons interact weakly with the medium, so they carry information out.\n- Emission rate / spectral function: how often such pairs are produced at a given energy and momentum.\n- Perturbative expansion in the strong coupling (alpha_s): calculating in powers of a small number; next-to-leading order means including the first correction term.\n- Virtual vs. real contributions: real ones are emitted particles; virtual ones are quantum corrections that do not appear as free particles but still change the rate.\n- Infrared divergence: a mathematical infinity from very soft or long-wavelength effects; here it is regulated with a fictitious gluon mass and shown to cancel.\n- Imaginary-time formalism: a standard mathematical framework for finite-temperature field theory, used for the earlier results being compared against.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "We present a next-to-leading-order (NLO, $\\mathcal{O}(\\alpha_s)$ in the strong coupling) perturbative calculation of the thermal dilepton production rate at finite spatial momentum in the quark-gluon plasma from the perspective of a microscopic kinetic scattering approach. Supplementing the real NLO contributions from standard tree-level diagrams, we identify a type of virtual NLO contributions to the rate arising from the interferences between the $2\\to1$ leading-order (LO) diagram and its one-loop vertex/self-energy corrections. These virtual diagrams are then \"cut\" into $3\\to2$ scattering amplitudes and thereby the interferences are recast to the full tree level. Both real and virtual NLO contributions are thus formulated in terms of tree-level amplitudes that are evaluated with pure vacuum Feynman rules, while the medium effects are all taken care of by appropriate thermal factors, making the microscopic dilepton production mechanism physically rather transparent. The involved infrared divergences, which are regulated by introducing a fictitious gluon mass, are explicitly demonstrated to cancel out between real and virtual contributions, yielding the infrared-finite NLO rates expressed in terms of two-dimensional integrations over parton energies. Our numerical results for the electromagnetic spectral function and dilepton production rate show good agreement with previous results obtained within the imaginary-time formalism of thermal field theory. This work provides an independent verification of the NLO thermal dilepton production rate and elucidates its underlying microscopic production mechanism via elementary scattering processes.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.18164",
+   "title": "Probing high-mass hyperon resonances with the $K^{-}p \\to \\bar{K}_{2}^{*0}(1430)n$ reaction",
+   "url": "https://arxiv.org/abs/2612.18164",
+   "authors": [
+    "Xiao-Yun Wang",
+    "Jing Zhang"
+   ],
+   "label": "arXiv:2612.18164v1",
+   "primary_category": "nucl-th",
+   "date": "2026-12-14",
+   "summary": {
+    "one_liner": "An effective-Lagrangian study of K⁻p → K̄₂*⁰(1430)n that tests whether four candidate high-mass hyperon resonances carry J^P = 1/2⁻ or 3/2⁺, using cross-section and polarization fits, SDME predictions and a 2→3 Dalitz extension.",
+    "plain": "Physicists studied a particle reaction in which a negatively charged kaon hits a proton and produces a K-bar tensor meson and a neutron. The aim was to see whether heavy, short-lived particles called hyperon resonances appear along the way, and what their spin and parity might be. Fitting the model to existing cross-section and polarization data, the authors found that the total cross section is better described when those intermediate particles are included, but two spin assignments give very similar cross sections.",
+    "why": "Polarization measurements, which track how the spins of the produced particles line up, differ noticeably between the two spin scenarios even when the overall rate does not, so they could help pin down the quantum numbers of these heavy particles. The authors state that the current data are too imprecise to settle the question, so they call for more precise measurements; the work is a model-based study and its broader significance is not established by the text.",
+    "background": "- Hyperons are heavier cousins of protons and neutrons that contain a strange quark; \"resonances\" are very short-lived excited states seen as bumps in measured data.\n- Quantum numbers J^P describe a particle's total spin (J) and parity (P, its mirror-behavior sign); here the two options are 1/2⁻ or 3/2⁺.\n- A cross section is the effective target size for a reaction, measured as a function of energy and angle.\n- Effective Lagrangian approach: a model that builds interactions from symmetry-based terms with adjustable coupling strengths, fitted to data.\n- s-channel and t-channel describe two ways the reaction can proceed: via an intermediate particle formed at the total collision energy, or via particle exchange between the incoming and outgoing particles.\n- Spin-density matrix elements (SDMEs) are numbers describing how spins are aligned in the final state, extracted from angular distributions.\n- A Dalitz analysis examines how the energy is shared among three final-state particles in a 2→3 process.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "In this work, we employ an effective Lagrangian approach to examine the production mechanism of the reaction $K^{-}p \\to \\bar{K}_{2}^{*0}(1430)n$ and the role of intermediate high-mass hyperon resonances. Specifically, by performing a combined fit to the cross-section and polarization data for this reaction, we investigated two alternative scenarios with a common spin-parity assignment, $J^P=1/2^-$ or $J^P=3/2^+$, for all four candidate resonances, namely $\\Sigma(3000)$, $\\Sigma(2620)$, $\\Sigma(2455)$, and $\\Lambda(2585)$. We also calculate the spin-density matrix elements (SDMEs) of the final-state tensor meson. Finally, we extend the $2\\to2$ scattering process to a $2\\to3$ Dalitz analysis. Our results show that including the $s$-channel resonances improves the description of the measured total cross section, while the $t$-channel contribution dominates at forward angles. The two scenarios yield very similar cross sections, whereas several SDMEs show appreciable differences. This indicates that polarization observables are sensitive to the spin structure and can provide key information for distinguishing between the two spin-parity assignments and for further constraining the quantum numbers of the intermediate baryon resonances. However, the limited precision of the available data for $K^{-}p \\to \\bar{K}_{2}^{*0}(1430)n$ restricts our ability to determine the properties of the intermediate resonances and the associated physical quantities. Therefore, more precise measurements of this reaction would be highly desirable.",
+   "source": "arxiv"
+  },
+  {
    "uid": "arxiv:2612.16131",
    "title": "Experimental Reevaluation of the 68.75 keV $\\gamma$-Ray Energy in $^{73}$Ge and Recommended Nuclear Data Value",
    "url": "https://arxiv.org/abs/2612.16131",

@@ -3,6 +3,70 @@
  "updated": "2026-12-14",
  "papers": [
   {
+   "uid": "arxiv:2612.17835",
+   "title": "Two distinct mechanisms for radio pulsar emission: observational evidence from Murriyang and MeerKAT",
+   "url": "https://arxiv.org/abs/2612.17835",
+   "authors": [
+    "Ma\\l{}gorzata Cury\\l{}o",
+    "Simon Johnston",
+    "Ashley Bransgrove",
+    "Eric Thrane",
+    "Paul Lasky",
+    "Yuri Levin",
+    "Michael Kramer",
+    "Andrew Zic",
+    "N. D. Ramesh Bhat",
+    "Jacob Cardinal Tremblay",
+    "Valentina Di Marco",
+    "Huanchen Hu",
+    "Agastya Kapur",
+    "Wenhua Ling",
+    "Rami F. Mandow",
+    "Saurav Mishra",
+    "Daniel J. Reardon",
+    "Sparrow Roch",
+    "Karolina Ro\\.{z}ko",
+    "Christopher J. Russel",
+    "Ryan M. Shannon",
+    "Lei Zhang"
+   ],
+   "label": "arXiv:2612.17835v1",
+   "primary_category": "astro-ph.HE",
+   "date": "2026-12-14",
+   "summary": {
+    "one_liner": "Using polarisation and spectral data from 53 millisecond pulsars, the authors separate radio profile components from the polar cap and from beyond the light cylinder, and report that their spectral and polarisation properties differ, which they argue points to two emission mechanisms.",
+    "plain": "Pulsars are spinning neutron stars that sweep out radio beams, and it is still unclear where in their magnetic environment the radio light is made. This study looked at 53 fast-spinning pulsars observed at several radio frequencies and polarisation angles, and split their pulses into two kinds of parts. The authors found that one kind behaves like the typical pulsar population, while the other shows much wider variation that tracks the magnetic field strength at the edge of the light cylinder.",
+    "why": "If the two groups of radio emission really come from different places and mechanisms, that would help settle a long-running question about how pulsars make radio waves. The text does not show how far the interpretation holds beyond the sample, so it should be read as a proposed explanation tested against observations, not a settled result.",
+    "background": "- Pulsar: a rapidly spinning neutron star that emits beams of radio waves, like a lighthouse.\n- Polar cap: the region around the magnetic poles on the star's surface, where field lines are open.\n- Light cylinder: the imaginary boundary where an object corotating with the star would reach the speed of light; beyond it, field lines cannot stay co-rotating.\n- Current sheet: a thin layer of charged particles beyond the light cylinder, thought to produce gamma rays.\n- Spectral index: how a source's brightness changes with radio frequency.\n- Linear polarisation fraction: the share of the radio wave's oscillation that is aligned in one direction.\n- Millisecond pulsar: an old, very fast-spinning pulsar.\n- Magnetospheres simulations: computer models of the charged-particle environment around a pulsar, used to test emission ideas.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "After decades of studies, the mechanisms responsible for coherent radio emission from pulsars remain poorly understood. Recent observations and theoretical considerations suggest that there are at least two distinct regions producing radio waves: above the polar cap and beyond the light cylinder near the current sheet where gamma rays are produced. Here, we analyse phase- and frequency-resolved polarimetric and spectral data from a sample of 53 millisecond pulsars to identify separate profile components originating from the polar cap and from beyond the light cylinder. We show that spectral indices and linear polarisation fractions of the polar cap components resemble those of the general pulsar population, whereas for the light cylinder components both properties are characterised by much wider, possibly bimodal distributions. In particular, we find strong correlation of luminosity and spectral index of the light cylinder components with the magnetic field strength at the light cylinder, which is not observed for the polar cap components. We argue that these differences are indicative of two distinct emission mechanisms and discuss them in the context of numerical simulations of pulsar magnetospheres.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.18144",
+   "title": "Equal- and unequal-mass subpopulations of binary black holes with distinct spins",
+   "url": "https://arxiv.org/abs/2612.18144",
+   "authors": [
+    "Jack Heinzel",
+    "Matthew Mould"
+   ],
+   "label": "arXiv:2612.18144v1",
+   "primary_category": "astro-ph.HE",
+   "date": "2026-12-14",
+   "summary": {
+    "one_liner": "The paper introduces an improved nonparametric PixelPop model and applies it to GWTC-5 gravitational-wave data to map the joint population of binary black hole masses, mass ratios, and effective aligned and precessing spins.",
+    "plain": "Pairs of black holes that spiral together and merge send out ripples in space-time called gravitational waves. This paper uses a catalogue of such detected mergers to build a detailed statistical map of what kinds of black-hole pairs exist, looking at their masses and how their spins are oriented. The authors report several sub-populations: near-equal-mass pairs cluster around roughly 10 and 32 solar masses, and pairs with unequal masses show features near 21 and 59 solar masses.",
+    "why": "Mass and spin patterns in merging black holes are clues to how those pairs formed, so a finer population map can test formation scenarios. The paper suggests that some of the unequal-mass features may be consistent with black holes made by earlier mergers, but it describes this interpretation as only partly consistent, so the link is not settled.",
+    "background": "- Binary black hole: two black holes orbiting each other, which can merge and emit gravitational waves.\n- Gravitational-wave catalogue (GWTC): a public list of detected mergers; GWTC-5 is the fifth release named in the text.\n- Population model: a statistical description of how often different kinds of sources occur, inferred from many detections rather than from one event.\n- Nonparametric model: one that builds the shape of the distribution from the data with a flexible grid of pixels, instead of assuming a fixed formula.\n- Mass ratio q: the smaller mass divided by the larger one; q near 1 means near-equal masses.\n- Spin: how fast a black hole rotates. Aligned spins point along the orbit; precessing spins tilt and wobble it. Effective spin is a combined summary of the aligned component.\n- Solar mass: the mass of the Sun, the unit used for black-hole masses.\n- Hierarchical mergers: when a black hole formed by one merger merges again, which can give heavier black holes and different spins.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "The astrophysical processes leading to binary black-hole mergers imprint features in the underlying joint distribution of source properties that are measurable with gravitational waves, such as masses and spins. Uncovering these features requires flexible multidimensional population models. To this end, we introduce an improved version of the nonparametric model PixelPop and use GWTC-5 to infer the four-dimensional population of masses, mass ratios, and effective aligned and precessing spins in high resolution. Near equal masses, the mass spectrum peaks at $\\sim 10\\,M_\\odot$ and $\\sim 32\\,M_\\odot$, with narrow effective-spin distributions and preferential spin alignment at $\\sim 10\\,M_\\odot$ but consistency with isotropic spins at $\\sim 32\\,M_\\odot$. For mass ratios $q \\sim 0.5$, we observe primary-mass features at $\\sim 21\\,M_\\odot$ and $\\sim 59\\,M_\\odot$ with wider spin distributions, broadly consistent with the products of repeated black-hole mergers. However, the $\\sim 21\\,M_\\odot$ sources are in slight tension with this interpretation, as their primary black holes are typically heavier and their precessing spins typically smaller than expected from the merger remnants of $\\sim 10\\,M_\\odot$ sources.",
+   "source": "arxiv"
+  },
+  {
    "uid": "arxiv:2612.16611",
    "title": "Off by a mile? Identifying lensed gravitational waves from binary black holes in supermassive black hole disks by redshift mismatch",
    "url": "https://arxiv.org/abs/2612.16611",

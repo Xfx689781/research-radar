@@ -3,6 +3,51 @@
  "updated": "2026-12-14",
  "papers": [
   {
+   "uid": "arxiv:2612.18783",
+   "title": "Machine-learned molecular dynamics on a photonic processor",
+   "url": "https://arxiv.org/abs/2612.18783",
+   "authors": [
+    "Pascal Friederich"
+   ],
+   "label": "arXiv:2612.18783v1",
+   "primary_category": "physics.comp-ph",
+   "date": "2026-12-14",
+   "summary": {
+    "one_liner": "The paper runs molecular dynamics with neural-network interatomic potentials evaluated on a commercial photonic (optical) processor, tests whether its analog errors are tolerable over long simulations, and estimates the speed-up that future photonic hardware could give.",
+    "plain": "Computer simulations of how atoms move use machine-learned models that must run a large neural network at every tiny time step, which is slow. This work tries running those networks on a photonic chip, which does the core matrix arithmetic with light and is fast and energy-efficient but less precise than a normal processor. The authors ran three test cases (proton transfer in a water cluster, lithium movement in a solid electrolyte, and a ring-closing reaction) and report that the results mostly matched those from a regular CPU within statistical noise.",
+    "why": "It addresses whether an emerging, low-energy hardware type can be trusted in simulations where each output feeds the next input, so errors could accumulate. The projected speed-ups are estimates that depend on future hardware that evaluates the whole network, so they should be read as projections rather than demonstrated gains.",
+    "background": "- Molecular dynamics: simulating how atoms move over many small time steps (femtoseconds) by computing forces.\n- Machine-learned interatomic potential: a neural network trained to mimic quantum-mechanical energies and forces, much cheaper than direct quantum calculations.\n- Photonic processor: a chip that performs matrix multiplications using light; fast and energy-efficient but analog, so results carry small errors.\n- Analog error: small inaccuracies from physical hardware rather than exact digital arithmetic.\n- Chain rule: the calculus step used to get forces from energies; errors in its intermediate products can be amplified.\n- Committee of networks: several networks run together to estimate uncertainty, multiplying the compute cost.\n- Free energy and statistical noise: thermodynamic summaries and the random fluctuation expected in simulation averages.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Machine-learned interatomic potentials give near-quantum accuracy in molecular dynamics, but every femtosecond time step requires a full network evaluation, which limits the accessible timescales. Photonic processors promise fast and energy-efficient matrix products, yet it is unknown whether simulations, in which every output becomes the next input, tolerate their analog errors, and what speed-up can potentially be expected. Here we run molecular dynamics with neural-network potentials evaluated on one of the first commercially available photonic processors, for proton transfer in a water cluster, lithium diffusion in a solid electrolyte and a ring-closing reaction. Networks distilled from foundation models into the operations of the photonic processor reproduce the structure, dynamics and free energies of the same networks on a CPU, mostly within statistical noise. We show that the precision of current photonic hardware meets the error tolerance of molecular dynamics, for a global descriptor once the few products amplified by the chain rule stay on the CPU. The time per call of the photonic processor already meets the requirement for a speed-up, and we determine the throughput at which future photonic processors that evaluate the whole network would accelerate atomistic simulations, several-fold for single networks and by more than an order of magnitude for committees of networks.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.18610",
+   "title": "The Signatures of Nuclear Motion in Electronic Excited State Dynamics of Water Complexes",
+   "url": "https://arxiv.org/abs/2612.18610",
+   "authors": [
+    "Hannah Bertschi",
+    "George Trenins",
+    "Connor L. Box",
+    "Mariana Rossi"
+   ],
+   "label": "arXiv:2612.18610v1",
+   "primary_category": "physics.chem-ph",
+   "date": "2026-12-14",
+   "summary": {
+    "one_liner": "Simulations of light-triggered charge transfer in a phenanthrene/water dimer show that nuclear (atomic) motion, including quantum and anharmonic effects, can reverse the charge transfer, with hydrogen motion in one water molecule playing a decisive role.",
+    "plain": "The paper studies what happens when light hits a small complex of a carbon-ring molecule (phenanthrene) sitting next to a water molecule, causing electric charge to shift between them. The authors model how the atoms move, including quantum effects, and find that this motion can flip the direction of the charge transfer. Hydrogen movement in one water molecule appears to be a key factor.",
+    "why": "Charge transfer at water-carbon interfaces matters for photochemistry and energy conversion, so understanding which atomic motions drive it is useful. The text is a computational study of one small model system, so its results may not transfer directly to bulk or real interfaces; the text does not say how far they generalise.",
+    "background": "- Charge transfer: after light absorption, electrons move from one molecule to a neighbouring one.\n- Time-dependent density functional theory (RT-TDDFT): a quantum-chemistry method that simulates how electrons respond to light over time.\n- Ehrenfest / multitrajectory dynamics: a way of coupling moving atoms with electron behaviour by averaging over many simulated atomic trajectories.\n- Nuclear motion: the vibrations and movements of atomic nuclei, which can be large-amplitude here.\n- Anharmonic and quantum nuclear effects: departures from simple spring-like vibrations and from classical atomic behaviour, which the authors find matter for spectra.\n- Path-integral methods: a standard quantum-statistical benchmark used to check the sampling of atomic positions.\n- Nonadiabatic coupling: interaction that lets the system move between electronic energy states, not just stay on one.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "We investigate light-induced charge transfer in a phenanthrene/water dimer complex using real-time time-dependent density functional theory (RT-TDDFT) coupled to multitrajectory Ehrenfest (MTEF) dynamics. The complex exhibits substantial large-amplitude nuclear motion that needs to be captured in the sampling of nuclear positions and momenta. We first benchmark sampling approaches for the isolated water dimer against path-integral methods, demonstrating that both anharmonic and quantum nuclear effects are essential for an accurate description of vibronic spectra. We find that quantum thermostat (QT) molecular dynamics offers an accurate and efficient description of these effects, whereas harmonic sampling leads to spurious low-energy spectral features. Our simulations on the phenanthrene/water dimer complex show that nuclear motion enables a reversal of the charge transfer after photoexcitation. By analysing the molecular-orbital populations and localization, as well as nonadiabatic coupling along selected trajectories, we establish that the hydrogen motion in one water molecule can have a decisive contribution to the charge-transfer reversal. We further establish that both adiabatic and nonadiabatic channels contribute to this process. Our results offer a deeper understanding of the nuclear motion mechanisms impacting charge transfer at water-carbon interfaces.",
+   "source": "arxiv"
+  },
+  {
    "uid": "arxiv:2612.15591",
    "title": "When the Code Writes Itself: AI Agents Are Reshaping the Development of Complex Software in Quantum Chemistry",
    "url": "https://arxiv.org/abs/2612.15591",

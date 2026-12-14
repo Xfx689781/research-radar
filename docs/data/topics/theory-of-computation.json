@@ -3,6 +3,50 @@
  "updated": "2026-12-14",
  "papers": [
   {
+   "uid": "arxiv:2612.18629",
+   "title": "New Compilation Lower Bounds for Lineages",
+   "url": "https://arxiv.org/abs/2612.18629",
+   "authors": [
+    "Stefan Mengel",
+    "Harry Vinall-Smeeth"
+   ],
+   "label": "arXiv:2612.18629v1",
+   "primary_category": "cs.DB",
+   "date": "2026-12-14",
+   "summary": {
+    "one_liner": "The paper proves an unconditional exponential lower bound showing that the lineage of a non-hierarchical conjunctive query cannot be compiled into polynomial-size d-DNNF, by exhibiting a function with a quadratic-size DNF but only exponential-size equivalent d-DNNFs, thereby separating DNF from d-DNNF.",
+    "plain": "This paper studies how to represent the \"why\" behind a database query result, called its lineage, in a form that makes probability calculations easy. The authors ask which kinds of queries allow such a compact form, and they show that for queries outside a known easy class, no compact form exists in a very general format (d-DNNF). Their key step is building a specific example whose simple description is small but whose most general compact representation must be huge.",
+    "why": "The result removes a conditional assumption (that FP is not equal to #P) from an earlier characterization of which queries admit tractable lineage circuits, and it settles a separation between DNF and d-DNNF that the text says was open for over 25 years. Its reach beyond database theory and knowledge compilation is not discussed in the text, so I can't say more about wider implications.",
+    "background": "- Conjunctive query: a basic database question of the form \"do these patterns of records exist together?\"\n- Lineage: a Boolean formula recording which combinations of database facts make the query true.\n- Hierarchical query: a syntactic class of queries known to allow efficient probabilistic evaluation.\n- DNF (disjunctive normal form): an OR of AND-terms; a simple but not directly computable form.\n- Circuit classes (d-DNNF, OBDD, dec-DNNF): structured ways to write a formula so that counting weighted solutions is efficient; d-DNNF is the most general of these.\n- Weighted model counting: computing the total probability that a formula is true, given independent probabilities for its variables.\n- Circuit size lower bound: a proof that some formula needs a large circuit; here, exponential size.\n- FP vs #P: a complexity-theory assumption about whether efficient exact counting is possible in general.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "An important object in database theory is the lineage of a query over a database, which intuitively encodes information about why a query result is non-empty. In this paper we ask: for which conjunctive queries does this lineage have a polynomial sized representation as a d-DNNF circuit? One reason for studying this is that we can perform probabilistic query evaluation via weighted model counting on the lineage. Since the lineage is a DNF, for which weighted model counting is hard, a natural approach -- known as grounded inference -- transforms the lineage into a tractable circuit where weighted model counting can be done efficiently. The class d-DNNF is a very general such circuit class and includes classes such as OBDD and dec-DNNF, which have been previously studied in this setting. Thus, d-DNNF lower bounds show the limits of grounded inference. It is known from previous work that if a query is hierarchical then its lineage always admits polynomial sized circuit representations and that, assuming FP $\\ne$ #P, no other query has this property. Our main result is to make the lower bound unconditional, by proving a circuit lower bound against d-DNNF. A major barrier to proving this result, was that no separation of DNF and d-DNNF was known. Indeed this has been an open question for over 25 years. Our main technical contribution is to break through this barrier by demonstrating a lineage which has a quadratic-sized DNF but such that any equivalent d-DNNF has exponential size.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.18537",
+   "title": "Maximum-Ratio Augmentation on 0/1-polytopes",
+   "url": "https://arxiv.org/abs/2612.18537",
+   "authors": [
+    "Antoine Deza",
+    "Sebastian Pokutta"
+   ],
+   "label": "arXiv:2612.18537v1",
+   "primary_category": "cs.DS",
+   "date": "2026-12-14",
+   "summary": {
+    "one_liner": "The paper studies maximum-ratio augmentation for linear optimization over 0/1-polytopes, proving a superlinear lower bound of n^{3/2}/128 augmentations and an upper bound of 3n^2 ln n / 2, and gives analogous bounds for an approximate variant using an augmentation oracle.",
+    "plain": "The paper looks at a step-by-step method for solving optimization problems where each choice is yes-or-no (0 or 1), such as picking items under constraints. Each step moves to a better solution by a rule that picks a direction improving the objective as much as possible relative to its size. The authors build examples that need many steps, and they prove a cap on how many steps the method can take in the worst case.",
+    "why": "The gap between the lower and upper bounds is narrowed from a previous O(n^4) upper bound to a quadratic-times-logarithm one, which bears on how fast this augmentation approach can be in the worst case. The text does not say how these results compare in practical use, so its practical significance is unclear from the text alone.",
+    "background": "- Linear optimization: maximizing a linear score c·x over a set of feasible points.\n- 0/1-polytope: the convex hull of yes/no vectors in {0,1}^n, the feasible region considered here.\n- Augmentation: moving from a current solution to a better one along an improving direction.\n- Maximum-ratio augmentation (MRA): choosing the augmentation that gives the best improvement ratio, which controls how many steps the method needs.\n- Lower and upper bounds on the number of steps, expressed in n (the number of yes/no variables).\n- Big-O notation and the Frank–Tardos coefficient reduction, a technique for shrinking the numbers in the problem.\n- An augmentation oracle: a subroutine that returns an improving augmentation on request, used for the approximate variant.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "We study maximum-ratio augmentation (MRA) for $\\max\\{c\\cdot x:x\\in S\\}$, where $S\\subseteq\\{0,1\\}^n$. We construct instances requiring at least $n^{3/2}/128$ augmentations, providing the first superlinear lower bound for MRA. We then narrow the gap by showing that MRA makes at most $3n^2\\ln n/2$ augmentations for $n\\ge2$, improving the $O(n^4)$ upper bound obtained by combining the results of Schulz and Weismantel (2002) and Le Bodic, Pavelka, Pfetsch, and Pokutta (2018) with Frank-Tardos (1987) coefficient reduction. We show similar bounds for approximate MRA with an augmentation oracle.",
+   "source": "arxiv"
+  },
+  {
    "uid": "arxiv:2612.16418",
    "title": "Improved Approximation Algorithms for Two Spanning Tree Problems",
    "url": "https://arxiv.org/abs/2612.16418",

@@ -3,6 +3,57 @@
  "updated": "2026-12-14",
  "papers": [
   {
+   "uid": "arxiv:2612.18700",
+   "title": "Application of the FLIPEC, free-boundary, 2D equilibrium code to the interpretation of tokamak discharges with plasma flows and anisotropy",
+   "url": "https://arxiv.org/abs/2612.18700",
+   "authors": [
+    "Sergio Garc\\'ia Herreros",
+    "Luis Ra\\'ul S\\'anchez Fern\\'andez"
+   ],
+   "label": "arXiv:2612.18700v1",
+   "primary_category": "physics.plasm-ph",
+   "date": "2026-12-14",
+   "summary": {
+    "one_liner": "Uses the free-boundary equilibrium code FLIPEC to study how toroidal plasma flows and pressure anisotropy reshape tokamak equilibria, with a KSTAR-focused flow study and early work toward an anisotropic curvilinear Grad-Shafranov-Bernoulli formulation.",
+    "plain": "Tokamaks are donut-shaped machines that confine very hot plasma with magnetic fields, and their equilibrium shape is usually computed assuming the plasma is not flowing and has equal pressure in all directions. This work relaxes those assumptions: for the KSTAR tokamak it finds that plasma spinning around the torus lowers the plasma current and volume and pushes the plasma and its X-point outward, and that actively controlling the current can prevent the volume loss. The author also reports progress on extending the code to handle pressure that differs by direction, but that part is described as still being implemented.",
+    "why": "Plasma rotation and directional pressure are present in real fusion experiments, so equilibrium models that ignore them may misread measurements; the text offers a simple force-balance model that predicts the outward shift from a Mach number, which could help interpret such discharges. The text does not show how large these effects are relative to measurement uncertainty, so their practical significance is unclear from this summary alone.",
+    "background": "- Tokamak: a magnetic-confinement fusion device shaped like a donut, holding plasma (ionised gas) at very high temperature.\n- MHD equilibrium: the balance between magnetic forces and plasma pressure that sets a stable plasma shape.\n- Free-boundary code: computes the plasma shape given the external coils, rather than assuming a fixed outer wall.\n- X-point: a point in the magnetic field where field lines cross, marking the edge of the confined plasma.\n- Toroidal flow and Mach number: plasma moving around the donut's ring direction; the sonic Mach number is the flow speed divided by the sound speed.\n- Pressure anisotropy: pressure that differs along different directions, often produced by heating beams or radio-frequency heating.\n- Grad-Shafranov equation: the standard equation describing axisymmetric equilibrium; the Bernoulli variant adds flow effects.\n- KSTAR: a Korean superconducting tokamak.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "The calculation of MHD equilibrium configurations for tokamak plasmas is routinely performed for these fusion devices. Such calculations are usually performed under the assumption of negligible plasma flows and isotropic pressure. Nevertheless, plasma flows have been reported in various tokamaks, originating from external (NBI heating, biasing, etc.) or internal sources (transport barriers, intrinsic rotation). On the other hand, equilibrium reconstructions have shown that pressure anisotropy can be present during heating processes using sources like NBI or ICRH. My research focuses on these two phenomena. First, making use of the free-boundary code, FLIPEC, I present a study of the impact of toroidal flows on the plasma equilibrium for the KSTAR tokamak. Toroidal flows cause a decrease in plasma current and volume, as well as an outward displacement of the plasma and the X-point. Active control of the plasma current prevents volume loss and the vertical displacement of the X-point. A simple model for the toroidal force balance has been devised and checked, predicting the outward displacement based on the toroidal sonic Mach number $M_t^{c_s}$. Different rotation profiles have been studied, especially to investigate the rotation reversal observed in KSTAR and other tokamaks. Then, work to expand FLIPEC's capabilities has been started. Theoretical progress has been made to reach a curvilinear form of the Grad-Shafranov-Bernoulli system of equations with anisotropic pressure. This new system has been adapted for FLIPEC and its implementation has commenced to allow for future anisotropy studies.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.18005",
+   "title": "Generation of Vortex Beams with Multiple Topological Charge Modes",
+   "url": "https://arxiv.org/abs/2612.18005",
+   "authors": [
+    "Xiaofei Li",
+    "Yuanyuan Liu",
+    "Ting Xiao",
+    "Mengxiao Shi",
+    "Haotian Zhang",
+    "Sigui Wu",
+    "Mingyuan Yang",
+    "Xiaomei Zhang",
+    "Baifei Shen"
+   ],
+   "label": "arXiv:2612.18005v1",
+   "primary_category": "physics.plasm-ph",
+   "date": "2026-12-14",
+   "summary": {
+    "one_liner": "A proposed target-design scheme, tested with three-dimensional particle-in-cell simulations, uses a multi-ring plasma \"light fan\" to turn an incident Gaussian laser into a vortex beam carrying several orbital angular momentum modes, and reports reduced stimulated Raman scattering relative to a Gaussian beam at the same power.</one_liner>\n<parameter name=\"plain\">Laser light can be shaped into a spiral-shaped beam, like a corkscrew of light, that carries a twist called orbital angular momentum. This paper proposes shaping such a beam by bouncing a normal laser off a plasma target that is cut into concentric rings of different thickness. In simulations, the reflected light carried several twist levels at once, and more rings gave more control over which levels appeared.",
+    "plain": "",
+    "why": "The authors report that the twisted beam suppressed stimulated Raman scattering, a loss process that disrupts laser-driven plasma experiments, compared with a plain Gaussian beam at the same power. This is a simulation-only study, so the result is not yet confirmed by experiment, and whether the effect holds in real setups is unknown from the text.",
+    "background": "- Gaussian beam: an ordinary laser beam with a smooth, bell-shaped intensity profile.\n- Vortex beam: a beam whose wavefront twists around its axis like a corkscrew; the number of twists is the \"topological charge.\"\n- Orbital angular momentum (OAM): the rotational \"spin\" a twisted beam carries around its axis; different twist levels are called OAM modes.\n- Plasma: a hot, ionized gas, here used as a reflecting mirror for intense laser light.\n- Particle-in-cell (PIC) simulation: a computer method that tracks many charged particles and fields to model plasma behavior.\n- Stimulated Raman scattering: a laser-plasma instability in which incoming light scatters off plasma waves, losing energy and degrading the experiment.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Vortex beams with a spatial topological structure and multiple orbital angular momentum (OAM) modes have attracted considerable attention in laser-plasma interactions. Here, we propose a scheme that uses a multi-ring plasma light fan to generate vortex beams with multiple topological charge modes. Modulating the target thickness and partitioning it radially into rings controls the phase of the incident Gaussian beam across different radial regions. We used three-dimensional particle-in-cell simulations to examine the generation and propagation of the resulting beam. We find that the plasma light fan converts the incident Gaussian beam into a vortex beam containing multiple topological charge modes, with pronounced azimuthal modulation and a broad OAM spectrum. Increasing the number of rings introduces additional topological charge modes into the reflected light, enabling flexible control over the OAM mode composition. Under the same incident power, the vortex beam with a broad OAM spectrum markedly suppresses the stimulated Raman scattering signal relative to a Gaussian beam. This approach generates and controls high-intensity vortex beams with multiple topological charge modes directly through target design, and offers a route to suppressing laser-plasma instabilities using the OAM degree of freedom.",
+   "source": "arxiv"
+  },
+  {
    "uid": "arxiv:2612.16643",
    "title": "Influence of polymers on coherent vortices in 2d turbulence",
    "url": "https://arxiv.org/abs/2612.16643",

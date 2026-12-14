@@ -3,6 +3,51 @@
  "updated": "2026-12-14",
  "papers": [
   {
+   "uid": "arxiv:2612.17660",
+   "title": "Shock Behavior in 3D Non-Convex Granular Materials",
+   "url": "https://arxiv.org/abs/2612.17660",
+   "authors": [
+    "Jibril Coulibaly",
+    "Joel T. Clemmer",
+    "Robert Buarque de Macedo"
+   ],
+   "label": "arXiv:2612.17660v1",
+   "primary_category": "cond-mat.soft",
+   "date": "2026-12-14",
+   "summary": {
+    "one_liner": "A numerical study of how shock waves travel through jammed packings of spherical and non-convex cross-shaped 3D grains, using a bonded-particle simulation method, to assess their shock-absorbing ability.",
+    "plain": "This paper looks at what happens when a sharp pressure wave, like an impact, passes through a pile of small grains. The authors simulated packed grains that are either round or cross-shaped, squeezed at different pressures and hit at different speeds. They report that shocks move more slowly through cross-shaped grains, that faster shocks lose more of their strength, and that the peak pressure passing through cross-shaped grains is lower than through round ones.",
+    "why": "The results suggest that grain shape could be a design lever for granular shock absorbers, which matters for protective packaging and impact protection. The text is limited to simulations, so whether these effects hold for real materials is not shown here.",
+    "background": "- Granular material: a collection of many separate solid particles, like sand, gravel or grain.\n- Jammed packing: particles pressed together so tightly that they resist flowing and carry force through contacts.\n- Shock wave: a sharp, fast-moving front of compression that travels through a material, often caused by an impact.\n- Shock attenuation: the weakening of a shock as it moves through a material.\n- Non-convex shape: a shape with inward dents or arms, such as a cross, rather than a smooth convex blob like a sphere.\n- Bonded particle method: a simulation technique that links small pieces together to model elastic (springy) deformation of each grain.\n- Numerical study: research done by computer simulation rather than physical experiment.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "We numerically investigate shock propagation in granular materials composed of spherical and non-convex cross-shaped grains with the motive of designing granular shock absorbers. We leverage a bonded particle method to simulate elastic deformation and non-spherical 3D grain morphologies. Packings of jammed grains compressed across a range of pressures are impacted at various speeds to study shock propagation. We find that shock speed is highly pressure- and shape-dependent, with shocks traveling slower in cross-shaped grains. Surprisingly, faster shocks experience greater attenuation across grain morphologies given constant shock energy. Further, we find the maximum pressure transmitted through a section of material composed of cross-shaped grains is less than that of spherical grains. Such results suggest engineered non-convex granular materials can provide better shock absorption capabilities over more traditional spherical grains. The methods developed in this report can rapidly test the shock-absorption capability of arbitrary grain shapes.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.18402",
+   "title": "Polydispersity manifestation on conformational properties of star polymers",
+   "url": "https://arxiv.org/abs/2612.18402",
+   "authors": [
+    "Ostap Kalyuzhnyi",
+    "Khristine Haydukivska"
+   ],
+   "label": "arXiv:2612.18402v1",
+   "primary_category": "cond-mat.soft",
+   "date": "2026-12-14",
+   "summary": {
+    "one_liner": "Simulations and a continuous-chain model show that varying arm lengths (Schulz-Zimm polydispersity) in star polymers increases their relative size and asphericity, with the effect growing with arm number, and that lattice Monte Carlo, coarse-grained molecular dynamics and dissipative particle dynamics agree quantitatively.",
+    "plain": "This paper studies star-shaped molecules: many chains (arms) joined at a central point. In real samples the arms are never exactly the same length, and the authors model that spread using a standard statistical distribution. They compute how the overall size and the shape (how far from a perfect sphere) change, using three different simulation methods and a theoretical model, and find the three simulations agree well with each other.",
+    "why": "Real polymer samples always have some spread in chain length, so this checks whether the idealized shape rules for stars still hold when that spread is included. The finding that arm-length spread makes stars larger and less spherical, especially with more arms, matters for designing these materials; the text does not go beyond that scope.",
+    "background": "- Polymer: a long molecule made of repeated units (monomers).\n- Star polymer: several polymer arms joined at one central point; the number of arms is f.\n- Polydispersity (PDI): how much arm lengths vary across a sample; PDI = 1 + 1/k, where k is the Schulz-Zimm distribution parameter controlling the spread.\n- Size ratio g_c and asphericity A_d: measures of how compact the star is compared with a linear chain, and how far its shape departs from a sphere.\n- Conformational universality: the idea that shape measures follow common rules regardless of the details of the model.\n- Simulation methods: lattice Monte Carlo (random moves on a grid), molecular dynamics (Newtonian motion of coarse-grained beads), and dissipative particle dynamics (soft beads with fluid-like friction and noise).",
+    "difficulty": "intermediate",
+    "ai": true
+   },
+   "abstract": "We study the influence of arm-length polydispersity on conformational properties of star-shaped polymers, focusing on the size ratio $g_c$ and asphericity $A_d$. The molecular weight (number of monomers) for each of the arms is sampled from the Schulz Zimm distribution, characterized by the dispersity parameter $k$ ($\\text{PDI} = 1 + 1/k$). We use the continuous chain model approach as well as three distinct simulation methods: lattice Monte Carlo (MC), coarse-grained molecular dynamics (MD), and dissipative particle dynamics (DPD) in order to test whether conformational universality holds in the presence of polydispersity. We find that all methods used are in good quantitative agreement with one another. Our results demonstrate that polydispersity leads to the increase of both the relative size of the polymer and conformational asymmetry, with a stronger effect for stars with a larger number of arms $f$.",
+   "source": "arxiv"
+  },
+  {
    "uid": "arxiv:2612.16162",
    "title": "Polymer Dynamics in Low-$cis$ Polybutadiene Probed by Diamagnetic Muon Spin Relaxation: Molecular Weight Dependence",
    "url": "https://arxiv.org/abs/2612.16162",

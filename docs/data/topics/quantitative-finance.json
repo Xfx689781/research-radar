@@ -3,6 +3,28 @@
  "updated": "2026-12-14",
  "papers": [
   {
+   "uid": "arxiv:2612.18482",
+   "title": "Feynman-Kac forward-backward interference for quantum option pricing",
+   "url": "https://arxiv.org/abs/2612.18482",
+   "authors": [
+    "Boualem Djehiche",
+    "Bj\\\"orn L\\\"ofdahl"
+   ],
+   "label": "arXiv:2612.18482v1",
+   "primary_category": "q-fin.CP",
+   "date": "2026-12-14",
+   "summary": {
+    "one_liner": "The paper builds a quantum circuit that prices European options by interfering forward and backward Feynman-Kac evolutions, using put-call parity, a Green-function correction for the payoff kink, a Fourier approximation, and Schrödingerization, and checks the result against a Black-Scholes put.",
+    "plain": "The paper looks at how a quantum computer might compute the fair price of a simple financial contract, a European option, which is the right to buy or sell an asset at a set price on a set date. The authors split the calculation into two halves that meet at an intermediate date and combine them using wave-like interference, a basic quantum effect. They report that, in idealised conditions, the measured result matches the price from their Fourier approximation for any choice of that intermediate date.",
+    "why": "Option pricing is a standard computational task in finance, so a quantum method for it is of interest to people studying quantum algorithms for finance. The text does not show practical speed-ups or hardware results; its checks are statevector simulations of a single Black-Scholes put, so its practical value is still unclear.",
+    "background": "- Option: a contract whose payoff depends on an asset's price at a future date; a put pays when the price falls below a strike, a call when it rises above it.\n- Black-Scholes formula: the standard closed-form price for European options, used here as a reference answer.\n- Feynman-Kac formula: a link between random price movements and a partial differential equation that describes how values evolve over time; \"forward\" and \"backward\" versions run in opposite time directions.\n- Put-call parity: a fixed relation between put and call prices that lets the authors work with one shared piece.\n- Dirac source and Green function: a sharp spike at the payoff's kink and the standard tool for handling it mathematically.\n- Fourier series: writing a function as a sum of sine and cosine waves.\n- Schrödingerization: a technique for turning certain non-quantum equations into Schrödinger-type equations a quantum circuit can run.\n- Statevector simulation: running a quantum circuit on a classical computer with exact amplitudes, without hardware noise.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "We study quantum option pricing using the forward and backward forms of the Feynman-Kac formula. By conditioning at an intermediate date, the option value can be expressed as a pairing between a discounted forward distribution and a backward continuation value. We construct a quantum circuit that retains both evolutions in superposition and estimates their pairing by interference. For European puts and calls, put-call parity allows us to work with the common time value, which vanishes as the spot tends to zero or infinity. Subtracting intrinsic value introduces a Dirac source, which we remove by a Green-function correction. We approximate the remaining pricing equation by a Fourier series and apply Schr\\\"odingerization to solve it using a quantum circuit. We show that, with a continuous auxiliary coordinate and exact propagation, the interference measurement recovers the option price given by the Fourier approximation for any choice of intermediate date. For a Black-Scholes put, we compare the prices obtained from Qrisp statevector simulations with those obtained by solving the same equations directly on the auxiliary grid, by solving the Fourier pricing equation without the auxiliary coordinate, and by the Black-Scholes formula. This separates errors due to the circuit, the auxiliary grid and the Fourier approximation.",
+   "source": "arxiv"
+  },
+  {
    "uid": "arxiv:2612.15979",
    "title": "Exact Simulation of the SABR Model: The General Case",
    "url": "https://arxiv.org/abs/2612.15979",

@@ -3,6 +3,52 @@
  "updated": "2026-12-14",
  "papers": [
   {
+   "uid": "arxiv:2612.18652",
+   "title": "Unraveling the fractional SIS epidemic process",
+   "url": "https://arxiv.org/abs/2612.18652",
+   "authors": [
+    "Brian L. Chang",
+    "Matteo D'Alessandro",
+    "Piet Van Mieghem"
+   ],
+   "label": "arXiv:2612.18652v1",
+   "primary_category": "q-bio.PE",
+   "date": "2026-12-14",
+   "summary": {
+    "one_liner": "The paper studies what the fractional-order extension of continuous-time Markov processes physically means, using the simple SIS epidemic model on small graphs with time-varying infection rates.",
+    "plain": "The paper looks at a mathematical way of generalizing random, step-by-step processes, such as how a disease spreads through a population, by adding a fractional order that changes how memory of the past is treated. The authors test this on a simple model of an infection that spreads and recovers (SIS) on small networks. They report partial insight into the underlying mechanisms but say a complete understanding has not been reached yet.",
+    "why": "Fractional extensions are mathematically neat, but their real-world meaning has been unclear, so any clue about what they describe is of interest. The authors suggest that results with time-varying infection rates, which occur in real epidemics, point toward a physically sensible interpretation, but the text does not show how strong or general that evidence is.",
+    "background": "- Markov process: a random process where the next state depends only on the current state, with rates governing transitions.\n- SIS model: a simple epidemic model where individuals are either susceptible or infected and can become reinfected after recovering.\n- Fractional calculus: a generalization of derivatives and integrals to non-integer orders; the order alpha tunes the extension.\n- Mittag-Leffler function: a generalized exponential-type function that replaces the ordinary exponential in fractional solutions.\n- Small graphs: networks with few nodes, used here as a tractable test case.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Fractional calculus allows us to extend any continuous-time Markov process to a broader class in the fractional order $\\alpha$, with a highly attractive exact solution, where the exponential eigenfunctions are replaced by Mittag-Leffler eigenfunctions. The mathematical elegance raises the question of the physical meaning of the $\\alpha$-fractional extension. While confining to simple SIS epidemics on small graphs, we unravel here some of its underlying mechanisms. Although a complete and precise understanding is not yet achieved, our results on time-varying epidemic rates (that occur in real epidemics over its entire course) seem to point towards a physically correct interpretation of the $\\alpha$-fractional extension of Markov processes.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.18157",
+   "title": "Inferring cell-cell signaling interaction by integrating spatiotemporal dynamics of gene expression and cell morphology",
+   "url": "https://arxiv.org/abs/2612.18157",
+   "authors": [
+    "Yixuan Chen",
+    "Hongli Wang",
+    "Guoye Guan"
+   ],
+   "label": "arXiv:2612.18157v1",
+   "primary_category": "q-bio.QM",
+   "date": "2026-12-14",
+   "summary": {
+    "one_liner": "A data-driven framework combining single-cell gene expression, spatial proximity, and 3D cell morphology infers which cells send Wnt signals to which neighbors during C. elegans embryo development, yielding 126 candidate signaling pairs.",
+    "plain": "Cells in a developing embryo talk to each other by releasing chemical messages that bind to receptors on nearby cells, but it is hard to tell which cell is sending a signal to which. This paper builds a computational method that combines gene activity data, how close cells sit to each other in 3D, and their shapes to guess these sender-receiver pairs, using the Wnt signaling pathway in a roundworm embryo as the test case.",
+    "why": "Mapping who signals whom during development is central to understanding how tissues form, and the authors suggest the predicted pairs can be tested experimentally. The text reports predictions and supporting evidence from reporter and transcriptomic data but does not show experimental confirmation of the predicted signal sources, so the results should be treated as candidate hypotheses for now.",
+    "background": "- Cell signaling: a signal molecule (ligand) binds a receptor on another cell and triggers a response.\n- Wnt signaling: a conserved pathway that guides cell fate and body patterning in animals.\n- C. elegans: a tiny roundworm whose embryo's cell lineage is mapped cell by cell, making it a common model organism.\n- Single-cell transcriptomics: measuring which genes are active in individual cells.\n- Fluorescent reporters: genes tagged with glowing markers to show where and when they are active.\n- Lineage tracing: following which cells descend from which earlier cell.\n- Apoptosis: programmed cell death; engulfment means one cell absorbs a dying neighbor.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Intercellular signal transduction, where ligands bind to receptors to trigger cellular responses, is a crucial regulatory mechanism for a wide range of physiological processes. However, constrained by the molecular complexity and technological difficulties, it remains challenging to systematically resolve ligand-receptor cell pairs and link them to downstream physiological events. Here, we developed a data-driven computational framework integrating single-cell gene expression profiles, spatial constraints, and three-dimensional cell morphology to systematically infer cell-cell signaling events. Illustrated with Wnt signaling during Caenorhabditis elegans embryogenesis, 126 putative signaling pairs involving 29 candidate receptor cells are identified. Fluorescent reporter profiles covering 412 genes and a single-cell transcriptomic dataset covering over 20,000 genes provide complementary evidence of daughter-cell expression divergence. Candidate signaling pairs were associated with several developmental processes, including bilateral symmetry among embryonic progenitors of larval Wnt-responsive cells, apoptotic fate divergence with putative engulfment by sister or cousin cells, and successive signaling events during coelomocyte specification. By integrating molecular profiling, lineage tracing, and spatial morphodynamics, this framework not only provides testable targets for the experimental verification of signal sources, but also offers an extensive approach for systematically inferring signaling networks in other multicellular systems.",
+   "source": "arxiv"
+  },
+  {
    "uid": "arxiv:2612.16652",
    "title": "Beyond homogeneous mixing: saturation and shielding in epidemic models",
    "url": "https://arxiv.org/abs/2612.16652",

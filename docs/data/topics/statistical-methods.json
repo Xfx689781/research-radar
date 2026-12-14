@@ -3,6 +3,56 @@
  "updated": "2026-12-14",
  "papers": [
   {
+   "uid": "arxiv:2612.17861",
+   "title": "Deep Learning and Causal Inference in Preclinical Drug Discovery: From Prediction to Causal Evidence",
+   "url": "https://arxiv.org/abs/2612.17861",
+   "authors": [
+    "Siddhesh Kulkarni",
+    "Carter Allen",
+    "Miles Xi",
+    "Leon Shi",
+    "Yushi Liu"
+   ],
+   "label": "arXiv:2612.17861v1",
+   "primary_category": "stat.ME",
+   "date": "2026-12-14",
+   "summary": {
+    "one_liner": "A critical narrative review arguing that deep learning models in preclinical drug discovery should be judged by causal questions (estimands, identification assumptions, validation) rather than predictive accuracy alone, drawing on a purposive, non-systematic sample of eight studies and benchmarks.",
+    "plain": "This paper looks at how computer models based on deep learning are used in early drug research, such as predicting how cells or animals will respond to a treatment. The authors argue that predicting an outcome is not the same as showing that a treatment causes it, and that the two need to be separated. They offer a framework that starts from the scientific question and the experiment design, then checks the assumptions needed for a causal claim and how the model is validated.",
+    "why": "Drug discovery teams increasingly rely on AI predictions to choose experiments, so mistaking a good prediction for a proven cause could waste effort or mislead decisions. The paper is a position and review piece rather than a new empirical result, and its evidence base is an illustrative sample, not a systematic survey.",
+    "background": "- Prediction vs. causation: a model can forecast an outcome well without showing that changing one factor would change the result.\n- Deep learning: a family of flexible, multi-layer neural network models that can capture complex nonlinear patterns.\n- Preclinical research: laboratory and animal studies that come before human clinical trials.\n- Causal inference: formal methods for estimating the effect of an intervention, which depend on explicit assumptions.\n- Estimand: a precise statement of the quantity a study aims to measure (for example, the effect of a specific dose in a specific population).\n- Single-cell perturbation experiments: measuring how individual cells respond when genes or drugs are altered.\n- Dose-response modeling: describing how the size of an effect changes with the amount of a drug given.\n- Biological knowledge graph: a network of linked biological facts (genes, proteins, pathways) used to support reasoning.",
+    "difficulty": "intermediate",
+    "ai": true
+   },
+   "abstract": "Introduction: Deep learning is increasingly used in preclinical research, yet predicting a phenotype, forecasting a perturbation response, estimating an intervention effect, and identifying a biological mechanism are distinct scientific tasks. Areas covered: This critical narrative review introduces causal inference concepts and examines deep learning, causal representations, single-cell perturbation experiments, dose-response modeling, and biological knowledge graphs. An illustrative purposive assessment of eight studies and methodological benchmarks informs an estimand-first framework linking scientific questions, experimental design, identification assumptions, model comparisons, and validation. The evidence sample is not a systematic literature search or a validated scoring instrument. Expert opinion: Deep learning can support nonlinear modeling and prediction across biological contexts, but predictive performance does not establish causal identification. Model choice should depend on the intended experimental decision, credible alternatives, and evidence appropriate to the claim. Independent biological validation, uncertainty assessment, and prospective comparisons of model-guided interventions are priorities for translating predictive advances into reliable preclinical decisions.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.17898",
+   "title": "SPIFFY-MCMC: Speed-Partitioned InFerence with Fidelity laYers for MCMC",
+   "url": "https://arxiv.org/abs/2612.17898",
+   "authors": [
+    "Haoyu Sang",
+    "Harini Venkatesan",
+    "Christian R. Shelton",
+    "Simeon Bird",
+    "Helena Garcia Escudero"
+   ],
+   "label": "arXiv:2612.17898v1",
+   "primary_category": "cs.AI",
+   "date": "2026-12-14",
+   "summary": {
+    "one_liner": "SPIFFY-MCMC combines multi-fidelity approximations with fast-slow variable partitioning in MCMC sampling, and reports outperforming both component approaches on Gaussian process regression, cosmology, and seismology problems, with convergence rates and a cost-optimal oversampling schedule.",
+    "plain": "This paper is about a faster way to draw random samples from complicated probability distributions, the kind that come up when scientists fit models to data. The authors combine two existing speed-up ideas: using cheap, rough versions of the model, and splitting the unknowns into quick-to-update and slow-to-update groups. They report that the combined method beats each idea used alone on a regression test and on two science problems, cosmology and seismology.",
+    "why": "Sampling speed is a practical bottleneck in Bayesian inference across many scientific fields, so a method that reliably beats its predecessors could save considerable computing time. The text supports the claims only at the level of experiments and proofs it describes; how broadly it generalizes beyond these three test settings is not shown in the text provided.",
+    "background": "- MCMC (Markov chain Monte Carlo): a procedure that generates a long chain of random samples whose long-run frequencies match a target probability distribution, used when the distribution cannot be computed directly.\n- Mixing: how quickly a chain moves across the space of possible values and gives fresh, less correlated samples. Faster mixing means fewer steps are needed.\n- Forward model: the computer simulation that maps unknown parameters to predicted data; running it is usually the expensive step.\n- Multi-fidelity methods: use cheaper, approximate versions of the forward model for most steps, and the accurate model less often.\n- Fast-slow partitioning: splitting parameters into groups where some can be updated without running the expensive model (\"nuisance\" parameters, which are needed for the fit but not of primary interest).\n- Gaussian process regression: a flexible statistical method for predicting a smooth function from data, used here as a test case.\n- Convergence rate and oversampling schedule: theoretical statements about how fast the sampler approaches the correct distribution and how many extra fast-parameter updates to do per slow step.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Markov chain Monte Carlo (MCMC) methods are widely used to draw samples from complex probability distributions when direct analytical solutions are infeasible. Multi-fidelity MCMC methods accelerate inference by exploiting cheap, low fidelity approximations to more quickly explore the sample space. Fast-slow methods accelerate inference by partitioning variables into slow and fast sets, exploiting the fact that updates to the fast parameters are computationally faster. Treating both fidelity levels and fast-slow parameters as exploitable resources, we introduce SPIFFY-MCMC, which gets the best of both worlds: It inherits the mixing gains of multi-fidelity approximation while also exploiting the low marginal cost of forward-model-free nuisance parameters. Experimental results show that SPIFFY-MCMC outperforms both of these approaches across Gaussian process regression and two different scientific domains: cosmology and seismology. We also prove rigorous theoretical guarantees including convergence rates and a cost-optimal oversampling schedule that motivates the power-law used in practice.",
+   "source": "arxiv"
+  },
+  {
    "uid": "arxiv:2612.16878",
    "title": "Conditional Gaussian Graphical Models for Replicated Multivariate Time Series",
    "url": "https://arxiv.org/abs/2612.16878",

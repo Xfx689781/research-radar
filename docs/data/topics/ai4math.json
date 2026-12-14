@@ -3,6 +3,51 @@
  "updated": "2026-12-14",
  "papers": [
   {
+   "uid": "arxiv:2612.17446",
+   "title": "Proof-carrying hypothesis testing: certified statistical inference by AI",
+   "url": "https://arxiv.org/abs/2612.17446",
+   "authors": [
+    "Patrick Rubin-Delanchy",
+    "Andrew Jones"
+   ],
+   "label": "arXiv:2612.17446v1",
+   "primary_category": "cs.AI",
+   "date": "2026-12-14",
+   "summary": {
+    "one_liner": "The paper proposes \"proof-carrying hypothesis testing,\" in which an AI produces a statistical test for a linear model together with a machine-checked formal proof of its finite-sample validity, and demonstrates it on thirteen datasets.",
+    "plain": "The paper looks at whether a computer can not only run a statistical test but also hand over a formal proof that the test is valid, so a scientist can check it without seeing the data. A scientist sets the question, the model and the assumptions, keeps the data private, and the AI returns a p-value (or e-value) with a proof that a proof checker verifies. The authors apply this to thirteen datasets from science, policy, medicine and AI, and report strong evidence in several cases under the stated assumptions.",
+    "why": "It applies the proof-checking approach now used for pure mathematics to the question of whether scientific claims can be trusted without access to the underlying data. It may matter for AI-assisted research and for audit or reproducibility, though the text does not show how it would fare beyond the stated assumptions.",
+    "background": "- A p-value is the probability of seeing data at least this extreme if a \"no effect\" claim (the null hypothesis) were true; a small one is evidence against that claim.\n- An e-value is a related measure of evidence that stays valid under flexible stopping and reuse of data.\n- The linear model assumes an outcome is roughly a weighted sum of inputs plus noise; a \"design matrix\" holds the inputs.\n- Formal proof assistants such as Lean let a computer check every logical step of a proof.\n- The central limit theorem (CLT) justifies approximate p-values for large samples; the paper argues these approximations may not hold at the sample sizes studied without further assumptions.\n- Bahadur-Savage and Lindley's paradox are known results showing limits on distribution-free inference and tensions between p-values and Bayesian evidence.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Progress in formalisation technology, such as Lean, has allowed advanced mathematical proofs to be confirmed mechanically by computers. As well as providing greater assurance around existing, human, mathematical proofs, an application of this technology is to validate mathematical proofs by AI. In this paper, we consider the corresponding problem of certifying statistical inference by AI. We focus on testing a parameter (or regression contrast) under the linear model. We propose a statistical protocol, proof-carrying hypothesis testing, in which an AI produces a test with a formal proof of validity against the specific null hypothesis, design matrix, and assumption class set by the scientist, who withholds the data. An important aspect of the design of the protocol is to confront major tensions and statistical paradoxes which are pertinent to this hypothesis testing problem, namely the Bahadur-Savage theorem, Lindley's paradox, and the notion that \"all models are wrong\". We demonstrate the protocol on thirteen datasets across science, policy, medicine and AI, with finite-sample p-values and e-values derived and machine-checked by AI, finding strong evidence in several cases under declared variance and error bounds. At those sample sizes, asymptotic p-values based on the CLT cannot be supported without further assumptions.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.18066",
+   "title": "Gleaner: A Searchable Catalogue of What a Large AI-Written Proof Leaves Behind",
+   "url": "https://arxiv.org/abs/2612.18066",
+   "authors": [
+    "Keyao Shen",
+    "Junzhe Shi",
+    "Yuan Gan"
+   ],
+   "label": "arXiv:2612.18066v1",
+   "primary_category": "cs.AI",
+   "date": "2026-12-14",
+   "summary": {
+    "one_liner": "Gleaner is an open-source framework that turns a large AI-generated Lean proof into a searchable catalogue of its theorems, recording their statements, reuse requirements, overlap with existing libraries, and downstream applied uses.",
+    "plain": "The paper concerns a very large computer-checked proof of the Riemann Hypothesis, released in November 2026 as about 17.4 million lines of code with no comments or index, which the authors say may have used roughly the yearly electricity of 160 US homes. The authors built Gleaner, a tool that sorts through such a proof, describes what each result says and what it needs, and makes the results searchable so researchers and AI assistants can reuse them rather than redo the work.",
+    "why": "The core idea is to avoid wasted computation by recovering the useful results buried in huge AI-written proofs, which matters as such outputs grow. Its practical value depends on how reliably the catalogue's descriptions and reuse claims hold up, which the summary alone does not show.",
+    "background": "- Formal proof: a proof written as code that a computer program (here Lean) checks step by step, so its correctness does not rely on human reading.\n- Theorem: a precisely stated mathematical result that has been proved.\n- Riemann Hypothesis: a long-standing unsolved conjecture in number theory about the zeros of the Riemann zeta function; the paper describes a formal proof of it released in 2026.\n- Dependency analysis: tracing which results rely on which others, to find what must be included to reuse a theorem.\n- Mathematical library: a shared collection of already-verified results that researchers can import.\n- Hadamard's inequality: a classical bound on determinants of matrices, relevant here because the paper says it is used in post-quantum cryptography.\n- Language model: an AI system used here to write plain-language descriptions of theorems.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Artificial intelligence (AI) systems can now produce mathematical proofs millions of lines long, consuming substantial computational resources and energy. When the knowledge generated along the way remains inaccessible, future research risks wasting energy by repeating work that has already been done. The proof of the Riemann Hypothesis released in November 2026, written as code that the program Lean checks, illustrates this challenge: its first release contains 17.4 million lines and about 825,000 theorems, without source comments or a searchable index. We estimate that producing it used up to the annual electricity of about 160 US households. We introduce Gleaner, an open-source framework and release procedure that turns large AI-generated formal artifacts into searchable catalogues. Gleaner combines dependency analysis, the proof checker and language models to record what each theorem states, what its reuse requires, whether existing mathematical libraries already have it, and which applied fields rely on it. Releasers run it once; researchers and their AI assistants search the catalogue and reuse theorems with their proofs. Applied to the Riemann Hypothesis proof, Gleaner catalogues over 81,000 theorems, most of which can be taken out with their proofs. For the facts that 30 applied fields rely on, it reports whether the proof holds each one, and it finds some stated in full, such as Hadamard's inequality, used in post-quantum cryptography. With the catalogue, AI agents find most of the theorems they are asked for, more often than from the source with a search tool. By making knowledge recovery part of releasing AI-generated research, Gleaner aims to reduce redundant computation and turn individual scientific discoveries into cumulative knowledge for human researchers and future AI systems.",
+   "source": "arxiv"
+  },
+  {
    "uid": "arxiv:2612.16713",
    "title": "LeanNTBench: A Lean 4 Benchmark of Textbook and Monograph Number Theory",
    "url": "https://arxiv.org/abs/2612.16713",

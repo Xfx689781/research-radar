@@ -3,6 +3,48 @@
  "updated": "2026-12-14",
  "papers": [
   {
+   "uid": "arxiv:2612.17424",
+   "title": "From Prompt to Portfolio: Generative AI and Retail Investment",
+   "url": "https://arxiv.org/abs/2612.17424",
+   "authors": [
+    "Valerie Baldinger"
+   ],
+   "label": "arXiv:2612.17424v1",
+   "primary_category": "q-fin.GN",
+   "date": "2026-12-14",
+   "summary": {
+    "one_liner": "A study of how retail investors' adoption of generative AI for financial advice, staggered over time, relates to their new investment choices and portfolio holdings, using linked prompt, answer, and trading data.",
+    "plain": "The paper asks whether ordinary investors actually follow advice they get from generative AI chatbots when deciding where to put their money. The author looks at people who started using these tools at different times and compares their trades and holdings. The reported finding is that AI advice pushed new investments away from single stocks and toward low-cost index funds, and that investors followed this advice at high rates.",
+    "why": "It speaks to a practical question about whether AI tools change real financial behavior, not just what they say, which matters for consumer protection and market design. The summary gives only the headline findings, so the size and robustness of the effects cannot be judged from this text alone.",
+    "background": "- Retail investors: individual people investing their own savings, as opposed to professional fund managers.\n- Generative AI: chatbot-style software (such as large language models) that produces written answers to questions.\n- Individual stocks vs. index funds: a single stock is one company's shares; an index fund holds many companies at once and usually has low fees.\n- Portfolio allocation: how an investor's money is split across different assets.\n- Staggered adoption: people began using the tool at different dates, which lets researchers compare users before and after they started.\n- Implementation rate: the share of AI suggestions that investors actually carried out in their trades.",
+    "difficulty": "intermediate",
+    "ai": true
+   },
+   "abstract": "Generative AI has become one of the most rapidly adopted technologies, and this adoption extends to financial advice. Do individuals act on this advice? I study the staggered adoption of generative AI for financial advice by retail investors and its effects on their investment decisions and portfolio allocations. AI advice shifts new investment away from individual stocks and toward low-cost index funds, with corresponding changes in portfolio holdings. Using data linking investors' prompts and AI answers to their transactions and portfolio holdings, I find high rates of advice implementation.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.17402",
+   "title": "From statistical risk to trading regret under transaction costs",
+   "url": "https://arxiv.org/abs/2612.17402",
+   "authors": [
+    "Kiseop Lee"
+   ],
+   "label": "arXiv:2612.17402v1",
+   "primary_category": "q-fin.PM",
+   "date": "2026-12-14",
+   "summary": {
+    "one_liner": "The paper defines \"trading regret\" as the profit an uninformed trader gives up relative to an informed one who knows the true parameters of a mean-reverting price process with transaction costs, and derives a logarithmic regret bound with an explicit constant, plus a finite-horizon certificate for symmetric diffusions.",
+    "plain": "The paper asks how much money a trader loses simply because they do not know the true rules of a price that tends to drift back toward an average, while paying fees on each trade. The uninformed trader estimates those rules from prices as they arrive and updates the estimate at fixed intervals. The authors find that this lost profit grows only logarithmically with the trading horizon, and they illustrate the results with two standard price models.",
+    "why": "It gives a quantitative way to price the cost of not knowing a model, which matters for any strategy that must learn its parameters on the fly. The text does not say how the results compare with other regret analyses or whether they hold for real market data, so the practical reach is unclear from the abstract alone.",
+    "background": "- Mean-reverting price: a price that tends to return toward a long-run level, like a spring pulled back to rest.\n- Transaction costs: fees or spreads paid on each trade, which make frequent trading unprofitable.\n- Trading regret: the gap between the profit of a trader who knows the model and one who must estimate it.\n- Logarithmic regret: the gap grows very slowly (with log of the horizon), so learning costs little over time.\n- Ornstein–Uhlenbeck model: a standard textbook model of a mean-reverting random price.\n- Local time: a measure of how long a continuous random path spends near a level; used here for a simple estimator.\n- Stationarity: the statistical behavior of a quantity does not change over time.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "We study the cost of information asymmetry between two traders in a mean-reverting market with transaction costs. The informed trader knows the true model parameter, whereas the uninformed trader estimates it sequentially from the observed price process. We measure the economic cost of this informational difference by trading regret, defined as the uninformed trader's expected net-profit shortfall from the informed finite-horizon optimum. We derive a risk-to-regret relation using policy-specific Poisson correctors that account for inventory resets when trading bands change. Stationarity of the corrector at the informed optimum permits fixed-interval parameter updates and yields logarithmic regret with an explicit leading constant. For symmetric mean-reverting diffusions, an exact deficit identity gives a finite-horizon certificate for the informed value. Sign-drift and Ornstein--Uhlenbeck models provide explicit examples, with local time yielding a particularly simple estimator in the sign-drift case.",
+   "source": "arxiv"
+  },
+  {
    "uid": "arxiv:2612.16128",
    "title": "Asymmetric Information-Based Stock Trading Statistical Modeling and Data Analysis: An Information Transmission Approach",
    "url": "https://arxiv.org/abs/2612.16128",

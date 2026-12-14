@@ -3,6 +3,53 @@
  "updated": "2026-12-14",
  "papers": [
   {
+   "uid": "arxiv:2612.17544",
+   "title": "Dark Matter Production during Pauli-Blocked Seesaw Cosmology",
+   "url": "https://arxiv.org/abs/2612.17544",
+   "authors": [
+    "Catarina Cosme"
+   ],
+   "label": "arXiv:2612.17544v1",
+   "primary_category": "hep-ph",
+   "date": "2026-12-14",
+   "summary": {
+    "one_liner": "This paper computes how a heavy real-scalar Higgs-portal dark matter candidate is produced during a Pauli-blocked seesaw reheating phase, where a scalar population feeds energy into the Standard Model via right-handed neutrinos, and compares the resulting relic abundance and direct-detection prospects against LZ 2025 and projected XLZD sensitivity.",
+    "plain": "In the early universe, after inflation ended, energy had to be handed from a hidden population of particles to the ordinary matter we know, and this paper models that hand-off in detail. It asks how a heavy dark matter particle, linked to ordinary matter through the Higgs particle, would have been produced during that period. The authors report that a 5 TeV version can match the observed dark matter amount in two ways, one with weak coupling and one with strong coupling, and that only the strong-coupling version is plausibly within reach of future detectors.",
+    "why": "It ties the unknown details of how the universe reheated after inflation to a concrete, testable prediction for direct dark matter detection experiments. The conclusions depend on a simplified, phenomenological treatment of energetic particles, so the strength of the detection predictions should be read with that caveat in mind.",
+    "background": "- Reheating: the period after inflation when the universe was filled with hot ordinary matter; here it is driven by a scalar population decaying through right-handed neutrinos.\n- Seesaw mechanism: a way of explaining tiny neutrino masses by introducing very heavy right-handed neutrinos.\n- Higgs portal: a hypothetical link where dark matter interacts with ordinary matter only through the Higgs particle.\n- Relic abundance: the amount of dark matter left over today, which must match observations.\n- Freeze-in vs freeze-out: two production modes; freeze-in comes from very weak couplings building up slowly, freeze-out from stronger couplings that later shut off as the universe expands.\n- Pauli blocking: quantum rule that forbids particles from entering already-occupied states, which slows some production processes.\n- Spin-independent cross-section: a measure of how likely a dark matter particle is to scatter off a nucleus in a detector; LZ and XLZD are underground detectors setting limits on it.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "We investigate heavy real-scalar Higgs-portal dark matter production during Pauli-blocked seesaw reheating, in which a scalar population transfers energy to the Standard Model through right-handed neutrinos (RHNs). Using a reheating background obtained from momentum-dependent kinetic equations including Pauli blocking, we consider thermal Higgs scatterings, collisions between energetic Higgs particles from RHN decays and thermal Higgs particles (primary hard-thermal production), and dark matter pair annihilations. The energetic Higgs population is modeled by a phenomenological continuous-energy-loss prescription. For $m_s=5\\,\\mathrm{TeV}$ and $T_{\\max}\\simeq526\\,\\mathrm{GeV}$, the observed relic abundance admits low- and high-coupling solutions, corresponding to freeze-in and freeze-out during reheating within our reduced kinetic description. Primary hard-thermal production shifts the required couplings and extends the viable mass range, with solutions up to $m_s=10\\,\\mathrm{TeV}$ for $\\kappa=10^{-3}$, the largest mass investigated. The high-coupling branch is potentially testable: LZ 2025 already excludes part of the lower-mass region, while the $5\\,\\mathrm{TeV}$ benchmark predicts $\\sigma_{\\rm SI}\\simeq2.59\\times10^{-47}\\,\\mathrm{cm}^2$, below the LZ 2025 limit but within the projected XLZD sensitivity for 1000 tonne-years. The low-coupling branch remains beyond XLZD reach throughout the investigated mass range.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.18036",
+   "title": "It's only a paper MOND: Flat megaparsec-scale rotation curves as an artifact of photometric isolation",
+   "url": "https://arxiv.org/abs/2612.18036",
+   "authors": [
+    "Qinxun Li",
+    "Kyle Dawson",
+    "Martin Kilbinger",
+    "Shurui Lin",
+    "Wentao Luo",
+    "Zheng Zheng"
+   ],
+   "label": "arXiv:2612.18036v1",
+   "primary_category": "astro-ph.CO",
+   "date": "2026-12-14",
+   "summary": {
+    "one_liner": "Using spectroscopically confirmed isolated galaxies, this paper argues that weak-lensing evidence for flat Mpc-scale rotation curves predicted by MOND is an artifact of misclassifying galaxies as isolated when photometric redshifts are used.",
+    "plain": "Galaxies spin, and the speed of their outer stars and gas is usually used to infer how much unseen mass surrounds them. A recent study claimed that the outer rotation stays flat out to distances of millions of light-years, which an alternative theory called MOND predicts and which would challenge dark matter. This paper re-examines that claim using galaxies whose distances are measured precisely, and finds that their rotation curves actually decline, with flat curves appearing mainly when galaxies are wrongly picked as isolated.",
+    "why": "It bears directly on a dispute between dark matter and modified-gravity explanations of galactic dynamics, and it suggests a specific methodological error (using approximate photometric redshifts to select isolated galaxies) that could affect other lensing studies. The text does not show whether other teams accept this diagnosis, and the significance levels quoted rest on the paper's own sample and analysis.",
+    "background": "- Rotation curve: how orbital speed of stars or gas changes with distance from a galaxy's center; a flat curve at large radius usually implies more mass than visible matter.\n- Dark matter: hypothetical unseen matter invoked to explain such flat curves.\n- MOND (Modified Newtonian Dynamics): an alternative that changes gravity at very low accelerations instead of adding unseen mass.\n- Weak lensing: measuring tiny distortions of background galaxy shapes caused by foreground mass, used here to probe halos out to megaparsec (million parsec) scales.\n- Spectroscopic vs photometric redshift: spectroscopic redshift is a precise distance from a galaxy's light spectrum; photometric redshift is a rougher estimate from brightness in a few color filters, so misjudging which galaxies are truly isolated is easier.\n- NFW halo: a standard model of how dark matter is distributed, whose rotation curves decline at large radius.\n- Sigma (σ): a measure of statistical significance; higher means less likely to be chance.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Flat rotation curves of galaxies at kpc scale have been interpreted as evidence for dark matter. An alternative phenomenology, Modified Newtonian Dynamics (MOND), predicts that the flatness extends to the Mpc scale, whose observational detection is claimed by a recent weak-lensing measurement, as a challenge to dark matter. Selecting isolated galaxies with spectroscopic redshifts, we find clear evidence that their rotation curves decline at $2.6\\sigma$. The declining rotation curves are consistent with Navarro--Frenk--White halos and reject the flat model predicted by MOND at $6$--$7\\sigma$. In dense environments, the two-halo contribution or the satellite contamination is responsible for flat or rising curves at large radii. The root reason for the MOND-like flat rotation curves is a failure to select isolated galaxies from photometric redshifts. We demonstrate this by injecting redshift errors into the spectroscopic sample.",
+   "source": "arxiv"
+  },
+  {
    "uid": "arxiv:2612.15859",
    "title": "Can peculiar flows drive apparent phantom dark energy?",
    "url": "https://arxiv.org/abs/2612.15859",

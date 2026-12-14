@@ -3,6 +3,51 @@
  "updated": "2026-12-14",
  "papers": [
   {
+   "uid": "arxiv:2612.18096",
+   "title": "Dissipation and Optimal Control of Black Hole Phase Transitions",
+   "url": "https://arxiv.org/abs/2612.18096",
+   "authors": [
+    "Chao Wang",
+    "Zhi Yuan Li",
+    "Xuan Rui Chen",
+    "Bin Wu"
+   ],
+   "label": "arXiv:2612.18096v1",
+   "primary_category": "hep-th",
+   "date": "2026-12-14",
+   "summary": {
+    "one_liner": "Applies optimal transport theory to overdamped Fokker–Planck dynamics of horizon-radius fluctuations in RN–AdS black holes to find time-dependent pressure and electrostatic potential protocols that minimize entropy production during the metastable-to-stable phase transition, under a local Gaussian approximation.",
+    "plain": "The paper studies how a charged black hole in anti-de Sitter space can be pushed from a metastable state to a more stable one, like a liquid-gas type switch, while wasting as little energy as possible as heat or disorder. The authors treat the black hole's horizon size as a randomly jiggling quantity and use optimal transport, a mathematical method for moving a distribution efficiently from one shape to another, to design how pressure and charge should change over time. They report analytic expressions for these time-dependent controls under a Gaussian approximation, and they find that the transition cannot happen instantaneously while keeping temperature and pressure positive.",
+    "why": "It brings ideas from finite-time thermodynamics and stochastic optimal control into black hole thermodynamics, giving a quantitative bound on entropy production and transition speed. Its broader relevance is uncertain from the abstract alone, since the results rest on an approximation and the text gives no comparisons with other approaches.",
+    "background": "- Reissner–Nordström–AdS black hole: a charged black hole in a universe with negative cosmological constant; its size (horizon radius), pressure, and charge are the key variables.\n- Van der Waals-like transition: the black hole's phase behavior mirrors a liquid–gas transition, with a metastable state, a barrier, and a globally stable state.\n- Overdamped Fokker–Planck dynamics: a description of a system heavily damped by friction and pushed by random noise, governing how a probability distribution evolves over time.\n- Entropy production: a measure of irreversibility or wasted dissipation during a non-equilibrium process; lower means a more efficient process.\n- Optimal transport: a mathematical framework for moving one probability distribution into another at minimal cost.\n- Gaussian approximation: treating fluctuations as bell-shaped distributions to make the equations solvable.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Reducing dissipation in finite-time evolution is a key issue in nonequilibrium thermodynamics. For Reissner--Nordstr\\\"om Anti-de Sitter (RN--AdS) black holes, studies of the van der Waals-like transition focus on barrier crossing, leaving open the question of how to minimize entropy production. We address this by applying optimal transport theory to the overdamped Fokker--Planck dynamics of horizon radius fluctuations to determine the optimal evolution. Under a local Gaussian approximation, the required time-dependent pressure and electrostatic potential can be derived analytically. Varying these parameters guides the black hole from the metastable phase to the globally stable phase through the supercritical region. Furthermore, maintaining a positive Hawking temperature and pressure constrains the transition duration, excluding an instantaneous process. By establishing physical bounds on entropy production and transition speed, this work provides a systematic approach to optimizing nonequilibrium black hole phase transitions.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.17592",
+   "title": "General Relativity is Rigid",
+   "url": "https://arxiv.org/abs/2612.17592",
+   "authors": [
+    "Bruce A. Bassett"
+   ],
+   "label": "arXiv:2612.17592v1",
+   "primary_category": "gr-qc",
+   "date": "2026-12-14",
+   "summary": {
+    "one_liner": "The paper claims three proofs of the shearfree conjecture in General Relativity: any shearfree perfect fluid with a barotropic equation of state (pressure depending only on density) and nonzero ρ+p must satisfy Θω_a = 0 everywhere, where Θ is expansion and ω_a is vorticity.",
+    "plain": "The question is whether a rotating, pressurized fluid ball can expand while keeping its shape perfectly round, which Newtonian gravity allows but Einstein's theory of gravity may forbid. The paper says it gives three proofs that, under Einstein's theory, such a fluid cannot both expand and spin without distortion, closing a question that has been open for over fifty years.",
+    "why": "The conjecture has resisted proof for more than five decades, so a complete argument would settle a long-standing question about how rigid Einstein's theory is compared with Newtonian gravity. The text does not say how the proofs might extend to other areas, so any wider connections are unclear from this text alone.",
+    "background": "- General Relativity: Einstein's theory describing gravity as the curvature of spacetime.\n- Perfect fluid: an idealized fluid with no internal friction or viscosity, described by density ρ and pressure p.\n- Barotropic equation of state: pressure depends only on density, p = p(ρ).\n- Shear: a distortion that changes a shape without changing its volume; shearfree means the fluid deforms without such distortion.\n- Expansion (Θ) and vorticity (ω_a): how fast the fluid volume grows or shrinks, and how fast it spins locally.\n- Conjecture: a claim believed likely true but not yet proven.\n- Only the abstract is provided; the proof details, which the text does not include, are needed to judge whether the argument holds.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "A spinning ball of pressured fluid can expand while staying spherical in Newtonian gravity. The shearfree conjecture -- open for over five decades -- claims that this is not possible in General Relativity. We provide three proofs of the full conjecture, which states that every shearfree ($\\sigma_{ab} = 0$) perfect fluid with barotropic equation of state $p=p(\\rho)$ and $\\rho+p\\ne0$, must obey $\\Theta\\omega_a=0$ at every event, where $\\Theta$ and $\\omega_a$ are the expansion and vorticity. The main obstruction to a proof lay in the fact that successive differentiations of the shear-free constraints introduce ever higher derivatives of $p(\\rho)$, leaving no clear way to close the system at finite order. The proofs here circumvent this obstruction via a moving algebraic fold, spatiotemperal integrability at equal density and conserved circulation.",
+   "source": "arxiv"
+  },
+  {
    "uid": "arxiv:2612.15662",
    "title": "2D Yang-Mills, topological string theory and the AdS/CFT correspondence",
    "url": "https://arxiv.org/abs/2612.15662",

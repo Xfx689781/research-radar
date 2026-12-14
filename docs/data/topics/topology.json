@@ -3,6 +3,48 @@
  "updated": "2026-12-14",
  "papers": [
   {
+   "uid": "arxiv:2612.17700",
+   "title": "The metastable theory of Poincar\\'e thickenings",
+   "url": "https://arxiv.org/abs/2612.17700",
+   "authors": [
+    "John R. Klein"
+   ],
+   "label": "arXiv:2612.17700v1",
+   "primary_category": "math.AT",
+   "date": "2026-12-14",
+   "summary": {
+    "one_liner": "The paper gives an obstruction to realizing a Poincaré thickening with a prescribed stable tangent fibration, describes the homotopy fiber of the stabilization map in the metastable range when that obstruction vanishes, and derives an obstruction and an infinite loop space approximation for embedded thickenings in a disk.",
+    "plain": "This is a research paper in topology, the study of shapes and how they can be deformed and embedded. It asks when a certain kind of \"thickened\" shape, a Poincaré thickening, can exist with a specified tangent structure, which is a way of describing how it sits locally in space. The authors give a test (an obstruction) that can rule such shapes out, and when the test passes they describe the structure of the relevant mapping spaces in a limited range of dimensions.",
+    "why": "The text only gives the main claims, not the detailed arguments or examples, so its significance beyond the specialist area is hard to judge. It seems to connect embedding questions (when a shape fits inside a disk) with approximations of spaces of embeddings by infinite loop spaces, which are central objects in homotopy theory.",
+    "background": "- Manifold: a space that locally looks like ordinary Euclidean space, such as a surface or a higher-dimensional analogue.\n- Thickening: a larger space that wraps around a shape, like a tube around a curve; Poincaré thickenings are a homotopy-theoretic version of this.\n- Tangent fibration: an assignment of a tangent-like structure at each point, describing how the shape is oriented locally.\n- Stabilization map: a map that adds extra dimensions to a structure, and its homotopy fiber is the set of things that map to the same point, up to continuous deformation.\n- Metastable range: a band of dimensions where approximations by simpler spaces are reliable.\n- Obstruction: a computable quantity that is zero exactly when the desired object can exist.\n- Infinite loop space: a space that can be deloop-ed indefinitely, a standard kind of object in homotopy theory.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "We give an obstruction to the existence of a Poincar\\'e thickening with prescribed stable tangent fibration. When the obstruction vanishes, we describe the homotopy fiber of the stabilization map in the metastable range. As an application, we give an obstruction to the existence of embedded thickenings in a disk and an infinite loop space approximation to the space of such embeddings. Smooth analogs are treated in an appendix.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.18149",
+   "title": "Adams Classes as Characteristic Numbers via the Pontrjagin-Thom Isomorphism",
+   "url": "https://arxiv.org/abs/2612.18149",
+   "authors": [
+    "Yuxuan Li"
+   ],
+   "label": "arXiv:2612.18149v1",
+   "primary_category": "math.AT",
+   "date": "2026-12-14",
+   "summary": {
+    "one_liner": "The paper gives a cobordism-theoretic reading of the Adams spectral sequence for stable homotopy groups of spheres, assigning characteristic-number formulas to bar representatives of Tor classes over the Steenrod algebra, and recovers the Lannes-Miller formula for Kervaire classes while computing formulas for h_i h_j and the Burklund-Xu family h_j^3.</one_liner>\n<parameter name=\"plain\">Mathematicians want to know the stable homotopy groups of spheres, which are hard to compute directly. This paper translates a standard computational tool, the Adams spectral sequence, into a geometric language about manifolds with a fixed kind of structure, where each algebraic class is read off as a formula built from geometric measurements. The abstract reports that this recovers a known formula for Kervaire invariant classes and gives new formulas for two specific families of classes.",
+    "plain": "",
+    "why": "It offers a geometric way to attach concrete formulas to algebraic classes that are otherwise hard to interpret, which may help in understanding the structure of the sphere's homotopy groups. The abstract does not say how far the formulas extend beyond the cases it treats, so the wider payoff is uncertain.</patch>\n<parameter name=\"background\">- Stable homotopy groups of spheres: a central, hard-to-compute invariant in algebraic topology.\n- Pontrjagin-Thom isomorphism: a correspondence between these groups and cobordism classes of framed manifolds (manifolds with extra structure that lets them be compared).\n- Adams spectral sequence: an algebraic machine, built from the Steenrod algebra (operations on cohomology), that approximates these groups in stages.\n- Tor over the Steenrod algebra: the algebraic objects the spectral sequence computes; \"Adams 2-line\" and \"3-line\" refer to particular rows of this computation.\n- Kervaire invariant: a mod-2 invariant of framed manifolds, important in the history of this subject.\n- Characteristic numbers: numbers computed from a manifold's geometry that act as invariants of its cobordism class.</background>\n<parameter name=\"difficulty\">research-level",
+    "background": "",
+    "difficulty": "",
+    "ai": true
+   },
+   "abstract": "The Pontrjagin-Thom isomorphism identifies the stable homotopy groups of spheres with the cobordism groups of stably framed manifolds. The Adams spectral sequence is a powerful tool for computing the stable homotopy groups of spheres. This paper studies how the Adams spectral sequence can be interpreted geometrically on the cobordism side, following Laures and Lannes-Miller. Building on the generalized Pontrjagin-Thom isomorphism for manifolds with corners, we give a cobordism-theoretic interpretation of the Adams tower and establish a general procedure that assigns a characteristic-number formula to each bar representative of a class in Tor over the Steenrod algebra. More precisely, for a framed manifold arising as the deepest corner of an $(O,\\text{fr})^n$-manifold, the corresponding Adams $E_2$-class is evaluated by an explicit characteristic-number formula. As applications, we recover the characteristic-number formula for Kervaire invariant classes in Lannes-Miller and compute formulas for the Adams 2-line classes $h_i h_j$ and for the Adams 3-line Burklund-Xu family $h_j^3$.",
+   "source": "arxiv"
+  },
+  {
    "uid": "arxiv:2612.16806",
    "title": "Chern-Simons invariants of statistical 3-manifolds",
    "url": "https://arxiv.org/abs/2612.16806",

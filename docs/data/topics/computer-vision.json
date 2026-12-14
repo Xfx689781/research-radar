@@ -3,6 +3,62 @@
  "updated": "2026-12-14",
  "papers": [
   {
+   "uid": "arxiv:2612.18862",
+   "title": "LesionCompass: Probing Location Understanding in Text-Prompted 3D Medical Models",
+   "url": "https://arxiv.org/abs/2612.18862",
+   "authors": [
+    "Th\\'eo Danielou",
+    "Antoine Saporta",
+    "Pierre Manceron",
+    "Corentin Dancette"
+   ],
+   "label": "arXiv:2612.18862v1",
+   "primary_category": "cs.CV",
+   "date": "2026-12-14",
+   "summary": {
+    "one_liner": "LesionCompass builds location-sensitive text prompts from lesion segmentation datasets to test whether text-prompted 3D medical segmentation and vision-language models actually use the stated anatomical location, releasing the LesionLoc-BodyCT benchmark for CT scans.",
+    "plain": "Some AI tools for medical scans can be told in plain language what to find, such as \"the lesion in the liver.\" This paper checks whether these tools really pay attention to the location words, or whether they just respond to the lesion type. The authors built a benchmark of CT scans with prompts that differ only in the stated location, and found that most dedicated models they tested ignore the location when no extra training is given.",
+    "why": "Radiologists would need tools that respond to where a finding is, not just what it is, so this is a useful check on a claim that is often assumed. The text gives no evidence about clinical use, so its practical impact is unclear.",
+    "background": "- Text-prompted segmentation: an AI model that outlines a region in a scan based on a written description.\n- 3D vision-language model: an AI system that links 3D images with text.\n- CT scan: a 3D X-ray image of the body, built from many slices.\n- Lesion: an abnormal area such as a tumour or nodule.\n- Zero-shot: tested without any extra training on the new benchmark.\n- Segmentation mask: a pixel-level outline marking the target region.\n- Benchmark: a standard dataset and set of tests for comparing models.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "In medical imaging, text-prompted 3D segmentation models and 3D vision--language models (VLMs) promise natural-language interaction for radiologists, yet their benchmarks name organs or lesion classes or use whole reports, so whether they use anything beyond a class name remains untested. We test this with prompts that differ only in the location they state, following radiological conventions. LesionCompass converts lesion segmentation datasets into prompts and questions built so that each designates exactly its target lesions, and a model ignoring the location is penalized. Applied to AbdomenAtlas 3.0 and LIDC-IDRI, it yields LesionLoc-BodyCT: 4,257 CT scans, 14,737 lesions across five thoracic and abdominal organs, 60,877 text--mask pairs and 37,167 questions. Zero-shot, most dedicated models we tested fail to use the stated location, whereas a frontier LLM agent can, and training on LesionLoc-BodyCT partly closes this gap. LesionCompass' code and LesionLoc-BodyCT's data are publicly available at https://github.com/raidium-med/LesionCompass.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.18150",
+   "title": "Cross-modal Heterogeneous Privileged Policy Optimization for Medical Image Understanding",
+   "url": "https://arxiv.org/abs/2612.18150",
+   "authors": [
+    "Juntao Jiang",
+    "Wenqi Zhong",
+    "Guangyu Guo",
+    "Yiming Huang",
+    "Zhenyu Yi",
+    "Jianwei Xu",
+    "Muxuan Gao",
+    "Xiaobin Hu",
+    "Ling Zhang",
+    "Yong Liu",
+    "Jiangning Zhang",
+    "Zhongwei Qiu"
+   ],
+   "label": "arXiv:2612.18150v1",
+   "primary_category": "cs.CV",
+   "date": "2026-12-14",
+   "summary": {
+    "one_liner": "HiPPO is an on-policy distillation framework that transfers knowledge from several frozen, heterogeneous medical foundation models (visual, dense-supervised, and vision-language) into a compact vision-only student, evaluated on a new benchmark (MedBridge-Bench) of volumetric CT, MRI, and PET/CT studies.",
+    "plain": "Medical imaging AI models are often large and trained in different ways, but hospitals usually need small models that look only at the scan. This paper proposes a way to teach one small image-only model by letting it learn from several large \"teacher\" models at once, including a model that also understands text, with extra annotation-based hints available only during training. The authors report that the small model improves and reaches competitive performance, while all teachers and training-only helpers are removed at use time.",
+    "why": "Compact models are what clinics can realistically deploy, so a method that makes them stronger without extra inference cost is practically relevant. The approach connects to knowledge distillation and to vision-language medical models, though the text provides only the authors' summary and does not establish how it compares with other methods in detail.",
+    "background": "- Foundation model: a large model pretrained on broad data, reused for many tasks.\n- Knowledge distillation: training a small \"student\" model to imitate one or more larger \"teacher\" models.\n- On-policy distillation: the student generates its own candidate outputs and learns from feedback on them, rather than only copying fixed teacher outputs.\n- Vision-language model: a model that links images with text descriptions.\n- Privileged information: extra inputs (here, annotation-derived views) available only during training, not at deployment.\n- Volumetric imaging: 3D scans such as CT, MRI, and PET/CT.\n- Voxel: a single 3D pixel in a scan; voxel-level tasks locate fine structures such as lesions.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Foundation models for medical imaging now span self-supervised vision, dense supervision, and vision--language learning, offering complementary knowledge about structure, localization, and semantics. Clinical deployment, however, still favors compact vision-only models, and transferring from such heterogeneous teachers jointly is difficult because their modalities, objectives, and representation spaces do not match. We introduce HiPPO, an on-policy distillation framework that transfers heterogeneous multimodal foundation models into a compact vision-only student. Conditioned on the current student state, HiPPO samples candidate representations as binary selections over a unified codebook, scores each in the native space of every applicable teacher via teacher-specific projectors and compatibility functions, and reinforces candidates with stronger group-relative feedback. The selected representations drive position-wise visual distillation from frozen visual foundation models and privileged semantic distillation from a frozen medical vision--language model conditioned on annotation-derived views available only during training. We further establish MedBridge-Bench, spanning case-level disease diagnosis and voxel-level lesion recognition over more than 18{,}000 volumetric CT, MRI, and PET/CT studies. Across these settings, HiPPO improves compact medical vision models and attains competitive performance, while all teachers,privileged inputs, and policy modules are discarded at inference.",
+   "source": "arxiv"
+  },
+  {
    "uid": "arxiv:2612.15965",
    "title": "Latent Attention Models: Self-Supervised Representation Learning for Geometry Foundation Models",
    "url": "https://arxiv.org/abs/2612.15965",

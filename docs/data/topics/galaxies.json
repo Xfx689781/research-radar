@@ -3,6 +3,54 @@
  "updated": "2026-12-14",
  "papers": [
   {
+   "uid": "arxiv:2612.18904",
+   "title": "SCARF: Simulating clustered star formation in the early galaxies",
+   "url": "https://arxiv.org/abs/2612.18904",
+   "authors": [
+    "Yingtian Chen",
+    "Oleg Y. Gnedin",
+    "Hui Li",
+    "Vadim A. Semenov",
+    "Mark Gieles"
+   ],
+   "label": "arXiv:2612.18904v1",
+   "primary_category": "astro-ph.GA",
+   "date": "2026-12-14",
+   "summary": {
+    "one_liner": "SCARF is a suite of ten cosmological zoom-in hydrodynamical simulations with a sub-grid star cluster formation model, examining how clustered star formation in z≳5 galaxies arises and how bursty it is on 10-Myr timescales.",
+    "plain": "Telescopes like JWST see very early galaxies whose star formation is concentrated in compact, cluster-like knots. This paper uses computer simulations of ten galaxies grown from the early universe to study how such star clusters form and how they affect their host galaxies. The authors report that star formation looks bursty over short times, that the clusters' mass distribution resembles young clusters nearby, and that cluster formation efficiency rises with star formation intensity and levels off near 50%.",
+    "why": "If correct, it suggests that cluster-dominated star formation seen by JWST may follow from ordinary gas-rich conditions in early galaxies rather than requiring an unusual mode of star formation. The text alone does not show how robust the sub-grid cluster model is, so this conclusion depends on that model's assumptions.",
+    "background": "- Redshift z: a measure of distance and lookback time; z≳5 means the universe was under about a billion years old.\n- Gravitational lensing: a foreground mass magnifies distant galaxies, letting telescopes resolve small structures.\n- Star formation rate (SFR): how many solar masses of stars form per year.\n- Star-forming main sequence: the tight correlation between a galaxy's stellar mass and its SFR.\n- Zoom-in simulation: a high-resolution re-simulation of one region of a larger cosmological volume.\n- Sub-grid model: a simplified recipe for processes too small for the simulation grid to resolve, such as individual cluster formation.\n- Initial cluster mass function: how many clusters form at each mass when they are born; its slope describes how steeply numbers fall with mass.\n- Cluster formation efficiency: the fraction of newly formed stars that end up in bound star clusters.\n- Feedback: energy and momentum from young stars that heat and push gas in the host galaxy.\n- Dex: a logarithmic unit; 0.2 dex is about a 58% scatter and 1 dex is a factor of 10.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "James Webb Space Telescope (JWST) observations of lensed galaxies at $z\\gtrsim5$ have revealed compact, star cluster-like systems that host majority of the total star formation. Understanding their origin requires simulations that connect cluster growth to the quickly evolving galactic environment. In this work, we present the Simulating Clustered stAR Formation (SCARF) project, a suite of cosmological zoom-in hydrodynamical simulations with a detailed sub-grid model for star cluster formation. The ten simulated galaxies reach stellar masses of $10^{9-10}\\,M_\\odot$ by $z=5$, typical of JWST galaxies at this epoch, covering morphologies from thin disks to giant clumps. Their star formation rates (SFRs) measured on a timescale of 100-Myr reproduce the nearly linear star-forming main sequence. However, the SFR measured over 10-Myr is highly bursty: the scatter rises from about 0.2 dex at $M_\\star=10^{10}\\,M_\\odot$ to about 1 dex at $M_\\star=10^8\\,M_\\odot$. This burstiness reflects the rapid formation of massive clusters (age spread $\\lesssim1$ Myr) and their strong feedback on the host galaxy interstellar medium. The resulting initial cluster mass function has a slope of $-2.13\\pm0.07$, similar to young clusters in the local Universe and the high-$z$ massive clusters. We find that the cluster formation efficiency rises with the SFR surface density and saturates at around $50\\%$, matching observations of both nearby and high-$z$ galaxies. These results suggest that the cluster-dominated star formation seen by JWST is a natural outcome of gas-rich environments in the early galaxies, not an exotic mode.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.13955",
+   "title": "The Milky Way Rotation Curve from Non-Dirichlet General Relativity",
+   "url": "https://arxiv.org/abs/2612.13955",
+   "authors": [
+    "K. Sravan Kumar",
+    "Wolfgang J. R. Enzi",
+    "David J. Bacon"
+   ],
+   "label": "arXiv:2612.13955v1",
+   "primary_category": "astro-ph.GA",
+   "date": "2026-12-14",
+   "summary": {
+    "one_liner": "The paper applies a non-Dirichlet formulation of general relativity, with a coarse-grained area-to-volume effective source, to the Milky Way's circular-velocity curve, comparing it via Bayesian evidence against Dirichlet GR with an Einasto dark matter halo using 54 Gaia/APOGEE and inner-Galaxy HI/CO measurements.",
+    "plain": "The paper asks whether the way the Milky Way's stars and gas orbit its center can be explained by gravity alone, without invoking an unseen dark matter halo. The authors modify how the gravity equations are set up at the boundary of a finite region, then test the prediction against 54 measured orbital speeds. They report that this approach fits about as well as the standard model with dark matter when no extra prior is used, and fits better when a stellar-to-halo mass relation is imposed.",
+    "why": "Explaining galactic rotation without dark matter is a long-running question in astronomy, so a result that matches the data this well is worth checking. However, the claimed explanation rests on a modified formulation of general relativity and on a Bayesian preference that depends on the chosen priors, so it should be treated as a proposal for independent testing rather than a settled result. A companion paper testing 143 galaxies is mentioned but its results are not described here.",
+    "background": "- General relativity: Einstein's theory of gravity; the \"Einstein-Hilbert action\" is its standard mathematical starting point.\n- Dirichlet vs non-Dirichlet: a choice of boundary conditions on the edge of a region; the paper's variant keeps an extra boundary term.\n- Rotation curve: how fast stars and gas orbit at each distance from the galactic center; the Keplerian falloff is the speed expected from visible mass alone.\n- Dark matter halo (Einasto profile): an invisible mass distribution in standard models used to explain flat or high orbital speeds.\n- Stellar-to-halo mass relation (SHMR): an empirical link between a galaxy's starlight and its halo mass, used here as a prior.\n- Bayesian evidence and Bayes factor: a score for how well a model explains data, accounting for complexity; a log Bayes factor of about 8 is a strong preference in common scales.\n- Gaussian-process covariance: a way of modelling correlated errors between nearby radii.\n- Gaia, APOGEE, HI/CO: stellar survey and gas-tracing observations used as data.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "We investigate the Milky Way galactic rotation curve within a non-Dirichlet formulation of general relativity (ND-GR) based on the Einstein-Hilbert (EH) action for finite timelike hypersurfaces. We retain the canonical momentum associated with the induced hypersurface geometry and use statistical area-to-volume coarse-graining to construct an effective gravitational source. We solve the resulting stationary spherical weak-field equation for the observed baryonic distribution. We confront the predicted circular velocities with 54 measurements from Gaia/APOGEE stellar kinematics and inner-Galaxy HI/CO observations of the Milky Way (MW) galaxy, accounting for radial correlations through a Gaussian-process covariance. We compare the ND-GR prediction with those from standard (Dirichlet) GR assuming an Einasto dark matter halo with and without stellar-to-halo mass relation (SHMR) priors. We found that ND-GR and the Einasto profile free from SHMR constraints have nearly equal Bayesian evidence. When we impose the SHMR prior, ND-GR is preferred by a logarithmic Bayes factor of approximately $8.2$. Furthermore, finite-radius matching of the ND-GR solution gives a Keplerian exterior consistent with recent Gaia-based reconstructions of the MW rotation curve. The inferred matching radius and effective Galactic mass are $17.42^{+0.37}_{-0.32}\\,{\\rm kpc}$ and $1.957^{+0.039}_{-0.025}\\times10^{11}M_\\odot$, respectively. Thus, our analysis provides a geometrical explanation of the MW galactic rotational curve from non-Dirichlet GR without dark matter or modification of the EH action. In a companion paper, we further test the formalism with the 143 galaxies from the Spitzer Photometry and Accurate Rotation Curves (SPARC) data.",
+   "source": "arxiv"
+  },
+  {
    "uid": "arxiv:2612.15611",
    "title": "Dual AGNs from Supermassive Black Hole Pairs in Horizon Run 5",
    "url": "https://arxiv.org/abs/2612.15611",

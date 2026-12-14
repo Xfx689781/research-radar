@@ -3,6 +3,52 @@
  "updated": "2026-12-14",
  "papers": [
   {
+   "uid": "arxiv:2612.17404",
+   "title": "A wicked socio-technical problem: Compassionate AI in education - Design propositions for multi-agent systems and field evidence on students' expectations of compassionate AI",
+   "url": "https://arxiv.org/abs/2612.17404",
+   "authors": [
+    "Peer-Benedikt Degen",
+    "Marit Kastaun",
+    "Matthias Soellner"
+   ],
+   "label": "arXiv:2612.17404v1",
+   "primary_category": "cs.HC",
+   "date": "2026-12-14",
+   "summary": {
+    "one_liner": "A conceptual and qualitative study that treats compassionate AI in education as a wicked sociotechnical design problem, distinguishing compassion from empathy and care and proposing a vulnerability-aware multi-agent framework with a compassion-restraint gate.",
+    "plain": "This paper asks how an AI tutor or learning system should respond when students feel uncertain, stuck, or emotionally strained, and when it should hold back. The authors define compassion as a situational, bounded response to perceived vulnerability, rather than a constant emotional stance. Based on qualitative input from university students, they report that compassionate responses were seen as fitting in moments of uncertainty or strain but unwelcome during routine, task-focused work.",
+    "why": "Designers of AI in education face a real tension between being supportive and being efficient or overbearing, and this paper gives a vocabulary and design principles for that tension. The text does not report how large the student sample was or how the proposed framework performs in practice, so its practical impact remains untested from what is given.",
+    "background": "- Empathy: feeling with someone; sympathy: feeling for them; care: an ongoing relationship of concern. The paper argues compassion is a narrower, action-focused response.\n- Multi-agent system: several software components (agents) that each handle part of a task and interact.\n- Wicked problem: a problem with competing goals and no single clean solution.\n- Sociotechnical: concerns both technology and the social context it operates in.\n- Epistemic agency: a learner's ability to think and decide for themselves.\n- Qualitative data: non-numerical evidence such as interviews or open-ended responses.",
+    "difficulty": "intermediate",
+    "ai": true
+   },
+   "abstract": "The increasing integration of AI into education raises normative questions about how systems should respond to learners' uncertainty, struggle, and vulnerability. We examine compassionate AI not as an interactional style to maximise, but as a wicked sociotechnical design problem involving competing pedagogical demands. Focusing on education as a high-stakes domain marked by asymmetrical authority and a duty of care, we ask how compassion should be defined, bounded, and governed in AI-enabled learning systems. Conceptually, we distinguish compassion from empathy, sympathy, and care, defining it as a situational, action-oriented response to perceived vulnerability that is conditional and bounded rather than affective resonance or sustained relational commitment. Empirically, we draw on qualitative data from university students' expectations of compassionate AI. Learners expressed context-sensitive judgments: compassionate behaviour was considered appropriate in situations of uncertainty or emotional strain, but undesirable in routine, task-oriented, or efficiency-driven contexts. These findings highlight risks of over-intervention, emotional overreach, and reduced epistemic agency when compassion is applied indiscriminately. We therefore conceptualise compassion as a designable and governable system property and propose a vulnerability-aware, multi-agent framework based on selective rather than continuous affective responsiveness. A compassion-restraint gate conditions intervention on contextual cues and pedagogical goals. The paper reframes compassionate AI as a problem of interactional judgment and restraint, offering design principles for balancing efficiency, learner autonomy, and human-centred values in education and other high-stakes domains.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.18773",
+   "title": "ALARMS: A Cognitive Multi-Agent Framework for Human-AI Symbiosis in Surveillance Decision-Making",
+   "url": "https://arxiv.org/abs/2612.18773",
+   "authors": [
+    "Dominique Verdejo (CRESTIC)",
+    "Eunika Mercier Laurent (CRESTIC)",
+    "Bernard Riera (CRESTIC)"
+   ],
+   "label": "arXiv:2612.18773v1",
+   "primary_category": "cs.HC",
+   "date": "2026-12-14",
+   "summary": {
+    "one_liner": "Proposes ALARMS, a modular multi-agent framework that maps Endsley's situational awareness levels and the IDA macrocognition model onto specialized AI agents for human-AI collaboration in surveillance monitoring, with projected (not measured) benefits illustrated across three domain scenarios.",
+    "plain": "Watching screens for rare, dangerous events, such as in traffic systems, security operations centers, or industrial control rooms, is tiring and error-prone for people, and AI tools can make them over-trust or stop paying attention. This paper proposes a design for an AI system made of several cooperating parts, each meant to support a specific thinking task of the human operator, such as explaining what is happening or flagging faint warning signs. The authors describe the design and a six-step interaction cycle, but the text reports projected gains (such as up to 40% fewer false alarms) rather than results from tests.",
+    "why": "The question of how to keep people skilled and in control when AI monitors alongside them is a real concern in safety-critical work, and the paper links it to established human-factors theory. However, the text gives no experimental evidence, so the reported figures should be treated as design targets until validated.",
+    "background": "- Situational awareness (Endsley's model): perceiving what is happening, understanding it, and predicting what comes next.\n- Vigilance decrement: the drop in attention over long periods of watching for rare events.\n- Signal detection theory: a framework for separating true alarms from noise and false alarms.\n- Automation bias: over-relying on an automated system's output.\n- Deskilling and out-of-the-loop effects: losing practiced skill, or losing track of a situation, when a machine does most of the work.\n- Macrocognition (IDA model): higher-level decision-making in real work settings.\n- Multi-agent system: several software components that each handle a sub-task and coordinate.",
+    "difficulty": "intermediate",
+    "ai": true
+   },
+   "abstract": "Despite cognitive limits in surveillance (vigilance decrement, signalnoise overload), current AI prioritizes automation over symbiosis, exacerbating deskilling, automation bias, and out-of-the-loop effects in high-stakes monitoring environments. Grounded in psychological modeling, we propose ALARMS (Analysis, Locutor, Anticipation, Risk Manager, Simulation)-a modular multiagent framework mapping Endsley's Situational Awareness (SA) levels and IDA macrocognition to specialized agents, while also drawing on Signal Detection Theory (SDT) and vigilance research. Each agent is formally mapped to a specific cognitive function: situation reconstruction (Analysis-SA Levels 1-2), cognitive mirroring and natural-language explanation (Locutor-SA Level 2), weak-signal and absence-of-normality detection (Anticipation-SA Level 3), probabilistic risk and decision support (Risk Manager-IDA decision stage), and scenario-based operator training (Simulation). Human-AI collaboration is operationalized through an explicit six-step interaction cycle and four measurable collaboration quality dimensions (SA gain, workload, trust calibration, task performance). ALARMS augments operators via cognitive mirroring, preventing deskilling and automation bias. Three domain scenarios (urban/transport, cybersecurity SOC, industrial SCADA) demonstrate the framework's humancentric design principles and serve as evaluation vehicles, with projected reductions in false-alarm rates (up to 40%), vigilance-sustained performance improvements (15-20% per training session), and significant reductions in detection latency and diagnosis error rate. These results suggest that cognitively grounded multi-agent architectures can shift surveillance AI from opaque oracle to symbiotic partner, preserving operator agency and long-term expertise. .",
+   "source": "arxiv"
+  },
+  {
    "uid": "arxiv:2612.16150",
    "title": "Heads-Up Agentic Interactions: Opportunities and Challenges",
    "url": "https://arxiv.org/abs/2612.16150",

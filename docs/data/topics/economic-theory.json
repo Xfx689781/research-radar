@@ -3,6 +3,27 @@
  "updated": "2026-12-14",
  "papers": [
   {
+   "uid": "arxiv:2612.18328",
+   "title": "Territories of Competing Cascades above the Epidemic Threshold",
+   "url": "https://arxiv.org/abs/2612.18328",
+   "authors": [
+    "Anirban Karmakar"
+   ],
+   "label": "arXiv:2612.18328v1",
+   "primary_category": "math.PR",
+   "date": "2026-12-14",
+   "summary": {
+    "one_liner": "Studies a two-party seeding game on a sparse stochastic block model above the epidemic threshold, characterising seed territories beyond the lottery-contest approximation via Perron-vector weights, log-periodic corrections from eigenvalues outside the unit disc, random protection-set representations, and a growth-weighted share plus zero-sum transfer decomposition of payoffs.",
+    "plain": "Two parties each try to spread a competing message through a network by choosing where to start it. The paper asks how much of the network each party ends up reaching, and how that depends on how many starting points each party has and how the network is structured. The main approximation treats the contest like a lottery, and the authors work out the corrections to that approximation and what happens when communities are spreading on their own.",
+    "why": "Seeding contests between rival messages are a natural model for campaigns and competing information in social networks, so the strategic results on who is favoured and when equilibria exist may matter there. The text does not indicate applications beyond the stated theory and a village-network illustration from India, so the wider relevance is uncertain.",
+    "background": "- Independent cascade: a model where a message passes from person to person, each link transmitting with some probability.\n- Epidemic threshold: the spreading level above which a message reaches a large fraction (a giant component) of the network with positive probability.\n- Stochastic block model: a random network with communities, where links within a community and across communities have different probabilities.\n- Offspring matrix and Perron vector: a matrix describing how spreading multiplies between communities; its leading eigenvector gives each community's relative weight.\n- Lottery contest and Blotto game: games where payoffs depend on each party's share of effort, as in allocating forces across battlefields.\n- Strategic complements and substitutes: whether one party's extra effort makes the other's extra effort more or less valuable.\n- Pure equilibrium: a stable choice of strategy for each party where neither wants to change.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Two parties seed rival messages that spread as competing independent cascades on a sparse stochastic block model. Above the epidemic threshold the resulting seeding game is, to first order, a lottery contest for the giant component in which a seed's weight is the Perron vector of the offspring matrix. We characterise seed territories beyond this first order. When every other eigenvalue lies inside the unit disc, territories are the lottery share plus an explicit periphery term. In general each eigenvalue outside the unit disc adds a log-periodic correction of predictable order, so the lottery approximation converges at rate $O(\\varepsilon)$, $O(\\varepsilon\\log(1/\\varepsilon))$ or $O(\\varepsilon^{1-\\alpha})$ in the seed density, and a negative eigenvalue makes the correction alternate with the parity of the number of generations before saturation. When each community is viral on its own the contest is tilted toward slower-growing communities, and as cross links weaken it becomes a lottery Blotto game of separate contests. A representation of territories by random protection sets extends them analytically to complex and slightly negative densities; a normal-families argument then shows that, for small budgets and at every allocation, the exact game has the lottery's curvature, so the favourite sees strategic complements, the underdog strategic substitutes, and a pure equilibrium exists. At moderate budgets an exact decomposition splits each party's payoff into a growth-weighted share of total reach plus a zero-sum transfer; the share term explains why the larger party is the favourite and diversifies toward the planner's target, while the transfer, small in levels, carries much of the marginal incentive. Village networks from India illustrate the regime in which each caste bloc is viral on its own.",
+   "source": "arxiv"
+  },
+  {
    "uid": "arxiv:2612.17048",
    "title": "Social influence and collective wisdom in sequential estimation",
    "url": "https://arxiv.org/abs/2612.17048",
