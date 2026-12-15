@@ -3,6 +3,37 @@
  "updated": "2026-12-15",
  "papers": [
   {
+   "uid": "biorxiv:10.64898/2026.12.12.773556",
+   "title": "Melanoma cells become more dependent upon iron-sulfur cluster assembly during metastasis to suppress immunogenicity",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.12.773556v1",
+   "authors": [
+    "Alkan, H. F.",
+    "Zhang, R.",
+    "Grabowski, G.",
+    "Wei, T.",
+    "Cassidy, D.",
+    "Towler, A.",
+    "Wang, X.",
+    "Mannino, M. H.",
+    "Freitas-Cortez, A.",
+    "Zhao, Z.",
+    "Morrison, S. J."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.12.12.773556 v1",
+   "primary_category": "cancer biology",
+   "date": "2026-12-15",
+   "summary": {
+    "one_liner": "In vivo CRISPR screens in mice show that melanoma cells traveling through the blood depend more on iron-sulfur cluster assembly (via Aasdhppt and Ndufab1), and that losing these clusters raises immune visibility through PAF and inflammatory cytokines.",
+    "plain": "When skin cancer cells spread through the bloodstream, they must survive attack from the immune system. This study used genetic screens in mice with and without a working immune system to find which cell metabolism genes the cancer needed. Two genes, Aasdhppt and Ndufab1, were needed only in mice with immunity, and losing them depleted iron-sulfur clusters, small metal-containing parts of proteins, which made the cells trigger inflammation that natural killer immune cells could detect.",
+    "why": "It suggests that the high oxygen level in blood may weaken iron-sulfur proteins in circulating melanoma cells, helping them hide from immunity, which could point to new ways to target metastasis. The text does not show whether this applies to humans or other cancers, so that link is untested here.",
+    "background": "- Metastasis: cancer spreading from a primary tumor to distant organs, often via the blood.\n- CRISPR screen: a method that knocks out genes one by one across many cells to see which ones matter for survival or growth in a setting.\n- Immunocompetent vs. immunocompromised mice: mice with a working immune system versus mice lacking one, used to test immune involvement.\n- Iron-sulfur (Fe-S) clusters: small iron and sulfur units that many proteins need to function, especially in mitochondria (the cell's energy compartments).\n- Acyl carrier protein and post-translational modification: a protein that must be chemically tagged to become active, here by Aasdhppt, to help build Fe-S clusters.\n- PAF (platelet-activating factor): an inflammatory signaling lipid.\n- Natural killer (NK) cells: immune cells that destroy abnormal cells.\n- Cytokines: signaling proteins that drive inflammation.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "We performed in vivo CRISPR screens to identify metabolic mechanisms that regulate melanoma cell immunogenicity during metastasis through the blood. Most metabolic genes were not more necessary for tumor formation in immunocompetent C57BL mice as compared to immunocompromised NSG mice. In contrast, Aasdhppt and Ndufab1 were required for tumor formation in C57BL but not NSG mice. Ndufab1 encodes the mitochondrial acyl carrier protein, which is post-translationally modified by Aasdhppt to promote iron-sulfur (Fe-S) cluster assembly. Melanoma cells deficient for Aasdhppt or Ndufab1 were depleted for certain Fe-S cluster proteins and produced platelet-activating factor (PAF) and other inflammatory cytokines. PAF inhibition or natural killer cell depletion partially rescued tumor formation by Aasdhppt-deficient and Ndufab1-deficient cells. Fe-S cluster protein depletion was sufficient to induce inflammatory cytokine production and this could be rescued by culture in low oxygen, which restored Fe-S cluster protein levels. Consistent with Fe-S cluster protein depletion by elevated oxygen levels in the blood, some Fe-S cluster proteins were depleted in metastatic as compared to primary tumors. Moreover, genes that regulate iron uptake and Fe-S cluster assembly, including Aasdhppt and Ndufab1, were more highly expressed by melanoma cells in the blood than in primary tumors. Fe-S cluster proteins are thus depleted during metastasis through the blood, increasing melanoma cell immunogenicity and rendering metastasizing cells particularly dependent upon Fe-S cluster assembly.",
+   "source": "biorxiv"
+  },
+  {
    "uid": "biorxiv:10.64898/2026.12.11.772579",
    "title": "The human neutrophil peptide 1 (HNP-1) supports an immune checkpoint therapy-responsive melanoma microenvironment through monocyte activation and tertiary lymphoid structure-associated signalling",
    "url": "https://www.biorxiv.org/content/10.64898/2026.12.11.772579v1",
@@ -26,38 +57,14 @@
    "primary_category": "cancer biology",
    "date": "2026-12-15",
    "summary": {
-    "one_liner": "In melanoma cell and blood immune cell co-cultures, the neutrophil-derived peptide HNP-1 shifted the mix toward inflammatory and anti-tumour signalling, acting mainly on CD14 monocytes, with the authors suggesting HNPs as candidate predictors of immunotherapy response.",
-    "plain": "Immunotherapy drugs that release the brakes on the immune system help some skin cancer (melanoma) patients but not others, so doctors want good markers to predict who will respond. This study looked at a small protein called HNP-1, made by neutrophils (a type of white blood cell), and tested what it does to melanoma cells mixed with human immune cells in the lab. The authors found that HNP-1 pushed the immune cells toward inflammation and attack-related signals, and that the effect was strongest on one type of monocyte (a white blood cell that can become inflammatory or help organise immune responses).",
-    "why": "Predicting who benefits from checkpoint immunotherapy is a major unmet need, and this work offers a possible mechanism linking innate immune cells to treatment response. The authors themselves describe the findings as mechanistic support that still needs validation in prospective clinical cohorts, and the expression trend across public datasets was described as a consistent trend rather than a firm predictive result.",
-    "background": "- Immune checkpoint inhibitors (ICIs) are drugs that block molecular \"brakes\" on T cells so they attack tumours.\n- HNPs (human neutrophil peptides, including HNP-1, encoded by the DEFA1 gene) are small antimicrobial proteins from neutrophils, a common first-responder white blood cell.\n- PBMCs are peripheral blood mononuclear cells, a mixed sample of blood immune cells used in lab experiments.\n- Monocytes (CD14 cells) are blood cells that can turn into inflammatory cells or tissue macrophages.\n- NK (natural killer) cells are innate cells that kill abnormal cells without prior priming.\n- Tertiary lymphoid structures are immune cell clusters that form inside tumours and are associated with better treatment outcomes.\n- Co-culture experiments grow two cell types together in a dish; they are simpler than a whole patient and cannot show clinical effect.",
+    "one_liner": "In melanoma cell and blood-immune-cell co-cultures, the neutrophil-derived peptide HNP-1 shifted the microenvironment toward inflammation and anti-tumour signalling, with CD14 monocytes as its main direct targets, and the authors propose HNPs as candidate predictors of immune checkpoint therapy response.",
+    "plain": "Immune checkpoint drugs help some melanoma patients but not others, so doctors want markers that predict who will respond. This study looked at a small immune protein called HNP-1, made by a type of white blood cell, and asked whether it helps the immune system attack melanoma. In lab experiments mixing melanoma cells with human blood immune cells, HNP-1 increased inflammatory signals and changes linked to tumour attack, mainly acting on one type of monocyte.",
+    "why": "If HNP levels truly track response to immunotherapy, they could help select patients, but the text itself says this is only mechanistic support and needs testing in prospective clinical cohorts. The melanoma link is still preliminary: the response trend across public datasets is described as a \"consistent trend\" rather than a established predictive result.",
+    "background": "- Immune checkpoint inhibitors (ICIs): drugs that release the brakes on the immune system so it can attack cancer.\n- Melanoma: a skin cancer; metastatic melanoma has spread to other organs.\n- HNPs (human neutrophil peptides): small antimicrobial proteins released by neutrophils, a common type of white blood cell. HNP-1 is one of them, encoded by the DEFA1 gene.\n- Biomarker: a measurable signal, such as a gene or protein level, used to predict or track disease or treatment outcome.\n- PBMCs: peripheral blood mononuclear cells, a mix of blood immune cells used in lab co-culture experiments.\n- Monocytes (CD14+): white blood cells that can become macrophages and help coordinate immune responses.\n- Cytokines and chemokines: signalling proteins that direct immune cells to act or move.\n- Tertiary lymphoid structures: clusters of immune cells that form inside tumours and are linked to better immunotherapy outcomes.\n- Transcriptomics / RNA sequencing: measuring which genes are switched on in cells.",
     "difficulty": "research-level",
     "ai": true
    },
    "abstract": "Introduction Human neutrophil peptides (HNPs), belonging to the -defensin family have recently emerged as potential biomarkers of response to immune checkpoint inhibitors (ICIs) in non-small cell lung cancer. Whether HNPs contribute to anti-tumour immunity and predict immunotherapy response in melanoma remains unclear.Methods Public datasets from patients with metastatic melanoma treated with ICIs were analysed for HNP expression. Functional effects of HNP-1 were investigated using melanoma (SK-MEL-28) and peripheral blood mononuclear cell (PBMC) co-cultures, cytokine profiling, cell sorting, RNA sequencing, and complementary analyses of purified monocytes and NK cells.Results Across independent melanoma datasets, DEFA1/HNP-1 expression showed a consistent trend towards higher levels in responders to ICI therapy. In melanoma-PBMC co-cultures, HNP-1 induced sustained secretion of CXCL8, IL-1{beta}, IL-17 and IFN-{gamma}, indicating enhanced inflammatory and anti tumour signalling. Transcriptomic profiling revealed broad immune activation characterized by upregulation of chemokines involved in recruitment of anti-tumoral leukocytes, increased expression of cytokines and cytotoxic effector genes, and induction of tertiary lymphoid structure-associated mediators (CXCL13, CCL19, LTA). Concurrently, melanoma cells downregulated tumour-promoting genes (EGF, ADAMTS16, BCL11A) and increased expression of apoptosis-associated caspases. Mechanistic studies identified CD14 monocytes as primary targets of HNP-1, which directly induced inflammatory, chemotactic and immune-organizing transcriptional programs. In contrast, HNP-1 did not directly activate NK cells.Conclusion HNP-1 promotes a pro-inflammatory, immune-permissive melanoma microenvironment and links innate immune activation to anti-tumour effector pathways. These findings provide mechanistic support for HNPs as candidate predictive biomarkers of ICI response in melanoma and warrant further validation in prospective clinical cohorts.",
-   "source": "biorxiv"
-  },
-  {
-   "uid": "biorxiv:10.64898/2026.12.07.772109",
-   "title": "Ambient plasma cell transcripts as the source of immunoglobulin in cancer cells from droplet sequencing",
-   "url": "https://www.biorxiv.org/content/10.64898/2026.12.07.772109v1",
-   "authors": [
-    "Tran, T. H. L.",
-    "Le, V. T.",
-    "Nguyen, C. K.",
-    "Nguyen, T. V."
-   ],
-   "label": "bioRxiv doi:10.64898/2026.12.07.772109 v1",
-   "primary_category": "cancer biology",
-   "date": "2026-12-15",
-   "summary": {
-    "one_liner": "Droplet single-cell RNA sequencing signals assigned to immunoglobulin transcripts in cancer cells appear to come from ambient RNA released by plasma cells in the same sample, not from the cancer cells themselves.",
-    "plain": "Some studies using a common single-cell method reported that tumour cells make antibody messages, and linked those messages to cancer spread and treatment targets. This paper argues that the signal is likely borrowed: loose RNA floating in the liquid around the cells, shed by nearby antibody-producing plasma cells, gets captured in the same droplets. The authors tested this across 74 datasets with about 21.9 million cells, and in several control experiments (plate-based methods, cell lines without plasma cells, mouse-grown tumours).",
-    "why": "It bears on whether a set of reported cancer-cell antibody findings and their proposed clinical links are real, so it matters for how such claims are checked. The text does not show how widely those downstream claims have been adopted, so the practical weight is unclear from this abstract alone.",
-    "background": "- Immunoglobulin (Ig): antibody proteins; their genes are transcribed into messenger RNA (mRNA) that single-cell sequencing can detect.\n- Plasma cells: immune cells that make large amounts of antibody, so their Ig mRNA is very abundant.\n- Droplet single-cell RNA sequencing: each cell is sealed in a droplet with a barcode; droplets also capture free-floating RNA from the suspension (ambient RNA).\n- Ambient RNA contamination: background RNA that can be wrongly attributed to the cell in the same droplet.\n- Plate-based sequencing: cells are separated into individual wells, so this kind of cross-cell contamination is much lower.\n- Controls used: cell lines without plasma cells, human tumours grown in mice, and comparisons between droplet and plate methods.",
-    "difficulty": "research-level",
-    "ai": true
-   },
-   "abstract": "Immunoglobulin (Ig) transcripts detected in malignant epithelial cells by droplet single-cell RNA sequencing have been reported as cancer-derived Ig and linked to metastasis, expression of programmed death-ligand 1 and therapeutic targets. Droplets also capture cell-free RNA of their suspension, and plasma cells contain Ig mRNA at levels far above those of other cells. This study tested whether Ig in non-B cells carries the signature of the plasma cells of the same sample. In 74 droplet atlases with 21.9 million cells, Ig in all five non-B cell classes arrived with plasma-cell marker transcripts at the plasma-cell ratio and rose with the plasma-cell Ig load of the sample. In a lung cancer atlas, Ig-high malignant cells occurred at the rate of Ig-high T and natural killer (NK) cells of the same sample, and blood T and NK cells pooled into one droplet run with tumour cells carried the Ig level of tumour T and NK cells. Plate-based libraries, which lyse each cell in its own well, contained 200-fold less epithelial Ig relative to plasma cells than droplet libraries of the same donors and tissues. Without plasma cells, carcinoma cell lines expressed Ig RNA four orders of magnitude below myeloma lines, human carcinoma cells grown in mice carried almost no human Ig, and colorectal cancer cells kept the heavy-chain Ig locus closed. Ig transcripts assigned to cancer cells in droplet data match ambient plasma-cell RNA, and claims of cancer-cell Ig require controls for this source.",
    "source": "biorxiv"
   },
   {

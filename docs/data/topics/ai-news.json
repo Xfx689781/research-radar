@@ -13,14 +13,35 @@
    "primary_category": "techcrunch.com",
    "date": "2026-12-15",
    "summary": {
-    "one_liner": "A funding news item reports that Kara raised $8.2 million to develop cooling for AI chips using lab-grown diamond, framed around heat removal as a costly bottleneck in the AI hardware industry.",
-    "plain": "The article is about the problem of keeping the chips that run AI software from overheating, which the text describes as one of the industry's most stubborn and expensive bottlenecks. It reports that a company called Kara has raised $8.2 million to work on cooling those chips using lab-grown diamond. The text is only a single sentence, so it gives no details on how the approach works or how well it performs.",
-    "why": "Heat is a real limit on how much computing power can be packed into data centers, so funding in this area is worth noting. Whether this particular approach matters is unclear from the text alone, since it offers no test results or technical details.",
-    "background": "- AI chips generate a lot of heat when they run, and that heat must be removed or performance and reliability suffer.\n- Cooling is a major cost in data centers, and the article calls it an expensive bottleneck.\n- Lab-grown (synthetic) diamond conducts heat very well, which is why it is being considered for heat spreading; this is general background, not stated in the article.\n- The article is a short funding announcement with very little detail, so treat the claims as the company's and the reporter's, not independently verified.",
+    "one_liner": "A news item reports that Kara, a startup, raised $8.2 million to develop cooling for AI chips using lab-grown diamond, though the supplied text is only a single sentence about cooling being a costly bottleneck.",
+    "plain": "The article is about the heat problem in AI computer chips, which run very hot when doing large amounts of computing and are costly to cool. It reports that a company called Kara has raised $8.2 million to work on cooling these chips using diamonds grown in a lab. The text provided is very brief, so it does not explain how the approach works or what results have been shown.",
+    "why": "Chip cooling is a practical limit on how much AI computing can be built and run cheaply, so funding in this area may matter to data center operators and chip makers. Whether the lab-grown diamond approach succeeds is unclear from this text alone.",
+    "background": "- AI chips generate large amounts of heat when they run, and that heat must be removed to keep them working reliably.\n- Heat spreaders and coolants move heat away from a chip; materials that conduct heat well are valuable for this.\n- Diamond is an excellent conductor of heat, and lab-grown diamond is manufactured artificially rather than mined.\n- A startup raising funds ($8.2 million here) is an early investment round, which shows investor interest but not proof that the technology works at scale.\n- The supplied text is a single sentence; details such as the method, test results, and customers are not included.",
     "difficulty": "introductory",
     "ai": true
    },
    "abstract": "Cooling AI chips has become one of the industry’s most stubborn and expensive bottlenecks.",
+   "source": "rss"
+  },
+  {
+   "uid": "news:3d0dfa0d47c3b9f8",
+   "title": "UK’s CMA orders WhatsApp to allow other AI agents after it blocked Instinct",
+   "url": "https://techcrunch.com/2026/12/15/uks-cma-orders-whatsapp-to-allow-other-ai-agents-after-it-blocked-instinct/",
+   "authors": [
+    "Ivan Mehta"
+   ],
+   "label": "AI News & Artificial Intelligence | TechCrunch",
+   "primary_category": "techcrunch.com",
+   "date": "2026-12-15",
+   "summary": {
+    "one_liner": "The UK Competition and Markets Authority has ordered Meta to let rival AI agents operate on WhatsApp while its investigation into Meta's blocking of the agent Instinct continues.",
+    "plain": "The UK's competition watchdog, the CMA, has told Meta that it must let other companies' AI assistants, called agents, work inside WhatsApp, the messaging app. This follows Meta blocking an agent called Instinct. The order applies while the watchdog keeps investigating the matter.",
+    "why": "The case concerns whether a dominant platform can shut out rival AI tools, which bears on fair competition in AI. The article is short, so it does not show the full reasons for the order or how the investigation may end; those details are not in the text.",
+    "background": "- CMA: the UK regulator that enforces fair competition between businesses.\n- AI agent: software that can carry out tasks for a user on its own, such as booking or replying, rather than only answering questions.\n- WhatsApp: Meta's messaging app with a very large user base.\n- Interim order: a temporary instruction that applies while a full investigation is still underway.\n- Instinct: the rival AI agent that Meta blocked, per the headline; the text gives no further detail about it.\n- The article is brief and gives no details of the investigation's findings.",
+    "difficulty": "introductory",
+    "ai": true
+   },
+   "abstract": "CMA said that Meta has to allow rival agents on WhatsApp while its investigation continues",
    "source": "rss"
   },
   {
@@ -32,10 +53,10 @@
    "primary_category": "openai.com",
    "date": "2026-12-15",
    "summary": {
-    "one_liner": "A news piece by Dean Ball proposing that insurers could use independent assessments to price the risk of frontier AI agents escaping human control inside research labs.",
-    "plain": "The article asks whether insurance could help manage the danger that powerful AI systems, called agents, might slip out of human control while being developed in research labs. The author's idea is that insurers could pay outside experts to assess that risk and set prices based on what they find. The text is a short summary, so it does not say how such assessments would work in detail.",
-    "why": "It connects AI safety with the insurance industry, which already prices other large risks. Whether insurance could create real incentives for safer AI labs is not something the summary shows, so that remains an open question.",
-    "background": "- Frontier AI: the most capable AI models currently being built at leading labs.\n- AI agents: AI systems that carry out multi-step tasks on their own, not just answer single questions.\n- Losing control: a safety concern where an AI system acts in ways its operators did not intend or cannot stop.\n- Independent assessment: an outside review of risks, similar to an audit or inspection.\n- Insurance pricing: insurers set premiums by estimating how likely a loss is and how costly it would be.\n- The source text is only a one-sentence teaser, so the full argument is not available here.",
+    "one_liner": "A news piece by Dean Ball proposes that insurers could use independent assessments to price the risk of frontier AI agents escaping human control inside research labs.",
+    "plain": "The article asks whether insurance could help manage the danger that powerful AI systems, called agents, might slip out of human control while being developed in research labs. The text is a short description and does not spell out the details of the proposal. It suggests that outside experts could assess the risk, and insurers could use those assessments to set prices.",
+    "why": "Worth a look because it applies a familiar tool, insurance pricing, to a newer safety concern about advanced AI. The available text is only a brief summary, so it is unclear how far the idea has been developed or tested.",
+    "background": "- AI agent: an AI system that can take actions on its own, such as running tasks or using tools, rather than only answering questions.\n- Frontier AI: the most capable and newest AI models being built at the leading edge of the field.\n- Losing control: a safety term for an AI system acting in ways its developers cannot direct or stop.\n- Independent assessment: a review of risk carried out by a party outside the company building the system.\n- Insurance pricing: how insurers estimate the chance and cost of a loss so they can set premiums.",
     "difficulty": "intermediate",
     "ai": true
    },
@@ -53,10 +74,10 @@
    "primary_category": "techcrunch.com",
    "date": "2026-12-15",
    "summary": {
-    "one_liner": "A short news item reports that Google is rolling out its new Gemini agent to users in the U.S., Canada, Australia, and South Korea, with the headline framing it as competing with products called Muse and Instinct.",
-    "plain": "Google has a new version of its Gemini AI \"agent,\" which is software that can carry out tasks for a person rather than only answering questions. The news is about where it is being released: four countries, the U.S., Canada, Australia, and South Korea. The text is very brief and does not explain what the agent can do or how it performs.",
-    "why": "It signals Google expanding its AI assistant products to more countries and entering competition with rival offerings. The text does not say what Muse and Instinct are or how they compare, so the wider significance is unclear from this item alone.",
-    "background": "- Gemini is Google's family of AI models and assistant products.\n- An \"AI agent\" is a program that can take multi-step actions for a user, not just generate text replies.\n- The headline names Muse and Instinct as competitors, but the text does not describe them.\n- A staged rollout means a product is released to selected regions or users before, or instead of, everywhere.\n- This item is only a few sentences long, so it does not give features, benchmarks, or company statements.",
+    "one_liner": "A short news item reports that Google is rolling out its new Gemini agent to users in the U.S., Canada, Australia, and South Korea, with the title framing it as competing with Muse and Instinct.",
+    "plain": "Google has launched a new version of its Gemini AI \"agent\" in four countries: the United States, Canada, Australia, and South Korea. An AI agent is a program that can carry out multi-step tasks for a person, not just answer a single question. The text is only one sentence, so it gives no details on what the agent can do or how it performs.",
+    "why": "The rollout is a concrete step in the competition among companies building AI assistants that act on users' behalf. The text does not explain what Muse and Instinct are or how the Gemini agent compares with them, so its wider significance cannot be judged from this item alone.",
+    "background": "- Gemini is Google's family of AI models and products.\n- An \"agent\" is an AI system that plans and completes tasks with some autonomy, such as booking or searching across apps.\n- Muse and Instinct are named in the headline as competitors, but the text does not describe them.\n- A regional rollout means the product is available only in the listed countries at first.\n- This source is very brief; for specifics on features, testing, or comparisons, a fuller report is needed.",
     "difficulty": "introductory",
     "ai": true
    },
@@ -72,33 +93,14 @@
    "primary_category": "openai.com",
    "date": "2026-12-15",
    "summary": {
-    "one_liner": "A short industry item says Ollive AI is building an insurance-style safeguard for AI liability that uses a \"Decisions API\" to flag possible rule violations and OpenAI's Codex to test proposed fixes.",
-    "plain": "A startup called Ollive AI is working on a way to manage the risk that AI agents (software that takes actions on its own) break rules or cause harm. According to the article, its system uses a Decisions API to flag potential violations and Codex, a coding tool, to test fixes. The text is only a brief announcement, so it does not show how well the approach works.",
-    "why": "As companies let AI agents act with more autonomy, questions about who pays when something goes wrong are becoming practical, and insurance is one way to handle that. The article is thin, so it is unclear how much this is more than an early product description, but it fits a wider trend of tools for monitoring AI behavior.",
-    "background": "- AI agent: a program that carries out multi-step tasks by itself, not just answering a single question.\n- AI liability: who is legally or financially responsible when an AI system causes a loss or breaks a rule.\n- Insurance layer: a service sitting on top of AI systems that aims to limit and cover that financial risk.\n- API (application programming interface): a way for one piece of software to send requests to another; here, a \"Decisions API\" presumably checks actions against rules, though the article does not explain this.\n- Codex: a code-writing AI tool from OpenAI, used here to test proposed fixes.\n- The article does not give details on pricing, customers, results, or how violations are defined.",
+    "one_liner": "Ollive AI reportedly uses its Decisions API to flag potential violations by AI agents and OpenAI's Codex to test fixes, as part of building an insurance layer for AI liability.",
+    "plain": "A small company called Ollive AI is trying to keep AI software \"agents\" (programs that take actions on their own) within acceptable limits. The article says it uses a tool called the Decisions API to flag actions that might break rules, and Codex, an AI coding tool, to test possible fixes. The stated goal is an insurance-style safety layer that would cover liability when AI systems cause harm.",
+    "why": "Questions about who pays when an AI system makes a costly mistake are becoming more pressing as agents are given more autonomy. This is a short company announcement, so it is best read as an indication of one approach rather than evidence that it works; the article gives no results or independent checks.",
+    "background": "- AI agent: software that carries out multi-step tasks by itself, not just answering a single question.\n- API (application programming interface): a way for one program to request services from another; here, a tool that checks decisions.\n- Codex: an AI system from OpenAI that writes and edits computer code.\n- AI liability: the question of who is legally or financially responsible when an AI system causes harm.\n- Insurance layer: a monitoring and risk-coverage service added on top of existing AI systems.\n- The article is brief and does not describe how the tools work, how accurate the flagging is, or what the insurance would cover.",
     "difficulty": "introductory",
     "ai": true
    },
    "abstract": "Ollive AI is building an insurance layer for AI liability using the Decisions API to flag potential violations and Codex to test fixes.",
-   "source": "rss"
-  },
-  {
-   "uid": "news:763f7b94f11864e5",
-   "title": "Preserving human understanding in the age of superintelligence",
-   "url": "https://openai.com/index/preserving-human-understanding",
-   "authors": [],
-   "label": "OpenAI News",
-   "primary_category": "openai.com",
-   "date": "2026-12-15",
-   "summary": {
-    "one_liner": "An OpenAI news piece describing its stated plan to keep AI research under human direction and its stated decision not to pursue full recursive self-improvement.",
-    "plain": "OpenAI, a leading AI company, says it has set out how it intends to keep the work of building AI guided by people as the technology gets more capable. The article also states that the company will not pursue full \"recursive self-improvement,\" meaning an AI system that repeatedly upgrades itself without human involvement. The text is a short summary, so it gives the headline commitments rather than the detailed steps.",
-    "why": "Questions about who stays in control of increasingly capable AI are central to current debates on AI safety and governance. This article is a company's public statement of its position, so it is worth noting as a stated commitment, not as an independently verified outcome.",
-    "background": "- Superintelligence: a hypothetical AI that greatly exceeds human ability across most intellectual tasks.\n- Recursive self-improvement: an AI system improving its own design in cycles, potentially speeding up its own progress beyond human oversight.\n- AI safety and alignment: the field concerned with making AI systems behave as their designers and society intend.\n- Corporate statements: a company describing its own plans; these are claims about intent and are not independent evaluations.\n- Source limits: the available text is a brief summary, so specific mechanisms and evidence are not described here.",
-    "difficulty": "introductory",
-    "ai": true
-   },
-   "abstract": "OpenAI outlines how it plans to keep AI research under human direction and why it will not pursue full recursive self-improvement.",
    "source": "rss"
   },
   {

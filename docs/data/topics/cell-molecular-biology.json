@@ -36,10 +36,10 @@
    "primary_category": "cell biology",
    "date": "2026-12-15",
    "summary": {
-    "one_liner": "Influenza infection and non-metastatic tumors push skeletal muscle stem cells, fibro-adipogenic progenitors and neural stem cells into a pathology-associated quiescent state (GPath) in which cells fail to proceed efficiently through the cell cycle, with the block placed before S phase and linked to STAT3/SMAD signaling and TNF.",
-    "plain": "Stem cells normally rest quietly until they are needed, then divide to repair tissue. This paper looks at what happens to resting stem cells in muscle and brain when a distant illness, such as a flu infection or a tumor elsewhere in the body, is present. The authors describe a distinct resting state in these cells: they are smaller, less metabolically active, and tend to stall before they copy their DNA, even though they start to wake up.",
-    "why": "It suggests that whole-body disease can reduce the regenerative capacity of stem cells in tissues far from the disease itself, a possible link to muscle wasting and poor recovery in sick patients. The text reports mouse-based findings and some interventions (TNF, soluble activin receptor IIB) that partly reproduce or reverse the effect, but how far this carries over to human illness is not shown in the abstract.",
-    "background": "- Quiescence: a reversible resting state in which a cell is alive but not dividing.\n- Cell cycle: the sequence of growth and DNA copying (S phase) followed by division; G1 is the gap before DNA copying.\n- Skeletal muscle stem cells (MuSCs) repair muscle; fibro-adipogenic progenitors (FAPs) support the muscle environment; neural stem cells (NSCs) generate brain cells.\n- EdU and Ki67 are lab markers of DNA synthesis and of cycling cells; phospho-RB marks cell-cycle entry signals.\n- STAT3 and SMAD are signaling proteins that relay inflammatory and growth-factor messages inside cells.\n- TNF is an inflammatory cytokine (a signaling molecule of the immune system).\n- Chromatin accessibility: how open or packed DNA is, which affects gene activity.",
+    "one_liner": "Influenza infection and non-metastatic tumors push skeletal muscle stem cells, fibro-adipogenic progenitors and neural stem cells into a pathology-associated quiescent state (GPath) in which cells fail to efficiently enter S phase, with the block linked to STAT3/SMAD signaling, altered chromatin accessibility and inflammatory cytokines such as TNF.",
+    "plain": "Stem cells normally rest in a dormant state and wake up when the body needs repair. This paper looks at what happens to such resting stem cells in muscle and brain when a distant illness, such as a flu infection or a tumor elsewhere in the body, is present. The authors report that these cells settle into a different resting state that is smaller, less metabolically active and holds back at the point where cells would begin copying their DNA.",
+    "why": "It suggests that a disease in one part of the body can quietly reduce the body's capacity to repair tissue elsewhere, which may matter for muscle wasting and recovery in sick patients. The text does not show whether this applies to humans or whether it can be reversed in practice, so its wider relevance is still unclear.",
+    "background": "- Quiescence: a reversible resting state in which cells are alive but not dividing.\n- Stem cells in tissues (muscle stem cells, neural stem cells) are kept in quiescence and activated to repair tissue.\n- S-phase: the stage of the cell cycle when DNA is copied before a cell divides.\n- Ki67 and EdU: lab markers used to detect cells that are actively dividing or copying DNA.\n- STAT3 and SMAD: intracellular signaling pathways that can block cell division; TNF is an inflammatory cytokine (immune signaling molecule).\n- Chromatin accessibility: how open or closed DNA packaging is, which affects gene activity.\n- Myofibre atrophy: shrinking of muscle fibres; soluble activin receptor IIB is a molecule used to block a signal linked to muscle loss.\n- Mouse models are implied by the methods described; the abstract alone does not state species details.",
     "difficulty": "research-level",
     "ai": true
    },
@@ -47,34 +47,27 @@
    "source": "biorxiv"
   },
   {
-   "uid": "biorxiv:10.64898/2026.12.09.769791",
-   "title": "Human pluripotent stem cells are selectively vulnerable to mesendoderm gene activation",
-   "url": "https://www.biorxiv.org/content/10.64898/2026.12.09.769791v1",
+   "uid": "biorxiv:10.64898/2026.12.12.773542",
+   "title": "Notch restrains ERK pulse frequency, and ERK maintains Notch ligands in primary human keratinocytes",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.12.773542v1",
    "authors": [
-    "Zhang, N.",
-    "Torre, D.",
-    "Cizin, D. M.",
-    "Guo, T.",
-    "Shim, M.",
-    "Zhao, J.",
-    "Luo, R.",
-    "Hu, N.",
-    "Lee, K.",
-    "Norman, T. M.",
-    "Huangfu, D."
+    "Gadre, P.",
+    "Markova, P.",
+    "Sobska, J.",
+    "Watt, F. M."
    ],
-   "label": "bioRxiv doi:10.64898/2026.12.09.769791 v1",
-   "primary_category": "developmental biology",
+   "label": "bioRxiv doi:10.64898/2026.12.12.773542 v1",
+   "primary_category": "cell biology",
    "date": "2026-12-15",
    "summary": {
-    "one_liner": "A CRISPRi Perturb-seq screen of 1,983 transcription factors and chromatin regulators in human pluripotent stem cells and during definitive endoderm differentiation identifies SOX4 and SOX11 as restrictors of an endoderm/mesendoderm gene module, and reports that mesendoderm genes are derepressed more often than neuroectoderm genes across 230 published hPSC perturbations.",
-    "plain": "Stem cells that can become any tissue in the body keep genes for future cell types switched off but ready to turn on. This study used a gene-silencing screen on a very large number of regulatory genes to find which ones keep those genes in check, and found that two related genes, SOX4 and SOX11, hold back genes that lead to endoderm (a germ layer that becomes organs such as gut and lung). When both were removed, many stem cells began expressing endoderm-linked proteins while losing some neural-linked gene activity.",
-    "why": "It suggests that the pluripotent state is not equally protected across lineages: endoderm-like mesendoderm genes appear to be easier to switch on than neural genes. This could matter for how stem cells are kept stable in culture and how they are steered into specific tissues, though the text does not establish how far these findings extend beyond the systems studied.",
-    "background": "- Pluripotent stem cells (hPSCs): human cells that can become almost any cell type; they are grown in lab dishes.\n- Transcription factors: proteins that switch genes on or off; chromatin regulators: proteins that control how tightly DNA is packaged and so how accessible genes are.\n- CRISPRi: a way to silence a gene without cutting DNA, used here to knock down each regulator one at a time.\n- Perturb-seq: pairing such knockdowns with single-cell RNA sequencing, which measures the activity of all genes in each cell.\n- Definitive endoderm and mesendoderm: early embryonic germ-layer states that give rise to gut, lung and related organs.\n- Neuroectoderm: the early embryonic precursor of the nervous system.\n- Polycomb and CoREST: protein complexes that keep genes silenced.\n- SOX4, SOX11, NANOG, SOX17: named genes/proteins; NANOG marks pluripotency, SOX17 marks endoderm.",
+    "one_liner": "Live-cell imaging of ERK kinase activity pulses in primary human keratinocytes shows that Notch signaling lowers ERK pulse frequency, while ERK activity in turn maintains expression of Notch ligands DLL1 and JAG1, suggesting reciprocal coupling between the two pathways.",
+    "plain": "Skin stem cells must decide when to stop dividing and start specializing, and two signaling systems, ERK and Notch, help control that choice. This study watched ERK activity in living human skin cells using a fluorescent reporter and found that blocking Notch made ERK signals pulse more often, while switching Notch on made them pulse less. It also found that ERK signaling helps keep the Notch \"signal-sending\" proteins present, which points to a two-way feedback loop.",
+    "why": "The work suggests that the timing pattern of ERK signals, not just their overall level, may be part of how skin cells exit the stem-cell pool. This is relevant to understanding skin renewal and differentiation, but the text does not show how far the findings extend beyond these cultured cells, so the wider significance is uncertain.",
+    "background": "- ERK: a protein relay (MAPK pathway) inside cells that relays growth and survival signals; its activity can rise and fall in brief pulses.\n- Notch: a signaling pathway in which neighboring cells touch via ligand proteins (such as DLL1 and JAG1) that activate a receptor, releasing an intracellular fragment (NICD) that changes gene expression; it often promotes differentiation.\n- Keratinocytes: the main cell type of the outer skin layer; primary means cells taken directly from people and grown in a dish.\n- Live-cell imaging with a kinase translocation reporter: a fluorescent sensor that moves between nucleus and cytoplasm depending on ERK activity, allowing pulses to be tracked in single cells over time.\n- DAPT: a chemical that blocks Notch activation; neddylation inhibition and NICD overexpression were used here as ways to activate Notch.\n- DUSP6, DUSP10, PPP3CA: phosphatase enzymes that switch off signaling; their levels were measured as markers of commitment.",
     "difficulty": "research-level",
     "ai": true
    },
-   "abstract": "Human pluripotent stem cells (hPSCs) keep developmental genes restrained yet poised for activation. Whether this restraint is equally robust across lineages remains unclear. We performed CRISPRi Perturb-seq to investigate 1,983 transcription factors and chromatin regulators across pluripotency and definitive endoderm differentiation. Diverse perturbations converged on an endoderm gene module during differentiation, with SOX4 and SOX11 among its strongest restrictors. In hPSCs, combined SOX4/11 loss activated mesendoderm genes while reducing neuroectoderm expression, with approximately one quarter of double-knockout cells coexpressing NANOG and SOX17 proteins versus <1% of controls. We propose that SOX4/11 support neural-associated transcription while suppressing mesendoderm genes, in part by sustaining Polycomb and CoREST expression. More broadly, across 230 published hPSC perturbations, mesendoderm genes were upregulated significantly more frequently than neuroectoderm genes, often without coordinated downregulation of pluripotency genes. Thus, developmental gene programs in hPSCs respond asymmetrically to regulatory perturbations, with the pluripotent state selectively vulnerable to mesendoderm derepression.",
+   "abstract": "ERK MAPK and Notch signaling both play important roles in regulating the epidermal stem cell compartment, with ERK activity required for stem cell maintenance and Notch activation promoting the onset of differentiation. To investigate how these two pathways interact and on what timescale, we performed live-cell imaging using a kinase translocation reporter to monitor ERK dynamics in primary human keratinocytes. We found that DAPT-mediated Notch inhibition increased ERK pulse frequency. In contrast, two independent Notch-activating perturbations, inhibition of neddylation and overexpression of the NOTCH1 intracellular domain, reduced it. In each perturbation, pulse frequency and differentiation marker expression changed in opposite directions. Notch perturbations also affected levels of commitment-associated protein phosphatases, with DAPT treatment decreasing expression of DUSP6 and PPP3CA and Notch activation increasing DUSP10. MEK inhibition reduced expression of the Notch ligands DLL1 and JAG1 before the onset of differentiation. Presentation of immobilized DLL1 or JAG1 reduced mean ERK activity in receiving cells without altering pulse frequency. Together, these results indicate that Notch and ERK are reciprocally coupled in primary human keratinocytes. The two features of ERK activity respond to different Notch inputs, with perturbations downstream of ligand binding acting on pulse frequency and ligand presentation acting on mean activity. This suggests that a feedback loop between ERK and Notch pathways could control exit from the stem cell compartment.",
    "source": "biorxiv"
   },
   {
