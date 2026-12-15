@@ -1,7 +1,50 @@
 {
  "slug": "economics",
- "updated": "2026-12-14",
+ "updated": "2026-12-15",
  "papers": [
+  {
+   "uid": "arxiv:2612.21272",
+   "title": "A Covariance Structure Approach to Identification and Estimation in Short Linear Panel Regressions with Dynamics, Endogeneity, and Interactive Fixed Effects",
+   "url": "https://arxiv.org/abs/2612.21272",
+   "authors": [
+    "Kazuhiko Hayakawa",
+    "Takashi Yamagata"
+   ],
+   "label": "arXiv:2612.21272v1",
+   "primary_category": "econ.EM",
+   "date": "2026-12-15",
+   "summary": {
+    "one_liner": "The paper shows that the structural parameters of short linear panel regressions with dynamics, endogenous regressors and interactive fixed effects are locally identified from second-moment (variance and covariance) information alone, and proposes a quasi-maximum likelihood estimator built on those restrictions.",
+    "plain": "Economists often study the same individuals or firms over only a few time periods, and the hidden shared shocks and feedback between variables make cause-and-effect hard to pin down. This paper asks whether the patterns of variances and covariances in the observed data alone are enough to recover the model's parameters, without picking outside instruments. The authors find that, under their conditions, they are locally identified, and they give an estimator with asymptotic properties and simulation checks.",
+    "why": "Standard approaches in this setting usually rely on carefully chosen instrumental variables, which are hard to find in practice, so an approach that uses the joint covariance restrictions directly may be useful. The text does not report empirical applications, and it notes a limitation: some covariance parameters for the last few periods are not identified and need a reparametrization to handle.",
+    "background": "- Panel data: repeated observations of the same units over time.\n- Short panel: few time periods relative to the number of units.\n- Endogeneity: a regressor is correlated with the error term, so ordinary regression is biased.\n- Interactive fixed effects: unobserved shocks whose effects vary across units and time, more general than standard fixed effects.\n- Instrumental variables (IV) and GMM: estimation methods that use outside variables or moment conditions to handle endogeneity.\n- Local identification: parameters are uniquely determined in a neighborhood of the true values.\n- Quasi-maximum likelihood: a likelihood-based estimator that may use a possibly misspecified distribution while remaining consistent.\n- Covariance structure: the pattern of variances and covariances among variables across periods.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "We study identification and estimation in short linear panel regression models that allow for dynamics, endogenous regressors, and interactive fixed effects. We show that the structural parameters are locally identified using only second-moment information on the dependent and explanatory variables, even in the presence of endogeneity. Our approach is based on the covariance structure of the observed variables, and neither identification nor estimation requires instruments to be selected or constructed. Instead, the restrictions on the variances and covariances of the dependent and explanatory variables are used jointly, including the restriction that the regressors are uncorrelated with future innovations, which underlies IV and GMM estimators. We also show that the parameters that determine the covariances between the regressors and the error term in the last few periods are not identified, and we resolve this problem by an innocuous reparametrization. Building on this identification result, we propose a quasi-maximum likelihood estimator that exploits these second-moment restrictions and derive its asymptotic properties. Monte Carlo simulations illustrate the finite-sample performance of the proposed approach.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.20221",
+   "title": "ssiv: Shift-Share Instrumental Variables in Python",
+   "url": "https://arxiv.org/abs/2612.20221",
+   "authors": [
+    "Serik Iskakov"
+   ],
+   "label": "arXiv:2612.20221v1",
+   "primary_category": "econ.EM",
+   "date": "2026-12-15",
+   "summary": {
+    "one_liner": "This paper presents ssiv, an open-source Python package implementing exposure-robust inference, Rotemberg weights, share-as-instrument estimators, and the balance and shock-summary checklists for shift-share (Bartik) instrumental variables, validated against 211 published numbers.",
+    "plain": "Researchers often study how a local area (a city or region) is affected by national or industry-wide shocks, weighted by how exposed each area is to each industry. This paper is a software description: it presents a Python tool that bundles the recent statistical methods for these \"shift-share\" designs, which were previously spread across several R and Stata packages. The authors check the tool against 211 published numbers, and 210 match to the printed precision, with one differing by 0.05 in its last digit.",
+    "why": "Shift-share designs are widely used in applied economics, and recent work has shown that standard errors for them are often too small, so a single tested implementation that follows the published checklists may help applied researchers. The text does not show how widely the package is adopted, so its practical impact is unclear.",
+    "background": "- Instrumental variables: a way to estimate cause and effect when the variable of interest is tangled up with other factors, using an outside variable (the instrument) that shifts it for reasons unrelated to the outcome.\n- Shift-share (Bartik) instrument: builds a local instrument by multiplying national industry shocks by each region's initial industry mix (its \"exposure shares\").\n- Standard errors: the reported uncertainty around an estimate; if too small, results look more certain than they are.\n- Rotemberg weights: diagnostics showing which industries drive the estimate.\n- Balance tests: checks that the shocks are not correlated with pre-existing local characteristics.\n- Open-source package: free software that others can inspect and reuse.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Shift-share (Bartik) instruments combine sector-level shocks with regional exposure shares. Recent econometric work has shown that such instruments can identify causal effects in two different ways, through many as-good-as-random shocks or through exogenous shares, that conventional standard errors are too small, and that each route comes with its own diagnostics; Borusyak, Hull and Jaravel (2025) condense these results into two practical checklists. The tools that implement them are spread over several R and Stata packages. This paper describes ssiv, an open-source Python package that implements exposure-robust AKM and AKM0 inference, shock-level estimation, Rotemberg weights, estimators that use the shares as instruments, and the balance tests and shock summaries of both checklists, with formula syntax, absorbed fixed effects and publication tables. We validate the package against 211 numbers published with ShiftShareSE, ssaggregate, Goldsmith-Pinkham, Sorkin and Swift (2020) and Borusyak, Hull and Jaravel (2022): 210 agree to the printed precision, and the remaining one differs by 0.05 in its last digit. On the Autor, Dorn and Hanson (2013) data, both checklists take about forty lines of Python and run in a few seconds.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.18562",
    "title": "Distance Covariance for ICA-based Identification: Asymptotic Theory and Estimation",
@@ -16,12 +59,12 @@
    "primary_category": "econ.EM",
    "date": "2026-12-14",
    "summary": {
-    "one_liner": "The paper derives the asymptotic (large-sample) distribution of a distance-covariance-based estimator for independent component analysis, including the effect of estimating VAR reduced-form innovations, to support inference on the contemporaneous impact matrix and impulse responses.",
-    "plain": "Economists often want to tease apart the separate shocks that drive a set of linked time series, such as inflation and interest rates. This paper studies a statistical method that separates hidden, mutually independent sources from observed mixed data, and it proves how accurate that method's estimates are in large samples. The authors also report Monte Carlo simulations, which are computer experiments on artificial data, suggesting the method performs favorably in finite samples against other semi-nonparametric alternatives.",
-    "why": "Being able to attach valid confidence intervals to estimated shock effects matters for applied macroeconomic work that relies on this kind of identification. The text itself does not go beyond the theory and simulations, so its practical reach in real applications is not shown here.",
+    "ai": true,
     "background": "- Vector autoregression (VAR): a model where each variable is predicted from its own and others' past values; its residuals are the \"reduced-form innovations.\"\n- Structural shocks and impact matrix: the underlying independent shocks and how they feed into the variables contemporaneously.\n- Independent component analysis (ICA): a method that recovers hidden independent sources from mixtures, here used to identify shocks from VAR residuals.\n- Distance covariance: a measure of dependence that is zero only when two variables are independent.\n- Asymptotic theory: results describing how an estimator behaves as sample size grows, used to build confidence intervals.\n- Impulse response: the path over time of a variable's reaction to a one-off shock.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The paper derives the asymptotic (large-sample) distribution of a distance-covariance-based estimator for independent component analysis, including the effect of estimating VAR reduced-form innovations, to support inference on the contemporaneous impact matrix and impulse responses.",
+    "plain": "Economists often want to tease apart the separate shocks that drive a set of linked time series, such as inflation and interest rates. This paper studies a statistical method that separates hidden, mutually independent sources from observed mixed data, and it proves how accurate that method's estimates are in large samples. The authors also report Monte Carlo simulations, which are computer experiments on artificial data, suggesting the method performs favorably in finite samples against other semi-nonparametric alternatives.",
+    "why": "Being able to attach valid confidence intervals to estimated shock effects matters for applied macroeconomic work that relies on this kind of identification. The text itself does not go beyond the theory and simulations, so its practical reach in real applications is not shown here."
    },
    "abstract": "We establish the asymptotic properties of the distance covariance estimator for independent component analysis (ICA). We first derive its limiting distribution in a general setting and then extend the analysis to the case in which the independent components are estimated from the vector autoregressive (VAR) reduced-form innovations. Our results account for the estimation uncertainty of the reduced-form parameters and provide the basis for statistical inference on the contemporaneous impact matrix and the associated impulse responses. Monte Carlo simulations show that our estimator performs favorably in finite samples relative to alternative (semi-)nonparametric ICA estimator. Our outcomes provide a theoretical foundation for applications of ICA to models identification.",
    "source": "arxiv"
@@ -40,12 +83,12 @@
    "primary_category": "econ.EM",
    "date": "2026-12-14",
    "summary": {
-    "one_liner": "The paper gives a unified explanation for why nonstandard (clustered, two-way clustered, HAC, and spatial) standard errors remain valid under design-based restrictions, via an approximate symmetry between the regressor of interest and the errors in the regression t-statistic.",
-    "plain": "Researchers often estimate how strongly one factor affects an outcome and then report how uncertain that estimate is. Standard formulas for that uncertainty assume tidy, independent data, which is often not true, so special \"nonstandard\" formulas are used instead. This paper explains why those special formulas often still give valid answers, by showing that the test statistic behaves symmetrically in the factor of interest and in the unexplained errors.",
-    "why": "The paper addresses why several specific robust-inference methods keep working across many applications, which matters for anyone reporting uncertainty in economic or social data. The text argues that the practical lesson is that it may be easier to justify assumptions about how the factor of interest was assigned than about unobserved errors, but the text does not show how widely this guidance applies beyond its four applications.",
+    "ai": true,
     "background": "- Regression: a method for estimating how one variable relates to another while holding other variables fixed.\n- Standard error: a measure of how much an estimate would vary across repeated samples; it underlies confidence intervals and t-tests.\n- t-statistic: the estimate divided by its standard error, used to test whether an effect differs from zero.\n- Heteroskedasticity: unequal spread of errors across observations.\n- Clustered and dependent data: observations grouped (e.g., by district) or correlated across time or space, so they are not independent.\n- Model-based vs. design-based inference: model-based inference relies on assumptions about the random errors; design-based inference relies on how treatment was randomly or systematically assigned.\n- Asymptotic exactness / conservativeness: a test is asymptotically exact if its error rate matches the target in large samples, and conservative if it rejects less often than targeted.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The paper gives a unified explanation for why nonstandard (clustered, two-way clustered, HAC, and spatial) standard errors remain valid under design-based restrictions, via an approximate symmetry between the regressor of interest and the errors in the regression t-statistic.",
+    "plain": "Researchers often estimate how strongly one factor affects an outcome and then report how uncertain that estimate is. Standard formulas for that uncertainty assume tidy, independent data, which is often not true, so special \"nonstandard\" formulas are used instead. This paper explains why those special formulas often still give valid answers, by showing that the test statistic behaves symmetrically in the factor of interest and in the unexplained errors.",
+    "why": "The paper addresses why several specific robust-inference methods keep working across many applications, which matters for anyone reporting uncertainty in economic or social data. The text argues that the practical lesson is that it may be easier to justify assumptions about how the factor of interest was assigned than about unobserved errors, but the text does not show how widely this guidance applies beyond its four applications."
    },
    "abstract": "Nonstandard standard errors, a term coined by Angrist and Pischke (2009), were developed to accommodate heteroskedasticity and dependence in regression errors, yet many works have shown they continue to deliver valid inference without these assumptions when other restrictions are imposed on the regressor of interest, as common in design-based inference. Are these isolated surprises, or do they follow from a general principle? We provide a simple unified explanation for this robustness. Placing model-based and design-based inference in a common framework that does not require the observations to be independent or identically distributed, we establish an approximate symmetry of the regression t-statistic in the regressor of interest and the errors after adjusting for additional covariates. This symmetry yields two routes to validity: conditioning on the regressor and restricting the errors, or conditioning on the errors and imposing analogous restrictions on the regressor. We formalize the validity, in the form of asymptotic exactness or conservativeness, for regression t-tests with one-way clustered, two-way clustered, temporal HAC, and spatial correlation robust standard errors under parallel low-level assumptions. Importantly, the theoretical symmetry reveals a practical asymmetry: restrictions on unobserved errors are often difficult to justify, whereas the observed regressor and institutional knowledge of its assignment mechanism may offer a more transparent basis for choosing standard errors. We illustrate this alternative route in four applications with clustered, temporal, and spatial dependence.",
    "source": "arxiv"

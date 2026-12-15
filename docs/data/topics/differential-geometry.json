@@ -1,7 +1,51 @@
 {
  "slug": "differential-geometry",
- "updated": "2026-12-14",
+ "updated": "2026-12-15",
  "papers": [
+  {
+   "uid": "arxiv:2612.22244",
+   "title": "The sharp isoperimetric inequality for minimal surfaces in arbitrary codimension",
+   "url": "https://arxiv.org/abs/2612.22244",
+   "authors": [
+    "Yuxiang Li",
+    "Yunqing Wu",
+    "Jie Zhou"
+   ],
+   "label": "arXiv:2612.22244v1",
+   "primary_category": "math.DG",
+   "date": "2026-12-15",
+   "summary": {
+    "one_liner": "The paper proves the sharp isoperimetric inequality 4πA ≤ L² for compact immersed minimal surfaces in R^n for every codimension n ≥ 2, with equality exactly for embedded round planar disks, and derives matching sharp Sobolev inequalities.",
+    "plain": "The paper studies soap-film-like surfaces: shapes that are locally area-minimizing in the sense of having zero mean curvature, placed in ordinary space of any dimension. It asks how large a surface's area can be compared with the length of its boundary curve. The authors show that the classical circle-versus-area bound still holds for these surfaces, with equality only for a flat round disk.",
+    "why": "The result extends a classical geometric inequality from familiar two-dimensional surfaces in space to surfaces of arbitrary codimension, which is a natural generalization in geometric analysis. The text also mentions corresponding sharp Sobolev inequalities, which are tools used widely in analysis and partial differential equations; the wider implications beyond these are not described in the text.",
+    "background": "- Isoperimetric inequality: among shapes with a given boundary length, the circle encloses the most area; here written as 4πA ≤ L².\n- Minimal surface: a surface with zero mean curvature, such as a soap film; locally it minimizes area under its boundary constraints.\n- Immersed surface: a surface allowed to pass through itself, described by a map from a parametrized domain into space rather than as a non-self-intersecting set.\n- Codimension: the number of extra dimensions the surface sits in beyond its own dimension; here arbitrary n ≥ 2 is allowed.\n- Sharp inequality: one where the constant cannot be improved, with equality attained by a specific extremal shape.\n- Sobolev inequality: a bound relating a function's size to the size of its gradient, a standard tool in analysis.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "We prove the sharp isoperimetric inequality $4\\pi A\\le L^2$ for compact immersed minimal surfaces in $\\R^n$ for every $n\\ge 2$. Equality characterizes embedded round planar disks. We also obtain corresponding sharp Sobolev inequalities.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.21133",
+   "title": "Inspections of Isotropic Curvature in Left Invariant Sprays",
+   "url": "https://arxiv.org/abs/2612.21133",
+   "authors": [
+    "Aleksi T. Kovanen"
+   ],
+   "label": "arXiv:2612.21133v1",
+   "primary_category": "math.DG",
+   "date": "2026-12-15",
+   "summary": {
+    "one_liner": "The paper studies when left invariant sprays on a Lie group have isotropic Riemann curvature operator, reduces this question to the Lie algebra, gives a complete characterization for the bi-invariant case, and builds further examples via an operator ansatz.",
+    "plain": "The paper asks when a certain geometric structure, called a left invariant spray on a Lie group, has curvature that looks the same in every direction, a property called isotropic curvature. The authors show that this property can be checked using the algebra attached to the group, rather than the full curved space. They give a complete answer for one special family (bi-invariant sprays) and new algebraic tests and examples for the wider class.",
+    "why": "Isotropic curvature is a classical notion, and the paper turns it into concrete algebraic conditions that can be checked on specific examples. The text does not say what wider applications this has, so its broader significance is unclear from the summary alone.",
+    "background": "- Lie group: a smooth space that is also a group, such as rotations in space.\n- Lie algebra: the linear-algebra object that captures the group's structure near its identity point.\n- Spray: a generalization of a geometric flow rule (a second-order differential equation on the tangent bundle) that generalizes geodesics, the paths of shortest distance, to Finsler-type spaces.\n- Left invariant: the structure looks the same when viewed from any point of the group, under left multiplication.\n- Riemann curvature operator: a linear map that encodes how the space bends in each pair of directions.\n- Isotropic curvature: the curvature has the same strength in every direction (the operator is a multiple of a standard form).\n- Bi-invariant: the structure is invariant under both left and right multiplication.\n- Operator ansatz: an assumed form for an operator, used to construct examples.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "The concern of this paper is when a left invariant spray on a Lie group exhibits isotropic curvature. That is, when its Riemann curvature operator is isotropic. We first show that this quality is determined in the Lie algebra of the Lie group. We use this to localize the study to the Lie algebra and from there develop algebraic characterizations of isotropic curvature. For the bi-invariant spray of a Lie group, we give a complete characterization. For the broader case, we use an operator ansatz to build left invariant sprays that may be approached algebraically. This gives us more characterizations and examples of isotropic curvature among the left invariant sprays.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.18890",
    "title": "Surfaces with Constant Principal Curvatures in Three-Dimensional Metric Lie Groups",
@@ -15,12 +59,12 @@
    "primary_category": "math.DG",
    "date": "2026-12-14",
    "summary": {
-    "one_liner": "The paper classifies surfaces with constant principal curvatures inside three-dimensional metric Lie groups, splitting the analysis into unimodular and non-unimodular cases, and shows these surfaces are homogeneous.",
-    "plain": "The paper studies curved surfaces sitting inside certain symmetric three-dimensional spaces, called metric Lie groups. It asks which surfaces have the same amount of bending in their two main directions everywhere, and finds a complete list of them. The authors report that these surfaces are all \"homogeneous,\" meaning they look the same from every point on them.",
-    "why": "Surfaces with constant curvature features are a classical topic in geometry, and extending the classification to these broader three-dimensional spaces is a natural step. The text notes a contrast: in the unimodular case all such surfaces are minimal, while the non-unimodular case allows non-minimal examples. The abstract does not say what wider applications this has, so its significance beyond geometry is unclear.",
+    "ai": true,
     "background": "- Surface: a two-dimensional sheet curved inside a three-dimensional space.\n- Principal curvatures: the maximum and minimum bending of a surface at a point; constant means these values do not change across the surface.\n- Minimal surface: a surface whose average bending is zero everywhere (like a soap film).\n- Lie group: a space that is also a smooth group, so it has built-in symmetries that move every point to every other point.\n- Metric Lie group: a Lie group equipped with a way to measure distances and angles.\n- Unimodular: a technical property of the group's symmetry structure, splitting the spaces into two families.\n- Homogeneous: looks the same around every point, so the symmetry acts transitively.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The paper classifies surfaces with constant principal curvatures inside three-dimensional metric Lie groups, splitting the analysis into unimodular and non-unimodular cases, and shows these surfaces are homogeneous.",
+    "plain": "The paper studies curved surfaces sitting inside certain symmetric three-dimensional spaces, called metric Lie groups. It asks which surfaces have the same amount of bending in their two main directions everywhere, and finds a complete list of them. The authors report that these surfaces are all \"homogeneous,\" meaning they look the same from every point on them.",
+    "why": "Surfaces with constant curvature features are a classical topic in geometry, and extending the classification to these broader three-dimensional spaces is a natural step. The text notes a contrast: in the unimodular case all such surfaces are minimal, while the non-unimodular case allows non-minimal examples. The abstract does not say what wider applications this has, so its significance beyond geometry is unclear."
    },
    "abstract": "In this paper, we classify surfaces with constant principal curvatures in tridimensional metric Lie groups, which can be distinguished between being unimodular and non-unimodular, showing that these surfaces are precisely the homogeneous surfaces. Moreover, in the unimodular case, such surfaces are always minimal, while in the non-unimodular case there are non-minimal examples.",
    "source": "arxiv"
@@ -37,12 +81,12 @@
    "primary_category": "math.DG",
    "date": "2026-12-14",
    "summary": {
-    "one_liner": "The paper classifies left-invariant para-Hermitian structures on the simply connected solvable Lie group acting simply transitively on real hyperbolic space of dimension 2n, shows they lie in the Gadea-Masqué class W4 ⊕ W8 and are conformally flat para-Kähler, and integrates the associated para-magnetic flows.",
-    "plain": "The paper studies a particular symmetric geometric space built from a group of transformations that moves hyperbolic space around in a single, uniform way. The authors list all the ways to put a certain \"para-complex\" structure on that group, up to a natural notion of sameness. They find that every such structure is essentially the same as a flat, simple geometry up to rescaling, and they use this to solve the equations of motion for charged particles in this setting and describe their long-term behaviour.",
-    "why": "It is a complete classification in a concrete, well-defined case, and it links an abstract geometric classification to explicit solvable dynamics. The text does not say what wider applications it may have, so any further connection is uncertain.",
+    "ai": true,
     "background": "- Lie group: a smooth space that is also a group, such as rotations or translations, with a structure that lets you multiply elements.\n- Solvable, simply connected Lie group: a group built up in layers from abelian pieces, with no holes in its topology.\n- Real hyperbolic space: a curved space of constant negative curvature; here of dimension 2n.\n- Para-Hermitian / para-Kähler structure: an analogue of complex geometry where the square of the structure map is the identity rather than minus the identity, giving a split signature (n, n).\n- Left-invariant: the structure looks the same when viewed from every point of the group.\n- Conformal equivalence: two geometries that agree up to a local rescaling of distances.\n- Gadea-Masqué classes: a standard classification of almost para-Hermitian manifolds into types labelled W1 to W8 by their torsion-like properties.\n- Magnetic flow: the motion of a charged particle in a magnetic field, described as geodesic-like curves twisted by a force; para-magnetic is the split-signature analogue.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The paper classifies left-invariant para-Hermitian structures on the simply connected solvable Lie group acting simply transitively on real hyperbolic space of dimension 2n, shows they lie in the Gadea-Masqué class W4 ⊕ W8 and are conformally flat para-Kähler, and integrates the associated para-magnetic flows.",
+    "plain": "The paper studies a particular symmetric geometric space built from a group of transformations that moves hyperbolic space around in a single, uniform way. The authors list all the ways to put a certain \"para-complex\" structure on that group, up to a natural notion of sameness. They find that every such structure is essentially the same as a flat, simple geometry up to rescaling, and they use this to solve the equations of motion for charged particles in this setting and describe their long-term behaviour.",
+    "why": "It is a complete classification in a concrete, well-defined case, and it links an abstract geometric classification to explicit solvable dynamics. The text does not say what wider applications it may have, so any further connection is uncertain."
    },
    "abstract": "Let $G$ be the simply connected solvable Lie group acting simply transitively on the real hyperbolic space of dimension $2n$. In this article, we give the classification of left-invariant para-Hermitian structures on $G$ up to para-holomorphic equivalence. We prove that all these structures belong to Gadea-Masqu\\'e class $\\mathcal W_4 \\oplus \\mathcal W_8$ and are conformally equivalent to the flat para-K\\\"ahler metric on an open set of $\\mathbb R^{n,n}$. As an application, we explicitly integrate the associated para-magnetic flows and study their global dynamics.",
    "source": "arxiv"

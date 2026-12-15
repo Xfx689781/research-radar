@@ -1,7 +1,53 @@
 {
  "slug": "math-physics",
- "updated": "2026-12-14",
+ "updated": "2026-12-15",
  "papers": [
+  {
+   "uid": "arxiv:2612.20175",
+   "title": "On a conjecture of Vu concerning the singular value spectrum of symmetric random matrices",
+   "url": "https://arxiv.org/abs/2612.20175",
+   "authors": [
+    "Kyle Luh",
+    "Sean O'Rourke",
+    "Calum Shearer"
+   ],
+   "label": "arXiv:2612.20175v1",
+   "primary_category": "math.PR",
+   "date": "2026-12-15",
+   "summary": {
+    "one_liner": "The paper proves, for symmetric random matrices with independent subgaussian entries, that the singular values are asymptotically almost surely all distinct, answering a question of Vu.",
+    "plain": "The paper studies large grids of random numbers that are mirror-symmetric across the diagonal, and asks whether their \"singular values\" (numbers that measure how much the grid stretches space) come out all different. The authors show that, as the grid gets larger, the chance that any two of these values coincide goes to 1, which answers a question posed by Vu. The text given is only the abstract, so the proof details are not shown here.",
+    "why": "It settles an open question raised by Vu about the spectrum of random matrices, a well-studied area with ties to numerical linear algebra and random systems. The abstract alone does not say how far the technique extends beyond this specific conjecture.",
+    "background": "- Random matrix: a grid of numbers whose entries are drawn at random.\n- Symmetric matrix: the entry in row i, column j equals the entry in row j, column i.\n- Singular values: nonnegative numbers that describe how much a matrix stretches vectors; for symmetric matrices they are related to the absolute values of its eigenvalues.\n- Subgaussian: a technical condition saying the random entries have tails that fall off at least as fast as a normal (bell-curve) distribution, so extreme values are rare.\n- \"With probability tending to 1\": the statement holds with chances approaching certainty as the matrix size grows.\n- Repeated singular values: two equal values in the list; the result says this almost never happens for large matrices.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Let $A_n$ be an $n \\times n$ symmetric random matrix whose entries on and above the diagonal are independent copies of a zero-mean, unit-variance, subgaussian random variable. Answering a question of Vu, we prove that, with probability tending to $1$ as the dimension $n$ tends to infinity, $A_n$ does not have repeated singular values.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.21964",
+   "title": "3D Gravity and Double Copy from 6D",
+   "url": "https://arxiv.org/abs/2612.21964",
+   "authors": [
+    "Maor Ben-Shahar",
+    "Francesco Bonechi",
+    "Maxim Zabzine"
+   ],
+   "label": "arXiv:2612.21964v1",
+   "primary_category": "hep-th",
+   "date": "2026-12-15",
+   "summary": {
+    "one_liner": "The paper extends the gravity-as-gauge-squared \"double copy\" to curved 3D Euclidean backgrounds, deriving off-shell Kodaira-Spencer-type actions from a 6D complex-geometry origin and proposing a geometric criterion for when a background admits a double copy.",
+    "plain": "The paper studies a known idea that relates gravity to the \"square\" of a gauge theory (the kind of theory behind the forces other than gravity), but only in a simple flat, empty space. Here the authors work with curved space in three dimensions and show that the construction can be traced back to a six-dimensional geometric theory. They report that the gravitational background is encoded in the shape of a complex structure, and that the extra choice of gauge needed for the construction corresponds to a special kind of metric.",
+    "why": "The double copy has attracted attention because it links gravity and gauge theory, but it has mostly been developed for flat-space scattering amplitudes. The text suggests a geometric test for which curved backgrounds allow the construction, though the wider significance beyond this 3D setting is not established in the text.",
+    "background": "- Gauge theory: the framework behind non-gravitational forces, described by fields with internal symmetry.\n- Double copy: a proposed correspondence in which gravity-type theories arise from gauge theories, roughly as \"gauge squared\".\n- Scattering amplitudes: predicted probabilities for particle collisions, the setting where double copy was first developed.\n- Einstein equations and cosmological constant: the equations of general relativity; the cosmological constant sets whether space is curved negatively, flat, or positively.\n- Chern-Simons theory: a simple topological theory in three dimensions, which the flat-space case reduces to.\n- Kodaira-Spencer theory: a field theory on complex manifolds (spaces locally like complex-number coordinates), describing deformations of their complex structure.\n- Kähler metric: a metric compatible with a complex structure, a common geometric setting in physics.\n- Frame and spin connection: tools for describing geometry locally in gravity, akin to a local coordinate grid and how it rotates.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "The double copy relates gravity to the ``square'' of gauge theory and it is usually formulated for scattering amplitudes in flat space. We study it on curved backgrounds in 3D Euclidean gravity and show that it has a natural 6D origin. For every solution of the Einstein equations we construct an off-shell action of Kodaira-Spencer type that describes the nonlinear deformations of both the frame and the spin connection for negative cosmological constant, and at fixed spin connection for vanishing cosmological constant. In flat space the action reduces to the known double copy of Chern-Simons theory. These 3D theories are symmetry-reduced sectors of Kodaira-Spencer theory on 6D complex manifolds fibred over 3D space. In this picture the gravitational background is encoded in the complex structure and the gauge fixing required by the double copy corresponds to an invariant K\\\"ahler metric. This gives a geometric criterion for when a background admits a double copy.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.18334",
    "title": "Universal Properties of the Flag of a Unitarily Invariant Ensemble of Random Matrices",
@@ -16,12 +62,12 @@
    "primary_category": "math-ph",
    "date": "2026-12-14",
    "summary": {
-    "one_liner": "For a general unitarily invariant random complex matrix ensemble, the expectation of a particular power-law combination of leading principal minors of the Gram matrix (the \"flag\") is shown to be a symmetric function of the exponents, with stochastic identities derived from this.",
-    "plain": "The paper studies random grids of numbers (random matrices) and a set of nested determinant-like quantities taken from their upper-left corners, called the flag. It shows that the average of one special combination of these quantities does not change if the exponents are swapped around, which is a symmetry. The authors prove this by reducing the problem to a simple two-dimensional rotation and then evaluating integrals over rotations.",
-    "why": "The results are exact identities that hold for any random matrix model with unitary invariance, not just a specific one, which is the sort of general statement mathematical physicists look for. The abstract suggests possible uses in quantum tomography (reconstructing quantum states from measurements) and in statistics of complex quantum systems, but the text does not show how these applications would work.",
+    "ai": true,
     "background": "- Random matrix: a matrix whose entries are random numbers; here complex-valued.\n- Unitarily invariant ensemble: a random matrix distribution that looks the same after any unitary rotation (a rotation in complex space that preserves lengths).\n- Gram matrix: a matrix built from inner products of a set of vectors; it is always positive semidefinite.\n- Leading principal minor: the determinant of the top-left k-by-k block of a matrix; the flag is the sequence of these for k = 1, 2, ...\n- Power-law combination with exponents: a product of these minors raised to chosen powers.\n- Symmetric function: a function unchanged when its arguments are permuted.\n- Haar measure: the uniform way of averaging over the unitary group; integrals over it are the main computational tool.\n- Stochastic identity: an equality that holds in expectation over the randomness.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "For a general unitarily invariant random complex matrix ensemble, the expectation of a particular power-law combination of leading principal minors of the Gram matrix (the \"flag\") is shown to be a symmetric function of the exponents, with stochastic identities derived from this.",
+    "plain": "The paper studies random grids of numbers (random matrices) and a set of nested determinant-like quantities taken from their upper-left corners, called the flag. It shows that the average of one special combination of these quantities does not change if the exponents are swapped around, which is a symmetry. The authors prove this by reducing the problem to a simple two-dimensional rotation and then evaluating integrals over rotations.",
+    "why": "The results are exact identities that hold for any random matrix model with unitary invariance, not just a specific one, which is the sort of general statement mathematical physicists look for. The abstract suggests possible uses in quantum tomography (reconstructing quantum states from measurements) and in statistics of complex quantum systems, but the text does not show how these applications would work."
    },
    "abstract": "We consider the properties of correlators constructed from the set of leading principal minors of a random Gram matrix (the flag) for an arbitrary unitarily invariant ensemble (UIE). It is shown that the mathematical expectation of a certain special power-law combination of the flag elements is a symmetric function of the exponents. The proof is based on a reduction to the action of $U(2)$ in two-dimensional subspaces, factorization of the flag elements, and evaluation of integrals over the Haar measure. As a consequence, nontrivial stochastic identities valid for the flag elements of an arbitrary UIE of complex matrices are obtained. These results may find application in quantum tomography and in the statistical theory of complex quantum systems.",
    "source": "arxiv"
@@ -37,12 +83,12 @@
    "primary_category": "math.FA",
    "date": "2026-12-14",
    "summary": {
-    "one_liner": "A self-contained proof of the spectral theorem for bounded self-adjoint operators that works unchanged in both real and complex Hilbert spaces, built on the Lusternik–Sobolev elementary route via square roots and kernels, with measure-theoretic steps deferred to the literature.",
-    "plain": "Mathematicians have a central result, the spectral theorem, which says that certain symmetric transformations of space can be broken into simple pieces, each acting by stretching along one direction. This paper rewrites that theorem so it works the same way over the real numbers as over the complex numbers, without the usual detour through complex numbers or through a heavier algebra theory. It does this by building the tools step by step, starting from square roots of positive operators.",
-    "why": "The text is a expository and methodological account rather than a report of new results, so its value lies in offering an elementary, self-contained route through the theorem. It may interest readers who teach the subject or who work in settings where only real numbers are natural; the text does not claim wider consequences.",
+    "ai": true,
     "background": "- Hilbert space: a complete space with an inner product (a generalised notion of Euclidean space, possibly infinite-dimensional).\n- Bounded linear operator: a linear map on such a space that does not stretch vectors without limit.\n- Self-adjoint operator: an operator equal to its own adjoint (the infinite-dimensional analogue of a symmetric matrix).\n- Spectrum: the set of values λ for which A − λI fails to be invertible; roughly, the \"characteristic stretch factors.\"\n- Spectral theorem: the statement that a self-adjoint operator can be represented through a resolution of the identity (a family of projections indexed by real numbers).\n- Functional calculus: a way of applying functions such as square roots or polynomials to an operator.\n- Antilinear operator: a map that is linear except it conjugates scalars, relevant in the complex case.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "A self-contained proof of the spectral theorem for bounded self-adjoint operators that works unchanged in both real and complex Hilbert spaces, built on the Lusternik–Sobolev elementary route via square roots and kernels, with measure-theoretic steps deferred to the literature.",
+    "plain": "Mathematicians have a central result, the spectral theorem, which says that certain symmetric transformations of space can be broken into simple pieces, each acting by stretching along one direction. This paper rewrites that theorem so it works the same way over the real numbers as over the complex numbers, without the usual detour through complex numbers or through a heavier algebra theory. It does this by building the tools step by step, starting from square roots of positive operators.",
+    "why": "The text is a expository and methodological account rather than a report of new results, so its value lies in offering an elementary, self-contained route through the theorem. It may interest readers who teach the subject or who work in settings where only real numbers are natural; the text does not claim wider consequences."
    },
    "abstract": "We give a self-contained account of the spectral theorem for bounded self-adjoint operators that holds, with the same proofs, in real and in complex Hilbert spaces. Neither complexification nor Gelfand theory is used. Following the elementary route of Lusternik and Sobolev, we first construct the positive square root of a positive operator from the binomial series, derive from it the polar decomposition and the positive and negative parts of a self-adjoint operator, and define the resolution of the identity directly from the kernels of the positive parts of $A-\\lambda I$. The polynomial and continuous functional calculus, the relation between the spectrum and the resolution of the identity, spectral integrals, the spectral measure and the Borel functional calculus follow; for the measure-theoretic steps we state the results and refer to the literature. In the complex case all commutation statements hold for antilinear as well as for linear operators. Two appendices show that the completion of a real pre-Hilbert space is its dual, and prove the Cauchy product theorem in Banach algebras.",
    "source": "arxiv"

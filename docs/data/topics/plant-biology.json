@@ -1,7 +1,58 @@
 {
  "slug": "plant-biology",
- "updated": "2026-12-14",
+ "updated": "2026-12-15",
  "papers": [
+  {
+   "uid": "biorxiv:10.64898/2026.12.09.772504",
+   "title": "MiniBiosphere: Design and Validation of Laboratory Scale Platform for Controlled Environment Plant Research",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.09.772504v1",
+   "authors": [
+    "Konert, G.",
+    "Nabuti, J.",
+    "Pyytovaara, S.",
+    "Zelioli, L.",
+    "Nevalainen, P.",
+    "Yli-Alho, J.",
+    "Chen, K.-H.",
+    "Heikkonen, J.",
+    "Tikkanen, M."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.12.09.772504 v1",
+   "primary_category": "plant biology",
+   "date": "2026-12-15",
+   "summary": {
+    "one_liner": "MiniBiosphere is a modular, laboratory-scale chamber platform that integrates programmable multi-spectrum lighting, individual pot irrigation, automated imaging, sealed-chamber CO2 exchange measurement, and centralized control, and it was tested with a lettuce experiment at stepped lamp duties.",
+    "plain": "Researchers built a small, sealed growing chamber that lets them control the light colors, watering, and imaging of plants while also tracking how much carbon dioxide the plants take in or release. They tested it by growing lettuce under lighting levels stepped from 30% up to 80% and back down to 40%. The chamber picked up the expected rise and fall in CO2 uptake, and the authors also measured background effects such as CO2 exchange from the growing medium and leaks from the chamber itself.",
+    "why": "Controlled environment agriculture, such as indoor farms, needs ways to link plant responses to the energy and equipment settings used to produce them, and this paper describes a tool for doing that at small scale. Its value is mainly as an engineering and methods platform; the text reports a single lettuce test run, so it does not show that the platform yields broader plant or energy-efficiency conclusions.",
+    "background": "- Controlled environment agriculture (CEA): growing plants indoors or in enclosed systems where light, temperature, water, and air are managed.\n- Lamp duty: the fraction of maximum lamp output in use (for example, 40% duty means running at 40% of full power).\n- Photon flux density: how many light particles of plant-usable wavelengths hit a surface each second; a measure of light intensity.\n- Far-red and UV-B: light just beyond the red end and just below the violet end of visible light; plants respond to both.\n- Net CO2 exchange: the balance between CO2 taken up by photosynthesis and CO2 released by respiration, measured here by tracking CO2 change inside a sealed chamber.\n- Projected leaf area: the area of leaves seen from above in camera images, used as a non-destructive growth measure.\n- Setpoint: the target value a control system is programmed to hold.",
+    "difficulty": "intermediate",
+    "ai": true
+   },
+   "abstract": "Controlled environment agriculture (CEA) requires experimental approaches that connect plant physiological responses with environmental treatments and the technical resources required to generate them. Such integration is important for translating fundamental plant research into the development of more efficient cultivation technologies. Here, we present MiniBiosphere, a modular laboratory scale research platform designed to investigate interactions between equipment operation, environmental conditions, and plant responses. The system combines eight independently programmable illumination spectral types ranging from UV-B to far-red, individual pot irrigation, alternative automated imaging configurations, chamber level CO2 exchange measurements, and centralized experimental control and data acquisition. The platform was evaluated with a lettuce (Lactuca sativa L.) experiment using sequential lamp duties of 30%, 40%, 60%, 80%, and 40%. Automated plant imaging enabled non-destructive monitoring of projected leaf area, while environmental measurements documented actual cultivation conditions relative to programmed setpoints. Sealed-chamber CO2 measurements demonstrated the ability to detect changes in net chamber CO2 exchange, with uptake increasing across the increasing illumination settings and decreasing following the return to 40% lamp duty. Additional measurements characterized substrate-containing background CO2 exchange and physical chamber leakage, supporting the interpretation of the physiological measurements. The illumination system was independently characterized through direct electrical power and photon flux density measurements, complemented by an empirical model for estimating power consumption under different spectral channel combinations. Together, these results demonstrate the coordinated operation of MiniBiosphere's principal experimental functions and provide a basis for investigating plant responses alongside the actual environmental conditions and technical requirements of their treatments. The modular architecture supports laboratory research connecting fundamental plant physiology with the development and evaluation of more resource efficient CEA strategies.",
+   "source": "biorxiv"
+  },
+  {
+   "uid": "biorxiv:10.64898/2026.12.11.773218",
+   "title": "Seed-to-seed variance in abscisic acid explains variation in germination within Arabidopsis seed lots",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.11.773218v1",
+   "authors": [
+    "Bezodis, W.",
+    "Penfield, S."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.12.11.773218 v1",
+   "primary_category": "plant biology",
+   "date": "2026-12-15",
+   "summary": {
+    "one_liner": "In Arabidopsis, seeds sharing nearby placental connections to the mother plant show correlated germination, and seed-to-seed variation in abscisic acid (ABA) measured with the ABACUS2 biosensor predicts germination, though ABA differences between wild-type and ABA-deficient backgrounds were small and often not significant.</one_liner>\n<parameter name=\"plain\">Seeds from the same plant do not all sprout at the same time, even when they are genetically identical. This study looked at why: seeds attached near each other on the mother plant tended to germinate similarly, and seeds with more or less of a dormancy-promoting plant hormone (abscisic acid) tended to germinate differently. The authors also found that their measurement tool could not clearly separate the hormone levels in normal seeds from those in seeds lacking the hormone.",
+    "plain": "",
+    "why": "Uneven germination is a practical problem for crop seed lots, so knowing what drives it could help make seed batches more uniform. The text does not show whether the findings apply beyond Arabidopsis or to crops, and the hormone-level differences were weak, so the source of the variation remains unresolved.",
+    "background": "- Seed dormancy: a seed's temporary refusal to germinate even under suitable conditions. It helps spread offspring over time and space.\n- Germination: when a seed starts to sprout.\n- Arabidopsis: a small flowering weed widely used as a model organism in plant research.\n- Placental connections: the tissue links through which a developing seed draws nutrients from the mother plant.\n- Abscisic acid (ABA): a plant hormone that promotes seed dormancy and inhibits germination.\n- ABACUS2: a genetically encoded biosensor that reports ABA levels, here used to measure ABA inside individual seeds.\n- Genetic background: the underlying genetic makeup of a plant line; here, wild type versus ABA-deficient mutants.\n- Seed lot: a batch of seeds sold or used together, ideally uniform in how they germinate.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "During seed set, seeds develop primary dormancy characteristics that disperse progeny in space and time, lower competition between kin, and maximise the fitness of the mother plant. These bet-hedging strategies have an obvious developmental basis in many species, but in species with physiological dormancy, including Arabidopsis and many crops, how genetically identical seeds come to exhibit variation in germination characteristics is unclear. Here we show that seeds that share nearby placental connections to the mother plant have correlated germination outcomes. Furthermore, using the ABACUS2 abscisic acid (ABA) biosensor we reveal that during seed maturation variation in seed ABA levels is predictive of germination performance. However, understanding the source of this ABA variation was confounded by small and often insignificant differences in detected ABA levels between wild type and ABA-deficient genetic backgrounds by ABACUS2. We conclude that understanding the source of ABA content variation between seeds could enable improvements to seed lot uniformity.",
+   "source": "biorxiv"
+  },
   {
    "uid": "biorxiv:10.64898/2026.12.09.772645",
    "title": "The Conversation: Bidirectional Signaling Between Plants and Microbes under Environmental Stress",
@@ -21,12 +72,12 @@
    "primary_category": "plant biology",
    "date": "2026-12-14",
    "summary": {
-    "one_liner": "A review of signaling between plants and their associated microbes under environmental stress, covering calcium, redox, and microbiome recruitment, plus a reanalysis of four public transcriptomic datasets.",
-    "plain": "This paper is a review of how plants and the microbes living on or in them send each other chemical messages, especially when conditions are harsh. The authors describe how plant signals affect microbial movement, sticking to surfaces, and biofilm formation, and how microbes in turn affect plant growth and defenses. They also reanalyzed four existing gene-activity datasets and report candidate processes that may be involved, though the abstract does not give specific results.",
-    "why": "Plant-microbe communication affects crop resilience to stress, so the framing may matter for agriculture. The abstract only points to candidate processes and proposes future experiments, so its practical impact is not yet established.",
+    "ai": true,
     "background": "- Transcriptomics: measuring which genes a cell or tissue switches on or off, often across conditions.\n- Microbiome: the community of microbes living in or on a host, such as roots.\n- Calcium and redox signaling: plants use rapid changes in calcium levels and in reactive chemical states as internal messages.\n- Chemotaxis and biofilms: microbes move toward or away from chemicals, and some stick together into protective films on surfaces.\n- Biosensors and live imaging: tools that light up when a signal is present, letting researchers watch signaling in real time.\n- Reanalysis: running new analysis on data someone else already collected; it generates hypotheses rather than proving causes.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "A review of signaling between plants and their associated microbes under environmental stress, covering calcium, redox, and microbiome recruitment, plus a reanalysis of four public transcriptomic datasets.",
+    "plain": "This paper is a review of how plants and the microbes living on or in them send each other chemical messages, especially when conditions are harsh. The authors describe how plant signals affect microbial movement, sticking to surfaces, and biofilm formation, and how microbes in turn affect plant growth and defenses. They also reanalyzed four existing gene-activity datasets and report candidate processes that may be involved, though the abstract does not give specific results.",
+    "why": "Plant-microbe communication affects crop resilience to stress, so the framing may matter for agriculture. The abstract only points to candidate processes and proposes future experiments, so its practical impact is not yet established."
    },
    "abstract": "Plants and associated microorganisms exchange signals that regulate colonization, immunity, nutrient acquisition, and adaptation to environmental stress. These interactions involve interconnected metabolic, hormonal, electrical, nutritional, redox and ionic regulatory pathways that depend on environmental conditions and the physiological states of both partners. Here, we review how plant-derived cues influence microbial sensing and behavioral transitions including chemotaxis, motility, attachment, and biofilm formation, and how microorganisms reciprocally modulate plant development and defense. Particular emphasis is placed on calcium-associated signaling, redox regulation, and stress-dependent microbiome recruitment. We independently reanalyze four publicly available transcriptomic datasets to investigate context-specific responses associated with plant-microbe interactions and environmental stress. These analyses reveal context-dependent changes in nutrient metabolism, stress responses, microbial motility, and plant immunity, highlighting candidate processes potentially involved in bidirectional signaling. We discuss how integrating comparative transcriptomics with genetically encoded biosensors, live imaging, and controlled perturbations could distinguish reciprocal signaling from parallel adaptive responses. Together, these approaches provide a framework for understanding and engineering resilient plant-microbiome interactions.",
    "source": "biorxiv"
@@ -48,12 +99,12 @@
    "primary_category": "plant biology",
    "date": "2026-12-14",
    "summary": {
-    "one_liner": "Reports that Arabidopsis and maize roots twist right-handedly under lead (Pb) exposure, a twisting confined to epidermal cell layers and linked to angled orientation of cortical microtubules and cellulose microfibrils in Arabidopsis epidermis.",
-    "plain": "Plant roots grow through soil that can contain toxic metals such as lead. This study found that roots of a model plant (Arabidopsis) and a crop (maize) coil in a right-handed twist when lead is present, and that the twisting comes from the outer skin layer of the root rather than the inner tissues. The authors also observed that the internal fibres that guide cell wall growth, and the cellulose strands in the wall, are arranged at an angle in that outer layer.",
-    "why": "It is a first report, as described in the text, of a root-level adaptive response to a toxic metal, and it links changes at the scale of cell skeleton, cell and whole organ. The text does not show whether the twisting helps the plant survive lead, so its functional significance remains unclear.",
+    "ai": true,
     "background": "- Roots absorb water and nutrients from soil and can also take up toxic metals like lead.\n- Microtubules are protein filaments inside plant cells that guide the direction in which cell walls are laid down and cells expand.\n- Cellulose microfibrils are strands of cell-wall material; their angle controls how a cell grows, so changing angles can make an organ twist or coil.\n- The epidermis is the outermost cell layer of the root; the inner layers are tissues beneath it.\n- \"Right-handed twist\" describes a helical coil, like a standard screw thread, seen along the root.\n- Arabidopsis thaliana is a small model plant widely used in lab research; Zea mays is maize.",
     "difficulty": "intermediate",
-    "ai": true
+    "one_liner": "Reports that Arabidopsis and maize roots twist right-handedly under lead (Pb) exposure, a twisting confined to epidermal cell layers and linked to angled orientation of cortical microtubules and cellulose microfibrils in Arabidopsis epidermis.",
+    "plain": "Plant roots grow through soil that can contain toxic metals such as lead. This study found that roots of a model plant (Arabidopsis) and a crop (maize) coil in a right-handed twist when lead is present, and that the twisting comes from the outer skin layer of the root rather than the inner tissues. The authors also observed that the internal fibres that guide cell wall growth, and the cellulose strands in the wall, are arranged at an angle in that outer layer.",
+    "why": "It is a first report, as described in the text, of a root-level adaptive response to a toxic metal, and it links changes at the scale of cell skeleton, cell and whole organ. The text does not show whether the twisting helps the plant survive lead, so its functional significance remains unclear."
    },
    "abstract": "Plants are continuously exposed to changing environments, which must be interpreted and integrated into plant responses. Plant roots, which function to absorb water and nutrients from the soil, are also exposed to toxic metals along with essential minerals. To date, the roots adaptive response to toxic metal has not been reported, although the roots are exposed to distinct toxic metals for a wide range of concentrations throughout plant evolution. In this study, we demonstrated that the model plant Arabidopsis thaliana and the crop plant Zea mays roots twist towards the right-handed direction in presence of toxic metal, lead (Pb), as an adaptive response. The right-handed root twisting is a cell-type specific response of root epidermal, not inner, layers in both species. Furthermore, the microtubule, as well as cellulose microfibril, orientation in the epidermis of Arabidopsis thaliana is angular. This study highlights the multi-scale (cytoskeleton to cell to tissue) twisting as an adaptive response to Pb.",
    "source": "biorxiv"

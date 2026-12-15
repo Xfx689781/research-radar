@@ -1,7 +1,63 @@
 {
  "slug": "immunology-microbiology",
- "updated": "2026-12-14",
+ "updated": "2026-12-15",
  "papers": [
+  {
+   "uid": "biorxiv:10.64898/2026.12.08.772197",
+   "title": "Magnitude, dynamics, and correlates of the humoral immune response to Shigella infection in Zambian children under 5 years of age",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.08.772197v1",
+   "authors": [
+    "Miti, S.",
+    "Siziya, S.",
+    "Chilengi, R.",
+    "Simuyandi, M.",
+    "Chisenga, C.",
+    "Bialik, A.",
+    "Meron-Sudai, S.",
+    "Goren, S.",
+    "Asato, V.",
+    "Ilubala, I.",
+    "Cohen, D."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.12.08.772197 v1",
+   "primary_category": "immunology",
+   "date": "2026-12-15",
+   "summary": {
+    "one_liner": "A longitudinal study of antibody responses (IgG, IgA, and serum bactericidal activity) after natural Shigella infection in Zambian children under five, with time-by-correlate analyses of bacterial burden and stool inflammation markers.",
+    "plain": "Shigella is a bacterium that causes severe diarrhea and deaths in young children in poorer countries. This study followed children in Ndola, Zambia, who had Shigella infections, and measured their blood antibodies at the start of illness and again at 4 and 12 weeks. The antibody responses were uneven and generally modest, with IgG responses clearer than IgA responses.",
+    "why": "Natural infection data from African children are scarce, and this gives a benchmark against which candidate Shigella vaccines could be judged in high-burden settings. The link between stronger anti-IpaB responses and higher bacterial burden and intestinal inflammation is an association and does not show cause, so its meaning for protection is unclear from this text alone.",
+    "background": "- Shigella: a gut bacterium causing bloody diarrhea (shigellosis); a leading killer of young children in low- and middle-income countries.\n- Antibodies (IgG, IgA): immune proteins in blood. IgG is the main long-lasting type; IgA is common in mucosal and gut immunity.\n- ELISA: a lab test that measures how much of a specific antibody is present in a blood sample (\"titer\").\n- Antigens named: LPS (a sugar-based outer coating of the bacterium, differing by strain such as S. flexneri 2a, 6, and S. sonnei), and IpaB (a protein the bacterium uses to invade gut cells).\n- Four-fold rise: a common threshold for a meaningful antibody increase between samples.\n- Serum bactericidal activity (SBA): a test of whether antibodies in serum can kill the bacterium in the lab.\n- Linear mixed-effects models: statistics that track repeated measurements in the same people over time.\n- LAMP: a rapid DNA-based test used to diagnose Shigella (ipaH gene target).\n- PTX3: an inflammation marker measured in stool.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Background: Shigella is a leading cause of moderate-to-severe diarrhea and related deaths among young children in low- and middle-income countries (LMICs). Yet longitudinal data describing antibody responses after naturally acquired infection in African children remain limited. To inform candidate vaccine evaluation in these settings, we characterized the magnitude, dynamics, functional activity, and correlates of humoral responses following Shigella infection in Zambian children under five years of age. Methods: This immunological study was nested within hospital-based surveillance for diarrhoeal disease in Ndola, Zambia. Children with ipaH LAMP-defined shigellosis were followed from the acute phase to 4 and 12 weeks. Plasma IgG and IgA against S. flexneri 2a, S. flexneri 6, and S. sonnei LPS and IpaB were measured by ELISA. Longitudinal changes in log10-transformed titers were assessed using linear mixed-effects models. Prespecified demographic, clinical, microbiological, and inflammatory correlates were examined using time-by-correlate interactions. Serum bactericidal activity (SBA) was assessed in selected LPS-IgG responders. Results: Among 186 children with LAMP-defined shigellosis, 82 contributed acute-phase antibody measurements; 55 and 45 had measurements at 4 and 12 weeks, respectively. IgG responses differed by antigen. Anti-SF6 IgG increased significantly at 4 and 12 weeks, while anti-IpaB IgG showed the largest rise and was significantly higher at 12 weeks. Four-fold responses at 12 weeks were heterogeneous and most frequent for IpaB. In contrast, systemic IgA responses were limited, with little evidence of sustained convalescent increases. The strongest correlates of IgG response were observed for IpaB: longitudinal trajectories differed by bacterial burden (time x CT p=0.010) and stool PTX3 (p=0.006). Functional responses were much less frequent than LPS-binding IgG responses (4/15; 16%). Conclusions: Natural Shigella infection in young Zambian children elicited heterogeneous and generally modest systemic antibody responses. IgG responses were more evident than IgA responses, and stronger anti-IpaB responses were associated with greater bacterial burden and intestinal inflammation. These findings provide a natural-infection benchmark for evaluating immune responses elicited by candidate Shigella vaccines in young children in high-burden settings.",
+   "source": "biorxiv"
+  },
+  {
+   "uid": "biorxiv:10.64898/2026.12.13.773764",
+   "title": "Quantitative dissection of feeding responses to microbial metabolites in Drosophila",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.13.773764v1",
+   "authors": [
+    "Sajjadian, A.",
+    "Porter, R.",
+    "O'Brien, L.",
+    "Millington, J.",
+    "Huang, K. C."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.12.13.773764 v1",
+   "primary_category": "microbiology",
+   "date": "2026-12-15",
+   "summary": {
+    "one_liner": "The paper introduces FRASSAY, a high-throughput assay measuring food preference and consumption volume in individual Drosophila, and uses it to show that gut microbiome state and age differentially shape feeding responses to microbe-derived organic acids.",
+    "plain": "Gut microbes break down food into chemicals that may affect what animals choose to eat, but how much this matters for eating decisions is not well understood. The researchers built a test that tracks, one fruit fly at a time, both which of several acids a fly prefers and how much it drinks overall. They found that flies favored lactic acid over short-chain fatty acids, and that removing gut microbes with antibiotics mainly increased how much flies ate while leaving their preferences largely intact.",
+    "why": "The work suggests that how much an animal eats and what it prefers are controlled separately, and that the gut microbial community may be part of that control. It is a fruit fly study, so any link to human eating behavior is an open question the text does not address.",
+    "background": "- Drosophila melanogaster: the common fruit fly, a standard model organism in biology.\n- Gut microbiome: the community of bacteria and other microbes living in the gut.\n- Microbial metabolites: small chemicals microbes produce when they process food.\n- Organic acids: simple carbon-based acids; lactic acid is one, and short-chain fatty acids are a related family produced by gut bacteria.\n- Taste preference vs. consumption volume: preference is which food is chosen, volume is how much is eaten.\n- Antibiotic depletion: using antibiotics to reduce or remove microbes, used here to test the microbiome's role.\n- Age cohorts: groups of flies of the same age, compared across the lifespan.",
+    "difficulty": "intermediate",
+    "ai": true
+   },
+   "abstract": "The gut microbiome transforms dietary inputs into metabolites that can influence host physiology and behavior, yet its role in shaping feeding decisions remains unclear. Here, we develop FRASSAY, a high-throughput assay that simultaneously quantifies food preference and consumption volume in individual Drosophila melanogaster, and use it to investigate feeding responses to microbe-derived organic acids. We find that flies distinguish among these compounds, exhibiting a structured preference hierarchy in which lactic acid is generally preferred over short-chain fatty acids. Antibiotic-mediated microbiome depletion substantially increased consumption volume while largely preserving relative taste preferences. Across the lifespan, feeding volume declined markedly with age, whereas taste preferences changed more modestly. These behavioral changes accompanied shifts in microbiome composition, and single-fly measurements within age cohorts revealed associations between microbial community composition and preference for specific metabolites. Together, these findings demonstrate that feeding preference and consumption volume are distinct behavioral responses differentially influenced by microbiome state. More broadly, they suggest that feeding decisions reflect not only the nutritional properties of available food but also the microbial communities residing within the host.",
+   "source": "biorxiv"
+  },
   {
    "uid": "biorxiv:10.64898/2026.12.09.772542",
    "title": "Ligation of Wall Teichoic Acids into the Staphylococcus aureus cell envelope, and the role of TcaA.",
@@ -15,12 +71,12 @@
    "primary_category": "microbiology",
    "date": "2026-12-14",
    "summary": {
-    "one_liner": "The paper shows that the Staphylococcus aureus protein TcaA attaches wall teichoic acids to peptidoglycan through a pathway independent of the LCP enzyme family, and that TcaA has a magnesium-dependent pyrophosphatase activity needed for this step.",
-    "plain": "Bacteria such as Staphylococcus aureus build a tough outer wall made of a mesh-like sugar-and-peptide layer (peptidoglycan) with long sugar-phosphate chains (wall teichoic acids) hooked onto it. This study looks at how those chains get attached, and finds that a protein called TcaA helps do this even when the known attachment enzymes are missing. The authors also report that TcaA can break apart a phosphate-containing molecule, and that changing a few of its amino acids weakens both this activity and the attachment.",
-    "why": "Staphylococcus aureus is a common cause of serious infections, and its wall helps it resist antibiotics and the immune system. The authors suggest TcaA could be a narrow-spectrum drug target, but the text does not test this, so that remains a possibility rather than a demonstrated result.",
+    "ai": true,
     "background": "- Staphylococcus aureus: a bacterium that causes skin, bloodstream and other infections, some of them antibiotic-resistant.\n- Cell envelope: the layered wall around a bacterial cell that protects it and gives it shape.\n- Peptidoglycan: a mesh-like polymer of sugars and short peptides forming the core of the bacterial wall.\n- Wall teichoic acids (WTA): chains of sugar and phosphate molecules attached to the wall that help with structure, resistance and virulence.\n- LCP enzymes: a family of enzymes (LytR-CpsA-Psr) thought to attach WTA to peptidoglycan.\n- Pyrophosphatase: an enzyme that splits a pyrophosphate (two linked phosphates) into separate pieces; it often needs magnesium to work.\n- Mutagenesis: deliberately changing specific amino acids to test which ones matter for a protein's function.\n- Narrow-spectrum target: a drug target found in a limited range of bacteria, so the drug would affect few other microbes.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The paper shows that the Staphylococcus aureus protein TcaA attaches wall teichoic acids to peptidoglycan through a pathway independent of the LCP enzyme family, and that TcaA has a magnesium-dependent pyrophosphatase activity needed for this step.",
+    "plain": "Bacteria such as Staphylococcus aureus build a tough outer wall made of a mesh-like sugar-and-peptide layer (peptidoglycan) with long sugar-phosphate chains (wall teichoic acids) hooked onto it. This study looks at how those chains get attached, and finds that a protein called TcaA helps do this even when the known attachment enzymes are missing. The authors also report that TcaA can break apart a phosphate-containing molecule, and that changing a few of its amino acids weakens both this activity and the attachment.",
+    "why": "Staphylococcus aureus is a common cause of serious infections, and its wall helps it resist antibiotics and the immune system. The authors suggest TcaA could be a narrow-spectrum drug target, but the text does not test this, so that remains a possibility rather than a demonstrated result."
    },
    "abstract": "Staphylococcus aureus relies on a complex cell envelope containing peptidoglycan (PG) and wall teichoic acids (WTA) that are essential for structural integrity, antimicrobial resistance, and virulence. While WTA ligation to PG is traditionally attributed to the LytR-CpsA-Psr (LCP) enzyme family, loss of the TcaA protein also reduces WTA incorporation through an unknown mechanism, impairing pathogenicity. Here, we show that TcaA promotes WTA ligation independently of LCP enzymes. Protein interaction and binding assays demonstrate that TcaA binds both PG and WTA and associates with late-stage WTA/PG biosynthetic machinery, including Tar enzymes, LCPs, and penicillin-binding proteins. Structural modelling and mutagenesis identified a magnesium-binding pocket (Asn104, Asp107, Glu110, Phe216) required for function. Recombinant TcaA displays magnesium-dependent pyrophosphatase activity that is markedly reduced by mutations in this pocket. Importantly, although an lcpABC triple mutant retains residual envelope WTA, deletion of tcaA in an LCP-null background completely abolishes WTA ligation and intensifies cell-wall stress responses. These findings identify TcaA as an LCP-independent pyrophosphatase required for WTA ligation and a potential narrow-spectrum antimicrobial target.",
    "source": "biorxiv"
@@ -39,12 +95,12 @@
    "primary_category": "immunology",
    "date": "2026-12-14",
    "summary": {
-    "one_liner": "Depleting the nuclear speckle scaffold protein SRRM2 in interferon-treated or KSHV-infected cells reduces interferon-stimulated gene expression and boosts viral replication, via increased retention of the STAT2 terminal intron that yields a dominant-negative STAT2 and downregulation of the ISG15 E1 enzyme UBA7.",
-    "plain": "Cells contain small, non-membrane compartments in their nucleus called nuclear speckles, which help control how genes are read and edited into messages. This paper looks at what happens to the immune response when a core speckle protein, SRRM2, is rapidly removed during interferon signalling and during infection by Kaposi's sarcoma-associated herpesvirus. The authors report that losing SRRM2 weakens the antiviral gene program and lets the virus replicate more, because a key immune signalling gene, STAT2, is spliced incorrectly into a shortened, blocking form.",
-    "why": "It links a structural feature of the cell nucleus to antiviral defence through a specific RNA-processing step (STAT2 splicing), suggesting splicing is a point of immune control. The abstract alone does not show how broadly this applies beyond the cell systems and virus studied, so the wider significance is still to be tested.",
+    "ai": true,
     "background": "- Interferons are signalling proteins cells release or respond to during viral attack; they switch on interferon-stimulated genes (ISGs) that fight infection.\n- STAT2 is a signalling protein needed to turn on many ISGs.\n- Splicing: when a gene is copied into RNA, unwanted intron segments are cut out and the remaining pieces joined; retaining an intron can produce a faulty protein.\n- A dominant-negative variant is a faulty protein that interferes with the normal version.\n- Nuclear speckles are membraneless blobs inside the nucleus that hold splicing factors; SRRM2 is a core scaffold component.\n- ISG15 is an antiviral small protein attached to other proteins; UBA7 is the enzyme that starts this attachment.\n- KSHV is a herpesvirus linked to Kaposi's sarcoma.\n- A degron tag lets researchers make a protein disappear quickly on demand.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "Depleting the nuclear speckle scaffold protein SRRM2 in interferon-treated or KSHV-infected cells reduces interferon-stimulated gene expression and boosts viral replication, via increased retention of the STAT2 terminal intron that yields a dominant-negative STAT2 and downregulation of the ISG15 E1 enzyme UBA7.",
+    "plain": "Cells contain small, non-membrane compartments in their nucleus called nuclear speckles, which help control how genes are read and edited into messages. This paper looks at what happens to the immune response when a core speckle protein, SRRM2, is rapidly removed during interferon signalling and during infection by Kaposi's sarcoma-associated herpesvirus. The authors report that losing SRRM2 weakens the antiviral gene program and lets the virus replicate more, because a key immune signalling gene, STAT2, is spliced incorrectly into a shortened, blocking form.",
+    "why": "It links a structural feature of the cell nucleus to antiviral defence through a specific RNA-processing step (STAT2 splicing), suggesting splicing is a point of immune control. The abstract alone does not show how broadly this applies beyond the cell systems and virus studied, so the wider significance is still to be tested."
    },
    "abstract": "Nuclear speckles are dynamic membraneless organelles that integrate multiple gene regulatory activities. During infection, they undergo dramatic remodeling and localize near viral replication compartments. Here, we investigated their role in the innate immune response by fusing a degron tag to SRRM2, a core nuclear speckle scaffold protein, at its endogenous locus to enable rapid depletion. Loss of SRRM2 during interferon treatment or lytic Kaposi's sarcoma-associated herpesvirus (KSHV) infection significantly downregulated interferon-stimulated genes (ISGs) and enhanced viral replication. This resulted from increased retention of the terminal intron in STAT2, generating a truncated, dominant-negative STAT2 variant. One of the most strongly downregulated ISGs was UBA7, the E1 enzyme required for ISG15 conjugation to substrate proteins as part of the antiviral response, which played a prominent role in restricting KSHV virion production. These findings link nuclear speckles to innate immunity and highlight STAT2 splicing as a critical point of immune control.",
    "source": "biorxiv"

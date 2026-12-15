@@ -1,7 +1,52 @@
 {
  "slug": "exoplanets",
- "updated": "2026-12-14",
+ "updated": "2026-12-15",
  "papers": [
+  {
+   "uid": "arxiv:2612.22639",
+   "title": "From protoplanetary disks to the elemental diversity of planets I. The imprint of amorphous carbon release on disk compositional evolution",
+   "url": "https://arxiv.org/abs/2612.22639",
+   "authors": [
+    "Remo Burn",
+    "Thomas Henning",
+    "Hubert Klahr",
+    "Alessandro Morbidelli"
+   ],
+   "label": "arXiv:2612.22639v1",
+   "primary_category": "astro-ph.EP",
+   "date": "2026-12-15",
+   "summary": {
+    "one_liner": "A chemical-modeling study of whether release of refractory amorphous carbon from dust via gas-grain chemisputtering, with a two-population dust model and inner-disk infall, can reproduce JWST-hinted high C/O ratios and the carbon-poor composition of Solar System chondrites.",
+    "plain": "Young planets form from a disk of gas and dust around a new star. Solar System meteorites contain less carbon than the interstellar material they came from, while telescopes now see warm carbon-rich gas (hydrocarbons) in such disks. This paper tests whether tough carbon dust, broken down by reactions with hot gas, could explain both, and finds that it works only under specific conditions.",
+    "why": "It links the carbon content of planets and meteorites to what JWST sees in young disks, which matters for predicting planet atmospheres. The text reports that a very high C/O ratio is hard to reach, especially around cooler M dwarfs, so the link is suggestive rather than settled.",
+    "background": "- Disks around young stars are where planets form; gas and dust are both present.\n- C/O ratio: the proportion of carbon to oxygen in gas or solids, which shapes what atmospheres and planets are made of.\n- Refractory: a material that resists heating and is hard to vaporize.\n- Amorphous carbon: a disordered, solid form of carbon dust.\n- Chemisputtering: gas-grain chemistry in which incoming gas reacts with a surface and frees material into the gas.\n- Infall: gas and dust falling onto the disk from the surrounding cloud.\n- Two-population dust model: a way of representing small and large dust grains separately.\n- JWST: the James Webb Space Telescope, which observes disk chemistry in infrared light.\n- M dwarfs: small, cool, common stars.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "About half of the ISM carbon budget is locked in a refractory phase that is not readily released from solids and may even leave refractory residue upon thermal processing, implying solid carbon at high temperatures in disks, inconsistent with Solar System data. JWST observations of protoplanetary disks reveal abundant, warm gas phase hydrocarbons. The release of refractory carbon might explain that. Here, we investigate release of highly refractory amorphous carbon via gas--grain chemical (chemisputtering) reactions while introducing a comprehensive compositional model for planet formation studies. Solids are treated with the two-population dust model; phase changes are solved explicitly and a physical limit to the maximum diffusive flux is imposed. Without early mass infall, chemisputtering is confined to the innermost fractions of an au, producing, at most, short initial bursts of released carbon that are not observable in evolved systems. The carbon destruction front lies inward of 1 au which would over-enrich the inner Solar System in carbon. With inner disk infall, significant carbon depletion is achieved and released hydrocarbons can diffuse outward, remaining in the gas phase for longer due to the irreversible nature of the process and aiding at obtaining C/O ratios up to 1.5. However, the latest stages are typically dominated by CO, bringing the C/O back to unity. The results hint at a hot inner disk as the melting pot for carbon release explaining at the same time the Solar System chondrites' carbon depletion. A very high C/O ratio in disk as hinted at by JWST observations is challenging to achieve, especially around colder M dwarfs. A base composition more favorable to thermal destruction, inclusion of additional destruction mechanisms, or a likely more mixed makeup, would also allow colder disks to match observational constraints. (abridged)",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.19346",
+   "title": "Ariel: the Star-Planet Connection",
+   "url": "https://arxiv.org/abs/2612.19346",
+   "authors": [
+    "Nicolas B. Cowan (McGill University)"
+   ],
+   "label": "arXiv:2612.19346v1",
+   "primary_category": "astro-ph.IM",
+   "date": "2026-12-15",
+   "summary": {
+    "one_liner": "A conference review of ESA's planned Ariel mission (launch 2031), which will survey exoplanet atmospheres with transit, eclipse and phase-resolved spectroscopy, and of the stellar-astrophysics issues that affect those measurements.",
+    "plain": "This paper describes ESA's upcoming Ariel space telescope, which is designed to study the atmospheres of many planets that orbit other stars. It is a written version of an invited talk: the author explains why the mission matters, what questions it is meant to answer, and ongoing work to refine those science goals. It also highlights where the host star itself complicates the picture and where it may help.",
+    "why": "Ariel is intended to measure atmospheres of a large sample of planets in one survey, which could help show how planets of different types form and evolve. The text does not report new measurements or results, so its value is as a statement of plans and open problems rather than as a finding.",
+    "background": "- Exoplanet: a planet orbiting a star other than the Sun.\n- Transit: the planet passes in front of its star, dimming the starlight slightly; the light filtered through the planet's atmosphere reveals its chemistry.\n- Eclipse: the planet passes behind its star; the drop in light shows the planet's own heat glow.\n- Spectroscopy: splitting light into its component colours or wavelengths to identify which molecules are present.\n- Phase-resolved: measuring how the light changes as the planet moves through its orbit.\n- Photometry: measuring overall brightness, here in several colour bands.\n- Infrared, 0.5–7.8 micron: the wavelength range the instrument covers, from visible light into the infrared.\n- Stellar astrophysics: the study of stars; star activity such as spots can distort planet measurements.",
+    "difficulty": "intermediate",
+    "ai": true
+   },
+   "abstract": "ESA's Ariel mission will launch in 2031 to perform a survey of exoplanet atmospheres via transit, eclipse and phase-resolved spectroscopy. With a 1-meter primary mirror and multi-band optical photometry and infrared spectroscopy spanning 0.5-7.8 micron, Ariel will perform transmission and emission spectroscopy of a large number of large exoplanets. This conference proceeding is based on an invited review talk about the Ariel mission. I outline the motivation for the mission, the sorts of scientific questions we hope to answer with Ariel, ongoing work to sharpen the science, and particular challenges and opportunities related to stellar astrophysics.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.17747",
    "title": "A Prograde and Aligned Orbit for the Disintegrating sub-Martian Exoplanet BD+05 4868 Ab",
@@ -79,12 +124,12 @@
    "primary_category": "astro-ph.EP",
    "date": "2026-12-14",
    "summary": {
-    "one_liner": "Using Keck Planet Finder radial velocities and CHEOPS photometry across three transits, the authors measure a projected spin-orbit tilt of 14° (+22/−23) for the disintegrating sub-Martian planet BD+05 4868 Ab, consistent with alignment and excluding polar and retrograde orbits.",
-    "plain": "Some very small rocky planets orbit so close to their stars that they are steadily crumbling, leaving dust tails that dim the star. This paper measures how tilted the orbit of one such planet, BD+05 4868 Ab, is relative to its star's equator. The result is consistent with the orbit lining up with the star's spin, which suggests the planet may have settled into its close orbit calmly rather than being thrown inward.",
-    "why": "Orbital tilt is one of the few clues to whether a planet formed quietly in place or was flung inward by gravitational interactions with other planets, and this is the first such measurement for a disintegrating planet. The uncertainty is large (about ±22°), so the finding is a modest constraint rather than a settled answer, and it is one case among only four known disintegrating planets.",
+    "ai": true,
     "background": "- Exoplanet: a planet orbiting a star other than the Sun.\n- Disintegrating planet: a rocky world so close to its star that it loses material as dust, shedding comet-like tails that block part of the starlight during transit.\n- Transit: the dip in starlight when a planet passes in front of its star; the dip's shape and timing carry information about the orbit.\n- Radial velocity: measuring the star's small back-and-forth wobble from its planet's pull, which gives the planet's mass.\n- Projected orbital tilt (spin-orbit angle): how far the planet's orbit is tilted relative to the star's equator, seen in projection on the sky. Aligned (near 0°) suggests a calm origin; polar or retrograde suggests a more violent one.\n- Keck Planet Finder and CHEOPS: a ground-based spectrograph and a space telescope used for the observations.\n- Sub-Martian: less massive than Mars.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "Using Keck Planet Finder radial velocities and CHEOPS photometry across three transits, the authors measure a projected spin-orbit tilt of 14° (+22/−23) for the disintegrating sub-Martian planet BD+05 4868 Ab, consistent with alignment and excluding polar and retrograde orbits.",
+    "plain": "Some very small rocky planets orbit so close to their stars that they are steadily crumbling, leaving dust tails that dim the star. This paper measures how tilted the orbit of one such planet, BD+05 4868 Ab, is relative to its star's equator. The result is consistent with the orbit lining up with the star's spin, which suggests the planet may have settled into its close orbit calmly rather than being thrown inward.",
+    "why": "Orbital tilt is one of the few clues to whether a planet formed quietly in place or was flung inward by gravitational interactions with other planets, and this is the first such measurement for a disintegrating planet. The uncertainty is large (about ±22°), so the finding is a modest constraint rather than a settled answer, and it is one case among only four known disintegrating planets."
    },
    "abstract": "The smallest detectable exoplanets are disintegrating planets: rocky worlds less massive than Mars orbiting so close to their stars that they shed comet-like tails of dust that obscure large fractions of the stellar surface. However, these worlds are short-lived, with mass-loss rates that are predicted to destroy them within a few million years, making them rare relative to intact planets. Only four disintegrating planets have been discovered thus far and their origin is still largely shrouded in mystery. Do these planets form quiescently like other close-in, rocky exoplanets? Or do they have more dynamically turbulent origin, beginning their lives at greater distances only to be launched inward via interactions with other planets? The tilt angle between the planet orbit and the stellar equator can discriminate between these possibilities, but this angle has never been measured for a disintegrating planet. Here, we report contemporaneous Keck Planet Finder radial velocities and CHEOPS photometry of three transits of the disintegrating planet BD+05 4868 Ab, from which we measure a projected orbital tilt of $\\lambda = 14 ^\\circ$ $^{+22}_{-23}$. Our measurement is consistent with alignment and excludes polar and retrograde orbits, favoring a relatively quiescent origin. BD+05 4868 Ab is the lowest-mass exoplanet with a measurement of orbital tilt to date.",
    "source": "arxiv"
@@ -101,12 +146,12 @@
    "primary_category": "astro-ph.EP",
    "date": "2026-12-14",
    "summary": {
-    "one_liner": "A coupled atmospheric-tide and spin-evolution model argues that a habitable Venus would have spun up into a fast-rotating, weakly cloudy state that triggers a runaway greenhouse, limiting any habitable period to early and short-lived episodes.",
-    "plain": "This paper asks whether Venus, the hot planet next door to Earth, could once have had liquid surface water. The authors model how a warm, habitable atmosphere would push on the planet's rotation through atmospheric tides, and how that change in spin would in turn change the clouds and climate. They find that such a feedback would drive Venus toward a fast spin with thin clouds, which heats the planet into a runaway greenhouse, so any habitable phase would have been early and brief.",
-    "why": "It ties Venus's present slow rotation and its history of possible habitability together, suggesting that the spin itself may be a record of climate past. It also has a stated implication for exoplanets: Venus-like worlds around Sun-like stars may rarely be seen in a habitable state. The text does not show how well the model matches observations, so these conclusions should be read as model results.",
+    "ai": true,
     "background": "- Habitable here means the surface could hold liquid water, which depends on how much sunlight the planet receives and how much cloud reflects it.\n- A runaway greenhouse is a feedback in which heating evaporates water, which traps more heat, until the oceans are lost.\n- Atmospheric thermal tide: a daily pulse of atmospheric pressure and heating that exerts torque on the planet and can change its rotation speed.\n- Venus rotates very slowly today (its day is longer than its year), which is unusual among the planets.\n- The Sun was dimmer when the Solar System was young and has brightened over billions of years, so the rotation needed to keep Venus habitable changes with time.\n- A giant impact is a large collision that could have altered a planet's spin during formation.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "A coupled atmospheric-tide and spin-evolution model argues that a habitable Venus would have spun up into a fast-rotating, weakly cloudy state that triggers a runaway greenhouse, limiting any habitable period to early and short-lived episodes.",
+    "plain": "This paper asks whether Venus, the hot planet next door to Earth, could once have had liquid surface water. The authors model how a warm, habitable atmosphere would push on the planet's rotation through atmospheric tides, and how that change in spin would in turn change the clouds and climate. They find that such a feedback would drive Venus toward a fast spin with thin clouds, which heats the planet into a runaway greenhouse, so any habitable phase would have been early and brief.",
+    "why": "It ties Venus's present slow rotation and its history of possible habitability together, suggesting that the spin itself may be a record of climate past. It also has a stated implication for exoplanets: Venus-like worlds around Sun-like stars may rarely be seen in a habitable state. The text does not show how well the model matches observations, so these conclusions should be read as model results."
    },
    "abstract": "Venus could have been habitable with surface liquid water for up to four billion years if it always had a slow rotation that promoted strong cloud cover. However, atmospheric evolution can affect spin through the atmospheric thermal tide, and past habitable periods could therefore drive Venus into a spin state different from that observed today. This coupling between climate and rotation rate has not been considered in previous studies of Venus's habitability history. Here we show using a coupled atmospheric tide and spin evolution model that the strong atmospheric thermal tide generated by a habitable atmosphere pushes the planet into a rapidly rotating regime with weak cloud cover, inducing a runaway greenhouse. In the model, the duration of the habitable state decreases the later it begins, as a brighter Sun requires progressively slower rotation to maintain habitability. The maximum duration is 300 million years if Venus's initial rotation rate was slow and habitability started soon after formation. Only planets with initial rotation periods longer than 4 days reached a modern Venus spin state within the age of the Solar System, suggesting a giant impact slowed Venus's rotation during formation. Our results suggest that if Venus had a habitable state, it was early in its history and short-lived. They also imply that Venus-like exoplanets around Sun-like stars are unlikely to be observed in a habitable state.",
    "source": "arxiv"

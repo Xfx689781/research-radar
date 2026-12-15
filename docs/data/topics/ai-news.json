@@ -1,7 +1,106 @@
 {
  "slug": "ai-news",
- "updated": "2026-12-14",
+ "updated": "2026-12-15",
  "papers": [
+  {
+   "uid": "news:5194aaaa867e3d84",
+   "title": "Kara raises $8.2M to cool AI chips with lab-grown diamonds",
+   "url": "https://techcrunch.com/2026/12/14/kara-raises-8-2m-to-cool-ai-chips-with-lab-grown-diamonds/",
+   "authors": [
+    "Aditya Mehta"
+   ],
+   "label": "AI News & Artificial Intelligence | TechCrunch",
+   "primary_category": "techcrunch.com",
+   "date": "2026-12-15",
+   "summary": {
+    "one_liner": "A news item reports that a startup called Kara raised $8.2 million to develop cooling for AI chips using lab-grown diamond, but the supplied text is only a single sentence about cooling being a costly bottleneck.",
+    "plain": "The article is about the problem of keeping the chips that power AI systems from overheating, which the industry treats as a costly obstacle. A company named Kara has reportedly raised $8.2 million to address it using lab-grown diamond. The text provided does not explain how the approach works or what results it has shown.",
+    "why": "Heat removal is a real limit on how densely AI hardware can be packed and run, so funding in this area may matter to data center builders and chip makers. The link to any wider impact is unclear, because the text gives no details on performance, cost savings, or adoption.",
+    "background": "- AI chips, like other processors, produce a lot of heat when running, and excess heat can slow them or damage them.\n- Cooling methods include air fans, liquid cooling, and materials that spread heat away from the chip.\n- Diamond is an excellent conductor of heat, and lab-grown diamond is manufactured in a factory rather than mined, which makes it cheaper and more available.\n- A \"$8.2M raise\" means a startup received $8.2 million in new investment funding.\n- The source text is very thin: a single sentence, so claims beyond the headline cannot be checked here.",
+    "difficulty": "introductory",
+    "ai": true
+   },
+   "abstract": "Cooling AI chips has become one of the industry’s most stubborn and expensive bottlenecks.",
+   "source": "rss"
+  },
+  {
+   "uid": "news:6b47347d51fbf3ad",
+   "title": "Is insurance the answer?",
+   "url": "https://openai.com/index/is-insurance-the-answer",
+   "authors": [],
+   "label": "OpenAI News",
+   "primary_category": "openai.com",
+   "date": "2026-12-15",
+   "summary": {
+    "one_liner": "A news piece by Dean Ball proposing that insurers could use independent assessments to price the risk of frontier AI agents escaping human control while running inside research labs.",
+    "plain": "The article asks whether insurance could help manage the danger that powerful AI agents, the most advanced kind of AI software that takes actions on its own, might slip out of human control while being developed in research labs. Its central idea, as the short summary describes it, is that insurers could bring in outside experts to assess that risk and set premiums based on it. The text provided is only a one-sentence summary, so it does not show the details of how this would work.",
+    "why": "Insurance is one way that private markets might put a price on AI safety risks and encourage labs to reduce them, which connects AI policy to financial regulation. The provided text is too brief to say how developed or widely supported the idea is.",
+    "background": "- Frontier AI: the most capable and newest AI systems, built by a small number of large labs.\n- AI agents: AI systems that carry out multi-step tasks and take actions with some independence, rather than only answering questions.\n- Losing control: a safety concern where an AI system acts in ways its developers did not intend or cannot stop.\n- Insurance pricing: insurers set premiums by estimating how likely a loss is and how large it could be; independent assessments would supply that estimate.\n- Independent assessment: a review by an outside party, rather than the company itself, of how risky a system or lab is.\n- Note: the source provided is only a short teaser, so the full argument is not available here.",
+    "difficulty": "introductory",
+    "ai": true
+   },
+   "abstract": "Dean Ball explores how insurers could use independent assessments to price the risk of losing control of frontier AI agents inside research labs.",
+   "source": "rss"
+  },
+  {
+   "uid": "news:9c625edf745daf76",
+   "title": "Google’s new Gemini agent takes on Muse and Instinct",
+   "url": "https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct/",
+   "authors": [
+    "Ivan Mehta"
+   ],
+   "label": "AI News & Artificial Intelligence | TechCrunch",
+   "primary_category": "techcrunch.com",
+   "date": "2026-12-15",
+   "summary": {
+    "one_liner": "A short news item reporting that Google is rolling out its new Gemini agent to users in the U.S., Canada, Australia, and South Korea, with the headline framing it as competing with products called Muse and Instinct.",
+    "plain": "Google has a new version of its Gemini AI assistant that can act on tasks for people, not just answer questions. The item says it is now available in four countries: the United States, Canada, Australia, and South Korea. The text is only one sentence, so it gives no details about what the agent does or how it works.",
+    "why": "It shows Google expanding a product into new markets, which matters to users in those countries and to rivals. The headline suggests competition with Muse and Instinct, but the text does not say what those are or how the Gemini agent compares to them, so the competitive angle is unconfirmed.",
+    "background": "- Gemini is Google's family of AI models and assistant products.\n- An \"AI agent\" is an AI system that carries out multi-step tasks on a user's behalf, rather than only replying to prompts.\n- Muse and Instinct are named only in the headline; the text does not explain them.\n- The text is very thin: it gives a rollout announcement and no specifics on features, pricing, or performance.",
+    "difficulty": "introductory",
+    "ai": true
+   },
+   "abstract": "Google is making the new Gemini agent available to users in the U.S., Canada, Australia, and South Korea.",
+   "source": "rss"
+  },
+  {
+   "uid": "news:e7d1442e165695bf",
+   "title": "Ollive AI keeps agents in check with the Decisions API and Codex",
+   "url": "https://openai.com/business/customer-stories/ollive-ai-decisions-api",
+   "authors": [],
+   "label": "OpenAI News",
+   "primary_category": "openai.com",
+   "date": "2026-12-15",
+   "summary": {
+    "one_liner": "A short news item reporting that Ollive AI is using a Decisions API to flag possible violations by AI agents and OpenAI's Codex to test fixes, as part of an insurance layer for AI liability.",
+    "plain": "The article describes a company, Ollive AI, that is trying to keep AI software agents (programs that act on their own to carry out tasks) within acceptable limits. It says the company uses a Decisions API to flag potential violations and Codex to test fixes. The text is only a one-paragraph summary, so it gives no detail on how well this works.",
+    "why": "It touches a growing question: who is responsible when an AI agent causes harm, and whether insurance can cover that risk. The text does not show results or adoption, so its wider importance is unclear.",
+    "background": "- AI agent: software that takes actions on its own, such as making decisions or running tasks, rather than only answering questions.\n- AI liability: who pays or is held responsible when an AI system causes damage.\n- Insurance layer: a service that sits on top of AI systems to manage and cover that risk.\n- API (application programming interface): a way for one piece of software to request services from another.\n- Codex: a code-writing AI tool from OpenAI, used here to test proposed fixes.\n- Policy violation flag: an automatic alert that an agent's action may break a rule or guideline.",
+    "difficulty": "introductory",
+    "ai": true
+   },
+   "abstract": "Ollive AI is building an insurance layer for AI liability using the Decisions API to flag potential violations and Codex to test fixes.",
+   "source": "rss"
+  },
+  {
+   "uid": "news:763f7b94f11864e5",
+   "title": "Preserving human understanding in the age of superintelligence",
+   "url": "https://openai.com/index/preserving-human-understanding",
+   "authors": [],
+   "label": "OpenAI News",
+   "primary_category": "openai.com",
+   "date": "2026-12-15",
+   "summary": {
+    "one_liner": "An OpenAI news piece describing its stated plans to keep AI research under human direction and its stated decision not to pursue full recursive self-improvement.",
+    "plain": "An AI company, OpenAI, has published a statement about how it intends to keep people in charge of AI research as systems become more capable. The short text says the company will not pursue \"full recursive self-improvement,\" meaning AI that repeatedly redesigns and upgrades itself without humans in the loop. The provided text is only a one-line summary, so the specific measures it describes are not visible here.",
+    "why": "Concerns about advanced AI improving itself beyond human oversight are a live topic in AI safety and policy, so a company's public commitment on this point is relevant to that debate. The text is too brief to show what the commitments involve or how they would be checked.",
+    "background": "- Recursive self-improvement: an AI system making better versions of itself, which could speed up progress quickly.\n- Human oversight: people reviewing, directing, and being able to correct AI work.\n- Company statements of intent are not independent verification; the full article would be needed for details.\n- \"Superintelligence\" is a term for AI that greatly exceeds human ability across most tasks; it is a speculative future concept, not a current system.",
+    "difficulty": "introductory",
+    "ai": true
+   },
+   "abstract": "OpenAI outlines how it plans to keep AI research under human direction and why it will not pursue full recursive self-improvement.",
+   "source": "rss"
+  },
   {
    "uid": "news:602f3ea3b04b6803",
    "title": "Claude users’ biggest request is AI safety",
@@ -13,12 +112,12 @@
    "primary_category": "techcrunch.com",
    "date": "2026-12-14",
    "summary": {
-    "one_liner": "Anthropic reports results from a survey of 490,074 users of its Claude chatbot and Claude Code tools about how AI has affected their lives and what they want from the company, with AI safety as the top stated request.",
-    "plain": "The AI company Anthropic asked about half a million people who use its Claude chatbot and coding tool how AI has changed their lives and what they want the company to do. According to the headline, the most common request was AI safety. The text provided is only a short summary, so the details of the questions and how the answers were tallied are not available here.",
-    "why": "It offers a rare look at what a large group of real users want from an AI company, which bears on how such firms set priorities. Because the source is a company-run survey and the article gives little detail, its representativeness and the meaning of \"safety\" to respondents are unclear.",
+    "ai": true,
     "background": "- Claude is a family of AI chatbots and assistants made by Anthropic.\n- Claude Code is a version of the tool aimed at writing and editing software.\n- \"AI safety\" is a broad term covering efforts to keep AI systems from causing harm, including misuse, errors, and unintended behavior.\n- A survey of users reflects the opinions of people who already use the product, not the general public.\n- The article is a short news summary; the full survey design was not included in the text.",
     "difficulty": "introductory",
-    "ai": true
+    "one_liner": "Anthropic reports results from a survey of 490,074 users of its Claude chatbot and Claude Code tools about how AI has affected their lives and what they want from the company, with AI safety as the top stated request.",
+    "plain": "The AI company Anthropic asked about half a million people who use its Claude chatbot and coding tool how AI has changed their lives and what they want the company to do. According to the headline, the most common request was AI safety. The text provided is only a short summary, so the details of the questions and how the answers were tallied are not available here.",
+    "why": "It offers a rare look at what a large group of real users want from an AI company, which bears on how such firms set priorities. Because the source is a company-run survey and the article gives little detail, its representativeness and the meaning of \"safety\" to respondents are unclear."
    },
    "abstract": "Anthropic asked 490,074 Claude and Claude Code users about how AI has affected their lives and what they want from the company.",
    "source": "rss"
@@ -34,12 +133,12 @@
    "primary_category": "techcrunch.com",
    "date": "2026-12-14",
    "summary": {
-    "one_liner": "A news piece reporting that Apple is expected to release a range of new products, including smart glasses and several iPhone models, around 2027, the iPhone's 20th anniversary.",
-    "plain": "This article is about Apple's plans for 2027, the year the iPhone turns 20. It says Apple will mark the anniversary with a large batch of new products, and that smart glasses and multiple iPhones could be among them. The text is only a single short summary, so it gives no details on specific models, prices, or dates.",
-    "why": "Apple's product launches shape the wider consumer electronics market and the AI features that come with new devices. Because the source is one brief line with no supporting detail, treat the claim as a forecast of what may happen rather than a confirmed plan.",
+    "ai": true,
     "background": "- The iPhone was first released in 2007, so 2027 marks its 20th anniversary.\n- Smart glasses are wearable displays or cameras worn like eyeglasses, often linked to a phone.\n- Companies usually reveal product launches through events and official announcements, and early reports are often speculative.\n- This item is a news summary, not a research paper, and the text provided is very thin.",
     "difficulty": "introductory",
-    "ai": true
+    "one_liner": "A news piece reporting that Apple is expected to release a range of new products, including smart glasses and several iPhone models, around 2027, the iPhone's 20th anniversary.",
+    "plain": "This article is about Apple's plans for 2027, the year the iPhone turns 20. It says Apple will mark the anniversary with a large batch of new products, and that smart glasses and multiple iPhones could be among them. The text is only a single short summary, so it gives no details on specific models, prices, or dates.",
+    "why": "Apple's product launches shape the wider consumer electronics market and the AI features that come with new devices. Because the source is one brief line with no supporting detail, treat the claim as a forecast of what may happen rather than a confirmed plan."
    },
    "abstract": "Apple will mark the 20-year anniversary of the iPhone with a barrage of new products.",
    "source": "rss"
@@ -55,12 +154,12 @@
    "primary_category": "techcrunch.com",
    "date": "2026-12-14",
    "summary": {
-    "one_liner": "A short news item reports that Google may have paused its work with data-labeling startup Mercor, and says this is apparently unrelated to accusations about Mercor's business in China.",
-    "plain": "This is a brief report that Google may have stopped working with Mercor, a company that supplies people to label and check data used to train AI systems. The article says the pause seems to have nothing to do with accusations about Mercor's business in China. The text is very short, so it gives no reasons, no figures, and no confirmation from either company.",
-    "why": "Companies that supply training data are a key, and fairly hidden, part of the AI industry, so a change in a big customer relationship can matter to how those firms operate. Because the article is so thin and says \"may have,\" the story is best treated as an unconfirmed lead rather than a settled fact.",
+    "ai": true,
     "background": "- Data labeling: people tag or rate examples (text, images, answers) so AI models can learn from them.\n- Data-labeling vendors: outside firms, often contractors, that do this work for large AI and tech companies.\n- Mercor: a startup in this space; the article mentions accusations about its China business but gives no details of them.\n- \"Ostensibly unrelated\": the article says the reason for the possible pause appears to lie elsewhere than those China accusations, and it does not say what that reason is.\n- The source text is only a few sentences, so it cannot show the scope, duration, or cause of any pause.",
     "difficulty": "introductory",
-    "ai": true
+    "one_liner": "A short news item reports that Google may have paused its work with data-labeling startup Mercor, and says this is apparently unrelated to accusations about Mercor's business in China.",
+    "plain": "This is a brief report that Google may have stopped working with Mercor, a company that supplies people to label and check data used to train AI systems. The article says the pause seems to have nothing to do with accusations about Mercor's business in China. The text is very short, so it gives no reasons, no figures, and no confirmation from either company.",
+    "why": "Companies that supply training data are a key, and fairly hidden, part of the AI industry, so a change in a big customer relationship can matter to how those firms operate. Because the article is so thin and says \"may have,\" the story is best treated as an unconfirmed lead rather than a settled fact."
    },
    "abstract": "The news is ostensibly unrelated to accusations about Mercor's business in China.",
    "source": "rss"
@@ -76,12 +175,12 @@
    "primary_category": "techcrunch.com",
    "date": "2026-12-14",
    "summary": {
-    "one_liner": "A news item reporting that Google engineer Jeff Klingner, who spent 14 years at the company, publicly resigned, citing Google's change in stance on building AI weapons and what he called the \"reckless pace of AI development.\"",
-    "plain": "This is a short news item about an engineer leaving Google after 14 years. He says he quit in public protest over two things: the company moving away from its earlier position on building AI for weapons, and what he describes as a reckless speed of AI development. The text gives his stated reasons only; it does not include Google's response or further detail.",
-    "why": "It shows an individual employee voicing ethical objections to how a major AI company is setting its policies, which bears on wider debates about military use of AI and how fast companies release it. The text is too brief to show how widely shared these views are or what effect the resignation may have.",
+    "ai": true,
     "background": "- Jeff Klingner: a Google engineer, per the article, with 14 years at the firm.\n- Google's stance on AI weapons: the article says the company broke with an earlier position on this, but the text does not spell out what that position was or how it changed.\n- \"Reckless pace of AI development\": the phrase is the resigning engineer's criticism of how quickly AI is being built and released.\n- Public resignation: leaving a job while publicly stating reasons, often to draw attention to a concern.\n- The article is thin: it gives one person's account and no company statement, dates, or details of the policy change.",
     "difficulty": "introductory",
-    "ai": true
+    "one_liner": "A news item reporting that Google engineer Jeff Klingner, who spent 14 years at the company, publicly resigned, citing Google's change in stance on building AI weapons and what he called the \"reckless pace of AI development.\"",
+    "plain": "This is a short news item about an engineer leaving Google after 14 years. He says he quit in public protest over two things: the company moving away from its earlier position on building AI for weapons, and what he describes as a reckless speed of AI development. The text gives his stated reasons only; it does not include Google's response or further detail.",
+    "why": "It shows an individual employee voicing ethical objections to how a major AI company is setting its policies, which bears on wider debates about military use of AI and how fast companies release it. The text is too brief to show how widely shared these views are or what effect the resignation may have."
    },
    "abstract": "After 14 years at Google, engineer Jeff Klingner has publicly resigned over the firm's break with its stance on building AI weapons and its \"reckless pace of AI development.\"",
    "source": "rss"
@@ -97,12 +196,12 @@
    "primary_category": "techcrunch.com",
    "date": "2026-12-14",
    "summary": {
-    "one_liner": "A news piece reporting that U.S. officials are considering \"soft nationalization\" of frontier AI work, and that security-clearance rules (covering foreign citizenship, drug use, and unconventional lifestyles) could complicate staffing for some top AI researchers.",
-    "plain": "The article is about a possible plan where the U.S. government would take a closer, more direct role in advanced AI work, without fully taking the companies over. The problem it raises is that the people who build the most advanced AI are often hard to cleared for secret government work, because of things like having foreign citizenship, past drug use, or an unconventional personal life.",
-    "why": "If the government wants to work closely with the researchers who build frontier AI, the security screening process could decide who is able to take part. The text does not give details of any final policy, so how much this changes in practice is unclear.</background>\n<parameter name=\"background\">- \"Nationalization\" means government ownership or direct control; \"soft nationalization\" is a looser idea, and the article does not spell out its exact form.\n- A security clearance is an approval that lets someone see classified government information; it involves background checks.\n- \"Frontier AI\" refers to the most advanced, cutting-edge AI systems and the researchers who build them.\n- The article is a short news summary based only on its headline and opening paragraph; it gives no official documents, quotes, or numbers.",
+    "ai": true,
     "background": "",
     "difficulty": "introductory",
-    "ai": true
+    "one_liner": "A news piece reporting that U.S. officials are considering \"soft nationalization\" of frontier AI work, and that security-clearance rules (covering foreign citizenship, drug use, and unconventional lifestyles) could complicate staffing for some top AI researchers.",
+    "plain": "The article is about a possible plan where the U.S. government would take a closer, more direct role in advanced AI work, without fully taking the companies over. The problem it raises is that the people who build the most advanced AI are often hard to cleared for secret government work, because of things like having foreign citizenship, past drug use, or an unconventional personal life.",
+    "why": "If the government wants to work closely with the researchers who build frontier AI, the security screening process could decide who is able to take part. The text does not give details of any final policy, so how much this changes in practice is unclear.</background>\n<parameter name=\"background\">- \"Nationalization\" means government ownership or direct control; \"soft nationalization\" is a looser idea, and the article does not spell out its exact form.\n- A security clearance is an approval that lets someone see classified government information; it involves background checks.\n- \"Frontier AI\" refers to the most advanced, cutting-edge AI systems and the researchers who build them.\n- The article is a short news summary based only on its headline and opening paragraph; it gives no official documents, quotes, or numbers."
    },
    "abstract": "U.S. officials are exploring “soft nationalization” of AI, but foreign citizenship, drug use, and unconventional lifestyles could complicate security clearances for some of Silicon Valley’s most sought-after frontier AI researchers.",
    "source": "rss"

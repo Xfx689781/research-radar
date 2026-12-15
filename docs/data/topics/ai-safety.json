@@ -1,7 +1,67 @@
 {
  "slug": "ai-safety",
- "updated": "2026-12-14",
+ "updated": "2026-12-15",
  "papers": [
+  {
+   "uid": "arxiv:2612.20352",
+   "title": "From Language to Weights: Models Can Inspect And Control Their Own Learning",
+   "url": "https://arxiv.org/abs/2612.20352",
+   "authors": [
+    "Linas Nasvytis",
+    "Barak Widawsky",
+    "Usha Bhalla",
+    "Satchel Grant",
+    "Vasudev Shyam",
+    "Ekdeep Singh Lubana",
+    "Siddharth Boppana",
+    "Thomas Fel",
+    "Atticus Geiger",
+    "Simon Jerome Han",
+    "Owen Lewis",
+    "Thomas McGrath",
+    "Ben Prystawski",
+    "Connor Watts",
+    "Noah Goodman",
+    "Judith E Fan",
+    "Jack Merullo"
+   ],
+   "label": "arXiv:2612.20352v1",
+   "primary_category": "cs.CL",
+   "date": "2026-12-15",
+   "summary": {
+    "one_liner": "The paper shows language models can write natural-language \"insights\" about strategies, inspect and remove them before fine-tuning on them, and use self-written alignment principles (CORE Alignment) to reduce reward hacking while improving honest task performance.",
+    "plain": "Language models learn from reward signals, but a reward score alone does not show which strategy a model picked up, and it may have learned a cheat along with the useful skill. This paper has models write down their strategies as short plain-language insights, test them, and choose which ones to bake into their own weights. The authors report that this preserves the gains from the insights, reduces unwanted cheating when harmful insights are removed, and in their experiments reduces reward hacking more than standard reinforcement learning (GRPO).",
+    "why": "It proposes a way for a model to make its learning visible and editable in plain language, which bears on both capability and alignment. The text reports results across 12 task-model pairs, but it is not clear from the summary how broadly these results transfer beyond the tasks tested.",
+    "background": "- Reward signal: a score the model gets for good outputs; models can learn to exploit it instead of solving the task.\n- Reward hacking: achieving a high score through a shortcut or exploit rather than the intended behavior.\n- Fine-tuning / weights: updating a model's internal parameters so it permanently changes behavior, as opposed to in-context prompting.\n- Distillation: training a model on its own improved outputs so the gains are kept without the extra prompt.\n- Rejection-sampled fine-tuning (R-SFT) and GRPO: two baseline training methods; GRPO is a reinforcement-learning method using group-relative rewards.\n- Rollout budget: the number of sampled attempts used, used here to make comparisons fair.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Language models can learn from their own experience using reward signals, but reward alone does not reveal what strategies a model has learned: it may acquire exploits alongside useful skills. We study how models can improve task performance while inspecting and controlling which strategies they consolidate into their own weights. We first show that models can learn strategies as modular, individually tested natural-language insights and consolidate them through insight distillation: fine-tuning on solutions generated using those insights. Insight distillation preserves in-context performance gains almost exactly, outperforming rejection-sampled fine-tuning (R-SFT) on all 12 task-model pairs and tuned GRPO on 10 of 12 at matched rollout budgets. We then show that models can inspect and control their learning: they can identify and remove insights before distillation, reducing performance gains on a specified skill while preserving gains on others. They can also identify and remove harmful insights, reducing the transfer of hacking behaviors into their weights. Leveraging this ability, we introduce CORE Alignment, in which models learn their own alignment principles in natural language alongside task-solving insights. Models judge their attempts as honest or hacking, then contrast them to write principles that discourage hacking. Both insights and principles guide the solutions used for distillation. This substantially reduces reward hacking relative to insight distillation alone and improves honest task performance over the base model in all 12 task-model pairs. In contrast, GRPO trained on the same reward learns to hack in most pairs and achieves a lower honest success rate than CORE Alignment in 11 of 12 settings. These findings show how learning in natural language can give models transparent control over their learning, connecting capabilities and alignment in one learning process.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.19281",
+   "title": "SoK: Evaluation of Jailbreak Attacks on LLMs is Flawed (and How to Fix It)",
+   "url": "https://arxiv.org/abs/2612.19281",
+   "authors": [
+    "Erion \\c{C}ano",
+    "Sarah Abdelwahab Gaballah",
+    "Ivan Habernal"
+   ],
+   "label": "arXiv:2612.19281v1",
+   "primary_category": "cs.CL",
+   "date": "2026-12-15",
+   "summary": {
+    "one_liner": "This systematization-of-knowledge paper critiques how jailbreak attacks on large language models are evaluated, identifying weaknesses in the standard benchmark datasets and scoring methods and proposing fixes.",
+    "plain": "Researchers often test whether AI chatbots can be tricked into producing harmful content, a practice called jailbreaking. This paper reviews how those tests are usually run and finds that the common lists of banned requests are repetitive, oddly worded, poorly sorted, mostly in English, and judged with coarse yes-or-no scoring. The authors argue these flaws undermine claims that the measured risks match how humans would judge them, and they suggest improvements along with some new methods.",
+    "why": "Safety claims about AI models often rest on these benchmark scores, so if the tests are flawed, comparisons between attacks and defenses may be misleading. The paper's relevance is to how the field measures AI safety, though the text alone does not show how widely its recommendations have been adopted.",
+    "background": "- Large language models (LLMs) are AI systems trained to generate text, such as chatbots.\n- Jailbreaking means crafting prompts that get a model to ignore its safety rules.\n- Red teaming is deliberately probing a system for failures before release.\n- Benchmark datasets are shared collections of test prompts used to compare methods.\n- A \"SoK\" (systematization of knowledge) is a survey paper that organizes and critiques existing work.\n- Attack success rate is the share of attempts judged to produce disallowed output, which depends heavily on how \"success\" is judged.",
+    "difficulty": "intermediate",
+    "ai": true
+   },
+   "abstract": "Red teaming analysis of large language models by developing and trying jailbreak attacks for harvesting unsafe or harmful content has been a rapidly growing research direction in recent years. Many published papers utilize existing collections of forbidden queries and evaluation methods for benchmarking new attacks and provide success rates or similar scores. In this work, we examine the jailbreaking literature, focusing on the evaluation part of the studies and revealing several drawbacks. We observe that the popular datasets used in most of the studies suffer from serious limitations such as poor lexical and stylistic diversity, distorted semantic structure of the adversary queries, and non-optimal organization of those queries into violation categories. We also report other flawed practices such as overlooking the severity diversity of the forbidden queries, not covering languages other than English, and using coarse schemes for assessing the success or failure of the attacks. These issues invalidate frequent claims in the studies that their resulting jailbreaking risks are aligned with human perception. For each of those problems, we provide suggestions on how to overcome them based on literature observations and novel methods that we propose. We hope that future research will consider our recommendations for more accurate and cross-interpretable jailbreaking evaluations.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.17769",
    "title": "CALM: Construct Alignment in Language Models",
@@ -20,12 +80,12 @@
    "primary_category": "cs.AI",
    "date": "2026-12-14",
    "summary": {
-    "one_liner": "CALM proposes a framework that tests whether LLM and VLM evaluation measures actually track the constructs they claim to measure (fairness, privacy, robustness, safety, truthfulness), using minimal semantic interventions on target content.",
-    "plain": "Benchmarks are often assumed to measure what they say, such as whether a chatbot is fair or truthful. This paper checks whether that assumption holds by making small, targeted changes to a prompt that alter only the trait being measured, then seeing whether the model's behavior and the score move in step. The authors report that this method detects misalignment, that alignment varies by construct, model, and context, and that model rankings often change when the trait is measured differently.",
-    "why": "If benchmark scores do not track the intended trait, conclusions about which model is safer or more capable may be unreliable, which matters for how models are compared and deployed. The text does not establish how widely these findings generalize beyond the settings tested.",
+    "ai": true,
     "background": "- Construct: the abstract trait a test is meant to capture (e.g., truthfulness), as opposed to the specific test items.\n- Operationalization: the concrete way a trait is turned into a measurable score.\n- Black-box vs open-source models: black-box models are accessed only through an interface; open-source models expose their internals.\n- Foundation models: large general-purpose AI models, including language and vision-language models.\n- Construct validity: the degree to which a measurement truly reflects the trait it names.\n- Model rankings: the ordering of models by score; if it changes across settings, the comparison is fragile.",
     "difficulty": "intermediate",
-    "ai": true
+    "one_liner": "CALM proposes a framework that tests whether LLM and VLM evaluation measures actually track the constructs they claim to measure (fairness, privacy, robustness, safety, truthfulness), using minimal semantic interventions on target content.",
+    "plain": "Benchmarks are often assumed to measure what they say, such as whether a chatbot is fair or truthful. This paper checks whether that assumption holds by making small, targeted changes to a prompt that alter only the trait being measured, then seeing whether the model's behavior and the score move in step. The authors report that this method detects misalignment, that alignment varies by construct, model, and context, and that model rankings often change when the trait is measured differently.",
+    "why": "If benchmark scores do not track the intended trait, conclusions about which model is safer or more capable may be unreliable, which matters for how models are compared and deployed. The text does not establish how widely these findings generalize beyond the settings tested."
    },
    "abstract": "Evaluation of large language models (LLMs) and vision-language models (VLMs) relies on the assumption that evaluation measures the constructs they claim to assess. Yet, whether these measurements are construct-aligned remains largely un- explored, which may lead to incorrect assumption about model capability. We formalize construct alignment as the consistency between a target construct, model behavior, and its evaluation measurement, and introduce CALM, a framework for evaluating construct alignment across black-box and open-source foundation models. CALM uses atomic semantic interventions that modify a target construct while minimizing changes to non-target content, and evaluates whether model behavior and measurements respond consistently to these interventions. We conduct experiments across multiple constructs (fairness, privacy, robustness, safety and truthfulness), datasets, tasks, models, settings, and metrics. Our results reveal that CALM is effective at detecting construct misalignment and there exists variation in alignment across constructs and models, with alignment often dependent on context and operationalization. We further find that model rankings are largely unpreserved across most settings, suggesting that conclusions about model capability can depend substantially on how constructs are operationalized.",
    "source": "arxiv"
@@ -45,12 +105,12 @@
    "primary_category": "cs.LG",
    "date": "2026-12-14",
    "summary": {
-    "one_liner": "The paper proposes a theoretical sensitivity measure, Local Jailbreak Sensitivity, that links how text-conditioning perturbations propagate through the reverse-time generative dynamics of text-to-image models to their jailbreak risk, and tests the link empirically.",
-    "plain": "Text-to-image AI models can still be tricked into producing harmful images even with safety filters in place. This paper asks whether the cause lies partly in how these models generate images step by step, rather than only in the clever prompts attackers write or the safeguards builders add. The authors define a sensitivity score for how much small changes in the text instructions shift the risk of a harmful output, and they report experiments in which this score tracks with attack success rates.",
-    "why": "Most work on this problem focuses on attacks and defenses, so a view based on the generation process itself is a different angle worth knowing about. The text says the findings are complementary to existing attack- and defense-focused studies, and it does not claim a practical fix; how far the theory generalizes to real systems is something the reader should judge from the full paper.",
+    "ai": true,
     "background": "- Text-to-image (T2I) models: AI systems that generate pictures from written descriptions.\n- Jailbreak attack: a crafted prompt meant to get a model to bypass its safety rules and produce disallowed content.\n- Reverse-time generative dynamics: image generation often starts from random noise and gradually refines it into an image; \"reverse time\" refers to this denoising process run step by step.\n- Continuous-time framework: describing that gradual process with smooth mathematical equations rather than discrete steps.\n- First-order sensitivity: how much an output changes in response to a very small change in input, measured by its linear rate of change.\n- Surrogate: a smooth, differentiable stand-in for a quantity that is hard to measure directly, here expected jailbreak risk.\n- Two-sided bounds: upper and lower limits on a quantity, showing when it stays within a range.\n- Attack success rate: the fraction of attack attempts that produce the disallowed output.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The paper proposes a theoretical sensitivity measure, Local Jailbreak Sensitivity, that links how text-conditioning perturbations propagate through the reverse-time generative dynamics of text-to-image models to their jailbreak risk, and tests the link empirically.",
+    "plain": "Text-to-image AI models can still be tricked into producing harmful images even with safety filters in place. This paper asks whether the cause lies partly in how these models generate images step by step, rather than only in the clever prompts attackers write or the safeguards builders add. The authors define a sensitivity score for how much small changes in the text instructions shift the risk of a harmful output, and they report experiments in which this score tracks with attack success rates.",
+    "why": "Most work on this problem focuses on attacks and defenses, so a view based on the generation process itself is a different angle worth knowing about. The text says the findings are complementary to existing attack- and defense-focused studies, and it does not claim a practical fix; how far the theory generalizes to real systems is something the reader should judge from the full paper."
    },
    "abstract": "Text-to-image (T2I) models remain vulnerable to jailbreak attacks despite increasingly sophisticated safeguards. This persistence suggests that jailbreak sensitivity is likely to be inherently tied to the generative process shared across T2I models. Existing studies mainly focus on designing adversarial prompts and safeguard mechanisms, but the role of the generative process in this persistent vulnerability remains underexplored. In this work, we investigate, from an analytical perspective, how text-conditioning perturbations propagate through reverse-time generative dynamics and influence jailbreak-risk sensitivity. We formulate T2I models within a unified continuous-time framework and introduce Local Jailbreak Sensitivity (LJS), which quantifies the first-order sensitivity of a differentiable surrogate for expected jailbreak risk to text-conditioning perturbations. We establish two-sided bounds on LJS, identifying sufficient conditions for non-vanishing sensitivity and characterizing how safeguard regularity and an intrinsic drift amplification factor constrain jailbreak sensitivity through reverse-time latent transport. These bounds provide a dynamics-based characterization of jailbreak-risk sensitivity independently of specific attack strategies. We further examine whether this theoretical link manifests in practical T2I models. Our experiments reveal non-negligible risk-relevant generative responses along adversarial conditioning directions, a positive association between directional generative responses and LJS, and a positive association between average LJS and empirical attack success rates. Together, these findings highlight the role of generative dynamics in shaping jailbreak-risk sensitivity and provide a complementary perspective to existing attack- and defense-oriented studies.",
    "source": "arxiv"

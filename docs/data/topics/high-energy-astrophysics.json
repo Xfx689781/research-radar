@@ -1,7 +1,49 @@
 {
  "slug": "high-energy-astrophysics",
- "updated": "2026-12-14",
+ "updated": "2026-12-15",
  "papers": [
+  {
+   "uid": "arxiv:2612.22738",
+   "title": "Tidal Excitation of Gravity Modes in Binary Neutron Star Inspirals with High-Accuracy Numerical Relativity",
+   "url": "https://arxiv.org/abs/2612.22738",
+   "authors": [
+    "Elias R. Most"
+   ],
+   "label": "arXiv:2612.22738v1",
+   "primary_category": "gr-qc",
+   "date": "2026-12-15",
+   "summary": {
+    "one_liner": "The paper reports full numerical relativity simulations of a binary neutron star inspiral that resolve a tidal resonance exciting a core g_1 buoyancy mode, using well-balanced canonical hydrodynamics based on the Carter–Lichnerowicz equation, with sixth-order convergence in agreement with linear theory.",
+    "plain": "Two neutron stars, the ultra-dense remnants of dead stars, spiral toward each other and eventually merge. This paper simulates that spiral with the full equations of general relativity and shows that the tidal pull of one star can set up a slow internal sloshing motion, called a gravity mode, inside the core of the other. The authors say the size of this motion in their simulation matches what simple linear theory predicts, and that their numerical method stays accurate as the resolution improves.",
+    "why": "Tidal effects during the inspiral carry information about the stars' interiors, so resolving internal modes in full relativity could matter for interpreting future gravitational-wave signals. The text does not say how large this effect is in observations, so its practical significance is uncertain.",
+    "background": "- Neutron stars: extremely dense stellar remnants, about 1.4 solar masses packed into roughly 20 km.\n- Inspiral: the slow orbital decay of a binary before merger, which emits gravitational waves.\n- Numerical relativity: computer simulation of Einstein's general relativity for strong gravity.\n- Tidal resonance: when the orbit's tidal forcing matches a star's natural oscillation frequency, so the oscillation grows.\n- g-mode (buoyancy mode): a slow oscillation driven by buoyancy, where stratified layers try to restore their position, similar to waves in a stratified ocean or atmosphere.\n- Convergence order: how quickly numerical errors shrink as the grid is refined; sixth order means errors fall very rapidly with resolution.\n- Linear theory: an approximate analytic prediction valid for small oscillation amplitudes.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "We present the first simulations in full numerical relativity to resolve a tidal resonance of a core buoyancy ($g$) mode during binary neutron star inspiral. This is enabled by well-balanced canonical hydrodynamics based on the Carter--Lichnerowicz equation leading to thermodynamically consistent inspirals. The mode amplitude present in our simulation is consistent with the core $g_1$ mode and exhibits sixth-order convergence in good agreement with linear theory.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.21378",
+   "title": "Frequency drift of fast radio bursts: radius-to-frequency mapping in curvature radiation and inverse Compton scattering",
+   "url": "https://arxiv.org/abs/2612.21378",
+   "authors": [
+    "H. Tong"
+   ],
+   "label": "arXiv:2612.21378v1",
+   "primary_category": "astro-ph.HE",
+   "date": "2026-12-15",
+   "summary": {
+    "one_liner": "A theoretical paper deriving the power-law index β of fast radio burst frequency drift (ν̇ ∝ ν^β) under curvature radiation and coherent inverse Compton scattering, for a fixed line of sight versus a single magnetic field line, including the effect of a decaying seed frequency.",
+    "plain": "Fast radio bursts are very brief, very bright flashes of radio waves from distant space. Their pitch often shifts over the course of a burst, and this paper treats that shift as a map: a change in frequency tells you where in space the emission comes from. The authors work out how the rate of frequency change should scale with frequency for two emission mechanisms and two viewing geometries, and find that a single field line matches the observed scaling of about 2 to 2.5 under certain conditions.",
+    "why": "If frequency drift really maps emission radius, it could help locate where fast radio bursts are produced and how their emitting particles behave. The text itself does not test these predictions against data, so the link to observations remains a modelling claim rather than a confirmed result.",
+    "background": "- Fast radio burst (FRB): a millisecond-scale radio flash from outside our galaxy, source still debated.\n- Frequency drift: the tendency of a burst's dominant radio frequency to change during the event; here its rate of change is compared with frequency.\n- Curvature radiation: light emitted by charged particles following curved magnetic field lines.\n- Inverse Compton scattering: a low-energy photon gains energy by bouncing off a fast-moving charged particle; \"coherent\" means the particles emit in step.\n- Lorentz factor (γ): how close to light speed a particle moves; higher means more energetic.\n- Line of sight: the path from the source to the observer; a field line is the curved path a magnetic field traces.\n- Power-law exponent: a number describing how one quantity scales with another (here β, and s and p for radial and time profiles).",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Frequency drifts of fast radio bursts can be read as a radius-to-frequency mapping. For curvature radiation with a constant Lorentz factor the drift is purely geometric: $\\nu\\propto r^{-1}$ at a fixed line of sight and $\\nu\\propto r^{-1/2}$ along a field line, so that $\\dot\\nu\\propto\\nu^{\\beta}$ with $\\beta=2$ and 3. For coherent inverse Compton scattering the drift instead measures the radial profile of the Lorentz factor $\\gamma\\propto[1+(r/R_{\\rm scale})^{s}]^{-1}$. We derive $\\beta$ in closed form for two viewing geometries: a fixed line of sight is too shallow, whereas a single field line reproduces the observed $\\beta\\simeq2$--$2.5$ for $7/6\\lesssim s\\lesssim3/2$ and predicts a brief upward drift near the turning point. If the seed frequency decays as $\\nu_0\\propto[1+(t/t_{\\rm scale})^{p}]^{-1}$, the exponent depends only on $2s+p$ (fixed line of sight) or $2s-1+p$ (along a field line), and a constant $\\gamma$ with $p=1$ or 3 again gives $\\beta=2$; the exponent alone then cannot separate a cooling bunch from a damping seed.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.17835",
    "title": "Two distinct mechanisms for radio pulsar emission: observational evidence from Murriyang and MeerKAT",
@@ -34,12 +76,12 @@
    "primary_category": "astro-ph.HE",
    "date": "2026-12-14",
    "summary": {
-    "one_liner": "Using phase- and frequency-resolved polarimetry and spectra of 53 millisecond pulsars, the authors separate profile components from the polar cap and from beyond the light cylinder and compare their spectral indices, linear polarisation fractions, and luminosity correlations with the magnetic field strength at the light cylinder.",
-    "plain": "Pulsars are rapidly spinning dead stars that sweep beams of radio waves past Earth, and it is still unclear where in their magnetic environment those radio waves are made. This paper analyses radio measurements of 53 fast-spinning millisecond pulsars to split each pulse into parts that likely come from two different regions. The authors report that one part behaves like the general pulsar population, while the other part varies much more widely and tracks the magnetic field strength at the outer edge of the pulsar's magnetosphere.",
-    "why": "If the two parts really come from different emission mechanisms, this would support the idea that radio emission has more than one origin, a question open for decades. The text does not establish the physical mechanisms themselves; it argues for them by comparison with numerical simulations of pulsar magnetospheres, so the interpretation remains a proposal.",
+    "ai": true,
     "background": "- Pulsar: a rapidly rotating neutron star that emits beams of radio waves, seen as regular pulses.\n- Millisecond pulsar: a pulsar spinning hundreds of times per second, often old and recycled by accretion from a companion star.\n- Polar cap: the region near the star's magnetic poles where field lines are anchored; one suspected source of radio waves.\n- Light cylinder: the imaginary surface where co-rotation with the star would reach the speed of light; emission from beyond it near the current sheet is linked to gamma-ray production.\n- Magnetosphere: the plasma-filled magnetic envelope surrounding the star.\n- Spectral index: how brightness changes with radio frequency; polarisation fraction: how much of the wave's orientation is aligned.\n- Polarimetry: measuring the orientation of radio wave oscillations; numerical simulations: computer models used to test emission theories.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "Using phase- and frequency-resolved polarimetry and spectra of 53 millisecond pulsars, the authors separate profile components from the polar cap and from beyond the light cylinder and compare their spectral indices, linear polarisation fractions, and luminosity correlations with the magnetic field strength at the light cylinder.",
+    "plain": "Pulsars are rapidly spinning dead stars that sweep beams of radio waves past Earth, and it is still unclear where in their magnetic environment those radio waves are made. This paper analyses radio measurements of 53 fast-spinning millisecond pulsars to split each pulse into parts that likely come from two different regions. The authors report that one part behaves like the general pulsar population, while the other part varies much more widely and tracks the magnetic field strength at the outer edge of the pulsar's magnetosphere.",
+    "why": "If the two parts really come from different emission mechanisms, this would support the idea that radio emission has more than one origin, a question open for decades. The text does not establish the physical mechanisms themselves; it argues for them by comparison with numerical simulations of pulsar magnetospheres, so the interpretation remains a proposal."
    },
    "abstract": "After decades of studies, the mechanisms responsible for coherent radio emission from pulsars remain poorly understood. Recent observations and theoretical considerations suggest that there are at least two distinct regions producing radio waves: above the polar cap and beyond the light cylinder near the current sheet where gamma rays are produced. Here, we analyse phase- and frequency-resolved polarimetric and spectral data from a sample of 53 millisecond pulsars to identify separate profile components originating from the polar cap and from beyond the light cylinder. We show that spectral indices and linear polarisation fractions of the polar cap components resemble those of the general pulsar population, whereas for the light cylinder components both properties are characterised by much wider, possibly bimodal distributions. In particular, we find strong correlation of luminosity and spectral index of the light cylinder components with the magnetic field strength at the light cylinder, which is not observed for the polar cap components. We argue that these differences are indicative of two distinct emission mechanisms and discuss them in the context of numerical simulations of pulsar magnetospheres.",
    "source": "arxiv"
@@ -56,12 +98,12 @@
    "primary_category": "astro-ph.HE",
    "date": "2026-12-14",
    "summary": {
-    "one_liner": "The paper introduces an improved nonparametric PixelPop model and applies it to GWTC-5 gravitational-wave data to map the joint four-dimensional population of binary black-hole masses, mass ratios, and effective aligned and precessing spins.",
-    "plain": "The paper studies pairs of black holes that spiral together and merge, producing gravitational waves that detectors on Earth can pick up. The authors use a flexible statistical model, with no fixed shape assumed in advance, to build a detailed map of how masses and spins are distributed across the observed merger catalogue (GWTC-5). They report several peaks in the mass distribution, with different spin patterns depending on whether the two black holes have similar or quite different masses.",
-    "why": "Mass and spin patterns in the merger population are clues to how these black holes formed, such as whether some came from earlier mergers. The paper suggests that the heavier ~21 solar-mass sources may not fit a simple repeated-merger picture, though the text does not settle that question.",
+    "ai": true,
     "background": "- Binary black hole: two black holes orbiting each other until they merge; the merger sends out gravitational waves, ripples in spacetime.\n- Gravitational-wave catalogue (GWTC): a public list of detected mergers; this paper uses its fifth release.\n- Population inference: estimating the overall distribution of source properties from many noisy detections, rather than studying one event.\n- Nonparametric model: a model that lets the data shape the distribution instead of forcing a fixed formula; PixelPop divides the parameter space into pixels.\n- Mass ratio q: the lighter black hole's mass divided by the heavier one's; q near 1 means similar masses.\n- Spin: how fast a black hole rotates and in which direction. Effective aligned spin measures spin along the orbit; precessing spin measures spin tilted out of it.\n- Solar mass (M☉): a unit of mass equal to the Sun's mass.\n- Repeated mergers: a black hole formed by an earlier merger that then merges again, which tends to produce heavier black holes with particular spins.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The paper introduces an improved nonparametric PixelPop model and applies it to GWTC-5 gravitational-wave data to map the joint four-dimensional population of binary black-hole masses, mass ratios, and effective aligned and precessing spins.",
+    "plain": "The paper studies pairs of black holes that spiral together and merge, producing gravitational waves that detectors on Earth can pick up. The authors use a flexible statistical model, with no fixed shape assumed in advance, to build a detailed map of how masses and spins are distributed across the observed merger catalogue (GWTC-5). They report several peaks in the mass distribution, with different spin patterns depending on whether the two black holes have similar or quite different masses.",
+    "why": "Mass and spin patterns in the merger population are clues to how these black holes formed, such as whether some came from earlier mergers. The paper suggests that the heavier ~21 solar-mass sources may not fit a simple repeated-merger picture, though the text does not settle that question."
    },
    "abstract": "The astrophysical processes leading to binary black-hole mergers imprint features in the underlying joint distribution of source properties that are measurable with gravitational waves, such as masses and spins. Uncovering these features requires flexible multidimensional population models. To this end, we introduce an improved version of the nonparametric model PixelPop and use GWTC-5 to infer the four-dimensional population of masses, mass ratios, and effective aligned and precessing spins in high resolution. Near equal masses, the mass spectrum peaks at $\\sim 10\\,M_\\odot$ and $\\sim 32\\,M_\\odot$, with narrow effective-spin distributions and preferential spin alignment at $\\sim 10\\,M_\\odot$ but consistency with isotropic spins at $\\sim 32\\,M_\\odot$. For mass ratios $q \\sim 0.5$, we observe primary-mass features at $\\sim 21\\,M_\\odot$ and $\\sim 59\\,M_\\odot$ with wider spin distributions, broadly consistent with the products of repeated black-hole mergers. However, the $\\sim 21\\,M_\\odot$ sources are in slight tension with this interpretation, as their primary black holes are typically heavier and their precessing spins typically smaller than expected from the merger remnants of $\\sim 10\\,M_\\odot$ sources.",
    "source": "arxiv"

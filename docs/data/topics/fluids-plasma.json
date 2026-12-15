@@ -1,7 +1,55 @@
 {
  "slug": "fluids-plasma",
- "updated": "2026-12-14",
+ "updated": "2026-12-15",
  "papers": [
+  {
+   "uid": "arxiv:2612.20283",
+   "title": "Invalid comparisons and unrealizable controllers in the HydroGym platform for fluid dynamics",
+   "url": "https://arxiv.org/abs/2612.20283",
+   "authors": [
+    "Sergey Litvinov",
+    "Daniel Bulgarini",
+    "Leander Krieg",
+    "Lucas Amoudruz",
+    "Tommaso Trabacchin",
+    "Petros Koumoutsakos"
+   ],
+   "label": "arXiv:2612.20283v1",
+   "primary_category": "physics.flu-dyn",
+   "date": "2026-12-15",
+   "summary": {
+    "one_liner": "A critical re-examination of the HydroGym reinforcement-learning platform for fluid flow control, arguing that its headline advantage over opposition control comes from unmatched flow conditions, that the learned controller is physically unrealistic, and that the results cannot be reproduced from the released material.",
+    "plain": "This is a critique of a software platform that uses machine learning to teach computers how to control airflow around surfaces such as wings and channel walls, with the goal of cutting drag. The authors say the original study's claim that its learned method beats a standard control method rests on comparing runs under different conditions. When the conditions are matched, they report the learned controller does about as well as the standard method, but only by using much larger wall motions and sudden, jerky changes from one moment to the next.",
+    "why": "Drag reduction matters for fuel use in transport, so claims about better flow control carry weight, and a benchmark used by a research community needs fair comparisons to be trustworthy. The text does not go beyond these specific points, and its wider significance for the field is not assessed here.",
+    "background": "- Drag: the resistance a fluid exerts on a moving object; it drives fuel consumption in aircraft.\n- Skin friction: the part of drag caused by fluid rubbing along a surface, here studied in a turbulent channel (a flow between two parallel walls).\n- Wall blowing and suction: injecting or removing fluid through a surface to alter the flow near it; used here as an idealized control action.\n- Opposition control: a simple, fixed rule that pushes the wall against the flow's own up-and-down motions; the standard baseline in the paper.\n- Reinforcement learning (RL): a training method where a program learns a control policy by trial and error, guided by a reward.\n- Zero-shot transfer: applying a policy trained in one setting to a different setting without further training.\n- Reproducibility: whether others can obtain the same results from the same released code and data.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Lagemann et al. present HydroGym, a platform for reinforcement learning (RL) in fluid dynamics, as \"a common, extensible foundation for reproducible research\". The Article motivates the study by the prospect that advances in flow control \"could dramatically improve energy efficiency globally, for example, reducing fuel consumption in the aviation industry by up to 15% through active drag reduction\". The Article's central demonstration is a zero-shot transfer: a control policy of idealized wall blowing and suction is first trained in a turbulent channel to reduce skin friction and then deployed, without retraining, on a wing. The claimed reduction of the total drag is attributed to the mechanism of \"reorganization of turbulent wakes\". We examined the Article and the published code and challenge its key claims. We find that the reported advantage over opposition control (OC) is based on a comparison under different flow conditions. Under matched conditions, the RL policy reduces the total drag of the wing about as much as OC while using much larger wall velocities and abrupt, unphysical changes between most consecutive actions. The results of the Article are not reproducible from the released material, contradicting the claim of a common, trustworthy benchmark for the fluid-mechanics community.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.20828",
+   "title": "The Parametric Decay Instability vs. Wave Damping In Alfv\\'enic Turbulence",
+   "url": "https://arxiv.org/abs/2612.20828",
+   "authors": [
+    "Gustav Larsson",
+    "Huirong Yan"
+   ],
+   "label": "arXiv:2612.20828v1",
+   "primary_category": "astro-ph.HE",
+   "date": "2026-12-15",
+   "summary": {
+    "one_liner": "Numerical study of how injected Alfvén waves decay in magnetized (MHD) turbulence through two competing routes, the parametric decay instability (PDI) and nonlinear turbulent damping, and how the wave injection reshapes the background turbulence, including generation of fast and slow modes.",
+    "plain": "This paper looks at how waves travelling along magnetic field lines in an electrically conducting, turbulent plasma lose energy. The authors examine two processes: a wave splitting into smaller waves (the parametric decay instability) and the general damping that comes from turbulent churning. They report that both matter when the turbulence is sub-Alfvénic (Mach number below 0.2), and that the splitting process becomes negligible only at high Mach numbers. They also note that the wave injection changes the background turbulence, creating fast and slow wave modes.",
+    "why": "Alfvén waves are thought to carry energy that heats and drives turbulence in space and astrophysical plasmas, such as the solar wind and interstellar gas, so knowing how fast they decay matters for those settings. The text does not establish how these results apply to any specific observed system, so that connection remains unverified from this summary alone.",
+    "background": "- Plasma: an ionized gas whose charged particles respond to magnetic fields.\n- MHD (magnetohydrodynamics): a fluid description of such plasmas, treating them as conducting fluids in magnetic fields.\n- Alfvén waves: transverse waves that travel along magnetic field lines, like tension waves on a string.\n- Alfvénic Mach number (M_A): ratio of turbulent flow speed to the Alfvén wave speed; below 1 is \"sub-Alfvénic.\"\n- Parametric decay instability: a parent wave becomes unstable and splits into two daughter waves that grow at its expense.\n- Nonlinear damping: energy loss arising from the interactions within turbulence rather than from simple friction.\n- Fast and slow modes: other magnetic wave types (compressive) alongside Alfvén waves.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "We study the evolution of Alfv\\'en waves in the presence of MHD turbulence, which is susceptible to both the parametric decay instability (PDI) and nonlinear damping. Our results demonstrate that both the PDI growth and nonlinear turbulence damping contribute to the decay of injected mother- wave in the case of sub-Alfv\\'enic turbulence with $M_A < 0.2$, while the contribution from PDI becomes negligible only for sufficiently high Alfv\\'enic Mach numbers. We also find that both the growth rate and duration of PDI decrease almost linearly with increasing turbulence intensity. Furthermore, we investigate the influence on the reconfiguration of the background turbulence. Our results disclose substantial generation of fast modes alongside generation of slow modes, particularly in the case of continuous wave injection through the interaction with background turbulence.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.18700",
    "title": "Application of the FLIPEC, free-boundary, 2D equilibrium code to the interpretation of tokamak discharges with plasma flows and anisotropy",
@@ -14,12 +62,12 @@
    "primary_category": "physics.plasm-ph",
    "date": "2026-12-14",
    "summary": {
-    "one_liner": "Using the free-boundary equilibrium code FLIPEC, this work studies how toroidal plasma flows and pressure anisotropy alter MHD equilibria in KSTAR-type tokamak discharges, and reports progress toward a curvilinear Grad-Shafranov-Bernoulli formulation with anisotropic pressure.</one_liner>\n<parameter name=\"plain\">Tokamaks are donut-shaped machines that confine very hot plasma with magnetic fields, and their equilibrium shape is usually calculated assuming the plasma is not flowing and pressure is the same in all directions. This thesis-style study relaxes those assumptions: for the KSTAR tokamak, it finds that plasma spinning around the torus lowers the current and volume, pushes the plasma and its X-point outward, and that active current control can prevent the volume loss and vertical shift. It also reports theoretical and early implementation work toward including uneven (anisotropic) pressure.",
-    "plain": "",
-    "why": "Equilibrium reconstructions are used to interpret experiments and plan control of fusion plasmas, so errors from ignoring flows or anisotropy could affect that interpretation. The text reports a simple toroidal force-balance model that predicts the outward shift from the sonic Mach number, but it does not give quantitative comparisons, so the practical size of these effects is not established from the text alone.",
+    "ai": true,
     "background": "- Tokamak: a donut-shaped magnetic device for fusion; KSTAR is a Korean example.\n- MHD equilibrium: the balance between plasma pressure and magnetic forces that sets the plasma shape.\n- Free-boundary code: computes the shape with the plasma edge determined self-consistently, including the X-point (magnetic null that shapes the edge).\n- Toroidal flow and Mach number: plasma rotation around the donut; the sonic Mach number is the flow speed relative to the sound speed.\n- Pressure anisotropy: pressure differing along and across magnetic field lines, which heating methods such as neutral beam injection (NBI) or ion cyclotron resonance heating (ICRH) can produce.\n- Grad-Shafranov equation: the standard equation for axisymmetric equilibria; the Bernoulli form adds flow effects.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "Using the free-boundary equilibrium code FLIPEC, this work studies how toroidal plasma flows and pressure anisotropy alter MHD equilibria in KSTAR-type tokamak discharges, and reports progress toward a curvilinear Grad-Shafranov-Bernoulli formulation with anisotropic pressure.</one_liner>\n<parameter name=\"plain\">Tokamaks are donut-shaped machines that confine very hot plasma with magnetic fields, and their equilibrium shape is usually calculated assuming the plasma is not flowing and pressure is the same in all directions. This thesis-style study relaxes those assumptions: for the KSTAR tokamak, it finds that plasma spinning around the torus lowers the current and volume, pushes the plasma and its X-point outward, and that active current control can prevent the volume loss and vertical shift. It also reports theoretical and early implementation work toward including uneven (anisotropic) pressure.",
+    "plain": "",
+    "why": "Equilibrium reconstructions are used to interpret experiments and plan control of fusion plasmas, so errors from ignoring flows or anisotropy could affect that interpretation. The text reports a simple toroidal force-balance model that predicts the outward shift from the sonic Mach number, but it does not give quantitative comparisons, so the practical size of these effects is not established from the text alone."
    },
    "abstract": "The calculation of MHD equilibrium configurations for tokamak plasmas is routinely performed for these fusion devices. Such calculations are usually performed under the assumption of negligible plasma flows and isotropic pressure. Nevertheless, plasma flows have been reported in various tokamaks, originating from external (NBI heating, biasing, etc.) or internal sources (transport barriers, intrinsic rotation). On the other hand, equilibrium reconstructions have shown that pressure anisotropy can be present during heating processes using sources like NBI or ICRH. My research focuses on these two phenomena. First, making use of the free-boundary code, FLIPEC, I present a study of the impact of toroidal flows on the plasma equilibrium for the KSTAR tokamak. Toroidal flows cause a decrease in plasma current and volume, as well as an outward displacement of the plasma and the X-point. Active control of the plasma current prevents volume loss and the vertical displacement of the X-point. A simple model for the toroidal force balance has been devised and checked, predicting the outward displacement based on the toroidal sonic Mach number $M_t^{c_s}$. Different rotation profiles have been studied, especially to investigate the rotation reversal observed in KSTAR and other tokamaks. Then, work to expand FLIPEC's capabilities has been started. Theoretical progress has been made to reach a curvilinear form of the Grad-Shafranov-Bernoulli system of equations with anisotropic pressure. This new system has been adapted for FLIPEC and its implementation has commenced to allow for future anisotropy studies.",
    "source": "arxiv"
@@ -43,12 +91,12 @@
    "primary_category": "physics.plasm-ph",
    "date": "2026-12-14",
    "summary": {
-    "one_liner": "A 3D particle-in-cell simulation study proposing a multi-ring plasma \"light fan\" target that converts a Gaussian laser beam into a vortex beam carrying multiple orbital angular momentum (topological charge) modes, and reporting reduced stimulated Raman scattering relative to a Gaussian beam.",
-    "plain": "When a strong laser hits a plasma (a hot gas of charged particles), the light can be reshaped and can also lose energy to instabilities that hurt laser-driven experiments. This paper proposes shaping a plasma target into concentric rings so that a normal laser beam comes back out as a \"vortex\" beam, a beam whose light twists like a corkscrew around its center and carries several twist levels at once. Computer simulations suggest that this twisted beam suppresses one such instability, stimulated Raman scattering, more than an ordinary beam at the same power does.",
-    "why": "Controlling the twist (orbital angular momentum) of intense light through target design is a new degree of freedom for managing laser-plasma instabilities, which matter for fusion and particle-acceleration work. The text is a simulation-only study, so the reported suppression is a model result that has not been checked against experiments.",
+    "ai": true,
     "background": "- Laser-plasma interaction: intense light hitting ionized gas or solid-density plasma, where the light can be reflected, scattered, or absorbed.\n- Vortex beam: a light beam with a helical phase, like a corkscrew; its twist level is the \"topological charge\" or orbital angular momentum (OAM) mode number.\n- Gaussian beam: the standard smooth, bell-shaped laser beam with no twist.\n- Stimulated Raman scattering (SRS): an instability in which the laser energy scatters off plasma waves and is lost, reducing the energy delivered to the target.\n- Particle-in-cell (PIC) simulation: a computer method that tracks many charged particles and fields together to model plasma behavior.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "A 3D particle-in-cell simulation study proposing a multi-ring plasma \"light fan\" target that converts a Gaussian laser beam into a vortex beam carrying multiple orbital angular momentum (topological charge) modes, and reporting reduced stimulated Raman scattering relative to a Gaussian beam.",
+    "plain": "When a strong laser hits a plasma (a hot gas of charged particles), the light can be reshaped and can also lose energy to instabilities that hurt laser-driven experiments. This paper proposes shaping a plasma target into concentric rings so that a normal laser beam comes back out as a \"vortex\" beam, a beam whose light twists like a corkscrew around its center and carries several twist levels at once. Computer simulations suggest that this twisted beam suppresses one such instability, stimulated Raman scattering, more than an ordinary beam at the same power does.",
+    "why": "Controlling the twist (orbital angular momentum) of intense light through target design is a new degree of freedom for managing laser-plasma instabilities, which matter for fusion and particle-acceleration work. The text is a simulation-only study, so the reported suppression is a model result that has not been checked against experiments."
    },
    "abstract": "Vortex beams with a spatial topological structure and multiple orbital angular momentum (OAM) modes have attracted considerable attention in laser-plasma interactions. Here, we propose a scheme that uses a multi-ring plasma light fan to generate vortex beams with multiple topological charge modes. Modulating the target thickness and partitioning it radially into rings controls the phase of the incident Gaussian beam across different radial regions. We used three-dimensional particle-in-cell simulations to examine the generation and propagation of the resulting beam. We find that the plasma light fan converts the incident Gaussian beam into a vortex beam containing multiple topological charge modes, with pronounced azimuthal modulation and a broad OAM spectrum. Increasing the number of rings introduces additional topological charge modes into the reflected light, enabling flexible control over the OAM mode composition. Under the same incident power, the vortex beam with a broad OAM spectrum markedly suppresses the stimulated Raman scattering signal relative to a Gaussian beam. This approach generates and controls high-intensity vortex beams with multiple topological charge modes directly through target design, and offers a route to suppressing laser-plasma instabilities using the OAM degree of freedom.",
    "source": "arxiv"

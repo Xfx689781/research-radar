@@ -1,7 +1,50 @@
 {
  "slug": "combinatorics",
- "updated": "2026-12-14",
+ "updated": "2026-12-15",
  "papers": [
+  {
+   "uid": "arxiv:2608.30869",
+   "title": "Exponential random graph models with soft clique constraints",
+   "url": "https://arxiv.org/abs/2608.30869",
+   "authors": [
+    "Yasmin Tousinejad",
+    "Vera Koponen"
+   ],
+   "label": "arXiv:2608.30869v2",
+   "primary_category": "math.CO",
+   "date": "2026-12-15",
+   "summary": {
+    "one_liner": "For an exponential random graph model that softly penalises r-cliques (with any positive weight), the paper shows that almost every large graph is (r-1)-partite and that the model's distributions obey a first-order 0-1 law, extending this to several clique sizes.",
+    "plain": "The paper studies random networks on n labelled nodes, where each possible network is given a probability that depends on how many small fully connected groups (cliques of size r) it contains. Graphs with fewer such groups are favoured, but no graph is ruled out. The authors show that as the network gets large, a typical random graph almost surely splits into r-1 groups with no links inside any group.",
+    "why": "The result says the large-scale structure does not depend on the chosen positive weight, which is a clean statement about a family of random models. It also gives a 0-1 law for first-order logic, a standard kind of zero-or-one limiting behaviour for properties expressible in logic; the text does not discuss applications beyond this.",
+    "background": "- Graph: a set of nodes joined by edges (links).\n- Clique of size r: r nodes that are all linked to each other.\n- r-partite graph: nodes can be sorted into r groups with no links inside any group; (r-1)-partite means this holds with r-1 groups.\n- Exponential random graph model: a probability distribution over graphs where each graph's weight is an exponential of a score (here, minus the count of r-cliques times a positive weight).\n- Asymptotically almost surely: with probability tending to 1 as n grows.\n- 0-1 law: for every property stated in first-order logic, the probability that a random graph has it tends to either 0 or 1.\n- Only the abstract-level statement is given; proofs and details are not in the text.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Let $r\\geq3$ be fixed, and let $\\mathbf{G}_n$ be the set of all simple graphs with vertex set $[n]=\\{1,\\ldots,n\\}$. We consider an exponential random graph model which gives higher probability to $G \\in \\mathbf{G}_n$ than to $H \\in \\mathbf{G}_n$ if $G$ has fewer $r$-cliques than $H$. But all graphs in $\\mathbf{G}_n$ have positive probability. The degree to which graphs with fewer $r$-cliques are given higher probability is determined by a fixed positive weight $w$ (which rewards $r$-tuples which are not cliques of $r$ different vertices). We prove that, with the exponential random graph model with parameters $r$ and $w$, asymptotically almost surely as $n \\to \\infty$, a random graph from $\\mathbf{G}_n$ is $(r-1)$-partite. It follows that the sequence of probability distributions, as $n\\to\\infty$, defined by the exponential random graph model with parameters $r$ and $w$ satisfies a 0-1 law for first-order logic. The asymptotic structural properties are independent of the weight $w$ as long as it is positive. We also extend the result to the context of several clique sizes, each one with its own positive weight, and derive that, asymptotically almost surely, a random graph is $(r-1)$-partite where $r$ is the size of the smallest clique, and the sequence of distributions determined by the exponential random graph model with given clique sizes satisfies a 0-1 law for first-order logic.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.20314",
+   "title": "Ramsey Non-equivalence of Trees",
+   "url": "https://arxiv.org/abs/2612.20314",
+   "authors": [
+    "Yamaan Attwa"
+   ],
+   "label": "arXiv:2612.20314v1",
+   "primary_category": "math.CO",
+   "date": "2026-12-15",
+   "summary": {
+    "one_liner": "The paper proves that no two non-isomorphic (structurally different) trees are Ramsey equivalent, meaning no two distinct trees have the same Ramsey properties.",
+    "plain": "This is about graphs, which are networks of dots joined by lines, and trees, which are graphs with no loops. Two graphs are called Ramsey equivalent if they force the same colour patterns when every edge is coloured in two colours. The paper shows that any two trees with different shapes always behave differently in this sense.",
+    "why": "The text states only the headline result, so its full scope and techniques are not visible here. It concerns a basic question about when two different structures can be told apart by Ramsey-type colouring properties, which is a central theme in combinatorics.",
+    "background": "- Graph: dots (vertices) joined by lines (edges).\n- Tree: a connected graph with no cycles; two trees are isomorphic if they have the same shape up to relabelling.\n- Ramsey property: a graph H is Ramsey for G if every two-colouring of H's edges contains a monochromatic copy of G.\n- Ramsey equivalence: two graphs G and G' are Ramsey equivalent if, for every graph H, H is Ramsey for G exactly when H is Ramsey for G'.\n- Familiarity with basic graph theory terms is needed to follow the full argument.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "We prove that no two non-isomorphic trees are Ramsey equivalent.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.18945",
    "title": "Stability theorems for subsequence sum sets",
@@ -13,12 +56,12 @@
    "primary_category": "math.CO",
    "date": "2026-12-14",
    "summary": {
-    "one_liner": "The paper proves stability results: when the subsequence sum set of a sequence of natural numbers is only slightly larger than its minimum possible size, the sequence must lie inside a short arithmetic progression, with analogous results for a subset-sum variant.",
-    "plain": "The paper studies lists of whole numbers and all the totals you can make by adding up some of their entries. It is known that these totals are as few as possible exactly when the list is an evenly spaced run of numbers. The authors show that if the set of totals is only a little bigger than that minimum, the list must still be packed inside a fairly short evenly spaced run.",
-    "why": "This is a stability result: it says near-extremal cases look like the extremal case, not just that the extremal case is unique. The excerpt does not say what applications it has, so its wider significance is unclear from the text alone.",
+    "ai": true,
     "background": "- Sequence of natural numbers: a list of positive whole numbers (repeats allowed).\n- Subsequence sum set: all values obtained by adding up some entries of the list.\n- Arithmetic progression: numbers spaced by a fixed step, such as 3, 6, 9, 12.\n- Extremal result: a theorem saying a quantity is smallest only in one specific configuration.\n- Stability theorem: a follow-up saying that configurations close to the extremal one must resemble it.\n- Subset sum variant: the same idea but using each entry at most once in a different setup; the excerpt gives few details.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The paper proves stability results: when the subsequence sum set of a sequence of natural numbers is only slightly larger than its minimum possible size, the sequence must lie inside a short arithmetic progression, with analogous results for a subset-sum variant.",
+    "plain": "The paper studies lists of whole numbers and all the totals you can make by adding up some of their entries. It is known that these totals are as few as possible exactly when the list is an evenly spaced run of numbers. The authors show that if the set of totals is only a little bigger than that minimum, the list must still be packed inside a fairly short evenly spaced run.",
+    "why": "This is a stability result: it says near-extremal cases look like the extremal case, not just that the extremal case is unique. The excerpt does not say what applications it has, so its wider significance is unclear from the text alone."
    },
    "abstract": "It is well known in additive combinatorics that the subsequence sum set of a sequence of natural numbers is minimized if and only if the sequence is an arithmetic progression with the common difference and the initial term being the same. In this paper, we prove that if the subsequence sum set contains a few more terms than the lower bound, then the sequence must be contained in such an arithmetic progression whose length is not large. We also prove similar results for a variant of the subset and subsequence sum sets.",
    "source": "arxiv"
@@ -37,12 +80,12 @@
    "primary_category": "math.CO",
    "date": "2026-12-14",
    "summary": {
-    "one_liner": "The paper links symplectic divisible design graphs over finite commutative local rings with a unique nonzero proper ideal to divisible design graphs built from affine designs, classifies those coefficient rings into two families, and distinguishes graphs with identical divisible-design parameters by whether the canonical partition has an independent transversal.",
-    "plain": "The paper studies a family of networks (graphs) whose vertices and connections come from arithmetic on small finite number systems. It shows how these graphs are tied to a known construction based on affine designs, which are structured ways of grouping points into blocks. The authors also sort the relevant number systems into two families, and find that graphs with the same overall parameters can still be told apart by a finer structural property.",
-    "why": "The result is a precise structural link between two constructions in combinatorics, and it shows that matching numerical parameters do not guarantee the same graph. The text does not indicate wider applications, so its reach beyond algebraic combinatorics is unclear.",
+    "ai": true,
     "background": "- Graph: a set of vertices joined by edges.\n- Divisible design graph: a graph whose vertices split into equal-sized groups (classes), with a regular pattern of edges within and between groups; its parameters summarize this pattern.\n- Affine design: a collection of blocks (subsets of points) with a regular intersection pattern, taken from affine geometry.\n- Finite commutative local ring: a finite set with addition and multiplication where order of multiplication does not matter and there is a single maximal ideal (a special subset closed under multiplying by ring elements).\n- Ideal: a subset of a ring closed under addition and multiplication by any ring element.\n- Symplectic graph: a graph defined from a symplectic form, a bilinear pairing used in linear algebra.\n- Canonical partition and independent transversal: the partition is the grouping of vertices into classes; a transversal picks one vertex per class, and it is independent if the picked vertices share no edges.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The paper links symplectic divisible design graphs over finite commutative local rings with a unique nonzero proper ideal to divisible design graphs built from affine designs, classifies those coefficient rings into two families, and distinguishes graphs with identical divisible-design parameters by whether the canonical partition has an independent transversal.",
+    "plain": "The paper studies a family of networks (graphs) whose vertices and connections come from arithmetic on small finite number systems. It shows how these graphs are tied to a known construction based on affine designs, which are structured ways of grouping points into blocks. The authors also sort the relevant number systems into two families, and find that graphs with the same overall parameters can still be told apart by a finer structural property.",
+    "why": "The result is a precise structural link between two constructions in combinatorics, and it shows that matching numerical parameters do not guarantee the same graph. The text does not indicate wider applications, so its reach beyond algebraic combinatorics is unclear."
    },
    "abstract": "We establish an explicit connection between symplectic divisible design graphs over finite commutative local rings with a unique nonzero proper ideal and divisible design graphs constructed from affine designs. We also prove that the coefficient rings under consideration belong to exactly two families. The corresponding symplectic graphs have identical divisible-design parameters but distinguished by the existence of an independent transversal of the canonical partition.",
    "source": "arxiv"

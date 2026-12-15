@@ -1,7 +1,50 @@
 {
  "slug": "number-theory",
- "updated": "2026-12-14",
+ "updated": "2026-12-15",
  "papers": [
+  {
+   "uid": "arxiv:2612.19829",
+   "title": "Arbitrary finite subgroups of Tate-Shafarevich groups over function fields",
+   "url": "https://arxiv.org/abs/2612.19829",
+   "authors": [
+    "Mridul Biswas",
+    "Brendan Creutz"
+   ],
+   "label": "arXiv:2612.19829v1",
+   "primary_category": "math.NT",
+   "date": "2026-12-15",
+   "summary": {
+    "one_liner": "For a global function field k of odd characteristic p and a finite abelian group G of order prime to p, the paper shows infinitely many elliptic curves over k have a Tate-Shafarevich group containing G, via quadratic twists of base changes of ordinary elliptic curves defined over the constant field, with consequences for Brauer groups of elliptic surfaces over finite fields.",
+    "plain": "This paper studies a question about special curves defined by equations, and about a group that measures how far a curve is from having solutions everywhere. The authors show that for a broad class of settings (number-like fields built over finite fields), there are infinitely many such curves whose associated group contains any prescribed finite abelian group G, a finite group built from the same kind of arithmetic. They obtain this by taking a fixed kind of curve and making \"quadratic twists\" (a standard way of modifying a curve by a square-root-type choice) to produce infinitely many examples.",
+    "why": "It settles, for function fields, that the Tate-Shafarevich group can contain any prescribed finite abelian group of order prime to p, a question about which finite groups can occur there. The text also notes a consequence for Brauer groups of elliptic surfaces over finite fields, but it does not say how far this extends beyond the stated setting.",
+    "background": "- Elliptic curve: a smooth cubic curve with a point chosen as origin, whose rational points form a group.\n- Global function field: the field of rational functions on a curve over a finite field (the analogue of the rational numbers in this setting).\n- Tate-Shafarevich group: a finite-looking group measuring local-to-global failure for solutions of an elliptic curve's equations; its finiteness is conjectural in general.\n- Quadratic twist: a modified curve obtained by a square-root-type change, giving a new curve over the same field.\n- Ordinary elliptic curve: one with a specific mild condition on its reduction modulo primes.\n- Brauer group: an algebraic invariant of a variety; for elliptic surfaces it is linked to the Tate-Shafarevich group.\n- Order prime to p: the group's size shares no prime factor with the characteristic p.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Let $k$ be a global function field of odd characteristic $p$, and $G$ a finite abelian group of order prime to $p$. We show that there are infinitely many elliptic curves over $k$ whose Tate-Shafarevich group contains a subgroup isomorphic to $G$. More precisely, we show that if $E$ is any ordinary elliptic curve defined over the constant field of $k$, then its base change to $k$ has infinitely many quadratic twists with this property. This also gives examples of elliptic surfaces over finite fields whose Brauer groups contain $G$.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.22798",
+   "title": "Ap\\'ery-Beukers irrationality proofs, modular forms, and the Conway-Norton moonshine groups",
+   "url": "https://arxiv.org/abs/2612.22798",
+   "authors": [
+    "Dan Romik"
+   ],
+   "label": "arXiv:2612.22798v1",
+   "primary_category": "math.NT",
+   "date": "2026-12-15",
+   "summary": {
+    "one_liner": "The paper systematizes Beukers' modular-forms approach to Apéry-style irrationality proofs for odd zeta values, classifies the proofs arising from the group Γ0(6)+6, extends the method to the 175 Conway-Norton moonshine groups, and shows that only Γ0(6)+6 gives an irrationality proof, so ζ(3) is the unique odd zeta value covered.",
+    "plain": "The question is whether the irrationality of odd zeta values (numbers like ζ(3) = 1 + 1/8 + 1/27 + ...) can be proved by a specific recipe built from modular forms, which are highly symmetric functions. The authors turn an earlier ad hoc construction by Beukers into a systematic procedure, classify the proofs it gives, and extend the procedure to a family of 175 symmetry groups from moonshine theory. They report that only one of these groups, Γ0(6)+6, yields such a proof, which singles out ζ(3) among the odd zeta values.",
+    "why": "It gives a precise, checkable answer to when this particular proof method works, and it connects a classic irrationality question to the symmetry groups behind monstrous moonshine. The text does not say how far the framework reaches beyond this method, so its wider significance is uncertain.",
+    "background": "- Irrational number: cannot be written as a simple fraction p/q. Proving a number is irrational is often hard.\n- Zeta function value ζ(n): an infinite sum of 1/k^n. ζ(3) was shown irrational by Apéry in 1978.\n- Apéry's method: builds integer sequences whose ratios approximate the number well enough to force irrationality.\n- Modular forms: functions with very strong symmetry under a group of transformations; their power series coefficients can encode such sequences.\n- Congruence/transformation groups such as Γ0(6)+6 are subgroups of PSL(2,Z) (the group of symmetries of the hyperbolic plane tiling).\n- Monstrous moonshine: a surprising link (Conway-Norton) between finite symmetry groups and modular functions; the 175 groups are the moonshine groups.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Ap\\'ery proved the irrationality of $\\zeta(3)$ by constructing two integer sequences with certain properties. Beukers found an interpretation for Ap\\'ery's sequences as power series expansion coefficients for functions derived from modular forms. We reframe Beukers' approach as a systematic derivation, obtaining a classification of all irrationality proofs for odd zeta values in his modular forms framework associated with the transformation group $\\Gamma_0(6)+6$, which reproduces an irrationality-certifying family of modular forms discovered recently by Bortolotto and Oliveira. We then generalize Beukers' framework to the moonshine groups of Conway-Norton, a family of 175 groups commensurable with $\\operatorname{PSL}(2,\\mathbb{Z})$ that includes the group $\\Gamma_0(6)+6$ and underlies the theory of monstrous moonshine. We prove that no moonshine group other than $\\Gamma_0(6)+6$ yields an irrationality proof within this generalized framework, and that consequently, $\\zeta(3)$ is the unique odd zeta value whose irrationality can be proved using Beukers' method applied to moonshine groups.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.18787",
    "title": "Torsion subgroups of Jacobians of intermediate modular curves",
@@ -13,12 +56,12 @@
    "primary_category": "math.NT",
    "date": "2026-12-14",
    "summary": {
-    "one_liner": "For a modular curve X sitting between X_0(N) and X_1(N) with N a prime at least 5, the paper shows that the torsion of Jacobian(X) over the field of definition of the cusps is generated by cuspidal divisor classes, up to p-primary torsion for primes p dividing 6k, where k is the degree of X → X_0(N).",
-    "plain": "The paper studies a family of geometric objects called modular curves, which are built from integer-related symmetry groups. It looks at the group of \"torsion\" points on a curve's Jacobian, a structure that encodes its rational-point symmetries, and asks whether these points all come from a simple, explicitly described set called the cusps. The authors show that this holds for these intermediate curves, except possibly for some pieces of order related to a few small primes.",
-    "why": "Describing torsion points of Jacobians of modular curves helps in understanding rational points on these curves, a central question in arithmetic geometry. The text does not say what follow-on results it enables, so its wider reach is unclear from this text alone.",
+    "ai": true,
     "background": "- Modular curve: a algebraic curve whose points parametrize elliptic curves with extra structure; X_0(N) and X_1(N) are standard examples.\n- Jacobian: an abelian variety (a higher-dimensional analogue of a torus) attached to a curve.\n- Torsion subgroup: the points of finite order in the Jacobian, forming a finite group.\n- Cusps: special points added to a modular curve, here defined over a number field.\n- Divisor classes supported on cusps: the simple torsion points generated by differences of cusps.\n- p-primary torsion: the part of the torsion group whose order is a power of a prime p.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "For a modular curve X sitting between X_0(N) and X_1(N) with N a prime at least 5, the paper shows that the torsion of Jacobian(X) over the field of definition of the cusps is generated by cuspidal divisor classes, up to p-primary torsion for primes p dividing 6k, where k is the degree of X → X_0(N).",
+    "plain": "The paper studies a family of geometric objects called modular curves, which are built from integer-related symmetry groups. It looks at the group of \"torsion\" points on a curve's Jacobian, a structure that encodes its rational-point symmetries, and asks whether these points all come from a simple, explicitly described set called the cusps. The authors show that this holds for these intermediate curves, except possibly for some pieces of order related to a few small primes.",
+    "why": "Describing torsion points of Jacobians of modular curves helps in understanding rational points on these curves, a central question in arithmetic geometry. The text does not say what follow-on results it enables, so its wider reach is unclear from this text alone."
    },
    "abstract": "Let $X$ be a modular curve lying between $X_0(N)$ and $X_1(N)$ for a prime $N \\ge 5$. In this paper, we prove that the torsion subgroup of the Jacobian of $X$ defined over the field of definition of the cusps is generated by classes of divisors supported on cusps, up to $p$-primary torsion with $p$ dividing for $6k$, where $k$ is the degree of the cover $X \\rightarrow X_0(N)$.",
    "source": "arxiv"
@@ -34,12 +77,12 @@
    "primary_category": "physics.flu-dyn",
    "date": "2026-12-14",
    "summary": {
-    "one_liner": "For the Darcy-Prats porous-media convection problem with horizontal throughflow, the paper proves that one off-axis pair of saddle points always governs the absolute-instability threshold, derives that threshold analytically, extends the result to several generalized flow models, and links the selected saddles to the elliptic curve 11a3 to obtain convergent series expansions.</one_liner>\n<parameter name=\"plain\">The paper studies when a small, localized disturbance in a fluid soaked through a porous material, such as sand or foam, with a steady sideways flow, starts to grow and spread at a fixed spot rather than just drifting away. The authors show that one specific pair of mathematical solutions controls this growth across the whole range of parameters considered, which gives a single exact formula for the heating needed to trigger it. They also carry the same result over to related models, such as flow with stronger drag, a magnetic field, and metal foam, and report that higher resistance or a vertical magnetic field raises the threshold.</plain>\n<why>The work turns a question that is usually answered numerically into an exact, provable boundary, which may be useful for checking computer models of flow in porous media. The text does not indicate applications beyond these model problems, so its wider significance is uncertain.</why>\n<background>\n- Porous convection: heat-driven fluid motion through a permeable solid, such as groundwater or a metal foam.\n- Throughflow: a steady sideways flow of the fluid that the convection must work against.\n- Rayleigh number (Ra) and Péclet number (Pe): dimensionless measures of heating strength and flow speed.\n- Absolute versus convective instability: a disturbance that grows in place (absolute) versus one that grows only while being carried away by the flow.\n- Saddle points and contour deformation: the mathematical tools used to decide which solutions contribute to the growth of a disturbance.\n- Elliptic curve: a standard object from number theory, here used as a tool for writing series expansions; the text is research-level and the physical link is stated only briefly.\n</background>\n<difficulty>research-level</difficulty>",
-    "plain": "",
-    "why": "",
+    "ai": true,
     "background": "",
     "difficulty": "",
-    "ai": true
+    "one_liner": "For the Darcy-Prats porous-media convection problem with horizontal throughflow, the paper proves that one off-axis pair of saddle points always governs the absolute-instability threshold, derives that threshold analytically, extends the result to several generalized flow models, and links the selected saddles to the elliptic curve 11a3 to obtain convergent series expansions.</one_liner>\n<parameter name=\"plain\">The paper studies when a small, localized disturbance in a fluid soaked through a porous material, such as sand or foam, with a steady sideways flow, starts to grow and spread at a fixed spot rather than just drifting away. The authors show that one specific pair of mathematical solutions controls this growth across the whole range of parameters considered, which gives a single exact formula for the heating needed to trigger it. They also carry the same result over to related models, such as flow with stronger drag, a magnetic field, and metal foam, and report that higher resistance or a vertical magnetic field raises the threshold.</plain>\n<why>The work turns a question that is usually answered numerically into an exact, provable boundary, which may be useful for checking computer models of flow in porous media. The text does not indicate applications beyond these model problems, so its wider significance is uncertain.</why>\n<background>\n- Porous convection: heat-driven fluid motion through a permeable solid, such as groundwater or a metal foam.\n- Throughflow: a steady sideways flow of the fluid that the convection must work against.\n- Rayleigh number (Ra) and Péclet number (Pe): dimensionless measures of heating strength and flow speed.\n- Absolute versus convective instability: a disturbance that grows in place (absolute) versus one that grows only while being carried away by the flow.\n- Saddle points and contour deformation: the mathematical tools used to decide which solutions contribute to the growth of a disturbance.\n- Elliptic curve: a standard object from number theory, here used as a tool for writing series expansions; the text is research-level and the physical link is stated only briefly.\n</background>\n<difficulty>research-level</difficulty>",
+    "plain": "",
+    "why": ""
    },
    "abstract": "In the Darcy-Prats problem, horizontal throughflow leaves the temporal onset of convection unchanged but raises the heating required for a localized disturbance to grow at a fixed point. The saddle equations give five candidates, but only the saddles reached by deformation of the Fourier contour contribute to the growth. For $Ra>\\pi^2$, $Pe>0$ we prove that the same off-axis pair contributes throughout the domain: no Stokes transition can change its contribution. Its growth gives a unique analytic absolute threshold, first reached by the lowest vertical mode. Rescaling transfers the selection to Forchheimer drag, transverse rolls of a power-law fluid, anisotropic permeability, an open upper boundary and a vertical magnetic field. A shift of the same growth function accounts for interphase heat exchange in a model of metallic foam. At prescribed throughflow the threshold increases strictly with either resistance coefficient. In particular, a vertical magnetic field raises the absolute threshold at fixed P\\'eclet number. Tabulated thresholds check the reduction. Algebraic elimination gives the boundary polynomial, and frequency recovery selects its physical branch. At the Darcy level the selected saddles trace an arc of the elliptic curve 11a3, a degeneration of a genus-two family at nonzero shifted levels. Series inversion on this arc gives an integer weak-throughflow series and an all-order strong-throughflow expansion. Rational certificates establish the exact convergence radii of both series on the selected sheets.",
    "source": "arxiv"

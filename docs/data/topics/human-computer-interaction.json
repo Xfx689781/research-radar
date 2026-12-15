@@ -1,7 +1,53 @@
 {
  "slug": "human-computer-interaction",
- "updated": "2026-12-14",
+ "updated": "2026-12-15",
  "papers": [
+  {
+   "uid": "arxiv:2612.21189",
+   "title": "The UDV Card Deck: A Collaborative Design Framework to Facilitate Urban Visualization Conversations",
+   "url": "https://arxiv.org/abs/2612.21189",
+   "authors": [
+    "Damla \\c{C}ay",
+    "Till Nagel",
+    "Sebastian Meier"
+   ],
+   "label": "arXiv:2612.21189v1",
+   "primary_category": "cs.HC",
+   "date": "2026-12-15",
+   "summary": {
+    "one_liner": "The paper introduces a card deck of design considerations for urban data visualization, intended to structure collaborative workshops, and reports feedback from four case-study uses.",
+    "plain": "Cities produce large amounts of data, and turning it into maps and charts that different people can understand and use is hard. This paper presents a deck of physical-style cards that summarize key things to think about when designing such visualizations, along with a structured way to use them in group workshops. The authors describe four case studies and report that workshop participants found the deck a supportive tool for reflection.",
+    "why": "The text suggests the deck aims to make urban visualization design more inclusive by bringing diverse city stakeholders into the conversation, which may matter for civic technology and public-sector data work. The text only reports participant feedback from workshops, so it does not show whether the deck improves the final visualizations themselves.",
+    "background": "- Urban data visualization: turning city data (traffic, housing, pollution, etc.) into maps, charts, or interactive displays.\n- Card deck / design framework: a set of prompts or considerations printed on cards, used to guide a group discussion or design session.\n- Co-design workshop: a structured meeting where designers and non-designers (residents, officials, practitioners) work together on a design.\n- Reflective practice: pausing to examine assumptions and choices made during design.\n- Human-computer interaction (HCI): the field studying how people design and use interactive technology.",
+    "difficulty": "introductory",
+    "ai": true
+   },
+   "abstract": "This article presents the urban data visualization (UDV) card deck, a tool designed to facilitate reflective discussions and inform the collaborative design process of urban data visualization. The UDV card deck was developed to bridge the gap between theoretical knowledge and practice in workshop settings, fostering inclusive and reflective approaches to visualization design. Drawing from urban visualization design literature and the results from a series of expert workshops, these cards summarize key considerations when designing urban data visualizations. The card deck guides different activities in an engaging, collaborative, and structured format, promoting inclusion of diverse urban actors. We introduce the card deck and its goals, demonstrate its use in four case studies, and discuss our findings. Feedback from workshop participants indicates that the urban data visualization card deck can serve as a supportive and reflective tool for urban data visualization researchers, designers, and practitioners.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.20213",
+   "title": "Sustainable Intervention Points: A Framework for Designing High-Leverage Human Roles in AI Pipelines",
+   "url": "https://arxiv.org/abs/2612.20213",
+   "authors": [
+    "Eduardo Baena",
+    "Gabriela Torres",
+    "Angelica Ch\\'incaro"
+   ],
+   "label": "arXiv:2612.20213v1",
+   "primary_category": "cs.HC",
+   "date": "2026-12-15",
+   "summary": {
+    "one_liner": "A conceptual framework proposes placing human involvement in AI-automated pipelines at higher-leverage points (defined as the number of downstream decisions one human action changes), scored with a proposed Sustainable Intervention Point Score (SIPS) across five criteria, and illustrated with credit risk and content management examples.",
+    "plain": "When software automates a task, the usual safeguard is a person who checks each output, but people tend to get complacent, tire quickly, and lose skill over time. This paper argues that the better question is where in the workflow a person should sit, not just how to make the checking easier. It proposes four levels of human involvement, ranked by how many later decisions a single human action can change, plus a scoring method to compare setups.",
+    "why": "Most work on human oversight of AI focuses on improving the review screen itself, so asking where humans belong in the process is a different angle worth considering. The text does not report empirical results, so its practical value is still untested; it may connect to the wider debate on human oversight of automated decision systems.",
+    "background": "- Automation bias: tendency to trust a machine's output too readily.\n- Vigilance decrement: attention to a monitoring task drops over time.\n- Non-stationary environment: the conditions the system works in (data, rules, failure types) change over time.\n- Leverage here means how many downstream decisions one human action affects.\n- The score (SIPS) is named in the paper but, per the text, is meant for repeated empirical evaluation; no measured results are given.\n- Credit risk assessment: judging whether a borrower is likely to default.",
+    "difficulty": "intermediate",
+    "ai": true
+   },
+   "abstract": "When AI is used to automate a workflow, the standard approach to human oversight is to have a human reviewer checking the system's outputs. This approach has well-documented limitations: reviewers develop automation bias, vigilance declines within minutes, and the skills needed to detect errors degrade over time. The operating environment is also non-stationary: distributions shift, regulations update, and new failure modes emerge. Most research on human-AI collaboration focuses on improving the review interaction itself, through better explanations or calibration aids, without questioning where in the pipeline humans should be placed. We call this placement variable leverage: the number of downstream decisions materially changed by a single human action. Our framework defines four tiers of human involvement organized by leverage, from individual output review to strategic constraint specification, and introduces the Sustainable Intervention Point Score (SIPS) to compare configurations across quality, cognitive load, skill preservation, learning signal, and human error amplification. Because the best configuration depends on the specific system and changes as it evolves, the framework is designed for repeated empirical evaluation. We illustrate with credit risk assessment and AI-assisted content management.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.17404",
    "title": "A wicked socio-technical problem: Compassionate AI in education - Design propositions for multi-agent systems and field evidence on students' expectations of compassionate AI",
@@ -15,12 +61,12 @@
    "primary_category": "cs.HC",
    "date": "2026-12-14",
    "summary": {
-    "one_liner": "A conceptual and qualitative study that treats compassionate AI in education as a wicked sociotechnical design problem, distinguishing compassion from empathy, sympathy and care, and proposing a vulnerability-aware multi-agent framework with a compassion-restraint gate.",
-    "plain": "The paper asks how an AI tutor or learning system should respond when students are uncertain, struggling, or emotionally strained, and when it should hold back. The authors define compassion as a bounded, action-focused response to someone's perceived vulnerability, rather than a feeling or a lasting relationship. Based on qualitative data from university students, they report that students wanted compassionate responses in moments of uncertainty or stress but found them unwelcome in routine or efficiency-focused tasks.",
-    "why": "Many AI learning tools are being built to sound warm and supportive, and this paper argues that more warmth is not always better, since over-intervention can undermine students' independence. The idea of a gate that decides when to respond with compassion may be useful for designers of AI in education and other high-stakes settings, though the text does not show how well the proposed framework works in practice.",
+    "ai": true,
     "background": "- Empathy: feeling with someone; sympathy: feeling for someone; care: a sustained commitment to another's wellbeing. The paper contrasts compassion with these.\n- Wicked problem: a design problem with competing goals and no single clean solution.\n- Sociotechnical: involving both technology and the social context in which people use it.\n- Multi-agent system: several software components that each handle part of a task and coordinate.\n- Epistemic agency: a learner's ability to make their own judgments and decisions about what they know.\n- Duty of care: the responsibility an educator or institution has for students' safety and wellbeing.",
     "difficulty": "intermediate",
-    "ai": true
+    "one_liner": "A conceptual and qualitative study that treats compassionate AI in education as a wicked sociotechnical design problem, distinguishing compassion from empathy, sympathy and care, and proposing a vulnerability-aware multi-agent framework with a compassion-restraint gate.",
+    "plain": "The paper asks how an AI tutor or learning system should respond when students are uncertain, struggling, or emotionally strained, and when it should hold back. The authors define compassion as a bounded, action-focused response to someone's perceived vulnerability, rather than a feeling or a lasting relationship. Based on qualitative data from university students, they report that students wanted compassionate responses in moments of uncertainty or stress but found them unwelcome in routine or efficiency-focused tasks.",
+    "why": "Many AI learning tools are being built to sound warm and supportive, and this paper argues that more warmth is not always better, since over-intervention can undermine students' independence. The idea of a gate that decides when to respond with compassion may be useful for designers of AI in education and other high-stakes settings, though the text does not show how well the proposed framework works in practice."
    },
    "abstract": "The increasing integration of AI into education raises normative questions about how systems should respond to learners' uncertainty, struggle, and vulnerability. We examine compassionate AI not as an interactional style to maximise, but as a wicked sociotechnical design problem involving competing pedagogical demands. Focusing on education as a high-stakes domain marked by asymmetrical authority and a duty of care, we ask how compassion should be defined, bounded, and governed in AI-enabled learning systems. Conceptually, we distinguish compassion from empathy, sympathy, and care, defining it as a situational, action-oriented response to perceived vulnerability that is conditional and bounded rather than affective resonance or sustained relational commitment. Empirically, we draw on qualitative data from university students' expectations of compassionate AI. Learners expressed context-sensitive judgments: compassionate behaviour was considered appropriate in situations of uncertainty or emotional strain, but undesirable in routine, task-oriented, or efficiency-driven contexts. These findings highlight risks of over-intervention, emotional overreach, and reduced epistemic agency when compassion is applied indiscriminately. We therefore conceptualise compassion as a designable and governable system property and propose a vulnerability-aware, multi-agent framework based on selective rather than continuous affective responsiveness. A compassion-restraint gate conditions intervention on contextual cues and pedagogical goals. The paper reframes compassionate AI as a problem of interactional judgment and restraint, offering design principles for balancing efficiency, learner autonomy, and human-centred values in education and other high-stakes domains.",
    "source": "arxiv"
@@ -38,12 +84,12 @@
    "primary_category": "cs.HC",
    "date": "2026-12-14",
    "summary": {
-    "one_liner": "Proposes ALARMS, a modular multi-agent AI framework that maps Endsley's situational-awareness levels and the IDA macrocognition model onto specialized agents to support human operators in surveillance, with three domain scenarios offered as evaluation vehicles.",
-    "plain": "Watching screens for rare threats, such as city traffic cameras, security operations centers, or industrial control panels, is tiring, and people miss things over time. This paper proposes a design for AI that works alongside the human watcher instead of replacing them, so the person keeps their skills and judgment. The authors describe the design and its planned measures, but the text reports projected gains rather than tested results.",
-    "why": "Many monitoring jobs now lean on automated alerts, and the authors argue this can erode operator skill and encourage people to over-trust the machine. The framework is a design proposal that connects human-factors psychology to AI system architecture. Because the reported improvements are projections, its practical value remains to be shown.",
+    "ai": true,
     "background": "- Situational awareness (Endsley's model): perceiving what is happening, understanding it, and predicting what comes next.\n- Macrocognition (IDA model): how experts actually think through complex decisions in real settings.\n- Vigilance decrement: the drop in attention over long periods of watching for rare events.\n- Signal detection theory: a way to separate true signals from noise and to weigh misses against false alarms.\n- Automation bias: over-reliance on automated suggestions. Deskilling: losing skills through disuse.\n- Multi-agent system: several software components, each with a specific role, working together.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "Proposes ALARMS, a modular multi-agent AI framework that maps Endsley's situational-awareness levels and the IDA macrocognition model onto specialized agents to support human operators in surveillance, with three domain scenarios offered as evaluation vehicles.",
+    "plain": "Watching screens for rare threats, such as city traffic cameras, security operations centers, or industrial control panels, is tiring, and people miss things over time. This paper proposes a design for AI that works alongside the human watcher instead of replacing them, so the person keeps their skills and judgment. The authors describe the design and its planned measures, but the text reports projected gains rather than tested results.",
+    "why": "Many monitoring jobs now lean on automated alerts, and the authors argue this can erode operator skill and encourage people to over-trust the machine. The framework is a design proposal that connects human-factors psychology to AI system architecture. Because the reported improvements are projections, its practical value remains to be shown."
    },
    "abstract": "Despite cognitive limits in surveillance (vigilance decrement, signalnoise overload), current AI prioritizes automation over symbiosis, exacerbating deskilling, automation bias, and out-of-the-loop effects in high-stakes monitoring environments. Grounded in psychological modeling, we propose ALARMS (Analysis, Locutor, Anticipation, Risk Manager, Simulation)-a modular multiagent framework mapping Endsley's Situational Awareness (SA) levels and IDA macrocognition to specialized agents, while also drawing on Signal Detection Theory (SDT) and vigilance research. Each agent is formally mapped to a specific cognitive function: situation reconstruction (Analysis-SA Levels 1-2), cognitive mirroring and natural-language explanation (Locutor-SA Level 2), weak-signal and absence-of-normality detection (Anticipation-SA Level 3), probabilistic risk and decision support (Risk Manager-IDA decision stage), and scenario-based operator training (Simulation). Human-AI collaboration is operationalized through an explicit six-step interaction cycle and four measurable collaboration quality dimensions (SA gain, workload, trust calibration, task performance). ALARMS augments operators via cognitive mirroring, preventing deskilling and automation bias. Three domain scenarios (urban/transport, cybersecurity SOC, industrial SCADA) demonstrate the framework's humancentric design principles and serve as evaluation vehicles, with projected reductions in false-alarm rates (up to 40%), vigilance-sustained performance improvements (15-20% per training session), and significant reductions in detection latency and diagnosis error rate. These results suggest that cognitively grounded multi-agent architectures can shift surveillance AI from opaque oracle to symbiotic partner, preserving operator agency and long-term expertise. .",
    "source": "arxiv"

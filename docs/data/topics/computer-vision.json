@@ -1,7 +1,53 @@
 {
  "slug": "computer-vision",
- "updated": "2026-12-14",
+ "updated": "2026-12-15",
  "papers": [
+  {
+   "uid": "arxiv:2612.20710",
+   "title": "Self-supervised deep learning methods for medical image analysis",
+   "url": "https://arxiv.org/abs/2612.20710",
+   "authors": [
+    "Aiham Taleb"
+   ],
+   "label": "arXiv:2612.20710v1",
+   "primary_category": "cs.CV",
+   "date": "2026-12-15",
+   "summary": {
+    "one_liner": "A thesis proposing self-supervised representation-learning methods for medical images that handle multimodal, 3D, long-tailed, and low-contrast data while reducing the need for expert annotations.",
+    "plain": "Training AI to read medical scans usually requires large sets of images that doctors have labeled by hand, and that labeling is slow and costly. This thesis looks at a way around this: letting the AI first learn general patterns from unlabeled scans, so that only a small number of labeled examples are needed for the actual task. The author describes methods designed for the particular difficulties of medical images, such as mixing MRI and CT, 3D volumes, rare diseases, and genetic data.",
+    "why": "The work targets a practical bottleneck in bringing AI into clinical use, namely the cost of expert annotation. The text reports gains in annotation efficiency and performance across several medical tasks, and says the methods can link imaging with genetic data for cross-modal interpretability; the text does not give the specific results, so the size of the benefit is not clear from this summary alone.",
+    "background": "- Deep learning: AI models that learn patterns from large amounts of data.\n- Annotation: human-provided labels (for example, \"this scan shows a tumor\") needed for supervised training.\n- Self-supervised learning: the model creates its own training signal from unlabeled data, then is fine-tuned on a small labeled set.\n- Modalities: different imaging or data types, such as MRI, CT scans, X-rays, genomics, and clinical records.\n- 3D imaging: scans are volumes rather than flat pictures.\n- Long-tail distribution: a few common conditions and many rare ones, so rare cases have few examples.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Deep learning has been widely applied across many domains, mainly for its ability to learn representations from raw data. However, its success has largely depended on the availability of large annotated datasets, a requirement that is difficult to fulfil in domains such as medical imaging. Expert annotation of multimodal patient data at scale is expensive, time-consuming, and non-trivial, which limits the extension of deep learning to clinically relevant use cases. Self-supervised representation learning offers a pertinent solution: it leverages unlabeled data to acquire generic features, enabling downstream tasks to be solved with fewer annotations. Nevertheless, medical images present unique challenges for existing self-supervised approaches, which this thesis addresses: (i) they are multimodal, with modalities such as MRI and CT that are heterogeneous in nature and imbalanced in quantity; (ii) they are often 3D rather than 2D; (iii) disease patterns are numerous and follow a long-tail distribution, so fusing knowledge from other modalities, such as genomics or clinical data, is often essential to capture disease traits comprehensively; and (iv) they usually exhibit more uniform color density distributions than natural images, e.g. dental X-rays. Our proposed self-supervised methods meet these challenges while significantly reducing annotation requirements. We evaluate our methods on a wide array of medical imaging applications and tasks. The results demonstrate gains in both annotation efficiency and performance, with our methods outperforming many approaches from the literature. When fused with genetic modalities, they also enable cross-modal interpretability. This thesis shows not only that self-supervised learning can mitigate manual annotation costs, but also how to better utilize it in medical imaging, helping extend deep learning to clinical scenarios.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.22592",
+   "title": "ShinySDF: Neural Surface Rendering for Anisotropic Reflectance",
+   "url": "https://arxiv.org/abs/2612.22592",
+   "authors": [
+    "Albert Barreiro",
+    "Roger Mar\\'i",
+    "Rafael Redondo",
+    "Gloria Haro",
+    "Carles Bosch"
+   ],
+   "label": "arXiv:2612.22592v1",
+   "primary_category": "cs.CV",
+   "date": "2026-12-15",
+   "summary": {
+    "one_liner": "ShinySDF is a neural surface-rendering method that reconstructs objects with anisotropic (direction-dependent) specular reflectance by pairing an ASG-based directional appearance encoding with a coarse-to-fine signed distance function geometry model.",
+    "plain": "The paper tackles how to rebuild the 3D shape and look of objects whose shine depends on direction, like brushed metal or hair-like satin, from photos taken at different angles. The authors use a neural network that describes the surface with a smooth base shape plus a finer correction layer, and a compact way to model the stretched highlights these materials produce. According to the text, this gives the most consistent results across rendering and geometry measures, with the lowest surface-normal errors on all synthetic test sets, and the recovered material settings can be edited after training.",
+    "why": "Accurate surface orientation and realistic shine matter for computer graphics, product visualization and digital capture of materials. The text reports strong geometry results on synthetic benchmarks and competitive novel-view synthesis, but it gives no further detail on real-world margins or limits, so its wider significance is not yet clear.",
+    "background": "- Neural rendering: a neural network learns a scene from images and can then render new viewpoints.\n- Signed distance function (SDF): a function giving each point's distance to the nearest surface, with the sign showing inside or outside; the surface is where it equals zero.\n- Surface normal: the direction a surface faces at a point; getting it right is key to realistic lighting.\n- Anisotropic reflectance: shine that changes with the direction of the surface's fine structure, producing stretched highlights.\n- Spherical Gaussian / von Mises-Fisher distributions: mathematical bumps on a sphere of directions, used here to describe highlight shape compactly.\n- Tangent frame: a local coordinate system on the surface that gives the grain direction of the material.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Reconstructing objects with anisotropic reflective materials is challenging because their appearance depends jointly on surface geometry, local tangent-frame orientation, and spatially varying specular properties. Density-based neural rendering can reproduce view-dependent effects, but volumetric geometry often yields fuzzy surfaces and unstable normals, limiting accurate anisotropic reconstruction. We introduce an interpretable anisotropic reflectance representation compatible with both density-based and surface-based neural rendering, instantiated by ShinyNeRF and the proposed ShinySDF. The framework uses an Anisotropic Spherical Gaussian (ASG)-based directional encoding parameterized by tangent orientation, specular concentration, and anisotropy strength. A pretrained ASG2vMF module approximates each ASG lobe as a compact mixture of von Mises-Fisher distributions, enabling efficient directional encoding and direct control of highlight orientation, sharpness, and elongation. ShinySDF couples this shared appearance model to a coarse-to-fine signed distance function (SDF) representation. A coarse SDF provides a smooth geometric anchor, while a residual SDF recovers fine-scale surface detail. Surface normals are derived from the refined SDF and, together with the predicted tangent orientation, define coherent local reflection frames that tie anisotropic appearance to the reconstructed geometry. Experiments on synthetic and real-world anisotropic objects show that ShinySDF achieves the most consistent overall performance across rendering and geometry metrics, including the lowest normal errors on all synthetic benchmarks, while remaining competitive in novel-view synthesis. The recovered material parameters also support coherent post-training editing of anisotropic appearance.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.18862",
    "title": "LesionCompass: Probing Location Understanding in Text-Prompted 3D Medical Models",
@@ -16,12 +62,12 @@
    "primary_category": "cs.CV",
    "date": "2026-12-14",
    "summary": {
-    "one_liner": "LesionCompass builds location-sensitive text prompts from lesion segmentation datasets to test whether text-prompted 3D medical segmentation and vision-language models actually use the stated anatomical location, releasing the LesionLoc-BodyCT benchmark for CT scans.",
-    "plain": "Some AI tools can be asked in plain language to outline a tumour or lesion in a 3D medical scan. This paper asks whether those tools really pay attention to where the lesion is, or just respond to its name. The authors built prompts that differ only in the stated location and a benchmark of 4,257 CT scans with 14,737 lesions across five thoracic and abdominal organs.",
-    "why": "Radiologists would need a tool to respect location words for it to be useful, so this matters for trust in natural-language medical imaging tools. The text reports that most dedicated models tested failed to use the location zero-shot, while a frontier LLM agent could, and that training on the benchmark partly closed the gap; how this carries over to clinical use is not shown.",
+    "ai": true,
     "background": "- Segmentation: automatically outlining a region (here, a lesion) in an image, producing a mask.\n- 3D CT scan: a stack of X-ray cross-sections forming a volume of the body.\n- Lesion: an abnormal patch of tissue, such as a tumour.\n- Text-prompted model: a system that takes a written instruction describing what to segment.\n- Vision-language model (VLM): an AI that jointly processes images and text.\n- Zero-shot: tested without any extra training on the new benchmark.\n- LLM agent: a large language model that can run steps or tools to answer a request.\n- Benchmark: a standard dataset and test used to compare systems.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "LesionCompass builds location-sensitive text prompts from lesion segmentation datasets to test whether text-prompted 3D medical segmentation and vision-language models actually use the stated anatomical location, releasing the LesionLoc-BodyCT benchmark for CT scans.",
+    "plain": "Some AI tools can be asked in plain language to outline a tumour or lesion in a 3D medical scan. This paper asks whether those tools really pay attention to where the lesion is, or just respond to its name. The authors built prompts that differ only in the stated location and a benchmark of 4,257 CT scans with 14,737 lesions across five thoracic and abdominal organs.",
+    "why": "Radiologists would need a tool to respect location words for it to be useful, so this matters for trust in natural-language medical imaging tools. The text reports that most dedicated models tested failed to use the location zero-shot, while a frontier LLM agent could, and that training on the benchmark partly closed the gap; how this carries over to clinical use is not shown."
    },
    "abstract": "In medical imaging, text-prompted 3D segmentation models and 3D vision--language models (VLMs) promise natural-language interaction for radiologists, yet their benchmarks name organs or lesion classes or use whole reports, so whether they use anything beyond a class name remains untested. We test this with prompts that differ only in the location they state, following radiological conventions. LesionCompass converts lesion segmentation datasets into prompts and questions built so that each designates exactly its target lesions, and a model ignoring the location is penalized. Applied to AbdomenAtlas 3.0 and LIDC-IDRI, it yields LesionLoc-BodyCT: 4,257 CT scans, 14,737 lesions across five thoracic and abdominal organs, 60,877 text--mask pairs and 37,167 questions. Zero-shot, most dedicated models we tested fail to use the stated location, whereas a frontier LLM agent can, and training on LesionLoc-BodyCT partly closes this gap. LesionCompass' code and LesionLoc-BodyCT's data are publicly available at https://github.com/raidium-med/LesionCompass.",
    "source": "arxiv"
@@ -48,12 +94,12 @@
    "primary_category": "cs.CV",
    "date": "2026-12-14",
    "summary": {
-    "one_liner": "HiPPO is an on-policy distillation framework that transfers knowledge from several frozen, heterogeneous medical foundation models (visual, dense-supervised, and vision-language) into a compact vision-only student, evaluated on a new volumetric benchmark (MedBridge-Bench).",
-    "plain": "Large AI models trained on medical scans know a lot, but hospitals often prefer small image-only models that are cheap and simple to run. This paper proposes a way to pass knowledge from several different large \"teacher\" models into one small student model, even though the teachers work in different formats. The authors report that the small model improves and performs competitively, and that the teachers and extra training-only inputs are removed at use time.",
-    "why": "Deploying compact models in clinics is a practical constraint, so a method that compresses several different expert models into one could be useful. The text does not show how it compares with other distillation methods beyond the stated \"competitive\" performance, so its significance is unclear from this summary alone.",
+    "ai": true,
     "background": "- Foundation model: a large model pretrained on broad data, later reused for specific tasks.\n- Knowledge distillation: training a small \"student\" model to imitate one or more larger \"teacher\" models.\n- On-policy distillation: the student generates its own outputs during training, and the teachers give feedback on those outputs.\n- Vision-language model: a model that links images with text descriptions.\n- Privileged information: extra inputs (here, annotation-derived views) available only during training, not at deployment.\n- Codebook: a fixed set of learned representation vectors from which candidates are selected.\n- Volumetric imaging: 3D scans such as CT, MRI, and PET/CT.\n- Voxel: a single 3D pixel in a scan.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "HiPPO is an on-policy distillation framework that transfers knowledge from several frozen, heterogeneous medical foundation models (visual, dense-supervised, and vision-language) into a compact vision-only student, evaluated on a new volumetric benchmark (MedBridge-Bench).",
+    "plain": "Large AI models trained on medical scans know a lot, but hospitals often prefer small image-only models that are cheap and simple to run. This paper proposes a way to pass knowledge from several different large \"teacher\" models into one small student model, even though the teachers work in different formats. The authors report that the small model improves and performs competitively, and that the teachers and extra training-only inputs are removed at use time.",
+    "why": "Deploying compact models in clinics is a practical constraint, so a method that compresses several different expert models into one could be useful. The text does not show how it compares with other distillation methods beyond the stated \"competitive\" performance, so its significance is unclear from this summary alone."
    },
    "abstract": "Foundation models for medical imaging now span self-supervised vision, dense supervision, and vision--language learning, offering complementary knowledge about structure, localization, and semantics. Clinical deployment, however, still favors compact vision-only models, and transferring from such heterogeneous teachers jointly is difficult because their modalities, objectives, and representation spaces do not match. We introduce HiPPO, an on-policy distillation framework that transfers heterogeneous multimodal foundation models into a compact vision-only student. Conditioned on the current student state, HiPPO samples candidate representations as binary selections over a unified codebook, scores each in the native space of every applicable teacher via teacher-specific projectors and compatibility functions, and reinforces candidates with stronger group-relative feedback. The selected representations drive position-wise visual distillation from frozen visual foundation models and privileged semantic distillation from a frozen medical vision--language model conditioned on annotation-derived views available only during training. We further establish MedBridge-Bench, spanning case-level disease diagnosis and voxel-level lesion recognition over more than 18{,}000 volumetric CT, MRI, and PET/CT studies. Across these settings, HiPPO improves compact medical vision models and attains competitive performance, while all teachers,privileged inputs, and policy modules are discarded at inference.",
    "source": "arxiv"

@@ -1,7 +1,57 @@
 {
  "slug": "ecology-evolution",
- "updated": "2026-12-14",
+ "updated": "2026-12-15",
  "papers": [
+  {
+   "uid": "biorxiv:10.64898/2026.12.10.773099",
+   "title": "Climate change leads to disruptions in potential connectivity with minimal climate refugia for Desmophyllum pertusum in the Northwest Atlantic Ocean",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.10.773099v1",
+   "authors": [
+    "Guy, G.",
+    "Metaxas, A.",
+    "Nizinski, M.",
+    "Wang, Z."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.12.10.773099 v1",
+   "primary_category": "ecology",
+   "date": "2026-12-15",
+   "summary": {
+    "one_liner": "A habitat suitability and larval dispersal modelling study of how projected 2081-2100 habitat loss could disrupt connectivity among Desmophyllum pertusum (a deep-sea coral) populations in the Northwest Atlantic, and whether newly suitable areas could be reached.",
+    "plain": "Deep-sea corals live on the seafloor and cannot move as adults, so their young must drift on ocean currents to reach new places. This paper asks what happens to that network of drifting larvae if warming oceans make parts of the coral's range unsuitable. The authors simulated habitat loss, then tracked larval drift forward and backward to see which areas could serve as refuges and whether larvae could reach them.",
+    "why": "The study gives a concrete, model-based picture of how climate-driven habitat loss could fragment a deep-sea species' population network, which matters for conservation planning. The text reports that connectivity to the potential refugia appears unlikely under the modelling settings used, so the results are projections that depend on those assumptions.",
+    "background": "- Desmophyllum pertusum is a cold-water stony coral that lives attached to the deep seafloor.\n- Sessile (fixed) animals like corals spread mainly through larvae that drift in currents before settling.\n- Biophysical modelling combines ocean circulation models with larval behaviour to simulate where larvae travel.\n- Graph theory treats populations as nodes and larval links as connections, to assess which links keep the network stable.\n- Habitat suitability models use environmental conditions (such as temperature) to predict where a species can live.\n- Climate refugia are areas that stay suitable or become suitable as conditions change.\n- The Northwest Atlantic study regions named are the Gulf of Mexico (GOM), the Southeast United States (SEUS), and a Northern Domain.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Climate change will cause loss of suitable habitat for many marine species, resulting in local extinctions, removal of subpopulations and disruption of population connectivity. However, species ranges can also expand with previously unsuitable habitat becoming suitable. For sessile benthic invertebrates, larval dispersal provides the main mechanism for habitat and population connectivity. Biophysical modelling of larval dispersal can be used to quantify dispersal pathways and elucidate potential connections between populations, and when combined with graph theory analyses can evaluate their importance to the stability of the entire network. We use a predictive habitat suitability model for 2081-2100 to simulate habitat loss for the deep-water coral Desmophyllum pertusum over its range in the Northwest Atlantic Ocean. After removing habitat areas predicted to become unsuitable, we simulated larval dispersal for D. pertusum using a high-resolution ocean circulation model. Then, using present-day and future habitat suitability models, we identified areas which could potentially act as climate refugia for D. pertusum in the NW Atlantic, and simulate larval dispersal in reverse to identify potential larval sources for these refugia. Habitat loss was greater in the Gulf of Mexico (GOM) and Southeast United States (SEUS) than in the northern regions of the domain. Bi-directional larval transport between the SEUS and the Northern Domain, and migration from the GOM to the SEUS ceased after 20% and 60% habitat loss, respectively. Strong local retention and connections in the Northern Domain remained throughout the habitat loss simulation, suggesting these populations may be more likely to persist in the face of climate change compared with GOM and SEUS. Potential climate change refugia were numerous in the Northern Domain, extending further north than current D. pertusum records. However, our analyses suggest that larval connectivity to these refugia is unlikely under our modelling parameters. Our results highlight the potential for drastic changes to connectivity in a deep-sea species due to habitat loss, and the importance of considering larval dispersal when assessing the potential for species to colonize newly available habitat.",
+   "source": "biorxiv"
+  },
+  {
+   "uid": "biorxiv:10.64898/2026.12.11.773295",
+   "title": "Meloidogyne Mitochondrial Phylogeny: Establishing a New Species Identification Strategy for Root-Knot Nematodes",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.11.773295v1",
+   "authors": [
+    "El Khatib, M.",
+    "Dahlin, P.",
+    "Susic, N.",
+    "Geric Stare, B.",
+    "Zotta Mota, A. P.",
+    "Danchin, E. G."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.12.11.773295 v1",
+   "primary_category": "evolutionary biology",
+   "date": "2026-12-15",
+   "summary": {
+    "one_liner": "Phylogenetic reconstruction from 126 mitogenomes across 15 Meloidogyne (root-knot nematode) species, proposing a ~5 kb mitochondrial region as a barcode for species identification.",
+    "plain": "Root-knot nematodes are tiny worms that damage crops, and telling their species apart is hard, partly because some species carry extra copies of their nuclear DNA from hybrid ancestry. This study used the small, maternally inherited mitochondrial genome instead, comparing 126 of them from 15 species to build a family tree. The authors found a roughly 5,000-letter stretch of this genome that varies enough between species to serve as a practical identification tag.",
+    "why": "Reliable species identification matters for managing crop pests, and the authors propose a concrete workflow (long-PCR amplification, long-read sequencing, placement on a reference tree). The text does not report how well this workflow performs on field samples beyond successful amplification in representatives of three clades, so its practical value is still to be tested.",
+    "background": "- Root-knot nematodes (genus Meloidogyne) are plant-parasitic worms that infect a very wide range of crops.\n- Mitochondria are small energy-producing structures in cells with their own DNA, inherited from the mother.\n- Polyploidy means carrying more than two sets of chromosomes; hybrids between species can end up with complex genomes that confuse family-tree building.\n- Phylogeny is an evolutionary family tree inferred from DNA sequence differences; Maximum Likelihood is a standard statistical method for building it.\n- A DNA barcode is a short standard sequence used to identify species.\n- Long-PCR amplifies a long DNA stretch; long-read sequencing reads long DNA pieces in one pass.\n- The paper notes that the monophyly (single shared ancestry) of Meloidogyne arenaria is questioned.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Root-knot nematodes (RKNs) belonging to the genus Meloidogyne are arguably among the most damaging polyphagous plant parasites. Phylogenetic relationships using nuclear markers among members of this genus, remain unresolved, mostly because of polyploidy in some species that most likely resulted from interspecific hybridization events. In this study, we assessed whether reconstructing the phylogeny of RKNs based on the maternally inherited mitochondria could overcome the limitations of nuclear markers and resolve relationships among different species. A total of 126 Meloidogyne mitogenomes from 15 different species were assembled from raw sequence data or collected from the NCBI database, followed by annotation and phylogenetic reconstruction using Maximum Likelihood. The results showcase the promising capacity of their mitogenomes to resolve relationships between different species, including those with complex polyploid hybrid genomes. Although most species formed monophyletic groups, the monophyletic status of some, namely Meloidogyne arenaria is questioned. Based on the phylogeny and multiple sequence alignment results, we identified a [~]5 kb region in the mitogenomes that presented a concentration of phylogenetically informative sites. This region constitutes a promising barcode for the accurate identification of these species. Primers were designed for this barcode region followed by successful amplification in representatives from the three main RKNs clades included in this study. This was complemented with in-silico phylogenetic placement of the barcode region on the reconstructed whole mitogenome phylogenetic tree. Based on our results we propose a new pipeline for accurate species identification in RKNs where this [~]5 kb region is amplified via long-PCR in an unknown Meloidogyne sample, sequenced via long-read sequencing and placed on the reconstructed mitogenome tree, allowing reliable species identification.",
+   "source": "biorxiv"
+  },
   {
    "uid": "biorxiv:10.64898/2026.12.08.772403",
    "title": "Incorporating structural information into models of protein evolution",
@@ -14,12 +64,12 @@
    "primary_category": "evolutionary biology",
    "date": "2026-12-14",
    "summary": {
-    "one_liner": "The paper proposes a 400-state continuous-time Markov model that jointly tracks amino acid identity and a structural state at each protein position, and relates it to existing 20-state amino acid and 20-state structural models.",
-    "plain": "Scientists use mathematical models of how protein sequences change over evolutionary time to reconstruct family trees of species. This paper builds a model that looks at each position in a protein using two things at once: which amino acid is there, and what structural role that position plays in the folded protein. The authors show, through theory and analysis of real data, how standard amino-acid-only models and newer structure-only models fit inside this combined framework.</plain>\n<parameter name=\"why\">Better models of protein change can improve phylogenetic inference, which underpins much of evolutionary biology. The text does not report how much the combined model improves on existing methods, so its practical impact is unclear from this summary alone.",
-    "why": "",
+    "ai": true,
     "background": "- Phylogenetics: reconstructing evolutionary trees from sequence data.\n- Amino acids: the 20 building blocks of proteins; a protein is a chain of them.\n- Protein tertiary structure: the three-dimensional folded shape of a protein.\n- Continuous-time Markov process: a model where a character changes between states at random times with specified rates, used to describe substitution over time.\n- State space: the set of possible values a position can take; here 20 x 20 = 400 combinations of amino acid and structural state.\n- Substitution model: rules giving the rate at which one amino acid (or state) is replaced by another.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The paper proposes a 400-state continuous-time Markov model that jointly tracks amino acid identity and a structural state at each protein position, and relates it to existing 20-state amino acid and 20-state structural models.",
+    "plain": "Scientists use mathematical models of how protein sequences change over evolutionary time to reconstruct family trees of species. This paper builds a model that looks at each position in a protein using two things at once: which amino acid is there, and what structural role that position plays in the folded protein. The authors show, through theory and analysis of real data, how standard amino-acid-only models and newer structure-only models fit inside this combined framework.</plain>\n<parameter name=\"why\">Better models of protein change can improve phylogenetic inference, which underpins much of evolutionary biology. The text does not report how much the combined model improves on existing methods, so its practical impact is unclear from this summary alone.",
+    "why": ""
    },
    "abstract": "Probabilistic models of molecular sequence change have long played important roles in phylogenetic analysis. Recently, probabilistic models that incorporate information from protein tertiary structure but that do not directly represent amino acid sequence data have shown promise for phylogenetic inference. Here, we suggest new models of protein change in which structural information is combined with amino acid sequence information. By combining 20 amino acid states and 20 structural states, we represent each position in a protein sequence with one of 400 ($20^2$) possible character states and model the changes between these 400 states via a continuous-time Markov process. Through theoretical investigation and empirical data analysis, we show how conventional 20-state amino acid models and recently proposed 20 state structural models can be related within a 400-state framework.",
    "source": "biorxiv"
@@ -40,12 +90,12 @@
    "primary_category": "ecology",
    "date": "2026-12-14",
    "summary": {
-    "one_liner": "The paper argues that phylogenetic trees rescaled so branch lengths reflect inferred phenotypic change, rather than elapsed time, capture functional diversity better than dated trees and can change conservation priorities.",
-    "plain": "Researchers often use family trees of species to guess how different species are in traits they have not measured, and this is used to decide which species to protect. This paper asks whether those trees work better if the length of each branch reflects how much the traits have changed, instead of how many years have passed. The authors report that, across the varying rates of change seen in real groups of organisms, the trait-scaled trees describe functional differences better than standard dated trees, and in some cases better than the measured traits themselves.",
-    "why": "The result bears on a long-running debate about whether evolutionary trees can stand in for missing trait data, which matters for conservation ranking. The text does not show how broadly the findings hold beyond the clades analysed, so the strength of the claim is best judged after checking the full methods.",
+    "ai": true,
     "background": "- Phylogeny: a branching diagram showing how species are related through shared ancestors.\n- Branch length: in a dated tree, usually time since divergence; here, the paper proposes measuring it as inferred change in traits.\n- Phylogenetic diversity: a measure of how much evolutionary history a set of species represents, used to set conservation priorities.\n- Functional diversity: how much species differ in traits that affect how they live and what they do in ecosystems.\n- Rate variation: traits and lineages evolve at different speeds, so time alone is a weak proxy for difference.\n- Trait coverage: the share of species for which traits have actually been measured; sparse coverage limits direct comparisons.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The paper argues that phylogenetic trees rescaled so branch lengths reflect inferred phenotypic change, rather than elapsed time, capture functional diversity better than dated trees and can change conservation priorities.",
+    "plain": "Researchers often use family trees of species to guess how different species are in traits they have not measured, and this is used to decide which species to protect. This paper asks whether those trees work better if the length of each branch reflects how much the traits have changed, instead of how many years have passed. The authors report that, across the varying rates of change seen in real groups of organisms, the trait-scaled trees describe functional differences better than standard dated trees, and in some cases better than the measured traits themselves.",
+    "why": "The result bears on a long-running debate about whether evolutionary trees can stand in for missing trait data, which matters for conservation ranking. The text does not show how broadly the findings hold beyond the clades analysed, so the strength of the claim is best judged after checking the full methods."
    },
    "abstract": "Phylogenies are central to modern conservation biology, yet whether a phylogeny can stand in for unmeasured traits has been argued, without resolution, since phylogenetic diversity was proposed as a conservation currency. That debate has analysed phylogenetic data from the perspective of its topology (shared ancestry), largely disregarding branch lengths, which encode how much difference that ancestry implies. Time is a poor currency for phenotypic difference, because distance is not linear in time even at constant rates. Rates also vary among traits and branches. Measuring branches in inferred phenotypic change leaves the topology untouched, so any difference in performance belongs to the units alone. Here, we show that the shortcoming long attributed to phylogeny belongs to its branch lengths: rescaled trees describe functional difference better than dated trees throughout the rate variation real clades show, better than the measured traits themselves wherever trait coverage is sparse, and they change which species conservation would prioritize.",
    "source": "biorxiv"

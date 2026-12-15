@@ -1,7 +1,54 @@
 {
  "slug": "nuclear-physics",
- "updated": "2026-12-14",
+ "updated": "2026-12-15",
  "papers": [
+  {
+   "uid": "arxiv:2612.22074",
+   "title": "Probing vorticity evolution in heavy-ion collisions with multi-strange hyperons",
+   "url": "https://arxiv.org/abs/2612.22074",
+   "authors": [
+    "Dai-Neng Liu",
+    "Jan Steinheimer",
+    "Kai-Jia Sun",
+    "Jin-Hui Chen",
+    "Yu-Gang Ma",
+    "Marcus Bleicher"
+   ],
+   "label": "arXiv:2612.22074v1",
+   "primary_category": "nucl-th",
+   "date": "2026-12-15",
+   "summary": {
+    "one_liner": "Using the UrQMD transport model for Au+Au collisions at 7.7 GeV, the paper argues that the earlier freeze-out of Omega and other multi-strange hyperons lets their global polarization be used to infer the vorticity of the fireball at different times, via omega ≈ 2TP.",
+    "plain": "When two heavy nuclei collide off-center, the hot matter they form can swirl, and the spin of the particles it emits records that swirl. This paper studies how strange particles (Lambda, Xi, Omega) leave the hot matter at different times, so their spin can act like a clock showing how the swirl weakened over time. The authors report that Omega hyperons are more polarized than Xi and Lambda, which they attribute mainly to their earlier departure rather than only to their higher spin.",
+    "why": "Measuring how the swirl (vorticity) of the hottest matter changes over time is a way to probe the properties of the quark-gluon plasma-like state created in these collisions. The text does not establish how robust the time-resolved inference is beyond the single model and energy studied, so its reach should be treated as provisional.",
+    "background": "- Heavy-ion collisions: smashing heavy nuclei together at high energy to make a brief, very hot, dense fireball.\n- Vorticity: the local spinning or swirling motion of a fluid; off-center collisions create large vorticity.\n- Global polarization: the average alignment of particle spins along the direction of the system's angular momentum, measured from the particles' decay products.\n- Hyperons: heavier cousins of protons and neutrons containing strange quarks; Lambda (spin 1/2), Xi (spin 1/2), Omega (spin 3/2).\n- Freeze-out: the moment a particle stops interacting and flies off to the detector; earlier freeze-out means emission from earlier, hotter stages.\n- UrQMD: a transport simulation model used to describe the evolving collision and particle emission.\n- Effective temperature: a fitted temperature describing the particle momentum spectra, related to the freeze-out conditions.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "The vorticity of non-central heavy-ion collisions decreases with time, making the global polarization of early-emission particles larger than that of later emitted ones. The freeze-out hierarchy of (multi-)strange hyperons therefore offers an opportunity to obtain time differential information on the evolution of the created vorticity. Using the UrQMD model to describe thermal-vorticity-induced polarization, we study the effective temperature, global polarization, and vorticity of $\\Lambda$, $\\Xi^-$, and $\\Omega^-$ hyperons in Au+Au reactions at $\\sqrt {s_{NN}}=7.7$ GeV. It is found that the global polarization of $\\Omega^-$ hyperon is larger than that of $\\Xi^-$ and $\\Lambda$ hyperons, not only due to the higher spin of $\\Omega$ hyperon ($S_\\Omega = 3/2$) but more importantly due to its earlier decoupling time, carrying information from the earlier stages of the reaction. This emission hierarchy allows to infer the vorticity at different times of the evolution from the temperature and the (measured) global polarization via $\\omega \\approx 2 T\\mathcal{P}$.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.21738",
+   "title": "Large-scale configuration interaction for nuclear structure: A heat-bath selection algorithm",
+   "url": "https://arxiv.org/abs/2612.21738",
+   "authors": [
+    "Alexander Tichai"
+   ],
+   "label": "arXiv:2612.21738v1",
+   "primary_category": "nucl-th",
+   "date": "2026-12-15",
+   "summary": {
+    "one_liner": "The paper introduces an iterative heat-bath selection algorithm that picks the most important many-body configurations for nuclear configuration interaction calculations, benchmarks it on small nuclei, and applies it to ground and excited states of 16O using chiral two- and three-nucleon interactions.",
+    "plain": "Physicists model an atomic nucleus by adding up the contributions of a huge number of possible arrangements of its protons and neutrons, and that number grows so fast that the calculation quickly becomes impossible. This paper describes a way to keep only the arrangements that matter most, so the calculation stays manageable. The authors test the method on small nuclei where exact answers are known, then use it for oxygen-16, a fairly light nucleus.",
+    "why": "If the selection keeps errors small and under control, it could let these calculations reach heavier nuclei, which the abstract says is the aim. The text does not report how large the errors are or how far the method scales, so its practical reach is not yet clear from this abstract alone.",
+    "background": "- Nuclear structure: a nucleus is a bound cluster of protons and neutrons, and its energy levels (ground and excited states) are what theory tries to predict.\n- Configuration interaction (CI): a method that writes the nucleus's state as a weighted sum of many simple basis configurations (arrangements of particles in single-particle orbitals) and diagonalizes a large matrix.\n- Configuration space growth: the number of configurations grows exponentially with nucleus size, which is the main bottleneck.\n- Heat-bath selection: a screening idea that keeps configurations whose coupling to important states exceeds a threshold, discarding the rest; here applied iteratively.\n- Chiral interactions: nuclear forces derived from the low-energy theory of quantum chromodynamics, with two-nucleon and three-nucleon parts.\n- No-core: calculations that treat all nucleons explicitly rather than freezing an inert core.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Configuration interaction (CI) is a well-established many-body approach for exploring the rich phenomenology of atomic nuclei. However, its applicability is severely limited by the exponential growth of the configuration space. In this work, a novel iterative heat-bath selection algorithm is introduced that identifies the most relevant determinants in the many-body configuration space. By retaining only the most important configurations, our approach drastically reduces the dimensionality of the many-body Hilbert space while keeping the resulting errors in nuclear observables small and systematically controllable. We benchmark the method in small systems for which exact solutions are computationally feasible and perform large-scale calculations of ground and excited states of $^{16}$O using chiral two- and three-nucleon interactions. The presented framework opens up new possibilities for extending large-scale CI calculations to heavier nuclei in no-core applications.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.18016",
    "title": "Thermal dilepton production rate at next-to-leading order in the quark-gluon plasma",
@@ -14,12 +61,12 @@
    "primary_category": "nucl-th",
    "date": "2026-12-14",
    "summary": {
-    "one_liner": "A next-to-leading-order perturbative calculation of thermal dilepton (lepton-pair) production rate at finite spatial momentum in the quark-gluon plasma, recast in a microscopic kinetic scattering picture using tree-level amplitudes, with infrared divergences shown to cancel.",
-    "plain": "This paper computes how often a hot soup of quarks and gluons, like the matter that filled the early universe and is recreated in heavy-ion collisions, produces pairs of electrons or muons. The authors carry the calculation one order beyond the simplest approximation, including both real extra emissions and virtual quantum corrections. They reorganize these pieces as ordinary particle-scattering processes, and report that their numerical results agree with earlier results obtained by a different mathematical method.",
-    "why": "Dilepton rates are used as a clean probe of the temperature and internal state of the quark-gluon plasma, so a more accurate rate matters for interpreting experiments. The main value claimed is an independent check of a previous NLO result plus a more transparent microscopic picture; the text does not show broader consequences beyond this.",
+    "ai": true,
     "background": "- Quark-gluon plasma (QGP): a very hot state of matter in which quarks and gluons are no longer bound into protons and neutrons.\n- Dilepton production: a virtual photon created in the plasma decays into a lepton and antilepton pair; the rate of this is a probe of the plasma.\n- Perturbative expansion in the strong coupling (alpha_s): calculations are organized by powers of how strongly quarks and gluons interact; leading order (LO) is the simplest term, next-to-leading order (NLO) adds one more power.\n- Real vs. virtual corrections: real ones are extra particles actually emitted; virtual ones are quantum loop effects that do not emit particles on their own.\n- Infrared divergence: a mathematical infinity from very soft or collinear particles, here removed by giving the gluon a small fictitious mass and checking that infinities cancel.\n- Spectral function: a quantity describing how the plasma responds to a probe at given energy and momentum.\n- Imaginary-time formalism: a standard mathematical method for finite-temperature field theory, used in the earlier results being compared against.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "A next-to-leading-order perturbative calculation of thermal dilepton (lepton-pair) production rate at finite spatial momentum in the quark-gluon plasma, recast in a microscopic kinetic scattering picture using tree-level amplitudes, with infrared divergences shown to cancel.",
+    "plain": "This paper computes how often a hot soup of quarks and gluons, like the matter that filled the early universe and is recreated in heavy-ion collisions, produces pairs of electrons or muons. The authors carry the calculation one order beyond the simplest approximation, including both real extra emissions and virtual quantum corrections. They reorganize these pieces as ordinary particle-scattering processes, and report that their numerical results agree with earlier results obtained by a different mathematical method.",
+    "why": "Dilepton rates are used as a clean probe of the temperature and internal state of the quark-gluon plasma, so a more accurate rate matters for interpreting experiments. The main value claimed is an independent check of a previous NLO result plus a more transparent microscopic picture; the text does not show broader consequences beyond this."
    },
    "abstract": "We present a next-to-leading-order (NLO, $\\mathcal{O}(\\alpha_s)$ in the strong coupling) perturbative calculation of the thermal dilepton production rate at finite spatial momentum in the quark-gluon plasma from the perspective of a microscopic kinetic scattering approach. Supplementing the real NLO contributions from standard tree-level diagrams, we identify a type of virtual NLO contributions to the rate arising from the interferences between the $2\\to1$ leading-order (LO) diagram and its one-loop vertex/self-energy corrections. These virtual diagrams are then \"cut\" into $3\\to2$ scattering amplitudes and thereby the interferences are recast to the full tree level. Both real and virtual NLO contributions are thus formulated in terms of tree-level amplitudes that are evaluated with pure vacuum Feynman rules, while the medium effects are all taken care of by appropriate thermal factors, making the microscopic dilepton production mechanism physically rather transparent. The involved infrared divergences, which are regulated by introducing a fictitious gluon mass, are explicitly demonstrated to cancel out between real and virtual contributions, yielding the infrared-finite NLO rates expressed in terms of two-dimensional integrations over parton energies. Our numerical results for the electromagnetic spectral function and dilepton production rate show good agreement with previous results obtained within the imaginary-time formalism of thermal field theory. This work provides an independent verification of the NLO thermal dilepton production rate and elucidates its underlying microscopic production mechanism via elementary scattering processes.",
    "source": "arxiv"
@@ -36,12 +83,12 @@
    "primary_category": "nucl-th",
    "date": "2026-12-14",
    "summary": {
-    "one_liner": "An effective-Lagrangian study of K⁻p → K̄₂*⁰(1430)n that fits cross-section and polarization data to test whether four candidate high-mass hyperon resonances have J^P = 1/2⁻ or 3/2⁺, with spin-density matrix elements and a 2→3 Dalitz extension.",
-    "plain": "Physicists studied a particle collision in which a negatively charged kaon hits a proton and produces a K-bar tensor meson and a neutron. They asked whether short-lived, heavy cousins of the proton (hyperon resonances) appear along the way, and which spin patterns they must have. The authors fit a model to existing measurements and report that the total rate is better described when these intermediate particles are included, while the spin-related measurements differ between the two spin options tested.",
-    "why": "The text suggests that polarization measurements, not just total rates, could help pin down the spin of these heavy resonances, which is useful for mapping the spectrum of such particles. The authors also say the existing data are too imprecise to settle the question, so the conclusions depend on future, more precise measurements.",
+    "ai": true,
     "background": "- Hyperons are heavier relatives of protons and neutrons that contain a strange quark; resonances are very short-lived excited states seen as bumps in measured data.\n- Spin-parity J^P describes a particle's intrinsic spin (J) and its parity (P, how it behaves under mirror reflection); the paper compares 1/2⁻ and 3/2⁺ options.\n- The effective Lagrangian approach models a reaction using exchanged particles and coupling strengths, rather than solving the full theory.\n- s-channel and t-channel refer to two ways the exchanged particle can appear in the diagram; t-channel exchange dominates at forward scattering angles here.\n- Cross section is the effective target area for a reaction; spin-density matrix elements (SDMEs) describe how the spins of produced particles are aligned, which is what polarization data probe.\n- A 2→3 Dalitz analysis considers three-body final states, where the energy-sharing pattern is plotted.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "An effective-Lagrangian study of K⁻p → K̄₂*⁰(1430)n that fits cross-section and polarization data to test whether four candidate high-mass hyperon resonances have J^P = 1/2⁻ or 3/2⁺, with spin-density matrix elements and a 2→3 Dalitz extension.",
+    "plain": "Physicists studied a particle collision in which a negatively charged kaon hits a proton and produces a K-bar tensor meson and a neutron. They asked whether short-lived, heavy cousins of the proton (hyperon resonances) appear along the way, and which spin patterns they must have. The authors fit a model to existing measurements and report that the total rate is better described when these intermediate particles are included, while the spin-related measurements differ between the two spin options tested.",
+    "why": "The text suggests that polarization measurements, not just total rates, could help pin down the spin of these heavy resonances, which is useful for mapping the spectrum of such particles. The authors also say the existing data are too imprecise to settle the question, so the conclusions depend on future, more precise measurements."
    },
    "abstract": "In this work, we employ an effective Lagrangian approach to examine the production mechanism of the reaction $K^{-}p \\to \\bar{K}_{2}^{*0}(1430)n$ and the role of intermediate high-mass hyperon resonances. Specifically, by performing a combined fit to the cross-section and polarization data for this reaction, we investigated two alternative scenarios with a common spin-parity assignment, $J^P=1/2^-$ or $J^P=3/2^+$, for all four candidate resonances, namely $\\Sigma(3000)$, $\\Sigma(2620)$, $\\Sigma(2455)$, and $\\Lambda(2585)$. We also calculate the spin-density matrix elements (SDMEs) of the final-state tensor meson. Finally, we extend the $2\\to2$ scattering process to a $2\\to3$ Dalitz analysis. Our results show that including the $s$-channel resonances improves the description of the measured total cross section, while the $t$-channel contribution dominates at forward angles. The two scenarios yield very similar cross sections, whereas several SDMEs show appreciable differences. This indicates that polarization observables are sensitive to the spin structure and can provide key information for distinguishing between the two spin-parity assignments and for further constraining the quantum numbers of the intermediate baryon resonances. However, the limited precision of the available data for $K^{-}p \\to \\bar{K}_{2}^{*0}(1430)n$ restricts our ability to determine the properties of the intermediate resonances and the associated physical quantities. Therefore, more precise measurements of this reaction would be highly desirable.",
    "source": "arxiv"

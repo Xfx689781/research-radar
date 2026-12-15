@@ -1,7 +1,60 @@
 {
  "slug": "large-language-models",
- "updated": "2026-12-14",
+ "updated": "2026-12-15",
  "papers": [
+  {
+   "uid": "arxiv:2612.20129",
+   "title": "Sindhi-English Conversational Parallel Corpus for Low-Resource Neural Machine Translation",
+   "url": "https://arxiv.org/abs/2612.20129",
+   "authors": [
+    "Ahmed Faraz",
+    "Wazir Ali"
+   ],
+   "label": "arXiv:2612.20129v1",
+   "primary_category": "cs.CL",
+   "date": "2026-12-15",
+   "summary": {
+    "one_liner": "The paper builds a 35,411-pair conversational Sindhi-English parallel corpus from scanned novels and short stories, and reports that LoRA adaptation of NLLB-200 (1.3B) raises SacreBLEU from 26.74 to 53.90 on a held-out conversational test set.",
+    "plain": "Machine translation tools often handle Sindhi, a language spoken by many people in Pakistan and India, but they are trained mostly on formal or web text, so everyday dialogue translates poorly. The authors scanned 142 printed Sindhi books, extracted the text with OCR, and used rules plus a large language model to pair dialogue sentences with English translations. Fine-tuning a large translation model on this data gave a much higher automatic score on their own test set, and the authors released the corpus and model weights.</plain>\n<parameter name=\"why\">Low-resource languages are often underserved by translation tools, and a conversational dataset addresses a specific gap that the text says existing training data leaves open. The gain is measured only on the authors' own held-out test set, and the text notes limitations of the resource, so how well it transfers to other conversational Sindhi is not yet shown.",
+    "why": "",
+    "background": "- Machine translation: software that converts text from one language to another, often trained on large collections of paired sentences (parallel corpora).\n- Low-resource language: a language with little digital text available for training AI systems.\n- NLLB-200: a multilingual translation model from Meta that covers 200 languages, including Sindhi.\n- LoRA (low-rank adaptation): a cheap way to adjust a large model by training a small add-on set of parameters instead of the whole model.\n- OCR (optical character recognition): software that turns images of printed text into editable text.\n- SacreBLEU: a standard automatic score for translation quality, comparing machine output to reference translations; higher is better, and it does not fully capture meaning or fluency.\n- Hallucination: when a model generates fluent-looking content that is not supported by the input.\n- Unicode normalization: standardizing how characters are encoded so that look-alike characters are treated consistently.</background>\n<parameter name=\"difficulty\">intermediate",
+    "difficulty": "",
+    "ai": true
+   },
+   "abstract": "Multilingual neural machine translation models such as NLLB-200 support Sindhi, but their training data are dominated by formal and web-crawled text, limiting their ability to translate conversational and dialogue-oriented Sindhi. To the best of our knowledge, no publicly available conversational Sindhi-English parallel corpus has been developed specifically for this setting. We address this gap by constructing a conversational Sindhi-English parallel corpus from 142 printed Sindhi books, comprising novels and short stories. The corpus construction pipeline combines image preprocessing, Tesseract-based OCR, rule-based dialogue filtering, and large language model (LLM)-assisted correction, translation, and contextual labelling. The resulting corpus contains 35{,}411 sentence pairs distributed across ten context categories. We further adapt the 1.3B-parameter NLLB-200 model using low-rank adaptation (LoRA) on a single NVIDIA T4 GPU. Before training, we perform Unicode normalization to correct visually confusable characters and rebalance the training data across context categories. On a held-out conversational test set, the adapted model achieves a SacreBLEU score of 53.90, compared with 26.74 for the unadapted NLLB-200 model, representing an absolute improvement of 27.16 BLEU points. Qualitative analysis further shows that adaptation reduces the generation of hallucinated and archaic English observed for idiomatic Sindhi inputs. We release the corpus and adapted model weights and discuss the limitations of the proposed resource and approach.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.20658",
+   "title": "Uncovering Multilingual Forward-Pass Representation Dynamics across LLMs",
+   "url": "https://arxiv.org/abs/2612.20658",
+   "authors": [
+    "Ayu Purwarianti",
+    "Antonio Natthan Krishna",
+    "Wilson Tansil",
+    "Hanif Muhammad Zhafran",
+    "Muhammad Risqi Firdaus",
+    "Nur Ahmadi",
+    "Achmad Imam Kistijantoro",
+    "Rahmat Mulyawan",
+    "Dessi Puji Lestari",
+    "Mehdi Saligane",
+    "Gregory Kielian"
+   ],
+   "label": "arXiv:2612.20658v1",
+   "primary_category": "cs.CL",
+   "date": "2026-12-15",
+   "summary": {
+    "one_liner": "A layer-by-layer study of how six open-weight LLMs represent 79 languages from FLORES+, comparing extraction points with silhouette scores and dendrograms to see where cross-lingual representations converge or diverge.",
+    "plain": "Multilingual AI models read text in many languages, and researchers want to know how the model's internal representation of the same sentence changes as it passes through the layers. This paper pulls out those internal signals from six models across 79 languages and measures how closely languages group together at each layer. It reports that one particular point inside the network (Residual Post MLP) gives the cleanest and most stable picture to study.",
+    "why": "Knowing where a model stops caring about language and starts handling meaning helps researchers check and improve multilingual systems, so a more reliable measuring point matters for that work. The text does not show how these findings translate into better models beyond general \"groundwork\" claims.",
+    "background": "- Large language models (LLMs) are neural networks made of many stacked layers; each layer transforms an internal numerical representation of the input.\n- \"Open-weight\" means the model's trained parameters are publicly released, so researchers can inspect internals.\n- Activations: the numbers a layer produces for a given input; \"last token\" means the representation taken at the final word piece of a text.\n- Residual stream / post-MLP: specific points inside a layer where these numbers can be read out.\n- Silhouette score: a measure of how well items cluster into their groups (here, languages); higher means tighter, better-separated groups.\n- Dendrogram: a tree diagram showing which items are most similar to each other.\n- FLORES+: a multilingual benchmark of the same sentences translated into many languages.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Interpretability studies of multilingual large language models (LLMs) have suggested a recurring layer wise hierarchy in which language-dependent signals dominate the early and late layers, while intermediate layers tend to encode more language independent semantics. However, a systematic study that identifies where representations converge and diverge, particularly across diverse open-weight large language model families, remains limited. We analyze multilingual text representations from FLORES+ by extracting last token activations across layers and measuring cross-lingual representational geometry using silhouette scores, complemented by dendrograms. We study 79 languages spanning diverse linguistic properties and evaluate 6 LLMs varying in architecture and property. We find that Residual Post MLP representations yield clearer and more stable trajectories than other extraction points, making multilingual interpretability analysis more reliable. We also show that interactions among multilingual text representations depend on certain specific factors related to both the linguistic features of the inputs and the architectural design choices of the models. Our study establishes a foundation for large-scale model interpretability analysis and provides groundwork insights for the further development of large language models.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.17470",
    "title": "FitKV: Fitting the KV Cache Budget to Each Inputfor Long Context Inference",
@@ -13,12 +66,12 @@
    "primary_category": "cs.CL",
    "date": "2026-12-14",
    "summary": {
-    "one_liner": "FitKV is a training-free method that sets a per-input KV cache budget for long-context LLM inference, based on how much the final prompt queries agree on where to attend, and is evaluated on ten long-context datasets against fixed-budget eviction baselines.",
-    "plain": "Large language models store a memory of every word they have read while answering, and for long documents this memory takes up a lot of space. Existing tools trim it by keeping the same amount for every input, even though some inputs need much more than others. This paper proposes a way to choose the amount separately for each input, without retraining the model.",
-    "why": "Long-context use is common, so memory savings that keep accuracy matter in practice. The paper's own analysis suggests the reported gain comes mostly from keeping a larger cache rather than from smarter allocation, and it notes the agreement signal does not track how much cache an input needs, so the benefit should be read with that caveat.",
+    "ai": true,
     "background": "- KV cache: the stored keys and values for previously read tokens, reused to generate each new word; it grows with prompt length and dominates memory in long inputs.\n- Eviction methods: approaches that delete some cached tokens to save memory, usually keeping a fixed number.\n- Token budget: the number of tokens kept in the cache.\n- Attention: the mechanism by which a model weighs which earlier tokens matter for the current output.\n- Training-free: the method works on an existing model without additional training.\n- Benchmarks named: NarrativeQA, HotpotQA, TREC, PassageRetrieval are standard long-context test datasets; Qwen2.5 is a family of open language models.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "FitKV is a training-free method that sets a per-input KV cache budget for long-context LLM inference, based on how much the final prompt queries agree on where to attend, and is evaluated on ten long-context datasets against fixed-budget eviction baselines.",
+    "plain": "Large language models store a memory of every word they have read while answering, and for long documents this memory takes up a lot of space. Existing tools trim it by keeping the same amount for every input, even though some inputs need much more than others. This paper proposes a way to choose the amount separately for each input, without retraining the model.",
+    "why": "Long-context use is common, so memory savings that keep accuracy matter in practice. The paper's own analysis suggests the reported gain comes mostly from keeping a larger cache rather than from smarter allocation, and it notes the agreement signal does not track how much cache an input needs, so the benefit should be read with that caveat."
    },
    "abstract": "The key value (KV) cache of a large language model (LLM) dominates memory in long context inference. Eviction methods shrink it by keeping the same number of tokens for every input, although how much an input needs varies widely. We ask whether this budget can be set per input without training, and propose FitKV, which reads how strongly the final prompt queries agree on where to attend and sets a budget between a user given minimum and the full prompt. On ten long context datasets, from NarrativeQA and HotpotQA to TREC and PassageRetrieval, FitKV improves on the best fixed budget baseline in ten of twelve settings, and with a minimum of 128 tokens it stays within 0.6 points of the full cache on question answering with Qwen2.5 models, where the best baseline loses 4 to 7 points. The budgets that FitKV assigned show why: it keeps 65 to 87% of the prompt, and a fixed budget of 2,048 tokens comes within 0.5 points of its accuracy, so the gain reflects a larger cache and not a better allocation. The agreement signal varies little between inputs and does not track the cache that an input needs. Code is available at https://github.com/paultrust26/FitKV.",
    "source": "arxiv"
@@ -199,12 +252,12 @@
    "primary_category": "cs.CL",
    "date": "2026-12-14",
    "summary": {
-    "one_liner": "Introduces CAMEL, an open-source multi-agent framework (built on evolvability, scalability, statefulness, and code-as-prompt) meant as research infrastructure for studying how agent systems scale, and reports evaluations on 30+ benchmarks and applications.",
-    "plain": "This paper describes CAMEL, a software toolkit for building teams of AI programs that work together on tasks, such as several language-model \"agents\" cooperating. The authors aim to give researchers a shared base for studying whether adding more agents, environments, and rounds of evolution produces predictable gains. They say they tested the framework on more than 30 benchmarks and applications across several domains, and that it is open source with over 18,000 GitHub stars.</plain>\n<parameter name=\"why\">Multi-agent systems are a growing area of AI work, and a shared, open infrastructure could make comparisons between studies easier. The text does not show how well the scaling-law hypothesis holds up; it is a stated goal, so the framework's value for that question is still to be seen.</why>\n<parameter name=\"background\">- Large language model (LLM): an AI system trained on large amounts of text that can generate and interpret language.\n- Agent: an LLM-driven program that takes actions, such as calling tools or writing code, to pursue a goal.\n- Multi-agent system: several such agents interacting, often by passing messages.\n- Scaling law: an empirical pattern where performance changes predictably as a quantity (here, number of agents) grows.\n- Benchmark: a standard test set used to compare systems.\n- Open-source, Apache-2.0 license: the code is publicly available and free to use and modify under specified terms.\n- GitHub stars/forks: popularity and reuse indicators for a code project, not measures of research quality.</background>\n<parameter name=\"difficulty\">intermediate",
-    "why": "",
+    "ai": true,
     "background": "",
     "difficulty": "",
-    "ai": true
+    "one_liner": "Introduces CAMEL, an open-source multi-agent framework (built on evolvability, scalability, statefulness, and code-as-prompt) meant as research infrastructure for studying how agent systems scale, and reports evaluations on 30+ benchmarks and applications.",
+    "plain": "This paper describes CAMEL, a software toolkit for building teams of AI programs that work together on tasks, such as several language-model \"agents\" cooperating. The authors aim to give researchers a shared base for studying whether adding more agents, environments, and rounds of evolution produces predictable gains. They say they tested the framework on more than 30 benchmarks and applications across several domains, and that it is open source with over 18,000 GitHub stars.</plain>\n<parameter name=\"why\">Multi-agent systems are a growing area of AI work, and a shared, open infrastructure could make comparisons between studies easier. The text does not show how well the scaling-law hypothesis holds up; it is a stated goal, so the framework's value for that question is still to be seen.</why>\n<parameter name=\"background\">- Large language model (LLM): an AI system trained on large amounts of text that can generate and interpret language.\n- Agent: an LLM-driven program that takes actions, such as calling tools or writing code, to pursue a goal.\n- Multi-agent system: several such agents interacting, often by passing messages.\n- Scaling law: an empirical pattern where performance changes predictably as a quantity (here, number of agents) grows.\n- Benchmark: a standard test set used to compare systems.\n- Open-source, Apache-2.0 license: the code is publicly available and free to use and modify under specified terms.\n- GitHub stars/forks: popularity and reuse indicators for a code project, not measures of research quality.</background>\n<parameter name=\"difficulty\">intermediate",
+    "why": ""
    },
    "abstract": "While research on multi-agent systems has shown their potential to handle increasingly complex tasks, we aim to provide a research infrastructure for finding the scaling laws of agents, which we hypothesize emerge from scaling the number of agents, environments, and evolution. Guided by this, we propose CAMEL, a multi-agent framework built on four core principles: evolvability, scalability, statefulness, and code-as-prompt. It provides a suite of plug-and-play modular components, with interfaces designed for both autonomous coding agents and human developers. We empirically evaluate the framework on 30+ benchmarks and applications across several domains, demonstrating its generality and effectiveness. CAMEL is open-sourced under the Apache-2.0 license and has received over 18,000 stars and 2,200 forks.",
    "source": "arxiv"

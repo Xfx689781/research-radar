@@ -1,7 +1,52 @@
 {
  "slug": "algebra",
- "updated": "2026-12-14",
+ "updated": "2026-12-15",
  "papers": [
+  {
+   "uid": "arxiv:2612.22919",
+   "title": "A sharp nilpotency bound for flat symplectic Lie algebras",
+   "url": "https://arxiv.org/abs/2612.22919",
+   "authors": [
+    "Charif Bourzik",
+    "Othmane Dani",
+    "Mehdi Nabil",
+    "Abdelhak Abouqateb"
+   ],
+   "label": "arXiv:2612.22919v1",
+   "primary_category": "math.DG",
+   "date": "2026-12-15",
+   "summary": {
+    "one_liner": "The paper proves that flat symplectic Lie algebras have nilpotency class at most four, characterizes flatness for split cotangent extensions of left-symmetric algebras, and gives an 18-dimensional example of class exactly four showing the bound is sharp.",
+    "plain": "The paper studies a special class of algebraic structures, called flat symplectic Lie algebras, which combine a geometric \"area-preserving\" form with an extra symmetry condition. The authors show that every such structure is \"nilpotent\" with a bounded depth: repeated brackets eventually vanish, and they vanish after at most four steps. They also give an explicit 18-dimensional example that needs all four steps, so the bound cannot be lowered.",
+    "why": "A sharp, explicit bound is a concrete structural result: it tells specialists exactly how far the nilpotency class can go in this family, and the example confirms it is not just an overestimate. The text does not say how it relates to wider applications, so any connection beyond this algebraic setting is unclear from the text alone.",
+    "background": "- Lie algebra: a vector space with a bracket operation [x,y] that is antisymmetric and satisfies the Jacobi identity; think of it as a way to measure how motions fail to commute.\n- Nilpotency class: how many nested brackets it takes before everything collapses to zero; a smaller class means a \"simpler\" structure.\n- Symplectic form: a non-degenerate skew-symmetric bilinear form, the algebraic version of the area-preserving structure used in classical mechanics.\n- Left-symmetric (pre-Lie) algebra: a product satisfying a particular associativity-like identity; flatness asks that the symplectic form induce such a product.\n- Cotangent extension: a standard construction that builds a symplectic Lie algebra from a given algebra and its dual space.\n- Sharpness: the bound is attained by an example, so it cannot be improved.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "A symplectic Lie algebra is called flat if its natural symplectic product is left-symmetric. In this paper, we prove that every flat symplectic Lie algebra has nilpotency class at most four. Moreover, we characterize flatness for split cotangent extensions of left-symmetric algebras. Finally, using this characterization, we construct an explicit $18$-dimensional example whose nilpotency class is exactly four, showing that the bound is sharp.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.22076",
+   "title": "The universal cosovereign Hopf algebras of Kac type are distribution separated",
+   "url": "https://arxiv.org/abs/2612.22076",
+   "authors": [
+    "Julien Bichon (LMBP)"
+   ],
+   "label": "arXiv:2612.22076v1",
+   "primary_category": "math.QA",
+   "date": "2026-12-15",
+   "summary": {
+    "one_liner": "The paper proves that the universal cosovereign Hopf algebras of Kac type are distribution separated, meaning their augmentation ideal is residually nilpotent, over an arbitrary base field, extending a complex-field result of Franz, Freslon and Skalski.",
+    "plain": "This is a pure mathematics paper about a family of algebraic objects called Hopf algebras, which describe symmetry in a generalized sense. The authors ask whether a certain \"size\" structure inside these objects shrinks down to nothing in a controlled way, a property they call being distribution separated. They show that this property holds no matter which base field of numbers is used, not only the complex numbers where it was previously known.",
+    "why": "The text is short and gives no applications, so its wider importance is unclear from the abstract alone. It mainly strengthens an earlier result by removing the restriction to complex numbers, which may matter to researchers studying quantum groups and their representations.",
+    "background": "- Hopf algebra: an algebra with extra structure (comultiplication, antipode) that generalizes groups of symmetries.\n- Universal cosovereign Hopf algebra of Kac type: a specific universal construction in the theory of quantum symmetry, defined by generators and relations.\n- Augmentation ideal: the kernel of the counit map, the part of the algebra that measures deviation from the trivial case.\n- Residually nilpotent: the successive powers of the augmentation ideal intersect to zero, so the structure is \"separated\" by finite-level quotients.\n- Base field: the field of scalars (e.g. rationals, complex numbers) over which the algebra is built.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "We show that the universal cosovereign Hopf algebras of Kac type are distribution separated, in the sense that their augmentation ideal is residually nilpotent. This holds over any base field, and generalizes a previous result of Franz, Freslon and Skalski, who worked over the field of complex numbers.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.17646",
    "title": "Proof of the Abelian Quotients Conjecture for Finite Groups",
@@ -19,12 +64,12 @@
    "primary_category": "math.GR",
    "date": "2026-12-14",
    "summary": {
-    "one_liner": "The paper proves that for a finite p-group G, the minimal permutation degree of G/G' (its abelianization) is at most that of G, which extends to all finite groups G with abelian quotient G/N, settling a conjecture of Kovács and Praeger.",
-    "plain": "This is about symmetry: every finite group can be realized as a set of ways of shuffling a certain number of objects, and the question is how few objects are needed. The paper shows that when you simplify a group by collapsing it into an abelian (order-independent) version, you never need more objects than before. This answers a question that two mathematicians, Kovács and Praeger, had posed.</plain>\n<parameter name=\"why\">The result settles a previously open conjecture, which is the main reason it matters. The text does not say what wider applications it has, so any broader connection is unclear from this text alone.",
-    "why": "",
+    "ai": true,
     "background": "- Finite group: a set of symmetries (rearrangements) with a finite number of elements, combined by composition.\n- Permutation representation: a way of realizing the group as rearrangements of a finite set of objects; the degree is how many objects are needed.\n- mu(G): the smallest such number of objects for faithful (no information lost) representations of G.\n- Normal subgroup N: a subgroup that is stable under conjugation, so G/N is again a group.\n- Abelian group: one where the order of combining elements does not matter; G' (the commutator subgroup) is the smallest subgroup whose quotient is abelian.\n- p-group: a group whose size is a power of a prime p.\n- Conjecture: a plausible statement not yet proved, here originally proposed by Kovács and Praeger.</background>\n<parameter name=\"difficulty\">research-level",
     "difficulty": "",
-    "ai": true
+    "one_liner": "The paper proves that for a finite p-group G, the minimal permutation degree of G/G' (its abelianization) is at most that of G, which extends to all finite groups G with abelian quotient G/N, settling a conjecture of Kovács and Praeger.",
+    "plain": "This is about symmetry: every finite group can be realized as a set of ways of shuffling a certain number of objects, and the question is how few objects are needed. The paper shows that when you simplify a group by collapsing it into an abelian (order-independent) version, you never need more objects than before. This answers a question that two mathematicians, Kovács and Praeger, had posed.</plain>\n<parameter name=\"why\">The result settles a previously open conjecture, which is the main reason it matters. The text does not say what wider applications it has, so any broader connection is unclear from this text alone.",
+    "why": ""
    },
    "abstract": "For a finite group $G$, let $\\mu(G)$ be the least degree of a faithful permutation representation of $G$. We prove that $\\mu(G/G')\\leq\\mu(G)$ for every finite $p$-group $G$, which implies that $\\mu(G/N)\\le\\mu(G)$ for all finite groups $G$ and normal subgroups $N$ such that $G/N$ is abelian. This resolves the conjecture originally made by Kov\\'acs and Praeger in the affirmative.",
    "source": "arxiv"
@@ -41,12 +86,12 @@
    "primary_category": "math.RA",
    "date": "2026-12-14",
    "summary": {
-    "one_liner": "The paper studies Levi-Civita-type products on Lie algebras induced by a nondegenerate bilinear form with no symmetry assumed, using Koszul-type identities, and recovers and extends known criteria for when these products are flat or left-symmetric, and characterizes flat ones and Milnor algebras.",
-    "plain": "This paper is about a way of multiplying the elements of an algebra (a set with a rule for combining its elements) that is built from a bilinear form, a kind of two-input measuring rule. Classical versions of this construction assume a symmetry condition, and the authors drop that assumption. They use general identities of Koszul type to decide when the resulting products are \"flat\" (no curvature-like obstruction) or \"left-symmetric,\" and they give characterizations of these cases and of the Milnor algebras.",
-    "why": "The work extends classical results from settings where a symmetry is assumed to the more general non-symmetric case, which clarifies how far those older results depend on that assumption. The text does not indicate specific applications; its connections are to differential geometry and the theory of Lie and left-symmetric algebras, which I am not certain about beyond what the abstract states.",
+    "ai": true,
     "background": "- Lie algebra: a vector space with a bracket operation that is antisymmetric and satisfies the Jacobi identity; it encodes infinitesimal symmetries.\n- Nondegenerate bilinear form: a two-input scalar rule under which no nonzero element is orthogonal to everything, like a non-degenerate inner product.\n- Levi-Civita product: a canonical way to define a product from a metric that is torsion-free and compatible with it; here generalized to drop symmetry requirements.\n- Koszul identities: algebraic identities that express such products in terms of brackets and the form.\n- Flat product: one whose associated curvature-type expression vanishes.\n- Left-symmetric (pre-Lie) product: a product whose associator is symmetric in its first two inputs.\n- Milnor algebra: a specific class of algebras singled out in the paper; the text does not define it further.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The paper studies Levi-Civita-type products on Lie algebras induced by a nondegenerate bilinear form with no symmetry assumed, using Koszul-type identities, and recovers and extends known criteria for when these products are flat or left-symmetric, and characterizes flat ones and Milnor algebras.",
+    "plain": "This paper is about a way of multiplying the elements of an algebra (a set with a rule for combining its elements) that is built from a bilinear form, a kind of two-input measuring rule. Classical versions of this construction assume a symmetry condition, and the authors drop that assumption. They use general identities of Koszul type to decide when the resulting products are \"flat\" (no curvature-like obstruction) or \"left-symmetric,\" and they give characterizations of these cases and of the Milnor algebras.",
+    "why": "The work extends classical results from settings where a symmetry is assumed to the more general non-symmetric case, which clarifies how far those older results depend on that assumption. The text does not indicate specific applications; its connections are to differential geometry and the theory of Lie and left-symmetric algebras, which I am not certain about beyond what the abstract states."
    },
    "abstract": "In this paper, we study Levi-Civita products defined by a nondegenerate bilinear form, without assuming any kind of symmetry, by means of Koszul-type identities on a Lie algebra $\\mathfrak{g}$. We recover and generalize classical results on when the associated products are flat or define left-symmetric products on the Lie algebra $\\mathfrak{g}$. We characterize flat Levi-Civita products, as well as the well-known Milnor algebras.",
    "source": "arxiv"

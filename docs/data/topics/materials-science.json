@@ -1,7 +1,56 @@
 {
  "slug": "materials-science",
- "updated": "2026-12-14",
+ "updated": "2026-12-15",
  "papers": [
+  {
+   "uid": "arxiv:2612.19557",
+   "title": "AIMS-Matter: An AI Agent for First-Principles Calculations in Materials Science",
+   "url": "https://arxiv.org/abs/2612.19557",
+   "authors": [
+    "Bin Shao",
+    "Xinyue Zhang",
+    "Huan Li",
+    "Wenchuang Yuan",
+    "Peixuan Liu",
+    "Zhiyang Liu",
+    "Weichao Wang"
+   ],
+   "label": "arXiv:2612.19557v1",
+   "primary_category": "cs.AI",
+   "date": "2026-12-15",
+   "summary": {
+    "one_liner": "AIMS-Matter is an LLM-driven agent that plans and runs first-principles (quantum-mechanical) materials calculations through reusable tools for structure building, input preparation, cluster job management, and result analysis, demonstrated on silicon band structure, H adsorption on Pt(111), and silicon phonons with lattice thermal conductivity.",
+    "plain": "Scientists who simulate materials on computers often spend much of their time on routine setup, checking input files, submitting jobs, and collecting results. This paper describes an AI assistant that takes plain-language requests, breaks them into steps, and runs specialized software tools to handle that work. The authors show it on three examples: electronic band structure of silicon, a hydrogen atom sticking to a platinum surface, and vibrations in silicon that govern how it conducts heat.",
+    "why": "Automating routine simulation steps while keeping results traceable to the underlying calculations could make computational materials research faster and easier to reproduce. The text does not report measured time savings or accuracy comparisons, so the practical size of the benefit is not established here.",
+    "background": "- First-principles calculations: simulations that predict material properties from the rules of quantum mechanics, without fitting to experiments.\n- Band structure: how electron energy levels vary across a crystal; it determines whether a material conducts electricity.\n- Adsorption on a surface: a molecule or atom binding to a material's surface, important in catalysis; Pt(111) is a specific crystal face of platinum.\n- Phonons: quantized lattice vibrations; they carry heat in many solids and set lattice thermal conductivity.\n- Large language model (LLM) agent: an AI system that interprets instructions and decides which software tools to call, in sequence.\n- Cluster jobs: computations submitted to shared high-performance computers.",
+    "difficulty": "intermediate",
+    "ai": true
+   },
+   "abstract": "We present AIMS-Matter, an AI agent that lets researchers use natural language to set up and run first-principles calculations. A large language model interprets user requests and plans workflows. AIMS-Matter then calls specialized tools to build atomic structures, prepare and check input files, manage cluster jobs, and analyze results. Researchers can use these tools individually or combine them in an end-to-end workflow. Currently, AIMS-Matter supports foundational electronic-structure calculations alongside three active research domains---catalysis, defects, and lattice dynamics. We illustrate these workflows with three examples: band-structure calculations for bulk silicon, hydrogen adsorption on Pt(111), and calculations of silicon phonons and lattice thermal conductivity. AIMS-Matter automates routine setup, execution, and analysis while allowing researchers to specify the physical model and trace reported results back to the underlying calculations. By connecting reusable tools for first-principles calculations, AIMS-Matter aims to serve as computational infrastructure for materials research.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.22082",
+   "title": "Evaluation of first-principles Hubbard and Hund corrected DFT for defect formation energies in non-magnetic transition metal oxides",
+   "url": "https://arxiv.org/abs/2612.22082",
+   "authors": [
+    "Daniel S. Lambert",
+    "David D. O'Regan"
+   ],
+   "label": "arXiv:2612.22082v1",
+   "primary_category": "cond-mat.mtrl-sci",
+   "date": "2026-12-15",
+   "summary": {
+    "one_liner": "This paper tests whether DFT+U+J, a lower-cost correction to standard density functional theory with linear-response-derived Hubbard U and Hund J parameters, can give reliable defect formation energies, transition levels and concentrations in non-magnetic ZrO2, HfO2 and TiO2, compared with PBE and literature results.",
+    "plain": "Computer simulations are used to predict how crystal flaws, such as missing or extra atoms, form in common oxide materials used in electronics and coatings. This work checks whether a cheaper version of a standard simulation method can handle these flaws well. For zirconia and hafnia, the authors found three practical ways to set the correction values that gave reasonable results, while the simplest default approach gave physically implausible energies. For titanium dioxide, the energies looked reasonable, but the way the extra electrons settle around the flaw did not match the most reliable reference results.",
+    "why": "Hybrid functionals are accurate but very expensive, so a cheaper method that reliably handles defects would let researchers screen many more oxide materials. The TiO2 result is a useful caveat: the method still struggles with shallow defect levels, so it should not be trusted blindly for every oxide. The text is a materials simulation study and does not address any specific device or application directly.",
+    "background": "- DFT (density functional theory): a standard quantum-mechanical computer method for estimating the energy and structure of materials.\n- PBE: a common, widely used approximation within DFT that is cheap but can misjudge some electronic properties.\n- DFT+U+J: an add-on correction for strongly interacting electrons in transition metal atoms; U and J are fitted parameters, and \"linear response\" is one way to compute them from the material itself.\n- Hybrid functionals: more accurate but much more expensive alternatives to PBE.\n- Defect formation energy: the energy cost of creating a flaw such as a missing oxygen atom; it sets how common the flaw is.\n- Transition level: the energy at which a defect gains or loses an electron, which affects how it behaves electrically.\n- Non-magnetic transition metal oxides: materials such as ZrO2, HfO2 and TiO2 whose metal atoms do not carry a magnetic moment.\n- Localisation: whether an extra electron stays concentrated on one atom or spreads over several.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Recent advances have shown that first-principles DFT+U techniques, such as DFT+U+J with parameters from linear response, are capable of high bandgap accuracy in transition metal oxides at a fraction of the computational cost of hybrid functionals. Extending the use of these functionals to defect calculations could save computational resources, but there is limited knowledge on whether such techniques are capable of reliably modelling defect energies. Furthermore, the use of separate U and J values for the same atomic species in different chemical environments, within the same system, can introduce significant errors into formation energy calculations. In this work, for ZrO2, HfO2, and TiO2, we compare calculated defect properties for PBE, DFT+U+J, and prior results from the literature. For ZrO2 and HfO2, we identify three different practical methods that address the environment-dependent U and J value problem acceptably well, unlike the default na\\\"ive approach that yields unphysical defect formation energies. Our proposed techniques all yield formation energies, transition levels and defect concentration predictions that, while not identical to each other, are qualitatively in line with literature values. In TiO2, the formation energies are reasonably accurate, yet the localisation behaviour differs from that of the most reliable literature comparators, indicating a remaining difficulty for DFT+U+J with shallow defect levels.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.17515",
    "title": "Geometry-Agnostic Atom Segmentation with Blob-Net",
@@ -18,12 +67,12 @@
    "primary_category": "cs.LG",
    "date": "2026-12-14",
    "summary": {
-    "one_liner": "Blob-Net is a deep learning model trained on simulated images of randomly scattered atoms rather than ordered lattices, aimed at locating atomic columns in transmission electron microscope images of structures with unknown or defective geometry.",
-    "plain": "Scientists use electron microscopes to take pictures of individual atoms in materials, and computer programs must then find where each atom sits. Existing programs work well on neat, repeating crystal patterns but often fail on irregular structures, such as grain boundaries or edges. This paper describes a program trained on fake images of atoms placed at random positions, so it does not assume a regular pattern.",
-    "why": "Atomic-scale defects like boundaries and edges often control how materials behave, and they are hard to measure with current tools. The text reports that the model stays competitive on regular lattices and improves results on irregular and defect structures, but the summary gives no detailed numbers, so the size of the gain is not clear from this text alone.",
+    "ai": true,
     "background": "- Transmission electron microscopy (TEM): an electron beam passes through a thin sample to produce images that can resolve individual atomic columns.\n- Segmentation: labeling which pixels in an image belong to a feature of interest, here the bright spots marking atom columns.\n- Deep learning model: a neural network learned from many example images, rather than programmed with explicit rules.\n- Periodic lattice: a crystal whose atoms repeat in a regular grid; the \"geometry priors\" are built-in assumptions about that grid.\n- Defects: places where the regular atomic arrangement is broken, such as boundaries, edges, or missing atoms.\n- Simulated training data: synthetic images generated by computer physics models, used because labeled real images are scarce.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "Blob-Net is a deep learning model trained on simulated images of randomly scattered atoms rather than ordered lattices, aimed at locating atomic columns in transmission electron microscope images of structures with unknown or defective geometry.",
+    "plain": "Scientists use electron microscopes to take pictures of individual atoms in materials, and computer programs must then find where each atom sits. Existing programs work well on neat, repeating crystal patterns but often fail on irregular structures, such as grain boundaries or edges. This paper describes a program trained on fake images of atoms placed at random positions, so it does not assume a regular pattern.",
+    "why": "Atomic-scale defects like boundaries and edges often control how materials behave, and they are hard to measure with current tools. The text reports that the model stays competitive on regular lattices and improves results on irregular and defect structures, but the summary gives no detailed numbers, so the size of the gain is not clear from this text alone."
    },
    "abstract": "Segmentation of atomic resolution images in transmission electron microscopy is a critical step for quantifying crystal structure and defects in materials. Deep learning models are regularly used to localize atomic columns in periodic lattices and known defect structures, but struggle to generalize to unknown structures. Here, we introduce Blob-Net, a deep learning model trained on simulated images of randomly placed atoms instead of atoms in a lattice. This training eliminates encoding crystal geometry priors into the network, resulting in a network that remains competitive on periodic lattices and improves model predictions on nonperiodic lattices and defect structures such as boundaries and edges. This new approach in atomic segmentation enables more robust analysis of unidentified atomic structures where interesting scientific phenomena may be present, and which are difficult to analyze reliably by other methods.",
    "source": "arxiv"
@@ -46,12 +95,12 @@
    "primary_category": "cond-mat.mtrl-sci",
    "date": "2026-12-14",
    "summary": {
-    "one_liner": "Electron tomography of a single Fe3O4@SiO2 nanoellipsoid, used to build a 3D micromagnetic model, shows that its two dipole-coupled ferrimagnetic halves spend a narrow field window in antiparallel alignment, a result confirmed by off-axis electron holography.",
-    "plain": "Tiny magnetic particles shaped like ellipsoids can be thought of as two magnetic halves separated by a thin gap. The researchers took a 3D reconstruction of one real particle, used it to simulate how its magnetism flips as an external field is swept, and then checked the predicted states with electron-based imaging. They found that a model built from the true 3D shape predicts a much narrower range of fields where the halves point in opposite directions than a model built from flat 2D pictures does.",
-    "why": "The work argues that small shape details, such as surface curvature and protrusions, can change how a magnetic particle reverses, so simplified 2D-based models may mispredict hysteresis. This matters for polycrystalline soft magnetic materials; the text does not claim specific applications, so the broader implications are a reasonable inference rather than a stated result.",
+    "ai": true,
     "background": "- Magnetic hysteresis: the lag between a magnetic material's magnetization and an applied field as the field is swept up and down; the loop shape reflects how and when the magnetization flips.\n- Ferrimagnet: a material whose neighboring magnetic moments point in opposite directions but do not fully cancel, as in magnetite (Fe3O4).\n- Core-shell particle: a magnetic core (here Fe3O4) coated by a silica (SiO2) shell.\n- Dipole-dipole coupling: the magnetic interaction between two magnetic regions, similar to how bar magnets attract or repel.\n- Shape anisotropy: the preference of magnetization to align along a particle's long axis, set by its geometry.\n- Electron tomography: reconstructing a 3D shape from many electron microscope images taken at different tilt angles.\n- Micromagnetic simulation: computer modeling of magnetization on a fine grid, using the real geometry as input.\n- Off-axis electron holography: an electron microscope technique that maps the magnetic field around a sample via phase shifts in the electron wave.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "Electron tomography of a single Fe3O4@SiO2 nanoellipsoid, used to build a 3D micromagnetic model, shows that its two dipole-coupled ferrimagnetic halves spend a narrow field window in antiparallel alignment, a result confirmed by off-axis electron holography.",
+    "plain": "Tiny magnetic particles shaped like ellipsoids can be thought of as two magnetic halves separated by a thin gap. The researchers took a 3D reconstruction of one real particle, used it to simulate how its magnetism flips as an external field is swept, and then checked the predicted states with electron-based imaging. They found that a model built from the true 3D shape predicts a much narrower range of fields where the halves point in opposite directions than a model built from flat 2D pictures does.",
+    "why": "The work argues that small shape details, such as surface curvature and protrusions, can change how a magnetic particle reverses, so simplified 2D-based models may mispredict hysteresis. This matters for polycrystalline soft magnetic materials; the text does not claim specific applications, so the broader implications are a reasonable inference rather than a stated result."
    },
    "abstract": "Field-dependent magnetic states in Fe$_3$O$_4$@SiO$_2$ nanoellipsoids arise from a two-halves morphology of the Fe$_3$O$_4$ core, which consists of two dipole-dipole-coupled ferrimagnetic halves separated by a narrow gap. Here, electron tomography is used to reconstruct the three-dimensional morphology of an individual Fe$_3$O$_4$@SiO$_2$ nanoellipsoid and to generate a digital twin for micromagnetic simulations of magnetic states along the corresponding hysteresis loop. The tomography-derived model reveals a substantially narrow field interval over which the two halves adopt an antiparallel magnetization configuration compared with a manually constructed model based on two-dimensional TEM projections. The reversal process is governed by the interplay between dipole-dipole coupling and the shape anisotropy of the two ferrimagnetic halves, while surface curvature and geometrical protrusions locally modify the demagnetizing field and influence the magnetization-reversal pathway. Guided by the simulated hysteresis loop, off-axis electron holography measurements were performed on an individual nanoellipsoid and experimentally resolved the parallel and antiparallel magnetic configurations. The results demonstrate that minor geometrical features can substantially alter the magnetization-reversal pathway, emphasizing the importance of realistic three-dimensional particle geometries for accurately describing hysteresis and magnetization reversal in polycrystalline soft magnetic materials.",
    "source": "arxiv"

@@ -1,7 +1,56 @@
 {
  "slug": "biochemistry",
- "updated": "2026-12-14",
+ "updated": "2026-12-15",
  "papers": [
+  {
+   "uid": "biorxiv:10.64898/2026.12.14.773633",
+   "title": "Targeting the methionine cycle to inhibit Hepatitis B virus replication",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.14.773633v1",
+   "authors": [
+    "Shi, X.",
+    "Pilley, S. E.",
+    "Esparza, E.",
+    "Wang, G.",
+    "Cohn, W.",
+    "Mullen, P. J."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.12.14.773633 v1",
+   "primary_category": "biochemistry",
+   "date": "2026-12-15",
+   "summary": {
+    "one_liner": "In HBV-replicating HepG2-derived UP7-4 cells, the MAT2A inhibitor AG-270 and methionine restriction both reduced viral DNA, pregenomic RNA and HBeAg at non-toxic concentrations, with metabolomics pointing to purine and phosphatidylcholine precursors as affected resources.",
+    "plain": "Chronic hepatitis B is a long-lasting liver infection that affects roughly 254 million people, and current drugs do not clear it in most cases. This study asks whether the virus depends on the cell's methionine metabolism, a chain of chemical reactions that makes a molecule called SAM. The authors blocked the enzyme MAT2A with the drug AG-270, or cut methionine supply, in cultured liver cells that carry the virus, and found that viral replication dropped.",
+    "why": "It suggests a host-directed approach, targeting the cell's metabolism rather than the virus itself, which could matter for patients not helped by current drugs. The text notes that MAT2A inhibitors are already in clinical testing, but this is a cell-culture study, so whether it works in patients is unknown.",
+    "background": "- Hepatitis B virus (HBV) copies its DNA through an RNA intermediate (pregenomic RNA) and releases a protein called HBeAg.\n- Current treatments (nucleos(t)ide analogs) suppress replication but rarely cure chronic infection.\n- Viruses borrow host metabolism to make building blocks such as nucleotides (for DNA/RNA), amino acids and lipids.\n- Methionine is an amino acid; the enzyme MAT2A converts it into SAM (S-adenosylmethionine), a key methyl donor.\n- HBx, a viral protein, raises MAT2A levels, which is the basis for testing this target.\n- Hypoxanthine and inosine are purine precursors; CDP-choline and phosphoethanolamine feed the making of phosphatidylcholine, a membrane lipid.\n- UP7-4 is a HepG2 liver cell line engineered to replicate HBV; results come from cell culture, not animals or patients.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Chronic Hepatitis B virus infection affects approximately 254 million individuals worldwide. Current treatments using nucleos(t)ide analogs are efficient in inhibiting viral replication, however these treatments are not effective against most cases of chronic infection. An alternative approach could be to target metabolism, as viruses rewire host metabolism to obtain nucleotides, amino acids and lipids required for replication. One potential metabolic target is the methionine cycle. The hepatitis B virus X protein (HBx) induces expression of MAT2A , the enzyme that converts methionine to SAM, suggesting that HBV upregulates methionine metabolism during infection, but it is not known whether this represents a targetable vulnerability. To directly test this, we used two approaches: 1. Inhibiting the conversion of methionine to SAM using the small-molecule MAT2A inhibitor AG-270; and 2. Methionine restriction. In UP7-4 cells (HBV replicating derivative from HepG2), AG-270 reduced the labeled SAM levels in a dose-dependent manner while maintaining methionine levels, suggesting on-target inhibition. Metabolomic profiling showed changes beyond SAM: hypoxanthine and inosine levels were reduced the most, whereas glycerophospholipid metabolism was the only pathway increased at both doses, with accumulation of CDP-choline and phosphoethanolamine. AG-270 reduced intracellular HBV DNA, preC/pgRNA, and HBeAg at concentrations that did not impair cell proliferation, and methionine restriction phenocopied these effects. Our findings reveal methionine metabolism as a requirement for HBV replication and suggest that MAT2A inhibition limits two resources the virus depends on, purine nucleotides and phosphatidylcholine synthesis. Because MAT2A inhibitors are already in clinical testing, targeting host methionine metabolism represents a potential therapeutic strategy against HBV.",
+   "source": "biorxiv"
+  },
+  {
+   "uid": "biorxiv:10.64898/2026.12.11.773296",
+   "title": "Structural basis of a two-enzyme handoff during completion of target-primed reverse transcription",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.11.773296v1",
+   "authors": [
+    "Goswami, H. N.",
+    "Shneider, D. W.",
+    "Thawani, A."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.12.11.773296 v1",
+   "primary_category": "biochemistry",
+   "date": "2026-12-15",
+   "summary": {
+    "one_liner": "Cryo-EM and biochemical reconstitution of the R2 non-LTR retrotransposon show how a second copy of the same enzyme is recruited to cleave the opposite DNA strand and then switch into a polymerase state to complete target-primed reverse transcription.",
+    "plain": "Some mobile DNA elements copy themselves into new spots in a genome by using an RNA template to write DNA directly at the insertion site. This paper studies the R2 element in detail and reports how the process is finished: the first enzyme stays attached to the newly made DNA, while a second copy of the same enzyme is brought in to cut the other DNA strand and then reshape itself to copy the rest of the DNA.",
+    "why": "The authors describe the work as resolving a long-standing question about how this insertion step is completed, which matters for understanding how these elements move in genomes. Its wider relevance (for example to genome engineering tools) is not addressed in the text, so that link is uncertain.",
+    "background": "- Retrotransposons are mobile genetic elements that copy themselves into new genome locations.\n- Non-LTR retrotransposons like R2 insert using target-primed reverse transcription (TPRT): an RNA template is used to make DNA at the target site.\n- Reverse transcriptase is the enzyme domain that builds DNA from an RNA or DNA template; a nuclease cuts DNA strands.\n- Cryo-EM is an imaging method that determines 3D structures of molecules frozen in thin ice.\n- The \"handoff\" means one enzyme copy hands the job to a second copy, with each taking a different role.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Genome insertion by non-LTR retrotransposons requires conversion of an RNA-templated first-strand intermediate into a completed double-stranded DNA insertion while preserving the partially integrated product, but how this transition is achieved has remained unresolved. Here, using the R2 retrotransposon, we capture the structural pathway that completes TPRT and reveal an asymmetric two-enzyme handoff. Cryo-EM structures show that the initiating R2 enzyme remains anchored to the first-strand cDNA, while remodeling of the bound 3' UTR RNA exposes a surface that recruits a second R2 enzyme to the opposite side of the target DNA. The recruited enzyme first provides the nuclease active site for opposite-strand cleavage, with inter-enzyme geometry specifying the cleavage position. Following cleavage, the recruited enzyme undergoes a large-scale reorganization that repositions its reverse-transcriptase domain for complementary-strand synthesis. Biochemical reconstitution further shows that R2 retrotransposon itself provides the polymerase activity and that processing of the post-cleavage intermediate licenses entry into the synthesis state. Together, these findings resolve a long-standing problem in retrotransposon biology by defining the structural mechanism of TPRT completion. They further reveal how a compact molecular machine expands its catalytic repertoire by repurposing a second copy of the same multifunctional enzyme across distinct nuclease and polymerase states.",
+   "source": "biorxiv"
+  },
   {
    "uid": "biorxiv:10.64898/2026.12.10.773018",
    "title": "Discovery of BRD1535 as a novel EfpA inhibitor and molecular insight into its mechanism of inhibition in Mycobacterium tuberculosis",
@@ -23,12 +72,12 @@
    "primary_category": "biochemistry",
    "date": "2026-12-14",
    "summary": {
-    "one_liner": "A chemical-genetic profiling study identifies BRD1535, a 4-amino 5-azaindole, as an inhibitor of the essential Mycobacterium tuberculosis membrane transporter EfpA, and reports a 3.1 Å cryo-EM structure showing it binds the transporter's outer vestibule to block substrate exit.",
-    "plain": "Tuberculosis still needs new drugs, and this paper describes a small molecule called BRD1535 that appears to shut down a pump-like protein, EfpA, in the tuberculosis bacterium. The researchers used a screening approach that looks at how bacteria respond to chemicals to find the compound, then confirmed the target with genetic, biochemical and structural methods. A detailed 3D picture of the drug bound to the protein shows where it sits and how it blocks the protein's channel.",
-    "why": "Tuberculosis is a major cause of death from a single infectious agent, so new drug scaffolds and new bacterial targets are useful to know about. The paper's main claim is about the mechanism and binding site of this one compound; its value for actual drug development is not shown in the text.",
+    "ai": true,
     "background": "- Mycobacterium tuberculosis (Mtb): the bacterium that causes tuberculosis.\n- Membrane transporter: a protein embedded in the cell membrane that moves molecules in or out of the cell; EfpA is described as essential to the bacterium.\n- Small molecule / inhibitor: a drug-like chemical that slows or blocks a protein's function.\n- PROSPECT: a screening platform that tests chemicals against bacterial strains engineered to vary in key protein levels, to find which target a compound hits.\n- Perturbagen Class (PCL) analysis: a way of grouping chemicals by their characteristic response patterns, so an unknown compound's likely mechanism can be inferred.\n- Cryo-EM: electron microscopy of frozen samples that yields near-atomic 3D structures; 3.1 Å (angstrom) is about 3.1 ten-billionths of a metre, a fine resolution.\n- Substrate translocation path: the channel through which the transporter moves its cargo.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "A chemical-genetic profiling study identifies BRD1535, a 4-amino 5-azaindole, as an inhibitor of the essential Mycobacterium tuberculosis membrane transporter EfpA, and reports a 3.1 Å cryo-EM structure showing it binds the transporter's outer vestibule to block substrate exit.",
+    "plain": "Tuberculosis still needs new drugs, and this paper describes a small molecule called BRD1535 that appears to shut down a pump-like protein, EfpA, in the tuberculosis bacterium. The researchers used a screening approach that looks at how bacteria respond to chemicals to find the compound, then confirmed the target with genetic, biochemical and structural methods. A detailed 3D picture of the drug bound to the protein shows where it sits and how it blocks the protein's channel.",
+    "why": "Tuberculosis is a major cause of death from a single infectious agent, so new drug scaffolds and new bacterial targets are useful to know about. The paper's main claim is about the mechanism and binding site of this one compound; its value for actual drug development is not shown in the text."
    },
    "abstract": "Tuberculosis remains a leading cause of death from a single infectious agent, and new small molecules directed against Mycobacterium tuberculosis (Mtb) are urgently needed. Chemical-genetic interaction profiling using the PROSPECT (PRimary Screening Of Strains to Prioritize Expanded Chemistry and Targets) platform, combined with Perturbagen Class (PCL) analysis of PROSPECT signatures, provides a systematic route to identifying novel chemical scaffolds against established targets, with mechanism of action (MOA) encoded within the profiles. Here we applied this approach to identify BRD1535, a 4-amino 5-azaindole and novel inhibitor of the essential membrane transporter EfpA in Mtb. Using genetic, biochemical, and structural approaches, we confirmed EfpA as the cellular target of BRD1535. We further defined the mechanism of inhibition and determined a 3.1 [A] cryo-EM structure of the BRD1535-EfpA complex, revealing that BRD1535 binds within the outer vestibule of the transporter, thereby blocking the substrate translocation path to the extracellular side. This structure provides a molecular explanation for BRD1535 recognition and inhibition of EfpA and distinguishes its binding mode from that of previously described EfpA inhibitors. Together, these findings expand the chemical space available for targeting EfpA and illustrate how chemical-genetic profiling, integrated with structural biology, can accelerate the discovery and mechanistic characterization of new antibacterial agents against essential novel bacterial targets.",
    "source": "biorxiv"
@@ -56,12 +105,12 @@
    "primary_category": "biochemistry",
    "date": "2026-12-14",
    "summary": {
-    "one_liner": "In C. elegans, cholesterol deficiency activates the mitochondrial p38 MAPK stress pathway (MAPKmt) via KLF-2, with the C4-methyl sterol branch implicated, alongside cardiolipin increases, a succinate-to-fumarate TCA-cycle bottleneck, and HIF-1 pathway induction.",
-    "plain": "Cells need cholesterol, and a shortage triggers wide-ranging changes in an animal's body. This study used the roundworm C. elegans to ask how a cholesterol shortage affects the cell's power-producing mitochondria. The authors found that low cholesterol switches on a protective stress-signaling pathway in the mitochondria, and they traced some of the chemical changes that go with it.",
-    "why": "It links cholesterol supply directly to mitochondrial health and energy metabolism, which may matter for understanding diseases involving cholesterol or mitochondria. The text does not show whether these findings apply beyond worms, so that connection remains unclear.",
+    "ai": true,
     "background": "- Cholesterol: a fat-like molecule that builds cell membranes and is a precursor of steroid hormones.\n- Mitochondria: the parts of a cell that release energy from food; they have their own stress-response signals.\n- MAPK pathway: a chain of proteins that relays stress signals inside a cell; MAPKmt is its version acting in mitochondria.\n- Transcription factor: a protein that switches genes on or off; KLF-2 and HIF-1 are two such proteins here.\n- Cardiolipin: a fat that sits in the inner membrane of mitochondria.\n- TCA cycle: a series of chemical steps in mitochondria that generate energy; succinate and fumarate are intermediate molecules in it.\n- C. elegans: a tiny transparent roundworm widely used in biology research.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "In C. elegans, cholesterol deficiency activates the mitochondrial p38 MAPK stress pathway (MAPKmt) via KLF-2, with the C4-methyl sterol branch implicated, alongside cardiolipin increases, a succinate-to-fumarate TCA-cycle bottleneck, and HIF-1 pathway induction.",
+    "plain": "Cells need cholesterol, and a shortage triggers wide-ranging changes in an animal's body. This study used the roundworm C. elegans to ask how a cholesterol shortage affects the cell's power-producing mitochondria. The authors found that low cholesterol switches on a protective stress-signaling pathway in the mitochondria, and they traced some of the chemical changes that go with it.",
+    "why": "It links cholesterol supply directly to mitochondrial health and energy metabolism, which may matter for understanding diseases involving cholesterol or mitochondria. The text does not show whether these findings apply beyond worms, so that connection remains unclear."
    },
    "abstract": "Cholesterol deficiency (CD) elicits broad physiological responses, yet the mechanisms underlying these responses remain poorly understood. By combining transcriptomic and genetic analyses in C. elegans, we found that CD activates the protective mitochondrial p38 MAPK stress pathway, MAPKmt, and identified KLF-2 as a previously unrecognized downstream transcription factor in this pathway. A targeted chemical screen revealed that the C4-methyl sterol branch of cholesterol metabolism regulates MAPKmt activation independently of steroid hormone function. Lipidomic profiling of CD animals showed increased cardiolipin, suggesting inner mitochondrial membrane remodeling, while metabolomic profiling identified a TCA-cycle signature consistent with a bottleneck at the succinate-to-fumarate step. HIF-1 target gene induction and increased sensitivity of hif-1 mutants to cholesterol deficiency suggest that succinate accumulation activates a protective HIF-1 response. Together, these findings define a mitochondrial stress-response mechanism linking cholesterol availability to mitochondrial homeostasis, as reflected in the metabolic and energetic state of animals.",
    "source": "biorxiv"

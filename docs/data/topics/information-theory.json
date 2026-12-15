@@ -1,7 +1,49 @@
 {
  "slug": "information-theory",
- "updated": "2026-12-14",
+ "updated": "2026-12-15",
  "papers": [
+  {
+   "uid": "arxiv:2612.19100",
+   "title": "A BIT-TOKEN Theory of Artificial Intelligence",
+   "url": "https://arxiv.org/abs/2612.19100",
+   "authors": [
+    "Bo Bai"
+   ],
+   "label": "arXiv:2612.19100v1",
+   "primary_category": "cs.IT",
+   "date": "2026-12-15",
+   "summary": {
+    "one_liner": "A long monograph proposing a three-level \"BIT-TOKEN\" framework that pairs Shannon and Kolmogorov information theory with semantic, next-token-prediction views of Transformers and a pragmatic, decision-and-action layer, with many results sketched as section labels and conjectures.",
+    "plain": "This is a long theoretical essay that tries to explain modern AI language models using information theory. It argues that classical information theory treats the bit as the basic unit, while language models work on \"tokens,\" and it sorts the topic into three levels: classical information, the inner workings of language models, and acting on decisions. The text as given is mostly an outline of section titles and claims, so it does not show the detailed derivations or evidence behind them.",
+    "why": "It attempts to connect the mathematics of information with how large language models predict text and how that could support decisions and actions, which is a topic many researchers care about. Whether the proposed links hold up cannot be judged from this summary alone, since the supporting arguments are not included in the provided text.",
+    "background": "- Shannon information theory: measures uncertainty and information in bits.\n- Kolmogorov complexity: the length of the shortest program that produces a given output.\n- Next-token prediction: language models guess the next word-piece (token) given the previous ones.\n- Transformer: the neural network architecture behind modern language models, with attention and feed-forward layers.\n- Information bottleneck: a method for compressing data while keeping what matters for a target.\n- Neyman-Pearson test: a classic statistical rule for deciding between two hypotheses with controlled error.\n- Mixture of experts (MoE): a model design that routes inputs to specialised sub-networks.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Despite the successes of LLMs, the prevailing paradigm sustains itself only by ever-escalating expenditures of compute and data. This monograph advances a BIT-TOKEN Theory structured as Weaver's three levels crossed with Shannon and Kolmogorov axes. Level A reviews Classical Information Theory and its Kolmogorov dual, where the atom is the BIT and the task is to recover it. Level B opens the LLM black box with Semantic Information Theory, where the atom becomes the TOKEN and the task is to predict it. Tokens are semantic vectors on which the Transformer is a non-linear vector autoregression for next-token prediction (NTP) (B.0); directed information yields an NTP-Granger thesis, whose cost dual, token complexity, floors inference (B.1); the Attention-FFN split is optimal via the sequential information bottleneck (IB) and Fisher-Rao geometry (B.2); Attention is a first-order optimal IB encoder via Hirschfeld-Gebelein-Renyi modal decomposition and maximum entropy (B.3.1), and the FFN an approximate IB decoder whose Hopfield form exposes an Attention-FFN capacity mismatch (B.3.2); reachability is an algorithmic-threshold question (B.3.3); MoE meets the CEO problem (B.4); open problems and three cross-formalism conjectures close Level B (B.oo). B-level statements admit algorithmic duals via Solomonoff's prior and Levin complexity. Level C turns to Pragmatic Information Theory, where the task is to act and both atoms are required - tokens carry the intent, bits execute it. The decision layer is axiomatized by the Neyman-Pearson test (C.0); effectiveness fuses probabilistic prediction with logical guarantees, its specification priced in tokens (C.1); embodiment completes the action loop in a unified IB framework (C.2); and the dictionary's logical corner completes a global equivalence (C.oo). Whereas the BIT defined the Information Era, the TOKEN will define the AI Era.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.20125",
+   "title": "Quantum Information Advantage in Store-and-Query Problems on Superconducting Quantum Processors",
+   "url": "https://arxiv.org/abs/2612.20125",
+   "authors": [
+    "Burhan G\\\"ulbahar"
+   ],
+   "label": "arXiv:2612.20125v1",
+   "primary_category": "quant-ph",
+   "date": "2026-12-15",
+   "summary": {
+    "one_liner": "The paper reports a proof-of-concept store-and-query task on IBM superconducting processors in which a 10-qubit quantum memory certifies more information than its qubit count, with and without a pre-query heralding step, and bounds the cost of heralding at log2(1/alpha) bits.",
+    "plain": "The paper looks at a receiver who must store incoming data before learning which question will be asked about it. The authors run a small test on IBM superconducting quantum chips, where a 10-qubit memory is loaded with random Gaussian data and later queried in a randomly chosen basis. They report that some runs certify more bits of information than the 10 qubits could hold classically, with the strongest heralded run at 18.16 bits, above its 12 stored qubits.",
+    "why": "It extends a trapped-ion result to a different hardware platform, with certification that accounts for stated loopholes. The text suggests possible relevance to memory advantages in communication networks, but that link is speculative, and the 20-qubit figures are simulations under assumed loading fidelities, not measurements.",
+    "background": "- Qubit: the basic unit of quantum memory; it can hold a superposition of two states.\n- Quantum information advantage: a task where a quantum memory provably beats any classical memory of the same size, measured in bits.\n- Store-and-query: data is stored first, and only later is told which question to answer.\n- Stabilizer basis: a family of measurement settings used to read out the stored state.\n- Heralding: a check made before the query that succeeds with some probability alpha; the paper bounds its information cost by log2(1/alpha).\n- Standard errors: a measure of statistical confidence; 5 standard errors means the result is very unlikely to be a fluctuation.\n- Superconducting processor: a quantum chip built from superconducting circuits, as made by IBM.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Store-and-query problems arise when a receiver must keep data until a later input selects the computation. A trapped-ion experiment recently certified quantum information advantage: classical protocols reaching a quantum memory's score provably need more bits than its qubits. We present, to our knowledge, the first quantum information advantage on superconducting IBM processors, certified under trusted isolation and stated loopholes in a proof-of-concept store-and-query task. Its 10 qubits amplitude-encode $2^{10}$ unstructured Gaussian records. A query names a random stabilizer basis; the score rates the records' energy at the reported graph frequency. We prove that a herald set before the query, with acceptance probability $\\alpha$, costs the certificate at most $\\log_2(1/\\alpha)$ bits. Two runs without storage certify 24.69 and 22.68 bits at 5 standard errors. Two heralded runs certify 11.84 and 18.16 bits after 16.64 and 8.32 $\\mu$s, only the second above its 12 stored qubits. A calibration-based noise model deviates from the mean scores by about 17%. A simulated heralded 20-qubit register would certify 9435 and 96 bits at assumed loading fidelities 1 and 0.1. The design points to exponentially larger memory advantages for receivers in massive communication networks if challenges of fault-tolerant hardware, loading, and storage times are solved.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.18351",
    "title": "Error Rate Analysis of Coded Transmission over Deletion Channels with Applications to DNA Storage",
@@ -14,12 +56,12 @@
    "primary_category": "cs.IT",
    "date": "2026-12-14",
    "summary": {
-    "one_liner": "The paper derives bounds and approximations on the frame error rate of concatenated outer finite-state codes and inner marker codes over 4-ary channels with a fixed or random number of deletions, using a joint trellis that tracks two independent encoders and channels.",
-    "plain": "Some storage and communication channels lose symbols at random, so the receiver does not know which pieces of the message went missing. This paper gives a way to estimate how often whole blocks of data would be decoded wrongly under such losses, for a specific two-layer error-correcting design. The authors also show how to compute these estimates numerically and check them against simulations.",
-    "why": "DNA storage is one motivating application, where strands can lose letters during synthesis, storage, and sequencing, so estimating block error rates matters for designing codes. The text does not report how the method compares with other approaches, so its wider impact is uncertain.",
+    "ai": true,
     "background": "- Deletion channel: a channel where some transmitted symbols silently disappear, so the receiver must work out alignment.\n- Frame error rate: the fraction of whole data blocks (frames) that are decoded incorrectly.\n- Concatenated code: an outer code (here a convolutional, finite-state code) combined with an inner code (a marker code that helps locate deletions).\n- Marker code: known reference symbols inserted into the data so the receiver can re-synchronize after losses.\n- Trellis diagram: a layered graph of states over time, used to compute decoding probabilities efficiently.\n- 4-ary alphabet: each symbol is one of four values, matching the four DNA bases A, C, G, T.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The paper derives bounds and approximations on the frame error rate of concatenated outer finite-state codes and inner marker codes over 4-ary channels with a fixed or random number of deletions, using a joint trellis that tracks two independent encoders and channels.",
+    "plain": "Some storage and communication channels lose symbols at random, so the receiver does not know which pieces of the message went missing. This paper gives a way to estimate how often whole blocks of data would be decoded wrongly under such losses, for a specific two-layer error-correcting design. The authors also show how to compute these estimates numerically and check them against simulations.",
+    "why": "DNA storage is one motivating application, where strands can lose letters during synthesis, storage, and sequencing, so estimating block error rates matters for designing codes. The text does not report how the method compares with other approaches, so its wider impact is uncertain."
    },
    "abstract": "We derive bounds and approximations on the frame error rate of coded transmission schemes over channels with a fixed number of deletions. We demonstrate how to numerically evaluate these bounds for a concatenated scheme comprising an outer finite-state code, e.g., convolutional code, and an inner marker code in the context of 4-ary transmission. To this end, we develop a trellis diagram that jointly tracks the behavior of two independent encoders and their corresponding independent channels. We also show how to extend this approach to channels with a random number of deletions. Numerical results validate the accuracy of the analysis and illustrate how code design choices affect error probability over deletion channels. While the focus is on 4-ary transmission motivated by applications such as DNA storage, the approach can be adapted to other input and output alphabets, other synchronization error channels, as well as to different error-correcting codes that are defined through trellis diagrams.",
    "source": "arxiv"
@@ -37,12 +79,12 @@
    "primary_category": "cs.IT",
    "date": "2026-12-14",
    "summary": {
-    "one_liner": "A converse (fundamental limit) bound for empirical coordination in the finite-blocklength regime, derived via the method of types and Lagrange-multiplier saddle-point arguments, which does not yet match the authors' earlier achievability result and is refined only to first-order asymptotics.",
-    "plain": "This paper studies how two parties, an encoder and a decoder, can make their chosen actions statistically match a target pattern while communicating only a limited amount over a channel, using a finite-length block of messages. The authors derive a lower-bound style limit on what is possible, using a mathematical counting tool (the method of types) and a standard optimization trick. Their bound does not yet match their earlier achievability result, and a refinement works to first order but not to the finer second-order behaviour.",
-    "why": "Finite-blocklength limits describe what is achievable with realistic, short codes, so sharper converse bounds help judge how close practical schemes are to optimal. The text also suggests the same Lagrange-multiplier view extends to classical rate-distortion, which may point toward a unified framework, though the text leaves this as a direction rather than a established result.",
+    "ai": true,
     "background": "- Empirical coordination: agents choose actions whose joint statistics must match a target distribution.\n- Finite blocklength: analysis of codes with a fixed, finite number of symbols rather than infinitely long ones.\n- Converse vs. achievability: a converse is a limit no scheme can beat; an achievability result is a scheme that works.\n- Method of types: counting technique that groups sequences by their empirical frequencies.\n- Lagrange multipliers and saddle points: optimization tools used to turn constrained problems into tractable ones.\n- Rate-distortion theory: the classical trade-off between compression rate and reconstruction error.\n- First-order vs. second-order asymptotics: leading-term behaviour versus finer correction terms in code length.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "A converse (fundamental limit) bound for empirical coordination in the finite-blocklength regime, derived via the method of types and Lagrange-multiplier saddle-point arguments, which does not yet match the authors' earlier achievability result and is refined only to first-order asymptotics.",
+    "plain": "This paper studies how two parties, an encoder and a decoder, can make their chosen actions statistically match a target pattern while communicating only a limited amount over a channel, using a finite-length block of messages. The authors derive a lower-bound style limit on what is possible, using a mathematical counting tool (the method of types) and a standard optimization trick. Their bound does not yet match their earlier achievability result, and a refinement works to first order but not to the finer second-order behaviour.",
+    "why": "Finite-blocklength limits describe what is achievable with realistic, short codes, so sharper converse bounds help judge how close practical schemes are to optimal. The text also suggests the same Lagrange-multiplier view extends to classical rate-distortion, which may point toward a unified framework, though the text leaves this as a direction rather than a established result."
    },
    "abstract": "Empirical coordination offers a way to understand how agents can coordinate actions under communication constraints. This paper investigates the finite-blocklength regime of this problem, where the encoder and decoder aim to produce a sequence of action pairs that is jointly typical with respect to a target distribution. Leveraging the method of types and the saddle-point property of Lagrange multipliers, we derive a converse result. The approach extends more broadly to classical rate-distortion, where it identifies tilted information with the Lagrange multiplier associated with the source constraint in the rate-distortion single-letter program, pointing toward a unified framework for converse results across coding problems. The resulting bound does not match our achievability result from our previous paper. To resolve this discrepancy, we apply the result to distribution subsets of the original typicality set of distributions. This refinement proves to be effective up to the first-order asymptotics, but fails to capture the second-order behavior accurately, leaving the question largely open.",
    "source": "arxiv"

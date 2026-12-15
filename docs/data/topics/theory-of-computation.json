@@ -1,7 +1,51 @@
 {
  "slug": "theory-of-computation",
- "updated": "2026-12-14",
+ "updated": "2026-12-15",
  "papers": [
+  {
+   "uid": "arxiv:2612.20743",
+   "title": "A Nearly Logarithmic Lower Bound for Triangle Detection in CONGEST",
+   "url": "https://arxiv.org/abs/2612.20743",
+   "authors": [
+    "Yoav Danieli",
+    "Tomer Waizer"
+   ],
+   "label": "arXiv:2612.20743v1",
+   "primary_category": "cs.DC",
+   "date": "2026-12-15",
+   "summary": {
+    "one_liner": "The paper proves a lower bound of Ω(log n / log log n) rounds, even for randomized algorithms, for detecting triangles in the CONGEST distributed model, improving the previous Ω(log log n) bound by Assadi and Sundaresan.",
+    "plain": "The paper studies how many communication rounds a network of computers needs to find whether any three machines are all linked to each other, where each machine can only send small messages to its neighbours per round. It proves that at least roughly log n / log log n rounds are needed, even when the machines are allowed to use random choices. This is an exponential improvement over the previous known lower bound of about log log n rounds.",
+    "why": "Triangle detection is the simplest subgraph-finding problem whose complexity in this model is still open, and the paper's bound comes within a log log n factor of the Ω(log n) target that the text says is realistic given known barriers. The text does not say what practical systems would be affected; its link to circuit complexity is only mentioned as a reason why stronger bounds are hard.",
+    "background": "- CONGEST model: a distributed setting where nodes of a network run in synchronous rounds and can send only short (roughly logarithmic-size) messages to neighbours per round.\n- Round complexity: how many rounds an algorithm needs, as a function of the network size n.\n- Triangle: three nodes that are all pairwise connected; detecting one means deciding whether such a group exists.\n- Lower bound: a proof that no algorithm can beat a certain number of rounds; Ω(·) denotes such a bound up to constants.\n- Randomized algorithms: algorithms allowed to make random choices; the bound holds even for them.\n- Two-party communication complexity: a standard tool for proving lower bounds, which the text says cannot work for triangles.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "We prove that triangle detection in the \\CONGEST{} model requires $\\Omega(\\log n/\\log\\log n)$ rounds, even for randomized algorithms. Triangle detection is the simplest subgraph detection problem whose complexity in \\CONGEST{} is open: the fastest algorithms take $\\tilde O(n^{1/3})$ rounds, and the previous best lower bound, due to Assadi and Sundaresan (FOCS 2025), was $\\Omega(\\log\\log n)$ rounds. Our result improves this lower bound exponentially. Proving lower bounds for this problem is notoriously difficult. Reductions from two-party communication complexity, the standard source of \\CONGEST{} lower bounds, provably fail for triangles, and polynomial lower bounds would imply breakthroughs in circuit complexity. In light of these barriers, $\\Omega(\\log n)$ rounds has been identified as the realistic target, and our bound comes within a $\\log\\log n$ factor of it.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.22755",
+   "title": "Almost Tight Approximation Algorithm for Group Steiner Tree",
+   "url": "https://arxiv.org/abs/2612.22755",
+   "authors": [
+    "Qingyun Chen",
+    "Weihao Zhu"
+   ],
+   "label": "arXiv:2612.22755v1",
+   "primary_category": "cs.DS",
+   "date": "2026-12-15",
+   "summary": {
+    "one_liner": "The paper gives a deterministic polynomial-time approximation algorithm for Group Steiner Tree on general graphs with ratio O(log^{1+ε} n · log q / (ε log log n)), improving the previous O(log^2 n log q) and O(log n log^2 q) bounds.",
+    "plain": "Suppose you must connect at least one person from each of several teams using the cheapest network of roads, where some roads cost more than others. This paper studies that task, called the Group Steiner Tree problem, and gives a method that finds a network whose cost is provably within a certain factor of the best possible. The guaranteed factor is a bit better than earlier known ones, and the method is deterministic, meaning it does not rely on random choices.",
+    "why": "Group Steiner Tree is a central network-design problem, and a hardness result of Halperin and Krauthgamer shows the approximation cannot be pushed very low on trees, so the gap between known upper and lower bounds is the point of interest. The text does not discuss wider applications, and the claim that the proof was discovered by an AI system (\"GPT-6.3 Astra\") is stated only in the text and is not something this brief can verify.",
+    "background": "- Graph: vertices (points) joined by edges (links), each with a cost.\n- Steiner tree: a connected subnetwork (tree) linking a required set of vertices at minimum total cost.\n- Group Steiner Tree: the required set is given as several groups; the tree must hit at least one vertex in each group.\n- Approximation ratio: a guaranteed worst-case factor by which the algorithm's cost may exceed the optimum.\n- Probabilistic tree embedding: approximating a general graph by a tree, on average, with bounded distortion (here O(log n)).\n- Hardness result: a proven limit that no efficient algorithm can beat a given ratio under standard complexity assumptions.\n- Deterministic: the algorithm always gives the same output and uses no randomness.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "In the Group Steiner Tree problem, we are given an undirected graph on $n$ vertices with nonnegative edge costs and $q$ groups of vertices. The goal is to find a minimum-cost tree containing at least one vertex from each group. The best previously known polynomial-time approximation guarantees on general graphs were $O(\\log^2 n\\log q)$ and $O(\\log n\\log^2 q)$. These bounds follow by combining the $O(\\log n)$-distortion probabilistic tree embedding of Fakcharoenphol, Rao, and Talwar~\\cite{FRT04} with the approximation algorithms for tree instances in~\\cite{GKR00} and~\\cite{HKKSW07}, respectively. On the hardness side, Halperin and Krauthgamer~\\cite{HK03} showed that, for every fixed $\\delta>0$, there is no polynomial-time $O(\\log^{2-\\delta} q)$-approximation even on trees, unless $\\mathsf{NP}\\subseteq\\mathsf{ZTIME}(n^{\\operatorname{polylog}(n)})$. In this work, we derive an improved approximation algorithm for Group Steiner Tree. For every fixed $0<\\varepsilon\\leq 1$, the approximation ratio is $O(\\frac{\\log^{1+\\varepsilon} n \\log q}{\\varepsilon \\log\\log n})$. Our algorithm is deterministic and runs in time $n^{O(1/\\varepsilon)}\\operatorname{poly}(q)$. The proof was discovered by GPT-6.3 Astra.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.18629",
    "title": "New Compilation Lower Bounds for Lineages",
@@ -14,12 +58,12 @@
    "primary_category": "cs.DB",
    "date": "2026-12-14",
    "summary": {
-    "one_liner": "The paper proves an unconditional exponential lower bound on the size of d-DNNF circuits representing conjunctive-query lineages, by exhibiting a lineage with a quadratic-size DNF whose equivalent d-DNNFs must be exponentially large, thereby separating DNF from d-DNNF.",
-    "plain": "The paper studies a database question: when can the record of why a database query returns an answer be stored in a compact, easy-to-compute form? Such a form would let researchers compute probabilities of query results efficiently. The authors show that, for queries that are not \"hierarchical,\" no sufficiently general compact form exists, and they do this without relying on any unproven complexity assumption.",
-    "why": "The result settles a question that the text describes as open for over 25 years: whether DNF and d-DNNF circuit representations differ in size. It limits what \"grounded inference,\" a common approach to probabilistic database query evaluation, can achieve in general. The text does not discuss practical impact beyond this theoretical boundary.",
+    "ai": true,
     "background": "- Lineage: a formula recording which combinations of database facts make a query true.\n- Conjunctive query: a basic database query built from \"and\" conditions over relations.\n- Hierarchical query: a special class of queries known to have compact lineage representations.\n- DNF (disjunctive normal form): a formula written as an OR of AND-terms; easy to write down, hard to compute probabilities for directly.\n- Circuit: a network of logic gates; a d-DNNF is a restricted circuit type that allows efficient probability computation (weighted model counting).\n- Circuit size lower bound: proof that any representation in a given class must be large.\n- Unconditional vs. conditional: the latter relies on an unproven assumption (here FP ≠ #P); the former does not.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The paper proves an unconditional exponential lower bound on the size of d-DNNF circuits representing conjunctive-query lineages, by exhibiting a lineage with a quadratic-size DNF whose equivalent d-DNNFs must be exponentially large, thereby separating DNF from d-DNNF.",
+    "plain": "The paper studies a database question: when can the record of why a database query returns an answer be stored in a compact, easy-to-compute form? Such a form would let researchers compute probabilities of query results efficiently. The authors show that, for queries that are not \"hierarchical,\" no sufficiently general compact form exists, and they do this without relying on any unproven complexity assumption.",
+    "why": "The result settles a question that the text describes as open for over 25 years: whether DNF and d-DNNF circuit representations differ in size. It limits what \"grounded inference,\" a common approach to probabilistic database query evaluation, can achieve in general. The text does not discuss practical impact beyond this theoretical boundary."
    },
    "abstract": "An important object in database theory is the lineage of a query over a database, which intuitively encodes information about why a query result is non-empty. In this paper we ask: for which conjunctive queries does this lineage have a polynomial sized representation as a d-DNNF circuit? One reason for studying this is that we can perform probabilistic query evaluation via weighted model counting on the lineage. Since the lineage is a DNF, for which weighted model counting is hard, a natural approach -- known as grounded inference -- transforms the lineage into a tractable circuit where weighted model counting can be done efficiently. The class d-DNNF is a very general such circuit class and includes classes such as OBDD and dec-DNNF, which have been previously studied in this setting. Thus, d-DNNF lower bounds show the limits of grounded inference. It is known from previous work that if a query is hierarchical then its lineage always admits polynomial sized circuit representations and that, assuming FP $\\ne$ #P, no other query has this property. Our main result is to make the lower bound unconditional, by proving a circuit lower bound against d-DNNF. A major barrier to proving this result, was that no separation of DNF and d-DNNF was known. Indeed this has been an open question for over 25 years. Our main technical contribution is to break through this barrier by demonstrating a lineage which has a quadratic-sized DNF but such that any equivalent d-DNNF has exponential size.",
    "source": "arxiv"
@@ -36,12 +80,12 @@
    "primary_category": "cs.DS",
    "date": "2026-12-14",
    "summary": {
-    "one_liner": "The paper studies maximum-ratio augmentation for linear optimization over 0/1 vectors, giving an n^{3/2}/128 lower bound on the number of augmentation steps and an upper bound of 3n^2 ln n / 2, plus analogous approximate results with an augmentation oracle.",
-    "plain": "The paper looks at a step-by-step method for solving optimization problems where each choice is a yes/no decision (a vector of 0s and 1s), such as picking items under a set of rules. Each step moves to a better solution in a way that improves the objective as much as possible relative to the step's size. The authors build examples that need at least about n^{1.5}/128 steps, which is the first lower bound that grows faster than linearly, and they prove the method never needs more than roughly 3n^2 ln n / 2 steps.",
-    "why": "It narrows the gap between a known superlinear lower bound and an earlier, much looser upper bound of order n^4 for how many steps this method can take. Its relevance beyond the theory of this specific method is not stated in the text, so the wider impact is unclear.",
+    "ai": true,
     "background": "- Linear optimization: maximizing a weighted sum c·x over a set S of feasible solutions.\n- 0/1 vectors: solutions where each coordinate is 0 or 1, like include/exclude choices for n items.\n- Augmentation: repeatedly moving from the current solution to a better one along an improving direction.\n- Maximum-ratio augmentation: choosing steps that give the best improvement relative to step size.\n- Big-O and superlinear bounds: n^{3/2} grows faster than n but slower than n^2; ln n is the natural logarithm.\n- Coefficient reduction (Frank–Tardos): a technique that shrinks the numbers in the objective without changing which solutions are optimal.\n- Augmentation oracle: a black-box subroutine that supplies an improving step when asked.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The paper studies maximum-ratio augmentation for linear optimization over 0/1 vectors, giving an n^{3/2}/128 lower bound on the number of augmentation steps and an upper bound of 3n^2 ln n / 2, plus analogous approximate results with an augmentation oracle.",
+    "plain": "The paper looks at a step-by-step method for solving optimization problems where each choice is a yes/no decision (a vector of 0s and 1s), such as picking items under a set of rules. Each step moves to a better solution in a way that improves the objective as much as possible relative to the step's size. The authors build examples that need at least about n^{1.5}/128 steps, which is the first lower bound that grows faster than linearly, and they prove the method never needs more than roughly 3n^2 ln n / 2 steps.",
+    "why": "It narrows the gap between a known superlinear lower bound and an earlier, much looser upper bound of order n^4 for how many steps this method can take. Its relevance beyond the theory of this specific method is not stated in the text, so the wider impact is unclear."
    },
    "abstract": "We study maximum-ratio augmentation (MRA) for $\\max\\{c\\cdot x:x\\in S\\}$, where $S\\subseteq\\{0,1\\}^n$. We construct instances requiring at least $n^{3/2}/128$ augmentations, providing the first superlinear lower bound for MRA. We then narrow the gap by showing that MRA makes at most $3n^2\\ln n/2$ augmentations for $n\\ge2$, improving the $O(n^4)$ upper bound obtained by combining the results of Schulz and Weismantel (2002) and Le Bodic, Pavelka, Pfetsch, and Pokutta (2018) with Frank-Tardos (1987) coefficient reduction. We show similar bounds for approximate MRA with an augmentation oracle.",
    "source": "arxiv"

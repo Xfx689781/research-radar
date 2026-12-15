@@ -1,7 +1,57 @@
 {
  "slug": "optics-atomic",
- "updated": "2026-12-14",
+ "updated": "2026-12-15",
  "papers": [
+  {
+   "uid": "arxiv:2612.22859",
+   "title": "A Next-Generation Bitter-Type Electromagnet for Cold Atom Experiments",
+   "url": "https://arxiv.org/abs/2612.22859",
+   "authors": [
+    "Henry Ando",
+    "Leon Gold",
+    "Geyue Cai",
+    "Shaozhen Yang",
+    "Mohit Verma",
+    "David DeMille",
+    "Cheng Chin"
+   ],
+   "label": "arXiv:2612.22859v1",
+   "primary_category": "cond-mat.quant-gas",
+   "date": "2026-12-15",
+   "summary": {
+    "one_liner": "The paper describes an upgraded water-cooled Bitter-type electromagnet for continuous-duty high fields in cold atom experiments, with improved water distribution, reduced contact-resistance heating, and simplified fabrication, characterized by its electrical and thermal resistance.",
+    "plain": "Physics labs that cool atoms to near absolute zero often need strong magnetic fields that stay on for long periods. This paper describes a redesigned magnet of this kind, built to run continuously without overheating. The authors report that the new coil has a low electrical resistance (7.3 milliohms) and a thermal resistance of 6.7 degrees C per kilowatt, and that the redesign removes a hot spot found in the earlier version.",
+    "why": "Reliable, maintainable field sources matter for ultracold atom experiments, which depend on stable magnetic fields. The text is a design and characterization report, so its value is mainly practical for groups building or maintaining similar magnets; it does not claim broader scientific results.",
+    "background": "- Cold atom experiments: laboratories that cool atoms to microkelvin temperatures using lasers and magnetic fields.\n- Electromagnet: a magnet made by running electric current through a coil; stronger fields need more current, which creates heat.\n- Bitter-type magnet: a coil built from stacked metal plates with cooling water flowing through them, so it can run at high field for long periods.\n- Electrical contact resistance: resistance at joints between conductors; when it rises, it produces extra heat.\n- Thermal resistance (°C/kW): how much the temperature rises per kilowatt of heat removed; lower is better cooling.\n- Bus bar: a thick conductor that carries current into the coil; a hot spot there is a local overheating risk.",
+    "difficulty": "intermediate",
+    "ai": true
+   },
+   "abstract": "We present the design, construction, and characterization of an upgraded Bitter-type electromagnet optimized for generating large, continuous-duty magnetic fields in cold atom experiments. Building upon the design reported in Sabulsky et al. and our experience over the past decade, this iteration (1) improves water distribution to the coil, minimizing possible leaks, (2) reduces heating caused by rising electrical contact resistance, and (3) standardizes and simplifies components for 3D printing, laser cutting, and waterjet cutting. The new coil has a low electrical resistance of 7.3(2) mOhm and thermal resistance of 6.7 {\\deg}C/kW. Overall, the design modifications presented here eliminate the bus-bar hot spot of the previous design and reduce operational risks, providing an easily maintainable magnetic field source for demanding ultracold atom experiments.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.20671",
+   "title": "On-chip anti-interference photonic convolution processor for microscopy images",
+   "url": "https://arxiv.org/abs/2612.20671",
+   "authors": [
+    "Kaiyuan Wang",
+    "Weijie Chang",
+    "Yewen Pu"
+   ],
+   "label": "arXiv:2612.20671v1",
+   "primary_category": "physics.optics",
+   "date": "2026-12-15",
+   "summary": {
+    "one_liner": "An on-chip photonic convolution processor with a learnable photonic interference compensator that reweights degraded input signals before optical convolution, evaluated on the BloodMNIST microscopy dataset under sCMOS gain nonuniformity and uneven illumination.",
+    "plain": "Microscope images often come out distorted, for example with uneven brightness or camera sensitivity that varies across the sensor, and this makes automatic recognition less accurate. This work builds a light-based chip that does the image-filtering step of a neural network, and adds a trainable front stage that rebalances the incoming signal to offset those distortions. On a blood-cell image dataset, the authors report that accuracy rose from about 70% to about 91% under camera nonuniformity, and from about 65% to about 90% under uneven lighting.",
+    "why": "Optical chips can run parts of neural networks quickly and with low power, but their accuracy suffers when real-world image quality is poor. The text suggests the compensator could make such optical processors more practical for microscopy, though the text covers only one dataset and does not show performance on other tasks or hardware in practice.",
+    "background": "- Convolution: a sliding filter that picks out local patterns such as edges, used in convolutional neural networks (CNNs) for image recognition.\n- Photonic computing: doing calculations with light on a chip instead of with electronic circuits, which can be fast and energy-efficient.\n- sCMOS: a type of scientific camera sensor; \"gain nonuniformity\" means pixels respond with slightly different sensitivities, distorting the image.\n- Uneven illumination: the scene is lit unevenly, so parts of the image are darker or brighter.\n- BloodMNIST: a public benchmark dataset of small blood-cell microscopy images used to test classifiers.\n- Learnable compensator: a component whose weights are trained from data, here to correct the input before the optical convolution.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Photonic computing offers high-speed, low power consumption convolution processing for microscopy images, addressing the computational demands of convolutional neural networks. However, in real-world scenarios, image quality degradation significantly affects the accuracy of feature extraction and object classification. In this work, an anti-interference photonic convolution processor using a learnable photonic interference compensator is proposed. The interference compensator reweights interference-affected input signals before photonic convolution to improve classification accuracy. The proposed photonic convolution processor is evaluated on the BloodMNIST microscopy-image dataset. With the learnable photonic interference compensator, classification accuracy improves from 69.75% to 91.26% under sCMOS gain nonuniformity and from 64.95% to 90.38% under uneven illumination.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.18968",
    "title": "Laser Background Suppression in High-NA Resonant Dark-Field Microscopy through Controlled Pupil Underfilling",
@@ -15,12 +65,12 @@
    "primary_category": "physics.optics",
    "date": "2026-12-14",
    "summary": {
-    "one_liner": "A vectorial model of a high-numerical-aperture crossed-polarization dark-field microscope traces how excitation laser light leaks into the detection channel, and shows that deliberately underfilling the objective pupil with a decollimated beam suppresses this leakage before fiber filtering, with gold nanorods on glass as the test sample.",
-    "plain": "Scientists who study single tiny light emitters often need to shine a laser on them and then pick out their much weaker glow at the same colour, without the laser swamping the signal. This paper looks at a common setup that blocks the laser using polarization (the orientation of light's wave), and finds that at very wide light-collection angles some laser light gets twisted into the orientation that is supposed to be blocked. The authors modelled this leakage, traced it to light arriving at the steepest angles through the outer edge of the lens, and reduced it by slightly spreading out the laser beam so that less of the lens is used. In their gold-nanorod test, the reported peak-to-background ratio rose by roughly a factor of ten with multimode-fiber detection in their alignment.",
-    "why": "Cleaner laser rejection matters for resonant spectroscopy of quantum emitters, where the signal and laser share a wavelength and background limits what can be measured. The text supports the modelling and the roughly tenfold gain only for this particular alignment and a gold-nanorod sample, so its wider reach beyond this setup is not established here.",
+    "ai": true,
     "background": "- Resonant excitation: the laser is tuned to the same wavelength the emitter emits at, so the laser must be filtered out.\n- Crossed polarization: excitation and detection use perpendicular light orientations, so unscattered laser light is blocked by a polarizer.\n- Numerical aperture (NA): a measure of how steeply light enters or leaves a lens; higher NA collects more light but makes polarization purity harder to maintain.\n- Pupil underfilling: sending a beam that covers only part of the lens opening, which limits the steepest angles used.\n- Decollimation: slightly diverging or converging a laser beam rather than keeping it parallel.\n- Peak-to-background ratio: the signal peak height divided by the background level; higher means cleaner measurement.\n- Multimode fiber: an optical fiber that carries many light paths, used here as a spatial filter before the detector.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "A vectorial model of a high-numerical-aperture crossed-polarization dark-field microscope traces how excitation laser light leaks into the detection channel, and shows that deliberately underfilling the objective pupil with a decollimated beam suppresses this leakage before fiber filtering, with gold nanorods on glass as the test sample.",
+    "plain": "Scientists who study single tiny light emitters often need to shine a laser on them and then pick out their much weaker glow at the same colour, without the laser swamping the signal. This paper looks at a common setup that blocks the laser using polarization (the orientation of light's wave), and finds that at very wide light-collection angles some laser light gets twisted into the orientation that is supposed to be blocked. The authors modelled this leakage, traced it to light arriving at the steepest angles through the outer edge of the lens, and reduced it by slightly spreading out the laser beam so that less of the lens is used. In their gold-nanorod test, the reported peak-to-background ratio rose by roughly a factor of ten with multimode-fiber detection in their alignment.",
+    "why": "Cleaner laser rejection matters for resonant spectroscopy of quantum emitters, where the signal and laser share a wavelength and background limits what can be measured. The text supports the modelling and the roughly tenfold gain only for this particular alignment and a gold-nanorod sample, so its wider reach beyond this setup is not established here."
    },
    "abstract": "Resonant spectroscopy of solid-state quantum emitters typically requires rejection of laser light at the same wavelength as the desired optical signal. Polarization-based confocal dark-field microscopy addresses this problem by employing crossed polarizations for excitation and detection. At high numerical aperture, however, part of the excitation laser light is converted into the nominally dark detection polarization and therefore limits laser rejection. Here we develop an end-to-end vectorial model that tracks the excitation laser through the complete high-NA resonant dark-field microscope. The model reproduces the background and identifies high-angle plane-wave components from the outer objective pupil as its dominant source. Guided by the model, we introduce geometric laser suppression by controlled decollimation of the excitation beam. In the optimal operating regime, the objective pupil is underfilled, reducing the effective excitation numerical aperture and suppressing the generation of cross-polarized background before fiber filtering. Experiments with gold nanorods on glass support the predicted operating regime and show an approximately one-order-of-magnitude increase in the fitted peak-to-background ratio with multimode-fiber detection in the present alignment. These results provide a practical route to more robust resonant dark-field operation and a quantitative framework for optimizing high-NA crossed-polarization microscopes.",
    "source": "arxiv"
@@ -39,12 +89,12 @@
    "primary_category": "physics.atom-ph",
    "date": "2026-12-14",
    "summary": {
-    "one_liner": "A theoretical proposal for an optical clock based on a highly charged plutonium ion (Pu11+), using a level crossing between the 5f5/2 and 6p3/2 orbitals to predict a narrow clock line at 1012 nm and a logic line at 637 nm.",
-    "plain": "This paper proposes a new kind of very precise clock built from a plutonium atom that has had 11 electrons stripped away. The authors use advanced atomic calculations to predict two laser-accessible transitions, and they study possible sources of error. They also suggest how the clock transition could be found experimentally using extreme-ultraviolet light in an electron-beam ion trap.",
-    "why": "Optical clocks are among the most precise timekeepers, and the paper argues that this ion's simple structure and low sensitivity to outside disturbances could make it a strong candidate. The text also says it may be sensitive to possible changes in the fine-structure constant and to violations of local Lorentz invariance, which could help test physics beyond the Standard Model; these are predictions, not measured results.",
+    "ai": true,
     "background": "- An optical clock counts oscillations of laser light tied to a sharp atomic energy transition, rather than microwaves.\n- A highly charged ion is an atom stripped of many electrons, which changes its energy levels and makes some transitions less sensitive to disturbances.\n- Orbital crossing: two electron energy levels (orbitals) approach the same energy, so a transition between them can be unusually low in energy.\n- A logic transition is a second, auxiliary line used to read out or control the ion's state for the clock.\n- The fine-structure constant sets the strength of electromagnetic interaction; testing whether it drifts over time is a probe of new physics.\n- Local Lorentz invariance is the principle that physical laws look the same in all directions and velocities; violations would signal new physics.\n- Extreme-ultraviolet spectroscopy measures light in a very short-wavelength range; an electron-beam ion trap is a device that holds highly charged ions with an electron beam.\n- The text is a theory proposal; the predicted wavelengths are calculations and have not been experimentally confirmed in the text provided.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "A theoretical proposal for an optical clock based on a highly charged plutonium ion (Pu11+), using a level crossing between the 5f5/2 and 6p3/2 orbitals to predict a narrow clock line at 1012 nm and a logic line at 637 nm.",
+    "plain": "This paper proposes a new kind of very precise clock built from a plutonium atom that has had 11 electrons stripped away. The authors use advanced atomic calculations to predict two laser-accessible transitions, and they study possible sources of error. They also suggest how the clock transition could be found experimentally using extreme-ultraviolet light in an electron-beam ion trap.",
+    "why": "Optical clocks are among the most precise timekeepers, and the paper argues that this ion's simple structure and low sensitivity to outside disturbances could make it a strong candidate. The text also says it may be sensitive to possible changes in the fine-structure constant and to violations of local Lorentz invariance, which could help test physics beyond the Standard Model; these are predictions, not measured results."
    },
    "abstract": "We propose a highly charged ion optical clock based on the $5f_{5/2}$-$6p_{3/2}$ orbital crossing in Pu$^{11+}$. Using state-of-the-art atomic theory, we predict a narrow clock transition at 1012 nm and a logic transition at 637 nm, and investigate various possible sources of systematic effects. We also propose a scheme for identifying the clock transition using extreme-ultraviolet spectroscopy in an electron-beam ion trap. Simple electronic structure, availability of long-lived spin-zero isotopes, and low sensitivity to external perturbations, combined with enhanced sensitivity to variations in the fine-structure constant and violations of local Lorentz invariance, make Pu$^{11+}$ a particularly promising candidate for a high-precision optical clock and for searches for physics beyond the Standard Model.",
    "source": "arxiv"

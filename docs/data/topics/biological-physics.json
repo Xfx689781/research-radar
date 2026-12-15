@@ -1,7 +1,56 @@
 {
  "slug": "biological-physics",
- "updated": "2026-12-14",
+ "updated": "2026-12-15",
  "papers": [
+  {
+   "uid": "arxiv:2612.19064",
+   "title": "Scalable Functional Design of 3D Engineered Tissues Using Minimal Supply Networks",
+   "url": "https://arxiv.org/abs/2612.19064",
+   "authors": [
+    "Pramodt Srinivasula"
+   ],
+   "label": "arXiv:2612.19064v1",
+   "primary_category": "q-bio.TO",
+   "date": "2026-12-15",
+   "summary": {
+    "one_liner": "The paper proposes a metabolism-based design method for simple, non-hierarchical Cartesian-grid vascular-like supply networks in centimeter-scale engineered tissues, using a nondimensional coupled transport model and an observed near-constant oxygen demand-to-vascular supply ratio.",
+    "plain": "Engineered tissues larger than a few millimeters starve their cells of oxygen unless they are supplied by channels, much like blood vessels. This paper argues that instead of copying the branching shape of natural blood vessels, designers should match how much oxygen and nutrients the tissue's cells consume. The authors build a computer model of how oxygen and other substances move and get used up in channels and surrounding cells, and derive three general design rules from it.",
+    "why": "Simpler, easier-to-fabricate channel layouts could make larger lab-grown tissue models more practical for drug testing and biomedical work. The text does not show experimental validation, so how well these designs perform in real tissues remains to be seen.",
+    "background": "- Engineered tissue: cells grown in the lab in 3D to model organs or test drugs.\n- Oxygen diffusion limit: cells more than roughly a few hundred micrometers from a supply channel can become short of oxygen (hypoxia).\n- Supply network: a set of channels that carry nutrient-rich fluid through a tissue, analogous to blood vessels.\n- Nondimensional framework: rewriting equations in unitless form so results apply across tissue types.\n- Metabolic demand-supply ratio: how much oxygen cells consume compared with how much the vessels deliver.\n- Cartesian grid: a regular, square-lattice layout of channels, in contrast to branching hierarchical trees.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Fabricated vascular-like supply networks are essential for developing scalable engineered tissue models for biomedical and pharmaceutical applications. While, replicating multiscale hierarchical biological vasculature with advanced biofabrication techniques has been a recent trend in tissue model engineering, an efficient bioengineered design with simpler geometries for reliable, and easily fabricated larger tissue models is still lacking. This work identifies that the architecture of the in vivo vascular network, arising from complex developmental biological system, is fundamentally correlated to tissue-specific cellular metabolic requirements. This relationship is quantified through a nearly constant cellular metabolic oxygen demand--vascular supply ratio, observed across tissues spanning a wide range of metabolic demands. Building on this principle, a novel metabolism-centered bioreactor supply network design methodology is developed using a coupled metabolic species transport model. Species advection, diffusion, and nonlinear metabolic reactions within the supply network, channel walls, and surrounding cellular matrix are incorporated into a tissue independent nondimensional framework and solved to analyze transport behavior in a minimal Cartesian-grid vascular architecture. Three tissue-independent design laws are derived to govern hypoxia onset, metabolic cell population distribution, and flow redundancy for operational reliability. Based on these laws, three representative non-hierarchical network designs are derived to standardize the future fabrication methodologies, while achieving the in vivo-like demand --supply ratio in centimeter length scale tissue models. This work presents a framework to design scalable engineered tissue systems by emulating the metabolic support function of vascular networks, rather than replicating the geometric morphology of native vasculature.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.19619",
+   "title": "Collective behavior of the ultrafast-swimming bacterium Thiovulum builds plumes, fronts, and hollow funnels",
+   "url": "https://arxiv.org/abs/2612.19619",
+   "authors": [
+    "Yujia Qi",
+    "George A. Schaible",
+    "Trey Johnson",
+    "Alexander Cohen",
+    "Erik Beahrs",
+    "Fridtjof Brauns",
+    "Jean-Marie Volland",
+    "Ousmane Kodio"
+   ],
+   "label": "arXiv:2612.19619v1",
+   "primary_category": "cond-mat.soft",
+   "date": "2026-12-15",
+   "summary": {
+    "one_liner": "Experiments and models on the ultrafast-swimming bacterium Thiovulum in a Hele-Shaw chamber show that gravitaxis (upward swimming), oxygen preference and oxygen consumption together generate three distinct pattern-forming structures: plumes, an oxygen-set front, and hollow funnels.",
+    "plain": "Some bacteria are slightly heavier than water and swim upward, so dense crowds of them can sink back down in streams, a process called bioconvection. This paper studies a bacterium that also prefers low oxygen while using up oxygen, and it reports that three different patterns arise from three different parts of this behavior. Plumes need only the upward swimming, a front near the surface comes from the oxygen preference, and funnels form when cells swim sideways out of sinking water that carries too much oxygen.",
+    "why": "The text reports that the plumes are reproduced by a model that ignores oxygen and that flat chambers remove them while leaving the front, which separates physical from biological causes. The work may be relevant to how microbes shape oxygen and nutrient gradients in water, but the text does not make claims about environmental or practical impact.",
+    "background": "- Bioconvection: cells that are denser than water swim up and accumulate, then the dense layer becomes unstable and sinks in plumes, similar to convection in heated fluids.\n- Gravitaxis: a tendency of cells to orient and swim against gravity (upward).\n- Aerotaxis / oxygen preference: cells move toward or stay at a preferred oxygen level; here the bacteria prefer low oxygen while consuming it, which forms a thin front.\n- Diffusive supply: oxygen reaching the cells by molecular diffusion from the surface; the front sits where consumption balances this supply.\n- Hele-Shaw chamber: a very thin gap between two flat plates, so the flow is effectively two-dimensional.\n- Anoxic: containing no oxygen.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Bioconvection arises when cells heavier than water swim upward and crowd into a layer that becomes unstable and falls back in plumes. For gravitactic microorganisms that swim against the direction of gravity, bioconvection is well studied. In contrast, little is known when the cells also seek a preferred oxygen level. Here, we study suspensions of the free-swimming bacterium \\textit{Candidatus} Thiovulum citatum. These bacteria prefer low oxygen, while at the same time consuming it. They thus form a narrow layer, or front, near the water surface. How such a front becomes unstable, and which of its structures need biology rather than physics alone, remains unclear. We confine the system in a Hele-Shaw chamber, allowing us to image and model the quasi-2D dynamics. We find three structures, each resulting from a different element of the cells' behavior. Plumes require only upward swimming. A model that ignores oxygen predicts how their wavelength changes with cell density and chamber geometry, and laying the chamber flat removes them but leaves the front. The front comes from the oxygen preference and rests where consumption balances diffusive supply, nearer the surface in denser suspensions. Funnels need the oxygen preference and gravitaxis, which holds the front in water richer in oxygen than the cells prefer. When that water sinks in a plume, the cells swim laterally out of it to avoid the high oxygen concentration pulled down from the surface, leaving a hollow funnel that carries oxygen down its core and cells down its sheets into anoxic water.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.18283",
    "title": "From single junctions to networks: margination of rigid particles in blood flow in a low-cost biomimetic microvascular network-on-a-chip",
@@ -14,12 +63,12 @@
    "primary_category": "cond-mat.soft",
    "date": "2026-12-14",
    "summary": {
-    "one_liner": "A low-cost, rounded-channel microfluidic network mimicking branching arterioles and merging venules is used, with YOLO-based particle tracking, to show that rigid-particle margination depends on network junctions and peaks near 20% hematocrit.",
-    "plain": "Blood cells in the body tend to drift toward the walls of tiny vessels, and this drifting affects how drug carriers and other particles travel. The authors built a small chip with branching and merging channels that loosely copy the body's microvessels, then watched rigid particles in flowing red-cell suspensions. They report that the drift builds up at each branching point, drops again where channels merge, and is strongest at a moderate red-cell concentration of about 20 percent.",
-    "why": "Most lab studies of this effect use single straight channels, so showing that network layout changes the result is relevant to designing particle drug carriers and reading cell transport in vivo. Its reach beyond this chip setup is not established by the text alone.",
+    "ai": true,
     "background": "- Margination: the tendency of heavier or stiffer particles to move out toward vessel walls as red blood cells push them aside.\n- Hematocrit: the fraction of blood volume made of red blood cells; 20 percent is a moderate level, normal human blood is roughly 40 to 45 percent.\n- Cell-free layer: a thin region near the vessel wall with few red cells, where wall-drifting particles tend to sit.\n- Arterioles and venules: small vessels that branch out (arterioles) and merge back together (venules) in the microcirculation.\n- Microfluidics: chips with channels only tens to hundreds of micrometres wide, used to model blood vessels.\n- YOLO: a deep learning object-detection model, here used to automatically locate and track particles in video.\n- Margination index and Vc/Vw ratio: measures of how far particles sit toward the wall and how fast particles move at the centre versus near the wall.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "A low-cost, rounded-channel microfluidic network mimicking branching arterioles and merging venules is used, with YOLO-based particle tracking, to show that rigid-particle margination depends on network junctions and peaks near 20% hematocrit.",
+    "plain": "Blood cells in the body tend to drift toward the walls of tiny vessels, and this drifting affects how drug carriers and other particles travel. The authors built a small chip with branching and merging channels that loosely copy the body's microvessels, then watched rigid particles in flowing red-cell suspensions. They report that the drift builds up at each branching point, drops again where channels merge, and is strongest at a moderate red-cell concentration of about 20 percent.",
+    "why": "Most lab studies of this effect use single straight channels, so showing that network layout changes the result is relevant to designing particle drug carriers and reading cell transport in vivo. Its reach beyond this chip setup is not established by the text alone."
    },
    "abstract": "Margination---the lateral migration of particles toward vessel walls---governs the transport of circulating cells and drug carriers in the microcirculation, yet most microfluidic studies remain limited to single straight channels with rectangular cross section that lack the geometry and the connected topology of real vascular networks. Here, we present a low-cost biomimetic microfluidic platform with rounded cross-sections that combines a diverging arteriolar network and a converging venular network with physiological junction spacing. We integrated tunable multispectral illumination with a YOLO-based deep learning model for automated particle tracking, enabling us to quantify rigid particle margination in red blood cell suspensions across reservoir hematocrits from 5 per cent to 40 per cent. We find that margination develops non-uniformly across the network: the margination index increases monotonically along successive arteriolar bifurcations but drops at each venular confluence, where streamline mixing resets the cell-free layer. Velocity analysis reveals that near-wall and centreline particle speeds respond differently to hematocrit depending on local branch geometry, with the velocity ratio Vc/Vw decreasing from 4 to 1.5 as hematocrit rises. Optimal margination occurs at an intermediate hematocrit of approximately 20 per cent, reflecting a competition between steric expulsion from the red blood cell core and viscous damping at high cell concentrations. These results demonstrate that network topology modulates margination in ways that single-channel models cannot capture, with implications for the design of particulate drug carriers and the interpretation of cell transport in vivo.",
    "source": "arxiv"

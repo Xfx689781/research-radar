@@ -1,7 +1,57 @@
 {
  "slug": "biology",
- "updated": "2026-12-14",
+ "updated": "2026-12-15",
  "papers": [
+  {
+   "uid": "biorxiv:10.64898/2026.12.09.771872",
+   "title": "Reconciling AI and X-ray with FoldXPro, repair it first",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.09.771872v1",
+   "authors": [
+    "de la Nuez, A.",
+    "van der Kant, R.",
+    "Rousseau, F.",
+    "Schymkowitz, J.",
+    "Delgado, J.",
+    "Serrano, L."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.12.09.771872 v1",
+   "primary_category": "bioinformatics",
+   "date": "2026-12-15",
+   "summary": {
+    "one_liner": "The paper reports that AlphaFold-3 and Boltz-2 predicted protein structures are overly uniform in local bond geometry compared with ultra-high-resolution X-ray structures, and introduces FoldXPro, a FoldX update that repairs backbone and side-chain geometry using X-ray-derived backbone fragments to improve stability (ΔΔG) predictions.",
+    "plain": "AI tools can now predict the 3D shape of proteins very accurately, but this paper finds that their predicted shapes are too tidy: the small natural wiggles in bond lengths and angles seen in very sharp X-ray structures are largely missing. The authors built a software update, FoldXPro, that gently relaxes the backbone using flexibility patterns taken from real X-ray structures, then optimizes side chains. This makes the models more realistic and improves estimates of how mutations change protein stability, bringing AI-based results closer to those from experimental structures.",
+    "why": "Predicted protein structures are increasingly used for drug design and protein engineering, so small geometric errors that affect stability calculations matter in practice. The paper shows a measurable benefit on a benchmark of 2,427 mutations in 122 proteins, though the text alone does not show how broadly the gains hold beyond that set.",
+    "background": "- Protein structure: proteins are chains of amino acids folding into 3D shapes; the backbone is the main chain, and side chains stick out from it.\n- X-ray crystallography: a lab method that infers atom positions from diffraction patterns; at atomic resolution (about 1 Å or better) it captures fine detail.\n- Bond lengths and angles: the geometric measurements of how atoms are spaced and tilted; real structures show natural variation around ideal values.\n- AlphaFold-3 and Boltz-2: AI models that predict protein structures from sequence.\n- ΔΔG (delta delta G): the change in folding stability caused by a mutation; used to judge whether a mutation weakens or strengthens a protein.\n- FoldX: an existing computational tool for estimating protein stability and repairing structures.\n- Force-field energy: a scoring function that estimates how strained a molecular structure is.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Artificial intelligence has revolutionized protein structure prediction, generating models with accuracy approaching that of experimentally determined structures. Here, we show that these models are, paradoxically, too perfect when compared with X-ray structures determined at atomic resolution ([&le;]1 [A]). AlphaFold-3 and Boltz-2 models accurately reproduce average backbone geometries but exhibit substantially reduced variability in bond lengths and angles, a feature not captured by confidence scores or global accuracy measures. To overcome this limitation, we developed FoldXPro, a new version of the FoldX suite that incorporates local backbone movements using fragments derived from X-ray protein structures, with the regions to be repaired detected by a sequence-context-dependent torsional energy term (TorX). By combining backbone relaxation with side-chain optimization, FoldXPro partially restores the geometric variability observed in experimental structures, increasing their structural realism. It also improves predictions of mutation-induced stability changes ({Delta}{Delta}G) for both experimental and AI-generated structures, in a manually curated benchmark of 2,427 mutations in 122 proteins with X-ray structures and reliable experimental {Delta}{Delta}G values. Importantly, repairing AI-generated structures reduced prediction errors approaching the accuracy achieved using experimental structures. Our results demonstrate that structural repair with experimentally derived backbone flexibility improves the suitability of both experimental and AI-generated structures for energetic calculations and protein engineering, narrowing the gap between AI predictions and X-ray data. The algorithm is publicly available for academics under the name of FoldXPro at https://crg.eu.",
+   "source": "biorxiv"
+  },
+  {
+   "uid": "biorxiv:10.64898/2026.12.11.773346",
+   "title": "Inferring spatially varying intercellular and intracellular signaling via hierarchical graph neural networks",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.11.773346v1",
+   "authors": [
+    "Li, Y.",
+    "Yu, Z.",
+    "Zhang, X.",
+    "Wang, H."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.12.11.773346 v1",
+   "primary_category": "bioinformatics",
+   "date": "2026-12-15",
+   "summary": {
+    "one_liner": "HEISN is a hierarchical graph neural network that jointly infers spatially resolved cell-cell communication and gene regulatory networks from spatial transcriptomics data, with the two levels co-updating during training.",
+    "plain": "Cells in a tissue both send and receive chemical messages from their neighbors and run their own internal gene programs, and both shift depending on location. This paper presents HEISN, a computational tool that estimates these two layers together from maps of gene activity across tissue, rather than studying them separately or at coarse resolution. The authors report that it beat existing methods on simulated data and was applied to oral squamous cell carcinoma and Alzheimer's disease samples to show spatially organized patterns.",
+    "why": "Understanding how signals between cells connect to changes inside them could help explain tissue-level disease patterns, which is the motivation given. The text does not establish how well the disease findings hold up or how it compares beyond the simulated benchmark, so its wider value remains to be seen.",
+    "background": "- Spatial transcriptomics: a method that measures which genes are active at many locations in a tissue slice.\n- Cell-cell communication (CCC): signaling where one cell releases a molecule (ligand) that binds a receptor on a neighboring cell.\n- Gene regulatory network (GRN): a map of which genes control which other genes inside a cell.\n- Graph neural network: a machine-learning model that learns from data arranged as nodes (cells or spots) connected by edges (interactions).\n- Hierarchical: the model has two linked levels, one for between-cell signaling and one for within-cell regulation.\n- Simulated data: artificial datasets with known answers, used to test methods before real use.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Cellular behavior in tissue microenvironments arises from tightly coupled extracellular signaling and intracellular gene regulation that vary across space. Jointly considering these spatially varying processes is essential for capturing the signaling-regulatory mechanisms, whereas existing methods treat them in isolation or at coarse resolution, obscuring the origins of transcriptional responses and limiting the characterization of microenvironment-driven heterogeneity. Here, we introduce HEISN (Hierarchical Extracellular-Intracellular Signaling Network), enabling jointly inferring single-cell or spot-level cell-cell communication (CCC) and gene regulatory networks (GRNs) from spatial transcriptomics data. HEISN integrates intracellular regulatory graphs with intercellular ligand-receptor signaling graphs, enabling these two levels of signaling and regulation to dynamically interact and co-update during model training. On simulated data, HEISN outperforms existing methods in accuracy and robustness. Applications to oral squamous cell carcinoma and Alzheimer's disease reveal spatially organized cellular activity patterns and disease-associated changes, highlighting heterogeneous signaling and regulatory programs across disease contexts.",
+   "source": "biorxiv"
+  },
   {
    "uid": "biorxiv:10.64898/2026.12.10.772986",
    "title": "Leveraging Canopy Position to Reveal Regulators of Photosynthesis in Energy Sorghum",
@@ -21,12 +71,12 @@
    "primary_category": "systems biology",
    "date": "2026-12-14",
    "summary": {
-    "one_liner": "Field study of five energy sorghum accessions comparing upper and lower canopy leaves under shaded and sunlit conditions, combining physiology, gene expression and a gene regulatory network to rank transcription factors predicted to influence photosynthesis traits.",
-    "plain": "Crops grown densely in fields have leaves at different heights that get different amounts of light, and their photosynthesis (the process of turning sunlight into sugar) varies accordingly. The authors sampled leaves from sunlit and shaded rows and from upper and lower canopy positions in five sorghum varieties grown in the field. They measured photosynthesis and gene activity, then built a map of which regulatory genes might control the photosynthesis-related traits.",
-    "why": "Photosynthesis in lower, shaded leaves limits how much biomass a bioenergy crop can produce, so knowing which regulators control it could point to targets for breeding or engineering. The text reports some lab tests supporting specific predicted regulators, but whether these translate into higher yield is not shown here.",
+    "ai": true,
     "background": "- Photosynthesis: the leaf process that converts light, water and carbon dioxide into sugars.\n- Canopy: the layer of leaves across a crop's height; upper leaves get more light than lower ones.\n- Stomatal conductance: how open the leaf pores are, which controls gas exchange.\n- Gene expression: how actively a gene is switched on to make its product; measured here as RNA levels.\n- Transcription factor (TF): a protein that switches other genes on or off, so TFs sit at the top of regulatory networks.\n- Gene regulatory network: a map of which TFs are predicted to control which genes.\n- DAP-seq: a lab assay testing which DNA sequences a TF binds to in a test tube.\n- Mutants: plants with a disrupted gene, used to see what that gene does.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "Field study of five energy sorghum accessions comparing upper and lower canopy leaves under shaded and sunlit conditions, combining physiology, gene expression and a gene regulatory network to rank transcription factors predicted to influence photosynthesis traits.",
+    "plain": "Crops grown densely in fields have leaves at different heights that get different amounts of light, and their photosynthesis (the process of turning sunlight into sugar) varies accordingly. The authors sampled leaves from sunlit and shaded rows and from upper and lower canopy positions in five sorghum varieties grown in the field. They measured photosynthesis and gene activity, then built a map of which regulatory genes might control the photosynthesis-related traits.",
+    "why": "Photosynthesis in lower, shaded leaves limits how much biomass a bioenergy crop can produce, so knowing which regulators control it could point to targets for breeding or engineering. The text reports some lab tests supporting specific predicted regulators, but whether these translate into higher yield is not shown here."
    },
    "abstract": "Energy sorghum (Sorghum bicolor) is a C bioenergy crop whose productivity relies on photosynthesis throughout the canopy. Yet the regulatory networks coordinating photosynthesis across canopy positions remain largely unknown. In five accessions of field-grown energy sorghum, we sampled upper and lower canopy leaves from shaded and sunlit rows to separate the effects of light and leaf age on photosynthesis. Photosynthetic efficiency was jointly shaped by light and leaf age, whereas stomatal conductance was primarily driven by genotype. Likewise, gene expression was governed by both light and leaf age, with photosynthesis-related genes downregulated in shaded leaves. Integrating gene expression and physiology, we built a gene regulatory network and ranked transcription factors (TFs) by their predicted influence on photosynthetic traits. In vitro TF-binding assays (DAP-seq) supported network-predicted targets of SbEREB109, SbbHLH102 and SbMYB103 within trait subnetworks, and mutants of SbARR29, SbWHIRLY2, SbC3H27 and SbGLK14 were altered in traits they were predicted to regulate. Together, our work maps the regulatory network underlying light-limited photosynthesis across the sorghum canopy and illustrates how trait-focused network analysis can identify putative regulators of complex photosynthetic traits to target for improving productivity.",
    "source": "biorxiv"
@@ -59,12 +109,12 @@
    "primary_category": "bioinformatics",
    "date": "2026-12-14",
    "summary": {
-    "one_liner": "AlphaFold Kinome (AFK) is an AlphaFold 3-derived model that predicts kinase-substrate interactions from 3D structure, with calibrated probabilities and site-level trust scores, and transfers zero-shot across eukaryotic species.",
-    "plain": "Cells control their behaviour through chains of enzymes called kinases, which attach phosphate tags to other proteins. Most of the places where these tags are added have no known kinase, because finding out experimentally is slow. This paper describes a computer model that predicts which kinase acts on which protein site using 3D shapes rather than only experimental binding profiles, and it reports that the model outperforms the comparison methods it was tested against for serine and threonine sites.",
-    "why": "Many phosphorylation sites lack an assigned kinase, so a predictor that also gives a reliability score and works across species could help researchers prioritise experiments and map signalling in organisms with little profiling data. The text reports in vivo validation of some predicted mitotic substrates, but the wider claims about agentic analyses and cross-species use rest on the authors' reported results, which I could not check from this abstract alone.",
+    "ai": true,
     "background": "- Protein kinases: enzymes that add phosphate groups to other proteins, switching them on, off, or relocating them.\n- Phosphosite: a specific amino acid (serine, threonine, or tyrosine) on a protein that can take a phosphate tag.\n- Kinase-substrate interaction (KSI): the pairing of a kinase with a protein site it modifies.\n- Position-specific scoring matrix: a traditional prediction tool that scores short sequence motifs one position at a time, assuming each position acts independently.\n- AlphaFold: a deep-learning system that predicts 3D protein structures from sequence.\n- Zero-shot transfer: applying a model to new cases (here, other species) without retraining on them.\n- Calibrated probability: a predicted likelihood that matches how often such predictions are actually correct.\n- In vivo: tested inside living organisms.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "AlphaFold Kinome (AFK) is an AlphaFold 3-derived model that predicts kinase-substrate interactions from 3D structure, with calibrated probabilities and site-level trust scores, and transfers zero-shot across eukaryotic species.",
+    "plain": "Cells control their behaviour through chains of enzymes called kinases, which attach phosphate tags to other proteins. Most of the places where these tags are added have no known kinase, because finding out experimentally is slow. This paper describes a computer model that predicts which kinase acts on which protein site using 3D shapes rather than only experimental binding profiles, and it reports that the model outperforms the comparison methods it was tested against for serine and threonine sites.",
+    "why": "Many phosphorylation sites lack an assigned kinase, so a predictor that also gives a reliability score and works across species could help researchers prioritise experiments and map signalling in organisms with little profiling data. The text reports in vivo validation of some predicted mitotic substrates, but the wider claims about agentic analyses and cross-species use rest on the authors' reported results, which I could not check from this abstract alone."
    },
    "abstract": "Cellular signalling networks enable eukaryotic cells to process information and coordinate decisions. Central to these networks are protein kinases, enzymes that phosphorylate specific substrates to modulate their activity, localisation and interactions in response to stimuli. Mapping kinase-substrate interactions (KSIs) remains challenging because experimental characterisation is laborious. This has left most phosphosites without a known kinase. Existing predictors rely largely on experimentally derived position-specific scoring matrices, which assume positional independence within short motifs, cannot score kinases without experimental profiling and lack reliability scores. Here we present AlphaFold Kinome (AFK), an AlphaFold 3-derived architecture that predicts KSIs from 3D structural representations. By capturing active-site complementarity and distal selectivity determinants, AFK outperforms peptide-specificity screens and sequence-based deep-learning models in recovering serine/threonine KSIs. Alongside calibrated interaction probabilities, AFK provides site-level trust scores separating high-confidence from uncertain phosphosites. Integrating AFK predictions into agentic analyses can help interpret signalling associations in vivo. Cross-species predictions transfer zero-shot across divergent eukaryotes, recovering canonical pathways in fission yeast and identifying unannotated mitotic substrates validated in vivo. We release kinome-wide predictions across human and five model organisms in the AlphaFold Protein Structure Database for systematic interrogation of eukaryotic signalling.",
    "source": "biorxiv"

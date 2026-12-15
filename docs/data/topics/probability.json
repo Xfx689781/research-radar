@@ -1,7 +1,53 @@
 {
  "slug": "probability",
- "updated": "2026-12-14",
+ "updated": "2026-12-15",
  "papers": [
+  {
+   "uid": "arxiv:2612.20942",
+   "title": "Spectral asymptotics for a class of integro-differential equations arising in the theory of fractional-Green Gaussian processes",
+   "url": "https://arxiv.org/abs/2612.20942",
+   "authors": [
+    "Pavel Chigansky",
+    "Marina Kleptsyna",
+    "Alexander I. Nazarov",
+    "Nikita Rastegaev"
+   ],
+   "label": "arXiv:2612.20942v1",
+   "primary_category": "math.SP",
+   "date": "2026-12-15",
+   "summary": {
+    "one_liner": "The paper derives two-term eigenvalue asymptotics for a class of integro-differential spectral problems that govern L2-small ball probabilities of fractional-Green Gaussian processes, generalizing an earlier method of Chigansky and Kleptsyna (2018).",
+    "plain": "The paper studies a family of mathematical equations linked to random curves, such as a fractional Brownian motion that has been integrated several times. Such random curves tend to stay very close to zero for long stretches, and the chance of that is governed by a set of special numbers called eigenvalues. The authors extend an existing technique to estimate those numbers more precisely, giving the first two terms of their asymptotic expansion.",
+    "why": "Small-ball probabilities control how likely a random process stays near zero, which matters in statistics and in the theory of random functions. The text does not state specific applications beyond this setting, so its wider connections are unclear from the abstract alone.",
+    "background": "- Gaussian process: a random function whose values follow a normal (bell-curve) distribution jointly.\n- Fractional Brownian motion: a generalization of ordinary random walk-like motion with a tunable memory parameter.\n- Integrated process: a process obtained by repeatedly summing (integrating) another process over time.\n- Small-ball probability: the chance that a random function stays uniformly close to zero in an L2 (average-squared-size) sense.\n- Eigenvalue: a special number associated with an operator; here, a sequence of these governs the small-ball behavior.\n- Asymptotics: precise approximations of quantities as an index grows large; \"two-term\" means a leading term plus a correction.\n- Integro-differential equation: an equation mixing derivatives and integrals.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "We study spectral problems for integro-differential equations arising in the problem of $L_2$-small ball probabilities of the fractional-Green Gaussian processes similar to $m$ times integrated fractional Brownian motion. We generalize the method suggested in [Chigansky, Kleptsyna, 2018], and obtain the two-term eigenvalue asymptotics for such equations.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.19814",
+   "title": "On the identifiability of autonomous stochastic differential equations from time marginals",
+   "url": "https://arxiv.org/abs/2612.19814",
+   "authors": [
+    "Penghao Yu",
+    "Qianxiao Li"
+   ],
+   "label": "arXiv:2612.19814v1",
+   "primary_category": "math.PR",
+   "date": "2026-12-15",
+   "summary": {
+    "one_liner": "The paper asks whether observing only the time-indexed marginal distributions of an autonomous SDE started from a single initial density pins down its drift and diffusion, and shows this holds generically (comeager set of initial densities) and, for heat flow on the flat torus, on an open dense set in L^1.",
+    "plain": "The paper studies a random process that moves over time, such as a particle jiggling under forces. If you only see snapshots of where the process's probability spread is at each time, can you work out the exact rules driving it? The authors show that, for most starting spreads, the snapshots do determine those rules, and they report numerical experiments suggesting the rules can be recovered in practice.",
+    "why": "Recovering hidden dynamics from snapshot data is a basic question in system identification and inverse problems, so a clean identifiability result matters for interpreting such data. The text does not say how the result connects to specific applications, so the practical reach is unclear from the abstract alone.",
+    "background": "- A stochastic differential equation (SDE) describes a process whose motion has a deterministic push (drift) and random jiggling (diffusion matrix) that depend on the current position.\n- The marginal law at time t is the probability distribution of the process's position at that time, ignoring its path.\n- Identifiability means that different equations cannot produce the same observed data.\n- \"Comeager\" (in the sense of Baire category) means the exceptional set is topologically small; a comeager set is a 'generic' or 'typical' set, not necessarily one of full measure.\n- Uniform ellipticity means the diffusion is non-degenerate everywhere, so noise acts in all directions.\n- Heat flow on the flat torus is the diffusion of heat on a periodic box-like space; it serves as a special, well-understood case.\n- L^1 is the space of integrable functions, and BC^2 is bounded functions with two bounded derivatives.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "For a system driven by an autonomous stochastic differential equation, we study whether the marginal laws over time from a single initial distribution determine the state-dependent drift and diffusion matrix. For SDE in $\\mathbb R^d$, considering initial densities in $BC^2(\\mathbb R^d)$ equipped with the $\\|\\cdot\\|_{BC^2}+\\|\\cdot\\|_{L^1}$ norm, we prove that for each SDE with sufficiently smooth drift and diffusion satisfying uniform ellipticity, a comeager set of initial densities generates marginals that uniquely identify the SDE. We also prove that for special cases, such as heat flow on the flat torus, such set of initial densities can be strengthened from being comeager to being $L^1$-open and dense. Numerical experiments support the recovery of the dynamics in practice.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.18397",
    "title": "Matrix approximation of free stochastic differential equations",
@@ -14,12 +60,12 @@
    "primary_category": "math.PR",
    "date": "2026-12-14",
    "summary": {
-    "one_liner": "The paper shows that large random Hermitian matrices evolving under stochastic differential equations have spectra that converge to those of their free-probability counterparts, with almost-sure convergence of normalized traces and operator norms under extra regularity.",
-    "plain": "The paper studies how a large grid of random numbers (a random matrix) that changes continuously over time behaves when its size grows. It compares this matrix's spread of eigenvalues, the characteristic values that describe its overall shape, with a idealized \"free\" version of the same process from noncommutative probability. The authors show the two converge as the matrix grows, and under extra smoothness conditions they get stronger, almost-sure convergence statements.",
-    "why": "Large-matrix limits of this kind are a standard way to replace messy finite random systems with cleaner limiting objects, which is useful in mathematical physics, random matrix theory and the analysis of large systems. The text does not say which specific applications it targets, so its wider reach is unclear from the abstract alone.",
+    "ai": true,
     "background": "- Hermitian matrix: a square array of numbers equal to its own conjugate transpose; its eigenvalues are real and summarize its behaviour.\n- Empirical spectral measure: the distribution of a matrix's eigenvalues, viewed as a probability distribution.\n- Stochastic differential equation (SDE): an equation describing a quantity that evolves over time with both a deterministic drift and random noise (diffusion).\n- Free probability: a version of probability for noncommuting random variables, where large random matrices behave like these abstract \"free\" variables.\n- Weak convergence: convergence of distributions tested against nice functions.\n- Locally Lipschitz: functions that are not too steep on bounded regions; \"operator Lipschitz\" is the matrix-analogue of this.\n- Almost-sure convergence: convergence holding with probability one.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The paper shows that large random Hermitian matrices evolving under stochastic differential equations have spectra that converge to those of their free-probability counterparts, with almost-sure convergence of normalized traces and operator norms under extra regularity.",
+    "plain": "The paper studies how a large grid of random numbers (a random matrix) that changes continuously over time behaves when its size grows. It compares this matrix's spread of eigenvalues, the characteristic values that describe its overall shape, with a idealized \"free\" version of the same process from noncommutative probability. The authors show the two converge as the matrix grows, and under extra smoothness conditions they get stronger, almost-sure convergence statements.",
+    "why": "Large-matrix limits of this kind are a standard way to replace messy finite random systems with cleaner limiting objects, which is useful in mathematical physics, random matrix theory and the analysis of large systems. The text does not say which specific applications it targets, so its wider reach is unclear from the abstract alone."
    },
    "abstract": "We consider Hermitian matrix-valued stochastic differential equations and their free counterparts with locally Lipschitz real coefficient functions applied by functional calculus. The drift satisfies the condition $u\\alpha(u)\\le c_\\alpha(1+u^2)$ for some $c_\\alpha\\ge0,$ and the square of the diffusion kernel has quadratic growth. We prove that the empirical spectral measure of the matrix-valued equation converges weakly to that of the corresponding free equation. Moreover, under local operator Lipschitz regularity and strongly convergent deterministic initial matrix, we prove almost-sure convergence of normalized polynomial traces and operator norms, uniformly over finite collections of observation times in a compact interval.",
    "source": "arxiv"
@@ -35,12 +81,12 @@
    "primary_category": "math.CO",
    "date": "2026-12-14",
    "summary": {
-    "one_liner": "For fixed p in (0,1), the adjacency matrix of G(n,p) is asymptotically almost surely not a product of two simple-graph adjacency matrices; the proof goes via a degree-multiplicity argument combined with Bollobás's theorem on the uniquely maximal degree.",
-    "plain": "This paper asks whether a random network, with each possible link present independently with probability p, can be written as the \"matrix product\" of two other networks. The authors show that for almost all large random graphs this is impossible. Their argument rests on showing that, under the stated conditions, every vertex degree must appear at least twice, which a known result on the maximum degree then rules out.",
-    "why": "The result gives a clean negative answer to a structural question about random graphs, and it links graph factorization with classical degree results. The text does not say what wider applications it may have, so its broader significance is unclear from the abstract alone.",
+    "ai": true,
     "background": "- Random graph G(n,p): n vertices, each pair joined independently with probability p.\n- Adjacency matrix: a 0/1 grid recording which vertex pairs are linked.\n- Matrix product of graphs: multiplying two 0/1 adjacency matrices, where entries count paths of length two.\n- \"Asymptotically almost surely\": with probability tending to 1 as n grows.\n- Vertex degree: the number of links at a vertex; the degree distribution is the multiset of these counts.\n- Bollobás's theorem: a classical result that, in random graphs, the maximum degree is typically attained by a unique vertex.\n- Balanced complete bipartite subgraph: a large set of vertices split into two equal groups with every cross pair linked.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "For fixed p in (0,1), the adjacency matrix of G(n,p) is asymptotically almost surely not a product of two simple-graph adjacency matrices; the proof goes via a degree-multiplicity argument combined with Bollobás's theorem on the uniquely maximal degree.",
+    "plain": "This paper asks whether a random network, with each possible link present independently with probability p, can be written as the \"matrix product\" of two other networks. The authors show that for almost all large random graphs this is impossible. Their argument rests on showing that, under the stated conditions, every vertex degree must appear at least twice, which a known result on the maximum degree then rules out.",
+    "why": "The result gives a clean negative answer to a structural question about random graphs, and it links graph factorization with classical degree results. The text does not say what wider applications it may have, so its broader significance is unclear from the abstract alone."
    },
    "abstract": "For every fixed $0<p<1$, the adjacency matrix of the random graph $G(n,p)$ is asymptotically almost surely not a product of two adjacency matrices of simple graphs. We prove that, under a bound on the spread of the degrees and in the absence of a large balanced complete bipartite subgraph, factorability forces every vertex degree to occur at least twice. A classical theorem of Bollob\\'as on the uniqueness of the maximum degree then gives the result.",
    "source": "arxiv"

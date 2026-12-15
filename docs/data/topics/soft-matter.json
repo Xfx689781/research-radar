@@ -1,7 +1,55 @@
 {
  "slug": "soft-matter",
- "updated": "2026-12-14",
+ "updated": "2026-12-15",
  "papers": [
+  {
+   "uid": "arxiv:2612.21698",
+   "title": "Quantification of elastic anisotropy for differentiating myoblasts based on nematic liquid crystal modeling",
+   "url": "https://arxiv.org/abs/2612.21698",
+   "authors": [
+    "Tomoharu Takaki",
+    "Takaaki Nara",
+    "Hiroki Miyazako"
+   ],
+   "label": "arXiv:2612.21698v1",
+   "primary_category": "physics.bio-ph",
+   "date": "2026-12-15",
+   "summary": {
+    "one_liner": "The paper quantifies how the elastic anisotropy (the stiffness contrast between splay and bend deformations) of myoblasts changes during differentiation by fitting cell alignment around a topological defect to a nematic liquid crystal model.",
+    "plain": "Muscle precursor cells (myoblasts) line up in patterns that resemble liquid crystals, and the pattern around a point where the alignment swirls is a useful clue to how the cells resist bending versus spreading. This study measured those patterns before and after the cells began to mature, and fit a model to the data to estimate how this resistance changes. The authors report a statistically significant drop in the anisotropy, meaning the cell population shifts toward favoring bend over splay as differentiation proceeds.",
+    "why": "It offers a quantitative way to infer mechanical properties of cell populations from their alignment alone, which may matter for tissue engineering and developmental biology. The text does not show how broadly the approach applies beyond this cell type, so its wider significance is uncertain.",
+    "background": "- Nematic liquid crystal: a state where rod-like units point along a shared direction, with no polarity; used here as a model for aligned cells.\n- Topological defect: a point in an aligned pattern where the direction is undefined or swirls, around which alignment is measured.\n- Splay and bend: two basic ways an aligned pattern can deform (spreading out vs. curving); elastic anisotropy is the difference in how costly these two are.\n- Myoblast differentiation: the process by which muscle precursor cells elongate and mature into muscle fibers.\n- Actin filaments: protein fibers inside cells that form the cytoskeleton; the authors compare the trend to how their polymerization/elongation affects stiffness.\n- Active nematics: liquid-crystal-like systems driven by internal energy input, such as living cells.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "In the field of active nematics, significant attention has recently been focused on modeling myoblast alignment as nematic liquid crystals, where the nematic alignment is determined by elastic anisotropy based on splay and bend deformations. Although existing studies assumed constant elastic anisotropy, the elastic anisotropy of myoblasts may vary as they elongate during differentiation, similar to the case of the polymerization of actin filaments. Here, we quantify the elastic anisotropy of myoblasts during differentiation by fitting experimental data on cell alignment around a topological defect to a theoretical model. We observed a difference in cell alignment around a topological defect before and after differentiation. Furthermore, our results reveal a statistically significant decrease in elastic anisotropy, indicating that cell populations change toward favoring bend deformation as differentiation progresses. Our findings suggest that the decrease in elastic anisotropy during myoblast differentiation is consistent with an actin filament system, considering the elongation of cytoskeletal filaments.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.22590",
+   "title": "Twist Redistribution and Mechanical Work Driven by Traveling Growth in a Pre-Twisted Self-Oscillating Gel",
+   "url": "https://arxiv.org/abs/2612.22590",
+   "authors": [
+    "Shunsuke Kobayashi",
+    "Go Taguma",
+    "Yuhei Yamada",
+    "Shingo Maeda",
+    "Ryuichi Tarumi"
+   ],
+   "label": "arXiv:2612.22590v1",
+   "primary_category": "cond-mat.soft",
+   "date": "2026-12-15",
+   "summary": {
+    "one_liner": "A continuum model of a pre-twisted Belousov–Zhabotinsky (BZ) gel shows, via coupled reaction–diffusion and growth-mechanics finite element simulations plus a reduced analytical model, how traveling chemical-wave swelling redistributes twist and can yield a torque–rotation loop with net mechanical work per cycle.",
+    "plain": "Some soft gels swell and shrink in rhythm when a chemical wave passes through them, and when they are pre-twisted this rhythm can make them rotate back and forth. This paper uses computer simulations and a simplified equation to study how the twist is shared along the gel as the wave moves, and whether the motion can do useful mechanical work. The authors report that the simulations reproduce the observed twist pattern, and that a loop of torque against rotation over each cycle means net work can be extracted.",
+    "why": "It suggests that the shape, pre-strain and boundary conditions of a soft material can be used to turn a local chemical-driven swelling into directional motion, which may help the design of soft actuators. The text does not indicate any experimental prototype or measured efficiency, so the practical reach is unclear.",
+    "background": "- BZ gel: a polymer gel containing a chemical reaction that oscillates, so chemical waves travel through it and make it swell and shrink periodically.\n- Pre-twisting: the gel is held under a built-in twist, so swelling in one region changes the twist elsewhere.\n- Torsional rigidity: the resistance of a body to being twisted; swelling can both enlarge the body and soften it.\n- Reaction–diffusion model: equations describing how chemicals react and spread, here one-way coupled to the mechanics (chemistry drives mechanics, not the reverse).\n- Finite element simulation: a numerical method that splits a shape into small pieces to compute stresses and deformations.\n- Torque–rotation loop: plotting applied torque against rotation over a cycle; the enclosed area corresponds to net work done.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Belousov--Zhabotinsky (BZ) gels are self-oscillating materials in which chemical waves drive the propagation of swollen regions. Pre-twisting allows this traveling swelling to generate local oscillatory rotation, but how twist is redistributed and whether the motion can produce net mechanical work remain unclear. Here, we address these questions using a minimal continuum model of a pre-twisted BZ gel. Finite element simulations with one-way coupling between a reaction--diffusion model and growth mechanics qualitatively reproduce the experimentally observed twist redistribution as a chemical wave travels along the gel. It also shows that swelling-induced softening can reverse the local twist response. A reduced analytical model yields a criterion for this reversal based on the competing effects of swelling-induced expansion and softening on torsional rigidity: swollen regions gain twist when softening dominates and lose twist when expansion dominates. Under the prescribed loading, torque depends primarily on local swelling, whereas rotation depends on the spatial distribution of swelling. These distinct responses produce a torque--rotation loop, enabling net mechanical work extraction over each cycle. These findings suggest that pre-strain, structural design, and boundary conditions can convert local isotropic material responses into directional motion and mechanical work, providing additional design freedom for soft actuators alongside the choice of responsive materials.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.17660",
    "title": "Shock Behavior in 3D Non-Convex Granular Materials",
@@ -15,12 +63,12 @@
    "primary_category": "cond-mat.soft",
    "date": "2026-12-14",
    "summary": {
-    "one_liner": "A numerical study of how shock waves travel through jammed packings of spherical and non-convex cross-shaped 3D grains, using a bonded-particle simulation that models elastic deformation.",
-    "plain": "This paper simulates what happens when a sharp impact sends a shock wave through a pile of tiny grains, the kind of material that could be used as a cushion. The authors compared ordinary round grains with grains shaped like crosses, which have interlocking, non-convex outlines. They report that shocks move more slowly through the cross-shaped grains, that faster shocks lose more of their strength, and that the peak pressure passing through a cross-shaped section is lower than through round grains.",
-    "why": "The results suggest that grain shape could be a design lever for shock absorbers, which matters for protective materials. The text only covers simulations, so how well these findings carry over to real physical materials is not shown here.",
+    "ai": true,
     "background": "- Granular material: a collection of separate solid particles, like sand, gravel or packed beads.\n- Jammed packing: grains pressed together so tightly that they resist flowing and form a rigid-like mass.\n- Shock wave: a sharp front of compression that travels through a material faster than ordinary sound waves in a gentle disturbance.\n- Non-convex shape: a shape with inward dents or arms, so a straight line between two points on it can pass outside the shape (like a cross or a star).\n- Bonded particle method: a simulation technique that links small pieces of each grain together so the grain can squash and spring back elastically.\n- Attenuation: the weakening of a wave as it travels through a material.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "A numerical study of how shock waves travel through jammed packings of spherical and non-convex cross-shaped 3D grains, using a bonded-particle simulation that models elastic deformation.",
+    "plain": "This paper simulates what happens when a sharp impact sends a shock wave through a pile of tiny grains, the kind of material that could be used as a cushion. The authors compared ordinary round grains with grains shaped like crosses, which have interlocking, non-convex outlines. They report that shocks move more slowly through the cross-shaped grains, that faster shocks lose more of their strength, and that the peak pressure passing through a cross-shaped section is lower than through round grains.",
+    "why": "The results suggest that grain shape could be a design lever for shock absorbers, which matters for protective materials. The text only covers simulations, so how well these findings carry over to real physical materials is not shown here."
    },
    "abstract": "We numerically investigate shock propagation in granular materials composed of spherical and non-convex cross-shaped grains with the motive of designing granular shock absorbers. We leverage a bonded particle method to simulate elastic deformation and non-spherical 3D grain morphologies. Packings of jammed grains compressed across a range of pressures are impacted at various speeds to study shock propagation. We find that shock speed is highly pressure- and shape-dependent, with shocks traveling slower in cross-shaped grains. Surprisingly, faster shocks experience greater attenuation across grain morphologies given constant shock energy. Further, we find the maximum pressure transmitted through a section of material composed of cross-shaped grains is less than that of spherical grains. Such results suggest engineered non-convex granular materials can provide better shock absorption capabilities over more traditional spherical grains. The methods developed in this report can rapidly test the shock-absorption capability of arbitrary grain shapes.",
    "source": "arxiv"
@@ -37,12 +85,12 @@
    "primary_category": "cond-mat.soft",
    "date": "2026-12-14",
    "summary": {
-    "one_liner": "Simulations and a continuous-chain model show that arm-length polydispersity (Schulz-Zimm distributed arms) increases the size ratio g_c and asphericity A_d of star polymers, with stronger effects at higher arm number f, and that lattice MC, coarse-grained MD and DPD agree quantitatively.",
-    "plain": "Star polymers are molecules with several chains (arms) joined at one central point. In real samples the arms are not all the same length, and this paper asks whether the usual shape rules for ideal star polymers still hold when that variation is included. The authors used a theoretical model and three different computer simulation methods, and found that the uneven arm lengths make the molecules relatively larger and less round, more so when there are more arms.",
-    "why": "Most theory and simulation of star polymers assumes identical arms, while real synthesized stars are polydisperse, so this checks whether the shape \"universality\" idea survives that realistic complication. The agreement across three independent simulation methods is the main reason to trust the comparison; the text does not say how far these results carry to other conditions.",
+    "ai": true,
     "background": "- Star polymer: a central junction with f polymer chains (arms) radiating out.\n- Polydispersity: variation in molecular size among molecules; here, variation in arm length.\n- PDI (polydispersity index): ratio of weight-average to number-average molecular weight; PDI = 1 + 1/k.\n- Schulz-Zimm distribution: a standard probability distribution used to describe polymer chain lengths, controlled by parameter k.\n- Size ratio g_c: a measure of how compact the star is compared with a linear chain of the same size.\n- Asphericity A_d: a measure of how far the overall shape departs from a perfect sphere.\n- Conformational universality: the idea that shape measures take the same values regardless of the detailed model used.\n- Simulation methods: lattice Monte Carlo (random moves on a grid), molecular dynamics (Newtonian motion of coarse-grained beads), and dissipative particle dynamics (soft beads with friction and noise).",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "Simulations and a continuous-chain model show that arm-length polydispersity (Schulz-Zimm distributed arms) increases the size ratio g_c and asphericity A_d of star polymers, with stronger effects at higher arm number f, and that lattice MC, coarse-grained MD and DPD agree quantitatively.",
+    "plain": "Star polymers are molecules with several chains (arms) joined at one central point. In real samples the arms are not all the same length, and this paper asks whether the usual shape rules for ideal star polymers still hold when that variation is included. The authors used a theoretical model and three different computer simulation methods, and found that the uneven arm lengths make the molecules relatively larger and less round, more so when there are more arms.",
+    "why": "Most theory and simulation of star polymers assumes identical arms, while real synthesized stars are polydisperse, so this checks whether the shape \"universality\" idea survives that realistic complication. The agreement across three independent simulation methods is the main reason to trust the comparison; the text does not say how far these results carry to other conditions."
    },
    "abstract": "We study the influence of arm-length polydispersity on conformational properties of star-shaped polymers, focusing on the size ratio $g_c$ and asphericity $A_d$. The molecular weight (number of monomers) for each of the arms is sampled from the Schulz Zimm distribution, characterized by the dispersity parameter $k$ ($\\text{PDI} = 1 + 1/k$). We use the continuous chain model approach as well as three distinct simulation methods: lattice Monte Carlo (MC), coarse-grained molecular dynamics (MD), and dissipative particle dynamics (DPD) in order to test whether conformational universality holds in the presence of polydispersity. We find that all methods used are in good quantitative agreement with one another. Our results demonstrate that polydispersity leads to the increase of both the relative size of the polymer and conformational asymmetry, with a stronger effect for stars with a larger number of arms $f$.",
    "source": "arxiv"

@@ -1,7 +1,78 @@
 {
  "slug": "public-health",
- "updated": "2026-12-14",
+ "updated": "2026-12-15",
  "papers": [
+  {
+   "uid": "medrxiv:10.64898/2026.12.10.26370155",
+   "title": "Hypertensive disorders of pregnancy and adverse maternal and offspring outcomes: A population-based cohort in five African and Asian countries",
+   "url": "https://www.medrxiv.org/content/10.64898/2026.12.10.26370155v1",
+   "authors": [
+    "Ali, N. B.",
+    "Jadaun, A. S.",
+    "Kaluba, L.",
+    "Wylie, B. J.",
+    "Oakley, E.",
+    "Sharma, N.",
+    "Kumar, A.",
+    "Aweyo, F.",
+    "Owuor, H.",
+    "Yazdani, N.",
+    "Jehan, F.",
+    "Sampa, M.",
+    "Mores, C.",
+    "Benjamin, S. J.",
+    "Kasaro, M. P.",
+    "Nisar, M. I.",
+    "Newton, S.",
+    "Akelo, V.",
+    "Mazumder, S.",
+    "Mutale, W.",
+    "Asante, K. P.",
+    "Spelke, M. B.",
+    "Hoodbhoy, Z.",
+    "Smith, E. R.",
+    "Sudfeld, C.",
+    "Cherian, A. G."
+   ],
+   "label": "medRxiv doi:10.64898/2026.12.10.26370155 v1",
+   "primary_category": "public and global health",
+   "date": "2026-12-15",
+   "summary": {
+    "one_liner": "A population-based cohort of 15,734 pregnant women in India, Pakistan, Ghana, Kenya and Zambia estimates how often hypertensive disorders of pregnancy occur and how severity and timing of preeclampsia relate to maternal and infant outcomes.",
+    "plain": "High blood pressure during pregnancy is a major cause of illness and death for mothers and babies, but good data on it are scarce in poorer countries. This study followed pregnant women from five African and Asian countries and compared those with different types of high blood pressure to those without it. Women with the most severe form, preeclampsia with severe features, had higher rates of bleeding after birth, stillbirth and infant deaths, and early-onset preeclampsia was linked to the highest risk of perinatal death.",
+    "why": "The study adds comparative estimates from low- and middle-income settings where such data are limited, and the authors suggest it points to prevention, early identification of high-risk pregnancies and better care. The text reports associations, not proof that treating these conditions would change outcomes, so the practical impact is something the paper itself only suggests.",
+    "background": "- Hypertensive disorders of pregnancy (HDP): blood pressure problems that start or are diagnosed during pregnancy, including chronic hypertension (high blood pressure present before pregnancy), gestational hypertension (new high pressure after about 20 weeks, without protein in urine or other organ signs), and preeclampsia (high pressure with signs of strain on organs such as kidneys or liver, often protein in urine).\n- Preeclampsia \"with severe features\" means signs of serious organ involvement or danger to the mother or baby.\n- Early onset preeclampsia is diagnosed before 34 weeks of pregnancy; late onset is at 34 weeks or later.\n- Relative risk (RR): how much more likely an outcome is in one group versus another; RR 2 means twice as likely.\n- Perinatal mortality: deaths of stillbirths plus early neonatal deaths. Stillbirth: baby dies before birth. Small for gestational age: baby smaller than expected for how far along the pregnancy was.\n- Cohort study: follows a group over time to see who later develops outcomes; observational, so it shows associations rather than cause.",
+    "difficulty": "intermediate",
+    "ai": true
+   },
+   "abstract": "Importance: Hypertensive disorders of pregnancy (HDP) are a leading cause of maternal and perinatal morbidity. However, evidence on HDP burden, severity, and timing of onset in low- and middle-income countries (LMICs) is limited. Objective: To estimate the prevalence of HDP and assess associations of HDP severity subtypes and timing of onset with adverse maternal and offspring outcomes in sub-Saharan Africa and South Asia. Design, Setting and Participants: Population-based cohort study of 15,734 pregnant women enrolled <20 weeks' gestation from sites in India, Pakistan, Ghana, Kenya, and Zambia. Exposures: HDP severity subtypes (chronic hypertension, gestational hypertension, preeclampsia with and without severe features) and timing of onset of preeclampsia (early onset (<34 weeks) and late onset ([&ge;]34 weeks)). Main Outcomes and Measures: Maternal outcomes were cesarean delivery, postpartum hemorrhage, anemia, and depression. Offspring outcomes were preterm birth, low birth weight, small for gestational age, stillbirth, and perinatal and neonatal death. Associations were estimated using multivariable-adjusted regression models. Results: The prevalence of any HDP varied substantially across sites, from 4.5% in North India to 20.4% in Zambia. The risks of adverse maternal and perinatal outcomes increased with HDP severity and were highest for preeclampsia with severe features. Compared to no HDP, preeclampsia with severe features was associated nearly all adverse outcomes, including a greater risk of postpartum hemorrhage [RR: 1.89 (95% CI: 1.35, 2.63)], stillbirth [RR: 4.75 (95% CI: 2.56, 8.78)], perinatal mortality [RR: 3.92 (95% CI: 2.70, 5.68] and neonatal mortality [RR: 3.04 (95% CI: 2.10, 4.39)]. The absolute risk of perinatal mortality was 38.5% for early-onset preeclampsia compared with 6.0% with late-onset preeclampsia [RR: 6.36 (95% CI: 3.06, 13.23)]; with stronger magnitude in African [RR: 10.02 (95% CI: 5.06, 19.82)] as compared to Asian sites [RR: 2.64 (95% CI: 1.06, 6.62)]. Conclusions: In this multi-country population-based cohort study, HDP prevalence varied across settings, and all HDP subtypes were associated with adverse maternal and perinatal outcomes, particularly severe and early-onset preeclampsia. Public health approaches to prevent HDPs, identify high-risk pregnancies, slow disease progression, and strengthen care may improve maternal and offspring outcomes.",
+   "source": "medrxiv"
+  },
+  {
+   "uid": "medrxiv:10.64898/2026.12.09.26370107",
+   "title": "Provider costs of BPaL/L for Drug-resistant tuberculosis in South Africa: estimates for primary health care versus hospital-based care",
+   "url": "https://www.medrxiv.org/content/10.64898/2026.12.09.26370107v1",
+   "authors": [
+    "Modiba, K.",
+    "Hirasen, K.",
+    "Howell, P.",
+    "Ntloko, L.",
+    "Meyer-Rath, G."
+   ],
+   "label": "medRxiv doi:10.64898/2026.12.09.26370107 v1",
+   "primary_category": "health economics",
+   "date": "2026-12-15",
+   "summary": {
+    "one_liner": "A costing study estimating public-provider cost per client completing the 6-month BPaL/L regimen for drug-resistant TB in South Africa, comparing primary health care outpatient care with hospital-based initiation and transfer pathways, using both guideline-based (normative) and routine-practice (positive) cost approaches.",
+    "plain": "South Africa changed its treatment guidelines in 2023 for drug-resistant tuberculosis, moving to a shorter six-month drug combination. This study estimated how much it costs the public health system to treat one patient under that regimen, depending on whether care starts in a local clinic or in a hospital first. The authors found clinic-based outpatient care was the cheapest option, at about $1,801 per patient using guideline-based estimates and $1,543 using observed routine practice.",
+    "why": "Budget planners need realistic per-patient costs to decide how to fund and staff a shorter, newer treatment, and the paper gives those figures for several care routes. It may matter for other countries adopting similar regimens, though the text does not say how far the numbers transfer beyond South Africa.",
+    "background": "- Tuberculosis (TB) is an infectious lung disease; drug-resistant TB (DR-TB) does not respond to standard first-line drugs and needs longer, costlier treatment.\n- BPaL/L is a six-month oral regimen of bedaquiline, pretomanid, linezolid and levofloxacin.\n- Provider cost means what the health provider spends (staff, drugs, tests, overheads, equipment), viewed from the public sector, not what the patient pays.\n- Normative costing uses what the guidelines say should happen; positive costing uses what routinely happens in clinics and hospitals. The gap between them suggests routine data may be incomplete.\n- PHC = primary health care (community clinics). TB focal point = a specialised TB site, often at a hospital or facility.\n- USD = US dollars.",
+    "difficulty": "intermediate",
+    "ai": true
+   },
+   "abstract": "In 2023, South Africa implemented the Rifampicin-resistant Tuberculosis (RR-TB) clinical guidelines for the treatment of RR, multi-drug resistance (MDR), and pre-extensive drug resistance Tuberculosis (XDR-TB) replacing longer regimens with a 6-month BPaL/L regimen (bedaquiline, pretomanid, linezolid, and levofloxacin). To better inform budgeting and resource allocation for drug-resistant TB (DR-TB) under the new clinical guidelines, we set out to estimate the average provider cost per client completing BPaL/L under two care pathways: 1) as an outpatient at a primary healthcare (PHC) facility or a hospital's TB focal point; and 2) inpatient initiation at a hospital followed by outpatient treatment continuation at PHC or at a TB focal point. Costs were estimated from a public-provider perspective using a normative (i.e. guideline-based) and, where feasible, a positive (i.e. observed routine-practice) costing approach. Resource use data were collected from the RR-TB clinical guidelines, the national electronic DR-TB register (EDRWeb), and stakeholder interviews, while cost data was collected from public sector salaries and health product price lists. Average cost per treatment pathway was disaggregated according to TB treatment service delivery components (staff, drugs, TB diagnostic tests, other laboratory tests, radiology, electrocardiogram test, overheads, and equipment) and expressed in USD currency. Using the normative approach, the average treatment cost per PHC outpatient was estimated at $1,801, compared to $1,543 under the positive approach. Drugs and staff were key cost drivers, contributing 36% and 34%, respectively, under the normative approach, and 43% and 39% under the positive approach. For outpatients receiving treatment at TB focal points, average cost per client was estimated at $2,074 normatively. Treatment cost per hospitalised patient transferred to a TB focal point to continue treatment as outpatient was $4,361 normatively and $4,112 for PHC transfer. Our analysis consistently indicates lower provider-cost estimates for PHC-based outpatient care compared to outpatient care at the TB focal point and inpatient-to-outpatient treatment continuation at PHC. Differences between guideline-based and implementation-based costing highlighted gaps in routine care data.",
+   "source": "medrxiv"
+  },
   {
    "uid": "medrxiv:10.64898/2026.12.10.26370194",
    "title": "Childhood Dental Caries and Oral Health Behaviors in a Conflict-Affected Setting: A Cross-Sectional Study Among Children Aged 5-7 Years in Damascus, Syria",
@@ -15,12 +86,12 @@
    "primary_category": "public and global health",
    "date": "2026-12-14",
    "summary": {
-    "one_liner": "A clinic-based cross-sectional study of 150 children aged 5-7 in Damascus, Syria, reporting high primary-tooth caries prevalence and associations with less frequent toothbrushing and older age, with parental education, diet, and behaviors examined as exposures.",
-    "plain": "This paper looks at tooth decay in young children in Damascus, a city living through conflict. The researchers asked parents about their education, brushing habits and diet, then examined the children's teeth from 150 children attending pediatric dental clinics. Nearly all the children had decay in their baby teeth, and children who brushed no more than once a day, and older children within the 5-7 age range, tended to have more decayed teeth.",
-    "why": "Tooth decay is common in children and can affect eating, sleep and well-being, so it may add to wider health gaps, especially in settings disrupted by war. The authors note the sample came from clinics rather than the general population and the design cannot show cause, so the results are best read as associations that suggest where caregiver-focused prevention could help.",
+    "ai": true,
     "background": "- Dental caries: tooth decay caused by bacteria acting on sugars and starches in the mouth.\n- Primary (baby) teeth vs permanent teeth: the study counts decay in baby teeth (dmft: decayed, missing, filled teeth) as its main measure, and permanent teeth (DMFT) separately.\n- Cross-sectional study: a snapshot at one time point; it can show links but not what causes what.\n- Nonprobability clinic sample: children were recruited from clinics, not randomly chosen from the population, so prevalence figures may not represent all children.\n- Poisson regression with incidence rate ratios (IRR): a statistical model for count data; an IRR of 1.38 means about 38% higher count rate in that group, after adjusting for other factors.\n- Confidence interval (CI): the range within which the true value likely falls.",
     "difficulty": "intermediate",
-    "ai": true
+    "one_liner": "A clinic-based cross-sectional study of 150 children aged 5-7 in Damascus, Syria, reporting high primary-tooth caries prevalence and associations with less frequent toothbrushing and older age, with parental education, diet, and behaviors examined as exposures.",
+    "plain": "This paper looks at tooth decay in young children in Damascus, a city living through conflict. The researchers asked parents about their education, brushing habits and diet, then examined the children's teeth from 150 children attending pediatric dental clinics. Nearly all the children had decay in their baby teeth, and children who brushed no more than once a day, and older children within the 5-7 age range, tended to have more decayed teeth.",
+    "why": "Tooth decay is common in children and can affect eating, sleep and well-being, so it may add to wider health gaps, especially in settings disrupted by war. The authors note the sample came from clinics rather than the general population and the design cannot show cause, so the results are best read as associations that suggest where caregiver-focused prevention could help."
    },
    "abstract": "Background: Dental caries remains a major public health challenge affecting children worldwide and may contribute to broader health inequalities through its impact on well-being, nutrition, and quality of life. This study examined associations between parental educational attainment, oral health behaviors, dietary habits, and dental caries experience among children aged 5-7 years in Damascus, Syria. Methods: This clinic-based cross-sectional study included 150 children aged 5-7 years recruited from pediatric dental clinics between June 1 and November 1, 2025. Parents completed a structured questionnaire, and children underwent clinical examination using World Health Organization criteria. Primary-dentition caries (dmft) was specified as the primary outcome, whereas permanent-dentition caries (DMFT) was summarized separately. Bivariate analyses and multivariable Poisson regression with robust standard errors were performed. Results: Mean dmft was 3.79 {+/-} 1.89, and 145/150 children (96.7%; 95% confidence interval [CI], 92.4-98.6%) had dmft > 0. Mean DMFT was 0.10 {+/-} 0.36, and 12/150 children (8.0%; 95% CI, 4.6-13.5%) had DMFT > 0. In adjusted analyses (n = 149), toothbrushing no more than once daily (incidence rate ratio [IRR] = 1.38; 95% CI, 1.17-1.64; P < 0.001) and age 7 years versus 5 years (IRR = 1.23; 95% CI, 1.04-1.47; P = 0.018) were associated with higher dmft counts. Conclusions: In this clinic-based sample, childhood dental caries was highly prevalent. Less frequent toothbrushing and older age were independently associated with higher primarydentition caries counts. These findings support early caregiver-focused oral health promotion and preventive strategies targeting young children. Because of the cross-sectional design and nonprobability clinic sampling, the findings should not be interpreted as causal or as population prevalence estimates.",
    "source": "medrxiv"
@@ -39,12 +110,12 @@
    "primary_category": "public and global health",
    "date": "2026-12-14",
    "summary": {
-    "one_liner": "A two-generation Dutch register study (N=1,331,995, up to 28 years of follow-up) testing whether family clustering of lifespan and longevity is partly explained by offspring socioeconomic position, and how well family-based longevity scores predict survival.",
-    "plain": "This study looks at why people in some families live longer than others, and whether money and education explain part of that pattern. Using population records from the Netherlands covering over 1.3 million people, the researchers compared ways of scoring family lifespan and longevity, and tracked how income, education and survival were linked across parents, siblings and partners. They report that income and education account for about 18% of the link between parents' longevity and offspring survival.",
-    "why": "Socioeconomic gaps in how long people live are large and run through families, so separating genetic-like family clustering from social advantage matters for public health policy. The paper's findings are observational, so they show association and partial mediation rather than cause, and the text does not establish how far the scores would transfer to other populations.",
+    "ai": true,
     "background": "- Lifespan and longevity: total years lived versus living to an old age; longevity scores summarise how long relatives lived.\n- Socioeconomic position (SEP): a person's social and economic standing, here measured by income and educational attainment.\n- Register data: nationwide administrative records, here from Statistics Netherlands.\n- Familial clustering: the tendency for lifespan to resemble that of relatives, which can reflect shared genes, environment or social conditions.\n- Cox frailty model: a survival-analysis method that allows for unobserved shared risk within groups such as families.\n- Mediation: the share of an association that passes through an intermediate factor (here, income and education).\n- Within-family analysis: comparing siblings to hold shared family background constant.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "A two-generation Dutch register study (N=1,331,995, up to 28 years of follow-up) testing whether family clustering of lifespan and longevity is partly explained by offspring socioeconomic position, and how well family-based longevity scores predict survival.",
+    "plain": "This study looks at why people in some families live longer than others, and whether money and education explain part of that pattern. Using population records from the Netherlands covering over 1.3 million people, the researchers compared ways of scoring family lifespan and longevity, and tracked how income, education and survival were linked across parents, siblings and partners. They report that income and education account for about 18% of the link between parents' longevity and offspring survival.",
+    "why": "Socioeconomic gaps in how long people live are large and run through families, so separating genetic-like family clustering from social advantage matters for public health policy. The paper's findings are observational, so they show association and partial mediation rather than cause, and the text does not establish how far the scores would transfer to other populations."
    },
    "abstract": "Socioeconomic inequalities in lifespan and longevity are substantial and cluster within multigenerational families. Yet, the intergenerational dynamic between lifespan, longevity and socioeconomic position (SEP) remains poorly understood. Using two-generational population register data from Statistics Netherlands (N=1,331,995), with up to 28 years of mortality follow-up, we investigated associations of familial lifespan and longevity with offspring SEP, survival, and partner outcomes. To move beyond population-level familial correlations, we quantified lifespan and longevity clustering within families, enabling us to examine how these patterns relate to SEP and survival. First, we compared empirical scores with our recently developed Family Longevity Beta Score (FLBS) and Cox Frailty (CF) score. Both scores showed substantially stronger associations with survival in data with incomplete mortality follow-up and variable family sizes than empirical alternatives. In addition, higher parental and sibling lifespan and longevity scores were associated with greater offspring income and educational attainment. Second, higher individual- and family-level SEP was consistently associated with better survival, with income showing stronger associations than education, particularly in within-family analyses. Associations between sibling lifespan clustering and individual survival were substantially attenuated after accounting for income. Offspring income and education jointly mediated approximately 18% of the association between parental familial lifespan and longevity and offspring survival. Finally, higher familial lifespan and longevity scores were associated with better survival and higher SEP among offspring partners. Overall, these findings reveal a multigenerational and socially embedded pattern of survival and socioeconomic advantage, in which SEP contributes to familial lifespan and longevity inequalities that extend beyond biological relatives.",
    "source": "medrxiv"

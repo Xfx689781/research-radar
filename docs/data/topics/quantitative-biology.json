@@ -1,7 +1,51 @@
 {
  "slug": "quantitative-biology",
- "updated": "2026-12-14",
+ "updated": "2026-12-15",
  "papers": [
+  {
+   "uid": "arxiv:2612.19563",
+   "title": "Disjointed aging-associated transcriptomic changes and local cell-type fraction shifts across mammals and invertebrates",
+   "url": "https://arxiv.org/abs/2612.19563",
+   "authors": [
+    "Abolfazl Alipour"
+   ],
+   "label": "arXiv:2612.19563v1",
+   "primary_category": "q-bio.GN",
+   "date": "2026-12-15",
+   "summary": {
+    "one_liner": "A multi-angle test of whether aging produces one shared transcriptomic signature across cell types, tissues, and species, using single-cell and bulk-style data from humans, mice, flies, and worms, finding mostly local and non-repeating changes.",
+    "plain": "The paper asks whether aging changes the activity of genes in a uniform way across the body, or whether the changes are specific to particular cell types, organs, and species. The authors looked at gene-activity data from young and old humans, mice, fruit flies, and worms, and checked four things: how concentrated gene activity is within cells, whether changes agree across cell types and tissues, shifts in how many cells of each type are present, and overall drift of the full activity profile. They report that heart and blood cells in older humans use fewer genes more heavily, but brain did not show this, and the patterns did not repeat across organs or species.",
+    "why": "It challenges the idea of a single universal aging signature and suggests aging may act locally, which matters for how aging biomarkers and interventions are designed. The text does not establish what mechanism would produce these patterns, and several findings rest on exploratory or small follow-up analyses, so the conclusions should be treated as tentative.",
+    "background": "- Transcriptomics: measuring which genes are active (expressed) in cells, often by counting RNA molecules.\n- Single-cell data: gene activity measured cell by cell, so cells can be grouped into types and their proportions compared.\n- Shannon entropy: a measure of how spread out or concentrated a distribution is; lower values here mean activity is concentrated on fewer genes.\n- Hellinger distance: a standard way to measure how different two distributions (here, whole expression profiles) are.\n- Multiple-testing correction: adjusting significance thresholds because many comparisons were made (577 cell-type fractions were tested).\n- Exploratory vs. confirmatory: some results came from a single cohort and were not confirmed in three smaller independent cohorts.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Aging may not share one uniform signature across cell types, tissues, organs, and species. We tested this from four angles: within-cell concentration of transcription on certain genes, agreement of gene changes across cell types, tissues, and species, changes in cell-type fractions, and whole-profile drift. Data cover maturity to old age in humans (30 to 97 years) and mice (18 to 30 months), plus fly and worm. Within single cells, expression concentrated on fewer genes with age in human heart and blood: spread and mature-silent ectopic counts fell in both, and Shannon entropy fell in blood. In brain the pattern did not hold: no overall change across 21 cell types, and microglia, the one significant type, moved the other way in this exploratory single-cohort analysis. Agreement of transcriptomic signatures within one tissue held in mouse, fly, and worm, but not in human. Across tissues it held only in fly. In mouse-human pairs, genes and functions went in opposite directions more often than chance allows. Cell-type fractions shifted in few types except in fly, where the signal was broad: of 577 fractions tested (114 mouse, 285 human, 162 fly, 16 worm), 39 passed correction. Three mammalian types passed prespecified internal sensitivity checks: human brain L6b glutamatergic neurons, oligodendrocytes, and oligodendrocyte precursor cells. None reached corrected significance in three smaller independent follow-up cohorts. Twenty fly types and one worm cluster also passed every check that could be run. Whole-profile drift, measured by Hellinger distance, showed no significant change. Our data suggests that aging may act locally: a few cell types change in share, and heart and blood cells concentrate expression on fewer genes instead of growing noisier and neither pattern repeats across organs or species.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.20865",
+   "title": "Dynamics of spatially-embedded neuronal networks with distant-dependent synaptic delays",
+   "url": "https://arxiv.org/abs/2612.20865",
+   "authors": [
+    "Cristina Masoller",
+    "Jordi Soriano",
+    "Bruno R. R. Boaretto"
+   ],
+   "label": "arXiv:2612.20865v1",
+   "primary_category": "q-bio.NC",
+   "date": "2026-12-15",
+   "summary": {
+    "one_liner": "A simulation study of two-dimensional networks of Hodgkin-Huxley neurons, with synaptic delays set by inter-neuron distance, examining how coupling strength and propagation velocity shape synchronization and spatial phase correlations.",
+    "plain": "This paper asks how the time it takes signals to travel between nerve cells, and the physical layout of those cells, affect whether they fire together. The authors simulated a flat sheet of model neurons, meant to resemble a lab-grown neural culture, where the delay between cells grows with their distance. They report several dynamical regimes, from strong synchrony to local but globally disordered activity, and two characteristic signal speeds linked to when synchronization appears and when it lasts.",
+    "why": "The work suggests that a simple global measure of synchrony can miss spatial structure in neural activity, which matters for interpreting recordings from cultures and tissue. Its relevance to real brains or cultures is not established by the text alone, so this should be read as a modelling result.",
+    "background": "- Hodgkin-Huxley neurons: detailed mathematical models of how a nerve cell's voltage and ion channels produce spikes.\n- Synaptic delay: the lag between one neuron firing and its neighbour responding, here made to depend on distance via a propagation speed.\n- Spatial embedding: placing network nodes at positions in space so that connections depend on geometry.\n- Kuramoto order parameter: a standard single number between 0 and 1 measuring how in-phase a population of oscillators is.\n- Phase correlation: how similar the timing of oscillations is between pairs of units, as a function of their separation.\n- In vitro culture: neurons grown on a dish, often used as a simplified stand-in for brain tissue.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Understanding the role of synaptic delays and spatial embedding in the dynamics of neural networks is crucial for advancing neuroscience applications. Here, we study how transmission delays and connectivity are linked by the geometry of a neuronal culture. We model a two-dimensional network of Hodgkin-Huxley neurons to represent the spatially embedded planar geometry of an in vitro culture. We find that the collective dynamics depends on the synaptic coupling strength, the spatial extent of the network, and the timescale of signal propagation. The results reveal distinct dynamical regimes, including highly synchronized activity and locally structured but globally incoherent dynamics. In particular, distance-dependent phase correlations unveil spatial organization that is not detected by the global Kuramoto order parameter. By systematically varying the coupling strength and propagation velocity, we identify two characteristic velocities, v_star and v_dagger, associated with the emergence and persistence of synchronization. Taken together, our results highlight the importance of explicitly incorporating spatial embedding and distance-dependent transmission delays when investigating collective dynamics of neural networks.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.18652",
    "title": "Unraveling the fractional SIS epidemic process",
@@ -15,12 +59,12 @@
    "primary_category": "q-bio.PE",
    "date": "2026-12-14",
    "summary": {
-    "one_liner": "The paper studies the fractional-order (alpha) extension of a continuous-time Markov SIS epidemic model on small graphs, aiming to interpret what the extension physically means, using time-varying epidemic rates.",
-    "plain": "The paper asks what a \"fractional\" version of a standard disease-spread model actually means in the real world. The authors work with a simple model of infection spreading back and forth between people on small networks. They report that their results with rates that change over the course of an epidemic point toward a physical interpretation, but they say a complete understanding is not yet reached.",
-    "why": "Fractional extensions of random-process models have an attractive exact solution, but their real-world meaning has been unclear. The paper is a tentative step toward answering that, and the text itself says the interpretation is still incomplete, so it should be read as partial progress.",
+    "ai": true,
     "background": "- SIS model: a standard epidemic model where people are either susceptible (S) or infected (I), and recover back to susceptible, with no lasting immunity.\n- Continuous-time Markov process: a random process where changes happen at any moment, and the future depends only on the present state.\n- Graph: a network of nodes (people) connected by edges (contacts).\n- Fractional calculus: a generalization of derivatives and integrals to non-integer orders; the order alpha between 0 and 1 changes how memory or waiting behaves in the model.\n- Mittag-Leffler function: a generalization of the exponential function that appears in the exact solutions of fractional models.\n- Time-varying rate: an infection or recovery rate that changes during the epidemic rather than staying fixed.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The paper studies the fractional-order (alpha) extension of a continuous-time Markov SIS epidemic model on small graphs, aiming to interpret what the extension physically means, using time-varying epidemic rates.",
+    "plain": "The paper asks what a \"fractional\" version of a standard disease-spread model actually means in the real world. The authors work with a simple model of infection spreading back and forth between people on small networks. They report that their results with rates that change over the course of an epidemic point toward a physical interpretation, but they say a complete understanding is not yet reached.",
+    "why": "Fractional extensions of random-process models have an attractive exact solution, but their real-world meaning has been unclear. The paper is a tentative step toward answering that, and the text itself says the interpretation is still incomplete, so it should be read as partial progress."
    },
    "abstract": "Fractional calculus allows us to extend any continuous-time Markov process to a broader class in the fractional order $\\alpha$, with a highly attractive exact solution, where the exponential eigenfunctions are replaced by Mittag-Leffler eigenfunctions. The mathematical elegance raises the question of the physical meaning of the $\\alpha$-fractional extension. While confining to simple SIS epidemics on small graphs, we unravel here some of its underlying mechanisms. Although a complete and precise understanding is not yet achieved, our results on time-varying epidemic rates (that occur in real epidemics over its entire course) seem to point towards a physically correct interpretation of the $\\alpha$-fractional extension of Markov processes.",
    "source": "arxiv"
@@ -38,12 +82,12 @@
    "primary_category": "q-bio.QM",
    "date": "2026-12-14",
    "summary": {
-    "one_liner": "A data-driven framework combining single-cell gene expression, spatial proximity, and 3D cell morphology infers which cells signal to which during C. elegans embryo development, using Wnt signaling as the test case.",
-    "plain": "Cells in a developing embryo talk to each other by sending chemical messages that bind to receptors on neighboring cells, but it is hard to tell which cell is sending to which. This paper builds a computational method that combines gene activity data, how close cells sit to one another in 3D, and the shapes of the cells to predict likely sender-receiver pairs. Applied to Wnt signaling in a worm embryo, it proposes 126 candidate pairs involving 29 receiving cells.",
-    "why": "Mapping cell-to-cell signals in a whole developing animal is a hard, largely unsolved problem, so a method that generates testable predictions could guide lab experiments. The text does not show how well the predictions hold up beyond the supporting reporter and transcriptome data it cites, so its wider usefulness is still to be tested.",
+    "ai": true,
     "background": "- Signaling: cells release ligand molecules that bind receptors on other cells, triggering responses.\n- Wnt: a family of signaling proteins that guides development in many animals.\n- C. elegans: a tiny roundworm whose embryo has a fully mapped cell lineage, so every cell can be tracked by name.\n- Single-cell transcriptomics: measuring which genes are active in individual cells.\n- Fluorescent reporters: genes tagged with glowing markers so their activity can be seen under a microscope.\n- Lineage tracing: following which cells descend from which through divisions.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "A data-driven framework combining single-cell gene expression, spatial proximity, and 3D cell morphology infers which cells signal to which during C. elegans embryo development, using Wnt signaling as the test case.",
+    "plain": "Cells in a developing embryo talk to each other by sending chemical messages that bind to receptors on neighboring cells, but it is hard to tell which cell is sending to which. This paper builds a computational method that combines gene activity data, how close cells sit to one another in 3D, and the shapes of the cells to predict likely sender-receiver pairs. Applied to Wnt signaling in a worm embryo, it proposes 126 candidate pairs involving 29 receiving cells.",
+    "why": "Mapping cell-to-cell signals in a whole developing animal is a hard, largely unsolved problem, so a method that generates testable predictions could guide lab experiments. The text does not show how well the predictions hold up beyond the supporting reporter and transcriptome data it cites, so its wider usefulness is still to be tested."
    },
    "abstract": "Intercellular signal transduction, where ligands bind to receptors to trigger cellular responses, is a crucial regulatory mechanism for a wide range of physiological processes. However, constrained by the molecular complexity and technological difficulties, it remains challenging to systematically resolve ligand-receptor cell pairs and link them to downstream physiological events. Here, we developed a data-driven computational framework integrating single-cell gene expression profiles, spatial constraints, and three-dimensional cell morphology to systematically infer cell-cell signaling events. Illustrated with Wnt signaling during Caenorhabditis elegans embryogenesis, 126 putative signaling pairs involving 29 candidate receptor cells are identified. Fluorescent reporter profiles covering 412 genes and a single-cell transcriptomic dataset covering over 20,000 genes provide complementary evidence of daughter-cell expression divergence. Candidate signaling pairs were associated with several developmental processes, including bilateral symmetry among embryonic progenitors of larval Wnt-responsive cells, apoptotic fate divergence with putative engulfment by sister or cousin cells, and successive signaling events during coelomocyte specification. By integrating molecular profiling, lineage tracing, and spatial morphodynamics, this framework not only provides testable targets for the experimental verification of signal sources, but also offers an extensive approach for systematically inferring signaling networks in other multicellular systems.",
    "source": "arxiv"

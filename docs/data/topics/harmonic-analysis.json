@@ -1,7 +1,51 @@
 {
  "slug": "harmonic-analysis",
- "updated": "2026-12-14",
+ "updated": "2026-12-15",
  "papers": [
+  {
+   "uid": "arxiv:2612.20851",
+   "title": "The Lebesgue Differentiation Theorem under Renorming in Infinite Dimensions",
+   "url": "https://arxiv.org/abs/2612.20851",
+   "authors": [
+    "Zhouzhe Wang"
+   ],
+   "label": "arXiv:2612.20851v1",
+   "primary_category": "math.FA",
+   "date": "2026-12-15",
+   "summary": {
+    "one_liner": "The paper gives necessary and sufficient conditions for the Lebesgue differentiation theorem to hold under arbitrary equivalent renormings of infinite-dimensional Banach spaces, framed as a first step linking infinite-dimensional measure theory with Banach space geometry.",
+    "plain": "The paper asks when a basic fact about averages, namely that averages over shrinking regions settle down to the value at a point, still holds in infinite-dimensional spaces once the way distance is measured is changed. The authors state that they find necessary and sufficient conditions for this to hold. The abstract also says the results give an infinite-dimensional reading of dimension-free estimates from classical harmonic analysis.",
+    "why": "The work tries to connect two areas, measure theory in infinite dimensions and the geometry of Banach spaces, which may matter for both. The abstract describes it as a first step, so its broader reach is not yet clear from this text alone.",
+    "background": "- Lebesgue differentiation theorem: averages of a function over small balls around a point converge to the function's value at that point (almost everywhere).\n- Banach space: a complete normed vector space, possibly infinite-dimensional.\n- Renorming: changing the norm (way of measuring length) on a space while keeping it equivalent, so the same sets are bounded and the same convergence notions apply.\n- Infinite-dimensional measure theory: many finite-dimensional tools, such as Lebesgue measure, do not carry over directly, so results can behave very differently.\n- Dimension-free estimates: bounds in harmonic analysis that do not depend on the number of dimensions.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "This paper constitutes a first step toward establishing a connection between measure theory in infinite dimensions and the geometry of Banach spaces. To this end, we establish necessary and sufficient conditions for the validity of the Lebesgue differentiation theorem under arbitrary equivalent renormings of infinite-dimensional spaces. Our results also provide an infinite-dimensional interpretation of dimension-free estimates in classical harmonic analysis.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.22207",
+   "title": "On maximal Fourier multipliers over dyadic blocks",
+   "url": "https://arxiv.org/abs/2612.22207",
+   "authors": [
+    "Anna Kamont",
+    "Grigori A. Karagulyan",
+    "Michael T. Lacey"
+   ],
+   "label": "arXiv:2612.22207v1",
+   "primary_category": "math.CA",
+   "date": "2026-12-15",
+   "summary": {
+    "one_liner": "The paper shows that maximal operators built from Fourier projections onto unions of dyadic rectangles have the same L^p and weak L^p norms, up to constants, as the corresponding maximal operators for the d-dimensional Haar system, and derives a sharp (log N)^{d/2} bound for maximal operators over N dyadic block multipliers.</one_liner>\n<parameter name=\"plain\">The paper studies a family of \"filters\" that cut up signals by frequency, where each filter keeps a chosen collection of frequency boxes. It asks how large the worst-case output can be when we take the pointwise biggest result over many such filters, and it compares this to a simpler system of step-like wave patterns called Haar functions. The main finding is that the two problems behave the same way up to constant factors, which lets known Haar results transfer to the Fourier setting.</plain>\n<why>The transfer principle means that facts about the simpler Haar system can be reused for Fourier projections, and the stated sharp bound (log N)^{d/2} gives a precise answer for the N-block case. The text does not discuss wider applications, so the reach beyond this setting is unclear from the excerpt alone.</why>\n<background>\n- Fourier multiplier: an operator that multiplies the frequency content of a function by a chosen mask, here an indicator of a set of frequencies.\n- Dyadic rectangle: a box in frequency space whose side lengths are powers of two, arranged in a grid.\n- Haar system: a basis of simple step functions on dyadic intervals, often used as a model for harder operators.\n- Maximal operator: takes, at each point, the supremum over a family of operators; its size is measured by L^p and weak L^p norms.\n- Operator norm up to constants: two quantities are comparable, differing only by a factor depending on dimension d and exponent p.\n- Sharpness: the exponent (log N)^{d/2} cannot be improved in general.\n</background>\n<difficulty>research-level</difficulty>\n</invoke>",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": true
+   },
+   "abstract": "Let $\\{G_k\\}_{k\\ge1}$ be a sequence of subsets of $\\mathbb{R}^d$, each of which is a union of dyadic rectangles $D_{\\mathbf{n}}=\\{\\xi:\\ 2^{n_j}<|\\xi_j|\\le 2^{n_j+1},\\ 1\\le j\\le d\\}$, $\\mathbf{n}\\in\\mathbb{Z}^d$, and let $\\mathcal{T}_{G_k}$ be the Fourier projection $\\widehat{\\mathcal{T}_{G_k}f}=\\mathbf{1}_{G_k}\\widehat f$. We prove that the maximal operator $\\mathcal{T}^*f=\\sup_k|\\mathcal{T}_{G_k}f|$ has the same $L^p$ and $L^{p,\\infty}$ operator norms, up to constants depending only on $d$ and $p$, as the corresponding maximal operator $\\mathcal{H}^*f=\\sup_k|\\sum_{\\mathbf{n}:\\,D_{\\mathbf{n}}\\subset G_k}\\Delta H_{\\mathbf{n}} f|$ associated with the $d$-dimensional Haar system, where $\\Delta H_{\\mathbf{n}}$ is the orthogonal projection onto the $\\mathbf{n}$-th block of Haar functions. More generally, the same transference principle holds for an arbitrary family of multipliers that are constant on dyadic rectangles, and for a broad class of kernel operators. As applications we obtain the sharp bound $(\\log N)^{d/2}$ for the maximal operators over $N$ dyadic block multipliers on $\\mathbb{R}^d$.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.18176",
    "title": "Sharp $L^p$ bounds for $k$-parameter spherical maximal function",
@@ -15,12 +59,12 @@
    "primary_category": "math.CA",
    "date": "2026-12-14",
    "summary": {
-    "one_liner": "The paper proves sharp L^p bounds for a k-parameter spherical maximal operator on R^n, with anisotropic (direction-dependent) dilations, covering the strong spherical maximal function (k=n) and Stein's spherical maximal function (k=1), using a TT* argument adapted from earlier work, and gives a sharp counterexample showing the range of p is necessary.",
-    "plain": "The paper studies a averaging operator: for a function on space, it takes averages over spheres (shells) whose sizes can be stretched by different amounts along different axes, then takes the largest such average. The authors determine exactly which exponents p make this operator bounded in L^p spaces, and they show with an explicit example that the excluded range of p cannot be enlarged.",
-    "why": "Maximal averages over spheres are a central object in harmonic analysis, and pinning down the exact range of p for a family that interpolates between the classical Stein case and the strong case is a precise, checkable contribution. The text does not say how far the results reach beyond these special cases, so broader significance is unclear from this text alone.",
+    "ai": true,
     "background": "- L^p space: functions whose p-th power is integrable; boundedness means the operator controls the size of the function in that norm.\n- Spherical average: the mean value of a function over a sphere centred at a point.\n- Maximal function: the supremum over all sphere sizes (here, over a multi-parameter family of sizes).\n- Stein spherical maximal function (k=1) and strong spherical maximal function (k=n, using independent radii along each axis): the two classical cases this family contains.\n- Anisotropic dilation: stretching by different factors in different coordinate directions.\n- TT* argument: a standard functional-analysis trick that reduces a bound for an operator to one for its adjoint composed with itself.\n- Sharp example: a function showing that the stated range of p cannot be extended.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The paper proves sharp L^p bounds for a k-parameter spherical maximal operator on R^n, with anisotropic (direction-dependent) dilations, covering the strong spherical maximal function (k=n) and Stein's spherical maximal function (k=1), using a TT* argument adapted from earlier work, and gives a sharp counterexample showing the range of p is necessary.",
+    "plain": "The paper studies a averaging operator: for a function on space, it takes averages over spheres (shells) whose sizes can be stretched by different amounts along different axes, then takes the largest such average. The authors determine exactly which exponents p make this operator bounded in L^p spaces, and they show with an explicit example that the excluded range of p cannot be enlarged.",
+    "why": "Maximal averages over spheres are a central object in harmonic analysis, and pinning down the exact range of p for a family that interpolates between the classical Stein case and the strong case is a precise, checkable contribution. The text does not say how far the results reach beyond these special cases, so broader significance is unclear from this text alone."
    },
    "abstract": "Define the $k$-parameter $(1\\leq k \\leq n)$ spherical maximal function on $\\mathbb{R}^n$ by $${M}_{k,n}f(x)=\\sup_{\\boldsymbol{r}\\in(0,\\infty)^k}|f\\ast\\sigma_{\\boldsymbol{r}}(x)|,$$ using the anisotropic dilation $\\delta_{\\boldsymbol{r}}(u_1,\\dots, u_n) := (r_1u_1,\\dots,r_{k-1}u_{k-1},r_ku_k,\\dots,r_k u_n)$. We establish sharp $L^p$ estimates for $f\\rightarrow {M}_{k,n}f$ which include the strong spherical maximal function for $k=n$ and the Stein spherical maximal function for $k=1$. The proof is based on a $TT^*$ argument presented in \\cite{chen_strong_max} suitably modified to the $k$-parameter setting. We also construct a sharp example for the necessity of the range of $p$ for the $L^p$ boundedness of ${M}_{k,n}$.",
    "source": "arxiv"
@@ -39,12 +83,12 @@
    "primary_category": "math.FA",
    "date": "2026-12-14",
    "summary": {
-    "one_liner": "The paper constructs a bounded operator on a separable infinite-dimensional complex Hilbert space for which every nonzero vector is hypercyclic for both the operator and its adjoint, with norm arbitrarily close to one, and it describes iterates and (essential) spectrum, using a modified coupled-block construction from the invariant subspace counterexample.",
-    "plain": "This paper is about a kind of linear map acting on an infinite-dimensional space of vectors, like an idealized version of a signal-processing or quantum-state transformation. The author builds such a map where, starting from almost any nonzero vector, repeated applications of the map (and of its mirror-image map) eventually visit a region arbitrarily close to every other vector. The construction is a modification of a recent method used to answer the invariant subspace problem, and the paper also reports on the map's spectrum, a set of numbers describing its key behaviour.",
-    "why": "It settles a question in operator theory by giving a concrete counterexample, which matters for specialists in that area. The text does not indicate wider applications, so any connection beyond functional analysis is uncertain.",
+    "ai": true,
     "background": "- Hilbert space: an infinite-dimensional space generalising ordinary Euclidean space, with a notion of length and angle.\n- Bounded linear operator: a linear map of such a space that does not stretch vectors by unbounded factors; its norm measures the largest stretch.\n- Adjoint (T*): the operator's mirror image under the inner product.\n- Hypercyclic vector: a vector whose orbit under repeated application of the operator comes arbitrarily close to every vector in the space.\n- Invariant subspace problem: asks whether every operator has a nontrivial closed subspace that it maps into itself; the paper builds on a recent counterexample to a related version.\n- Spectrum and essential spectrum: sets of complex numbers that describe where the operator fails to be invertible, with the essential spectrum ignoring small finite-rank perturbations.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The paper constructs a bounded operator on a separable infinite-dimensional complex Hilbert space for which every nonzero vector is hypercyclic for both the operator and its adjoint, with norm arbitrarily close to one, and it describes iterates and (essential) spectrum, using a modified coupled-block construction from the invariant subspace counterexample.",
+    "plain": "This paper is about a kind of linear map acting on an infinite-dimensional space of vectors, like an idealized version of a signal-processing or quantum-state transformation. The author builds such a map where, starting from almost any nonzero vector, repeated applications of the map (and of its mirror-image map) eventually visit a region arbitrarily close to every other vector. The construction is a modification of a recent method used to answer the invariant subspace problem, and the paper also reports on the map's spectrum, a set of numbers describing its key behaviour.",
+    "why": "It settles a question in operator theory by giving a concrete counterexample, which matters for specialists in that area. The text does not indicate wider applications, so any connection beyond functional analysis is uncertain."
    },
    "abstract": "We construct a bounded linear operator $T$ on (separable, infinite-dimensional, complex) Hilbert space such that every non-zero vector is hypercyclic for both $T$ and $T^*$. The norm of $T$ can be chosen arbitrarily close to one. We also describe further properties of the iterates of $T$ and $T^*$, as well as the spectrum and essential spectrum of $T$. The proof is based on a modification of the recent coupled-block construction yielding a counterexample to the invariant subspace problem.",
    "source": "arxiv"

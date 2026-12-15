@@ -1,7 +1,50 @@
 {
  "slug": "complex-analysis",
- "updated": "2026-12-14",
+ "updated": "2026-12-15",
  "papers": [
+  {
+   "uid": "arxiv:2612.22871",
+   "title": "Measured uniformization on the Demailly-Semple tower",
+   "url": "https://arxiv.org/abs/2612.22871",
+   "authors": [
+    "Florian Rettaroli"
+   ],
+   "label": "arXiv:2612.22871v1",
+   "primary_category": "math.CV",
+   "date": "2026-12-15",
+   "summary": {
+    "one_liner": "The paper builds families of Riemann surfaces from positive dd^c-closed currents on the Demailly-Semple tower of a compact complex manifold with a holomorphic subbundle, and uses them to get stationary measures, optimal curvature bounds, and a hyperbolicity criterion (for V = T_X, compact Kähler) via the geometric index of Dinh, Nguyen and Vu.</one_liner>\n<plain>The paper concerns whether the local geometry of a complex space (a shape with complex coordinates) forces it to behave like a hyperbolic, negatively curved space. The authors turn certain mathematical \"flow-like\" objects, called currents, into families of curved surfaces and into a probability distribution over power series describing those surfaces. From this they derive a bound on curvature and a proposed equivalence between hyperbolicity and a positivity condition, for compact Kähler manifolds.</plain>\n<why>The text claims to prove Demailly's conjecture on negative jet curvature for subbundles and an equivalence for hyperbolicity in the tangent-bundle case, which are established open questions in complex geometry. Whether these claims hold depends on the full proofs, which the summary does not show, so their strength is not yet assessed here.</why>\n<background>\n- Complex manifold: a space locally modelled on complex numbers, a higher-dimensional analogue of a Riemann surface.\n- Riemann surface: a one-dimensional complex manifold; the paper builds these over the base space.\n- Hyperbolic: in this setting, roughly, the space carries no non-constant entire curves (curves defined on the whole complex plane), which is closely tied to negative curvature.\n- Holomorphic subbundle: a smoothly varying family of complex tangent directions inside the tangent bundle.\n- Demailly-Semple tower: an iterated bundle of jets (higher-order data about curves through points) built over the manifold.\n- Currents: generalized surfaces or flows acting on test forms; positive dd^c-closed currents are a special well-behaved class.\n- Curvature bound and stationary measure: a measure invariant under the dynamics, used here to average over disks.\n- Kähler: a compatibility condition between the complex and metric structure, standard in this field.\n- Geometric index: a quantity introduced by Dinh, Nguyen and Vu, whose positivity is the proposed criterion.</background>\n<difficulty>research-level</difficulty>\n</invoke>",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": true
+   },
+   "abstract": "Let $X$ be a compact complex manifold and $V\\subset T_X$ a holomorphic subbundle of positive rank. We show how to recover a family of Riemann surfaces from a compatible system of positive directed $dd^c$-closed currents on the Demailly-Semple tower of $(X,V)$. The traces of the currents give a probability distribution on Taylor series of local graphs. If the tautological degrees are bounded above, almost every series converges. Moving the centre along a convergent graph and along its successive lifts gives a surface of immersed curve germs at each level. A cusp in $X$, for instance, may already be smooth on the first lift. Tangent lift embeds each surface as an open subset of the next. Their union is a Riemann surface over $X$. If, in addition, $(X,V)$ is hyperbolic, we take the universal covering disk of each such surface. We pass from base area to Poincar\\'e area and average over rotations. This gives a stationary measure on the projected disks. Its mass is half the limiting degree. If the system is extreme, logarithmic averages of the lifts of a single disk recover all the currents simultaneously. The least limiting degree gives the optimal curvature bound for the dual tautological bundles in the directed directions. We deduce Demailly's conjecture on negative jet curvature for holomorphic subbundles. For $V=T_X$ and $X$ compact K\\\"ahler, we prove that hyperbolicity is equivalent to positivity of the geometric index of Dinh, Nguyen and Vu.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.21224",
+   "title": "The Denjoy-Wolff Theorem for Hilbert Geometries",
+   "url": "https://arxiv.org/abs/2612.21224",
+   "authors": [
+    "Bas Lemmens",
+    "Cormac Walsh"
+   ],
+   "label": "arXiv:2612.21224v1",
+   "primary_category": "math.MG",
+   "date": "2026-12-15",
+   "summary": {
+    "one_liner": "The paper proves the Karlsson–Nussbaum conjecture that, for a fixed-point-free nonexpansive map on a finite-dimensional Hilbert metric space, all accumulation points of all orbits lie in a single convex subset of the boundary, mirroring the classical Denjoy–Wolff theorem.",
+    "plain": "The paper concerns repeated application of a map that moves points in a bounded region without ever fixing a point, and where the points visited by these repeated steps tend to settle. Earlier work showed the long-run points end up on the edge of the region; the conjecture was that they all collect inside one convex piece of that edge. The note gives a proof of this conjecture, which the author says was found with AI tools.",
+    "why": "It settles a question posed by two researchers and links a geometry setting (Hilbert metric spaces) to the classical Denjoy–Wolff theorem from complex dynamics. The text does not indicate further applications, so its wider reach is unclear.",
+    "background": "- Hilbert metric: a way of measuring distance inside a convex region, where distances blow up near the boundary.\n- Nonexpansive map: a map that never increases distances between points.\n- Fixed point: a point the map leaves unchanged; \"fixed-point-free\" means there is none.\n- Orbit: the sequence of points obtained by applying the map repeatedly to a starting point.\n- Accumulation point: a point that the orbit gets arbitrarily close to infinitely often.\n- Boundary and convexity: the edge of the region, and the property that a segment between two points in a set stays in that set.\n- Denjoy–Wolff theorem: a classical result on where iterates of holomorphic self-maps of the disc go, which this result is modeled on.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Given a fixed-point-free nonexpansive mapping $f$ on a finite-dimensional Hilbert metric space $D$, it is known that all accumulation points of each orbit $\\mathcal{O}(f;x)=\\{f^n(x): n\\geq 0\\}$ lie inside $\\partial D$. In analogy to the classical Denjoy-Wolff theorem in complex dynamics, it was conjectured by Karlsson and Nussbaum independently that there exists a convex subset of $\\partial D$ that contains all the accumulation points of all orbits. In this note we present a proof of this conjecture, which was discovered using AI tools.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.18014",
    "title": "Branch points and natural boundaries of solutions of nonlinear functional differential equations",
@@ -13,12 +56,12 @@
    "primary_category": "math.CV",
    "date": "2026-12-14",
    "summary": {
-    "one_liner": "The paper studies a special pole-valued solution of nonlinear first-order functional differential equations near a fixed point, proving its existence and showing via analytic continuation that its singularities form a natural boundary on an infinite-sheeted Riemann surface.",
-    "plain": "The paper looks at a particular kind of equation where the unknown is a function that relates its value at a point to its value at a scaled or shifted point. It shows that a special solution with a pole (a point where the function blows up) at a fixed point exists, and that it can be extended beyond its original domain. The extension either stays single-valued or becomes multivalued, with singularities that fill a boundary the function cannot cross.",
-    "why": "Knowing that one singularity forces a whole structure of singularities is a precise, structural statement about how these equations behave, which may matter for complex dynamics and the theory of functional equations. The text does not indicate applications beyond this mathematical setting, so wider significance is uncertain.",
+    "ai": true,
     "background": "- Functional differential equations: equations where the unknown function's behaviour at one point is tied to its values at other points, often via a scaling map.\n- Fixed point: a point the governing map leaves unchanged.\n- Pole: a point where a function's value becomes infinite, like 1/z at z = 0.\n- Analytic continuation: extending a complex function beyond its original region while keeping it smooth.\n- Riemann surface: a multi-layered domain on which a multivalued function (one with branches) becomes single-valued on each sheet.\n- Natural boundary: a curve the function cannot be extended across, because singularities accumulate along it.\n- Nevanlinna theory: a framework measuring how fast meromorphic functions grow and how often they take given values.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The paper studies a special pole-valued solution of nonlinear first-order functional differential equations near a fixed point, proving its existence and showing via analytic continuation that its singularities form a natural boundary on an infinite-sheeted Riemann surface.",
+    "plain": "The paper looks at a particular kind of equation where the unknown is a function that relates its value at a point to its value at a scaled or shifted point. It shows that a special solution with a pole (a point where the function blows up) at a fixed point exists, and that it can be extended beyond its original domain. The extension either stays single-valued or becomes multivalued, with singularities that fill a boundary the function cannot cross.",
+    "why": "Knowing that one singularity forces a whole structure of singularities is a precise, structural statement about how these equations behave, which may matter for complex dynamics and the theory of functional equations. The text does not indicate applications beyond this mathematical setting, so wider significance is uncertain."
    },
    "abstract": "We study a special solution of some nonlinear first-order functional differential equations (FDEs) near a fixed point, which admits a pole at the fixed point. The existence of such solutions will be proved, and we will see that these special solutions can be analytically continued either to a single-valued function or to a multivalued function on an infinite-sheeted Riemann surface with a natural boundary. From the existence of one singularity, we can describe the structure of the singularities using the FDEs. We will use various tools, including Nevanlinna theory of composite functions and Nevanlinna theory on the complex plane and on the unit disk, to prove our results.",
    "source": "arxiv"
@@ -35,12 +78,12 @@
    "primary_category": "math.CV",
    "date": "2026-12-14",
    "summary": {
-    "one_liner": "The paper shows that the Bloch radius is infinite for every planar meromorphic harmonic mapping in the class Har_p(D) with a simple pole at a point p in (0,1), and illustrates this with a normalized meromorphic harmonic Koebe mapping.",
-    "plain": "The paper studies a family of smooth maps of the unit disk that are built from two pieces: an ordinary function with a single blow-up point (a pole) at a fixed point p inside the disk, plus the complex conjugate of another ordinary function. The question is how large a disk around each point can be mapped in a one-to-one way, a quantity called the Bloch radius. The authors prove that for every map in this family this radius is infinite, which is a stronger statement than the finite positive lower bounds found in earlier work on related subclasses.",
-    "why": "The result removes the need for a finite bound in this setting, and the text notes that it recovers the known result for ordinary meromorphic functions, which suggests it fits a broader pattern linking harmonic and analytic maps. The text does not say what applications, if any, lie beyond complex analysis, so the wider significance is uncertain.",
+    "ai": true,
     "background": "- Analytic function: a complex function that is smooth and differentiable in the complex sense on its domain.\n- Harmonic mapping: a map of the plane given by an analytic part plus the conjugate of another analytic part; it is more flexible than an analytic function.\n- Meromorphic: analytic except at isolated poles, points where the function blows up.\n- Unit disk D: the set of complex numbers with modulus less than 1.\n- Bloch radius: the largest radius of a disk around a point on which the map stays one-to-one (schlicht), with a normalization; here it is the quantity shown to be infinite.\n- Koebe mapping: a classical extremal example used to test sharp bounds for univalent (one-to-one) functions.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The paper shows that the Bloch radius is infinite for every planar meromorphic harmonic mapping in the class Har_p(D) with a simple pole at a point p in (0,1), and illustrates this with a normalized meromorphic harmonic Koebe mapping.",
+    "plain": "The paper studies a family of smooth maps of the unit disk that are built from two pieces: an ordinary function with a single blow-up point (a pole) at a fixed point p inside the disk, plus the complex conjugate of another ordinary function. The question is how large a disk around each point can be mapped in a one-to-one way, a quantity called the Bloch radius. The authors prove that for every map in this family this radius is infinite, which is a stronger statement than the finite positive lower bounds found in earlier work on related subclasses.",
+    "why": "The result removes the need for a finite bound in this setting, and the text notes that it recovers the known result for ordinary meromorphic functions, which suggests it fits a broader pattern linking harmonic and analytic maps. The text does not say what applications, if any, lie beyond complex analysis, so the wider significance is uncertain."
    },
    "abstract": "In this paper, we investigate the Bloch radius $B_f$ of planar meromorphic harmonic mappings $f = h + \\overline{g}$ belonging to the class $Har_p(\\mathbb{D})$, where $h$ is analytic in $\\mathbb{D} \\setminus \\{p\\}$ with a simple pole at $p \\in (0,1)$ and $g$ is analytic in $\\mathbb{D}$. While recent works have established positive lower bounds for the radii of schlicht disks across normalized subclasses such as $K$-quasiregular, $(K,K')$-elliptic, and open mappings in $Har_p(\\mathbb{D})$, we prove that $B_f = \\infty$ for every mapping $f \\in Har_p(\\mathbb{D})$. We also illustrate this phenomenon via a normalized meromorphic harmonic Koebe mapping and note how it recovers the corresponding result for analytic meromorphic functions.",
    "source": "arxiv"

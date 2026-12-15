@@ -1,7 +1,49 @@
 {
  "slug": "representation-theory",
- "updated": "2026-12-14",
+ "updated": "2026-12-15",
  "papers": [
+  {
+   "uid": "arxiv:2612.21171",
+   "title": "Twisted equivariant HKR theorem and the small quantum group",
+   "url": "https://arxiv.org/abs/2612.21171",
+   "authors": [
+    "Nicolas Hemelsoet"
+   ],
+   "label": "arXiv:2612.21171v1",
+   "primary_category": "math.QA",
+   "date": "2026-12-15",
+   "summary": {
+    "one_liner": "The paper proves that the twisted HKR isomorphism (Kontsevich, Calaque–Van den Bergh) is compatible with actions of affine algebraic groups on smooth quasi-projective varieties, and uses this to show that the Bezrukavnikov–Lachowska description of Hochschild cohomology of a small quantum group block becomes a ring isomorphism after twisting by the Todd class of the parabolic Springer resolution.",
+    "plain": "This paper is about a precise dictionary between two mathematical objects: a family of algebraic symmetries of a space, and a structure called Hochschild cohomology that measures how an algebra can be deformed. The authors show that a known translation between these two sides still works when the space carries a group action, using a naturality argument (a check that the translation respects all the maps involved). As a result, a known description for blocks of a small quantum group becomes multiplicative after a correction factor, the Todd class, is included; for the principal block that correction is trivial.</plain>\n<parameter name=\"why\">The result sharpens a known correspondence between representation theory of quantum groups and geometry of Springer resolutions, and it clarifies when the correspondence respects multiplication. The text does not say what further applications it has, so its wider impact is unclear from this excerpt alone.",
+    "why": "",
+    "background": "- Algebraic group: a group of symmetries described by polynomial equations, acting on a geometric space.\n- Smooth quasi-projective variety: a well-behaved geometric space, locally described by polynomials, that is smooth (no singular points) and of a mild global type.\n- Hochschild cohomology: an invariant of an algebra that encodes its possible deformations.\n- HKR isomorphism: a classical identification relating Hochschild cohomology to differential forms and polyvector fields on a space; the twisted version adds a correction term.\n- Todd class: a characteristic class from geometry, a correction factor built from the shape of the space.\n- Small quantum group: a finite-dimensional deformation of a Lie group's representation theory at a root of unity, split into blocks.\n- Springer resolution: a smooth geometric space that resolves singularities of nilpotent cones and relates to representation theory.\n- Ring isomorphism: a one-to-one correspondence that preserves both addition and multiplication.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "We show that the twisted Hochschild--Kostant--Rosenberg isomorphism of Kontsevich and Calaque--Van den Bergh is compatible with the action of any affine algebraic group on a smooth quasi projective variety. The proof is a naturality argument. As a consequence, the Bezrukavnikov-Lachowska description of the Hochschild cohomology of a block of the small quantum group becomes a ring isomorphism after a twist by the Todd class of the corresponding (parabolic) Springer resolution. For the principal block, this Todd class is trivial, so the untwisted map is already multiplicative; for singular blocks the twist is in general nontrivial, for instance for $T^* \\mathbb P^n$ with $n \\geq 2$.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.20112",
+   "title": "Conjugacy quandles, enveloping groups and representation categories",
+   "url": "https://arxiv.org/abs/2612.20112",
+   "authors": [
+    "Mohamad Maassarani"
+   ],
+   "label": "arXiv:2612.20112v1",
+   "primary_category": "math.GR",
+   "date": "2026-12-15",
+   "summary": {
+    "one_liner": "For finite groups G and H, the paper shows that the conjugacy quandles Conj(G) and Conj(H), their enveloping groups, and their categories of complex finite-dimensional representations are all equivalent conditions, and that Conj(G) ≅ Conj(H) holds exactly when |G| = |H| and G and H have isoclinic CP covers.",
+    "plain": "The paper studies a algebraic structure called a quandle, built from a group by looking at how its elements conjugate one another. It asks when two different such structures can be treated as the same for the purposes of their associated symmetry objects, called enveloping groups, and the categories of representations (ways of acting by matrices) they give rise to. The authors show that for conjugacy quandles of finite groups this kind of coincidence cannot happen: equal quandles, equal enveloping groups and equivalent representation categories all occur together, and the group-theoretic condition for this is stated in terms of isoclinic CP covers.",
+    "why": "The text notes that two non-isomorphic finite quandles can share enveloping groups and representation categories in general, and this paper proves that the phenomenon does not occur for conjugacy quandles of finite groups. This sharpens the link between quandle theory, group theory and tensor categories; the broader significance beyond this specific setting is not described in the text.",
+    "background": "- Group: a set with an associative operation, inverses and an identity (e.g. symmetries of a shape).\n- Conjugation: in a group, x is conjugated by g to give g x g^{-1}.\n- Quandle: a set with an operation modelled on conjugation, satisfying algebraic axioms; Conj(G) is the quandle whose elements are the group elements, with conjugation as the operation.\n- Enveloping group: a group built from a quandle that captures its symmetries.\n- Representation category: the collection of ways a structure acts on complex vector spaces, organised with tensor (combining) operations.\n- Tensor equivalence: a structure-preserving correspondence between two such categories.\n- Isoclinic groups / CP covers: related group-theoretic constructions (central extensions) whose exact definitions are not given in the text.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Two finite non-isomorphic quandles can share isomorphic enveloping groups and hence equivalent tensor categories of complex finite dimensional representations. We prove that this is not possible for finite conjugacy quandles of groups. We show that, for $G$ and $H$ finite groups, the following statements are equivalent : $Conj(G)$ is isomorphic to $Conj(H)$, the enveloping groups of $Conj(G)$ and $Conj(H)$ are isomorphic, the categories of finite dimensional complex representations of $Conj(G)$ and $Conj(H)$ are tensor equivalent. We also prove that $Conj(G)$ and $Conj(H)$ are isomorphic if and only if $\\vert G \\vert=\\vert H \\vert$ and $G$ and $H$ have isoclinic CP covers.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.18068",
    "title": "Additive-multiplicative double Poisson vertex algebras",
@@ -13,12 +55,12 @@
    "primary_category": "math.QA",
    "date": "2026-12-14",
    "summary": {
-    "one_liner": "The paper introduces additive-multiplicative double Poisson vertex algebras and shows, via a graded Lie algebra, that their structures correspond bijectively to Maurer–Cartan elements of that algebra.",
-    "plain": "This is a research paper in algebra about a new kind of algebraic structure that combines two ways of \"combining\" quantities, addition and multiplication, in a setting that already generalizes Poisson structures. The authors build a special type of graded Lie algebra, a bookkeeping object for symmetries, and show that the structures they want can be encoded as solutions to a single equation inside it. The text gives no examples or further applications.",
-    "why": "The work extends a line of research on double Poisson and vertex algebras, which appear in the study of integrable systems and mathematical physics. The abstract does not state any concrete applications, so its wider significance is unclear from the text alone.",
+    "ai": true,
     "background": "- Poisson algebra: an algebra with a bracket that obeys the Leibniz rule, used to model classical mechanics.\n- Vertex algebra: an algebraic framework from conformal field theory, with operations indexed by a variable.\n- Double Poisson structure: a noncommutative generalization of a Poisson bracket.\n- Graded Lie algebra: a Lie algebra whose elements carry a degree, used as bookkeeping for symmetries.\n- Maurer–Cartan element: a solution of a quadratic equation in a graded Lie algebra; it encodes a structure on the underlying object.\n- Bijective correspondence: a one-to-one match between two sets.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The paper introduces additive-multiplicative double Poisson vertex algebras and shows, via a graded Lie algebra, that their structures correspond bijectively to Maurer–Cartan elements of that algebra.",
+    "plain": "This is a research paper in algebra about a new kind of algebraic structure that combines two ways of \"combining\" quantities, addition and multiplication, in a setting that already generalizes Poisson structures. The authors build a special type of graded Lie algebra, a bookkeeping object for symmetries, and show that the structures they want can be encoded as solutions to a single equation inside it. The text gives no examples or further applications.",
+    "why": "The work extends a line of research on double Poisson and vertex algebras, which appear in the study of integrable systems and mathematical physics. The abstract does not state any concrete applications, so its wider significance is unclear from the text alone."
    },
    "abstract": "Motivated by double Poisson vertex algebras, double multiplicative Poisson vertex algebras and Poisson $H$-pseudoalgebras, we introduce additive-multiplicative double Poisson vertex algebras. Starting from an additive-multiplicative analogue of the graded Lie algebra governing double Lie algebra structures, we construct a graded Lie algebra whose Maurer--Cartan elements correspond bijectively to additive-multiplicative double Poisson vertex algebra structures.",
    "source": "arxiv"
@@ -36,12 +78,12 @@
    "primary_category": "math.NT",
    "date": "2026-12-14",
    "summary": {
-    "one_liner": "The paper proves Whittaker period formulas for strongly generic cuspidal automorphic representations of symplectic and quasi-split even orthogonal groups over number fields (under temperedness at archimedean places), thereby establishing the Lapid-Mao conjectures in these cases.",
-    "plain": "The paper concerns a precise identity in pure mathematics that links two kinds of number-theoretic data attached to symmetry groups: certain \"Whittaker coefficients,\" which are integrals that pick out a special kind of signal, and a special value of an L-function, which encodes deep arithmetic information. The authors prove that this identity holds for a broad class of objects, using a reduction to local calculations at each place of the number field. The text indicates that the argument covers the symplectic case and the even orthogonal case, with the orthogonal result then deduced for the special orthogonal group.",
-    "why": "The Lapid-Mao conjectures predict how Whittaker coefficients relate to L-values, and the text says this work completes them for these groups under the stated temperedness assumption. Its importance lies in connecting this framework to the broader Langlands program, but the abstract alone does not show what further consequences follow.",
+    "ai": true,
     "background": "- Automorphic representations: symmetry-invariant functions on adelic quotients of groups, the central objects of the Langlands program.\n- Cuspidal and generic: \"cuspidal\" means the representation has no simple piece-by-piece decomposition; \"generic\" means it admits a Whittaker model (a realization via a specific character).\n- Whittaker coefficient/period: an integral of an automorphic form against a character on a unipotent subgroup; it measures how the form behaves along that subgroup.\n- L-function and adjoint L-value: analytic functions encoding arithmetic data; the adjoint L-value is a specific special value attached to the group's Lie algebra representation.\n- Symplectic and orthogonal groups: classical matrix groups preserving a bilinear form; \"even orthogonal\" and \"special orthogonal\" are variants.\n- Number field and places: global fields such as the rationals and their completions at primes (nonarchimedean) and at the real/complex embeddings (archimedean).\n- Temperedness: a growth condition on representations, close to the Ramanujan-type bounds.\n- Theta correspondence and descent: standard tools relating representations of different groups.\n- Local constants, Howe test vectors, formal degree: technical local ingredients used to pin down the constants.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The paper proves Whittaker period formulas for strongly generic cuspidal automorphic representations of symplectic and quasi-split even orthogonal groups over number fields (under temperedness at archimedean places), thereby establishing the Lapid-Mao conjectures in these cases.",
+    "plain": "The paper concerns a precise identity in pure mathematics that links two kinds of number-theoretic data attached to symmetry groups: certain \"Whittaker coefficients,\" which are integrals that pick out a special kind of signal, and a special value of an L-function, which encodes deep arithmetic information. The authors prove that this identity holds for a broad class of objects, using a reduction to local calculations at each place of the number field. The text indicates that the argument covers the symplectic case and the even orthogonal case, with the orthogonal result then deduced for the special orthogonal group.",
+    "why": "The Lapid-Mao conjectures predict how Whittaker coefficients relate to L-values, and the text says this work completes them for these groups under the stated temperedness assumption. Its importance lies in connecting this framework to the broader Langlands program, but the abstract alone does not show what further consequences follow."
    },
    "abstract": "We establish Whittaker period formulas for strongly generic cuspidal automorphic representations of symplectic groups and quasi-split even orthogonal groups over number fields, assuming temperedness at every archimedean place. In the orthogonal case, our main result is formulated for the full orthogonal group and allows arbitrary automorphic extensions of the generic character to its reflection stabilizer. We deduce the corresponding formula for the special orthogonal group as a corollary. Together with the symplectic result, this proves the Lapid-Mao conjectures for symplectic and quasi-split even special orthogonal groups under the stated temperedness assumption. The formulas relate Whittaker coefficients to the Petersson pairing, the adjoint L-value, and canonical local Whittaker forms, with the predicted finite factors. The proof combines symplectic automorphic descent with theta correspondence to reduce the global statement to the determination of local constants. At nonarchimedean places, including those of residue characteristic two, these constants are computed using explicit Howe test vectors and root exchange. At archimedean places, an argument using Plancherel density extends the formal-degree method from discrete series to tempered representations.",
    "source": "arxiv"

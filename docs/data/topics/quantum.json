@@ -1,7 +1,60 @@
 {
  "slug": "quantum",
- "updated": "2026-12-14",
+ "updated": "2026-12-15",
  "papers": [
+  {
+   "uid": "arxiv:2612.22530",
+   "title": "ArcQML: A Rust-native Quantum Machine Learning Framework",
+   "url": "https://arxiv.org/abs/2612.22530",
+   "authors": [
+    "Songtao Liu",
+    "Xiangzhen Zhou",
+    "Fanxu Meng",
+    "Zhengyi Liu",
+    "Mingyu Huang",
+    "Xianglong Liu",
+    "Shenggang Ying",
+    "Guolong Cui",
+    "Zihao Liu",
+    "Jinlong Chen"
+   ],
+   "label": "arXiv:2612.22530v1",
+   "primary_category": "quant-ph",
+   "date": "2026-12-15",
+   "summary": {
+    "one_liner": "ArcQML is a Rust-native framework for variational quantum algorithms, covering circuit construction, state-vector simulation, Pauli-string observables, reverse-mode autodiff with an adjoint gradient rule, and optimization, benchmarked against four existing quantum machine learning frameworks.",
+    "plain": "Quantum computers can be trained like neural networks: you set adjustable knobs in a quantum circuit and tune them to minimize a score. This paper presents ArcQML, a software toolkit written in the Rust programming language for doing this. The authors report that it ran faster and used much less memory than four comparison toolkits on the specific chemistry and neural-network tests they chose.",
+    "why": "Practical speed and memory use determine how far simulated quantum machine learning experiments can scale, so a faster toolkit can matter to researchers running them. The reported gains come from the authors' own benchmarks on chosen configurations, so how well they carry over to other tasks or hardware is not established by the text.",
+    "background": "- Variational quantum algorithm: a quantum circuit with tunable parameters, trained by a classical optimizer to minimize a loss.\n- State vector simulation: running a quantum circuit on a classical computer by tracking all amplitudes of the qubits; cost grows quickly with qubit count.\n- Qubit: the quantum counterpart of a bit; a 4–14 qubit system is small by hardware standards but large for simulation.\n- Pauli strings: standard building blocks for describing quantum measurements as weighted sums.\n- Automatic differentiation: software that computes gradients (how the loss changes with each parameter) so optimizers can update the parameters.\n- Adjoint method: an efficient way to compute these gradients for quantum circuits without storing every intermediate state.\n- VQE (Variational Quantum Eigensolver): a method for estimating the lowest energy of a molecule; QNN: a quantum neural network.\n- Benchmarks here are the authors' own comparisons against MindQuantum, PennyLane, TensorCircuit and TensorFlow Quantum.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Variational Quantum Algorithms (VQAs) combine a quantum ansatz with classical optimization of a task-dependent loss function. To simplify their implementation, we present ArcQML, a quantum machine learning framework implemented natively in Rust. ArcQML provides core capabilities for quantum circuit construction, state vector simulation, observable expectation evaluation, automatic differentiation, and parameter optimization. ArcQML supports single-state and batched-state vector simulation and represents observables as real linear combinations of Pauli strings. During gradient-based optimization, expectation values are returned as differentiable tensors that can be directly composed with classical operations and loss functions. Reverse-mode automatic differentiation propagates the derivatives of loss function through the classical operations, while a customized adjoint backward rule computes the gradients of circuit parameters. ArcQML supports applications including Variational Quantum Eigensolver (VQE), Quantum Neural Network (QNN), quantum state analysis, unitary synthesis, etc. We benchmark ArcQML against four baseline quantum machine learning frameworks: MindQuantum, PennyLane, TensorCircuit, and TensorFlow Quantum. Across 27 shared VQE benchmark configurations covering six molecular systems with 4-14 qubits and 6-134 circuit layers, ArcQML achieves average speedups of up to 4.17x and uses as little as approximately 1/90 of the peak resident memory required by the selected baseline quantum frameworks. For ten-qubit QNN across 25 configurations with 1-40 circuit layers and 4-64 CPU workers, ArcQML achieves average training speedups of up to 51.89x. These results demonstrate ArcQML's high computational efficiency across the evaluated workloads. The source code is available at https://quantumquill.arclightquantum.com/en/modules/arcqml/index.html.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.22323",
+   "title": "Fault-tolerant single-shot quantum error correction under general local circuit noise",
+   "url": "https://arxiv.org/abs/2612.22323",
+   "authors": [
+    "Yuanchen Zhao",
+    "Zhengyi Han",
+    "Zi-Wen Liu"
+   ],
+   "label": "arXiv:2612.22323v1",
+   "primary_category": "quant-ph",
+   "date": "2026-12-15",
+   "summary": {
+    "one_liner": "The paper proves fault-tolerance thresholds for single-shot quantum error correction under circuit-level general local channel noise, for qLDPC code families including quantum expander, quantum Tanner, and quantum locally testable codes, using efficient local decoders.",
+    "plain": "Quantum computers store information in fragile physical bits that get corrupted, so they need error correction, which normally means repeatedly measuring the system. This paper studies a version that needs only one round of noisy measurements per cycle, which would save time. The authors prove that, when every gate and measurement is subject to arbitrary small local noise, this approach still works below a certain noise level for several families of error-correcting codes.",
+    "why": "Single-shot correction could cut the time overhead of running quantum computers, and the paper tries to show it holds under realistic, messy noise rather than idealized random errors. Its practical impact depends on how the stated thresholds compare with real hardware, which the text does not address.",
+    "background": "- Quantum error correction: encoding information across many physical qubits so errors can be detected and fixed.\n- Syndrome measurement: checking the code for errors without reading out the stored information itself.\n- Single-shot: getting reliable results from just one round of noisy checks per cycle, rather than repeating them.\n- Threshold: the maximum noise rate below which errors can be suppressed as the code grows.\n- qLDPC codes: quantum codes where each check involves few qubits and each qubit is in few checks, which makes them efficient to build.\n- Circuit-level noise with CPTP channels: a general model in which every gate and measurement can have arbitrary local noise, including coherent (non-random-flip) errors.\n- Decoder: the classical algorithm that infers which error occurred from the measurement results.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Single-shot quantum error correction (QEC) enables reliable error suppression from a single round of noisy syndrome measurements per cycle, substantially reducing time overhead. Existing theoretical analyses of single-shot QEC have focused primarily on phenomenological stochastic noise models. Here we establish single-shot thresholds under circuit-level general channel noise, where every elementary operation in the syndrome extraction and correction circuit is subject to arbitrary local CPTP channel noise. This setting accounts for circuit-level fault propagation, correlated data and readout errors, and coherent or non-Pauli errors across gates and measurements. We prove that any qLDPC code family with linear confinement admits a positive sustainable threshold, independent of the number of correction cycles, below which the logical error is exponentially suppressed in the confinement scale and code distance. Beyond this general guarantee, we establish positive sustainable thresholds with exponential suppression in the code distance for quantum expander, quantum Tanner, and asymptotically good quantum locally testable codes, using efficient local decoders with linear sequential and constant parallel runtime per cycle. Our results rigorously demonstrate general fault tolerance of single-shot QEC, laying the foundation for low-overhead quantum computing on realistic hardware.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.18993",
    "title": "Additive Combinatorics and Quantum Information Theory",
@@ -16,12 +69,12 @@
    "primary_category": "quant-ph",
    "date": "2026-12-14",
    "summary": {
-    "one_liner": "A survey of the two-way links between quantum information theory and additive combinatorics, covering structural theorems and higher-order Fourier analysis as applied to quantum testing and learning, average-case complexity, de-quantization, and structure-versus-randomness decompositions.",
-    "plain": "This is a review article about how two areas of mathematics, one studying quantum computers and quantum information and the other studying patterns in sets of numbers, have started to borrow tools from each other. The authors describe how ideas from the second area have helped with tasks such as testing and learning quantum systems, and how they have produced new algorithms and mathematical insights. The text given is only the abstract, so it does not spell out specific results.",
-    "why": "Its value lies in gathering a set of connections that are spread across two fields into one overview, which may help researchers in either area find shared tools. The abstract does not give concrete outcomes, so the practical impact is unclear from this text alone.",
+    "ai": true,
     "background": "- Quantum information theory: the study of computing and communicating with quantum systems, whose states can be in superpositions.\n- Additive combinatorics: a field studying how sets of numbers or group elements can have additive structure, such as arithmetic progressions.\n- Fourier analysis: breaking a function into simple waves or frequency components; \"higher-order\" versions extend this to more complex patterns.\n- Structure-versus-randomness: the idea that any object splits into a structured part that can be described compactly and a random-looking part.\n- Testing and learning: deciding whether an unknown object has a property, or working out its description from sample access.\n- De-quantization: showing that a task thought to need a quantum computer can be done by a classical algorithm.\n- Average-case complexity: how hard a problem is for typical inputs rather than worst-case ones.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "A survey of the two-way links between quantum information theory and additive combinatorics, covering structural theorems and higher-order Fourier analysis as applied to quantum testing and learning, average-case complexity, de-quantization, and structure-versus-randomness decompositions.",
+    "plain": "This is a review article about how two areas of mathematics, one studying quantum computers and quantum information and the other studying patterns in sets of numbers, have started to borrow tools from each other. The authors describe how ideas from the second area have helped with tasks such as testing and learning quantum systems, and how they have produced new algorithms and mathematical insights. The text given is only the abstract, so it does not spell out specific results.",
+    "why": "Its value lies in gathering a set of connections that are spread across two fields into one overview, which may help researchers in either area find shared tools. The abstract does not give concrete outcomes, so the practical impact is unclear from this text alone."
    },
    "abstract": "In recent years, deep connections have emerged between quantum information theory and additive combinatorics, yielding new algorithms and mathematical insights in both fields. We survey these bidirectional connections, highlighting the interplay of structural theorems and higher-order Fourier analysis with quantum testing and learning, average-case complexity, de-quantization, and structure-versus-randomness decompositions.",
    "source": "arxiv"
@@ -42,12 +95,12 @@
    "primary_category": "quant-ph",
    "date": "2026-12-14",
    "summary": {
-    "one_liner": "PanDEMonium runs K perturbed, seeded copies of any belief-propagation-family decoder in parallel on the detector error model and returns the first correction that matches the syndrome, reducing iterations for BP, Relay-BP, BP+OSD and GARI across bivariate-bicycle, surface and color codes.",
-    "plain": "Quantum computers need a classical computer to figure out which errors happened, and that answer has to arrive faster than errors pile up. This paper proposes PanDEMonium, which takes a fast but sometimes stuck decoding method and runs several slightly randomized copies at once, keeping whichever copy gives a valid answer first. The authors report fewer iterations and similar or lower error rates across several code families, including tests on syndromes measured on IQM and Quantinuum hardware.",
-    "why": "Decoding speed is one of the practical limits on running error-corrected quantum computers, so a method that makes existing decoders run in parallel without changing them could matter. The text reports results in simulation and on hardware-measured syndromes, but it does not show how it performs at scales or with hardware noise beyond what was tested.",
+    "ai": true,
     "background": "- Quantum error correction: spreading one logical bit of information over many fragile physical qubits and detecting errors through parity checks, called syndromes.\n- Syndrome: the pattern of failed checks that a decoder uses to infer which errors occurred.\n- Decoder: a classical algorithm that turns a syndrome into a proposed correction.\n- Belief propagation (BP): an iterative message-passing algorithm on a graph; fast, but can oscillate or fail to converge on some codes.\n- Detector error model (DEM): a probabilistic description of which hardware faults trigger which checks; its probabilities are the \"priors\" that get perturbed here.\n- Iterations and logical error rate (LER): iterations measure decoding work; LER is the fraction of rounds where the encoded information is still corrupted after correction.\n- Relay-BP, BP+OSD, GARI: other decoders in this family that improve accuracy but add serial steps.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "PanDEMonium runs K perturbed, seeded copies of any belief-propagation-family decoder in parallel on the detector error model and returns the first correction that matches the syndrome, reducing iterations for BP, Relay-BP, BP+OSD and GARI across bivariate-bicycle, surface and color codes.",
+    "plain": "Quantum computers need a classical computer to figure out which errors happened, and that answer has to arrive faster than errors pile up. This paper proposes PanDEMonium, which takes a fast but sometimes stuck decoding method and runs several slightly randomized copies at once, keeping whichever copy gives a valid answer first. The authors report fewer iterations and similar or lower error rates across several code families, including tests on syndromes measured on IQM and Quantinuum hardware.",
+    "why": "Decoding speed is one of the practical limits on running error-corrected quantum computers, so a method that makes existing decoders run in parallel without changing them could matter. The text reports results in simulation and on hardware-measured syndromes, but it does not show how it performs at scales or with hardware noise beyond what was tested."
    },
    "abstract": "Quantum error correction needs a classical decoder that keeps pace with the hardware, so that errors do not accumulate while qubits wait for corrections. Belief propagation (BP) decoders are fast, but on many codes they converge slowly or get trapped in cycles, and their accurate variants, Relay-BP and BP+OSD, fix this with serial work that lengthens decoding. This work presents PanDEMonium, which makes any BP-family decoder embarrassingly parallel: it runs K unmodified copies of the decoder, each initialized with its own seeded perturbation of the detector error model (DEM) priors, and returns the first correction that satisfies the syndrome. Across bivariate-bicycle, surface, and color codes, PanDEMonium reduces BP's mean iterations by 65% and its logical error rate from 7% to 3% per round, and it reduces the iterations of Relay-BP and BP+OSD by 47-65% and 64% at an equal or lower logical error rate (LER). It also speeds up GARI, which already races decoders in parallel, by 16% at a similar LER. These gains hold under iteration limits, at reduced precision, and on syndromes measured on IQM and Quantinuum quantum computers. PanDEMonium's code and data are available at https://github.com/positivetechnologylab/PanDEMonium.",
    "source": "arxiv"

@@ -1,7 +1,51 @@
 {
  "slug": "signal-processing",
- "updated": "2026-12-14",
+ "updated": "2026-12-15",
  "papers": [
+  {
+   "uid": "arxiv:2612.22156",
+   "title": "Correlated Rayleigh Fading Modeling and Evaluation of Near-Field XL-MIMO Systems",
+   "url": "https://arxiv.org/abs/2612.22156",
+   "authors": [
+    "Mahmoud Zaher",
+    "Emil Bj\\\"ornson"
+   ],
+   "label": "arXiv:2612.22156v1",
+   "primary_category": "eess.SP",
+   "date": "2026-12-15",
+   "summary": {
+    "one_liner": "The paper proposes a correlation-based stochastic channel model for near-field XL-MIMO arrays, with closed-form spatial correlation matrices for uniform planar arrays and a theoretical effective degrees-of-freedom analysis.",
+    "plain": "Future wireless base stations may use very large antenna arrays, which pushes signals into a \"near-field\" zone close to the array where the usual simplifying assumptions break down. This paper builds a statistical model of how radio signals behave in that zone, including scattering from multiple clusters and spatially linked shadowing, so that system performance can be estimated without simulating every path. The authors report closed-form formulas for how neighbouring antennas' signals are correlated and a theoretical analysis of the effective number of independent channels.",
+    "why": "As antenna arrays grow, standard channel models may no longer describe real conditions, so a tractable statistical model could help designers test algorithms at system scale. The text does not report simulation or measurement results, so how well the model matches reality is not shown in this summary.",
+    "background": "- MIMO: using many antennas at once to send and receive several data streams.\n- Far-field vs near-field: far-field assumes waves arrive as flat plane waves; near-field (close to a large array, often hundreds of meters at most) means the wave curvature matters.\n- Channel model: a mathematical description of how radio signals fade and scatter between transmitter and receiver.\n- Fading: random strength changes of a signal caused by reflections and obstacles; Rayleigh fading is a common model for rich scattering with no dominant direct path.\n- Spatial correlation matrix: a table showing how similar the signals at different antennas are.\n- Shadowing: slower signal-strength variation from large obstacles; 3GPP is the standards body for cellular networks.\n- Degrees of freedom: roughly the number of independent data channels a link can support.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Traditional wireless communication systems have predominantly operated in the far-field region of antenna arrays. However, the deployment of extremely large multiple-input multiple-output (XL-MIMO) arrays is expected to shift future wireless communication toward the radiative near-field, which may extend over distances of several hundred meters. This transition introduces new challenges and opportunities for improving wireless network capacity. One major challenge is the absence of stochastic channel models that accurately characterize the propagation environment and enable reliable statistical performance evaluation. This issue is particularly relevant at lower carrier frequencies, where modeling the near-field channel using only a small number of propagation paths may not adequately reflect realistic propagation conditions. To address this limitation, this paper develops a novel correlation-based stochastic near-field channel model. The proposed model characterizes key spatial properties of the channel by incorporating multiple scattering clusters across both the angular and distance domains, and accounting for spatially consistent correlated shadowing in accordance with 3GPP specifications. Closed-form expressions for the spatial correlation matrix of a uniform planar array are developed, offering extremely low computational complexity and enabling efficient large-scale system-level performance evaluation, which is essential for algorithm design and optimization in XL-MIMO systems. Moreover, a theoretical analysis of the effective degrees-of-freedom is devised, showcasing the performance limits of near-field communication over a fading channel.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.20104",
+   "title": "Joint Sparsity-Order and Variance Estimation from Sparse Binary Compressive Measurements via Profile Occupancy Energy Mixture (POEM)",
+   "url": "https://arxiv.org/abs/2612.20104",
+   "authors": [
+    "Sahil Chauhan",
+    "Sreelakshmi K"
+   ],
+   "label": "arXiv:2612.20104v1",
+   "primary_category": "eess.SP",
+   "date": "2026-12-15",
+   "summary": {
+    "one_liner": "The paper proposes POEM, a method that jointly estimates the sparsity order and the coefficient variances of a sparse signal from multiple compressed measurements taken with one fixed sparse binary sensing matrix.",
+    "plain": "When a signal is mostly zeros, compressed sensing can rebuild it from far fewer measurements than usual, but only if you know how many of its entries are non-zero. This paper describes a way to estimate that count, along with how strong the important and background parts of the signal are, directly from the measurements themselves. The authors test it on simulations and on a few real-style data sets, such as wireless channel responses and microscopy images.",
+    "why": "Many real systems do not know their signal's sparsity in advance, so an estimate of it can help decide how many measurements to take. The work is relevant to wireless channel sensing and microscopy, though the text reports only simulations and test cases, so its practical reach beyond those is not established.",
+    "background": "- Compressed sensing: recovering a signal from fewer measurements than its full length, assuming most entries are zero (sparse).\n- Sparsity order: the number of non-zero entries in the signal.\n- Sensing matrix: the rule that combines signal entries into each measurement; here it is binary (0/1) with a fixed number of ones per row.\n- Variance: a measure of how spread out or strong the signal values are.\n- Chi-squared distribution: the distribution of sums of squared random values, used here to model measurement energies.\n- Orthogonal Matching Pursuit (OMP): a common greedy algorithm for reconstructing sparse signals.\n- SNR (signal-to-noise ratio): how strong the signal is relative to noise, given in decibels (dB).\n- Monte Carlo simulation: repeated random trials used to estimate performance.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "The number of measurements required to reconstruct a signal using compressed sensing is dependent on the signal's sparsity order. In many applications, the true sparsity order of the signal of interest as well as the coefficients' distribution are unknown. In this paper, we develop a method called POEM (Profile Occupancy Energy Mixture) to estimate the sparsity order of a sparse signal as well as the variances of its components from multiple measurements with the same fixed sparse binary sensing matrix (BSM) of constant row degree. The coefficients of the signal are assumed to be independent Gaussian random variables, with distinct variances for the significant and background coefficients. Then, the row energies of the measurements have a hypergeometric mixture of chi-squared distributions. The parameters of this mixture, namely, the variance of the non-zero coefficients and the variance of the background noise, as well as the sparsity order of the signal, are estimated simultaneously. An empirical equation, obtained from the results of several Monte Carlo simulations, is used to determine the number of Gaussian measurements that are required to reconstruct a signal of given dimension and sparsity order using the Orthogonal Matching Pursuit (OMP) algorithm. The error of the sparsity order estimate using the 'known noise' estimator is about 2% for 20 dB SNR and 125 observation rounds. Comparatively, other methods such as BSOE and KBSOE have lower estimation errors than Ravazzi's methods for the test cases considered in this paper. The proposed estimator is also tested on signals with time-varying sparsity, compressible DeepMIMO channel responses, and single-molecule localization microscopy (SMLM) images.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.18719",
    "title": "Bayesian Learning of Graph-Based Interaction Potentials with Applications to Studying Animal Behavior",
@@ -18,12 +62,12 @@
    "primary_category": "eess.SP",
    "date": "2026-12-14",
    "summary": {
-    "one_liner": "The paper treats learning the rules of interacting agents (such as animal groups) as a Bayesian inverse problem, jointly inferring an interaction graph and the functional form of pairwise messages, framed from a graph signal processing perspective.",
-    "plain": "The paper looks at how to work out the rules that govern groups of interacting things, such as animals moving together, using only observed data. The authors model each individual as a node in a network, with influences passed along the links, and they estimate both which links matter and what form the influence takes. They test the approach on simulated data and on real datasets.",
-    "why": "Reverse-engineering behavioral rules from tracking data is a practical problem in animal behavior and collective motion. The graph signal processing framing is a new angle, and the text says it recovers existing models and proposes new ones, though the text does not report how well these compare with other methods.",
+    "ai": true,
     "background": "- Interacting agents: many individuals whose movements depend on their neighbors, producing group patterns like flocking.\n- Graph: a set of nodes (individuals) connected by edges (who influences whom).\n- Graph signal processing: extending signal analysis (filtering, smoothing) from regular time or space to data living on networks.\n- Inverse problem: inferring hidden causes (the rules) from observed effects (the trajectories).\n- Bayesian inference: estimating unknowns while stating prior beliefs and updating them with data, giving a distribution over possible answers rather than a single value.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The paper treats learning the rules of interacting agents (such as animal groups) as a Bayesian inverse problem, jointly inferring an interaction graph and the functional form of pairwise messages, framed from a graph signal processing perspective.",
+    "plain": "The paper looks at how to work out the rules that govern groups of interacting things, such as animals moving together, using only observed data. The authors model each individual as a node in a network, with influences passed along the links, and they estimate both which links matter and what form the influence takes. They test the approach on simulated data and on real datasets.",
+    "why": "Reverse-engineering behavioral rules from tracking data is a practical problem in animal behavior and collective motion. The graph signal processing framing is a new angle, and the text says it recovers existing models and proposes new ones, though the text does not report how well these compare with other methods."
    },
    "abstract": "Systems of interacting agents --- for example, populations of animals --- form a mathematically interesting class of dynamical systems with complex emergent behaviors. We consider the \"identification\" problem, where the underlying dynamics must be recovered from data. We take a graphical approach to this problem, viewing interactions as messages passed over a graph; furthermore, we treat this problem as a Bayesian inverse problem, where the graph structure and the functional form of the messages are jointly inferred. This results in a new graph signal processing (GSP) perspective on the interacting agents problem. We explore how to recover models present in the literature, introduce new models that arise naturally from the GSP framing, and train and evaluate these models on a mix of synthetic and real-world datasets.",
    "source": "arxiv"
@@ -41,12 +85,12 @@
    "primary_category": "eess.SP",
    "date": "2026-12-14",
    "summary": {
-    "one_liner": "An attention-based neural network that jointly processes channel impulse responses from multiple anchors to pick out the direct radio path and weight TDoA positioning, evaluated on ray-traced indoor scenes.",
-    "plain": "Indoor positioning systems estimate where a device is by timing radio signals that reach several fixed anchors, but walls can bounce signals so the timing looks later than the true direct path. This paper proposes a neural network that looks at the signal readings from all anchors together, rather than one anchor at a time, to find the direct path and judge whether each anchor has a clear view. On simulated indoor scenes, the authors report about 92% accuracy in finding the direct path, about 96% accuracy in telling line-of-sight from blocked signals, and a 2.33 m mean localization error.",
-    "why": "Reflections that bias timing are a known obstacle to accurate indoor positioning, so a method that uses cross-anchor structure could matter for that problem. The text reports that it holds up better than baselines in an unseen environment, but the evidence is from ray-traced simulations, so how it performs in real buildings is not shown here.",
+    "ai": true,
     "background": "- TDoA (time difference of arrival): locating a device by comparing when a signal reaches different fixed receivers (anchors).\n- Channel impulse response (CIR): a recording of how a radio signal's energy arrives over time, including delayed reflections.\n- Direct path / line-of-sight (LoS): the shortest, unobstructed signal route; NLoS means the route is blocked or reflected.\n- Multipath: signals arriving via several bounced routes, which can make the wrong peak look like the direct one.\n- Attention-based neural network: a model that learns which parts of its input to weigh most heavily.\n- Ray tracing: simulating radio propagation by tracing paths off walls and objects in a 3D model.\n- Soft labels: training targets expressed as probabilities rather than hard yes/no answers.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "An attention-based neural network that jointly processes channel impulse responses from multiple anchors to pick out the direct radio path and weight TDoA positioning, evaluated on ray-traced indoor scenes.",
+    "plain": "Indoor positioning systems estimate where a device is by timing radio signals that reach several fixed anchors, but walls can bounce signals so the timing looks later than the true direct path. This paper proposes a neural network that looks at the signal readings from all anchors together, rather than one anchor at a time, to find the direct path and judge whether each anchor has a clear view. On simulated indoor scenes, the authors report about 92% accuracy in finding the direct path, about 96% accuracy in telling line-of-sight from blocked signals, and a 2.33 m mean localization error.",
+    "why": "Reflections that bias timing are a known obstacle to accurate indoor positioning, so a method that uses cross-anchor structure could matter for that problem. The text reports that it holds up better than baselines in an unseen environment, but the evidence is from ray-traced simulations, so how it performs in real buildings is not shown here."
    },
    "abstract": "Accurate indoor localization with time-difference-of-arrival (TDoA) requires reliable direct-path detection in each anchor's channel impulse response (CIR). In multipath-rich environments, reflected components can dominate the direct path, causing peak detectors to select a biased arrival. Most non-line-of-sight (NLoS) identification and mitigation approaches treat this as a per-anchor problem and operate on scalar range measurements, leaving cross-anchor structure unexploited. We propose a joint processing approach using an attention-based neural network operating on the full multi-anchor CIR matrix. For each anchor, the network predicts a direct-path placement distribution and a visibility score, which directly parameterize a residual-weighted TDoA framework without requiring hard NLoS exclusion. Supervised by channel-derived soft labels, the model captures spatial features rather than memorizing environment-specific geometry. Evaluations on ray-traced indoor scenes demonstrate that the proposed system achieves $91.96\\,\\%$ direct-path detection accuracy, $95.68\\,\\%$ LoS/NLoS classification accuracy, and a $2.33$~m mean localization error, outperforming all evaluated baselines in mean localization error. Furthermore, the model retains strong localization performance in an entirely unseen environment, whereas fingerprinting and range-based baselines degrade substantially.",
    "source": "arxiv"

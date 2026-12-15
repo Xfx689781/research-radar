@@ -1,7 +1,52 @@
 {
  "slug": "economic-theory",
- "updated": "2026-12-14",
+ "updated": "2026-12-15",
  "papers": [
+  {
+   "uid": "arxiv:2612.19578",
+   "title": "Joint Mechanism and Information Design: Information, Incentives, and Economic Coordination",
+   "url": "https://arxiv.org/abs/2612.19578",
+   "authors": [
+    "Guoqiang Tian"
+   ],
+   "label": "arXiv:2612.19578v1",
+   "primary_category": "econ.TH",
+   "date": "2026-12-15",
+   "summary": {
+    "one_liner": "A theoretical paper that jointly designs mechanisms and information structures under hidden information, hidden actions, partial verification, and disclosure, proving a revelation principle and characterizing incentive-compatible implementation via choice obedience and global integral monotonicity.",
+    "plain": "This paper studies how institutions should be designed when both the rules for making decisions and the rules for what information gets collected or revealed are chosen together. It asks which classic results from economic theory still hold when information itself is something the designer controls, and which change. The authors report a set of general results, such as a revelation principle and conditions for incentive-compatible outcomes, and apply the framework to AI oversight, fund ratings, and procurement.",
+    "why": "It tries to connect the economics of information with the economics of incentives, a link that matters for institutions like auditors, rating agencies, and government contracting. The text does not show how far the applications would carry in practice, so its relevance to real policy is an open question.",
+    "background": "- Mechanism design: building rules (contracts, auctions, procedures) so that people reveal private information or act as the designer wants.\n- Revelation principle: a standard result that one can restrict attention to mechanisms where agents truthfully report their information.\n- Hidden information vs. hidden action: an agent may know something the designer does not (hidden information), or the designer cannot observe what the agent does (hidden action).\n- Partial verification: the designer can check some but not all reported claims.\n- Disclosure: deciding what information to reveal to others, possibly only partially.\n- Linear programming and convex optimization: mathematical tools for finding best choices under linear or convex constraints.\n- Hayek, Hurwicz, Coase, Williamson: foundational economists on knowledge use, mechanism design, firm boundaries, and transaction costs.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Economic coordination involves three interdependent dimensions: knowledge, incentives, and economic organization. Integrating insights from Hayek, Hurwicz, Coase, and Williamson, we study joint mechanism and information design with hidden information, screening, hidden actions, private learning, partial verification, endogenous information-production technology, and disclosure. Guided by structural invariance and genuine implementation, we examine which established theoretical results survive, which change and why, and what new economic relationships emerge. We establish a revelation principle and characterize joint incentives through choice obedience and global integral monotonicity. Under additional conditions, we obtain choice first-order conditions and a reporting envelope with a verification wedge; under quasilinearity and regularity, we derive verification-adjusted virtual surplus. The epistemic and incentive values of information need not coincide; institutional value ordering follows from replication of contractual information across truthful and jointly deviating paths. Information technology and disclosure share a common payoff-and-incentive valuation, but independent information production can limit the applicability of convex optimization, whereas finite conditional disclosure retains its linear-programming structure. We identify when institutional instruments can substitute for one another and when selective disclosure has independent economic value. Applications to AI oversight, fund ratings, and procurement reveal new relationships among information, implementation costs, and economic allocation. Joint design thus deepens our understanding of economic coordination and provides a theoretical foundation for more effective institutions.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.19618",
+   "title": "Optimal Decision Making with Rational Inattention Using Noisy Data",
+   "url": "https://arxiv.org/abs/2612.19618",
+   "authors": [
+    "Yuan Zhao",
+    "Atah Abdi",
+    "Mark Dean",
+    "Ali Abdi"
+   ],
+   "label": "arXiv:2612.19618v1",
+   "primary_category": "eess.SP",
+   "date": "2026-12-15",
+   "summary": {
+    "one_liner": "The paper extends rational inattention theory, in which costly information is optimally limited, to settings where the observed data is noisy, derives the resulting optimal decision rule, and illustrates it with a stock trading example.",
+    "plain": "The paper asks how a person should make decisions when the data they can afford to look at is noisy, whether from measurement errors or from data deliberately scrambled to protect secrets. The authors build a model for this case and derive the best decision strategy under it. Using a stock trading example, they report that more noise lowers the chance of a correct decision and so lowers the decision maker's payoff.",
+    "why": "Real decisions are often made from imperfect data, and the paper links that problem to privacy-motivated data distortion. The text does not show how the results compare with other work or how far they generalise beyond the trading example, so its broader significance is unclear.",
+    "background": "- Rational inattention: a theory that people, facing a limited or costly capacity to process information, choose what to pay attention to and how precisely to learn it.\n- Information cost: the price (in effort or resources) of learning more precisely; the model trades this cost against expected payoff.\n- Noisy data: observations that are randomly distorted relative to the true state of the world.\n- Probability of correct decision: how often the chosen action matches the right one given the true state.\n- Parameter estimation: inferring unknown model settings (here the noise level and information cost) from observed behaviour or data.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Rational inattention of decision makers to costly data and information and resources affects their optimal decision making strategies. The theory of rational inattention has found applications in several areas such as economics, finance and psychology. In this paper, we study scenarios where the available data is noisy. The noise may have been generated because of inaccuracies or errors in data collection methods, or the data may have been intentionally distorted to protect private or secret information. Here we introduce a formulation for rationally inattentive decision making when the data is noisy, and derive its optimal decision making strategy. Using a stock trading problem as an example, we demonstrate that as the noise level in the data increases, probability of correct decision decreases. This results in less payoff for the decision maker, when using noisy data. We also show how the noise level and information cost parameters can be estimated using the developed formulation. The results are useful for developing decision making strategies, when using noisy data.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.18328",
    "title": "Territories of Competing Cascades above the Epidemic Threshold",
@@ -13,12 +58,12 @@
    "primary_category": "math.PR",
    "date": "2026-12-14",
    "summary": {
-    "one_liner": "Studies a game where two parties seed competing independent cascades on a sparse stochastic block model above the epidemic threshold, characterising seed territories beyond the leading lottery-contest approximation via eigenvalue-driven corrections, analytic continuation through random protection sets, and an exact share-plus-transfer payoff decomposition.",
-    "plain": "Two parties each try to spread a rival message through a network of people, where each message passes from person to person like a contagion. The paper asks how the parties should split their seeding budget across communities, and how the answer changes once the spread is strong enough to reach most of the network. Its main finding is that a simple \"lottery\" approximation, where each party's share follows the network's leading growth pattern, is refined by explicit correction terms whose size and pattern are predicted from the network's structure.",
-    "why": "The text claims that the seeding game has a tractable structure, including when the larger party is favoured and when equilibria exist, which may matter for models of competitive information campaigns and marketing. The text does not show how far these results hold outside the stochastic block model or the village-network illustration it mentions, so the scope of applicability is uncertain.",
+    "ai": true,
     "background": "- Stochastic block model: a random network model where people belong to communities, with more links within communities than across them.\n- Epidemic threshold: the point where a contagion (here, a message) can spread to a large share of the network rather than dying out.\n- Giant component: the single large connected region that a spreading process reaches once it is above threshold.\n- Offspring matrix and Perron vector: a matrix describing how many new spreaders each group produces, and its leading eigenvector, which gives the relative weight of each group in the long-run spread.\n- Eigenvalues inside or outside the unit disc: values determining whether spread in a given direction fades out or keeps growing across generations.\n- Lottery contest and Blotto game: competition models where each side's chance of winning depends on its share of resources, and in Blotto games, resources are split across several battlefields.\n- Strategic complements and substitutes: whether one party's extra effort makes the other's effort more or less valuable.\n- Pure equilibrium: a stable outcome where neither party gains by changing its strategy alone.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "Studies a game where two parties seed competing independent cascades on a sparse stochastic block model above the epidemic threshold, characterising seed territories beyond the leading lottery-contest approximation via eigenvalue-driven corrections, analytic continuation through random protection sets, and an exact share-plus-transfer payoff decomposition.",
+    "plain": "Two parties each try to spread a rival message through a network of people, where each message passes from person to person like a contagion. The paper asks how the parties should split their seeding budget across communities, and how the answer changes once the spread is strong enough to reach most of the network. Its main finding is that a simple \"lottery\" approximation, where each party's share follows the network's leading growth pattern, is refined by explicit correction terms whose size and pattern are predicted from the network's structure.",
+    "why": "The text claims that the seeding game has a tractable structure, including when the larger party is favoured and when equilibria exist, which may matter for models of competitive information campaigns and marketing. The text does not show how far these results hold outside the stochastic block model or the village-network illustration it mentions, so the scope of applicability is uncertain."
    },
    "abstract": "Two parties seed rival messages that spread as competing independent cascades on a sparse stochastic block model. Above the epidemic threshold the resulting seeding game is, to first order, a lottery contest for the giant component in which a seed's weight is the Perron vector of the offspring matrix. We characterise seed territories beyond this first order. When every other eigenvalue lies inside the unit disc, territories are the lottery share plus an explicit periphery term. In general each eigenvalue outside the unit disc adds a log-periodic correction of predictable order, so the lottery approximation converges at rate $O(\\varepsilon)$, $O(\\varepsilon\\log(1/\\varepsilon))$ or $O(\\varepsilon^{1-\\alpha})$ in the seed density, and a negative eigenvalue makes the correction alternate with the parity of the number of generations before saturation. When each community is viral on its own the contest is tilted toward slower-growing communities, and as cross links weaken it becomes a lottery Blotto game of separate contests. A representation of territories by random protection sets extends them analytically to complex and slightly negative densities; a normal-families argument then shows that, for small budgets and at every allocation, the exact game has the lottery's curvature, so the favourite sees strategic complements, the underdog strategic substitutes, and a pure equilibrium exists. At moderate budgets an exact decomposition splits each party's payoff into a growth-weighted share of total reach plus a zero-sum transfer; the share term explains why the larger party is the favourite and diversifies toward the planner's target, while the transfer, small in levels, carries much of the marginal incentive. Village networks from India illustrate the regime in which each caste bloc is viral on its own.",
    "source": "arxiv"

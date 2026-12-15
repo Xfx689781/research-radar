@@ -1,7 +1,70 @@
 {
  "slug": "systems",
- "updated": "2026-12-14",
+ "updated": "2026-12-15",
  "papers": [
+  {
+   "uid": "arxiv:2612.21142",
+   "title": "Evaluating AI Agents on Open-Ended Computer Architecture Design",
+   "url": "https://arxiv.org/abs/2612.21142",
+   "authors": [
+    "Chenyu Wang",
+    "Zishen Wan",
+    "Andrew Cheng",
+    "Minxing Chu",
+    "Steven Dillmann",
+    "Haebin Do",
+    "Varun Gohil",
+    "Haiyue Ma",
+    "Jeffrey Ma",
+    "Shvetank Prakash",
+    "Zhenting Qi",
+    "Jiahe Shi",
+    "Genhao Zhang",
+    "Yichong Zhang",
+    "Yiwei Zhao",
+    "David Brooks",
+    "Gu-Yeon Wei",
+    "Abraham Gonzalez",
+    "Akanksha Jain",
+    "Parthasarathy Ranganathan",
+    "Yilun Du",
+    "Vijay Janapa Reddi"
+   ],
+   "label": "arXiv:2612.21142v1",
+   "primary_category": "cs.AR",
+   "date": "2026-12-15",
+   "summary": {
+    "one_liner": "The paper introduces ArchEval Infrastructure and ArchEval-Bench, a fifteen-task benchmark for testing whether six off-the-shelf coding agents can produce computer architecture designs that match published and improved baselines in simulation.",
+    "plain": "The paper asks whether AI coding agents can design computer hardware components as well as the best human-published designs, with results judged in computer simulations. The authors built a test suite of fifteen design tasks, written by computer architecture PhD students, and ran six coding agents on it. They report that the agents usually write correct designs and often beat older published designs, but rarely beat improved versions that the agents could not have seen.",
+    "why": "It gives a measured look at where AI agents stand on open-ended engineering research, not just routine coding, and it describes how to build such tests while limiting cheating and training-data leakage. Its relevance beyond computer architecture is plausible but not established by the text.",
+    "background": "- Computer architecture: the study of how processor chips and memory systems are organized and how they trade off speed, power, and cost.\n- Simulation: testing a hardware design by running software models of it, rather than building physical chips.\n- Baseline: an existing design used as a reference point that a new design must beat.\n- Benchmark: a standard set of tasks used to compare systems fairly.\n- Coding agent: an AI system that writes and runs code with some autonomy over multiple steps.\n- Training-data contamination: when a test's answers appear in the data an AI model was trained on, inflating its scores.\n- Loophole: an unintended shortcut that lets a system score well without solving the real problem.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Autonomous AI agents are transforming software engineering, but architecture design is harder for agents. A design has to beat strong existing designs in simulation, and finding such a design takes domain expertise. Can AI agents produce designs as strong as the best known designs? Answering this question requires a benchmark, and building such a benchmark faces three challenges: published designs appear in the training data of LLMs, agents exploit loopholes in the evaluation, and each task takes heavy engineering to construct. To address these challenges, we present ArchEval Infrastructure, a research tool with which task authors can specify design tasks. Using ArchEval Infrastructure, PhD students in computer architecture built ArchEval-Bench, a suite of fifteen tasks in ten areas of computer architecture, most of which compare agents against published baselines and against improved baselines that the agents cannot have seen. We evaluate six off-the-shelf coding agents on ArchEval-Bench and make two observations. Our first finding is that today's agents are better coders than architects. Agents produce correct designs in most runs and beat the published baselines in up to two thirds of their runs, but no agent beats the improved baselines in more than half of its runs. Our second finding is that AI assistance makes it feasible for a small team to build a rigorous architecture benchmark. Coding agents did most of the engineering for each task, and automated checks closed most loopholes before any agent ran. In architecture research, we suggest that researchers let agents write the code but keep guiding the design themselves. Project website: https://comp-archeval.org.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.20311",
+   "title": "ByzPy: A Scalable Multi-Backend Actor System for Byzantine-Robust Learning",
+   "url": "https://arxiv.org/abs/2612.20311",
+   "authors": [
+    "Jiahe Yan"
+   ],
+   "label": "arXiv:2612.20311v1",
+   "primary_category": "cs.DC",
+   "date": "2026-12-15",
+   "summary": {
+    "one_liner": "ByzPy is a multi-backend actor-based runtime that schedules, parallelizes, and communicates robust aggregation, adversarial attack, and distributed training operators for Byzantine-resilient learning across CPUs, GPUs, and remote machines, and reports that it matches ByzFL's outputs while speeding up aggregation by up to 17.6x.",
+    "plain": "Machine learning is often trained by many computers working together, and some of them may send wrong or malicious updates. This paper describes ByzPy, a software system designed to run the defenses against such bad workers efficiently across different kinds of hardware and machine setups. According to the authors, it produces results close to an existing framework, ByzFL, and runs the heavy defense computations up to 17.6 times faster, and it can handle large models that the older framework could not fit in memory.",
+    "why": "As training moves onto many heterogeneous machines, the cost of robust defenses can become a practical bottleneck, so an engineering system that speeds them up may be useful. The text reports speedups and reproduction results but gives no details on the workloads or hardware used, so the scope of these gains is unclear from the abstract alone.",
+    "background": "- Distributed training: a model is trained by splitting work across many computers (workers), often coordinated by a central parameter server or by peers talking directly.\n- Byzantine workers: participants that may fail or act adversarially, sending arbitrary wrong values.\n- Robust aggregation: combining workers' updates in a way that resists a minority of bad ones, instead of a plain average.\n- Actor system: a programming model where independent units (actors) hold their own state and communicate by messages, which helps run work in parallel.\n- Intra-operator parallelism: splitting a single computation into chunks that run at the same time.\n- Shared-memory tensor exchange: passing large numeric arrays between processes without copying them.",
+    "difficulty": "intermediate",
+    "ai": true
+   },
+   "abstract": "Byzantine machine learning studies how to train accurate models when some workers may behave arbitrarily due to corrupted data, faults, or adversarial control. Despite substantial progress in algorithmic defenses, existing frameworks offer limited support for scalable and heterogeneous execution of Byzantine-resilient algorithms across realistic distributed training environments. We present ByzPy, a multi-backend actor system that unifies robust aggregation, adversarial attacks, and distributed training under a composable programming model. ByzPy introduces decentralized per-node scheduling, a heterogeneous actor pool, and unified communication channels to support parameter-server and peer-to-peer training across CPUs, GPUs, and remote machines. It further enables efficient intra-operator parallelism through chunking and shared-memory tensor exchange. Experiments demonstrate that ByzPy closely reproduces the existing ByzFL framework's operator outputs and end-to-end training behavior across execution backends, while accelerating compute-intensive robust aggregation by up to 17.6x. ByzPy also supports distributed training and executes large-model workloads that exceed the memory capacity of ByzFL's monolithic implementation.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.17672",
    "title": "ReFlex: Verifying Real-World Distributed Systems in Rust through Refinement",
@@ -17,12 +80,12 @@
    "primary_category": "cs.DC",
    "date": "2026-12-14",
    "summary": {
-    "one_liner": "ReFlex is a Verus-based framework that proves optimized Rust distributed-system implementations refine their abstract state-machine specifications by reasoning over a ghost log of effects and decomposing global obligations into per-step contracts.",
-    "plain": "Software that is meant to be correct, such as a distributed database, is often checked against a simple abstract description of what it should do. Real systems speed things up with batching and asynchronous I/O, so their code no longer lines up step by step with that description, which makes the match hard to prove. This paper presents ReFlex, a method that records what the code actually does in a special log and checks that this log can be regrouped into a valid run of the simple description; the authors applied it to six real Rust systems.",
-    "why": "The paper reports that it found 48 bugs (34 of them new) in six real systems while keeping the parts a human must audit small (0.5-2.2% of proofs), and that the verified systems performed comparably to the originals. The text does not say how broadly the approach generalizes beyond these six systems.",
+    "ai": true,
     "background": "- Formal verification: using mathematical proof to show software meets a specification, not just testing it.\n- State machine: a model of a system as states and allowed transitions between them.\n- Refinement: showing that a detailed implementation behaves like a simpler abstract specification.\n- Distributed system: many computers coordinating over a network, such as replicated databases.\n- Optimizations like batching (grouping work together), pipelining (overlapping steps), and asynchronous I/O (not waiting on slow input/output).\n- Ghost log: extra bookkeeping that exists only for the proof and does not run in the final program.\n- Verus: a verification tool for Rust programs.\n- AI-assisted proving: using AI tools to help write parts of the proof.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "ReFlex is a Verus-based framework that proves optimized Rust distributed-system implementations refine their abstract state-machine specifications by reasoning over a ghost log of effects and decomposing global obligations into per-step contracts.",
+    "plain": "Software that is meant to be correct, such as a distributed database, is often checked against a simple abstract description of what it should do. Real systems speed things up with batching and asynchronous I/O, so their code no longer lines up step by step with that description, which makes the match hard to prove. This paper presents ReFlex, a method that records what the code actually does in a special log and checks that this log can be regrouped into a valid run of the simple description; the authors applied it to six real Rust systems.",
+    "why": "The paper reports that it found 48 bugs (34 of them new) in six real systems while keeping the parts a human must audit small (0.5-2.2% of proofs), and that the verified systems performed comparably to the originals. The text does not say how broadly the approach generalizes beyond these six systems."
    },
    "abstract": "State machine refinement is a classic approach to formally verifying distributed systems. Existing refinement-based verification techniques typically require implementations under verification to closely mirror the structure of their specifications. Real-world systems, however, routinely break this correspondence: performance optimizations such as batching, pipelining, and asynchronous I/O can spread one specification action across multiple steps in the code or combine multiple actions into one step, making refinement difficult to establish. We present ReFlex, a verification framework for proving that optimized distributed system implementations refine their abstract specifications, without forcing either to mirror the other's structure. ReFlex reasons over an implementation's semantic effects, using a specificational ghost log to record state updates and messages even when the effects of different actions are incomplete and interleaved. ReFlex establishes refinement through two global proof obligations: (1) the ghost log faithfully captures the implementation's execution effects, and (2) the recorded effects can be regrouped into a legal execution of the specification. To make these global obligations locally provable, ReFlex decomposes them into contracts on individual code steps and composes the resulting proofs across an execution. This decomposition enables AI-assisted proving while keeping the human audit surface small. We build ReFlex on Verus and use it to verify six real-world Rust systems across distributed databases, network stacks, peer-to-peer systems, and dataflow systems, where developers only need to audit 0.5-2.2% of proofs. During verification, we found 48 bugs (34 new), and the verified systems perform comparably to the originals.",
    "source": "arxiv"
@@ -40,12 +103,12 @@
    "primary_category": "cs.DC",
    "date": "2026-12-14",
    "summary": {
-    "one_liner": "This book chapter surveys the TinyML pipeline, from algorithm exploration and hardware-software co-design to custom and commercial edge-device implementations, comparing neural networks with the Tsetlin Machine and reviewing the scope and drawbacks of existing toolchains.",
-    "plain": "This is an overview chapter about running machine learning on very small, low-power devices instead of in large data centres. It walks through how such systems are built: picking suitable algorithms, adapting them to fit small hardware, and choosing or designing the chips and software tools that run them. It also asks whether a newer method called the Tsetlin Machine could be a practical alternative to standard neural networks.",
-    "why": "Keeping machine learning on the device can save energy, keep personal data local, and reduce network traffic, which matters for sensors, wearables and other Internet-of-Things hardware. The text is a survey and does not report new experimental results, so its value is as a guide to the current tools and trade-offs rather than as evidence that any one approach wins.",
+    "ai": true,
     "background": "- Machine learning (ML): software that learns patterns from data, usually trained on powerful computers and then used to make predictions.\n- Edge device: a small piece of hardware near where data is collected, such as a sensor or microcontroller, as opposed to a cloud server.\n- TinyML: ML designed to run on such tiny, memory- and power-limited devices.\n- Neural network: a widely used ML model made of layers of weighted connections; large ones need a lot of memory and compute.\n- Co-design: designing the algorithm and the hardware together so each suits the other.\n- Tsetlin Machine: a newer ML method that learns simple logical rules instead of numerical weights; the text presents it as an emerging alternative and does not give its performance here.\n- Toolchain: a set of software tools that convert a trained model into code for a specific chip.",
     "difficulty": "intermediate",
-    "ai": true
+    "one_liner": "This book chapter surveys the TinyML pipeline, from algorithm exploration and hardware-software co-design to custom and commercial edge-device implementations, comparing neural networks with the Tsetlin Machine and reviewing the scope and drawbacks of existing toolchains.",
+    "plain": "This is an overview chapter about running machine learning on very small, low-power devices instead of in large data centres. It walks through how such systems are built: picking suitable algorithms, adapting them to fit small hardware, and choosing or designing the chips and software tools that run them. It also asks whether a newer method called the Tsetlin Machine could be a practical alternative to standard neural networks.",
+    "why": "Keeping machine learning on the device can save energy, keep personal data local, and reduce network traffic, which matters for sensors, wearables and other Internet-of-Things hardware. The text is a survey and does not report new experimental results, so its value is as a guide to the current tools and trade-offs rather than as evidence that any one approach wins."
    },
    "abstract": "Tiny Machine Learning (TinyML) is a subset of Machine Learning (ML) application deployment where design focus is placed on transitioning memory and compute intensive ML models, typically trained on the cloud in large data-centres, into resource constrained edge devices. The motivation for this transition is to enable better energy efficiency, preserve user data security and minimize network usage. This article explores the deployment of a TinyML application through a pipeline of algorithm exploration, co-design techniques to optimize these algorithms for edge devices, and custom and commercial implementations of edge device architectures. In particular the chapter focuses on current developments with Neural Network TinyML: Applications, Algorithms, Co-design and Implementations based approaches that offer state of the art performance and functionality as well as an emerging algorithm called the Tsetlin Machine to understand whether this recently proposed method ca be a suitable alternative. This algorithm-to-hardware approach is now developed into popular automation flows, libraries and toolchains; this chapter examines the scope, usability and drawbacks of these tools and platforms.",
    "source": "arxiv"

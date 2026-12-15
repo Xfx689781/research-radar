@@ -1,7 +1,53 @@
 {
  "slug": "security-cryptography",
- "updated": "2026-12-14",
+ "updated": "2026-12-15",
  "papers": [
+  {
+   "uid": "arxiv:2612.21634",
+   "title": "Budgeting Differential Privacy Across Disentangled Speech Components",
+   "url": "https://arxiv.org/abs/2612.21634",
+   "authors": [
+    "Tom B\\\"ackstr\\\"om",
+    "D\\=avis \\v{S}terns"
+   ],
+   "label": "arXiv:2612.21634v1",
+   "primary_category": "eess.AS",
+   "date": "2026-12-15",
+   "summary": {
+    "one_liner": "The paper proposes applying differential privacy to every disentangled component of speech (speaker identity, phonemes, intonation) under one shared privacy budget, and evaluates it on three VoicePrivacy Challenge voice conversion systems.",
+    "plain": "Speech systems often split a voice recording into parts such as who is speaking, which sounds are said, and how the pitch rises and falls, then hide the sensitive parts. This paper argues that hiding only one part is not enough, because the other parts can still reveal it. The authors add differential privacy (a mathematical guarantee that limits how much any one person's data can show in the output) to all the parts at once, sharing a single privacy budget across them.",
+    "why": "Voice data can identify people, so protecting speech without losing its usefulness matters for voice assistants and medical or call-centre recordings. The reported result is a trade-off: with the full budget, the speaker-identification error rate for an adapted attacker rose from 20% to 25%, at a cost of 1.9 points of word error rate. The text does not show how these numbers compare with other methods, so their wider significance is uncertain.",
+    "background": "- Disentanglement: splitting a signal into separate, independent-looking parts (speaker identity, phonemes, intonation).\n- Differential privacy: a guarantee that outputs change only slightly if one person's data is removed; controlled by a \"privacy budget\" (smaller budget means stronger privacy).\n- Voice conversion: changing a recording so it sounds like another speaker or hides the original speaker.\n- Equal error rate (EER): a score for how often an attacker wrongly matches or rejects speakers; higher means the attacker does worse.\n- Word error rate (WER): share of words a speech recogniser gets wrong; higher means less intelligible output.\n- VoicePrivacy Challenge: a public benchmark for comparing speech anonymisation systems.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Privacy-preserving speech processing typically disentangles speech into components such as speaker identity, phonemes, and intonation. However, protecting a single sensitive component is not sufficient, as components may leak information about each other. State-of-the-art neural models also cannot ensure that the utility of the components is preserved in the output, known as the release. We propose privacy protections using differential privacy on all components with a shared privacy budget. The protections are characterized by three properties: no loss, calibrated protection, and non-interaction. This provides optimal, predictable utility. Our experiments with three voice conversion systems from the VoicePrivacy Challenge show that the complete budget raises the equal error rate of an adapted attacker from 20 % to 25 % at a cost of 1.9 points of word error rate.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.20280",
+   "title": "Hide It All, Prove It Anyway: OPAL, a Function-Hiding, Anytime-Valid Zero-Knowledge Proof of Model Ownership",
+   "url": "https://arxiv.org/abs/2612.20280",
+   "authors": [
+    "Redwanul Karim",
+    "Tobias Feigl",
+    "Christopher Mutschler",
+    "Felix Ott"
+   ],
+   "label": "arXiv:2612.20280v1",
+   "primary_category": "cs.CR",
+   "date": "2026-12-15",
+   "summary": {
+    "one_liner": "OPAL is a zero-knowledge proof protocol that lets a verifier publicly check a neural-network watermark ownership decision, using an anytime-valid sequential test with a false-positive guarantee, while keeping the owner's credentials and detector parameters private.",
+    "plain": "Owners of a machine-learning model sometimes embed a hidden watermark to prove they built it, but checking that claim can expose the secret key or detector settings. This paper describes OPAL, a protocol where the owner proves, with a cryptographic proof, that a sequential statistical test was run correctly and reached its verdict, without revealing the private values. The authors report that the approach works on twelve keyed CIFAR-10 image classifiers, with all checked readouts and proofs verifying, and they measure the computational costs of two implementations.",
+    "why": "Verifying model ownership without leaking the secret is a practical concern for model providers and auditors, and the paper ties that to a statistical guarantee that holds even when testing stops early. The text does not show how widely the approach would be adopted or how it compares with other verification schemes, so its broader significance is uncertain.",
+    "background": "- Watermarking a neural network: hiding a verifiable signal in a model's behavior to later show ownership.\n- Zero-knowledge proof: a way to prove a statement is true without revealing the secret data behind it.\n- False-positive rate (alpha): the chance a test wrongly claims a watermark is present when it is not.\n- Sequential testing with data-dependent stopping: deciding when to stop collecting evidence based on what has been seen so far, which normally inflates error rates unless the method is designed for it (anytime-valid tests are).\n- Commitments and polynomial evaluation: cryptographic tools for fixing values in advance and proving computations over them; Groth16 is a specific proof system.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Neural-watermark verification must validate a decision while keeping credentials and detector parameters private. With data-dependent stopping, the false-positive bound must hold whenever testing stops. We present OPAL, a protocol that makes this sequential decision publicly auditable. A common affine score interface connects four watermark families to a registered anytime-valid test. One zero-knowledge proof binds private scores, predictable bets, and the stopping decision to the registered detector. Under the declared conditional null, the test controls false positives at level alpha despite data-dependent stopping. We prove the same guarantee for the implemented downward-rounded integer capital. A specialized function-hiding construction links polynomial evaluation and arithmetic proofs through shared commitments, with a joint simulation and extraction argument. On twelve keyed CIFAR-10 heads, all 1,152 readouts agree between the native and common representations. All 24 conversion certificates and 72 online proofs verify. Complete implementations using polynomial commitments and Groth16 quantify the costs of two realizations of the registered sequential task. OPAL connects neural-model evidence, statistical validity, and private computation in one verifiable watermark claim.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.17780",
    "title": "Localizing Post-Quantum TLS Authentication Overhead in TLS 1.3: An Empirical Study for Migration Readiness",
@@ -15,12 +61,12 @@
    "primary_category": "cs.CR",
    "date": "2026-12-14",
    "summary": {
-    "one_liner": "A measurement study of seven post-quantum signature schemes inside TLS 1.3 over 802.11ac Wi-Fi and Bluetooth BR/EDR, finding that handshake overhead tracks the serialization time of the larger signature material on the constrained link rather than CPU cost or baseline round-trip time.",
-    "plain": "Encryption standards for secure internet connections are being updated to resist future quantum computers, but the new digital signatures are much larger than today's. This study asks where the extra cost really comes from: the processor, the basic network delay, or the time needed to send the bigger data over a slow link. The authors tested seven signature types over Wi-Fi and Bluetooth, and found that the slowdown mostly came from sending the extra data over the link, not from computation.",
-    "why": "It suggests that a device can pass a CPU-only test for post-quantum readiness and still be slowed down on a constrained connection, which matters for planning migrations of low-bandwidth devices. The text reports results only for this one testbed, so how far the findings generalize to other devices or networks is not established here.",
+    "ai": true,
     "background": "- TLS 1.3: the protocol that secures most web and app connections; a \"handshake\" is the setup exchange at the start.\n- Digital signature: proof of identity used during the handshake; today's schemes (like ECDSA P-256) are tiny, post-quantum ones are far larger.\n- Post-quantum cryptography: methods designed to resist attacks from future quantum computers.\n- SLH-DSA: a post-quantum signature scheme; the 192f variant is one of the largest tested here.\n- Round-trip time (RTT): the delay for a message to go to a server and back.\n- Bluetooth BR/EDR (Classic Bluetooth) and 802.11ac Wi-Fi: the two wireless links tested.\n- Throughput and serialization: the rate at which bits can be pushed onto a link; big messages take time proportional to their size divided by that rate.\n- R-squared: a measure of how closely a straight-line fit matches the data (1.0 is a perfect fit).",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "A measurement study of seven post-quantum signature schemes inside TLS 1.3 over 802.11ac Wi-Fi and Bluetooth BR/EDR, finding that handshake overhead tracks the serialization time of the larger signature material on the constrained link rather than CPU cost or baseline round-trip time.",
+    "plain": "Encryption standards for secure internet connections are being updated to resist future quantum computers, but the new digital signatures are much larger than today's. This study asks where the extra cost really comes from: the processor, the basic network delay, or the time needed to send the bigger data over a slow link. The authors tested seven signature types over Wi-Fi and Bluetooth, and found that the slowdown mostly came from sending the extra data over the link, not from computation.",
+    "why": "It suggests that a device can pass a CPU-only test for post-quantum readiness and still be slowed down on a constrained connection, which matters for planning migrations of low-bandwidth devices. The text reports results only for this one testbed, so how far the findings generalize to other devices or networks is not established here."
    },
    "abstract": "Over the past few years, post-quantum cryptography has moved from a research agenda into a standardization reality, and the discussion has shifted from whether migration is necessary to how deployed systems will absorb it. Because the replacement signatures are larger by orders of magnitude, migrating TLS authentication is widely assumed to be expensive. But where does that expense actually fall, on cryptographic computation, on baseline network latency, or on carrying the enlarged material across a constrained link? To answer this, this paper presents a measurement study spanning seven signature schemes across a 557-fold single-signature size range, from 64 B for ECDSA P-256 to 35,664 B for SLH-DSA-192f, over 802.11ac Wi-Fi and Classic Bluetooth BR/EDR, with 30 repetitions per configuration and per-handshake packet capture. Client and server CPU stay within 10 ms per handshake except for SLH-DSA-192f (48 ms); over Bluetooth, handshake duration rises from 0.12 s to 1.25 s and the non-client-CPU residual grows from 71% to 95% of the total. Baseline round-trip time cannot account for this, being a fixed property of a path. Instead, the time spent waiting inside the handshake grows by 7.65 ms per kilobyte carried ($R^2 = 0.999$ over all 48 signature-KEM pairings, SLH-DSA-192f included), matching the link's measured 0.75 Mb/s capacity rather than its 2.1 Mb/s nominal rate: the path is limited by serializing the enlarged material. On this testbed, a device can therefore pass a CPU-only readiness benchmark while substantial overhead still appears on its constrained path.",
    "source": "arxiv"
@@ -40,12 +86,12 @@
    "primary_category": "cs.CR",
    "date": "2026-12-14",
    "summary": {
-    "one_liner": "Argox is an open-source, inference-time defense that screens incoming prompts with a council of five heterogeneous LLM evaluators whose threat scores are combined by an adaptive consensus rule, evaluated on a new 1,878-prompt multilingual benchmark.",
-    "plain": "Large language models can leak private information or be tricked by specially crafted prompts, such as attempts to pull out training data or hidden system instructions. This paper describes Argox, a filter that checks each incoming prompt before it reaches the model, asking five separate AI models to rate whether the prompt looks like an attack and then combining their answers. On the authors' own test set of 1,878 prompts in six languages, it reported 95.58% accuracy on benign prompts and no attack prompts labeled as safe.",
-    "why": "Most prior privacy defenses need retraining the model, which is often impossible for deployed commercial systems, so a filter that sits in front of a model is a practically relevant direction. The results come from the authors' own benchmark and have not been independently tested, so how well they hold up on real-world attacks is still open.",
+    "ai": true,
     "background": "- Model inversion: an attack that tries to reconstruct private training data by querying a model.\n- Training data extraction: getting a model to repeat memorized text, such as personal details.\n- Prompt injection and jailbreaks: crafted inputs that try to override a model's safety rules or instructions.\n- System prompt extraction: tricking a model into revealing its hidden operating instructions.\n- Inference time: while the model is being used, as opposed to during training.\n- Ensemble/council: several models vote or average their judgments to reduce the errors of any single one.\n- Differential privacy and unlearning: training-time methods for limiting memorization of data.",
     "difficulty": "intermediate",
-    "ai": true
+    "one_liner": "Argox is an open-source, inference-time defense that screens incoming prompts with a council of five heterogeneous LLM evaluators whose threat scores are combined by an adaptive consensus rule, evaluated on a new 1,878-prompt multilingual benchmark.",
+    "plain": "Large language models can leak private information or be tricked by specially crafted prompts, such as attempts to pull out training data or hidden system instructions. This paper describes Argox, a filter that checks each incoming prompt before it reaches the model, asking five separate AI models to rate whether the prompt looks like an attack and then combining their answers. On the authors' own test set of 1,878 prompts in six languages, it reported 95.58% accuracy on benign prompts and no attack prompts labeled as safe.",
+    "why": "Most prior privacy defenses need retraining the model, which is often impossible for deployed commercial systems, so a filter that sits in front of a model is a practically relevant direction. The results come from the authors' own benchmark and have not been independently tested, so how well they hold up on real-world attacks is still open."
    },
    "abstract": "Large language models are increasingly vulnerable to privacy attacks at inference time, including model inversion, training data extraction, and prompt injection. Prior research on privacy attacks against LLMs has largely emphasized improving attack success, while practical defenses for deployed models remain limited. Existing mitigation approaches mainly rely on training-time techniques such as differential privacy, data filtering, or unlearning, which are often infeasible for proprietary or already deployed systems. This leaves a critical gap in real-world protection, as no unified inference-time framework currently detects privacy leakage by jointly monitoring multiple signals during generation. This paper presents Argox, an opensource framework for real-time protection of LLMs through a multi-evaluator council architecture that intercepts and classifies incoming prompts before they reach the target model. The system dispatches each prompt to a heterogeneous council of five independently trained LLMs, which return structured threat assessments that are aggregated through an adaptive consensus mechanism. When inter-model disagreement is high, the system applies outlier-robust filtering; when agreement is strong, it uses confidence-weighted averaging. To support systematic evaluation, we have created a multilingual benchmark dataset of 1,878 prompts spanning six languages, covering adversarial attack families such as model inversion, data exfiltration, jailbreak attempts, and system prompt extraction, alongside balanced benign samples. Experimental results show clear separation between benign and adversarial inputs, with 95.58% benign accuracy and no malicious prompts misclassified as benign. Performance is consistent across six languages, confirming multilingual robustness, while council disagreement in over 60% of prompts supports the need for multi-model aggregation.",
    "source": "arxiv"

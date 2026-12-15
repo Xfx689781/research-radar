@@ -1,7 +1,49 @@
 {
  "slug": "numerical-analysis",
- "updated": "2026-12-14",
+ "updated": "2026-12-15",
  "papers": [
+  {
+   "uid": "arxiv:2612.20222",
+   "title": "A Residual-Compatible Framework for Immersed Finite Element Methods for Interface Problems",
+   "url": "https://arxiv.org/abs/2612.20222",
+   "authors": [
+    "So-Hsiang Chou"
+   ],
+   "label": "arXiv:2612.20222v1",
+   "primary_category": "math.NA",
+   "date": "2026-12-15",
+   "summary": {
+    "one_liner": "The paper proposes a framework that builds an immersed finite element method for elliptic interface problems with coupled solution and flux jumps, using the interface residual from the variational formulation to define the local approximation space and degrees of freedom, with a stabilized Galerkin scheme and a stability-based interpolation theory.",
+    "plain": "Many physical problems involve two materials meeting along a boundary, where the quantities passing across that boundary must satisfy specific rules. This paper describes a new way to design numerical methods for such problems on simple meshes that ignore the boundary's shape. Instead of forcing the boundary rules onto standard local pieces, the authors start from the underlying mathematical formulation and use the leftover \"interface residual\" to guide how the local approximations are built.",
+    "why": "The approach is aimed at interface problems where several interface quantities are coupled, a setting where the usual construction becomes restrictive. The text reports first-order convergence in an energy norm and second-order convergence in the L2 norm in experiments; the broader reach of the framework beyond this first example is not shown in the text, so its wider impact is uncertain.",
+    "background": "- Finite element methods: approximating an unknown function by piecewise simple pieces on a mesh of small cells.\n- Interface problems: equations where material properties jump across a boundary, so the solution and its flux must satisfy transmission rules there.\n- Immersed methods: meshes that do not conform to the interface, so the interface cuts through cells instead of following their edges.\n- Weak (variational) formulation: rewriting the equation in an integral form that naturally carries boundary conditions.\n- Convergence order: how quickly the error shrinks as the mesh is refined; first order means error roughly halves when mesh size halves, second order means roughly quarters.\n- Energy norm and L2 norm: two ways of measuring the size of the error.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Classical immersed finite element methods are typically constructed by enforcing transmission conditions on local piecewise polynomial spaces. For interface problems whose transmission laws couple multiple interface quantities, this construction becomes increasingly restrictive, motivating a different construction principle. In this paper, we propose a residual-compatible framework for constructing immersed finite element methods directly from the underlying variational formulation. The weak formulation naturally identifies an interface residual that characterizes the interface coupling. This residual becomes the organizing principle for constructing the local approximation space and its associated degrees of freedom. As a first realization of the proposed framework, we develop an immersed finite element for elliptic interface problems with coupled solution and flux jumps. The interpolation theory is built upon the stability of the local interpolation matrix, avoiding geometric transformations between reference and physical interface elements. Combined with a stabilized Galerkin formulation compatible with the interface residual, the proposed method achieves first-order convergence in the mesh-dependent energy norm, while the numerical experiments exhibit second-order convergence in the $L^2$-norm. The proposed framework shifts the construction of immersed finite element methods from enforcing interface conditions to representing the interface quantities revealed by the underlying variational formulation.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.22785",
+   "title": "The Aggregated Grid Finite Element Method for the Poisson Equation",
+   "url": "https://arxiv.org/abs/2612.22785",
+   "authors": [
+    "Wei Leng"
+   ],
+   "label": "arXiv:2612.22785v1",
+   "primary_category": "math.NA",
+   "date": "2026-12-15",
+   "summary": {
+    "one_liner": "The paper builds an aggregated finite element method for the Poisson equation, grouping fine-grid triangles into coarse triangle-like aggregates with polyline edges, proves unisolvence and a priori error estimates under geometric admissibility conditions, and uses the space to form a two-level preconditioner with a condition number bounded independently of the fine, aggregate, and ratio parameters.",
+    "plain": "Engineers and scientists often simulate physical fields such as heat or pressure on a very fine mesh of small cells, which produces huge systems of equations. This paper groups those small cells into larger, triangle-shaped blocks that still follow the original fine boundaries, so fewer unknowns need to be solved. The authors prove the method is mathematically sound and accurate under certain shape conditions, and use the coarse blocks to speed up solving the original fine system.",
+    "why": "Reducing the number of unknowns while keeping the fine geometry matters for large simulations, where solving the equations is often the bottleneck. The stated preconditioner result, that iteration counts stay nearly constant under refinement, is the central practical claim; its real-world payoff depends on how well it performs beyond the reported test problems, which the text does not establish.",
+    "background": "- The Poisson equation is a standard model for steady diffusion, such as heat flow or electrostatics.\n- The finite element method approximates a solution by piecewise simple functions on a mesh of small cells (here, triangles).\n- Degrees of freedom are the unknown values attached to mesh points or edges; fewer of them means a smaller system to solve.\n- A coarse space is a smaller set of basis functions built from a fine mesh, used to speed up iterative solvers.\n- A preconditioner transforms a linear system so iterative solvers converge faster; the condition number measures how hard the system is to solve, and a bounded one means convergence speed does not degrade as the mesh is refined.\n- A priori error estimates bound the approximation error before computing the solution, typically showing how it shrinks with mesh size.\n- Unisolvence means the chosen degrees of freedom uniquely determine the local function.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "A coarse space constructed from an existing fine grid can reduce the number of unknowns while preserving the geometry represented by the fine grid. We develop an aggregated finite element method for the Poisson problem by grouping fine elements into triangle-like aggregates over the entire domain. Each aggregate contains three coarse vertices and three polyline edges that follow the fine grid edges. Shared vertex and edge degrees of freedom further reduce global unknowns in the generally nonconforming space. Under some geometric admissibility conditions, we prove the uniform unisolvence of the aggregate degrees of freedom and derive the corresponding a priori error estimates for the resulting discretization. Furthermore, the aggregated finite element space is used to construct a two level preconditioner for the standard conforming finite element system on the fine grid. It is proved that the spectral condition number of the preconditioned system is bounded independently of the fine grid size, the aggregate size, and their ratio. The numerical experiments confirm the predicted convergence rates and show that the number of preconditioned iterations is nearly unchanged under grid refinement.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.17618",
    "title": "An efficient two-grid mixed finite element method for the Swift--Hohenberg equation",
@@ -14,12 +56,12 @@
    "primary_category": "math.NA",
    "date": "2026-12-14",
    "summary": {
-    "one_liner": "Stability and error estimates for a two-grid mixed finite element scheme, combined with Crank–Nicolson time stepping, applied to the Swift–Hohenberg equation.",
-    "plain": "This paper looks at a faster way to compute approximate solutions of the Swift–Hohenberg equation, a model for pattern formation in systems such as fluids and chemical mixtures. The method solves the hard nonlinear problem on a coarse grid first, then solves a simpler linear problem on a fine grid. The authors report proofs that the approach is stable and accurate, plus tests showing it reaches the same accuracy as the standard method while running much faster.",
-    "why": "Many simulations of pattern-forming physics are limited by computing cost, so a method that keeps accuracy while cutting run time is useful. The reported speedup of about 21.5 on the finest mesh is from the authors' own experiments, and its value for other problems is not established by this text.",
+    "ai": true,
     "background": "- Partial differential equation: an equation describing how a quantity changes in space and time.\n- Swift–Hohenberg equation: a nonlinear model used to describe spontaneous pattern formation (stripes, spots).\n- Finite element method: a standard way to approximate solutions by splitting space into small pieces (a mesh).\n- Mixed finite element method: a variant that approximates an extra related quantity alongside the main one, often used to handle derivatives more accurately.\n- Two-grid method: solve a hard nonlinear problem on a coarse mesh, then correct with a linear solve on a fine mesh.\n- Crank–Nicolson: a standard time-stepping scheme that is second-order accurate in the time step.\n- Error estimate and stability: proofs bounding how far the approximation is from the true solution, and that small inputs do not cause blow-up.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "Stability and error estimates for a two-grid mixed finite element scheme, combined with Crank–Nicolson time stepping, applied to the Swift–Hohenberg equation.",
+    "plain": "This paper looks at a faster way to compute approximate solutions of the Swift–Hohenberg equation, a model for pattern formation in systems such as fluids and chemical mixtures. The method solves the hard nonlinear problem on a coarse grid first, then solves a simpler linear problem on a fine grid. The authors report proofs that the approach is stable and accurate, plus tests showing it reaches the same accuracy as the standard method while running much faster.",
+    "why": "Many simulations of pattern-forming physics are limited by computing cost, so a method that keeps accuracy while cutting run time is useful. The reported speedup of about 21.5 on the finest mesh is from the authors' own experiments, and its value for other problems is not established by this text."
    },
    "abstract": "This paper is concerned with the stability and error estimates of a two-grid mixed finite element method for the Swift--Hohenberg equation. The proposed method combines the Crank--Nicolson time discretization with a two-grid finite element approximation, in which the nonlinear problem is solved on a coarse grid followed by a linearized problem on a fine grid. A new stability estimate is established for the coarse-grid approximation, and optimal error estimates of order $O(h^{q+1}+H^{2(q+1)}+\\tau^2)$ are derived for the fine-grid approximation. Numerical experiments are also provided to validate the theoretical results and demonstrate the computational efficiency of the proposed method. The numerical results show that the two-grid method achieves the same convergence order as the standard fully implicit mixed finite element method while significantly reducing the CPU time, with a speedup of approximately $21.5$ on the finest mesh.",
    "source": "arxiv"
@@ -37,12 +79,12 @@
    "primary_category": "math.NA",
    "date": "2026-12-14",
    "summary": {
-    "one_liner": "Proves optimal-order error estimates for a fully discrete, monolithic P_k-P_{k-1}-P_k ALE finite element scheme (k>=2) for fluid-structure interaction with a solution-dependent moving interface, including geometric errors from the unknown interface motion, and adds an initial correction term to achieve these rates.</one_liner>\n<parameter name=\"plain\">This paper studies how accurately a computer simulation can predict a fluid interacting with a flexible structure, such as blood pushing on a vessel wall, when the boundary between them moves as part of the solution. The authors show that their numerical method converges at the best possible rate as the mesh is refined, once an extra correction term is added at the start. They also check this with two-dimensional test computations.",
-    "plain": "",
-    "why": "Reliable error bounds are what let engineers trust moving-boundary simulations, which matter in biomechanics, aeronautics and similar fields. The text is limited to the mathematical analysis and a few 2D experiments, so its reach beyond these settings is not something the abstract establishes.",
+    "ai": true,
     "background": "- Fluid-structure interaction (FSI): fluid flow and a deforming solid influence each other.\n- Finite element method: splitting a domain into small pieces (a mesh) to approximate the solution of equations on a computer.\n- Arbitrary Lagrangian-Eulerian (ALE) approach: a way to let the mesh move with the interface while the fluid is still computed on it.\n- Convergence rate: how quickly the numerical error shrinks as the mesh gets finer; \"optimal\" means it matches the best rate the method's polynomial degree allows.\n- Monolithic scheme: fluid, structure and mesh are solved together in one system rather than alternately.\n- Sobolev norms (H^1, L^2, L^infinity in time): standard ways of measuring the size of errors in velocity, displacement and pressure.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "Proves optimal-order error estimates for a fully discrete, monolithic P_k-P_{k-1}-P_k ALE finite element scheme (k>=2) for fluid-structure interaction with a solution-dependent moving interface, including geometric errors from the unknown interface motion, and adds an initial correction term to achieve these rates.</one_liner>\n<parameter name=\"plain\">This paper studies how accurately a computer simulation can predict a fluid interacting with a flexible structure, such as blood pushing on a vessel wall, when the boundary between them moves as part of the solution. The authors show that their numerical method converges at the best possible rate as the mesh is refined, once an extra correction term is added at the start. They also check this with two-dimensional test computations.",
+    "plain": "",
+    "why": "Reliable error bounds are what let engineers trust moving-boundary simulations, which matter in biomechanics, aeronautics and similar fields. The text is limited to the mathematical analysis and a few 2D experiments, so its reach beyond these settings is not something the abstract establishes."
    },
    "abstract": "The convergence of arbitrary Lagrangian-Eulerian (ALE) finite element methods for fluid-structure interaction (FSI) problems with a solution-driven moving interface is studied in this paper. In addition to the finite element approximation errors, the geometric approximation errors due to the unknown interface motion and mesh evolution are considered as well within the ALE frame. By adding an initial correction term to the numerical scheme, the optimal convergence rates of fluid velocity, structural displacement and ALE mesh motion in L^\\infty(0,T;H^1) norm, as well as of pressure in L^\\infty(0,T;L^2) norm, are proved for a fully discrete, monolithic P_k-P_{k-1}-P_k finite element method with k>=2 which tracks the unknown moving interface using the ALE approach. Numerical experiments in two dimensions are presented to support the theoretical error analysis.",
    "source": "arxiv"

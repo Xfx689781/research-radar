@@ -1,7 +1,49 @@
 {
  "slug": "logic",
- "updated": "2026-12-14",
+ "updated": "2026-12-15",
  "papers": [
+  {
+   "uid": "arxiv:2612.21609",
+   "title": "Order-types of uncountable models of Peano arithmetic",
+   "url": "https://arxiv.org/abs/2612.21609",
+   "authors": [
+    "Xuanheng Zhao"
+   ],
+   "label": "arXiv:2612.21609v1",
+   "primary_category": "math.LO",
+   "date": "2026-12-15",
+   "summary": {
+    "one_liner": "The paper shows that there is a nonstandard model of Peano arithmetic whose order type is not isomorphic to the order type of any model of true arithmetic.",
+    "plain": "This paper is about the \"shape\" of the number systems that logicians build to study arithmetic, the rules for adding and multiplying whole numbers. Such a system can contain many more numbers than the ordinary counting numbers, and the order in which they line up has its own structure. The text reports one result: there is a system obeying the basic rules of Peano arithmetic whose ordering cannot match the ordering of any system that satisfies all the true statements of arithmetic.",
+    "why": "It answers a question about which orderings are possible for these number systems, which bears on how much the basic axioms of arithmetic pin down. The text gives only the headline claim, so its wider significance and connections are not clear from what is provided.",
+    "background": "- Peano arithmetic (PA): a standard list of axioms describing whole numbers, addition, and multiplication.\n- Model: a concrete collection of objects and operations that satisfies a set of axioms.\n- Uncountable model: a model with too many elements to list in a sequence, so larger than the natural numbers.\n- Order type: the pattern in which a model's elements are arranged by \"less than,\" ignoring what the elements are.\n- Isomorphic: having the same structure, so one can be relabelled to look exactly like the other.\n- True arithmetic: the set of all statements about natural numbers that are true; a model of it satisfies every such statement.\n- Only the one-sentence claim is given; no proof or method is described.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "There is a model of PA whose order is not isomorphic to that of any model of true arithmetic.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.21729",
+   "title": "Theories of III$_1$ Factors",
+   "url": "https://arxiv.org/abs/2612.21729",
+   "authors": [
+    "Jananan Arulseelan"
+   ],
+   "label": "arXiv:2612.21729v1",
+   "primary_category": "math.LO",
+   "date": "2026-12-15",
+   "summary": {
+    "one_liner": "The paper uses continuous model theory to axiomatize and classify theories of III_1 von Neumann factors, giving explicit axioms for non-fullness and for absorption of Powers factors, and proving results on universal theories, continuum-many complete theories, and the failure of model completeness.",
+    "plain": "This paper studies the logical description of a particular kind of infinite-dimensional algebraic structure from operator algebra, called III_1 factors. It asks which statements about these structures can be written as formal rules and how many different complete descriptions of them exist. The author reports that there are infinitely many distinct universal theories and continuum many distinct complete theories, and that the theory is effectively enumerable but undecidable.",
+    "why": "It settles a question posed by Goldbring and Houdayer about how many complete theories of III_1 factors exist, and it completes an argument of Farah, Jekel, and Pi that no such complete theory is model complete. The text presents these as the paper's main contributions; its wider significance beyond this specialist area is not discussed in the text.",
+    "background": "- Von Neumann algebras: operator algebras of bounded operators on Hilbert space, the setting for quantum probability and quantum statistical mechanics.\n- Factors: von Neumann algebras with trivial center.\n- Murray–von Neumann classification: factors are types I, II, or III; III_λ is a type III factor whose asymptotic ratio set is determined by λ, and III_1 is the case λ = 1.\n- Powers factors: a specific family of type III factors used as examples.\n- Full factors: factors with a certain property about their central sequences (non-fullness is a related property).\n- Continuous model theory: logic for metric structures, using continuous truth values and approximate quantifiers; the \"∀∃-axioms\" are sentences of a specific logical form in that setting.\n- Theory concepts: a universal theory (statements of universal form), a complete theory (decides every sentence), model completeness, decidability and effective enumerability from computability theory.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "We study theories of $\\mathrm{III}_{1}$ factors in the model theory framework of Ando, the author, Goldbring, Hart, and Sinclair. We give an effective axiomatization of the class of $\\mathrm{III}_{1}$ factors and explicit $\\forall\\exists$-axioms for non-fullness of $\\mathrm{III}_{\\lambda}$ factors for $0 < \\lambda \\leq 1$ and for tensorial absorption of Powers factors by separable $\\mathrm{III}_{1}$ factors. The latter axioms give a stratification of the space of theories of $\\mathrm{III}_{1}$ factors in terms of the asymptotic ratio set. We show that there are infinitely many distinct universal theories of $\\mathrm{III}_{1}$ factors and that the theory of $\\mathrm{III}_{1}$ factors is effectively enumerable but undecidable among other computability-theoretic results. Answering a question of Goldbring and Houdayer, we show that there are continuum many distinct complete theories of $\\mathrm{III}_{1}$ factors. In fact, there are continuum many such theories even among non-full $\\mathrm{III}_{1}$ factors absorbing no Powers factor and having a common universal theory. Finally, we complete an argument of Farah, Jekel, and Pi showing that no complete theory of a $\\mathrm{III}_{1}$ factor is model complete.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.18575",
    "title": "From Ecumenical Proof Theory to Automation: A Tribute to Luiz Carlos Pereira",
@@ -16,12 +58,12 @@
    "primary_category": "cs.LO",
    "date": "2026-12-14",
    "summary": {
-    "one_liner": "A proof-theoretic framework that unifies classical and intuitionistic logic in one system, building on Prawitz's 2015 work, with a recovered 1990s-era idea by Krauss, polarity-based calculi, modal extensions, comparison with Barroso-Nascimento's ECI, and a lightweight ecumenical proof assistant.</one_liner>\n<parameter name=\"plain\">Logicians have long argued about whether the classical rules of reasoning (such as \"every statement is either true or false\") or the stricter intuitionistic rules (which demand a constructive proof) are the right ones. This paper tries to hold both in a single system, so that classical and constructive reasoning can sit side by side and be compared. It collects a decade of related work, recovers unpublished ideas by Krauss, and describes a small software tool for experimenting with such mixed systems.",
-    "plain": "",
-    "why": "It matters to specialists in proof theory and logic who want a single setting for classical and constructive reasoning, and the software aspect may help make these systems usable in automated reasoning. The text does not show how far the framework has been adopted or tested beyond the authors' own library, so its wider impact is uncertain.",
+    "ai": true,
     "background": "- Classical logic accepts rules like \"not not-A implies A\"; intuitionistic logic rejects some of these unless a constructive proof is given.\n- Natural deduction and sequent calculi are two standard formal styles for writing logical proofs.\n- Proof theory studies the structure of proofs themselves, not just which statements are true.\n- Kripke semantics is a standard way of giving meaning to logics, often used for modal logics (logics of necessity and possibility).\n- Glivenko-type results relate classical provability of a statement to intuitionistic provability of its double negation.\n- A proof assistant is a computer program that checks formal proofs.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "A proof-theoretic framework that unifies classical and intuitionistic logic in one system, building on Prawitz's 2015 work, with a recovered 1990s-era idea by Krauss, polarity-based calculi, modal extensions, comparison with Barroso-Nascimento's ECI, and a lightweight ecumenical proof assistant.</one_liner>\n<parameter name=\"plain\">Logicians have long argued about whether the classical rules of reasoning (such as \"every statement is either true or false\") or the stricter intuitionistic rules (which demand a constructive proof) are the right ones. This paper tries to hold both in a single system, so that classical and constructive reasoning can sit side by side and be compared. It collects a decade of related work, recovers unpublished ideas by Krauss, and describes a small software tool for experimenting with such mixed systems.",
+    "plain": "",
+    "why": "It matters to specialists in proof theory and logic who want a single setting for classical and constructive reasoning, and the software aspect may help make these systems usable in automated reasoning. The text does not show how far the framework has been adopted or tested beyond the authors' own library, so its wider impact is uncertain."
    },
    "abstract": "This paper develops an ecumenical proof-theoretic framework unifying classical and intuitionistic logics within a single system. Building on Prawitz's 2015 seminal work, we consolidate a decade of work on natural deduction, sequent calculi, pure and harmonic systems, semantics, and Glivenko-type results. A key contribution is the recovery and formalisation of unpublished work by Krauss, which anticipates modern ecumenical ideas by distinguishing constructive from non-constructive reasoning. We present a unified library including Prawitz-style systems, polarity-based calculi ensuring non-collapse, modal extensions via Kripke semantics, and a comparison with alternative approaches such as Barroso-Nascimento's system $\\ECI$. Finally, we introduce a lightweight ecumenical proof assistant, supporting experimentation with mixed logical systems and connecting proof-theoretic foundations with practical automation.",
    "source": "arxiv"
@@ -38,12 +80,12 @@
    "primary_category": "math.GN",
    "date": "2026-12-14",
    "summary": {
-    "one_liner": "The paper studies when the space of Baire-one functions on an uncountable separable metrizable space is Lindelöf, showing this is independent of ZFC, with Borel's conjecture giving one direction and Luzin sets, diamond, and Cohen extensions giving the other.",
-    "plain": "The paper is about a question in set theory: for certain infinite spaces of points, does a particular \"every open covering can be trimmed to a countable one\" property hold for the space of Baire-one functions (a class of functions built in a controlled way from limits of continuous ones)? The authors show the answer cannot be settled by the standard axioms of mathematics alone. Under Borel's conjecture the property fails, while under other set-theoretic assumptions, such as Jensen's diamond or in certain Cohen extensions, examples exist where even a countable power of this space has the property.",
-    "why": "It settles, in one direction, a question about whether a topological property passes from a space to its function spaces, and shows the answer depends on the set-theoretic background. The text does not indicate applications beyond set-theoretic topology.",
+    "ai": true,
     "background": "- Separable metrizable space: a space like the real line, with a countable dense set of points and a notion of distance.\n- Baire-one function: a function that is a pointwise limit of continuous functions.\n- Pointwise convergence topology: a way of saying functions are close when their values are close at each point.\n- Lindelöf property: every open covering has a countable subcovering.\n- ZFC: the standard axioms of set theory (with the axiom of choice); \"independent of ZFC\" means neither provable nor refutable from them.\n- Borel's conjecture, Rothberger property, Luzin set, Jensen's diamond, Cohen extension: set-theoretic principles and constructions that are the tools used in the argument.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The paper studies when the space of Baire-one functions on an uncountable separable metrizable space is Lindelöf, showing this is independent of ZFC, with Borel's conjecture giving one direction and Luzin sets, diamond, and Cohen extensions giving the other.",
+    "plain": "The paper is about a question in set theory: for certain infinite spaces of points, does a particular \"every open covering can be trimmed to a countable one\" property hold for the space of Baire-one functions (a class of functions built in a controlled way from limits of continuous ones)? The authors show the answer cannot be settled by the standard axioms of mathematics alone. Under Borel's conjecture the property fails, while under other set-theoretic assumptions, such as Jensen's diamond or in certain Cohen extensions, examples exist where even a countable power of this space has the property.",
+    "why": "It settles, in one direction, a question about whether a topological property passes from a space to its function spaces, and shows the answer depends on the set-theoretic background. The text does not indicate applications beyond set-theoretic topology."
    },
    "abstract": "For a separable metrizable space $X$, let $B_1(X)$ be the space of real-valued Baire-one functions with the topology of pointwise convergence. We show that the existence of an uncountable separable metrizable space $X$ with Lindel\\\"of $B_1(X)$ is independent of ZFC. The negative direction follows from Borel's conjecture, since we prove that Lindel\\\"ofness of $B_1(X)$ implies the Rothberger property of $X$. On the positive side, we show that for every Luzin set $X$ and metrizable $Y$, the space $B_1(X,Y)$ is an $F_{\\sigma\\delta}$-subset of $Y^X$, and is $K_{\\sigma\\delta}$ when $Y$ is compact. For dense Luzin sets with no nonempty countable open subsets, we characterize Lindel\\\"ofness through reflection properties of compact sets of colorings and their countable projections. These properties yield examples under Jensen's diamond and in Cohen extensions for which even $B_1(X)^\\omega$ is Lindel\\\"of.",
    "source": "arxiv"

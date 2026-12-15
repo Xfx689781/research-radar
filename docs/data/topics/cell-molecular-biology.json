@@ -1,7 +1,82 @@
 {
  "slug": "cell-molecular-biology",
- "updated": "2026-12-14",
+ "updated": "2026-12-15",
  "papers": [
+  {
+   "uid": "biorxiv:10.64898/2026.12.13.773647",
+   "title": "Systemic Pathologies Induce a Distinct Quiescent State in Tissue-Resident Stem Cells",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.13.773647v1",
+   "authors": [
+    "Gayraud-Morel, B.",
+    "Di Girolamo, D.",
+    "Murolo, M.",
+    "Duarte, P.",
+    "Tsz Ching Chan, I.",
+    "Laville, V.",
+    "Belenguer, G.",
+    "Jordan-Pla, A.",
+    "Metais, T.",
+    "Acampora, L.",
+    "Liu, J.",
+    "He, G. J.",
+    "Shui, A. C.",
+    "Lam, S. W.",
+    "Commere, P.-H.",
+    "Wu, R. W. H.",
+    "Paisant, S.",
+    "Naffakh, N.",
+    "Fan, R. L. Y.",
+    "Poon, L. L. M.",
+    "Bruzzone, R.",
+    "Farinas, I.",
+    "Cheung, T. H.",
+    "Tajbakhsh, S."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.12.13.773647 v1",
+   "primary_category": "cell biology",
+   "date": "2026-12-15",
+   "summary": {
+    "one_liner": "Influenza infection and non-metastatic tumors push skeletal muscle, fibro-adipogenic, and neural stem cells into a pathology-associated quiescent state (GPath) in which cells fail to proceed efficiently into S phase, with the block linked to STAT3/SMAD signaling, TNF, and altered chromatin accessibility.",
+    "plain": "Stem cells normally rest in a dormant state and wake up when the body needs repair. This paper reports that illness far from the affected tissue, such as a flu infection or a tumor elsewhere in the body, leaves resting stem cells in muscle and brain in an altered resting state. In muscle stem cells, the cells appear to be held back just before they copy their DNA, so they do not divide as readily.",
+    "why": "It suggests that whole-body disease can reduce the body's capacity to repair tissue, which may matter for muscle loss in illness and cancer. The text does not show whether this happens in people or whether blocking the signals would restore repair, so those links remain open.",
+    "background": "- Quiescence: a reversible resting state in which cells stop dividing but can re-enter the cell cycle.\n- Cell cycle and S phase: the sequence of steps a cell goes through to divide; S phase is when DNA is copied.\n- Stem cell compartments: groups of stem cells in a tissue, here muscle stem cells (MuSCs), fibro-adipogenic progenitors (FAPs), and neural stem cells (NSCs).\n- Markers used: EdU (a label for cells copying DNA), Ki67 (a marker of cells actively dividing), and phospho-RB (a signal of cell-cycle progression).\n- STAT3 and SMAD: intracellular signaling pathways that transmit messages from outside the cell.\n- TNF: an inflammatory cytokine, a signaling protein released during immune responses.\n- Chromatin accessibility: how open or packed DNA is, which affects gene activity.\n- Myofibre atrophy: shrinking of muscle fibres.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Cellular quiescence is fundamental across organisms, but how systemic pathologies alter quiescent stem cells in distal tissues remains poorly understood. Here, influenza virus infection and non-metastatic tumors induce a distinct pathology-associated quiescent state (GPath) in skeletal muscle stem cells (MuSCs), fibro-adipogenic progenitors (FAPs), and neural stem cells (NSCs). Unlike canonical quiescence, GPath cells downregulate multiple quiescence regulators yet fail to progress efficiently into the cell cycle; they instead display reduced cell size, diminished metabolic activity, extracellular matrix disruption, and an immune-associated signature. In MuSCs, timed EdU incorporation, Ki67 kinetics, phospho-RB accumulation, and live imaging place the dominant defect before S-phase, revealing a mechanistic uncoupling between activation licensing, early events marking quiescence exit, and proliferative execution where commitment to productive cell-cycle progression follows through early G1 into S phase. This execution block is enforced by coordinated STAT3- and SMAD-dependent inhibitory signaling and accompanied by altered chromatin accessibility. Elevated inflammatory cytokines, including TNF, partially reproduce the phenotype, while reducing myofibre atrophy through soluble activin receptor type IIB signaling attenuates GPath features. These findings establish GPath as a pathology-induced state in which systemic inflammatory disease selectively restrains proliferative execution across tissue-resident stem cell compartments, identifying a mechanism by which distal pathology regulates regenerative competence.",
+   "source": "biorxiv"
+  },
+  {
+   "uid": "biorxiv:10.64898/2026.12.09.769791",
+   "title": "Human pluripotent stem cells are selectively vulnerable to mesendoderm gene activation",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.09.769791v1",
+   "authors": [
+    "Zhang, N.",
+    "Torre, D.",
+    "Cizin, D. M.",
+    "Guo, T.",
+    "Shim, M.",
+    "Zhao, J.",
+    "Luo, R.",
+    "Hu, N.",
+    "Lee, K.",
+    "Norman, T. M.",
+    "Huangfu, D."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.12.09.769791 v1",
+   "primary_category": "developmental biology",
+   "date": "2026-12-15",
+   "summary": {
+    "one_liner": "A CRISPRi Perturb-seq screen of 1,983 transcription factors and chromatin regulators in human pluripotent stem cells and during definitive endoderm differentiation identifies SOX4 and SOX11 as restrictors of an endoderm gene module, and shows that mesendoderm genes are derepressed more often than neuroectoderm genes across 230 published perturbations.",
+    "plain": "Stem cells that can become any tissue in the body keep genes for later tissue types switched off, but ready to switch on. This paper asks whether that switch-off is equally firm for all tissue types. The authors knocked down about 2,000 gene regulators one at a time and watched the effects on gene activity, and found that two genes, SOX4 and SOX11, help keep endoderm-type genes quiet while supporting neural-type genes.",
+    "why": "The finding that stem cells are more easily pushed toward mesendoderm-type gene activity than toward neural-type activity could matter for how stem cell lines are maintained and directed into specific cell types. The text reports this pattern across the authors' screen and 230 published perturbations, but the link to broader biology is proposed rather than shown, so its significance is still open.",
+    "background": "- Pluripotent stem cells (hPSCs): cells that can form many cell types, used widely in research.\n- Definitive endoderm and mesendoderm: early embryonic germ-layer states that give rise to gut and related organs; neuroectoderm gives rise to nervous system tissue.\n- Transcription factors: proteins that switch genes on or off.\n- CRISPRi: a method that uses modified CRISPR to silence a gene without cutting DNA.\n- Perturb-seq: pairing gene knockdowns with single-cell RNA sequencing to read out each cell's gene activity.\n- Polycomb and CoREST: protein complexes that help keep genes repressed.\n- SOX4/SOX11: related transcription factors; SOX17 and NANOG are markers of endoderm and pluripotency, respectively.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Human pluripotent stem cells (hPSCs) keep developmental genes restrained yet poised for activation. Whether this restraint is equally robust across lineages remains unclear. We performed CRISPRi Perturb-seq to investigate 1,983 transcription factors and chromatin regulators across pluripotency and definitive endoderm differentiation. Diverse perturbations converged on an endoderm gene module during differentiation, with SOX4 and SOX11 among its strongest restrictors. In hPSCs, combined SOX4/11 loss activated mesendoderm genes while reducing neuroectoderm expression, with approximately one quarter of double-knockout cells coexpressing NANOG and SOX17 proteins versus <1% of controls. We propose that SOX4/11 support neural-associated transcription while suppressing mesendoderm genes, in part by sustaining Polycomb and CoREST expression. More broadly, across 230 published hPSC perturbations, mesendoderm genes were upregulated significantly more frequently than neuroectoderm genes, often without coordinated downregulation of pluripotency genes. Thus, developmental gene programs in hPSCs respond asymmetrically to regulatory perturbations, with the pluripotent state selectively vulnerable to mesendoderm derepression.",
+   "source": "biorxiv"
+  },
   {
    "uid": "biorxiv:10.64898/2026.12.10.772984",
    "title": "Mapping Stem Cell Extracellular Vesicle Recipients Reveals Age-Dependent Retargeting",
@@ -25,12 +100,12 @@
    "primary_category": "cell biology",
    "date": "2026-12-14",
    "summary": {
-    "one_liner": "A computational framework that corrects for how many cells of each type are present maps which recipient cells in vivo take up muscle stem cell extracellular vesicles, and reports that in aged muscle the targeting shifts toward monocytes and macrophages rather than EV production dropping.",
-    "plain": "Stem cells release tiny packets called extracellular vesicles that carry signals to nearby cells. This paper asks whether aging weakens muscle repair because stem cells make fewer of these packets, or because the packets end up going to the wrong cells. The authors built a method to map which cells receive the packets in muscle, and they report that aged muscle still makes plenty of packets but sends them preferentially to immune cells such as monocytes and macrophages.",
-    "why": "It suggests that aging may disrupt where cell-to-cell signals go, not only how much is produced, which would reframe how stem cell decline is studied. The text does not show whether correcting this targeting would restore muscle function, so that link remains untested here.",
+    "ai": true,
     "background": "- Stem cells: cells that can renew themselves and produce specialized cells for tissue repair.\n- Extracellular vesicles (EVs): small membrane-bound packets released by cells that carry proteins, RNA and other molecules to other cells.\n- Recipient cells: the cells that take up or receive EV contents.\n- Single-cell atlas: a map that profiles individual cells, showing their types and states.\n- Macrophages and monocytes: immune cells that engulf debris and pathogens (phagocytosis) and drive inflammation.\n- Mechanically overloaded (MOV) muscle: a mouse model where muscle is made to work harder, mimicking the effects of exercise.\n- The text is an abstract only; methods details and the size of effects are not given.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "A computational framework that corrects for how many cells of each type are present maps which recipient cells in vivo take up muscle stem cell extracellular vesicles, and reports that in aged muscle the targeting shifts toward monocytes and macrophages rather than EV production dropping.",
+    "plain": "Stem cells release tiny packets called extracellular vesicles that carry signals to nearby cells. This paper asks whether aging weakens muscle repair because stem cells make fewer of these packets, or because the packets end up going to the wrong cells. The authors built a method to map which cells receive the packets in muscle, and they report that aged muscle still makes plenty of packets but sends them preferentially to immune cells such as monocytes and macrophages.",
+    "why": "It suggests that aging may disrupt where cell-to-cell signals go, not only how much is produced, which would reframe how stem cell decline is studied. The text does not show whether correcting this targeting would restore muscle function, so that link remains untested here."
    },
    "abstract": "Aged stem cells show impaired tissue maintenance, potentially reflecting disruptions in the intercellular communication that coordinates tissue homeostasis. Extracellular vesicles (EVs) are important mediators of this communication, carrying molecular signals from stem cells to surrounding recipient cells to influence tissue function. However, whether age-related changes in EV communication arise from reduced EV production or altered delivery to recipient cell populations remains unclear. We developed a computational framework that distinguishes genuine EV targeting preferences by accounting for cell abundance, generating a single-cell atlas of stem cell EV recipients in vivo. Applying this to muscle stem cells, we reveal that aged tissue maintains EV production while recipient targeting becomes corrupted. Monocytes and macrophages become the dominant EV recipients in aged muscle, and recipients in aged exercise-mimicking mechanically overloaded (MOV) muscle are enriched for phagocytic and inflammatory programs. MOV partially corrects mistargeting in select populations. These findings reframe stem cell aging from reduced EV production to corrupted targeting and provide a quantitative approach for mapping EV communication across stem cell systems.",
    "source": "biorxiv"
@@ -65,12 +140,12 @@
    "primary_category": "cell biology",
    "date": "2026-12-14",
    "summary": {
-    "one_liner": "In mouse and human muscle stem cells, the tetraspanin CD82 forms a polarized complex with dystrophin, PTPN4, p38-gamma and the polarity protein PARD3, and overexpressing CD82 in dystrophic mdx5cv mouse stem cells improved differentiation, myofiber repair and muscle pathology.",
-    "plain": "Duchenne muscular dystrophy is a severe inherited disease in which muscles progressively weaken and break down because they lack a working dystrophin protein. This paper looks at a protein called CD82 that helps muscle stem cells mature into new muscle fibers and that works together with a set of signaling and polarity proteins. The authors found that boosting CD82 in the muscle stem cells of mice with a dystrophin defect helped them form muscle fibers, made muscles more resistant to contraction-induced injury, and improved muscle damage, without restoring dystrophin itself.",
-    "why": "The work suggests a possible route to improve muscle repair in Duchenne that does not depend on replacing dystrophin, which is a major goal of the field. The text does not show whether this approach would work in patients, and the evidence comes from mouse experiments plus human cell comparisons, so its clinical relevance remains to be tested.",
+    "ai": true,
     "background": "- Duchenne muscular dystrophy (DMD) is caused by mutations in the dystrophin gene, which makes a protein that helps hold muscle fibers together.\n- Muscle stem cells (satellite cells) repair muscle by dividing and fusing into new fibers.\n- Cell polarity means a cell has distinct front and back or top and bottom sides; asymmetric division splits a cell into two daughters with different fates, one of which commits to becoming muscle.\n- Tetraspanins are membrane proteins that organize other proteins into clusters on the cell surface; CD82 is one of them.\n- PARD3 is a polarity protein; PTPN4 is a phosphatase (an enzyme that removes chemical tags) and p38-gamma is a kinase (an enzyme that adds them).\n- The mdx5cv mouse is a model of dystrophin deficiency used to study the disease.\n- Contraction-induced injury is a test in which muscles are damaged by repeated forced contractions.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "In mouse and human muscle stem cells, the tetraspanin CD82 forms a polarized complex with dystrophin, PTPN4, p38-gamma and the polarity protein PARD3, and overexpressing CD82 in dystrophic mdx5cv mouse stem cells improved differentiation, myofiber repair and muscle pathology.",
+    "plain": "Duchenne muscular dystrophy is a severe inherited disease in which muscles progressively weaken and break down because they lack a working dystrophin protein. This paper looks at a protein called CD82 that helps muscle stem cells mature into new muscle fibers and that works together with a set of signaling and polarity proteins. The authors found that boosting CD82 in the muscle stem cells of mice with a dystrophin defect helped them form muscle fibers, made muscles more resistant to contraction-induced injury, and improved muscle damage, without restoring dystrophin itself.",
+    "why": "The work suggests a possible route to improve muscle repair in Duchenne that does not depend on replacing dystrophin, which is a major goal of the field. The text does not show whether this approach would work in patients, and the evidence comes from mouse experiments plus human cell comparisons, so its clinical relevance remains to be tested."
    },
    "abstract": "Duchenne muscular dystrophy (DMD) originates from mutations in the dystrophin gene. The dystrophin protein is known to stabilize mature muscle fibers, but in muscle stem cells it has been associated with polarity establishment, a process which is severely affected in dystrophic muscle. Here we identify a previously unrecognized protein complex, including the tetraspanin CD82, that enhances dystrophic progenitor differentiation and myofiber stability in vivo. In unaffected mouse and human muscle stem cells, CD82 binds dystrophin, the phosphatase PTPN4 and the kinase p38 {gamma} through polarized interactions, which are all altered in human DMD progenitors. CD82 also binds the polarity protein PARD3, which segregates with committed progenitors during asymmetric muscle stem cell division and are conducive with enhancing muscle repair. Binding of CD82 with PARD3 is unaltered in human DMD muscle cells. Overexpression of CD82 in dystrophic muscle stem cells in vivo enhances myogenic differentiation and fusion into myofibers, increases resistance to contraction-induced injury, and improves muscle pathology in mdx5cv mice. These findings support CD82 as a potential therapeutic target for improving muscle regeneration in DMD, independent of dystrophin replacement.",
    "source": "biorxiv"

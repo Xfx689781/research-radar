@@ -1,7 +1,52 @@
 {
  "slug": "statistical-methods",
- "updated": "2026-12-14",
+ "updated": "2026-12-15",
  "papers": [
+  {
+   "uid": "arxiv:2612.21991",
+   "title": "Quantitative causal inference in terms of information flow through significance test",
+   "url": "https://arxiv.org/abs/2612.21991",
+   "authors": [
+    "Kewei Huang",
+    "X. San Liang"
+   ],
+   "label": "arXiv:2612.21991v1",
+   "primary_category": "cs.AI",
+   "date": "2026-12-15",
+   "summary": {
+    "one_liner": "The paper derives a large-sample variance formula and an autocorrelation-robust significance test for subspace-wise information flow (a measure of directed causal influence) between Gaussian time series, and applies it to test whether the ambient flow causally influences squall lines.",
+    "plain": "Scientists often want to know whether one system drives another, but estimates of how much information passes between them are rarely exactly zero, even when no real link exists. This paper builds a statistical test to tell a real causal link from a spurious one. The authors validate it on systems prone to false causal findings and use it on squall lines, a destructive weather system.",
+    "why": "The text claims the test rules out a causal link from the ambient flow to squall lines, which would shift forecasting effort toward modeling small-scale processes rather than refining the large-scale flow. Whether that conclusion holds depends on the test's assumptions and on the weather data used, which the brief does not cover, so the claim should be treated as the authors' own.",
+    "background": "- Information flow: a measure of how much knowing one time series reduces uncertainty about another's future, used to infer directed influence.\n- Spurious causality: an apparent cause-effect link produced by noise or estimation error rather than a real influence.\n- Significance test: a procedure that asks whether an estimated effect is larger than would be expected by chance.\n- Gaussian and stationary series: data assumed to follow bell-curve distributions whose statistical properties do not drift over time.\n- Autocorrelation: the tendency of successive values in a time series to be correlated, which makes naive variance estimates unreliable; the paper uses a heteroskedasticity-and-autocorrelation consistent (HAC) correction.\n- Subgrid parameterization: approximate modeling of small-scale processes that weather models cannot resolve directly.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Causality analysis based on information flow (IF) is incomplete without a faithful significance test, as an ideally nil IF in realistic problems is more often than not nonzero by computation, and hence would lead to spurious causal inference. Here, we establish a rigorous significance test for the estimation of subspace-wise IF. The main theorem supplies a large-sample variance formula for independent stationary Gaussian pairs; for IF estimators based on a single trajectory, a practical heteroskedasticityand-autocorrelation consistent extension is constructed for the theorem to apply. The theory has been validated in a variety of systems which are prone to spurious causal inference, and then applied to investigating squall line, one of the most destructive weather hazards which is still beyond the capabilities of weather forecasting systems. Our significance test unambiguously excludes a causal link from the ambient flow to squall line; in other words, this destructive weather system does not store its predictability in its ambient flow. This finding, which would be otherwise impossible to obtain without the significance test, is important in its implication that, in order to forecast squall line, a modeler should focus more on the subgrid process parameterization, rather than, as usual, the refining of the ambient flow simulation.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.19451",
+   "title": "On the importance of imputation model congeniality when addressing exposure misclassification",
+   "url": "https://arxiv.org/abs/2612.19451",
+   "authors": [
+    "Chenwei Fang",
+    "Jessie K Edwards",
+    "Paul N Zivich"
+   ],
+   "label": "arXiv:2612.19451v1",
+   "primary_category": "stat.ME",
+   "date": "2026-12-15",
+   "summary": {
+    "one_liner": "The paper reviews the congeniality requirement for multiple imputation used to correct exposure misclassification in inverse probability weighting, and uses Monte Carlo simulations to show how uncongenial imputation and analysis models can distort results.",
+    "plain": "Studies that compare groups often assume the thing being measured (such as whether someone was exposed to a risk) is recorded correctly, but it sometimes is not. This paper looks at a way to fix such recording errors by filling in plausible true values several times and combining the results. The authors show, using computer simulations, that the filling-in step has to be set up consistently with the later analysis, or the answers can be biased.",
+    "why": "Mismeasured exposures are common in observational research, so guidance on when a standard correction method can go wrong is practically useful. The text itself does not go beyond the simulation setting it describes, so its reach to other applications is not established here.",
+    "background": "- Observational studies: data where researchers observe outcomes without randomly assigning exposures, so groups may differ in confounding factors.\n- Inverse probability weighting (IPW): a method that reweights people by the estimated chance of having their exposure, to balance groups.\n- Propensity score: the estimated probability of receiving the exposure given other characteristics.\n- Exposure misclassification: the recorded exposure status is sometimes wrong.\n- Measurement error as missing data: treating the true, unobserved exposure as missing, then filling it in.\n- Multiple imputation: creating several filled-in datasets, analysing each, and pooling results to reflect uncertainty.\n- Congeniality: the requirement that the imputation model and the analysis model make compatible assumptions; otherwise results may be biased.\n- Monte Carlo simulation: repeated computer experiments with artificial data where the true answer is known.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Inverse probability weighting (IPW) is commonly used to address confounding in observational studies. A key assumption is that the exposure is measured without error. Exposure misclassification can distort the estimated propensity scores and effect estimate. Recasting measurement error as a missing data problem motivates the use of multiple imputation to correct for misclassification. Like multiple imputation for missing data, multiple imputation for measurement error relies on congenial models, i.e., restrictions encoded in the imputation and analysis models are aligned. To highlight the importance of congeniality when using imputation to address measurement error, we review the congeniality assumption. We demonstrate the issues that can result from uncongenial models in measurement error settings with IPW using Monte Carlo simulation experiments. These simulations illustrate the importance of imputation model specification.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.17861",
    "title": "Deep Learning and Causal Inference in Preclinical Drug Discovery: From Prediction to Causal Evidence",
@@ -17,12 +62,12 @@
    "primary_category": "stat.ME",
    "date": "2026-12-14",
    "summary": {
-    "one_liner": "A critical narrative review arguing that deep learning predictions in preclinical drug discovery should be separated from causal claims, and proposing an estimand-first framework (state the causal question first, then design, assumptions, comparisons and validation) built on an illustrative, non-systematic sample of eight studies.",
-    "plain": "This paper is a review about using artificial intelligence (deep learning) in early drug research, such as predicting how cells or animals will respond to a drug. Its central point is that a model that predicts well does not thereby show that a drug causes the effect. The authors describe a step-by-step framework for stating the exact question first and then checking whether the experiments and model comparisons can actually answer it.",
-    "why": "Drug discovery teams increasingly rely on AI predictions to choose experiments, so confusing prediction with cause can lead to costly wrong decisions. The paper connects machine learning, causal inference and laboratory perturbation experiments, though its evidence base is a small illustrative sample rather than a systematic review, so its conclusions are best read as a perspective.",
+    "ai": true,
     "background": "- Prediction vs. causation: forecasting an outcome is different from knowing what would happen if you intervened (e.g., giving a drug).\n- Deep learning: neural-network models that learn patterns from large datasets.\n- Estimand: a precisely defined quantity a study aims to measure, such as the average effect of a dose.\n- Identification assumptions: conditions that must hold for a causal effect to be inferred from data.\n- Single-cell perturbation experiments: lab tests that apply a treatment or gene change to individual cells and measure the result.\n- Dose-response modeling: describing how the size of an effect changes with the amount of a drug.\n- Biological knowledge graphs: networks linking genes, proteins, drugs and diseases.\n- Narrative review: a broad, expert-driven summary, not a systematic search with formal scoring.",
     "difficulty": "intermediate",
-    "ai": true
+    "one_liner": "A critical narrative review arguing that deep learning predictions in preclinical drug discovery should be separated from causal claims, and proposing an estimand-first framework (state the causal question first, then design, assumptions, comparisons and validation) built on an illustrative, non-systematic sample of eight studies.",
+    "plain": "This paper is a review about using artificial intelligence (deep learning) in early drug research, such as predicting how cells or animals will respond to a drug. Its central point is that a model that predicts well does not thereby show that a drug causes the effect. The authors describe a step-by-step framework for stating the exact question first and then checking whether the experiments and model comparisons can actually answer it.",
+    "why": "Drug discovery teams increasingly rely on AI predictions to choose experiments, so confusing prediction with cause can lead to costly wrong decisions. The paper connects machine learning, causal inference and laboratory perturbation experiments, though its evidence base is a small illustrative sample rather than a systematic review, so its conclusions are best read as a perspective."
    },
    "abstract": "Introduction: Deep learning is increasingly used in preclinical research, yet predicting a phenotype, forecasting a perturbation response, estimating an intervention effect, and identifying a biological mechanism are distinct scientific tasks. Areas covered: This critical narrative review introduces causal inference concepts and examines deep learning, causal representations, single-cell perturbation experiments, dose-response modeling, and biological knowledge graphs. An illustrative purposive assessment of eight studies and methodological benchmarks informs an estimand-first framework linking scientific questions, experimental design, identification assumptions, model comparisons, and validation. The evidence sample is not a systematic literature search or a validated scoring instrument. Expert opinion: Deep learning can support nonlinear modeling and prediction across biological contexts, but predictive performance does not establish causal identification. Model choice should depend on the intended experimental decision, credible alternatives, and evidence appropriate to the claim. Independent biological validation, uncertainty assessment, and prospective comparisons of model-guided interventions are priorities for translating predictive advances into reliable preclinical decisions.",
    "source": "arxiv"
@@ -42,12 +87,12 @@
    "primary_category": "cs.AI",
    "date": "2026-12-14",
    "summary": {
-    "one_liner": "SPIFFY-MCMC combines multi-fidelity approximations with fast-slow variable partitioning in MCMC sampling, and the paper reports empirical gains on Gaussian process regression, cosmology, and seismology problems along with convergence-rate and cost-optimal oversampling results.",
-    "plain": "Scientists often need to estimate unknown quantities from messy data, and a common tool is a random-walk style sampler (MCMC) that explores the range of plausible answers. This paper proposes a sampler that speeds this up in two ways: it uses cheap, rough versions of an expensive model, and it updates the parts of the problem that are quick to recompute more often than the slow parts. The authors report that the combined method beats each of the two speed-up approaches alone on test problems in Gaussian process regression, cosmology, and seismology.",
-    "why": "Faster sampling matters wherever a single model evaluation is costly, such as simulations in astronomy and geophysics. The text reports both experiments and theoretical guarantees, but it does not give the size of the speed-ups, so the practical scale of the benefit is unclear from this summary alone.",
+    "ai": true,
     "background": "- MCMC (Markov chain Monte Carlo): a method that generates random samples from a probability distribution by taking a guided random walk through the space of possible parameter values.\n- Forward model: the computer model that maps parameter values to predicted data; running it is often the expensive step.\n- Multi-fidelity methods: use cheaper, less accurate approximations of the forward model to explore more quickly, then correct with the accurate model.\n- Fast-slow partitioning: splitting parameters into groups, where updating some (e.g., nuisance parameters that do not require running the forward model) costs much less than others.\n- Gaussian process regression: a flexible statistical method for fitting smooth functions to data, used here as a test case.\n- Convergence rate and oversampling schedule: how quickly the sampler's output approaches the target distribution, and how many cheap updates to do per expensive one.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "SPIFFY-MCMC combines multi-fidelity approximations with fast-slow variable partitioning in MCMC sampling, and the paper reports empirical gains on Gaussian process regression, cosmology, and seismology problems along with convergence-rate and cost-optimal oversampling results.",
+    "plain": "Scientists often need to estimate unknown quantities from messy data, and a common tool is a random-walk style sampler (MCMC) that explores the range of plausible answers. This paper proposes a sampler that speeds this up in two ways: it uses cheap, rough versions of an expensive model, and it updates the parts of the problem that are quick to recompute more often than the slow parts. The authors report that the combined method beats each of the two speed-up approaches alone on test problems in Gaussian process regression, cosmology, and seismology.",
+    "why": "Faster sampling matters wherever a single model evaluation is costly, such as simulations in astronomy and geophysics. The text reports both experiments and theoretical guarantees, but it does not give the size of the speed-ups, so the practical scale of the benefit is unclear from this summary alone."
    },
    "abstract": "Markov chain Monte Carlo (MCMC) methods are widely used to draw samples from complex probability distributions when direct analytical solutions are infeasible. Multi-fidelity MCMC methods accelerate inference by exploiting cheap, low fidelity approximations to more quickly explore the sample space. Fast-slow methods accelerate inference by partitioning variables into slow and fast sets, exploiting the fact that updates to the fast parameters are computationally faster. Treating both fidelity levels and fast-slow parameters as exploitable resources, we introduce SPIFFY-MCMC, which gets the best of both worlds: It inherits the mixing gains of multi-fidelity approximation while also exploiting the low marginal cost of forward-model-free nuisance parameters. Experimental results show that SPIFFY-MCMC outperforms both of these approaches across Gaussian process regression and two different scientific domains: cosmology and seismology. We also prove rigorous theoretical guarantees including convergence rates and a cost-optimal oversampling schedule that motivates the power-law used in practice.",
    "source": "arxiv"

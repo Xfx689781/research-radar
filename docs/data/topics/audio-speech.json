@@ -1,7 +1,53 @@
 {
  "slug": "audio-speech",
- "updated": "2026-12-14",
+ "updated": "2026-12-15",
  "papers": [
+  {
+   "uid": "arxiv:2612.20486",
+   "title": "RepMAP: Representation-Space MAP Training for ASR-Oriented Speech Enhancement",
+   "url": "https://arxiv.org/abs/2612.20486",
+   "authors": [
+    "Jiadong Zhao",
+    "Leyan Yang",
+    "Xiaobin Rong",
+    "Jiancheng Tao",
+    "Jing Lu"
+   ],
+   "label": "arXiv:2612.20486v1",
+   "primary_category": "eess.AS",
+   "date": "2026-12-15",
+   "summary": {
+    "one_liner": "RepMAP is a maximum a posteriori training objective, defined in a frozen encoder's representation space under Gaussian assumptions, that trains speech enhancement models to improve downstream automatic speech recognition by combining a clean-reference likelihood with a prior centered on a partially noisy reference's representation.",
+    "plain": "Speech enhancement tools clean up noisy audio, but the cleaning can introduce distortions that make automatic speech transcription worse. This paper proposes a new way to train these cleaning models so that the result is easier for a speech recognizer to understand. The authors report that their method lowers word error rates compared with existing training approaches, and that the gains hold across different enhancement models and noise conditions.",
+    "why": "Speech recognition often runs after a cleanup step, so reducing errors caused by that step matters for voice assistants, captioning, and similar tools. The paper's analysis also notes a tradeoff: fewer processing artifacts but more leftover noise. The text does not say how well the approach would work outside the experiments it reports.",
+    "background": "- Speech enhancement: software or models that remove background noise from recorded speech.\n- Automatic speech recognition (ASR): converting spoken audio into text; quality is measured by word error rate (share of words transcribed wrongly).\n- Frozen encoder: a pretrained neural network whose weights are kept fixed; it turns audio into internal numerical representations.\n- Representation space: the set of these internal numerical codes, rather than the raw audio waveform.\n- Maximum a posteriori (MAP) training: choosing model parameters that best fit the data while also following a prior expectation about what the output should look like.\n- Gaussian assumption: treating the variation in these representations as a bell-curve (normal) distribution, which makes the math tractable.\n- Clean-reference supervision: training against a noise-free recording as the target.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Speech enhancement can introduce processing artifacts that degrade automatic speech recognition (ASR), motivating training objectives aligned with recognition performance. Existing representation matching losses rely on clean-reference supervision without explicitly modeling a prior over the enhanced representations. We propose RepMAP, a maximum a posteriori training objective defined in the representation space of a frozen encoder. Under Gaussian assumptions, RepMAP combines a clean-reference likelihood with a conditional prior centered on the representation of a partially noisy reference. Experimental results show that RepMAP reduces word error rates compared with clean-reference representation matching and other signal-domain objectives. Further analysis reveals reduced processing artifacts alongside increased residual noise. The recognition gains persist across enhancement architectures and noise conditions and are particularly pronounced on ASR backends not used during training.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.20156",
+   "title": "Irodori-TTS v5 Technical Report",
+   "url": "https://arxiv.org/abs/2612.20156",
+   "authors": [
+    "Chihiro Arata"
+   ],
+   "label": "arXiv:2612.20156v1",
+   "primary_category": "cs.SD",
+   "date": "2026-12-15",
+   "summary": {
+    "one_liner": "Irodori-TTS v5 is an open Japanese text-to-speech model, a flow-matching diffusion transformer that generates audio VAE latents and supports voice cloning, voice design, style and inline tag control, and continuation, plus a four-step MeanFlow-distilled variant.",
+    "plain": "This report describes a new open-source system that turns Japanese text into spoken audio. One model can copy a voice from a reference recording of up to 120 seconds, create a voice from a written description, adjust the delivery style, and continue an existing recording. The authors report 95.1% reading accuracy on a Japanese kanji-reading benchmark without reference audio, and say it is the highest among the open models they compared.",
+    "why": "Open, multi-function Japanese speech models are useful to researchers and developers who cannot use closed commercial services. The four-step distilled version suggests faster generation is a goal, though the text gives no speed measurements, and the benchmark results are reported by the authors themselves.",
+    "background": "- Text-to-speech (TTS): software that reads written text aloud.\n- Diffusion / flow matching: a way of generating data by gradually refining noise into a clean output; here it generates compressed audio representations.\n- Audio VAE latents: a compressed internal representation of sound that the model produces, later decoded into a waveform.\n- Zero-shot voice cloning: copying a speaker's voice from a short sample without extra training.\n- Classifier-free guidance: a technique that makes outputs follow the prompt more strongly, usually at extra computing cost.\n- MeanFlow distillation: training a smaller-step model to imitate a slower multi-step model.\n- Kanji reading: correctly pronouncing Japanese characters, which can have several readings depending on context.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "We present Irodori-TTS v5, an open Japanese text-to-speech model. It is a diffusion transformer trained with flow matching that generates the continuous latents of an audio variational autoencoder (VAE). A single model supports zero-shot voice cloning from up to 120 seconds of reference audio, voice design from a free-form description of the speaker, style control from a description of the delivery, local control through tags written inside the text, and continuation of an existing recording. It is trained on about 123,000 hours of speech whose captions and tags were written by a fine-tuned audio language model. On the Joyo Kanji Yomi Benchmark: Parakeet Edition, Irodori-TTS v5 reaches a reading accuracy of 95.1% without reference audio, the highest among the open models we compare with. We also release a MeanFlow-distilled model that generates in four steps without classifier-free guidance and stays close to the 40-step model in reading accuracy and speaker similarity. Code and weights are available at https://github.com/Aratako/Irodori-TTS and https://huggingface.co/Aratako/Irodori-TTS-v5-Small.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.18324",
    "title": "WaveRL: Reinforcement Learning for Expressive Speech Distillation in Large Audio Language Models",
@@ -25,12 +71,12 @@
    "primary_category": "cs.SD",
    "date": "2026-12-14",
    "summary": {
-    "one_liner": "WaveRL uses waveforms as a shared interface and GRPO reinforcement learning to transfer expressive speech generation from a specialized TTS teacher into large audio language models, without needing matching speech tokens.",
-    "plain": "Large audio language models can understand and answer speech, but the voices they produce often sound less expressive than dedicated text-to-speech systems. This paper proposes a way to teach the audio model to sound more expressive by having a specialized speech model score the audio the model produces, judging the actual sound rather than matching internal codes. The authors report gains on two expressiveness benchmarks for two base models, while keeping general speech understanding largely intact.",
-    "why": "Expressiveness is a practical gap in voice assistants, and the approach sidesteps the problem of incompatible speech tokenizers between models. Whether the gains hold beyond the two models and benchmarks tested is not established by the text alone.",
+    "ai": true,
     "background": "- Large audio language models (LALMs): AI models that take speech and text in and produce responses, sometimes as speech.\n- Text-to-speech (TTS): systems that turn written text into spoken audio.\n- Distillation: training a student model to imitate a stronger or specialized teacher model.\n- On-policy distillation: the student learns from feedback on its own outputs, not only on fixed examples.\n- Speech tokenizer / codebook: the scheme that converts audio into discrete units a model predicts; different models use different schemes, so their outputs do not directly line up.\n- Waveform: the raw sound signal, which can be compared across models regardless of internal representation.\n- Reinforcement learning with GRPO: the model is adjusted using scores (rewards) on groups of its own sampled answers, favoring better-than-average ones.\n- Benchmarks used: VStyle, EchoMind VES, and VoiceBench (the last checks general speech abilities).",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "WaveRL uses waveforms as a shared interface and GRPO reinforcement learning to transfer expressive speech generation from a specialized TTS teacher into large audio language models, without needing matching speech tokens.",
+    "plain": "Large audio language models can understand and answer speech, but the voices they produce often sound less expressive than dedicated text-to-speech systems. This paper proposes a way to teach the audio model to sound more expressive by having a specialized speech model score the audio the model produces, judging the actual sound rather than matching internal codes. The authors report gains on two expressiveness benchmarks for two base models, while keeping general speech understanding largely intact.",
+    "why": "Expressiveness is a practical gap in voice assistants, and the approach sidesteps the problem of incompatible speech tokenizers between models. Whether the gains hold beyond the two models and benchmarks tested is not established by the text alone."
    },
    "abstract": "Large Audio Language Models (LALMs) must not only generate semantically correct responses but also produce natural, appropriate, and expressive speech. However, compared with specialized text-to-speech (TTS) models, current LALMs still lag in acoustic expressiveness. Transferring specialized TTS capabilities to LALMs is therefore an important direction for improving speech expressiveness. On-policy distillation (OPD) offers a promising approach to this transfer by leveraging teacher feedback on the student's outputs. However, conventional token-level OPD relies on compatible output representations between teacher and student models. Since LALMs and specialized TTS models often employ different speech tokenizers and codebook structures, directly matching their output distributions is challenging. We propose WaveRL, a reinforcement learning framework that uses waveforms as a common interface to distill expressive speech generation capabilities from specialized TTS models into LALMs without requiring shared speech vocabularies or explicit token alignment. Specifically, WaveRL decodes student-generated speech into waveforms and encodes them using a frozen TTS teacher. Given the response text and target expressive conditions, the teacher computes the candidate speech's conditional log likelihood as an acoustic reward. We combine this reward with semantic rewards and speech quality constraints, and employ Group Relative Policy Optimization (GRPO) to optimize the student policy. Experiments on Fun-Audio-Chat-8B and StepAudio2-mini show relative improvements of 8.4\\% and 9.1\\% in VStyle Overall, and 5.6\\% and 4.4\\% in EchoMind VES, respectively, over their respective base models. VoiceBench results further show that WaveRL largely preserves general speech understanding and interaction capabilities while improving speech expressiveness.",
    "source": "arxiv"
@@ -48,12 +94,12 @@
    "primary_category": "eess.AS",
    "date": "2026-12-14",
    "summary": {
-    "one_liner": "The paper trains sparse autoencoders on three self-supervised speech features and analyzes, through the Information Bottleneck lens, how sparsity affects six SUPERB downstream tasks.",
-    "plain": "Modern speech systems learn general-purpose representations of sound that can be reused for many jobs, such as recognizing words, identifying speakers, or detecting emotion. This paper asks how much those jobs depend on how \"sparse\" the representation is, meaning how many of its internal signals are active at once. The authors compressed three such representations at different sparsity levels and tested them on six tasks.",
-    "why": "The findings suggest that no single sparsity level suits every speech task, which bears on the goal of a single universal speech representation. The text does not show how far these results generalize beyond the features and tasks tested, so the scope should be read cautiously.",
+    "ai": true,
     "background": "- Self-supervised learning (SSL): a model learns from unlabeled audio, then its internal representations are reused for other tasks.\n- SUPERB: a public benchmark that scores speech representations on many downstream tasks.\n- Autoencoder: a network that compresses an input into a smaller code and then reconstructs it; sparsity means only a few code units are active at a time.\n- Information Bottleneck: a framework that treats good representations as keeping information relevant to the label while discarding irrelevant detail.\n- The six tasks: speech enhancement, speaker identification, emotion recognition, phone recognition, automatic speech recognition, and slot filling (extracting structured fields from spoken requests).",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The paper trains sparse autoencoders on three self-supervised speech features and analyzes, through the Information Bottleneck lens, how sparsity affects six SUPERB downstream tasks.",
+    "plain": "Modern speech systems learn general-purpose representations of sound that can be reused for many jobs, such as recognizing words, identifying speakers, or detecting emotion. This paper asks how much those jobs depend on how \"sparse\" the representation is, meaning how many of its internal signals are active at once. The authors compressed three such representations at different sparsity levels and tested them on six tasks.",
+    "why": "The findings suggest that no single sparsity level suits every speech task, which bears on the goal of a single universal speech representation. The text does not show how far these results generalize beyond the features and tasks tested, so the scope should be read cautiously."
    },
    "abstract": "Learning speech representations that are useful for a variety of downstream tasks has received considerable attention, due to the outstanding properties of Self-Supervised Learning (SSL) trained models. Despite advancements in modelling methods, understanding the difference in task performance on representations is limited. Mainly motivated by the no-free-lunch theorem and speech production, this work investigates changes in task performance in sparse speech representations, providing interpretability analysis under the Information Bottleneck (IB) framework. Autoencoders with varying sparsity levels were trained using three SSL features, and evaluated on six tasks of SUPERB: Speech Enhancement (SE), Speaker Identification (SID), Speech Emotion Recognition (SER), Phone Recognition (PR), Automatic Speech Recognition (ASR) and Slot Filling (SF). Experiments show that: 1) different tasks manifest different degrees of sensitivity to the sparsity levels; 2) the optimal sparsity level for task performance varies; 3) the choice of SSL features has a limited impact on most tasks but with an exception of PR; 4) overall PR and ASR require more preservation of relevant information about the labels, while SID and SER demand more compression of irrelevant information, where the input quality can shift this trade-off to some degree. These findings can contribute to the design of a universal sparse speech representation learner.",
    "source": "arxiv"

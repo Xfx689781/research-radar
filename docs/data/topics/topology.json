@@ -1,7 +1,53 @@
 {
  "slug": "topology",
- "updated": "2026-12-14",
+ "updated": "2026-12-15",
  "papers": [
+  {
+   "uid": "arxiv:2612.21693",
+   "title": "On the Value of Chromatic Information in Persistent Homology",
+   "url": "https://arxiv.org/abs/2612.21693",
+   "authors": [
+    "Juyoung Cho",
+    "Woojin Kim",
+    "Hanjin Tak"
+   ],
+   "label": "arXiv:2612.21693v1",
+   "primary_category": "cs.CG",
+   "date": "2026-12-15",
+   "summary": {
+    "one_liner": "An empirical study testing whether the chromatic \"six-pack\" of persistence diagrams (which encodes how differently colored point classes are arranged relative to each other) improves classification, regression, and ranking over classical persistent homology summaries on synthetic and real datasets.",
+    "plain": "Researchers often describe a cloud of data points by the shapes it holds, such as loops and holes, using a method called persistent homology. This paper asks whether adding information about how points of different categories sit next to each other makes those descriptions more useful. The authors report that a specific version of this color-aware summary, called the six-pack, beat the standard approach on several prediction and ranking tasks, with the gains checked by statistical tests.",
+    "why": "The paper gives direct evidence on a question that earlier chromatic work left open: whether the extra color information helps in practice, not just in theory. It is worth attention for people using topological data analysis, though the text alone does not show how large or general the gains are across other kinds of data.",
+    "background": "- Point cloud: a set of data points, such as measurements or coordinates, treated as a shape.\n- Persistent homology: a method that tracks loops, holes and connected pieces in a shape across many scales, summarized in a persistence diagram.\n- Topological data analysis (TDA): using shape-based measures to study data.\n- Chromatic persistent homology: a variant where each point carries a color or class label, so the method can track how classes are arranged relative to each other.\n- Six-pack: a recently proposed set of six persistence diagrams that captures inter-color arrangement.\n- Classification, regression, ranking: standard prediction tasks (labeling, predicting a number, ordering items).\n- Statistical significance test: a check that an observed difference is unlikely to be due to chance.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Persistent homology, a central concept in topological data analysis (TDA), provides tools for extracting topological structure from point-cloud data. However, standard constructions in persistent homology largely ignore how different classes or colors of points in a point cloud are arranged relative to one another. This limitation has motivated the development of chromatic persistent homology, within which the six-pack of persistence diagrams or simply the six-pack has recently been proposed. However, whether the inter-color mingling information captured by the six-pack actually improves performance on practical data-analysis tasks beyond what is achieved using classical persistent homology has not yet been systematically investigated. This is the first work to systematically evaluate this question. Namely, this work provides broad empirical evidence that the six-pack can outperform classical persistent homology summaries in data-analysis tasks, including classification, regression, and ranking, on both synthetic and real-world datasets, with the observed improvements supported by statistical significance tests. One of our experiments is to reproduce an experiment that appears from the existing literature, which uses classical persistent homology for bi-chromatic point clouds, and compare the results with those obtained using the six-pack, while keeping all other experimental settings fixed. All code for our experiments is available at this GitHub repository.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.22327",
+   "title": "Signature varieties of persistence paths",
+   "url": "https://arxiv.org/abs/2612.22327",
+   "authors": [
+    "Vincenzo Galgano",
+    "Francesco Galuppi",
+    "Pierpaola Santarsiero"
+   ],
+   "label": "arXiv:2612.22327v1",
+   "primary_category": "math.AG",
+   "date": "2026-12-15",
+   "summary": {
+    "one_liner": "The paper studies signature varieties (the algebraic-geometric sets cut out by path signature tensors) of naive, landscape and envelope persistence paths, focusing on their dimension and number of irreducible components.",
+    "plain": "The paper concerns a way of turning the shape of a point cloud's topological features into a mathematical path, which is then used in machine learning. The authors look at a summary of each path, called its signature, and ask what geometric shape the set of all such signatures forms. They report on the size (dimension) and how many separate pieces that set has, for three types of persistence path.",
+    "why": "Persistence paths are used to feed topological data into machine learning, and the paper's choice of which paths are faithful versus cheap to compute is a practical trade-off. Understanding the geometry of their signatures may help clarify what information these paths keep, though the text does not spell out specific applications.",
+    "background": "- Barcode: a collection of intervals recording when topological features (like loops or clusters) appear and disappear as a point cloud is examined at growing scales.\n- Persistence map: a rule that converts a barcode into a path (a continuous curve over time).\n- Path signature: an infinite sequence of iterated integrals summarizing a path; truncated, it becomes a tensor (a multi-dimensional array of numbers).\n- Signature variety: the set of signature tensors of a class of paths, described by polynomial equations; its dimension and irreducible components describe its shape.\n- Irreducible component: a maximal piece of an algebraic set that cannot be split into smaller algebraic pieces.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "In topological data analysis, barcodes are set of intervals characterizing some topological features of point clouds. There are several ways to associate a path to a barcode, called persistence maps. The resulting persistence paths carry different information of the original features, and are employed to analyze the point cloud via machine learning methods. Some persistence maps are preferable for being faithful descriptors, whereas other ones for their computational efficiency. In this paper we study these paths by looking at their signature tensors. In particular, we consider the signature varieties of these classes of paths, namely of naive, landscape and envelope persistence paths. We study the geometry of these varieties, specifically their dimension and the number of their irreducible components.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.17700",
    "title": "The metastable theory of Poincar\\'e thickenings",
@@ -13,12 +59,12 @@
    "primary_category": "math.AT",
    "date": "2026-12-14",
    "summary": {
-    "one_liner": "The paper gives an obstruction to realizing a Poincaré thickening with a prescribed stable tangent fibration, describes the homotopy fiber of the stabilization map in the metastable range when that obstruction vanishes, and derives an obstruction and an infinite loop space approximation for embedded thickenings in a disk.",
-    "plain": "This is a research paper in topology, the study of shapes and how they can be deformed and embedded. It asks when a space that behaves like a thickened copy of a manifold (a \"Poincaré thickening\") exists with a given tangent-direction structure, and when such objects can be fitted inside a disk. The text reports a test that decides whether this can be done and a description of the relevant mapping structure in a certain range of dimensions, and it notes smooth versions in an appendix.",
-    "why": "The text gives no stated applications beyond the embedding and infinite loop space statements, so its wider significance is unclear from this abstract alone. It appears to sit in the classical program relating manifolds, embeddings and homotopy theory, but I cannot say more without the full paper.",
+    "ai": true,
     "background": "- Manifold: a space that locally looks like ordinary Euclidean space, such as a sphere or a surface.\n- Thickening: a larger space that wraps around a shape, like a fat neighborhood of a curve.\n- Tangent fibration: a record of how the directions at each point of a shape are arranged, stabilized by adding extra dimensions.\n- Homotopy theory: classifying spaces by continuous deformations rather than exact shape; a \"fiber\" is the set of pieces lying over a point under such a map.\n- Metastable range: a band of dimensions where simple approximations of these invariants become accurate.\n- Infinite loop space: a space with a structure that lets it be built like a group repeatedly; used as a clean approximation to a more complicated space.\n- Obstruction: a computable quantity that is zero exactly when the object can be built.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The paper gives an obstruction to realizing a Poincaré thickening with a prescribed stable tangent fibration, describes the homotopy fiber of the stabilization map in the metastable range when that obstruction vanishes, and derives an obstruction and an infinite loop space approximation for embedded thickenings in a disk.",
+    "plain": "This is a research paper in topology, the study of shapes and how they can be deformed and embedded. It asks when a space that behaves like a thickened copy of a manifold (a \"Poincaré thickening\") exists with a given tangent-direction structure, and when such objects can be fitted inside a disk. The text reports a test that decides whether this can be done and a description of the relevant mapping structure in a certain range of dimensions, and it notes smooth versions in an appendix.",
+    "why": "The text gives no stated applications beyond the embedding and infinite loop space statements, so its wider significance is unclear from this abstract alone. It appears to sit in the classical program relating manifolds, embeddings and homotopy theory, but I cannot say more without the full paper."
    },
    "abstract": "We give an obstruction to the existence of a Poincar\\'e thickening with prescribed stable tangent fibration. When the obstruction vanishes, we describe the homotopy fiber of the stabilization map in the metastable range. As an application, we give an obstruction to the existence of embedded thickenings in a disk and an infinite loop space approximation to the space of such embeddings. Smooth analogs are treated in an appendix.",
    "source": "arxiv"
@@ -34,12 +80,12 @@
    "primary_category": "math.AT",
    "date": "2026-12-14",
    "summary": {
-    "one_liner": "The paper gives a cobordism-side (manifold-theoretic) reading of the Adams spectral sequence for stable stems, assigning characteristic-number formulas to bar representatives of Tor classes over the Steenrod algebra, and recovers the Lannes-Miller Kervaire-invariant formulas and computes formulas for h_i h_j and the Burklund-Xu family h_j^3.</one_liner>\n<parameter name=\"plain\">Mathematicians use a bookkeeping tool called the Adams spectral sequence to work out the stable homotopy groups of spheres, which are hard to compute directly. This paper translates that tool into the language of geometry, describing each algebraic piece as a property of framed manifolds (shapes with extra structure), via a generalized version of the Pontrjagin-Thom correspondence. The text says it recovers a known formula for Kervaire invariant classes and derives formulas for several further classes.",
-    "plain": "",
-    "why": "It offers a concrete geometric way to read off algebraic classes in a central computation of algebraic topology, which may help with explicit calculations. The abstract does not show how far the general procedure reaches beyond the examples named, so its broader impact is uncertain from the text alone.",
+    "ai": true,
     "background": "- Stable homotopy groups of spheres: a basic, hard-to-compute family of invariants measuring how spheres can be wrapped around one another.\n- Pontrjagin-Thom isomorphism: a correspondence between these groups and cobordism classes of framed manifolds (manifolds with extra structure that lets them be compared through boundaries).\n- Adams spectral sequence: an iterative algebraic method for approximating those groups, built from Ext/Tor over the Steenrod algebra (a ring of operations on cohomology).\n- Characteristic numbers: numerical invariants of a manifold computed from its geometry, used here to assign values to algebraic classes.\n- Kervaire invariant: a mod-2 invariant of framed manifolds, central to the examples named.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The paper gives a cobordism-side (manifold-theoretic) reading of the Adams spectral sequence for stable stems, assigning characteristic-number formulas to bar representatives of Tor classes over the Steenrod algebra, and recovers the Lannes-Miller Kervaire-invariant formulas and computes formulas for h_i h_j and the Burklund-Xu family h_j^3.</one_liner>\n<parameter name=\"plain\">Mathematicians use a bookkeeping tool called the Adams spectral sequence to work out the stable homotopy groups of spheres, which are hard to compute directly. This paper translates that tool into the language of geometry, describing each algebraic piece as a property of framed manifolds (shapes with extra structure), via a generalized version of the Pontrjagin-Thom correspondence. The text says it recovers a known formula for Kervaire invariant classes and derives formulas for several further classes.",
+    "plain": "",
+    "why": "It offers a concrete geometric way to read off algebraic classes in a central computation of algebraic topology, which may help with explicit calculations. The abstract does not show how far the general procedure reaches beyond the examples named, so its broader impact is uncertain from the text alone."
    },
    "abstract": "The Pontrjagin-Thom isomorphism identifies the stable homotopy groups of spheres with the cobordism groups of stably framed manifolds. The Adams spectral sequence is a powerful tool for computing the stable homotopy groups of spheres. This paper studies how the Adams spectral sequence can be interpreted geometrically on the cobordism side, following Laures and Lannes-Miller. Building on the generalized Pontrjagin-Thom isomorphism for manifolds with corners, we give a cobordism-theoretic interpretation of the Adams tower and establish a general procedure that assigns a characteristic-number formula to each bar representative of a class in Tor over the Steenrod algebra. More precisely, for a framed manifold arising as the deepest corner of an $(O,\\text{fr})^n$-manifold, the corresponding Adams $E_2$-class is evaluated by an explicit characteristic-number formula. As applications, we recover the characteristic-number formula for Kervaire invariant classes in Lannes-Miller and compute formulas for the Adams 2-line classes $h_i h_j$ and for the Adams 3-line Burklund-Xu family $h_j^3$.",
    "source": "arxiv"

@@ -1,7 +1,60 @@
 {
  "slug": "embodied-ai",
- "updated": "2026-12-14",
+ "updated": "2026-12-15",
  "papers": [
+  {
+   "uid": "arxiv:2612.21380",
+   "title": "DriveDistill: A Unified Distillation Framework for Real-Time Autonomous Driving with Vision-Language-Action Models",
+   "url": "https://arxiv.org/abs/2612.21380",
+   "authors": [
+    "Xiangyu Huang",
+    "Zhenlin Hua",
+    "Qiaoan Shen",
+    "Han Zhou",
+    "Shounak Sural",
+    "Ragunathan Rajkumar"
+   ],
+   "label": "arXiv:2612.21380v1",
+   "primary_category": "cs.CV",
+   "date": "2026-12-15",
+   "summary": {
+    "one_liner": "DriveDistill is a unified knowledge-distillation framework that compresses vision-language-action driving models into lightweight students, separating fast action prediction from optional language generation, and is evaluated on SimLingo (Bench2Drive) and OmniDrive (nuScenes).",
+    "plain": "Self-driving systems that can also explain their decisions in language are often too heavy to run in real time on a car. This paper describes a way to shrink these models into smaller \"student\" versions trained to copy a large \"teacher\" model. The student can drive quickly without generating text, and language explanations can still be produced afterward when needed.",
+    "why": "Real-time driving needs fast decisions, and the text reports large speedups for the driving part while keeping driving scores close to the teacher's (87.08 vs 87.75 on Bench2Drive). It is a research result on two specific models and benchmarks, so how well it carries over to real vehicles is not shown in the text.",
+    "background": "- Vision-language-action (VLA) model: an AI system that takes camera input and language, and outputs driving actions and sometimes explanations in words.\n- Knowledge distillation: training a smaller model to imitate a larger, more accurate one, so it runs faster with similar quality.\n- Inference latency (ms/frame): how many milliseconds the model takes to process one camera frame; lower is faster, and real-time driving needs it to be fast enough to react.\n- Bench2Drive and nuScenes: standard driving test suites used to score planning performance in simulation or on recorded road data.\n- Driving score: a benchmark metric combining how far a car completes a route with penalties for infractions.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Vision-Language-Action (VLA) models enable autonomous driving with interpretable language reasoning, yet their computational demands hinder real-time deployment. We introduce DriveDistill, a unified distillation framework that preserves driving and reasoning capabilities in lightweight student models while decoupling time-critical action prediction from optional post-hoc language generation. Validated across two structurally distinct VLAs, SimLingo and OmniDrive, DriveDistill achieves 4.5x and 8.1x faster vision-language inference, respectively, while accelerating vision-only driving by up to 60.4x and 12.3x relative to full teacher inference. On Bench2Drive benchmark, the distilled vision-only SimLingo retains a driving score of 87.08 versus 87.75 for the teacher, achieving real-time inference at 17.48 ms/frame while allowing post-hoc language explanation. Similarly, on nuScenes, the distilled OmniDrive maintains competitive planning performance while improving language commentary quality. These results establish DriveDistill as a generalizable framework for efficient autonomous driving across diverse VLA architectures while retaining comparable driving and language capabilities.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.22840",
+   "title": "Reins: Agentic Autonomous Driving",
+   "url": "https://arxiv.org/abs/2612.22840",
+   "authors": [
+    "Ellington Kirby",
+    "Elias Ramzi",
+    "\\'Eloi Zablocki",
+    "Monika Wysoczanska",
+    "Amaia Cardiel",
+    "Andrei Bursuc",
+    "Alexandre Boulch"
+   ],
+   "label": "arXiv:2612.22840v1",
+   "primary_category": "cs.RO",
+   "date": "2026-12-15",
+   "summary": {
+    "one_liner": "Reins is an evaluation harness that lets a general-purpose AI agent, given camera inputs and perception tools, write code and output trajectories to drive in the CARLA simulator on closed-loop benchmarks (Bench2Drive, Fail2Drive).",
+    "plain": "This paper asks whether a general-purpose AI agent, the kind that writes software and runs experiments, can also drive a car. The agent looks at camera images, calls perception tools, writes its own code, and chooses a driving path inside a driving simulator. The authors report that it drives competitively on two test suites, and that when it is given perfect information about the scene, every agent drives nearly perfectly.",
+    "why": "It suggests that much of the difficulty in autonomous driving may lie in how the controller turns a plan into motion rather than in seeing the road, which the authors say matters more than improving perception. Whether this holds beyond simulation is not addressed in the text.",
+    "background": "- Autonomous driving is often tested in closed-loop simulators, where the car's own actions change what it sees next.\n- CARLA is an open-source driving simulator; Bench2Drive and Fail2Drive are benchmark suites built on it.\n- \"Camera-only\" means the car uses only cameras, without LiDAR (laser range sensors).\n- \"Privileged perception\" means the agent is given ground-truth information about the scene instead of inferring it from sensors.\n- A \"harness\" is the surrounding scaffolding that lets a language-model agent use tools and run code.\n- A \"trajectory\" is the planned path of positions and speeds the car should follow.\n- The text reports results for several named models; these are as stated by the authors and were not independently checked here.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Agents autonomously write software and run experiments, yet struggle to drive, a skill most humans learn in hours. We show that with a simple harness and access to tools, they drive competitively from sensor inputs alone. To evaluate Agentic Autonomous Driving, Reins runs a general-purpose agent on existing closed-loop driving benchmarks: the agent looks at the cameras, calls perception tools, writes its own code, and commits to a driving trajectory. In the CARLA simulator, Gemini 4 Neon sets a new camera-only state-of-the-art result on Bench2Drive ahead of GPT-6.2 Sol and Claude Opus 5.5, and sets a new state-of-the-art on Fail2Drive's long-tail scenarios, ahead of every method that drives from sensors, LiDAR included. With privileged perception, every agent drives nearly perfectly. Explaining how the controller executes trajectories matters more than improving perception. Our code is publicly available at https://valeoai.github.io/Reins/",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.18668",
    "title": "Thinker-RSI: A Self-Improving Agentic Harness for Humanoid Robot",
@@ -24,12 +77,12 @@
    "primary_category": "cs.AI",
    "date": "2026-12-14",
    "summary": {
-    "one_liner": "Thinker-RSI is a three-layer agentic control harness for humanoid robots that pairs a reasoning agent, a library of heterogeneous skills, and a real-time controller, with a dual-loop self-improvement mechanism evaluated in simulation and on a UBTECH humanoid.",
-    "plain": "The paper describes a software framework meant to let a humanoid robot plan tasks, choose and chain together physical skills, and get better over time from its own attempts. The system has a high-level reasoning layer, a set of skills, and a low-level real-time control layer. The authors report tests in several simulated benchmarks and on a real UBTECH humanoid robot, with claims about skill orchestration, adaptive execution, and improvement from experience.",
-    "why": "Getting robots to reason about a task and recover from failures, rather than only repeating a fixed motion, is a central open problem for general-purpose humanoids. The text does not give quantitative results in the excerpt provided, so how much the self-improvement loop actually helps is not yet clear from this description alone.",
+    "ai": true,
     "background": "- Humanoid robot: a human-shaped robot with arms, legs, and a torso that must balance while moving.\n- Vision-language-action (VLA) model: a neural network that takes camera images and language instructions and outputs robot actions.\n- World-action model: a model that predicts what will happen after an action, used here to review actions before running them.\n- Inverse kinematics: calculating the joint angles needed to place a robot's hand or limb at a target position.\n- Loco-manipulation: combining walking or moving the body with using the hands to handle objects.\n- Self-improvement loop: the system uses the results of its own attempts to adjust its strategies or its underlying models.\n- Simulation benchmark: a standardized virtual test environment used to compare robot systems.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "Thinker-RSI is a three-layer agentic control harness for humanoid robots that pairs a reasoning agent, a library of heterogeneous skills, and a real-time controller, with a dual-loop self-improvement mechanism evaluated in simulation and on a UBTECH humanoid.",
+    "plain": "The paper describes a software framework meant to let a humanoid robot plan tasks, choose and chain together physical skills, and get better over time from its own attempts. The system has a high-level reasoning layer, a set of skills, and a low-level real-time control layer. The authors report tests in several simulated benchmarks and on a real UBTECH humanoid robot, with claims about skill orchestration, adaptive execution, and improvement from experience.",
+    "why": "Getting robots to reason about a task and recover from failures, rather than only repeating a fixed motion, is a central open problem for general-purpose humanoids. The text does not give quantitative results in the excerpt provided, so how much the self-improvement loop actually helps is not yet clear from this description alone."
    },
    "abstract": "Building autonomous humanoid robots requires not only diverse motor skills but also the ability to reason, coordinate, and improve through experience. We introduce Thinker-RSI, a self-improving agentic robot harness that unifies high-level reasoning, skill orchestration, and real-time control for tabletop manipulation and whole-body loco-manipulation. {Thinker-RSI adopts a three-system architecture, integrating a reasoning agent (S2), a heterogeneous skill library (S1), and a real-time control system (S0). By combining vision-language-action models, world-action models, geometry-conditioned motion generation, and direct inverse kinematics, Thinker-RSI enables predictive action review, geometry-grounded motion planning, and closed-loop execution. At its core is a dual-loop recursive self-improvement mechanism: Harness RSI refines task strategies, skill orchestration, and recovery behaviors through accumulated experience, while Policy RSI improves the underlying models through learning from execution feedback. We evaluate Thinker-RSI across multiple simulation benchmarks, including RoboDojo, RoboColiseum, and DexJoCo, as well as real-world tasks on the UBTECH humanoid robot. Our experiments demonstrate the effectiveness of the framework in skill orchestration, adaptive execution, and experience-driven improvement, paving the way toward general-purpose humanoid robots capable of continuous self-improvement.",
    "source": "arxiv"
@@ -52,12 +105,12 @@
    "primary_category": "cs.RO",
    "date": "2026-12-14",
    "summary": {
-    "one_liner": "Future Context Planning (FCP) guides a frozen latent world model's visual planning with predicted sparse future states and a separate subgoal solver, reporting gains over SAGE and H-JEPA on simulated manipulation and navigation tasks and 39/50 successful physical PushT trials.",
-    "plain": "Robots often need to plan long sequences of actions, but the models that predict what an action will do get less reliable the further ahead they look. This paper proposes a method that first imagines a few later states of the task, then uses those imagined states to pick a nearby next target and the actions that lead toward it. The authors report higher task success than the baselines they compared against in six simulated settings, and 39 of 50 successful trials on a physical pushing task.",
-    "why": "Long-horizon planning is a central difficulty for robots that act from camera images, so a way to keep short-term steps aligned with the final goal is relevant to that area. The text does not say how widely the method generalizes beyond the tested tasks, so its wider significance is uncertain.",
+    "ai": true,
     "background": "- A world model is a learned system that predicts how the scene will change after an action, here inside a compressed \"latent\" representation rather than raw pixels.\n- Visual planning means choosing actions by imagining their outcomes and scoring them against a goal.\n- Model error accumulates when a predictor is run repeatedly over many steps, which is why long rollouts are hard.\n- A subgoal is an intermediate target state that breaks a long task into smaller steps.\n- Baselines named in the text: SAGE and H-JEPA are existing planning methods used for comparison.\n- Success rates are reported on specific simulated benchmarks (Scene2, FourRoom at horizon H=100, PushT); the text gives no details on those setups beyond these names.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "Future Context Planning (FCP) guides a frozen latent world model's visual planning with predicted sparse future states and a separate subgoal solver, reporting gains over SAGE and H-JEPA on simulated manipulation and navigation tasks and 39/50 successful physical PushT trials.",
+    "plain": "Robots often need to plan long sequences of actions, but the models that predict what an action will do get less reliable the further ahead they look. This paper proposes a method that first imagines a few later states of the task, then uses those imagined states to pick a nearby next target and the actions that lead toward it. The authors report higher task success than the baselines they compared against in six simulated settings, and 39 of 50 successful trials on a physical pushing task.",
+    "why": "Long-horizon planning is a central difficulty for robots that act from camera images, so a way to keep short-term steps aligned with the final goal is relevant to that area. The text does not say how widely the method generalizes beyond the tested tasks, so its wider significance is uncertain."
    },
    "abstract": "Latent world models support visual planning by predicting action consequences in compact representation spaces. In long-horizon tasks, longer action-conditioned rollouts accumulate model error, while matching a distant goal over a short horizon provides insufficient guidance for intermediate behavior. To guide planning with latent world models toward long-horizon task completion, we propose Future Context Planning (FCP), which uses predicted future context to generate locally executable subgoals consistent with subsequent task progress. A Future Context Generator jointly predicts sparse later states, and an independent Future-Guided Subgoal Solver holds them fixed to condition every velocity update that generates the next target. The frozen world model scores candidate action sequences against this target to select local actions. Observation feedback updates both stages after execution. Across six simulated manipulation and navigation settings, readout analyses show the predictive utility of future context, structural comparisons support decomposed solving, and executed trajectories connect these improvements to subsequent progress and task completion. For manipulation, FCP-Generated improves Scene2 success from 48.67% with SAGE, the strongest evaluated existing baseline, to 70.67%. For navigation on FourRoom at H = 100, FCP-True achieves 100% success compared with 26% for H-JEPA. FCP completes 39 of 50 physical PushT trials.",
    "source": "arxiv"

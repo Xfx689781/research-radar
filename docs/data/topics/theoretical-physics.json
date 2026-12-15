@@ -1,7 +1,52 @@
 {
  "slug": "theoretical-physics",
- "updated": "2026-12-14",
+ "updated": "2026-12-15",
  "papers": [
+  {
+   "uid": "arxiv:2612.21843",
+   "title": "Epistemic Risk and Realism About String Theory",
+   "url": "https://arxiv.org/abs/2612.21843",
+   "authors": [
+    "Richard Dawid",
+    "Roukaya Dekhil"
+   ],
+   "label": "arXiv:2612.21843v1",
+   "primary_category": "physics.hist-ph",
+   "date": "2026-12-15",
+   "summary": {
+    "one_liner": "A philosophy-of-science paper arguing that realism about string theory, once cut loose from any specific ontology because of string dualities, is best understood as a stance about epistemic risk, borrowing an idea from effective realism.",
+    "plain": "This paper is about what it means to believe in string theory as a true description of nature, given that string theory's different versions can look like they describe different worlds. The authors argue that the difference between a realist and an empiricist here is best understood as a willingness to take on epistemic risk, meaning the chance of being wrong when claiming more than the data directly show. The abstract gives only the main claim, not the detailed argument.",
+    "why": "The question matters for how physicists and philosophers judge a theory with no direct experimental confirmation yet. It connects to wider debates about scientific realism and how much of a theory's content should be trusted, but the abstract alone does not show how far the argument succeeds.",
+    "background": "- Scientific realism: the view that a successful scientific theory is roughly true about the world, including unobservable things.\n- Empiricism (in this context): the view that only observable predictions and evidence should be taken seriously, with no commitment to unobservable content.\n- String theory: a proposed framework for unifying gravity and quantum physics, in which particles are modeled as tiny vibrating strings; it has not been experimentally confirmed.\n- String dualities: mathematical equivalences that show two apparently different string theory formulations describe the same physics, which complicates claims about what really exists.\n- Ontology: the question of what kinds of things a theory says exist.\n- Epistemic risk: the chance that a claim turns out false, given the evidence available.\n- Effective realism: a version of realism that commits to the parts of a theory that work well in their domain of application.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Scientific realism about string theory faces the problem that string dualities make it difficult to understand how ontic commitment can be associated with a realist view. In a recent paper, it was suggested to decouple realism about string theory from any endorsement of a particular ontology. To give substance to such a form of realism, one needs to spell out how realism still differs from empiricism. The present paper offers an answer to this question. We argue that realism about string theory is best understood in terms of epistemic risk, thereby relying on an idea that has been proposed in the context of effective realism.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.22570",
+   "title": "Asymptotically flat boson stars in nonminimally coupled vector-tensor gravity",
+   "url": "https://arxiv.org/abs/2612.22570",
+   "authors": [
+    "Long-Xing Huang",
+    "Ke Yang",
+    "Yong-Qiang Wang"
+   ],
+   "label": "arXiv:2612.22570v1",
+   "primary_category": "gr-qc",
+   "date": "2026-12-15",
+   "summary": {
+    "one_liner": "Numerical construction of static, spherically symmetric, asymptotically flat boson star solutions in a Lorentz-violating vector-tensor gravity theory with a nonminimal coupling between the vector field and the Ricci tensor.",
+    "plain": "Boson stars are hypothetical balls of matter held together by their own gravity, made of a scalar field that behaves like a single giant quantum wave. This paper studies such stars in a modified theory of gravity that includes an extra vector field and allows a preferred direction in spacetime. The authors report that, for negative coupling values, the stars can reach much larger masses and particle counts than in standard general relativity, and can become far more compact.",
+    "why": "The compactness reported, approaching that of a Schwarzschild black hole, is a notable claim about how alternative gravity theories might change what stellar-like objects can look like. The text does not say how these results would be tested observationally or whether the solutions are stable, so their physical relevance remains open.</why>\n<parameter name=\"background\">- General relativity: Einstein's theory of gravity, the standard baseline here.\n- Boson star: a self-gravitating object made of a scalar field condensate, idealized as a Bose-Einstein condensate.\n- Vector-tensor gravity: a modified gravity theory that adds a vector field (a quantity with direction, like a wind arrow) alongside the metric.\n- Lorentz symmetry breaking: the assumption that physics has a preferred direction or frame, violating the usual rule that all directions are equivalent.\n- Nonminimal coupling: the vector field interacts directly with spacetime curvature (the Ricci tensor), not only through the usual terms.\n- ADM mass: the total mass of an asymptotically flat spacetime, measured far from the object.\n- Compactness: mass relative to size; Schwarzschild black holes set the upper limit in general relativity.\n- Asymptotically flat: the spacetime becomes flat-like far from the object.</background>\n<parameter name=\"difficulty\">research-level",
+    "background": "",
+    "difficulty": "",
+    "ai": true
+   },
+   "abstract": "Boson stars are self-gravitating bound states formed by a macroscopic Bose-Einstein condensate. In this paper, we investigate static, spherically symmetric boson stars in the framework of a vector-tensor theory that allows for Lorentz symmetry breaking and includes a nonminimal coupling between a vector field and the Ricci tensor, and obtain a class of asymptotically flat solutions. In particular, for negative coupling constants, as the frequency of the scalar field decreases, both the Arnowitt-Deser-Misner (ADM) mass and the particle number can become much larger than in the corresponding model in general relativity. For sufficiently massive solutions, the metric components $-g_{tt}$ and $g_{rr}$ can become very small. The maximum compactness can approach that of a Schwarzschild black hole and markedly exceed that of mini-boson stars in general relativity, even when the negative coupling constant is close to zero. Moreover, when the asymptotic value of the vector field is zero, the solutions continuously approach pure boson stars in general relativity as the frequency increases toward its maximum and the vector field gradually vanishes.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.18096",
    "title": "Dissipation and Optimal Control of Black Hole Phase Transitions",
@@ -16,12 +61,12 @@
    "primary_category": "hep-th",
    "date": "2026-12-14",
    "summary": {
-    "one_liner": "Applies optimal transport theory to overdamped Fokker–Planck dynamics of horizon-radius fluctuations in RN–AdS black holes to find time-dependent pressure and electrostatic potential protocols that minimize entropy production during a van der Waals-like phase transition.",
-    "plain": "The paper studies how a charged black hole in anti-de Sitter space can be moved from a metastable state to the globally stable one as smoothly as possible, with little wasted energy. The authors treat the black hole's horizon size as a jittery quantity described by a diffusion equation and use a mathematical method for finding the cheapest way to reshape a probability distribution over time. Under a local Gaussian approximation they derive the required time-dependent pressure and electric potential analytically, and they report that the transition cannot be instantaneous while keeping temperature and pressure positive.",
-    "why": "It connects the thermodynamics of black holes with the general question of minimizing dissipation in finite-time processes, a topic also studied in stochastic thermodynamics of small systems. The text does not show how far the framework extends beyond this model, so its wider significance is uncertain.",
+    "ai": true,
     "background": "- Black holes can be assigned thermodynamic properties such as temperature, pressure and entropy.\n- Reissner–Nordström–AdS black holes carry electric charge and sit in a space with negative cosmological constant; their thermodynamics can mimic a van der Waals liquid–gas transition.\n- A metastable state is locally stable but not the lowest-free-energy state; the system must cross a barrier to reach the stable state.\n- Entropy production measures the irreversible loss in a non-equilibrium process; minimizing it means making the process as close to reversible as possible.\n- Overdamped Fokker–Planck dynamics describes random motion with friction, governed by an equation for the probability distribution over time.\n- Optimal transport asks for the least-cost way to move one probability distribution into another over a given time.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "Applies optimal transport theory to overdamped Fokker–Planck dynamics of horizon-radius fluctuations in RN–AdS black holes to find time-dependent pressure and electrostatic potential protocols that minimize entropy production during a van der Waals-like phase transition.",
+    "plain": "The paper studies how a charged black hole in anti-de Sitter space can be moved from a metastable state to the globally stable one as smoothly as possible, with little wasted energy. The authors treat the black hole's horizon size as a jittery quantity described by a diffusion equation and use a mathematical method for finding the cheapest way to reshape a probability distribution over time. Under a local Gaussian approximation they derive the required time-dependent pressure and electric potential analytically, and they report that the transition cannot be instantaneous while keeping temperature and pressure positive.",
+    "why": "It connects the thermodynamics of black holes with the general question of minimizing dissipation in finite-time processes, a topic also studied in stochastic thermodynamics of small systems. The text does not show how far the framework extends beyond this model, so its wider significance is uncertain."
    },
    "abstract": "Reducing dissipation in finite-time evolution is a key issue in nonequilibrium thermodynamics. For Reissner--Nordstr\\\"om Anti-de Sitter (RN--AdS) black holes, studies of the van der Waals-like transition focus on barrier crossing, leaving open the question of how to minimize entropy production. We address this by applying optimal transport theory to the overdamped Fokker--Planck dynamics of horizon radius fluctuations to determine the optimal evolution. Under a local Gaussian approximation, the required time-dependent pressure and electrostatic potential can be derived analytically. Varying these parameters guides the black hole from the metastable phase to the globally stable phase through the supercritical region. Furthermore, maintaining a positive Hawking temperature and pressure constrains the transition duration, excluding an instantaneous process. By establishing physical bounds on entropy production and transition speed, this work provides a systematic approach to optimizing nonequilibrium black hole phase transitions.",
    "source": "arxiv"
@@ -37,12 +82,12 @@
    "primary_category": "gr-qc",
    "date": "2026-12-14",
    "summary": {
-    "one_liner": "The paper claims three proofs of the shearfree conjecture in General Relativity: every shearfree perfect fluid with a barotropic equation of state (pressure a function of density) and nonzero rho+p must satisfy Θω_a = 0 at every event, where Θ is expansion and ω_a is vorticity.",
-    "plain": "The question is whether a rotating, pressurized fluid ball can expand while keeping its shape perfectly round, a motion that Newtonian gravity allows but Einstein's general relativity is conjectured to forbid. The authors state that they give three proofs of the full conjecture: such a fluid cannot both expand and spin at the same time. The summary text does not give the detailed steps of the proofs.",
-    "why": "The conjecture has been open for over fifty years, so a complete proof would settle a long-standing question about how fluids behave in general relativity. Its link to cosmology and astrophysics (for example, models of expanding or rotating stars and universes) is plausible but is not spelled out in the text, and I have not verified the proofs.",
+    "ai": true,
     "background": "- General Relativity: Einstein's theory in which gravity is the curvature of spacetime; Newtonian gravity is its simpler predecessor.\n- Perfect fluid: an idealized fluid with no internal friction or viscosity, described by density rho and pressure p.\n- Barotropic equation of state: pressure depends only on density, p = p(rho).\n- Shear: a distortion that changes a fluid element's shape without changing its volume; shearfree means no such distortion.\n- Expansion (Θ): the rate at which a fluid volume grows or shrinks.\n- Vorticity (ω_a): the local spinning or swirling of the fluid.\n- Conjecture: a claim believed likely true but not yet proven.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The paper claims three proofs of the shearfree conjecture in General Relativity: every shearfree perfect fluid with a barotropic equation of state (pressure a function of density) and nonzero rho+p must satisfy Θω_a = 0 at every event, where Θ is expansion and ω_a is vorticity.",
+    "plain": "The question is whether a rotating, pressurized fluid ball can expand while keeping its shape perfectly round, a motion that Newtonian gravity allows but Einstein's general relativity is conjectured to forbid. The authors state that they give three proofs of the full conjecture: such a fluid cannot both expand and spin at the same time. The summary text does not give the detailed steps of the proofs.",
+    "why": "The conjecture has been open for over fifty years, so a complete proof would settle a long-standing question about how fluids behave in general relativity. Its link to cosmology and astrophysics (for example, models of expanding or rotating stars and universes) is plausible but is not spelled out in the text, and I have not verified the proofs."
    },
    "abstract": "A spinning ball of pressured fluid can expand while staying spherical in Newtonian gravity. The shearfree conjecture -- open for over five decades -- claims that this is not possible in General Relativity. We provide three proofs of the full conjecture, which states that every shearfree ($\\sigma_{ab} = 0$) perfect fluid with barotropic equation of state $p=p(\\rho)$ and $\\rho+p\\ne0$, must obey $\\Theta\\omega_a=0$ at every event, where $\\Theta$ and $\\omega_a$ are the expansion and vorticity. The main obstruction to a proof lay in the fact that successive differentiations of the shear-free constraints introduce ever higher derivatives of $p(\\rho)$, leaving no clear way to close the system at finite order. The proofs here circumvent this obstruction via a moving algebraic fold, spatiotemperal integrability at equal density and conserved circulation.",
    "source": "arxiv"

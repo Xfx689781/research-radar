@@ -1,7 +1,49 @@
 {
  "slug": "operator-algebras",
- "updated": "2026-12-14",
+ "updated": "2026-12-15",
  "papers": [
+  {
+   "uid": "arxiv:2612.21612",
+   "title": "Primeness for von Neumann algebras arising from negatively curved groups",
+   "url": "https://arxiv.org/abs/2612.21612",
+   "authors": [
+    "Ionut Chifan"
+   ],
+   "label": "arXiv:2612.21612v1",
+   "primary_category": "math.OA",
+   "date": "2026-12-15",
+   "summary": {
+    "one_liner": "The paper proves that group von Neumann algebras of countable nonamenable exact groups with an unbounded quasi-cocycle into a mixing weakly-ℓ² representation (including all exact acylindrically hyperbolic groups) are prime, and establishes the infinite-index conjecture from CKP for these groups and for their group measure space analogues.",
+    "plain": "The paper is about operator algebras, which are infinite-dimensional analogues of matrix algebras built from symmetries of a group. It asks when such an algebra cannot be split into a tensor product (a \"product\" of two large pieces that do not interact). For a broad class of groups with a strong negative-curvature-like geometry, the authors show that the algebra cannot be split this way, and they prove a stronger version of a conjecture from earlier work for these groups.",
+    "why": "Primeness results settle whether these algebras have any hidden product structure, which is a basic structural question in the field. The approach combines geometric group theory tools with a spectral gap argument and a new averaging technique, so it may be of interest to researchers working on the link between group geometry and operator algebras. I am not certain of the wider reach beyond this area based on the text alone.",
+    "background": "- Group von Neumann algebra L(G): an algebra of operators built from a countable group G acting on a Hilbert space; it encodes the group's symmetries.\n- Tensor product of algebras: a way of combining two algebras; \"prime\" means no such nontrivial splitting into two diffuse (atomless, large) pieces.\n- Nonamenable and exact groups: technical classes of groups; nonamenable roughly means the group is \"large\" in a precise averaging sense.\n- Acylindrically hyperbolic groups: groups with a negatively curved, tree-like geometry; a main example class.\n- Quasi-cocycle and mixing weakly-ℓ² representation: technical geometric and representation-theoretic tools used to measure how the group acts.\n- Group measure space algebra L∞(X,μ) ⋊ G: the analogous algebra built from a measure-preserving action of G on a probability space.\n- Spectral gap argument: a technique using the spectrum (eigenvalue structure) of an operator to obtain estimates.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "We prove that the group von Neumann algebra $\\mathrm L(G)$ of every countable nonamenable exact group $G$ admitting an unbounded quasi-cocycle into a mixing weakly-$\\ell^2$ orthogonal representation is prime, i.e., it cannot be decomposed as a tensor product of two diffuse von Neumann algebras. In fact, we establish the stronger infinite-index conjecture from \\cite{CKP} for all exact groups in this class, as well as its analogue for group measure space von Neumann algebras $L^\\infty(X,\\mu)\\rtimes G$ arising from free ergodic probability measure preserving actions $G\\curvearrowright(X,\\mu)$. In particular, our results apply to all countable exact acylindrically hyperbolic groups. Our approach combines techniques from geometric group theory developed in \\cite{DGO,HO} and the spectral gap argument from \\cite{CS} with a new averaging technique over one tensor factor.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.20516",
+   "title": "On coherent states on quantum groups",
+   "url": "https://arxiv.org/abs/2612.20516",
+   "authors": [
+    "Piotr M. So{\\l}tan"
+   ],
+   "label": "arXiv:2612.20516v1",
+   "primary_category": "math.OA",
+   "date": "2026-12-15",
+   "summary": {
+    "one_liner": "A streamlined C*-algebraic treatment of coherent states on compact quantum groups (stabilizer subgroups, quantum homogeneous spaces, resolution of identity, reproducing kernels), followed by a non-compact example built from an infinite-dimensional representation of the quantum Euclidean group E_q(2).",
+    "plain": "This paper is about \"coherent states,\" a way of building special families of quantum states from a single starting vector by letting a symmetry group act on it, here in the setting of quantum groups (a noncommutative generalization of symmetry groups). The authors first give a cleaned-up, self-contained account of this theory for compact quantum groups, then construct a new example on a non-compact quantum group, E_q(2). They study its stabilizer (the part of the symmetry that leaves the state unchanged), an identity expressing the states as a complete set, and the associated reproducing kernel.",
+    "why": "Coherent states link symmetry, representation theory and quantum physics, and extending them to quantum groups is a natural step in operator algebra research. The text itself does not say what applications it targets, so any wider impact is uncertain from this abstract alone.",
+    "background": "- Quantum state: in operator algebra terms, a positive linear functional normalized on a C*-algebra of observables.\n- Quantum group: a noncommutative generalization of a symmetry group (a group of transformations), described by an algebra of functions that need not be commutative.\n- Compact vs non-compact: compact quantum groups have finite-volume, bounded-type structure; non-compact ones (like E_q(2), a quantum version of the Euclidean motion group of the plane) are harder to handle analytically.\n- Coherent state: a state obtained by applying group symmetries to one fixed vector; the family is often used as an overcomplete basis.\n- Stabilizer subgroup: the symmetries that leave a given state unchanged; quotienting by it gives a homogeneous space.\n- Resolution of identity: an integral formula writing the identity operator as an average over the coherent states.\n- Reproducing kernel: a function that recovers any state in the associated space from its values, central to the structure of the family.\n- Irreducible representation: a basic building block of how a group acts on a vector space.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "We present a self-contained and thoroughly streamlined account of the theory of coherent states on compact quantum groups on $\\mathrm{C}^*$-algebra level specifically addressing issues such as the stabilizer (quantum) subgroup of a state and the corresponding quantum homogeneous space, the resolution of identity and the reproducing kernel associated with a family of coherent states. Next, motivated by this theory we construct an example of a family of coherent states on the non-compact locally compact quantum group $\\mathrm{E}_q(2)$. There coherent states arise from a vector in an infinite-dimensional irreducible representation of $\\mathrm{E}_q(2)$. We study the stabilizer subgroup prove the resolution of identity formula and discuss the behavior of the associated reproducing kernel paying close attention to various technical issues arising in the operator algebraic framework.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.18417",
    "title": "Gromov-Hausdorff continuity of quantum projective spaces",
@@ -14,12 +56,12 @@
    "primary_category": "math.OA",
    "date": "2026-12-14",
    "summary": {
-    "one_liner": "The paper shows that the quantum metric structure on Mikkelsen and Hartmann's quantum projective spaces depends continuously on the deformation parameter q in Rieffel's quantum Gromov-Hausdorff distance, and recovers the classical Fubini-Study metric as q tends to one.",
-    "plain": "The paper studies a family of \"quantum\" versions of projective spaces, which are shapes used in geometry, indexed by a number q. It asks whether these shapes change smoothly as q changes, using a way of measuring distance between quantum spaces. The authors find that they do, and that when q reaches the value one the usual classical distance on projective space is recovered.",
-    "why": "It gives a precise sense in which a quantum deformation of a familiar space converges back to the classical one, which matters for the study of noncommutative geometry. The text does not say more about wider applications, so the broader significance is uncertain.",
+    "ai": true,
     "background": "- Operator algebras: rings of bounded operators on a Hilbert space, used to describe \"noncommutative\" (quantum) spaces.\n- Quantum metric structure: a way of assigning distances to a noncommutative space, typically via a Lip-norm on its algebra.\n- Quantum projective space: a quantum analogue of the space of lines through the origin in complex space, here with deformation parameter q.\n- Gromov-Hausdorff distance: a measure of how far apart two metric spaces are in shape; Rieffel's version extends it to quantum spaces.\n- Fubini-Study metric: the standard distance on classical complex projective space.\n- Continuity in q: the claim that small changes in q produce small changes in the quantum space, measured by the quantum distance.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The paper shows that the quantum metric structure on Mikkelsen and Hartmann's quantum projective spaces depends continuously on the deformation parameter q in Rieffel's quantum Gromov-Hausdorff distance, and recovers the classical Fubini-Study metric as q tends to one.",
+    "plain": "The paper studies a family of \"quantum\" versions of projective spaces, which are shapes used in geometry, indexed by a number q. It asks whether these shapes change smoothly as q changes, using a way of measuring distance between quantum spaces. The authors find that they do, and that when q reaches the value one the usual classical distance on projective space is recovered.",
+    "why": "It gives a precise sense in which a quantum deformation of a familiar space converges back to the classical one, which matters for the study of noncommutative geometry. The text does not say more about wider applications, so the broader significance is uncertain."
    },
    "abstract": "We study the quantum metric structure on the quantum projective spaces discovered by Mikkelsen and the first named author, and prove that these vary continuously in the deformation parameter q with respect to Rieffel's quantum Gromov-Hausdorff distance. In the commutative case, we show that the quantum metric structure agrees with that arising from the classical Fubini-Study metric on the underlying projective space, and thus obtain the classical metric as the limit when the deformation parameter tends to one.",
    "source": "arxiv"
@@ -35,12 +77,12 @@
    "primary_category": "math.OA",
    "date": "2026-12-14",
    "summary": {
-    "one_liner": "The paper shows that every automorphism of the Calkin algebra preserves the Fredholm index, and as a consequence that no automorphism maps the image of the unilateral shift to the image of its adjoint, answering a 1973 question of Brown, Douglas and Fillmore.",
-    "plain": "The paper concerns a structure built from bounded operators on an infinite-dimensional space, modulo the compact ones (the Calkin algebra), and the symmetries of that structure. It asks whether such symmetries must respect a counting quantity called the Fredholm index, which measures how far an operator is from being invertible. The text reports that they always do, and uses this to settle a question posed in 1973 about the shift operator and its adjoint.",
-    "why": "A question open since 1973 is answered, which matters to specialists in operator theory and the classification of C*-algebras. The text itself is short, so its wider significance (for example, for the Brown-Douglas-Fillmore theory of extensions) is not something it spells out.",
+    "ai": true,
     "background": "- Bounded operators: linear maps on an infinite-dimensional Hilbert space (think of infinite matrices acting on sequences).\n- Compact operators: a small, well-behaved class of operators; the Calkin algebra is the quotient of all bounded operators by the compact ones.\n- Automorphism: a structure-preserving relabelling of an algebra onto itself.\n- Fredholm index: an integer attached to an operator that is \"almost invertible\"; it counts the mismatch between kernel and cokernel dimensions.\n- Unilateral shift: the operator that shifts a sequence one place, and its adjoint (the backward shift).\n- Brown, Douglas and Fillmore (1973): the paper that studied extensions of algebras by compact operators.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The paper shows that every automorphism of the Calkin algebra preserves the Fredholm index, and as a consequence that no automorphism maps the image of the unilateral shift to the image of its adjoint, answering a 1973 question of Brown, Douglas and Fillmore.",
+    "plain": "The paper concerns a structure built from bounded operators on an infinite-dimensional space, modulo the compact ones (the Calkin algebra), and the symmetries of that structure. It asks whether such symmetries must respect a counting quantity called the Fredholm index, which measures how far an operator is from being invertible. The text reports that they always do, and uses this to settle a question posed in 1973 about the shift operator and its adjoint.",
+    "why": "A question open since 1973 is answered, which matters to specialists in operator theory and the classification of C*-algebras. The text itself is short, so its wider significance (for example, for the Brown-Douglas-Fillmore theory of extensions) is not something it spells out."
    },
    "abstract": "Every automorphism of the Calkin algebra preserves the Fredholm index. In particular, no automorphism sends the image of the unilateral shift to the image of its adjoint, answering a 1973 question of Brown, Douglas and Fillmore.",
    "source": "arxiv"

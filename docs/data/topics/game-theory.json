@@ -1,7 +1,52 @@
 {
  "slug": "game-theory",
- "updated": "2026-12-14",
+ "updated": "2026-12-15",
  "papers": [
+  {
+   "uid": "arxiv:2612.20956",
+   "title": "LoopGT: A Discovery Loop for Game Theory Research",
+   "url": "https://arxiv.org/abs/2612.20956",
+   "authors": [
+    "Chi Zhao"
+   ],
+   "label": "arXiv:2612.20956v1",
+   "primary_category": "cs.GT",
+   "date": "2026-12-15",
+   "summary": {
+    "one_liner": "LoopGT is an open-source framework in which language-model agents formalise game-theory models in Lean, reproduce known results, and push proofs of open problems forward, reporting 26 Lean-checked results across five areas.",
+    "plain": "This paper describes a system that uses AI language-model agents to do game-theory research automatically, with every claimed proof checked by the Lean proof assistant, a program that verifies mathematical arguments. The agents start from a paper or a question, build a formal version of the model, check it against known results, and look for open problems. The authors report 26 results so far, including a tighter bound on the price of anarchy (how much selfish behaviour can worsen outcomes) for one class of congestion games, and an improved fairness guarantee for three agents dividing indivisible goods.",
+    "why": "The approach aims to make results cumulative, so that work on one question carries over to related ones, and its proofs can be machine-checked rather than just trusted. Its value depends on how much the agents contribute beyond the human researchers, which the summary does not say, so that remains uncertain.",
+    "background": "- Game theory: the mathematics of strategic interaction, where each agent picks actions to serve its own interests.\n- Price of anarchy: a measure of how much worse the outcome of selfish play can be compared with the best coordinated outcome.\n- Congestion games: models of traffic or shared resources where each user's cost rises with how many others use the same resource.\n- Maximin share (fair division): a fairness benchmark saying each agent should get at least what they could guarantee themselves if they split goods as the cutter.\n- Indivisible goods: items that cannot be split, such as a house or a car.\n- Lean: a proof assistant that checks whether a mathematical proof is valid.\n- Upper and lower bounds: an upper bound caps how bad something can get; a lower bound shows it can be at least this bad. Matching them pins down the exact answer.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "We present LoopGT, an open-source framework for automated research in game theory. Many questions in game theory share a common mathematical model, and progress on one question often suggests others. LoopGT is designed to make this process cumulative. Starting from a paper or a stated question, language-model agents formalise the model in Lean, reproduce known results and survey the literature for open problems. Selected questions become formal challenges whose definitions are tested against examples and published results before proof search begins. Researchers and agents can improve bounds or settle conjectures on these challenges. Agents can also propose new claims for independent review. Lean checks the proofs, and subsequent rounds of research build on the results and models already established. As of December 2026, LoopGT has produced 26 results with Lean proofs across five areas of game theory. For symmetric k-uniform congestion games with affine costs, our upper bound on the pure price of anarchy matches the known asymptotic lower bound of 1.35188... and holds for every number of players. For three agents with additive valuations over indivisible goods, the maximin-share guarantee improves from 11/12 to 24/25. Our long-term goal is to build an open collection of formal models, theorems and research questions that researchers and agents can continue to extend.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.20236",
+   "title": "The Price of Anarchy for First-Price Auctions: A Short Proof of the $1 - 1/e^{2}$ Lower Bound",
+   "url": "https://arxiv.org/abs/2612.20236",
+   "authors": [
+    "Zhengbin Chen",
+    "Yaonan Jin",
+    "Pinyan Lu",
+    "Zhihao Gavin Tang"
+   ],
+   "label": "arXiv:2612.20236v1",
+   "primary_category": "cs.GT",
+   "date": "2026-12-15",
+   "summary": {
+    "one_liner": "A short, self-contained proof of the lower bound 1 − 1/e² ≈ 0.8647 on the Price of Anarchy for first-price auctions, previously established by Jin and Lu (JACM'23).",
+    "plain": "The paper is about how well first-price auctions perform when bidders act selfishly rather than in a coordinated way. The known result says that the outcome always reaches at least about 86% of the best achievable welfare, and this note gives a much shorter argument for that same guarantee. It does not claim a new number; it re-derives an existing one more simply.",
+    "why": "Auctions are widely used in online advertising and procurement, so guarantees on how efficient selfish bidding can be are of practical interest. The text itself only offers a simpler proof of an existing bound, so its main value is pedagogical and technical rather than a new finding.",
+    "background": "- Price of Anarchy: the ratio between the worst outcome from selfish behavior (Nash-type equilibria) and the best possible outcome, measuring the cost of lacking coordination.\n- First-price auction: the highest bidder wins and pays their own bid.\n- Welfare: the total value that the auction delivers to the bidders who obtain items.\n- Lower bound: a guarantee that the ratio never falls below a given value, here about 0.8647.\n- The number 1 − 1/e² comes from the constant e ≈ 2.718 appearing in exponential expressions.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Jin and Lu (JACM'23) established that the Price of Anarchy (PoA) for first-price auctions is $1 - 1/e^{2} \\approx 0.8647$. This note presents a substantially shorter proof of the lower bound.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.18418",
    "title": "Fair Division with Convertible Resources",
@@ -15,12 +60,12 @@
    "primary_category": "cs.GT",
    "date": "2026-12-14",
    "summary": {
-    "one_liner": "The paper studies envy-free fair division of indivisible goods and chores that may be converted into divisible resources at a multiplicative cost, and bounds how many conversions are needed for exact envy-freeness with additive valuations.",
-    "plain": "When a fair split must divide up items that cannot be cut, one option is to convert some of them into material that can be shared, though conversion loses or adds value. The paper asks how many items must be converted so that no one envies anyone else's share. It gives counts that depend on the number of people, not on the number of items, and shows these counts cannot be improved in general.",
-    "why": "Exact fairness is hard when goods are indivisible, and this work quantifies the cost of making items divisible through conversion, a trade-off that may matter in practical allocation problems. The text does not indicate specific applications, so its practical reach is uncertain.",
+    "ai": true,
     "background": "- Fair division: splitting goods or chores among agents so that each prefers their own share (envy-freeness means nobody prefers another's share).\n- Goods vs. chores: goods are things people want; chores are burdens people want to minimize.\n- Indivisible vs. divisible items: indivisible items must go whole to one person; divisible ones can be split fractionally.\n- Additive valuations: an agent's value for a bundle is the sum of its values for the items in it.\n- Pareto efficiency: no allocation makes someone better off without making someone else worse off.\n- Asymptotically tight: the bound's dependence on the number of agents cannot be substantially lowered in the worst case.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The paper studies envy-free fair division of indivisible goods and chores that may be converted into divisible resources at a multiplicative cost, and bounds how many conversions are needed for exact envy-freeness with additive valuations.",
+    "plain": "When a fair split must divide up items that cannot be cut, one option is to convert some of them into material that can be shared, though conversion loses or adds value. The paper asks how many items must be converted so that no one envies anyone else's share. It gives counts that depend on the number of people, not on the number of items, and shows these counts cannot be improved in general.",
+    "why": "Exact fairness is hard when goods are indivisible, and this work quantifies the cost of making items divisible through conversion, a trade-off that may matter in practical allocation problems. The text does not indicate specific applications, so its practical reach is uncertain."
    },
    "abstract": "Indivisibility of resources is a fundamental obstacle to exact fairness in fair division, yet in many applications an indivisible item can be made shareable and hence divisible by reorganization or transformation. Such a conversion, however, may destroy value or create additional cost. Motivated by this trade-off, we study fair division with convertible items: goods or chores are initially indivisible, but items are allowed to be converted into divisible resources and allocated fractionally, subject to a multiplicative penalty. A converted good retains an $\\alpha$ fraction of its value ($0<\\alpha\\leq 1$), whereas a converted chore incurs $\\alpha$ times its original cost ($\\alpha\\geq 1$). Our central question is how many conversions are needed to guarantee exact envy-freeness. For additive goods with $n$ agents, we show that converting at most $n\\lceil 1/\\alpha\\rceil$ items always suffices, independently of the total number of items. Moreover, for every fixed $\\alpha\\in(0,1]$, there are instances requiring a number of conversions linear in the number of agents, so this dependence on $n$ is asymptotically tight. For additive chores with $n$ agents, we show that $n-1$ conversions always suffice, while $\\left\\lceil (n-1)/\\alpha\\right\\rceil$ may be necessary; hence, the dependence on $n$ is again asymptotically tight for every fixed $\\alpha$. Finally, we examine Pareto efficiency and show that envy-freeness is compatible with a natural restricted Pareto optimality guarantee, but may conflict with stronger Pareto requirements.",
    "source": "arxiv"
@@ -39,12 +84,12 @@
    "primary_category": "cs.GT",
    "date": "2026-12-14",
    "summary": {
-    "one_liner": "The paper shows that EF1 (envy-freeness up to one good) fair allocations of indivisible goods are fragile under small value perturbations, and compares the repair cost of maximum Nash welfare and round-robin rules under infinitesimal and arbitrary perturbations.",
-    "plain": "When people split a set of indivisible items fairly, a popular standard says no one should envy another after removing at most one item from that person's share. This paper shows that this standard can be fragile: a tiny change in one person's valuation of a single item can break it, and with just two people, fixing it may require moving up to a third of all items. The authors then compare how costly repairs are under two common splitting methods.",
-    "why": "The result matters for anyone using fair-division rules in practice, where values are estimates and may shift. It is worth attention because it ranks well-known rules by how robust they are, but the text alone does not show how these findings play out in real applications.",
+    "ai": true,
     "background": "- Fair division: splitting goods among agents so that each feels treated fairly.\n- Indivisible goods: items that cannot be cut into pieces, such as a house or a single gift.\n- Envy-freeness up to one good (EF1): no agent would prefer another's bundle after removing at most one item from it.\n- Perturbation: a small change in someone's stated value for one item.\n- Repair cost: how many items must be reallocated to restore EF1 after such a change.\n- Maximum Nash welfare and round-robin: two specific rules for producing allocations.\n- Infinitesimal vs. arbitrary perturbation: a vanishingly small change versus a change of any size.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The paper shows that EF1 (envy-freeness up to one good) fair allocations of indivisible goods are fragile under small value perturbations, and compares the repair cost of maximum Nash welfare and round-robin rules under infinitesimal and arbitrary perturbations.",
+    "plain": "When people split a set of indivisible items fairly, a popular standard says no one should envy another after removing at most one item from that person's share. This paper shows that this standard can be fragile: a tiny change in one person's valuation of a single item can break it, and with just two people, fixing it may require moving up to a third of all items. The authors then compare how costly repairs are under two common splitting methods.",
+    "why": "The result matters for anyone using fair-division rules in practice, where values are estimates and may shift. It is worth attention because it ranks well-known rules by how robust they are, but the text alone does not show how these findings play out in real applications."
    },
    "abstract": "Envy-freeness up to one good (EF1) is the gold standard for fair division of indivisible goods. The central message of this paper is that EF1 can nevertheless be fragile: an arbitrarily small perturbation in one agent's value for a single item can break EF1, and even with only $n=2$ agents, restoring EF1 may require reallocating $1/3$ of all items in the worst case. Although there always exists an allocation that is EF1 both before and after the perturbation, identifying such an allocation requires knowing in advance which item's value will change. We therefore establish a hierarchy of robustness among widely used fair-division rules. For maximum Nash welfare, the repair cost is tightly bounded by 1 for every $n\\geq 2$ under infinitesimal perturbations, but rises to $m/2-O(1)$ under arbitrary perturbations, where $m$ is the number of goods. By contrast, for round-robin, the repair cost is $\\Theta(n)$ in both regimes, depending on the number of agents, not goods.",
    "source": "arxiv"

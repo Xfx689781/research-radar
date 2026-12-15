@@ -1,7 +1,50 @@
 {
  "slug": "optimization-control",
- "updated": "2026-12-14",
+ "updated": "2026-12-15",
  "papers": [
+  {
+   "uid": "arxiv:2612.22414",
+   "title": "Optimal boundary control of continuity equations with BV drift fields",
+   "url": "https://arxiv.org/abs/2612.22414",
+   "authors": [
+    "Christian Lange",
+    "Hannes Meinlschmidt"
+   ],
+   "label": "arXiv:2612.22414v1",
+   "primary_category": "math.OC",
+   "date": "2026-12-15",
+   "summary": {
+    "one_liner": "The paper proves a trace product rule and a duality formula for renormalized solutions of continuity equations with BV drift fields on bounded domains, and uses them to solve a linear-quadratic boundary optimal control problem with existence, uniqueness and a projection-formula optimality condition.",
+    "plain": "The paper studies how to steer the flow of a quantity, such as density carried along a velocity field, by choosing the values imposed on the inflow edge of a region. The velocity field is rough (only of bounded variation), so the usual tracing-along-paths method and classical boundary values do not apply. The authors work with a generalized notion of solution, called renormalized, and show that a key identity linking a flow equation and its adjoint holds inside a bounded region.",
+    "why": "The duality formula was previously known only on the whole space, and the paper extends it to bounded domains, which is what an optimal control problem needs. It may matter for control of transport-type models where the velocity field is not smooth, but the text does not say what applications are intended.",
+    "background": "- A continuity equation describes conservation of a quantity (like mass or density) being transported by a velocity field.\n- Boundary control: the control is a value imposed on the boundary of the domain rather than inside it.\n- Bounded variation (BV): a roughness class for functions that allows jumps, weaker than smoothness.\n- Renormalized solutions: a generalized solution concept for transport equations with rough coefficients, where boundary values may not exist classically.\n- Adjoint equation and duality formula: a companion equation whose pairing with the original gives an identity used to derive optimality conditions.\n- Linear-quadratic problem: minimizing a quadratic cost subject to linear dynamics; a projection formula characterizes the optimum.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "We consider an optimal control problem for a linear continuity equation on a bounded domain, where the control acts as a Dirichlet boundary datum on the inflow part of the lateral boundary. The drift field is assumed to be of bounded variation in space with bounded divergence, so the classical method of characteristics is not available and the solutions do not admit traces on the boundary in the classical sense, which makes it necessary to use the framework of renormalized solutions. Based on interior and lateral trace renormalization and a renormalization in time, we prove a trace product rule and a duality formula between solutions to the continuity equation and its adjoint on bounded domains, which to our knowledge was previously only available on the whole space. The duality formula is interesting in itself, but also facilitates a characterization of optimal controls via adjoint calculus.The renormalization property moreover yields an energy identity by which the solution theory extends to square-integrable data. In this setting, the optimal control problem becomes a linear-quadratic problem in a weighted $L^2$ space on the inflow boundary, and we prove existence and uniqueness of an optimal control as well as a first-order optimality characterization by a projection formula.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.22265",
+   "title": "Cost and Domain Conditions for Regularity in Semi-Discrete Optimal Transport",
+   "url": "https://arxiv.org/abs/2612.22265",
+   "authors": [
+    "Th\\'eo Lavier"
+   ],
+   "label": "arXiv:2612.22265v1",
+   "primary_category": "math.AP",
+   "date": "2026-12-15",
+   "summary": {
+    "one_liner": "The paper proves that the remark by De Gournay, Kahn and Lebrat, that their thin-neighbourhood conditions (dGKL) follow from the Kitagawa, Mérigot and Thibert hypotheses, is true, and gives a second-derivative test for joint regularity in weights and positions of semi-discrete optimal transport under Loeper's cost condition.",
+    "plain": "This is a mathematical paper about the \"best way to move\" one spread-out quantity onto a set of discrete points, a problem that appears in fluid dynamics and weather modelling. The authors look at when the optimal value of this problem changes smoothly, in the sense of having a second derivative, as the point weights and locations are adjusted. They confirm an earlier claim that one set of sufficient conditions follows from another, and they offer a new test that works for some non-standard domains, such as boxes with piecewise smooth edges.",
+    "why": "Smoothness results of this kind are what make numerical methods for optimal transport reliable and fast. The stated example, the compressible semi-geostrophic cost on a box, suggests a link to atmospheric modelling, though the text does not spell out applications beyond that.",
+    "background": "- Optimal transport: finding the cheapest way to rearrange one distribution of mass into another, given a cost for moving each unit.\n- Semi-discrete setting: the source is a continuous density and the target is a finite set of weighted points (atoms).\n- Kantorovich functional: the dual objective whose derivatives with respect to point weights and positions matter here.\n- Twice differentiable: has a well-defined rate of change of the rate of change; needed for fast Newton-type numerical methods.\n- c-convexity: a shape condition on the domain relative to the cost function.\n- Loeper's condition: a condition on the cost function (a mixed-derivative sign condition) used in the regularity theory.\n- Semi-geostrophic equations: simplified models of large-scale atmospheric and oceanic flow.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Semi-discrete optimal transport has developed rapidly in the past few years and become a key tool in fluid dynamics and subjects such as meteorology. A central question is when the Kantorovich functional, the dual functional of the problem, is twice differentiable with respect to the weights and positions of the atoms of the target measure. Kitagawa, M\\'erigot and Thibert prove regularity in the weights under Loeper's condition on the cost and the $c$-convexity of the domain. De Gournay, Kahn and Lebrat prove regularity in both the weights and the positions under estimates on thin neighbourhoods of the cell boundaries, which we call the dGKL conditions, and remark that these conditions follow from the hypotheses of Kitagawa, M\\'erigot and Thibert. We prove this remark. We then give a second derivative test for joint regularity in the weights and positions. Under Loeper's condition this test allows domains with piecewise $\\mathcal{C}^2$ boundary that are not $c$-convex. The compressible semi-geostrophic cost on a box provides an example.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.18090",
    "title": "Dual-Ascent Dynamics for Optimal Transport: Continuum Limits and Convergence Rates",
@@ -14,12 +57,12 @@
    "primary_category": "math.OC",
    "date": "2026-12-14",
    "summary": {
-    "one_liner": "The paper analyzes a regularized dual-ascent flow for Kantorovich optimal transport, proving a discrete-to-continuum limit, long-time convergence of the induced transport maps, and logarithmic (and, for power costs with annealing, algebraic) rates via a dual-energy-gap stability estimate.",
-    "plain": "The paper studies a method for finding the cheapest way to move one pile of material into another shape, a problem called optimal transport. The method adjusts a set of hidden \"price\" values step by step, and the authors smooth the update rule so the dynamics are well behaved while keeping the underlying problem the same. They show that the smoothed process settles toward the best transport plan over time, and they give how fast the error shrinks, even when the best map has jumps.",
-    "why": "Dual-ascent methods are used in computational optimal transport and work well in practice, but the text says they lacked a complete convergence theory; this paper aims to supply one. The connection to wider fields such as machine learning or control is not spelled out in the text, so its reach beyond this area is unclear.",
+    "ai": true,
     "background": "- Optimal transport: finding the lowest-cost way to rearrange one distribution of mass into another.\n- Kantorovich dual: an equivalent formulation using two \"potential\" functions whose sum stays below the cost; maximizing it gives the transport cost.\n- Dual ascent: an iterative method that repeatedly improves the dual variables to climb toward the optimum.\n- Mollification (smoothing): replacing sharp functions with slightly blurred versions, controlled by a scale parameter.\n- c-transform: a standard operation that pairs the two dual potentials so each is the best match for the other.\n- Discrete-to-continuum limit: showing that a finite-step algorithm approaches a continuous-time flow as the step size shrinks.\n- Convergence rate: how quickly the error falls over time; logarithmic is slower than algebraic.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The paper analyzes a regularized dual-ascent flow for Kantorovich optimal transport, proving a discrete-to-continuum limit, long-time convergence of the induced transport maps, and logarithmic (and, for power costs with annealing, algebraic) rates via a dual-energy-gap stability estimate.",
+    "plain": "The paper studies a method for finding the cheapest way to move one pile of material into another shape, a problem called optimal transport. The method adjusts a set of hidden \"price\" values step by step, and the authors smooth the update rule so the dynamics are well behaved while keeping the underlying problem the same. They show that the smoothed process settles toward the best transport plan over time, and they give how fast the error shrinks, even when the best map has jumps.",
+    "why": "Dual-ascent methods are used in computational optimal transport and work well in practice, but the text says they lacked a complete convergence theory; this paper aims to supply one. The connection to wider fields such as machine learning or control is not spelled out in the text, so its reach beyond this area is unclear."
    },
    "abstract": "We study a regularized dual-ascent evolution driven by the measure-valued first variation of the Kantorovich dual energy. The regularization alters only the dynamics leaving the Kantorovich problem unchanged. We prove a discrete-to-continuum limit and characterize the limiting dynamics, including a restoration defect generated by the double $c$-transform. For every fixed mollification scale, we show that the transport maps generated by the dynamics converge in the long-time limit to the optimal transport maps. Our convergence results hold without a priori Hessian bounds and even when the optimal map is discontinuous. Assuming only upper bounds on the densities, we also prove a stability estimate that controls transport-map errors by the dual energy gap for general costs. This yields a logarithmic convergence rate independent of the mollification scale. For power costs, an annealing schedule for the scale improves this to an algebraic rate. Our analysis is motivated by dual-ascent methods for computational optimal transport, which perform remarkably well in practice, but lack a complete convergence theory. The general discrete-to-continuum framework provides an analytical foundation for understanding such methods and designing new dual-ascent schemes.",
    "source": "arxiv"
@@ -36,12 +79,12 @@
    "primary_category": "math.OC",
    "date": "2026-12-14",
    "summary": {
-    "one_liner": "The paper proves that graph Laplacians arising from semi-discrete optimal transport on Laguerre cells converge, in regular and separated-target settings, to continuum Monge–Ampère operators and their parameter derivatives, with an interface term appearing in the separated case.",
-    "plain": "The paper studies a way of moving a continuous pile of material onto a finite set of target points at the least total cost, and how the mathematical \"stiffness\" matrix of that problem behaves when the targets become dense. It shows that the discrete matrices and their eigenvalues settle toward the matching continuum object, and that sensitivity to changes in the target densities also converges. When the target splits into separate pieces, an extra boundary term shows up in the limit, and the authors test the theory on a 2D gravity-type Monge–Ampère example.",
-    "why": "The results give a rigorous bridge between discrete computations of optimal transport and the continuum equations they approximate, which matters for numerical methods and inverse problems that differentiate through the transport map. The text does not state specific applications beyond the 2D Monge–Ampère gravity experiments, so wider impact is unclear from this excerpt alone.",
+    "ai": true,
     "background": "- Optimal transport: the cheapest way to rearrange one distribution of mass into another; here the target is a finite set of points.\n- Semi-discrete transport: source is continuous, target is discrete; the source splits into \"Laguerre cells\", regions assigned to each target point.\n- Kantorovich functional: the cost function whose minimiser gives the transport plan.\n- Graph Laplacian: a matrix encoding how neighbouring cells interact; its eigenvalues describe its spectrum.\n- Monge–Ampère equation: a nonlinear PDE that describes optimal transport maps; its linearisation gives a Neumann-type operator.\n- Convergence in L^2: a notion of functions getting close in average squared error.\n- Mass-normalised: rescaling so the matrix does not depend on total mass.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The paper proves that graph Laplacians arising from semi-discrete optimal transport on Laguerre cells converge, in regular and separated-target settings, to continuum Monge–Ampère operators and their parameter derivatives, with an interface term appearing in the separated case.",
+    "plain": "The paper studies a way of moving a continuous pile of material onto a finite set of target points at the least total cost, and how the mathematical \"stiffness\" matrix of that problem behaves when the targets become dense. It shows that the discrete matrices and their eigenvalues settle toward the matching continuum object, and that sensitivity to changes in the target densities also converges. When the target splits into separate pieces, an extra boundary term shows up in the limit, and the authors test the theory on a 2D gravity-type Monge–Ampère example.",
+    "why": "The results give a rigorous bridge between discrete computations of optimal transport and the continuum equations they approximate, which matters for numerical methods and inverse problems that differentiate through the transport map. The text does not state specific applications beyond the 2D Monge–Ampère gravity experiments, so wider impact is unclear from this excerpt alone."
    },
    "abstract": "In semi-discrete optimal transport, the negative Hessian of the Kantorovich functional is a weighted graph Laplacian on the Laguerre cells. For regular limiting transport, solutions and spectra of the mass-normalised Laplacian converge to those of the linearised Monge--Amp\\`ere Neumann operator as the discrete targets converge. For $C^1$ families of target densities, the limiting potential is $C^1$ into $L^2$, and the discrete parameter derivatives of potentials and averaged observations converge to their continuum limits. For transport onto separated target components, the limit energy gains an interface term weighted by the source density divided by the jump size. Experiments in 2D Monge--Amp\\`ere gravity illustrate the theory.",
    "source": "arxiv"

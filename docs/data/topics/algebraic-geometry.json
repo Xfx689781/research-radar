@@ -1,7 +1,51 @@
 {
  "slug": "algebraic-geometry",
- "updated": "2026-12-14",
+ "updated": "2026-12-15",
  "papers": [
+  {
+   "uid": "arxiv:2612.20281",
+   "title": "Rouquier dimension of gluings of curve-like categories",
+   "url": "https://arxiv.org/abs/2612.20281",
+   "authors": [
+    "Yaroslav Khromenkov",
+    "Dmitrii Pirozhkov"
+   ],
+   "label": "arXiv:2612.20281v1",
+   "primary_category": "math.AG",
+   "date": "2026-12-15",
+   "summary": {
+    "one_liner": "The paper shows that many ruled surfaces, including C×P^1 and all rational surfaces, have Rouquier dimension two, verifying Orlov's conjecture in these cases, via fast classical generators for categories built from semi-orthogonal decompositions into curve categories.",
+    "plain": "The paper studies a way of measuring how complicated the derived category of a geometric space is, namely its Rouquier dimension, which is a count of how many steps are needed to build every object from a small set of building blocks. Orlov conjectured that this number equals the dimension of the space, and it was already known for curves. The authors extend this to many surfaces, including all rational surfaces, by gluing together categories that come from curves.",
+    "why": "It supports a long-standing conjecture by Orlov, connecting the geometry of a variety to the structure of its derived category. The text does not indicate further applications beyond this classification question.",
+    "background": "- Algebraic variety: a space defined by polynomial equations; a smooth projective variety is a well-behaved, compact one.\n- Dimension of a variety: the number of independent coordinates needed locally (a curve has dimension one, a surface two).\n- Derived category of coherent sheaves: an algebraic-geometry bookkeeping category that encodes a variety's structure in terms of sheaves (roughly, bundles of algebraic data over the space).\n- Triangulated category: a category with a notion of exact triangles, similar to the setting of long exact sequences.\n- Classical generator: a small collection of objects from which every object can be built by taking sums, shifts and cones.\n- Rouquier dimension: the minimal number of steps of such building needed to reach all objects; Orlov's conjecture predicts it equals the variety's dimension.\n- Semi-orthogonal decomposition: a way of splitting a category into pieces that interact in a controlled, ordered way.\n- Ruled surface: a surface fibred over a curve whose fibres are projective lines; P^1 is the projective line and C×P^1 is a product of a curve with it.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Orlov conjectured in 2009 that for any smooth projective variety $X$ the Rouquier dimension of the bounded derived category of coherent sheaves $D^{b}_{\\mathrm{coh}}(X)$ is equal to the dimension of $X$, and proved this conjecture in the case of curves. Using his techniques and their more recent developments, we show that many ruled surfaces, including product surfaces $C \\times \\mathbb{P}^1$ and all rational surfaces, have Rouquier dimension two and thus satisfy Orlov's conjecture. These surfaces, as well as some higher-dimensional examples, are handled by a construction of fast classical generators for some triangulated categories admitting semi-orthogonal decompositions where all components are derived categories of curves.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.20337",
+   "title": "Explicit virtual fundamental classes on KSBA moduli spaces of stable surfaces",
+   "url": "https://arxiv.org/abs/2612.20337",
+   "authors": [
+    "Yunfeng Jiang",
+    "Hsian-Hua Tseng"
+   ],
+   "label": "arXiv:2612.20337v1",
+   "primary_category": "math.AG",
+   "date": "2026-12-15",
+   "summary": {
+    "one_liner": "The paper computes explicit examples of virtual fundamental classes on specific KSBA moduli spaces of stable surfaces over the complex numbers, and offers evidence for a construction based on moduli stacks of lci covers.",
+    "plain": "Mathematicians study the space of all shapes of a given type of surface, and these spaces can be badly behaved, so they need a way to count solutions in a robust sense. This paper works out concrete examples of such a counting tool, called a virtual fundamental class, on particular families of surfaces. The authors report that their calculations support a specific general recipe for building these tools.",
+    "why": "Virtual fundamental classes let geometers do counting and intersection problems on spaces that are too singular for ordinary methods, so checking a proposed general construction on real examples is useful. The text is short and only says the computations give \"strong evidence\" for the construction in reference J1; it does not claim a full proof, so the wider impact is unclear from this abstract alone.",
+    "background": "- Moduli space: a geometric space whose points each represent one object of a given type, here stable surfaces (smooth-ish surfaces with mild singularities and controlled canonical structure).\n- KSBA moduli space: the moduli space of stable surfaces, named after Kollár, Shepherd-Barron and Alexeev.\n- Virtual fundamental class: a substitute for the fundamental class (the \"whole space\" counted as a cycle) on spaces that may be singular or have the wrong expected dimension, used to define enumerative counts.\n- lci cover: a local presentation of a singular space by a smooth-like ambient space cut out by equations in a regular way (\"local complete intersection\").\n- Moduli stack: a refinement of a moduli space that also records automorphisms (symmetries) of each object.\n- Working over C: all varieties are defined over the complex numbers.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "We compute several examples of virtual fundamental classes on specific KSBA moduli spaces over $\\CC$. The calculation provides strong evidence for the construction of virtual fundamental classes using moduli stack of lci covers in \\cite{J1}.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.18104",
    "title": "The moduli of curves is stably rational for $g\\leq 10$",
@@ -13,12 +57,12 @@
    "primary_category": "math.AG",
    "date": "2026-12-14",
    "summary": {
-    "one_liner": "The paper proves that the moduli space of complex genus-g curves is stably rational for all g up to 10, extending the known result for g up to 6 by Kollár and Schreyer.",
-    "plain": "The paper studies the space that catalogues all possible shapes of smooth curves with a given number of holes (the genus g). It shows that this space is \"stably rational\" for genus up to 10, meaning it can be described by coordinates after adding some extra simple dimensions. The previous known range was genus up to 6.",
-    "why": "Rationality questions about moduli spaces are classical problems in algebraic geometry, and extending the range from g ≤ 6 to g ≤ 10 is a concrete advance. The provided text is only the abstract, so I cannot say which methods were used or how far the result connects to other problems.",
+    "ai": true,
     "background": "- Algebraic curve: the solution set of polynomial equations in complex variables; a \"genus\" counts its holes (a circle-like loop has genus 1).\n- Moduli space: a geometric space whose points each represent one curve up to isomorphism.\n- Rational variety: one whose points can be parametrized by rational functions, roughly \"as simple as projective space.\"\n- Stably rational: rational after multiplying by a projective space, a weaker and more flexible notion.\n- Kollár and Schreyer: earlier work establishing this property for genus up to 6.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The paper proves that the moduli space of complex genus-g curves is stably rational for all g up to 10, extending the known result for g up to 6 by Kollár and Schreyer.",
+    "plain": "The paper studies the space that catalogues all possible shapes of smooth curves with a given number of holes (the genus g). It shows that this space is \"stably rational\" for genus up to 10, meaning it can be described by coordinates after adding some extra simple dimensions. The previous known range was genus up to 6.",
+    "why": "Rationality questions about moduli spaces are classical problems in algebraic geometry, and extending the range from g ≤ 6 to g ≤ 10 is a concrete advance. The provided text is only the abstract, so I cannot say which methods were used or how far the result connects to other problems."
    },
    "abstract": "We prove that the moduli space of complex curves of genus $g$ is stably rational for $g\\leq10$, extending the theorem of Koll\\'ar and Schreyer for $g\\leq6$.",
    "source": "arxiv"
@@ -34,12 +78,12 @@
    "primary_category": "math.AG",
    "date": "2026-12-14",
    "summary": {
-    "one_liner": "The paper constructs smooth affine threefolds X_r whose automorphism groups contain r-parameter algebraic families of non-conjugate maximal tori.",
-    "plain": "The paper is about shapes (algebraic varieties) that are three-dimensional and smooth, and about the symmetry transformations of those shapes. A maximal torus is a largest well-behaved \"rotation-like\" subgroup of the symmetries, and conjugate tori are those that can be matched up by a change of coordinates. The author builds a series of such shapes, one for each number r, where the tori come in an r-parameter family that cannot all be matched up with one another.",
-    "why": "The text is a short abstract, so its wider significance is unclear from it alone. It seems to concern how many genuinely different maximal tori a single space can have, a question about the structure of symmetry groups of algebraic varieties.",
+    "ai": true,
     "background": "- Algebraic variety: a space defined by polynomial equations, here a smooth affine threefold (three-dimensional, with no points at infinity and no singularities).\n- Automorphism group: all transformations of the space that preserve its algebraic structure.\n- Torus: a commutative group of symmetries that behaves like a product of circles (over the complex numbers, a product of multiplicative groups).\n- Maximal torus: a torus not contained in any larger torus of the group.\n- Conjugacy: two subgroups are conjugate if one becomes the other after a change of coordinates by a group element.\n- Parameter family: a continuous (algebraic) collection of objects indexed by r numbers.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The paper constructs smooth affine threefolds X_r whose automorphism groups contain r-parameter algebraic families of non-conjugate maximal tori.",
+    "plain": "The paper is about shapes (algebraic varieties) that are three-dimensional and smooth, and about the symmetry transformations of those shapes. A maximal torus is a largest well-behaved \"rotation-like\" subgroup of the symmetries, and conjugate tori are those that can be matched up by a change of coordinates. The author builds a series of such shapes, one for each number r, where the tori come in an r-parameter family that cannot all be matched up with one another.",
+    "why": "The text is a short abstract, so its wider significance is unclear from it alone. It seems to concern how many genuinely different maximal tori a single space can have, a question about the structure of symmetry groups of algebraic varieties."
    },
    "abstract": "We introduce a seria of smooth affine threefolds $X_r$ such that the variety $X_r$ admits $r$-parameter family of conjugacy classes of maximal tori in automorphism group.",
    "source": "arxiv"

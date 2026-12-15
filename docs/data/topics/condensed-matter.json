@@ -1,7 +1,52 @@
 {
  "slug": "condensed-matter",
- "updated": "2026-12-14",
+ "updated": "2026-12-15",
  "papers": [
+  {
+   "uid": "arxiv:2612.19688",
+   "title": "Enhanced spin-polarized photocurrent and topological phase transitions in a Floquet altermagnetic Lieb lattice",
+   "url": "https://arxiv.org/abs/2612.19688",
+   "authors": [
+    "Wentao Qiu",
+    "R. Shen"
+   ],
+   "label": "arXiv:2612.19688v1",
+   "primary_category": "cond-mat.mes-hall",
+   "date": "2026-12-15",
+   "summary": {
+    "one_liner": "A theoretical study of a d-wave four-band altermagnetic Lieb lattice under high-frequency Floquet driving, predicting light-induced quantum spin Hall and quantum anomalous Hall phases and a spin-polarized third-order photocurrent that is enhanced near the topological phase transition boundary.",
+    "plain": "The paper looks at a specially patterned two-dimensional material whose electron spins are arranged in an unusual magnetic pattern. The authors use rapidly flickering light to reshape the material's electronic states so that they become topologically different, and they predict that a second, slower light can then push a current of electrons with a preferred spin direction. They report that this current grows noticeably as the flickering light gets close to the point where the material's topological state changes.",
+    "why": "It proposes controlling both the topological state and the spin of a light-driven current using only light, which could matter for spintronics and optical electronics. The text is a theoretical prediction only, with no experiment or numerical values shown here, so how far it applies to real materials is unclear.",
+    "background": "- Altermagnet: a magnetic material whose spins cancel overall but whose electronic bands are spin-split in a direction-dependent (here d-wave) pattern.\n- Lieb lattice: a two-dimensional square-type lattice with three sites per unit cell, giving four electronic bands.\n- Floquet driving: periodic light shaking a system so its effective behaviour changes; high frequency means the light's period is short compared with electron motion.\n- Topological phase: a material state with robust edge or surface behaviour set by global properties of its electron wavefunctions; transitions between such states occur at critical parameter values.\n- Quantum spin Hall / quantum anomalous Hall phases: topological states with edge conduction; the spin Hall one has spin-polarized edge flow, the anomalous Hall one does not need an external magnetic field.\n- Third-order photocurrent: a light-generated net electron flow that scales with the cube of the light field strength, and here is spin-polarized.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "We study the topological phase transitions of a d-wave four-band altermagnetic Lieb lattice under high-frequency Floquet driving. It is shown that a quantum spin Hall phase and a quantum anomalous Hall phase can be induced by the Floquet light. It is predicted that under an additional low-frequency light a spin-polarized third-order photocurrent will emerge, and can be significantly enhanced as the driving amplitude of the Floquet light approaches the topological phase transition boundary. These results provide an all-optical method for controlling the topological phase and the spin polarization of the photocurrent in altermagnets.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.20042",
+   "title": "Neural-Network Backflow Resonating Valence Bond States for Frustrated Quantum Spin Systems",
+   "url": "https://arxiv.org/abs/2612.20042",
+   "authors": [
+    "Luciano Loris Viteritti",
+    "Alessandro Sinibaldi",
+    "Riccardo Rende"
+   ],
+   "label": "arXiv:2612.20042v1",
+   "primary_category": "cond-mat.str-el",
+   "date": "2026-12-15",
+   "summary": {
+    "one_liner": "The paper introduces neural-network backflow RVB states, which generalize resonating valence bond wavefunctions by learning a transformation of the pairing matrix, and reports exact ground states for the Kitaev honeycomb and rotated cluster models plus a new variational energy for the J1-J2 Heisenberg model on a 10x10 square lattice at J2/J1=0.5.",
+    "plain": "Physicists want to compute the lowest-energy quantum state of magnets whose spins are tangled together in ways that are hard to simulate, such as quantum spin liquids. This paper builds a neural network that describes such a state by first using a standard pairing picture of spins and then letting the network learn a transformation of that pairing. The authors report that this approach reaches the exact answer on two test models where ordinary neural-network approaches struggle, and gives a new best variational estimate for one larger frustrated model.",
+    "why": "Neural-network quantum states are a growing tool for hard many-body problems, and this work shows a way to combine them with physically motivated pairing states that could guide the search. The claims rest on the abstract alone, so the strength of the improvement and how broadly it transfers to other models is not yet clear from this text.",
+    "background": "- Quantum spin: a tiny magnetic moment of an electron-like particle that can point in superpositions of directions.\n- Quantum spin liquid: a magnet whose spins stay disordered and entangled even at very low temperature.\n- Resonating valence bond (RVB) state: a wavefunction built from spins paired into singlets, a standard picture of spin liquids.\n- Neural-network quantum state: a neural network used as a compact function that assigns an amplitude to each spin configuration.\n- Variational energy: the energy computed from a trial state; lower values are closer to the true ground state.\n- Frustration: when competing interactions cannot all be satisfied at once, making the ground state hard to find.\n- Heisenberg, Kitaev, and J1-J2 models: standard model magnets used as benchmarks, differing in how neighboring spins interact.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "We introduce a new class of neural-network quantum states (NQS) that generalizes resonating valence bond (RVB) states, standard descriptions of quantum spin liquids, through a learned backflow transformation of the pairing matrix. The resulting ansatz reaches the exact ground state of two models on which traditional NQS, which map each spin configuration directly to its amplitude, typically fail, namely the Kitaev honeycomb model, which hosts a quantum spin liquid, and the rotated cluster model, whose long-range conditional correlations hinder the optimization. Moreover, this construction allows us to exploit physically motivated RVB states as a mean-field bias for the backflow pairing matrix, guiding the optimization toward an expected phase. Specifically, with the $\\mathbb{Z}_2$ Dirac spin liquid as bias, we obtain a new state-of-the-art variational energy for the $J_1$-$J_2$ Heisenberg model on the $10\\times10$ square lattice at $J_2/J_1=0.5$. Our construction extends naturally to other strongly correlated spin systems, such as the Kitaev-Heisenberg model, and, with a projector that only excludes doubly occupied sites, to doped Mott insulators.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.18105",
    "title": "Dynamical freezing in static strongly interacting spin systems",
@@ -16,12 +61,12 @@
    "primary_category": "quant-ph",
    "date": "2026-12-14",
    "summary": {
-    "one_liner": "A static, strongly interacting one-dimensional transverse-field XXZ spin chain (and other spin models and a 2D case) shows dynamical freezing of Néel-state magnetization at a tunable field, where the two-state doublet gap closes and tunneling interferes destructively.",
-    "plain": "The paper studies how a chain of tiny magnets (quantum spins) can have its evolution stopped, or \"frozen,\" without any time-varying drive. A strong interaction locks the system into two alternating patterns, and at a specific tunable field the ways it could hop between them cancel out, so the magnetization stops changing. The authors develop a theory for where this happens and show that, near that point, the time-averaged staggered magnetization shows a sharpening resonance that could be used to sense small local fields.",
-    "why": "Most interacting quantum systems heat up and forget their starting state, so a way to control dynamics with a static field is of interest for quantum simulation and sensing. The text supports the claim of a new, time-independent route distinct from known Floquet (periodically driven) freezing, but its practical impact for sensing is not assessed here.",
+    "ai": true,
     "background": "- Spin: a quantum magnetic moment, here treated as an up/down switch on each site of a chain.\n- Néel state: an alternating up-down-up-down pattern of spins.\n- Transverse-field XXZ chain: a standard model of coupled spins with a sideways magnetic field that drives flips.\n- Tunneling/virtual paths: the system can hop between patterns by intermediate steps that quantum mechanics allows even if they cost energy.\n- Doublet gap: the energy splitting between two nearly degenerate states; when it closes, the two states mix fully.\n- Coherent destruction of tunneling: interference between hopping paths cancels the net transfer, so the state stays put.\n- Floquet system: one whose Hamiltonian is periodically driven in time; the new effect is contrasted with freezing in such systems.\n- Staggered magnetization: the alternating spin pattern's strength, used as the order measure.\n- Sinc-like resonance: a peaked response shaped like sin(x)/x, which narrows as the measurement time grows.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "A static, strongly interacting one-dimensional transverse-field XXZ spin chain (and other spin models and a 2D case) shows dynamical freezing of Néel-state magnetization at a tunable field, where the two-state doublet gap closes and tunneling interferes destructively.",
+    "plain": "The paper studies how a chain of tiny magnets (quantum spins) can have its evolution stopped, or \"frozen,\" without any time-varying drive. A strong interaction locks the system into two alternating patterns, and at a specific tunable field the ways it could hop between them cancel out, so the magnetization stops changing. The authors develop a theory for where this happens and show that, near that point, the time-averaged staggered magnetization shows a sharpening resonance that could be used to sense small local fields.",
+    "why": "Most interacting quantum systems heat up and forget their starting state, so a way to control dynamics with a static field is of interest for quantum simulation and sensing. The text supports the claim of a new, time-independent route distinct from known Floquet (periodically driven) freezing, but its practical impact for sensing is not assessed here."
    },
    "abstract": "Interacting quantum many-body systems typically thermalize and erase initial-state memory, making coherent control of their dynamics a central challenge. Here we uncover a type of dynamical freezing phenomenon in static, strongly interacting spin systems, in sharp contrast to the known emergent-symmetry-induced dynamical freezing in Floquet systems. A strong Ising interaction isolates two N\\'eel states, and the coherent destruction of tunneling among virtual paths freezes their magnetization dynamics at a tunable field, where the doublet gap closes. For the one-dimensional transverse-field XXZ chain, we develop an effective perturbation theory on the freezing point and its scaling properties, compared with those determined from the doublet gap and frozen dynamics. Near the freezing point, we demonstrate that a sinc-like resonance in the time-averaged staggered magnetization sharpens with the integration time, enabling the dynamical-freezing-based sensing of local fields. Furthermore, we verify this dynamical freezing phenomenon under various spin Hamiltonians and in two dimensions. These results establish an interaction-assisted, time-independent route to freezing and controlling nonequilibrium quantum many-body dynamics.",
    "source": "arxiv"
@@ -39,12 +84,12 @@
    "primary_category": "cond-mat.str-el",
    "date": "2026-12-14",
    "summary": {
-    "one_liner": "Theoretical study of how a chiral spin liquid in a magnetic field can develop transverse magnetic (Néel-type) order once a finite density of its spin-carrying semion excitations is present, modeled with Chern–Simons field theory and supported by DMRG numerics on a square-lattice model.",
-    "plain": "The paper asks what happens to an exotic quantum magnet, a \"chiral spin liquid,\" when a magnetic field is turned up and fills it with its emergent particles, called semions. The authors argue that enough of these particles can make the material order magnetically, much as charged particles can induce superconductivity in an analogous setting. They support this with a large-scale numerical simulation of a model magnet on a square lattice, which the text describes as evidence rather than proof.",
-    "why": "It proposes a mechanism by which a quantum liquid with fractional excitations could turn into an ordered magnet at finite field, which connects spin liquids to ordering transitions. The text does not indicate its broader impact, and the support is numerical evidence on a specific model, so its generality is unclear.",
+    "ai": true,
     "background": "- Spin: a tiny quantum magnetic moment carried by electrons or other particles in a material.\n- Spin liquid: a quantum magnetic state with no ordered pattern of spins, even at very low temperature.\n- Chiral spin liquid: a spin liquid that breaks mirror symmetry and carries edge currents and fractional excitations.\n- Anyons and semions: emergent particles in 2D systems that are neither bosons nor fermions; semions pick up a half-step phase when exchanged.\n- Magnetization plateau: a range of applied field over which the magnetization stays constant.\n- Chern–Simons gauge field: a topological field theory describing anyons.\n- Néel order: a pattern where neighboring spins alternate direction.\n- DMRG (density matrix renormalization group): a numerical method for simulating quantum systems in one or two dimensions.\n- Structure factor: a measure of how spin correlations appear in scattering experiments.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "Theoretical study of how a chiral spin liquid in a magnetic field can develop transverse magnetic (Néel-type) order once a finite density of its spin-carrying semion excitations is present, modeled with Chern–Simons field theory and supported by DMRG numerics on a square-lattice model.",
+    "plain": "The paper asks what happens to an exotic quantum magnet, a \"chiral spin liquid,\" when a magnetic field is turned up and fills it with its emergent particles, called semions. The authors argue that enough of these particles can make the material order magnetically, much as charged particles can induce superconductivity in an analogous setting. They support this with a large-scale numerical simulation of a model magnet on a square lattice, which the text describes as evidence rather than proof.",
+    "why": "It proposes a mechanism by which a quantum liquid with fractional excitations could turn into an ordered magnet at finite field, which connects spin liquids to ordering transitions. The text does not indicate its broader impact, and the support is numerical evidence on a specific model, so its generality is unclear."
    },
    "abstract": "We study the fate of a chiral spin liquid in a magnetic field, which acts as a chemical potential for its spin-carrying semion excitations. We show that a finite density of semions can induce transverse magnetic order, providing a magnetic analogue of anyon-induced superconductivity. The transition is described by two species of nonrelativistic fermions coupled to a level-two Chern--Simons gauge field, and the two-semion continuum gives a square-root onset in the spin structure factor. We examine how lattice symmetries constrain the magnetic ordering pattern and how interlayer couplings affect the transition. Density matrix renormalization group calculations on a square-lattice spin model give evidence for transverse N\\'eel order at finite polarization, supporting anyon-induced antiferromagnetism.",
    "source": "arxiv"

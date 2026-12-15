@@ -1,7 +1,60 @@
 {
  "slug": "neuroscience",
- "updated": "2026-12-14",
+ "updated": "2026-12-15",
  "papers": [
+  {
+   "uid": "biorxiv:10.64898/2026.12.11.773326",
+   "title": "Uncued rewards prevent cortical plasticity during learning through local serotonin signaling",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.11.773326v1",
+   "authors": [
+    "Ray, A.",
+    "Li, Q.",
+    "Christian, J. A.",
+    "O'Berry, K.",
+    "Henderson, J. W.",
+    "Xu, R.",
+    "Zhao, Y.",
+    "Gittis, A. H.",
+    "Barth, A. L."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.12.11.773326 v1",
+   "primary_category": "neuroscience",
+   "date": "2026-12-15",
+   "summary": {
+    "one_liner": "In mice learning a whisker-based stimulus-reward association task, adding uncued rewards blocked thalamocortical synaptic strengthening in primary sensory cortex, and local serotonin depletion restored it.",
+    "plain": "The study asks how the brain decides whether a sensory cue really causes a reward. Mice learned to link a whisker stimulus with water; when extra rewards arrived at random, the cue-linked strengthening of connections in the sensory cortex disappeared and learning failed. Removing serotonin fibers locally in that cortical area brought the strengthening back during these random-reward conditions.",
+    "why": "It links a learning signal (serotonin, which is tied to uncertainty) to the physical strengthening of specific connections in cortex, suggesting a mechanism for how unreliable cues are kept from being credited with outcomes. The summary alone does not show how far the finding generalizes beyond this task and mouse model.",
+    "background": "- Cortex: the outer layer of the brain where sensory information is processed; primary sensory cortex here handles whisker input.\n- Thalamocortical inputs: connections carrying sensory signals from the thalamus (a relay hub) into cortex.\n- Synaptic plasticity: the strengthening or weakening of connections between neurons, thought to underlie learning.\n- Dendrites (layer 1): branching input regions of neurons where many connections land.\n- Causal inference: working out whether one event actually produces another, rather than just co-occurring.\n- Serotonin: a brain chemical signal involved in mood, reward and responses to uncertainty; here it was reduced by removing local fibers.\n- Anticipatory licking: mice licking a water spout before reward arrives, used as a sign they learned the cue.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Causal inference is an important function of intelligent systems, implemented by cortical circuitry in the mammalian brain. We investigated how stimulus-reward contingencies modulate input- and target-specific synaptic plasticity in mice learning a whisker-dependent sensory association task (Sensory Association Training; SAT), a form of causal inference learning. When the sensory stimulus perfectly predicted water reward during SAT, thalamocortical inputs onto the layer 1 (L1) dendrites of L2/3 pyramidal neurons in primary sensory cortex strengthened and mice developed strong anticipatory licking to the predictive stimulus. Addition of uncued rewards during training (all-reward SAT; AR-SAT) abolished learning and prevented thalamocortical plasticity. Uncued rewards create uncertainty about causal interactions, and uncertainty has been linked to increased serotonin. Accordingly, local depletion of serotonin fibers in S1BF was sufficient to restore training-related thalamocortical plasticity during AR-SAT. Thus, during conditions where sensory cues are unreliable predictors of reward outcome, serotonin signaling prevents cortical circuit plasticity. These data indicate that serotonin signaling during uncued rewards may be critical in suppressing causal attribution to unreliable sensory cues.",
+   "source": "biorxiv"
+  },
+  {
+   "uid": "biorxiv:10.64898/2026.12.10.773146",
+   "title": "Sleep spindles organise transient high-entropy cortical states that support human memory consolidation.",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.10.773146v1",
+   "authors": [
+    "Chatburn, A.",
+    "Caldwell, H. B.",
+    "Lushington, K.",
+    "Cross, Z. R."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.12.10.773146 v1",
+   "primary_category": "neuroscience",
+   "date": "2026-12-15",
+   "summary": {
+    "one_liner": "In 26 participants who napped between immediate and delayed associative-memory tests, sleep spindles were linked to a post-spindle rise in aperiodic (non-rhythmic) cortical activity, which tracked Shannon entropy, memory outcomes and evoked brain potentials.",
+    "plain": "This study asks whether the background, non-rhythmic part of brain activity during sleep helps explain how a nap supports memory, beyond the familiar rhythmic bursts called sleep spindles. Twenty-six volunteers learned word-pair associations, took a 120-minute afternoon nap, and were tested again later. The authors report that brain activity became more irregular and less predictable just after spindles, and that this change was associated with memory performance and with certain brain responses.",
+    "why": "It suggests that a measure often treated as noise may carry information about sleep-related memory consolidation, which could matter for how sleep studies are designed and analysed. The abstract does not establish causation, and the small sample (26 participants) and the authors' own concern about replicability mean the findings need independent confirmation.",
+    "background": "- Sleep spindles: short bursts of rhythmic brain activity during light non-REM sleep (stage 2), thought to help memory consolidation.\n- Aperiodic activity: the non-rhythmic, 1/f-like background of the brain's electrical signal; often summarised by a slope or offset, and read as a rough index of neuronal excitability (how readily neurons fire).\n- Shannon entropy: a measure of how unpredictable or varied a signal is; higher values mean more disorder or variety.\n- Evoked potentials: averaged electrical responses recorded after a stimulus, used here as markers of attention, schema fit and recollection.\n- Replicability: whether a finding reappears when other researchers repeat the study.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "While it is established that NREM oscillatory activity supports memory consolidation, the role of aperiodic activity in sleep-based memory consolidation is unclear. Relatedly, recent works have highlighted issues with the replicability of findings linking oscillatory features of NREM sleep with episodic memory. Here, we link sleep spindle-locked aperiodic activity with Shannon entropy, memory outcomes and task-evoked potentials. Twenty-six participants (23F; median age = 21) completed an associative memory task, with immediate and delayed recognition tests either side of a 120-minute afternoon nap. Sleep spindles were detected from NREM stage 2 sleep. Aperiodic activity was sampled before, during and after detected spindles. We revealed that sleep spindles modulate aperiodic activity, whereby there is an increase in neuronal excitability post spindle events. This increase in excitability was strongly associated with increases in Shannon Entropy and was predictive of both behavioural memory outcomes and evoked potentials related to attention, schema-conformance and episodic recollection. Collectively, these results highlight the importance of considering aperiodic activity in understanding the effects of sleep on human memory consolidation.",
+   "source": "biorxiv"
+  },
   {
    "uid": "biorxiv:10.64898/2026.12.07.772138",
    "title": "Excitatory and inhibitory spike timing dependent plasticity shape motif evolution and computations in recurrent networks",
@@ -16,12 +69,12 @@
    "primary_category": "neuroscience",
    "date": "2026-12-14",
    "summary": {
-    "one_liner": "A mean-field theory extends prior work on excitatory spike-timing-dependent plasticity in 1- and 2-synapse motifs to excitatory-inhibitory recurrent networks with both eSTDP and iSTDP, driven by spatially correlated stimuli, and checks predictions against Erdős–Rényi simulations and connectomes of rat visual cortex and fly central complex.",
-    "plain": "Brain circuits are made of excitatory and inhibitory neurons whose connections strengthen or weaken depending on the relative timing of their spikes. This paper asks how that timing-based rewiring reshapes small connection patterns (two-synapse \"motifs\") when both cell types learn and when the input signals are correlated rather than independent. The authors use a mathematical theory, check it against simulated random networks, and apply it to wiring maps from rat visual cortex and fly central complex.",
-    "why": "It addresses how learning rules for inhibitory connections, which have been less studied than excitatory ones, and realistic input correlations together determine the small-scale wiring and computations of networks. The text reports that small correlations can change the outcome compared with independent stimuli, but the broader biological implications are stated as possibilities rather than established.",
+    "ai": true,
     "background": "- Recurrent network: neurons whose outputs feed back into each other, forming loops.\n- Excitatory vs inhibitory neurons: excitatory ones push neighbours to fire; inhibitory ones suppress them.\n- Spike-timing-dependent plasticity (STDP): a synapse strengthens or weakens depending on whether the sending neuron fires just before or just after the receiving neuron.\n- Motif: a small recurring wiring pattern, here involving one or two synapses.\n- Mean-field theory: a simplified mathematical description that tracks average behaviour instead of every neuron.\n- Spatial correlation in stimuli: nearby inputs tend to carry similar signals.\n- Erdős–Rényi network: a random graph used as a simple baseline network.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "A mean-field theory extends prior work on excitatory spike-timing-dependent plasticity in 1- and 2-synapse motifs to excitatory-inhibitory recurrent networks with both eSTDP and iSTDP, driven by spatially correlated stimuli, and checks predictions against Erdős–Rényi simulations and connectomes of rat visual cortex and fly central complex.",
+    "plain": "Brain circuits are made of excitatory and inhibitory neurons whose connections strengthen or weaken depending on the relative timing of their spikes. This paper asks how that timing-based rewiring reshapes small connection patterns (two-synapse \"motifs\") when both cell types learn and when the input signals are correlated rather than independent. The authors use a mathematical theory, check it against simulated random networks, and apply it to wiring maps from rat visual cortex and fly central complex.",
+    "why": "It addresses how learning rules for inhibitory connections, which have been less studied than excitatory ones, and realistic input correlations together determine the small-scale wiring and computations of networks. The text reports that small correlations can change the outcome compared with independent stimuli, but the broader biological implications are stated as possibilities rather than established."
    },
    "abstract": "Networks of excitatory and inhibitory neurons (E-I networks) in the brain exhibit non-random structure and are dynamic at the level of both neural activity and plastic synapses. Spike-timing dependent plasticity (STDP) is a powerful mechanism for enabling computations and creating favorable dynamical regimes in small circuits and large networks. It has been shown that excitatory STDP (eSTDP) is able to modify the structure of recurrent neural networks at the level of large neural assemblies as well as in local microcircuits or \"motifs\" of neurons connected by one or two synapses, embedded in the larger network. Our understanding of the effects that inhibitory STDP (iSTDP) has on the resulting dynamics of 2-synapse motifs in recurrent E-I networks, however, is comparably limited. To this end, we extend a previously developed mean-field theory for 1- and 2-synapse motif evolution in purely excitatory networks with eSTDP receiving uncorrelated stimuli to the case of E-I networks with both excitatory and inhibitory STDP that are driven by stimuli with varying degrees of spatial correlations. We find that small amounts of correlation in the external stimulus can induce qualitatively different outcomes for the evolution of two-synapse motif strengths, as compared to the case of independent stimuli. The direction of these motif strength dynamics are shown to depend on the frequency of underlying motifs in the network's topology. Our theory agrees with simulations on Erd[o]s--Renyi networks and predicts motif strength dynamics in networks with more realistic topologies including rat visual cortex and fly central complex. The anatomical changes induced by plasticity are shown to be associated with changes to local and global computations by the network. Altogether, our results reveal how cell-type specific plasticity, stimulus correlations, and network topology jointly shape the evolution of motifs and their associated computations in recurrent networks, providing insight into how biological learning and naturalistic stimulus statistics sculpt synaptic connectivity, and in turn, influence network computation.",
    "source": "biorxiv"
@@ -42,12 +95,12 @@
    "primary_category": "neuroscience",
    "date": "2026-12-14",
    "summary": {
-    "one_liner": "In 12–14-month-old 3xTg-AD mice, systemic catechol treatment for 20 days reduced hippocampal amyloid-beta, improved spatial memory and Schaffer collateral-CA1 synaptic plasticity, and raised basal extracellular dopamine, with acute intrahippocampal catechol or dopamine also lowering amyloid-beta within 24 hours.",
-    "plain": "This study asks whether a chemical building block found in brain signalling molecules, the catechol group, can help in an Alzheimer's mouse model. Mice with Alzheimer's-like changes received catechol for 20 days, and the researchers measured amyloid protein build-up, memory in a maze-type task, electrical signalling between brain cells, and dopamine levels. They report lower amyloid, better memory and restored signalling, but the text gives few details on how these were measured.",
-    "why": "Most Alzheimer's work focuses on removing amyloid; this paper links amyloid reduction to a functional gain in memory and synapse activity in one animal model. It is a preclinical mouse study, so whether it applies to people is unknown, and the abstract provides only a summary without full methods or statistics.",
+    "ai": true,
     "background": "- Alzheimer's disease: a brain disorder marked by build-up of amyloid-beta protein clumps and loss of connections between nerve cells (synapses).\n- 3xTg-AD mice: a genetically altered mouse strain that develops Alzheimer's-like amyloid and memory problems.\n- Catecholamines: brain chemical messengers (such as dopamine) involved in attention, learning and memory; they share a catechol chemical group.\n- Synaptic plasticity: the strengthening or weakening of connections between neurons, thought to underlie learning; the Schaffer collateral-CA1 pathway is a standard hippocampal test circuit.\n- In vitro: experiments done in a lab dish rather than a living animal.\n- Dopamine (extracellular): the amount of dopamine present outside cells in the hippocampus, a memory-related brain region.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "In 12–14-month-old 3xTg-AD mice, systemic catechol treatment for 20 days reduced hippocampal amyloid-beta, improved spatial memory and Schaffer collateral-CA1 synaptic plasticity, and raised basal extracellular dopamine, with acute intrahippocampal catechol or dopamine also lowering amyloid-beta within 24 hours.",
+    "plain": "This study asks whether a chemical building block found in brain signalling molecules, the catechol group, can help in an Alzheimer's mouse model. Mice with Alzheimer's-like changes received catechol for 20 days, and the researchers measured amyloid protein build-up, memory in a maze-type task, electrical signalling between brain cells, and dopamine levels. They report lower amyloid, better memory and restored signalling, but the text gives few details on how these were measured.",
+    "why": "Most Alzheimer's work focuses on removing amyloid; this paper links amyloid reduction to a functional gain in memory and synapse activity in one animal model. It is a preclinical mouse study, so whether it applies to people is unknown, and the abstract provides only a summary without full methods or statistics."
    },
    "abstract": "Aims: Recent advances in immunotherapy for Alzheimer's disease (AD) have demonstrated the feasibility of reducing amyloid-beta deposits. Expanding strategies that integrate amyloid modulation with synaptic support may further enhance functional outcomes. Endogenous molecules capable of modulating amyloid-beta; aggregation represent a promising approach. Catecholamines, regulators of cognition and synaptic plasticity, contain a catechol moiety shown in vitro to interfere with amyloid-beta; aggregation and other misfolded proteins. Whether these effects translate into effective amyloid-beta; reduction and cognitive improvement in preclinical AD models remains unclear. Objective: To evaluate the effects of systemic catechol treatment on amyloid-beta; burden and memory performance in the triple transgenic AD (3xTg-AD) old mouse model. Methods: Experiments were conducted in 12-14-month-old 3xTg-AD mice and wild-type controls. 3xTg-AD mice received systemic catechol treatment for 20 days 3xTg-AD mice received systemic catechol treatment for 20 days. Hippocampal amyloid-beta; burden, spatial memory, synaptic plasticity in the Schaffer collateral-CA1 pathway, and basal hippocampal extracellular dopamine levels were assessed. In a complementary acute experiment, catechol or dopamine was infused directly into the hippocampus, and local amyloid-beta; burden was quantified 24 hours later. Results: Systemic catechol treatment reduced hippocampal amyloid-beta; levels, improved spatial memory, restored synaptic plasticity in a dose-dependent manner, and increased basal hippocampal extracellular dopamine. Intrahippocampal catechol or dopamine reduced amyloid-beta; accumulation within 24 hours. Conclusions: Catechol decreases amyloid pathology while enhancing catecholaminergic activity to support cognitive function, representing a therapeutic strategy linking amyloid reduction with functional recovery.",
    "source": "biorxiv"

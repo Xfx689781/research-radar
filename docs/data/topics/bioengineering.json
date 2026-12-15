@@ -1,7 +1,68 @@
 {
  "slug": "bioengineering",
- "updated": "2026-12-14",
+ "updated": "2026-12-15",
  "papers": [
+  {
+   "uid": "biorxiv:10.64898/2026.12.07.771818",
+   "title": "Liquid-flow laser capture microdissection enables deep proteomic analysis of archival tissue",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.07.771818v1",
+   "authors": [
+    "Dorka, N.",
+    "Schmitt, K.",
+    "Meyer, E. L.",
+    "Lundberg, E."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.12.07.771818 v1",
+   "primary_category": "bioengineering",
+   "date": "2026-12-15",
+   "summary": {
+    "one_liner": "Eluflow is a liquid-flow laser capture microdissection workflow that enclosed the tissue section in a flow cell so that cut material is carried to a well plate, enabling proteomics and low-pass DNA sequencing on small regions of archival formalin-fixed tissue.",
+    "plain": "Doctors and researchers often want the molecular contents of one specific area of a tissue slice, such as a small cluster of cells seen under a microscope. A laser can cut out that area, but the cut pieces are usually dropped into a tube by gravity, which often fails because of static electricity and air currents. This paper describes Eluflow, which handles imaging, marking, cutting and collection on one instrument, and uses a flow of liquid to carry the cut pieces into a multiwell plate.",
+    "why": "The reported collection rate was 97% with the flow cell versus 53% by gravity, and small regions from preserved human spleen gave protein yields close to standard microdissection (median 2,556 versus 2,666 protein groups). This may help molecular profiling of archival tissue collections, though the text reports only a few tissue types and sample sizes, so broader performance is not established.",
+    "background": "- Laser capture microdissection: a microscope-guided laser cuts out chosen tissue regions from a thin slice.\n- Formalin-fixed archival tissue: preserved clinical samples stored in chemical fixative; they are common in hospital archives but harder to analyze molecularly.\n- Proteomics: measuring the many proteins in a sample by mass spectrometry; \"protein groups\" are counted protein identifications.\n- Cell equivalents: a rough measure of how much tissue material is present, expressed as the number of cells it corresponds to.\n- Low-pass DNA sequencing: a cheap, shallow sequencing approach used to estimate large-scale gains or losses of DNA segments (copy-number profiles).\n- Static charge and airflow: physical effects that can make small cut pieces stick to surfaces or drift away instead of falling into the collection well.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Resolving the molecular composition of image-defined tissue regions can greatly increase our understanding of disease. Such regions are isolated with laser capture microdissection, but gravity-based collection is sensitive to static charge and airflow. Collection follows imaging, annotation, and dissection, often on separate instruments and software. Here we introduce Eluflow, which runs these steps on one instrument. The workflow is built around a flow cell enclosing the section, with liquid flow carrying excised material to a multiwell plate. On a standard microdissection instrument, collection was 97% with the flow cell and 53% by gravity. Regions of about 40-50 cell equivalents isolated with Eluflow from formalin-fixed human spleen yielded a median of 2,556 protein groups, similar to 2,666 from standard microdissection. From a larger Eluflow-isolated region of about 100-130 cell equivalents, low-pass DNA sequencing gave a genome-wide copy-number profile. We believe Eluflow will ease molecular profiling of image-defined regions in archival tissue.",
+   "source": "biorxiv"
+  },
+  {
+   "uid": "biorxiv:10.64898/2026.12.10.771778",
+   "title": "Zero-shot design of potent and selective MC4R agonists with biased signaling and in vivo activity",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.10.771778v1",
+   "authors": [
+    "Muratspahic, E.",
+    "Muratspahic, E.",
+    "Sinha, S.",
+    "Roy, N.",
+    "Su, C.",
+    "Ganguly, M.",
+    "Su, A.",
+    "Singh, N.",
+    "Mewada, S.",
+    "Sarkar, S.",
+    "Banerjee, R.",
+    "Decarreau, J.",
+    "Bandawane, P.",
+    "Ratner, B. D.",
+    "Tong, Q.",
+    "Shukla, A. K.",
+    "Baker, D."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.12.10.771778 v1",
+   "primary_category": "bioengineering",
+   "date": "2026-12-15",
+   "summary": {
+    "one_liner": "De novo designed miniprotein agonists (novocortins) for the melanocortin 4 receptor, generated with RFdiffusion from only 32 tested designs, showing cAMP and β-arrestin-2 activation with limited ERK/RhoA signaling, confirmed structurally by cryo-EM and with one in vivo response in obese mice.",
+    "plain": "Researchers used computer-based protein design to create small, made-up proteins that switch on a receptor on the surface of cells, the melanocortin 4 receptor, which helps control appetite and body weight. Of only 32 designs tested in the lab, three worked as agonists (receptor activators), and two of these fully activated the receptor's main signal at nanomolar strength. One of them also produced a physiological effect in obese mice.",
+    "why": "It suggests that designing drug-like molecules that trigger a specific cell-surface receptor can work from a small number of tested candidates, rather than screening huge libraries. Whether this leads to useful treatments is not shown by the text, which reports only early-stage lab and mouse results.",
+    "background": "- GPCRs (G protein-coupled receptors): cell-surface sensors that relay chemical messages into the cell; a large share of approved drugs target them.\n- Melanocortin 4 receptor (MC4R): a receptor in the brain involved in appetite and energy balance.\n- Agonist: a molecule that activates a receptor; a \"full\" agonist produces the maximum response.\n- Miniprotein: a small, compact protein, here designed from scratch by software (RFdiffusion, a generative protein-design tool).\n- Biased signaling: a receptor can trigger different internal pathways (e.g., cAMP, β-arrestin, ERK, RhoA) to different degrees; a drug that favors some pathways is \"biased.\"\n- Nanomolar potency: active at very low concentrations (billionths of a mole per litre).\n- Cryo-EM: a microscopy method for determining 3D molecular structures; here used to check that the real structure matches the design model.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "De novo protein design has enabled the generation of miniproteins targeting G protein-coupled receptors (GPCRs), but designing agonists with desired pharmacological properties remains challenging and often requires screening large miniprotein libraries or optimizing initially identified binders. Here, we introduce novocortins (NVCs), a class of de novo miniprotein agonists targeting the melanocortin 4 receptor (MC4R). Using free RFdiffusion and experimentally testing only 32 designs, we identify three agonists, of which NVC4-20 and NVC4-3 are full agonists with nanomolar potencies and no detectable activity at the other melanocortin receptors tested. Both agonists robustly activate cAMP signaling and recruit {beta}-arrestin-2, while eliciting limited ERK and RhoA activation compared with an endogenous MC4R agonist. Cryo-EM structures of both agonists bound to MC4R closely match their design models. NVC4-3 also produces a physiological response in an obese mouse model. Our results indicate that de novo protein design can yield GPCR miniprotein agonists with favorable pharmacological profiles from a limited number of experimentally tested designs.",
+   "source": "biorxiv"
+  },
   {
    "uid": "biorxiv:10.64898/2026.12.10.773038",
    "title": "Calcium-activated protein secretion for controlled delivery with synthetic cells",
@@ -16,12 +77,12 @@
    "primary_category": "synthetic biology",
    "date": "2026-12-14",
    "summary": {
-    "one_liner": "A synthetic-cell system in which calcium activates calpain-1 protease to cut protein or peptide cargo off a lipid membrane tether, letting a cell-penetrating peptide carry it across the membrane, demonstrated on SUPER templates and in synthetic cells with a calcium ionophore.",
-    "plain": "Researchers built artificial, non-living cell-like compartments that can release a stored protein when calcium is present. Calcium acts as a signal, and an enzyme that calcium switches on snips the protein free from the membrane it was attached to. The freed protein can then pass through the membrane and get out, and the authors showed this for a fluorescent protein and a small peptide.",
-    "why": "The work offers a possible way to connect sensors, such as calcium-gated channels, to a controlled release step, which could matter for future stimulus-responsive drug delivery. The text presents it as a tool for future integration, so its practical value for therapies is still unproven.",
+    "ai": true,
     "background": "- Synthetic cells: man-made compartments built from lipids (fat-like molecules) that imitate living cells but are not alive.\n- Lipid membrane: a thin double layer of fat molecules that forms the cell boundary.\n- Calcium as a second messenger: a signal ion that living cells use to relay messages inside them.\n- Calpain-1: a calcium-activated protease, an enzyme that cuts proteins.\n- Penetratin: a cell-penetrating peptide that helps molecules cross membranes.\n- His6-Ni-NTA and SNAP-tag: chemical tags used to temporarily attach the cargo to the membrane.\n- Ionophore: a molecule that lets ions such as calcium cross a membrane.\n- SUPER templates: supported lipid bilayers with extra membrane reservoir, used as a test platform.\n- HiBiT and FLAG tags: short peptide labels used to detect or identify the released molecules.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "A synthetic-cell system in which calcium activates calpain-1 protease to cut protein or peptide cargo off a lipid membrane tether, letting a cell-penetrating peptide carry it across the membrane, demonstrated on SUPER templates and in synthetic cells with a calcium ionophore.",
+    "plain": "Researchers built artificial, non-living cell-like compartments that can release a stored protein when calcium is present. Calcium acts as a signal, and an enzyme that calcium switches on snips the protein free from the membrane it was attached to. The freed protein can then pass through the membrane and get out, and the authors showed this for a fluorescent protein and a small peptide.",
+    "why": "The work offers a possible way to connect sensors, such as calcium-gated channels, to a controlled release step, which could matter for future stimulus-responsive drug delivery. The text presents it as a tool for future integration, so its practical value for therapies is still unproven."
    },
    "abstract": "Synthetic cells are nonliving structures that mimic biological cells and hold promise for stimuli-responsive drug delivery. A key design challenge is coupling different sensing systems to a robust release mechanism. Here, we introduce calcium-activated protein secretion (CAPS), a system that releases purified, preloaded protein and peptide cargo from synthetic cells via a calcium-activated protease. Inspired by calcium's role as a second messenger in living cells, we chose it as a trigger to link upstream sensing modules, such as gated ion channels or pores, to cargo release. Cargo fused to the cell-penetrating peptide penetratin is tethered to lipid membranes through His6-Ni-NTA or SNAP-tag-benzylguanine interactions. Calcium activates calpain-1, which cleaves the cargo from its membrane tether, allowing penetratin to mediate its passage across the synthetic cell membrane. We demonstrate calpain-mediated cleavage using supported lipid bilayers with excess membrane reservoir (SUPER) templates. In synthetic cells, calcium influx mediated by a calcium ionophore triggered redistribution of CAPS-mCherry from the membrane to the lumen. We further demonstrate extracellular release of a mCherry-FLAG-tag protein and HiBiT peptide. This platform provides a useful tool for future integration with sensing systems to develop synthetic cells for programmable, stimuli-responsive therapeutics.",
    "source": "biorxiv"
@@ -40,12 +101,12 @@
    "primary_category": "bioengineering",
    "date": "2026-12-14",
    "summary": {
-    "one_liner": "The paper reports short RNA hexamer motifs that recruit endogenous nucleocytoplasmic shuttling RBPs (chiefly hnRNPA1 and hnRNPA2B1) to raise nuclear accumulation of antisense oligonucleotides and siRNAs, and tests this in vitro, in vivo, and in a Duchenne mouse model with a bottlebrush polymer delivery platform.",
-    "plain": "Many drugs made of synthetic RNA or DNA-like strands need to reach the cell nucleus to act on RNA there, but they get in poorly. The authors attached short RNA \"address tags\" that stick to proteins which naturally travel in and out of the nucleus, and found that one tag (R1) helped drugs accumulate in the nucleus. In a mouse model of Duchenne muscular dystrophy, combining this tag with a polymer delivery carrier increased a targeted exon-skipping effect about threefold across muscle tissues compared with the same drug without the tag.",
-    "why": "Nuclear delivery is a recognized bottleneck for oligonucleotide drugs, so a modular tag that uses natural RNA-protein transport could be useful if it generalizes beyond the cases tested. The text reports limited changes in gene expression and splicing, but the evidence comes from one model RBP, one disease model, and one delivery platform, so broader applicability is not yet shown.",
+    "ai": true,
     "background": "- Antisense oligonucleotides (ASOs) and siRNAs are synthetic nucleic-acid drugs that bind RNA to change its processing or to degrade it.\n- Many target RNAs act inside the cell nucleus, so drugs must cross the nuclear envelope to be effective.\n- RNA-binding proteins (RBPs) bind specific RNA sequences and shuttle between nucleus and cytoplasm; hnRNPA1 and hnRNPA2B1 are examples.\n- Exon skipping: an ASO blocks a splice site so a faulty exon is left out of the mature message; in Duchenne muscular dystrophy, skipping exon 53 can restore a partly functional dystrophin protein.\n- A hexamer is a six-nucleotide RNA sequence; a bottlebrush polymer is a densely branched polymer used as a delivery carrier.\n- Transcriptome-wide analysis measures gene expression and alternative splicing across the whole set of transcripts, to check for unintended effects.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The paper reports short RNA hexamer motifs that recruit endogenous nucleocytoplasmic shuttling RBPs (chiefly hnRNPA1 and hnRNPA2B1) to raise nuclear accumulation of antisense oligonucleotides and siRNAs, and tests this in vitro, in vivo, and in a Duchenne mouse model with a bottlebrush polymer delivery platform.",
+    "plain": "Many drugs made of synthetic RNA or DNA-like strands need to reach the cell nucleus to act on RNA there, but they get in poorly. The authors attached short RNA \"address tags\" that stick to proteins which naturally travel in and out of the nucleus, and found that one tag (R1) helped drugs accumulate in the nucleus. In a mouse model of Duchenne muscular dystrophy, combining this tag with a polymer delivery carrier increased a targeted exon-skipping effect about threefold across muscle tissues compared with the same drug without the tag.",
+    "why": "Nuclear delivery is a recognized bottleneck for oligonucleotide drugs, so a modular tag that uses natural RNA-protein transport could be useful if it generalizes beyond the cases tested. The text reports limited changes in gene expression and splicing, but the evidence comes from one model RBP, one disease model, and one delivery platform, so broader applicability is not yet shown."
    },
    "abstract": "Efficient nuclear delivery remains a key challenge for oligonucleotide therapeutics targeting nuclear RNA. Inspired by naturally occurring RNA localization mechanisms, we developed RNA hexamer motifs that recruit endogenous nucleocytoplasmic shuttling RNA-binding proteins (RBPs) to promote nuclear accumulation. Using hnRNPA1 as a model RBP, we identified a high-affinity RNA hexamer, R1, and generated chemically optimized derivatives. RBP profiling and functional perturbation studies implicated hnRNPA1 and hnRNPA2B1 in R1-mediated nuclear accumulation, while transcriptome-wide analyses revealed limited perturbations in gene expression and alternative splicing. Motif incorporation enhanced antisense oligonucleotide- and small interfering RNA-mediated modulation of nuclear RNA targets in vitro and in vivo. Integration of R1 with a bottlebrush polymer-assisted delivery platform increased exon 53 skipping approximately threefold across muscle tissues in a mouse model of Duchenne muscular dystrophy relative to the corresponding R1-free formulation. These findings establish RNA-based nuclear targeting as a modular delivery strategy, extending the sequence programmability of oligonucleotide therapeutics from molecular target recognition to subcellular localization.",
    "source": "biorxiv"

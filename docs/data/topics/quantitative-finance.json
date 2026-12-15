@@ -1,7 +1,50 @@
 {
  "slug": "quantitative-finance",
- "updated": "2026-12-14",
+ "updated": "2026-12-15",
  "papers": [
+  {
+   "uid": "arxiv:2612.21867",
+   "title": "An Analytical Smile-Based Approximation to Volatility Swaps under Local Volatility",
+   "url": "https://arxiv.org/abs/2612.21867",
+   "authors": [
+    "Frido Rolloos"
+   ],
+   "label": "arXiv:2612.21867v1",
+   "primary_category": "q-fin.PR",
+   "date": "2026-12-15",
+   "summary": {
+    "one_liner": "The paper refines the Rolloos–Arslan zero-vanna approximation for the fair volatility swap strike under local volatility, deriving a first-order-in-maturity correction expressed only through at-the-money implied volatility, slope and curvature, and checking it with Monte Carlo tests on quadratic smiles.",
+    "plain": "A volatility swap is a contract that pays based on how much an asset's price actually moves, and its fair price has to be estimated from option prices. This note looks at a quick formula for that fair price and works out how far it is off when the options are short-dated. The authors find a simple correction that depends only on a few features of the option-price curve, and simulations on skew-shaped examples show it removes most of the error.",
+    "why": "Pricing volatility swaps accurately matters for traders who hedge or bet on market turbulence, so a cheap analytical fix that avoids heavy simulation is practically useful. The paper also claims a bound linking local volatility models to local-stochastic volatility models, which is a theoretical point of interest, though its broader significance beyond these models is not established in the text.",
+    "background": "- Volatility: the size of an asset's typical price swings, usually annualised.\n- Implied volatility: the volatility value that, plugged into a standard option formula, reproduces a traded option price.\n- Volatility swap: a contract paying the realised volatility against a fixed strike agreed in advance; the \"fair strike\" is the value that makes the contract worth zero at the start.\n- Smile/skew: the pattern where implied volatility varies with the option's strike price; \"slope\" and \"curvature\" describe how steep and bent this pattern is at the money.\n- Local volatility model: a model where volatility depends on the asset price and time, fitted to reproduce option prices.\n- Vanna: how an option's sensitivity to the asset price changes with volatility; \"zero-vanna\" refers to an approximation that sets this effect to zero.\n- Monte Carlo: estimating values by simulating many random price paths.\n- First order in maturity: an approximation accurate when time to expiry is small.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "This note analyses the Rolloos--Arslan zero-vanna approximation to the fair volatility swap strike in local volatility models for short times to maturity. To first order in maturity, the difference between the zero-vanna implied volatility and the fair volatility strike is expressed analytically in terms of the at-the-money implied volatility level, slope and curvature only, with no reference to the local volatility function. Monte Carlo experiments with quadratic local volatility smiles that mimic an equity skew, at maturities of one and three months, show that adding this correction to the zero-vanna implied volatility removes most of the approximation error. We further show that, to first order in maturity, the local volatility strike is an upper bound for the strike in local-stochastic volatility models that reproduce the same vanilla prices.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2609.06214",
+   "title": "Fourier-cosine Tensor Trains for Density Recovery and Expectation Calculation",
+   "url": "https://arxiv.org/abs/2609.06214",
+   "authors": [
+    "Auke Schaap",
+    "Fang Fang"
+   ],
+   "label": "arXiv:2609.06214v2",
+   "primary_category": "math.NA",
+   "date": "2026-12-15",
+   "summary": {
+    "one_liner": "The paper extends the Fourier-cosine (COS) density and expectation method to high dimensions using tensor-train compression, building COS-TT-CHF from characteristic-function samples and reducing expectations of nonseparable aggregate functions to one-dimensional COS calculations.",
+    "plain": "Many financial and statistical questions ask for the probability distribution or average value of a quantity that depends on many random factors at once. This paper tackles the problem of doing that calculation when there are very many factors, where the usual method becomes too costly. The authors compress the needed information into a compact tensor-train form and report that, in their tests on two standard price models, the method stays accurate with up to 150 dimensions for one model and 100 for the other, within a 30-minute offline budget on a laptop.",
+    "why": "Pricing multi-asset options such as baskets requires high-dimensional expectations, so a method whose cost grows roughly linearly with dimension could matter for that setting. The text reports only tests under geometric Brownian motion and variance gamma models, so wider applicability is not shown here.",
+    "background": "- Characteristic function: a function that fully describes a probability distribution, often easier to compute than the density itself.\n- COS method: a numerical technique that approximates densities and expectations by expanding them in cosine waves, using the characteristic function.\n- Tensor train (TT): a way of storing a very high-dimensional array as a chain of small matrices, so storage and computation grow gently with dimension.\n- Curse of dimensionality: the problem that costs grow exponentially as the number of variables increases.\n- Geometric Brownian motion and variance gamma: standard stochastic models for asset prices used as test cases.\n- European basket option: an option whose payoff depends on a weighted sum of several asset prices.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "The Fourier-cosine (COS) method of Fang and Oosterlee (2008) recovers densities and computes expectations semi-analytically from characteristic functions (ch.f.s). In higher dimensions, both expansion synthesis and COS coefficient-tensor construction scale exponentially with dimension. We address this curse of dimensionality with two tensor-train (TT) methods. A straightforward TT decomposition of the COS coefficient tensor gives COS-TT, which removes the exponential cost of online synthesis but not of offline decomposition. Our main contribution, COS-TT-CHF, instead compresses a ch.f. sample tensor and maps it to the original Fourier--cosine coefficient tensor through an alternative COS representation. Apart from the model-dependent cost of one ch.f. evaluation, both offline and online costs scale linearly with dimension, while error grows only algebraically. COS-TT-CHF introduces two additional errors: frequency-domain truncation and discretization errors. Both are controlled by parameter-selection rules from theoretical error analysis. We further propose an approach for expectations of nonseparable functions of additive scalar aggregates by computing the ch.f.s of the aggregates using tensorized COS methods, reducing the original multidimensional problem to a one-dimensional COS calculation. Closed-form formulas are derived for the TT-contraction integrals arising when the aggregate is a weighted sum, as in European basket option pricing. Experiments under geometric Brownian motion (GBM) and variance gamma (VG) show that, with the parameter-selection rules, COS-TT-CHF remains accurate through 150 dimensions for GBM and 100 for VG within a 30-minute offline computation budget on a laptop. As a by-product, our Fourier-cosine TT constructions yield cosine-basis functional TTs (FTTs) under weaker assumptions than in spectral FTT literature.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.18482",
    "title": "Feynman-Kac forward-backward interference for quantum option pricing",
@@ -14,12 +57,12 @@
    "primary_category": "q-fin.CP",
    "date": "2026-12-14",
    "summary": {
-    "one_liner": "The paper builds a quantum circuit that prices European puts and calls by interfering forward and backward Feynman-Kac evolutions, using put-call parity, a Green-function correction for the payoff kink, a Fourier-series approximation, and Schrödingerization, and checks the result against Black-Scholes on a put.",
-    "plain": "The paper is about pricing a financial option, a contract whose value depends on where a stock price goes, using a quantum computer rather than classical methods. The authors split the pricing calculation into a forward part and a backward part that meet at an intermediate date, then combine them with an interference effect, the same wave-combining principle behind quantum circuits. They test the method on a Black-Scholes put and separate the errors coming from the circuit, the grid, and the approximation.",
-    "why": "Option pricing is a standard numerical task in finance, so a quantum method that is checked against a known exact formula is of interest to people working on quantum algorithms for finance. The text claims exact recovery of the Fourier-approximated price under idealised conditions (continuous auxiliary coordinate, exact propagation); it does not show a speed advantage over classical pricing, and the practical benefit remains unclear from the text.",
+    "ai": true,
     "background": "- Option: a contract paying depending on a future asset price; a put pays when the price falls, a call when it rises.\n- Black-Scholes formula: the standard closed-form price for such options, used here as the reference answer.\n- Feynman-Kac formula: a link between random price movements and a partial differential equation for the option value; \"forward\" and \"backward\" are the two directions in which this equation can be run.\n- Put-call parity: a fixed relation between put and call prices that lets the calculation focus on their shared part.\n- Intrinsic value: the immediate payoff if exercised now; subtracting it leaves the time value.\n- Dirac source and Green function: a sharp point input to an equation and the standard tool for handling it.\n- Fourier series: writing a function as a sum of waves, used here to approximate the equation.\n- Schrödingerization: a technique that rewrites a non-quantum (diffusion-type) equation as a Schrödinger-type equation so a quantum circuit can simulate it.\n- Interference and statevector simulation: quantum circuit concepts for combining amplitudes; a statevector simulation is run on a classical computer that tracks the full quantum state.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The paper builds a quantum circuit that prices European puts and calls by interfering forward and backward Feynman-Kac evolutions, using put-call parity, a Green-function correction for the payoff kink, a Fourier-series approximation, and Schrödingerization, and checks the result against Black-Scholes on a put.",
+    "plain": "The paper is about pricing a financial option, a contract whose value depends on where a stock price goes, using a quantum computer rather than classical methods. The authors split the pricing calculation into a forward part and a backward part that meet at an intermediate date, then combine them with an interference effect, the same wave-combining principle behind quantum circuits. They test the method on a Black-Scholes put and separate the errors coming from the circuit, the grid, and the approximation.",
+    "why": "Option pricing is a standard numerical task in finance, so a quantum method that is checked against a known exact formula is of interest to people working on quantum algorithms for finance. The text claims exact recovery of the Fourier-approximated price under idealised conditions (continuous auxiliary coordinate, exact propagation); it does not show a speed advantage over classical pricing, and the practical benefit remains unclear from the text."
    },
    "abstract": "We study quantum option pricing using the forward and backward forms of the Feynman-Kac formula. By conditioning at an intermediate date, the option value can be expressed as a pairing between a discounted forward distribution and a backward continuation value. We construct a quantum circuit that retains both evolutions in superposition and estimates their pairing by interference. For European puts and calls, put-call parity allows us to work with the common time value, which vanishes as the spot tends to zero or infinity. Subtracting intrinsic value introduces a Dirac source, which we remove by a Green-function correction. We approximate the remaining pricing equation by a Fourier series and apply Schr\\\"odingerization to solve it using a quantum circuit. We show that, with a continuous auxiliary coordinate and exact propagation, the interference measurement recovers the option price given by the Fourier approximation for any choice of intermediate date. For a Black-Scholes put, we compare the prices obtained from Qrisp statevector simulations with those obtained by solving the same equations directly on the auxiliary grid, by solving the Fourier pricing equation without the auxiliary coordinate, and by the Black-Scholes formula. This separates errors due to the circuit, the auxiliary grid and the Fourier approximation.",
    "source": "arxiv"
