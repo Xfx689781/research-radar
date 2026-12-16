@@ -3,6 +3,28 @@
  "updated": "2026-12-16",
  "papers": [
   {
+   "uid": "biorxiv:10.64898/2026.12.13.773678",
+   "title": "An Evolutionary Algorithm for the Discovery and Refinement of Gene Regulatory Networks",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.13.773678v1",
+   "authors": [
+    "Sauro, H. M.",
+    "Singh, K."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.12.13.773678 v1",
+   "primary_category": "systems biology",
+   "date": "2026-12-16",
+   "summary": {
+    "one_liner": "A two-stage evolutionary algorithm that generates gene regulatory network models from protein time-series data, using logic-gate rate laws in the search and a size-penalized refinement stage, evaluated on oscillator targets.",
+    "plain": "Cells switch genes on and off in patterns, and scientists want to work out the wiring diagram behind those patterns from measurements taken over time. This paper describes a computer method that starts with random candidate wiring diagrams and gradually improves them until they reproduce a measured protein level over time. It then trims the best ones to make them simpler while keeping them matching the target behavior.",
+    "why": "Inferring regulatory wiring from time-course data is a standing priority in systems biology, so a method that produces compact, diverse candidate networks could be useful to modelers. The text reports only test results on oscillator targets, so how well it works on real experimental data is not shown here.",
+    "background": "- Gene regulatory network (GRN): a map of which genes switch other genes up or down.\n- Time-series expression data: measurements of gene or protein levels at several time points.\n- Evolutionary algorithm: a search method that mimics selection, keeping and mutating the best candidates over generations.\n- Kinetic parameters and rate laws: numbers and equations describing how fast regulation and production happen.\n- Logic gates (AND, OR, NOR, etc.): simple on/off rules describing how several regulators combine to control a gene.\n- Oscillator: a system whose levels rise and fall repeatedly over time, like a biological clock.\n- Jacobian analysis: a mathematical check of whether a model's oscillations are stable and self-sustaining.\n- Fitness function penalty: a scoring rule that lowers the score of larger networks, favoring simpler ones.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Gene regulatory networks (GRNs) are capable of illustrating the specific regulatory interactions between genes, which help showcase how certain genes work together to output specific functions in differentiated cells. Being able to produce such gene regulatory networks, based on time-series expression data, therefore remains a priority in systems biology. To address this, we developed a two-stage evolutionary algorithm. First, the algorithm produces random GRNs and searches through kinetic parameters and logic gate-based rate laws to evolve towards a given protein concentration time series. The second stage then refines successful networks separately, chosen to allow for a diverse set of successful GRNs. It does so by penalizing the fitness function in terms of network size. We tested seven sets of logic gates - single-gated activation, single-gated inhibition, OR, AND, NOR, NAND, XOR, and EQ - on an oscillator objective function. Single-input rate laws showed a 58.5% rate of making successful oscillators, compared to 20.5% when using all logic gates. For the refinement algorithm, the median edge count decreased by 33.3% when compared to the original network (n=291). Using Jacobian analysis, 92% of models were sustained oscillators (n=150). The search also showcases a near threefold increase in speed as CPU workers approached 6 cores. These results show that regulatory functions during search affect network curation, and refinement can reduce network size notably while remaining the prescribed trajectory.",
+   "source": "biorxiv"
+  },
+  {
    "uid": "biorxiv:10.64898/2026.12.09.771351",
    "title": "Evidential Graph Neural Networks for Explainable and Uncertainty-Aware Thermostability Prediction",
    "url": "https://www.biorxiv.org/content/10.64898/2026.12.09.771351v1",
@@ -16,39 +38,14 @@
    "primary_category": "bioinformatics",
    "date": "2026-12-16",
    "summary": {
-    "one_liner": "GUESSER is an evidential graph neural network that predicts how single and double mutations change protein thermostability, reports per-prediction uncertainty, and attributes predictions to local physicochemical and energetic descriptors.",
-    "plain": "The paper is about predicting whether a change to a protein's building blocks makes the protein more or less stable under heat, a question that matters when engineering enzymes or interpreting disease-linked variants. The authors built a model that not only gives a predicted stability change but also states how confident it is, and that points to the physical interactions behind its estimate. The text reports that the model comes close to some stronger pretrained predictors for single changes and performs well on double changes, and that its confidence scores help flag unreliable predictions.",
-    "why": "Predictors that say when they are unsure, and show which physical factors drive their answers, are more useful to protein engineers than accuracy alone. The work may matter for choosing which designed variants to test in the lab, though the text does not show this in practice.",
-    "background": "- Protein stability: how well a folded protein keeps its shape under heat or stress; mutations can raise or lower it.\n- Single and double mutants: proteins with one or two amino acids swapped.\n- Graph neural network: a model that treats a protein's structure as a network of connected residues.\n- Evidential learning: a method where the model outputs a confidence measure along with its prediction, rather than a single number.\n- Epistasis: when the effect of one mutation depends on another nearby mutation.\n- Burial and cavities: whether an amino acid is buried inside the protein core, and whether swapping it leaves an empty gap.\n- Attribution: methods that estimate how much each input feature contributed to a prediction.\n- MegaScale: a large public dataset of measured stability changes used as a benchmark.",
+    "one_liner": "GUESSER is an evidential graph neural network that predicts how single and double mutations change protein thermostability, outputs an uncertainty estimate with each prediction, and attributes both predictions and uncertainty to explicit physicochemical and energetic features of local structure.",
+    "plain": "The paper is about predicting whether changing one or two amino acids in a protein makes it more or less heat-stable, which matters for designing enzymes and reading the effects of genetic variants. The authors built a model that not only gives a stability estimate but also says how confident it is, and that points to the physical interactions behind its answer. According to the text, it approaches the accuracy of larger pretrained predictors for single mutations and matches them for double mutations on the MegaScale benchmark.",
+    "why": "A prediction that comes with a reliable sense of its own confidence, and that can be traced to physical causes, is more useful for choosing which protein variants to test in the lab. The text does not show how the approach performs outside the benchmarks it reports, so its practical reach is uncertain.",
+    "background": "- Protein thermostability: how resistant a protein is to unfolding under heat; measured as a change in stability when a mutation is introduced.\n- Mutation: swapping one amino acid for another at a given position in a protein chain; \"double mutation\" means two changes at once.\n- Epistasis: when the effect of one mutation depends on whether another mutation is present.\n- Graph neural network: a model that treats a structure as nodes (residues or atoms) linked by edges, and learns from those connections.\n- Evidential learning: a method in which the model outputs not just a value but also how much evidence supports it, giving an uncertainty estimate.\n- Pretrained embeddings: numerical representations learned from very large datasets, used as inputs to a smaller predictor.\n- Attribution: a technique for measuring how much each input feature contributed to a model's output.",
     "difficulty": "research-level",
     "ai": true
    },
    "abstract": "Predicting how mutations change protein stability is central to protein engineering and variant interpretation. Recent deep-learning predictors achieve high accuracy using pretrained embeddings, yet most neither quantify confidence nor explain which physical interactions drive predictions. We present GUESSER, an evidential graph neural network predicting stability changes and uncertainty for single and double mutations from explicit physicochemical and energetic descriptors of local protein structure. Across benchmarks, GUESSER approaches pretrained single-mutant predictors while matching double-mutant accuracy on MegaScale and capturing close-contact epistasis. For single mutations, uncertainty ranks errors, cuts false positives when selecting neutral or stabilizing variants, and maps error-prone positions onto 3D structure; across single and double mutations, protein-averaged uncertainty flags poorly ranked targets. Attributing both predictions and uncertainty reveals burial-dependent rules for hydrophobicity, cavity formation, and charge burial, with lower confidence where these rules are less decisive. Predictive confidence and physical attribution make stability predictions and their limits interpretable.",
-   "source": "biorxiv"
-  },
-  {
-   "uid": "biorxiv:10.64898/2026.12.11.773404",
-   "title": "Interpretable determinants of protein thermostability in protein design and foundation models",
-   "url": "https://www.biorxiv.org/content/10.64898/2026.12.11.773404v1",
-   "authors": [
-    "Hameedi, M. A.",
-    "Martinez, Z. A.",
-    "Schaus, L.",
-    "Thomson, M.",
-    "Mayo, S. L."
-   ],
-   "label": "bioRxiv doi:10.64898/2026.12.11.773404 v1",
-   "primary_category": "bioinformatics",
-   "date": "2026-12-16",
-   "summary": {
-    "one_liner": "Sparse autoencoders trained on latent representations from protein design and foundation models recover established thermostability determinants, and a dictionary built from them rivals supervised models at flagging stabilizing residues.",
-    "plain": "Proteins are molecular machines that must hold their shape at high temperatures, and AI models built for protein design have learned some of the rules behind that. This paper asks whether those learned internal representations can be unpacked into readable features that match known reasons proteins stay stable when hot. The authors report that such features can be recovered and that, for finding stabilizing residues (the individual amino acid positions that help), they perform competitively with supervised learning models.",
-    "why": "Being able to read what a model has learned about protein stability could make protein design easier to check and guide. The text does not show how far the method generalises beyond the tasks reported, so its practical value is still unclear.",
-    "background": "- Thermostability: a protein's ability to keep its folded shape at high temperature.\n- Thermophilic adaptation: changes in protein sequence seen in organisms living in hot environments.\n- Foundation model: a large AI model trained on many protein sequences or structures, whose internal numerical representations can be reused for other tasks.\n- Latent representation: the hidden numerical description a model builds internally for each protein.\n- Sparse autoencoder: a tool that splits a messy internal representation into a small set of mostly single-concept features, which can then be inspected.\n- Dictionary: the set of learned features used as a reference for scoring residues.\n- Supervised learning model: a model trained on labelled examples, used here as the benchmark.",
-    "difficulty": "research-level",
-    "ai": true
-   },
-   "abstract": "Protein thermostability is determined by favourable and unfavourable structural and sequence interactions. Protein machine-learning models have demonstrably learned these thermostabilizing interactions, as they can generate stable proteins. Such interactions may be superimposed with other, unrelated protein concepts within the latent representations of these models and are hard to directly interpret. In this work, we show that protein design and foundation model latent representations are predictive of thermophilic adaptation. Sparse Autoencoders trained on these latent representations discover interpretable, established thermostability determinants. A dictionary assembled from these thermostability determinants is competitive with state-of-the-art supervised learning models at identifying stabilizing residues within protein structures and sequences. This represents a novel method for identifying known thermostability determinants within proteins.",
    "source": "biorxiv"
   },
   {

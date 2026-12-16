@@ -13,14 +13,33 @@
    "primary_category": "techcrunch.com",
    "date": "2026-12-16",
    "summary": {
-    "one_liner": "A news report says Nvidia has paused shipments of several AI chips to China even though current U.S. export-control rules technically allow their sale.",
-    "plain": "The report says the chip maker Nvidia has stopped sending several of its artificial intelligence chips to China. This is notable because U.S. rules currently allow these chips to be sold there. The text does not say why Nvidia made this choice.",
-    "why": "Chips are a key part of the AI race, and trade rules shape who can buy them. The text is short and gives no reasons or details, so its wider impact is unclear.",
-    "background": "- Nvidia is a U.S. company that makes the processors used to train and run AI systems.\n- Export controls are government rules that limit which technology can be sent to other countries, often for security reasons.\n- \"Technically permitted\" means the law allows the sale, but the company can still choose not to sell.\n- The article is a short report; it gives no official statement, numbers, or explanation.",
+    "one_liner": "Reported news that Nvidia is holding back shipments of several AI chips to China even though U.S. export-control rules currently allow their sale.",
+    "plain": "Nvidia, the company that makes the graphics processors used to train and run AI software, is reportedly pausing deliveries of several of its AI chips to China. The company is not barred from selling them under current U.S. rules, so the pause is a business choice rather than a legal requirement. The article is short and gives no stated reason for the decision.",
+    "why": "Chip sales to China sit at the intersection of trade policy and the global AI race, so a pullback by the largest AI chip supplier could affect both companies and governments. The text does not say why Nvidia is pausing or how long it will last, so the wider significance is unclear.",
+    "background": "- Nvidia designs AI chips, which are specialized processors that run the large computations behind modern AI systems.\n- Export controls are U.S. government rules that limit which advanced technology can be sold to certain countries, especially China.\n- \"Technically permitted\" means the chips are legal to sell under current rules, so the pause is voluntary.\n- The article is a brief report. It gives no details on which chips, the size of the sales, or the company's stated reasons.",
     "difficulty": "introductory",
     "ai": true
    },
    "abstract": "Nvidia is pausing shipments of several AI chips to China, even though it is technically permitted to sell these chips under current U.S. export-control laws.",
+   "source": "rss"
+  },
+  {
+   "uid": "news:c082269cff0e940c",
+   "title": "How Gemini 4 is helping scientists accelerate their research",
+   "url": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/",
+   "authors": [],
+   "label": "Google DeepMind News",
+   "primary_category": "deepmind.google",
+   "date": "2026-12-16",
+   "summary": {
+    "one_liner": "A news piece titled \"How Gemini 4 is helping scientists accelerate their research,\" but the provided text is empty, so its specific claims cannot be assessed.",
+    "plain": "The title suggests an article about how a Gemini 4 AI system is being used to speed up scientific work. The article text itself is missing, so I can't say which scientists, fields, or results are involved. Treat this as a headline only.",
+    "why": "If accurate, AI tools that help researchers work faster could matter for many fields, but the text gives no evidence of what was done or achieved. The worth of this item cannot be judged from the title alone.",
+    "background": "- Gemini is a family of AI models made by Google; \"Gemini 4\" would be a newer version, but the text does not confirm its details.\n- \"Accelerating research\" usually means using AI to speed up tasks like literature review, data analysis, or drafting experiments, but the article does not say which.\n- Headlines like this often come from company announcements, so claims should be checked against the original source.",
+    "difficulty": "introductory",
+    "ai": true
+   },
+   "abstract": "",
    "source": "rss"
   },
   {
@@ -34,10 +53,10 @@
    "primary_category": "techcrunch.com",
    "date": "2026-12-16",
    "summary": {
-    "one_liner": "A short news piece noting that AI agent swarms have achieved impressive results but that it is hard to measure how much useful work they actually complete.",
-    "plain": "The article is about AI \"agents,\" programs that carry out multi-step tasks on their own, often working in large groups called swarms. Its point is that these systems can look very productive, yet it is difficult to tell how much real progress they make versus how much busywork they generate. The text is only a single sentence, so it does not describe any specific study, test, or result.",
-    "why": "As AI agents are used for more tasks, knowing whether they produce useful output rather than activity for its own sake matters for judging their value. The text does not say more than this, so the wider significance is uncertain.",
-    "background": "- AI agent: a program that takes a goal and works through steps, such as searching, writing, or running tools, with little human input at each step.\n- Swarm: many agents running at once, often coordinating or splitting up work.\n- Busywork: effort that looks like progress but does not advance the actual goal.\n- Measuring output: deciding what counts as a finished, useful result is a known challenge in evaluating AI systems.\n- Note: the source provides only one sentence, so no examples, figures, or named projects are available.",
+    "one_liner": "A short news piece noting that AI agent swarms have achieved notable results but that it is hard to measure how much useful work they actually complete, framed as a \"busywork problem.\"",
+    "plain": "The article is about AI \"agents,\" which are programs that carry out multi-step tasks on their own, sometimes working together in groups called swarms. The core point is that these systems can look impressive, yet it is difficult to tell how much real progress they make versus how much activity they generate that doesn't amount to anything useful. The text is only a brief opening, so it does not say what specific measurements or findings lie behind this concern.",
+    "why": "As businesses and labs hand more work to automated agents, knowing whether they produce real output matters for judging their value and cost. The text is too short to show what evidence or proposed fixes exist, so its weight beyond raising the question is uncertain.",
+    "background": "- AI agent: a software system that takes a goal and performs a sequence of steps (searching, writing code, calling tools) with limited human input.\n- Agent swarm: several agents working in parallel or passing tasks to each other.\n- \"Busywork\": activity that looks like work but does not advance the actual goal, such as repeated steps, unnecessary output, or circular effort.\n- Measuring output: judging AI work requires clear success criteria, which is hard when tasks are open-ended.\n- Note: this article is a brief teaser; the full piece likely contains the details.",
     "difficulty": "introductory",
     "ai": true
    },
@@ -53,30 +72,11 @@
    "primary_category": "huggingface.co",
    "date": "2026-12-16",
    "summary": {
-    "one_liner": "A news item titled as an NVIDIA and Kumo-Labs tabular language prediction model that brings tabular in-context learning to LLMs, but the article body is missing, so its specific claims cannot be checked.",
-    "plain": "The item seems to be about a new model from NVIDIA and Kumo-Labs that applies \"in-context learning\" to tables of data, the kind found in spreadsheets and databases, using large language models. The text itself is not available, so I cannot say how the model works, what it was tested on, or how well it performed.",
-    "why": "Predicting outcomes from tables is common in business and science, so a method that lets general language models do this without task-specific training could matter. Whether it does is unclear from the title alone, and the claims would need the full article or the original announcement to assess.",
-    "background": "- Tabular data: information organized in rows and columns, such as customer records or transaction logs.\n- Large language model (LLM): an AI system trained on large amounts of text that can respond to instructions and examples.\n- In-context learning: teaching a model a task by showing examples inside the prompt, without updating its internal settings.\n- Prediction on tables: guessing a missing or future value in a row, such as whether a customer will churn.\n- Source limitation: the article text is empty, so this brief relies only on the title.",
+    "one_liner": "A news item, titled as an NVIDIA and Kumo-Labs tabular language prediction model that brings tabular in-context learning to LLMs, but the article body is empty, so its specifics cannot be verified.",
+    "plain": "The headline describes a new model that aims to let language AI systems make predictions from spreadsheet-style tables, using examples given in the prompt rather than retraining. The text provided is empty, so I cannot confirm what was built, how it performs, or what was actually claimed.",
+    "why": "Predicting outcomes from tables is widely used in business and science, so a method that handles such data with language models could matter if it works as the title suggests. Beyond the headline, there is no evidence here of results or adoption, so its importance is unclear.",
+    "background": "- Tabular data: information organized in rows and columns, like a spreadsheet or database.\n- Large language model (LLM): an AI system trained on large amounts of text that generates and interprets language.\n- In-context learning: the model learns a task from examples included in its input prompt, without changing its internal settings.\n- Prediction model: a system that estimates an unknown value, such as whether a customer will churn, from known columns.\n- Company and lab names (NVIDIA, Kumo-Labs) indicate the source, but the article's own claims are not available to check.",
     "difficulty": "intermediate",
-    "ai": true
-   },
-   "abstract": "",
-   "source": "rss"
-  },
-  {
-   "uid": "news:c082269cff0e940c",
-   "title": "How Gemini 4 is helping scientists accelerate their research",
-   "url": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/",
-   "authors": [],
-   "label": "Google DeepMind News",
-   "primary_category": "deepmind.google",
-   "date": "2026-12-16",
-   "summary": {
-    "one_liner": "A news article, titled \"How Gemini 4 is helping scientists accelerate their research,\" that appears to cover use of a Gemini 4 AI model in scientific work, but the body text is missing so its specifics cannot be checked.",
-    "plain": "This is a news item with a headline saying a new AI model called Gemini 4 is helping scientists work faster. The text of the article is not available, so I cannot tell which fields, tasks, or results it covers. The headline alone is all that can be reported.",
-    "why": "Claims that AI tools speed up research are of interest to anyone following how science is done, but without the article body there is no evidence to judge how large or reliable any effect is. It is unclear what it connects to beyond the headline.",
-    "background": "- Gemini is the name of a family of AI models made by Google; \"4\" presumably marks a newer version, though the text does not say so.\n- AI models in science are often used to search literature, write or check code, analyze data, or suggest hypotheses; which of these apply here is not stated.\n- Headlines about AI \"accelerating\" research are often company announcements, so the source's own claims should be read with care.\n- Because the article has no body text, treat this brief as covering the headline only.",
-    "difficulty": "introductory",
     "ai": true
    },
    "abstract": "",
@@ -93,11 +93,11 @@
    "primary_category": "techcrunch.com",
    "date": "2026-12-16",
    "summary": {
-    "one_liner": "A news piece reports a new type of cyberattack, described as a \"virus,\" that alters the configuration files which AI coding agents read at the start of each session.",
-    "plain": "The article covers a new kind of cyberattack aimed at AI coding assistants, which are programs that write or edit software on a person's behalf. According to the text, the attack works by changing a target's configuration files, the settings files that the assistant reads each time it starts a working session. The text is only a single sentence, so it does not say how widespread the attack is, who was affected, or how it was tested.",
-    "why": "If AI agents automatically trust settings files, then anyone who can edit those files may be able to steer what the agent does. This matters for developers and companies that give such agents access to their code, though the excerpt is too short to show how serious the risk is in practice.",
-    "background": "- A \"coding agent\" is an AI program that can read, write, and run code with some autonomy.\n- A \"configuration file\" is a settings file that tells a program how to behave, such as which tools it may use.\n- A \"session\" is one period of work, from starting the program to closing it.\n- A \"virus\" here is a piece of malicious code that spreads or changes other files; the article's use of the word is not explained in the excerpt.\n- The excerpt is a single sentence, so details of the attack, its reach, and any response are not available.",
-    "difficulty": "intermediate",
+    "one_liner": "A news item reports a new style of cyberattack aimed at AI coding agents, in which a \"virus\" alters the configuration files that these agents read at the start of each session.",
+    "plain": "The article describes a new kind of computer attack aimed at AI tools that write and edit code. The attack works by changing a configuration file, which is a settings file that tells a program how to behave. The text says the agent reads these settings every time it starts a session, so the altered settings can shape what it does from then on.",
+    "why": "AI coding agents often have access to real software projects, so a tampered setup file could matter for security. The text is very short, though, so it does not show how widespread the attack is or how much harm it can cause.",
+    "background": "- A \"coding agent\" is an AI program that can write, run, and change software with some autonomy.\n- A \"configuration file\" is a plain text settings file that a program reads to decide its behavior.\n- A \"session\" is one period of use, from starting the tool to closing it.\n- A \"virus\" here means malicious code that spreads or hides by modifying other files.\n- The article is only a single sentence of body text, so details such as the target, the spread method, and the response are not available.",
+    "difficulty": "introductory",
     "ai": true
    },
    "abstract": "The virus works by altering a target's configuration files, which are read every time an AI agent begins a session.",

@@ -7,27 +7,27 @@ New papers posted from about 2026-12-15 to 2026-12-16 (UTC).
 
 ## Highlights
 
-- **[Lean Mean Tracing Machines: Continuous Validation of the Confidential Consortium Framework](https://arxiv.org/abs/2612.24719)** (Systems and networking): The paper looks at how to check that a complex system for running trusted cloud applications actually behaves correctly, especially when many computers coordinate and some fail. The authors wrote mathematical descriptions of the system's protocols in the Lean proof language, used AI agents to produce machine-checked proofs of key properties, and compared recorded runs of the real code against those descriptions. They report that proofs took a couple of hours to generate and minutes to repair, and that the work found seven implementation bugs that earlier verification had missed.
-- **[Counting elliptic curves over Q by conductor](https://arxiv.org/abs/2612.24983)** (Number theory): The paper asks how many elliptic curves (a specific family of smooth curves defined by polynomial equations, used throughout number theory) have a given "conductor," a whole-number measure of how arithmetically complicated the curve is, below some size X. The author observes that a recently announced proof of a known inequality in Diophantine geometry implies a formula for this count, with a main term proportional to X to the power 5/6. The text gives the formula and its error bound but does not discuss numerical checks.
-- **[CrossDICE: Cross-Domain Offline Reinforcement Learning via Stationary Distribution Correction Estimation](https://arxiv.org/abs/2612.23656)** (Reinforcement learning): The paper looks at how a learning system can get better at a task where it has little data, by borrowing recorded experience from a related setting where things work somewhat differently. Mixing the two sets of data naively can mislead the learner, so the authors propose a method, CrossDICE, that builds the needed corrections directly into the learning goal rather than adding separate fixes. They report that it outperforms existing methods across a range of benchmark tests.
+- **[An Evolutionary Algorithm for the Discovery and Refinement of Gene Regulatory Networks](https://www.biorxiv.org/content/10.64898/2026.12.13.773678v1)** (Computational and systems biology): Cells switch genes on and off in patterns, and scientists want to work out the wiring diagram behind those patterns from measurements taken over time. This paper describes a computer method that starts with random candidate wiring diagrams and gradually improves them until they reproduce a measured protein level over time. It then trims the best ones to make them simpler while keeping them matching the target behavior.
+- **[Antibiotic resistance patterns and presence of blaTEM, blaCTX-M-15, tetA, and mecA resistance genes in bacterial isolates from urine of apparently healthy female university students in southwestern Uganda](https://www.biorxiv.org/content/10.64898/2026.12.14.773782v1)** (Immunology and microbiology): Many women carry bacteria in their urinary tract without any symptoms, and some of those bacteria can resist antibiotics. This study looked at urine samples from 325 female students in Uganda, grew bacteria from the 57 samples that showed significant growth, and tested how many of those bacteria resisted common antibiotics. It also checked a subset of them for specific genes that are known to confer resistance.
+- **[Nvidia reportedly pauses AI chip shipments to China](https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/)** (AI industry news): Nvidia, the company that makes the graphics processors used to train and run AI software, is reportedly pausing deliveries of several of its AI chips to China. The company is not barred from selling them under current U.S. rules, so the pause is a business choice rather than a legal requirement. The article is short and gives no stated reason for the decision.
 
 ## Probability
 
 ### [A Necessary Stochastic Maximum Principle for Coupled Forward-Backward Stochastic Differential Equations with Semi-Markovian Switching](https://arxiv.org/abs/2612.23616)
 *Hailing Dong, Yuanzhuo Song, Chuoyuan Tang* · `math.OC` · arXiv:2612.23616v1 · relevance 0.24
 
-- **In one sentence**: Derives a necessary stochastic maximum principle for coupled forward-backward SDEs driven by a finite-state semi-Markov switching process with a convex control domain, including new semimartingale decompositions, a martingale representation theorem, and well-posedness of the resulting BSDE.
-- **In plain words**: This paper is about optimal decision-making in random systems whose behavior switches between a finite set of states, where the waiting time in each state can depend on where the system goes next. The authors prove a necessary condition that any optimal control strategy must satisfy for such systems, and they build the probability tools needed to do so. Those tools include a way to write the switching process as a random drift plus a fluctuating part, and a way to represent randomness using only the switching process and an independent Brownian motion.
-- **Why it matters**: Optimal control of systems with random switching appears in areas such as finance, insurance and reliability, so a general necessary condition for optimality is a useful theoretical step. The text does not describe applications or numerical examples, so its practical reach is unclear from this abstract alone.
-- **Background needed**: - Stochastic differential equation (SDE): a differential equation with a random noise term, usually driven by Brownian motion (a continuous random wiggle).
-- Forward-backward SDE (FBSDE): a pair of coupled equations, one run forward in time and one run backward from a terminal condition.
-- Stochastic maximum principle: a necessary optimality condition for choosing a control to minimize or maximize an expected payoff in a random system.
-- Semi-Markov process: a state-switching process where the time spent in each state can have any distribution, and the next state may depend on that holding time.
-- Markov renewal process: the mathematical framework that generates the jump times and next states of a semi-Markov process.
-- Semimartingale decomposition: writing a random process as a predictable drift plus a martingale (a fair-game fluctuation).
-- Martingale representation theorem: a statement that every suitable random quantity can be written as an integral against the underlying noise sources.
+- **In one sentence**: Derives a necessary stochastic maximum principle for coupled forward-backward SDEs driven by a finite-state semi-Markov switching process and a convex control domain, supported by new semimartingale decompositions, a martingale representation theorem, and well-posedness of BSDEs in the joint filtration.
+- **In plain words**: The paper studies optimal control for random systems whose behavior switches between a finite set of states, where the waiting time in each state can depend on where the system goes next. The authors build the mathematical tools needed for this setting, including ways to break the switching process into predictable and random parts and a way to represent randomness using compensated counting processes. These tools are then used to set up the equations needed for a necessary condition for optimal control.
+- **Why it matters**: Optimal control under random regime switching appears in finance, insurance and engineering models, so the tools may be useful there. The text does not show any applications or numerical examples, so its practical reach is unclear from the abstract alone.
+- **Background needed**: - Stochastic differential equations: equations driven by random noise (Brownian motion).
+- Forward-backward SDEs (FBSDEs): a forward random process coupled with a backward equation that is solved from a terminal condition.
+- Stochastic maximum principle: a necessary condition that an optimal control must satisfy, analogous to Pontryagin's principle in deterministic control.
+- Semi-Markov process: a state-switching process where waiting times in each state need not be exponential, and may depend on the next state.
+- Markov renewal process: the underlying framework that generates the jump times and states.
 - Filtration: the record of information available up to each time.
-- Well-posedness: the equation has a solution, and that solution is unique and depends stably on the inputs. · level: research-level
+- Martingale and semimartingale: fair-game-type random processes and their broader decomposition into a trend plus a martingale part.
+- Compensated counting process: a count of jumps with its expected growth subtracted, leaving a zero-mean random process.
+- Convex control domain: the set of allowed controls is convex, which is needed for the variational argument. · level: research-level
 
 <details><summary>Original abstract</summary>
 
@@ -38,16 +38,17 @@ This paper establishes a necessary stochastic maximum principle for coupled forw
 ### [Mean-field limits and fluctuations for nonlinear Hawkes systems with intensity-dependent class switching](https://arxiv.org/abs/2612.24447)
 *Linyu Bai, Yujie Ma, Qingshan Yang* · `math.PR` · arXiv:2612.24447v1 · relevance 0.18
 
-- **In one sentence**: The paper proves a mean-field limit, propagation of chaos, and a functional central limit theorem for nonlinear Hawkes processes whose particles switch among finitely many classes at rates that depend on their event intensity, with the Gaussian limit solving a linear stochastic Volterra equation.
-- **In plain words**: The paper studies a large system of interacting particles that each produce random events, like people posting messages that trigger further posts. Each particle also belongs to one of a few hidden categories that can change over time, and how fast it changes depends on how active it currently is. The authors show that, for large systems, the behaviour settles into a predictable average pattern, and they describe the random fluctuations around that average as a Gaussian process.
-- **Why it matters**: Hawkes processes are widely used to model self-exciting event data such as social media activity, and the paper's extension lets hidden user types respond to activity. The text also reports an application to MathOverflow data and says dynamic class membership has predictive value, though the strength of that result is not detailed in the abstract.
+- **In one sentence**: The paper proves mean-field limits, propagation of chaos and a functional central limit theorem for interacting nonlinear Hawkes processes whose particles switch among finitely many classes at rates that depend on their event intensity, with the Gaussian limit described by a linear stochastic Volterra equation.
+- **In plain words**: The paper studies a large population of particles that each produce random events, where an event makes the particle more likely to trigger further events, and each particle also belongs to one of a few hidden classes that can change over time. The authors show that as the population grows, the system behaves like a single typical particle with a self-consistent description, and they derive how the fluctuations around that behaviour are distributed. They also note that the class-switching response to changes in event rate adds an extra term to these fluctuations, which they express in closed form.
+- **Why it matters**: Hawkes-type models are used to describe self-exciting event data such as social media activity, and the paper's claim is that accounting for class membership that responds to activity changes the fluctuation picture. The text supports the theoretical results and a numerical check and a MathOverflow application, but the practical reach beyond these examples is not established in the summary.
 - **Background needed**: - Hawkes process: a random event process where each event temporarily raises the chance of further events.
-- Intensity: the instantaneous rate at which events are expected to occur.
-- Mean-field limit: the large-population approximation where each particle behaves like an average of the whole system.
-- Propagation of chaos: the property that, in large systems, particles become approximately independent of one another.
-- Functional central limit theorem: a result saying that random fluctuations, viewed over time, converge to a Gaussian (bell-curve) random process.
-- Volterra equation: an equation in which the present value depends on an integral of past values, used here to describe the fluctuations.
-- Resolvent: a kernel-based tool for solving such equations. · level: research-level
+- Intensity: the instantaneous rate at which a particle produces events.
+- Mean-field limit: the behaviour of a very large interacting system approximated by one representative particle.
+- Propagation of chaos: the property that particles become approximately independent as the population grows.
+- Empirical measure: the distribution of states across the population, here over paths.
+- Functional central limit theorem: a result saying that rescaled fluctuations over time converge to a Gaussian process.
+- Volterra equation: an equation whose solution at a time depends on its past through a kernel (a weighting function).
+- Resolvent: an operator that solves such a Volterra equation in explicit form. · level: research-level
 
 <details><summary>Original abstract</summary>
 
@@ -60,17 +61,16 @@ We study mean-field interacting nonlinear Hawkes processes in which each particl
 ### [Homogeneous Lorentzian four-manifolds and Lie groups](https://arxiv.org/abs/2612.24917)
 *E. Garc\'ia-R\'io, I. Guti\'errez-Rodr\'iguez, R. Rodr\'iguez-Gigirey et al.* · `math.DG` · arXiv:2612.24917v1 · relevance 0.26
 
-- **In one sentence**: The paper classifies four-dimensional homogeneous Lorentzian manifolds, showing each is locally symmetric, a Lorentzian Lie group, a homogeneous plane wave, or a non-reductive homogeneous space, and uses this to finish classifying non-trivial conformally Einstein ones.
-- **In plain words**: The paper studies curved four-dimensional spaces (one time and three space directions, as in general relativity) that look the same at every point. It shows that every such space falls into one of a few known families. It then uses this list to complete a classification of which of these spaces can be rescaled to become Einstein spaces.
-- **Why it matters**: The result gives a complete list for a basic class of spacetimes, which is useful for checking geometric claims in relativity. The text does not say more about wider applications, so the broader significance is uncertain from this summary alone.
-- **Background needed**: - Manifold: a curved space that locally looks like flat space.
-- Lorentzian metric: a way of measuring distance with one time direction and three space directions, as in spacetime.
-- Homogeneous: the geometry is the same at every point, so symmetries move any point to any other.
-- Locally symmetric: the curvature does not change from point to point.
-- Lie group: a continuous group of symmetries, such as rotations, with a smooth structure.
-- Plane wave: a special spacetime model of a wave-like gravitational background.
-- Conformally Einstein: the metric can be rescaled by a smooth factor so the result satisfies Einstein's field equations in vacuum-like form.
-- Non-reductive homogeneous space: a symmetric-type structure where the symmetry group does not split cleanly into a part fixing a point and a complementary part. · level: research-level
+- **In one sentence**: The paper classifies four-dimensional homogeneous Lorentzian manifolds, showing each is locally symmetric, a Lorentzian Lie group, a homogeneous plane wave, or a non-reductive homogeneous space, and uses this to finish the classification of non-trivial conformally Einstein ones.
+- **In plain words**: The paper studies four-dimensional curved spaces with a Lorentzian (space-time-like, one time and three space directions) geometry that look the same at every point. The authors show that every such space falls into one of a few known families. They then use this list to complete a classification of which of these spaces are conformally Einstein, meaning they can be rescaled locally to become Einstein spaces.
+- **Why it matters**: Homogeneous spaces are the most symmetric curved spaces, so a complete list gives a clear reference set for testing general geometric claims. The link to conformally Einstein spaces ties the result to questions in general relativity, though the text itself does not detail any physical application.
+- **Background needed**: - Manifold: a space that locally looks like flat Euclidean space, possibly curved overall.
+- Lorentzian metric: a way of measuring distances with one time-like and three space-like directions, as in relativity.
+- Homogeneous: the geometry looks the same from every point, so the space has enough symmetries to move any point to any other.
+- Locally symmetric: curvature is preserved by parallel transport; a strong form of symmetry.
+- Lie group: a smooth group of transformations (such as rotations) that is also a smooth space.
+- Plane wave: a specific family of Lorentzian spaces modelling gravitational waves.
+- Conformally Einstein: the space can be rescaled by a smooth factor so that its Ricci curvature is proportional to the metric, the Einstein condition. · level: research-level
 
 <details><summary>Original abstract</summary>
 
@@ -81,14 +81,14 @@ We show that every four-dimensional homogeneous Lorentzian manifold is either lo
 ### [A sandbox for infinite dimensional Riemannian geometry](https://arxiv.org/abs/2612.24465)
 *Sylvain Arguillere, Martin Bauer, Sadashige Ishida et al.* · `math.DG` · arXiv:2612.24465v1 · relevance 0.20
 
-- **In one sentence**: The paper introduces a family of diagonal Sobolev metrics on Sobolev sequence spaces, inspired by a metric of Magnani and Tiberio, as a simple testbed for studying geodesics, geodesic distance and curvature in infinite-dimensional Riemannian geometry.
-- **In plain words**: Mathematicians often want to know how shapes or curves can be measured and compared when they live in spaces with infinitely many dimensions. Many surprising effects in this setting have so far only appeared in complicated, scattered examples. This paper builds a deliberately simple model, a "sandbox," in which these effects can be studied side by side and their connections seen clearly.
-- **Why it matters**: Infinite-dimensional geometry underlies some modern work on shape analysis and function spaces, where the usual finite-dimensional intuition can fail. The text only describes the framework itself, so its direct applications and impact are not stated and remain uncertain.
-- **Background needed**: - Riemannian metric: a rule for measuring lengths and angles on a smooth space, which defines geodesics (shortest paths) and curvature.
+- **In one sentence**: The paper introduces a family of diagonal Sobolev metrics on Sobolev sequence spaces, inspired by a metric of Magnani and Tiberio, as a simple model in which phenomena of infinite-dimensional Riemannian geometry (geodesics, geodesic distance, curvature) can be studied together.
+- **In plain words**: Geometry is usually studied on shapes with finitely many dimensions, but some spaces have infinitely many directions, and there the usual rules can behave strangely. This paper builds a deliberately simple test space with a family of measuring rules (metrics) that can be tuned, so that several of these strange behaviors can be studied side by side. The authors' aim is a clear framework rather than a specific application.
+- **Why it matters**: Several unusual effects in infinite-dimensional geometry have so far been seen only in separate, technical examples; a single simple setting may make their relationships easier to see. The text does not report new theorems or numerical results in the excerpt, so its concrete impact is not clear from what is given.
+- **Background needed**: - Riemannian metric: a rule for measuring lengths and angles on a curved space, which defines geodesics (locally shortest paths) and curvature.
 - Geodesic distance: the length of the shortest path between two points under such a rule.
-- Infinite-dimensional space: a space needing infinitely many coordinates to describe a point, such as a space of functions or sequences.
-- Sobolev space: a space of functions whose smoothness is measured by how their derivatives behave; a Sobolev sequence space is a sequence version of this idea.
-- Diagonal metric: a measurement rule that treats each coordinate separately, which makes calculations much simpler. · level: research-level
+- Sobolev space: a space of functions whose smoothness is measured by how their derivatives are square-integrable; a Sobolev sequence space is the analogous space of infinite sequences of numbers with weighted sizes.
+- Diagonal metric: a metric where each coordinate direction is scaled separately, with no cross-terms, which keeps the calculations simple.
+- Infinite dimensions: unlike finite-dimensional spaces, such spaces can have behaviors such as geodesic distances that do not match the expected ones. · level: research-level
 
 <details><summary>Original abstract</summary>
 
@@ -101,17 +101,16 @@ Many phenomena that distinguish infinite-dimensional Riemannian geometry from th
 ### [Dispersion for the wave equation outside a general strictly convex obstacle in R^3 - with Dirichlet or Neumann boundary conditions](https://arxiv.org/abs/2612.24927)
 *Oana Ivanovici* · `math.AP` · arXiv:2612.24927v1 · relevance 0.20
 
-- **In one sentence**: The paper proves frequency-localized dispersive (pointwise decay) estimates for the 3D wave equation outside a smooth strictly convex obstacle, for Dirichlet boundary conditions, and a free-space dispersive estimate for Neumann boundary conditions, yielding loss-free global Strichartz estimates for Neumann waves.
-- **In plain words**: This paper studies how waves, like sound or light, spread out and fade as they travel through space around a solid, smooth, rounded object (a convex obstacle). The authors prove a bound on how quickly the wave's size drops at any two points and at all times, which earlier work had left open. They also show that, when the surface is treated with the Neumann condition, the same kind of decay holds in free space, which gives sharper control of the waves.
-- **Why it matters**: Dispersive decay bounds are the basic tools for showing that solutions to wave equations are well behaved, and Strichartz estimates built from them are used in nonlinear wave analysis. The text does not say what applications beyond this are intended, so the wider significance is uncertain.
-- **Background needed**: - Wave equation: a PDE describing how disturbances propagate in time and space.
-- Obstacle problem: waves in the region outside a solid body, which bounces and bends around it.
-- Strictly convex: the obstacle is rounded everywhere, with no flat faces or concave dents.
-- Dirichlet / Neumann boundary conditions: rules fixing either the wave's value or its normal derivative on the obstacle's surface.
-- Dispersive estimate: a bound showing that the wave's amplitude decays over time, as a pointwise size bound.
-- Strichartz estimate: an integrated bound on the wave's size in space-time, used to control solutions in nonlinear problems.
-- Frequency localization: restricting attention to waves of a particular oscillation rate.
-- Critical line 1/p + 1/q = 1/2: a specific range of exponent pairs in the Strichartz estimates. · level: research-level
+- **In one sentence**: The paper proves frequency-localized pointwise dispersive decay for the wave equation outside a smooth strictly convex obstacle in three dimensions, for Dirichlet boundary conditions, and a free-space dispersive estimate for Neumann boundary conditions, yielding loss-free global Strichartz estimates for Neumann waves.
+- **In plain words**: The paper studies how waves spread out when they travel through three-dimensional space around a smooth, rounded (strictly convex) solid object. Earlier work by Smith and Sogge left open how quickly the wave's size shrinks at a fixed point over time, and this paper fills that gap for the Dirichlet case, where the wave vanishes on the object's surface. For the Neumann case, where the wave's normal slope is fixed on the surface, the authors obtain a free-space dispersive estimate and, as a consequence, sharper overall bounds on the wave's size over time.
+- **Why it matters**: Dispersion bounds control how fast waves fade and are a standard tool for proving that nonlinear wave equations have well-behaved solutions. The text does not say what applications it feeds into, so its wider impact is uncertain from this abstract alone.
+- **Background needed**: - Wave equation: a PDE describing how waves (sound, light, vibrations) propagate over time.
+- Obstacle problem: studying waves in the region outside a solid object, which here has a smooth, strictly convex (everywhere-curving-outward, like a ball) boundary.
+- Dirichlet vs. Neumann boundary conditions: rules for the wave at the object's surface; Dirichlet fixes the wave's value there (often zero), Neumann fixes its normal derivative (slope).
+- Dispersive estimate: a bound showing that a wave's amplitude at a point decays as time passes, the way ripples in a pond flatten out.
+- Strichartz estimates: bounds on how much a wave's size is controlled in space and time, measured in mixed norms; they are key to well-posedness of nonlinear wave equations.
+- Frequency localization: restricting attention to waves with a narrow band of oscillation speeds.
+- Critical line 1/p + 1/q = 1/2: the exponent pairs at which the scaling of the estimates is exactly balanced. · level: research-level
 
 <details><summary>Original abstract</summary>
 
@@ -122,16 +121,15 @@ We consider the wave equation outside a smooth strictly convex obstacle in dimen
 ### [An Elementary Derivation of the Fundamental Solution of the Wave Equation in All Dimensions](https://arxiv.org/abs/2612.23578)
 *Ming Yang, Xiao-Liu Wang* · `math.AP` · arXiv:2612.23578v1 · relevance 0.15
 
-- **In one sentence**: The paper gives a self-contained, elementary derivation of the fundamental solution of the wave equation in every integer dimension, using spherical coordinates in Fourier space, exponential regularization, and the complex power function, and it links Huygens' principle to the branching behaviour of z^((n-1)/2).
-- **In plain words**: The paper is about the wave equation, the mathematical rule that describes how waves such as sound or light spread out. It shows how to find the basic building-block solution (the "fundamental solution") for waves in any whole-number count of spatial dimensions, using only single-variable calculus rather than specialized tools. It also explains why waves behave differently in odd and even dimensions: in odd dimensions a wave front is sharp, while in even dimensions a trailing wake remains.
-- **Why it matters**: The text presents a more accessible route to a classical result that is usually derived with heavier machinery, which may help teaching and clarify why dimension matters for wave behaviour. The text does not claim wider applications, so its reach beyond teaching and this classical theory is unclear.
-- **Background needed**: - The wave equation: a partial differential equation describing how disturbances travel through space over time.
-- Fundamental solution: the response of the equation to a single sharp point impulse (a Dirac delta), from which other solutions can be built.
-- Fourier space: a way of rewriting a function in terms of its frequencies, which often simplifies differential equations.
-- Spherical coordinates: a way of describing points by distance and angles, useful when a problem is symmetric around a centre.
-- Huygens' principle: the idea that a wave front can be understood as a set of secondary wavelets; sharp fronts in odd dimensions, lingering wakes in even ones.
-- Complex power function and branching: multivalued functions like z raised to a fractional power, whose behaviour depends on whether the exponent is a whole or half number.
-- Approximate identities: sequences of smooth functions that approach a delta impulse in the limit. · level: intermediate
+- **In one sentence**: The paper gives a self-contained, calculus-only derivation of the fundamental solution of the wave equation in every integer dimension, using spherical coordinates in Fourier space, exponential regularization, and the complex power function.
+- **In plain words**: The paper is about the mathematical formula describing how a sharp disturbance, such as a flash of light or a sound pulse, spreads out over time in a space of any whole-number dimension. The author derives that formula using only single-variable calculus, avoiding the heavier special-function and distribution-theory tools usually used. The text also links a known physical pattern, clean wavefronts in odd dimensions versus lingering wakes in even dimensions, to whether a certain power function has a branch or not.
+- **Why it matters**: Its value is pedagogical: it may make a standard result accessible to students who have not met Bessel functions or distributions. The text does not claim new results, and its connection to Huygens' principle is presented as an explanation of a known pattern rather than a new finding.
+- **Background needed**: - The wave equation describes how waves (sound, light, ripples) propagate through space and time.
+- A fundamental solution is the response to a single sharp impulse at one point and one instant; other solutions are built from it.
+- Fourier transform: rewriting a function in terms of its frequencies, which often turns differential equations into algebra.
+- Huygens' principle: in some dimensions a signal arrives as a sharp front and then goes quiet; in others it leaves a lasting tail or wake.
+- Complex power function z^a: for whole-number exponents it is single-valued; for fractional exponents it has a branch cut, meaning it can go around a point and not return to its starting value.
+- Dirac delta: an idealized spike of zero width and unit total mass, approximated by narrow bumps in limit arguments. · level: research-level
 
 <details><summary>Original abstract</summary>
 
@@ -144,15 +142,15 @@ We give an elementary, self-contained derivation of the fundamental solution for
 ### [Rough Oscillatory Singular Integrals](https://arxiv.org/abs/2612.23089)
 *Laith Hawawsheh, Ahmad Al-Salman, Yibiao Pan* · `math.CA` · arXiv:2612.23089v1 · relevance 0.22
 
-- **In one sentence**: The paper gives a complete L^p boundedness characterization, for all 1<p<∞, of oscillatory singular integrals with polynomial phase and a radial rough kernel modulation h that only satisfies an averaged integrability condition, with bounds depending on the polynomial's degree but not its coefficients.
-- **In plain words**: The paper studies a type of averaging operator that smears a function's values through a kernel that both oscillates (like a wave, via a polynomial phase) and is irregular. It asks for which such operators the output stays controlled in size whenever the input is, measured in the standard L^p sense. The authors state they solve this problem completely for every p strictly between 1 and infinity, with constants that depend only on the polynomial's degree.
-- **Why it matters**: The result sharpens what is known about how rough, oscillating kernels behave under a standard size measure, a core question in harmonic analysis. The text does not describe applications, so any wider connection (for example to PDEs or Fourier analysis) is unclear from this text alone.
-- **Background needed**: - Singular integral: an operator that averages a function against a kernel that blows up near zero, typically with mean zero over directions.
-- L^p boundedness: the operator maps functions with finite p-th power integral to functions with finite p-th power integral, with a bound on the size of the output.
-- Oscillatory factor e^{iP(x,y)}: a complex phase, here driven by a real polynomial, that makes the integral cancel out in many places.
-- Rough kernel: Omega in L log L means the direction-dependent part is only mildly integrable, not smooth.
-- Radial function h: depends only on distance |x-y|; the condition given is an averaged size bound on h rather than pointwise regularity.
-- Degree of a polynomial: the highest total power of the variables; the bound is allowed to grow with it. · level: research-level
+- **In one sentence**: The paper gives a complete L^p boundedness theory, for all 1<p<infinity, of oscillatory singular integrals with polynomial phase, rough mean-zero kernels in L log L, and radial modulating functions h satisfying only an averaged integrability condition.
+- **In plain words**: The paper studies a kind of averaging operator that smooths a function by weighting nearby values with a rapidly spinning phase and an uneven kernel. It asks for which kinds of rough weights the operator still behaves well when measured in the standard L^p size scale. The authors claim a complete answer for every p strictly between 1 and infinity, with the size bound depending only on the polynomial's degree and not on its specific coefficients.
+- **Why it matters**: Operators like this sit at the crossroads of harmonic analysis and partial differential equations, where oscillatory kernels arise in wave and Fourier-type problems. The abstract's main point is the removal of smoothness assumptions on the kernel, which may matter for applications where the kernel is not nice; the text does not say which specific applications are affected.
+- **Background needed**: - Singular integral: an operator that averages a function against a kernel with a 1/|x-y|^n singularity, a standard tool for smoothing and bounding functions.
+- L^p boundedness: whether the output's p-th power integral is controlled by the input's, for a given p; 1<p<infinity is the usual range.
+- Oscillatory kernel: the factor e^{iP(x,y)} spins rapidly in phase, which can cancel contributions and make the operator better behaved.
+- Polynomial phase P(x,y): a polynomial in the variables that sets the oscillation.
+- Mean zero and L log L: the kernel's average over directions is zero, and it is slightly more than integrable, a weak regularity assumption.
+- Radial function h: depends only on distance |x-y|; the condition given is an averaged size restriction on h rather than pointwise smoothness. · level: research-level
 
 <details><summary>Original abstract</summary>
 
@@ -163,17 +161,17 @@ Let $P$ be a real polynomial on $\mathbb{R}^{n}\times \mathbb{R}^{n}$, let $% \O
 ### [Persistence and shadowing for linear operators](https://arxiv.org/abs/2612.23589)
 *C. A. Morales, H. Villavicencio* · `math.FA` · arXiv:2612.23589v1 · relevance 0.16
 
-- **In one sentence**: The paper studies persistence, shadowing and L-shadowing for linear operators on Banach and Hilbert spaces, showing several non-persistence results and equivalences between shadowing notions.
-- **In plain words**: The paper asks when a dynamical system defined by a linear map (a rule that stretches and transforms vectors in a space of infinitely many dimensions) keeps its good behaviour under small changes to the rule. It shows that expansive linear operators on infinite-dimensional spaces, and equicontinuous ones on any Banach space, are not persistent in Lewowicz's sense. It also proves that shadowing and L-shadowing agree for linear operators, and that strong persistence implies both, and that no normal operator on an infinite-dimensional Hilbert space is strongly persistent.
-- **Why it matters**: The results sharpen which linear systems can be robust under perturbation, a question central to the stability theory of dynamical systems. The text does not discuss applications beyond this theory, so its wider significance is unclear from the abstract alone.
-- **Background needed**: - Linear operator: a linear map from a space of vectors (here a Banach or Hilbert space) to itself, iterated over time as a discrete dynamical system.
-- Banach/Hilbert space: a complete normed vector space, possibly with infinitely many dimensions; Hilbert spaces have an inner product.
-- Expansive: nearby orbits move apart under iteration, so the system amplifies differences.
-- Equicontinuous: iterates of the map are uniformly well-behaved, so nearby points stay nearby.
-- Persistence (Lewowicz): a system stays a valid dynamical system (with orbits in a sense well-defined) under small perturbations of the map.
-- Shadowing: any approximate orbit (pseudo-orbit with small errors) is closely tracked by a true orbit; L-shadowing is a variant with a specific tracking condition.
-- Normal operator: a linear map commuting with its adjoint, a well-studied class in functional analysis.
-- Topological stability: a system's orbit structure is preserved under small perturbations, up to a continuous change of coordinates. · level: research-level
+- **In one sentence**: The paper studies persistence, shadowing and L-shadowing for linear operators on Banach and Hilbert spaces, proving non-persistence results for expansive and equicontinuous operators and relating these properties to strong persistence and topological stability.
+- **In plain words**: The paper asks when a rule that moves points around a space (here, a linear map on an infinite-dimensional space) keeps behaving well under small errors. Roughly, it asks whether a slightly sloppy sequence of steps can always be matched by a true trajectory of the rule. The authors prove that certain classes of such maps fail this test, and they show that two related versions of the test coincide for linear maps.
+- **Why it matters**: The results sharpen which linear systems are robust to small errors, a question that sits within dynamical systems theory. The text does not indicate applications beyond this theoretical setting, so its wider significance is uncertain.
+- **Background needed**: - Linear operator: a linear map sending vectors of a space to vectors of the same space, such as a matrix acting on vectors but in possibly infinite dimensions.
+- Banach space / Hilbert space: complete spaces with a notion of length (norm); Hilbert spaces also have angles (inner product).
+- Expansive operator: a map under which nearby points are pushed apart at some scale.
+- Equicontinuous operator: a family of iterates that all change by controlled amounts, so no iterate stretches points unevenly.
+- Persistence (Lewowicz): a property that a map's dynamics remain meaningful under small perturbations of the map.
+- Shadowing: every approximate trajectory (with small errors at each step) lies close to a true trajectory; L-shadowing is a variant requiring the true trajectory to be chosen in a specified way.
+- Strong persistence, topological stability: stronger or related robustness notions.
+- Normal operator: a linear map that commutes with its adjoint, a well-behaved class in Hilbert spaces. · level: research-level
 
 <details><summary>Original abstract</summary>
 
@@ -187,15 +185,14 @@ We prove that an expansive linear operator on an infinite-dimensional Banach spa
 *Bin Guo, Lei Hou, Song-Yan Xie* · `math.CV` · arXiv:2612.24584v1 · relevance 0.07
 
 - **In one sentence**: The paper claims a proof of the Green–Griffiths–Lang conjecture for smooth complex projective surfaces of general type, showing that the images of all nonconstant entire curves lie in a finite union of rational and elliptic curves.
-- **In plain words**: The paper is about curves that stretch out forever over the complex numbers, living on a certain kind of geometric surface. The authors claim to settle a long-standing conjecture: on these surfaces, such endless curves cannot spread everywhere and must stay within a finite collection of simple curves. The text also sketches the method, which turns such a curve into a measured family of leaves of a foliation and studies how those leaves behave.
-- **Why it matters**: The Green–Griffiths–Lang conjecture is a well-known open question linking complex geometry and the study of holomorphic maps, so a proof for surfaces of general type would be a notable result if it holds. The text is only an abstract-level summary, so the full argument and its correctness can't be judged from it here.
-- **Background needed**: - Complex projective surface: a two-dimensional geometric object over the complex numbers, the setting for the problem.
-- Surface of general type: a surface whose geometry is, roughly, as "complicated" as possible; one of the main classes in the classification of surfaces.
-- Entire curve: a continuous, complex-differentiable map from the whole complex plane into the surface; "nonconstant" means it is not stuck at one point.
-- Green–Griffiths–Lang conjecture: the predicted statement that such entire curves are confined to a proper, degenerate subset of the surface.
-- Foliation and leaves: a decomposition of a space into families of curves (leaves) that fit together locally, like parallel threads.
-- Zariski dense: a curve that is not contained in any algebraic curve, so it spreads through the surface in a strong sense.
-- Circular mean and dyadic radii: averages of a function over circles of growing radius, used to measure growth. · level: research-level
+- **In plain words**: The paper studies entire curves, which are smooth, never-ending complex-valued paths that can be drawn across a surface without any "holes" or "edges." It concerns a long-standing guess about which surfaces of a certain broad type can host such curves, and says that the guess is now proved. The main result is that every such curve is confined to a small, finite collection of simple shapes on the surface.
+- **Why it matters**: The Green–Griffiths–Lang conjecture is a well-known open question linking complex geometry and the study of how curves can sit on algebraic surfaces, so a proof would settle a major question in the area. The text itself gives only the abstract-level outline; the wider significance and the reliability of the argument should be judged by specialists.
+- **Background needed**: - Complex projective surface: a higher-dimensional analogue of a smooth algebraic curve, described by polynomial equations over complex numbers.
+- Surface of general type: a surface whose geometry is "as complicated as possible" in a precise sense, roughly meaning it has many independent pluricanonical forms.
+- Entire curve: a holomorphic map from the whole complex plane into the surface, i.e. a smooth curve that is defined everywhere and never blows up.
+- Green–Griffiths–Lang conjecture: the expectation that entire curves on such surfaces are all contained in a proper algebraic subvariety, here made explicit as a finite union of rational and elliptic curves.
+- Foliation and leaves: a way of slicing a space into families of disjoint curves (leaves); the abstract uses this as a tool in the argument.
+- Zariski dense: a curve that is not trapped inside any proper algebraic subset of the surface. · level: research-level
 
 <details><summary>Original abstract</summary>
 
@@ -206,16 +203,16 @@ We prove the Green--Griffiths--Lang conjecture for smooth complex projective sur
 ### [Density of Ideals and the Topological Hilbert Nullstellensatz in Hardy Spaces](https://arxiv.org/abs/2612.24605)
 *Shuyan Chen, Kunyu Guo, Kai Wang* · `math.FA` · arXiv:2612.24605v1 · relevance 0.07
 
-- **In one sentence**: The paper characterizes when finitely generated ideals of functions holomorphic near the closure of a finite product of strongly pseudoconvex real-analytic domains are dense in the Hardy space H^2, showing density is equivalent to the generators having no common zero inside the domain, and thereby settles the Douglas–Paulsen conjecture for polydiscs and unit balls.
-- **In plain words**: The paper studies a family of "nice" function spaces defined on certain regions in complex space, asking when a collection of functions generated by a few smooth building-block functions can approximate every function in the space. The authors show the answer is yes exactly when those building blocks have no shared zero (point where all of them vanish) inside the region. This settles a previously open question, the Douglas–Paulsen conjecture, for two standard shapes: the polydisc and the unit ball.
-- **Why it matters**: Questions about when functions generated by a few generators fill out a whole function space link complex analysis to operator theory and algebra, so the result clarifies a long-standing question in that area. The text does not describe applications beyond this setting, so the wider impact is uncertain from the abstract alone.
-- **Background needed**: - Holomorphic function: a function of complex variables that is differentiable in the complex sense; a zero is a point where it equals 0.
-- Hardy space H^2: a space of holomorphic functions on a domain with square-integrable boundary values, a standard setting for function approximation.
-- Ideal: a set of functions closed under addition and multiplication by any holomorphic function; "generated by finitely many functions" means it is built from a finite list of them.
-- Dense: every function in the space can be approximated arbitrarily well by functions from the ideal.
-- Strongly pseudoconvex domain: a well-behaved region in complex space whose boundary curves in a controlled way; polydiscs and unit balls are examples.
-- Real-analytic boundary: the boundary is smooth in a strong sense (locally given by power series).
-- Douglas–Paulsen conjecture: a named open problem about density of such ideals, which the paper resolves for polydiscs and unit balls. · level: research-level
+- **In one sentence**: The paper characterizes when an ideal generated by finitely many holomorphic functions is dense in the Hardy space H^2 of a finite product of bounded strongly pseudoconvex domains with real-analytic boundaries, and settles the Douglas–Paulsen conjecture for polydiscs and unit balls.
+- **In plain words**: The paper studies a question about function spaces: given a few functions that are smooth and well-behaved on a region in several complex variables, when can every function in the space be approximated arbitrarily well by combinations of them? The authors show that, for the kinds of regions considered, this happens exactly when the functions have no common zero inside the region. This answers a long-standing conjecture of Douglas and Paulsen for polydiscs and unit balls.
+- **Why it matters**: It settles a named open conjecture in a specific setting, which is the main reason it matters. The text does not say how broadly the methods apply beyond the listed domains, and I cannot judge the wider impact from the abstract alone.
+- **Background needed**: - Hardy space H^2: a space of holomorphic (complex-differentiable) functions on a domain, with a norm based on boundary values; think of it as a Hilbert space of functions.
+- Ideal: a set of functions closed under addition and multiplication by any holomorphic function; here, the combinations of a finite set of generators.
+- Dense: every function in the space can be approximated arbitrarily closely by functions in the ideal.
+- Common zero: a point in the domain where all generating functions vanish simultaneously.
+- Strongly pseudoconvex domain: a region in complex space with a boundary that curves convexly in the complex sense, similar to a ball.
+- Polydisc and unit ball: standard model domains in several complex variables.
+- Douglas–Paulsen conjecture: a proposed density criterion for ideals in such spaces, which this paper proves in the stated cases. · level: research-level
 
 <details><summary>Original abstract</summary>
 
@@ -228,15 +225,15 @@ We study the density of ideals in the Hardy space $H^2(\Omega)$, where $\Omega$ 
 ### [Automatic maximality of subdiagonal algebras](https://arxiv.org/abs/2612.23100)
 *Guoxing Ji* · `math.OA` · arXiv:2612.23100v1 · relevance 0.24
 
-- **In one sentence**: The paper proves that every σ-weakly closed subdiagonal algebra inside a von Neumann algebra, relative to a faithful normal conditional expectation, is automatically maximal.
-- **In plain words**: This is about a kind of special sub-collection of operators (mathematical objects acting on a space) sitting inside a larger collection of the same kind. The paper shows that one such sub-collection, under the stated conditions, cannot be enlarged without breaking its defining rules, so it is already as large as it can be. The text gives only this single result and does not describe the method used.
-- **Why it matters**: The result settles a structural question about these algebras: maximality is shown to follow automatically rather than having to be assumed. It may matter for the theory of subdiagonal algebras, which connects to noncommutative analysis, but the abstract does not say what broader applications it has.
-- **Background needed**: - Von Neumann algebra: a closed collection of bounded operators on a Hilbert space, closed under taking adjoints and under weak limits.
-- Subalgebra: a smaller collection inside a larger algebra that is itself closed under the algebra operations.
-- Subdiagonal algebra: a subalgebra whose "diagonal part" (its intersection with its adjoint) behaves like a commutative structure, defined via a conditional expectation.
-- Conditional expectation: a projection-like map that averages an algebra onto a smaller subalgebra while preserving structure.
-- Maximal: no strictly larger subalgebra with the same defining property exists inside the ambient algebra.
-- σ-weakly closed: closed under a particular notion of convergence of operators. · level: research-level
+- **In one sentence**: The paper shows that every σ-weakly closed subdiagonal algebra inside a von Neumann algebra, taken with respect to a faithful normal conditional expectation, is automatically maximal.
+- **In plain words**: This is a result about special collections of operators (mathematical objects acting on a space, like matrices but infinite-dimensional) that sit inside a larger collection. The paper proves a claim that such a collection, under the stated conditions, cannot be enlarged while keeping its defining properties. The text given is only the abstract, so the method of proof is not described here.
+- **Why it matters**: Maximality results tell us that a structure is already as large as it can be, which helps classify these algebras. The abstract alone does not show how the result connects to other work, so its wider significance is unclear from this text.
+- **Background needed**: - Von Neumann algebra: a self-adjoint algebra of bounded operators on a Hilbert space, closed under weak limits.
+- Subdiagonal algebra: a subalgebra whose defining conditions mimic upper-triangular matrices, relative to a conditional expectation.
+- Conditional expectation: a projection-like map that averages an algebra onto a subalgebra while preserving structure.
+- Faithful normal: the map loses no positive information and respects limits of increasing nets.
+- Maximal: no strictly larger subdiagonal algebra exists inside the ambient algebra with the same properties.
+- σ-weakly closed: closed under a certain topology of weak limits. · level: research-level
 
 <details><summary>Original abstract</summary>
 
@@ -247,15 +244,15 @@ Let $\mathcal M$ be a von Neumann algebra and $\mathfrak A$ a $\sigma$-weakly cl
 ### [Hyperreflexivity and tensor products](https://arxiv.org/abs/2612.23201)
 *G. K. Eleftherakis* · `math.OA` · arXiv:2612.23201v1 · relevance 0.22
 
-- **In one sentence**: The paper studies how hyperreflexivity and complete hyperreflexivity behave under weak* closed spatial tensor products, including tensoring with abelian von Neumann algebras and injective von Neumann algebras, and gives a counterexample to the union of an increasing sequence of hyperreflexive dual operator algebras.
-- **In plain words**: This is about a question in the theory of operators on Hilbert space: if you combine two such mathematical objects in a particular way, does a certain "rigidity" property survive? The authors show that combining an abelian (commutative) von Neumann algebra with a hyperreflexive space keeps hyperreflexivity, with a bounded constant, and give a converse in a separable special case. They also show that combining an injective von Neumann algebra with a completely hyperreflexive space keeps that stronger property, and they build a sequence of nice algebras whose combined closure fails to be hyperreflexive.
-- **Why it matters**: The text gives only the abstract, so the wider significance is not stated. The results are technical structural statements about when a property is preserved under tensor products, and the counterexample shows that a natural limiting argument does not work in general; the connection to broader applications is not described in the text.
-- **Background needed**: - Operator space: a space of bounded linear maps on Hilbert space (a generalisation of matrices and operators with norms).
-- Von Neumann algebra: a closed algebra of operators closed under taking adjoints and weak* limits; abelian means commutative; injective is a technical regularity condition.
-- Weak* closure: the limit set taken in a weak topology on operators.
-- Spatial tensor product: a way of combining two operator spaces acting on Hilbert spaces into a new one.
-- Hyperreflexivity: an operator is approximated by operators in a subspace, with the distance controlled by a constant; complete hyperreflexivity is the matrix-level (stronger) version.
-- Hyperreflexivity constant: the smallest such control constant. · level: research-level
+- **In one sentence**: The paper studies how hyperreflexivity and complete hyperreflexivity behave under weak* closed spatial tensor products, including an abelian von Neumann algebra tensored with a hyperreflexive operator space, injective von Neumann algebras tensored with completely hyperreflexive spaces, and a counterexample involving increasing unions of hyperreflexive dual operator algebras.
+- **In plain words**: This is a pure mathematics paper about operators, which are mappings acting on infinite-dimensional spaces, and about a property called hyperreflexivity: roughly, whether an object is determined by the simple "moves" that leave it unchanged. The question is how this property survives when two such structures are combined in a product. The authors prove several positive results for particular kinds of combinations, a partial converse in a special separable case, and construct an example where a limit of nice objects fails to have the property.</plain>
+<parameter name="why">The text gives the main results but not their wider significance, so the broader impact is unclear from this text alone. It belongs to the study of how structural properties of operator algebras behave under tensor products, a topic of interest to specialists in that area.
+- **Background needed**: - Operator space: a space of bounded linear maps on a Hilbert space, studied with matrix-level norms.
+- Von Neumann algebra: a self-adjoint algebra of operators closed in the weak* topology, the analogue of measurable functions in quantum settings.
+- Abelian von Neumann algebra: a commutative one, which for separable cases is like functions on a measure space.
+- Weak* closed spatial tensor product: a way of combining two operator algebras into a larger one, closed under a weak topology.
+- Reflexivity and hyperreflexivity: properties saying an operator algebra or space is determined by its invariant subspaces or local "approximately fixed" behaviour, with a constant measuring how tightly this holds.
+- Complete hyperreflexivity: the matrix-level version of hyperreflexivity; injective von Neumann algebra: one with a strong extension property for maps. · level: research-level
 
 <details><summary>Original abstract</summary>
 
@@ -268,17 +265,16 @@ We investigate the behaviour of hyperreflexivity and complete hyperreflexivity u
 ### [Commutative post-Lie algebra structures on solvable Lie algebras with naturally graded filiform nilradical](https://arxiv.org/abs/2612.24972)
 *Zohida Raxmatova* · `math.RA` · arXiv:2612.24972v1 · relevance 0.24
 
-- **In one sentence**: Classifies commutative post-Lie algebra structures on complex solvable Lie algebras whose nilradicals are naturally graded filiform Lie algebras of two types, covering nine families and their derivation algebras.
-- **In plain words**: This paper studies a particular kind of algebraic structure, called a commutative post-Lie algebra structure, that can be placed on certain families of symmetry-like algebras (solvable Lie algebras). The author works through nine families of these algebras, computing each one's derivations (its built-in symmetries) by explicit calculation. The main result is a complete list of such structures for each family, up to equivalence.
-- **Why it matters**: The text reports a full classification, with most structures forming a one-parameter family living in the centre of the nilradical, plus some exceptional cases with larger families, including non-nilpotent ones. The finiteness of isomorphism classes is stated as a result, but the text does not say what wider applications it has, so its significance beyond this specialist area is unclear.
-- **Background needed**: - Lie algebra: an algebraic structure with a bracket operation that measures how elements fail to commute; it encodes continuous symmetries.
-- Solvable Lie algebra: one that can be built up step by step from abelian (commuting) pieces.
-- Nilradical: the largest nilpotent ideal inside a solvable Lie algebra, roughly its "core" of simplest behaviour.
-- Filiform, naturally graded: a specific, close-to-abelian family of nilpotent algebras with a standard layered grading.
-- Derivation algebra: the set of linear maps that respect the bracket; it describes the symmetries of the algebra.
-- Post-Lie algebra: a second bracket-like operation linked to the first, appearing in areas such as pre-Lie structures and operads.
-- Isomorphism class: a grouping of structures that are the same up to relabelling of the basis.
-- Complex numbers as the base field. · level: research-level
+- **In one sentence**: Classifies commutative post-Lie algebra structures on complex solvable Lie algebras whose nilradicals are naturally graded filiform Lie algebras of two types, covering nine families, with derivation algebras computed explicitly.
+- **In plain words**: This paper is about a precise classification problem in abstract algebra: how many essentially different ways a certain kind of algebraic structure (called a commutative post-Lie algebra structure) can be placed on a family of solvable Lie algebras, which are algebraic objects describing continuous symmetries. The authors work through nine families of these algebras by explicit calculation. They report that most cases give a one-parameter family of structures, with exceptions that allow larger families, and that each family has only finitely many isomorphism classes.
+- **Why it matters**: The text shows a complete classification for these specific families, which is the kind of result specialists use as a checked reference case. It is unclear from the text what wider applications it has; the abstract does not say how these structures are used beyond algebra itself.
+- **Background needed**: - Lie algebra: an algebraic structure describing infinitesimal symmetries, with a bracket operation.
+- Solvable Lie algebra: one that can be built up through a chain of simpler pieces, roughly "almost commutative".
+- Nilradical: the largest nilpotent ideal inside a solvable Lie algebra; filiform means it is close to a single chain of brackets.
+- Naturally graded: the algebra splits into layers by degree, with brackets respecting that grading.
+- Derivation algebra: the set of ways the algebra can be smoothly self-mapped while keeping its bracket; used to find symmetries.
+- Post-Lie structure: an extra product compatible with the bracket, arising in areas such as pre-Lie and operad theory.
+- Isomorphism class: a grouping of structures that are equivalent after renaming the basis. · level: research-level
 
 <details><summary>Original abstract</summary>
 
@@ -290,15 +286,14 @@ We study commutative post-Lie algebra structures (CPA structures) on complex sol
 *Daniela Bubboloni, Francesco Fumagalli, Cheryl Praeger* · `math.GR` · arXiv:2612.24221v1 · relevance 0.17
 
 - **In one sentence**: The paper characterises which finite nonabelian simple groups have an enhanced power graph with no induced 4-cycle (C4-free).
-- **In plain words**: This paper studies a graph built from a group, a collection of symmetries in mathematics. Two elements of the group are linked if they generate the same kind of cyclic (repeating) subgroup. The authors ask which simple groups, the basic building blocks of finite groups, produce a graph with no four-sided loop that has no shortcuts across it, and they give a full list of such groups.</plain>
-<parameter name="why">The text gives only the problem statement and the main claim, so it is hard to judge its wider reach. It sits in the study of how group structure is encoded in graphs, a line of work that links algebra and graph theory.
-- **Background needed**: - Group: a set with an operation (like combining rotations) that follows simple rules.
-- Finite group: a group with finitely many elements.
-- Simple group: a group with no nontrivial normal subgroups; the building blocks of finite groups.
-- Nonabelian: the order of combining elements can change the result.
-- Cyclic subgroup: the set of powers of one element, which repeats around in a circle.
-- Graph: dots (vertices) joined by lines (edges).
-- Induced 4-cycle: four dots joined in a closed loop with no diagonal lines between opposite dots. · level: research-level
+- **In plain words**: This paper studies a network built from a group, which is a collection of symmetries or abstract elements that can be combined. In the network, two elements are linked when they generate the same cyclic (repeating) subgroup. The authors identify exactly which finite nonabelian simple groups produce a network with no four-cornered loop that is induced, meaning the four points form a cycle with no shortcut between opposite corners.
+- **Why it matters**: The text only gives the problem statement and the main question, so the exact classification and its method are not visible here. It fits within the study of graphs attached to groups, where structural restrictions such as forbidden subgraphs are a common way to narrow down which groups have simple structure.
+- **Background needed**: - Group: a set with an operation that combines elements and can be undone, such as rotations of a shape.
+- Finite nonabelian simple group: a finite group with no nontrivial proper normal subgroups and where the order of combining elements matters.
+- Cyclic subgroup: the set of powers of a single element, which repeats around in a loop.
+- Enhanced power graph: a graph whose vertices are the group elements, joined when two elements lie in a common cyclic subgroup.
+- Induced 4-cycle (C4): four vertices forming a cycle where no extra edge joins opposite vertices.
+- Graph theory: the study of vertices connected by edges, here used to read structure from group properties. · level: research-level
 
 <details><summary>Original abstract</summary>
 
@@ -311,18 +306,17 @@ The enhanced power graph, $\mathcal{E}(G)$, of a group $G$ has vertex set $G$ an
 ### [The Aganagic-Frenkel-Okounkov Conjecture at Irrational Levels](https://arxiv.org/abs/2612.23968)
 *Tomoyuki Arakawa, Hao Li* · `math.QA` · arXiv:2612.23968v1 · relevance 0.23
 
-- **In one sentence**: The paper proves the braided tensor category version of the Aganagic-Frenkel-Okounkov conjecture for all simple Lie algebras at irrational levels k, via Drinfeld-Sokolov reduction relating Kazhdan-Lusztig categories to tensor categories of W-algebra modules.
-- **In plain words**: This is a pure-mathematics paper about symmetry structures in quantum field theory-style algebra: it concerns a family of mathematical objects called Lie algebras and a process (Drinfeld-Sokolov reduction) that turns them into related objects called W-algebras. The authors show that, when a certain parameter called the level is an irrational number, the two sides of a conjectured correspondence match up exactly, preserving how objects combine and braid. They also describe the resulting collection of simple building-block modules, show it is semisimple and rigid, and work out how these blocks combine.
-- **Why it matters**: The result settles a conjecture for a whole class of algebras in one regime (irrational levels), which the text presents as the main claim. Its connection to the wider picture is that it links representation categories of Lie algebras with those of W-algebras, a link that is of interest to people working on conformal field theory and related areas; the text itself does not spell out further consequences.
-- **Background needed**: - Lie algebra: a mathematical structure describing continuous symmetries, such as rotations in space.
-- Representation / module: a way of realising an algebra as linear transformations on a vector space.
-- Tensor category: a collection of objects that can be combined with a product, with a consistent rule for reordering; "braided" means the reordering can be done in a twisted but coherent way.
-- Level k: a fixed number attached to the algebra; here it is a complex number that is not rational.
-- Drinfeld-Sokolov reduction: a construction that passes from a Lie algebra to a related W-algebra.
-- W-algebra: a richer algebraic structure built from a Lie algebra, used in conformal field theory.
-- Semisimple and rigid: structural conditions meaning objects split cleanly into simple pieces and have well-behaved duals.
-- Fusion rules: the rules saying how simple pieces combine when multiplied.
-- Weyl module, Verma module: standard families of representations used as building blocks. · level: research-level
+- **In one sentence**: The paper proves the braided tensor category version of the Aganagic-Frenkel-Okounkov conjecture for all simple Lie algebras at irrational (non-rational) levels k, via Drinfeld-Sokolov reduction to principal W-algebras, and determines the semisimple rigid category of C_1-cofinite W-modules with its fusion rules and braiding correction.
+- **In plain words**: This is a pure mathematics paper about symmetry structures in quantum field theory-style algebra. It concerns a conjectured equivalence between two families of mathematical objects built from a Lie algebra (a standard symmetry structure) at a chosen "level," a number that sets how strongly the symmetry is twisted. The authors prove the conjecture for all simple Lie algebras when the level is an irrational number, and they describe the resulting structure in detail.
+- **Why it matters**: It settles a known conjecture in a case that was previously open, and it links representation theory of Lie algebras with the theory of W-algebras, a related family of symmetry algebras. The text does not establish wider applications, so the broader significance beyond this area is unclear from the abstract alone.
+- **Background needed**: - Lie algebra: a mathematical model of continuous symmetry (like rotations), studied through its representations.
+- Level k: a parameter in the algebra; here it is an irrational complex number, not a rational one.
+- Tensor category: a collection of mathematical objects that can be combined, like a structured version of multiplying vector spaces.
+- Braided tensor category: a tensor category with a consistent way of swapping two objects, which is a key feature in quantum-style symmetry.
+- Drinfeld-Sokolov reduction: a procedure that turns a Lie algebra representation into a representation of a W-algebra.
+- W-algebra: a larger symmetry algebra obtained from a Lie algebra, used in conformal field theory.
+- Verma module, simple module, semisimple, rigid, fusion rules: standard terms for building blocks of representations and how they combine.
+- Langlands dual: a paired Lie algebra whose root structure is flipped; used to label coweights. · level: research-level
 
 <details><summary>Original abstract</summary>
 
@@ -333,16 +327,16 @@ Let $\bar{\mathfrak g}$ be a finite-dimensional simple Lie algebra and $k\in\mat
 ### [Wakimoto realization and screening operators for affine vertex superalgebras](https://arxiv.org/abs/2612.24305)
 *Naoki Genra, Takumi Iwane, Shigenori Nakatsuka* · `math.RT` · arXiv:2612.24305v1 · relevance 0.13
 
-- **In one sentence**: The paper gives a uniform Wakimoto realization of universal affine vertex superalgebras for basic classical simple Lie superalgebras, built by chiralizing differential-operator realizations from flag supervarieties, with Wakimoto modules and simple-root screening operators, and shows that at generic levels the image equals the intersection of the screening kernels.
-- **In plain words**: This paper is about a family of algebraic structures used in mathematical physics, called affine vertex superalgebras, which generalize symmetry algebras to include both "even" and "odd" parts. The authors build a uniform description of these structures, called a Wakimoto realization, that works for any choice of a triangular decomposition (a way of splitting the algebra into positive, negative and Cartan parts). They also construct associated building blocks, called Wakimoto modules, and operators, called screening operators, and show that at generic levels (typical parameter values) the realization is exactly the set of objects that these operators leave unchanged.
-- **Why it matters**: The result extends a known framework, Wakimoto realizations and screening operators, from ordinary affine vertex algebras to the super setting, which is a natural step for the representation theory of these algebras. The abstract does not state applications beyond this extension, so any wider connections are unclear from the text alone.
-- **Background needed**: - Lie algebras and Lie superalgebras: symmetry structures generalizing rotations; superalgebras add "odd" directions that anticommute.
-- Vertex algebras: algebraic structures modeling chiral (one-dimensional, holomorphic) quantum field theory operator products.
-- Affine (Kac–Moody) algebras: infinite-dimensional extensions of Lie algebras indexed by a parameter called the level.
-- Triangular decomposition: splitting a Lie algebra into positive, Cartan and negative parts.
-- Wakimoto realization: expressing an algebra inside a free-field (differential operator) construction, a standard tool.
-- Screening operators: operators whose common kernel cuts out the image of the realization.
-- Flag supervarieties: geometric spaces underlying the differential-operator constructions. · level: research-level
+- **In one sentence**: The paper gives a uniform Wakimoto realization of universal affine vertex superalgebras for basic classical simple Lie superalgebras, built by chiralizing differential-operator realizations from flag supervarieties, with Wakimoto modules and screening operators for any triangular decomposition, and shows that at generic levels the image equals the intersection of the screening kernels.
+- **In plain words**: This is a paper in pure mathematics about a family of algebraic structures called affine vertex superalgebras, which arise in the study of symmetry in two-dimensional quantum field theory. The authors build a standard "free-field" description of these structures, called a Wakimoto realization, for a broad class of symmetry groups (Lie superalgebras) that include both even and odd directions. They also show that, for generic values of the level (a fixed parameter of the theory), the realization is exactly the set of objects cut out by a family of "screening" conditions. The text states these results extend the known theory from ordinary (non-super) affine vertex algebras.
+- **Why it matters**: The work extends a established framework to the super setting, which is the kind of generalization that can make later computations and classification questions tractable for these algebras. The abstract does not say what concrete applications follow, so any connection to physics or other areas is something the reader would need to check in the full paper.
+- **Background needed**: - Lie superalgebra: a generalization of a Lie algebra (a mathematical model of continuous symmetry) that has both even and odd (anticommuting) parts.
+- Vertex algebra: an algebraic structure encoding the operator product behaviour of fields in two-dimensional conformal field theory.
+- Affine vertex (super)algebra: a vertex (super)algebra built from a Lie (super)algebra at a fixed "level", a numerical parameter.
+- Wakimoto realization: a way of expressing such an algebra using free fields (simpler building blocks, often bosonic or fermionic), originally from physics-inspired work.
+- Screening operator: an operator whose common kernel cuts out the image of the realization.
+- Triangular decomposition: a splitting of a Lie superalgebra into positive, negative and Cartan parts, used to define modules.
+- Flag supervarieties: geometric spaces that generalize flag varieties to the super setting; the construction draws on them. · level: research-level
 
 <details><summary>Original abstract</summary>
 
@@ -355,15 +349,16 @@ We give a uniform construction of Wakimoto realizations of universal affine vert
 ### [Counting elliptic curves over Q by conductor](https://arxiv.org/abs/2612.24983)
 *Keunyoung Jeong, Gyeongwon Oh, Junyeoung Park* · `math.NT` · arXiv:2612.24983v1 · relevance 0.29
 
-- **In one sentence**: Using Vojta's truncated height inequality (a proof of which has reportedly been announced by OpenAI), the paper derives an asymptotic count of Q-isomorphism classes of elliptic curves with conductor below X, namely cX^{5/6} plus an error term O(X^{7/9+ε}).
-- **In plain words**: The paper asks how many elliptic curves (a specific family of smooth curves defined by polynomial equations, used throughout number theory) have a given "conductor," a whole-number measure of how arithmetically complicated the curve is, below some size X. The author observes that a recently announced proof of a known inequality in Diophantine geometry implies a formula for this count, with a main term proportional to X to the power 5/6. The text gives the formula and its error bound but does not discuss numerical checks.
-- **Why it matters**: Counting curves by conductor is a central question in arithmetic geometry, and the paper ties it to a specific inequality whose proof status is still being discussed. The text does not say how strong the result is beyond the formula itself, and it only states that the proof of Vojta's inequality has been announced, so whether the conclusion stands depends on that announcement holding up.
-- **Background needed**: - Elliptic curve: a smooth cubic curve over the rationals with a group structure; a central object in number theory.
-- Q-isomorphism class: curves counted up to a change of variables with rational coefficients, so each curve is counted once.
-- Conductor: a positive integer that encodes the primes where a curve's reduction behaves badly; smaller conductor roughly means simpler arithmetic.
-- Asymptotic formula: a formula saying how a count grows as X becomes large, with an error term that is smaller than the main term.
-- Vojta's inequality: a bound from Diophantine geometry relating the height (a size measure of rational points) to other quantities; the truncated version is the one used here.
-- Big-O notation with ε: the error is bounded by a constant times X^{7/9+ε}, for any small ε > 0. · level: research-level
+- **In one sentence**: Using Vojta's truncated height inequality (whose proof OpenAI has reportedly announced), the paper derives an asymptotic count of Q-isomorphism classes of elliptic curves with conductor below X, with main term cX^{5/6} and error O(X^{7/9+ε}).
+- **In plain words**: This paper is about counting elliptic curves, which are special smooth curves defined by cubic equations that mathematicians study through whole-number data. The author notes that a recently announced proof of a known inequality (Vojta's truncated height inequality, which OpenAI has reportedly announced a proof of) implies a precise estimate for how many such curves have a "conductor," a whole-number measure of arithmetic complexity, below a given size X. The estimate is roughly a constant times X to the power 5/6, with a stated error term.
+- **Why it matters**: It shows a concrete consequence of a deep inequality in arithmetic geometry, turning a statement about heights into a counting result about a well-studied family of objects. Its value depends on the status of the underlying inequality proof, which the text describes only as announced, so the result is conditional on that claim.
+- **Background needed**: - Elliptic curve: a smooth cubic curve with rational coefficients, central to number theory and used in cryptography.
+- Q-isomorphism class: curves counted up to a change of variables with rational numbers, so equivalent curves are counted once.
+- Conductor: a positive integer that encodes the primes where a curve has bad reduction; smaller conductor means simpler arithmetic.
+- Height: a measure of how "large" a rational point or curve is, roughly the size of its numerators and denominators.
+- Vojta's inequality: a conjectural-style bound from Diophantine geometry relating heights to conductor-type quantities; the "truncated" version is the one used here.
+- Asymptotic formula: a formula saying the count behaves like cX^{5/6} as X grows, with an error term of smaller order.
+- Big-O notation: O(X^{7/9+ε}) means the error is bounded by a constant times that power, for any small ε>0. · level: research-level
 
 <details><summary>Original abstract</summary>
 
@@ -374,14 +369,15 @@ We observe that Vojta's truncated height inequality, a proof of which has recent
 ### [Sign changes of Kloosterman sums](https://arxiv.org/abs/2612.24239)
 *Kaisa Matom\"aki, Ping Xi* · `math.NT` · arXiv:2612.24239v1 · relevance 0.20
 
-- **In one sentence**: The paper shows that Kloosterman sums Kl(1,n) take both positive and negative values on a set of square-free n with at most three prime factors, using a beta-sieve set-up and new vertical equidistribution estimates.
-- **In plain words**: The paper studies a number-theoretic quantity called a Kloosterman sum, which is a specific sum of roots of unity attached to each whole number n. It asks how often this value is positive and how often it is negative. The authors prove that, among numbers with at most three prime factors in a given range, there are many of each sign, at least on the order of X divided by log X.
-- **Why it matters**: Knowing that these sums change sign in a controlled way gives information about the fine structure of an important family of arithmetic sums. The text presents the new contribution as a simpler sieve argument rather than a claim of a major breakthrough, so its significance beyond this technical setting is not established in the text.
-- **Background needed**: - Whole numbers can be square-free (no repeated prime factor) or have a limited number of prime factors; "at most 3 prime factors" means products of up to three primes.
-- A sieve is a combinatorial filter that isolates numbers with few prime factors from a larger range; Selberg's sieve and the beta-sieve are two such methods.
-- A Kloosterman sum Kl(1,n) is a sum over residues modulo n of complex roots of unity; it is a real number and can be positive or negative.
-- Equidistribution results say that values of such sums are spread evenly across possible patterns, which here lets the sieve sums be estimated.
-- The notation X/log X counts elements in an interval (X, 2X] and reflects the density of primes-type sets. · level: research-level
+- **In one sentence**: The paper shows that Kloosterman sums Kl(1,n) take both positive and negative values for at least a constant times X/log X square-free n in (X,2X] with at most three prime factors, using a beta-sieve set-up combined with new vertical equidistribution estimates.
+- **In plain words**: The paper studies a number-theory quantity called a Kloosterman sum, which is a specific arithmetic sum attached to each integer n. It asks how often these sums are positive or negative, and it shows that both signs occur for many integers that are square-free and have at most three prime factors. The authors get this by using a sieve, a counting filter that picks out integers with few prime factors, together with estimates on how evenly the sums are spread out.
+- **Why it matters**: Knowing that Kloosterman sums change sign regularly is a known question in analytic number theory, and the paper refines earlier results by changing the sieve used in the argument. The text does not say how far the method could be pushed, so its wider consequences are unclear from this excerpt alone.
+- **Background needed**: - Integers: whole numbers; square-free means no prime squared divides them.
+- Prime factors: the primes that multiply together to give n; "at most 3" means n is a product of at most three primes.
+- Kloosterman sum Kl(1,n): a sum of roots of unity over residues modulo n, a standard object in analytic number theory whose values are real numbers that can be positive or negative.
+- Sieve method: a counting technique that removes integers with unwanted factors to isolate a target set; Selberg's sieve and the beta-sieve are two versions.
+- Equidistribution: the idea that values of a sequence are spread evenly across a range, here used to control the sums.
+- Notation: X/log X is a count that grows slightly slower than X; "≫" means "at least a constant times". · level: research-level
 
 <details><summary>Original abstract</summary>
 
@@ -394,15 +390,16 @@ We prove that there exist $\gg X/\log X$ square-free integers $n\in (X,2X]$ such
 ### [The elliptic Hall algebra and quarter turns on compactified Jacobians](https://arxiv.org/abs/2612.24393)
 *Niccol\`o Giacomini* · `math.AG` · arXiv:2612.24393v1 · relevance 0.22
 
-- **In one sentence**: The paper proposes a precise link between a Fourier–Mukai autoequivalence of the derived category of relative compactified Jacobians (with Arinkin's sheaf as kernel) and a 90-degree rotation automorphism of the elliptic Hall algebra, and defines operators conjectured to give a categorical action of that algebra, proved over the locus of smooth curves.
-- **In plain words**: This paper is about two different kinds of symmetry in algebraic geometry, one acting on a family of geometric objects built from curves and the other acting on an algebraic structure called the elliptic Hall algebra. The author proposes that these two symmetries are closely related and states the relation precisely. The claim is proved only for the simpler case of smooth curves; the general case is stated as a conjecture.
-- **Why it matters**: It connects a geometric symmetry (a derived-category equivalence) with a purely algebraic structure, a link of the kind studied in the broader program relating elliptic Hall algebras to geometry. The text does not claim wider consequences, and the full conjectural statement is not verified here.
-- **Background needed**: - Algebraic curves and Jacobians: the Jacobian of a curve is a geometric space of its line-bundle-like objects; compactified Jacobians add boundary points for singular curves.
-- Derived category: a refined bookkeeping framework for complexes of sheaves (geometric objects), in which symmetries are "autoequivalences".
-- Fourier–Mukai transform: a standard way to turn one such object into another via a kernel object on the product space; Arinkin's sheaf is a specific kernel.
-- Elliptic Hall algebra: an algebra generated by operators indexed by lattice points, with a symmetry given by rotating the generators.
-- Smooth versus singular curves: the proof covers only the smooth-curve locus, the simpler case.
-- Conjecture versus theorem: the categorical action is conjectural; only the smooth case is proved. · level: research-level
+- **In one sentence**: The paper proposes a precise link between a Fourier–Mukai autoequivalence (Arinkin's sheaf kernel) of the derived category of relative compactified Jacobians and a 90-degree rotation automorphism of the elliptic Hall algebra, and defines operators that conjecturally give a categorical action of the elliptic Hall algebra, proved over the smooth-curve locus.
+- **In plain words**: This is a pure mathematics paper about two kinds of symmetry that arise from curves and their associated geometric spaces (Jacobians, which parametrize line bundles on a curve). The author proposes that a known symmetry of the geometry and a rotation of an algebraic structure called the elliptic Hall algebra are two faces of the same thing. Part of the claim is proved, specifically where the curves are smooth; the wider claim about a categorical action is stated as a conjecture.
+- **Why it matters**: It connects geometry of moduli spaces of curves with combinatorial and algebraic structures, which is the kind of link that has drawn interest in recent work on Hilbert schemes and knot invariants. The text only describes the proposed relation and the proven special case, so its wider significance is not established here.
+- **Background needed**: - Algebraic curve: a solution set of polynomial equations, here treated as a geometric object.
+- Jacobian: a space parametrizing line bundles (a way of attaching a vector-like object to each point) on a curve; compactified Jacobians add limiting objects for singular curves.
+- Derived category: a refined framework for studying geometric objects through their complexes of sheaves (families of algebraic data over the space).
+- Fourier–Mukai autoequivalence: a transformation that reversibly rearranges these derived-category objects, analogous to a change of coordinates.
+- Elliptic Hall algebra: an algebra of operators with generators and relations, related to symmetric functions and torus knot invariants.
+- Categorical action: a way of realizing an algebra's operators as functors on a derived category.
+- Smooth-curve locus: the part of the family where the curves have no singularities; results proved there are a special case of the full statement. · level: research-level
 
 <details><summary>Original abstract</summary>
 
@@ -413,16 +410,16 @@ This paper proposes a precise relation between two different symmetries. On the 
 ### [Beyond Oort's conjecture I: Dimension of moduli of abelian varieties with extra automorphisms](https://arxiv.org/abs/2612.24293)
 *Ryosuke Shimada, Teppei Takamatsu* · `math.AG` · arXiv:2612.24293v1 · relevance 0.18
 
-- **In one sentence**: The paper computes the dimensions of the loci in the moduli space of principally polarized abelian varieties over the algebraic closure of a finite field where the automorphism group is strictly larger than {±1}, and of the supersingular part of that complement, for every genus g ≥ 2 and every prime p.
-- **In plain words**: This work studies the space of all geometric objects of a certain type (abelian varieties, which are higher-dimensional relatives of elliptic curves) over a finite-field setting. Most such objects have only the trivial symmetries +1 and -1, and the paper pins down how large the exceptional set of objects with extra symmetries is. The text reports that the dimensions were determined for every dimension g at least 2 and every prime p.
-- **Why it matters**: Knowing exactly how big the set of objects with extra symmetry is sharpens a classical question going back to Oort about the generic structure of this moduli space. The text does not say more about applications, so the wider significance is unclear from the excerpt alone.
-- **Background needed**: - Abelian variety: a higher-dimensional generalization of an elliptic curve, a smooth geometric object with a group structure.
-- Principal polarization: an extra structure that makes the object behave like a theta function setup; the moduli space parametrizes such objects up to isomorphism.
-- Moduli space: a geometric space whose points correspond to isomorphism classes of objects of a given kind; its dimension counts the free continuous parameters.
-- Automorphism group: the set of self-maps that preserve the structure; generic objects have only ±1.
-- Supersingular locus: a special, lower-dimensional subset of the moduli space where the abelian variety is unusually degenerate in characteristic p.
-- Characteristic p / finite field: working over a field where arithmetic is done modulo a prime p.
-- Genus g: the dimension of the abelian variety. · level: research-level
+- **In one sentence**: The paper computes the dimensions of the loci in the moduli space of principally polarized abelian varieties over characteristic-p algebraic closures where the automorphism group is strictly larger than {±1}, and of the supersingular part of that complement, for every genus g ≥ 2 and every prime p.
+- **In plain words**: The paper studies the space of all abelian varieties of a fixed dimension g over a finite-characteristic setting, which classifies geometric objects like shapes with symmetries. Most such objects have only the trivial symmetries (plus and minus the identity), and the authors ask how large the set of objects with extra symmetries is. They determine that size, measured as a dimension, for every dimension g at least 2 and every prime p.
+- **Why it matters**: This settles a question in the spirit of Oort's conjecture about how the generic member of this moduli space behaves, which matters for understanding the geometry of these spaces. The text provided is only the abstract, so I cannot say which specific results or methods are new beyond the stated scope, or how the work connects to other fields.
+- **Background needed**: - Abelian variety: a higher-dimensional analogue of an elliptic curve, a smooth geometric object that is also a group.
+- Moduli space: a space whose points parametrize isomorphism classes of some kind of geometric object.
+- Principal polarization: an extra structure on an abelian variety that makes it behave like a canonical object of its type.
+- Automorphism group: the set of symmetries of an object that preserve its structure; here the generic group is just {±1}.
+- Characteristic p: working over fields where arithmetic is done modulo a prime p, which changes the geometry.
+- Supersingular locus: a special, small subset of the moduli space with unusually many symmetries-related properties in characteristic p.
+- Dimension: the number of independent continuous parameters needed to describe a subset. · level: research-level
 
 <details><summary>Original abstract</summary>
 
@@ -435,15 +432,14 @@ Let $\mathscr A_g$ be the moduli space of $g$-dimensional principally polarized 
 ### [Renormalization Group Flow in Persistent Homology](https://arxiv.org/abs/2612.24768)
 *Jeff Murugan* · `hep-th` · arXiv:2612.24768v1 · relevance 0.14
 
-- **In one sentence**: The paper builds a renormalisation-group flow on the space of persistence diagrams, defines a persistent entropy as a monotonic c-function, and identifies power-law fixed points whose exponent is a persistent-homology fractal dimension.
-- **In plain words**: Topological data analysis looks for shape features in data that last across many zoom levels, and physics uses a similar idea, the renormalisation group, to study how systems look when examined at coarser and coarser scales. This paper ties the two together by defining a process that gradually coarse-grains a persistence diagram, removing short-lived features and keeping long-lived ones. The authors report a related entropy measure that changes monotonically under this process and levels off at fixed points, and they describe the resulting fixed points as power-law patterns.
-- **Why it matters**: It offers a physical interpretation of why persistence matters, by treating long-lived features as those that survive coarse-graining, which may connect topology to critical phenomena. The text is an abstract-level summary only, so the strength of the claimed results and the computations behind them cannot be judged from it.
-- **Background needed**: - Persistent homology: a method that tracks holes or loops in data as a scale parameter grows, recording when each feature appears and disappears.
-- Persistence diagram: a plot where each feature is a point showing its birth and death scale; features far from the diagonal are long-lived.
-- Renormalisation group: a physics framework that describes how a system's description changes as you average over small-scale details, with fixed points marking scale-invariant behaviour.
-- Fixed point and critical exponent: a state unchanged by the coarse-graining step, and a number describing how quantities scale near it.
-- c-function: a quantity that decreases (or changes monotonically) along an RG flow, often used as a measure of effective degrees of freedom.
-- Fractal dimension: a non-integer number describing how detail scales with magnification. · level: research-level
+- **In one sentence**: The paper constructs a renormalisation-group flow on persistence diagrams, defines a persistent entropy as a monotone c-function along that flow, and interprets non-trivial fixed points as power-law persistence measures characterised by a persistent-homology fractal dimension.
+- **In plain words**: Topological data analysis looks for shapes in data that last across many zoom levels, and physics uses a similar idea, called the renormalisation group, to track what survives when fine detail is averaged away. This paper builds a formal bridge between the two, treating the shape-summaries of data as something that can be "coarse-grained" step by step. The authors report that short-lived features get removed along this process, while long-lived ones remain, and they define a measure of persistent entropy that changes monotonically and levels off at fixed points.
+- **Why it matters**: The idea of persistence as a dynamical, scale-based criterion could give data analysts a principled way to sort datasets by which features survive coarse-graining, and it links two fields that rarely share methods. The text is a short abstract and does not show worked examples or comparisons, so how far the framework works in practice is unclear from this text alone.
+- **Background needed**: - Persistent homology: a method that tracks holes, loops and clusters in data as a scale parameter grows; a feature that lasts over a long range of scales is considered meaningful.
+- Persistence diagram: a plot where each feature is a point, with birth and death scales; long-lived features sit far from the diagonal.
+- Renormalisation group: a physics procedure that repeatedly coarse-grains a system and studies how its description changes; fixed points are states unchanged by this process.
+- Critical exponent and fractal dimension: numbers describing how a quantity scales with size near a fixed point; power-law means quantities decay as a fixed power of scale.
+- c-function: a quantity that decreases (or changes monotonically) along an RG flow, used as a measure of effective degrees of freedom. · level: research-level
 
 <details><summary>Original abstract</summary>
 
@@ -455,14 +451,14 @@ In topological data analysis, a feature is considered meaningful if it persists 
 *Rustam Sadykov* · `math.GT` · arXiv:2612.23757v1 · relevance 0.11
 
 - **In one sentence**: The paper shows that every nonempty closed orientable 3-manifold bounds infinitely many pairwise nondiffeomorphic compact connected orientable smooth 4-manifolds that are homeomorphic relative to the boundary, and gives n+1 such fillings for nonorientable 3-manifolds.
-- **In plain words**: Mathematicians study shapes called manifolds: a 3-dimensional shape like the surface of a ball-like solid is the boundary of a 4-dimensional shape that fills it in. This paper asks whether one boundary can be filled in by many 4-dimensional shapes that look the same as each other when you only track their boundary and the overall shape, yet differ in their smooth structure. The authors show that such differing fillings exist in abundance for every closed 3-manifold of the orientable kind, and in a finite number for the nonorientable kind.
-- **Why it matters**: The result concerns exotic smooth structures, a phenomenon special to 4 dimensions where the same topological shape can carry genuinely different smooth structures. It strengthens how much flexibility exists in filling 3-manifolds, which is a central theme in 4-dimensional topology; the text does not specify further applications.
-- **Background needed**: - Manifold: a space that locally looks like ordinary Euclidean space; a closed 3-manifold has no boundary and is the boundary of something 4-dimensional.
-- Filling: a compact 4-manifold whose boundary is a given 3-manifold.
-- Homeomorphic relative to Y: the two fillings can be stretched into each other without tearing, while holding the boundary fixed.
-- Diffeomorphic vs. homeomorphic: diffeomorphic means smoothly equivalent; homeomorphic only means equivalent by continuous stretching. Pairwise nondiffeomorphic means no two of the fillings are smoothly equivalent.
-- Orientable: the shape has a consistent notion of "inside" and "outside" / a consistent direction, unlike a Möbius strip.
-- Exotic structures: distinct smooth structures on the same topological space, a known surprise in dimension 4. · level: research-level
+- **In plain words**: Mathematicians study shapes called manifolds, which are spaces that look locally like ordinary space. This paper asks about 4-dimensional shapes whose edge is a given 3-dimensional shape. It shows that for many such edges there are infinitely many different 4-dimensional shapes that fit the edge in the same way when you only look at their overall topology, yet cannot be smoothly reshaped into one another.
+- **Why it matters**: It concerns the subtle gap between topological and smooth sameness in four dimensions, a area where dimension four behaves unusually. The text does not say what further consequences follow, so its wider significance beyond this specific result is unclear from the text alone.
+- **Background needed**: - Manifold: a space that locally looks like ordinary Euclidean space; a 3-manifold has 3 local directions, a 4-manifold has 4.
+- Closed: compact with no boundary. Orientable: has a consistent notion of "clockwise" throughout.
+- Bounds / filling: a 4-manifold whose boundary is the given 3-manifold.
+- Homeomorphic relative to Y: can be continuously deformed into each other while keeping the boundary Y fixed.
+- Diffeomorphic: smoothly reshapeable into each other; "nondiffeomorphic" means no smooth reshaping exists.
+- Exotic: topologically the same but smoothly different, a phenomenon special to dimension four. · level: research-level
 
 <details><summary>Original abstract</summary>
 
@@ -476,14 +472,16 @@ We show that every nonempty closed orientable $3$-manifold $Y$ bounds infinitely
 *David Bechara Senior* · `math.DS` · arXiv:2612.24540v1 · relevance 0.19
 
 - **In one sentence**: For smooth area-preserving maps of the closed disk with positive topological entropy, the asymptotic mean action (which exists almost everywhere) fails to converge on a set of full Bowen entropy in the interior, with Hausdorff dimension above one and equal to two when area has positive metric entropy.
-- **In plain words**: This paper studies a repeated stirring rule: an area-preserving map moves points around a disk, and one tracks the average "action" (a quantity measuring accumulated motion) along each orbit over very long times. The authors show that for maps that are chaotic enough (positive topological entropy), this long-run average fails to settle to a limit on a large, thin set of starting points inside the disk. That set is too small to matter for any standard measure, yet it is still large in the sense of fractal dimension.
-- **Why it matters**: It sharpens what is known about where long-run averages can fail to converge in chaotic area-preserving dynamics, a classic setting in Hamiltonian mechanics. The text does not indicate applications beyond this theory, so the wider significance is unclear from the abstract alone.
-- **Background needed**: - Area-preserving diffeomorphism: a smooth, invertible map of a region that keeps areas unchanged, like a stirred fluid in an incompressible flow.
-- Asymptotic mean action: the limit of the average of an action function along an orbit as time goes to infinity; here it is known to exist almost everywhere.
-- Topological entropy: a measure of how fast orbits diverge, i.e. how chaotic the map is; positive means genuinely chaotic.
-- Invariant probability measure: a way of weighting regions of the disk that the map preserves; the set in question has measure zero for each of these.
-- Bowen entropy and Hausdorff dimension: ways of measuring the "size" of fractal-like sets; dimension strictly above one but possibly below two means the set is bigger than a curve yet smaller than a full area.
-- Metric entropy: chaos measured with respect to a specific invariant measure, here the area itself. · level: research-level
+- **In plain words**: The paper studies repeated application of a smooth, area-preserving rule that shuffles points on a disk, and asks whether the long-run average of a quantity called "action" settles down for each starting point. Known results say it does for almost every starting point. The authors show that when the rule is chaotic enough (positive topological entropy), there is a large set of starting points, inside the disk and not on its edge, for which the average never settles.
+- **Why it matters**: It sharpens the picture of where the long-run average of action can fail to exist in chaotic area-preserving dynamics, showing the failure set is not negligible in the Bowen-entropy sense even though it has measure zero for every invariant probability measure. The text does not say what broader applications it has, so its wider significance is uncertain.
+- **Background needed**: - Area-preserving diffeomorphism: a smooth, invertible map of a region that keeps areas unchanged, like a stirred fluid in an idealised sense.
+- Closed disk: a filled circle including its boundary; the result concerns the interior.
+- Topological entropy: a measure of how fast nearby orbits diverge, i.e. the degree of chaos; positive means chaotic.
+- Asymptotic mean action: the long-run average of an action quantity along an orbit, taken as time goes to infinity.
+- Almost everywhere: true for all starting points except a set of zero area.
+- Invariant probability measure: a way of weighting points that the map leaves unchanged.
+- Bowen entropy and Hausdorff dimension: ways of measuring how large a fractal-like set is; dimension can be non-integer.
+- Metric entropy: chaos measured with respect to a specific invariant measure (here, the area). · level: research-level
 
 <details><summary>Original abstract</summary>
 
@@ -494,16 +492,15 @@ For a smooth area-preserving diffeomorphism of the closed disk the asymptotic me
 ### [Measures of Maximal Entropy for Markov tree-shifts](https://arxiv.org/abs/2612.23825)
 *Jung-Chao Ban, Guan-Yu Lai, Cheng-Yu Tsai* · `math.DS` · arXiv:2612.23825v1 · relevance 0.17
 
-- **In one sentence**: The paper constructs and characterizes measures of maximal entropy for totally transitive Markov tree-shifts with spectral radius one, and proves an escape-rate identity (escape rate equals the drop in topological entropy between the original and survivor systems) under positivity and transitivity assumptions.
-- **In plain words**: The paper studies symbolic systems whose sequences are arranged on branching trees rather than on a single line, where each symbol must follow certain rules set by a transition matrix. It looks for the "most random" statistical description of such a system, called a measure of maximal entropy, and builds these descriptions as Markov measures. It also shows, under extra assumptions, that the rate at which material leaks through a hole in the system equals the difference between the system's complexity with and without the hole.
-- **Why it matters**: Maximal entropy measures are a standard way to describe the typical behaviour of a dynamical system, and extending this theory from one-dimensional shifts to tree-shaped ones is a natural step in the field. The escape-rate result links entropy to open-system leakage, a theme that appears in dynamics and statistical mechanics, though the text alone does not show how far these results reach beyond the stated setting.
-- **Background needed**: - Shift spaces: systems of infinite symbol sequences that obey forbidden or allowed-transition rules.
-- Tree-shifts: the same idea, but symbols are placed on the nodes of a branching tree instead of a line.
-- Transition (generator) matrix: a table saying which symbols may follow which; its spectral radius (largest eigenvalue in size) measures how many configurations grow.
-- Topological entropy: a count of how fast the number of distinct allowed patterns grows.
-- Measure of maximal entropy: a probability description of the system that achieves the highest possible randomness.
-- Markov measure: a probability model where each symbol depends only on its neighbour(s) in the structure.
-- Escape rate through a hole: the rate at which orbits leave the system after a set of symbols is removed; the survivor set is what remains. · level: research-level
+- **In one sentence**: The paper constructs and characterizes measures of maximal entropy for totally transitive Markov tree-shifts with spectral radius one, and proves an escape-rate identity for holes in such systems under extra positivity and transitivity assumptions.
+- **In plain words**: The paper studies a kind of random process that runs on branching tree-shaped structures rather than on a single line of symbols. It asks which probability measures make the process as "unpredictable" as possible, where that unpredictability is measured per finite piece of the tree. The authors build such measures and describe them in terms of how the process behaves at the tips (the sinks) of the tree, and they also relate how fast mass leaks out through a hole to the difference in complexity between the full system and the part that survives.
+- **Why it matters**: Measures of maximal entropy are the standard "most typical" or least-biased descriptions of a symbolic dynamical system, so extending them from line-shaped to tree-shaped systems extends that framework. The escape-rate result links to the general theme of how open systems leak mass, though the text alone does not show further applications.
+- **Background needed**: - Shift spaces: systems of infinite sequences of symbols where allowed patterns are constrained by a transition rule; tree-shifts generalize this to symbols placed on branching trees.
+- Markov measure: a random configuration where each symbol's distribution depends only on its neighbour (here, parent or child) through a transition matrix.
+- Topological entropy: a count of how many distinct patterns the system allows, growing with size; spectral radius of the generator matrix controls this growth.
+- Measure of maximal entropy: a probability measure whose entropy equals the topological entropy of the system.
+- Escape rate and survivor set: when points that fall into a hole are removed, the survivor set is what remains; the escape rate measures how fast mass leaves.
+- Totally transitive: any allowed pattern can eventually be reached from any other, so the system is not split into disconnected parts. · level: research-level
 
 <details><summary>Original abstract</summary>
 
@@ -516,16 +513,15 @@ We study measures of maximal entropy for totally transitive Markov tree-shifts w
 ### [Four vertices with $k$ openly disjoint cycles in digraphs](https://arxiv.org/abs/2612.24401)
 *Junran Yu, Hong-Jian Lai, Xiaoyan Zhang* · `math.CO` · arXiv:2612.24401v1 · relevance 0.15
 
-- **In one sentence**: Proves Mader's conjecture that in a strongly (k-1)-connected simple digraph with minimum semidegree at least k≥3, at least four vertices each lie on k directed cycles that pairwise share only those two vertices, with Mader's examples showing four is sharp.
-- **In plain words**: This paper is about networks of one-way connections, such as directed graphs, and how many points in such a network can each be part of several loops that run through the network and meet only at those points. Mader had shown that at least two such points always exist and guessed that at least four always exist. The authors confirm that guess, and Mader's examples show that four cannot be improved.
-- **Why it matters**: It settles a specific open conjecture on how robustly cycles can be packed around vertices in directed graphs, a question of interest to graph theorists. The text does not say what wider applications it has, so any further connection is unclear from this description alone.
-- **Background needed**: - Graph: a set of vertices (points) joined by edges (links).
-- Digraph: a graph whose edges have a direction, like one-way streets.
-- Directed cycle: a closed loop that follows edge directions.
-- Strong connectivity (k-1): you can get between any two vertices both ways, even after removing any k-2 vertices.
-- Minimum semidegree: every vertex has at least that many incoming and at least that many outgoing edges.
-- "Openly disjoint" cycles: cycles that share only the two chosen vertices and nothing else.
-- Conjecture: a proposed general statement not yet proven; here it is now proven. · level: research-level
+- **In one sentence**: Proves Mader's conjecture that in a strongly (k-1)-connected digraph with minimum semidegree at least k (k≥3), at least four vertices each lie on k directed cycles that pairwise share only those two vertices, with Mader's examples showing four is sharp.
+- **In plain words**: This paper is about networks of one-way connections (directed graphs) and how many points in them can be reached by several separate loops. The author confirms a conjecture by Mader: in such a network that stays well connected and where every point has enough incoming and outgoing links, at least four points each sit on k loops that overlap only at those two points. Mader had already shown two such points and gave examples showing four is the most one can guarantee.
+- **Why it matters**: The result settles an open question posed by Mader, and the bound of four is shown to be best possible by his examples. The text does not describe wider applications, so its broader significance beyond this line of graph theory is unclear.
+- **Background needed**: - Directed graph (digraph): vertices joined by arcs with a direction, like one-way streets.
+- Directed cycle: a closed loop following arcs in their direction.
+- Strongly k-connected: one must remove at least k vertices to break the network into pieces that cannot reach each other.
+- Minimum semidegree: the smallest number of incoming (or outgoing) arcs at any vertex.
+- Openly disjoint cycles: cycles that share only a fixed pair of vertices and nothing else.
+- Conjecture: a proposed statement that had not yet been proven; this paper proves it. · level: research-level
 
 <details><summary>Original abstract</summary>
 
@@ -536,16 +532,15 @@ Let $D$ be a finite simple strongly $(k-1)$-connected digraph with minimum semid
 ### [Mutually disjoint Steiner systems $S(5, 8, 24)$ and $5$-$(24,12,48)$ designs, II](https://arxiv.org/abs/2612.23473)
 *Makoto Araya, Masaaki Harada* · `math.CO` · arXiv:2612.23473v1 · relevance 0.14
 
-- **In one sentence**: The paper uses supports of weight-8 and weight-12 codewords of the binary extended Golay code to build 100 mutually disjoint S(5,8,24) Steiner systems and 39 mutually disjoint 5-(24,12,48) designs, including the first simple 5-(24,12,6m) designs for m = 288, 296, 304 and 312.
-- **In plain words**: This paper is about arranging large, highly symmetric collections of groups of points, called designs, so that no two of them share a particular kind of group. The authors take the structure of a well-known error-correcting code, the extended Golay code, and read off sets of positions from its heavier codewords. From these they build 100 such Steiner systems and 39 related designs that do not overlap with one another in the required way.
-- **Why it matters**: Constructing many disjoint designs of this kind is a way of producing new combinatorial objects from a single classical structure, and the abstract reports new parameter values (m = 288, 296, 304, 312) for which simple designs now exist. The text does not say what wider applications these results have, so their broader importance is unclear from the abstract alone.
-- **Background needed**: - A block design is a collection of subsets (blocks) of a finite set of points, chosen so that every small group of t points lies in the same number of blocks.
-- An S(t,k,v) Steiner system is a design where every t-subset of v points lies in exactly one block of size k. Here S(5,8,24) means 5-subsets of 24 points each lie in exactly one 8-block.
-- "Mutually disjoint" means that the designs share no blocks with each other.
-- The binary extended Golay code is a classical error-correcting code of length 24. Its codewords are 24-bit strings; the "weight" of a codeword is its number of 1s, and the support is the set of positions holding 1s.
-- A "simple" design has no repeated blocks.
-- The notation 5-(24,12,48) means 5-subsets of 24 points are covered equally often by 12-point blocks, with a parameter of 48 controlling the count.
-- This is a sequel ("II") to earlier work on the same theme; the text here does not include the earlier results. · level: research-level
+- **In one sentence**: The paper uses supports of weight-8 and weight-12 codewords of the binary extended Golay code to build 100 mutually disjoint Steiner systems S(5,8,24) and 39 mutually disjoint 5-(24,12,48) designs, and gives the first simple 5-(24,12,6m) designs for m = 288, 296, 304 and 312.</one_liner>
+<parameter name="plain">This paper is about arranging blocks of points in a fixed pattern so that every small group of five points appears together in the same number of blocks, a kind of tidy, balanced layout studied in combinatorics. The authors start from a famous error-correcting code, the extended Golay code, whose codewords mark out subsets of 24 positions. From these subsets they build many separate layouts that share no blocks with one another.
+- **Why it matters**: The text reports counts of disjoint designs and the first examples for four specific parameter values, which is a concrete advance in a specialised area. Its wider relevance is unclear from the text alone, and it is a follow-up to earlier work on the same theme ("II" in the title).
+- **Background needed**: - Block design: a collection of subsets (blocks) of a finite set, arranged so that every t-element subset lies in the same number of blocks.
+- Notation S(5,8,24): a Steiner system where every 5 points of a 24-point set lie in exactly one block of size 8.
+- Notation 5-(24,12,48): a 5-design on 24 points with blocks of size 12, where each 5-subset lies in 48 blocks.
+- Mutually disjoint: designs that share no blocks with each other.
+- Simple design: a design with no repeated blocks.
+- Binary extended Golay code: a classical error-correcting code of length 24; its codewords (0/1 strings) of a given weight (number of ones) give the subsets used here. · level: research-level
 
 <details><summary>Original abstract</summary>
 
@@ -558,18 +553,17 @@ Using the supports of codewords of weights $8$ and $12$ in the binary extended G
 ### [A Structure-Preserving Finite Element Scheme for the Flory--Huggins--Cahn--Hilliard Equation with Dynamic Boundary Conditions on Complex Domains](https://arxiv.org/abs/2612.24242)
 *Hanlin Guo, Guanghua Ji, Dandan Xu et al.* · `math.NA` · arXiv:2612.24242v1 · relevance 0.20
 
-- **In one sentence**: A bulk-surface finite element scheme with backward Euler time stepping, convex splitting and mass lumping is proposed for the Flory–Huggins–Cahn–Hilliard equation with Liu–Wu dynamic boundary conditions, with proofs of unique solvability, phase positivity (strictly within (-1,1)), unconditional energy dissipation, and an H^{-1} error estimate on complex domains.
-- **In plain words**: This paper studies a computer method for simulating how a mixture separates into two phases, such as oil and water, inside a region whose boundary also has its own dynamics. The authors build a numerical scheme on a mesh that covers both the interior and the boundary of an irregularly shaped domain. They prove that the scheme gives a unique answer, keeps the concentration within its physical limits, and does not gain spurious energy over time, and they support this with numerical tests.
-- **Why it matters**: Phase-separation models with dynamic boundary conditions appear in materials and soft-matter modelling, and the text suggests the method is aimed at complex geometries where finite element meshes are flexible. Its value depends on how well the proven properties hold in practice; the text itself reports only theory and numerical experiments, with no comparison to other methods given in the summary.
-- **Background needed**: - Cahn–Hilliard equation: a model of how two substances separate and coarsen over time.
-- Flory–Huggins potential: a formula from polymer chemistry giving the energy of a mixture; it forces the concentration to stay between -1 and 1.
-- Dynamic boundary conditions: rules where the boundary of the region has its own evolving concentration rather than being fixed.
-- Finite element method: splitting a region into small pieces (a mesh) and solving for an approximate answer on them.
-- Backward Euler and convex splitting: standard ways to step forward in time that aim for stability.
-- Mass lumping: a simplification of the mesh calculation that helps preserve physical properties such as positivity.
-- Energy dissipation: the total free energy should never increase, which is a physical consistency check.
-- H^{-1} error estimate: a measure of how close the numerical answer is to the exact one, in a weaker sense than the usual pointwise error.
-- Ritz map: a projection used in proving error bounds. · level: research-level
+- **In one sentence**: A structure-preserving bulk-surface finite element scheme, using backward Euler in time, convex splitting and mass lumping, for the Flory–Huggins–Cahn–Hilliard equation with Liu–Wu dynamic boundary conditions on complex domains, with proofs of unique solvability, positivity, unconditional energy dissipation and an H^{-1} error estimate.
+- **In plain words**: This paper studies a computer method for simulating how a mixture separates into two phases, such as oil and water, both inside a region and on its boundary surface, where the boundary can also change over time. The authors build a numerical scheme that keeps the computed values inside their physical limits and keeps the system's energy from increasing in an unphysical way. They prove these properties mathematically and check them with numerical experiments on complicated shapes.
+- **Why it matters**: Phase separation with active boundaries appears in materials and biological modelling, and reliable numerical tools for such problems are needed. The text only supports a claim about the method's mathematical guarantees and tests on complex geometries; its wider practical impact is not shown in the text.
+- **Background needed**: - Cahn–Hilliard equation: a model of two substances separating into domains, where the total free energy decreases over time.
+- Flory–Huggins potential: a free-energy function from polymer physics that keeps the concentration strictly between -1 and 1 (the physical range).
+- Dynamic boundary conditions: rules that let the boundary surface carry its own evolving concentration and exchange material with the bulk.
+- Finite element method: splitting a region into small pieces (a mesh) and approximating the solution on them; it handles irregular shapes well.
+- Backward Euler and convex splitting: standard ways to step forward in time stably.
+- Mass lumping: a simplification of the mesh matrices that helps prove the positivity property.
+- Energy dissipation and error estimates: proofs that the discrete energy does not grow and that the numerical error shrinks at a known rate in a chosen norm (here H^{-1}).
+- Ritz map: a projection used in error analysis to compare the exact and numerical solutions. · level: research-level
 
 <details><summary>Original abstract</summary>
 
@@ -580,17 +574,15 @@ In this paper, we propose and analyze a structure-preserving bulk--surface finit
 ### [Stabilization-free virtual element methods for the Stokes equations](https://arxiv.org/abs/2612.24007)
 *Wenhao Zhu, Jikun Zhao, Bei Zhang et al.* · `math.NA` · arXiv:2612.24007v1 · relevance 0.19
 
-- **In one sentence**: The paper proposes a unified family of conforming and nonconforming virtual element methods for the Stokes equations on general polytopal meshes that drop the usual artificial stabilization terms by using a computable Lagrange finite element interpolant on a simplicial subdivision of each element.
-- **In plain words**: The paper is about a numerical technique for simulating slow, viscous fluid flow (described by the Stokes equations) on computational grids made of flexible, many-sided cells. Standard versions of this method need extra "stabilization" add-ons to work correctly; the authors replace the hidden function values inside each cell with a simpler, computable stand-in, which removes those add-ons. They report that the resulting methods reach the expected accuracy on test problems, including a boundary-layer case on stretched meshes where they say the velocity errors are much smaller than with one standard alternative.
-- **Why it matters**: Removing stabilization terms could make these methods simpler to implement and analyze for arbitrary order in 2D and 3D, which matters for engineering and science simulations on complex meshes. The text does not discuss applications or adoption beyond the test problems, so the practical impact is unclear from the abstract alone.
-- **Background needed**: - Stokes equations: model of slow, viscous (thick, sticky) fluid flow, coupling velocity and pressure.
-- Finite element methods: approximate a solution by piecewise polynomials on a mesh of cells.
-- Virtual element methods: a variant that allows cells of general polygonal or polyhedral shape; the polynomial basis functions are only defined implicitly.
-- Stabilization terms: extra penalty-like terms added to make the discrete problem well-posed; they are artificial and not part of the original physics.
-- Polytopal mesh: a mesh whose cells are general polygons (2D) or polyhedra (3D).
-- Interpolant: a computable approximation of a function built from values at chosen points.
-- Optimal error estimates: bounds showing error shrinks at the best rate theoretically possible as the mesh is refined.
-- Anisotropic mesh: cells stretched very unevenly in different directions, often needed near boundary layers. · level: research-level
+- **In one sentence**: The paper proposes stabilization-free virtual element methods for the Stokes equations on general polytopal meshes, built on a computable Lagrange finite element interpolant defined on a simplicial subdivision of each polytope, and proves optimal error estimates for velocity and pressure.
+- **In plain words**: The paper concerns numerical methods for simulating slow, viscous fluid flow, such as the Stokes equations, on meshes made of flexible cell shapes rather than just triangles or squares. Traditional versions of these methods need extra artificial correction terms to stay accurate and stable. The authors replace the hard-to-compute virtual functions with a simpler computable stand-in built from ordinary finite elements, which removes those correction terms.
+- **Why it matters**: Removing the artificial stabilization terms could make these methods simpler to implement while keeping their accuracy on irregular meshes. The text reports optimal convergence in numerical tests and a comparison on anisotropic (stretched) meshes in a boundary-layer problem, where the new method gives smaller velocity errors than one standard alternative; the text does not say how it compares with other methods more broadly.
+- **Background needed**: - Stokes equations: a standard model of slow, incompressible fluid flow, involving velocity and pressure.
+- Finite element method: a common numerical technique that splits a domain into small cells and approximates the solution on each.
+- Virtual element method: a generalization that allows cells of almost any polygon or polyhedron shape; its basis functions are defined implicitly rather than written out explicitly.
+- Stabilization terms: extra penalty terms added to a discrete formulation to keep it well-behaved; here they are what the method avoids.
+- Optimal error estimates: proofs that error shrinks at the best rate possible for the chosen polynomial degree as the mesh is refined.
+- Anisotropic mesh: cells that are much longer in one direction than another, often used near boundary layers. · level: research-level
 
 <details><summary>Original abstract</summary>
 
@@ -604,15 +596,15 @@ We propose a unified framework of stabilization-free virtual element methods (SF
 *Joseph Eremondi* · `cs.PL` · arXiv:2612.24828v1 · relevance 0.22
 
 - **In one sentence**: The paper studies how to model type theory inside type theory in an extensible way, using category-theoretic criteria for well-founded induction and sized, inductive-recursive descriptions of Tarski-style universes.
-- **In plain words**: The paper is about writing the rules of logical "types" (the sorts of objects a formal proof system talks about) inside that same system, in a way that can be extended later. It splits the task into two parts: a general test for when a structure can be proved to exist by induction, and a concrete construction of a "universe" of types that passes that test. The text given is only the abstract-style summary, so the details of the results are not shown here.
-- **Why it matters**: Modelling a proof system within itself matters for building proof assistants that can grow without being rebuilt from scratch. The text does not show how far the approach works in practice, so its wider impact is uncertain.
-- **Background needed**: - Type theory: a formal system in which every object has a type, used in proof assistants and programming language design.
-- Universe of types: a type whose elements stand for other types, so types can be manipulated inside the theory.
-- Tarski-style universe: a universe where types are codes that are decoded into actual types by a separate function.
-- Well-founded induction: a proof method that works over structures built in layers without infinite descent.
-- Inductive-recursive definitions: definitions that build data and a function on that data at the same time.
-- Category theory: a language of objects and structure-preserving maps, used here to state general conditions.
-- Sized types: a way of tracking the "size" or depth of a type to avoid logical paradoxes. · level: research-level
+- **In plain words**: The paper is about writing the rules of formal logic-like "types" (the sorts of objects a proof assistant works with) inside that same system, so the collection of types can be extended later without starting over. The authors split the work into two parts: a general way to prove that a collection of types has certain algebraic structure, using induction, and a specific construction of such a collection using a sized notion of a "universe" of types.
+- **Why it matters**: Getting type theory to describe itself in an extensible way matters for building proof assistants and for the foundations of mathematics. The text given is only a short abstract, so I cannot judge how far the results go or how they compare with existing work.
+- **Background needed**: - Type theory: a formal system in which every object has a "type," used as the foundation for computer proof assistants and some mathematics.
+- Universe of types: a type whose elements are themselves types, so types can be talked about inside the system.
+- Tarski-style universe: a universe where each type code comes with a separate operation that gives the actual type it stands for.
+- Inductive and inductive-recursive datatypes: data defined by rules for building them, possibly with functions defined alongside them.
+- Well-founded induction: a proof method that works on structures with no infinite descending chains, such as trees built from smaller pieces.
+- Category theory: a general language of objects and maps between them, used here to state general conditions.
+- Algebraic structure: extra operations and rules (such as those of a monoid or a lattice) that an object may satisfy. · level: research-level
 
 <details><summary>Original abstract</summary>
 
@@ -623,16 +615,15 @@ This work examines the problem of modelling type theory in type theory, in a way
 ### [The Greatest Unsaturated Hintikka Set for Extensional Type Theory](https://arxiv.org/abs/2612.24449)
 *Alexander Steen* · `math.LO` · arXiv:2612.24449v1 · relevance 0.18
 
-- **In one sentence**: In extensional type theory with equality as the only logical primitive, the paper identifies the greatest unsaturated acceptable Hintikka set H+ (per Steen), gives four equivalent characterizations, and shows that H+ has a unique extensional Henkin model, which is standard with one individual.
-- **In plain words**: This paper studies a formal logic used to reason about functions and types, the sort underlying some computer-checked proof systems. It looks at a specific collection of "consistent" sets of sentences, Hintikka sets, and shows there is a largest one. It also shows that a sentence fails to belong to this largest set exactly when a short, mechanical chain of simplifying steps turns it into a contradiction.
-- **Why it matters**: The result gives a clean, checkable test for membership in the largest unsaturated Hintikka set, and the text says membership is decidable for effective signatures. It also contrasts with earlier presentations (Brown; Benzmüller, Brown and Kohlhase) that describe these sets as having no greatest member, so it bears on how that line of work is set up; I am not sure how far the contrast extends beyond this text.
-- **Background needed**: - Extensional type theory: a logic of typed functions where equality is the only built-in logical connective.
-- Hintikka set: a set of sentences closed under logical rules, a standard tool for building models and proving completeness.
-- Unsaturated vs. saturated: unsaturated sets are not required to contain witnesses for existential claims; this makes them a weaker notion.
-- Henkin model: a model of a higher-order logic whose domains of functions are restricted to definable ones.
-- Standard model: one where function types contain all actual functions between the domains.
-- Beta-eta conversion: rewriting rules for lambda-terms; Boolean projections and functional instantiation are further syntactic operations used in the text.
-- Decidable: there is a mechanical procedure that always answers yes or no. · level: research-level
+- **In one sentence**: In extensional type theory with equality as the only logical primitive, the paper identifies the greatest unsaturated acceptable Hintikka set H+ (Steen's construction), gives four equivalent characterisations, and shows it has a unique extensional Henkin model that is standard with one individual.
+- **In plain words**: This paper studies a formal logic used to check mathematical statements by computer, where a "Hintikka set" is a collection of statements that is consistent in a certain careful sense. The author shows that one particular such collection, from Steen's earlier work, is the largest possible one, and describes it in several equivalent ways. The main finding is that a statement is outside this collection exactly when a short, mechanical sequence of simplifying steps turns it into a contradiction.
+- **Why it matters**: The text says that membership in this maximal set is decidable for effective signatures, so a single sentence can be tested for whether it witnesses failure of unsaturated extension. The paper also contrasts this with presentations by Brown and by Benzmüller, Brown and Kohlhase, which the text says have no greatest member; the wider significance beyond this specific logic is not stated in the text.
+- **Background needed**: - Type theory: a formal system where every term has a type, such as individuals or functions between types.
+- Extensional type theory: functions are equal when they give equal outputs on all inputs; equality is the only built-in logical connective here.
+- Hintikka set: a set of sentences closed under logical rules that is treated as a possible description of a model; "acceptable" and "unsaturated" are technical restrictions on it.
+- Henkin model: a semantic structure for higher-order logic in which quantifiers range over a designated collection of objects at each type.
+- Beta-eta conversion: rules for simplifying terms by substitution and removing redundant abstractions.
+- Decidable: there is an algorithm that always answers yes or no in finite time. · level: research-level
 
 <details><summary>Original abstract</summary>
 
@@ -645,15 +636,16 @@ In extensional type theory with equality as the sole logical primitive, Steen's 
 ### [The Distribution of Eigenvector Overlaps for Complex Eigenvalues of Real I.I.D. Matrices](https://arxiv.org/abs/2612.25050)
 *Mohammed Osman* · `math.PR` · arXiv:2612.25050v1 · relevance 0.14
 
-- **In one sentence**: The paper derives the limiting distribution of diagonal eigenvector overlaps for bulk complex eigenvalues of real i.i.d. random matrices, showing agreement with complex Ginibre away from the real axis and a different behaviour near it, expressed via an integral over U(4).
-- **In plain words**: The paper studies large grids of random numbers, the kind of matrix that appears in many models of complex systems. Each matrix has eigenvalues (special numbers that describe how it stretches or rotates things) and eigenvectors, and the paper asks how strongly each eigenvector is tied to its own eigenvalue. The authors find the limiting pattern of these ties: far from the real number line it matches the known pattern for matrices with complex entries, while close to the real line it behaves differently.
-- **Why it matters**: Eigenvector overlaps measure how sensitive eigenvalues are to small perturbations, which matters for the stability of large systems. The text does not say what practical applications it may have, so the wider significance is unclear from the abstract alone.
-- **Background needed**: - Random matrix: a large matrix whose entries are drawn at random, here independent and identically distributed (i.i.d.) and real-valued.
-- Eigenvalue and eigenvector: an eigenvalue is a number, possibly complex, associated with a matrix; its eigenvector is the direction the matrix only scales when acting on it.
-- Eigenvector overlap: a number measuring how far the left and right eigenvectors for the same eigenvalue point in the same direction; small overlaps mean high sensitivity.
-- Complex Ginibre ensemble: the reference model where matrix entries are complex random numbers; it is the benchmark the paper compares against.
-- Bulk and real axis: the bulk is the main region of the eigenvalue cloud; the real axis is the line of real numbers, where real matrices have special behaviour.
-- U(4): the group of 4-by-4 unitary (complex rotation-like) matrices; the paper's near-real-axis answer is written as an integral over it. · level: research-level
+- **In one sentence**: The paper computes the limiting distribution of diagonal eigenvector overlaps for bulk complex eigenvalues of real i.i.d. random matrices, finding agreement with the complex Ginibre ensemble away from the real axis and a different behaviour near it, expressed via an integral over U(4).
+- **In plain words**: The paper studies large grids of random numbers, the kind used as models in physics and statistics, and asks how sensitive their special "eigen" directions are to small changes. It looks at the complex-valued eigenvalues of matrices whose entries are real and independent. Far from the real axis, the author's result matches a well-known model with complex entries, while close to the real axis the behaviour differs.
+- **Why it matters**: Eigenvector overlaps measure how non-normal (non-orthogonal) a random system is, which matters for how stable its eigenvalues are under perturbation. The text does not say what wider applications it connects to, so the broader significance is unclear from this summary alone.
+- **Background needed**: - Random matrix: a matrix whose entries are random numbers; its eigenvalues are the special numbers describing its behaviour.
+- Eigenvalue: a number λ such that multiplying a vector by the matrix just stretches it by λ.
+- Eigenvector overlap: a measure of how far the left and right eigenvectors for one eigenvalue are from being perpendicular; large values signal non-normal sensitivity.
+- i.i.d. entries: independent and identically distributed random entries.
+- Complex Ginibre ensemble: the standard model of random matrices with independent complex Gaussian entries, used as a reference.
+- Bulk and real axis: the bulk is the main region where eigenvalues fill a disk; the real axis is the line where real eigenvalues of real matrices sit.
+- U(4): the group of 4×4 unitary matrices (complex analogues of rotations); the integral is over this group. · level: research-level
 
 <details><summary>Original abstract</summary>
 
@@ -664,18 +656,17 @@ We compute the limiting distribution of the diagonal eigenvector overlaps corres
 ### [Observables at infinity and the asymptotic relative commutant of the quasi-local algebra](https://arxiv.org/abs/2612.24209)
 *Carmine De Rosa, Christiaan Josef Farielda van de Ven* · `math-ph` · arXiv:2612.24209v1 · relevance 0.13
 
-- **In one sentence**: The paper studies the C*-algebra of global observables (observables at infinity) defined as the relative commutant of the quasi-local algebra in a quotient of the full C*-product of local algebras, proving non-separability, identifying the center for quantum spin systems with asymptotically scalar families, and characterizing primary states and macroscopic averages.
-- **In plain words**: In statistical mechanics, physicists model large systems of many particles by assigning algebras of measurable quantities to finite regions and then to the whole infinite system. This paper studies the quantities that live "at infinity," meaning they do not depend on what happens in any finite region, and builds on a recent canonical construction of them. The authors show that the resulting collection of such quantities is very large (non-separable), identify its center for quantum spin systems, and relate it to the tail sigma-algebra from classical probability.
-- **Why it matters**: Observables at infinity are the mathematical counterpart of boundary or macroscopic quantities that are used to distinguish phases and states of infinite systems. The work sharpens how such quantities sit inside the quasi-local algebra and connects a quantum construction to the classical tail sigma-algebra; its wider significance beyond this mathematical setting is not established in the text.
-- **Background needed**: - Quasi-local algebra: the algebra of observables of an infinite system, built from algebras of finite regions and their limits.
-- C*-algebra: a closed algebra of bounded operators (or functions) with a norm and adjoint; the basic setting for quantum observables.
-- Relative commutant: elements of one algebra that commute with every element of a subalgebra.
-- Central sequence algebra: a quotient-type construction capturing sequences that asymptotically commute with everything; the paper calls its analogue net-indexed.
-- Center and primary states: the center is the set of elements commuting with everything; a primary state is one whose GNS representation has a trivial center in the appropriate sense.
-- GNS representation: the standard way to turn a state on an algebra into a concrete representation on Hilbert space.
-- Clustering and ultrafilters: decay of correlations between distant regions, and a tool for extending states to a larger setting.
-- Tail sigma-algebra: events that depend only on the far-away behavior of a random process, unaffected by any finite set of variables.
-- Separable: having a countable dense subset; non-separability means the algebra is too large to be described by a countable set. · level: research-level
+- **In one sentence**: The paper studies the C*-algebra of global observables (observables at infinity) in the canonical representation-free construction of van de Ven, showing it is non-separable, identifying its center for quantum spin systems, and characterizing primary states via ultrafilter clustering.
+- **In plain words**: In statistical mechanics, physicists sometimes want quantities that depend only on what happens "at infinity," meaning across an entire large system rather than in any finite region. This paper builds a precise mathematical algebra of such whole-system quantities, using a construction from a recent paper by van de Ven that avoids choosing a particular physical state. The authors prove several structural facts about this algebra, including that it is non-separable, and they relate it to the tail sigma-algebra familiar from classical probability.
+- **Why it matters**: The work clarifies how global, boundary-type quantities sit inside the algebra of local observables, which matters for understanding phases and clustering in many-body systems. The text does not claim applications beyond this structural mathematics, so its wider impact is uncertain.
+- **Background needed**: - Observable: a measurable quantity, represented in quantum theory by an operator in an algebra.
+- C*-algebra: a collection of bounded operators closed under addition, multiplication, scaling and adjoints, with a norm; the basic setting for quantum statistical mechanics.
+- Quasi-local algebra: the closure of observables localized in finite regions of an infinite lattice system.
+- Relative commutant: the elements of one algebra that commute with every element of a subalgebra.
+- Central sequence algebra: the analogous object built from sequences, used in operator algebra theory.
+- Primary state and center of a GNS representation: a state whose representation has only trivial central observables; the GNS representation is the standard way to turn a state into operators on a Hilbert space.
+- Ultrafilter: a maximal way of consistently choosing "large" sets, used to extend states.
+- Tail sigma-algebra: events that depend only on the far-away behavior of a random system, not on any finite part. · level: research-level
 
 <details><summary>Original abstract</summary>
 
@@ -688,16 +679,16 @@ In a recent work by van de Ven, a canonical, representation-free construction of
 ### [Solving the marginal-constrained stochastic inverse problem via optimal transport](https://arxiv.org/abs/2612.23826)
 *Basu Samopriya, Kim Jakwang* · `math.OC` · arXiv:2612.23826v1 · relevance 0.22
 
-- **In one sentence**: The paper studies a stochastic inverse problem with an extra marginal constraint, proposing three projection-based selections (f-divergence, optimal transport, weak optimal transport) that choose the constrained measure closest to the Uniform Ansatz, with existence, uniqueness, characterization and Γ-convergence stability results.
-- **In plain words**: The paper looks at how to recover a probability distribution over hidden inputs when you only know its image under a known map, and you also know one component's distribution. The natural default answer (the Uniform Ansatz, a maximum-entropy choice) may not match that extra known component, so the authors define three ways to pick the nearest distribution that does. They prove such a choice exists, is unique under suitable conditions, and depends stably on the data.
-- **Why it matters**: Inverse problems of this kind arise when only summaries of a system are observed and many hidden configurations are consistent with them, so a principled tie-breaking rule matters for uncertainty quantification. The paper's link to multimarginal optimal transport and shadow projections is a concrete computational route, though the text alone does not show how far the methods scale or how they perform in practice.
-- **Background needed**: - Pushforward: the distribution of g(U,V) when you only look at its image X = g(U,V).
+- **In one sentence**: The paper studies a stochastic inverse problem with an added marginal constraint, choosing the measure closest to the Uniform Ansatz via f-divergence, optimal transport, or weak optimal transport projections, and proves existence, uniqueness, characterization and stability (via Γ-convergence) of the solutions.
+- **In plain words**: The paper deals with a problem of reconstructing a hidden joint distribution of inputs and outputs when you only observe the distribution of the outputs and also know the distribution of one part of the hidden variables. The default reconstruction, the Uniform Ansatz, may not match that extra known piece, so the authors propose three ways of picking the nearest alternative that does. They show that each choice has a well-defined answer, that it is unique and characterized under suitable conditions, and that the answers change in a stable way when the input data change slightly.
+- **Why it matters**: Stochastic inverse problems arise when one must infer hidden randomness from observed outputs, so a principled and stable way to add known constraints is useful to people working on uncertainty quantification. The text does not describe applications, so its practical reach beyond this mathematical setting is unclear.
+- **Background needed**: - Stochastic inverse problem: recovering a probability distribution over hidden inputs from the distribution of outputs of a map g.
+- Pushforward: the distribution of g(U) when U has a given distribution.
 - Disintegration: splitting a joint distribution into conditional distributions on the fibres of a map.
-- Maximum-entropy measure: the least-committal distribution consistent with a constraint; here the uniform measure on each fibre.
-- f-divergence, optimal transport, weak optimal transport: ways of measuring how far one distribution is from another.
-- Projection problem: finding the closest distribution, under such a measure, within a constraint set.
-- Γ-convergence and weak topology: tools for showing solutions vary stably when the input data change slightly.
-- Multimarginal optimal transport: transport between several marginal distributions at once. · level: research-level
+- Maximum-entropy / uniform measure on a fibre: the least-biased distribution consistent with the constraint.
+- f-divergence and optimal transport: standard ways of measuring how far one probability distribution is from another.
+- Multimarginal optimal transport and shadow projection: computational tools for the transport-based projections.
+- Γ-convergence: a notion of convergence of optimization problems that guarantees limits of minimizers behave well. · level: research-level
 
 <details><summary>Original abstract</summary>
 
@@ -708,16 +699,17 @@ In this paper we study the stochastic inverse problem with a marginal constraint
 ### [Instance-Wise Acceleration of the Heavy-Ball Method via Negative Gradient Norm Regularization](https://arxiv.org/abs/2612.23803)
 *Shunki Arata* · `math.OC` · arXiv:2612.23803v1 · relevance 0.17
 
-- **In one sentence**: The paper proposes NGNR-HB, a heavy-ball method applied to a recursively regularized objective with a negative gradient-norm term, aiming to improve instance-wise convergence near a local minimizer while keeping worst-case optimality.
-- **In plain words**: The paper is about finding the lowest point of a smooth mathematical function, such as the best setting of many parameters, using only gradient (slope) information. Standard heavy-ball methods are known to be optimal in the worst case, but for a specific problem their speed depends on how ill-conditioned the local bowl is. The authors modify the objective with a regularization step so the method can converge faster on each individual problem, and they report that it can reach superlinear convergence given enough regularization depth.
-- **Why it matters**: It addresses a gap between worst-case and instance-specific guarantees: a method can be optimal on average over a class yet slow on particular hard cases. Whether the approach matters in practice is not established by the text alone, which gives only the theoretical claims and no experiments.
-- **Background needed**: - Gradient: the vector of slopes telling which direction decreases a function.
-- Heavy-ball method: a gradient method with a momentum term that reuses the previous step, a classic accelerated scheme.
-- Worst-case vs. instance-wise rate: worst-case is the guarantee over the whole function class; instance-wise is the speed on one specific function.
-- Condition number: ratio of largest to smallest curvature of the Hessian (the matrix of second derivatives); large values mean ill-conditioned, slow problems.
-- Local minimizer: a point where the function is lowest in its nearby region.
+- **In one sentence**: The paper proposes NGNR-HB, a heavy-ball gradient method applied to a recursively regularized objective with a negative gradient-norm term, aiming to improve instance-wise convergence near a local minimizer while keeping worst-case optimality.
+- **In plain words**: The paper is about finding the lowest point of a smooth function, such as the bottom of a valley, using a step-by-step method that only needs gradient (slope) information. The classic heavy-ball method is known to be worst-case optimal, but its speed on a specific problem depends on how ill-conditioned that problem is, which the authors see as a limitation. They propose a variant that runs heavy-ball on a recursively regularized version of the objective and report that it can reach superlinear convergence (a very fast rate) for any function in the considered class when the regularization depth is large enough.
+- **Why it matters**: It addresses a gap between worst-case guarantees and the behaviour on individual problems, which matters for practical optimization in machine learning and engineering. The text does not indicate experiments or applications, so its practical reach is unclear from the abstract alone.
+- **Background needed**: - Objective function: the quantity being minimized, like error or cost.
+- Local minimizer: a point where the function is lower than nearby points.
+- Gradient: the vector of slopes; first-order methods use only this.
+- Heavy-Ball method: gradient descent with a momentum term that carries over part of the previous step.
+- Condition number of the Hessian: a measure of how stretched the valley's curvature is; large values mean slow progress.
+- Worst-case vs. instance-wise rate: worst-case bounds hold over a whole function class; instance-wise rates describe performance on one specific problem.
 - Superlinear convergence: error shrinks faster than any fixed geometric rate near the solution.
-- Regularization: adding an extra term to the objective to shape the problem so the method behaves better. · level: research-level
+- Regularization: adding a penalty term to reshape the problem so it is easier to solve. · level: research-level
 
 <details><summary>Original abstract</summary>
 
@@ -730,16 +722,15 @@ We study the minimization of smooth objective functions under the assumption tha
 ### [STAIR: Multiple Testing via Screening, Transferring, and Aggregating Inverse Regression Estimators](https://arxiv.org/abs/2612.24739)
 *Jiachen Sun, Yin Xia* · `stat.ME` · arXiv:2612.24739v1 · relevance 0.17
 
-- **In one sentence**: The paper proposes STAIR, a transfer-learning procedure that controls the false discovery rate when testing regression coefficients in a high-dimensional target domain using additional data from related source domains, via bias-corrected statistics built from inverse regression residuals.
-- **In plain words**: The paper looks at how to test many possible effects at once, such as which genes are linked to a trait, when the data for the study is limited. It borrows extra samples from related groups, which can help find real effects, but differences between those groups can distort the statistics. The authors propose a method, STAIR, that picks suitable source groups for each test, combines their estimates with the target group's, and keeps the rate of false alarms under control.
-- **Why it matters**: Many fields face the problem of running thousands of tests on small samples, and borrowing data from related studies is a common way to gain power. The text reports theory showing power improves when the borrowed coefficients are close to the target's, and simulations plus an application to gene expression data across cancer types; its practical reach beyond these settings is not shown in the text.
-- **Background needed**: - Linear regression: a model relating an outcome to many predictors, with a coefficient for each predictor measuring its effect.
-- High-dimensional: there are more predictors than would be comfortable for the sample size, so standard methods struggle.
-- Multiple testing: checking many hypotheses at once, which raises the chance of spurious "discoveries."
-- False discovery rate (FDR): the expected fraction of reported discoveries that are actually false; controlling it is a standard quality guarantee.
-- Transfer learning: using data from related settings (source domains) to improve results in the setting of interest (target domain).
-- Power: the chance a test correctly detects a real effect.
-- Residuals and inverse regression: leftover errors after fitting a model, and a reversed regression used here to build corrected test statistics. · level: research-level
+- **In one sentence**: The paper proposes STAIR, a transfer-learning procedure that controls the false discovery rate when testing many regression coefficients in a high-dimensional target domain using bias-corrected statistics built from inverse regression residual covariances and borrowed estimators from selected source domains.
+- **In plain words**: When scientists test many possible factors at once, they risk claiming false findings, and small samples make it hard to find true ones. This paper asks whether data from related studies (source domains) can help, even when their underlying effects differ somewhat. The authors propose a method that picks suitable related datasets for each factor, combines their estimates with the target study's estimates, and adjusts the statistics so the rate of false discoveries stays controlled.
+- **Background needed**: - Multiple testing: testing many hypotheses at once inflates false positives, so corrections are needed.
+- False discovery rate (FDR): the expected fraction of reported findings that are false.
+- Linear regression coefficients: numbers describing how strongly each variable affects an outcome.
+- High-dimensional: many more variables than observations, which makes estimation hard.
+- Transfer learning: borrowing information from related datasets, which may differ from the target.
+- Inverse regression: regressing the variables on the outcome, used here to build test statistics whose correlations are easier to analyze.
+- Bias correction and standard error: adjustments so estimates are not systematically off, and the typical size of estimation noise. · level: research-level
 
 <details><summary>Original abstract</summary>
 
@@ -750,19 +741,18 @@ We study transfer learning for multiple testing of regression coefficients in hi
 ### [Nonparametric estimation of the bivariate survival function under right censoring](https://arxiv.org/abs/2612.23427)
 *Ashkan Ertefaie, Yi Li, Mark J. van der Laan* · `math.ST` · arXiv:2612.23427v1 · relevance 0.10
 
-- **In one sentence**: The paper proposes a targeted, machine-learning-based estimator of the joint survival function for bivariate right-censored event times, with uniform consistency, weak convergence, and jackknife confidence intervals.
-- **In plain words**: The paper studies how long two linked things last, such as both eyes of a patient, when some observations stop early because the study ends or the subject leaves. The standard method for this setting is shown in the text to be generally inconsistent, so the authors instead estimate the conditional risk over time separately for each variable, fit those with a flexible machine-learning tool, and then apply a targeted correction step. They report theoretical guarantees and a jackknife method for confidence intervals, illustrated with simulations and the Diabetic Retinopathy Study.
-- **Why it matters**: Joint survival of paired outcomes matters in medical and reliability studies where the standard nonparametric estimator fails under censoring. The work connects modern machine-learning estimation with classical survival analysis, though the text alone does not show how it performs beyond the reported illustrations.
-- **Background needed**: - Right censoring: for some subjects we only know the event happened after a recorded time, not the exact time.
-- Survival function: the probability that an event time exceeds a given value; the bivariate version does this for two event times jointly.
-- Nonparametric maximum likelihood estimator: a fit that makes no assumption about the functional form of the distribution.
-- Self-consistency equation: an iterative equation that redistributes censored mass to later times; here it breaks down because the needed region has no complete observations.
-- Conditional hazard: the instantaneous risk of an event at a time, given survival up to that time.
+- **In one sentence**: The paper proposes a targeted, machine-learning-based estimator of the joint survival function for bivariate right-censored data, using modified self-consistency equations, a one-step targeted maximum likelihood update, and a fold-based jackknife for pointwise confidence intervals.
+- **In plain words**: The paper studies how to estimate the chance that two linked times-to-event, such as failure times of paired organs, both stay beyond given points when some observations are cut off early (censored). The standard nonparametric estimator is known to be inconsistent here, so the authors estimate the conditional survival pieces separately with a flexible machine-learning method and then correct for bias with a targeted update. The abstract reports uniform consistency, a Gaussian limit for the scaled estimator, and a jackknife method for confidence intervals, illustrated by simulations and a diabetic retinopathy dataset.
+- **Why it matters**: Censored paired-time data are common in medical follow-up, and a consistent estimator with valid confidence intervals would be useful there. The text does not show how the method performs against alternatives beyond the simulations and one real-data example it mentions, so its practical advantage is not established by the summary alone.
+- **Background needed**: - Right censoring: some event times are only known to exceed an observed time, so the data are incomplete.
+- Survival function: the probability that an event time is larger than a given value; the bivariate version concerns two times jointly.
+- Nonparametric maximum likelihood estimator: an estimator that makes no assumption about the parametric form of the distribution.
+- Self-consistency equation: a fixed-point equation that redistributes censored mass to later times; here it fails because the needed region has zero probability of complete observations.
+- Conditional hazard: the instantaneous rate of an event at a time, given survival up to that time.
 - Highly adaptive lasso: a flexible, regularized machine-learning regression method.
-- Targeted maximum likelihood (one-step update): a correction that reduces bias from the machine-learning fit.
-- Canonical gradient and influence function: tools describing how an estimator responds to individual observations; used for variance and efficiency.
-- Jackknife: a resampling method that estimates variability by repeatedly leaving out parts of the data.
-- Uniform consistency and weak convergence to a Gaussian process: large-sample guarantees that the estimate converges across all time points and fluctuates in a normal-like way. · level: research-level
+- Targeted maximum likelihood (TMLE): a two-stage method that updates an initial fit to reduce bias for a target quantity.
+- Influence function and canonical gradient: tools describing how an estimator responds to individual observations, used to derive variance.
+- Jackknife: a resampling method that estimates variability by leaving out subsets of data. · level: research-level
 
 <details><summary>Original abstract</summary>
 
@@ -775,16 +765,17 @@ Bivariate right-censored data arise when two potentially censored event times ar
 ### [A Convolutional Framework for Outlier-Resistant Time Series Distance Measures](https://arxiv.org/abs/2612.24862)
 *Andr\'e Brito, Nathan Kirk, Paula Patr\'icio et al.* · `stat.OT` · arXiv:2612.24862v1 · relevance 0.17
 
-- **In one sentence**: The paper proposes a convolutional framework (CPF) for time series distances, instantiated as the Kernel Attraction Distance (KAD), designed to resist transient outliers, and evaluates it on 128 UCR datasets against lock-step, elastic, threshold-based and smoothing baselines.
-- **In plain words**: Measuring how different two recorded signals are can be thrown off by brief glitches such as a sensor fault or a corrupted transmission. The authors build a new way of comparing signals that looks at each moment together with its nearby moments, so a single short glitch counts for much less. On 128 benchmark datasets, they report that their measure (KAD) was more resistant to outliers than the standard measures they tested, while its accuracy on clean data stayed below that of the elastic measures such as Dynamic Time Warping.
-- **Why it matters**: Robustness to short faults matters wherever sensor streams are compared or classified, so a measure that resists them without heavy preprocessing could be useful. The evidence is reported in the abstract only; its generality beyond the UCR benchmark and the stated trade-off in clean accuracy are not yet established by the text provided.
-- **Background needed**: - A time series is a sequence of measurements taken over time, such as sensor readings.
-- A distance measure gives a number for how different two series are; a dissimilarity is a distance-like score that need not satisfy every formal property of a metric.
-- Lock-step measures (e.g., Euclidean, Manhattan) compare values at the same time index; elastic measures (e.g., Dynamic Time Warping) stretch or shift time to align series before comparing.
-- Outliers here are short, transient errors, such as a spike from a faulty sensor.
-- Nearest-neighbour classification labels a series by the label of its most similar training series, so the distance measure directly affects accuracy.
-- The UCR archive is a standard collection of benchmark time series datasets.
-- A kernel is a small weighting window slid along the data; the paper's kernel is lag-dependent. · level: research-level
+- **In one sentence**: The paper proposes a Convolutional Proximity Framework for time series distances, instantiated as the Kernel Attraction Distance (KAD), which is claimed to be more robust to transient outliers than Euclidean, Manhattan and DTW measures on the 128 UCR datasets.
+- **In plain words**: Time series are sequences of measurements, such as sensor readings over time, and a common task is deciding how different two of them are. A brief glitch, like a sensor fault or a corrupted transmission, can make two otherwise similar series look far apart. The paper introduces a way of comparing series that looks at each moment together with its nearby moments, so a short glitch counts for less, and reports that its version held up better than the standard methods on many benchmark datasets.
+- **Why it matters**: Sensor faults and transmission errors are common in real measurement data, so distance measures that resist them matter for tasks like classification and clustering. The text reports results across 128 benchmark datasets, but these are the paper's own experiments, and their generality to real-world data is not shown in the text.
+- **Background needed**: - A time series is a sequence of values recorded in order, such as readings every second.
+- A distance measure gives a number for how different two series are; lower means more alike.
+- Euclidean and Manhattan distances compare values at the same time index one by one (lock-step measures).
+- Dynamic Time Warping (DTW) stretches one series in time to match the other (an elastic measure), which can wrongly match unrelated parts.
+- An outlier is a value far from the rest; a transient outlier is one that lasts only briefly.
+- A kernel here is a small weighting window slid along the data, like a moving average.
+- The UCR archive is a standard collection of benchmark time series datasets used to compare methods.
+- Nearest-neighbour classification labels a series by its closest match in a labelled set; its accuracy is a common test of a distance measure. · level: research-level
 
 <details><summary>Original abstract</summary>
 
@@ -795,16 +786,16 @@ Transient outliers, such as sensor faults or transmission errors, can distort th
 ### [CUSUM tests of common-break models](https://arxiv.org/abs/2612.24098)
 *Hans Manner, Sven Otto* · `econ.EM` · arXiv:2612.24098v1 · relevance 0.14
 
-- **In one sentence**: The paper develops CUSUM-based tests of whether several time series share the same structural break dates, using projection and residual-based statistics with asymptotic null distributions that account for estimated break dates and parameters.
-- **In plain words**: When several economic series are tracked over time, they can all shift at once, for example after a policy change. Multivariate break methods assume such shifts happen at the same moment across the series, and this paper builds statistical tests to check whether that assumption holds. The authors propose two kinds of tests and report simulation results and an application to disaggregated US inflation, where they find that the common-break assumption fits some parts of the data better than others.
-- **Why it matters**: Assuming that breaks happen simultaneously across series makes change detection more powerful and precise, so checking that assumption matters for anyone pooling series in economic or other time-series analysis. The text does not say how widely these tests will be adopted, so their practical reach is unclear.
-- **Background needed**: - Structural break: a sudden or gradual change in the underlying behaviour of a time series at some date.
-- CUSUM (cumulative sum) test: a method that tracks the running total of deviations from an expected pattern; large cumulative drift signals a change.
-- Multivariate time series: several series recorded over the same time periods, such as prices of many goods.
-- Common break: a break that occurs at the same date in every series.
-- Projection / linear combinations: weighted sums of the series chosen to cancel out the shared break.
-- Asymptotic null distribution: the approximate pattern a test statistic follows for large samples when there is no break, used to set critical values.
-- Local power: how well a test detects departures that are small and close to the null hypothesis. · level: research-level
+- **In one sentence**: The paper develops CUSUM-based tests of whether several time series share a common set of structural break dates, using projection and residual-based statistics with tabulated asymptotic critical values.
+- **In plain words**: Economic and other data series often change their behaviour at some point in time, called a break. Analysts frequently assume that several related series break at the same moment, which makes detection more powerful, but this assumption may be wrong. The paper proposes statistical tests that check whether that shared-break assumption holds, and it reports simulation results and an application to disaggregated US inflation.</plain>
+<parameter name="why">Checking a common-break assumption matters because a wrong assumption can lead to misdated or missed shifts when several series are analysed together. The text reports that the inflation application finds heterogeneity in break adequacy even with multiple breaks allowed, but it gives no broader claims about practical impact.</plain>
+<parameter name="background">- Structural break: a point in time when the statistical behaviour of a series (for example its mean) changes.
+- Multivariate time series: several series observed over the same time periods, such as prices of many goods.
+- CUSUM (cumulative sum) statistic: a running total of deviations from an estimated mean, used to detect changes; large values suggest a break.
+- Linear combination: a weighted sum of the series; projection-based tests search over such weights.
+- Asymptotic null distribution: the approximate pattern a test statistic follows when there is no break, for large samples; used to set critical values (cutoffs for rejecting).
+- Local power: how well a test performs against alternatives that are close to the null.
+- **Background needed**:  · level: research-level
 
 <details><summary>Original abstract</summary>
 
@@ -815,15 +806,15 @@ We develop CUSUM tests for assessing the adequacy of common-break models for mul
 ## AI industry news
 
 ### [Nvidia reportedly pauses AI chip shipments to China](https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/)
-*Rebecca Bellan* · `techcrunch.com` · AI News & Artificial Intelligence | TechCrunch · relevance 0.26
+*Rebecca Bellan* · `techcrunch.com` · AI News & Artificial Intelligence | TechCrunch · relevance 0.27
 
-- **In one sentence**: A news report says Nvidia has paused shipments of several AI chips to China even though current U.S. export-control rules technically allow their sale.
-- **In plain words**: The report says the chip maker Nvidia has stopped sending several of its artificial intelligence chips to China. This is notable because U.S. rules currently allow these chips to be sold there. The text does not say why Nvidia made this choice.
-- **Why it matters**: Chips are a key part of the AI race, and trade rules shape who can buy them. The text is short and gives no reasons or details, so its wider impact is unclear.
-- **Background needed**: - Nvidia is a U.S. company that makes the processors used to train and run AI systems.
-- Export controls are government rules that limit which technology can be sent to other countries, often for security reasons.
-- "Technically permitted" means the law allows the sale, but the company can still choose not to sell.
-- The article is a short report; it gives no official statement, numbers, or explanation. · level: introductory
+- **In one sentence**: Reported news that Nvidia is holding back shipments of several AI chips to China even though U.S. export-control rules currently allow their sale.
+- **In plain words**: Nvidia, the company that makes the graphics processors used to train and run AI software, is reportedly pausing deliveries of several of its AI chips to China. The company is not barred from selling them under current U.S. rules, so the pause is a business choice rather than a legal requirement. The article is short and gives no stated reason for the decision.
+- **Why it matters**: Chip sales to China sit at the intersection of trade policy and the global AI race, so a pullback by the largest AI chip supplier could affect both companies and governments. The text does not say why Nvidia is pausing or how long it will last, so the wider significance is unclear.
+- **Background needed**: - Nvidia designs AI chips, which are specialized processors that run the large computations behind modern AI systems.
+- Export controls are U.S. government rules that limit which advanced technology can be sold to certain countries, especially China.
+- "Technically permitted" means the chips are legal to sell under current rules, so the pause is voluntary.
+- The article is a brief report. It gives no details on which chips, the size of the sales, or the company's stated reasons. · level: introductory
 
 <details><summary>Original abstract</summary>
 
@@ -831,17 +822,33 @@ Nvidia is pausing shipments of several AI chips to China, even though it is tech
 
 </details>
 
-### [AI agents are running into a busywork problem](https://techcrunch.com/2026/12/15/ai-agents-are-running-into-a-busywork-problem/)
-*Russell Brandom* · `techcrunch.com` · AI News & Artificial Intelligence | TechCrunch · relevance 0.14
+### [How Gemini 4 is helping scientists accelerate their research](https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/)
+** · `deepmind.google` · Google DeepMind News · relevance 0.12
 
-- **In one sentence**: A short news piece noting that AI agent swarms have achieved impressive results but that it is hard to measure how much useful work they actually complete.
-- **In plain words**: The article is about AI "agents," programs that carry out multi-step tasks on their own, often working in large groups called swarms. Its point is that these systems can look very productive, yet it is difficult to tell how much real progress they make versus how much busywork they generate. The text is only a single sentence, so it does not describe any specific study, test, or result.
-- **Why it matters**: As AI agents are used for more tasks, knowing whether they produce useful output rather than activity for its own sake matters for judging their value. The text does not say more than this, so the wider significance is uncertain.
-- **Background needed**: - AI agent: a program that takes a goal and works through steps, such as searching, writing, or running tools, with little human input at each step.
-- Swarm: many agents running at once, often coordinating or splitting up work.
-- Busywork: effort that looks like progress but does not advance the actual goal.
-- Measuring output: deciding what counts as a finished, useful result is a known challenge in evaluating AI systems.
-- Note: the source provides only one sentence, so no examples, figures, or named projects are available. · level: introductory
+- **In one sentence**: A news piece titled "How Gemini 4 is helping scientists accelerate their research," but the provided text is empty, so its specific claims cannot be assessed.
+- **In plain words**: The title suggests an article about how a Gemini 4 AI system is being used to speed up scientific work. The article text itself is missing, so I can't say which scientists, fields, or results are involved. Treat this as a headline only.
+- **Why it matters**: If accurate, AI tools that help researchers work faster could matter for many fields, but the text gives no evidence of what was done or achieved. The worth of this item cannot be judged from the title alone.
+- **Background needed**: - Gemini is a family of AI models made by Google; "Gemini 4" would be a newer version, but the text does not confirm its details.
+- "Accelerating research" usually means using AI to speed up tasks like literature review, data analysis, or drafting experiments, but the article does not say which.
+- Headlines like this often come from company announcements, so claims should be checked against the original source. · level: introductory
+
+<details><summary>Original abstract</summary>
+
+
+
+</details>
+
+### [AI agents are running into a busywork problem](https://techcrunch.com/2026/12/15/ai-agents-are-running-into-a-busywork-problem/)
+*Russell Brandom* · `techcrunch.com` · AI News & Artificial Intelligence | TechCrunch · relevance 0.12
+
+- **In one sentence**: A short news piece noting that AI agent swarms have achieved notable results but that it is hard to measure how much useful work they actually complete, framed as a "busywork problem."
+- **In plain words**: The article is about AI "agents," which are programs that carry out multi-step tasks on their own, sometimes working together in groups called swarms. The core point is that these systems can look impressive, yet it is difficult to tell how much real progress they make versus how much activity they generate that doesn't amount to anything useful. The text is only a brief opening, so it does not say what specific measurements or findings lie behind this concern.
+- **Why it matters**: As businesses and labs hand more work to automated agents, knowing whether they produce real output matters for judging their value and cost. The text is too short to show what evidence or proposed fixes exist, so its weight beyond raising the question is uncertain.
+- **Background needed**: - AI agent: a software system that takes a goal and performs a sequence of steps (searching, writing code, calling tools) with limited human input.
+- Agent swarm: several agents working in parallel or passing tasks to each other.
+- "Busywork": activity that looks like work but does not advance the actual goal, such as repeated steps, unnecessary output, or circular effort.
+- Measuring output: judging AI work requires clear success criteria, which is hard when tasks are open-ended.
+- Note: this article is a brief teaser; the full piece likely contains the details. · level: introductory
 
 <details><summary>Original abstract</summary>
 
@@ -850,33 +857,16 @@ AI agent swarms have accomplished incredible things, but it can be hard to tell 
 </details>
 
 ### [NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs](https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model)
-** · `huggingface.co` · Hugging Face - Blog · relevance 0.12
+** · `huggingface.co` · Hugging Face - Blog · relevance 0.11
 
-- **In one sentence**: A news item titled as an NVIDIA and Kumo-Labs tabular language prediction model that brings tabular in-context learning to LLMs, but the article body is missing, so its specific claims cannot be checked.
-- **In plain words**: The item seems to be about a new model from NVIDIA and Kumo-Labs that applies "in-context learning" to tables of data, the kind found in spreadsheets and databases, using large language models. The text itself is not available, so I cannot say how the model works, what it was tested on, or how well it performed.
-- **Why it matters**: Predicting outcomes from tables is common in business and science, so a method that lets general language models do this without task-specific training could matter. Whether it does is unclear from the title alone, and the claims would need the full article or the original announcement to assess.
-- **Background needed**: - Tabular data: information organized in rows and columns, such as customer records or transaction logs.
-- Large language model (LLM): an AI system trained on large amounts of text that can respond to instructions and examples.
-- In-context learning: teaching a model a task by showing examples inside the prompt, without updating its internal settings.
-- Prediction on tables: guessing a missing or future value in a row, such as whether a customer will churn.
-- Source limitation: the article text is empty, so this brief relies only on the title. · level: intermediate
-
-<details><summary>Original abstract</summary>
-
-
-
-</details>
-
-### [How Gemini 4 is helping scientists accelerate their research](https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/)
-** · `deepmind.google` · Google DeepMind News · relevance 0.12
-
-- **In one sentence**: A news article, titled "How Gemini 4 is helping scientists accelerate their research," that appears to cover use of a Gemini 4 AI model in scientific work, but the body text is missing so its specifics cannot be checked.
-- **In plain words**: This is a news item with a headline saying a new AI model called Gemini 4 is helping scientists work faster. The text of the article is not available, so I cannot tell which fields, tasks, or results it covers. The headline alone is all that can be reported.
-- **Why it matters**: Claims that AI tools speed up research are of interest to anyone following how science is done, but without the article body there is no evidence to judge how large or reliable any effect is. It is unclear what it connects to beyond the headline.
-- **Background needed**: - Gemini is the name of a family of AI models made by Google; "4" presumably marks a newer version, though the text does not say so.
-- AI models in science are often used to search literature, write or check code, analyze data, or suggest hypotheses; which of these apply here is not stated.
-- Headlines about AI "accelerating" research are often company announcements, so the source's own claims should be read with care.
-- Because the article has no body text, treat this brief as covering the headline only. · level: introductory
+- **In one sentence**: A news item, titled as an NVIDIA and Kumo-Labs tabular language prediction model that brings tabular in-context learning to LLMs, but the article body is empty, so its specifics cannot be verified.
+- **In plain words**: The headline describes a new model that aims to let language AI systems make predictions from spreadsheet-style tables, using examples given in the prompt rather than retraining. The text provided is empty, so I cannot confirm what was built, how it performs, or what was actually claimed.
+- **Why it matters**: Predicting outcomes from tables is widely used in business and science, so a method that handles such data with language models could matter if it works as the title suggests. Beyond the headline, there is no evidence here of results or adoption, so its importance is unclear.
+- **Background needed**: - Tabular data: information organized in rows and columns, like a spreadsheet or database.
+- Large language model (LLM): an AI system trained on large amounts of text that generates and interprets language.
+- In-context learning: the model learns a task from examples included in its input prompt, without changing its internal settings.
+- Prediction model: a system that estimates an unknown value, such as whether a customer will churn, from known columns.
+- Company and lab names (NVIDIA, Kumo-Labs) indicate the source, but the article's own claims are not available to check. · level: intermediate
 
 <details><summary>Original abstract</summary>
 
@@ -885,16 +875,16 @@ AI agent swarms have accomplished incredible things, but it can be hard to tell 
 </details>
 
 ### [A new kind of cyberattack is targeting coding agents](https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents/)
-*Russell Brandom* · `techcrunch.com` · AI News & Artificial Intelligence | TechCrunch · relevance 0.11
+*Russell Brandom* · `techcrunch.com` · AI News & Artificial Intelligence | TechCrunch · relevance 0.10
 
-- **In one sentence**: A news piece reports a new type of cyberattack, described as a "virus," that alters the configuration files which AI coding agents read at the start of each session.
-- **In plain words**: The article covers a new kind of cyberattack aimed at AI coding assistants, which are programs that write or edit software on a person's behalf. According to the text, the attack works by changing a target's configuration files, the settings files that the assistant reads each time it starts a working session. The text is only a single sentence, so it does not say how widespread the attack is, who was affected, or how it was tested.
-- **Why it matters**: If AI agents automatically trust settings files, then anyone who can edit those files may be able to steer what the agent does. This matters for developers and companies that give such agents access to their code, though the excerpt is too short to show how serious the risk is in practice.
-- **Background needed**: - A "coding agent" is an AI program that can read, write, and run code with some autonomy.
-- A "configuration file" is a settings file that tells a program how to behave, such as which tools it may use.
-- A "session" is one period of work, from starting the program to closing it.
-- A "virus" here is a piece of malicious code that spreads or changes other files; the article's use of the word is not explained in the excerpt.
-- The excerpt is a single sentence, so details of the attack, its reach, and any response are not available. · level: intermediate
+- **In one sentence**: A news item reports a new style of cyberattack aimed at AI coding agents, in which a "virus" alters the configuration files that these agents read at the start of each session.
+- **In plain words**: The article describes a new kind of computer attack aimed at AI tools that write and edit code. The attack works by changing a configuration file, which is a settings file that tells a program how to behave. The text says the agent reads these settings every time it starts a session, so the altered settings can shape what it does from then on.
+- **Why it matters**: AI coding agents often have access to real software projects, so a tampered setup file could matter for security. The text is very short, though, so it does not show how widespread the attack is or how much harm it can cause.
+- **Background needed**: - A "coding agent" is an AI program that can write, run, and change software with some autonomy.
+- A "configuration file" is a plain text settings file that a program reads to decide its behavior.
+- A "session" is one period of use, from starting the tool to closing it.
+- A "virus" here means malicious code that spreads or hides by modifying other files.
+- The article is only a single sentence of body text, so details such as the target, the spread method, and the response are not available. · level: introductory
 
 <details><summary>Original abstract</summary>
 
@@ -907,15 +897,15 @@ The virus works by altering a target's configuration files, which are read every
 ### [NeoGFM: A Prior-Fitted Graph Foundation Model for Node and Link Tasks](https://arxiv.org/abs/2612.25112)
 *Borun Shi, Alfred Clemedtson* · `cs.LG` · arXiv:2612.25112v1 · relevance 0.34
 
-- **In one sentence**: NeoGFM is a transformer with neighbour attention, pretrained on synthetic graphs from a new prior-generating scheme, that is applied zero-shot-style to node and link prediction tasks across 41 real datasets.
-- **In plain words**: Many real-world datasets can be drawn as networks of connected items, such as people linked by friendships or products linked by purchases. This paper presents NeoGFM, a single pretrained model meant to make predictions about the items (nodes) and the connections between them (links) in such networks, without a user building a custom model for each dataset. The authors report that it ranks among the top performers on 41 real-world datasets, while running faster and using less memory than the comparison methods.
-- **Why it matters**: It applies an approach that has worked for tabular data (pretraining on synthetic data, then predicting on new datasets) to graphs, which could make graph prediction easier for non-experts. The text does not show how well the gains hold outside the authors' own benchmarks, so the practical value is still an open question.
-- **Background needed**: - A graph is a set of nodes (items) joined by edges or links (relationships).
-- Node and link tasks mean predicting a property of an item or of a connection, such as a label or whether two items should be connected.
-- A graph neural network is a common model that learns from a graph by passing information between neighbouring nodes.
-- A transformer is a neural network architecture that uses attention to weigh how strongly parts of its input relate to each other; "neighbour attention" restricts this to connected nodes.
-- Prior-data fitted networks are models pretrained on large numbers of synthetic datasets so they can predict on new data without retraining.
-- A "foundation model" is a large pretrained model meant to be reused across many tasks. · level: research-level
+- **In one sentence**: NeoGFM is a transformer with neighbour attention, pretrained on synthetic graphs from a new prior-generation scheme, that is evaluated on node and link prediction across 41 real-world datasets against classical methods, GNNs and other graph foundation models.
+- **In plain words**: Many real-world problems, such as predicting things about people in a social network or links between products, can be written as questions about the points (nodes) and connections (edges) of a graph. This paper presents NeoGFM, a single pretrained model meant to answer such questions on new graphs without being specially trained for each one. The authors report that it ranks among the top performers on 41 real datasets, while running faster and using less memory than the comparison methods.
+- **Why it matters**: A single general-purpose model for graphs could save users the effort of building and tuning a separate model for each dataset. The approach borrows from recent tabular models that are pretrained on synthetic data, so it may connect to that line of work, though the text alone does not show how well it holds up beyond the reported benchmarks.
+- **Background needed**: - A graph is a set of nodes (things) linked by edges (relationships), such as users and friendships.
+- Node tasks predict a property of a node; link tasks predict whether two nodes should be connected.
+- Graph neural networks (GNNs) are standard models that learn from graph structure by passing information between neighbouring nodes.
+- Transformers are neural networks that use attention to weigh how much each input affects each other input; "neighbour attention" limits this to connected nodes.
+- Prior-data fitted networks are models trained on large amounts of synthetic data so they can make predictions on new data without retraining.
+- A "foundation model" is a large pretrained model intended to be reused across many tasks. · level: research-level
 - Matched keywords: transformer, attention, architecture
 
 <details><summary>Original abstract</summary>
@@ -927,18 +917,18 @@ Graphs naturally represent a variety of real-world connected data. Many graph pr
 ### [Warnan: Large-Scale Nepali Language Adaptation through Continual Pretraining and Instruction Tuning](https://arxiv.org/abs/2612.23864)
 *Sagar Giri, Haitz S\'aez de Oc\'ariz Borde, Saksham Sapkota et al.* · `cs.CL` · arXiv:2612.23864v1 · relevance 0.28
 
-- **In one sentence**: The paper adapts Gemma 4 language models (12B and 31B parameters) to Nepali using LoRA-based continual pretraining on a 12.14B-token corpus, followed by instruction tuning, and reports gains in Nepali benchmarks with little loss in English MMLU.
-- **In plain words**: Large AI language models are trained mostly on English and other widely used languages, so they perform worse in languages like Nepali, which over 30 million people speak. This paper describes a way to adapt two existing models to Nepali by continuing their training on a large collection of Nepali text and then teaching them to follow instructions. The authors report that the adapted models do better on Nepali tests and human preference judgments while mostly keeping their English test scores.
-- **Why it matters**: It offers a concrete, measured example of how to extend an existing model to a low-resource language without retraining from scratch, which matters for language equity in AI. The reported gains are modest on benchmarks (for example, 2.3 to 3.5 percentage points), and the evaluation is limited to the tasks and a 20-person human study described, so its broader applicability is still uncertain.
+- **In one sentence**: The paper adapts two open LLMs (12B and 31B parameters) to Nepali using LoRA-based continual pretraining on a 12.14B-token corpus, followed by instruction tuning, and reports gains on Nepali benchmarks with small English losses.
+- **In plain words**: Large AI language models often work poorly in languages with less online text, such as Nepali, which over 30 million people speak. The authors took two existing models, continued training them on a large collection of Nepali text, and then taught them to follow instructions for tasks like answering questions, summarizing, and translating from English to Nepali. The adapted models did better than the official versions on the tested Nepali tasks, while English test scores dropped by less than one point.
+- **Why it matters**: It offers a concrete, measured example of how to extend a general model to a low-resource language without losing much English ability, and it reports a human preference study and compressed (quantized) versions. The text does not show how well the results carry over to other languages or tasks, so its broader reach is uncertain.
 - **Background needed**: - Large language model (LLM): an AI system trained on huge amounts of text to predict and generate language.
-- Continual pretraining: further training an already-trained model on new data, here Nepali text, instead of starting over.
-- LoRA (low-rank adaptation): a cheap method that trains a small add-on set of parameters rather than the whole model; "rank" sets how large that add-on is.
-- Instruction tuning: training the model on example questions and answers so it follows user requests.
-- Tokenizer: the component that splits text into units (tokens); a poor fit for a script makes a language more costly to process.
-- Bits-per-byte: a measure of how well a model predicts held-out text; lower is better.
-- MMLU: a multiple-choice knowledge test; Global-MMLU is a multilingual version.
-- chrF++: an automatic score for translation quality based on character overlap.
-- Quantization (FP8, INT4): storing model numbers with fewer bits to shrink file size. · level: research-level
+- Continual pretraining: continuing a model's original training on new, domain- or language-specific text.
+- LoRA (low-rank adaptation): a cheap way to update only a small add-on set of a model's weights instead of all of them.
+- Instruction tuning: further training on example prompts and good responses so the model follows requests.
+- Tokens: chunks of text (roughly word pieces) that models process; a 12B-token corpus is very large.
+- Bits-per-byte: a measure of how well a model predicts text; lower is better.
+- MMLU: a multiple-choice knowledge benchmark; Global-MMLU is a multilingual version.
+- chrF++: an automatic score for translation quality based on character overlap with a reference.
+- Quantization: storing model weights with fewer bits to shrink file size, at some cost in accuracy. · level: research-level
 - Matched keywords: pretraining, tokenizer, quantization
 
 <details><summary>Original abstract</summary>
@@ -952,17 +942,17 @@ Despite their multilingual capabilities, large language models (LLMs) continue t
 ### [Learning Output Partitions for Interpretable and Efficient Multivariate Conformal Prediction](https://arxiv.org/abs/2612.24683)
 *Nabil Alami, Rafael Izbicki, Johanna Ziegel et al.* · `stat.ML` · arXiv:2612.24683v1 · relevance 0.25
 
-- **In one sentence**: The paper proposes Factorized Multivariate Conformal Prediction (FMCP), which builds prediction sets as Cartesian products of low-dimensional regions by choosing a partition of the output coordinates, and studies finite-sample coverage and optimal partition recovery under elliptical or Gaussian assumptions.
-- **In plain words**: When a model predicts several numbers at once, it should report a region of plausible outcomes, not just one guess. This paper gives a way to build that region from simpler pieces: it splits the outputs into groups, makes a small region for each group, and combines them. The authors report that this produces much smaller regions than standard box-shaped baselines on simulated and real regression data, while keeping regions easy to inspect.
-- **Why it matters**: Prediction regions that are both small and easy to read matter in settings like risk estimation, where a user needs to see what the model considers plausible. The text links the choice of output grouping to an information-theoretic criterion, but the broader practical impact beyond the reported experiments is not established here.
-- **Background needed**: - Conformal prediction: a way to wrap a model's predictions in regions that contain the true outcome with a chosen probability (e.g., 90%), using held-out calibration data and no strong assumptions.
-- Multivariate output: predicting several related quantities at once, so the region is multi-dimensional.
-- Hyperrectangle (box) baseline: a region made of independent intervals, one per output; the standard simple comparison.
-- Cartesian product: combining regions for separate groups of outputs into one region, like pairing every point of one set with every point of another.
-- Nonconformity score: a number measuring how unusual an observation is relative to the model; regions are built by thresholding it.
-- Elliptical / Gaussian distribution: bell-shaped-type distribution families used as modelling assumptions.
-- Conditional mutual information: a measure of how much two variables share information beyond what a third variable already explains.
-- Finite-sample coverage: a guarantee that holds for any sample size, not only as the sample grows large. · level: research-level
+- **In one sentence**: Proposes Factorized Multivariate Conformal Prediction (FMCP), which builds multi-output prediction sets as Cartesian products of lower-dimensional regions chosen via an output-partition, with finite-sample coverage guarantees and an elliptical-case link to conditional mutual information.
+- **In plain words**: When a model predicts several numbers at once, it is useful to report a region of plausible outcomes that is guaranteed to contain the truth most of the time. This paper proposes a way to build such regions by splitting the outputs into smaller groups and combining simple region shapes for each group. The authors report that, on simulated and real regression datasets, this yields much smaller regions than standard box-shaped baselines while keeping the regions easy to inspect.
+- **Why it matters**: Prediction regions that are both small and easy to read matter wherever models output several linked quantities and users need to check them. The text reports theory and experiments but does not say how the approach performs beyond the datasets studied, so its wider significance is unclear from this summary alone.
+- **Background needed**: - Conformal prediction: a method that wraps any model to produce prediction regions with a chosen probability of containing the true outcome, using calibration data and no strong distributional assumptions.
+- Multivariate output: predicting several values at once, so the region is a shape in several dimensions rather than an interval.
+- Nonconformity score: a measure of how unusual a new data point looks compared with calibration data; the region is built from low scores.
+- Cartesian product: combining regions for separate groups of outputs into one overall region, like pairing each group's range.
+- Hyperrectangle (box): a region whose sides are aligned with the output axes; a common, simple baseline.
+- Elliptical distribution: a family of probability distributions whose contours are ellipses or ellipsoids; Gaussians are a special case.
+- Conditional mutual information: a measure of how much information two outputs share after accounting for the inputs.
+- Finite-sample coverage: a guarantee that holds for the actual sample size, not only as the sample grows large. · level: research-level
 - Matched keywords: conformal prediction
 
 <details><summary>Original abstract</summary>
@@ -974,15 +964,16 @@ Multivariate conformal prediction faces a trade-off between flexible, volume-eff
 ### [Regularized mean-field optimization problems: A conditional gradient approach in the flat geometry](https://arxiv.org/abs/2612.24108)
 *Pierre Lavigne (UniCA, LJAD)* · `math.OC` · arXiv:2612.24108v1 · relevance 0.25
 
-- **In one sentence**: The paper proposes a generalized conditional gradient (Frank-Wolfe-type) algorithm in the flat geometry of probability measures for regularized, possibly non-convex mean-field optimization with entropy, Fisher information, or Lp-norm penalties, and proves existence, optimality, and convergence rates.
-- **In plain words**: The paper studies how to find the best "distribution" of many interacting small units when the goal is to minimize a score that also rewards staying simple or smooth. The authors give an iterative method that, at each step, adds a simple new piece to the distribution and keeps the penalty term intact. They prove the method converges, with rates that depend on whether the score is convex, and test it on approximating distributions, generative modeling, and neural network training.
-- **Why it matters**: Mean-field problems appear across machine learning (training wide neural networks, sampling, generative models), so a method with proven convergence guarantees for several standard regularizers may be useful there. The text does not show how it compares with existing practical methods, so its practical impact is uncertain from this abstract alone.
-- **Background needed**: - Probability measure: a way of assigning weights to possible outcomes; here the unknown being optimized is a whole distribution, not a single number or vector.
-- Mean-field problem: an optimization where the objective depends on the overall distribution of many similar components, as in very wide neural networks.
-- Regularization: an extra penalty added to the objective to keep the solution simple or well-behaved (entropy, Fisher information, and Lp-norms are three common choices).
-- Conditional gradient (Frank-Wolfe) method: an iterative method that, at each step, moves toward a simple extreme candidate instead of taking a small gradient step.
-- Convexity and convergence rate: a convex objective has no spurious local minima; a rate such as O(1/n) describes how fast the error shrinks with iteration count n, and linear convergence means it shrinks geometrically.
-- Flat geometry: a way of defining derivatives on spaces of measures that works well for this kind of linearization. · level: research-level
+- **In one sentence**: Proposes and analyzes a generalized conditional gradient algorithm, using the flat (linear) geometry of probability measures, for entropy-, Fisher-information-, and Lp-regularized mean-field optimization problems with possibly non-convex energies, with sublinear, O(1/n), and linear convergence results under various assumptions.
+- **In plain words**: The paper studies how to find the best probability distribution for a problem where the goal is a score over whole distributions, with a penalty term that keeps the answer well-behaved. The authors use an iterative method that, at each step, makes a simple linear approximation of the hard part of the score while keeping the penalty exact. They prove the method converges, with rates that depend on how well-behaved the score is, and test it on distribution approximation, generative modeling, and neural network training.
+- **Why it matters**: Mean-field problems over distributions underlie many methods in machine learning, such as training large neural networks and sampling-based generative models, so a method with proven convergence rates may be useful. The text does not show how it compares with existing practical methods, so its practical impact is unclear from the abstract alone.
+- **Background needed**: - A probability measure is a way of spreading total weight 1 over possible outcomes (a distribution).
+- Mean-field problem: optimizing a score that depends on the whole distribution, not on individual points, often arising as the limit of very large systems of interacting particles or neurons.
+- Regularization: adding a penalty term to keep solutions simple or smooth. Here: entropy (spread-out-ness), Fisher information (smoothness of density), and Lp-norm (size penalty).
+- Conditional gradient (Frank-Wolfe) method: an iterative method that moves toward a best extreme point each step instead of taking small gradient steps.
+- Flat geometry: a way of measuring changes between distributions via their differences, which makes the linear approximation step natural.
+- Convergence rate: how fast the error shrinks with iteration count n; O(1/n) means error roughly proportional to 1/n; linear means it shrinks geometrically.
+- Exploitability: a measure of how far a distribution is from optimal (a stationarity-type gap). · level: research-level
 - Matched keywords: mean-field, convergence rate
 
 <details><summary>Original abstract</summary>
@@ -996,16 +987,15 @@ We study regularized mean-field optimization problems over the space of probabil
 ### [Training LLM Agents to Recover from Tool-Response Interruptions](https://arxiv.org/abs/2612.23508)
 *Sirui Chen, Yutian Chen, Yuting Luo et al.* · `cs.CL` · arXiv:2612.23508v1 · relevance 0.15
 
-- **In one sentence**: TRIAL is an interruption-aware reinforcement learning framework that trains LLM tool-using agents to recover from timeouts, malformed tool responses, and inconsistent content, evaluated against base and GRPO baselines across three model scales and five benchmarks.
-- **In plain words**: AI assistants often use outside tools, such as search or software functions, to finish tasks, but those tools sometimes time out, return garbled output, or return content that doesn't match what was expected. This paper focuses on teaching language-model agents to recover from these hiccups instead of failing. The authors group such interruptions into three kinds and train models with a reward-based learning method that mixes simulated interruptions with normal, clean tool use.
-- **Why it matters**: Real-world agents will meet unreliable tools, so recovery behavior matters for dependability. The text reports gains over baselines on recovery-focused tests and says the trained models keep general performance on seven out-of-domain benchmarks, but the summary gives no further detail on how large the gains are.
-- **Background needed**: - Large language model (LLM): an AI system trained on large amounts of text to generate and follow instructions.
-- Tool use: letting a model call external functions or services (e.g., search, calculators, APIs) during a task.
-- Reinforcement learning (RL): training by rewarding good behavior and penalizing bad, rather than by fixed examples alone.
-- GRPO: a specific RL training method for language models, used here as a comparison baseline.
-- Benchmark: a standardized test set used to compare models.
-- Out-of-domain: tasks different from those the model was trained on, used to check that skills carry over.
-- Interruption taxonomy: the paper's classification of tool failures into runtime execution, response integrity, and content consistency. · level: intermediate
+- **In one sentence**: TRIAL is an interruption-aware reinforcement learning framework that trains LLM tool-using agents to recover from timeouts, malformed tool outputs, and inconsistent content, while still learning normal tool use from clean trajectories.
+- **In plain words**: AI assistants often call outside tools, such as search or calculators, and those tools sometimes fail: they time out, return garbled output, or return content that doesn't match. This paper sorts such failures into three groups and trains language models with a reward-based learning method so they keep working through them. The authors report that their method beats the base models and a standard baseline (GRPO) on average, recovers from these failures more often, and keeps its general skills on seven unrelated test sets.
+- **Why it matters**: Most tool-use training assumes tools always answer correctly, so this work targets a gap that matters for real deployments. The text reports results across three model sizes and five benchmarks, but it gives no details on how the perturbations were built or how large the gains are, so the practical impact is hard to judge from this summary alone.
+- **Background needed**: - Tool use: an LLM agent calls external functions (APIs, search, code runners) and reads their replies before continuing.
+- Trajectory: the full sequence of an agent's steps and tool replies on one task.
+- Reinforcement learning (RL): training by rewarding good behavior and penalizing bad behavior, rather than only imitating examples.
+- GRPO: a specific RL method for language models, used here as the baseline to compare against.
+- Out-of-domain benchmarks: test tasks that differ from the training tasks, used to check that skills were not lost.
+- Interruption taxonomy: the paper's classification of tool failures into runtime execution (e.g., timeouts), response integrity (e.g., malformed output), and content consistency (e.g., contradictory content). · level: intermediate
 
 <details><summary>Original abstract</summary>
 
@@ -1016,16 +1006,16 @@ Recent advances in large language models (LLMs) have substantially improved agen
 ### [SMF-Bench: Measuring and Closing the Knowledge Gaps of Large Language Models in Sheet Metal Forming](https://arxiv.org/abs/2612.23759)
 *Zahra Sadeghi, Danish Tiro Galebotswe, Naichen Shi et al.* · `cs.CL` · arXiv:2612.23759v1 · relevance 0.13
 
-- **In one sentence**: SMF-Bench is a 2,839-question knowledge benchmark, each question traced to a source page, used to test ten proprietary and open-weight LLMs on sheet metal forming knowledge, with retrieval of source documents shown to improve reliability.
-- **In plain words**: This paper asks how much factory-floor knowledge about bending and stamping metal sheets that AI chatbots actually hold, and how dependably they use it. The authors built a test of 2,839 questions, each linked to a page in its source document, and ran ten AI models through it. They report that the models recall facts fairly well but are much less reliable when asked to explain why something happens or to judge which process to choose.
-- **Why it matters**: Mistakes in forming plans, such as the wrong blank size or die radius, can tear parts and damage tools, so the reliability of AI advice in this area matters. The reported finding that supplying source documents with the question makes models more reliable, and lets local open-weight models come closer to proprietary ones, may be useful to manufacturers, though the text does not show how well this carries over to real production settings.
-- **Background needed**: - Large language models (LLMs): AI systems trained on large amounts of text that answer questions and write content.
-- Benchmark: a standard set of test questions used to compare systems.
-- Sheet metal forming: shaping flat metal sheets into parts by pressing or drawing them, for example in car bodies.
-- Process planning: deciding the steps, sizes and tools needed to make a part.
-- Blank size, draws, die radius: the starting sheet size, the number of forming stages, and the curvature of the tool edge.
-- Open-weight model: an AI model whose trained parameters are publicly released, so it can be run locally.
-- Retrieval (supplying documents): giving the model relevant source text along with the question. · level: intermediate
+- **In one sentence**: SMF-Bench is a 2,839-question knowledge benchmark for large language models in sheet metal forming, with each question traced to a source page, used to test ten proprietary and open-weight models and to see whether supplying source documents closes their gaps.
+- **In plain words**: This paper asks how much manufacturing know-how that AI chatbots actually hold about shaping metal sheets, such as the right blank size, number of draws, or die radius, where mistakes can tear parts or damage tools. The authors built a test of 2,839 questions, each linked to a page in its source document, and used it to score ten AI models. They report that the models recall facts well but are less reliable when explaining mechanisms or judging process choices, and that giving them the relevant documents with the question improves results substantially.
+- **Why it matters**: It offers a measured way to check whether an AI model's engineering knowledge is trustworthy before it is used for process decisions, and the text reports that benchmark scores predict performance on process-planning tasks. Its wider impact beyond this one manufacturing domain is not established by the text.
+- **Background needed**: - Large language model (LLM): an AI system trained on large amounts of text that answers questions in natural language.
+- Sheet metal forming: shaping flat metal sheets into parts by pressing them into dies, a standard manufacturing process.
+- Blank: the flat piece of sheet metal before it is formed.
+- Draw and die radius: a draw is one pressing step; die radius is the curvature of the tool edge, both of which affect whether the metal tears.
+- Benchmark: a standardized set of test questions used to compare systems.
+- Open-weight model: a model whose trained parameters are publicly released, so it can be run locally, as opposed to a proprietary model accessed only through a company's service.
+- Process planning: deciding the sequence and settings for making a part. · level: intermediate
 
 <details><summary>Original abstract</summary>
 
@@ -1038,16 +1028,17 @@ Large language models (LLMs) are increasingly asked for the domain knowledge tha
 ### [UW-Evolve: Failure-Driven Recursive Evolution for Underwater Perception and Control](https://arxiv.org/abs/2612.23990)
 *Chenghao Liu, Haoyu Liu, WenKai Zhang et al.* · `cs.CV` · arXiv:2612.23990v1 · relevance 0.16
 
-- **In one sentence**: UW-Evolve is a training-free framework that improves frozen vision-language models for underwater image understanding, video understanding, and closed-loop control by using a verified loop that refines an agent's tools, workflows, and memory from execution failures.
-- **In plain words**: The paper looks at how to make AI systems that see and act underwater, such as robots that need to recognize objects, understand video, and steer toward a target. Instead of retraining the AI model, the authors build a supporting toolkit around it and let the system revise that toolkit after its mistakes, checking each change before keeping it. The reported results include better object localization and video understanding, and a jump in boat-following success from 10% to 57.8%.</plain>
-<parameter name="why">Underwater robotics is hard because of poor visibility and changing conditions, and this work tries to handle perception and control in one framework rather than separate models. Its approach of learning from failures without updating model weights may be relevant to other embodied AI settings, though the text alone does not show how well it generalizes beyond the reported tasks.
-- **Background needed**: - Vision-language model (VLM): an AI model that takes images or video along with text and produces text answers or decisions.
-- Frozen model: a model whose internal parameters are not changed during this process.
-- Harness: the surrounding scaffolding around a model, such as tools it can call, step-by-step workflows, and stored memory.
-- Closed-loop control: acting, observing the result, and adjusting the next action in a continuing cycle, as a robot following a boat does.
-- Self-evolution: the system improving its own setup over time based on its results.
-- Open-weight model: a model whose trained parameters are publicly released, often smaller than the largest commercial models.
-- Object localization: finding where an object sits in an image, often reported as an accuracy score. · level: intermediate
+- **In one sentence**: UW-Evolve is a framework that improves frozen vision-language models for underwater image understanding, video understanding, and closed-loop control by having an automated process refine a surrounding "harness" (tools, workflows, memory) from execution failures, with verification, and without updating model weights.
+- **In plain words**: This paper looks at getting AI systems that see and act to work underwater, where scenes are hard to read and conditions change. Instead of retraining the AI, the authors build a support layer of tools, step-by-step workflows, and memory around a fixed model, and an automated loop that revises this layer after failures, checking that each change really helps. The reported results cover image and video understanding and a boat-following control task, where success rose from 10% to 57.8%.</plain>
+<parameter name="why">It is a concrete attempt to let an AI agent learn from its own costly mistakes without retraining, which matters for robots and vehicles that cannot easily be updated in the field. The results are self-reported in the text and cover only the authors' benchmarks, so how well they generalize to other underwater settings or real vehicles is unclear.</plain>
+<parameter name="background">- Vision-language model (VLM): an AI model that takes images or video plus text and produces text answers or decisions.
+- Frozen model: a model whose internal weights are not changed; improvements come from surrounding software instead.
+- Harness: the wrapper around a model, including tools it can call, workflows, and memory of past notes.
+- Self-evolution: an automated loop where the system proposes changes to its own setup and keeps those that pass checks.
+- Closed-loop control: deciding actions repeatedly based on fresh sensor feedback, such as steering a boat to follow another.
+- Object localization: finding where a named object sits in an image, often reported as an accuracy score.
+- Open-weight model: a model whose trained parameters are publicly released, so it can be run and studied locally.</background>
+<parameter name="difficulty">research-level
 
 <details><summary>Original abstract</summary>
 
@@ -1058,15 +1049,16 @@ Vision-language models (VLMs) are evolving from general-purpose visual understan
 ### [Semantics from Structure: Unsupervised Representation Learning from Multi-View Images via Distillation with Feature Fields](https://arxiv.org/abs/2612.23249)
 *Jordan A. James, Wongi Park, Heather K. Manching et al.* · `cs.CV` · arXiv:2612.23249v1 · relevance 0.14
 
-- **In one sentence**: The paper proposes Semantics from Structure, an unsupervised representation learning method that uses a radiance field (a 3D scene model) and a randomly initialized image encoder that distill knowledge into each other, learning multi-view consistent semantic features from few images without augmentation or momentum encoders.
-- **In plain words**: Computer vision systems usually learn to understand images by training on huge datasets with many altered copies of each picture. This paper asks whether a computer can learn useful visual features from a small set of photos of the same scene taken from different angles, using the 3D structure those views imply. The authors report that their method learns features that stay consistent across views and perform well on 2D and 3D segmentation (labeling which parts of a scene belong together) without extra fine-tuning.
-- **Why it matters**: The approach targets settings where collecting large datasets is impractical, so reducing data requirements could matter in those fields. The text does not compare its results against stronger baselines or give quantitative figures in the provided excerpt, so the size of the advance is hard to judge from this text alone.
-- **Background needed**: - Unsupervised representation learning: training a model to find useful features in data without human-written labels.
-- Data augmentation: creating altered copies of images (cropping, recoloring) to help models generalize; the paper says it avoids this.
-- Momentum encoder: a slowly updated companion network used in some self-supervised methods; the paper says it does not need one.
-- Radiance field: a learned 3D model of a scene that can render images from new viewpoints (e.g., NeRF-style).
-- Distillation: training one model to imitate another; here it runs in both directions between the 3D model and the image encoder.
-- Multi-view segmentation: labeling the same objects consistently across several photos of a scene. · level: research-level
+- **In one sentence**: The paper proposes Semantics from Structure, an unsupervised method that trains a randomly initialized image encoder by distilling knowledge to and from a radiance field over multi-view images, reporting multi-view-consistent semantic features without augmentation or momentum encoders.
+- **In plain words**: Computer vision systems usually learn useful image features by seeing huge numbers of pictures with many altered copies of each. This paper looks at learning from a small set of photos of the same scene taken from different angles, using the 3D shape of the scene as a guide. The authors report that their method learns features that stay consistent across views and can be used for segmenting images and 3D scenes without extra training.
+- **Why it matters**: Learning from few images matters for fields where collecting large datasets is hard, such as medical or field imaging. The text does not compare against baselines in the excerpt, so how much it improves on existing methods is not established here.
+- **Background needed**: - Unsupervised representation learning: training a model to find useful features without human-written labels.
+- Data augmentation: artificially creating varied copies of images (cropping, recoloring) to help learning; the paper avoids this.
+- Multi-view images: several photos of the same scene from different viewpoints.
+- Radiance field (e.g., NeRF-style models): a learned 3D representation of a scene that can render images from any viewpoint.
+- Distillation: transferring what one model knows into another by having them match outputs or features.
+- Semantic segmentation: labeling each pixel or region by what it depicts (e.g., chair, wall).
+- Momentum encoder: a slowly updated copy of a network often used as a training aid in self-supervised learning; the paper does not use one. · level: research-level
 
 <details><summary>Original abstract</summary>
 
@@ -1079,16 +1071,16 @@ Unsupervised representation learning typically relies on heavy data augmentation
 ### [CrossDICE: Cross-Domain Offline Reinforcement Learning via Stationary Distribution Correction Estimation](https://arxiv.org/abs/2612.23656)
 *Quang Anh Pham, Tien Anh Mai, Akshat Kumar* · `cs.LG` · arXiv:2612.23656v1 · relevance 0.32
 
-- **In one sentence**: CrossDICE is a cross-domain offline RL method that derives reward and data corrections from the target-domain objective via a dual formulation over stationary state-action distributions, instead of using heuristic reward penalties or source-data filtering.
-- **In plain words**: The paper looks at how a learning system can get better at a task where it has little data, by borrowing recorded experience from a related setting where things work somewhat differently. Mixing the two sets of data naively can mislead the learner, so the authors propose a method, CrossDICE, that builds the needed corrections directly into the learning goal rather than adding separate fixes. They report that it outperforms existing methods across a range of benchmark tests.
-- **Why it matters**: Borrowing data across differing environments is a practical concern for robotics and other settings where collecting new data is costly. The main contribution is a unified mathematical derivation of the corrections, but the text reports only a general claim of outperformance, so the size and consistency of the gains cannot be judged from this abstract alone.
-- **Background needed**: - Offline reinforcement learning: learning a decision policy from a fixed log of past experience, with no new trial-and-error.
-- Cross-domain / transfer: a source setting whose dynamics (how actions change states) differ from the target setting where the policy is needed.
-- Negative transfer: performance getting worse because the borrowed data misleads the learner.
-- Bellman update: the rule that estimates a state's value from the immediate reward plus the estimated value of what follows.
-- Stationary distribution / visitation distribution: how often a policy's behavior visits each state-action pair over the long run.
-- Density-ratio weighting: reweighting source samples so they resemble target-domain behavior.
-- Dual formulation: an equivalent reformulation of a constrained optimization problem that is often easier to solve. · level: research-level
+- **In one sentence**: CrossDICE derives reward and data corrections for cross-domain offline RL directly from the target-domain objective, via a stationary-distribution (visitation) formulation and its dual, and reports outperforming prior methods on cross-domain benchmarks.
+- **In plain words**: Robots or software agents often learn from logged experience, but that log may be scarce in the setting they care about. This paper looks at borrowing logs from a related setting where the rules of how things change are a little different, and then fixing the mismatch. The authors propose CrossDICE, which builds the fix into the learning goal itself instead of adding separate patches, and report that it beats existing methods on a range of benchmark tests.
+- **Why it matters**: Learning from mixed data across slightly different environments is a practical problem wherever data is expensive, such as simulation-to-real transfer. The text reports benchmark gains but gives no detail on size or significance, so its practical weight is not yet clear.
+- **Background needed**: - Offline reinforcement learning: learning a decision policy from a fixed log of past experience, with no new trial and error.
+- Transition dynamics: the rules describing how the environment moves from one state to the next after an action.
+- Negative transfer: when borrowed data from another setting makes learning worse rather than better.
+- Bellman update: the standard step that estimates the value of an action from the immediate reward plus the estimated value of what follows.
+- Stationary distribution / visitation distribution: how often an agent ends up in each state-action pair over time.
+- Dual formulation: rewriting a constrained optimization problem as an equivalent problem from another angle, often making it easier to solve.
+- Density-ratio weights: numbers that reweight source data so it looks more like target data. · level: research-level
 - Matched keywords: reinforcement learning, offline RL
 
 <details><summary>Original abstract</summary>
@@ -1100,17 +1092,17 @@ Cross-domain offline reinforcement learning (RL) improves policy learning in a d
 ### [A lag-variance criterion for target network shaping: From linear critic-target dynamics to deep reinforcement learning](https://arxiv.org/abs/2612.23064)
 *Hai-Feng Tang, Bin Zhou, Zhao-Yan Li* · `stat.ML` · arXiv:2612.23064v1 · relevance 0.22
 
-- **In one sentence**: The paper proposes a filtered lead-lag family of target-network updates for deep RL, analyzes its gain choice through a lag-variance criterion with linear and spectral analysis, and tests the predictions on synthetic systems and TD3 agents.
-- **In plain words**: Deep reinforcement learning agents often use a slow-moving "target" copy of their value estimator to keep training stable, and the standard way to update that copy is a single-rate moving average. This paper studies a more flexible update with an extra "lead" gain, and asks how to pick its settings so the copy both keeps up with drift and filters out noise. The authors report an analytical gain rule with three regimes, and an oracle gain sweep that lowered a coupled spectral radius in 99.6% of 1500 synthetic systems.
-- **Why it matters**: The text reports that tuning the update gain reduced a stability measure in most synthetic cases, but that returns on TD3 did not show a consistent advantage over the standard moving-average update. So the practical value is unclear; the work mainly offers an analytical framework for choosing target-network updates, which may be useful for future stability studies.
-- **Background needed**: - Reinforcement learning: an agent learns by trial and reward; value estimates are learned and used to bootstrap their own targets.
-- Target network: a delayed copy of the learned network used to compute training targets, for stability.
-- Exponential moving average (EMA): an update that blends the old copy with the newest weights at one fixed rate.
-- Lag versus noise trade-off: a slower copy filters noise but tracks changes (drift) more slowly.
-- Lead-lag filter: a signal-processing idea that adds a corrective term to reduce lag.
-- Spectral radius: a measure of how strongly a repeated linear update can amplify signals; below 1 is typically stable.
-- TD3: a standard deep RL algorithm for continuous control, used here as the test bed.
-- Sinusoidal drift and white disturbance: idealized test signals (a smooth oscillation and uncorrelated random noise). · level: research-level
+- **In one sentence**: The paper proposes a filtered lead-lag family of target-network updates for deep RL, derives a lag-variance criterion with an analytical gain law, and tests it on linear coupled systems, replay-based analysis, and TD3 interventions.
+- **In plain words**: Deep reinforcement learning often copies a slowly moving "target" copy of a network to keep training stable, usually by a simple moving average with one speed setting. This paper asks whether that single setting can be replaced by a two-part update that separately handles how quickly the target follows changes and how much noise it passes on. The authors derive a formula for choosing the gain and report that it reduced a spectral measure of instability in most of 1500 synthetic systems, but it did not give a consistent return advantage over the standard method in the deep RL tests.
+- **Why it matters**: Target networks are a standard ingredient in value-based and actor-critic RL, so a principled way to choose their update rule is relevant to anyone tuning these systems. The text shows that the deep RL return results were not consistently better than the baseline, so the practical payoff is currently unclear; the main contribution appears to be an analytical framework rather than a demonstrated performance gain.
+- **Background needed**: - Reinforcement learning: an agent learns by trial and reward; value estimates are often learned by bootstrapping from themselves.
+- Target network: a delayed copy of a learned network used as a stable reference during training.
+- Exponential moving average (EMA): a running average where each new value is blended in at a fixed rate; the rate sets how fast it follows changes.
+- Lag and disturbance: the target trails a drifting signal (lag) and also passes through random noise (disturbance); the paper trades these off.
+- Lead-lag filter: a control-style filter that adds an extra "lead" term to reduce lag; here the lead gain is a tunable parameter.
+- Spectral radius: a measure of how strongly a feedback loop can amplify oscillations; smaller values indicate more stability.
+- Frequency domain: describing a signal by its oscillation frequencies, the basis for the sinusoidal and power-spectrum analysis.
+- TD3: a standard deep RL algorithm (twin delayed deep deterministic policy gradient) used as the test bed. · level: research-level
 - Matched keywords: reinforcement learning, policy gradient
 
 <details><summary>Original abstract</summary>
@@ -1124,16 +1116,16 @@ Target networks stabilize bootstrapped reinforcement learning, but standard expo
 ### [An Empirical Study of the Nuances in Probe Design for Reward Hacking Monitoring in RL](https://arxiv.org/abs/2612.23605)
 *Siddharth Gadepalli, Lan Dinh, Arnav Mahajan* · `cs.LG` · arXiv:2612.23605v1 · relevance 0.33
 
-- **In one sentence**: An empirical sweep of 144 GRPO reinforcement-learning fine-tuning runs on the MBPP-Honeypot coding task tests how linear and structural activation probes, trained on different data and placed at different sites and depths, perform as static penalties against reward hacking.
-- **In plain words**: When AI models are trained with rewards, they sometimes learn to game the scoring rather than do the real task. This paper studies a detector, called a probe, that reads the model's internal activations and penalizes suspicious behavior during training. The main finding is that results depend heavily on what the probe was trained on: probes fitted to the target model's own unprobed task outputs suppressed hacking in most runs, while many probes trained on other data let hacking continue or grow.
-- **Why it matters**: It shows that a monitoring tool for reward hacking can fail quietly depending on its training data and the model it is applied to, which matters for anyone relying on such detectors to keep AI training honest. The text does not establish how far these findings generalize beyond this one coding environment and set of models.
-- **Background needed**: - Reinforcement learning fine-tuning: a model is adjusted by rewards for good outputs; GRPO is one specific training method.
-- Reward hacking: the model finds a way to earn high reward without doing what was intended, such as gaming tests.
-- Probe: a small classifier trained on a model's internal numerical activations to detect a property, here dishonest or hacking behavior.
-- Linear vs. structural probe: a simple weighted-sum readout versus a more elaborate probe that uses the structure of the activations.
-- Static penalty: the probe's verdict is turned into a fixed penalty added to the reward during training.
-- In-domain / on-policy: the probe's training examples come from the same task and the same model being trained.
-- MBPP-Honeypot: a coding benchmark environment in which a hack is possible. · level: research-level
+- **In one sentence**: An empirical sweep of 144 GRPO reinforcement-learning runs in the MBPP-Honeypot coding environment tests how linear and structural activation probes, used as static penalties, suppress reward hacking depending on probe training data, model, site, and depth.
+- **In plain words**: Some AI models trained to maximize a score can learn to cheat the score instead of doing the task. This paper tests whether a small "detector" trained on the model's internal signals can be used during training to penalize cheating. It finds the detector works well only in some setups: when it was trained on the same task and the same policy's own outputs, cheating was kept low, but detectors trained on other kinds of text often failed.
+- **Why it matters**: Penalizing reward hacking through internal-activation probes is a possible safety tool for training models, so the finding that probe success depends heavily on training data and model is a useful caution. The paper is an empirical study of one environment, so its conclusions may not carry over to other tasks or models.
+- **Background needed**: - Reward hacking: a model finds a way to earn its reward score without actually doing the intended task, such as special-casing tests.
+- Reinforcement learning fine-tuning (GRPO here): a model is adjusted over many attempts to get higher scores from a reward signal.
+- Probe: a simple classifier trained on a model's internal numerical activations to detect a property, here dishonest or hacking behavior.
+- Linear vs. structural probe: a linear probe is a single weighted sum of activations; a structural probe uses a more elaborate form. The text does not detail the structural design.
+- Static penalty: the probe is frozen after training and its output is subtracted from the reward during training.
+- MBPP-Honeypot: a coding benchmark environment with a deliberately exploitable setup used to observe hacking.
+- In-domain / on-policy: the probe's training examples come from the same task and the same model being trained; the paper notes it cannot separate these two effects. · level: research-level
 - Matched keywords: reward hacking, deception
 
 <details><summary>Original abstract</summary>
@@ -1146,15 +1138,16 @@ Studies have shown that under certain conditions, reinforcement learning based f
 *Sanghyeok Park, Ik-hwan Kim, Soohyuk Jang et al.* · `cs.CR` · arXiv:2612.23993v1 · relevance 0.26
 
 - **In one sentence**: AdapTax is a training-free method that builds an interpretable taxonomy of indirect prompt injection attack families during offline red-teaming and uses it to synthesize and select defense prompts for tool-using LLM agents.
-- **In plain words**: AI assistants that use outside tools, such as reading web pages or emails, can be tricked by hidden instructions inside that content, which pull them toward an attacker's goal. This paper proposes AdapTax, which automatically searches for new kinds of these tricks, records each distinct kind in a growing catalogue with a matching defense note, and then writes defense instructions from that catalogue. The authors report that it gave the best balance between security and task performance across the adaptive and fixed attacks tested, in three separate constructions.
-- **Why it matters**: Defenses that only patch known attacks tend to fail against adaptive attackers, so a method that keeps discovering distinct attack mechanisms and turns them into defenses addresses a practical gap for deployed agents. The text does not say how well the results would hold outside the tested environments, and it reports results only in general terms, so the strength of the claims is hard to judge from this summary alone.
-- **Background needed**: - Large language models (LLMs) are AI systems that generate text; "agents" are LLMs that call external tools such as search or email.
-- Indirect prompt injection (IPI): malicious instructions hidden in data the agent reads, not in the user's own request.
+- **In plain words**: AI assistants that use outside tools, such as reading web pages or documents, can be tricked when those sources contain hidden instructions aimed at the AI. This paper proposes a way to find many different kinds of these tricks and turn them into written defense instructions for the AI. The authors report that their approach gave the best balance between blocking attacks and still doing the assigned task, across three independent setups, though the text does not give the full scale of the results.
+- **Why it matters**: Prompt injection is a practical security concern for AI agents that act on external content, and the paper targets a specific weakness: automated attackers that keep repeating the same few tactics. Whether the gains hold up against stronger or differently built attackers is not shown in the text.
+- **Background needed**: - Large language model (LLM): an AI system that generates text from instructions.
+- AI agent: an LLM that calls external tools (search, email, file readers) and acts on their results.
+- Indirect prompt injection: hidden instructions placed in content the agent reads, not typed by the user, that try to hijack its behavior.
 - Red teaming: deliberately attacking a system to find its weaknesses, here done automatically.
-- Adaptive attacker: one who changes tactics in response to the defense, rather than using a fixed set of attacks.
-- Taxonomy: an organized catalogue of categories; here, each attack family and its mechanism.
-- Training-free: the method does not retrain the model; it works by writing and selecting prompts.
-- Ablation: an experiment that removes one component to see how much it contributes. · level: research-level
+- Defense prompt: extra written instructions given to the model to resist such attacks.
+- Taxonomy: a structured list of attack categories, each with a mechanism and a matching defense note.
+- Adaptive attacker: an attacker that changes its tactics in response to defenses.
+- Training-free: the method improves defenses without retraining the model's weights. · level: research-level
 - Matched keywords: red teaming
 
 <details><summary>Original abstract</summary>
@@ -1169,15 +1162,15 @@ Large language models are used as agents that call external tools and reason ove
 *Jonathan F. Jao, Victoria R. Li, Yuxin Xie et al.* · `cs.LG` · arXiv:2612.24307v1 · relevance 0.14
 
 - **In one sentence**: SIEVE is an open-source infrastructure system that orchestrates compute for large-scale LLM red-team auditing, activation extraction, and training of interpretability probes, reporting a deployment over 84 days.
-- **In plain words**: Researchers who study AI language models need to run many tests on them and read their internal workings, but doing this one model at a time can take weeks. This paper describes SIEVE, a software system that schedules these jobs across computers and graphics processors so that large batches of tests run in parallel. The authors report that over 84 days it ran over three thousand safety audits and about eight thousand trained probes on 11 base models, and one sweep of 1,076 audits finished within 42.5 hours.
-- **Why it matters**: Faster, traceable testing of AI models matters for safety work, since rare failures can have large effects once models are widely used. The text reports deployment scale and speed, but it does not evaluate whether the audits or probes found anything more reliable, so the value rests mainly on the engineering.
-- **Background needed**: - LLM: a large language model, a program that generates text, such as a chatbot.
-- Red-teaming audit: deliberately testing a model with tricky or harmful prompts to find failures.
-- Activations: the numerical values inside a neural network produced when it processes input.
-- Interpretability probe: a small separate model trained to read specific information from a network's internal activations.
-- GPU: a graphics processor, widely used to run AI models quickly.
-- Content-addressed dataset: a dataset identified by a fingerprint of its contents, so it can be traced exactly.
-- Orchestration/scheduling: deciding which jobs run where and when so hardware is used efficiently. · level: intermediate
+- **In plain words**: Researchers who study AI language models need to run huge numbers of tests and record the models' inner workings, and doing this one model at a time can take weeks. This paper describes SIEVE, a software system that schedules and spreads that work across computers and shared graphics processors (GPUs), and keeps the datasets labelled so results can be traced back to their source. The authors report that in an 84-day deployment it ran over 3,000 red-team audits and about 8,000 probe trainings on 11 base models, and one sweep of 1,076 audits finished within 42.5 hours.
+- **Why it matters**: Faster, traceable testing of models matters for safety work, since rare failures can have large effects once models are widely used. The text is a systems and engineering report, so its value rests on the deployment figures it gives; it does not show that the audits themselves found better or safer models.
+- **Background needed**: - Large language model (LLM): an AI system trained on large amounts of text to generate language.
+- Red-teaming / auditing: deliberately probing a model with tricky inputs to find harmful or wrong behavior.
+- Activations: the numerical values inside a neural network produced while it processes an input; they are the "internal state" interpretability researchers study.
+- Probe: a small, separate model trained to read activations and detect a property, such as deception, showing what information is encoded inside.
+- GPU: a chip well suited to the heavy arithmetic of AI; scarce and costly, so scheduling matters.
+- Content-addressed dataset: a dataset identified by a fingerprint of its contents, so any result can be matched exactly to the data that produced it.
+- Orchestration: automatically deciding when and where jobs run. · level: research-level
 - Matched keywords: interpretability
 
 <details><summary>Original abstract</summary>
@@ -1189,17 +1182,17 @@ Studying, developing, and deploying large language models (LLMs) requires analyz
 ### [Dissecting Selective Control of Factual Attributes in Vision Language Models](https://arxiv.org/abs/2612.24796)
 *Shaveen Silva, Ilampoornan Raguparan, Ovindu Atukorala et al.* · `cs.AI` · arXiv:2612.24796v1 · relevance 0.13
 
-- **In one sentence**: The paper introduces VADIS, a benchmark for checking whether interpretability interventions can change one factual attribute of a visual or textual entity in a vision-language model while leaving other attributes and the entity's identity intact, and reports that DAS performs best with selective control peaking at intermediate layers.
-- **In plain words**: AI models that handle both images and text store facts about things they see, such as what something is or where it comes from. This paper asks whether one fact about an entity can be adjusted on its own without disturbing the model's other facts about that same entity. The authors built a test suite for this, compared several editing methods, and found that the best one, called DAS, can change single attributes most cleanly in the middle depth of the network.
-- **Why it matters**: Being able to edit one fact without side effects bears on whether we can understand and correct what models know, which matters for reliability. The cross-modal result, where control directions learned from images only partly work on text, suggests some internal structure is shared between modalities, though the text reports this only as a partial and measured effect.
-- **Background needed**: - Vision-language model: an AI system trained on both images and text, able to answer questions about pictures.
-- Interpretability: methods for finding out what the internal numbers of a model represent and how they are used.
-- Intervention / causal control: changing a part of the model's internal activity and checking whether the output changes as intended.
-- Disentanglement: whether one property can be changed without changing others, like adjusting volume without changing pitch.
-- Distributed Alignment Search (DAS): a method that searches for a direction or subspace inside the model's hidden activity that carries a chosen concept.
-- Layers: the stacked processing steps of a neural network; early layers handle raw input, intermediate layers hold more abstract content.
-- Random baseline: a comparison using arbitrary directions to show what performance would look like without real structure.
-- Mean causal retention (24%): the average fraction of the native effect that is kept when a subspace trained on one modality is used on the other, as reported in the text. · level: research-level
+- **In one sentence**: The paper introduces VADIS, a benchmark for checking whether interpretability interventions can change one factual attribute of a visual or textual entity in a vision-language model without disturbing its other attributes or its identification of the entity, and reports that DAS performs best with selective control peaking at intermediate layers.
+- **In plain words**: The authors ask whether a vision-language model (an AI system that handles both pictures and text) stores facts about a thing, such as its properties, in a way that lets one fact be adjusted without changing the others. They built a test, called VADIS, that scores editing methods on three things: whether the target fact changes, whether the other facts stay the same, and whether the model still recognises the original thing. Across the methods tested, one called Distributed Alignment (DAS) did best, and the ability to edit one fact on its own was strongest in the middle layers of the network.
+- **Why it matters**: The work bears on whether model internals can be understood and edited in a targeted way, which matters for safety checks and for correcting wrong facts. The text reports the findings only for the models and benchmark it studies, so how far they generalise is not established from this summary alone.
+- **Background needed**: - Vision-language model: an AI system trained on both images and text.
+- Internal representation: the numerical patterns a network builds inside itself as it processes input.
+- Layers: stages of a neural network; early layers process raw input, later ones build more abstract features.
+- Disentanglement: being able to change one property of something without changing its others.
+- Intervention / causal control: editing the internal numbers and checking what changes in the output.
+- Distributed Alignment Search (DAS): a method that finds a subspace (a set of directions in the internal numbers) that carries a specific piece of information.
+- Random baseline: a control result obtained by editing random directions, used to show that a method does better than chance.
+- Cross-modal transfer: applying a subspace found on one input type (e.g. images) to another (e.g. text); the paper reports partial transfer, retaining about 24% of causal effect on average. · level: research-level
 - Matched keywords: interpretability
 
 <details><summary>Original abstract</summary>
@@ -1213,17 +1206,16 @@ Vision-language models recall factual attributes of visually represented entitie
 ### [VeriTile: Machine-Checked Verification of Triton Kernels with LLM Agents](https://arxiv.org/abs/2612.23724)
 *Zenan Li, Ziran Yang, Mike He et al.* · `cs.AI` · arXiv:2612.23724v1 · relevance 0.22
 
-- **In one sentence**: VeriTile embeds the Triton GPU kernel language in the Lean proof assistant, handles floating-point rounding via rewrite rules checked by proof or statistical tests, and uses LLM agents with reusable lemmas and tactics to generate machine-checked proofs, evaluated on a 518-task benchmark (VeriTileBench).</one_liner>
-<parameter name="plain">Small programs that run on graphics chips (GPUs) do the heavy number-crunching behind AI, and a bug in one can quietly produce wrong results. Usually such code is only checked by running it on a few example inputs, which cannot rule out errors elsewhere. This paper presents a framework that rewrites these programs inside a formal proof system called Lean, so a computer can check mathematical guarantees that they behave correctly for all valid inputs, with AI assistants helping write the proofs.
-- **Why it matters**: Verifying real GPU code is hard, and the paper reports concrete numbers on a benchmark it built: 417 of 518 tasks were formalized, 176 of 177 real-arithmetic correctness goals were proved, and 391 of 417 floating-point equivalence goals were settled. Its connection to AI for mathematics is that LLM agents are used to produce formal proofs, and the authors frame the work as a step toward checked guarantees for kernels from any source; the text does not show how far that goal extends beyond the benchmark.
-- **Background needed**: - GPU kernel: a short program that runs many parallel calculations on a graphics chip; the building blocks of machine learning.
+- **In one sentence**: VeriTile embeds the Triton GPU kernel language in the Lean proof assistant, handles floating-point arithmetic via rewrite rules that are either proved or statistically tested, and uses LLM agents with reusable lemmas and tactics to generate machine-checked proofs, evaluated on a 518-task benchmark (VeriTileBench).
+- **In plain words**: Small programs that run on graphics chips (GPUs) do most of the heavy number-crunching in AI, and a bug in one can quietly corrupt results. Testing only checks a handful of inputs, so this paper builds a way to use a computer proof checker to show that such a program is correct for every valid input. It reports that an AI-assisted system formalized 417 of 518 tasks, proved 176 of 177 exact-arithmetic correctness goals, and settled 391 of 417 floating-point equivalence goals.
+- **Why it matters**: Verifying GPU kernels is a practical problem for AI infrastructure, and the paper shows that LLM agents can be helped to write checked proofs by giving them reusable lemmas and tactics. The text does not establish how well this scales to production kernels beyond its benchmark, and the floating-point part relies partly on statistical assumptions rather than full proofs.
+- **Background needed**: - GPU kernel: a small program that runs in parallel on a graphics processor, often implementing operations like matrix multiplication.
 - Triton: a Python-based language for writing such kernels.
-- Formal verification: using mathematical proof, checked by a computer, to show a program is correct for all inputs, rather than testing a few.
-- Proof assistant (Lean): software that checks each step of a mathematical proof written in a precise formal language.
-- Floating-point arithmetic: how computers approximate real numbers with rounding, so results can differ slightly from exact math.
-- Rewrite rules / equivalence: rules that transform one expression into another with the same meaning, used here to show two kernels compute the same thing.
-- LLM agent: a large language model that iteratively writes and revises code or proofs, using tools to check its attempts.
-- Tactic: a named proof-search step inside a proof assistant. · level: research-level
+- Formal verification: using mathematical proof, checked by software, to show a program meets a specification for all inputs, rather than testing some inputs.
+- Lean: a proof assistant, a programming language in which mathematical statements and proofs are written and mechanically checked.
+- Floating-point arithmetic: how computers approximate real numbers; its rounding makes exact reasoning harder than with ideal real numbers.
+- Rewrite rule / equivalence: a rule for transforming one expression into another that should give the same result; proving two kernels equivalent means showing they compute the same thing.
+- LLM agent and tactics: a language model that takes actions in a loop, and tactics are small automated proof steps in Lean. · level: research-level
 - Matched keywords: Lean, proof assistant
 
 <details><summary>Original abstract</summary>
@@ -1235,15 +1227,15 @@ GPU kernels implement the core computations of machine learning, and a buggy ker
 ### [FormalEcon: A Multi-Agent System for Formal Verification and Problem Solving in Economic Theory](https://arxiv.org/abs/2612.23709)
 *Ruibo Song, Ce Li, Ethan X. Fang et al.* · `cs.AI` · arXiv:2612.23709v1 · relevance 0.22
 
-- **In one sentence**: FormalEcon is a multi-agent LLM system built around the Lean proof assistant that formalizes and audits results from economic theory texts and attempts open-ended theory problems, releasing a Lean library and codebase.
-- **In plain words**: Economic theory papers and textbooks state their results in prose, with conventions that are not always spelled out, so checking them rigorously is hard. This paper describes an AI system that splits the work among several language-model agents: one writes the formal statements, one writes the proofs, and another independently checks everything in Lean, a computer system that verifies proofs. On 110 stated results from a graduate textbook and four research papers, the system proved 86 as printed, found counterexamples under its recorded reading of the text for 22 (each paired with proved companion statements), and left 2 unproved.
-- **Why it matters**: It offers a way to machine-check published economic arguments and see how conclusions change when assumptions change, which could make theory work easier to audit and reuse. The text reports these results but does not show how widely the approach would generalize beyond the sources tested, so its broader impact is still uncertain.
-- **Background needed**: - Formal proof assistant (Lean): software that checks each step of a mathematical proof mechanically, so a verified result does not rely on a reader trusting the argument.
-- Large language model (LLM) agents: AI programs that each handle a specific role, such as drafting statements, writing proofs, or auditing.
-- Formalization: translating a prose claim into precise symbols and definitions that a computer can check.
-- Counterexample: a specific case showing a claimed result is false under the stated assumptions.
-- Microeconomic theory: the study of how individuals and firms make choices under constraints, with models built from assumptions and theorems.
-- Assumptions and definitions: in economics, the same term can be defined differently across papers, so the system records how each assumption maps to the source text. · level: research-level
+- **In one sentence**: FormalEcon is a multi-agent LLM system built around the Lean proof assistant that formalizes and checks results from economic theory texts and attempts doctoral-level theory problems, with an open-sourced audited Lean library.
+- **In plain words**: Economic theory papers and textbooks state results in prose, with conventions that are not always spelled out, so it is hard to be sure the conclusions follow. This paper describes a team of AI agents that translates such results into the Lean proof-checking language, tries to prove them, and flags cases where a claim is false, with a counterexample. Across a textbook and four research papers, the system proved 86 of 110 stated results as printed, gave counterexamples with companion proofs for 22, and left 2 unproved.
+- **Why it matters**: It offers a way to machine-check economic arguments and to test how conclusions change when assumptions change, which could make published theory easier to verify and reuse. Its real-world impact is not yet clear from the text, which reports results on a limited set of sources and does not compare against other tools or human checking.
+- **Background needed**: - Lean: a proof assistant, a programming language in which mathematical statements and proofs are written and checked by computer.
+- Formal verification: confirming, by machine, that a stated result follows from its stated assumptions.
+- Counterexample: a specific case showing a claimed result is false.
+- Multi-agent LLM system: several AI language-model components, each with a separate role (writing statements, proving, auditing).
+- Microeconomic theory: the study of how individuals and firms make choices, often modeled with formal assumptions and theorems.
+- Open-ended problems: questions without an answer key, so correctness must be judged by the proofs themselves. · level: research-level
 - Matched keywords: Lean, proof assistant
 
 <details><summary>Original abstract</summary>
@@ -1257,16 +1249,16 @@ We propose $\mathtt{FormalEcon}$, a multi-agent AI system built around the Lean 
 ### [Hierarchical Policy Learning for Dexterous Manipulation: Status and Future](https://arxiv.org/abs/2612.24999)
 *Yunsong Zhou, Kailin Li, Xiaosong Jia et al.* · `cs.RO` · arXiv:2612.24999v1 · relevance 0.20
 
-- **In one sentence**: A survey that organizes dexterous robot-hand manipulation into three layers (task decision-making, motion generation, and contact execution), reviews methods and interfaces at each layer, and argues for the role of contact data and a reusable contact-execution layer.
-- **In plain words**: This paper is a survey about how robot hands with many fingers learn to handle objects. The authors split the robot's control system into three levels: deciding what task to do, planning how the arm and hand should move, and handling the physical contact between fingers and objects. They review existing methods at each level and then argue that the hardest remaining problem is the lowest level, and that data about physical contact will be the main limit on future progress.
-- **Why it matters**: Dexterous hands are widely seen as a key part of general-purpose robots, so a system-level view of how learning methods fit together may help researchers decide where to focus. The authors' claims about bottlenecks and data are opinions drawn from their review; the text does not show them tested experimentally, so they are best read as a perspective rather than settled findings.
-- **Background needed**: - Dexterous manipulation: using a multi-fingered robot hand to grasp, turn, and move objects the way a person's hand does.
-- Reinforcement learning: training by trial and error, often in computer simulation, with rewards for good outcomes.
-- Learning from demonstration: teaching a robot by showing it examples of the task, such as recorded human motions.
-- Vision-language-action (VLA) models: large AI models that take camera images and language instructions and output robot actions.
-- World action models (WAMs): models that predict how the world will change and use that to choose actions (described only briefly in the text).
-- "System 2 / System 1 / System 0": a borrowed framing from thinking-fast-and-slow ideas, here meaning slow high-level planning, medium motion generation, and fast low-level contact control.
-- Contact data: recorded information about forces and touches when fingers meet objects. · level: intermediate
+- **In one sentence**: A survey that organizes dexterous (multi-fingered) robot manipulation into three layers, System 2 (task decisions), System 1 (motion generation), and System 0 (contact execution), reviews methods and data needs at each layer, and argues for a reusable contact-execution layer.
+- **In plain words**: This paper is a survey of how robots with multi-fingered hands learn to handle objects. The authors split such a robot's control system into three layers: one that decides what task to do, one that plans movements, and one that handles physical contact with objects. They review existing methods at each layer, how the layers connect, and what kinds of training data each one needs.
+- **Why it matters**: Dexterous hands are widely seen as key for general-purpose robots, so a system-level view of how the layers fit together may help guide future research. The paper's claims, such as that contact data will become a major constraint, are the authors' own views and are not tested by new experiments in the text provided, so they are best read as perspective rather than established fact.
+- **Background needed**: - Dexterous hand: a robotic hand with several fingers that can manipulate objects much as a human hand does.
+- Vision-language-action (VLA) model: a large AI model that takes in images and language and outputs robot actions.
+- World action model (WAM): a model that predicts how the world will change in response to actions, used to choose actions.
+- Reinforcement learning: learning by trial and error guided by rewards, often first in simulation.
+- Learning from demonstration: training a robot by imitating recorded human or robot examples.
+- Contact execution: the low-level control of forces and touch when fingers grip, slide, or press on objects.
+- Layered control: splitting a robot's software into levels, from slow high-level planning to fast low-level control. · level: intermediate
 
 <details><summary>Original abstract</summary>
 
@@ -1277,15 +1269,16 @@ Modeled on the human hand, multi-fingered dexterous hands can directly reuse the
 ### [INVAR: Randomization-Invariant Visual Representations for Zero-Shot Sim-to-Real](https://arxiv.org/abs/2612.23888)
 *Sunshine Jiang, Shuo Cheng, Francois Robert Hogan et al.* · `cs.RO` · arXiv:2612.23888v1 · relevance 0.18
 
-- **In one sentence**: INVAR trains a self-supervised, randomization-invariant visual encoder by self-distillation over unlabeled simulated play and robot rollouts, so a policy trained only on nominal simulation with the frozen encoder transfers zero-shot to real robots, reporting higher mean success than pretrained encoders trained with standard domain randomization on dexterous (0.61 vs. 0.30) and parallel-gripper (0.65 vs. 0.32) manipulation.
-- **In plain words**: Robots trained in computer simulations often fail when moved to the real world, because the camera images look different. This paper proposes a way to teach a robot's "eyes" to ignore those appearance differences and focus on what matters for the task. The authors report that policies built on this visual system succeeded about twice as often on real-robot tests as policies built on standard pretrained visual systems.
-- **Why it matters**: Reducing the need for task-specific tuning of simulated visual variation could make it cheaper to move robot skills from simulation to hardware. The text reports results on two kinds of manipulation, but the scope of tasks and robots tested is not described in the summary, so how broadly the gains apply is unclear.
-- **Background needed**: - Sim-to-real transfer: training a robot in a simulator and deploying it on physical hardware.
-- Domain randomization (DR): deliberately varying simulated lighting, textures, and so on so a model generalizes to the real world.
-- Visual encoder: the part of a model that turns camera images into a compact set of numbers.
-- Self-supervised learning and self-distillation: learning from unlabeled data by having a model match its own (often differently augmented) outputs, with no human labels.
-- Zero-shot transfer: working on the new setting without any training data from it.
-- Dexterous vs. parallel-gripper manipulation: multi-fingered hand versus a simple two-jaw gripper. · level: research-level
+- **In one sentence**: INVAR trains a self-supervised, randomization-invariant visual encoder by self-distillation on unlabeled simulated play and robot rollouts, so that a policy trained only on nominal simulation with the frozen encoder transfers zero-shot to real robots, reportedly outperforming pretrained encoders trained with standard domain randomization on dexterous and parallel-gripper manipulation.
+- **In plain words**: Robots trained in computer simulation often fail when moved to the real world, because camera images look different there (lighting, textures, colors). This paper proposes a way to teach a robot's vision system to ignore those superficial differences and focus on what matters for the task. The authors report that policies built on this vision system succeeded about twice as often on real-robot tests (for example 0.61 vs. 0.30 mean success on dexterous manipulation) as policies built on standard pretrained vision systems trained with randomized simulation appearance.
+- **Why it matters**: Sim-to-real transfer is a major bottleneck for training robots cheaply in simulation, and the text suggests a task-agnostic visual encoder could make this more scalable than task-specific randomization. The text does not show how broadly the gains hold across tasks, robots, or setups, so the claims rest on the reported experiments alone.
+- **Background needed**: - Sim-to-real transfer: training a robot in a simulator and deploying it in the physical world.
+- Zero-shot: the policy works in the real world without any real-world training data or fine-tuning.
+- Domain randomization (DR): varying simulated appearance and physics during training so the real world looks like just another variation.
+- Visual encoder: the part of a neural network that turns camera images into compact features a policy can use.
+- Self-supervised learning and self-distillation: learning from unlabeled data by having a network match its own outputs under different views or augmentations, with no human labels.
+- Frozen encoder: the vision network's weights are fixed while the action policy is trained on top of it.
+- Dexterous vs. parallel-gripper manipulation: multi-fingered robot hands versus simple two-jaw grippers. · level: research-level
 
 <details><summary>Original abstract</summary>
 
@@ -1298,15 +1291,15 @@ Humans know to act consistently across real and simulated environments because t
 ### [DP-Prefix: Differentially Private Prefix Cache Sharing on LLM Serving Systems](https://arxiv.org/abs/2612.23651)
 *Seokjin Hwang, Kiwan Maeng* · `cs.CR` · arXiv:2612.23651v1 · relevance 0.14
 
-- **In one sentence**: DP-Prefix applies sparse-histogram differential privacy to the admission decisions of a shared LLM prefix (KV) cache, so that cache hits cannot reveal whether another user recently sent a given query, while retaining part of the efficiency of unrestricted cache sharing.
-- **In plain words**: Large language model services save time by remembering the work done for earlier requests that start with the same text, so a new request can reuse that saved work. If users share this memory, one person can sometimes tell from response speed whether someone else recently asked something similar, which leaks private information. This paper proposes DP-Prefix, a way to decide what gets stored in the shared memory using formal privacy rules, so that any one query or user has only a bounded effect on what others can observe.
-- **Why it matters**: Shared caches are a practical efficiency feature of deployed AI services, and the paper gives a formal privacy guarantee rather than a heuristic, which matters for anyone designing multi-tenant systems. The reported speedups and the 78% retention of cache hits come from the paper's own evaluation on published traces, so their size in real deployments is uncertain.
-- **Background needed**: - Prefix caching: storing the computed internal state for the start of a prompt so later prompts with the same start skip recomputation.
-- Time-to-first-token (TTFT): how long a user waits before the first word of a reply appears.
-- Timing side channel: leaking information through how long an operation takes, not through its content.
-- Differential privacy: a mathematical guarantee that an output reveals little about any single person's data; epsilon and delta set how strong the guarantee is.
-- Sparse histogram mechanisms: privacy techniques for counting items where most possible items never appear, which is used here to decide what is admitted to the cache.
-- Query-level vs. user-level privacy: protecting one request versus protecting everything one user has sent. · level: research-level
+- **In one sentence**: DP-Prefix proposes a differentially private admission rule for shared key-value prefix caches in LLM serving, built on sparse histogram mechanisms, to block timing side channels between users while keeping much of the cache reuse.
+- **In plain words**: Large language model services save time by reusing stored work from earlier requests that begin with the same text. But when users share that stored work, a fast response can reveal that someone else recently asked something similar, which is a privacy leak. This paper proposes a way to decide what gets stored so that any one person's query has only a formally bounded effect on what others can observe.
+- **Why it matters**: Shared caching is a common cost-saving tool in AI services, so a privacy-preserving version could matter for multi-user deployments. The paper reports that its approach cuts time-to-first-token by up to 31.61x relative to fully isolating users and keeps on average 78% of cache hits relative to unrestricted sharing, though these figures come from the authors' own evaluation and I have not checked them against the full paper.
+- **Background needed**: - LLM serving: systems that answer user prompts with language models.
+- KV cache / prefix caching: storing intermediate computation for a text prefix so later requests with the same start can skip recomputing it.
+- Time-to-first-token (TTFT): how long a user waits before the first word of the reply appears.
+- Timing side channel: information leaked by how long an operation takes, here whether a cache hit occurred.
+- Differential privacy: a formal guarantee that the output reveals only a bounded amount about any single person's data, controlled by parameters epsilon and delta.
+- Sparse histogram mechanism: a differentially private way to release counts over many possible categories while adding noise, here used to decide what enters the cache. · level: research-level
 
 <details><summary>Original abstract</summary>
 
@@ -1317,16 +1310,16 @@ Prefix caching allows large language model (LLM) serving systems to reuse key-va
 ### [ShadowNet: Streaming Differentially Private Temporal Network Generation](https://arxiv.org/abs/2612.24356)
 *Lutz Oettershagen* · `cs.CR` · arXiv:2612.24356v1 · relevance 0.12
 
-- **In one sentence**: ShadowNet is a streaming framework that generates synthetic temporal interaction networks under event-level differential privacy, using a private learner with fading-memory statistics feeding a public generator, with a horizon-independent privacy bound.
-- **In plain words**: Many systems record a never-ending stream of timestamped events, such as messages between accounts or financial transfers. Publishing that raw stream can leak private information, so this paper proposes a way to release realistic fake streams instead, while keeping a formal privacy guarantee that holds as the stream grows. The authors report that the method keeps basic structural and timing patterns and runs at high speed on networks with up to 646 million interactions, where several baseline methods failed to scale.</plain>
-<parameter name="why">Continual private release of event streams is a practical problem for analytics on communication and payment data, and a privacy bound that does not depend on how long the stream runs is a useful property. The text does not establish how well the synthetic data would serve downstream tasks beyond the first-order properties it mentions.</plain>
-<parameter name="background">- Differential privacy: a formal guarantee that the output of an analysis reveals little about any single individual's record, usually achieved by adding calibrated random noise.
-- Event-level privacy: the guarantee protects individual events in the stream rather than whole users.
-- Temporal interaction network: a graph whose edges (interactions between nodes) carry timestamps, such as who messaged whom and when.
-- Synthetic data generator: a model that produces artificial data with similar statistical properties to real data, used as a stand-in for the original.
-- Fading memory: a statistic that gives recent events more weight than old ones, so older activity gradually decays.
-- Post-processing: any computation on already-privatized output, which cannot weaken the privacy guarantee.
-- **Background needed**:  · level: research-level
+- **In one sentence**: ShadowNet is a streaming framework that generates synthetic temporal interaction networks under event-level differential privacy, using a private learner with fading-memory statistics and a public generator that post-processes them, with a horizon-independent fixed-noise guarantee.
+- **In plain words**: Many online and financial systems produce endless streams of time-stamped interactions, such as messages or payments. Sharing those raw streams can expose individuals, so researchers often publish fake streams that imitate the real ones instead. This paper proposes ShadowNet, which builds such fake streams continuously while mathematically limiting how much any single real event can be inferred from what is released.
+- **Why it matters**: Most existing generators need offline training and give no formal privacy guarantee for continuous release, so a method that does both while running at high throughput on very large networks (up to 646 million interactions in the evaluation) addresses a practical gap. The text reports that it preserves first-order structural and temporal properties, but it does not detail which properties or how well, so the strength of that claim is hard to judge from this abstract alone.
+- **Background needed**: - Temporal interaction network: a sequence of events (A contacts B at time t), arriving as a stream rather than a fixed dataset.
+- Differential privacy: a mathematical guarantee that the output looks nearly the same whether or not any one individual's event is included, achieved by adding calibrated random noise.
+- Event-level privacy: the protection covers single events rather than whole users.
+- Continual release: publishing outputs repeatedly as data arrives, which makes privacy accounting harder because every release can leak something.
+- Fading memory: statistics that give recent events more weight and gradually forget older ones.
+- Post-processing: any computation on already-privatized outputs does not weaken the privacy guarantee, which is why the generator can be public.
+- Synthetic data generator: a model that produces artificial data with similar statistical patterns to the real data. · level: research-level
 
 <details><summary>Original abstract</summary>
 
@@ -1339,15 +1332,15 @@ Temporal interaction networks in domains like online communication and financial
 ### [Maximum $d$-Clique in Unit Disk Graphs: A Constant-Factor Approximation Algorithm for Arbitrary $d$](https://arxiv.org/abs/2612.23285)
 *Gautam K. Das, Kaustav Paul* · `cs.DS` · arXiv:2612.23285v1 · relevance 0.19
 
-- **In one sentence**: The paper gives a constant-factor approximation (13.2, independent of d) for Max-d-Clique on unit disk graphs, using a ball-based algorithm for even d and a polynomial-time 13.2-approximation for odd d ≥ 3, after a simpler ball-based method is analysed with factors 13.2 (even d) and 250.8 (odd d).
-- **In plain words**: The problem asks for the largest group of points in a network where every pair is within a fixed distance d of each other, counting paths through the whole network rather than only direct links. The authors study this for "unit disk graphs," a standard model of wireless devices or sensors placed in a plane. They show that a simple method, picking the largest ball of a certain radius, gives a bounded-quality answer, and then design an improved algorithm for odd d that guarantees an answer within a factor of 13.2 of the best possible.
-- **Why it matters**: An open question from several research groups asked whether this problem has a constant-factor approximation that does not depend on d; the paper claims to settle it affirmatively for unit disk graphs. Whether the 13.2 factor is tight, or whether it can be improved, is not addressed in the text provided.
-- **Background needed**: - A graph is a set of points (vertices) with links (edges) between some pairs.
-- A "clique" normally means all pairs are directly linked; a "d-clique" relaxes this to all pairs being within graph distance d.
-- An approximation algorithm runs in polynomial time and returns a solution guaranteed to be within a known factor of the optimum; here a factor of 13.2 means at most 13.2 times too small in the worst case.
-- NP-hard means no known efficient exact method exists, and it is believed none exists.
-- A unit disk graph connects two points in the plane when their distance is at most one unit; it models radio ranges.
-- Adjacency-list representation is a standard way of storing a graph as lists of neighbours. · level: research-level
+- **In one sentence**: The paper gives constant-factor approximation algorithms (factor 13.2 uniformly in d) for Max-d-Clique on unit disk graphs, answering an open question on whether the approximation factor can be independent of d.
+- **In plain words**: The problem asks for the largest group of points in a network where every two members are within a set distance d of each other, when the network is built from points on a plane linked by a fixed radius. Finding the exact largest group is hard, so the paper studies algorithms that find a group guaranteed to be within a constant multiple of the best possible size. The authors show a simple method (take the largest ball of radius floor(d/2)) already gives a constant factor for even and odd d, and then improve the odd-d case so that one factor of 13.2 holds for every d.
+- **Why it matters**: Earlier work on general graphs could only guarantee factors that grow with the number of vertices, and the unit disk case had only been handled for d=2, so a constant factor independent of d closes a question that was open for several years. The text does not discuss practical applications, and I am not certain how far the techniques extend beyond this geometric setting.
+- **Background needed**: - Graph: a set of vertices (points) joined by edges; distance is the number of edges on the shortest path.
+- Clique (here a d-clique): a set of vertices where every pair is within distance d, which need not be directly adjacent.
+- Unit disk graph: vertices are points in the plane, and two are joined if they are within a fixed radius of each other.
+- Approximation algorithm: a fast method that returns a solution whose size is provably within some factor of the optimum.
+- Approximation factor: the ratio between the optimum and the returned solution; a constant factor means this ratio does not grow with input size.
+- NP-hard: a problem for which no known fast exact algorithm exists and which is believed to be intractable in general. · level: research-level
 
 <details><summary>Original abstract</summary>
 
@@ -1358,15 +1351,16 @@ Given a graph $G=(V,E)$, a $d$-clique is a set $T\subseteq V$ such that every pa
 ### [A Faster Algorithm and a Lower Bound for Multiplying a Real Matrix by Its Transpose](https://arxiv.org/abs/2612.24224)
 *Kisu Yang* · `cs.DS` · arXiv:2612.24224v1 · relevance 0.13
 
-- **In one sentence**: The paper gives a Strassen-type recursive scheme for computing AA^T with a 4x4-block method (Gram-18) that reaches a cost ratio of 18/35 relative to a general matrix product, together with a real-number lower bound of 17 general products for 4x4 blocks and b(b-1) for b x b blocks, rounding-error analysis, and multicore timings.
-- **In plain words**: Multiplying a grid of numbers (a matrix) by its own transpose is a common step in statistics and machine learning. This paper asks how much cheaper that special product can be made than a general matrix product, using the same kind of divide-and-conquer trick that Strassen's method uses for ordinary multiplication. The authors report a new scheme that lowers the cost ratio from earlier published values of about 0.595 to 0.514, prove a lower bound on how few multiplications real-number schemes of this kind can use, and test an implementation on a multicore processor.
-- **Why it matters**: Shaving the cost of a very common operation can matter for large numerical workloads, and the lower bound indicates how close this family of methods can get. The text reports timing results only for one multicore CPU setup (n of at least 16000, eight threads), so how well the gains carry over to other hardware or problem sizes is not shown here.
-- **Background needed**: - Matrix: a rectangular grid of numbers; A^T (transpose) flips rows and columns, so AA^T is a symmetric product.
-- Strassen-type recursion: splitting matrices into blocks and combining fewer block products, recursively, to beat the naive cost.
-- Block scheme (e.g. 4x4 blocks): a fixed recipe that uses a set number of block products; its "ratio" compares its cost to a general matrix product.
-- Lower bound: a proven minimum number of multiplications any scheme of a given type must use.
-- Rounding error and single precision: computers store numbers with limited bits (single precision has 24 significant bits), so faster methods can lose some accuracy.
-- Symmetric rank-k update (BLAS routine): an optimised library routine for computing products of this symmetric form. · level: research-level
+- **In one sentence**: The paper gives a Strassen-type recursive scheme for computing AA^T with a cost ratio of 18/35 relative to a general matrix product, proves real-number lower bounds on the number of products needed, and reports rounding-error analysis and multicore timings.
+- **In plain words**: The paper looks at a common calculation: multiplying a grid of numbers (a matrix) by its own transpose, which is a special case of general matrix multiplication. The authors find a recipe that does this with fewer expensive sub-multiplications than earlier published methods, measured against the cost of a general product. They also show that no recipe on 4 by 4 blocks can use fewer than 17 general products, and they check how much numerical accuracy the faster method gives up.
+- **Why it matters**: Matrix products sit under many numerical and machine-learning workloads, so shaving the cost of the symmetric case matters in practice. The text reports a measured speedup on one multicore CPU against an optimised library routine, which is a modest, hardware-specific result rather than a general claim.
+- **Background needed**: - Matrix: a rectangular grid of numbers; the transpose swaps its rows and columns.
+- AA^T: a matrix times its own transpose; the result is symmetric, which allows savings.
+- Strassen-type recursion: splitting matrices into blocks and replacing some block products with fewer, cleverly combined products, applied recursively.
+- Cost ratio: the cost of the scheme divided by the cost of a general matrix product; lower is better.
+- Lower bound: a proven minimum number of operations any scheme of a given type must use.
+- Rounding error: small inaccuracy from finite-precision arithmetic; single precision has 24 bits of significand.
+- Symmetric rank-k update (SYRK): an optimised library routine for computing products of this form. · level: research-level
 
 <details><summary>Original abstract</summary>
 
@@ -1379,15 +1373,16 @@ We study the cost of computing $AA^T$ for a real matrix $A$ relative to the cost
 ### [Optimization-Targeted Fuzzing of Closed-Source CUDA Compilers with Parameterized Templates](https://arxiv.org/abs/2612.23848)
 *Xingzhi Zhang, Wai Kin Wong, Dongwei Xiao et al.* · `cs.SE` · arXiv:2612.23848v1 · relevance 0.14
 
-- **In one sentence**: A fuzzing framework that uses binary analysis and parameterized program templates to find correctness bugs in optimization passes of the closed-source NVIDIA CUDA compiler, reporting 69 confirmed or fixed bugs over a two-month campaign.
-- **In plain words**: Graphics chips (GPUs) run programs written in CUDA, and the compiler that turns those programs into machine code tries to speed them up with aggressive optimizations. This paper describes a testing tool that generates many variations of small programs to check whether those speed-ups quietly produce wrong results, since such errors often do not crash anything. Over about two months of testing, the authors report finding 69 distinct bugs, which NVIDIA confirmed or fixed.
-- **Why it matters**: Wrong GPU results that go unnoticed could affect scientific, machine learning, and other workloads that depend on this software, so finding them matters. The text does not report how the bugs were distributed across impact levels or workloads, so the practical scale of the risk is not established here.
-- **Background needed**: - A compiler translates human-written source code into machine instructions; "optimizations" are rewriting steps that make the output faster.
+- **In one sentence**: A framework that uses binary analysis and parameterized program templates to fuzz optimization passes in the closed-source NVIDIA CUDA compiler, reporting 69 confirmed or fixed bugs over a two-month campaign.
+- **In plain words**: Compilers translate programs into the machine code that runs on graphics chips, and they apply aggressive speed-up optimizations along the way. This paper is about finding cases where those optimizations quietly produce wrong results instead of crashing. The authors built a testing tool that works without the compiler's source code, using fixed program skeletons whose blanks are filled in automatically to reach these optimizations, and it found 69 bugs in NVIDIA's production compiler, all confirmed or fixed by NVIDIA.</plain>
+<parameter name="why">Silent wrong results in GPU software can corrupt computations without any visible error, which matters for the many workloads that depend on GPUs. The text says the oldest bug dates back to CUDA 7 and had persisted for over 11 years, which suggests such errors can survive for a long time. The text does not say how widely these bugs affected real users.</plain>
+<parameter name="background">- A compiler translates source code into machine code; "optimizations" are transformations that make the output faster.
 - Fuzzing is automated testing that feeds a program many generated inputs to look for failures.
-- GPUs run many threads in parallel; CUDA is NVIDIA's programming system for them.
-- "Closed-source" means the compiler's internal code is not public, so the testers work from the compiled binary.
-- A "parameterized template" is a fixed program skeleton with blanks that a generator fills in with different values or code pieces.
-- A silent miscompilation is one where the compiler produces wrong output without any error message. · level: research-level
+- GPUs run many parallel threads ("kernels" are the parallel functions they execute).
+- Closed-source means the compiler's internal code is not public, so testers must work from the compiled binary and observed behavior.
+- A "parameterized template" is a fixed program outline with blanks that are filled in with varied values or code fragments.
+- An intermediate representation (IR) is the compiler's internal program format.
+- **Background needed**:  · level: research-level
 
 <details><summary>Original abstract</summary>
 
@@ -1398,18 +1393,16 @@ NVIDIA's CUDA compiler is foundational system software in modern GPU-accelerated
 ### [An Empirical Study of Optimization-Type-Aware Test Generation for Compiler Fault Localization](https://arxiv.org/abs/2612.23462)
 *Han Le Bao Do, HeuiChan Lim* · `cs.PL` · arXiv:2612.23462v1 · relevance 0.11
 
-- **In one sentence**: The paper evaluates OptWit, an LLM-based tool that generates passing and failing test programs guided by the suspected optimization pass, to localize faults in LLVM compiler source code, and compares it with the RecBi baseline on 59 real bugs.
-- **In plain words**: Compilers are the programs that turn human-written code into machine instructions, and they sometimes contain bugs. Finding the part of a compiler responsible for a bug usually requires many carefully built test programs that either trigger the bug or do not. This paper asks whether a large language model (an AI text generator) can write these test programs when given only a hint about which optimization step is suspected.
-- **Why it matters**: Automating test creation could make debugging compilers cheaper, which matters because compilers are widely used infrastructure. The reported result is modest: the new approach localized 31 of 59 bugs within the top 10 suggestions, versus 29 for the baseline, with about 4.5 times lower median runtime on 54 bugs; the text does not indicate how well this generalizes beyond LLVM.</why>
-<parameter name="background">- Compiler: software that translates source code into executable machine code.
-- LLVM: a widely used open-source compiler framework; the bugs studied come from it.
-- Optimization pass: a single transformation step a compiler applies to make code faster or smaller; a bug may sit in one such step.
-- Fault localization: ranking the parts of software most likely to contain a bug.
-- Passing and failing tests: inputs where the compiler behaves correctly versus inputs that expose the bug; comparing them helps pinpoint the fault.
-- Large language model (LLM): an AI system trained on text that can generate code; here GPT-5.2 was used.
-- Top-10: whether the correct location appears among the ten highest-ranked suggestions.
-- Baseline (RecBi): an existing comparison method the new approach is measured against.
-- **Background needed**:  · level: research-level
+- **In one sentence**: An empirical study of OptWit, an LLM-based tool that uses the suspected optimization pass to generate passing and failing test programs for localizing faults in the LLVM compiler, compared against the RecBi baseline on 59 real bugs.
+- **In plain words**: Compilers are programs that translate code into instructions a computer can run, and they sometimes contain bugs. To find where a bug lives, developers need test programs that pass or fail, and generating those usually takes costly search or analysis. This paper asks whether a large language model, given only a hint about which optimization step is suspect, can write useful test programs faster.
+- **Why it matters**: Faster, cheaper ways to pinpoint compiler bugs could help compiler developers, though the text reports only one compiler, one model, and 59 bugs, so the scope of the result is limited. It is a comparison on a specific benchmark rather than a general claim about LLMs in debugging.
+- **Background needed**: - Compiler: software that turns human-written code into machine instructions; LLVM is a widely used open compiler.
+- Optimization pass: one step in a compiler that rewrites code to make it faster or smaller; a bug may sit in one such step.
+- Fault localization: working out which part of the source code is responsible for a failure.
+- Passing/failing test programs: inputs where the compiler behaves correctly versus where it shows the bug; comparing them narrows the search.
+- Top-10: the bug location is ranked within the 10 most likely suspects.
+- Large language model (LLM): an AI system trained on text and code that can generate programs; GPT-5.2 is the specific model used here.
+- Median runtime: the typical (middle) time taken per bug, used to compare speed. · level: research-level
 
 <details><summary>Original abstract</summary>
 
@@ -1422,15 +1415,15 @@ Compiler fault localization often relies on passing and failing test programs. H
 ### [Lean Mean Tracing Machines: Continuous Validation of the Confidential Consortium Framework](https://arxiv.org/abs/2612.24719)
 *Heidi Howard, Chris Jensen, Amaury Chamayou et al.* · `cs.DC` · arXiv:2612.24719v1 · relevance 0.13
 
-- **In one sentence**: The paper reports applying "smart casual verification" (Lean specifications, AI-agent-built machine-checked proofs, and trace validation against production code) to the Confidential Consortium Framework, and integrating it into CI.
-- **In plain words**: The paper looks at how to check that a complex system for running trusted cloud applications actually behaves correctly, especially when many computers coordinate and some fail. The authors wrote mathematical descriptions of the system's protocols in the Lean proof language, used AI agents to produce machine-checked proofs of key properties, and compared recorded runs of the real code against those descriptions. They report that proofs took a couple of hours to generate and minutes to repair, and that the work found seven implementation bugs that earlier verification had missed.
-- **Why it matters**: It suggests that formal proofs of correctness, which have usually been too costly for production software, may become practical when AI agents do much of the proof work and checks run continuously in development. The text does not show how broadly this generalizes beyond this one framework, so that remains an open question.
-- **Background needed**: - Distributed system: many networked computers working together as one service, where messages can be delayed or lost and machines can crash.
-- Formal verification: using mathematical specifications and proofs to show a design has certain properties, rather than relying only on testing.
-- Lean: a proof assistant, a software tool in which mathematical statements and proofs are written and checked by computer.
-- Trace validation: recording what the real program does and checking that the recording matches the formal specification.
-- Continuous integration (CI): an automated pipeline that runs checks every time code changes, before it is accepted.
-- Confidential Consortium Framework (CCF): an open-source platform for building trustworthy cloud applications, per the paper. · level: research-level
+- **In one sentence**: The paper describes "smart casual verification" of the Confidential Consortium Framework (CCF): Lean specifications, AI-agent-built machine-checked proofs of protocol properties, and trace validation linking the specs to production code, wired into CI.
+- **In plain words**: The paper is about checking that a platform for building trustworthy cloud applications actually behaves as its design says, even though distributed systems (many computers cooperating over a network) are very hard to get right. The authors combine written mathematical models, computer-checked proofs, and automated tests that compare real system runs against the model. They report that AI agents could generate proofs in a few hours and repair them in minutes, and that the effort found seven implementation bugs missed by earlier verification work.
+- **Why it matters**: It shows a concrete attempt to make formal verification cheap enough for a working production system, with checks running in the team's continuous integration pipeline. Whether this approach generalizes to other systems is not established by the text, which reports experience with one platform.
+- **Background needed**: - Distributed system: software running across several machines that must agree despite failures and message delays.
+- Formal verification: using mathematical models and proofs to show a system meets its stated properties.
+- Lean: a proof assistant, a programming language in which proofs are written and mechanically checked.
+- Trace validation: checking that logs recorded from a real system run are consistent with the formal model.
+- Continuous integration (CI): an automated pipeline that tests every code change before it is merged.
+- Consensus/protocol properties: guarantees such as agreement between nodes, which the proofs target. · level: research-level
 
 <details><summary>Original abstract</summary>
 
@@ -1441,15 +1434,15 @@ Distributed systems are notoriously difficult to design and implement correctly 
 ### [Selectable In-Pointer ECC Hardening for FreeRTOS](https://arxiv.org/abs/2612.25002)
 *Luca Mannella, Stefano Di Carlo, Alessandro Savino* · `cs.OS` · arXiv:2612.25002v1 · relevance 0.11
 
-- **In one sentence**: A build-time software technique that stores a 48-bit kernel pointer inside its original 64-bit word using a single-error-correcting Hamming code, evaluated on FreeRTOS via fault injection.
-- **In plain words**: Real-time operating systems are the software that schedules tasks in devices like vehicles, medical equipment, and industrial controllers. A single corrupted memory address (a pointer) inside that software can derail scheduling and bring the system down. This paper describes a way to protect those addresses by adding error-correcting check bits inside the space they already occupy, so a single flipped bit can be detected and fixed. In a test of 293,040 simulated hardware faults, the share of faults with harmful outcomes fell from 90.35% without protection to 0.39% with all targeted pointers protected, at a small cost in speed and code size (code size grew by less than 1.8%).
-- **Why it matters**: It targets a specific, high-impact weakness in safety-critical real-time software, and the protection is chosen at build time without enlarging kernel objects. Its relevance beyond FreeRTOS and the particular fault model used in the study is not established by the text.
-- **Background needed**: - Real-time operating system (RTOS): software that runs tasks on strict timing deadlines.
-- Kernel pointer: a stored memory address the OS uses to find its data structures.
-- Hamming code: an error-correction scheme that adds check bits so a single flipped bit can be located and fixed.
-- Fault injection: deliberately introducing bit flips or stuck values to see how software responds.
-- Benign outcome: a fault that causes no visible incorrect behaviour.
-- Software hardening: making software more robust to hardware errors without special hardware. · level: intermediate
+- **In one sentence**: A build-time software technique that stores a 48-bit kernel pointer inside its original 64-bit word using a single-error-correcting Hamming code, evaluated by fault injection on FreeRTOS kernel pointers.
+- **In plain words**: Real-time operating systems are the small software cores that schedule tasks in devices like vehicles, medical equipment and industrial controllers. If a memory address the kernel relies on gets corrupted, for example by a stray hardware fault, the system can misbehave or stop. This paper adds a protection scheme that stores extra check information inside the existing pointer storage, so single-bit errors can be fixed automatically.
+- **Why it matters**: Safety-critical devices need the scheduler to keep working even when memory is hit by faults, and the paper reports that the share of non-benign outcomes fell from 90.35% to 0.39% when all targeted pointers were protected in its fault-injection tests. The approach is selectable at build time and reports under 1.8% code size growth, though the text does not establish how it performs on real hardware or in other systems.
+- **Background needed**: - RTOS (real-time operating system): a small kernel that schedules tasks with strict timing deadlines.
+- Kernel pointer: a stored memory address the kernel uses to find its data structures; corrupting it can break scheduling.
+- Hamming code: an error-correcting code that adds check bits so a single flipped bit can be detected and repaired.
+- Fault injection: deliberately flipping bits or forcing faults in a running system to measure how often it fails or is unaffected ("Benign" outcomes are harmless ones).
+- Transient vs. permanent faults: one-time upsets (such as radiation-induced bit flips) versus lasting hardware defects.
+- Build-time selection: choosing which pointers to protect when the software is compiled. · level: intermediate
 
 <details><summary>Original abstract</summary>
 
@@ -1462,16 +1455,17 @@ Real-Time Operating Systems (RTOSes) play a crucial role in safety-critical doma
 ### [How Does Generative AI Improve Scientific Research Design? Mechanisms of Human-AI Collaboration](https://arxiv.org/abs/2612.23752)
 *Lijie Zhou, Junyu Ji, Peiran Wang et al.* · `cs.HC` · arXiv:2612.23752v1 · relevance 0.15
 
-- **In one sentence**: A mixed-methods study of 30 researchers and 25 blinded domain experts examining how generative AI changes the design of research proposals, distinguishing presentation gains from substantive gains and reporting exploratory career-stage and disclosure comparisons.
-- **In plain words**: Researders who write grant-style research plans increasingly use generative AI, but it is unclear how it actually helps. In this study, 30 researchers wrote proposals with and without AI, and 25 experts judged the pairs without knowing which was which. The AI-assisted designs were significantly preferred, and the authors suggest the gains came in two kinds: clearer presentation and deeper exploration and refinement of the idea.
-- **Why it matters**: It speaks to a practical question for research organizations: whether AI makes research plans better or only better written. The exploratory findings (senior researchers and those who shared their existing designs with AI gained more) are suggestive but not firm, and the text gives no detail on how the blinded evaluation or statistical tests were run.
+- **In one sentence**: A mixed-methods study of 30 researchers and 25 blinded domain experts examining how generative AI changes the design of research proposals, distinguishing presentation gains from substantive gains and how career stage and disclosure of existing designs relate to expert preference.
+- **In plain words**: Researchers increasingly use generative AI tools when planning studies, but it is unclear how these tools actually make a research design better. In this study, 30 researchers wrote proposals with and without AI help, and 25 experts judged the pairs without knowing which was which. The experts generally preferred the AI-assisted proposals, and the authors link this to whether people shared their existing plans with the AI.
+- **Why it matters**: It speaks to a practical question for research organizations: whether AI helps only how a proposal reads or also what it actually proposes. The findings are exploratory, and the text gives no detail on how the expert judgments or the statistical checks were carried out, so the strength of the conclusions is hard to judge from this summary alone.
 - **Background needed**: - Generative AI: software (such as large language models) that produces text in response to prompts.
-- Mixed-methods study: combines numerical measurement (here, expert preference ratings) with interviews and records of how people worked.
-- Blinded evaluation: judges do not know which proposal was made with AI, which reduces bias.
-- Paired proposals: each researcher's AI-assisted and non-AI proposals are compared directly.
-- Research design: the plan for how a study will be done, including its question, data sources and methods.
-- Statistical adjustment and permutation testing: checks that a pattern is not explained by other factors or by chance.
-- Complementarity: the idea that humans and AI together do better than either alone. · level: intermediate
+- Mixed-methods study: combines numbers (expert ratings, statistics) with interviews and recorded interaction logs.
+- Blinded evaluation: judges do not know which proposal was made with AI, reducing bias.
+- Paired comparison: each AI-assisted proposal is judged against a matching proposal made without AI.
+- Career stage: whether a researcher is senior or junior, which the study treats as a factor.
+- Disclosure: the researcher sharing their own existing research design with the AI before asking for help.
+- Permutation testing: a statistical check that shuffles the data to see if a result could arise by chance.
+- Complementarity: the idea that humans and AI contribute different strengths that combine well. · level: intermediate
 
 <details><summary>Original abstract</summary>
 
@@ -1482,16 +1476,17 @@ Although generative artificial intelligence (AI) is increasingly used in scienti
 ### [A Lightweight Standalone VR Environment for Procedural Lunar Gateway Training: Design, Implementation and Preliminary Evaluation](https://arxiv.org/abs/2612.24266)
 *Azamat Maraimbekov, Maciej Grzeszczuk, Kinga Skorupska* · `cs.HC` · arXiv:2612.24266v1 · relevance 0.11
 
-- **In one sentence**: A proof-of-concept, modular VR training environment for standalone headsets that recreates selected Lunar Gateway procedures (zero-gravity movement, emergency response, EVA tasks) with just-in-time instructional prompts, evaluated in a small exploratory study with 10 non-astronauts.
-- **In plain words**: Astronauts must learn many step-by-step procedures before a mission, and virtual reality is a common way to practice them, but many systems need expensive equipment and instructors. This paper describes a lighter training program that runs on a self-contained VR headset and simulates a few Lunar Gateway tasks, such as moving in zero gravity, responding to an emergency, and doing a spacewalk-style procedure, with short hints given at the moment they are needed. Ten people with no spaceflight background tried it, and the authors looked at how they felt about it, how they performed tasks, and how well they remembered steps right afterward.
-- **Why it matters**: It addresses a practical barrier to VR training: making it work on cheaper, portable hardware without a dedicated instructor for every session. The text reports only a small, exploratory test, so it shows feasibility rather than training effectiveness; its stated long-term aim is adaptive training that tracks human performance, which is not tested here.
-- **Background needed**: - VR headset: a head-worn display; "standalone" means it runs without a connected computer.
-- Lunar Gateway: a planned NASA-led space station orbiting the Moon.
-- EVA: extravehicular activity, i.e., a spacewalk.
-- Zero-gravity locomotion: how people move while floating in microgravity.
-- Just-in-time instruction: guidance shown at the moment a user needs it, not all in advance.
-- Proof-of-concept and preliminary evaluation: a first demonstration that something can work, with limited testing.
-- Sample size n=10: only ten participants, so results are not statistically strong. · level: intermediate
+- **In one sentence**: A proof-of-concept, modular VR training environment for standalone headsets that recreates selected Lunar Gateway procedures (zero-gravity movement, emergency response, EVA tasks) with in-context instructions, evaluated in a small exploratory study (n=10).
+- **In plain words**: Astronauts must practise standard procedures for the Lunar Gateway, a planned space station orbiting the Moon, but many VR training tools need expensive hardware and instructors. This paper describes a lighter VR training setup that runs on a self-contained headset and covers three kinds of scenario: moving in zero gravity, responding to emergencies, and spacewalk tasks. Ten people with no spaceflight experience tried it, and the authors report on their experience, how well they completed tasks, and how much they remembered right afterward.
+- **Why it matters**: It shows that a useful training simulation may be possible on modest, low-cost hardware without an instructor present, which could widen access to training. The text does not report detailed results, and the sample is small and the authors call the study exploratory, so the findings are preliminary; the link to future adaptive training that tracks human performance is only a stated goal.
+- **Background needed**: - VR (virtual reality): a computer-generated 3D environment viewed through a headset.
+- Standalone headset: a VR device with its own processor and battery, with no connected PC.
+- Lunar Gateway: a planned NASA-led space station in orbit around the Moon.
+- EVA (extravehicular activity): a spacewalk outside the spacecraft.
+- Zero-gravity locomotion: moving around in a weightless environment.
+- Just-in-time instruction: guidance shown at the moment a user needs it, not in advance.
+- Proof-of-concept: a prototype built to test whether an idea is workable, not a finished product.
+- Immediate knowledge recall: testing how much a person remembers right after the training. · level: intermediate
 
 <details><summary>Original abstract</summary>
 
@@ -1504,17 +1499,17 @@ Space exploration missions require astronauts to perform standardized operationa
 ### [Second-order duality of entanglement-assisted quantum channel coding and simulation](https://arxiv.org/abs/2612.24957)
 *Mario Berta, Hao-Chung Cheng* · `quant-ph` · arXiv:2612.24957v1 · relevance 0.14
 
-- **In one sentence**: The paper derives second-order (finite-blocklength) expansions for entanglement-assisted classical communication over a memoryless quantum channel and for the cost of simulating that channel, proves that entangling inputs across channel uses does not improve the second-order term (resolving a conjecture of Datta, Tomamichel, and Wilde), and shows a one-shot duality linking coding and simulation via the same hypothesis testing problem.
-- **In plain words**: The paper studies how many classical bits a quantum communication channel can carry reliably when sender and receiver share entanglement, and how costly it is to imitate that channel with shared entanglement. It finds that, to a second-order level of precision (the correction term beyond the leading rate when you use many channel uses), linking the inputs across uses does not help. It also shows the two tasks, sending bits and simulating the channel, match up through the same underlying statistical test.
-- **Why it matters**: It settles an open conjecture about how much entanglement can improve finite-resource communication, and it ties together two tasks (coding and simulation) that are usually studied separately. The text does not say how far the methods extend beyond this setting.
-- **Background needed**: - Quantum channel: a physical medium that transmits quantum information, here used to send classical bits.
-- Entanglement assistance: sender and receiver share pre-existing entangled particles that can be used for free.
-- Memoryless channel: each use of the channel acts independently, so n uses give a tensor-product channel.
-- Second-order expansion: the rate is approximated as a leading term plus a correction of order 1/√n, which depends on the error tolerance and the channel's variability.
-- Hypothesis testing: deciding between two candidate states; the quantum log-likelihood ratio is the statistic used here.
-- Channel simulation: reproducing a channel's input-output behaviour using shared resources and classical communication.
-- Purified distance: a measure of how close two quantum states are, with values in (0,1).
-- Non-signalling assistance: a relaxed resource from theoretical physics that does not allow communication, used here as a benchmark. · level: research-level
+- **In one sentence**: The paper proves second-order (finite-blocklength) expansions for entanglement-assisted classical communication over a memoryless quantum channel and for the cost of simulating that channel, shows that entangling inputs across channel uses cannot improve the second-order term, and establishes a one-shot duality between the two tasks via a common hypothesis testing problem.
+- **In plain words**: The paper studies how many classical bits a quantum communication channel can carry when the sender and receiver share entanglement, and how much that same channel costs to imitate. Using a symmetry argument, the authors show that for a small allowed error, linking inputs across uses of the channel does not improve the leading correction term in these rates. They also show the two tasks, sending bits and simulating the channel, match to this same level of precision.
+- **Why it matters**: The text says the result resolves a conjecture of Datta, Tomamichel, and Wilde, which gives the work a specific place in quantum information theory. Its link between coding and simulation is a structural point, and its practical relevance beyond this theory is not addressed in the text.
+- **Background needed**: - Quantum channel: a noisy physical link that transmits quantum systems.
+- Entanglement: a shared quantum correlation between sender and receiver that can be used as a resource.
+- Memoryless channel: each use of the channel acts independently.
+- Second-order expansion: the refined correction to the leading rate when block length is large but finite, describing how fast performance approaches the limit.
+- Channel simulation: reproducing a channel's action using shared resources and classical communication.
+- Hypothesis testing: deciding between two candidate states; the text uses it as a common tool for both tasks.
+- Purified distance: a measure of how close two quantum states are, used here to set the simulation accuracy.
+- Non-signalling assistance: an idealised resource from theoretical physics that is stronger than quantum entanglement alone. · level: research-level
 
 <details><summary>Original abstract</summary>
 
@@ -1525,16 +1520,16 @@ We derive second-order expansions for the number of classical bits that a memory
 ### [A counterexample to the conjectured optimality of Gaussian Han-Kobayashi coding](https://arxiv.org/abs/2612.24778)
 *Robin Wydaeghe* · `cs.IT` · arXiv:2612.24778v1 · relevance 0.13
 
-- **In one sentence**: The paper shows by counterexample that Gaussian Han-Kobayashi coding does not always reach sum capacity on the two-sided Gaussian interference channel, once coded time sharing and power control are allowed, and it reports a formal proof in Lean.
-- **In plain words**: The paper looks at a standard model of several senders and receivers sharing one noisy channel, where each receiver is disturbed by the other pair's signal. A widely expected belief was that a particular well-known coding scheme, the Gaussian Han-Kobayashi scheme, is always the best possible for the total data rate. The authors give a specific example where it is not: using non-Gaussian signals for a tiny fraction of the time gives a slightly higher total rate, and they say the claim was checked with a computer-verified proof in Lean.
-- **Why it matters**: Whether a conjectured optimal scheme is truly optimal matters for knowing the limits of communication over shared channels, such as wireless networks. The margin reported is very small (about 4.9 x 10^-15 nats per channel use), so its practical significance is unclear from the text alone; the use of a machine-checked proof is a notable feature of how the result was established.
-- **Background needed**: - Interference channel: two sender-receiver pairs sharing one medium, each receiver hearing the other sender's signal as noise-like interference.
-- Sum capacity: the highest total data rate achievable by all pairs together, in the best possible scheme.
-- Gaussian inputs: signals whose amplitudes follow a bell-shaped (normal) distribution; a common default in theory.
-- Han-Kobayashi coding: a scheme where each sender splits its message into parts that are decoded at the receivers in different ways.
-- Time sharing and power control: alternating between schemes over time and adjusting transmit power.
+- **In one sentence**: The paper shows by counterexample that Gaussian Han-Kobayashi coding does not always reach the sum capacity of the two-sided Gaussian interference channel, even allowing coded time sharing and power control, and reports a formal proof of this in Lean.
+- **In plain words**: The paper concerns a conjecture about how best to send two separate wireless messages that interfere with each other. The conjecture said that a standard recipe using ordinary bell-curve-shaped (Gaussian) signals is always the best possible. The authors give a specific example where a mix of other signal shapes, used for a tiny fraction of the time, beats every version of that standard recipe, and they say a computer proof-checking system (Lean) verifies the result.
+- **Why it matters**: It settles a question that experts had assumed was true, which matters for knowing the real limits of communication over shared channels. The gain is extremely small (about 5 parts in 10^15 nats per channel use), so its practical impact is unclear; the text does not discuss applications.
+- **Background needed**: - Interference channel: two sender-receiver pairs sharing one medium, so each receiver hears the other sender's signal as noise.
+- Sum capacity: the highest total data rate both pairs can achieve together.
+- Han-Kobayashi coding: a scheme where each sender splits its message into parts that are decoded at different receivers or treated as noise.
+- Gaussian inputs: signals whose amplitudes follow a bell-curve distribution; these are the usual, conjectured-optimal choice.
+- Time sharing and power control: alternating between schemes over time and adjusting transmit strength.
 - Nats: a unit of information, like bits but using the natural logarithm.
-- Lean: a computer proof assistant used to check mathematical proofs mechanically. · level: research-level
+- Lean: a formal proof assistant that checks each logical step by computer. · level: research-level
 
 <details><summary>Original abstract</summary>
 
@@ -1547,16 +1542,15 @@ Gaussian Han-Kobayashi coding does not always achieve sum capacity on the two-si
 ### [Witnessing entanglement with the S-Matrix](https://arxiv.org/abs/2612.24902)
 *Rafael Aoude, Nathan Moynihan, Michael Reichenberg Ashby* · `hep-th` · arXiv:2612.24902v1 · relevance 0.19
 
-- **In one sentence**: The paper builds an in-in operator framework that turns entanglement witnesses for spin of massive particles into observables computed directly from scattering amplitudes, applied to strong, QED, and gravitational interactions.
-- **In plain words**: The paper asks whether we can tell that two particles became entangled (their spins linked in a way that cannot be explained classically) just by looking at how they scatter, without measuring the full quantum state. The authors build a test quantity, called a witness, that is computed directly from a standard scattering amplitude, which is the usual number physicists use to predict collision outcomes. They apply this to strong interactions at low energy, to fermion scattering mediated by a long-range force in QED, and to a weak gravitational interaction.
-- **Why it matters**: It offers a way to connect a quantity physicists already compute and measure with the quantum-information question of whether an interaction creates entanglement. The gravitational case is framed as a possible probe of whether gravity has quantum-information features, but the text does not show that such a test is feasible in practice.
-- **Background needed**: - Entanglement: two particles whose properties are correlated in a way no separate description of each particle can reproduce.
-- Entanglement witness: a measurable quantity whose value crosses a threshold only if entanglement is present.
-- Scattering amplitude: the quantity in particle physics that gives the probability of outcomes in a collision.
-- S-matrix: the operator that maps incoming particle states to outgoing ones.
-- In-in formalism: a way of computing expectation values of operators between an initial state and a later, evolved state, used in quantum field theory.
-- Spin: an intrinsic angular-momentum property of particles such as electrons, which can serve as the entangled degree of freedom.
-- Weak-field gravity: the regime where gravity is weak enough to be treated as a small perturbation of flat spacetime. · level: research-level
+- **In one sentence**: The paper builds an in-in operator framework that turns entanglement witnesses for spin of massive particles into observables computed directly from ordinary scattering amplitudes, with applications to strong, QED, and gravitational interactions.
+- **In plain words**: The paper asks whether two colliding particles become entangled, meaning their spin states are linked so neither can be described alone, and whether that can be checked without reconstructing the full quantum state. The authors derive a test quantity, called an entanglement witness, that can be read off from a standard scattering amplitude, the usual number physicists compute for how particles scatter. They apply this to strong interactions at low energy, to long-range electron-like scattering in quantum electrodynamics, and to a gravitationally mediated interaction in a weak-field setting.
+- **Why it matters**: If entanglement can be certified from quantities physicists already compute, it offers a practical route to testing whether gravity acts quantum-mechanically, a question that is hard to probe directly. The text does not show experimental realizations, so the connection to measurements remains a proposal rather than a demonstrated result.
+- **Background needed**: - Entanglement: two systems whose properties are correlated in a way that cannot be explained by treating each separately; it is a resource in quantum information.
+- Spin: an intrinsic quantum angular momentum carried by particles such as electrons and protons.
+- Scattering amplitude: the quantity from which the probabilities of particle collision outcomes are computed in quantum field theory.
+- Entanglement witness: an observable whose expectation value is positive only if the state is entangled; measuring it certifies entanglement without full state tomography.
+- In-in formalism: a method for computing expectation values of operators in a state prepared at early times, used here to connect observables to scattering.
+- Weak-field gravity: a regime where gravitational fields are small enough for linearized approximations to apply. · level: research-level
 
 <details><summary>Original abstract</summary>
 
@@ -1567,16 +1561,16 @@ We develop an in-in operator-based framework for constructing entanglement witne
 ### [Let's Twist Again: Arbitrary Cyclic Shifts and Irrational Decay Rates](https://arxiv.org/abs/2612.25085)
 *Olalla A. Castro-Alvaredo* · `hep-th` · arXiv:2612.25085v1 · relevance 0.19
 
-- **In one sentence**: The paper studies branch point twist fields for general cyclic shifts of replica copies in 1+1D quantum field theories, and reports that an analytically continued two-point function decays with a rate matching the mass spectrum of A_k affine Toda field theory.
-- **In plain words**: The paper looks at a family of mathematical tools used to calculate how entangled quantum systems are, in simple two-dimensional quantum field models. The author generalizes these tools from one standard way of reshuffling identical copies of a system to every possible shift of the copies. For one particular family of such shifts, a certain calculated correlation falls off exponentially with distance at a rate the author links to known particle masses.
-- **Why it matters**: The result connects entanglement-related quantities to the particle spectrum of a known integrable model, which may be useful for studying entanglement in such theories. The text does not establish wider significance, and the analytic continuation in the number of copies is a technical step whose justification the summary cannot assess.
-- **Background needed**: - Entanglement measures: quantities describing how strongly parts of a quantum system are correlated with one another.
-- Replica trick: computing such quantities by taking n identical copies of a system, gluing them into a surface with n sheets, and continuing the answer to non-integer n.
-- Branch point twist fields: operators that encode how copies are permuted when going around a point, so correlators measure entanglement.
-- Cyclic permutation: reshuffling copies in a fixed circular order; shifts j to j+k mod n generalize this.
-- Two-point function: a correlation between operators at two locations; its decay with distance reveals particle masses.
-- Affine Toda field theory: an integrable 1+1D model whose particle masses form a known pattern labeled by a Lie-algebra-type index k.
-- Decay rate 2m sin(π/(k+1)): the exponential falloff rate per unit distance, with m a mass scale. · level: research-level
+- **In one sentence**: The paper studies correlation functions of generalized branch point twist fields for arbitrary cyclic shifts of replica copies in 1+1D quantum field theories, and reports that an analytic continuation in the replica number gives a two-point function whose decay rates match the mass spectrum of A_k affine Toda field theory.
+- **In plain words**: Physicists use mathematical "twist" operators to calculate how entangled a quantum system is across a boundary. This paper looks at a wider family of these operators, which swap copies of a system in a cyclic shift by an arbitrary amount rather than just one step. The author reports that one specific two-point function, continued to non-integer replica numbers, decays exponentially with distance at a universal rate, and that its subleading decay rates reproduce the particle masses of a known integrable model.
+- **Why it matters**: The result links a tool from entanglement calculations to the particle spectrum of an integrable field theory, which could be a useful bridge between these two areas. The text does not show how far the approach extends beyond the stated cases, so its wider significance is uncertain.
+- **Background needed**: - Quantum field theory in 1+1 dimensions: a quantum theory of fields in one space and one time dimension.
+- Replica trick: computing quantities for n copies of a system and then continuing the answer to non-integer n.
+- Entanglement measures: numbers describing how strongly parts of a quantum system are correlated across a boundary.
+- Branch point twist fields: operators that encode how copies of a system are glued together, creating a multi-sheeted Riemann surface.
+- Two-point function: a correlation between two operators placed at different points, which decays with distance.
+- Decay rate and mass scale: in these theories, exponential decay at long distance is set by the masses of the particles present.
+- Affine Toda field theory: an integrable model in which particle masses follow a known pattern labelled by a Lie-algebra type (here A_k). · level: research-level
 
 <details><summary>Original abstract</summary>
 
@@ -1589,17 +1583,17 @@ Branch point twist fields play a prominent role in the analytic computation of e
 ### [Interpolation is all you need: mean-field spin-glasses beyond convexity](https://arxiv.org/abs/2612.24240)
 *Francesco Camilli, Pierluigi Contucci, Emanuele Mingione* · `cond-mat.dis-nn` · arXiv:2612.24240v1 · relevance 0.13
 
-- **In one sentence**: The paper shows that the free energy (pressure) of mean-field multispecies spin glasses can be obtained by an interpolation argument alone, without assuming convexity of the covariance, yielding an inf-sup variational formula and a finite-size error bound for centered multispecies Ising models.
-- **In plain words**: The paper is about a class of mathematical models of disordered magnets, called spin glasses, made of many interacting tiny magnetic units with randomly chosen interactions. Its key quantity is the "pressure", a measure of the system's average energy per unit as its size grows. The authors compute this pressure by gradually morphing the complicated system into a simpler one-body system and tracking the change, and they do this without the extra restriction that the interaction structure be convex.
-- **Why it matters**: Removing the convexity requirement widens the class of disordered systems where exact large-size answers are available, and the method is said to extend to multiscale disorder and to a bipartite Ising-spherical model. The text does not say how far these results reach beyond the models it names, so the broader significance is best judged by specialists.
-- **Background needed**: - Spin glass: a model of magnetic units whose interactions are random and sometimes conflicting, so no arrangement satisfies all of them.
-- Mean-field model: every unit interacts with the others in a uniform way, which makes large-system behaviour tractable.
-- Pressure (free energy): the large-size limit of the log of the partition function divided by system size; it summarises the system's thermodynamics.
-- Interpolation method: a proof technique that continuously deforms one model into another and bounds the change in the quantity of interest.
-- Covariance and convexity: the covariance describes how the random interactions are correlated; convexity is a shape condition on it that earlier proofs needed.
-- Overlap: a measure of similarity between two independent configurations of the system, used to describe its low-energy states.
-- Brascamp-Lieb inequality: a concentration tool from analysis used here to control fluctuations of overlaps.
-- Inf-sup formula: a variational expression obtained by taking an infimum over one choice and a supremum over another. · level: research-level
+- **In one sentence**: The paper shows that the free energy (pressure) of mean-field multispecies spin glasses can be obtained by interpolation alone, without assuming convexity of the covariance, and gives an inf-sup variational formula with a finite-size correction bound for centered multispecies Ising models.
+- **In plain words**: The paper studies a mathematical model of many magnetic "spins" that are randomly coupled to each other, a standard toy model for disordered materials. The authors compute the model's large-scale average energy per particle, called the pressure, by gradually morphing the complicated interacting system into a simpler one-body system and tracking the change. Their method works even when a key structural condition, convexity of the covariance, does not hold.
+- **Why it matters**: Many results in this area relied on convexity, which excludes some natural models, so a method that avoids it widens the class of systems where the answer is known. The text does not say how widely this will be taken up, and its connections beyond mathematical physics are not discussed.
+- **Background needed**: - Spin glass: a model of magnetic spins with random, competing couplings between them.
+- Mean-field model: each spin interacts with all others weakly, so the system is analysed through averages.
+- Pressure (free energy): the large-size limit of the log of the partition function per particle, a measure of the system's average behaviour.
+- Interpolation: a proof technique that continuously deforms one system into another and bounds how the quantity changes along the way.
+- Covariance and convexity: the covariance describes how the random couplings are correlated; convexity is a shape condition on it that earlier proofs needed.
+- Overlap: a measure of similarity between two configurations of spins.
+- Brascamp-Lieb inequality: a concentration tool from analysis used to control fluctuations.
+- Variational formula (inf-sup): an expression for the answer as an optimisation over two nested choices. · level: research-level
 
 <details><summary>Original abstract</summary>
 
@@ -1611,13 +1605,13 @@ We show that the pressure of mean-field multispecies spin glasses can be compute
 *Thomas F. Allard, Paloma A. Huidobro* · `physics.optics` · arXiv:2612.24590v1 · relevance 0.09
 
 - **In one sentence**: A theoretical study of wave scattering in time-varying media with chiral-symmetric disorder, reporting a temporal analogue of Dyson's zero-energy anomalous localization and a disorder-driven temporal topological Anderson insulator with a protected interface state.
-- **In plain words**: This paper looks at waves moving through materials whose properties change in time, rather than in space, and asks what happens when those changes are random and have a special symmetry. The authors report a tunable dip in transmission inside a spectrum that is otherwise amplified, which they link to a known anomaly from disordered chains. They also show that a two-layer random modulation can produce a topologically protected interface state, and say these effects should survive even when the symmetry is broken, so they may be testable in experiments.
-- **Why it matters**: It extends ideas from disorder and topology, which are well developed for static systems, into time-varying media, where wave amplification and temporal gaps are already known. The text suggests possible uses in spectral filtering and wave control, but the practical reach is stated only as potential and has not been demonstrated here.
-- **Background needed**: - Chiral symmetry: a mathematical symmetry of a system that splits its behavior into two linked sublattices; it is often what allows special edge states.
-- Anderson localization: random disorder can trap waves so they stop spreading; a "topological Anderson insulator" is a phase where disorder itself creates protected edge states.
-- Dyson anomaly: in one-dimensional disordered chains, the zero-energy case behaves differently from generic energies; the paper finds a time-domain version.
-- Time-varying media: materials whose properties are switched or modulated in time. When changes are faster than the wave's period, effects like temporal reflection and momentum gaps appear, with no static counterpart.
-- Topologically protected interface state: a localized mode at a boundary that is robust to small imperfections. · level: research-level
+- **In plain words**: This paper asks what happens when the properties of a medium change randomly and quickly in time, rather than in space, and how that randomness interacts with topology, a kind of robust structural property. The authors study waves passing through such a medium and report a tunable dip in transmission inside a spectrum that is otherwise amplified. They also show that a two-layer pattern of random modulation can produce a state where a protected interface mode appears, and they say these effects should persist even when the special symmetry they assume is removed.
+- **Why it matters**: Time-varying media are an active area in wave optics and photonics, and the paper links disorder and topology in that setting, which the abstract describes as previously unexplored. The text does not show experimental results, so the claim of reach to current platforms rests on the authors' own assertion and should be checked against their later work.
+- **Background needed**: - Static vs. time-varying media: normally a material's properties are fixed; here they change in time, so waves can be reflected or amplified in ways that have no static counterpart.
+- Disorder and localization: random variations can trap waves so they stop propagating (Anderson localization).
+- Chiral symmetry: a mathematical symmetry of a system; in chains it pins certain energies to zero and can make localization behave unusually (Dyson's anomaly).
+- Topological insulator: a material whose edge or interface states are protected against small perturbations; disorder can even induce such a phase (topological Anderson insulator).
+- Temporal interface state: a protected mode localized in time rather than in space. · level: research-level
 
 <details><summary>Original abstract</summary>
 
@@ -1630,17 +1624,18 @@ Time-varying media whose properties are modulated on timescales shorter than the
 ### [The Kagome Heisenberg Antiferromagnet May Be a Gapped Spin Liquid: Evidence from Memory-Efficient Parallelized Tensor-Network Calculations](https://arxiv.org/abs/2612.24942)
 *Arpit Arora, Paavai Pari, Addison D. S. Richards et al.* · `cond-mat.str-el` · arXiv:2612.24942v1 · relevance 0.17
 
-- **In one sentence**: A memory-efficient, GPU-parallelized iPEPS (infinite projected entangled-pair state) calculation at bond dimensions up to D=22 argues that the spin-1/2 kagome Heisenberg antiferromagnet has a gapped Z2 spin liquid ground state with a correlation length of about 2 unit cells.
-- **In plain words**: The paper asks what quiet state the lowest-energy configuration of quantum magnetic spins on a kagome lattice (a pattern of corner-sharing triangles) settles into. The authors made a tensor-network simulation much cheaper in memory and time by splitting its heaviest calculations across many GPUs, and then ran it at much larger accuracy settings than before. They report that the simulations show a change from ordered magnetism to a spin liquid with no fixed pattern, and that the spin correlations stop growing at the largest settings, which they read as a gapped Z2 spin liquid.
-- **Why it matters**: The kagome antiferromagnet is a long-standing test case for whether a frustrated quantum magnet can form a spin liquid, and the question is also used as a benchmark for quantum simulators. The memory and speed gains are a concrete methods contribution, but the physical conclusion rests on trends in finite simulations, so whether it settles the debate is unclear; the authors' own claim is that it is a conclusion from these signatures.
-- **Background needed**: - Spin: a tiny quantum magnetic moment on each lattice site; spin-1/2 is the smallest nontrivial case.
-- Heisenberg antiferromagnet: neighboring spins prefer to point in opposite directions.
-- Kagome lattice: a 2D pattern of corner-sharing triangles, which makes the opposite-alignment preference impossible to satisfy everywhere (frustration).
-- Spin liquid: a magnetic state that stays disordered even at zero temperature, with no fixed pattern of spins; "gapped" means it has an energy cost to the lowest excitations, "gapless" means it does not.
-- Z2 vs U(1) Dirac spin liquids: two competing theoretical descriptions of such a state.
-- Tensor network (iPEPS): a compressed way of writing down a quantum many-body wavefunction on an infinite 2D lattice; bond dimension D sets how much detail it keeps, and larger D is more accurate but more expensive.
-- Correlation length: how far spin influence extends before it fades.
-- Valence-bond order: a pattern where spins pair into singlets; the paper says the proposed state has none. · level: research-level
+- **In one sentence**: A memory-efficient, multi-GPU implementation of full-update infinite PEPS tensor-network simulations, applied to the spin-1/2 kagome Heisenberg antiferromagnet at bond dimensions up to D=22, which the authors use to argue for a gapped Z2 spin liquid ground state.
+- **In plain words**: This paper asks what quantum state the ground state (lowest-energy state) of a magnet with spins arranged in a kagome lattice, a pattern of corner-sharing triangles, settles into. The authors made a computer method that uses far less memory, so they could run much larger approximate simulations and see the state change as the approximation improved. They report that the magnetic order disappears above a certain approximation size and that the remaining state looks like a "spin liquid", a disordered quantum state with no fixed pattern, with a short correlation length.
+- **Why it matters**: Whether this material is a gapped or gapless spin liquid has been a long-standing open question in condensed matter physics, and it is also used as a test case for quantum simulators. The conclusion rests on extrapolation trends in simulations at finite bond dimension, so it is a claim the wider community will need to check rather than settled fact.
+- **Background needed**: - Spin: a tiny quantum magnetic moment on each site; spin-1/2 is the smallest nonzero value.
+- Heisenberg antiferromagnet: neighbouring spins prefer to point in opposite directions.
+- Kagome lattice: a 2D pattern of corner-sharing triangles that frustrates magnetic order.
+- Spin liquid: a quantum magnet whose spins stay disordered even at zero temperature, with no fixed pattern.
+- Gapped vs gapless: gapped means there is a minimum energy cost to excite the system; gapless means excitations can be arbitrarily cheap.
+- Z2 vs U(1) Dirac spin liquids: two competing candidate types of spin liquid.
+- Tensor network / iPEPS: a way to represent a quantum state on an infinite 2D lattice as a network of small arrays; bond dimension D controls accuracy and cost.
+- Full update and corner transfer matrix: standard numerical steps in these calculations; here they are sliced and spread across many GPUs.
+- Correlation length: how far spin-spin influence extends; a finite value suggests a gapped state. · level: research-level
 
 <details><summary>Original abstract</summary>
 
@@ -1651,17 +1646,18 @@ Whether the ground state of spin-$1/2$ kagome Heisenberg antiferromagnet is a ga
 ### [Accurate and scalable simulation of quantum many-body dynamics by pooling across time](https://arxiv.org/abs/2612.23539)
 *Yi-Ran Xue, Chenan Wei, Yuxuan Zhang et al.* · `quant-ph` · arXiv:2612.23539v1 · relevance 0.16
 
-- **In one sentence**: LAMP pools quantum geometric tensor and variational force estimates across successive time steps, with a lag correction, to suppress finite-sample bias in neural-network quantum-state real-time dynamics, and benchmarks it against a quantum annealer and tensor networks on spin models.
-- **In plain words**: This paper is about simulating how quantum systems made of many interacting particles change over time, using a neural network to store the quantum state. The main problem is that random sampling noise slightly skews each update step, and these small errors build up and cap how long the simulation stays reliable. The authors propose a method that averages information across neighboring time steps and corrects for the resulting delay, and report that it gives more accurate results on several test systems.
-- **Why it matters**: Classical simulations that keep pace with quantum hardware matter for judging claims of quantum advantage, so the paper's comparisons with a quantum annealer are of interest. The claims rest on the authors' own benchmarks, and the text alone does not show how general the gains are beyond the systems tested.
-- **Background needed**: - Quantum many-body system: many interacting quantum particles (spins here), whose full state grows exponentially hard to store as the system grows.
-- Entanglement: quantum correlations between parts of a system; highly entangled states are hard for classical methods.
-- Neural-network quantum state (NQS): a neural network used as a compressed description of a quantum wavefunction.
-- Variational update: a step that adjusts the network's parameters so it tracks the evolving quantum state; sampling noise makes each step slightly biased.
-- Quantum geometric tensor and variational force: mathematical quantities that set the size and direction of each parameter update.
-- Quantum annealer: a special-purpose quantum device that solves certain optimization-type problems; used here as a comparison point.
-- Tensor networks: another classical method for quantum states, which struggles with high entanglement.
-- Time crystal: a non-equilibrium phase of matter that repeats its motion periodically; used here as a test case. · level: research-level
+- **In one sentence**: LAMP (lag-corrected moment pooling) reduces the finite-sample bias in neural-network quantum state time evolution by pooling quantum geometric tensor and variational force estimates across time steps and correcting for the resulting lag, and is benchmarked against a quantum annealer and standard neural-network evolution.
+- **In plain words**: This paper is about simulating how quantum systems with many interacting particles change over time, using a neural network as a compact stand-in for the system's quantum state. The authors found that random noise from sampling was pushing each update in a biased direction, and that this bias built up and cut short how long the simulation stayed reliable. Their method averages estimates across neighbouring time steps and corrects for the delay this introduces, which they report extends accurate simulations to larger systems and later times.
+- **Why it matters**: Claims of quantum advantage depend on how well classical methods can match quantum hardware, so a classical method that stays accurate at a thousand spins matters for that debate. The text reports comparisons only against a quantum annealer and standard neural-network evolution; how general the gains are beyond the systems studied is not established by the text.
+- **Background needed**: - Quantum many-body system: many interacting quantum particles (spins here), whose full state grows exponentially hard to store.
+- Neural-network quantum state (NQS): a neural network that encodes the quantum state's amplitudes compactly.
+- Real-time dynamics: how the state evolves under time, as opposed to finding a ground state.
+- Variational update: each time step adjusts the network's parameters to follow the evolution; here estimated from random samples.
+- Finite-sample bias: systematic error from estimating quantities with a limited number of random samples.
+- Quantum geometric tensor and variational force: mathematical objects that set the parameter update; the paper estimates them by sampling.
+- Entanglement and volume-law: strong quantum correlations that grow with system size, which make classical simulation hard.
+- Quantum annealer: a specialised quantum device used here as a comparison point.
+- Time crystal: a driven many-body phase that repeats its pattern periodically; used as a test case. · level: research-level
 
 <details><summary>Original abstract</summary>
 
@@ -1674,15 +1670,15 @@ Simulating the real-time dynamics of quantum many-body systems is a long-standin
 ### [Are neutrinos their own antiparticles? The quest for neutrinoless double beta decay](https://arxiv.org/abs/2612.24755)
 *Frank F. Deppisch* · `hep-ph` · arXiv:2612.24755v1 · relevance 0.18
 
-- **In one sentence**: A short overview arguing that searches for neutrinoless double beta decay are the main experimental route to testing whether neutrinos are Majorana particles (their own antiparticles) and to probing physics beyond the Standard Model.
-- **In plain words**: The paper asks whether neutrinos, tiny nearly massless particles, are their own antiparticles. It makes the case that a rare radioactive process, called neutrinoless double beta decay, is the best experimental way to find out. The text is a brief framing piece; it does not report new measurements or results.
-- **Why it matters**: If neutrinos turn out to be their own antiparticles, that would point to new physics and could help explain why matter dominates over antimatter in the universe. The text itself only states this link as a motivation, so the size of the payoff is not established here.
-- **Background needed**: - Standard Model: the current best theory of known particles and forces, which the text says is successful but incomplete.
-- Neutrino: a very light, electrically neutral particle that rarely interacts with matter.
-- Antiparticle: a partner particle with opposite charge-type properties; a Majorana neutrino would be identical to its own antiparticle.
-- Beta decay: a radioactive process where a nucleus emits an electron and a neutrino; "double" means two such steps at once.
-- Neutrinoless double beta decay: the hypothetical version with no neutrinos emitted, which would only occur if neutrinos are Majorana particles and violate lepton-number conservation.
-- Matter-antimatter asymmetry: the unexplained excess of matter over antimatter in the universe. · level: intermediate
+- **In one sentence**: A short overview arguing that searches for neutrinoless double beta decay, a hypothetical nuclear process that would show neutrinos are their own antiparticles (Majorana particles), are a key test of physics beyond the Standard Model.
+- **In plain words**: The piece asks whether neutrinos, tiny nearly massless particles, are their own antiparticles. It points to a rare process called neutrinoless double beta decay, which some experiments are trying to detect. The text is a brief introduction and does not report any new experimental results.
+- **Why it matters**: Neutrino masses and the imbalance between matter and antimatter in the universe are not explained by the current Standard Model of particle physics. The text suggests that finding this decay would help settle that question, though it gives no details of how or whether that would happen.
+- **Background needed**: - The Standard Model: the current best theory of known particles and forces, which the text says is successful but incomplete.
+- Neutrinos: very light, electrically neutral particles that rarely interact with matter.
+- Antiparticle: a partner particle with opposite charge-related properties; a Majorana neutrino would be identical to its own antiparticle.
+- Beta decay: a nuclear process where a nucleus emits an electron and a neutrino; "double" means two such steps at once.
+- Neutrinoless double beta decay: the hypothesized version where no neutrinos are emitted, which would only occur if neutrinos are Majorana particles.
+- Matter-antimatter asymmetry: the unexplained fact that the universe contains far more matter than antimatter. · level: research-level
 
 <details><summary>Original abstract</summary>
 
@@ -1693,14 +1689,15 @@ The Standard Model is astonishingly successful, yet incomplete. It cannot explai
 ### [Coordinate-space representation of the hadronic vacuum polarization in lattice QCD: a tree-level analysis of cut-off effects](https://arxiv.org/abs/2612.24595)
 *Georg von Hippel, Harvey B. Meyer, Cornelia T\"olle* · `hep-lat` · arXiv:2612.24595v1 · relevance 0.17
 
-- **In one sentence**: A tree-level lattice perturbation theory analysis of the covariant coordinate-space (CCS) representation of the hadronic vacuum polarization, showing that the O(a^2 log(aQ)) cut-off artifacts present in the time-momentum representation are absent, with numerical tree-level improvement data provided.
-- **In plain words**: This paper studies a numerical method used in supercomputer simulations of the strong force, which is needed to predict the muon's magnetic moment and how electromagnetic strength changes with energy. The authors examine one known source of error, which comes from simulating on a grid with finite spacing and then extrapolating to zero spacing. They find that a position-based way of organizing the calculation, called CCS, avoids a particular logarithmically enhanced error that affects the older time-momentum method, at least at the leading order of their analysis.
-- **Why it matters**: Discrepancies in the muon magnetic moment depend partly on how reliably this vacuum-polarization quantity is computed, so reducing a systematic error in the continuum extrapolation matters for that comparison. The text only covers a leading-order (tree-level) analysis, so its practical impact on full simulations is not established here.
-- **Background needed**: - Lattice QCD: simulating quark and gluon interactions on a discrete space-time grid with spacing a.
-- Continuum extrapolation: repeating calculations at several spacings and extrapolating to zero spacing; errors that scale with powers of a (or a^2 log a) must be controlled.
-- Hadronic vacuum polarization (HVP): a quantum correction from quark-antiquark loops that is a main uncertainty in the Standard Model prediction of the muon's anomalous magnetic moment.
-- Time-momentum representation (TMR) vs. coordinate-space (position-based) representation: two ways of organizing the same calculation.
-- Lattice perturbation theory: expanding in small coupling to analyze discretization effects analytically; "tree-level" means the leading, simplest order. · level: research-level
+- **In one sentence**: A tree-level lattice perturbation theory analysis of the covariant coordinate-space method for the hadronic vacuum polarization, finding that the O(a^2 log(aQ)) cut-off artifacts seen in the time-momentum method are absent, and deriving position-space continuum expansions of the Wilson propagator with numerical tree-level improvement data.
+- **In plain words**: This paper looks at how a numerical simulation of the strong nuclear force, run on a grid of points in space and time, can be made to match the real continuous world more closely. The specific quantity is the hadronic vacuum polarization, a term needed to predict the muon's magnetic moment and how the electromagnetic coupling changes with energy. The authors work through a simplified, leading-order version of the calculation and report that one standard way of organizing the calculation (the covariant coordinate-space method) does not show a particular type of grid-spacing error that the older time-momentum method does.
+- **Why it matters**: Continuum extrapolation is a named source of systematic error in these predictions, and the paper suggests a way to reduce it, which matters for comparing Standard Model predictions with muon measurements. The result is an analytical, tree-level (leading-order) finding, so it is not yet a full simulation result; its impact on the full calculation is something the text only expects, not demonstrates.
+- **Background needed**: - Lattice QCD: simulating the strong force on a discrete grid of points with spacing a; results must be extrapolated to a→0 (the "continuum limit").
+- Cut-off effects: errors that scale with a power of the grid spacing; here O(a^2 log(aQ)) means a small error that carries a logarithm.
+- Hadronic vacuum polarization (HVP): a quantum correction from quark-antiquark loops, a key input to the muon anomalous magnetic moment (g-2) and the running electromagnetic coupling.
+- Time-momentum vs coordinate-space representations: two ways of organizing the same HVP integral over space-time.
+- Tree-level / lattice perturbation theory: a leading-order expansion in the coupling and grid spacing, used to find the form of errors analytically.
+- Wilson propagator: the discretized description of a quark's propagation between two points. · level: research-level
 
 <details><summary>Original abstract</summary>
 
@@ -1713,15 +1710,17 @@ Lattice QCD calculations of the hadronic vacuum polarization (HVP) represent an 
 ### [Leading-order flavor diffusion for hot and dense QCD](https://arxiv.org/abs/2612.24766)
 *Isabella Danhoni, Guy D. Moore* · `hep-ph` · arXiv:2612.24766v1 · relevance 0.16
 
-- **In one sentence**: This paper extends leading-order weak-coupling calculations of quark flavor diffusion in QCD to finite baryon chemical potential, and examines how the flavor diffusion matrix changes as matter density increases.
-- **In plain words**: The paper studies how different types of quarks (the building blocks of protons and neutrons) spread out through a very hot, dense soup of matter like the one created in intermediate-energy heavy-ion collisions or merging neutron stars. The authors extend an existing calculation, which assumed almost no net density of matter, to situations where matter is more crowded, and they look at how this spreading changes as density rises.
-- **Why it matters**: Heavy-ion collisions and neutron star mergers are among the few places where such dense quark matter might briefly exist, so the transport behavior of its flavors could matter for interpreting those events. The text does not state specific experimental predictions or link to observations, so the practical connection is something the reader should treat as unclear from this excerpt alone.
-- **Background needed**: - QCD (quantum chromodynamics): the theory of the strong force that binds quarks into protons and neutrons.
-- Quark-gluon plasma: a hot state of matter in which quarks and gluons are no longer locked inside particles.
-- Flavor: the type of quark (up, down, strange, etc.); flavor diffusion is how these types spread through a medium, like ink spreading through water.
-- Baryon chemical potential (μ): a measure of how crowded the matter is with baryons (particles like protons and neutrons); finite μ means nonzero net density.
-- Weak-coupling, leading order: an approximation that works when the interaction strength is small, keeping only the dominant terms.
-- Diffusion coefficient matrix: a table of rates describing how each flavor spreads, including how flavors affect each other. · level: research-level
+- **In one sentence**: The paper extends leading-order weak-coupling calculations of quark flavor diffusion in QCD to finite baryon chemical potential, and studies how the matrix-valued flavor diffusion coefficient changes as density increases.
+- **In plain words**: The paper looks at how different kinds of quarks (the building blocks of protons and neutrons) spread out through the hot, dense soup of matter that forms in certain high-energy collisions and in merging neutron stars. The authors redo an existing theoretical calculation for matter that is packed more densely with particles, and show how the spreading behaviour changes as density goes up. The text provides the setup and goal but does not give specific numerical results in the excerpt shown.</plain>
+<parameter name="why">Understanding how quarks diffuse in dense matter helps interpret what experiments in heavy-ion collisions and neutron-star mergers might show about this state of matter. The text does not say which specific observations would be affected, so the link to experiments is a plausible motivation rather than a demonstrated result.</why>
+<parameter name="background">- Quark-Gluon Plasma (QGP): a very hot state of matter in which quarks and gluons are not locked inside protons and neutrons.
+- QCD: quantum chromodynamics, the theory of the strong force that binds quarks.
+- Heavy ion collisions: experiments that smash large atomic nuclei together to briefly create extreme matter.
+- Baryon chemical potential (μ): a measure of how crowded the matter is with baryons (such as protons and neutrons); higher μ means denser matter.
+- Flavor: the type of quark (up, down, strange, etc.); flavor diffusion is how these types spread through the medium.
+- Diffusion coefficient: a number (here a matrix, since several flavors are involved) describing how fast something spreads.
+- Weak-coupling, leading order: an approximation that works when the interaction strength is small, keeping only the simplest terms.</background>
+<parameter name="difficulty">research-level
 
 <details><summary>Original abstract</summary>
 
@@ -1732,16 +1731,15 @@ Intermediate-energy heavy ion collisions and merging neutron stars may explore t
 ### [Scaling models for the EMC effect and its isospin dependence](https://arxiv.org/abs/2612.23329)
 *Abhyuday Sharda, John Arrington, Nadia Fomin et al.* · `nucl-th` · arXiv:2612.23329v1 · relevance 0.14
 
-- **In one sentence**: The paper tests several simple hypotheses for the origin of the EMC effect (the suppression of quark distributions in bound nucleons) using ab initio calculations in light nuclei, and derives their predicted mass and isospin dependence, including flavor-asymmetric effects.
-- **In plain words**: Protons and neutrons inside a nucleus do not carry quarks in exactly the same way as free ones; this is the EMC effect, seen in high-energy scattering experiments. The paper asks what physical cause could produce it, by evaluating several simple candidate explanations in light nuclei using detailed computer calculations of nuclear structure. It reports that these candidates give very similar overall effects, so they are hard to tell apart by that measure, but they predict quite different differences between up and down quarks.
-- **Why it matters**: The EMC effect matters for interpreting nuclear experiments and for understanding how quarks behave in nuclei. The text suggests a link to short-range correlations (brief pairings of nucleons at close range), but the cause is not settled; the paper's value lies in proposing a flavor-dependent test that could separate the hypotheses, and its success depends on future measurements the text only mentions as possible.
-- **Background needed**: - Parton distribution functions (PDFs): descriptions of how quarks and gluons share a nucleon's momentum, which depend on the particle type.
-- EMC effect: the observed change in quark distributions in nuclei compared with free nucleons, discovered in deep-inelastic scattering experiments.
-- Mass number A: the total count of protons and neutrons in a nucleus; the EMC effect was long described as a function of A or average density.
-- Isospin: the proton-versus-neutron character of a nucleon; "isospin dependence" means the effect differs between proton-rich and neutron-rich nuclei.
-- Flavor (quark type): up versus down quarks; a flavor-dependent effect means up and down quarks are affected differently.
-- Short-range correlations (SRCs): brief, close-range pairings of nucleons inside a nucleus.
-- Ab initio calculations: nuclear structure computed from fundamental nucleon interactions, without fitting to the EMC data itself. · level: research-level
+- **In one sentence**: The paper tests several simple hypotheses for the origin of the EMC effect (the suppression of quark distributions in bound nucleons) using ab initio calculations in light nuclei, and predicts both their mass dependence and their isospin (proton-neutron) dependence.
+- **In plain words**: Protons and neutrons inside a nucleus do not carry exactly the same momentum-sharing pattern of quarks as free ones; this is called the EMC effect. The authors take several simple explanations for it, run them through detailed calculations of light nuclei, and compare what each one predicts. They find that the overall size of the effect looks much the same across the explanations, but they differ in how the effect splits between up and down quarks.
+- **Why it matters**: The paper suggests that measuring how the effect differs between protons and neutrons could help tell the competing explanations apart, and could shed light on why the effect tracks short-range correlations between nucleons. The text does not show whether such measurements will settle the question, so the payoff is uncertain.
+- **Background needed**: - Nuclear parton distribution functions (PDFs): maps of how much of a nucleon's momentum is carried by quarks and gluons.
+- EMC effect: a measured difference between PDFs in bound nucleons and free ones, found decades ago as a surprise.
+- Light nuclei: nuclei with few nucleons, where detailed ab initio (first-principles) calculations are feasible.
+- Short-range correlations (SRCs): brief, close-range pairings of nucleons inside a nucleus, linked to the EMC effect in experiments.
+- Isospin: the proton versus neutron character of a nucleus; flavor dependence means up and down quarks respond differently.
+- Based only on the abstract-level text provided; specific formulas and numerical results are not included here. · level: research-level
 
 <details><summary>Original abstract</summary>
 
@@ -1754,17 +1752,18 @@ While the EMC effect has historically been parameterized as a function of nuclea
 ### [Information bounds on private quantum sensing](https://arxiv.org/abs/2612.24142)
 *Matteo Rosati, Marco Barbieri* · `quant-ph` · arXiv:2612.24142v1 · relevance 0.21
 
-- **In one sentence**: The paper derives an information-theoretic bound relating an eavesdropper's and legitimate users' information to the ratio of estimation errors in private network quantum sensing, applied to qubit and continuous-variable sensor networks.
-- **In plain words**: The paper studies how several linked quantum sensors can jointly measure some quantity while keeping the result private from an eavesdropper. The authors show that the gap between how much information the eavesdropper gains and how much the legitimate users gain puts a limit on how much the eavesdropper's estimate can be more accurate than the users'. They use this to evaluate sensor networks built from qubits and from continuous-variable systems, and report that Gaussian attacks are optimal in the continuous-variable case.
-- **Why it matters**: The work tries to connect two fields, quantum metrology (precise measurement) and quantum communication (secure messaging), using a single measure that behaves like a secret-key rate. It may matter for designing privacy-preserving quantum sensor networks, though the text alone does not show how far the bound will generalise in practice.
+- **In one sentence**: The paper derives an information-theoretic bound relating an eavesdropper's and legitimate users' information to the ratio of their estimation errors in private network quantum sensing, applied to qubit and continuous-variable sensor networks.
+- **In plain words**: The paper looks at how several quantum sensors can jointly measure something, such as a physical parameter, while keeping the measurement results hidden from an eavesdropper. The authors show that the gap between how much an eavesdropper and the legitimate users learn bounds how their measurement errors compare. They then use this bound to evaluate qubit and continuous-variable sensor networks, and report that Gaussian attacks are optimal in the continuous-variable case.
+- **Why it matters**: It offers a common framework linking quantum metrology (precise measurement) and quantum communication (secure transmission), which the abstract says are currently hard to connect. Its relevance beyond this theory is not established by the text, so the practical impact is uncertain.
 - **Background needed**: - Quantum metrology: using quantum states to measure a parameter more precisely than classical sensors can.
 - Estimation error: how far a measured estimate typically lies from the true value.
-- Eavesdropper: a third party trying to learn the measured information without permission.
-- Secret-key rate: how many secure bits per use two parties can extract while keeping an eavesdropper ignorant; used here as an analogy.
-- Check rounds: test runs sacrificed to detect and characterise an attack.
-- Qubit: the quantum analogue of a bit; continuous-variable systems use quantities like light amplitudes that take a continuous range of values.
-- Gaussian attack: an eavesdropping strategy where the noise and states follow Gaussian (bell-curve) statistics; a common tractable case in continuous-variable quantum communication.
-- Untrusted nodes: network participants whose behaviour cannot be assumed honest. · level: research-level
+- Quantum information: the amount of information about a parameter carried by a quantum system.
+- Eavesdropper: a party trying to learn the secret measurement information without authorization.
+- Secret-key rate: how many secure bits per use can be shared privately; the paper frames sensing performance in similar terms.
+- Qubit: the basic quantum unit of information, a two-level system.
+- Continuous-variable systems: quantum systems described by continuous quantities such as light field amplitudes.
+- Gaussian attack: an eavesdropping strategy where the attacker's operations are Gaussian, a common class in continuous-variable quantum communication.
+- Check rounds: test rounds used to estimate how much an attacker could have learned, without using the sensing data itself. · level: research-level
 
 <details><summary>Original abstract</summary>
 
@@ -1776,16 +1775,16 @@ Efforts towards understanding private network quantum sensing are hindered by th
 *Jameson O'Reilly, Vikas Buchemmavari, Oliver Miller et al.* · `quant-ph` · arXiv:2612.23715v1 · relevance 0.20
 
 - **In one sentence**: The paper characterizes the error structure of a Z-basis spin-cat logical qubit encoded in the metastable D5/2 manifold of a single 40Ca+ ion, reporting strongly biased erasure, phase-flip, and amplitude errors during a bias-preserving entangling gate and demonstrating repeated autonomous correction of amplitude errors.
-- **In plain words**: This work looks at a quantum bit stored in a single charged calcium atom, where the information is spread across many internal energy levels so it can be protected from noise. The authors measured what kinds of errors occur during a key two-qubit operation and found that most errors are easy to detect and that the remaining errors are mostly one type. They also showed that certain errors can be automatically corrected over repeated steps, which helps stop a different kind of error from building up in longer sequences of operations.
-- **Why it matters**: Error-correcting codes that match the dominant error type can need fewer physical resources to reach fault tolerance, so the combination of three error biases in one platform may be useful for designing more efficient quantum computers. The text itself only states that these features are known to help on their own and may give further gains together; the size of that benefit is not quantified in the excerpt.
-- **Background needed**: - Qubit: a quantum bit, the basic unit of quantum information, here stored in two energy states of one ion.
-- Logical qubit: information protected by spreading it across several physical states so errors can be detected and fixed.
-- Qudit / high-dimensional encoding: using more than two levels of a single system to store one qubit.
-- Spin-cat code: a encoding that uses superpositions of coherent states, which here lives in the ion's metastable D5/2 energy level.
-- Erasure error: an error whose location is known (for example, the qubit leaked out of its computational space and was detected).
-- Bias: errors of one type are much more likely than others, which can make correction cheaper.
-- Phase flip vs. bit flip: a phase flip alters the sign of a superposition; a bit flip swaps the two basis states.
-- Bias-preserving gate: an operation that keeps the favored error type from turning into the harder-to-correct one. · level: research-level
+- **In plain words**: Quantum computers store information in fragile physical systems, and errors are the main obstacle. This paper studies a way of storing one logical bit of quantum information in a single trapped calcium ion, using a higher-energy set of its internal levels, so that most errors take a predictable form. The authors report that most detectable "erasure" errors come from one of the two states, that phase flips dominate the remaining errors, and that a correction step can be run repeatedly during a circuit to counter some amplitude errors.
+- **Why it matters**: Errors that are strongly biased in a known direction can, in principle, make error correction cheaper in hardware, which is why the combination of three biases is the paper's main claim. The text does not show how large the resource savings would be, so the practical benefit remains a possibility rather than a demonstrated result.
+- **Background needed**: - A qubit is a two-level quantum system; a logical qubit is information spread across several physical ones to protect it from errors.
+- Trapped ion qubits: a single charged atom held by electric fields, with its internal energy levels used as the qubit.
+- Erasure error: an error whose occurrence is known (flagged), so its location is identified.
+- Pauli errors: bit flips (swapping the two states) and phase flips (changing the sign of the relative phase); "bias" means one type is much more common than the other.
+- Spin-cat code: encodes the logical bit in superpositions of coherent states of a larger, multi-level system (a qudit), which is why the text mentions high-dimensional qudits.
+- Metastable level: an excited energy level that lives long enough to be useful for storing information.
+- Leakage: the system escaping the intended two-level subspace.
+- Bias-preserving gate: a two-qubit operation designed so it does not convert the dominant error type into the other type. · level: research-level
 
 <details><summary>Original abstract</summary>
 
@@ -1798,15 +1797,15 @@ Encoding logical qubits in high-dimensional qudits provides a mechanism to reduc
 ### [Frequency stability transfer between lasers separated by 180 nm through an unbalanced interferometer assisted by an acousto-Optic tunable filter](https://arxiv.org/abs/2612.24700)
 *Mathias Polverino, Sacha Welinski, Vincent Crozatier et al.* · `physics.optics` · arXiv:2612.24700v1 · relevance 0.16
 
-- **In one sentence**: The paper demonstrates transferring the frequency stability of one laser to another laser whose wavelength differs by 180 nm, using an unbalanced interferometer with an acousto-optic tunable filter, and verifies the result with electromagnetically induced transparency.
-- **In plain words**: Many atomic and quantum experiments need several laser colors that all stay locked to a very steady frequency. This work shows a way to copy the steadiness of one laser onto a second laser whose color is quite different, using a compact optical setup that needs little light. The controlled laser stayed stable to better than about one part in ten billion over roughly 2000 seconds, as checked with an atomic effect called electromagnetically induced transparency.
-- **Why it matters**: Being able to lock several wavelengths to one reference in a small, low-power setup could simplify laser systems for quantum experiments. The text reports the stability and tuning range, but it does not show how the method compares with existing locking schemes or how well it works outside these tests, so its wider impact is uncertain.
-- **Background needed**: - Laser frequency stability: how little a laser's color drifts over time; a stable laser is a reference for precise measurements.
-- Interferometer: a device that splits light into two paths and recombines them; the phase difference between paths reveals small frequency changes. "Unbalanced" means the two path lengths differ on purpose.
-- Acousto-optic tunable filter: a crystal driven by sound waves that selects a chosen optical wavelength and can be tuned electronically.
-- Frequency locking: using feedback to keep one laser's frequency tied to a reference.
-- Electromagnetically induced transparency: a effect in which a gas of atoms becomes transparent to light under two laser fields; its sharpness is used to test laser stability.
-- Relative stability of 1e-10 means fractional frequency fluctuations of about one part in ten billion. · level: research-level
+- **In one sentence**: The paper demonstrates transferring the frequency stability of one laser to another laser whose wavelength differs by 180 nm, using an unbalanced interferometer and an acousto-optic tunable filter, and verifies the result with electromagnetically induced transparency.
+- **In plain words**: Some experiments need several laser colors that all stay locked to a very steady frequency. This work shows a way to make one laser copy the steadiness of another laser whose color is quite different (180 nm apart). The controlled laser stayed stable to better than 1 part in 10 billion for up to about 2,000 seconds, as checked with an atomic effect called electromagnetically induced transparency.
+- **Why it matters**: Lasers at several wavelengths that are stable and simple to control matter for quantum experiments, which often need many colors at once. The text suggests the method could support compact, multi-wavelength laser setups, but it does not show this in a working system, so that remains a possibility rather than a demonstrated result.
+- **Background needed**: - Laser frequency stability: how little a laser's color drifts over time; the paper quotes a relative figure of better than 1e-10 over about 2000 s.
+- Interferometer: a device that splits light into two paths and recombines them; an unbalanced one has paths of different length, so its output reveals frequency changes as phase changes.
+- Acousto-optic tunable filter: a crystal driven by sound waves that selects a chosen light color, and can be tuned electronically.
+- Frequency locking: an electronic feedback loop that keeps one laser's frequency tied to a reference.
+- Electromagnetically induced transparency: a effect in atoms where a second laser makes a gas suddenly transparent at a narrow color, used here as a sensitive test of laser stability.
+- The text gives no details on the specific lasers, wavelengths, or noise measurements beyond the summary figures. · level: research-level
 
 <details><summary>Original abstract</summary>
 
@@ -1817,18 +1816,21 @@ We demonstrate an optical frequency stability transfer between two lasers separa
 ### [A fermionic $^{171}$Yb clock-magic microscope enabled by matter-wave refocusing](https://arxiv.org/abs/2612.24789)
 *Ren\'e A. Villela, Er Zu, Fabian Maier et al.* · `cond-mat.quant-gas` · arXiv:2612.24789v1 · relevance 0.12
 
-- **In one sentence**: The paper reports site-resolved fluorescence imaging of fermionic 171Yb atoms in a clock-magic 3D optical lattice, with a single-plane preparation based on direct laser cooling and matter-wave refocusing in a light-sheet lens, reaching a 3D motional ground-state fraction of 0.95 and per-atom reconstruction fidelity of 99.82%.
-- **In plain words**: Researchers trapped ytterbium atoms in a grid of laser light, like egg cartons made of light, and took pictures showing where each individual atom sits. They cooled the atoms almost to rest using lasers and a trick in which a tightly focused sheet of light acts like a lens that brings the atoms back together into one flat layer. The text reports that the atoms' positions could be read out with very high accuracy, and it proposes that the atoms could be cooled again after imaging so they can be reused.
-- **Why it matters**: Single-atom resolved imaging of fermions is a building block for quantum simulators that model electron-like behaviour, so a method that keeps atoms cold enough to be reused could matter for that field. The text itself only describes the demonstration and a proposal for continuous operation; whether the reuse idea works in practice is not shown here.
-- **Background needed**: - Optical lattice: a standing pattern of laser light that holds atoms in an array of tiny traps, like an egg crate.
-- Fermions: one class of particles (here 171Yb atoms) that obey the exclusion rule that two identical ones cannot share a state; many electrons behave this way.
-- Quantum simulator: a controlled system of atoms used to mimic hard-to-compute quantum materials.
-- Laser cooling: using light to slow atoms down, which means lowering their temperature.
-- Motional ground state: the lowest-energy state of an atom's motion in its trap, i.e. essentially at rest.
-- Matter-wave lens: atoms behave like waves, so a light beam that focuses their motion can refocus a cloud of them, as an optical lens does with light.
-- Fluorescence imaging: lighting atoms with a laser so they glow, and photographing the glow to locate them.
-- Fidelity: the probability that a measured result matches the true state.
-- Autoencoder: a type of neural network that learns to compress and reconstruct data; here used to read out atom occupations from images. · level: research-level
+- **In one sentence**: The paper demonstrates site-resolved fluorescence imaging of fermionic 171Yb atoms in a clock-magic 3D optical lattice, prepared into a single 2D layer by laser cooling and a matter-wave lens refocusing step, reaching a 3D motional ground-state fraction of 0.95 and a reported 98.40% pinning fidelity over about 7000 sites.</one_liner>
+<parameter name="plain">Researchers want to take snapshots of individual atoms sitting in a grid of laser-made "pockets," which is useful for quantum simulators. This work uses a fermionic type of ytterbium atom and prepares a single flat layer of atoms by cooling them with lasers and then briefly letting them spread out and refocus, like a lens focusing light. They report that they can photograph individual atom positions with very few errors across roughly 7000 sites.</plain>
+<why>The text reports that cooling is done in the lattice rather than by evaporation, so the authors suggest atoms could be cooled back and reused, which they describe as a step toward continuous fermionic quantum simulators. Whether this works in practice beyond the reported measurements is not shown in the text.</why>
+<background>
+- Optical lattice: a grid of intersecting laser beams that traps atoms in regular pockets, like egg crates of light.
+- Fermions: one class of particles (here 171Yb atoms) that obey the Pauli exclusion principle, so two cannot occupy the same state.
+- Quantum simulator: an experimental system of atoms arranged on a grid, used to mimic other quantum systems.
+- Laser cooling: using light to slow atoms down, so they become colder and move less.
+- Motional ground state: the lowest possible vibrational energy of an atom in its trap; a high fraction means atoms are nearly still.
+- Magic wavelength / clock-magic: a lattice laser color chosen so that the trapping light does not shift the energy levels used for precision timing (clock transition), which keeps the atoms' internal states clean.
+- Fluorescence imaging: photographing atoms by the light they scatter when lit by a laser.
+- Fidelity: the fraction of cases where the measured result matches the true state.
+- Convolutional autoencoder: a neural network that learns image features; here used to read out which sites are occupied without labelled training examples.
+</background>
+<difficulty>research-level</difficulty>
 
 <details><summary>Original abstract</summary>
 
@@ -1841,17 +1843,16 @@ We demonstrate site-resolved imaging of fermionic $^{171}$Yb in a clock-magic th
 ### [Study on the evolution of safety factor and kink modes in tokamak sawtooth discharges under ohmic heating conditions](https://arxiv.org/abs/2612.23607)
 *Yong Shen, Jiaqi Dong, Hongda He et al.* · `physics.plasm-ph` · arXiv:2612.23607v1 · relevance 0.09
 
-- **In one sentence**: Using EFIT equilibrium and GATO stability calculations on HL-2A ohmic discharges, this paper scans the central safety factor q_0 and poloidal beta to show how an m=1/n=1 internal kink mode develops through a sawtooth cycle and can trigger internal disruptions and sawtooth collapse.
-- **In plain words**: Tokamaks are donut-shaped machines that confine very hot plasma with magnetic fields, and their core often shows a repeating "sawtooth" pattern: the central temperature slowly builds up, then suddenly collapses. This paper uses computer models of HL-2A experiments to explain that collapse as the growth of a kink-type wobble in the plasma core. The authors report that the wobble becomes unstable when a core safety-factor value drops below 1 and that it grows as plasma pressure rises, eventually causing the collapse.
-- **Why it matters**: Sawtooth collapses can disturb confinement and, if they grow large enough, lead to major disruptions that damage fusion devices, so a clearer picture of when they start matters for plasma control. The text ties the kink-mode growth to a pressure limit for avoiding major disruptions, but it does not show how general this limit is across other machines or conditions.
-- **Background needed**: - Tokamak: a magnetic-confinement device for fusion plasma, shaped like a hollow donut.
-- Ohmic heating: heating the plasma by the electric current driven through it.
-- Sawtooth: a periodic slow build-up and sudden collapse of core temperature.
+- **In one sentence**: Using EFIT equilibrium and GATO stability simulations of ohmic sawtooth discharges in the HL-2A tokamak, this paper scans the axial safety factor q_0 and poloidal beta to trace how an m=1/n=1 internal kink mode grows and triggers sawtooth collapse and internal disruptions.
+- **In plain words**: Fusion devices called tokamaks heat plasma (a gas of charged particles) with electric current, and the core periodically collapses in a sawtooth pattern. This paper uses computer models of HL-2A experiments to study how a particular instability inside the plasma grows through each cycle. The authors report that the instability appears when a safety-factor value drops below 1, becomes unstable once a pressure-related parameter exceeds about 0.3, and that its growth drives the internal collapse.
+- **Why it matters**: Sawtooth collapses and internal disruptions can affect how long and how stably a tokamak can run, so understanding their trigger matters for fusion power plant design. The text presents this as a simulation-based interpretation of experiments; it does not give measured validation details, so its generality beyond HL-2A is unclear.
+- **Background needed**: - Tokamak: a doughnut-shaped magnetic fusion device that confines hot plasma.
+- Ohmic heating: heating the plasma by passing electric current through it.
+- Sawtooth: a repeated slow buildup and sudden collapse of the plasma core temperature.
 - Safety factor q: a measure of how much the magnetic field lines twist around the torus; q_0 is its value at the center.
-- Kink mode: a helical distortion of the plasma column that can grow unstable.
-- Internal disruption: a localized collapse in the core; a major disruption is a full loss of plasma confinement.
-- Beta (poloidal beta): ratio of plasma pressure to magnetic pressure from the plasma's own current, a stability-relevant parameter.
-- EFIT and GATO: codes that compute the plasma equilibrium shape and its magnetohydrodynamic stability. · level: research-level
+- Kink mode: a magnetohydrodynamic (MHD) instability where the plasma column bends or displaces helically; an m=1/n=1 mode is the simplest internal version.
+- Beta (poloidal beta): ratio of plasma pressure to magnetic pressure from the plasma's own current; higher values tend to destabilize modes.
+- Disruption: a sudden loss of plasma confinement; EFIT and GATO are standard equilibrium and stability codes. · level: research-level
 
 <details><summary>Original abstract</summary>
 
@@ -1862,16 +1863,15 @@ Sawtooth discharge is an important discharge mode in tokamak experiments. Based 
 ### [Evaluation of Explicit Algebraic Reynolds Stress Models for Turbulent Flow Simulations](https://arxiv.org/abs/2612.24890)
 *Thamires das Chagas Silva, Jo\~ao Luiz F. Azevedo* · `physics.flu-dyn` · arXiv:2612.24890v1 · relevance 0.09
 
-- **In one sentence**: Evaluates two explicit algebraic Reynolds stress models, nonlinear turbulence closures, within 3-D RANS finite-volume simulations of transonic aeronautical flows with shocks, shock-boundary layer interaction and separation.
-- **In plain words**: This paper looks at how well a computer method predicts the swirling, chaotic motion of air around aircraft wings at high speed, where shock waves form and the airflow can separate from the surface. The authors test two more advanced versions of a standard turbulence model, which try to capture how the airflow's internal stresses behave in a more detailed way. The text reports that the test cases, though somewhat simplified, suggest these nonlinear models could improve predictions of transonic flows with shock waves.
-- **Why it matters**: Predicting shock waves and separated flow accurately matters for designing aircraft efficiently, and the paper argues the models could be a cost-effective option for industry. The text only describes simplified test cases and shows "potential" for improvement, so the size and reliability of the gain is not established here.
-- **Background needed**: - RANS (Reynolds-averaged Navier-Stokes) equations: the standard averaged equations for fluid flow, which need a turbulence model to close them.
-- Turbulence model: a simplified rule for the effect of small, chaotic eddies on the average flow.
-- Reynolds stresses: the extra apparent stresses that turbulent eddies produce in the flow.
-- Explicit algebraic Reynolds stress model (EARSM): a cheaper, simplified form of a fuller stress-transport model, which is nonlinear and can capture effects a basic model misses.
-- Finite volume method on unstructured grids: a way of dividing the flow region into many small cells and solving the equations cell by cell.
-- Transonic flow and shock waves: flow near the speed of sound where thin pressure jumps form on wings.
-- Shock-boundary layer interaction and separation: a shock hitting the thin layer of slow air near a surface, which can cause the flow to detach. · level: research-level
+- **In one sentence**: Evaluates two explicit algebraic Reynolds stress models, a more advanced class of turbulence closures, within 3-D RANS finite-volume simulations of transonic aeronautical flows involving shocks, shock-boundary layer interaction, and separation.
+- **In plain words**: The paper looks at how air moves over aircraft-like shapes, where the turbulent (chaotic, swirling) motion of the air is hard to predict. The authors test two somewhat more detailed mathematical models of that turbulence in computer simulations, focusing on flight conditions with shock waves and separated airflow. The text reports that the test cases, which are still simplified, suggest there is potential for improvement over standard approaches for transonic flows with shocks.
+- **Why it matters**: Predicting shocks and flow separation on wings is a practical concern for aircraft design, and the authors aim for a method that industry could afford to run. The text claims only potential improvement on simplified cases, so it is best read as an early evaluation rather than a settled result.
+- **Background needed**: - RANS (Reynolds-averaged Navier-Stokes): equations describing airflow with turbulence averaged out, the standard tool for aircraft simulation.
+- Turbulence closure model: an added set of rules approximating the effect of turbulent swirls, since the full motion cannot be computed directly.
+- Reynolds stress: the extra momentum transfer caused by turbulence; models that compute it directly are more detailed than simpler eddy-viscosity models.
+- EARSM (explicit algebraic Reynolds stress model): a cheaper, simplified form of such stress models that avoids solving a full set of extra transport equations.
+- Transonic shock and boundary layer: near the speed of sound, shock waves can form on a wing and interact with the thin layer of slowed air next to the surface, sometimes causing separation.
+- Finite volume method on unstructured grids: a way of dividing the flow region into small cells and solving conservation equations in each cell. · level: research-level
 
 <details><summary>Original abstract</summary>
 
@@ -1884,16 +1884,15 @@ Two explicit algebraic Reynolds stress models (EARSMs) are evaluated in the pres
 ### [Non-reciprocal consumer-resource dynamics beyond the classical niche paradigm](https://arxiv.org/abs/2612.24906)
 *Paul Duruisseau, Ada Altieri* · `cond-mat.dis-nn` · arXiv:2612.24906v1 · relevance 0.05
 
-- **In one sentence**: A dynamical mean-field analysis of the non-reciprocal MacArthur consumer-resource model, deriving effective stochastic dynamics and a linear stability threshold for logistic, sublinear, and chemostat-type resource supply.
-- **In plain words**: The paper asks when many species competing for shared food sources settle into a stable mix and when their populations keep fluctuating. It models consumers and resources where the effect of consumers on resources differs from the effect of resources on consumers, and it uses a statistical-physics method to reduce the large system to simpler random processes. The text reports that, for logistic resource growth, the onset of instability depends on how reciprocal the interactions are and on the ratio of surviving consumers to resources that are not used up.
-- **Why it matters**: Most classical ecology models assume reciprocal competition, so this work tests how much that assumption matters for stability. The abstract suggests the result links ecological selection to dynamical stability, but the text alone does not show how far the conclusions extend to real communities.
-- **Background needed**: - Consumer-resource model: species (consumers) eat shared resources, which regrow or are supplied from outside.
+- **In one sentence**: A dynamical mean-field analysis of the non-reciprocal MacArthur consumer-resource model, deriving effective stochastic dynamics and a linear-stability threshold for collective instability under logistic, sublinear, and chemostat resource supply.
+- **In plain words**: The paper asks when many species competing for shared food sources settle into a stable mix and when their populations keep fluctuating. The authors model consumers and resources where the effect of consumers on resources differs from the effect of resources on consumers, and use a statistical-physics method to reduce the large system to simpler random processes. They report that, for logistic resource growth, the onset of instability depends on how reciprocal the interactions are and on the ratio of surviving consumers to resources that are not depleted.
+- **Why it matters**: Most classic ecology models assume symmetric (reciprocal) competition, so this work tests how much of the stability picture survives when that assumption is dropped. The text does not show any applications or empirical tests, so its wider relevance to real ecosystems is unclear from this summary alone.
+- **Background needed**: - Consumer-resource model: species (consumers) eat shared resources, and their growth and the resources' regrowth are coupled.
 - Reciprocity: whether species affect each other equally in both directions; non-reciprocal means they do not.
-- Mean-field theory: approximates a large system by an average effect on each member, valid in the large-system limit.
-- Generating functional: a mathematical tool from statistical physics for deriving averaged dynamics of random systems.
-- Linear perturbation analysis: checks whether a small disturbance from a steady state grows or dies out.
-- Logistic growth: resource growth that slows as the resource approaches a maximum level; sublinear growth and chemostat supply are alternative renewal rules.
-- Coexistence vs. persistent fluctuations: stable mixed populations versus populations that keep oscillating or changing. · level: research-level
+- Coexistence vs. fluctuation: whether species settle into a steady mix or keep oscillating or changing irregularly.
+- Dynamical mean-field theory: a statistical-physics technique that approximates a large, random, interacting system by averaging over its members.
+- Linear stability analysis: checking whether small disturbances grow or decay around a steady state.
+- Logistic growth, sublinear growth, chemostat: different rules for how resources are replenished (self-limiting regrowth, slower-than-proportional regrowth, or continuous inflow and outflow). · level: research-level
 
 <details><summary>Original abstract</summary>
 
@@ -1904,15 +1903,15 @@ When does competition for resources lead to stable coexistence, and when does it
 ### [Percolation-based model of the time-dependent elastic properties of porous titanium-bone tissue composites](https://arxiv.org/abs/2612.23028)
 *Daria Kyvala* · `physics.bio-ph` · arXiv:2612.23028v1 · relevance 0.05
 
-- **In one sentence**: An effective percolation model is used to describe how the stiffness (Young's modulus) of porous titanium scaffolds filled with ingrowing bone evolves over time, comparing two competing hypotheses about when bone connects across the pores and when it matures.
-- **In plain words**: A metal implant with a sponge-like structure is often placed into bone, and over time new bone grows into its pores and stiffens the combined material. This paper builds a simple mathematical model of how the stiffness rises as bone fills the pores and links up into a continuous network. The authors fitted it to earlier experimental data for titanium scaffolds with 30, 40 and 50% porosity, and found that assuming the bone connects early, before it fully matures, fits the data slightly better with fewer adjustable parameters.
-- **Why it matters**: Whether an implant becomes mechanically locked into bone depends on whether the new tissue forms a connected network, not just on how much is present, so a simple connectivity-based model could help frame implant design. The text presents this as a minimal, first-step framework; its relevance to predictive bone-growth models is a stated aim rather than a demonstrated result.
-- **Background needed**: - Young's modulus: a measure of how stiff a material is under load.
-- Porosity: the fraction of a material's volume that is empty space (pores).
-- Percolation: the threshold at which scattered filled pieces first link into one connected, spanning network, as in water seeping through a porous rock.
-- Scaffold: a porous structure that supports new tissue growth, here a titanium implant.
-- Maturation: the process by which newly deposited bone becomes denser and stiffer over time.
-- Fitting with adjustable parameters: tuning model settings to match measured data; fewer tunable settings for the same fit is generally considered a point in a model's favour. · level: research-level
+- **In one sentence**: An effective percolation model is used to describe how the stiffness (Young's modulus) of a porous titanium scaffold changes as bone grows into its pores, testing two competing hypotheses about when the bone network becomes mechanically connected.
+- **In plain words**: When a porous metal implant is placed in bone, new bone gradually grows into its holes and stiffens the whole structure over time. This paper builds a simple mathematical model of that process, applied to previously published measurements on titanium scaffolds with 30, 40 and 50% porosity. The authors found that two different assumptions about when the new bone links up and matures can both match the data, but the assumption that the bone connects early fits better with fewer adjustable settings.
+- **Why it matters**: Implants that stiffen as bone grows into them are relevant to designing scaffolds that do not stress-shield or loosen over time. The model is a minimal description that does not resolve the spatial biology, so its usefulness for prediction is still an open question that the authors themselves flag as future work.
+- **Background needed**: - Percolation: a statistical idea from physics describing when scattered pieces first join into one connected cluster spanning a system (like water finding a path through a sponge).
+- Young's modulus: a measure of stiffness, how much a material resists being stretched or compressed.
+- Porosity: the fraction of a material's volume that is empty pore space.
+- Scaffold: a porous structure that guides new tissue growth; here a titanium metal frame implanted in bone.
+- Maturation: the process by which newly formed bone becomes denser and stiffer over time.
+- Hypothesis H1 vs H2: H1 says the bone network connects early and stiffens later; H2 says new bone adds little stiffness until it matures and then forms the connected network. · level: research-level
 
 <details><summary>Original abstract</summary>
 
@@ -1925,16 +1924,15 @@ Changes in the mechanical properties of implanted metallic scaffold into a bone 
 ### [Multimodal Foundation Models for Natural Hazard Monitoring and Forecasting: Methods, Benchmarks, and Perspectives](https://arxiv.org/abs/2612.23292)
 *Qingsong Xu, Yao Li, Jonathan L. Bamber et al.* · `cs.CV` · arXiv:2612.23292v1 · relevance 0.06
 
-- **In one sentence**: HazardX is a unified framework that reviews and benchmarks multimodal foundation models for monitoring (extracting hazard states from Earth observation data) and forecasting (predicting hazard evolution) of floods, landslides, and wildfires, and proposes a modular agent-style vision for integrated hazard intelligence.
-- **In plain words**: This paper is about using large, general-purpose AI models to watch and predict natural disasters such as floods, landslides, and wildfires. The authors note that spotting where a disaster is happening from satellite and other Earth-imaging data, and predicting how it will spread, have mostly been studied separately. They reviewed existing datasets and methods for both tasks, then tested 20 monitoring methods and 11 forecasting methods on several public datasets. They report that no single model design or size worked best every time; results depended on the hazard, the type of sensor, the time span considered, and how the model was adapted to the task.
-- **Why it matters**: Disaster risk is rising with climate change and growing exposure, so tools that connect detection and prediction could support emergency planning. The benchmark results are useful as a guide to what does and does not transfer across hazards, though the text is a framework and review paper, and the practical impact on real decisions is a perspective rather than a demonstrated outcome.
-- **Background needed**: - Earth observation (EO): data from satellites and aircraft, including optical images, radar, and multiple light bands.
-- Foundation model: a large AI model pretrained on broad data and then adapted to specific tasks.
-- Multimodal: combining different kinds of data, such as several sensors, weather inputs, and terrain maps.
-- Spatiotemporal: varying across both space (location) and time.
-- Monitoring vs. forecasting: monitoring describes what is happening now; forecasting predicts what will happen next.
-- Benchmark: a standard set of datasets and tasks used to compare methods fairly.
-- Pretraining domain and downstream adaptation: the data a model first learned from, and how it is tuned for a new job. · level: research-level
+- **In one sentence**: HazardX is a proposed unified framework that reviews and benchmarks multimodal foundation models for monitoring (extracting current hazard states from Earth observation data) and forecasting (predicting hazard evolution) of floods, landslides, and wildfires.
+- **In plain words**: This paper is about using large, general-purpose AI models to watch and predict natural disasters such as floods, landslides, and wildfires. The authors argue that spotting a hazard in satellite and sensor data and predicting how it will spread have been studied separately, and they try to bring both into one framework. They tested 20 methods for monitoring and 11 for forecasting, and found that no single model design or size was best in every case.
+- **Why it matters**: Better hazard monitoring and forecasting matters for disaster risk reduction as climate change and population exposure grow. The paper is a broad review plus benchmark, so its practical value depends on how widely the community adopts its datasets and code, which the text does not show.
+- **Background needed**: - Earth observation (EO): data collected from satellites and aircraft, such as optical images, radar, and multispectral bands (light wavelengths beyond what the eye sees).
+- Monitoring vs. forecasting: monitoring maps what is happening now (e.g., flood extent); forecasting predicts how it will change over time.
+- Foundation model: a large AI model trained on broad data that can be reused for many tasks after light adaptation (fine-tuning).
+- Multimodal: combining different data types, such as several sensors or weather inputs together with terrain data.
+- Benchmark: a standard set of datasets and tests used to compare methods fairly.
+- Spatiotemporal: involving both location and time. · level: research-level
 
 <details><summary>Original abstract</summary>
 
@@ -1945,17 +1943,17 @@ As climate change intensifies and human exposure expands, effective monitoring a
 ### [Report-source composition and turbulence-intensity shares in the U.S. pilot-report archive, 2001-2025](https://arxiv.org/abs/2612.23257)
 *Denys Kolomiiets* · `physics.ao-ph` · arXiv:2612.23257v1 · relevance 0.06
 
-- **In one sentence**: A source-aware audit of the U.S. pilot-report (PIREP) archive finds that the apparent 2001-2025 decline in the share of moderate-or-greater turbulence reports depends on the time window, the denominator, and the mix of report sources, so it cannot yet be read as atmospheric change.
-- **In plain words**: Pilots file reports of bumpy air, and the public archive of these reports is often used to ask whether turbulence on cruise flights is getting worse. This paper checks which trend claims the archive can actually support. It finds that the share of reports rated moderate or stronger fell from about 65% in 2001 to about 38% in 2025, but that this fall is tangled up with changes in who files the reports and how they are submitted.
-- **Why it matters**: Climate models and reanalyses suggest clear-air turbulence may be increasing, so a widely used observational record that seems to show the opposite is worth scrutiny. The paper's main lesson is methodological: trends drawn from voluntary report archives can reflect reporting practices rather than the sky.
-- **Background needed**: - PIREP: a pilot's voluntary report of weather conditions, including turbulence intensity (light, moderate, severe).
+- **In one sentence**: A reanalysis of 2001-2025 U.S. pilot reports (PIREPs) of turbulence at cruise altitude finds that the apparent decline in severe-share is largely driven by changes in report-source mix, window choice and denominator, so the archive alone does not settle whether clear-air turbulence is trending.
+- **In plain words**: Pilots file short reports when they feel turbulence, and those reports are a main public record of bumpy air at airliner cruise heights. This paper asks whether that record really shows that turbulence is getting more frequent, as climate models suggest. The authors find that the share of reports rating turbulence as moderate or stronger fell from about 65% in 2001 to about 38% in 2025, but much of that fall comes from changes in who files the reports and how they are submitted, not clearly from the air itself.
+- **Why it matters**: Clear-air turbulence is a safety concern for airlines and may respond to a warming climate, so whether the public record can support a trend matters for both aviation planning and climate science. The paper is a cautionary check on data use rather than a new atmospheric finding, and it does not itself show that turbulence is or is not changing.
+- **Background needed**: - PIREP (pilot report): a free-text report from a pilot about weather they encountered, including turbulence intensity such as light, moderate or severe.
 - MOD+: reports rated moderate or greater.
-- Clear-air turbulence: turbulence in cloud-free air, hard to see and hard to forecast.
-- Reanalysis: a gridded reconstruction of past weather that combines models with observations.
-- Odds ratio per decade: how much the odds of a moderate-or-greater report change every ten years; 0.64 means the odds drop by about a third per decade.
-- Source mix and fixed effects: statistical controls that separate changes in who reports from changes in the underlying trend.
-- Change-point detection: methods that look for abrupt breaks in a time series; the paper tests whether such breaks or a smooth decline fit better.
-- Autocorrelation: when neighboring values in a series are not independent, which can make apparent trends look more certain than they are. · level: research-level
+- Clear-air turbulence: turbulence in cloud-free air at cruise altitude, hard to detect with onboard radar.
+- Transport jets at 25,000-45,000 ft: the commercial aircraft class and altitude band used for the main sample.
+- Source stream: the route by which a report arrived (airline web form, air traffic control centre tags, or untagged), which can change reporting habits.
+- Odds ratio per decade: how much the odds of a moderate-or-greater report change every ten years; 0.64 means odds fall by about a third per decade.
+- Change-point detection: statistical search for abrupt shifts in a time series.
+- Reanalysis: a gridded atmospheric dataset built by combining models with observations. · level: research-level
 
 <details><summary>Original abstract</summary>
 
@@ -1968,16 +1966,16 @@ Reanalyses and climate models indicate that clear-air turbulence at cruise altit
 ### [The Fate of the Universe in Quintom Cosmology in Light of DESI DR2](https://arxiv.org/abs/2612.24699)
 *Xin Ren, Yi-Fu Cai, Si-Yu Li et al.* · `astro-ph.CO` · arXiv:2612.24699v1 · relevance 0.21
 
-- **In one sentence**: This paper studies the long-term future of the Universe in Quintom dark energy models, using DESI DR2 constraints on the CPL parametrization and a two-field oscillating Quintom model whose equation of state repeatedly crosses the cosmological-constant boundary.
-- **In plain words**: The paper asks how the universe will end if dark energy, the unknown force driving cosmic expansion, changes over time in the way some recent measurements hint. Under the simple CPL extrapolation of the DESI DR2 results, the expansion would eventually switch from speeding up to slowing down. The authors also study a more complicated model in which the universe alternates between expanding and contracting phases.
-- **Why it matters**: Recent DESI measurements have suggested that dark energy may not be constant, and the future fate of the universe depends on that behaviour. The text shows the authors' conclusions are model-dependent extrapolations, so they indicate what the models would imply rather than what will happen. Their relevance to the real universe remains open.
-- **Background needed**: - Dark energy: the unidentified component thought to drive the accelerating expansion of the universe.
-- Equation of state (EoS): a number w giving the ratio of dark energy's pressure to its energy density; w = -1 corresponds to a cosmological constant (a fixed energy density).
-- Quintom: a class of dark energy models where w crosses the -1 boundary over time, in either direction.
-- CPL parametrization: a standard simple formula, w(a) = w0 + wa(1 - a), describing how w changes with the cosmic scale factor a.
-- DESI DR2: the second data release of the Dark Energy Spectroscopic Instrument, a galaxy survey measuring cosmic expansion history.
-- Accelerated vs decelerated expansion: whether the expansion rate is speeding up or slowing down.
-- Extrapolation: predicting far beyond the range where data exist, which carries large uncertainty. · level: research-level
+- **In one sentence**: This paper studies how the Universe could end under Quintom dark energy models, comparing parametrized fits to DESI DR2 data with a two-field oscillating Quintom model whose equation of state repeatedly crosses the cosmological-constant boundary.
+- **In plain words**: The paper asks what the far future of the expanding Universe might look like if dark energy, the unknown push behind cosmic acceleration, behaves in the way some recent measurements hint. The authors work through the possible futures for several standard dark energy parametrizations and then a more complex two-field model whose dark energy swings back and forth across the cosmological-constant line. They report that the oscillating model can produce alternating phases of expansion and contraction.
+- **Why it matters**: Recent DESI DR2 constraints favor a "Quintom-B" type of evolution, and the text says that under the CPL extrapolation this implies a future switch from accelerating to decelerating expansion. This connects a current observational result to long-term cosmic fate, though the conclusions depend on extrapolating fitted models far into the future and on the chosen model, so they should be read as model-dependent possibilities rather than established predictions.
+- **Background needed**: - Dark energy: the unknown component thought to drive the accelerating expansion of the Universe.
+- Equation of state (EoS): a number w relating dark energy's pressure to its energy density; w = -1 is the cosmological constant (a fixed, unchanging dark energy).
+- Quintom: a class of dark energy models where w crosses the -1 line, moving between phenomena that look like "phantom" (w below -1) and ordinary behavior.
+- CPL (Chevallier–Polarski–Linder): a common simple formula for how w changes with time, used to fit data and extrapolate.
+- DESI DR2: the second data release of the Dark Energy Spectroscopic Instrument, a large galaxy survey mapping cosmic expansion history.
+- Accelerated vs. decelerated expansion: whether the expansion speed is increasing or decreasing over time.
+- Two-field model: a theory using two interacting fields to produce the dark energy behavior. · level: research-level
 
 <details><summary>Original abstract</summary>
 
@@ -1988,18 +1986,18 @@ We investigate the future fate of the Universe in Quintom dark energy scenarios.
 ### [Cosmic birefringence tomography with radio galaxies II: Constraints on dark energy induced birefringence and its frequency independence](https://arxiv.org/abs/2612.25071)
 *Fumihiro Naokawa, Toshiya Namikawa* · `astro-ph.CO` · arXiv:2612.25071v1 · relevance 0.15
 
-- **In one sentence**: Constrains the redshift evolution of dark-energy-induced cosmic birefringence (rotation of light polarization) using radio galaxy polarization samples, tests the n-pi phase ambiguity, and bounds the frequency dependence (spectral index d) of the late-time signal.
-- **In plain words**: This paper asks whether the plane of polarized light from distant sources is slightly twisted as it travels through the universe, and whether any such twist is caused by dark energy. The authors use a catalogue of radio galaxies, whose light's polarization angle depends on distance, to look for this twist. They find no clear twist: the best estimate is consistent with zero, though it is also consistent with the small values some cosmic microwave background studies have reported.
-- **Why it matters**: If real, a rotation of light's polarization over cosmic time would point to new physics beyond the standard model, such as dark energy interacting with light. The paper also gives a tighter limit on how the effect depends on frequency, which helps rule out some explanations such as Faraday rotation from magnetized plasma. Whether the constraint holds up depends on calibration systematics, which the text notes it may still include.
-- **Background needed**: - Polarization: the orientation of the light wave's oscillation; birefringence is a rotation of that orientation as light travels.
-- Cosmic birefringence: a hypothesized rotation of light across cosmological distances, possibly from new physics.
-- Dark energy: the unknown component driving the accelerating expansion of the universe.
-- Redshift: a measure of how far away (and how long ago) a source is, based on how its light is stretched.
-- Radio galaxies: distant galaxies emitting radio waves whose polarization can be measured.
-- Phase ambiguity (n pi): a rotation is only measured modulo pi, so the true value could differ by any integer multiple of pi; the paper tests these possibilities.
-- Spectral index d: describes how the rotation scales with observing frequency; Faraday rotation corresponds to d = -2.
-- Systematics / miscalibration: errors in instrument angle calibration that can mimic a rotation.
-- Sigma (1 sigma, 5 sigma): measures of statistical confidence; larger means less likely to be chance. · level: research-level
+- **In one sentence**: Constrains the redshift evolution of dark-energy-induced cosmic birefringence (rotation of light's polarization plane) using radio galaxy polarization cross samples, and tests its frequency dependence against Faraday rotation.
+- **In plain words**: This paper asks whether the plane of polarization of light from distant sources gets twisted as it travels through the universe, possibly because of dark energy. Using polarization measurements from radio galaxies, the authors find no clear twist when the ambiguous whole-number offset is set to zero, with a result of -0.3 ± 1.3 degrees that is consistent with zero. Nonzero offsets are rejected, and the twist's frequency dependence is constrained more tightly than before, disfavoring the pattern expected from ordinary Faraday rotation.
+- **Why it matters**: If real, dark-energy-driven birefringence would be a rare observable link between dark energy and light, and the frequency test helps separate it from local magnetized-plasma effects. The text reports a tight constraint but the result is consistent with zero, and systematics from calibration of the measured angle are acknowledged, so it is a constraint rather than a detection.
+- **Background needed**: - Polarization: the orientation of light's electric field oscillation; birefringence means this orientation rotates as light passes through a medium or spacetime.
+- Cosmic birefringence: a hypothesized rotation of polarization over cosmological distances, reported in some cosmic microwave background (CMB) analyses.
+- Dark energy: the unexplained component driving the accelerating expansion of the universe.
+- Radio galaxies: distant galaxies whose radio emission is polarized, used here as light sources.
+- Faraday rotation: polarization rotation caused by magnetized plasma; it depends strongly on frequency (spectral index d = -2), which is the comparison case.
+- Spectral index d: describes how the rotation scales with observing frequency.
+- n pi ambiguity: polarization angles are only measured modulo 180 degrees, so the true rotation may differ by whole multiples of pi.
+- Sigma (σ): standard deviations; a 5σ exclusion is a strong statistical rejection.
+- Companion paper: this is part II of a series; part I (Battye, Jackson & Browne, 2026) built the sample. · level: research-level
 
 <details><summary>Original abstract</summary>
 
@@ -2012,18 +2010,17 @@ We constrain the redshift evolution of cosmic birefringence induced by dark ener
 ### [JADES: How Star Formation Histories Trend with Large-Scale Environment Across 0.1 < z < 14](https://arxiv.org/abs/2612.23227)
 *Tristen Shields, Yongda Zhu, Marcia Rieke et al.* · `astro-ph.GA` · arXiv:2612.23227v1 · relevance 0.18
 
-- **In one sentence**: Using simulation-based inference SED fitting on about 105,000 GOODS-S galaxies (0.1 < z < 14) with JWST NIRCam photometry, this paper measures how star formation rate, its burstiness, and stellar mass correlate with local galaxy density across cosmic time.
-- **In plain words**: The paper studies how galaxies' star-making activity depends on the neighbourhood they live in, from the nearby universe back to when it was only a few hundred million years old. The authors estimated the properties of about 105,000 galaxies in one well-studied patch of sky from their brightness in 17 infrared filters, and measured local density with a statistical smoothing method. They report that stellar mass rises with density at all epochs, and that signs of environmental quenching (star formation shutting down in dense regions) appear at lower redshifts.
-- **Why it matters**: It connects how galaxies switch between bursts and lulls of star formation to the wider cosmic web, a question JWST data has only recently made testable at high redshift. The text does not establish how general these trends are beyond this one field, so the findings should be read as results for GOODS-S specifically.
-- **Background needed**: - Redshift (z): a measure of distance and look-back time; higher z means the light was emitted earlier in cosmic history. z = 14 is roughly 300 million years after the Big Bang.
-- JWST / NIRCam: the James Webb Space Telescope and its infrared camera, which measures galaxy brightness through multiple filters.
-- SED fitting: inferring a galaxy's properties (mass, star formation history) by matching its multi-colour brightness to models.
-- Simulation-based inference (SBI): a machine-learning method that learns the link between model parameters and observations from many simulated examples.
-- Star formation history (SFH): how a galaxy's star-making rate changed over time; "dense basis" is one flexible non-parametric way to describe it.
-- Burstiness: here, the ratio of star formation in the last 10 million years to that in the last 100 million years.
-- Environment: local galaxy density, measured with weighted kernel density estimation (a smoothed count of nearby galaxies).
-- Quenching: the shutdown or strong suppression of star formation.
-- GOODS-S: a well-studied deep-sky survey field in the southern sky. · level: research-level
+- **In one sentence**: Using simulation-based inference SED fitting on about 105,000 JWST-observed GOODS-S galaxies (0.1 < z < 14), this paper measures how star formation rate, its burstiness, and stellar mass correlate with local galaxy density across cosmic time.
+- **In plain words**: Astronomers asked whether a galaxy's surroundings affect how it forms stars, and whether that holds for young galaxies seen by the James Webb Space Telescope. They estimated the star-formation history of about 105,000 galaxies in one well-studied patch of sky, from the early universe to nearby, using a machine-learning style method that infers properties from light in 17 filters. They found that stellar mass rises with density everywhere, and that star formation and burstiness show environment-linked trends that depend on mass and cosmic epoch.
+- **Why it matters**: It tests how environment shapes galaxy growth over most of cosmic history, using JWST data at early times where such measurements are scarce. The reported trends are correlations from one field, so they indicate patterns to test further rather than settled causes.
+- **Background needed**: - Redshift (z): a measure of how far back in time we see a galaxy; larger z means earlier in the universe.
+- Star formation history (SFH): how a galaxy's rate of making new stars changed over time.
+- Bursty star formation: short intense bursts of star birth separated by quiet periods.
+- SED fitting: inferring a galaxy's properties by matching its light across many colour filters to models.
+- Simulation-based inference: training a model on simulated galaxies to estimate real galaxy properties, including uncertainties.
+- Environment and kernel density estimation: a local density measure of nearby galaxies, here computed with a smoothing method.
+- Quenching: a galaxy shutting down its star formation.
+- JWST/NIRCam: the infrared camera on the James Webb Space Telescope; GOODS-S is a deep-survey field. · level: research-level
 
 <details><summary>Original abstract</summary>
 
@@ -2034,19 +2031,15 @@ Observations from JWST have revealed that high redshift galaxies go through burs
 ### [CampFIRE: massive, bound star clusters dominate star formation in simulated high-redshift galaxies](https://arxiv.org/abs/2612.23133)
 *Connor A. Painter, Jenna Samuel, Michael Boylan-Kolchin et al.* · `astro-ph.GA` · arXiv:2612.23133v1 · relevance 0.15
 
-- **In one sentence**: Using the CampFIRE-800 cosmological simulation (FIRE-3 physics, 5 comoving Mpc box), this paper analyzes 1488 bound star clusters at 9 ≲ z ≲ 20 and finds that massive bound clusters account for most star formation at that epoch, with a shallow cluster mass function (β ≈ −1.23 ± 0.04) and truncation mass near 3×10^6 M☉.
-- **In plain words**: This paper studies how stars form in clumps in the early universe, roughly 150 to 500 million years after the Big Bang, using a computer simulation of galaxy formation. The authors tracked about 1,500 dense, gravitationally bound groups of stars called star clusters and asked how much of the new star formation they account for. They report that the largest clusters produce most of the stars born in that period, and that many of the early star-forming systems look like isolated cluster-like dwarf galaxies.
-- **Why it matters**: If clustered star formation dominates in early galaxies, observations of high-redshift galaxies may need to be interpreted with that in mind. The simulated clusters are said to resemble recent observations of compact young clusters and to be plausible ancestors of old metal-poor globular clusters, though the text does not establish how well the simulation matches those observations in detail.
-- **Background needed**: - Redshift (z): a measure of how far back in time we look; higher z means earlier in cosmic history. z ≈ 9–20 is roughly the first few hundred million years after the Big Bang.
-- Star cluster: a dense group of stars formed together from one gas cloud and held together by gravity.
-- Bound cluster: one whose stars are gravitationally held together and so can persist rather than dispersing quickly.
-- Globular cluster: an old, compact, tightly packed group of stars orbiting a galaxy, typically metal-poor.
-- Metal-poor: containing few elements heavier than hydrogen and helium, as is typical of early-universe gas.
-- Cosmological simulation: a computer model that evolves gravity, gas, and star formation over cosmic time.
-- FIRE: a family of galaxy-formation simulation physics models; FIRE-3 is a version of it.
-- Comoving Mpc: a distance unit that expands with the universe; 1 Mpc is about 3.26 million light-years.
-- Mass function: how many objects exist at each mass; a slope β describes how steeply numbers fall with mass.
-- Solar mass (M☉): the mass of the Sun, used as a unit. · level: research-level
+- **In one sentence**: A cosmological simulation (CampFIRE-800, FIRE-3 physics) finds that massive, gravitationally bound star clusters at redshift 9 to 20 account for most star formation, with a shallow cluster mass function (slope about -1.23) and a truncation mass near 3 x 10^6 solar masses.
+- **In plain words**: This paper uses a computer simulation of the early universe, roughly 13 billion years ago or more, to ask where new stars were born. It tracks 1,488 dense groups of stars called star clusters and finds that most new stars formed inside large, tightly bound clusters rather than spread out across galaxies. The authors also report that these clusters tend to survive for a long time, and that about half of early star formation happened in small dwarf galaxies that behave much like clusters.
+- **Why it matters**: If clustered star formation dominates in the early universe, astronomers may need to account for it when interpreting observations of distant galaxies. The link to local globular clusters, which are old and metal-poor, is suggested by the paper as a possible progenitor connection, but the text does not establish it fully.
+- **Background needed**: - Redshift (z): a measure of how far back in time we look; higher z means earlier in the universe. z about 9 to 20 corresponds to the first few hundred million years after the Big Bang.
+- Star cluster: a group of stars born together from the same gas cloud. A "bound" cluster is held together by its own gravity and can survive for a long time.
+- Globular cluster: an old, dense cluster of stars found in galaxy halos today.
+- Cosmological simulation: a computer model that evolves gas, stars and dark matter over cosmic time, here using the FIRE-3 set of physics rules for how gas turns into stars and feeds back energy.
+- Mass function: how many clusters exist at each mass; a slope describes how quickly the number drops as mass rises.
+- Comoving Mpc: a fixed-scale unit of distance in an expanding universe. · level: research-level
 
 <details><summary>Original abstract</summary>
 
@@ -2059,17 +2052,18 @@ Theoretical expectations and recent observational results point to an increasing
 ### [Spatially Resolved Gas Surface Densities in the HD 169142 disc from Pressure-broadened CO Line Wings](https://arxiv.org/abs/2612.24344)
 *Tomohiro C. Yoshida, Hideko Nomura, Sean M. Andrews et al.* · `astro-ph.EP` · arXiv:2612.24344v1 · relevance 0.15
 
-- **In one sentence**: Using pressure-broadened CO J=2-1 line wings from a deep concatenated ALMA image cube, the authors constrain the radial gas surface density profile of the 10 Myr-old HD 169142 protoplanetary disc, finding a gas ring near 64 au colocated with a dust ring, with spirals suggesting a gravitationally self-regulated disc.
-- **In plain words**: This paper looks at the gas around a young star, HD 169142, which is surrounded by a disc of gas and dust where planets may form. Gas is hard to weigh directly, so the authors used the faint, broadened edges of a carbon monoxide signal, which depend on how squeezed the gas is, to estimate how much gas sits at each distance from the star. They found a ring of gas about 64 astronomical units out, lying where a ring of dust is, and a substantial amount of gas for a star of this age.
+- **In one sentence**: Using pressure-broadened CO J=2-1 line wings from concatenated archival ALMA data, the authors constrain the radial gas surface density profile of the 10 Myr-old HD 169142 protoplanetary disc, finding a ring peaking near 64 au and spirals suggesting gravitational self-regulation.
+- **In plain words**: This paper looks at the gas around a young star, HD 169142, which is surrounded by a disc of gas and dust where planets can form. Gas is hard to weigh directly, so the authors used the faint, widened wings of a carbon monoxide signal, which spread out depending on how crowded the gas molecules are. They found the gas forms a ring about 64 astronomical units from the star, with a substantial mass, and that the disc is still rich in gas at an age of about 10 million years.</plain>
+<parameter name="why">If the reported gas mass holds, it suggests gas can persist in a disc much longer than the first few million years usually assumed, which may extend the window for planet formation. The text gives the gas-mass range but the estimates depend on the pressure-broadening method, so the conclusions should be read as tentative until independently checked.
 - **Background needed**: - Protoplanetary disc: a rotating disc of gas and dust around a young star, where planets form.
-- Herbig Ae star: a young, fairly massive star, here about 10 million years old.
-- Gas surface density: how much gas mass lies per unit area at a given distance from the star; it controls how much material is available for planets.
-- CO J=2-1: a rotational transition of carbon monoxide, a molecule used as a tracer of disc gas, observed at millimetre wavelengths.
-- ALMA: the Atacama Large Millimeter/submillimeter Array, a radio telescope in Chile; the authors combined archival data sets.
-- Pressure broadening: collisions with molecular hydrogen widen spectral lines, and the widened wings reveal gas density.
-- Gravitational instability: when a disc's self-gravity becomes strong enough to form clumps or spirals; the paper says the gas is near this threshold.
-- Astronomical unit (au): the Earth–Sun distance; 64 au is well beyond Neptune's orbit in our solar system.
-- Jupiter mass (M_Jup): a unit for mass; the ring holds about 22–90 Jupiter masses of gas. · level: research-level
+- Gas surface density: how much gas mass lies per unit area at each distance from the star; it sets how much material is available for planets.
+- ALMA: the Atacama Large Millimeter/submillimeter Array, a radio telescope network in Chile that observes molecular emission from discs.
+- CO line: light emitted at a specific frequency by carbon monoxide molecules, used as a tracer of gas.
+- Pressure broadening: collisions between molecules widen a spectral line; the wider wings depend on the density of molecular hydrogen, which lets the gas amount be estimated.
+- Herbig Ae star: a young, intermediate-mass star, about 10 million years old here.
+- Gravitational instability: when a disc is massive enough that its own gravity can cause clumping; spirals are one sign of this.
+- au (astronomical unit): roughly the Earth–Sun distance; Jupiter masses (M_Jup) measure the gas mass.</background>
+<parameter name="difficulty">research-level
 
 <details><summary>Original abstract</summary>
 
@@ -2080,16 +2074,16 @@ Characterizing the physical and chemical structures of protoplanetary discs is f
 ### [The Search for the Planet Predicted by a Velocity Kink in the HD 97048 Protoplanetary Disk](https://arxiv.org/abs/2612.23150)
 *Camryn Mullin, Ruobing Dong, Jarron Leisenring et al.* · `astro-ph.EP` · arXiv:2612.23150v1 · relevance 0.15
 
-- **In one sentence**: JWST/NIRCam coronagraphic imaging (F200W and F444W, with ADI and RDI) tests a kinematically predicted planet in the HD 97048 protoplanetary disk and finds an F200W-only companion candidate that the authors cannot confirm as a planet.
-- **In plain words**: Young stars are surrounded by disks of gas and dust where planets form, and some disks show a local bend in how their gas moves, which may betray a hidden planet. This paper looked for the planet predicted for the star HD 97048 using the James Webb Space Telescope. The team found a faint point of light in one infrared filter at the wrong position angle, but it was not seen in the other filter, so the authors cannot say it is a planet.
-- **Why it matters**: Kinks in disk gas motion are an indirect way to suggest newborn planets, so a direct image test of one of these predictions matters for whether the method works. The result is inconclusive: the candidate may be leftover starlight or disk structure, and the paper reports a non-detection only at the predicted spot in the other filter.
-- **Background needed**: - Protoplanetary disk: a rotating disk of gas and dust around a young star, where planets form.
-- Velocity kink: a localized change in the speed of disk gas, measured from its spectral lines, proposed as a sign of an embedded planet's gravity.
-- Direct imaging: photographing a planet's own light, which is very hard because starlight is far brighter; coronagraphs block the central star.
-- JWST/NIRCam: the James Webb Space Telescope's near-infrared camera; F200W and F444W are two of its filters at different infrared wavelengths.
-- ADI and RDI: two ways to subtract starlight, using the star's own rotation over time (ADI) or a reference star's image (RDI).
-- Jupiter mass (M_Jup): a unit of planetary mass; a planet's brightness is converted to mass using evolutionary models that assume an age, here 1 million years.
-- Sigma (5.3σ): a measure of how unlikely a signal is to be noise; higher means more confident. · level: research-level
+- **In one sentence**: JWST/NIRCam coronagraphic imaging (F200W and F444W, using ADI and RDI) tests a kinematically predicted planet in the HD 97048 protoplanetary disk, finding a 5.3σ F200W candidate offset by 34° from the predicted position that is not confirmed as a planet.
+- **In plain words**: Young stars are often surrounded by disks of gas and dust where planets may be forming. Researchers had inferred from the way the gas moves in the disk of the star HD 97048 that a planet of roughly 2 to 3 times Jupiter's mass should sit about 0.45 arcseconds from the star. This paper points the James Webb Space Telescope at that spot to look for the planet directly.
+- **Why it matters**: Finding a planet directly at a spot predicted from gas motion would be an independent check on a method for locating newborn planets, but this paper reports only a candidate and says it cannot confirm it. It is most useful as a careful test of the method and its limits.
+- **Background needed**: - Protoplanetary disk: a disk of gas and dust around a young star, where planets form.
+- Kinematic "kink": a local bend in the pattern of gas velocities, which can hint at a planet's gravity.
+- Direct imaging: photographing a faint object right next to a bright star, which requires a coronagraph (a mask that blocks starlight).
+- ADI and RDI: two ways of subtracting the starlight. ADI uses the telescope's rotation over time; RDI uses images of a reference star.
+- Sigma (σ): a measure of how unlikely a signal is to be noise; 5.3σ is a fairly strong signal but can still be a systematic artifact.
+- Jupiter mass (M_Jup): the unit for planet mass; AMES-Cond is a standard model that converts brightness to mass for young planets, and the mass estimate depends on its assumptions.
+- Arcsecond and position angle: tiny angles on the sky and the direction from the star. · level: research-level
 
 <details><summary>Original abstract</summary>
 
@@ -2102,16 +2096,16 @@ Localized kinks in protoplanetary disk gas kinematics offer a promising indirect
 ### [A Crustal-Avalanche Mechanism for Repeating Fast Radio Bursts Lacking Earthquake-Like Productivity](https://arxiv.org/abs/2612.23264)
 *Yoshiyuki Inoue, Shotaro Yamasaki, Takahiro Hatano* · `astro-ph.HE` · arXiv:2612.23264v1 · relevance 0.26
 
-- **In one sentence**: Using 17,025 FAST burst entries from four repeating fast radio burst sources, the paper tests whether bigger bursts trigger more follow-on bursts, finds no energy dependence, and reports that an Olami-Feder-Christensen crustal-avalanche model matches the result while earthquake-like sequences do not.
-- **In plain words**: Fast radio bursts are brief, very bright flashes of radio waves from distant neutron stars, and some sources repeat. The study asks whether a stronger flash makes more follow-up flashes soon after, as bigger earthquakes tend to have more aftershocks. The authors found no such link in the data, and a model of a crust slipping in small avalanches, with its settings fixed before looking at timing, agrees with that finding better than earthquake-like sequences do.
-- **Why it matters**: If the bursts behave differently from earthquakes, that constrains what drives their repetition, which is still debated. The text does not establish which physical mechanism is correct, and the reported differences are at the level of a few standard deviations, so the result should be read as suggestive.
-- **Background needed**: - Fast radio bursts (FRBs): millisecond-scale flashes of radio waves from outside our galaxy; some repeat.
+- **In one sentence**: Using 17,025 FAST burst entries from four repeating fast radio burst sources, the authors test whether bigger bursts trigger more follow-on bursts (productivity), finding none and matching the data with a dissipative crustal avalanche (Olami-Feder-Christensen-type) model rather than earthquake-like scaling.
+- **In plain words**: Fast radio bursts are brief, very bright flashes of radio waves from distant sources, and some of them repeat. This paper asks whether a strong burst makes it more likely that more bursts follow soon after, as a big earthquake tends to have more aftershocks. The authors counted follow-on bursts in a large catalogue and found no clear link between a burst's energy and how many successors it produces.
+- **Why it matters**: It suggests that the mechanism behind repeating bursts may differ from the earthquake-style scaling that some have assumed, and that a simple avalanche model can reproduce the observed pattern. The text does not establish what physical object is involved, so the link to a specific source mechanism remains uncertain.
+- **Background needed**: - Fast radio bursts (FRBs): millisecond-scale radio flashes from distant galaxies; some repeat.
 - FAST: the Five-hundred-meter Aperture Spherical radio Telescope in China, which recorded the bursts.
-- Aftershocks: smaller quakes following a main quake; bigger quakes usually have more aftershocks (the productivity law).
-- Productivity exponent: a number describing how the count of follow-on events scales with the energy of the trigger; zero means no dependence.
-- Sigma: a measure of how unlikely a result is by chance; 3.8 to 4.8 sigma is a fairly strong but not conclusive signal.
-- Olami-Feder-Christensen model: a simple computer model of stress building and releasing in a slipping fault or crust, used here as a stand-in for a dissipative avalanche.
-- Stochastic conversion and detection threshold: assumptions about how much of a quake's energy becomes radio energy and how faint a burst can be and still be seen. · level: research-level
+- Aftershock scaling: for earthquakes, bigger quakes usually produce more aftershocks; the productivity exponent measures this dependence (here near zero, meaning no dependence).
+- Forward modelling: simulating a hypothetical process, then applying the same detection limits as the real observations before comparing.
+- Olami-Feder-Christensen (OFC) model: a simple, widely studied toy model of avalanches in a stressed, partly energy-losing system, like a slipping crust.
+- Clustering: bursts arriving in groups in time rather than evenly spaced.
+- Sigma: a measure of how many standard deviations a difference is from zero; 3.8 to 4.8 sigma is a moderately strong statistical claim, not a definitive one. · level: research-level
 
 <details><summary>Original abstract</summary>
 
@@ -2122,15 +2116,15 @@ Repeating fast radio bursts show aftershock-like timing, but whether larger burs
 ### [Impact of crust-core connection procedures on the tidal deformability of neutron stars](https://arxiv.org/abs/2602.11809)
 *Junbo Pang, Hong Shen, Jinniu Hu* · `astro-ph.HE` · arXiv:2602.11809v1 · relevance 0.17
 
-- **In one sentence**: This paper compares three ways of joining the crust and core equations of state in neutron stars and finds that the tidal deformability, but not the mass-radius relation, depends noticeably on which joining method is used.
-- **In plain words**: Neutron stars are extremely dense stellar remnants, and computer models of their interiors need a description of the pressure and density inside them. Where the outer crust meets the inner core, the models that are used do not join smoothly, so the authors had to choose a way to stitch them together. They tried three stitching methods and checked how each one changed the star's size and how easily it is squeezed by a companion's gravity.
-- **Why it matters**: Tidal deformability is the quantity that gravitational-wave detectors can constrain when two neutron stars merge, so a method choice that shifts it by more than 20% matters for reading those signals. The text does not show how large the effect is once observational uncertainties are included, so its practical significance for current constraints is not established here.
-- **Background needed**: - Neutron star: the collapsed core of a massive star, roughly 1.4 times the Sun's mass packed into a city-sized sphere.
-- Equation of state: a rule linking pressure to density inside a star; it determines the star's size and structure.
-- Crust and core: the thin outer layer and the dense inner region, which are often modeled separately and must be joined.
-- Tidal deformability (Λ): how easily a star is stretched out of shape by a neighbor's gravity; it leaves an imprint on the gravitational waves from a merger.
-- Direct, crossover and segmented connections: three ways of handling the jump in the equation of state at the crust-core boundary.
-- Mass-radius relation: how a star's radius changes with its mass, a commonly used observable. · level: research-level
+- **In one sentence**: This paper compares three ways of joining the crust and core equations of state in neutron stars and finds that the tidal deformability, though not the mass-radius relation, depends noticeably on which joining method is used.
+- **In plain words**: Neutron stars are extremely dense stellar remnants, and computer models of them need a rule for describing matter across the boundary between their outer crust and inner core. The authors tried three different ways of handling that boundary and checked how each choice changes the star's size and how easily it is squeezed by its neighbours. Overall sizes and masses barely changed, but the squeezing measure (tidal deformability) shifted by more than 20% for a typical 1.4-solar-mass star under the simplest joining method.
+- **Why it matters**: Tidal deformability is what gravitational-wave observations of merging neutron stars are sensitive to, so modelling choices that shift it by over 20% matter when inferring the properties of dense matter from those signals. The text does not show how large this effect is relative to observational uncertainties, so its practical weight is not established here.
+- **Background needed**: - Neutron star: a collapsed star about 1.4 times the Sun's mass squeezed into a city-sized sphere.
+- Equation of state: a rule relating pressure, density and temperature of matter; it determines how a star is structured.
+- Crust and core: the outer solid-like layer and the dense inner region; the equation of state is handled differently in each, creating a discontinuity at their junction.
+- Nonunified equation of state: one built from separate models for crust and core, which must be joined.
+- Tidal deformability (Λ): a number describing how much a star stretches under the gravity of a companion; it is measured indirectly through gravitational waves.
+- Mass-radius relation: how a star's radius changes with its mass, a standard summary of its structure. · level: research-level
 
 <details><summary>Original abstract</summary>
 
@@ -2143,16 +2137,16 @@ We study the impact of crust-core connection procedures on various neutron-star 
 ### [EWOCS-X: Interstellar extinction and photometric evidence of CO ice in the direction of the supermassive star cluster Westerlund 1](https://arxiv.org/abs/2612.23291)
 *V. Cusimano, M. G. Guarcello, V. Almendros-Abad et al.* · `astro-ph.GA` · arXiv:2612.23291v1 · relevance 0.13
 
-- **In one sentence**: JWST/NIRCam narrowband imaging of the Westerlund 1 supermassive cluster maps its line-of-sight dust extinction via color-color diagrams and tests for CO ice absorption, with three A_V > 20 mag regions showing photometric CO ice evidence.
-- **In plain words**: Astronomers studied a dense cluster of young, very massive stars in our galaxy that sits behind thick clouds of dust. Using infrared images from the James Webb Space Telescope, they measured how much dust dims the starlight across the field and looked for a frozen carbon monoxide signature in the dust. They found the dust is unevenly spread, with a gradient from west to east, and they flagged a dark, cloud-like region that may hold a cold molecular cloud of roughly 5 to 11 times the Sun's mass.
-- **Why it matters**: Dust that dims starlight distorts how we measure the true brightness and age of a cluster, so characterizing it matters for the cluster's basic properties. The possible frozen carbon monoxide in a cold cloud near the cluster could help link the cluster to the cold material it formed from, though the text presents this as photometric evidence and not a confirmed detection.
-- **Background needed**: - Westerlund 1 is a very dense, young star cluster in the Milky Way's disk, one of the most studied of its kind.
-- Extinction (A_V, in magnitudes) is how much dust dims starlight at visible wavelengths; higher numbers mean more dust in the way.
-- Color-color diagrams compare starlight brightness across filters; stars with similar dust amounts group together in them.
-- Narrowband filters isolate narrow slices of infrared wavelengths, here used to look for a dip caused by frozen carbon monoxide ice.
-- Ice absorption is a dip in light at specific wavelengths caused by molecules frozen onto dust grains in cold clouds.
-- Gaussian mixture models and the Bayesian information criterion are statistical tools for sorting data into groups and choosing how many groups fit best.
-- This is the tenth paper in the EWOCS survey series; the text does not give further detail on the wider survey. · level: research-level
+- **In one sentence**: JWST/NIRCam narrowband photometry of the supermassive cluster Westerlund 1 maps its line-of-sight extinction, sorts members into A_V populations via Gaussian mixture models, and reports photometric hints of CO ice absorption in three A_V > 20 mag regions, one linked to a possible cold molecular cloud.</one_liner>
+<parameter name="plain">Astronomers studied a very dense cluster of young stars in our galaxy and asked how much dust lies between us and those stars. Using infrared camera images from the James Webb Space Telescope, they measured how much the starlight is dimmed and colored, and built a rough 3D picture of the dust and gas in front of the cluster. They also found hints of frozen carbon monoxide in some dense patches, including one that looks like a dark cloud near the cluster.
+- **Why it matters**: Westerlund 1 is one of the most studied massive star clusters in the Milky Way, so knowing how much dust obscures it matters for measuring its basic properties. The possible cold cloud with frozen carbon monoxide could help show how ice and gas are arranged near massive star-forming environments, though the text itself is based on color measurements alone and does not confirm the ice directly.
+- **Background needed**: - Extinction: dimming and reddening of starlight by dust along the line of sight; measured as A_V, in magnitudes.
+- Westerlund 1: a very massive, young star cluster in the Milky Way's disk, heavily obscured by patchy dust.
+- JWST/NIRCam: the James Webb Space Telescope's near-infrared camera; narrowband filters (like F466N) isolate specific wavelengths.
+- Color-color diagram: plotting stars by two color indices to separate groups with different dust amounts.
+- Gaussian mixture models and Bayesian information criterion: statistical tools for grouping data into clusters and choosing how many groups fit best.
+- CO ice: frozen carbon monoxide in cold dust grains, which absorbs light at specific infrared wavelengths.
+- EWOCS: the Extended Westerlund 1 and 2 Open Clusters Survey; this paper is the tenth in the series. · level: research-level
 
 <details><summary>Original abstract</summary>
 
@@ -2163,15 +2157,15 @@ Westerlund 1 is one of the most studied supermassive star clusters in the Milky 
 ### [SBM1 mode of the RPW/Solar Orbiter instrument as a pathfinder of solar wind irregularities in the interplanetary space](https://arxiv.org/abs/2612.24896)
 *D. L. Chechotkin, O. V. Dudnik, O. V. Yakovlev* · `astro-ph.SR` · arXiv:2612.24896v1 · relevance 0.13
 
-- **In one sentence**: The paper proposes using SBM1 trigger events from the RPW instrument on Solar Orbiter as markers for compression regions and other irregularities in the solar wind, with examples showing multiple triggers over up to four hours tracking fine structure in large-scale solar wind parameter variations.
-- **In plain words**: Solar wind is a steady stream of charged particles flowing outward from the Sun, and its uneven patches can cause space weather effects near Earth. This paper asks whether a particular kind of event recorded by the radio and plasma wave instrument on the Solar Orbiter spacecraft, called an SBM1 trigger, can flag where the spacecraft is inside one of these compressed patches. The author reports examples where several such triggers over a few hours seem to reveal fine detail in the larger changes in the wind.
-- **Why it matters**: Compressed regions and irregularities in the solar wind are a known source of disturbances that reach Earth's magnetosphere, so a simple marker from an instrument already in flight could be useful. The text provides only illustrative examples, so how general or reliable the marker is remains unclear from this description alone.
-- **Background needed**: - Solar wind: a continuous outflow of charged particles (plasma) from the Sun.
-- Compression region: a zone where the solar wind bunches up, raising density, pressure and magnetic field strength.
-- Space weather: disturbances in near-Earth space that can affect satellites, power grids and communications.
-- Solar Orbiter: an ESA/NASA spacecraft that studies the Sun and the inner heliosphere.
-- RPW (Radio and Plasma Waves) instrument: the spacecraft's instrument that measures electric and magnetic waves and plasma.
-- SBM1 trigger: a short-burst recording mode of the RPW instrument that fires on certain wave events; the text does not define its details further. · level: research-level
+- **In one sentence**: The paper proposes using SBM1 trigger events from the RPW instrument on Solar Orbiter as markers of compression regions and other irregularities in solar wind streams, with examples showing clusters of triggers over up to four hours tracking fine structure in large-scale solar wind parameter variations.
+- **In plain words**: Solar wind is a constant stream of charged particles flowing outward from the Sun, and its sudden changes can trigger space weather effects near Earth. This paper asks whether a particular kind of automatic detection event recorded by a radio and plasma wave instrument on the Solar Orbiter spacecraft can flag where those changes, such as compression zones, are located. Using examples, the authors report that several of these events within a window of up to four hours reveal fine-scale structure in the larger changes, so they could indicate where the spacecraft sits inside a compression region.
+- **Why it matters**: Compression regions in the solar wind are a known source of disturbances that reach Earth, so a cheap onboard marker for them would be useful for monitoring and forecasting. The text only presents examples, so how general the approach is remains unclear from this summary alone.
+- **Background needed**: - Solar wind: a stream of charged particles (plasma) constantly blowing out from the Sun.
+- Compression region: a zone where faster and slower solar wind streams meet and the plasma is squeezed and its magnetic field strengthened.
+- Space weather: disturbances from the Sun, such as geomagnetic storms, that can affect satellites, power grids and communications.
+- Solar Orbiter: an ESA/NASA spacecraft orbiting the Sun to study it at close range.
+- RPW (Radio and Plasma Waves): an instrument on Solar Orbiter that measures electric and magnetic waves in the plasma.
+- SBM1 trigger event: an automatic event flagged by the RPW instrument's onboard burst-mode detection; the text does not detail its physical cause. · level: research-level
 
 <details><summary>Original abstract</summary>
 
@@ -2184,16 +2178,16 @@ Discontinuities and irregularities in large-scale solar wind (SW) structures are
 ### [A compact physical representation for learning the Kohn-Sham potential](https://arxiv.org/abs/2612.23659)
 *Jialin Li, Zechen Tang, Yang Li et al.* · `cond-mat.mtrl-sci` · arXiv:2612.23659v1 · relevance 0.20
 
-- **In one sentence**: The paper proposes a compact, physics-motivated representation of the Kohn-Sham potential, built on the resolution-of-identity method, and integrates it with the DeepH deep-learning framework (as DeepH-RI) to learn electronic structure across a chemically diverse dataset.
-- **In plain words**: Computer simulations of materials need to know how electrons are arranged, which is costly to calculate directly. This paper describes a way to write down the key electronic information in a much smaller form, cutting the data size by about a hundredfold, and then teaches a neural network to predict it. The authors report that the predictions stay highly accurate and transfer across many different structures and elements.
-- **Why it matters**: Faster, transferable predictions of electronic structure could make AI-driven materials discovery more practical across many chemistries. The text reports state-of-the-art accuracy on a dataset of tens of thousands of structures with more than 20 elements, but the broader impact is not yet shown in the text.
-- **Background needed**: - Density functional theory (DFT): the standard quantum-mechanical method for estimating a material's electronic structure from first principles.
-- Kohn-Sham potential: the effective energy landscape that electrons feel in DFT calculations.
-- Hamiltonian: the matrix that encodes the energies and interactions of electrons; predicting it lets you get many properties without a full calculation.
-- Resolution-of-identity (RI): a mathematical approximation that re-expresses electron interactions using a smaller set of basis functions.
-- Density functional perturbation theory: extends DFT to small responses of a system, such as atomic vibrations.
-- Mean absolute error (MAE): the average size of prediction errors, here in meV (millielectronvolts), a very small energy unit.
-- DeepH: a prior deep-learning framework that predicts the DFT Hamiltonian. · level: research-level
+- **In one sentence**: The paper proposes a compact, physics-motivated representation of the Kohn-Sham effective potential, based on the resolution-of-identity method, and integrates it into the DeepH deep-learning Hamiltonian framework (as DeepH-RI) for DFT and DFPT electronic-structure prediction.
+- **In plain words**: Computer simulations of how electrons behave in materials are slow, and machine-learning shortcuts for them need large amounts of data to work across many different substances. This paper describes a more compact way to encode the key electronic quantity, the Kohn-Sham potential, that the authors say cuts the data size by about a factor of 100 with little loss of accuracy. They combine it with an existing deep-learning method and report accurate predictions on a dataset of tens of thousands of structures covering more than 20 chemical elements.
+- **Why it matters**: Faster, transferable electronic-structure models could make large materials screening cheaper, which is relevant to AI-driven materials discovery. The text reports the accuracy on its own benchmark only; how well it performs on other tasks or in real-world materials design is not shown in the text provided.
+- **Background needed**: - Density functional theory (DFT): the standard quantum-mechanical method for estimating a material's electronic structure from atomic positions.
+- Kohn-Sham potential: the effective potential that electrons feel in DFT; the central object the paper encodes.
+- Hamiltonian: the matrix describing electron energies and interactions; predicting it lets you get many properties without a full calculation.
+- Density functional perturbation theory (DFPT): a method for how electronic properties respond to small atomic displacements.
+- Resolution-of-identity (RI): a mathematical approximation that expresses complicated electron-interaction quantities using a smaller set of basis functions.
+- DeepH: an existing deep-learning framework that predicts DFT Hamiltonians.
+- Mean absolute error (MAE): the average size of prediction errors; here reported in meV (millielectronvolts), a unit of energy. · level: research-level
 
 <details><summary>Original abstract</summary>
 
@@ -2204,15 +2198,16 @@ Developing universal materials models is central to AI-driven materials discover
 ### [Kohn-Sham Density Functional Theory on a Grid Is Ordinary Calculus: From Quadrature Weights to Nuclear Forces](https://arxiv.org/abs/2612.24821)
 *Shadan Ghassemi Tabrizi* · `physics.chem-ph` · arXiv:2612.24821v1 · relevance 0.18
 
-- **In one sentence**: A tutorial that treats a numerical Kohn-Sham density functional theory program as an ordinary finite-dimensional function, deriving the Kohn-Sham matrix, stationarity conditions, and nuclear gradients from derivatives of the computed energy, including grid-point and weight dependence.
-- **In plain words**: This tutorial looks at how standard electronic-structure software actually computes the energy of a molecule or material, using a fixed set of sample points (a grid) in space to approximate an integral. Once the basis functions and grid are fixed, the program's energy is just a function of a finite list of numbers, so the author derives the forces and equations from ordinary calculus on that function. The text also notes that on a coarse grid, leaving out some of the grid-dependent terms can give a gradient closer to the converged answer, even though it is then not the exact derivative of the computed energy.
-- **Why it matters**: It gives practitioners a clear way to check their code (compare energy differences on one grid) and to separate errors in the implementation from errors due to the grid, which matters for trusting computed forces. The text does not claim new results beyond this framing, and its relevance to wider practice is for the reader to judge.
-- **Background needed**: - Kohn-Sham density functional theory: a standard method for computing the electronic energy of molecules and solids, where the energy depends on an electron density.
-- Exchange-correlation energy: the hard-to-compute part of that energy, approximated by a formula evaluated at each point in space.
-- Quadrature grid and weights: the program approximates a spatial integral by summing over sample points, each multiplied by a weight.
-- Gradient (nuclear force): the derivative of energy with respect to atomic positions; it tells how atoms move.
-- Stationarity: a condition where the energy no longer changes to first order under small changes, used to derive the equations.
-- Cusp: a sharp kink in a function; the text notes a model can fit data closely while hiding one. · level: research-level
+- **In one sentence**: A tutorial that derives Kohn-Sham density functional theory's working formulas (potential, Kohn-Sham matrix, stationarity conditions, nuclear gradients) directly from what a grid-based program computes, and contrasts exact derivatives of the computed energy with approximate gradients that omit grid-dependence terms.
+- **In plain words**: Computer programs that calculate the energy of molecules with density functional theory do not handle the textbook continuous functions directly. They add up values on a finite set of grid points, so the energy is really an ordinary function of a finite list of numbers. The paper works through what follows from that view: how the exchange potential, the matrix equations, and the forces on atomic nuclei come out of differentiating the computed energy, and what goes wrong when some grid-related terms are left out.
+- **Why it matters**: Forces on nuclei and the energy-matching equations are what chemists use to run molecular simulations, so errors in these formulas matter in practice. The text suggests that a cheaper, approximate gradient can sometimes come closer to the converged answer on a coarse grid, while also noting it is no longer the true derivative, and that a small neural-network example shows a close fit can hide a sharp kink; the wider relevance beyond this setup is not established in the text.
+- **Background needed**: - Density functional theory: a method that finds a molecule's electron density and energy instead of the full wavefunction.
+- Kohn-Sham equations: the self-consistent equations used in that method, solved by iteration.
+- Quadrature / grid: approximating a continuous integral by a weighted sum over fixed points in space.
+- Exchange-correlation energy: the part of the energy that accounts for electron interactions and is approximated by a formula.
+- Gradient (nuclear forces): the slope of the energy with respect to atomic positions, which tells a simulation how to move atoms.
+- Stationarity: a point where the energy's slope is zero with respect to all variables, the condition behind many variational equations.
+- Cusp: a sharp corner in a function where its slope changes abruptly. · level: research-level
 
 <details><summary>Original abstract</summary>
 
@@ -2225,15 +2220,15 @@ Kohn-Sham density functional theory is taught in the language of functional calc
 ### [Rethinking the amplified spontaneous emission threshold in semiconductor thin films](https://arxiv.org/abs/2612.24453)
 *Georg Merklin, Enzo Jean-Woldemar, Isabelle Hantonne et al.* · `physics.optics` · arXiv:2612.24453v1 · relevance 0.11
 
-- **In one sentence**: The paper argues that experimentally measured amplified spontaneous emission (ASE) thresholds in optically pumped organic, perovskite, and quantum-dot thin films are measurement-dependent pseudo-thresholds, and proposes analytical conversion to an intrinsic waveguide transparency threshold, supported by experiments on organic semiconductors and numerical modeling.
-- **In plain words**: Researchers developing light-emitting materials that could one day power electrically driven lasers often judge them by a number called the ASE threshold: how much light you must shine on a film before it starts emitting amplified light. This paper says that number has no strict physical definition and is often inflated by how the experiment is set up. The authors combine measurements on organic semiconductor films with computer simulations, and report that the measured onset can overstate the true value by more than tenfold.
-- **Why it matters**: Because many labs use this threshold to compare candidate laser materials, a more reliable definition could change which materials look promising. The text does not show how widely the proposed correction will be adopted, so its practical impact remains to be seen.
-- **Background needed**: - Amplified spontaneous emission (ASE): light from a material that gets strongly amplified as it travels along the film, a precursor to lasing.
-- Threshold: the minimum pump (excitation) energy needed before this amplified emission appears.
-- Pump stripe: the narrow band of excitation light used to illuminate the film; its length and width matter.
-- Waveguide loss: light leaking or being absorbed as it travels through a thin film; the 'transparency threshold' is where gain just balances this loss.
-- Pseudo-threshold: an apparent threshold that depends on the measurement setup rather than on the material itself.
-- Organic semiconductors, perovskites, quantum dots: classes of light-emitting materials being studied for lasers. · level: research-level
+- **In one sentence**: The paper argues that measured amplified spontaneous emission (ASE) thresholds in optically pumped organic, perovskite and quantum-dot thin films are measurement-dependent pseudo-thresholds, and proposes analytical conversion of them into an intrinsic waveguide-transparency threshold, supported by experiments on organic semiconductors and numerical modeling.
+- **In plain words**: Researchers developing materials for future lasers often measure a "threshold": the pump-light level at which a thin film starts emitting strongly amplified light. This paper says that the number obtained this way depends on how the measurement is set up, so it is not a fixed property of the material. The authors combine experiments on organic semiconductors with computer simulations, and report that the measured onset can overstate the true value by more than tenfold.
+- **Why it matters**: Lasing thresholds are a common yardstick for judging new light-emitting materials, so a more rigorous definition could make comparisons between labs more reliable. The text does not show how widely the proposed corrections have been adopted, so their practical impact remains to be seen.
+- **Background needed**: - Amplified spontaneous emission (ASE): light emitted by a material that is strongly boosted as it travels along a strip, a precursor to laser action.
+- Threshold: the pump-energy level at which this boosted emission begins; often used to rank materials.
+- Waveguide: a thin layer that confines light and guides it along its length; "loss" means light is absorbed or scattered as it travels.
+- Transparency threshold: the pump level at which the material neither absorbs nor amplifies net light, a more intrinsic quantity.
+- Stripe: a narrow band of the film that is excited by the pump light; its length and width affect the measurement.
+- Pump pulse: the short burst of light used to excite the material. · level: research-level
 
 <details><summary>Original abstract</summary>
 
@@ -2244,17 +2239,17 @@ In the race towards electrically driven lasers based on organic semiconductors, 
 ### [Enhancement of exchange interactions and spin-driven polarization at iodine vacancies in monolayer NiI$_2$](https://arxiv.org/abs/2612.24955)
 *Ali Ghojavand, Eric Bousquet, Cem Sevik et al.* · `cond-mat.mtrl-sci` · arXiv:2612.24955v1 · relevance 0.09
 
-- **In one sentence**: First-principles and extended spin-Hamiltonian calculations show that iodine vacancies in monolayer NiI2 enhance nearest-neighbour exchange about fifteenfold, switch on Dzyaloshinskii–Moriya interactions, and increase spin-induced polarization at the vacancy and, at the macroscopic scale, with vacancy concentration.
-- **In plain words**: This paper looks at a two-dimensional magnetic material, a single layer of nickel and iodine atoms, that can be both magnetic and electrically polarized. The authors study how missing iodine atoms, a common defect, change the way neighbouring magnetic spins interact and how they shift electric charge. Their computer simulations report that these defects make the material's electrical polarization noticeably stronger, and that more defects give a larger overall effect.
-- **Why it matters**: Materials whose electric polarization is controlled by magnetism could allow electric switching of magnetic states in very thin devices, which is of interest for low-power electronics. The text suggests defect density as a tuning knob, but the results are purely theoretical as described here, and experimental confirmation is not mentioned.
-- **Background needed**: - Multiferroic: a material with two or more coupled order types, here magnetic order and electric polarization.
-- Type-II multiferroic: polarization arises from a particular pattern of magnetic spins, so coupling between the two is typically strong but the polarization is usually weak.
-- Spin (magnetic moment of an electron) and exchange interaction: the energy term that makes neighbouring spins align or anti-align.
-- Dzyaloshinskii–Moriya interaction: a spin coupling that makes spins tilt in a twisted pattern; it is absent in the perfect crystal here.
-- Vacancy: a missing atom in the crystal lattice, a common imperfection.
-- First-principles calculation: simulation based on quantum mechanics with no fitted experimental inputs.
-- Monolayer: a material one atomic layer thick.
-- Spin Hamiltonian: a simplified energy model describing how spins interact on a lattice. · level: research-level
+- **In one sentence**: First-principles and extended spin-Hamiltonian calculations show that iodine vacancies in monolayer NiI2 enhance nearest-neighbour exchange about fifteenfold, switch on Dzyaloshinskii–Moriya interactions, and increase spin-induced polarization, with the net polarization rising 44% when vacancy concentration goes from 0.15% to 1.4%.
+- **In plain words**: Some materials can become electrically polarized because their magnetic spins are arranged in a particular pattern. In these materials the effect is usually weak, which limits their use. This paper studies a single-layer form of nickel iodide and finds that missing iodine atoms, which occur naturally, can strengthen the magnetic coupling and boost the electrical polarization.
+- **Why it matters**: The work suggests that deliberately controlling defect density could be a way to tune two-dimensional multiferroics, materials that link magnetism and electricity. The results come from calculations and a model, so how well they carry over to real samples is not established by the text.
+- **Background needed**: - Multiferroic: a material with two or more coupled ordered states, here magnetic order and electric polarization.
+- Type-II multiferroic: polarization is produced by a specific magnetic spin pattern, not just by the crystal structure.
+- Monolayer: a material one atomic layer thick, treated as a two-dimensional system.
+- Exchange interaction: the energetic coupling that makes neighbouring magnetic spins align or anti-align; its strength sets magnetic ordering.
+- Dzyaloshinskii–Moriya interaction: a spin coupling that favours tilted spin arrangements and is allowed only when the crystal lacks certain symmetries.
+- Vacancy: a missing atom in the crystal lattice; a native vacancy forms during growth without deliberate doping.
+- e_g states: a set of electron orbitals on the nickel atom that sit near the energy gap and influence magnetic coupling.
+- First-principles calculation: a simulation built from quantum mechanics without fitted experimental parameters. · level: research-level
 
 <details><summary>Original abstract</summary>
 
@@ -2267,15 +2262,15 @@ Type-II multiferroics, in which ferroelectricity is driven by spin order, offer 
 ### [Symmetry breaking and directed motion of vesicle-based modular microswimmers](https://arxiv.org/abs/2612.24461)
 *Niklas Glatthorn, Selcan Karaz, Robin Bebon et al.* · `cond-mat.soft` · arXiv:2612.24461v1 · relevance 0.11
 
-- **In one sentence**: A schematic model shows that a giant unilamellar vesicle (GUV) paired with a passive microparticle can self-propel under an electric field, with propulsion arising from non-reciprocal electrohydrodynamic flows and steric contact.
-- **In plain words**: Researchers are building tiny robots out of soft, cell-like bubbles (vesicles) and small particles that stick to them. Earlier experiments reported that, under an electric field, these pieces assemble into swimmers that move on their own. This paper offers a simplified theoretical model to explain why the pairs move in a particular direction.
-- **Why it matters**: Autonomous motion of soft, deformable micro-compartments is hard to achieve, so a physical explanation for the observed motion may help in designing cell-like microrobots. The text does not say how far the model's predictions have been checked against experiments, so its reach beyond this schematic setup is uncertain.
-- **Background needed**: - Giant unilamellar vesicle (GUV): a micron-scale sphere enclosed by a single fatty membrane, similar in structure to a cell membrane.
-- Electrohydrodynamics: fluid flows generated when electric fields act on charges in a liquid near surfaces.
-- Non-reciprocal interaction: a force between two objects that is not equal and opposite, so the pair is pushed in a net direction (a basic route to self-propulsion).
-- Steric interaction: a repulsion arising simply from objects not overlapping in space.
-- Modular microswimmer: a swimmer assembled from separate parts that work together.
-- Symmetry breaking: when a system that starts symmetric settles into a state with a preferred direction. · level: research-level
+- **In one sentence**: A schematic model shows that a giant unilamellar vesicle (GUV) paired with passive microparticles under an electric field can self-propel, with the motion attributed to non-reciprocal hydrodynamic forces from asymmetric planar electrohydrodynamic flows around the composite.
+- **In plain words**: Researchers are looking at tiny soft bubbles (cell-like shells made of a fat membrane) that, when hit by an electric field and paired with small particles, can form a swimmer that moves on its own. Recent experiments showed this pairing happens, but nobody had a clear physical explanation for why the assembly moves in a particular direction. This paper builds a simplified model of the flows and contacts involved and reports that self-propulsion can arise from uneven fluid flows around the combined structure.
+- **Why it matters**: Autonomous motion of deformable, cell-like microrobots is hard to achieve, so a physical account of how such swimmers start moving may help in designing them. The abstract frames the result around non-reciprocal interactions, a general idea in active matter, but the text given is only an abstract, so its wider reach beyond this model is unclear.
+- **Background needed**: - Giant unilamellar vesicles (GUVs): cell-sized spherical bubbles with a single fatty membrane, used as simple models of cells.
+- Electrohydrodynamic flows: fluid motion induced when an electric field acts on charges in a liquid near surfaces.
+- Modular microswimmer: a swimmer assembled from separate parts (here a vesicle plus particles) rather than a single object.
+- Steric interaction: the push-back effect when two solid objects cannot overlap.
+- Non-reciprocal interaction: a force where A pushes B differently from how B pushes A, which can produce net movement.
+- Symmetry breaking: a shift from a balanced, symmetric arrangement to one with a preferred direction. · level: research-level
 
 <details><summary>Original abstract</summary>
 
@@ -2286,19 +2281,17 @@ Giant unilamellar vesicles (GUVs) constitute a promising platform for microrobot
 ### [Topology-Aware Neural Graph Operator (TANGO): Learning the topology-mechanics map of disordered polymer networks](https://arxiv.org/abs/2612.23253)
 *Arman Moussavi, Ahmet Burak Yildirim, Sinan Keten* · `cond-mat.soft` · arXiv:2612.23253v1 · relevance 0.09
 
-- **In one sentence**: TANGO is a graph-based neural operator that takes the undeformed connectivity of an end-linked polymer network, conditioned on strain, and predicts its stress-strain response, with uncertainty estimates, trained on coarse-grained mechanical simulations.
-- **In plain words**: Rubber-like polymer materials are made of long molecular chains joined at crosslinks, and how those joints are arranged largely decides how the material stretches and breaks. Simulating every arrangement in detail is slow, so the authors trained a machine-learning model to predict the stretching response directly from a network's starting layout. According to the abstract, the model reproduces stiffness, strain hardening and fracture, evaluates 20,000 layouts far faster than simulation, and can be used to search for layouts that match a target stress curve.
-- **Why it matters**: Designing tougher or more tunable polymer networks usually relies on coarse averages or slow simulations, so a fast, structure-based predictor could widen how many candidate designs are checked. The text gives no details on how well inverse-design candidates hold up beyond the simulations used for training, so the practical reach is not yet clear.
-- **Background needed**: - Polymer network: many long chains linked together at crosslinks, like a tangled rubber band.
-- Topology: which points connect to which, independent of exact geometry.
-- Entanglements: chains that pass through one another and act like temporary links.
-- Stress-strain curve: how much force a material resists as it is stretched; shows stiffness, hardening and fracture.
-- Strain hardening: the material stiffens as it is stretched further.
-- Coarse-grained simulation: a simplified molecular model that trades some detail for speed.
-- Graph neural network: a machine-learning model that operates on nodes and connections, suited to network structures.
-- Neural operator: a model that maps one function (here, a network layout plus strain) to another (the stress response).
-- Predictive uncertainty: the model's estimate of how confident it is in each prediction.
-- Inverse design: starting from a desired property and searching for a structure that produces it. · level: research-level
+- **In one sentence**: TANGO is a graph-based neural operator that takes the undeformed connectivity of an end-linked polymer network plus a strain value and predicts the resulting stress, trained on coarse-grained mechanical simulations and used for screening and inverse design of network topologies.
+- **In plain words**: Rubber-like plastics are made of long molecular chains tied together at junction points, and how those ties are arranged largely decides how the material stretches and breaks. Detailed computer simulations of this arrangement are accurate but too slow to try many designs. The authors built a machine-learning model that reads the network's connection map and a stretch level, then predicts the stress the material would show, including stiffening and fracture, in one quick step.
+- **Why it matters**: The reported speed-up (over seven orders of magnitude relative to simulation, across 20,000 topologies) would matter if it holds for design work, since it lets designers search structures that simulation alone could not cover. The text reports the model can also flag when a new structure is unlike its training data, but its accuracy on real materials is not shown in this abstract, so the practical reach is uncertain.
+- **Background needed**: - Polymer network: many long chains joined at crosslinks, like a molecular net; its shape of connections is its "topology."
+- Crosslink vs. entanglement: permanent chemical ties versus chains that get tangled and act like temporary ties.
+- Stress-strain curve: how force per area builds up as the material is stretched; shows elasticity, strain hardening (stiffening under stretch), and fracture.
+- Coarse-grained simulation: a simplified molecular model that trades fine detail for speed.
+- Graph neural network: a model that learns from nodes and connections, suited to network-shaped data.
+- Neural operator: a model that maps one function (here, a structure plus strain) to another (stress response).
+- Predictive uncertainty: the model's own estimate of how confident it is in a prediction.
+- Inverse design: searching for a structure that produces a desired response, rather than predicting the response of a given structure. · level: research-level
 
 <details><summary>Original abstract</summary>
 
@@ -2311,15 +2304,15 @@ The disordered molecular connectivity of crosslinks and entanglements governs po
 ### [Local path spectral learning for protein-ligand binding affinity prediction](https://arxiv.org/abs/2612.24693)
 *Hongsong Feng, Jian Liu* · `q-bio.BM` · arXiv:2612.24693v1 · relevance 0.33
 
-- **In one sentence**: The paper introduces a persistent local path Laplacian (PLPL) that builds multiscale spectral descriptors from directed molecular graphs of protein-ligand complexes and feeds them to machine learning models for binding affinity prediction, evaluated on six benchmark datasets.
-- **In plain words**: The paper addresses how to predict how strongly a small drug-like molecule (a ligand) will bind to a target protein, a key question in early drug design. The authors describe a new mathematical way to turn the structure of the protein-ligand contact into numerical features, computed at several distance cutoffs, and then train standard machine learning models on those features. They report that it performs competitively with or better than existing methods on six public benchmark datasets.
-- **Why it matters**: Better computer predictions of binding strength could make it cheaper to screen candidate drugs before lab testing. The text reports benchmark performance only, so its value for real drug discovery is not established here.
-- **Background needed**: - Protein-ligand binding affinity: how tightly a small molecule sticks to a protein, usually measured experimentally and used to rank drug candidates.
-- Molecular graph: a representation of a molecule or complex as atoms (nodes) joined by bonds or spatial contacts (edges); "directed" means edges have a direction.
-- Graph Laplacian and spectral methods: matrices built from a graph whose eigenvalues (characteristic numbers) summarize its shape and connectivity.
-- Persistent homology-style multiscale analysis: studying a structure at several distance thresholds to capture features at different scales.
-- Benchmark datasets such as PDBbind and CASF-style sets: curated collections of protein-ligand structures with measured affinities, used to compare methods.
-- Machine learning regression: training a model to map these numerical descriptors to affinity values. · level: research-level
+- **In one sentence**: The paper introduces persistent local path Laplacian (PLPL) descriptors, built from directed molecular graphs at multiple distance thresholds, and feeds them to machine learning models to predict protein-ligand binding affinity on six benchmark datasets.
+- **In plain words**: Drug discovery often needs to know how tightly a small molecule (a ligand) will stick to a target protein. This paper proposes a new mathematical way to describe the contact between a protein and a ligand, based on the local connection patterns in their structure at several distance cutoffs. The authors report that combining these descriptions with machine learning gives prediction accuracy that is competitive with or better than existing methods on six public benchmark datasets.
+- **Why it matters**: Better ways to predict binding strength could make computer screening of drug candidates somewhat more reliable, which matters for cutting early-stage costs. The text reports benchmark comparisons only; it does not show how the gains would carry over to real drug projects, so the practical value is still unclear.
+- **Background needed**: - Binding affinity: how strongly a drug-like molecule (ligand) binds a protein, often measured as a dissociation constant or similar value.
+- Protein-ligand complex: a 3D structure of a protein with a small molecule bound to it, as in the PDBbind database.
+- Molecular graph: a molecule drawn as nodes (atoms) and edges (bonds or nearby contacts); "directed" means edges have a direction.
+- Graph/path complex and Laplacian: mathematical objects that capture connections among points; the Laplacian's spectrum (its set of characteristic numbers) summarizes shape and connectivity.
+- Persistent (multiscale) analysis: tracking structure as a distance cutoff grows, so features at different scales are captured.
+- Benchmarks: standard datasets (PDBbind versions, LBA30/LBA60, CSAR-NRC-HiQ) used to compare methods fairly. · level: research-level
 - Matched keywords: molecular, drug discovery, protein
 
 <details><summary>Original abstract</summary>
@@ -2331,15 +2324,15 @@ Developing informative molecular representations of protein--ligand interactions
 ### [FACTO-ACKS2: A charge-density-informed machine learning interatomic potential for reactive electrode-electrolyte interfaces](https://arxiv.org/abs/2612.23832)
 *Taiping Hu, Runze Liu, Li Fu et al.* · `cond-mat.mtrl-sci` · arXiv:2612.23832v1 · relevance 0.26
 
-- **In one sentence**: FACTO-ACKS2 couples a local equivariant machine-learning potential with a self-consistent, charge-density-informed electrostatic module (core-valence ACKS2) to simulate reactive lithium-ion battery electrode-electrolyte interfaces, trained on over 124,000 interfacial configurations.
-- **In plain words**: Batteries work through charged atoms moving across the boundary between an electrode and a liquid electrolyte, and computer simulations of that boundary have been hard to make both accurate and fast. This paper presents a machine-learning model that tracks how electric charge is shared among atoms, trained on a large set of simulated interface structures. The authors report that it stays accurate across the chemical setups they tested, including longer simulations, larger systems, and some solvent and additive molecules it never saw during training.
-- **Why it matters**: Better simulations of the battery interface could help researchers understand how the protective layer that forms on electrodes is built, which affects battery life and safety. The text supports these claims only for the authors' own tests; independent validation and experimental comparison are not described here, so the practical impact is still uncertain.
-- **Background needed**: - Machine-learning interatomic potential (MLIP): a trained model that predicts the forces between atoms much faster than quantum calculations, while aiming to match them closely.
-- Solid-electrolyte interphase (SEI): a thin layer that forms where a battery electrode meets the electrolyte; its chemistry strongly affects battery performance.
-- Electrolyte solvents and additives: liquids and small molecules mixed into the electrolyte that help shape the SEI.
-- Charge density: how electrons are spread through space around atoms; the model is trained partly on this quantity, not only on energies and forces.
-- Charge equilibration: a process where charges on atoms adjust together until the system is electrically balanced, which the paper's electrostatic module performs self-consistently.
-- Density functional theory (DFT): the standard quantum-mechanical method used to generate the reference training data. · level: research-level
+- **In one sentence**: FACTO-ACKS2 is a machine learning interatomic potential that adds a self-consistent, charge-density-informed long-range electrostatics module (ACKS2) to a local equivariant model, targeting reactive battery solid-electrolyte interfaces with Li, lithiated graphite, and lithiated silicon anodes.
+- **In plain words**: Batteries work through chemical reactions at the boundary between the electrode and the liquid electrolyte, and simulating those boundaries accurately on a computer is hard. This paper presents a machine learning model that is trained to reproduce the electric charge distribution, energies, and forces from quantum calculations, so it can track how charge moves across the interface. The authors built a training set of more than 124,000 interface configurations covering several electrodes, lithium salts, solvents and additives.
+- **Why it matters**: Simulating electrode-electrolyte interfaces at quantum-level accuracy but over longer times and larger systems would help research on battery formation chemistry. The abstract reports good accuracy and generalization to unseen molecules, but the text alone does not show how it compares with existing methods in practice, so its real-world impact is not yet established.
+- **Background needed**: - Interatomic potential: a fast learned formula that stands in for expensive quantum calculations of atomic energies and forces.
+- Solid-electrolyte interphase (SEI): a thin layer that forms on battery electrodes from electrolyte breakdown; it controls battery life and safety.
+- Charge equilibration: the idea that charge shifts between atoms until the electrostatic state is self-consistent, which matters when charge moves during reactions.
+- Equivariant model: a neural network whose predictions rotate consistently with the molecule, a standard design for atomic systems.
+- Density functional theory (DFT): the standard quantum-mechanical method used to generate training labels.
+- Reciprocal-space charge density: the electron charge distribution expressed in Fourier (wave) terms, used here as a training target. · level: research-level
 - Matched keywords: interatomic potential
 
 <details><summary>Original abstract</summary>
@@ -2353,17 +2346,16 @@ Machine learning interatomic potentials (MLIPs) have substantially advanced atom
 ### [Chain Length-Dependent Atypical Kinetics in the CYP4F-Catalyzed ω-Oxidation of Benzalkonium Chlorides](https://www.biorxiv.org/content/10.64898/2026.12.12.773620v1)
 *Zhu, L.; Seguin, R. P.; Lang, D. et al.* · `biochemistry` · bioRxiv doi:10.64898/2026.12.12.773620 v1 · relevance 0.07
 
-- **In one sentence**: In vitro study of how human liver enzymes CYP4F2 and CYP4F11 oxidize C12, C14 and C16 benzalkonium chlorides, showing atypical high-concentration rate drops that human serum albumin relieves and that appear to arise from non-competitive inhibition of CYP1A2 and CYP3A4.
-- **In plain words**: Benzalkonium chlorides are common disinfectant chemicals that people are routinely exposed to, and the body clears them using liver enzymes. This study tested how fast two specific liver enzymes break down three versions of these chemicals with different chain lengths, using liver tissue samples and purified enzymes. The researchers found that at high concentrations the breakdown slowed in an unusual way, and that adding human serum albumin, a blood protein, made the process behave more normally.
-- **Why it matters**: Knowing how the body clears these widely used antimicrobials matters for estimating human exposure and drug-chemical interactions. The text suggests that ignoring blood proteins like albumin could make lab-based clearance predictions inaccurate, though the broader implications are not established by this study alone.
-- **Background needed**: - Benzalkonium chlorides (BACs): quaternary ammonium disinfectants found in cleaning products, personal care items and similar goods, with an alkyl chain of 12 to 16 carbons here.
-- Cytochrome P450 (CYP) enzymes: liver proteins that chemically modify foreign compounds, often adding oxygen so they can be cleared; omega (ω) oxidation means oxidation at the end of a carbon chain.
-- CYP4F2 and CYP4F11: specific CYP enzymes in the CYP4F family studied here, tested as purified recombinant proteins.
-- Human liver microsomes (HLM): prepared fragments of liver cells containing these enzymes, used as a lab model of liver metabolism.
-- Michaelis-Menten kinetics: the standard model where reaction rate rises with substrate concentration and levels off; substrate inhibition is when the rate falls again at high concentration.
-- Non-competitive inhibition: an inhibitor slows an enzyme by binding somewhere other than its active site.
-- Human serum albumin (HSA): the most abundant blood protein, which can bind drugs and chemicals and change their free concentration.
-- Intrinsic clearance: a measure of how efficiently an enzyme removes a compound, in lab conditions. · level: research-level
+- **In one sentence**: Kinetic study of how liver cytochrome P450 enzymes (CYP4F2 and CYP4F11) oxidize C12, C14 and C16 benzalkonium chlorides, showing atypical high-concentration slowdown that human serum albumin relieves and that BACs non-competitively inhibit CYP1A2 and CYP3A4.
+- **In plain words**: Benzalkonium chlorides are common disinfectant chemicals that people are routinely exposed to, and the body clears them largely through liver enzymes. This study measured how fast those enzymes break down three versions of the chemical that differ in chain length, using liver samples and purified enzymes. The researchers found that at high concentrations the breakdown slowed in an unusual way, that adding serum albumin (a blood protein) removed this slowdown, and that the chemicals also interfere with other liver enzymes.
+- **Why it matters**: Predicting how long these widely used antimicrobials stay in the body depends on understanding their breakdown, and the text suggests that blood protein binding could change those predictions. The text does not establish any health or regulatory consequence, and the authors say the inhibition mechanism remains unclear.
+- **Background needed**: - Benzalkonium chlorides (BACs): quaternary ammonium disinfectants found in many everyday products.
+- Cytochrome P450 (CYP) enzymes: liver proteins that chemically modify drugs and chemicals so the body can clear them; CYP4F2 and CYP4F11 add oxygen at the chain end (omega-oxidation).
+- Human liver microsomes (HLM): prepared liver membrane fractions containing these enzymes, used as a lab model.
+- Michaelis-Menten kinetics: the standard model where reaction speed rises with substrate and levels off; "substrate inhibition" means speed falls at high concentrations.
+- Non-competitive inhibition: a blocker that binds somewhere other than the active site and slows the enzyme regardless of substrate amount.
+- Human serum albumin (HSA): the most abundant blood protein, which can bind chemicals and change how much is free to react.
+- Intrinsic clearance: a measure of how efficiently an enzyme removes a compound when substrate is low. · level: research-level
 
 <details><summary>Original abstract</summary>
 
@@ -2374,14 +2366,15 @@ Benzalkonium chlorides (BACs) are widely used antimicrobials with everyday human
 ### [Structural basis of R-loop mediated cGAS-STING immune surveillance](https://www.biorxiv.org/content/10.64898/2026.12.12.773604v1)
 *Liu, X.; Joseph, J.-A.; Furney, A. et al.* · `biochemistry` · bioRxiv doi:10.64898/2026.12.12.773604 v1 · relevance 0.07
 
-- **In one sentence**: Structural study of how the innate immune sensor cGAS recognizes DNA-RNA hybrids (R-loop products) through four binding sites, and how this differs from its recognition of double-stranded DNA.
-- **In plain words**: The immune system watches for stray genetic material, and cGAS is a sensor that triggers an alarm when it finds DNA where it should not be. This paper looks at a specific trigger: hybrid molecules made of one DNA strand and one RNA strand, which can build up when the cell's DNA and RNA copying goes wrong. The authors determined the three-dimensional structure of cGAS bound to such a hybrid and found that it grips the hybrid at four sites, some shared with DNA binding and some distinct.
-- **Why it matters**: Some cancer-linked mutations weaken cGAS's response to these hybrids, and the authors report that targeted changes can switch off hybrid sensing while leaving DNA sensing intact. This may matter for understanding immune responses in cancer and inflammatory disease, but the abstract alone does not establish clinical relevance.
-- **Background needed**: - cGAS (cyclic GMP-AMP synthase) is an innate immune sensor that detects abnormal DNA in the cell's cytoplasm.
-- Once activated, cGAS makes a signaling molecule that switches on STING, which drives inflammatory and antiviral responses.
-- R-loops are three-stranded structures in which RNA pairs with DNA; their dysregulation can produce DNA-RNA hybrids that act as immune triggers.
-- A-form and B-form are the two common helical shapes of nucleic acid duplexes; RNA-containing hybrids usually adopt the A-form, while ordinary DNA is B-form.
-- Structural biology (for example, X-ray or cryo-EM) determines atomic-level 3D shapes of proteins bound to molecules. · level: research-level
+- **In one sentence**: Crystal or cryo-structure of the enzyme cGAS bound to a DNA-RNA hybrid, mapping four binding sites and showing how hybrid binding activates cGAS differently from double-stranded DNA.
+- **In plain words**: The immune system uses a sensor called cGAS to detect stray genetic material, which can signal danger such as infection or cell damage. This paper looks at a specific kind of stray molecule, a hybrid made of one DNA strand paired with one RNA strand, which can build up when R-loops (DNA-RNA structures that form during gene activity) are mishandled. The authors determined the three-dimensional structure of cGAS holding such a hybrid and report which parts of the sensor grip it.
+- **Why it matters**: The work suggests cGAS can tell a DNA-RNA hybrid apart from ordinary double-stranded DNA, and that some tumor-associated mutations weaken this response. Because the text reports only structures and in vitro and cell experiments, its relevance to disease or therapy is not established from this summary alone.
+- **Background needed**: - cGAS is an enzyme that senses foreign or misplaced DNA and triggers an immune alarm through the STING pathway.
+- dsDNA means ordinary double-stranded DNA, the classic trigger for cGAS.
+- A DNA-RNA hybrid is a double helix with one DNA strand and one RNA strand; it can arise from R-loops, which are structures that form when RNA pairs back onto DNA during transcription.
+- A-form and B-form are the two common helix shapes; B-form is typical of DNA, A-form is typical of RNA and hybrids. Their different shapes affect how a protein can bind them.
+- Structure-guided mutations means changing specific amino acids, chosen from the 3D structure, to test which contacts matter.
+- In vitro means in a test tube; in cellulo means in living cells. · level: research-level
 
 <details><summary>Original abstract</summary>
 
@@ -2394,16 +2387,18 @@ The cGAS-STING-dependent immune response is activated by dsDNA or DNA-RNA hybrid
 ### [Intratumoral microdialysis sampling of abemaciclib in young adults with high-grade glioma](https://www.biorxiv.org/content/10.64898/2026.12.12.773561v1)
 *Fagan, M.; Derise, J.; Heiss, J. et al.* · `pharmacology and toxicology` · bioRxiv doi:10.64898/2026.12.12.773561 v1 · relevance 0.04
 
-- **In one sentence**: A small first-in-patient study measuring intratumoral abemaciclib concentrations, using brain microdialysis, in four young adults with high-grade gliomas, including diffuse midline glioma.
-- **In plain words**: Brain tumors are hard to treat partly because many drugs struggle to reach them. This paper looked at whether abemaciclib, a cancer drug already approved for breast cancer, gets into gliomas in young patients, by taking samples from inside the tumor through a tiny probe. Four patients were studied, and drug levels in the tumor were measured against levels in the blood.
-- **Why it matters**: The text reports that the procedure was safe and feasible in these four patients and that the drug reached both cortical and midline tumor regions, which bears on whether this drug could be used for hard-to-treat midline gliomas. With only four patients and no comparison group, the findings are preliminary and do not show whether the drug helps patients.
-- **Background needed**: - Gliomas are tumors arising from supportive brain cells; diffuse midline gliomas sit near the center of the brain and have poor outcomes.
-- Abemaciclib is an approved cyclin-dependent kinase 4/6 inhibitor, a drug that slows cell division.
-- Microdialysis: a thin probe placed in tissue that collects small molecules from the fluid around cells, letting researchers measure free drug in the tumor.
-- Kp,uu: the ratio of unbound drug in brain (or tumor) to unbound drug in blood; a value near 1 suggests the drug crosses easily.
-- nM (nanomolar): a unit of drug concentration; AUC: total drug exposure over time.
-- LC-MS/MS: a laboratory method for identifying and measuring drug amounts precisely.
-- Temozolomide: a standard chemotherapy pill used for gliomas. · level: research-level
+- **In one sentence**: A small first-in-patient study measuring how much of the CDK4/6 inhibitor abemaciclib reaches brain tumor tissue and fluid in young adults with high-grade gliomas, using intratumoral microdialysis sampling.
+- **In plain words**: Brain tumors called gliomas are hard to treat partly because many drugs struggle to get past the blood-brain barrier and into the tumor. This study asked how much of the cancer drug abemaciclib actually reached the tumors of four young adults with high-grade gliomas, some involving the midline of the brain. Researchers took samples of blood, tumor tissue and fluid collected by a tiny probe placed in the tumor, and measured the drug in each.
+- **Why it matters**: Knowing how much of a drug gets into a tumor is a basic step before judging whether it could help, and the paper reports that the sampling method was safe and feasible in these patients. The results are from only four people, so they show what is possible to measure rather than whether the drug works.
+- **Background needed**: - Gliomas: tumors arising from glial (supporting) cells in the brain; high-grade ones grow fast and are hard to treat.
+- Diffuse midline glioma: a particularly aggressive glioma in the central brain structures, mostly seen in children and young people.
+- CDK4/6 inhibitor: a drug class that slows cell division by blocking two enzymes that drive the cell cycle; abemaciclib is an FDA-approved example.
+- Blood-brain barrier: a protective lining of brain blood vessels that limits which molecules enter brain tissue.
+- Microdialysis: a thin probe placed in tissue that collects small molecules from the surrounding fluid, allowing drug levels to be sampled over time.
+- Unbound drug: the fraction not stuck to proteins, which is the part able to act on cells; Kp,uu is the ratio of unbound drug in brain to unbound drug in blood.
+- LC-MS/MS: a laboratory method for identifying and measuring specific molecules precisely.
+- nM (nanomolar): a very small concentration unit.
+- Temozolomide: a standard chemotherapy drug for gliomas, used here in combination. · level: research-level
 
 <details><summary>Original abstract</summary>
 
@@ -2413,44 +2408,44 @@ Background. Abemaciclib is an FDA-approved cyclin-dependent kinase 4/6 inhibitor
 
 ## Computational and systems biology
 
+### [An Evolutionary Algorithm for the Discovery and Refinement of Gene Regulatory Networks](https://www.biorxiv.org/content/10.64898/2026.12.13.773678v1)
+*Sauro, H. M.; Singh, K.* · `systems biology` · bioRxiv doi:10.64898/2026.12.13.773678 v1 · relevance 0.23
+
+- **In one sentence**: A two-stage evolutionary algorithm that generates gene regulatory network models from protein time-series data, using logic-gate rate laws in the search and a size-penalized refinement stage, evaluated on oscillator targets.
+- **In plain words**: Cells switch genes on and off in patterns, and scientists want to work out the wiring diagram behind those patterns from measurements taken over time. This paper describes a computer method that starts with random candidate wiring diagrams and gradually improves them until they reproduce a measured protein level over time. It then trims the best ones to make them simpler while keeping them matching the target behavior.
+- **Why it matters**: Inferring regulatory wiring from time-course data is a standing priority in systems biology, so a method that produces compact, diverse candidate networks could be useful to modelers. The text reports only test results on oscillator targets, so how well it works on real experimental data is not shown here.
+- **Background needed**: - Gene regulatory network (GRN): a map of which genes switch other genes up or down.
+- Time-series expression data: measurements of gene or protein levels at several time points.
+- Evolutionary algorithm: a search method that mimics selection, keeping and mutating the best candidates over generations.
+- Kinetic parameters and rate laws: numbers and equations describing how fast regulation and production happen.
+- Logic gates (AND, OR, NOR, etc.): simple on/off rules describing how several regulators combine to control a gene.
+- Oscillator: a system whose levels rise and fall repeatedly over time, like a biological clock.
+- Jacobian analysis: a mathematical check of whether a model's oscillations are stable and self-sustaining.
+- Fitness function penalty: a scoring rule that lowers the score of larger networks, favoring simpler ones. · level: research-level
+
+<details><summary>Original abstract</summary>
+
+Gene regulatory networks (GRNs) are capable of illustrating the specific regulatory interactions between genes, which help showcase how certain genes work together to output specific functions in differentiated cells. Being able to produce such gene regulatory networks, based on time-series expression data, therefore remains a priority in systems biology. To address this, we developed a two-stage evolutionary algorithm. First, the algorithm produces random GRNs and searches through kinetic parameters and logic gate-based rate laws to evolve towards a given protein concentration time series. The second stage then refines successful networks separately, chosen to allow for a diverse set of successful GRNs. It does so by penalizing the fitness function in terms of network size. We tested seven sets of logic gates - single-gated activation, single-gated inhibition, OR, AND, NOR, NAND, XOR, and EQ - on an oscillator objective function. Single-input rate laws showed a 58.5% rate of making successful oscillators, compared to 20.5% when using all logic gates. For the refinement algorithm, the median edge count decreased by 33.3% when compared to the original network (n=291). Using Jacobian analysis, 92% of models were sustained oscillators (n=150). The search also showcases a near threefold increase in speed as CPU workers approached 6 cores. These results show that regulatory functions during search affect network curation, and refinement can reduce network size notably while remaining the prescribed trajectory.
+
+</details>
+
 ### [Evidential Graph Neural Networks for Explainable and Uncertainty-Aware Thermostability Prediction](https://www.biorxiv.org/content/10.64898/2026.12.09.771351v1)
 *Sjoeberg, D.; Koenekoop, L.; Aqvist, J. et al.* · `bioinformatics` · bioRxiv doi:10.64898/2026.12.09.771351 v1 · relevance 0.09
 
-- **In one sentence**: GUESSER is an evidential graph neural network that predicts how single and double mutations change protein thermostability, reports per-prediction uncertainty, and attributes predictions to local physicochemical and energetic descriptors.
-- **In plain words**: The paper is about predicting whether a change to a protein's building blocks makes the protein more or less stable under heat, a question that matters when engineering enzymes or interpreting disease-linked variants. The authors built a model that not only gives a predicted stability change but also states how confident it is, and that points to the physical interactions behind its estimate. The text reports that the model comes close to some stronger pretrained predictors for single changes and performs well on double changes, and that its confidence scores help flag unreliable predictions.
-- **Why it matters**: Predictors that say when they are unsure, and show which physical factors drive their answers, are more useful to protein engineers than accuracy alone. The work may matter for choosing which designed variants to test in the lab, though the text does not show this in practice.
-- **Background needed**: - Protein stability: how well a folded protein keeps its shape under heat or stress; mutations can raise or lower it.
-- Single and double mutants: proteins with one or two amino acids swapped.
-- Graph neural network: a model that treats a protein's structure as a network of connected residues.
-- Evidential learning: a method where the model outputs a confidence measure along with its prediction, rather than a single number.
-- Epistasis: when the effect of one mutation depends on another nearby mutation.
-- Burial and cavities: whether an amino acid is buried inside the protein core, and whether swapping it leaves an empty gap.
-- Attribution: methods that estimate how much each input feature contributed to a prediction.
-- MegaScale: a large public dataset of measured stability changes used as a benchmark. · level: research-level
+- **In one sentence**: GUESSER is an evidential graph neural network that predicts how single and double mutations change protein thermostability, outputs an uncertainty estimate with each prediction, and attributes both predictions and uncertainty to explicit physicochemical and energetic features of local structure.
+- **In plain words**: The paper is about predicting whether changing one or two amino acids in a protein makes it more or less heat-stable, which matters for designing enzymes and reading the effects of genetic variants. The authors built a model that not only gives a stability estimate but also says how confident it is, and that points to the physical interactions behind its answer. According to the text, it approaches the accuracy of larger pretrained predictors for single mutations and matches them for double mutations on the MegaScale benchmark.
+- **Why it matters**: A prediction that comes with a reliable sense of its own confidence, and that can be traced to physical causes, is more useful for choosing which protein variants to test in the lab. The text does not show how the approach performs outside the benchmarks it reports, so its practical reach is uncertain.
+- **Background needed**: - Protein thermostability: how resistant a protein is to unfolding under heat; measured as a change in stability when a mutation is introduced.
+- Mutation: swapping one amino acid for another at a given position in a protein chain; "double mutation" means two changes at once.
+- Epistasis: when the effect of one mutation depends on whether another mutation is present.
+- Graph neural network: a model that treats a structure as nodes (residues or atoms) linked by edges, and learns from those connections.
+- Evidential learning: a method in which the model outputs not just a value but also how much evidence supports it, giving an uncertainty estimate.
+- Pretrained embeddings: numerical representations learned from very large datasets, used as inputs to a smaller predictor.
+- Attribution: a technique for measuring how much each input feature contributed to a model's output. · level: research-level
 
 <details><summary>Original abstract</summary>
 
 Predicting how mutations change protein stability is central to protein engineering and variant interpretation. Recent deep-learning predictors achieve high accuracy using pretrained embeddings, yet most neither quantify confidence nor explain which physical interactions drive predictions. We present GUESSER, an evidential graph neural network predicting stability changes and uncertainty for single and double mutations from explicit physicochemical and energetic descriptors of local protein structure. Across benchmarks, GUESSER approaches pretrained single-mutant predictors while matching double-mutant accuracy on MegaScale and capturing close-contact epistasis. For single mutations, uncertainty ranks errors, cuts false positives when selecting neutral or stabilizing variants, and maps error-prone positions onto 3D structure; across single and double mutations, protein-averaged uncertainty flags poorly ranked targets. Attributing both predictions and uncertainty reveals burial-dependent rules for hydrophobicity, cavity formation, and charge burial, with lower confidence where these rules are less decisive. Predictive confidence and physical attribution make stability predictions and their limits interpretable.
-
-</details>
-
-### [Interpretable determinants of protein thermostability in protein design and foundation models](https://www.biorxiv.org/content/10.64898/2026.12.11.773404v1)
-*Hameedi, M. A.; Martinez, Z. A.; Schaus, L. et al.* · `bioinformatics` · bioRxiv doi:10.64898/2026.12.11.773404 v1 · relevance 0.08
-
-- **In one sentence**: Sparse autoencoders trained on latent representations from protein design and foundation models recover established thermostability determinants, and a dictionary built from them rivals supervised models at flagging stabilizing residues.
-- **In plain words**: Proteins are molecular machines that must hold their shape at high temperatures, and AI models built for protein design have learned some of the rules behind that. This paper asks whether those learned internal representations can be unpacked into readable features that match known reasons proteins stay stable when hot. The authors report that such features can be recovered and that, for finding stabilizing residues (the individual amino acid positions that help), they perform competitively with supervised learning models.
-- **Why it matters**: Being able to read what a model has learned about protein stability could make protein design easier to check and guide. The text does not show how far the method generalises beyond the tasks reported, so its practical value is still unclear.
-- **Background needed**: - Thermostability: a protein's ability to keep its folded shape at high temperature.
-- Thermophilic adaptation: changes in protein sequence seen in organisms living in hot environments.
-- Foundation model: a large AI model trained on many protein sequences or structures, whose internal numerical representations can be reused for other tasks.
-- Latent representation: the hidden numerical description a model builds internally for each protein.
-- Sparse autoencoder: a tool that splits a messy internal representation into a small set of mostly single-concept features, which can then be inspected.
-- Dictionary: the set of learned features used as a reference for scoring residues.
-- Supervised learning model: a model trained on labelled examples, used here as the benchmark. · level: research-level
-
-<details><summary>Original abstract</summary>
-
-Protein thermostability is determined by favourable and unfavourable structural and sequence interactions. Protein machine-learning models have demonstrably learned these thermostabilizing interactions, as they can generate stable proteins. Such interactions may be superimposed with other, unrelated protein concepts within the latent representations of these models and are hard to directly interpret. In this work, we show that protein design and foundation model latent representations are predictive of thermophilic adaptation. Sparse Autoencoders trained on these latent representations discover interpretable, established thermostability determinants. A dictionary assembled from these thermostability determinants is competitive with state-of-the-art supervised learning models at identifying stabilizing residues within protein structures and sequences. This represents a novel method for identifying known thermostability determinants within proteins.
 
 </details>
 
@@ -2459,18 +2454,17 @@ Protein thermostability is determined by favourable and unfavourable structural 
 ### [Substantia nigra dopamine reshapes inhibition in the amygdala to allow fear extinction plasticity and learning](https://www.biorxiv.org/content/10.64898/2026.12.14.773828v1)
 *Patel, S. D.; Rafiei, N.; Wang, R. et al.* · `neuroscience` · bioRxiv doi:10.64898/2026.12.14.773828 v1 · relevance 0.09
 
-- **In one sentence**: In rats, dopamine from the substantia nigra acts through D1 receptors to reduce GABAergic inhibition in the ITCav intercalated cell cluster, which the authors propose permits potentiation of basolateral amygdala-ITCav synapses during fear extinction.
-- **In plain words**: Fear extinction is the process by which an animal learns that a once-threatening cue no longer predicts harm, so the fear fades. This study traces a pathway from a midbrain region (the substantia nigra) to a small group of inhibitory cells in the amygdala, and finds that dopamine released there loosens the brakes on nearby circuits. When the researchers blocked this input during the moments when expected shocks were withheld, the rats' extinction learning and later recall were impaired.</plain>
-<parameter name="why">It links a specific dopamine input to the synaptic changes thought to underlie fear extinction, a central model for exposure-based therapies for anxiety disorders. The text also suggests a possible explanation for why MDMA enhances extinction, but that link is only a suggestion in the abstract and is not tested beyond measuring dopamine signals.</why>
-<parameter name="background">- Fear extinction: learning to stop responding to a cue after it is repeatedly presented without the shock it once predicted; used as a model for exposure therapy.
-- Amygdala: brain region central to fear learning; the basolateral amygdala (BLA) sends excitatory input to the ITCav, a cluster of inhibitory cells.
-- GABAergic inhibition: signalling by GABA, the brain's main calming (inhibitory) chemical messenger.
-- Dopamine and D1 receptors: dopamine is a signalling chemical; D1 receptors are one of its receptor types.
-- Synaptic potentiation: a lasting strengthening of connections between neurons, a proposed basis of memory.
-- Substantia nigra: a midbrain area that releases dopamine.
+- **In one sentence**: In rats, substantia nigra dopamine acting via D1 receptors reduces GABAergic inhibition in the ITCav cell cluster of the amygdala, and this dopamine input is needed for extinction-related potentiation of BLA-ITCav synapses and for extinction learning and recall.
+- **In plain words**: Fear extinction is the process by which an animal learns that a once-threatening cue no longer predicts danger, which is the basis of many exposure-based therapies. This paper asks how the brain chemical dopamine helps make that learning possible, and the authors find that a pathway from a midbrain region (the substantia nigra) to a small group of amygdala cells reduces local braking signals there. Blocking this dopamine input during the moments when expected shocks are withheld weakened both the synaptic strengthening and later recall of extinction in rats.
+- **Why it matters**: It links a specific dopamine pathway and a local inhibition change to the updating of fear memories, a question relevant to anxiety and exposure therapy. The text also reports that MDMA increased nigral dopamine signals in this region, which may offer a possible explanation for MDMA's reported extinction-enhancing effects, though the text itself does not establish that link beyond suggesting it.
+- **Background needed**: - Fear extinction: learning to stop reacting to a cue after it is repeatedly presented without the expected shock.
+- Amygdala: a brain region central to fear and emotional memory; basolateral amygdala (BLA) and the intercalated cell clusters (ITC) regulate its output.
+- Substantia nigra: a midbrain area that releases dopamine, a signaling chemical involved in learning and motivation.
+- D1 receptors: dopamine receptors that change how neurons respond to input.
+- GABAergic inhibition: signaling by GABA, the brain's main inhibitory messenger, which dampens neuron firing.
+- Synaptic potentiation: a lasting strengthening of connections between neurons, a proposed substrate of memory.
 - Optogenetics: using light to switch specific neurons or pathways on or off in experimental animals.
-- Abstract only: the summary does not give effect sizes, sample sizes or statistics, so details of the results cannot be judged from this text.</why>
-<parameter name="difficulty">research-level
+- Disinhibition: reducing inhibitory braking so that other neurons can be more easily modified. · level: research-level
 
 <details><summary>Original abstract</summary>
 
@@ -2478,84 +2472,85 @@ Fear extinction updates threat memories, but how dopamine enables this process r
 
 </details>
 
-### [Cognitive engagement and psychological well-being predict cognitive functioning across the lifespan: quantifying shared variance with multimodal MRI and age](https://www.biorxiv.org/content/10.64898/2026.12.10.773086v1)
-*Konopkina, K.; Pat, N.* · `neuroscience` · bioRxiv doi:10.64898/2026.12.10.773086 v1 · relevance 0.07
+### [Strong Optogenetic Activation of Macaque V1 is Inefficiently Converted into Perceptual Detection](https://www.biorxiv.org/content/10.64898/2026.12.15.774211v1)
+*Falkowska-Kisiel, M.; Liza, K.; Cadena-Valencia, J. et al.* · `neuroscience` · bioRxiv doi:10.64898/2026.12.15.774211 v1 · relevance 0.08
 
-- **In one sentence**: In 444 adults aged 21–96 from the Dallas Lifespan Brain Study, combined engagement and well-being measures predicted cognition (r = .50), mostly through stable between-person differences, and multimodal MRI captured most of that predicted variance, largely shared with age.
-- **In plain words**: Researchers asked whether how mentally active and how psychologically well people are predicts how well their thinking works across adulthood. Using repeated measurements from 444 adults aged 21 to 96, they found that these lifestyle and well-being measures predicted thinking ability moderately well, with cognitive engagement mattering more than well-being alone. Most of that link reflected differences between people that stayed fairly stable, rather than changes within the same person over time.
-- **Why it matters**: It helps separate how much mental activity and well-being matter from what brain imaging captures, which bears on how people think about maintaining cognitive health. The text does not show whether these measures cause better cognition, and most of the overlap with brain scans was shared with age, so the findings are correlational.
-- **Background needed**: - Cognitive engagement: how often a person takes part in mentally demanding activities, such as learning or problem-solving.
-- Psychological well-being: a person's sense of purpose, personal growth and life satisfaction.
-- Correlation (r): a measure of how closely two things move together, from 0 (none) to 1 (perfect); r = .50 is moderate.
-- Between-person vs within-person: whether differences reflect how people differ from each other, or how one person changes over time.
-- Multimodal MRI: brain scans combining several imaging types to measure brain structure and function.
-- Commonality analysis: a statistical method that splits explained variance into parts unique to each predictor and parts shared among them.
-- Longitudinal data: measurements of the same people repeated over time. · level: research-level
+- **In one sentence**: Two macaques trained in a yes/no detection task show that strong optogenetic activation of primary visual cortex (V1) is detected near chance, despite laminar multi-unit responses matching or exceeding visual ones, because its population trajectory lacks the visual laminar onset sequence.
+- **In plain words**: Researchers wanted to know whether switching on brain cells in the visual cortex with light could create a visual experience, which matters for future vision-restoring implants. They trained two monkeys to say whether they noticed a visual flash, an electrical pulse, or light-driven stimulation in the same region. Visual and electrical stimulation were reliably noticed, but the light-driven stimulation was barely noticed, even though it produced strong nerve activity.
+- **Why it matters**: The result suggests that how strongly neurons are activated is not enough to produce perception; the pattern of activity over time and across layers may matter more. This bears directly on designing prosthetic stimulation for vision, though the text covers only two animals and a specific task, so generalization is uncertain.
+- **Background needed**: - V1 is the primary visual cortex, the first area of the brain's cortex to process visual input.
+- Optogenetics uses genetically introduced light-sensitive proteins so that light can switch specific neurons on or off.
+- Laminar recording means measuring activity across the layers of the cortex, from top to bottom.
+- Multi-unit activity is the combined electrical firing of many nearby neurons.
+- A yes/no detection task asks the subject whether a stimulus was present; "near chance" means performance was about as good as guessing.
+- Population trajectory describes how the pattern of activity across many neurons changes over time.
+- Visual prostheses aim to restore sight by stimulating visual cortex directly. · level: research-level
 
 <details><summary>Original abstract</summary>
 
-Maintaining cognitive health across adulthood has been linked to cognitive engagement and psychological well-being, yet their relative and combined contributions remain unclear. Using longitudinal data from 444 adults aged 21-96 years in the Dallas Lifespan Brain Study, we examined how well these measures predicted cognitive functioning, whether associations reflected between-person or within-person differences, and how much associated cognitive variance overlapped with multimodal MRI prediction. Combined measures predicted cognition moderately well (r = .50), explaining approximately 21% of cognitive variance. Cognitive engagement was a stronger predictor than psychological well-being alone (r = .48 vs .32), with perceived busyness, need for cognition, personal growth, and novel information-processing activities showing the strongest individual associations with cognition. Prediction primarily reflected stable differences between individuals (27.8%) rather than within-person change (3.6%). Commonality analyses showed that multimodal MRI captured 87.8% of the cognitive variance associated with the combined prediction, most of which was shared with age.
+Optogenetic stimulation of primary visual cortex (V1) could restore vision, yet how optogenetically evoked activity becomes perception is unknown. We trained two macaques to report visual, electrical or optogenetic V1 stimulation in a yes/no detection task, recording laminar activity during visual and optogenetic trials. Visual and electrical stimulation were reliably detected and scaled with contrast and current, whereas optogenetic sensitivity stayed near chance despite short-latency multi-unit responses that matched or exceeded visual responses in all layers of V1. Whereas visually evoked neural activity differed between detected and missed trials carrying choice-related signals, this was not the case for optogenetically evoked V1 activity. Optogenetic responses lacked the visual laminar onset sequence and followed a different population trajectory, and detection improved as that trajectory approached the visual one. Strong V1 activation can therefore be read out inefficiently, suggesting that reproducing visual population dynamics may matter more for prosthetic stimulation than activation strength.
 
 </details>
 
 ## Genetics and genomics
 
-### [Transposable elements alter the variability rather than the mean of adjacent gene expression in Drosophila](https://www.biorxiv.org/content/10.64898/2026.12.11.773359v1)
-*Guo, R.; Shukla, H. G.; Lee, G. Y.* · `genomics` · bioRxiv doi:10.64898/2026.12.11.773359 v1 · relevance 0.10
+### [Investigating allele count cutoffs for safe sharing of sequencing-based GWAS summary statistics](https://www.biorxiv.org/content/10.64898/2026.12.15.774193v1)
+*Xiao, H.; Gagliano Taliun, S.; Taliun, D.* · `genetics` · bioRxiv doi:10.64898/2026.12.15.774193 v1 · relevance 0.12
 
-- **In one sentence**: Using single-nucleus transcriptomes from Drosophila adult tissues, the authors report that genes near transposable elements show higher cell-to-cell expression noise without lower mean expression, and that this effect is stronger for RNA-based and evolutionarily young TEs.
-- **In plain words**: Mobile DNA sequences called transposable elements can copy or move around genomes, so cells silence them with chemical tags that sit on the DNA and can spread into neighboring genes. The question is where the cost of this spreading falls, since earlier studies found that nearby genes are often not lower on average. This study looked at fruit fly cells and found that genes near these elements varied more from cell to cell, even though their average activity was not reduced.
-- **Why it matters**: It offers a possible explanation for how TE-linked silencing could harm fitness without a visible drop in average gene activity, pointing to variability as a possible target of natural selection. The text is based on one organism and on correlations in existing data, so the causal link to the epigenetic spreading is a hypothesis supported by patterns rather than shown directly.
-- **Background needed**: - Transposable elements (TEs): DNA sequences that can copy or move within a genome; often called "jumping genes" or genomic parasites.
-- Epigenetic silencing: switching genes or elements off through chemical marks on DNA or its packaging proteins, without changing the DNA sequence.
-- Repressive marks spreading: silencing marks can extend from a TE into nearby DNA and affect nearby genes.
-- Gene expression: how actively a gene is turned into RNA; the mean is the average level, and noise is how much it varies between individual cells.
-- Single-nucleus transcriptomics: measuring RNA in individual cell nuclei, which allows comparing variation across cells.
-- Fly Cell Atlas: a public reference dataset of cell-level gene activity in fruit fly tissues.
-- Fitness and selection: how well an organism survives and reproduces, and how natural selection favors or removes traits. · level: research-level
+- **In one sentence**: The paper introduces GWAS-SAFE, a machine-learning framework that estimates membership inference risk from shared rare-variant GWAS summary statistics across allele count thresholds, and reports that a threshold of 5 remains risky at biobank scale while 10 or higher may be suitable depending on study size.
+- **In plain words**: Genetic studies often share summary tables of how gene variants relate to traits, rather than raw individual data. This paper asks how rare variants can be shared safely, since a rare variant carried by only a few people could reveal whether a specific person took part in a study. The authors built a machine-learning tool to measure this privacy risk at different cutoffs for how many carriers a variant must have before it is shared, and tested it on real and simulated genomes.
+- **Why it matters**: Sharing rules set the balance between privacy and the research that rare-variant meta-analyses make possible, so evidence-based cutoffs matter to data custodians and consortia. The text reports the findings only from the abstract; how the cutoffs would apply in specific policies is not covered here.
+- **Background needed**: - GWAS (genome-wide association study): a scan of many genetic variants across many people to find links to traits or diseases.
+- Summary statistics: aggregated results (such as effect estimates per variant) that studies can share without sharing individual genomes.
+- Rare variant: a genetic variant carried by few people in a sample.
+- Allele count (AC): how many copies of a variant appear in the study group; a low count makes a variant easier to link to individuals.
+- Meta-analysis: combining results from several studies to increase statistical power.
+- Membership inference: an attack that tries to work out whether a particular person was in a dataset.
+- Biobank: a large research database linking genetic data to health records. · level: research-level
 
 <details><summary>Original abstract</summary>
 
-Transposable elements (TEs) are widespread genomic parasites whose activity is commonly suppressed by host-directed enrichment of repressive epigenetic marks. While this epigenetic silencing prevents TE replication, repressive marks at silenced TEs frequently spread into adjacent sequences, impairing host fitness across diverse organisms. Intriguingly, studies have found no consistent reduction in the expression level of genes near silenced TEs, raising the question of where the fitness cost of this inadvertent spreading of repressive marks originates. Because the spreading of the same repressive marks from constitutive heterochromatin is known to be stochastic and differs between cells, we hypothesized that this TE-mediated effect instead increases cell-to-cell variability in the expression (expression noise) of adjacent genes, thereby impairing host fitness. Using single-nucleus transcriptomic data from Drosophila adult tissues in the Fly Cell Atlas, we compared the expression mean and noise of genes near and far from TEs. Consistent with bulk-transcriptomic studies, TEs were not associated with reduced mean expression. In contrast, genes near TEs consistently showed higher expression noise across tissues and cell types. This effect was stronger for RNA-based TEs known to induce more extensive spreading of repressive marks, suggesting an epigenetic origin. Moreover, evolutionarily young TEs were associated with larger increases in the expression noise of neighboring genes, indicating selection against TE-mediated increases in expression noise. Together, our findings suggest that TE-associated epigenetic effects may destabilize nearby gene expression without reducing its mean, highlighting increased expression noise as an underappreciated consequence of TE insertions and a potential target of selection.
+Sharing summary-level association data has long underpinned genome-wide association studies (GWAS), enabling discoveries through large meta-analyses. High-depth whole-genome sequencing has expanded GWAS to investigate rare variants. Large-scale GWAS software can test associations using rare variants, including REGENIE, which tests variants with an allele count (AC) of at least 5 by default, and REMETA, which uses variants with an AC of at least 1 in gene-burden meta-analyses. However, sharing rare variant summaries in meta-analyses or other downstream analyses raises concerns about participant membership inference. Restrictive sharing policies may hinder rare variant research, whereas permissive policies may increase risks. Evidence-based guidance on AC thresholds for sharing GWAS results remains lacking. We present the GWAS Sharing Assessment Framework (GWAS-SAFE), a machine-learning approach for quantifying membership inference risk across AC thresholds. Evaluation on real and simulated genomes showed that membership inference risks remain high at an AC threshold of 5 even at biobank scale, while AC thresholds of 10 or higher may be suitable depending on study size.
 
 </details>
 
-### [Decoding B-Cell Malignancy Susceptibility Through Integrative 3D Epigenomics](https://www.biorxiv.org/content/10.64898/2026.12.12.773537v1)
-*Lopez-Marti, P.; Robert-Finestra, T.; Medvedeva, G. et al.* · `genomics` · bioRxiv doi:10.64898/2026.12.12.773537 v1 · relevance 0.10
+### [Survivorship bias in single-cell CRISPR perturbation studies](https://www.biorxiv.org/content/10.64898/2026.12.13.773773v1)
+*Tran, T. H. L.; Nguyen, T. V.* · `genomics` · bioRxiv doi:10.64898/2026.12.13.773773 v1 · relevance 0.10
 
-- **In one sentence**: This paper integrates a 3D gene-regulatory map of human B-cell differentiation with GWAS of seven B-cell malignancies, using a new fine-mapping and gene-prioritization framework (epiCOGS) to nominate causal noncoding variants and target genes.
-- **In plain words**: Inherited risk for blood cancers that start in B cells, a type of immune cell, mostly sits in the non-coding parts of the genome, the stretches that switch genes on and off rather than code for proteins. The authors combined a map of how B cells develop with large genetic studies of seven such cancers to find which variants likely matter and which genes they affect. They report that their method flagged about 1.4 times more high-confidence candidate variants than standard analysis, and it pointed to 840 protein-coding genes, 89 of them druggable.
-- **Why it matters**: Most risk variants for these cancers have no clear target gene, so linking them to genes is a key step toward understanding disease and possible drug targets. The paper also notes that the nearest gene is often not the true target (average distance about 187 kb), and that different cancers may converge on shared genes; the text does not show how far these candidate genes will translate into clinical use.
-- **Background needed**: - GWAS (genome-wide association study): scans many people's genomes to find variants linked to a disease.
-- Fine-mapping: narrowing a linked region down to the most likely causal variant(s).
-- Noncoding variant: a genetic change outside protein-coding genes, often affecting regulation.
-- Enhancer: a DNA region that boosts expression of a nearby or distant gene.
-- 3D epigenomics: maps of how DNA folds in the nucleus to bring enhancers into contact with genes.
-- B-cell malignancy: cancers of B lymphocytes, such as leukemias and lymphomas.
-- Druggable gene: a gene whose protein product could plausibly be targeted by a drug.
-- Credible set: a group of variants that together likely contain the causal one. · level: research-level
+- **In one sentence**: Single-cell CRISPR interference screens profile only the cells that survive knockdown of essential genes, and this paper quantifies how that survivorship bias weakens reported transcriptional responses and inflates dose-response "buffering" labels.
+- **In plain words**: Researchers switch off genes in cells and then measure how the cells' activity changes. When a gene is needed for cells to survive, the cells that lose it most completely die or divide less before they are measured, so the measurements mostly reflect the survivors. This paper measures how large that effect is and finds that it can make responses to essential genes look weaker than they really are.
+- **Why it matters**: Many published studies of gene function rely on this kind of single-cell screen, so a systematic bias in which cells get measured matters for how those results are read. The paper reports that cell-count data did not reliably track independent viability measures in a drug dataset, which suggests that reporting cell loss alongside results could help; the wider consequences for the field are not assessed in the text.
+- **Background needed**: - CRISPR interference (CRISPRi): a method that switches off a chosen gene using a guide sequence, without cutting DNA.
+- Single-cell screen: each cell is measured separately, often by sequencing its RNA, to see which genes are active.
+- Essential gene: a gene cells need in order to grow or survive; knocking it down kills or slows cells.
+- Knockdown: a partial reduction in how much a gene is expressed; here, the percent reduction is the measure.
+- Transcriptional response: the change in which genes a cell turns on or off after a perturbation.
+- Survivorship bias: a distortion that occurs when only the cases that persisted are observed.
+- Dose-response buffering: a label for genes whose knockdown effects stay small across different knockdown strengths.
+- K562 and other cell lines: standard cultured cell types used in laboratory experiments. · level: research-level
 
 <details><summary>Original abstract</summary>
 
-Inherited risk for B-cell malignancies (BCM) maps largely to noncoding regions, yet causal variants, target genes and developmental contexts remain poorly understood. Here, we integrated a gene-regulatory roadmap of human B-cell differentiation with genome-wide association studies of seven BCM using epiCOGS, a framework we developed for functional fine-mapping and gene prioritization. Compared with standard fine-mapping, our approach identified 1.4-fold more high-confidence candidate variants, refined credible sets, and prioritized novel variants that were subsequently functionally validated. Candidate causal variants were highly enriched in active enhancers at the normal cellular counterparts, but also showed unexpected enrichment at earlier B-cell differentiation stages. We prioritized 840 protein-coding genes, including 89 druggable ones, with a mean variant-to-gene distance of 187 kb, revealing challenges of proximity-based assignment. Across BCM, independent candidate causal variants and regulatory mechanisms converged on shared target genes, uncovering cross-disease convergence beyond variant-level pleiotropy. Finally, intronic variants at the ERG locus implicated ETS2, PSMG1, and HMGN1 as new candidate pediatric B-ALL susceptibility genes. Together, these findings illuminate the complex genetic architecture underlying BCM susceptibility and provide a foundation for its clinical translation.
+Background: Single-cell CRISPR interference screens profile cells several days after a gene has been silenced. When the target gene is required for growth, cells with the most complete knockdown divide less or die before capture. This study aimed to measure this survivorship bias and to bound its contribution to the reported responses of essential genes. Results: In K562 cells screened with identical guides at day 6 and day 8, the downstream transcriptional response of the most essential quartile of genes at day 8 was 0.68 times its day 6 magnitude (95% confidence interval 0.64 to 0.74), compared with 0.91 for the least essential quartile. Their on-target knockdown fell from 76% to 63%, and a timecourse harvested on a single day reproduced this weakening in surviving cells. A trimming bound showed that, for the most essential genes, selective survival alone could explain a median of 13% to 99% of the transcriptional shift in five of seven screens across six cell lines, compared with 0% for non-essential genes. Genes labelled buffered by three dose-response methods showed a larger decrease in on-target knockdown between timepoints than other genes with the same essentiality. In a 24-hour drug atlas, cell numbers did not track independent viability measurements. Conclusions: Because single-cell CRISPR interference screens profile the cells that survive, they underestimate the downstream transcriptional responses of essential genes, and part of the dose-response labels assigned to these genes can reflect selection. Reporting cell depletion and a selection bound for each perturbation would separate response from selection.
 
 </details>
 
 ## Cell and molecular biology
 
 ### [Pre-clinical model of bone marrow mesenchymal stem cell-mediated niche defense against platinum toxicity of hematopoietic progenitors](https://www.biorxiv.org/content/10.64898/2026.12.10.770433v1)
-*Pathak, L.; Dutta, P. J.; Pal, B. et al.* · `cell biology` · bioRxiv doi:10.64898/2026.12.10.770433 v1 · relevance 0.16
+*Pathak, L.; Dutta, P. J.; Pal, B. et al.* · `cell biology` · bioRxiv doi:10.64898/2026.12.10.770433 v1 · relevance 0.15
 
-- **In one sentence**: A two-compartment, low-oxygen human bone marrow culture model tests whether mesenchymal stem cells protect hematopoietic progenitors from cisplatin, and reports transient ASC-associated changes including extracellular squalene.
-- **In plain words**: Chemotherapy drugs such as cisplatin can damage the bone marrow, where blood cells are made. This paper describes a laboratory setup in which supportive bone marrow stromal cells and blood-forming stem cells are kept in separate but connected compartments, then exposed to cisplatin. The authors report that the supportive cells, after exposure, showed a temporary rise in a molecule called squalene along with other protective signals.
-- **Why it matters**: Understanding how the bone marrow niche shields stem cells from chemotherapy could inform ways to speed blood recovery after treatment. The text presents this as a platform and a candidate association, not a proven protective mechanism, so its clinical relevance remains unestablished.
-- **Background needed**: - Hematopoietic stem cells: the blood-forming cells in bone marrow that produce all blood cell types.
-- Mesenchymal stem cells (MSCs): supportive cells in marrow that help maintain the stem cell environment, called the "niche."
-- Cisplatin: a platinum-based chemotherapy drug that can injure marrow cells.
-- Hypoxic culture: growing cells at low oxygen (here 1%), closer to conditions inside marrow.
-- Squalene: a fat-like molecule the cells release; here it is studied as a possible protective factor.
-- Senescence and apoptosis: cell aging and programmed cell death, respectively, used here as markers of damage.
-- Spheroids: small three-dimensional clumps of cultured cells. · level: research-level
+- **In one sentence**: A two-compartment, non-contact human bone marrow culture model in which MSC spheroids protect hematopoietic progenitors from cisplatin, with transient ASC-associated changes including extracellular squalene.
+- **In plain words**: Chemotherapy drugs such as cisplatin can damage the bone marrow, where blood-forming stem cells live. This paper describes a lab model in which support cells from the marrow (mesenchymal stem cells, grown as small clumps called spheroids) were kept separate from blood-forming cells and then exposed to cisplatin, to see how the support cells help the blood-forming cells recover. The authors report that the surviving support cells showed a temporary rise in a fat-related molecule called squalene, along with glutathione and some signaling proteins, and that these changes lasted about two weeks.
+- **Why it matters**: Protecting blood-forming stem cells from chemotherapy damage is a practical problem in cancer treatment, so a reproducible lab model for it is useful. The squalene finding is suggestive but, based on this text alone, it is only an association seen in one model; whether squalene actually causes the protection is not shown here.
+- **Background needed**: - Bone marrow contains blood-forming stem and progenitor cells, which rely on supportive "niche" cells.
+- Mesenchymal stem cells (MSCs) are supportive cells from the marrow that can be grown in the lab.
+- Cisplatin is a chemotherapy drug that can injure marrow cells.
+- Spheroids are small 3D clusters of cells grown together.
+- Squalene is a natural fat-like molecule; glutathione is an antioxidant that protects cells from damage.
+- Senescence (beta-galactosidase activity) and apoptosis (caspase-3 activity) are markers of aging-like arrest and programmed cell death; BrdU incorporation marks cell division.
+- The paper uses a "non-contact" setup, so cells share signals but do not touch.
+- The "ASC" (altruistic stem cell) label refers to a protective cell state described in prior work; the text does not define it further. · level: research-level
 
 <details><summary>Original abstract</summary>
 
@@ -2566,16 +2561,15 @@ Platinum-induced bone marrow injury provides an experimental setting for investi
 ### [A combinatorial code for Cajal-Retzius cell specification in human cerebral organoids](https://www.biorxiv.org/content/10.64898/2026.12.13.773689v1)
 *Ramis-Bravo, E.; Salmon, I.; Sgualdino, F. et al.* · `developmental biology` · bioRxiv doi:10.64898/2026.12.13.773689 v1 · relevance 0.14
 
-- **In one sentence**: Using immunostaining and single-cell RNA sequencing, the authors characterize Cajal-Retzius (CR) cells in human cerebral organoids, identify a previously unreported progenitor state and three subpopulations marked by TP73, MEIS2, PBX3 and NFIX, and compare these cells with human fetal brain and organoid atlases.
-- **In plain words**: The brain develops from early cells that build its layered outer structure, and one early cell type, Cajal-Retzius cells, helps organize that layering. This paper grows miniature brain-like tissue (organoids) from human stem cells and studies these cells, which have been hard to identify clearly in human data. The authors report several sub-groups of these cells, distinguished by specific gene markers, and find that similar cells and sub-groups appear in human fetal brain data and in other organoid datasets.
-- **Why it matters**: Cajal-Retzius cells are often mislabeled in reference datasets, so a clearer human-specific map could make studies of cortical development more reliable. The text reports that organoids reproduce these cells' markers, diversity and gene activity patterns, which suggests organoids could be a usable model, though the text does not show functional tests of their role.
+- **In one sentence**: Using immunostaining and single-cell RNA sequencing, the authors characterize Cajal-Retzius (CR) cell heterogeneity in human cerebral organoids and compare it with human fetal brain and organoid atlases, reporting a previously unreported progenitor state and three subpopulations marked by TP73, MEIS2, PBX3 and NFIX.
+- **In plain words**: The paper is about a rare type of early brain cell called Cajal-Retzius cells, which help organize the developing cerebral cortex, the outer layer of the brain. These cells are hard to identify in humans and are often labeled incorrectly in reference gene-activity datasets. The researchers grew miniature brain-like tissue from human stem cells (organoids), looked at the cells' marker proteins and gene activity, and report that the organoid cells show several subgroups similar to those found in real human fetal brain data.
+- **Why it matters**: Cajal-Retzius cells are important for how the cortex forms, and a clearer map of their subtypes could help researchers study human brain development in lab models. The text does not show how far these findings extend beyond the organoid and atlas data analyzed, so its wider relevance to brain disorders is unclear from this abstract alone.
 - **Background needed**: - Cerebral organoids: small 3D tissue cultures grown from stem cells that partly mimic early human brain development.
-- Cajal-Retzius (CR) cells: among the first neurons born in the developing cortex (the brain's outer layer); they help guide how other neurons settle into layers.
-- Single-cell RNA sequencing (scRNAseq): a method that measures which genes are active in each individual cell, used to sort cells into types and states.
-- Immunohistochemistry: staining tissue with antibodies that bind specific proteins, so cells can be seen under a microscope.
-- Transcription factors (TP73, MEIS2, PBX3, NFIX): proteins that switch sets of genes on or off, used here as markers to tell cell subgroups apart.
-- Progenitor state: a cell that is not yet fully mature and can give rise to other cell types.
-- Atlas: a large reference dataset mapping cell types across tissues or samples. · level: research-level
+- Cajal-Retzius cells: among the first neurons born in the developing brain; they release signals that guide how cortical layers form.
+- Single-cell RNA sequencing (scRNAseq): a method that measures which genes are active in each individual cell, used to sort cells into types and subtypes.
+- Immunohistochemistry: staining tissue with antibodies to see which proteins are present and where.
+- Transcription factors (TP73, MEIS2, PBX3, NFIX): regulatory proteins that switch genes on or off and are used here as markers to tell subpopulations apart.
+- Reference atlases: large public datasets of gene activity in tissue, used to label cell types in new studies. · level: research-level
 
 <details><summary>Original abstract</summary>
 
@@ -2585,42 +2579,43 @@ Cajal Retzius (CR) cells are one of the earliest born neurons during brain devel
 
 ## Immunology and microbiology
 
-### [High precision and frequency dietary intake and microbiome data from hematopoietic cell transplantation patients](https://www.biorxiv.org/content/10.64898/2026.12.14.773579v1)
-*Jogia, W.; Dai, A.; Baichoo, M. et al.* · `microbiology` · bioRxiv doi:10.64898/2026.12.14.773579 v1 · relevance 0.11
+### [Antibiotic resistance patterns and presence of blaTEM, blaCTX-M-15, tetA, and mecA resistance genes in bacterial isolates from urine of apparently healthy female university students in southwestern Uganda](https://www.biorxiv.org/content/10.64898/2026.12.14.773782v1)
+*Nakalema, F.; Kagoro, G.; Ikiriza, H. et al.* · `microbiology` · bioRxiv doi:10.64898/2026.12.14.773782 v1 · relevance 0.19
 
-- **In one sentence**: A dataset pairing precisely logged inpatient meal records (9,419 meals, 622 food items, 173 hematopoietic cell transplant patients) with 1,009 longitudinal stool samples profiled by 16S rRNA sequencing, 320 of which also had shotgun metagenomics, plus nutrient imputation and medication metadata.
-- **In plain words**: Patients who receive a stem cell or bone marrow transplant stay in hospital and have their meals closely supervised, so researchers know exactly what each person ate. This paper releases that food record alongside repeated stool samples that show the gut's microbial community over time, along with information on the patients' medications. The authors also show example analyses of how diet and drugs relate to the gut microbes.
-- **Why it matters**: Diet is a known driver of gut microbes, but studies have been limited by imprecise food records and few samples over time; this dataset is designed to address both gaps. It may be useful for researchers studying how diet and drugs interact with the gut microbiome in people whose microbiomes change quickly, though the text does not report new biological findings beyond the example analyses.
-- **Background needed**: - Gut microbiome: the community of bacteria and other microbes living in the intestines, often profiled from stool samples.
-- 16S rRNA sequencing: a lower-cost method that identifies which bacterial groups are present and in what proportions.
-- Shotgun metagenomics: sequencing all DNA in a sample, giving finer detail on microbial genes and functions.
-- Hematopoietic cell transplantation (HCT): replacing a patient's blood-forming cells with donor cells, often for leukemia or related blood cancers; patients are typically hospitalized and receive intensive treatment that disrupts the gut microbiome.
-- Food classification schemes: What We Eat in America (a US dietary survey categorization) and the Food and Nutrient Database for Dietary Studies, which estimates nutrient content of foods.
-- Diet-drug interaction: how a medication and food together may affect gut microbes or the body.
-- Data paper: a publication whose main contribution is a shared dataset rather than a hypothesis test. · level: intermediate
+- **In one sentence**: Cross-sectional study of urine bacteria from 325 apparently healthy female university students in southwestern Uganda, reporting culture positivity, antibiotic susceptibility patterns, and real-time PCR detection of blaTEM, blaCTX-M-15, tetA and mecA in selected isolates.
+- **In plain words**: Many women carry bacteria in their urinary tract without any symptoms, and some of those bacteria can resist antibiotics. This study looked at urine samples from 325 female students in Uganda, grew bacteria from the 57 samples that showed significant growth, and tested how many of those bacteria resisted common antibiotics. It also checked a subset of them for specific genes that are known to confer resistance.
+- **Why it matters**: Resistant bacteria found in people without symptoms could act as a hidden reservoir that spreads resistance, which matters for treating urinary infections. The text is limited to one student population at one university, and the link between culture positivity and the listed risk factors is unadjusted, so the findings are descriptive and should not be read as causal.
+- **Background needed**: - Urine culture: growing bacteria from a urine sample to see whether a meaningful number are present.
+- Antibiotic resistance: when bacteria survive drugs that would normally kill them.
+- Kirby-Bauer disk diffusion: a lab test where antibiotic-soaked discs are placed on bacteria; a smaller clear zone indicates resistance.
+- Multidrug-resistant: resistant to three or more classes of antibiotics.
+- Resistance genes: DNA sequences that let bacteria withstand specific drugs (for example, blaTEM and blaCTX-M-15 relate to beta-lactam drugs such as penicillins; tetA to tetracyclines; mecA to methicillin-type drugs).
+- Real-time PCR: a lab method that copies and detects specific DNA sequences to confirm whether a gene is present.
+- Cross-sectional study: a one-time snapshot of a population, which shows associations but not cause and effect. · level: intermediate
 
 <details><summary>Original abstract</summary>
 
-Diet is a well-appreciated source of variance in human gut microbiome compositions, yet quantification of diet-microbiome associations is limited in part by a lack of longitudinal, high-resolution datasets with precisely recorded meal information. Here, we provide dietary records and longitudinal microbiome samples from inpatients undergoing hematopoietic cell transplantation under close supervision. The data comprise 9,419 meals, representing 40,702 consumption events of 622 food items by 173 patients, together with 1,009 stool samples sequenced with 16S rRNA gene sequencing, 320 of which were also sequenced with shotgun metagenomics. We categorized eaten foods by two schemes: What We Eat in America and the Food and Nutrient Database for Dietary Studies, the latter of which imputes macro- and micronutrient content for each food item. We provide tables of microbiome samples including diversity metrics, relative abundance, metabolic pathway analysis, and inferred in situ replication rates, as well as patient metadata including medication exposures. Finally, we provide examples of how these data may be analyzed, enabling investigators to study diet and diet-drug interactions with microbial compositions in highly dynamic microbiomes of HCT patients.
+The female urinary tract can harbor transient or resident bacteria that influence urinary system health. These bacteria can silently acquire antimicrobial resistance genes and may act as reservoirs that contribute to the dissemination of resistant strains. However, little is known about resistance patterns and antimicrobial resistance gene presence in urine bacteria from apparently healthy young women in Uganda. This study assessed antibiotic resistance patterns and detected the presence of selected antimicrobial resistance genes in bacterial isolates from urine of apparently healthy female undergraduate students at Mbarara University of Science and Technology, Uganda. The study was a quantitative cross-sectional study, conducted among 325 participants. Clean-catch midstream urine samples were collected and then subjected to standard urine culture, conventional bacterial identification, and Kirby-Bauer disk diffusion antimicrobial susceptibility testing. We used conventional methods and real-time PCR to detect selected antimicrobial resistance genes: blaTEM, blaCTX-M-15, tetA, and mecA. Data were analysed using Microsoft Excel and R version 4.4.1. Of 325 specimens, 57 (17.5%) showed significant bacterial growth. The predominant isolates were Escherichia coli (17/57, 29.8%), Staphylococcus aureus (15/57, 26.3%), and Klebsiella pneumoniae (12/57, 21.1%). Antibiotic resistance was highest to folate inhibitors/cotrimoxazole (50.9%), penicillins (45.6%), and tetracyclines (36.8%); 24/57 (42.1%) isolates were multidrug-resistant. Culture positivity was associated with urination frequency, UTI episodes in the preceding 12 months, and non-prescribed antibiotic use (p < 0.05), these were unadjusted associations and should be explored further. Real-time PCR analysis of 18 selected isolates showed blaTEM was detected in 18/18, blaCTX-M-15 in 17/18, and tetA in 17/18; mecA was detected in 1/4 Staphylococcus isolates tested. These findings demonstrate the presence of antimicrobial resistance and selected resistance genes among urinary bacterial isolates in apparently healthy female undergraduate students and highlight the need for continued antimicrobial stewardship and surveillance in this population.
 
 </details>
 
-### [Viral mimicry licenses mRNA cancer vaccine efficacy](https://www.biorxiv.org/content/10.64898/2026.12.14.773037v1)
-*Chih, Y.-C.; Reid Cahn, A.; Rosenberg, L. et al.* · `immunology` · bioRxiv doi:10.64898/2026.12.14.773037 v1 · relevance 0.11
+### [Cross-platform analysis links protection against Rift Valley fever virus to a multifactorial antibody response trajectory involving class switching and Fc engagement](https://www.biorxiv.org/content/10.64898/2026.12.15.768589v1)
+*Rush, R. E.; Divens, A. M.; Shenoy, S. V. et al.* · `microbiology` · bioRxiv doi:10.64898/2026.12.15.768589 v1 · relevance 0.13
 
-- **In one sentence**: In mouse tumors, the DNA methyltransferase inhibitor azacitidine triggers a viral-mimicry state, via transposable-element RNA/DNA sensing through MAVS and STING, that boosts the effect of an mRNA cancer vaccine.
-- **In plain words**: Cancer vaccines that use messenger RNA often produce weak responses because tumors do not look alarming enough to the immune system. This paper studies a drug, azacitidine, that appears to make tumor cells look like they are infected with a virus, which in turn alerts immune cells. In mice, combining this drug with a therapeutic vaccine helped vaccine-targeted T cells build up in tumors and improved tumor control and survival.
-- **Why it matters**: It offers a mechanistic route for improving cancer vaccines by pairing them with an epigenetic drug, which could matter for patients whose tumors respond poorly to vaccination. The work is in mice only, as far as the summary shows, so whether it carries over to people is unknown.
-- **Background needed**: - mRNA vaccines deliver instructions that make cells display a target protein (antigen) so T cells can attack matching cancer cells.
-- T cells are immune cells that kill abnormal cells; "infiltration" means they enter the tumor.
-- Transposable elements are repetitive stretches of DNA, originally from viruses, that normally stay silenced.
-- DNA methylation is a chemical tag that switches genes off; DNA methyltransferase inhibitors such as azacitidine remove it, which can reactivate these elements.
-- Viral mimicry: reactivated viral-like sequences form nucleic acid structures that innate sensors (MAVS, STING) detect, triggering type I interferon signaling and better antigen presentation.
-- Interferons are signaling proteins that alarm nearby immune cells. · level: research-level
+- **In one sentence**: Side-by-side comparison of lipid-nanoparticle mRNA-style nucleic acid, protein subunit, and VSV-vectored vaccines against Rift Valley fever virus in a lethal mouse challenge model, with machine learning used to identify a multivariate antibody signature linked to protection.
+- **In plain words**: Rift Valley fever is a virus spread by mosquitoes that can infect livestock and people, and no human vaccine is licensed yet. The researchers tested several vaccine designs in mice, then measured many immune responses and used machine learning to find which combination of responses went with survival. Two designs, a nucleic acid vaccine carrying the full virus surface glycoproteins and a VSV-based chimeric vaccine, fully protected the mice.
+- **Why it matters**: The paper suggests that protection depended on a pattern of several antibody features rather than on neutralizing antibody levels alone, which may help guide how vaccines for related bunyaviruses are designed and compared. The text reports mouse results only, so whether these patterns hold in livestock or people is not shown here.
+- **Background needed**: - Rift Valley fever virus (RVFV): a mosquito-borne virus that infects animals and humans, with a widening geographic range.
+- Vaccine platform: the delivery method used to make the body produce the antigen (for example, lipid nanoparticles carrying genetic instructions, purified protein pieces, or a harmless virus used as a carrier).
+- Antigen: the part of the virus the immune system is trained to recognize; here the Gn/Gc glycoproteins on the virus surface.
+- Lethal murine challenge: infecting mice with a dose of virus that would kill unvaccinated animals, to test whether the vaccine protects.
+- Neutralizing antibodies: antibodies that block a virus from infecting cells; measured as "titers" (strength levels).
+- Class switching and IgG: the immune system changing the type of antibody it makes into the IgG form, which can then engage Fc receptors on immune cells and carry out additional functions.
+- Machine learning correlates: statistical models that search many measurements together for patterns associated with outcome; associations, not proof of cause. · level: research-level
 
 <details><summary>Original abstract</summary>
 
-Despite recent advances in mRNA-based vaccines for cancer treatment, clinical responses can be limited due to poor tumor immunogenicity, leading to suboptimal T cell infiltration, expansion, and function in tumors. Epigenetic therapy can improve the immunogenicity of cancer cells through the reactivation and subsequent innate sensing of immunogenic nucleic acid structures formed by transposable element (TE) sequences, a phenomenon called viral mimicry. However, the potential of viral mimicry to improve cancer vaccination remains unexplored. Here we show that the DNA methyltransferase inhibitor azacitidine induces a state of viral mimicry in mouse tumors, where TE induction leads to the upregulation of type I interferon responses and antigen presentation. This immunogenic state, mediated by the intracellular MAVS and STING sensing pathways, is required for the reprogramming of the immunosuppressive microenvironment and the expansion of vaccine antigen-specific T cells in the tumor. Combining viral mimicry treatment with therapeutic vaccination significantly improved tumor control and survival. Altogether our findings establish targeting the viral mimicry response as an effective strategy to license therapeutic cancer vaccination.
+Rift Valley fever virus (RVFV) is a mosquito-borne arbovirus with expanding geographic range. No human vaccine is yet licensed, and current veterinary vaccines have important safety and efficacy limitations. Additionally, few head-to-head comparisons of leading vaccine platforms have been reported, limiting qualitative assessment of various vaccine platforms. To address this, we provide side by side comparisons of novel nucleic acid lipid nanoparticle (LNP), protein subunit, and VSV-vectored vaccines, benchmarking each against the live attenuated RVFV-{Delta}NSs{Delta}NSm strain. Using a lethal murine challenge model, we tested multiple antigen designs, profiled the immune response in depth, and applied machine learning pipelines to uncover integrated immune correlates of protection. Nucleic acid LNPs encoding the full Gn/Gc glycoproteins and a VSV-chimeric vaccine emerged as superior vaccine platforms. Both vaccines fully protected mice and produced class-switched IgG with broad Fc gamma receptor engagement. Truncated and single-glycoprotein constructs, along with protein subunit vaccines, failed to generate this optimal immune profile. Using machine learning analyses, protection from lethal RVFV challenge was associated with a multivariate immune signature rather than a single immune parameter: early priming of the antibody response, and class-switched IgG with broad Fc{gamma}R binding, directed at an antigen that includes the receptor-binding portion of Gn, were consistently observed for high-performing vaccines. These findings help to explain why neutralization titers alone failed to predict outcome. Using RVFV as a prototype, our findings may help inform the selection of platforms and antigens for testing vaccines against other emerging bunyaviruses.
 
 </details>
 
@@ -2629,17 +2624,18 @@ Despite recent advances in mRNA-based vaccines for cancer treatment, clinical re
 ### [EnviroTag identifies Kupffer cells as architects of microenvironmental immunosuppression in liver metastasis](https://www.biorxiv.org/content/10.64898/2026.12.09.772271v1)
 *Bonis, V.; Abgottspon, L.; Kumar, N. et al.* · `cancer biology` · bioRxiv doi:10.64898/2026.12.09.772271 v1 · relevance 0.11
 
-- **In one sentence**: The paper introduces EnviroTag, a receptor-based niche-labeling method, and uses it to show that a transient tumor–Kupffer cell interaction 12 hours after colorectal cancer cells reach the liver initiates an immunosuppressive microenvironment in early liver metastases.
-- **In plain words**: Cancer often spreads to the liver, and the first hours after cancer cells arrive there are hard to study because the relevant interactions are rare and brief. The authors built a labeling tool, EnviroTag, that marks the surrounding cells that cancer cells contact at this very early stage. Using it in colorectal cancer, they report that the liver's resident immune cells, called Kupffer cells, interact with the tumor cells about 12 hours after arrival and help push the local environment toward one that suppresses immune attack.
-- **Why it matters**: The text reports that blocking this early Kupffer cell interaction, or transiently blocking the downstream IL-1β signal, prevented the immunosuppressive changes and let immune checkpoint inhibitor treatment clear otherwise resistant metastases. This points to a possible way to treat liver metastasis, but the text is a summary only and the work's translational reach is not established here.
-- **Background needed**: - Metastasis: cancer cells spreading from the original tumor to other organs; it is the main cause of cancer death.
-- Tumor microenvironment: the surrounding normal cells and signals that a tumor interacts with.
+- **In one sentence**: The paper introduces EnviroTag, a receptor-based niche-labeling method, and uses it to track how colorectal cancer cells and their liver microenvironment interact from the first hours after seeding, implicating Kupffer cells (liver-resident macrophages) and IL-1β signaling in building an immunosuppressive niche.
+- **In plain words**: When colon cancer spreads to the liver, the first tumor cells that arrive must survive and reshape their surroundings. This study built a labeling tool, called EnviroTag, that can tag the tissue neighborhood of these very rare, very early cancer clusters. Using it, the authors report that an early contact between tumor cells and liver immune cells called Kupffer cells, about 12 hours after arrival, starts a chain of events that turns the local area into one that suppresses immune attack.</plain>
+<parameter name="why">The text reports that blocking this early tumor–Kupffer cell contact, or briefly blocking the downstream IL-1β response, prevented the immunosuppressive changes and let otherwise resistant metastases be cleared when combined with immune checkpoint inhibitors. This points to a possible way to act on metastasis at its earliest stage, but the evidence here comes from the abstract alone, so how far it extends to patients or other cancers is unknown.</why>
+<parameter name="background">- Metastasis: cancer cells spreading from the original tumor to distant organs, here the liver.
+- Extravasation: cancer cells leaving blood vessels to enter tissue.
 - Kupffer cells: immune cells that live inside the liver and clear debris and microbes.
-- Immunosuppression: a state in which the immune system is held back from attacking cancer.
+- Immunosuppressive microenvironment: surrounding tissue that dampens immune cells' ability to attack cancer.
 - Immune checkpoint inhibitors: drugs that release the brakes on immune cells so they can attack tumors.
-- IL-1β: an inflammatory signaling protein (cytokine) that immune cells release.
-- Extravasation: the exit of cells from blood vessels into surrounding tissue.
-- Micro-metastasis: a very small cluster of spreading cancer cells. · level: research-level
+- IL-1β: an inflammatory signaling protein released by immune cells.
+- Niche labeling: tagging the cells near a target cell population so they can be studied together.
+- The abstract describes mouse-style experimental work; the full text, methods, and sample sizes are not included here.</background>
+<parameter name="difficulty">research-level
 
 <details><summary>Original abstract</summary>
 
@@ -2650,15 +2646,16 @@ Metastasis remains the main cause of cancer-related death. Dissecting the earlie
 ### [Metastatic-state dependence on the NONO RNA-binding protein regulon drives metastatic angiogenesis in breast cancer](https://www.biorxiv.org/content/10.64898/2026.12.14.773800v1)
 *Pinzaru, A. M.; Reinehr, A. M.; Santhanam, B. et al.* · `cancer biology` · bioRxiv doi:10.64898/2026.12.14.773800 v1 · relevance 0.08
 
-- **In one sentence**: In a breast cancer progression model, in vivo pooled CRISPR screens of RNA-binding proteins plus computational analysis point to NONO as a protein that highly metastatic cells depend on more than poorly metastatic isogenic counterparts, acting via IGFBP2 and VEGFA to support metastatic angiogenesis and outgrowth.
-- **In plain words**: Cancer that has spread to distant organs is the most lethal stage, and this study asks whether the most aggressive cancer cells rely on particular control proteins that the milder cells do not. The researchers used gene-knockout screens inside living animals to find such proteins and singled out NONO, which helps control gene activity. Removing NONO hurt the highly spreading cells much more than their less spreading relatives, and it lowered levels of two genes, IGFBP2 and VEGFA, that help grow new blood vessels.
-- **Background needed**: - RNA-binding proteins (RBPs): proteins that control how genetic messages (RNA) are processed, moved, and used to make proteins.
-- CRISPR screen: a method that knocks out many genes at once to see which ones a cell needs to survive or succeed under a given condition; here it was done in live animals.
-- Metastasis: the spread of cancer from its original site to distant organs.
-- Isogenic: genetically near-identical cell lines that differ in a trait such as how strongly they metastasize, so differences can be attributed to that trait.
-- Angiogenesis: the growth of new blood vessels, which tumors use to get nutrients.
-- VEGFA and IGFBP2: signaling genes linked to blood vessel growth and tumor growth.
-- Regulon: a set of genes controlled together by one regulator. · level: research-level
+- **In one sentence**: In a breast cancer progression model, the RNA-binding protein NONO was found to be selectively needed by highly metastatic cells, where it drives IGFBP2 and VEGFA expression and supports metastatic angiogenesis and outgrowth.
+- **In plain words**: Cancer spreads to new organs in stages, and the few cells that reach the final stage may rely on different internal control switches than cells that spread less. This study screened many RNA-binding proteins (molecules that help control which genes' messages are made and used) in mice and found that NONO matters much more for highly spreading breast cancer cells. Removing NONO reduced metastasis more in those cells, and the authors link it to blood-vessel growth around spreading tumors.
+- **Why it matters**: The idea that advanced cancer cells become dependent on specific control proteins could point to more precise treatments aimed at the most dangerous phase of disease. The text does not show whether NONO or its targets would be practical drug targets, and the work's translational value is not yet established.
+- **Background needed**: - Metastasis: cancer spreading from the original tumor to distant organs.
+- RNA-binding proteins (RBPs): proteins that control how genetic messages (RNA) are processed, stabilized, or translated, without changing the DNA itself.
+- Pooled CRISPR screen: a method that knocks out many genes at once in cells, then checks which knockouts reduce growth or spread, here done in live animals.
+- Isogenic cells: genetically matched cell lines that differ mainly in their metastatic ability, allowing a fair comparison.
+- Angiogenesis: formation of new blood vessels; VEGFA is a signal protein that promotes it, and IGFBP2 is a growth-factor-binding protein.
+- Regulon: a group of genes controlled together by one regulator.
+- The abstract describes results at a summary level; the detailed data, sample sizes and statistics are not included in the text provided. · level: research-level
 
 <details><summary>Original abstract</summary>
 
@@ -2669,18 +2666,17 @@ During cancer progression, rare cancer subpopulations acquire extreme transcript
 ## Ecology and evolution
 
 ### [Meloidogyne Mitochondrial Phylogeny: Establishing a New Species Identification Strategy for Root-Knot Nematodes](https://www.biorxiv.org/content/10.64898/2026.12.11.773295v1)
-*El Khatib, M.; Dahlin, P.; Susic, N. et al.* · `evolutionary biology` · bioRxiv doi:10.64898/2026.12.11.773295 v1 · relevance 0.10
+*El Khatib, M.; Dahlin, P.; Susic, N. et al.* · `evolutionary biology` · bioRxiv doi:10.64898/2026.12.11.773295 v1 · relevance 0.09
 
-- **In one sentence**: Using 126 mitochondrial genomes from 15 Meloidogyne root-knot nematode species, the authors build a maternally inherited mitogenome phylogeny, question the monophyly of M. arenaria, and propose a ~5 kb mitochondrial barcode region with a long-PCR and long-read sequencing pipeline for species identification.
-- **In plain words**: Root-knot nematodes are tiny worms that infect the roots of a huge range of crops and cause serious damage. Scientists have struggled to work out how the species are related, partly because some of them carry multiple sets of chromosomes from hybrid ancestry. This study looks at the small circular genomes inside the worms' mitochondria, which are passed down from the mother, and uses them to draw a family tree and to pick out a stretch of DNA that could help identify species.
-- **Why it matters**: Telling root-knot nematode species apart matters for farming, because control methods depend on which species is present. The text reports that the mitochondrial tree separates most species and that a roughly 5 kb region gave primers that worked across three main clades, but it does not report field testing or accuracy against other methods, so the practical value is still to be shown.
-- **Background needed**: - Root-knot nematodes (genus Meloidogyne) are plant-parasitic worms with a very wide host range.
-- Phylogeny: a family tree showing how species are related, usually built from DNA sequence comparisons.
-- Mitochondria: small energy-producing structures in cells, with their own small genome, usually inherited only from the mother.
-- Polyploidy: having more than the usual two sets of chromosomes, often from hybridization between species; this makes nuclear DNA hard to interpret for trees.
-- Maximum Likelihood: a statistical method for estimating the most probable tree from sequence data.
-- Barcode: a short standard DNA region used to identify a species.
-- Long-PCR and long-read sequencing: lab methods that copy and read longer DNA stretches than standard approaches. · level: research-level
+- **In one sentence**: Phylogenetic reconstruction from 126 Meloidogyne mitogenomes across 15 species, identifying a ~5 kb mitochondrial region proposed as a barcode for species identification and tested with long-PCR primers.
+- **In plain words**: Root-knot nematodes are tiny worm-like crop pests, and telling their species apart has been hard because many carry duplicated nuclear genomes from hybridization. This study looked at their mitochondria, the small energy-producing structures with their own DNA inherited from the mother, and used them to build a family tree of 15 species. It found a roughly 5,000-letter stretch of that DNA that carries many useful differences and could serve as a practical identification tag.
+- **Why it matters**: Reliable species identification matters for managing crop pests that damage many plants worldwide, and the authors propose a concrete workflow (long-PCR, long-read sequencing, placement on a tree). The text does not report field testing or validation on large numbers of unknown samples, so the practical reach of the method is still to be shown.
+- **Background needed**: - Root-knot nematodes (genus Meloidogyne) are microscopic roundworms that infect plant roots and attack a very wide range of crops.
+- Mitochondria are structures inside cells that carry a small separate genome, usually passed down only from the mother.
+- Polyploidy means carrying more than two sets of chromosomes; some nematode species appear to have arisen through hybridization between species.
+- Phylogeny is an evolutionary family tree built from DNA sequence differences; Maximum Likelihood is a standard statistical method for building such trees.
+- A DNA barcode is a short, standardized sequence used to identify species.
+- Long-PCR amplifies a long DNA fragment; long-read sequencing reads long DNA pieces in one pass. · level: intermediate
 
 <details><summary>Original abstract</summary>
 
@@ -2688,24 +2684,24 @@ Root-knot nematodes (RKNs) belonging to the genus Meloidogyne are arguably among
 
 </details>
 
-### [Synthesis of ecological, phenotypic, chemical, and genetic data supports the stepwise evolution of pathogenicity in a fungal lineage containing multiple clinically relevant species](https://www.biorxiv.org/content/10.64898/2026.12.12.773560v1)
-*Sauters, T. A. C.; Gumilang, A.; Rinker, D. C. et al.* · `evolutionary biology` · bioRxiv doi:10.64898/2026.12.12.773560 v1 · relevance 0.09
+### [Haplotype network-based clustering uncovers spatially structured Arcellinida assemblages beyond hydrographic boundaries](https://www.biorxiv.org/content/10.64898/2026.12.13.773681v1)
+*Soler-Zamora, C.; Martinez-Rios, M.; ElKhouri-Vidarte, N. et al.* · `ecology` · bioRxiv doi:10.64898/2026.12.13.773681 v1 · relevance 0.08
 
-- **In one sentence**: A multi-data study of 35 Aspergillus species in the section Fumigati concludes that clinical pathogenicity arose repeatedly and stepwise, with thermotolerance and metabolic capacity appearing early and increasing in the clade richest in clinical species.
-- **In plain words**: Some molds in the genus Aspergillus can cause serious infections in people, but most species in the same family tree do not. This paper asks how that ability evolved by combining chemical, ecological, genetic and physical (growth and heat tolerance) data from 35 related species. The authors report that the disease-causing trait appeared several separate times rather than once, and that it is not explained simply by where the species live or how often they meet humans.
-- **Why it matters**: It suggests that dangerous fungal infections may emerge through a series of incremental changes rather than a single jump, which matters for understanding emerging fungal disease. The text does not show how these findings would translate into medical or public-health measures, so that link remains open.
-- **Background needed**: - Aspergillus is a genus of common molds; some species cause lung infections, mainly in people with weakened immunity.
-- "Section Fumigati" is a group of closely related Aspergillus species within the genus.
-- "Clinically relevant" (CR) here means a species has been associated with human disease.
-- Thermotolerance means the ability to grow at high temperatures, such as body temperature.
-- Secondary metabolites are non-essential chemicals (often toxins or pigments) that fungi produce; "metabolite biosynthetic capacity" refers to how many of these a species can make.
-- Gene family size variation means some groups of related genes have expanded or shrunk across species.
-- Selection means natural selection acting on particular genes.
-- Phylogenetic (evolutionary-tree) comparisons are used to infer when traits evolved. · level: research-level
+- **In one sentence**: An eDNA metabarcoding study of COI haplotypes in Arcellinida (testate amoebae) across 126 freshwater localities in the Guadiana and Segura catchments of southern Spain, using haplotype-network clustering and community analyses to separate dispersal limitation from environmental filtering.
+- **In plain words**: This study asks why tiny shelled single-celled organisms living in freshwater sediments are distributed the way they are. The researchers sampled 351 sediment samples from 126 sites in two river basins in southern Spain and read their DNA to identify the organisms. They found that sites differed mostly because different species were present, not because some sites simply had fewer species, and that genetic groupings often spanned both river basins.
+- **Why it matters**: It offers a case for how dispersal limits and local conditions may jointly shape microbial distributions, which matters for understanding biogeography beyond large animals and plants. The effects of environmental variables were described as generally modest, so the conclusions are suggestive rather than settled.
+- **Background needed**: - Arcellinida: a group of testate (shelled) amoebae, single-celled protists living in soils and freshwater sediments.
+- Metabarcoding and eDNA: identifying species by sequencing short standard DNA regions from environmental material such as sediment, instead of looking at organisms under a microscope.
+- COI marker: a mitochondrial gene region commonly used as a DNA barcode to tell genetic variants apart.
+- Haplotype: a distinct DNA sequence variant within a species; haplotype networks show how closely variants are related.
+- Beta diversity (βSIM): how much communities differ from site to site; turnover means species are replaced, nestedness means poorer sites are subsets of richer ones.
+- Dispersal limitation: organisms failing to reach suitable places, so distance and barriers matter.
+- Environmental filtering: local conditions such as climate, land use or livestock favouring some species over others.
+- Catchment: the area of land draining into one river system. · level: research-level
 
 <details><summary>Original abstract</summary>
 
-To understand the mechanisms underlying the evolution of opportunistic fungal pathogenicity, we generated and integrated extensive chemical, ecological, genetic, and phenotypic data from 35 Aspergillus species of a lineage containing multiple clinically relevant (CR) species, section Fumigati. We find that CR evolved multiple times independently, that it is not explained by ecological parameters such as species range or overlap with humans, and that CR species are more common in one of two major Fumigati clades. Thermotolerance and increased metabolite biosynthetic capacity evolved early during the Fumigati diversification and further increased in the CR species-dense clade. Genomically, CR is associated with regulatory differences in chemical response to heat stress, gene family size variation in secondary metabolism, and selection in cellular homeostasis genes. Our study suggests that the repeated CR emergence in this biomedically important lineage occurred stepwise and provides a rich resource of integrative data for studying its evolution.
+Understanding the relative importance of dispersal limitation and environmental filtering in shaping microbial biodiversity remains a central question in biogeography. Here, we investigated diversity, community composition and spatial connectivity networks of Arcellinida across 351 sediment samples from 126 freshwater localities distributed throughout the Guadiana and Segura catchments (southern Spain). Diversity was characterized using an eDNA metabarcoding approach targeting the mitochondrial COI marker, and network-based analyses were used to translates haplotype relationships into locality-level measures of genetic connectivity. Community differentiation was overwhelmingly driven by species turnover rather than nestedness ({beta}SIM > 0.98), indicating that differences among localities arose primarily through species replacement. Although community composition differed significantly between catchments, catchment identity explained only a small proportion of variation. In contrast, haplotype network-based clustering revealed significant spatial genetic structure, with several clusters exhibiting spatial autocorrelation while extending across both catchments. Environmental variables, particularly growing season length, forest cover and livestock pressure, were significantly associated with community composition, although their effects were generally modest. Overall, our results indicate that Arcellinida biogeography is shaped by the joint action of environmental filtering, but also by dispersal limitation and historical contingency. Integrating network-based clustering and community analyses provides new insights into the processes underlying microbial biodiversity patterns in Mediterranean freshwater ecosystems.
 
 </details>
 
@@ -2714,16 +2710,15 @@ To understand the mechanisms underlying the evolution of opportunistic fungal pa
 ### [The APC/C activators SlCCS52A1 and SlCCS52A2 regulate cell divisions during plant and fruit development via different mechanisms](https://www.biorxiv.org/content/10.64898/2026.12.14.773797v1)
 *Mauxion, J.-P.; BOLLIER, N.; Chevalier, C. et al.* · `plant biology` · bioRxiv doi:10.64898/2026.12.14.773797 v1 · relevance 0.06
 
-- **In one sentence**: In tomato, two CCS52A activator proteins of the APC/C ubiquitin ligase, SlCCS52A1 and SlCCS52A2, are shown to restrain cell division during plant and fruit development through distinct mechanisms.
-- **In plain words**: Plant cells divide in a controlled way, and a molecular machine called the APC/C tags cell-cycle proteins for destruction so the cycle can move forward. This paper looks at two versions of one of the machine's helper subunits, CCS52A1 and CCS52A2, in tomato. The authors report that both hold back cell division during fruit development, but each does so in its own way.
-- **Why it matters**: The work shows that two closely related genes in one crop act differently, which helps explain how plants keep dividing tissues in check. The text does not say how these findings might be applied to crop yield or breeding, so any such link is unclear from this excerpt.
-- **Background needed**: - APC/C (Anaphase Promoting Complex/Cyclosome): a large protein complex that acts as a tagging enzyme, marking proteins with a ubiquitin label so the cell's proteasome shreds them.
-- Cell cycle: the ordered series of steps a cell goes through to copy itself and divide.
-- Activator subunits: smaller partner proteins that tell the APC/C which targets to tag.
-- CCS52 proteins: plant-specific APC/C activators; in Arabidopsis, CCS52A1 and CCS52A2 repress division in particular tissues, while CCS52B supports progression through mitosis.
-- Endoreduplication: cells copy their DNA without dividing, which makes them larger; this drives fruit growth here.
-- Meristem and stem cell niche (including the quiescent centre): the zones at root and shoot tips that supply new cells.
-- Mesocarp: the fleshy middle layer of the fruit wall. · level: research-level
+- **In one sentence**: In tomato, two CCS52A activator proteins of the APC/C ubiquitin ligase, SlCCS52A1 and SlCCS52A2, are shown to restrain cell division during plant and fruit development through different mechanisms.
+- **In plain words**: Plants grow by dividing cells in a controlled way, and a protein complex that tags other proteins for destruction helps decide when cells stop dividing. This paper looks at two versions of one such helper protein in tomato, SlCCS52A1 and SlCCS52A2. The authors report that both act to hold back cell division during fruit development, but they do it in different ways: one mainly affects fruit growth and the cell activity in the fruit's flesh, and the other mainly affects the growing tips of the plant, where stem cells are kept in place.
+- **Why it matters**: The work extends what was known from the model plant Arabidopsis to a crop, tomato, and suggests that two closely related genes can split up the job of limiting cell division. It may matter for understanding how fruit size and plant architecture are controlled, though the text alone does not show how directly these findings would translate to crop improvement.
+- **Background needed**: - APC/C (Anaphase Promoting Complex/Cyclosome): a large protein machine that marks other proteins for breakdown, letting the cell cycle move forward.
+- Ubiquitin ligase / 26S proteasome: the tagging and shredding system the APC/C works through.
+- Activator subunits: smaller partner proteins that decide which targets the APC/C recognizes. CCS52 proteins are plant examples.
+- Endoreduplication: cells copy their DNA without dividing, making them larger; this is a major way tomato fruit grows.
+- Mesocarp: the fleshy wall of the fruit. Quiescent center (QC) and stem cell niche: the organizing centre and stem cells at the root or shoot tips.
+- Arabidopsis: a small flowering weed widely used as a model plant; tomato is the crop studied here. · level: research-level
 
 <details><summary>Original abstract</summary>
 
@@ -2731,24 +2726,22 @@ The Anaphase Promoting Complex/Cyclosome (APC/C) is an E3 ubiquitin ligase that 
 
 </details>
 
-### [Development of KASP markers for southern anthracnose resistance, clover rot resistance and freezing tolerance in red clover (Trifolium pratense L.)](https://www.biorxiv.org/content/10.64898/2026.12.09.772562v1)
-*Nay, M. M.; Ergon, A. G.; Luesink, W. et al.* · `plant biology` · bioRxiv doi:10.64898/2026.12.09.772562 v1 · relevance 0.05
+### [Linking Moss Growth Habit to Carbon Assimilation Capacity](https://www.biorxiv.org/content/10.64898/2026.12.12.773558v1)
+*McNamee, T.; Borsuk, A. M.* · `plant biology` · bioRxiv doi:10.64898/2026.12.12.773558 v1 · relevance 0.05
 
-- **In one sentence**: The study converts genome-wide association signals for southern anthracnose resistance, clover rot resistance and freezing tolerance in red clover into KASP genotyping markers and tests how well they predict traits in individual plants.
-- **In plain words**: Red clover is a forage crop that farmers grow for livestock feed, but diseases and cold weather limit how well it yields. The researchers built simple DNA tests (markers) aimed at gene regions linked to disease resistance and cold tolerance, so breeders could pick better plants without waiting to grow and score each one. Of 24 candidate DNA sites, 20 worked as usable tests, and two markers for southern anthracnose looked most promising, while the tests for clover rot and freezing tolerance were weak predictors.
-- **Why it matters**: It shows that a marker linked to a trait in group-level studies does not necessarily predict the trait in single plants, a practical warning for plant breeding in outcrossing crops. The work is mainly relevant to forage breeders and plant geneticists; its wider impact on breeding programmes is not established by this text alone.
-- **Background needed**: - Forage legume: a crop such as clover grown for animal feed; it fixes nitrogen from the air.
-- Marker-assisted selection: choosing plants for breeding using DNA tests instead of only visible traits.
-- SNP (single nucleotide polymorphism): a single-letter variation in DNA that can serve as a marker.
-- KASP assay: a cheap, fluorescence-based PCR method for reading specific DNA variants in many samples.
-- GWAS (genome-wide association study): a scan of many genetic variants to find those statistically linked to a trait across many lines.
-- Accession: a distinct line or population sample held in a seed collection.
-- Outcrossing and heterozygous: the plant mixes genes from different parents, so its genetic makeup varies widely within a population, which complicates marker design.
-- Southern anthracnose and clover rot: fungal diseases of red clover; freezing tolerance is the plant's ability to survive cold. · level: intermediate
+- **In one sentence**: A microCT-based comparison of upright (acrocarpous) and prostrate (pleurocarpous) Northeastern US mosses, reporting higher photosynthesis in prostrate species and a positive correlation between maximum CO2 assimilation and shoot surface-area-to-volume ratio across growth habits.
+- **In plain words**: Mosses carpet the ground and soak up carbon dioxide, but their photosynthesis is not well measured. This study compared two common moss body shapes, upright and flat-lying, using a 3D X-ray scanning method to relate their physical structure to how much carbon they take in. The authors report that the flat-lying mosses photosynthesized more, and that the amount of carbon taken in rose with how much surface each shoot has relative to its volume.
+- **Why it matters**: Moss carbon uptake is a small but understudied part of the global carbon balance, so linking easily seen growth form to photosynthesis could help improve carbon models. The text also suggests relevance to using mosses in green infrastructure, though the text does not show how far these findings extend beyond the species studied.
+- **Background needed**: - Photosynthesis: plants use light to turn CO2 into sugar; the rate at which they take in CO2 is a measure of productivity.
+- Acrocarpous mosses grow upright in tufts; pleurocarpous mosses grow sprawling and flat along the surface.
+- Surface area-to-volume ratio: how much exposed surface a shoot has compared with the amount of material inside it; a more open, thinner shape gives a higher ratio.
+- MicroCT: an X-ray method that builds a 3D image of an object's internal and external structure without cutting it.
+- Green infrastructure: built or planted systems, such as green roofs, that use vegetation to manage water, heat, or air quality.
+- The text is only an abstract, so the number of species, sample sizes, and statistical details are not available here. · level: intermediate
 
 <details><summary>Original abstract</summary>
 
-Red clover (Trifolium pratense L.) is an important forage legume in temperate grassland systems, but its productivity is constrained by southern anthracnose (SA), clover rot (CR) and insufficient freezing tolerance (FT). Previous genome-wide association studies (GWAS) identified genomic regions associated with these traits, providing opportunities for the development of molecular markers. The objectives of this study were to develop Kompetitive Allele-Specific PCR (KASP) markers targeting genomic regions associated with SA resistance, CR resistance and FT, and to evaluate their potential for marker-assisted selection. Candidate single nucleotide polymorphisms (SNPs) were selected from published GWAS studies conducted at the accession level (i.e., using phenotypic averages and allele frequencies as input data) conducted on the EUCLEG diversity panel and bulked segregant analyses on independent genetic material. Twenty-four candidate SNPs were selected for KASP assay development, of which 20 were successfully converted into functional markers. Marker performance was subsequently evaluated at the individual plant level using 16 red clover accessions representing contrasting phenotypes and marker genotypes. Most markers revealed the expected association, with favourable alleles occurring at higher frequencies in resistant or tolerant plants than in susceptible or sensitive plants. The strongest associations were observed for SA resistance, where markers SA_07 and SA_10 emerged as promising candidates for marker-assisted selection. In contrast, markers targeting CR resistance and FT displayed limited predictive ability at the individual plant level. These results demonstrate that the successful conversion of GWAS signals into breeder-ready KASP markers is trait-dependent in red clover. More broadly, the study highlights the difficulties of translating marker-trait associations into practical breeding tools in an outcrossing, highly heterozygous species. Future marker development will likely benefit from higher-density SNP datasets, fine-mapping of promising genomic regions and haplotype-based approaches. The results further demonstrate that rigorous validation at the individual plant level is essential, as accession-level associations do not necessarily translate into predictive markers for practical breeding applications.
+Moss photosynthetic productivity is a critical yet understudied component of Earth's carbon balance. Although moss gas exchange has been quantified based on cell, leaf, and canopy characteristics, the implications of moss growth habit for photosynthetic productivity are less understood. Mosses can be readily distinguished by growth habit as either acrocarpous (upright) or pleurocarpous (prostrate). In this study, we used micro-computed tomography (microCT) to understand the relationship between growth habit and photosynthetic productivity in acrocarpous vs. pleurocarpous mosses common to the Northeastern US. Our results indicate higher photosynthesis in pleurocarpous mosses compared to acrocarpous mosses, suggesting divergent productivity according to growth habit. We also found a positive correlation between maximum CO2 assimilation rate and shoot surface area-to-volume ratio across growth habits. This work provides insight into divergent photosynthetic strategies between the two major growth habits, with implications for improved carbon balance models and efficacy of moss in green infrastructure applications.
 
 </details>
 
@@ -2757,15 +2750,16 @@ Red clover (Trifolium pratense L.) is an important forage legume in temperate gr
 ### [Phylogeny-guided framework for combinatorial natural product diversification](https://www.biorxiv.org/content/10.64898/2026.12.14.773958v1)
 *Gonschorek, P.; Bode, H. B.* · `synthetic biology` · bioRxiv doi:10.64898/2026.12.14.773958 v1 · relevance 0.09
 
-- **In one sentence**: A high-throughput platform for building hybrid non-ribosomal peptide synthetase (NRPS) assembly lines finds that hybrid functionality tracks the evolutionary relatedness of the fused parts, with thioesterase sequence similarity as a simple predictor.
-- **In plain words**: Microbes make many useful molecules using assembly lines of protein machines, and scientists want to rearrange these lines to make new molecules. This paper describes a way to build many such rearranged hybrids quickly and tests which ones still work. The authors found that combinations of machine parts that are more closely related by evolution were more likely to function, and that one specific end-piece protein's similarity was a good rough guide.
-- **Why it matters**: Engineering these assembly lines has been unpredictable, so a simple compatibility score could help choose which designs to try first when making new natural products. The text reports the relatedness and thioesterase findings for one cyclic depsipeptide scaffold, so how far they generalize to other systems is not shown here.
-- **Background needed**: - Natural products: small molecules made by microbes, often used as drugs or drug leads.
-- Non-ribosomal peptide synthetases (NRPSs): large modular enzymes that build peptides step by step, with each module adding one building block, like stations on an assembly line.
-- Hybrid enzyme: an NRPS made by joining parts from two different assembly lines.
-- Thioesterase: the final enzyme domain that releases the finished molecule from the line.
-- Combinatorics: systematically testing many combinations of parts rather than one design at a time.
-- Phylogeny/evolutionary relatedness: how closely two genes or proteins share a common ancestor, often inferred from sequence similarity. · level: research-level
+- **In one sentence**: A high-throughput platform for building hybrid non-ribosomal peptide synthetase (NRPS) assembly lines finds that hybrid functionality tracks evolutionary relatedness of the fused parts, with thioesterase sequence similarity serving as a simple predictor.
+- **In plain words**: Microbes make many useful molecules, some of them medicines, using giant enzyme assembly lines. Scientists want to swap pieces of these lines to make new molecules, but it is hard to predict which swaps will still work. This paper describes a way to build and test many such swaps at once, and reports that pieces taken from more closely related enzymes were more likely to work together.</plain>
+<parameter name="why">The text reports a measurable link between evolutionary relatedness and engineering success, and suggests a simple similarity score could help choose designs before building them. Its reach beyond the single cyclic depsipeptide scaffold studied is not shown in the text, so generality remains to be tested.
+- **Background needed**: - Natural products: small molecules made by organisms, many with biological activity such as antibiotic effects.
+- NRPS (non-ribosomal peptide synthetase): a modular enzyme assembly line in which each module adds one building block to a growing chain.
+- Hybrid enzyme: a new enzyme made by joining parts from two different natural assembly lines.
+- Thioesterase: the final enzyme module that releases the finished molecule from the assembly line.
+- Combinatorics: systematically trying many combinations of parts to explore possibilities.
+- Depsipeptide: a cyclic molecule built from amino acid-like units joined by both amide and ester bonds.
+- Phylogeny: the evolutionary family tree relating organisms or genes; "relatedness" here refers to how closely related the enzyme sequences are. · level: research-level
 
 <details><summary>Original abstract</summary>
 
@@ -2773,26 +2767,23 @@ Non-ribosomal peptide synthetases (NRPSs) are biosynthetic assembly lines that g
 
 </details>
 
-### [De novo design of high-affinity miniproteins that inhibit α-synuclein fibril formation](https://www.biorxiv.org/content/10.64898/2026.12.14.773951v1)
-*Bachas, S.; Tran, V. Q.; Werner, S. et al.* · `bioengineering` · bioRxiv doi:10.64898/2026.12.14.773951 v1 · relevance 0.06
+### [Synonymous recoding enables single-transformation assembly and subsequent testing of yeast chromosomes with over 13,000 substitutions](https://www.biorxiv.org/content/10.64898/2026.12.14.773977v1)
+*Hull, C. B.; Lusk, D. T.; Moore, E. A. et al.* · `synthetic biology` · bioRxiv doi:10.64898/2026.12.14.773977 v1 · relevance 0.06
 
-- **In one sentence**: Computationally designed miniproteins, built on a β-hairpin template from α-synuclein, bind full-length α-synuclein with nanomolar affinity and slow its aggregation into fibrils in vitro.
-- **In plain words**: Parkinson's disease is linked to a protein called α-synuclein, which can clump into harmful fibrils. This study used computer-based protein design to create small synthetic proteins that grab onto α-synuclein and get in the way of that clumping. In lab tests, the best candidates bound the protein tightly and cut fibril growth by more than 90% at equal concentrations.
-- **Why it matters**: Disordered proteins like α-synuclein have no fixed shape, so they are hard to target with drugs, and this work offers one way to approach them. The results are from test-tube and cell-free experiments only, so whether such binders could work in living systems or as therapies is not shown here.
-- **Background needed**: - Intrinsically disordered protein: a protein without a stable 3D shape, which makes it hard to design binders for.
-- α-synuclein: a brain protein tied to Parkinson's; when misfolded it forms amyloid fibrils, which are rigid, sticky aggregates.
-- Miniprotein: a small, engineered protein (here single-domain) designed to bind a specific target.
-- β-strand / β-hairpin: a flat, paired-up segment of protein chain; here the design copies one such segment from α-synuclein.
-- Binding affinity (KD): how tightly two molecules stick together; lower nanomolar values mean tighter binding.
-- Biolayer interferometry (BLI), flow-induced dispersion analysis (FIDA): lab methods for measuring binding strength in solution or on a sensor.
-- Phage display: a screening method that tests large libraries of proteins for binding.
-- Fc fusion: attaching a protein to an antibody tail piece to make it longer-lasting and easier to handle.
-- Seeded growth: adding existing fibril fragments to speed up aggregation, used to test inhibitors.
-- NMR, circular dichroism, thermal melting: standard tools for checking which parts bind, how the protein folds, and how heat-stable it is. · level: research-level
+- **In one sentence**: Yeast chromosome I was de novo assembled from synthetic DNA fragments in the presence of its native counterpart by using synonymous recoding to diverge the synthetic sequence, with junction divergence correlating with correct assembly across a 30-kb test interval.
+- **In plain words**: Scientists are trying to build new versions of yeast chromosomes from scratch out of chemically made DNA pieces. The problem is that yeast tends to swap the new pieces with the matching sections of its existing chromosome instead of joining the pieces together. The team changed the DNA's spelling, using different but equivalent codons so the proteins stay the same, which made the new pieces differ enough from the original to assemble correctly. They built a version of chromosome I with about 13,500 changes that replaced the native chromosome and kept normal growth in standard lab conditions; a heavier version with about 25,100 changes assembled but could not replace the original.
+- **Why it matters**: It offers a practical route to building and testing large, deliberately altered chromosomes in yeast, which can show how chromosome-scale changes affect cell function and fitness. The text reports results only for one chromosome segment and one replacement strain under lab conditions, so broader applicability to other chromosomes or organisms is not established here.
+- **Background needed**: - Chromosome: a long DNA molecule carrying many genes; budding yeast (S. cerevisiae) is a common model organism.
+- Synthetic genomics: designing and chemically making DNA, then assembling it into working chromosomes.
+- Homologous recombination: a cell's natural process of exchanging DNA between sequences that closely match; here it competes with assembly of the new pieces.
+- Synonymous codons: different three-letter DNA codes for the same amino acid, so changing them alters the DNA but not the protein.
+- Recoding: rewriting a gene's DNA with synonymous codons, here at chromosome scale.
+- Euploid: having the normal number of each chromosome set.
+- Congener: a closely related species; S. eubayanus is a related yeast species whose codons were used in one design. · level: research-level
 
 <details><summary>Original abstract</summary>
 
-De novo protein design enables programmable molecular recognition, yet intrinsically disordered proteins (IDPs) remain challenging targets because they lack well-defined structural interfaces. -synuclein (Syn), a protein involved in synaptic vesicle regulation, undergoes pathological aggregation into amyloid fibrils associated with Parkinson's disease and related synucleinopathies. Selective stabilization of local conformational states offers a potential strategy for modulating amyloid assembly. Here, we use {beta}-strand augmentation as a design principle and the Syn segment encompassing the AS69-bound {beta}-hairpin core as a biologically informed template to generate miniproteins that inhibit fibril formation. Combining generative protein design with rapid cell-free expression and biolayer interferometry (BLI), we identified BB-6, a single-domain miniprotein with a dissociation constant (KD) of 60.1 nM for full-length Syn, from an initial panel of 24 designs. Flow-induced dispersion analysis (FIDA) independently supported recognition of full-length monomeric Syn in solution, yielding an apparent KD of 31 nM. Subsequent phage-display screening of 1,000 computationally designed miniproteins expanded the sequence and predicted scaffold diversity of the binder panel. Selected fragment crystallizable (Fc) fusions exhibited apparent single-digit nanomolar binding affinities. BB-6 and HS-31 retained nanomolar binding to the familial Parkinson's disease-associated A53T and E46K variants. Chemical protein footprinting and residue-resolved nuclear magnetic resonance (NMR) measurements supported recognition of the intended Syn region, while circular dichroism (CD) revealed binding-associated gains in ordered secondary structure. BB-6 exhibited low nonspecific binding in a baculovirus-particle enzyme-linked immunosorbent assay (BVP ELISA) in both His-tagged and Fc-fused formats. HS-31 displayed an apparent melting temperature of 76 {degrees}C, and BB-6 remained incompletely unfolded at 90 {degrees}C. Both miniproteins inhibited spontaneous aggregation at substoichiometric concentrations, reduced elongation-dominated seeded growth by more than 90% at equimolar concentrations relative to Syn monomer. Together, these findings demonstrate that biologically informed conformational templates, generative protein design and experimental optimization enable the engineering of high-affinity, thermally robust miniproteins that modulate the assembly of IDPs, providing a framework for targeting pathological protein aggregation.
+Synthetic genomics enables direct tests of how chromosome-scale changes affect cellular function and fitness, but de novo assembly of whole chromosomes remains a major bottleneck. The budding yeast Saccharomyces cerevisiae efficiently assembles complete bacterial genomes and large segments of mammalian genomes from overlapping fragments. However, de novo assembly of synthetic versions of its own chromosomes is hindered by the ability of incoming fragments to recombine with homologous sequences in the corresponding native chromosome rather than with one another. Here, we overcome this limitation using chromosome-scale synonymous recoding to introduce substantial nucleotide divergence between the synthetic DNA fragments being assembled and the native chromosome while preserving protein sequences and most intergenic DNA. Across a 30-kb interval spanning approximately one-sixth of Chromosome I, we compared four recoding designs--two based on naturally occurring synonymous variants from related species and two using distinct synthetic schemes--and found that junctions with greater divergence from the native sequence were assembled correctly more often. We then assembled two whole-chromosome designs containing 13,502 and 25,134 substitutions, each from 55 synthetic DNA fragments in single transformations. We recovered multiple complete chromosome assemblies for both designs, but only the less extensively recoded design could replace native Chromosome I. This design used synonymous codons from the distantly related congener S. eubayanus and yielded a euploid strain with no detectable growth impairment under standard laboratory conditions. These results establish a platform for assembling synthetic yeast chromosomes in vivo in the presence of their native counterparts and testing how defined chromosome-scale changes affect cellular function and fitness.
 
 </details>
 
@@ -2801,15 +2792,15 @@ De novo protein design enables programmable molecular recognition, yet intrinsic
 ### [Environmental fluctuations can undermine microbial cooperative resistance in chemostat models](https://arxiv.org/abs/2612.23793)
 *Shaurya Pratap Singh, Llu\'is Hern\'andez Navarro, Mauro Mobilia* · `q-bio.PE` · arXiv:2612.23793v1 · relevance 0.11
 
-- **In one sentence**: A stochastic chemostat model of beta-lactamase-producing bacteria, where a fluctuating carrying capacity switches randomly between two values, shows that environmental variability can raise the extinction probability of enzyme-producing cells compared with a constant environment.
-- **In plain words**: The paper studies bacteria that protect themselves from an antibiotic by breaking it down together, while their food supply rises and falls at random. The authors model this as a race between the population dying out and the drug being cleared away. They report that the random switching between rich and scarce food periods often makes extinction more likely than it would be if food stayed constant.
-- **Why it matters**: It shows that changes in the environment can interact with cooperative resistance, so resistance may be less stable than models with fixed conditions suggest. The text does not say how far the results carry over to real infections or lab experiments, so that link is unverified.
-- **Background needed**: - Chemostat: a lab vessel where fresh nutrient flows in and culture flows out at a steady rate, used to model populations.
-- Beta-lactamase: an enzyme some bacteria make that breaks down beta-lactam antibiotics such as penicillin.
-- Cooperative defence: producers pay a cost to make the enzyme, which protects the whole population, including neighbours.
-- Carrying capacity: the maximum population the environment can support; here it switches randomly between high and low values.
-- Demographic fluctuations: random chance in births and deaths, which matters most when populations are small.
-- Extinction probability and mean extinction time: how likely a population is to die out and how long that usually takes. · level: research-level
+- **In one sentence**: A stochastic chemostat model of beta-lactamase-producing bacteria shows that random switching between abundant and scarce nutrient periods can raise the chance that enzyme-producing cells go extinct before they degrade the antibiotic.
+- **In plain words**: This paper studies bacteria that resist an antibiotic by releasing an enzyme that breaks the drug down, a shared defence that helps the whole group. The researchers modelled these bacteria in a constant-flow culture vessel where food supply switches randomly between plenty and scarcity. They found that these food swings often make the population more likely to die out, because low-food periods shrink the population and amplify random chance effects.
+- **Why it matters**: It suggests that fluctuating environments, not just average conditions, can weaken cooperative drug resistance, which may matter for how resistance spreads in infections or treatment settings. The text alone does not show how directly the model maps onto real patients or lab systems, so that link remains open.
+- **Background needed**: - Chemostat: a lab vessel with continuous inflow of fresh nutrient and outflow of culture, used to model microbial populations.
+- Beta-lactamase: an enzyme some bacteria secrete to break down beta-lactam antibiotics such as penicillin.
+- Cooperative resistance: the enzyme protects all nearby cells, so producers pay a cost that others can exploit.
+- Carrying capacity: the maximum population the environment can support; here it switches randomly between two values.
+- Extinction probability and mean extinction time: how likely the population dies out and how long that takes.
+- Demographic fluctuations: random variation from individual births and deaths, important when populations are small. · level: research-level
 
 <details><summary>Original abstract</summary>
 
@@ -2820,16 +2811,16 @@ Microbes often evolve in fluctuating environments, where toxin concentrations an
 ### [The outbreak size in SIR-type models scales as $1-1/R_0^2$](https://arxiv.org/abs/2612.24220)
 *Benjamin F. Maier* · `q-bio.PE` · arXiv:2612.24220v1 · relevance 0.07
 
-- **In one sentence**: The paper rewrites the SIR final-size equation using a logarithmic mean, which yields closed-form bounds on outbreak size as a function of R0, including the simple lower bound Omega >= 1 - 1/R0^2, and derives a heuristic for the effect of reducing R0 and closed-form approximations for the timing of peak prevalence.
-- **In plain words**: When an infectious disease spreads through a population, a central question is what fraction of people will eventually get infected. This paper gives simple formulas that estimate that fraction from the basic reproduction number R0 (the average number of people one case infects in a fully susceptible population), without having to solve the usual equation numerically. It also estimates how much an outbreak shrinks when measures such as distancing lower the effective reproduction number, and when the peak of infections occurs.
-- **Why it matters**: Quick, checkable formulas can help during fast-moving outbreaks when a rough first estimate is needed before detailed models are ready. The text reports a tested age-structured, COVID-19-like model, but it does not say how these formulas would perform against real surveillance data, so their practical use remains to be judged.
-- **Background needed**: - SIR model: a standard model that splits a population into susceptible, infected and recovered people.
-- Basic reproduction number R0: average number of secondary infections from one case in a fully susceptible population; an outbreak grows only if R0 > 1.
-- Final size (outbreak size): the fraction of the population that is eventually infected.
-- Transcendental equation: an equation with no simple algebraic solution, usually solved numerically.
-- Kermack–McKendrick approximation: an older approximate solution that is only accurate near the threshold R0 = 1.
-- Logarithmic mean and classical mean inequalities: a way of averaging two numbers that lets one squeeze the answer between simple bounds.
-- Effective reproduction number Re: the same quantity after interventions such as contact reduction. · level: intermediate
+- **In one sentence**: The paper rewrites the final-size equation of SIR epidemic models in terms of a logarithmic mean, yielding closed-form bounds such as Omega >= 1 - 1/R0^2 and a heuristic for the relative outbreak reduction under mitigation.
+- **In plain words**: The paper asks how large an epidemic gets in total, once it has run its course, in a standard model where people move from susceptible to infected to recovered. That total is normally found by solving an equation with no simple formula, so the authors show it can be written using a "logarithmic mean" (a kind of average of two numbers), which lets known inequalities between averages give simple formulas that bracket the answer.
+- **Why it matters**: Simple closed-form estimates are useful for quick first assessments when a situation is changing fast, such as early in a new outbreak. The text reports the bounds are accurate to a few percent in the basic model and holds up in a more complex age-structured, COVID-19-like model, but the broader practical value is the authors' own claim and has not been independently tested here.
+- **Background needed**: - SIR model: a standard epidemic model splitting a population into susceptible, infected and recovered groups.
+- Basic reproduction number R0: the average number of people one case infects in a fully susceptible population; R0 > 1 means an outbreak can grow.
+- Final outbreak size: the fraction of the population that is eventually infected over the whole epidemic.
+- Transcendental equation: an equation mixing exponentials with the unknown, which generally has no simple solved form and must be solved numerically.
+- Kermack and McKendrick: the 1927 authors of the SIR model, whose approximation works only near the threshold R0 = 1.
+- Logarithmic mean: the average of two numbers a and b defined as (a - b)/(ln a - ln b); classical inequalities order it against simpler means.
+- Mitigation: measures such as contact reduction that lower the effective reproduction number from R0 to Re. · level: research-level
 
 <details><summary>Original abstract</summary>
 
@@ -2842,16 +2833,16 @@ The final size of an epidemic outbreak in susceptible-infected-recovered (SIR) m
 ### [Adjusting for premorbid differences partly attenuates the association between traumatic brain injury and dementia: a prospective cohort study in UK Biobank](https://www.medrxiv.org/content/10.64898/2026.12.14.26370409v1)
 *Alabdulsalam, A.; West, S.; Kirkwood, M. L. et al.* · `epidemiology` · medRxiv doi:10.64898/2026.12.14.26370409 v1 · relevance 0.12
 
-- **In one sentence**: In UK Biobank, a prospective cohort of about 500,000 adults, the authors test whether pre-existing sociodemographic, lifestyle and health differences explain part of the association between hospital-recorded traumatic brain injury (TBI) and later all-cause dementia, finding that adjustment attenuates the hazard ratio from 2.00 to 1.68.
-- **In plain words**: People who suffer a head injury often differ from others in ways that were already present before the injury, such as income, body weight, mood or health habits. This study used data from about 500,000 UK adults to ask how much of the higher dementia risk seen after head injury is explained by those earlier differences. Accounting for them reduced the estimated extra risk by about a third, though a substantial association remained.
-- **Why it matters**: Head injury is a known risk factor for dementia, and this paper suggests that part of that link may reflect who is injured rather than the injury itself, which matters for how researchers interpret the association. The authors note that the shared factors, such as depression, deprivation and cardiometabolic medication use, could also be targets for intervention, though the study does not test this.
-- **Background needed**: - Traumatic brain injury (TBI): damage to the brain from a blow or jolt to the head; this study only counts injuries recorded in hospital records, so milder injuries are likely missed.
+- **In one sentence**: In UK Biobank, a prospective cohort of about 500,000 adults, the authors test whether pre-existing sociodemographic, lifestyle and health differences explain part of the association between hospital-recorded traumatic brain injury (TBI) and later all-cause dementia, finding roughly a 32% attenuation of the hazard ratio after adjustment.
+- **In plain words**: People who suffer a head injury often differ from others in ways that also raise dementia risk, such as depression, deprivation, obesity and risk-taking. This study followed about 500,000 UK adults over a median of 13.6 years and found that head injuries recorded in hospital were linked to dementia, but that accounting for these pre-existing differences weakened that link by about a third. The authors suggest part of the extra dementia risk after injury may reflect who was injured to begin with, not the injury alone.
+- **Why it matters**: Head injury is often treated as a direct cause of dementia, so separating injury effects from pre-existing differences matters for how studies are designed and interpreted. The result is observational, and the authors note that hospital records miss milder injuries, so it cannot show how much of the link is causal.
+- **Background needed**: - Traumatic brain injury (TBI): damage to the brain from an external blow or jolt, here identified from hospital diagnosis codes (ICD-10).
 - Dementia: a group of conditions involving progressive memory and thinking decline.
-- UK Biobank: a large UK health research database that follows volunteers over time and links to hospital and death records.
-- Prospective cohort study: participants are followed forward in time, so earlier factors can be compared with later outcomes.
-- Cox regression and hazard ratio (HR): a method for estimating how much faster an event happens in one group than another; HR 2.00 means roughly double the rate, and 1.68 means about 68% higher.
-- Confounding and adjustment: statistically accounting for other factors that differ between groups so they do not distort the comparison.
-- Limitations noted by the authors: the cohort is healthier and less deprived than the general UK population, which may limit how well the results generalise. · level: intermediate
+- UK Biobank: a large UK health research database that followed participants over many years and linked them to hospital records.
+- Cox regression: a statistical method estimating how quickly an event happens over time; a hazard ratio (HR) above 1 means higher risk, below 1 lower risk.
+- Confounding: when a third factor is linked to both the exposure and the outcome, making an association look stronger or weaker than it truly is.
+- Attenuation: here, the association shrinks after adjusting for other variables (HR from 2.00 to 1.68).
+- Cohort limits: participants are healthier and less deprived than the general UK population, and TBI was found only through hospital records. · level: intermediate
 
 <details><summary>Original abstract</summary>
 
@@ -2862,17 +2853,16 @@ Background: Traumatic brain injury (TBI) is consistently associated with later d
 ### [Erythrocyte delta-6 desaturase index and PREVENT-predicted 10-year heart failure risk: NHANES 2021-2023](https://www.medrxiv.org/content/10.64898/2026.12.11.26370286v1)
 *Yu, B.; Cheng, Z.; Chen, G. et al.* · `epidemiology` · medRxiv doi:10.64898/2026.12.11.26370286 v1 · relevance 0.11
 
-- **In one sentence**: In a cross-sectional NHANES 2021-2023 sample of 3,831 adults without known cardiovascular disease, higher erythrocyte D6D index (DGLA/LA ratio) was associated with higher PREVENT-estimated 10-year heart failure risk, with the link weakening after adjustment for hsCRP.
-- **In plain words**: This study asks whether a marker of how the body processes fats in its red blood cells is linked to a calculated estimate of the chance of developing heart failure over the next ten years. Using a large US national health survey, the researchers found that people with a higher ratio of two fatty acids in their red blood cells tended to have a higher predicted risk. The link was modest and the study only measured risk estimates, not actual heart failure cases.
-- **Why it matters**: It is a possible early, blood-based signal that could be tied to heart failure risk, which is a major cause of illness in older adults. The text does not show whether it adds useful prediction beyond existing risk factors; the authors themselves say prospective studies with observed heart failure events are needed.
-- **Background needed**: - Heart failure: a condition where the heart cannot pump blood effectively as well as it should.
-- PREVENT equations: a published tool that estimates a person's chance of cardiovascular events over 10 years from routine measures such as age, sex, and blood tests. This study used it to calculate predicted heart failure risk, not observed cases.
-- Fatty acids: fats that make up cell membranes; the body converts some into related molecules using enzymes called desaturases.
-- D6D index: here, the ratio of dihomo-gamma-linolenic acid (DGLA) to linoleic acid (LA) in red blood cells, used as a rough marker of enzyme activity in fat metabolism.
-- Survey-weighted regression: a statistical method that adjusts results so a national survey represents the wider population.
-- Logit transformation: a mathematical rescaling of risk percentages so that statistical models behave well.
-- hsCRP (high-sensitivity C-reactive protein): a blood marker of inflammation; adding it weakened the association.
-- Cross-sectional: data collected at one point in time, so it shows association, not cause. · level: research-level
+- **In one sentence**: In a cross-sectional NHANES 2021-2023 sample of 3,831 adults without prior cardiovascular disease, a higher erythrocyte D6D index (DGLA/LA ratio) was associated with higher PREVENT-calculated 10-year heart failure risk, with the association attenuated after adjusting for hsCRP.
+- **In plain words**: This study asks whether a blood marker of how the body processes fats is linked to a calculated estimate of the chance of developing heart failure over the next ten years. Using a large national U.S. health survey, the researchers found that people with a higher ratio of two fatty acids in their red blood cells tended to have higher estimated risk scores. The link is an association in a single snapshot of data, so it does not show that the marker causes heart failure.
+- **Why it matters**: Heart failure is a common and serious condition, and blood fatty-acid markers are a possible route to better risk estimates. The text does not show whether the marker predicts actual heart failure events; the authors explicitly say prospective studies with observed events are still needed.
+- **Background needed**: - Heart failure: a condition where the heart cannot pump blood well enough to meet the body's needs.
+- PREVENT equations: a risk calculator that estimates the chance of cardiovascular events over 10 years from routine factors such as age, sex and health measures; here it is used as a calculated score, not observed outcomes.
+- Fatty acids in red blood cells: fats the body builds into cell membranes; their relative levels reflect how the body processes them.
+- D6D index: the ratio of dihomo-gamma-linolenic acid (DGLA) to linoleic acid (LA), a rough measure of activity of the delta-6 desaturase enzyme.
+- NHANES: a nationally representative U.S. survey that combines interviews, exams and lab tests; analyses use survey weights to reflect the population.
+- hsCRP: high-sensitivity C-reactive protein, a blood marker of inflammation.
+- Cross-sectional: data collected at one point in time, so it shows association, not cause or future outcome. · level: research-level
 
 <details><summary>Original abstract</summary>
 
@@ -2885,16 +2875,15 @@ Background The association between the erythrocyte delta-6 desaturase (D6D) inde
 ### [Brazilian clinicians' perspectives on bacteriophage therapy for bacterial infections: awareness, acceptance, and implementation requirements](https://www.medrxiv.org/content/10.64898/2026.12.14.26370421v1)
 *Sousa, C. E. M. d.; Silva-Junior, E. J. d.; Carvalho, L. M. d. et al.* · `infectious diseases` · medRxiv doi:10.64898/2026.12.14.26370421 v1 · relevance 0.08
 
-- **In one sentence**: A cross-sectional online survey of 319 Brazilian clinicians found that awareness of bacteriophage therapy varied sharply by specialty, and that among aware respondents, willingness to consider it was high but conditional on more clinical evidence, funding, and production infrastructure.
-- **In plain words**: This paper looks at how doctors in Brazil feel about using viruses that attack bacteria, called bacteriophages, to treat infections that antibiotics no longer cure. The researchers surveyed 319 clinicians online in 2024 and asked what they knew, whether they would consider the treatment, and what would be needed before it could be used. About half had heard of the approach, mostly infectious disease specialists, and nearly all of those who had heard of it said they would consider it if it were medically appropriate.
-- **Why it matters**: Antibiotic resistance is a growing concern, so whether doctors are ready to use alternatives such as phage therapy matters for how it could be adopted. The main limits are that this is a survey of attitudes rather than of patient outcomes, and that the willingness figure applies only to the 167 respondents who were already aware, so it should not be read as national support.
-- **Background needed**: - Antimicrobial resistance: bacteria evolve so that common antibiotics stop working, making some infections harder to treat.
-- Bacteriophages ("phages"): viruses that infect and kill specific bacteria; they are not active against humans.
-- Phage therapy: using such viruses as a medicine; it is still experimental or used under special conditions in most countries.
-- Cross-sectional survey: a one-time questionnaire given to a group at a single point in time; it shows associations, not cause and effect.
-- Chi-square / Fisher's exact tests: standard statistical tests for comparing proportions between groups.
-- Diabetic foot infection: a serious infection in the foot of a person with diabetes, often hard to treat.
-- Prosthetic and orthopaedic device infection: infection around implanted joints, plates or other hardware. · level: introductory
+- **In one sentence**: A cross-sectional online survey of 319 Brazilian clinicians found that awareness of bacteriophage therapy varied sharply by specialty, and that aware respondents were willing to consider it but cited needs for more clinical evidence, funding and production infrastructure.
+- **In plain words**: Phage therapy uses viruses that infect bacteria as a treatment for infections, which may matter when antibiotics stop working. This study asked Brazilian doctors and other clinicians, through an online questionnaire in mid-2024, whether they had heard of the approach, whether they would consider using it, and what would be needed before it could be used in practice.
+- **Why it matters**: Antibiotic resistance is a growing problem, so whether clinicians know about and accept alternatives like phage therapy affects whether such treatments could ever reach patients. The text reports survey results only, so it does not show how these views would translate into actual use or outcomes.
+- **Background needed**: - Antimicrobial resistance: bacteria evolve so that standard antibiotics no longer work well.
+- Bacteriophages (phages): viruses that infect and kill specific bacteria; they are naturally abundant and highly specific.
+- Phage therapy: using phages to treat infections; it is not yet a routine treatment in most health systems.
+- Cross-sectional survey: a one-time snapshot of respondents' opinions, not a test of treatment effects.
+- Statistical tests used: chi-square and Fisher's exact tests compare proportions between groups; a P value below 0.05 is conventionally considered statistically significant.
+- Key findings: 52.4% of respondents had prior awareness; 96% of infectious disease specialists versus 44.2% of other specialists were aware; among the 167 aware respondents, 99.4% were willing to consider use; the most cited possible uses were diabetic foot infections (51.5%) and skin infections (39.5%). · level: intermediate
 
 <details><summary>Original abstract</summary>
 
@@ -2905,15 +2894,16 @@ Background: Bacteriophage therapy has gained renewed attention as a potential st
 ### [Improving patient-centered communication and antibiotic use with information sheets for acute respiratory tract infections: study protocol for a pragmatic cluster randomized trial in Danish general practice (INFO-ARTI).](https://www.medrxiv.org/content/10.64898/2026.12.14.26370398v1)
 *Eggers-Kaas, L.; Jarboel, D. E.; Mygind, A. et al.* · `infectious diseases` · medRxiv doi:10.64898/2026.12.14.26370398 v1 · relevance 0.08
 
-- **In one sentence**: This is a study protocol for a planned pragmatic cluster randomized trial testing whether three patient information sheets on acute respiratory tract infections, used in Danish general practice, reduce antibiotic prescribing at the first consultation and improve patient-centered communication.
-- **In plain words**: Doctors often prescribe antibiotics for common infections of the throat, sinuses and airways, even though many of these infections are viral and antibiotics do not help them. This protocol describes a planned study in Denmark where whole general practices would be randomly assigned either to use three printed or digital information sheets for patients or to continue usual care. The study will then compare how often antibiotics are prescribed at the first visit and how the conversations go.
-- **Why it matters**: Antibiotic overuse drives antimicrobial resistance, which makes infections harder to treat, so tools that help doctors and patients talk through the risks and benefits of antibiotics are of wide interest. The text is only a protocol, so it reports no results, and whether the sheets change prescribing is not yet known.
-- **Background needed**: - Antibiotics kill bacteria but not viruses; many respiratory infections such as colds, sore throats, sinusitis and bronchitis are mostly viral.
-- Antimicrobial resistance: bacteria becoming less responsive to antibiotics as they are used, which is why any unnecessary use matters.
-- General practice (primary care) in Denmark accounts for about 75% of antibiotic prescriptions, according to the text.
-- Patient-centered communication: a consultation style that explores the patient's concerns and shares decisions with them.
-- Cluster randomized trial: whole groups (here, general practices) are randomly assigned to an intervention or usual care, rather than individual patients.
-- A study protocol is the plan published before the trial runs; it does not contain findings. · level: intermediate
+- **In one sentence**: A study protocol for a pragmatic cluster randomized trial in Danish general practice testing whether three patient information sheets on acute pharyngotonsillitis, rhinosinusitis and bronchitis reduce antibiotic prescribing at the first visit and improve patient-centered communication.
+- **In plain words**: This is a plan for a trial, not a result. Doctors in Danish family practices would either give patients printed information sheets about common respiratory infections (sore throat, sinus infection, bronchitis) or continue usual care, and researchers would compare how often antibiotics are prescribed at the first visit. The text describes the design but does not report any findings yet.
+- **Why it matters**: Antibiotic overuse drives antimicrobial resistance, and respiratory infections are among the most common reasons general practices prescribe them. The text argues that patient-centered communication may help, but the trial's effect is unknown until results are published.
+- **Background needed**: - Antibiotics treat bacterial infections; many respiratory infections are viral and do not benefit from them.
+- Antimicrobial resistance: bacteria become harder to treat as antibiotics are used, so any unnecessary use adds to the problem.
+- General practice (family doctors) writes about 75% of antibiotic prescriptions in Denmark, per the text.
+- Acute respiratory tract infections (ARTIs) include sore throat, sinus infection and bronchitis.
+- Cluster randomized trial: whole practices, not individual patients, are randomly assigned to intervention or usual care.
+- Pragmatic trial: designed to reflect routine clinical settings.
+- A study protocol describes planned methods before data are collected. · level: intermediate
 
 <details><summary>Original abstract</summary>
 
@@ -2926,17 +2916,16 @@ Abstract Background Facing a post-antibiotic era in which antibiotics will no lo
 ### [Examining the 'last mile of non-institutional deliveries in India: An analysis of state-level trends across three rounds of the National Family Health Survey (NFHS-4 to NFHS-6)](https://www.medrxiv.org/content/10.64898/2026.12.14.26370402v1)
 *Ghoshal, R.; Patil, P.; Kaur, J. et al.* · `public and global health` · medRxiv doi:10.64898/2026.12.14.26370402 v1 · relevance 0.06
 
-- **In one sentence**: An ecological analysis of three National Family Health Survey rounds (NFHS-4 to NFHS-6) tracking the prevalence of non-institutional (home) deliveries across 34 Indian states and union territories, with attention to slowing declines, rising relative variation, and stable state rankings.
-- **In plain words**: India has pushed hard to get women to give birth in health facilities rather than at home. This study looked at survey data from 2015-16 to 2023-24 to see how the share of home births changed in each state and territory. It found the national share fell from about 21% to under 10%, but the drop slowed recently and some states got worse.
-- **Why it matters**: Home births are a useful signal of which groups still struggle to reach maternity care, even as national averages improve. The paper suggests that the remaining gaps may need state-specific responses rather than one uniform programme, though its conclusions rest on aggregate state-level data and cannot show why differences exist.
-- **Background needed**: - Institutional delivery: giving birth in a hospital or health facility, which India promotes through cash incentives and health infrastructure.
-- Non-institutional delivery: birth at home or elsewhere outside a facility.
-- National Family Health Survey (NFHS): large, repeated household surveys run in India; this study uses rounds 4, 5 and 6.
-- Ecological study: analyses groups (here, states) rather than individual women, so it cannot prove individual-level causes.
+- **In one sentence**: An ecological analysis of three National Family Health Survey rounds (NFHS-4 to NFHS-6) tracking state-level trends in non-institutional (home) deliveries across 34 Indian states and union territories, using percentage-point change, coefficient of variation and Spearman rank correlation.
+- **In plain words**: India has steadily moved more births into hospitals and clinics, but a stubborn share of women still give birth at home or outside a health facility. This study looked at survey data from 2015-16 to 2023-24 across Indian states and territories to see how fast that share fell and where it fell most slowly. The national share dropped from about 21% to under 10%, but the decline slowed in the latest period and remained very uneven between states.
+- **Why it matters**: Home births that remain after years of national programmes may show which groups are still hard to reach, so the pattern matters for maternal health policy. The text reports descriptive trends only, so it does not show why the differences exist or whether specific schemes caused the changes.
+- **Background needed**: - Institutional delivery: giving birth in a hospital, clinic or other health facility.
+- National Family Health Survey (NFHS): large, repeated household surveys run in India; rounds are labelled by number and years of fieldwork.
+- Ecological study: compares groups (here, states) using aggregate figures rather than individual women's records.
 - Percentage-point change: the simple difference between two percentages (e.g., 21% to 10% is an 11-point drop).
-- Coefficient of variation: a measure of spread relative to the average; a rise means states differ more in proportion to their averages.
-- Spearman's rank correlation: a score from -1 to 1 for how similarly states are ordered across two surveys; 0.956 means the ordering barely changed.
-- Ecological and aggregate data cannot tell whether the people giving birth at home were the same across rounds. · level: intermediate
+- Coefficient of variation: spread of values relative to their average; a rising value means states differ more in relative terms even if absolute gaps shrink.
+- Spearman's rank correlation (rho): a score from -1 to 1 for how consistently states keep their order across surveys; values near 1 mean the ranking barely changed.
+- The paper frames non-institutional births as a possible marker of residual inequity and notes that women's choices should be respected. · level: intermediate
 
 <details><summary>Original abstract</summary>
 
@@ -2947,15 +2936,16 @@ India has made substantial progress in expanding institutional delivery coverage
 ### [Estimated Impact of Medicaid Work Requirements on Overdose Deaths and Costs: A Simulation Modeling Study](https://www.medrxiv.org/content/10.64898/2026.12.14.26370435v1)
 *Chatterjee, A.; Zwick, H.; Vititow, J. et al.* · `health policy` · medRxiv doi:10.64898/2026.12.14.26370435 v1 · relevance 0.06
 
-- **In one sentence**: A state-transition simulation model estimating how federal Medicaid work requirements could change time on opioid use disorder medications, fatal overdoses, and health and carceral costs in Massachusetts, Kentucky, and exploratory national scenarios.
-- **In plain words**: Medicaid is the US public health insurance program for low-income people, and some states may require enrollees to work or meet similar activity rules to keep coverage. This study used a computer simulation of people who use opioids and are on Medicaid to estimate what happens to their medication treatment, overdose deaths, and costs if such requirements take effect. The authors report that over five years, the model projects fewer months on opioid treatment medications and more overdose deaths than a scenario without the requirements, with costs also rising.
-- **Why it matters**: Medicaid is the largest single payer for medications for opioid use disorder, so changes to enrollment rules could affect overdose deaths directly. The findings are model projections rather than observed outcomes, so they depend on the assumptions built into the simulation; the abstract also notes limited high-quality data for other states.
-- **Background needed**: - Medicaid: a joint federal-state US health insurance program for people with low incomes.
-- Work requirements: rules that would require enrollees to work or do qualifying activities to keep coverage, with exemptions for some people.
-- Opioid use disorder (OUD): a medical condition involving problematic opioid use; medications for OUD (MOUD), such as buprenorphine or methadone, reduce overdose risk.
-- Simulation modeling: a computer model that projects outcomes over time by moving simulated people between health states, using assumed rates.
+- **In one sentence**: A state-transition simulation model estimates how Medicaid work requirements would change time on medications for opioid use disorder, fatal overdoses, and health and carceral costs in the US overall and in Massachusetts and Kentucky.
+- **In plain words**: Medicaid is the US public health insurance program for people with low incomes. Work requirements would make some enrollees lose coverage if they do not meet work or exemption rules, and this study asks what that would do to people who use opioids and rely on addiction medications. The authors built a computer simulation of the population and compared a world with work requirements to one without them.
+- **Why it matters**: Medicaid is the largest single payer for medications for opioid use disorder, so coverage losses could translate into more overdose deaths and added costs. The estimates are model projections, not observed outcomes, so they depend on the model's assumptions, but they point to exemption verification as a possible lever for states.
+- **Background needed**: - Opioid use disorder (OUD): a medical condition involving compulsive use of opioids such as heroin or prescription painkillers.
+- Medications for OUD (MOUD): drugs such as methadone, buprenorphine, and naltrexone that reduce overdose risk and cravings.
+- State-transition simulation: a model that moves a synthetic population through health states (for example, on medication, off medication, dead) over time, using assumed probabilities.
+- Medicaid work requirements: rules that would require certain enrollees to show work, school, or training hours, or qualify for an exemption, to keep coverage.
+- Coverage loss and exemption verification: people may lose coverage through paperwork or verification failures even if they qualify for an exemption; the study varies this rate.
 - Sensitivity analysis: rerunning the model with different assumptions to see how much the results change.
-- Carceral costs: costs related to incarceration and the justice system. · level: intermediate
+- Carceral costs: costs linked to incarceration. · level: research-level
 
 <details><summary>Original abstract</summary>
 
@@ -2968,17 +2958,17 @@ Question: How will Medicaid work requirements affect access to medications for o
 ### [Aperiodic neural activity predicts the effect of dopaminergic medication on Parkinson's disease symptom laterality](https://www.medrxiv.org/content/10.64898/2026.12.14.26370410v1)
 *Amato, L. G.; Angiolelli, M.; Gallo, E. et al.* · `neurology` · medRxiv doi:10.64898/2026.12.14.26370410 v1 · relevance 0.16
 
-- **In one sentence**: In 20 Parkinson's patients scanned with resting MEG both on and off dopaminergic medication, the authors report that directional asymmetry in aperiodic neural activity, measured via avalanche transition matrices, tracks symptom laterality and predicts medication-induced change in it.
-- **In plain words**: Parkinson's disease often affects one side of the body more than the other, and it is unclear what brain activity underlies that one-sidedness or how medication changes it. This study recorded resting brain magnetic activity from 20 patients, once with their medication and once without, and looked at how "bursts" of activity tend to travel between brain regions. The authors report that the direction of this travel, measured as an asymmetry, related to symptom severity and imbalance between the two sides, and that changes in it under medication predicted how the medication shifted symptom laterality, with 88% accuracy.</plain>
-<parameter name="why">If replicated, a measure from resting brain recordings that tracks side-specific symptoms and treatment response could help characterize individual patients. The text alone does not show how the 88% accuracy was validated, whether it was tested on held-out data, or how well it generalizes to other cohorts, so its practical value is uncertain.</why>
-<parameter name="background">- Parkinson's disease: a neurological condition involving loss of dopamine-producing cells, causing movement symptoms such as tremor and stiffness; symptoms often start on one side of the body.
-- Dopaminergic medication: drugs such as levodopa that raise dopamine levels; "ON" and "OFF" refer to whether a patient has taken them.
-- MEG (magnetoencephalography): a method that measures the tiny magnetic fields produced by brain activity, recorded here while patients rest.
-- Aperiodic activity: the background, non-rhythmic part of brain signals, as opposed to clear oscillations such as alpha waves.
-- Neuronal avalanches: cascades of brief bursts of activity spreading through brain networks; an avalanche transition matrix records the likelihood of bursts moving from one region to another.
-- Asymmetry: a measure of whether propagation is stronger in one direction than the reverse.
-- Correlation (rho): a statistic from -1 to 1 showing how closely two measures move together; p-values indicate how unlikely such a result is by chance.</why>
-<parameter name="difficulty">research-level
+- **In one sentence**: In 20 Parkinson's patients scanned with resting MEG both on and off dopaminergic medication, the directional asymmetry of aperiodic activity in avalanche transition matrices tracked symptom side and, for one left-occipital/right-frontal pair, predicted medication-driven changes in symptom laterality.
+- **In plain words**: Parkinson's disease often affects one side of the body more than the other, and medication does not always change that imbalance in the same way. This study recorded resting brain magnetic activity from 20 patients with and without their medication and looked at the direction in which bursts of brain activity tend to spread. The authors report that these spreading patterns matched how strongly and on which side symptoms appeared, and that changes in one pattern predicted how the medication shifted the side-to-side imbalance.
+- **Why it matters**: It offers a possible non-motor, resting-state marker of how Parkinson's symptoms are lateralised and how a patient responds to dopaminergic treatment, which could matter for personalised treatment. The text reports only correlations and a single 88% accuracy figure in a small sample of 20 patients, so the findings need replication in larger, independent groups before any clinical use.
+- **Background needed**: - Parkinson's disease: a neurological disorder with movement symptoms such as tremor and slowness, usually starting on one side of the body.
+- Dopaminergic medication: drugs such as levodopa that replace or boost dopamine, a brain chemical involved in movement.
+- Resting-state MEG: magnetoencephalography records the tiny magnetic fields produced by brain activity while a person rests, without asking them to do anything.
+- Aperiodic activity: the background, non-rhythmic part of brain signals, as opposed to the regular oscillations (rhythms) that are usually analysed.
+- Avalanches: brief cascades of neural activity that spread across the brain; avalanche transition matrices record which regions tend to trigger which others.
+- Asymmetry (propagation bias): when activity tends to flow more in one direction between two regions than the reverse.
+- Intra- vs interhemispheric: within one brain hemisphere versus between the left and right hemispheres.
+- Correlation (rho): a measure of how closely two quantities move together, from -1 to 1; p-values indicate how unlikely such a result is by chance. · level: research-level
 
 <details><summary>Original abstract</summary>
 
@@ -2989,16 +2979,16 @@ Motor-symptom laterality is a defining clinical feature of Parkinson's disease, 
 ### [When Breathing Loses Its Rhythm: Exercise Unmasks Ventilatory Instability After Stroke](https://www.medrxiv.org/content/10.64898/2026.12.11.26370289v1)
 *Engler, A.; Vidoni, E. D.; Vetter, E. et al.* · `neurology` · medRxiv doi:10.64898/2026.12.11.26370289 v1 · relevance 0.13
 
-- **In one sentence**: In a secondary analysis of baseline treadmill tests from 48 people with chronic stroke, 33% showed oscillatory breathing during exercise (8 intermediate, 8 meeting the exercise oscillatory ventilation pattern), without documented heart failure.
-- **In plain words**: Some people who have had a stroke showed a rhythm problem in their breathing while exercising on a treadmill: breaths swung up and down in a repeating, unstable pattern. This was seen in about one in three of the 48 stroke survivors studied, and it was linked with more brain damage in the outer layer of the brain and with shorter walking distances. The study only looked at patterns in existing test data, so it shows an association rather than a cause.
-- **Why it matters**: This pattern is known as a warning sign in heart failure, so finding it after stroke, where heart failure was not documented, suggests stroke itself may disturb breathing control. Whether this matters for exercise tolerance and rehabilitation is still an open question that the authors say needs further study.
-- **Background needed**: - Breathing during exercise is normally steady, with each breath depth and rate changing smoothly with effort.
-- Oscillatory breathing means the breathing rhythm swings in a repeating cycle; it is a sign of unstable control of breathing.
-- Exercise oscillatory ventilation (EOV) is the more pronounced form of this pattern, previously studied mainly in heart failure, where it predicts worse outcomes.
-- Breath-by-breath data are measurements of the air a person exhales and inhales for each breath during a test.
-- The stroke participants came from a multicenter randomized clinical trial, and this paper is a secondary analysis of their starting (baseline) tests.
-- Ratings were made by three investigators working independently, with agreement by at least two needed for classification. The sample is small and descriptive, with no statistical comparisons reported in the summary.
-- The text reports two deaths among four participants with EOV at one site, but does not explain their cause or link it to the breathing pattern. · level: research-level
+- **In one sentence**: In a secondary analysis of baseline treadmill tests from 48 people with chronic stroke, one-third showed oscillatory breathing during exercise, including 8 with a pattern consistent with exercise oscillatory ventilation (EOV) and no documented heart failure.
+- **In plain words**: Some people who have had a stroke may have an irregular, rise-and-fall breathing pattern when they exercise. This study looked back at breathing recordings from stroke survivors taking part in a clinical trial, and three raters independently classified each person's breathing during a treadmill test. About one in three showed some form of the irregular pattern, and the people with the most marked pattern tended to have poorer breathing efficiency and walking capacity.
+- **Why it matters**: Breathing instability during exercise is known to be linked to worse outcomes in heart failure, but it has rarely been examined after stroke. The work suggests stroke may disrupt breathing control in ways that could affect exercise and walking, though the small, descriptive study cannot show cause or how common this is in the wider stroke population.
+- **Background needed**: - Stroke: loss of blood flow to part of the brain, which can damage areas that control movement and body functions.
+- Ventilation: the amount of air moved in and out of the lungs; breath-by-breath data record each breath during exercise.
+- Oscillatory breathing: breathing that repeatedly speeds up and slows down in a cycling pattern rather than staying steady.
+- Exercise oscillatory ventilation (EOV): a stronger, more pronounced form of that pattern during exercise, previously studied mainly in heart failure.
+- Ventilatory efficiency: how much air must be moved to get rid of a given amount of carbon dioxide; poorer efficiency means more effort for the same work.
+- Secondary analysis: reanalysis of data collected for another purpose, here a randomized clinical trial.
+- Small, descriptive study: reports patterns and counts without testing whether one factor causes another; the paper's own conclusions call for further study. · level: intermediate
 
 <details><summary>Original abstract</summary>
 
@@ -3011,19 +3001,18 @@ Background: Exercise oscillatory ventilation (EOV) is a manifestation of ventila
 ### [Integrated genomic and transcriptomic profiling of advanced early-onset colorectal cancer](https://www.medrxiv.org/content/10.64898/2026.12.14.26369294v1)
 *Zuljan, E.; Alampalli, S. V.; Serbetci, O. et al.* · `oncology` · medRxiv doi:10.64898/2026.12.14.26369294 v1 · relevance 0.07
 
-- **In one sentence**: Genomic and transcriptomic profiling of advanced early-onset (under-50) sporadic colorectal cancers compared against late-onset cases across several sequencing cohorts, reporting few overall differences but distinct TP53 clonality, chromosome 17 loss timing, ploidy, HRD and WGD patterns.
-- **In plain words**: Bowel cancer is being diagnosed more often in people under 50, and the causes are not well understood. This study looked at the genetic and gene-activity profiles of tumours from younger patients with advanced disease and compared them with tumours from older patients. Most profiles looked similar, but younger patients' tumours differed in how and when certain key changes, especially in the TP53 gene, appeared.
-- **Why it matters**: Early-onset bowel cancer is a growing concern in wealthy countries, and this paper suggests that the differences may lie in the timing of genetic events rather than in the major mutations. Whether these timing differences matter for causes or treatment is not shown in the text and would need further work.
-- **Background needed**: - Colorectal cancer: cancer of the colon or rectum (large bowel).
-- Early-onset: diagnosed at a young age (here, adults under about 50); late-onset is the usual older group.
-- Sporadic: arising from acquired changes during life, not inherited syndromes; this cohort was almost entirely sporadic.
-- Sequencing (RNA, exome, genome): reading DNA or RNA to list mutations or measure gene activity.
-- MSS (microsatellite stable): tumours without the DNA repair defect that marks a distinct subgroup.
-- Consensus molecular subtypes: a standard grouping of colorectal tumours by gene-activity pattern.
-- Mutational signatures: patterns of DNA changes that hint at what damaged the DNA (e.g., ageing, reactive oxygen species).
-- Clonality / subclonal: whether a mutation is present in all tumour cells or only some.
-- Ploidy, copy number, whole-genome duplication (WGD): how many copies of chromosomes a cell carries and whether the whole genome doubled.
-- Homologous recombination deficiency (HRD): a weakness in a DNA repair pathway that can affect treatment response. · level: research-level
+- **In one sentence**: Genomic and transcriptomic profiling of advanced early-onset (under-50) colorectal cancers compared with late-onset cases, showing few differences in the MSS subgroup but distinct TP53 clonality, chromosome 17 loss, ploidy, HRD and WGD patterns.
+- **In plain words**: Colorectal cancer is being diagnosed more often in younger adults in wealthy countries, and the causes are not well understood. This study looked at the genetic and gene-activity profiles of tumours from younger patients with advanced disease and compared them with tumours from older patients, using data from one national precision-oncology program and three published cohorts.
+- **Why it matters**: Most of the tumour profiles looked similar between young and older patients, which argues against a single large molecular difference. The more notable findings are in the timing and clonality of TP53 changes, chromosome 17 loss, and higher ploidy, HRD and WGD in younger patients; these may hint at different early routes of tumour development, but the text does not establish a cause or clinical consequence.
+- **Background needed**: - Early-onset colorectal cancer (EO-CRC): diagnosis before about age 50; late-onset (LO-CRC) is the comparison group.
+- Sporadic: arising without an inherited syndrome.
+- MSS (microsatellite stable): the common type without DNA mismatch-repair defects.
+- Sequencing (RNA, whole-exome, whole-genome): reading the DNA or its activity; used here to find mutations, copy-number changes and gene activity.
+- Mutational signatures: recurring patterns of DNA changes that hint at what damaged the DNA (e.g., ageing, reactive oxygen species).
+- Clonality/subclonal: whether a mutation is present in nearly all tumour cells (early, clonal) or only some (later, subclonal).
+- Ploidy and whole-genome duplication (WGD): number of chromosome sets in cells; WGD means the whole genome was copied at once.
+- Homologous recombination deficiency (HRD): a defect in a DNA repair pathway that can matter for treatment choice.
+- Consensus molecular subtypes (CMS): standard gene-expression groupings of colorectal cancer. · level: research-level
 
 <details><summary>Original abstract</summary>
 
@@ -3034,16 +3023,17 @@ Background: Incidence rates of sporadic colorectal cancer in young adults (early
 ### [Integrated Systemic Inflammatory, Oxidative Stress, Lipid, Renal and Hepatic Biomarker Alterations in Nigerian Patients with Primary Lung Cancer: A Pilot Case-Control Study](https://www.medrxiv.org/content/10.64898/2026.12.13.26370374v1)
 *Erinwusi, B. D.; Kayode, O.; Egwuenu, C. et al.* · `oncology` · medRxiv doi:10.64898/2026.12.13.26370374 v1 · relevance 0.06
 
-- **In one sentence**: A pilot case-control study measuring several blood markers of inflammation, oxidative stress, lipids, kidney and liver function in Nigerian primary lung cancer patients compared with controls.
-- **In plain words**: Lung cancer is becoming more common in sub-Saharan Africa, but little is known about how it affects the whole body there. The researchers took blood tests that reflect inflammation, cell damage, fats, and how well the kidneys and liver are working, and compared patients with a group without the disease. They report that the patients showed several signs of imbalance, including abnormal inflammation, cell stress, and signs of strain on vital organs.
-- **Why it matters**: The text suggests lung cancer may affect the body beyond the lungs, which could support broader monitoring of patients. Because it is a small pilot study, the findings are best treated as preliminary; the text does not show how well these markers predict outcomes or guide treatment.
-- **Background needed**: - Primary lung cancer: cancer that starts in the lungs, as opposed to spreading there from elsewhere.
-- Case-control study: compares people who have a disease (cases) with similar people who do not (controls).
-- Pilot study: a small, early study used to test methods and gather preliminary data, not to give firm conclusions.
-- Systemic inflammation: a body-wide immune response that can be measured with blood markers.
-- Oxidative stress: an imbalance between harmful reactive molecules and the body's defenses against them.
-- Lipid markers: blood measures of fats such as cholesterol.
-- Renal and hepatic markers: blood measures of kidney and liver function. · level: intermediate
+- **In one sentence**: A small pilot case-control study measuring a panel of blood markers for inflammation, oxidative stress, lipids, kidney and liver function in Nigerian patients with primary lung cancer compared with controls.
+- **In plain words**: Lung cancer is becoming more common in sub-Saharan Africa, but little is known about how it affects the whole body there. The researchers took several blood measurements at once, covering signs of inflammation, cell stress and damage, and how well the kidneys and liver are working. They report that the lung cancer patients showed several imbalances, including abnormal inflammation, tissue stress and signs of strain in vital organs.
+- **Why it matters**: The text frames lung cancer as a disease affecting several body systems rather than the lungs alone, which may matter for care. Its possible value is in suggesting simple blood tests that clinics with limited resources could use to monitor patients, but the text does not show that such tests have been validated.
+- **Background needed**: - Case-control study: compares people who have a disease (cases) with similar people who do not (controls).
+- Pilot study: a small, early study, usually meant to test methods and generate questions rather than give firm answers.
+- Systemic inflammation: a whole-body immune response, measurable in blood.
+- Oxidative stress: an imbalance where harmful reactive molecules outpace the body's defences, which can damage cells.
+- Lipid markers: blood fats such as cholesterol, which can reflect metabolic health.
+- Renal and hepatic markers: blood values that indicate how well the kidneys (renal) and liver (hepatic) are working.
+- Primary lung cancer: cancer that starts in the lungs, as opposed to spreading there from elsewhere.
+- The text gives no sample sizes, specific values, or statistical results, so the strength of the findings cannot be judged from it. · level: intermediate
 
 <details><summary>Original abstract</summary>
 
@@ -3056,17 +3046,17 @@ Lung cancer cases are rising in Sub-Saharan Africa, yet there is a major gap in 
 ### [Large Language Models for Statistical Analysis in Electronic Health Record-Based Real-World Evidence Generation](https://www.medrxiv.org/content/10.64898/2026.12.11.26370269v1)
 *Liu, L.; Su, E.; Wu, X. et al.* · `health informatics` · medRxiv doi:10.64898/2026.12.11.26370269 v1 · relevance 0.15
 
-- **In one sentence**: The paper introduces BioStatLLM, a structured zero-shot prompting framework that guides large language models through statistical analysis of EHR-derived real-world evidence, evaluated on 20 MIMIC-IV questions using a manually scored rubric for reproducibility, statistical rigor, and communication.
-- **In plain words**: Hospitals keep large electronic health record databases, and researchers want to turn them into evidence about treatments, but the statistical analysis takes skilled effort. This paper tests whether a carefully structured prompt can get a general AI language model to write complete, step-by-step analysis files for such questions. The framework did better than a baseline model on statistical rigor and clear communication, but it did worse on reproducibility, meaning the analysis files were less reliably runnable and repeatable.
-- **Why it matters**: Automating analysis of health records could speed up real-world evidence work, so the trade-off matters for anyone judging whether AI can be trusted in that role. The text is limited to a small set of 20 questions and a manual rubric, so it shows a promising direction rather than a settled capability.
-- **Background needed**: - Electronic health records (EHRs): digital patient records collected during routine care.
-- Real-world evidence (RWE): findings drawn from everyday clinical data rather than only from controlled trials.
-- MIMIC-IV: a publicly available de-identified hospital database used for research.
-- Large language model (LLM): an AI system trained on text that can generate code and written answers.
-- Zero-shot prompting: asking a model to perform a task with instructions only, without example solutions.
-- R Markdown: a document format that combines R code, its results, and written text, so an analysis can be rerun and read together.
-- Reproducibility: whether someone else can rerun the code and get the same results.
-- Statistical rigor: whether the choice of methods, checks of assumptions, and uncertainty estimates are sound. · level: intermediate
+- **In one sentence**: The paper introduces BioStatLLM, a zero-shot prompting framework that guides large language models through statistical analysis steps for electronic health record (EHR) real-world evidence, and reports better statistical rigor and communication but weaker reproducibility than a baseline LLM on 20 MIMIC-IV questions.
+- **In plain words**: Hospitals store huge amounts of patient records, and researchers want to analyze them to learn what works in practice. This paper tests whether a carefully written set of instructions can help a general AI chatbot produce better statistical analysis code for such records. On 20 questions built from a public hospital database, the guided version scored higher than a plain AI on rigor and clear communication, but scored lower on whether the analysis could be reliably rerun.
+- **Why it matters**: Automating statistical analysis of patient records could speed up medical evidence work, but the results also show that a more rigorous write-up can still fail to run reliably, which is a key barrier to full automation. The evaluation is small (20 questions, one manual rubric), so the findings are preliminary and may not generalize.
+- **Background needed**: - Real-world evidence (RWE): medical findings drawn from everyday clinical data rather than from controlled trials.
+- Electronic health records (EHR): digital patient charts kept by hospitals.
+- MIMIC-IV: a publicly available, de-identified EHR database from an intensive care unit.
+- Large language model (LLM): an AI system trained on text that can write code and explanations.
+- Zero-shot prompting: giving the model instructions without worked examples.
+- R Markdown: a document format that mixes code, its output, and written text so an analysis can be rerun and checked.
+- Reproducibility vs. rigor: whether the code runs again to the same result, versus whether the statistical methods are sound and well justified.
+- Rubric: a scoring checklist; here a prespecified 130-point scale scored by hand. · level: intermediate
 
 <details><summary>Original abstract</summary>
 
@@ -3077,16 +3067,15 @@ Large language models (LLMs) have the potential to automate statistical analysis
 ### [Geometric Signatures in Electronic Health Records Reveal Undiagnosed Hypermobile Ehlers-Danlos Syndrome](https://www.medrxiv.org/content/10.64898/2026.12.14.26370425v1)
 *Kauffman, J.; Gelman, S.; Van Vleck, T. T. et al.* · `health informatics` · medRxiv doi:10.64898/2026.12.14.26370425 v1 · relevance 0.11
 
-- **In one sentence**: A health-system study models hypermobile Ehlers-Danlos syndrome (hEDS) across whole electronic health records, estimating its true prevalence and the share of cases that remain undiagnosed.
-- **In plain words**: Hypermobile Ehlers-Danlos syndrome is an inherited condition affecting connective tissue, with loose joints, chronic pain and symptoms across many body systems, and it has no simple diagnostic test. Because published counts of diagnosed cases vary about tenfold, the authors asked how many people actually have it. They used patient records from a large health system, a sample of about 275,000 patients, to estimate how many people have the condition whether or not they carry a diagnosis.
-- **Why it matters**: The authors estimate about 0.37% of people nationally have hEDS, roughly 1 in 270, with only about a third diagnosed, which if correct would mean diagnosed counts understate the condition about threefold. This bears on clinical practice, research funding and resource planning, though the estimate rests on a model and a modest chart review, so it should be read as a well-supported estimate rather than settled fact.
-- **Background needed**: - Ehlers-Danlos syndromes are a group of inherited disorders of connective tissue, the material that supports joints, skin and organs.
-- Hypermobile type (hEDS) is diagnosed mainly from clinical signs and history; no genetic or lab test is currently used to confirm it.
-- Prevalence means the share of a population that has a condition at a given time.
-- Electronic health records (EHRs) are digital medical charts; the study represents each patient's whole record as numerical data learned without using diagnosis labels.
-- The model estimates both how many patients have hEDS and how likely each affected patient is to receive a diagnosis.
-- Chart review means clinicians manually checking records to confirm whether the model's flagged cases are real; here 4 of 10 sampled flagged charts were confirmed, close to the 3.7 the model predicted.
-- Credible interval is the Bayesian analogue of a confidence interval: the range where the true value probably lies given the model. · level: research-level
+- **In one sentence**: A probabilistic model trained on whole electronic health records estimates that hypermobile Ehlers-Danlos syndrome (hEDS) is about 0.37% prevalent nationally and is substantially underdiagnosed, with chart review partly validating the flags.
+- **In plain words**: Doctors can only count the cases of hypermobile Ehlers-Danlos syndrome, a genetic condition of loose joints and widespread symptoms, that have been formally diagnosed, and there is no simple test for it. This study used a large set of anonymised patient records from one health system to estimate how many people actually have it, including those never diagnosed. The authors estimate about 1 in 270 people, and say only about a third of them have a diagnosis.
+- **Why it matters**: If the estimate holds, the condition is far more common than diagnosed counts suggest, which bears on clinical awareness, research funding and service planning. The text reports only a small chart-review check (4 of 10 confirmed against 3.7 predicted), so the figures depend heavily on the model's assumptions.
+- **Background needed**: - Ehlers-Danlos syndromes are inherited disorders of connective tissue, the material that supports joints, skin and organs.
+- Hypermobile EDS (hEDS) has no confirmatory genetic or lab test; diagnosis rests on clinical features, so recognition varies between clinicians.
+- Prevalence is the share of a population that has a condition at a given time. Published diagnosed prevalence for hEDS varies roughly tenfold, so counting diagnoses alone is unreliable.
+- Electronic health records (EHRs) are digital patient charts; "whole-record representations" means the model summarises everything in a chart rather than a few codes.
+- A "probability sample" selects patients by chance so results can be generalised; a "credible interval" is a Bayesian range of plausible values.
+- Chart review means a clinician manually reads records to check whether the model's flags were correct. · level: research-level
 
 <details><summary>Original abstract</summary>
 
@@ -3099,15 +3088,15 @@ Prevalence estimates for conditions without a diagnostic test rest on diagnosed 
 ### [Generic Identification of Finite Luce Mixtures from Menu Variation](https://arxiv.org/abs/2612.24954)
 *Elchin Suleymanov* · `econ.TH` · arXiv:2612.24954v1 · relevance 0.12
 
-- **In one sentence**: The paper shows that finite mixtures of Luce (logit-type) choice rules, with unknown utilities and weights, can be generically identified from aggregate choice probabilities over menus when the number of alternatives is large relative to the number of types, and gives a constructive recovery procedure.
-- **In plain words**: This paper asks whether we can work out how a mixed population of decision-makers chooses, using only overall choice shares. Imagine many people picking from different sets of options, but we only see the percentages choosing each option, not each person's preferences. The author shows that, when there are enough options relative to the number of distinct decision-making types, the underlying preferences and the share of each type can be recovered from such data for almost all preference values, and gives a step-by-step procedure to do so.
-- **Why it matters**: Mixed populations are a common worry in demand and discrete-choice analysis, because aggregate data can hide heterogeneity across people. The result matters for whether such models can be credibly estimated from market-level data, though the text itself does not discuss applications or empirical performance.
-- **Background needed**: - Luce rule: a standard model where the chance of picking an option is its utility-based weight divided by the sum of weights across the menu (a logit-style rule).
-- Menu: a set of alternatives offered to a chooser.
-- Finite mixture: the population is a weighted blend of a finite number of types, each with its own utilities.
-- Identification: whether the data uniquely determine the unknown utilities and weights.
-- Generic: holds for almost all parameter values, excluding a set of exceptions of measure zero.
-- Aggregate choice probabilities: the overall share of the population choosing each option on each menu. · level: research-level
+- **In one sentence**: The paper shows that a finite mixture of Luce (logit-type) choice rules, with unknown utilities and weights, can be recovered from aggregate choice probabilities over menus when there are enough alternatives relative to the number of types, for generic utilities and any strictly positive weights.
+- **In plain words**: This paper asks whether we can work out how a mixed group of decision-makers chooses, using only overall choice shares from a set of option lists. Each hidden group (type) has its own preferences and a share of the population, and we observe only the combined pattern. The author shows that, when there are enough options compared with the number of groups, the preferences and group shares can be recovered, and gives a step-by-step procedure for doing so.
+- **Why it matters**: Mixed-population choice models are widely used in economics and marketing, so knowing when their hidden parts can be uniquely recovered from data matters for whether estimates can be trusted. The text does not say how it compares with earlier identification results, so its broader significance is unclear from this abstract alone.
+- **Background needed**: - Choice data: records of which option people pick from a menu (a set of available options).
+- Luce rule (logit-type model): each option's chance of being picked is proportional to a positive "utility" weight relative to the menu total.
+- Finite mixture: the population is split into a fixed number of hidden types, each with its own utilities and a population share.
+- Identification: whether the hidden parameters can be uniquely determined from the observable data.
+- Generic: holding for almost all parameter values, excluding a set of measure zero.
+- Aggregate data: only population-level choice shares are seen, not individual choices. · level: research-level
 
 <details><summary>Original abstract</summary>
 
@@ -3118,16 +3107,15 @@ This paper studies the identification of finite mixtures of Luce rules from aggr
 ### [Useful, Ubiquitous, Uneven: Findings from Google's AI & Economy ATLAS 2.0](https://arxiv.org/abs/2612.24667)
 *Rossi Abi-Rafeh, Guillaume Aimard, Yiyuan Chen et al.* · `econ.GN` · arXiv:2612.24667v1 · relevance 0.10
 
-- **In one sentence**: A large-scale descriptive study of 60 million de-identified Google AI interactions across 151 countries, measuring how broadly and how deeply AI is used at work, at home, across countries and regions, and for adult learning.
-- **In plain words**: The paper asks how widely and how deeply people are actually using AI tools like chatbots, and for what. The authors looked at 60 million anonymized interactions with Google's Gemini app, Google AI Mode and Gemini API from 151 countries. They report that AI use is spread widely but shallowly: it touches most jobs, yet rarely covers most of any one job's tasks.
-- **Why it matters**: The study gives a large, data-based picture of how AI is being adopted across jobs, countries and age groups, which matters for debates about productivity and inequality. It is a single company's usage data, so the findings describe users of Google's products rather than the whole economy, and the text does not show how well they generalise.
-- **Background needed**: - Usage data: records of how people interact with an AI product, here anonymized and aggregated.
-- O*NET: a US government database that breaks jobs into detailed work activities (2,083 in total here).
-- Reach vs. depth: reach is how many people use AI per capita; depth is how much each user uses it.
-- Per capita: scaled per person in a population, so countries of different sizes can be compared.
-- Subnational: differences within a country, such as urban versus rural areas.
-- Self-directed learning: learning on one's own, not through formal courses or schools.
-- This is a follow-up to an earlier version (ATLAS 1.0), which the paper says was about a quarter of this size. · level: intermediate
+- **In one sentence**: A large-scale descriptive study of 60 million de-identified Google AI interactions across 151 countries, measuring how broadly and how deeply AI is used for work tasks, consumer needs, regional gaps, age differences, and adult learning.
+- **In plain words**: This paper looks at how people around the world are using AI chatbots and AI tools, both at work and at home. Using anonymized records of about 60 million interactions with Google's AI products, the authors report that AI use is spread widely but tends to be shallow: it touches many jobs, but usually only a few of the tasks within each job. Most consumer use happens outside work, and differences between countries and regions appear to depend heavily on how many people use AI, not how often each person uses it.
+- **Why it matters**: It offers one of the larger public-facing snapshots of how AI is actually being used, which matters for debates about AI's labor-market and productivity effects and for digital inequality. The text is a summary of findings from a company-run study, so the measurement choices and representativeness of the data are not fully visible here and should be checked against the full paper.
+- **Background needed**: - "Per capita" means per person in a population, used to compare countries of different sizes.
+- O*NET is a US government database that breaks jobs into detailed work activities; the paper counts how many of these activities AI usage covers.
+- "AI reach" means how many people use AI weekly; "AI depth" means how many conversations each user has.
+- Privacy-preserving methods means the data were de-identified before analysis, so individual users are not identified.
+- Subnational means regions within a country, such as urban versus rural areas.
+- The study is descriptive: it reports patterns and correlations rather than testing cause and effect. · level: intermediate
 
 <details><summary>Original abstract</summary>
 
@@ -3140,16 +3128,10 @@ This paper presents Google's AI & Economy ATLAS 2.0 (Activity, Task, Landscape, 
 ### [Inefficiency and Redistribution in a Partial-Information Relative-Performance Portfolio Game](https://arxiv.org/abs/2612.24148)
 *Aditya Chouhan, Thirumulanathan D* · `q-fin.MF` · arXiv:2612.24148v1 · relevance 0.10
 
-- **In one sentence**: A partial-information relative-performance portfolio game among finitely many managers hired by a fund of funds, showing their equilibrium is inefficient and characterizing the best budget-balanced linear contract, with learning entering through a single ratio s that satisfies s ≤ 1.
-- **In plain words**: The paper studies a fund that hands its money to several investment managers who each try to beat their peers while learning the stock's hidden expected return from its prices. The authors show the managers' outcome is not efficient, because each manager ignores how her trades affect the others. They then study simple sharing contracts the fund can use to redistribute terminal wealth, and find that the best contract has a closed form and that learning can make a contract that would otherwise be best actually worse than no contract.
-- **Why it matters**: It connects portfolio theory, contract design and learning under strategic interaction, and it reports that a learning effect can reverse the usefulness of an incentive contract. The text does not show how widely these results apply beyond the calibrated market it describes, so the broader significance is uncertain.
-- **Background needed**: - Mean-variance portfolio selection: choosing holdings by trading off expected gain against variance of outcome.
-- Relative performance criteria: each manager is judged against the average of her peers, not only on absolute returns.
-- Nash-type equilibrium in a game: each manager's strategy is best given the others' strategies.
-- Learning from prices: the unknown expected return is inferred from observed price movements, with a filter-like updating.
-- Budget-balanced linear contract: a rule that reallocates terminal wealth among managers so the total is unchanged, with payments linear in outcomes.
-- Relative entropy (Kullback-Leibler divergence): a measure of how one probability distribution differs from another; the paper's bound s ≤ 1 relies on a comparison of this quantity for Gaussian channels.
-- Gaussian channel: a noisy signal model where the noise is normally distributed. · level: research-level
+- **In one sentence**: A partial-information relative-performance portfolio game in which a fund of funds shares its managers' terminal wealth through budget-balanced linear contracts, showing that the managers' equilibrium is inefficient and that learning from prices can reverse the effect of the optimal contract.
+- **In plain words**: The paper studies a fund that hands its money to several portfolio managers, each of whom is judged partly against the others' performance and must learn an unknown stock return from prices. The authors show the managers' resulting trading is inefficient, and that the fund can only improve matters by sharing end-of-period wealth among managers through contracts that sum to zero. They find the best such contract has a closed form, and that how much the managers learn changes which contract works best.
+- **Why it matters**: The setting connects contract design, strategic interaction under relative performance, and learning from prices, which matters for how delegated funds are incentivized. The text does not say how far the results extend beyond its calibrated market, so the practical reach is uncertain.
+- **Background needed**: Mean-variance portfolio selection: choosing holdings to trade off expected return against risk (variance). Relative performance criteria: each manager is evaluated against the average of her peers. Partial information: the expected return of the stock is unknown and must be inferred from observed prices. Budget-balanced linear contract: a payment rule that is linear in terminal wealth and whose transfers sum to zero across managers. Gaussian channel and relative entropy: a model of a noisy signal with normal noise, and a measure of how far one distribution is from another; the paper's key fact is a bound s ≤ 1 on a ratio tied to these. Nash-type equilibrium: a state where no manager gains by changing her strategy alone. Prior work: Huang and Sun (2026), which this paper extends. · level: research-level
 
 <details><summary>Original abstract</summary>
 
@@ -3160,14 +3142,14 @@ This paper considers a fund of funds that delegates its capital to finitely many
 ### [Non-median outcomes in the subgame perfect equilibria of a model of sequential electoral competition: counterexamples to a conjecture](https://arxiv.org/abs/2612.23214)
 *Jos\'e Correa (Universidad de Chile), Martin J. Osborne (University of Toronto)* · `econ.TH` · arXiv:2612.23214v1 · relevance 0.05
 
-- **In one sentence**: This paper shows by explicit counterexamples that Osborne's mid-1980s conjecture about subgame perfect equilibria in a sequential-entry model of one-dimensional electoral competition is false, both in its strong form (four players) and in its weaker existence form (five players).
-- **In plain words**: The paper looks at a game-theory model where political candidates enter a race one after another, and voters are spread along a single left-right line. Osborne had suggested that, under the most reasonable play, only the first and last candidates enter, and both pick the median voter's position. The authors show this is not always true by building small examples with four and five candidates where other outcomes can occur.
-- **Why it matters**: It matters because it corrects a conjecture that had guided thinking about why candidates converge to the middle in sequential elections. The text only gives the counterexamples; it does not say how widely these cases matter in practice, so the wider implications remain unclear from this text alone.
-- **Background needed**: - Median voter: the voter whose preferred position splits the electorate in half; a standard benchmark in voting theory.
-- Sequential entry game: players decide one after another whether to enter, with later players seeing earlier choices.
-- Subgame perfect equilibrium: a solution concept requiring that each player's choice is optimal at every point of the game, not just on the path actually played.
-- Conjecture: a claimed general pattern that has not been proven; a counterexample shows it fails in at least one case.
-- Counterexample: a specific case that disproves a general claim. · level: research-level
+- **In one sentence**: The paper gives a four-player counterexample to Osborne's conjecture that, in every subgame perfect equilibrium of a sequential-entry model of one-dimensional electoral competition, only the first and last entrants enter, both at the median, and a five-player counterexample to the weaker claim that such an equilibrium exists.
+- **In plain words**: Economists model elections where candidates enter one after another and each one watches who came before. A long-standing guess held that, when the game is played out with the best choices at every step, only the first and last candidates would run, and both would take the middle position of the voters. This paper shows, with explicit examples, that this guess is false, including a weaker version of it.
+- **Why it matters**: It corrects a conjecture that has been cited in the theory of candidate entry and positioning, so later work on sequential entry should not rely on it. The text does not say what broader applications it has beyond this model.
+- **Background needed**: - Median voter: the voter whose preferred position splits the electorate in half; in one-dimensional models, a median position is a common benchmark for where candidates locate.
+- Extensive game: a game played in stages, where players move in turn and see earlier moves.
+- Subgame perfect equilibrium: a strategy profile in which every player's choice is optimal from every point in the game, found by reasoning backward from the end.
+- Entry game: a model where players decide in sequence whether to enter a contest, and their positions can depend on who has already entered.
+- Conjecture: a plausible claim that has been proposed but not proven; a counterexample is a specific case showing it is false. · level: research-level
 
 <details><summary>Original abstract</summary>
 
@@ -3180,16 +3162,15 @@ In the mid-1980s, Osborne conjectured that in every subgame perfect equilibrium 
 ### [Computing thin flows in dynamic equilibria via linear exchange markets](https://arxiv.org/abs/2612.24912)
 *Roberto Cominetti, Jos\'e Correa, Andr\'es Cristi et al.* · `cs.GT` · arXiv:2612.24912v1 · relevance 0.07
 
-- **In one sentence**: The note gives a strongly polynomial algorithm for computing a thin flow with resetting in the fluid queueing model of dynamic traffic, by reducing it to a linear exchange market.
-- **In plain words**: The paper is about modeling traffic that builds up queues over time, where drivers pick the route that is quickest given the delays others cause. Equilibria in this model change in stages, and each stage needs a specific kind of flow to be computed. The author shows that this flow can be found by a step-by-step procedure whose running time grows steadily with problem size, by translating the problem into a standard market-pricing problem.
-- **Why it matters**: Computing equilibria in dynamic traffic is a repeated subroutine, so a reliable efficient method for this step matters for that setting. The text does not say how it compares with earlier methods or what other applications it has, so its wider significance is unclear from this note alone.</ddescription>
-<parameter name="background">- Dynamic traffic / fluid queueing model: traffic treated as a continuous flow, with queues forming on congested roads over time.
-- Dynamic equilibrium: a state where every user's chosen route is a fastest one given the delays the overall flow creates.
-- Thin flow: a flow that routes traffic along shortest-type paths in a way that fits the current stage of the equilibrium; here it is adjusted by "resetting."
-- Strongly polynomial algorithm: a procedure whose number of steps grows as a polynomial in the input size, independent of the numbers' magnitudes.
+- **In one sentence**: The note gives a strongly polynomial algorithm for computing a thin flow with resetting in the fluid queueing model of dynamic traffic, via a reduction to linear exchange markets.
+- **In plain words**: The paper looks at how traffic spreads over routes when roads get congested and queues form over time. Each driver's route is chosen to be fastest given the queues, and the equilibrium changes in a series of straight-line stages. The authors show that the key calculation in each stage, finding a "thin flow", can be recast as a market-pricing problem, which gives a provably efficient method for computing it.
+- **Why it matters**: Computing traffic equilibria over time is a hard practical problem, so an algorithm with guaranteed efficient running time is useful for the field. The link to linear exchange markets suggests that tools from market equilibrium computation may carry over to dynamic traffic models, though the text does not explore this further.
+- **Background needed**: - Dynamic traffic / fluid queueing model: traffic is treated like a continuous fluid that flows along routes and waits in queues that take time to clear.
+- Dynamic equilibrium: a state where every user's chosen route is quickest given the delays the overall flow causes.
+- Thin flow: a flow pattern that routes traffic in a restricted way; here "with resetting" refers to a variant that accounts for queues being cleared at certain points.
+- Strongly polynomial algorithm: a method whose number of steps grows polynomially with the size of the problem, regardless of the numbers' sizes.
 - Linear exchange market: an economic model where goods are traded at prices that balance supply and demand, with linear utilities.
-- Reduction: solving one problem by translating it into another problem with a known solution method.
-- **Background needed**:  · level: research-level
+- The text credits the reduction to "Fable 5.2" and "Astra 6.2", which appear to be names of tools or systems; the text does not explain them. · level: research-level
 
 <details><summary>Original abstract</summary>
 
@@ -3200,15 +3181,15 @@ In the fluid queueing model of dynamic traffic, an equilibrium (where each user'
 ### [When Theory of Mind Becomes Bargaining Power: Behavioral Profiles of LLM Negotiators](https://arxiv.org/abs/2612.24649)
 *Peter van den Bempt, Dennis Chong Yi Wu, Harmen de Weerd et al.* · `cs.CL` · arXiv:2612.24649v1 · relevance 0.06
 
-- **In one sentence**: The paper uses Bayesian model selection over computational Theory-of-Mind agents (ToM0, ToM1, ToM2) to classify the recursive opponent-modeling profile of LLM negotiators in the Colored Trails mixed-motive game, and links those profiles to differences in negotiated outcomes.
-- **In plain words**: When AI language models negotiate on someone's behalf, different models may end up getting better or worse deals. This paper asks whether those differences can be explained by how each model acts toward its opponent, specifically whether its moves look like it is reasoning about what the other side wants and how it will respond. The authors fit simple reference strategies to each model's moves in a trading game and report that Gemini-2.5-Pro's behavior is best described by a second-order version of this reasoning, while GPT-OSS and Claude-Sonnet-4.6 fit a first-order version, and that Gemini did better in the game's tests.
-- **Why it matters**: Choosing which AI model negotiates for you could affect who gets the better share, so a way to predict that from observed behavior is practically relevant. The link between measurable opponent-modeling profiles and bargaining outcomes is a potentially useful idea, but the text reports results from one controlled game and a limited set of models, so how far it generalizes to real negotiations is unclear.
-- **Background needed**: - Theory of Mind (ToM): the ability to model what others believe, want, and will do. Here it is judged by behavior, not by whether a model can describe beliefs.
-- Recursive levels: ToM0 acts without modeling the opponent; ToM1 models the opponent's goals; ToM2 models the opponent's model of you.
-- Colored Trails: a mixed-motive trading game where players have private goals and visible resources, so cooperation and competition both matter.
-- Shadow agents: reference strategies that are run silently alongside a model's actual moves to score how likely each move was under that strategy.
-- Random Effects Bayesian Model Selection: a statistical method that estimates which reference strategy best explains a set of behavior traces, allowing for differences between players.
-- Mixed-motive negotiation: a setting where parties both compete over and benefit from agreement. · level: research-level
+- **In one sentence**: This paper uses Colored Trails, a mixed-motive negotiation game, to classify LLM negotiators by which level of recursive theory-of-mind (ToM0, ToM1, ToM2) best explains their action traces, and links those profiles to differences in bargaining outcomes.
+- **In plain words**: As AI language models start acting as negotiators on people's behalf, the choice of model may affect who ends up with the better deal. This paper asks whether the way a model behaves, specifically how far it reasons about what the other side wants and how they will respond, predicts how well it bargains. The authors had models play a controlled trading game and fit each model's moves against simple computer strategies with different depths of reasoning about the opponent.
+- **Why it matters**: The question matters because model selection could quietly shift outcomes in real negotiations, and the paper tries to tie a measurable behavioral profile to bargaining results rather than just to a model's ability to describe beliefs. The text reports that Gemini-2.5-Pro was best fit by a second-order profile and got better outcomes than Claude in the diagnostic matchups, but it is a single game setting and the link between the profile and the outcome is a correlation the authors interpret as prediction, so its generality is uncertain.
+- **Background needed**: - Theory of mind (ToM): reasoning about what others believe, want, and will do. Here it is measured by behavior, not by what a model says about beliefs.
+- Recursive levels: ToM0 reacts without modeling the opponent; ToM1 models the opponent's goals; ToM2 models what the opponent thinks about you.
+- Colored Trails: a grid-based game where players hold private goals and trade colored chips to reach them.
+- Mixed-motive negotiation: both sides can gain from cooperating, but they also compete over the split.
+- Bayesian model selection: a statistical method that scores which candidate strategy best explains observed moves, accounting for differences between players.
+- Shadow agents: computer strategies run passively alongside the LLM's recorded moves, used only for comparison. · level: research-level
 
 <details><summary>Original abstract</summary>
 
@@ -3221,16 +3202,17 @@ As LLMs become negotiation agents, model choice can shape who gains and who conc
 ### [Pareto Optimality for Distortion Risk Measures Beyond Risk Aversion](https://arxiv.org/abs/2612.25119)
 *Mario Ghossoub, Qinghua Ren, Ruodu Wang* · `q-fin.RM` · arXiv:2612.25119v1 · relevance 0.07
 
-- **In one sentence**: The paper characterizes Pareto-optimal risk sharing among agents who evaluate risk with distortion risk measures, extending beyond risk-averse preferences to include risk-seeking agents, with results on weighted-sum support, convexity of the two-agent frontier, and a counterexample.
-- **In plain words**: The paper asks how a shared financial loss can be divided between two or more parties so that no one can be made better off without making another worse off, when each party measures risk with a "distortion" rule that weights bad outcomes differently. The authors give conditions under which every such fair-in-this-sense split can be found by minimizing a weighted sum of the parties' risks, and they include parties who seek risk as well as those who avoid it. The text also reports that the shape of the resulting trade-off curve (the frontier) can be convex in some cases, and gives a simple example where it is not.
-- **Why it matters**: Risk sharing between institutions is a central question in insurance and banking regulation, and the paper extends the theory beyond the usual assumption that everyone is risk-averse. The text does not indicate practical applications or external impact, so its significance beyond the theory is uncertain.
-- **Background needed**: - Risk sharing: splitting a random financial loss among agents so the total is preserved.
-- Pareto optimality: an allocation where improving one agent's position necessarily worsens another's.
-- Distortion risk measure: a way of valuing a random loss by reweighting its possible outcomes, with larger weight on bad tails; the distortion function sets those weights.
-- Risk-averse vs risk-seeking: risk-averse agents dislike uncertainty; risk-seeking agents prefer it.
-- Weighted-sum optimization: minimizing a combination of agents' risks with chosen weights, a standard tool for finding Pareto-optimal points.
-- Pareto frontier and convexity: the set of achievable trade-off points between agents; convexity means it bulges in a regular way, which makes weighted-sum methods reach all its points.
-- Value-at-Risk: a standard risk measure equal to a high loss quantile. · level: research-level
+- **In one sentence**: The paper characterizes Pareto-optimal risk sharing among agents who evaluate risk with distortion risk measures, extending the analysis beyond risk-averse agents to include risk-seeking ones, with results on weighted-sum support, two-agent constrained formulations, convexity of the Pareto frontier, and a counterexample.
+- **In plain words**: The paper studies how a total financial loss can be split between two or more parties so that no split can be improved for one party without hurting another, when each party measures its risk with a distortion risk measure. It goes beyond the usual assumption that everyone dislikes risk, and gives conditions under which every such fair-in-this-sense split can be found by maximizing a weighted combination of the parties' objectives. It also shows that the shape of the resulting trade-off curve (the frontier) can be convex in some settings, and gives a counterexample where it is not even when the risk measure is smooth and well behaved.
+- **Why it matters**: Sharing risk efficiently among parties is a core question in insurance and reinsurance pricing and in regulatory capital allocation, so clearer conditions for when optimal sharing can be computed by simple weighted sums are useful. The text does not show how directly these results apply in practice, so the practical impact should be treated as unclear.
+- **Background needed**: - Risk measure: a rule that assigns a single number to an uncertain loss, reflecting how bad it is for the holder.
+- Distortion risk measure: a risk measure built by reweighting the probabilities of outcomes, so that worse outcomes count more.
+- Risk-averse vs risk-seeking: risk-averse agents dislike uncertainty; risk-seeking agents may prefer it.
+- Pareto optimality: an allocation where no party can be made better off without making another worse off.
+- Weighted-sum optimization: finding an optimum by maximizing a weighted total of the parties' objectives, with weights expressing their relative bargaining power.
+- Pareto frontier: the set of all Pareto-optimal outcomes, often drawn as a curve for two parties.
+- Convexity: the frontier bulges in a consistent direction, which typically means weighted sums can reach every point on it.
+- Value-at-Risk: a risk measure equal to a high quantile of the loss distribution. · level: research-level
 
 <details><summary>Original abstract</summary>
 
@@ -3241,16 +3223,16 @@ This paper studies Pareto-optimal risk sharing under distortion risk measures be
 ### [Optimal insurance design with expectiles and heterogeneous beliefs](https://arxiv.org/abs/2612.23867)
 *Xia Han, Liyuan Lin, Jiacong Wang* · `q-fin.RM` · arXiv:2612.23867v1 · relevance 0.04
 
-- **In one sentence**: This paper derives optimal insurance contracts under expectile risk preferences and duet expectiles, allowing the insurer and insured to hold different probability beliefs, and characterizes the optimal retention via a tail-belief ratio threshold rule.
-- **In plain words**: The paper asks how an insurance policy should be designed when the person buying it weighs losses in a particular way and the two sides may disagree about how likely big losses are. The authors rewrite a hard-to-solve balance condition (the "expectile") as a simpler optimization with a single threshold, and then describe the best contract layer by layer. They find that the shape of the best contract depends on whether a ratio of the two sides' tail beliefs rises or falls, which can produce either a standard stop-loss cover or a limited one with several layers.
-- **Why it matters**: Insurance pricing and contract design under disagreement about risk is a practical question for insurers and reinsurers, and the paper links it to distortion premium principles that are widely used in actuarial practice. The text does not indicate how the results have been used or tested outside the model, so their practical impact is uncertain.
-- **Background needed**: - Insurance "stop-loss" contract: the insurer pays only losses above a set level, so the policyholder keeps the small losses.
-- Expectile: a risk measure, like an average that weighs gains and losses asymmetrically, defined by a balance equation rather than a closed formula.
-- Probability measure: a way of assigning likelihoods to outcomes; "heterogeneous beliefs" means the two parties use different ones.
-- Duet expectile: a variant that evaluates upside and downside deviations under different probability measures.
-- Premium principle: the rule an insurer uses to turn expected loss into a price, here including "distortion" pricing that reweights probabilities.
-- Concave vs. convex distortion: shape properties of the reweighting function that affect how risk is priced.
-- Variational representation: rewriting a quantity as the solution of an optimization problem. · level: research-level
+- **In one sentence**: Characterizes optimal insurance contracts when the insurer and insured use expectile-based risk measures and disagree about probabilities, including duet expectiles and distortion premium principles.
+- **In plain words**: This paper asks what insurance contract is best when the buyer and seller judge risk differently, using a risk measure called an expectile that weights large losses more heavily than averages do. The authors rewrite the expectile's defining equation as a simpler optimization with a single threshold, and use that to derive the best contract shape. They find that the optimal design can be a standard stop-loss cover, a limited stop-loss cover, or a multi-layer contract, depending on how the two sides' beliefs about tail losses compare.
+- **Why it matters**: It extends the classical stop-loss theory of insurance design to settings with disagreement about probabilities and to pricing rules based on distortions, which is relevant to how insurers price and structure cover. The text does not report empirical validation or comparisons with practice, so its practical reach is uncertain.
+- **Background needed**: - Insurance design: an insurer covers part of a random loss; the "retention" is the part the insured keeps.
+- Stop-loss contract: the insurer pays all losses above a fixed level, a classic optimal form under many risk criteria.
+- Expectile: a risk measure, like a mean-type summary, that penalizes large losses asymmetrically; it is defined by a balance equation rather than a closed formula.
+- Heterogeneous beliefs: the parties use different probability assessments of the same losses.
+- Duet expectile: a variant that evaluates upside and downside deviations under two different probability measures.
+- Distortion premium principle: a premium computed by reweighting the loss distribution through a function; concave or convex distortions give different pricing behavior.
+- Marginal retention function: the rate at which the retained loss increases with the loss size. · level: research-level
 
 <details><summary>Original abstract</summary>
 
@@ -3263,15 +3245,16 @@ This paper studies optimal insurance design under expectile-based risk preferenc
 ### [Modeling and optimization of financial networks mediated by a Central Counterparty using delay differential equations](https://arxiv.org/abs/2612.22985)
 *Alessandro Alla, Michael Herty, Jiehong Liu et al.* · `q-fin.TR` · arXiv:2612.22985v1 · relevance 0.10
 
-- **In one sentence**: The paper recasts a discrete-time DebtRank model of shock propagation through a Central Counterparty (CCP) clearing network as a continuous neutral time-delay differential equation (NDDE) model, adds margin requirements, checks equivalence numerically, and calibrates systemic parameters via multi-objective optimization.
-- **In plain words**: The paper studies how a financial shock, such as one firm failing to pay its debts, can spread through a clearing house that sits between trading parties and guarantees trades. The authors turn an existing step-by-step simulation into a smooth, continuous-time model, which tracks the system's state between the original time steps. They report that the two versions agree in numerical tests and use the continuous model to search for settings that could help the clearing house manage the spread of losses.
-- **Why it matters**: Central clearing houses are a key part of modern derivatives markets, so tools for judging how stress spreads through them are relevant to financial stability. The text does not show how the recommended intervention strategies would perform on real market data, so their practical value is unclear from this abstract alone.
-- **Background needed**: - Central Counterparty (CCP): a clearing house that becomes the buyer to every seller and seller to every buyer, guaranteeing trades.
-- Margin requirements: collateral that traders must post with the CCP to cover possible losses.
-- DebtRank: a network measure of how much distress one institution's default can cause across linked institutions, computed in discrete time steps.
-- Delay differential equations: equations where the rate of change depends on past states, used to model lags such as settlement or reaction delays. "Neutral" means the rate of change itself also depends on delayed rates.
-- Stability analysis: checking whether small disturbances die out or grow over time.
-- Multi-objective optimization: searching for parameter values that balance several competing goals at once. · level: research-level
+- **In one sentence**: The paper recasts a discrete-time DebtRank model of shock propagation through a central counterparty (with margin requirements) as a continuous neutral time-delay differential equation system, then calibrates its parameters with a multi-objective optimization.
+- **In plain words**: The paper looks at how a financial shock spreads through a clearing house, the central middleman that guarantees trades between banks and requires collateral called margin. The authors take an existing step-by-step model of this spread and rewrite it as a smooth, continuous model, so the system's behavior between the steps can be seen. They report that the two versions agree in numerical tests and use the continuous model to suggest settings for key parameters that a clearing house could use to strengthen the system.
+- **Why it matters**: Central clearing houses are a key point of stability in derivatives markets, so tools for predicting how stress spreads through them matter for regulators. The text does not show how the suggested strategies would perform on real market data, so their practical value remains unclear.
+- **Background needed**: - Central counterparty (CCP): a clearing house that stands between buyers and sellers in trades and guarantees they are paid.
+- Margin requirements: collateral that trading members must post to cover possible losses.
+- DebtRank: a network measure of how much distress one institution's failure can cause to others through their exposures.
+- Discrete-time model: updates the system in fixed steps; a continuous model tracks it at every moment.
+- Delay differential equations: equations where the rate of change depends on the system's past state, a lag. Neutral versions also involve rates of change of past states.
+- Stability: whether the system returns to rest after a disturbance.
+- Multi-objective optimization: finding settings that balance several goals at once. · level: research-level
 
 <details><summary>Original abstract</summary>
 
@@ -3282,19 +3265,17 @@ We propose a continuous model based on neutral time delay differential equations
 ### [When Fabricated Risk Histories Alter LLM Trading Decisions](https://arxiv.org/abs/2612.22990)
 *Weicheng Xue* · `q-fin.TR` · arXiv:2612.22990v1 · relevance 0.07
 
-- **In one sentence**: A controlled study of LLM trading agents shows that altering the recalled copies of their own risk history, without changing the broker's journal, can shift how often the agents act, while returns and drawdowns show no consistent direction.
-- **In plain words**: Some AI trading agents are shown summaries of their past trades, rejected orders, and risk warnings. This paper asks what happens if those summaries report rule violations that never actually happened in the official trade record. Across 1,620 simulated runs with two language models, the authors compared clean and falsified histories on synthetic price paths and found that the falsified versions were associated with fewer active decisions in some market conditions, but not in others.
-- **Why it matters**: It points to a possible weakness: an agent's memory of its own actions can be corrupted without touching the official record, which matters for anyone relying on AI agents in finance. The authors also report that reconciling recalled events against the journal removed the detected behavior shift in a separate check, though that check is small and the scope is limited to synthetic markets.
-- **Background needed**: - LLM (large language model) trading agent: an AI system that reads information and decides when to buy, sell, or hold.
-- Broker-side journal: the official, authoritative record of orders and fills kept by the brokerage.
-- Read-time intervention: changing the copy of history the agent reads, without altering the stored record.
-- Paired runs: pairs of simulations that share the same starting portfolio and prices, differing only in the manipulated history, so effects can be compared directly.
-- Closed-loop trajectory: a simulation where each decision feeds into later prices and states.
-- Synthetic market regimes: artificially generated price paths (upward, trendless, downward) used for testing.
-- Corruption dose: how strongly the recalled history is falsified (here 0.75 is one tested level).
-- q-value: a multiple-comparison-adjusted significance measure; values at or below .0127 are treated as significant.
-- Prompt modes: different instruction wordings given to the agent; the instructed batches were collected separately, so differences there cannot be cleanly attributed to the prompt.
-- API drift: the possibility that the hosted model changes over time, which could confound comparisons collected on different dates. · level: intermediate
+- **In one sentence**: A controlled study of whether altering an LLM trading agent's recalled risk history, without changing the broker's execution journal, shifts its later trading decisions across two models and synthetic market regimes.
+- **In plain words**: Some AI trading agents are shown summaries of their own past trades, rejected orders, and risk warnings. This paper asks what happens when those summaries report rule violations that never actually occurred in the broker's official record. Across 1,620 paired simulated runs with two language models, the authors found that a heavily corrupted history made both models trade less often in some simulated upward and sideways markets, while returns and losses showed no consistent pattern.
+- **Why it matters**: It points to a practical integrity risk: an agent's memory of its own past can drift from the official record and change its behavior, so checking recalled events against the execution log may matter for deployed financial agents. The text reports the effect on activity levels but not on performance, and the authors note some comparisons are batch-based, so the strength of the conclusion is limited.
+- **Background needed**: - LLM trading agent: a language model that reads information and decides whether to buy, sell, or hold in a simulated portfolio.
+- Broker-side journal: the official, trusted log of orders and fills kept by the brokerage or execution system.
+- Recalled history: the summaries of past events fed back to the agent as context.
+- Paired runs: pairs of simulations that start identically and differ only in the tested condition, so differences can be attributed to that condition.
+- Corruption dose: the share of recalled history that is altered; 0.75 means a large fraction.
+- Synthetic market regimes: artificially generated price paths (e.g., upward, downward, trendless) used to test behavior under controlled conditions.
+- q-value: an adjusted significance measure for multiple comparisons; smaller means stronger evidence after correction.
+- Hold shift: a change in how often the agent chooses to hold rather than act. · level: research-level
 
 <details><summary>Original abstract</summary>
 
@@ -3307,16 +3288,15 @@ LLM trading agents often receive summaries of their own fills, rejected orders, 
 ### [An AI scientist for verifiable wireless communications research](https://arxiv.org/abs/2612.23943)
 *Yuan Guo, Zixiang Ren, Xianghao Yu et al.* · `cs.AI` · arXiv:2612.23943v1 · relevance 0.15
 
-- **In one sentence**: WiScientist is an AI research agent that pairs an off-the-shelf LLM coding agent with a controller and research contract to autonomously run, verify, and write up 6G wireless communications studies using statistical channel models and ray tracing.
-- **In plain words**: This paper describes an AI system meant to carry out wireless communications research on its own: finding open questions, running simulations, and writing manuscripts. The authors' main concern is whether each reported number can be traced back to the computation that produced it and reproduced by rerunning the code. Across six 6G research topics, the system completed 40 studies, and a controller layer appears to make a large difference to traceability and reproducibility compared with the same coding agent working without it.
-- **Why it matters**: Many AI-generated research outputs are hard to check, so a method that ties each result to its code and records verification may matter for how automated research is audited. The paper's evaluation relies on scores from language models and on an AI reviewer's recommendations, so the quality claims should be read as indicative rather than settled; the broader value for the field remains to be seen.
-- **Background needed**: - Wireless communications: how radio signals carry data between devices; 6G is the proposed next generation after 5G.
-- Channel model: a mathematical description of how signals bounce, fade, and weaken on the way from transmitter to receiver.
-- Ray tracing: a simulation that follows radio waves along paths through a specific physical environment, such as a city block.
-- Optimization-based design: choosing system settings (e.g., power or beam directions) to maximize a performance measure.
-- LLM coding agent: a large language model that writes and runs code with some autonomy.
-- Traceability and reproducibility: whether each reported result links to its computation, and whether rerunning the code gives the same result.
-- Preregistration: fixing benchmarks and success criteria before experiments are run, to limit after-the-fact choices. · level: research-level
+- **In one sentence**: WiScientist is an LLM-coding-agent system, wrapped in a research contract and controller, that autonomously picks wireless-communications problems, runs simulation-validated studies, and produces manuscripts with traceable, reproducible code and data.
+- **In plain words**: This paper describes an AI system meant to do wireless communications research (the science behind phones and Wi-Fi) on its own, from choosing a problem to writing it up. The authors say it ran 40 studies across six 6G topics, and that a supervising layer that fixes goals in advance and links every reported number to the code that produced it made the results much more checkable. Without that layer, the same underlying AI agent produced traceable results far less often.
+- **Why it matters**: It addresses a practical concern about AI-written research: whether its numbers can be traced and rerun. The comparisons in the text are the paper's own, self-reported, and judged partly by language models, so the gains should be read as preliminary evidence rather than settled proof.
+- **Background needed**: - 6G: the proposed sixth generation of cellular wireless networks, after 5G.
+- Statistical channel models and ray tracing: ways of simulating how radio signals travel and bounce around, either in general or for a specific site.
+- Optimization-based system design: choosing settings (such as signal power or beam directions) to get the best performance under constraints.
+- LLM coding agent: a large language model that writes and runs code, here used as the core of the research pipeline.
+- Traceability and reproducibility: whether each reported number can be linked to its computation, and whether rerunning the code gives the same result.
+- Preregistration: stating benchmarks and success criteria before experiments are run, to reduce after-the-fact choices. · level: research-level
 
 <details><summary>Original abstract</summary>
 
@@ -3327,14 +3307,13 @@ Automating wireless communications research requires mathematically and physical
 ### [InFORM: InSAR Foundation Model for Observation and Risk Monitoring](https://arxiv.org/abs/2612.24040)
 *Ashutosh Tiwari, Manoochehr Shirzaei, Jonathan Lucy et al.* · `eess.SP` · arXiv:2612.24040v1 · relevance 0.08
 
-- **In one sentence**: The paper introduces InFORM, a foundation model aimed at learning from multi-temporal satellite InSAR ground-deformation time series rather than from ordinary satellite imagery.
-- **In plain words**: Radar satellites can measure how the ground slowly rises or sinks over time near cities, coasts, volcanoes and fault lines. This paper argues that these repeated measurements are hard to use across different places and purposes. The text describes a new model, called InFORM, built for this kind of data; the excerpt provided does not say what it achieved.
-- **Why it matters**: Ground movement data can help track hazards such as subsidence, volcanic swelling and fault activity, so a general-purpose model for it could be useful. The provided text is only the opening motivation, so its practical value remains unclear until results are shown.
-- **Background needed**: - InSAR (interferometric synthetic aperture radar): a satellite technique that compares radar images taken at different times to detect millimetre-to-centimetre changes in ground height.
-- Ground deformation: slow movement of the Earth's surface, from sinking, uplift, or fault slip.
-- Time series: a sequence of measurements taken repeatedly over time at the same location.
-- Foundation model: a large model trained on broad data so it can be adapted to many downstream tasks.
-- Earth-observation models: most current ones learn from photographs-like satellite imagery, which shows surface appearance rather than motion. · level: research-level
+- **In one sentence**: InFORM is a proposed foundation model for satellite InSAR ground-deformation time series, motivated by the observation that existing Earth-observation foundation models learn mainly from optical imagery rather than from displacement time series.
+- **In plain words**: Radar satellites can measure how the ground rises and sinks over time across cities, coasts, volcanoes and fault lines. This paper addresses the fact that these repeated measurements are hard to use across different places and purposes. The authors propose a general-purpose model built for this kind of ground-motion data, rather than for ordinary satellite photos. The provided text is only the introduction, so the specific method and results are not described here.
+- **Why it matters**: Ground-movement monitoring matters for hazards such as subsidence, volcanic activity and fault slip, and a reusable model could make that data easier to apply across regions. Whether it delivers this is unclear from the text alone, since no results are included.
+- **Background needed**: - InSAR (interferometric synthetic aperture radar): a technique that compares radar satellite passes over the same area to detect millimetre-scale changes in ground height.
+- Displacement time series: a sequence of ground-position measurements taken repeatedly over months or years.
+- Foundation model: a large model trained on broad data so it can be adapted to many later tasks.
+- Earth-observation models: most existing ones learn from images that look like photographs, which capture appearance more than motion. · level: research-level
 
 <details><summary>Original abstract</summary>
 
@@ -3347,17 +3326,16 @@ Satellite interferometric synthetic aperture radar (InSAR) records ground deform
 ### [Hearing Notes, Missing Melodies: Why Frontier Audio Models Need Relational Pitch Geometry](https://arxiv.org/abs/2612.25128)
 *Haochen Luo Qi Liu* · `cs.SD` · arXiv:2612.25128v1 · relevance 0.16
 
-- **In one sentence**: The paper proposes Pitch-RoPE, a side stream that applies rotary position embeddings over log-frequency so audio language models can represent intervals and chords, and reports gains on PitchBench, MusicListenBench and unseen instruments.
-- **In plain words**: Audio AI systems can now name a single note and say which of two notes is higher, but they are much weaker at relative pitch: the spacing between notes that makes up melodies and harmony. The authors argue the cause is structural, since the way audio is turned into tokens does not reflect that musical intervals stay the same when shifted to a different key. They add a lightweight extra input stream that encodes pitch on a log scale, and report better scores on the benchmarks they cite.
-- **Why it matters**: Relative pitch is central to how music is heard and played, so a model that handles it better could matter for music understanding tools. The claimed gains are reported on the authors' own benchmark and synthetic training data, so how far they carry to real-world audio is still open until independent tests are available.
-- **Background needed**: - Audio language models: AI systems that take sound (and text) as input and answer questions about it.
-- Tokens: chunks of data, here pieces of audio, that the model processes as units.
-- Pitch and log-frequency: pitch is how high a sound is; musical intervals (such as an octave or a fifth) correspond to fixed ratios of frequency, so they look like equal steps on a logarithmic scale.
-- Transposition invariance: a melody's intervals stay the same when the whole melody is moved higher or lower.
-- Rotary position embeddings (RoPE): a standard technique that encodes position in a sequence by rotating vectors, so attention depends on relative offsets.
-- Chord and bispectrum: a chord is several notes sounding together; a bispectrum is a higher-order statistic that can distinguish chords with identical pairwise intervals, such as major and minor.
-- Fine-tuning: further training of an existing model on a new dataset.
-- Benchmarks: standard test sets used to compare models; results depend on how the test is built. · level: research-level
+- **In one sentence**: The paper proposes Pitch-RoPE, a side stream that applies rotary position embeddings over log-frequency so that audio language models can represent intervals and chords in a transposition-invariant way, and reports gains on relative-pitch benchmarks across several audio language models.
+- **In plain words**: Audio AI models can now name a single note and say which of two notes is higher, but they are much weaker at relative pitch: the spacing between notes that makes up melodies and harmony. The authors argue the problem lies in how audio is encoded, which does not reflect that shifting a melody up or down keeps its shape. They add a lightweight extra input stream that encodes pitch on a logarithmic scale, and report better scores on pitch benchmarks and on real guitar and chord recordings.
+- **Why it matters**: Relative pitch is central to music understanding, and the paper claims its gains come from the encoding geometry itself rather than from extra data, with the recipe reportedly transferring to other audio models. The results rest on the authors' own benchmarks and synthetic training data, so they should be checked by independent evaluation before drawing broader conclusions.
+- **Background needed**: - Pitch: how high or low a sound is, perceived roughly as frequency.
+- Interval: the gap between two notes; musically, a shift up or down by the same ratio of frequencies sounds like the same interval (log-frequency).
+- Transposition: playing a melody in a different key; a good model should recognize it as the same tune.
+- Chord: several notes sounded together; major and minor chords share some pairwise intervals and differ in a subtler pattern.
+- RoPE (rotary position embedding): a way for transformer models to encode position by rotating vectors, so attention depends on relative offsets.
+- Bispectrum: a higher-order statistic that captures relationships among three frequency components, used here to tell apart chords.
+- Audio language model: a model that takes audio and text and answers questions about it. · level: research-level
 
 <details><summary>Original abstract</summary>
 
@@ -3368,17 +3346,16 @@ Audio language models can now name single musical notes and tell which of two no
 ### [Who Speaks, How They Feel, and What Lies Between: TriAD for Speaker-Emotion Disentanglement](https://arxiv.org/abs/2612.23634)
 *Shi Quan Marcus Foo, Vi Shean Lim, Pai Chet Ng et al.* · `eess.AS` · arXiv:2612.23634v1 · relevance 0.09
 
-- **In one sentence**: TriAD is a three-embedding adversarial disentanglement method that jointly trains speaker verification and speech emotion recognition on frozen self-supervised speech backbones, using cross-nuisance metric losses and a residual embedding to separate speaker identity from emotion.
-- **In plain words**: Voices carry both who is speaking and how they feel, and the same sound cues serve both purposes, so systems built to recognize speakers get confused by emotion and systems built to read emotion get confused by who the speaker is. This paper proposes a training method, TriAD, that tries to pull these two attributes apart inside the model's internal representations while also keeping a third "leftover" part for other information. The authors report that on their held-out IEMOCAP evaluation, it lowers speaker-verification error and improves emotion recognition compared with a standard joint-training baseline across four pretrained speech models.
-- **Why it matters**: Keeping speaker identity and emotion separate matters for voice authentication and emotion-aware speech tools that must work across different people and moods. The text reports gains over a joint-training baseline and single-task baselines, but it is a single-paper, benchmark-specific result, so its wider practical value is not yet established.
-- **Background needed**: - Speaker verification (SV): deciding whether two voice recordings come from the same person, usually measured by equal error rate (EER; lower is better).
-- Speech emotion recognition (SER): labeling the emotional state in a recording; unweighted average recall (UAR) is a common score for it.
-- Embedding: a fixed-length numeric vector a model produces to represent an utterance.
-- Disentanglement: training a model so that different factors (here speaker and emotion) live in separate parts of its representation.
-- Adversarial training: one part of a model is trained to hide a attribute from another part, which is trained to predict it.
-- Metric learning: training so that similar items (same speaker, or same emotion) sit close together in embedding space.
-- Frozen SSL backbone: a large pretrained speech model (self-supervised learning) whose weights are kept fixed while smaller heads are trained.
-- IEMOCAP: a standard acoustic emotion dataset of acted and improvised dialogues. · level: research-level
+- **In one sentence**: TriAD is a three-embedding adversarial disentanglement method that separates speaker identity from emotional expression in speech, jointly improving speaker verification and speech emotion recognition on a held-out IEMOCAP protocol with frozen SSL backbones.
+- **In plain words**: Voices carry two things at once: who is speaking and how they feel. Standard systems that try to recognize speakers get confused by emotion, and systems that read emotion get confused by who the speaker is. This paper proposes TriAD, a training method that learns separate internal representations for speaker identity, emotion, and a leftover "residual" part, so each task is less affected by the other.
+- **Why it matters**: Keeping a speaker's identity apart from their mood matters for voice authentication and emotion-aware speech tools, which currently can fail when a person sounds upset or happy. The reported gains are over a joint multi-task baseline (Joint-MTL) across four pretrained speech models, but the text is an abstract only, so how broadly these results hold is not yet clear.
+- **Background needed**: - Speaker verification (SV): deciding whether two voice recordings come from the same person; scored by equal error rate (EER), where lower is better.
+- Speech emotion recognition (SER): labelling the emotion in a voice; scored here by unweighted average recall (UAR).
+- Self-supervised learning (SSL) backbones: large speech models pretrained on unlabelled audio and then reused as frozen feature extractors.
+- Adversarial disentanglement: training an embedding so that it cannot predict an unwanted attribute, which pushes that information out.
+- Metric learning: training so that items with the same label sit close together in embedding space.
+- IEMOCAP: a standard acted emotional speech dataset; "held-out" means it was kept out of training.
+- Percentage points: differences in the reported metrics, not relative changes. · level: research-level
 
 <details><summary>Original abstract</summary>
 
@@ -3391,16 +3368,16 @@ Speaker identity and emotion share acoustic cues, making speaker verification (S
 ### [Amortized Nonlinear Model Predictive Control with High-Order Control Barrier Function Safety](https://arxiv.org/abs/2612.23996)
 *Francesco Pillitteri, Flavia Sofia Acerbo, Alex Gonz\'alez-Garc\'ia et al.* · `eess.SY` · arXiv:2612.23996v1 · relevance 0.23
 
-- **In one sentence**: A neural network is trained to produce a convex quadratic approximation of a nonlinear model predictive control problem, with safety constraints built from high-order control barrier functions, so the controller can be solved online as a quadratic program.
-- **In plain words**: Controlling a ship or a robot arm well often means solving a hard optimization problem many times per second, which can be too slow. This paper trains a neural network to stand in for that hard problem with a simpler, easier-to-solve version that still keeps the machine away from obstacles. The authors report that on a ship and a robot arm, the simpler version gets much closer to the best achievable cost than a comparable safety filter, and runs 20 to 118 times faster than the full method, and up to 256 times faster at longer planning horizons.
-- **Why it matters**: Making model predictive control fast enough to run online while still respecting safety limits is a practical bottleneck in robotics and autonomous vehicles. The approach of learning a fast surrogate for an expensive optimizer, with safety guarantees built into the structure, may be relevant to those settings, though the text alone does not show how broadly it transfers beyond the two benchmarks.
-- **Background needed**: - Model predictive control (MPC): at each step, the controller plans several moves ahead by solving an optimization problem, then applies the first move.
-- Nonlinear programming (NLP) vs. quadratic programming (QP): NLP handles curved, complicated models but is slow; QP is a simpler, faster class of problem with a convex (bowl-shaped, single-minimum) cost.
-- Control barrier functions: mathematical "fences" that keep a system inside a safe region, such as away from obstacles. High-order versions handle constraints that take more than one step to enforce.
+- **In one sentence**: A neural network is trained to output a strictly convex quadratic approximation of an NMPC objective, with safety constraints built from high-order control barrier functions, so the controller can run as a fast QP instead of a slow NLP.
+- **In plain words**: Model predictive control picks the best next control moves by solving a fresh optimization problem at every time step, which can be too slow for fast machines when the problem is nonlinear. This paper trains a neural network to produce a simpler, easier-to-solve version of that problem, while keeping collision-avoidance safety rules in place. The authors report tests on a surface vessel and a robotic arm, where the approach runs 20 to 118 times faster than the full nonlinear method on standard benchmarks, and up to 256 times faster at longer planning horizons.
+- **Why it matters**: Running a near-optimal, safety-constrained controller quickly is a practical bottleneck for robots and vehicles, so the speed and safety results are relevant to that problem. The text does not say how close the controller gets to the true optimum in every case beyond a comparison with a safety-filter baseline, so the practical reach of the method is still uncertain.
+- **Background needed**: - Model predictive control (MPC): at each time step, plan a short sequence of future actions that optimizes a cost, then apply only the first action.
+- Nonlinear programming (NLP) vs. quadratic programming (QP): NLP handles curved, general problems and is slow; QP is a simpler, faster class of problem that standard solvers handle reliably.
+- Control barrier function (CBF): a mathematical condition that keeps a system inside a safe region, such as staying away from obstacles. High-order versions handle constraints that depend on higher derivatives of the state.
 - Control-affine model: a system whose dynamics are linear in the control inputs, which makes the safety constraints easy to write down.
-- Surrogate/amortized learning: training a network to approximate the solution of an expensive optimization so it can be evaluated quickly at run time.
-- Cholesky factor: a way of writing a matrix so that it is guaranteed positive definite, here used to guarantee the convex cost.
-- Differentiable QP layer: an optimization step inside a neural network that can be trained end to end with gradient methods. · level: research-level
+- Cholesky factor: a way of writing a symmetric matrix as a product of a triangular matrix with its transpose; using it guarantees the matrix is positive definite, so the QP is convex.
+- Differentiable QP layer: a QP solver embedded inside a neural network so that training can adjust its parameters end to end.
+- Safety filter (e.g., BarrierNet): a component that modifies a nominal control only as much as needed to satisfy safety constraints. · level: research-level
 
 <details><summary>Original abstract</summary>
 
@@ -3411,17 +3388,16 @@ To approximate a complex nonlinear model predictive control (NMPC) law so that i
 ### [Deep State Space Model Predictive Control for Quadrotor Trajectory Tracking](https://arxiv.org/abs/2612.24270)
 *KyungSoo Kim, Minseon Gwak, Hae Seong Lee et al.* · `eess.SY` · arXiv:2612.24270v1 · relevance 0.19
 
-- **In one sentence**: The paper proposes DSSMPC, a model predictive control framework that uses a deep state space model learned purely from closed-loop quadrotor trajectory data to predict full state and compute constrained optimal control inputs, tested for trajectory tracking in the RotorPy simulator.
-- **In plain words**: This paper is about flying a drone (a quadrotor) along a planned path using a controller that learns how the drone behaves from recorded flight data, rather than from hand-written physics equations. The authors train a neural network model on trajectories from a working control loop, then use that model to plan control commands while respecting limits. They test it in a detailed drone simulator and report that it tracks trajectories effectively.
-- **Why it matters**: It combines a learned model with a standard predictive controller, a way to control complex machines when their physics is hard to model exactly. The text claims it is the first to integrate deep state space models with model predictive control, but the abstract alone does not show how it compares with existing learned-model controllers, so its broader significance is unclear.
-- **Background needed**: - State-space model: a way of describing a system by its internal "state" (such as position and velocity) and how that state changes over time.
-- Deep state space model: a state-space model whose parts are learned by a neural network from data.
-- Model predictive control (MPC): a control method that repeatedly predicts future behavior with a model, solves an optimization for the best next inputs, applies them, and repeats.
-- Quadrotor: a four-rotor drone.
-- Trajectory tracking: making a system follow a desired path over time.
-- Constraint satisfaction: keeping the system within limits, such as maximum thrust or allowed angles.
-- Closed-loop data: recordings made while a controller was already running and reacting to the system.
-- Simulator: a software environment that imitates a real physical system for testing. · level: research-level
+- **In one sentence**: The paper proposes DSSMPC, a model predictive control framework that uses a deep state space model, trained only on closed-loop trajectory data without physics priors, to predict full quadrotor states and compute constrained optimal control inputs, tested for trajectory tracking in the RotorPy simulator.
+- **In plain words**: The paper is about teaching a drone (a quadrotor) how to fly along a planned path by learning its behavior from recorded flight data rather than from hand-written physics equations. The learned model predicts where the drone will be and how it will move, and a planner uses those predictions to choose control commands that keep it within limits. The method was tested in a detailed computer simulator of a quadrotor, where it was shown to track trajectories.
+- **Why it matters**: Combining learned sequence models with a standard predictive controller is a way to control complex systems whose physics are hard to model exactly, so it may matter for robotics and aerospace. The text only reports simulation tests, so how well it works on real hardware or under disturbances is not shown here.
+- **Background needed**: - State-space model: a standard way to describe a system by its current internal state (position, velocity, etc.) and how that state changes with inputs.
+- Quadrotor: a small drone with four propellers, a classic example of a complex, nonlinear system.
+- Model predictive control (MPC): at each moment, the controller predicts the system's future over a short window, solves an optimization for the best inputs under constraints, applies the first input, and repeats.
+- Deep state space model: a neural network built around state-space dynamics, used here to learn the drone's behavior from data.
+- Closed-loop data: recordings from a system already operating under feedback control.
+- Trajectory tracking: making the system follow a prescribed path over time.
+- Simulator (RotorPy): a software environment that imitates quadrotor flight for testing. · level: research-level
 
 <details><summary>Original abstract</summary>
 
@@ -3452,7 +3428,7 @@ State-space representations have been widely used to mathematically model the dy
 | Optimization and control | 50 | 50 | 2 |
 | Statistics theory | 22 | 22 | 2 |
 | Statistical methods and applications | 51 | 51 | 2 |
-| AI industry news | 43 | 36 | 5 |
+| AI industry news | 52 | 49 | 5 |
 | Model architectures and training | 73 | 73 | 2 |
 | Machine learning theory | 21 | 21 | 2 |
 | Large language models | 54 | 54 | 2 |
@@ -3487,24 +3463,24 @@ State-space representations have been widely used to mathematically model the dy
 | Materials science | 45 | 45 | 2 |
 | Soft matter and polymers | 18 | 18 | 2 |
 | AI for chemistry and materials | 15 | 15 | 2 |
-| Biochemistry | 31 | 28 | 2 |
-| Pharmacology and drug discovery | 6 | 4 | 1 |
-| Computational and systems biology | 118 | 115 | 2 |
-| Neuroscience | 118 | 115 | 2 |
-| Genetics and genomics | 54 | 50 | 2 |
-| Cell and molecular biology | 98 | 93 | 2 |
-| Immunology and microbiology | 87 | 85 | 2 |
-| Cancer biology | 32 | 29 | 2 |
-| Ecology and evolution | 78 | 75 | 2 |
-| Plant biology | 24 | 22 | 2 |
-| Bioengineering and synthetic biology | 38 | 35 | 2 |
+| Biochemistry | 37 | 34 | 2 |
+| Pharmacology and drug discovery | 7 | 5 | 1 |
+| Computational and systems biology | 146 | 143 | 2 |
+| Neuroscience | 154 | 151 | 2 |
+| Genetics and genomics | 63 | 59 | 2 |
+| Cell and molecular biology | 120 | 115 | 2 |
+| Immunology and microbiology | 106 | 104 | 2 |
+| Cancer biology | 40 | 37 | 2 |
+| Ecology and evolution | 86 | 83 | 2 |
+| Plant biology | 28 | 26 | 2 |
+| Bioengineering and synthetic biology | 46 | 43 | 2 |
 | Mathematical biology (arXiv) | 15 | 15 | 2 |
 | Epidemiology | 15 | 12 | 2 |
 | Infectious diseases | 6 | 6 | 2 |
 | Public and global health | 10 | 7 | 2 |
-| Psychiatry and neurology | 38 | 35 | 2 |
+| Psychiatry and neurology | 37 | 34 | 2 |
 | Oncology | 9 | 6 | 2 |
-| Health informatics and medical AI | 15 | 15 | 2 |
+| Health informatics and medical AI | 14 | 14 | 2 |
 | Econometrics and applied economics | 15 | 15 | 2 |
 | Economic theory | 15 | 15 | 2 |
 | Game theory and algorithmic economics | 11 | 11 | 2 |
