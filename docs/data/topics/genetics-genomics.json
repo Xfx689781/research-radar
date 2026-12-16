@@ -3,6 +3,30 @@
  "updated": "2026-12-16",
  "papers": [
   {
+   "uid": "biorxiv:10.64898/2026.12.15.773884",
+   "title": "Genome-wide association study of compositional data: error rate control and pleiotropic variant detection",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.15.773884v1",
+   "authors": [
+    "Pawula, C.",
+    "Sansonnet, L.",
+    "Segura, V.",
+    "Mary-Huard, T."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.12.15.773884 v1",
+   "primary_category": "genetics",
+   "date": "2026-12-16",
+   "summary": {
+    "one_liner": "A simulation and real-data evaluation of ten GWAS pipelines that combine log-ratio transforms of compositional traits (such as seed fatty acid profiles) with single-trait, meta-analysis, or multi-trait models, focusing on false discovery rate and detection of pleiotropic variants.",
+    "plain": "Many biological measurements are shares of a whole, like the fraction of each fatty acid in a seed's oil, and those shares must add up to 100 percent. This paper asks whether the common practice of testing each share separately for genetic links gives misleading results, and whether statistical methods designed for such shares do better. Using simulated traits in plant genotypes, the authors found that the usual one-trait-at-a-time approach produced too many false positives, while certain transformed and combined-analysis pipelines reduced this, though they needed strict correction for multiple testing.",
+    "why": "Genetic studies of plant and animal composition traits are common, so a clearer recommended workflow could change how many reported gene associations are interpreted. The text reports the recommended pipeline is publicly available, but it does not show how it performs beyond the Arabidopsis and grapevine examples tested here.",
+    "background": "- GWAS (genome-wide association study): scans the genome for DNA variants statistically linked to a trait.\n- Compositional data: measurements that are parts of a whole, such as percentages that sum to 100; they are constrained, so treating each part independently can distort results.\n- Log-ratio transformation: a mathematical rescaling that removes the sum-to-100 constraint so standard statistics can be applied.\n- False discovery rate (FDR): the share of reported findings that are expected to be false positives.\n- Pleiotropy: a single genetic variant affecting several traits at once.\n- Multi-trait and meta-analysis models: methods that analyse several traits jointly or combine per-trait results, instead of testing each separately.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Compositional traits are multivariate data with a constrained sample space representing the relative contributions of parts to a whole. Their genetic architecture is frequently investigated through genome-wide association studies (GWAS), e.g. for seed fatty acid profiles or biomass allocation. Although compositional data analysis (CoDA) relies on a well-established transform-then-model workflow accounting for this constraint, such traits are mostly analysed trait by trait on raw proportions. Neither the consequences of this practice nor the relevance of CoDA transformations combined with multi-trait approaches have been evaluated in a GWAS context. Using traits simulated from Arabidopsis thaliana and Vitis vinifera genotypes under various heritability levels and genetic architectures, we compared ten pipelines combining four data representations with single-trait, meta-analysis and multi-trait GWAS models. The union of single-trait GWAS systematically inflated the false discovery rate (FDR), regardless of the transformation applied. Combining a dimension-reducing transformation with meta-analysis or multi-trait models alleviated this inflation, although stringent multiple-testing correction was required to reach the nominal level. These pipelines also preferentially retained pleiotropic over part-specific variants. An optimal pipeline was identified and applied to A. thaliana seed fatty acid composition. It yielded non-inflated p-values and fewer associations than the standard trait-by-trait approach, while uncovering new candidate regions. The recommended pipeline is readily available for further applications in plant and animal studies.",
+   "source": "biorxiv"
+  },
+  {
    "uid": "biorxiv:10.64898/2026.12.15.774193",
    "title": "Investigating allele count cutoffs for safe sharing of sequencing-based GWAS summary statistics",
    "url": "https://www.biorxiv.org/content/10.64898/2026.12.15.774193v1",
@@ -15,36 +39,14 @@
    "primary_category": "genetics",
    "date": "2026-12-16",
    "summary": {
-    "one_liner": "The paper introduces GWAS-SAFE, a machine-learning framework that estimates membership inference risk from shared rare-variant GWAS summary statistics across allele count thresholds, and reports that a threshold of 5 remains risky at biobank scale while 10 or higher may be suitable depending on study size.",
-    "plain": "Genetic studies often share summary tables of how gene variants relate to traits, rather than raw individual data. This paper asks how rare variants can be shared safely, since a rare variant carried by only a few people could reveal whether a specific person took part in a study. The authors built a machine-learning tool to measure this privacy risk at different cutoffs for how many carriers a variant must have before it is shared, and tested it on real and simulated genomes.",
-    "why": "Sharing rules set the balance between privacy and the research that rare-variant meta-analyses make possible, so evidence-based cutoffs matter to data custodians and consortia. The text reports the findings only from the abstract; how the cutoffs would apply in specific policies is not covered here.",
-    "background": "- GWAS (genome-wide association study): a scan of many genetic variants across many people to find links to traits or diseases.\n- Summary statistics: aggregated results (such as effect estimates per variant) that studies can share without sharing individual genomes.\n- Rare variant: a genetic variant carried by few people in a sample.\n- Allele count (AC): how many copies of a variant appear in the study group; a low count makes a variant easier to link to individuals.\n- Meta-analysis: combining results from several studies to increase statistical power.\n- Membership inference: an attack that tries to work out whether a particular person was in a dataset.\n- Biobank: a large research database linking genetic data to health records.",
+    "one_liner": "The paper proposes GWAS-SAFE, a machine-learning framework that estimates how much membership-inference risk is created by sharing rare-variant GWAS summaries at different allele count thresholds.",
+    "plain": "Genetic studies often share summary tables of results so other researchers can combine them. Sharing summaries of very rare genetic variants could, in principle, let someone work out whether a particular person took part in the study, which is a privacy concern. This paper develops a tool to measure that risk at different cutoffs for how many copies of a variant must be present before it is shared.",
+    "why": "Sharing rules set the balance between privacy and how useful rare-variant research can be. The text suggests that a cutoff of 5 copies still leaves high risk even at biobank scale, while cutoffs of 10 or more may be suitable depending on study size; how this translates into actual data-sharing policy is not stated in the text.",
+    "background": "- GWAS (genome-wide association study): a scan of many people's genomes to find variants linked to a trait or disease.\n- Summary statistics: aggregated results (not individual genomes) that studies publish and share.\n- Rare variant: a genetic variant carried by few people in a study.\n- Allele count (AC): how many copies of a variant appear in the study group; a cutoff sets the minimum count before a variant's results are shared.\n- Membership inference: an attack that tries to determine whether a specific person was in a dataset.\n- Meta-analysis: combining results from several studies.\n- Biobank: a large research database linking genetic data to health records.\n- Machine learning: here, a model trained to detect whether a person's data was part of the study from shared results.",
     "difficulty": "research-level",
     "ai": true
    },
    "abstract": "Sharing summary-level association data has long underpinned genome-wide association studies (GWAS), enabling discoveries through large meta-analyses. High-depth whole-genome sequencing has expanded GWAS to investigate rare variants. Large-scale GWAS software can test associations using rare variants, including REGENIE, which tests variants with an allele count (AC) of at least 5 by default, and REMETA, which uses variants with an AC of at least 1 in gene-burden meta-analyses. However, sharing rare variant summaries in meta-analyses or other downstream analyses raises concerns about participant membership inference. Restrictive sharing policies may hinder rare variant research, whereas permissive policies may increase risks. Evidence-based guidance on AC thresholds for sharing GWAS results remains lacking. We present the GWAS Sharing Assessment Framework (GWAS-SAFE), a machine-learning approach for quantifying membership inference risk across AC thresholds. Evaluation on real and simulated genomes showed that membership inference risks remain high at an AC threshold of 5 even at biobank scale, while AC thresholds of 10 or higher may be suitable depending on study size.",
-   "source": "biorxiv"
-  },
-  {
-   "uid": "biorxiv:10.64898/2026.12.13.773773",
-   "title": "Survivorship bias in single-cell CRISPR perturbation studies",
-   "url": "https://www.biorxiv.org/content/10.64898/2026.12.13.773773v1",
-   "authors": [
-    "Tran, T. H. L.",
-    "Nguyen, T. V."
-   ],
-   "label": "bioRxiv doi:10.64898/2026.12.13.773773 v1",
-   "primary_category": "genomics",
-   "date": "2026-12-16",
-   "summary": {
-    "one_liner": "Single-cell CRISPR interference screens profile only the cells that survive knockdown of essential genes, and this paper quantifies how that survivorship bias weakens reported transcriptional responses and inflates dose-response \"buffering\" labels.",
-    "plain": "Researchers switch off genes in cells and then measure how the cells' activity changes. When a gene is needed for cells to survive, the cells that lose it most completely die or divide less before they are measured, so the measurements mostly reflect the survivors. This paper measures how large that effect is and finds that it can make responses to essential genes look weaker than they really are.",
-    "why": "Many published studies of gene function rely on this kind of single-cell screen, so a systematic bias in which cells get measured matters for how those results are read. The paper reports that cell-count data did not reliably track independent viability measures in a drug dataset, which suggests that reporting cell loss alongside results could help; the wider consequences for the field are not assessed in the text.",
-    "background": "- CRISPR interference (CRISPRi): a method that switches off a chosen gene using a guide sequence, without cutting DNA.\n- Single-cell screen: each cell is measured separately, often by sequencing its RNA, to see which genes are active.\n- Essential gene: a gene cells need in order to grow or survive; knocking it down kills or slows cells.\n- Knockdown: a partial reduction in how much a gene is expressed; here, the percent reduction is the measure.\n- Transcriptional response: the change in which genes a cell turns on or off after a perturbation.\n- Survivorship bias: a distortion that occurs when only the cases that persisted are observed.\n- Dose-response buffering: a label for genes whose knockdown effects stay small across different knockdown strengths.\n- K562 and other cell lines: standard cultured cell types used in laboratory experiments.",
-    "difficulty": "research-level",
-    "ai": true
-   },
-   "abstract": "Background: Single-cell CRISPR interference screens profile cells several days after a gene has been silenced. When the target gene is required for growth, cells with the most complete knockdown divide less or die before capture. This study aimed to measure this survivorship bias and to bound its contribution to the reported responses of essential genes. Results: In K562 cells screened with identical guides at day 6 and day 8, the downstream transcriptional response of the most essential quartile of genes at day 8 was 0.68 times its day 6 magnitude (95% confidence interval 0.64 to 0.74), compared with 0.91 for the least essential quartile. Their on-target knockdown fell from 76% to 63%, and a timecourse harvested on a single day reproduced this weakening in surviving cells. A trimming bound showed that, for the most essential genes, selective survival alone could explain a median of 13% to 99% of the transcriptional shift in five of seven screens across six cell lines, compared with 0% for non-essential genes. Genes labelled buffered by three dose-response methods showed a larger decrease in on-target knockdown between timepoints than other genes with the same essentiality. In a 24-hour drug atlas, cell numbers did not track independent viability measurements. Conclusions: Because single-cell CRISPR interference screens profile the cells that survive, they underestimate the downstream transcriptional responses of essential genes, and part of the dose-response labels assigned to these genes can reflect selection. Reporting cell depletion and a selection bound for each perturbation would separate response from selection.",
    "source": "biorxiv"
   },
   {

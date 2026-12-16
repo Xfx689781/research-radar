@@ -3,6 +3,32 @@
  "updated": "2026-12-16",
  "papers": [
   {
+   "uid": "biorxiv:10.64898/2026.12.15.774186",
+   "title": "Investigating how cell-cell communication impacts human iPSC proliferation and apoptosis",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.15.774186v1",
+   "authors": [
+    "Zhu, H.",
+    "Hemmings, M.",
+    "Odiwa, H.",
+    "Noort, R. J.",
+    "Flemmer, R. T.",
+    "Esseltine, J. L."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.12.15.774186 v1",
+   "primary_category": "cell biology",
+   "date": "2026-12-16",
+   "summary": {
+    "one_liner": "This study examines whether the gap-junction protein Cx43 is needed for human iPSC proliferation and apoptosis, and how blocking gap junctions with carbenoxolone alters iPSC death, connexin levels and other junctional proteins.",
+    "plain": "Stem cells talk to their neighbours through small channels between cells, and this paper asks how one channel protein, Cx43, affects whether human stem cells grow or die. The authors found that cells lacking Cx43 still mixed with normal cells and grew and died at similar rates. When they used a drug, carbenoxolone, to block these channels, the cells began to die within an hour and Cx43 levels dropped after two hours, while several other connexin proteins increased.",
+    "why": "Stem cells are widely used in research and regenerative medicine, so understanding how cells coordinate growth and death matters for keeping them healthy. The finding that Cx43 loss alone did not change growth or death, while blocking channels did, suggests the drug may act through other effects, which the text does not resolve.",
+    "background": "- iPSCs (induced pluripotent stem cells): adult cells reprogrammed to an early, flexible state that can in principle become many cell types.\n- Gap junctions: small protein channels that let neighbouring cells pass small molecules directly to each other.\n- Connexins (e.g., Cx43): the protein family that forms gap junction channels; Cx43 is the most studied.\n- Apoptosis: programmed, orderly cell death.\n- Proliferation: cell division and growth.\n- Carbenoxolone (CBX): a drug used to block gap junctions; the text describes it as well tolerated.\n- Junctional proteins: proteins such as claudins, cadherins and tight junction proteins that hold cells together.\n- Immunofluorescence confocal microscopy: a imaging method that uses fluorescent tags to see specific proteins in cells.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Human pluripotent stem cells are a valuable tool for both developmental research and personalized regenerative medicine. Stem cells use cellular communication to regulate several essential processes such as differentiation, proliferation, and death. Direct cell-cell communication can be facilitated through connexin-mediated gap junction intercellular communication (GJIC). The prototypical gap junction protein, Cx43, has been shown to play key roles in stem cell reprogramming and differentiation. Here we investigate the role of Cx43 in human induced pluripotent stem cell (iPSC) proliferation and apoptosis. Immunofluorescence confocal microscopy revealed that Cx43-deficient iPSCs can physically interact with wild type iPSCs, proliferate and undergo apoptosis at similar rates. We also find associations between Cx43 and other junctional proteins in iPSCs. Treating human induced pluripotent stem cells (iPSCs) with the well-tolerated gap junction blocker, carbenoxolone (CBX), inhibits GJIC within 5 minutes and initiates iPSC apoptosis within one hour. Cx43 is significantly downregulated after only two hours of CBX exposure, while several other connexin isoforms were upregulated, indicating an element of compensation. Interestingly, other junctional proteins including claudins, cadherins and tight junction proteins appeared to be unaffected by CBX exposure.",
+   "source": "biorxiv"
+  },
+  {
    "uid": "biorxiv:10.64898/2026.12.10.770433",
    "title": "Pre-clinical model of bone marrow mesenchymal stem cell-mediated niche defense against platinum toxicity of hematopoietic progenitors",
    "url": "https://www.biorxiv.org/content/10.64898/2026.12.10.770433v1",
@@ -22,41 +48,14 @@
    "primary_category": "cell biology",
    "date": "2026-12-16",
    "summary": {
-    "one_liner": "A two-compartment, non-contact human bone marrow culture model in which MSC spheroids protect hematopoietic progenitors from cisplatin, with transient ASC-associated changes including extracellular squalene.",
-    "plain": "Chemotherapy drugs such as cisplatin can damage the bone marrow, where blood-forming stem cells live. This paper describes a lab model in which support cells from the marrow (mesenchymal stem cells, grown as small clumps called spheroids) were kept separate from blood-forming cells and then exposed to cisplatin, to see how the support cells help the blood-forming cells recover. The authors report that the surviving support cells showed a temporary rise in a fat-related molecule called squalene, along with glutathione and some signaling proteins, and that these changes lasted about two weeks.",
-    "why": "Protecting blood-forming stem cells from chemotherapy damage is a practical problem in cancer treatment, so a reproducible lab model for it is useful. The squalene finding is suggestive but, based on this text alone, it is only an association seen in one model; whether squalene actually causes the protection is not shown here.",
-    "background": "- Bone marrow contains blood-forming stem and progenitor cells, which rely on supportive \"niche\" cells.\n- Mesenchymal stem cells (MSCs) are supportive cells from the marrow that can be grown in the lab.\n- Cisplatin is a chemotherapy drug that can injure marrow cells.\n- Spheroids are small 3D clusters of cells grown together.\n- Squalene is a natural fat-like molecule; glutathione is an antioxidant that protects cells from damage.\n- Senescence (beta-galactosidase activity) and apoptosis (caspase-3 activity) are markers of aging-like arrest and programmed cell death; BrdU incorporation marks cell division.\n- The paper uses a \"non-contact\" setup, so cells share signals but do not touch.\n- The \"ASC\" (altruistic stem cell) label refers to a protective cell state described in prior work; the text does not define it further.",
+    "one_liner": "A two-compartment, non-contact human bone marrow culture model tests whether mesenchymal stem cell spheroids protect hematopoietic progenitors from cisplatin, and reports transient squalene and ASC-associated changes in recovering cells.",
+    "plain": "Chemotherapy drugs such as cisplatin can damage the bone marrow, where blood-forming stem cells live. This paper describes a lab model in which clumps of supportive bone marrow stromal cells are kept physically separate from blood-forming cells while both are exposed to the drug. The authors report that the supportive cells' recovering survivors showed a short-lived rise in squalene, a fatty molecule, along with other protective signals, though some later cell changes pointed to aging and stress.",
+    "why": "Protecting blood-forming cells during platinum chemotherapy is a practical problem, so a reproducible test system could help researchers compare protective factors. The link between squalene and protection is only suggested by correlation in this study, so it remains a hypothesis rather than a established mechanism.",
+    "background": "- Bone marrow contains stem cells that make blood cells, supported by a surrounding \"niche\" of stromal cells.\n- Cisplatin is a platinum-based chemotherapy drug that can injure these cells.\n- Mesenchymal stem cells (MSCs) are supportive connective-tissue-type cells; spheroids are compact 3D clusters of them.\n- The culture was kept at 1% oxygen, lower than air, to mimic bone marrow conditions.\n- Non-contact co-culture means the two cell groups share the medium but do not touch.\n- Squalene is a natural fat-like molecule; glutathione is an antioxidant.\n- Markers named include CD271 and ABCG2 (stem-cell surface markers), caspase-3 (a sign of cell death), p53 (a stress-response gene), BrdU (a marker of cell division), and beta-galactosidase (a marker of senescence, or cellular aging).\n- The abstract does not describe sample sizes or statistics, so the strength of the findings cannot be judged from it.",
     "difficulty": "research-level",
     "ai": true
    },
    "abstract": "Platinum-induced bone marrow injury provides an experimental setting for investigating stem cell niche defense and squalene-mediated cytoprotection. We previously characterized a serum-free, hypoxic human bone marrow culture platform and a two-compartment, non-contact stem cell niche defense assay to examine mesenchymal stem cell (MSC)-supported hematopoietic stem cell (HSC) recovery following cisplatin exposure. Here, a two-phase suspension culture system was maintained under 1% O2 and adapted to a two-compartment configuration separating MSC spheroids from HSCs. Both compartments underwent 4 M cisplatin exposure for 72 h, followed by washout and assessment of hematopoietic recovery. In parallel adherent cultures, human BM-MSC viability exceeded 92% after the same exposure. CD271+/ABCG2+/CD45- cells recovered from co-culture spheroids exhibited transient expansion, increased altruistic stem cell (ASC)-associated gene expression, and elevated extracellular squalene, glutathione, and selected cytokines and growth factors relative to untreated controls. ASC-associated molecular and secretory changes persisted through day 14. By days 19-21, floating cells showed increased apoptosis-associated caspase-3 activity and p53-pathway-associated gene expression, whereas adherent survivors exhibited reduced BrdU incorporation and increased senescence-associated {beta}-galactosidase activity. These findings characterize a platform for studying MSC-mediated niche defense following cisplatin injury and identify extracellular squalene as a component of a transient ASC-associated response accompanying hematopoietic support.",
-   "source": "biorxiv"
-  },
-  {
-   "uid": "biorxiv:10.64898/2026.12.13.773689",
-   "title": "A combinatorial code for Cajal-Retzius cell specification in human cerebral organoids",
-   "url": "https://www.biorxiv.org/content/10.64898/2026.12.13.773689v1",
-   "authors": [
-    "Ramis-Bravo, E.",
-    "Salmon, I.",
-    "Sgualdino, F.",
-    "Abdel Fattah, A. R.",
-    "Poovathingal, S.",
-    "Davie, K.",
-    "Ranga, A."
-   ],
-   "label": "bioRxiv doi:10.64898/2026.12.13.773689 v1",
-   "primary_category": "developmental biology",
-   "date": "2026-12-16",
-   "summary": {
-    "one_liner": "Using immunostaining and single-cell RNA sequencing, the authors characterize Cajal-Retzius (CR) cell heterogeneity in human cerebral organoids and compare it with human fetal brain and organoid atlases, reporting a previously unreported progenitor state and three subpopulations marked by TP73, MEIS2, PBX3 and NFIX.",
-    "plain": "The paper is about a rare type of early brain cell called Cajal-Retzius cells, which help organize the developing cerebral cortex, the outer layer of the brain. These cells are hard to identify in humans and are often labeled incorrectly in reference gene-activity datasets. The researchers grew miniature brain-like tissue from human stem cells (organoids), looked at the cells' marker proteins and gene activity, and report that the organoid cells show several subgroups similar to those found in real human fetal brain data.",
-    "why": "Cajal-Retzius cells are important for how the cortex forms, and a clearer map of their subtypes could help researchers study human brain development in lab models. The text does not show how far these findings extend beyond the organoid and atlas data analyzed, so its wider relevance to brain disorders is unclear from this abstract alone.",
-    "background": "- Cerebral organoids: small 3D tissue cultures grown from stem cells that partly mimic early human brain development.\n- Cajal-Retzius cells: among the first neurons born in the developing brain; they release signals that guide how cortical layers form.\n- Single-cell RNA sequencing (scRNAseq): a method that measures which genes are active in each individual cell, used to sort cells into types and subtypes.\n- Immunohistochemistry: staining tissue with antibodies to see which proteins are present and where.\n- Transcription factors (TP73, MEIS2, PBX3, NFIX): regulatory proteins that switch genes on or off and are used here as markers to tell subpopulations apart.\n- Reference atlases: large public datasets of gene activity in tissue, used to label cell types in new studies.",
-    "difficulty": "research-level",
-    "ai": true
-   },
-   "abstract": "Cajal Retzius (CR) cells are one of the earliest born neurons during brain development and serve as key regulators of cortical organization. However, CR cell heterogeneity remains poorly characterized in humans, and their identity has remained ambiguous. Notably, this population is often misannotated in reference transcriptomic datasets. Here, we used immunohistochemistry and scRNAseq analysis to identify a CR population in human cerebral organoids and resolve CR population heterogeneity. We identify a previously unreported progenitor state in humans and three subpopulations distinguished by TP73, MEIS2, PBX3 and NFIX expression. We identify this CR cell population across human fetal brain and cerebral organoid atlases, where it shows strong transcriptional similarity to our identified CR cells and where similar CR subpopulation heterogeneity is resolved. Our results demonstrate that cerebral organoids recapitulate key features of human CR cells, including marker expression, heterogeneity, and transcriptional identity. Together, these results provide a comprehensive framework for studying human CR cells and their role in cortical development.",
    "source": "biorxiv"
   },
   {

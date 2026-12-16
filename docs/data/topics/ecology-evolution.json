@@ -3,6 +3,36 @@
  "updated": "2026-12-16",
  "papers": [
   {
+   "uid": "biorxiv:10.64898/2026.12.15.774279",
+   "title": "Phylogenomics, Comparative Morphology, and Divergence Dating of the Dragonfly Genus Erpetogomphus Selys, 1858 (Odonata: Gomphidae)",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.15.774279v1",
+   "authors": [
+    "Stack, Z.",
+    "Onsongo, V.",
+    "Gamett, E.",
+    "Akanni, F.",
+    "Pennington, A.",
+    "Abbott, J.",
+    "Frandsen, P. B.",
+    "Bybee, S. M.",
+    "Guralnick, R. P.",
+    "Ware, J. L."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.12.15.774279 v1",
+   "primary_category": "evolutionary biology",
+   "date": "2026-12-16",
+   "summary": {
+    "one_liner": "A genomic phylogeny of 15 of the 24 Erpetogomphus ringtail dragonfly species, built from museum specimens with anchored hybrid enrichment, dated with a Miocene amber fossil, and paired with male genitalia comparisons.",
+    "plain": "This paper studies a group of North and Central American dragonflies called ringtails and asks how their species are related and when they split apart. The researchers pulled DNA-based data from old museum specimens, built a family tree, and used a fossil preserved in amber to estimate timing. They found three lineages that match an earlier classification based on body shape, and the tree suggests most living species split apart in the last 5 million years or so.",
+    "why": "The text gives a first molecular family tree for this genus and reports that its three groups agree with earlier morphology-based classification, which supports that older scheme. Its usefulness for predicting where unsampled species belong or for wider Gomphidae classification is what the authors suggest, not something the text demonstrates.",
+    "background": "- Odonata: the insect order of dragonflies and damselflies.\n- Gomphidae: clubtail dragonflies, a family whose members have swollen tail tips.\n- Erpetogomphus: a genus of 24 living species, commonly called ringtails.\n- Anchored Hybrid Enrichment (AHE): a lab method that captures hundreds of targeted DNA regions, here usable even from old museum specimens.\n- Phylogeny: a branching family tree showing evolutionary relationships, inferred from DNA.\n- Maximum-likelihood and multispecies coalescent: statistical methods for estimating those trees.\n- Divergence dating: estimating when lineages split, using calibration points such as a dated fossil.\n- Miocene (about 23 to 5.3 million years ago) and Pliocene (about 5.3 to 2.6 million years ago): geologic epochs; Ma means millions of years ago.\n- Monophyletic: a group containing an ancestor and all of its descendants.\n- Synapomorphy: a shared derived trait that supports a group.",
+    "difficulty": "intermediate",
+    "ai": true
+   },
+   "abstract": "The genus Erpetogomphus Selys, 1858, comprises a distinctive group of 24 extant species of clubtail dragonflies (Odonata: Gomphidae) commonly referred to as ringtails, which are distributed across North and Central America and into northern South America. Despite detailed morphological classification, to date comprehensive molecular phylogenetic analyses of Erpetogomphus are lacking, limiting our understanding of their evolutionary relationships and the timing of their diversification. To address this knowledge gap, we generated genomic data from museum specimens using Anchored Hybrid Enrichment (AHE), reconstructed phylogenetic relationships through concatenated maximum-likelihood and multispecies coalescent approaches, and estimated divergence times calibrated with the Miocene amber fossil E. shii. We also examined male secondary genitalic characters. Our study represents the most comprehensive molecular phylogenetic study of the genus Erpetogomphus to date, encompassing 15 out of 24 species, representing 63% of the genus. Our analyses recovered Erpetogomphus as monophyletic with three distinct evolutionary lineages (crotalinus, ophibolus, and eutainia) that match the groups Garrison (1994) identified from morphology and are further supported by comparative morphological differences in secondary male genitalia. Our dated phylogeny places the origin of crown Erpetogomphus at ~12.5 Ma, with most divergences among living species occurring from the latest Miocene through the Pliocene (~5.3 - 2.6 Ma). These findings provide a molecular and temporal framework for reassessing species relationships, predicting the placement of unsampled species, and tracing the evolution of morphological synapomorphies within Erpetogomphus, while contributing to broader efforts to resolve phylogenetic relationships and refine systematic classification of Gomphidae.",
+   "source": "biorxiv"
+  },
+  {
    "uid": "biorxiv:10.64898/2026.12.11.773295",
    "title": "Meloidogyne Mitochondrial Phylogeny: Establishing a New Species Identification Strategy for Root-Knot Nematodes",
    "url": "https://www.biorxiv.org/content/10.64898/2026.12.11.773295v1",
@@ -18,39 +48,14 @@
    "primary_category": "evolutionary biology",
    "date": "2026-12-16",
    "summary": {
-    "one_liner": "Phylogenetic reconstruction from 126 Meloidogyne mitogenomes across 15 species, identifying a ~5 kb mitochondrial region proposed as a barcode for species identification and tested with long-PCR primers.",
-    "plain": "Root-knot nematodes are tiny worm-like crop pests, and telling their species apart has been hard because many carry duplicated nuclear genomes from hybridization. This study looked at their mitochondria, the small energy-producing structures with their own DNA inherited from the mother, and used them to build a family tree of 15 species. It found a roughly 5,000-letter stretch of that DNA that carries many useful differences and could serve as a practical identification tag.",
-    "why": "Reliable species identification matters for managing crop pests that damage many plants worldwide, and the authors propose a concrete workflow (long-PCR, long-read sequencing, placement on a tree). The text does not report field testing or validation on large numbers of unknown samples, so the practical reach of the method is still to be shown.",
-    "background": "- Root-knot nematodes (genus Meloidogyne) are microscopic roundworms that infect plant roots and attack a very wide range of crops.\n- Mitochondria are structures inside cells that carry a small separate genome, usually passed down only from the mother.\n- Polyploidy means carrying more than two sets of chromosomes; some nematode species appear to have arisen through hybridization between species.\n- Phylogeny is an evolutionary family tree built from DNA sequence differences; Maximum Likelihood is a standard statistical method for building such trees.\n- A DNA barcode is a short, standardized sequence used to identify species.\n- Long-PCR amplifies a long DNA fragment; long-read sequencing reads long DNA pieces in one pass.",
+    "one_liner": "Phylogenetic reconstruction from 126 Meloidogyne mitogenomes across 15 species, proposing a ~5 kb mitochondrial region as a barcode and a long-PCR plus long-read pipeline for species identification.",
+    "plain": "Root-knot nematodes are tiny worms that infect a huge range of crop plants and are hard to tell apart by species. This study used the small, separate genome found in their mitochondria, which is passed down only from the mother, to work out how the species are related. The authors also picked out a roughly 5,000-letter stretch of that genome that varies enough between species to serve as a identifying tag.",
+    "why": "Correct species identification matters for managing crop pests, and nuclear DNA markers have struggled here because some species have multiple gene copies from hybridization. The proposed mitochondrial barcode and workflow may be useful for diagnostics, though the text does not show how it performs on samples beyond those tested, and the questioned status of Meloidogyne arenaria still needs resolving.",
+    "background": "- Meloidogyne (root-knot nematodes): soil worms that cause galls on roots and damage many crops.\n- Mitochondria: small energy-producing structures in cells with their own DNA, usually inherited only from the mother.\n- Phylogeny: a family tree showing how species are related, inferred from DNA sequence differences.\n- Polyploidy: having more than two sets of chromosomes, often arising when species hybridize.\n- Barcode: a short standard DNA region used to identify a species.\n- Maximum Likelihood: a statistical method for choosing the tree that best fits the sequence data.\n- Long-PCR and long-read sequencing: techniques to copy and read long DNA stretches.",
     "difficulty": "intermediate",
     "ai": true
    },
    "abstract": "Root-knot nematodes (RKNs) belonging to the genus Meloidogyne are arguably among the most damaging polyphagous plant parasites. Phylogenetic relationships using nuclear markers among members of this genus, remain unresolved, mostly because of polyploidy in some species that most likely resulted from interspecific hybridization events. In this study, we assessed whether reconstructing the phylogeny of RKNs based on the maternally inherited mitochondria could overcome the limitations of nuclear markers and resolve relationships among different species. A total of 126 Meloidogyne mitogenomes from 15 different species were assembled from raw sequence data or collected from the NCBI database, followed by annotation and phylogenetic reconstruction using Maximum Likelihood. The results showcase the promising capacity of their mitogenomes to resolve relationships between different species, including those with complex polyploid hybrid genomes. Although most species formed monophyletic groups, the monophyletic status of some, namely Meloidogyne arenaria is questioned. Based on the phylogeny and multiple sequence alignment results, we identified a [~]5 kb region in the mitogenomes that presented a concentration of phylogenetically informative sites. This region constitutes a promising barcode for the accurate identification of these species. Primers were designed for this barcode region followed by successful amplification in representatives from the three main RKNs clades included in this study. This was complemented with in-silico phylogenetic placement of the barcode region on the reconstructed whole mitogenome phylogenetic tree. Based on our results we propose a new pipeline for accurate species identification in RKNs where this [~]5 kb region is amplified via long-PCR in an unknown Meloidogyne sample, sequenced via long-read sequencing and placed on the reconstructed mitogenome tree, allowing reliable species identification.",
-   "source": "biorxiv"
-  },
-  {
-   "uid": "biorxiv:10.64898/2026.12.13.773681",
-   "title": "Haplotype network-based clustering uncovers spatially structured Arcellinida assemblages beyond hydrographic boundaries",
-   "url": "https://www.biorxiv.org/content/10.64898/2026.12.13.773681v1",
-   "authors": [
-    "Soler-Zamora, C.",
-    "Martinez-Rios, M.",
-    "ElKhouri-Vidarte, N.",
-    "Garcia-Bodelon, A.",
-    "Lara, E."
-   ],
-   "label": "bioRxiv doi:10.64898/2026.12.13.773681 v1",
-   "primary_category": "ecology",
-   "date": "2026-12-16",
-   "summary": {
-    "one_liner": "An eDNA metabarcoding study of COI haplotypes in Arcellinida (testate amoebae) across 126 freshwater localities in the Guadiana and Segura catchments of southern Spain, using haplotype-network clustering and community analyses to separate dispersal limitation from environmental filtering.",
-    "plain": "This study asks why tiny shelled single-celled organisms living in freshwater sediments are distributed the way they are. The researchers sampled 351 sediment samples from 126 sites in two river basins in southern Spain and read their DNA to identify the organisms. They found that sites differed mostly because different species were present, not because some sites simply had fewer species, and that genetic groupings often spanned both river basins.",
-    "why": "It offers a case for how dispersal limits and local conditions may jointly shape microbial distributions, which matters for understanding biogeography beyond large animals and plants. The effects of environmental variables were described as generally modest, so the conclusions are suggestive rather than settled.",
-    "background": "- Arcellinida: a group of testate (shelled) amoebae, single-celled protists living in soils and freshwater sediments.\n- Metabarcoding and eDNA: identifying species by sequencing short standard DNA regions from environmental material such as sediment, instead of looking at organisms under a microscope.\n- COI marker: a mitochondrial gene region commonly used as a DNA barcode to tell genetic variants apart.\n- Haplotype: a distinct DNA sequence variant within a species; haplotype networks show how closely variants are related.\n- Beta diversity (βSIM): how much communities differ from site to site; turnover means species are replaced, nestedness means poorer sites are subsets of richer ones.\n- Dispersal limitation: organisms failing to reach suitable places, so distance and barriers matter.\n- Environmental filtering: local conditions such as climate, land use or livestock favouring some species over others.\n- Catchment: the area of land draining into one river system.",
-    "difficulty": "research-level",
-    "ai": true
-   },
-   "abstract": "Understanding the relative importance of dispersal limitation and environmental filtering in shaping microbial biodiversity remains a central question in biogeography. Here, we investigated diversity, community composition and spatial connectivity networks of Arcellinida across 351 sediment samples from 126 freshwater localities distributed throughout the Guadiana and Segura catchments (southern Spain). Diversity was characterized using an eDNA metabarcoding approach targeting the mitochondrial COI marker, and network-based analyses were used to translates haplotype relationships into locality-level measures of genetic connectivity. Community differentiation was overwhelmingly driven by species turnover rather than nestedness ({beta}SIM > 0.98), indicating that differences among localities arose primarily through species replacement. Although community composition differed significantly between catchments, catchment identity explained only a small proportion of variation. In contrast, haplotype network-based clustering revealed significant spatial genetic structure, with several clusters exhibiting spatial autocorrelation while extending across both catchments. Environmental variables, particularly growing season length, forest cover and livestock pressure, were significantly associated with community composition, although their effects were generally modest. Overall, our results indicate that Arcellinida biogeography is shaped by the joint action of environmental filtering, but also by dispersal limitation and historical contingency. Integrating network-based clustering and community analyses provides new insights into the processes underlying microbial biodiversity patterns in Mediterranean freshwater ecosystems.",
    "source": "biorxiv"
   },
   {
