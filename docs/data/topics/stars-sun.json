@@ -1,7 +1,63 @@
 {
  "slug": "stars-sun",
- "updated": "2026-12-15",
+ "updated": "2026-12-16",
  "papers": [
+  {
+   "uid": "arxiv:2612.23291",
+   "title": "EWOCS-X: Interstellar extinction and photometric evidence of CO ice in the direction of the supermassive star cluster Westerlund 1",
+   "url": "https://arxiv.org/abs/2612.23291",
+   "authors": [
+    "V. Cusimano",
+    "M. G. Guarcello",
+    "V. Almendros-Abad",
+    "A. Ginsburg",
+    "C. Argiroffi",
+    "M. Andersen",
+    "A. Bayo",
+    "R. Bonito",
+    "K. Mu\\v{z}i\\'c",
+    "C. Ordenes-Huanca",
+    "E. Sabbi",
+    "S. Sciortino",
+    "A. S. Tramuto"
+   ],
+   "label": "arXiv:2612.23291v1",
+   "primary_category": "astro-ph.GA",
+   "date": "2026-12-16",
+   "summary": {
+    "one_liner": "Using JWST/NIRCam narrowband imaging of the supermassive cluster Westerlund 1, the authors map interstellar dust extinction along the line of sight, group stars by extinction (A_V), and report photometric hints of CO ice absorption in three regions with A_V > 20 mag, including a cold molecular cloud of estimated 5-11 solar masses.",
+    "plain": "This paper studies a very dense cluster of young stars in our galaxy, Westerlund 1, and the cloudy dust between us and it. The authors used infrared images from the James Webb Space Telescope to measure how much dust dims the starlight in different parts of the field, and how that dust is layered along our line of sight. They also found colour signals in a few dusty spots that are consistent with frozen carbon monoxide, though these are photometric hints rather than direct spectra.",
+    "why": "Westerlund 1 is one of the most studied massive star clusters in the Milky Way, and dust dimming must be corrected before its stellar properties can be pinned down. The possible detection of frozen carbon monoxide in a cold cloud near the cluster is of interest for how molecular clouds survive near massive stars, but the text presents this as photometric evidence that is consistent with ice, not a confirmed detection.",
+    "background": "- Interstellar extinction: dust in space dims and reddens starlight; A_V is the visual-band dimming in magnitudes (a larger number means more dust).\n- Photometry: measuring object brightness through specific colour filters; colours are differences between filter brightnesses.\n- Narrowband filter: a very narrow slice of wavelength used to detect a specific absorption feature.\n- CO ice: frozen carbon monoxide on cold dust grains in dense clouds; it absorbs infrared light at specific wavelengths.\n- Supermassive star cluster: a very large, dense group of young stars formed together, here in the Milky Way's disc.\n- Gaussian mixture models and the Bayesian information criterion: statistical tools for sorting stars into groups by their colours.\n- JWST (James Webb Space Telescope) and its NIRCam and MIRI instruments: infrared imagers.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Westerlund 1 is one of the most studied supermassive star clusters in the Milky Way. Because of its location in the Galactic plane, it suffers from high and patchy extinction, which must be characterized to constrain its fundamental parameters. In this paper, the tenth of the Extended Westerlund 1 and 2 Open Clusters Survey (EWOCS) series, we present JWST/NIRCam narrowband observations of Westerlund 1 to characterize the 3D distribution of the interstellar medium along the line of sight. From the [F150W]-[F200W] color of the stellar content we derived an extinction map, and we used the [F444W]-[F466N] color to search for CO ice absorption. Applying Gaussian mixture models and the Bayesian information criterion to the [F277W]-[F444W] vs. [F150W]-[F200W] color-color diagram, we divided the sources into populations with similar $A_V$ and, from their spatial distributions, reconstructed the stratification of the interstellar medium along the line of sight. The medium appears highly inhomogeneous, with a west-to-east extinction gradient across the field. The extinction of Westerlund 1 is $A_V \\simeq 10$ mag, with members spanning $A_V \\simeq 9$-12 mag. We identify three regions with $A_V > 20$ mag that also show photometric evidence of CO ice absorption. One of them, covered by JWST/MIRI images, coincides with a dark cloud-like structure consistent with being located in the environment of the cluster. This suggests the presence of a cold molecular cloud with an estimated mass of 5-11 $M_\\odot$, for which we find photometric evidence consistent with CO ice absorption in the environment of Westerlund 1.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.24896",
+   "title": "SBM1 mode of the RPW/Solar Orbiter instrument as a pathfinder of solar wind irregularities in the interplanetary space",
+   "url": "https://arxiv.org/abs/2612.24896",
+   "authors": [
+    "D. L. Chechotkin",
+    "O. V. Dudnik",
+    "O. V. Yakovlev"
+   ],
+   "label": "arXiv:2612.24896v1",
+   "primary_category": "astro-ph.SR",
+   "date": "2026-12-16",
+   "summary": {
+    "one_liner": "The paper proposes using SBM1 trigger events recorded by the RPW instrument on Solar Orbiter as markers of compression regions and other irregularities in solar wind streams.",
+    "plain": "Streams of charged particles from the Sun, called the solar wind, contain irregular structures that can disturb Earth's magnetic environment. This paper examines whether a specific kind of automatic event flag recorded by the Solar Orbiter spacecraft's radio and plasma wave instrument can help locate these structures. The authors report that clusters of these flags over up to four hours appear to reveal fine detail in large-scale changes in the solar wind, and can indicate where the spacecraft sits within a compression region.",
+    "why": "Solar wind disturbances drive space weather effects at Earth, so a low-cost marker from an existing instrument could help track them in interplanetary space. The text does not say how widely the approach has been validated, so its general usefulness remains unclear from this abstract alone.",
+    "background": "- Solar wind: a continuous outflow of charged particles (plasma) and magnetic field from the Sun.\n- Compression region: a zone where fast and slow solar wind streams collide and the plasma density and magnetic field pile up.\n- Space weather: changes in the near-Earth environment caused by solar activity, which can affect satellites, power grids and communications.\n- Solar Orbiter: an ESA/NASA spacecraft studying the Sun and inner solar system.\n- RPW (Radio and Plasma Waves) instrument: the onboard instrument that measures electric and magnetic waves and plasma; SBM1 is one of its burst-mode trigger types that record data when certain conditions are met.\n- Trigger event: an automatic detection that starts recording data.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Discontinuities and irregularities in large-scale solar wind (SW) structures are one of the main sources of disturbances that are transferred from the Sun to the Earth's magnetosphere and cause various space weather phenomena. The paper analyzes the possibility of using SBM1 trigger events of the RPW instrument of the Solar Orbiter space mission as markers of the presence of compression regions and other irregularities in the SW streams. Using examples, it is shown that multiple SBM1 trigger events over an interval of up to four hours show the fine structure of large-scale variations in the SW parameters, and such trigger events can be used as a marker of the spacecraft location in the compression region.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.19245",
    "title": "The formation of dense stellar clusters in the VESTRAL star-by-star cosmological simulations of early Universe galaxies",
@@ -17,12 +73,12 @@
    "primary_category": "astro-ph.GA",
    "date": "2026-12-15",
    "summary": {
-    "one_liner": "Using new star-by-star cosmological simulations (VESTRAL) of galaxies from the first billion years, the paper studies how dense star clusters form, their masses, sizes, gas expulsion, survival, and how cluster formation efficiency depends on galaxy properties and cluster age.",
-    "plain": "This paper uses computer simulations to ask how tightly packed groups of stars formed in the early universe, roughly 0.5 to 1.3 billion years after the Big Bang. The simulated galaxies track individual stars and their effects on surrounding gas, and they produce thousands of dense star clusters. The authors report that these clusters form quickly, often in high-pressure gas from mergers and compression, and that the fraction of gas turned into clusters depends on galaxy properties and cluster age.",
-    "why": "Recent JWST telescope observations can now resolve compact star-forming regions at these early times, so simulations that reach similar scales give a way to test and interpret them. The authors note that their softened gravity may keep clusters artificially long-lived, so the survival results should be read with that caveat in mind.",
+    "ai": true,
     "background": "- Cosmic time: the universe was young (about 0.5 to 1.3 billion years old) for redshifts z of roughly 5.5 to 14.\n- Star cluster: a gravitationally bound group of stars born together from one gas cloud.\n- Half-mass radius: the radius containing half a cluster's stars; 1 parsec is about 3.26 light-years.\n- Initial mass function (IMF): the distribution of stellar masses at birth, which sets how many massive stars form.\n- Star-by-star simulation: each star is modeled individually rather than as an average population.\n- Star cluster formation efficiency (CFE): the fraction of star formation that ends up in bound clusters.\n- Softened gravity: a numerical smoothing of gravity at small scales, which affects how clusters evolve internally.\n- JWST: the James Webb Space Telescope, which observes distant, early galaxies in infrared light.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "Using new star-by-star cosmological simulations (VESTRAL) of galaxies from the first billion years, the paper studies how dense star clusters form, their masses, sizes, gas expulsion, survival, and how cluster formation efficiency depends on galaxy properties and cluster age.",
+    "plain": "This paper uses computer simulations to ask how tightly packed groups of stars formed in the early universe, roughly 0.5 to 1.3 billion years after the Big Bang. The simulated galaxies track individual stars and their effects on surrounding gas, and they produce thousands of dense star clusters. The authors report that these clusters form quickly, often in high-pressure gas from mergers and compression, and that the fraction of gas turned into clusters depends on galaxy properties and cluster age.",
+    "why": "Recent JWST telescope observations can now resolve compact star-forming regions at these early times, so simulations that reach similar scales give a way to test and interpret them. The authors note that their softened gravity may keep clusters artificially long-lived, so the survival results should be read with that caveat in mind."
    },
    "abstract": "We investigate the formation of dense star clusters in the first billion years of cosmic time using the new VESTRAL simulations: high-resolution, star-by-star cosmological hydrodynamical realizations of high-redshift galaxies. We link galaxy-scale gas assembly to parsec-scale, discrete, IMF-sampled star formation and feedback, and connect to recent JWST observations that can now resolve compact star-forming structures on the scales of parsecs to tens of parsecs at z > 6. Our simulated galaxies naturally form thousands of dense star clusters from 5.5 < z < 14. We focus on stellar clusters with masses from ~100 Msun to ~10^5 Msun, and half-mass radii ranging from 0.05 - 20 pc. Our star-by-star evolutionary models result in remnant populations of white dwarfs, neutron stars, and black holes up to ~80 Msun. Star cluster formation is highly stochastic in time, and preferentially occurs in extreme, high-pressure environments generated by mergers, inflows, turbulence, and rapid gas compression. Their formation is rapid, with mean age spreads of only ~100 kyr, accompanied by prompt and complete gas expulsion. Our star clusters tend to be long-lived and survive on > 100 Myr timescales, due in part to unresolved internal dynamical relaxation as a result of our softened gravity. Nonetheless, we demonstrate that the star cluster formation efficiency (CFE) is connected to (time-dependent) galactic properties including mass, with a possible non-monotonic dependence on star formation rate surface density. CFE also decreases with cluster age, in qualitative agreement with observations. Overall, by resolving the collapse of gas to ~0.1 pc scales, as well as the interactions of individual stars with their surrounding ISM, our simulations highlight the extraordinarily clustered and compact nature of high-redshift star formation.",
    "source": "arxiv"
@@ -39,12 +95,12 @@
    "primary_category": "astro-ph.SR",
    "date": "2026-12-15",
    "summary": {
-    "one_liner": "The paper searches for distant third stars gravitationally bound to Gaia dormant black hole binaries, reports one promising tertiary candidate around Gaia BH7, and compares the observed tertiary fraction with simulated binaries to test a star-cluster formation channel.",
-    "plain": "Astronomers have found 26 black holes that are quiet, not feeding on matter, and orbit a normal star in a pair, which are spotted through the star's wobble as measured by the Gaia satellite. This paper asks whether any of these pairs also have a third star orbiting them at a distance. It finds one promising third-star candidate around one of them (Gaia BH7), and says the share of such systems with a third star is somewhat lower than simulations predict.",
-    "why": "",
+    "ai": true,
     "background": "- Gaia: a European space telescope that measures precise positions and motions of stars; \"astrometry\" means these position measurements.\n- Dormant black hole: a black hole not actively pulling in gas, so it is detected only through its gravitational effect on a companion star.\n- Binary system: two stars (here, a black hole and a star) orbiting each other.\n- Tertiary: a third star bound to the pair, orbiting at a larger distance.\n- Dynamical capture: a black hole joins a pair through close gravitational encounters, typical in dense star clusters.\n- Simulated population: computer models of many such systems, used to predict what fraction should have a third star.\n- Data release (DR5): a future public batch of Gaia measurements; longer observation spans make motion measurements more precise.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The paper searches for distant third stars gravitationally bound to Gaia dormant black hole binaries, reports one promising tertiary candidate around Gaia BH7, and compares the observed tertiary fraction with simulated binaries to test a star-cluster formation channel.",
+    "plain": "Astronomers have found 26 black holes that are quiet, not feeding on matter, and orbit a normal star in a pair, which are spotted through the star's wobble as measured by the Gaia satellite. This paper asks whether any of these pairs also have a third star orbiting them at a distance. It finds one promising third-star candidate around one of them (Gaia BH7), and says the share of such systems with a third star is somewhat lower than simulations predict.",
+    "why": ""
    },
    "abstract": "The Gaia mission and its follow-up observations have discovered $26$ dormant black holes (BHs) in binary systems, also known as ``Gaia BHs''. Gaia BHs may form via dynamical capture in star clusters and host bound tertiary stars. We search for tertiary companions gravitationally bound to Gaia BHs and find a promising tertiary candidate around Gaia BH7 with a Gaia source ID of 1107730515848486016. Although Gaia BH14 is less likely than Gaia BH7 to have a tertiary star, we retain it in our candidate list. We compare these candidates with tertiary companions in simulated Gaia BH-like binaries and find that their properties are broadly consistent, although the observed fraction of Gaia BHs with tertiary stars ($5$ -- $10$ \\%) is slightly lower than that in our simulations ($10$ -- $20$ \\%). This supports the formation of Gaia BHs within star clusters. This argument will become more robust with Gaia DR5 or astrometric observations from other facilities, as astrometric precision improves with a longer baseline.",
    "source": "arxiv"

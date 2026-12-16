@@ -1,7 +1,54 @@
 {
  "slug": "cosmology",
- "updated": "2026-12-15",
+ "updated": "2026-12-16",
  "papers": [
+  {
+   "uid": "arxiv:2612.24699",
+   "title": "The Fate of the Universe in Quintom Cosmology in Light of DESI DR2",
+   "url": "https://arxiv.org/abs/2612.24699",
+   "authors": [
+    "Xin Ren",
+    "Yi-Fu Cai",
+    "Si-Yu Li",
+    "Yang Liu",
+    "Xinmin Zhang"
+   ],
+   "label": "arXiv:2612.24699v1",
+   "primary_category": "astro-ph.CO",
+   "date": "2026-12-16",
+   "summary": {
+    "one_liner": "This paper surveys possible far-future fates of the Universe under Quintom dark energy models, using DESI DR2-favoured CPL extrapolations, and then studies a two-field oscillating Quintom model whose equation of state repeatedly crosses the cosmological-constant boundary.",
+    "plain": "The paper asks how the universe's expansion might end up, given hints from recent DESI measurements that dark energy may be changing over time. Under a common extrapolation of those measurements, expansion that is speeding up would eventually slow down. The authors also study a model where expansion alternately speeds up and slows, or even reverses into contraction, in repeated phases.",
+    "why": "Recent DESI data hint that dark energy may not be a fixed constant, and the long-term consequences of that hint are a natural question to test. The work is theoretical and depends on extrapolating parametrized models far into the future, so its conclusions are only as reliable as those assumptions; it does not by itself establish what the universe will do.",
+    "background": "- Dark energy: the unknown component thought to drive the accelerating expansion of the universe.\n- Equation of state (EoS): a ratio describing dark energy's pressure to its energy density; a constant value of -1 corresponds to a cosmological constant.\n- Quintom: a class of dark energy models where the EoS crosses the -1 boundary, with the Quintom-B case described as a crossing from one side to the other over time.\n- CPL parametrization: a common simple formula (Chevallier–Polarski–Linder) for how the EoS changes with time, used to fit observations and extrapolate.\n- DESI DR2: the second data release of the Dark Energy Spectroscopic Instrument, a galaxy survey measuring cosmic expansion history.\n- Accelerated vs. decelerated expansion: whether the universe's expansion rate is increasing or decreasing over time.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "We investigate the future fate of the Universe in Quintom dark energy scenarios. We first summarize the possible future fates of the Universe corresponding to different parametrized dark energy models. In particular, the Dark Energy Spectroscopic Instrument DR2 constraints favoring a Quintom-B evolution suggest a future transition from accelerated to decelerated expansion under the Chevallier--Polarski--Linder (CPL) extrapolation. We then consider a two-field oscillating Quintom model in which the effective dark energy EoS repeatedly crosses the cosmological constant boundary. By relating the model parameters to the observationally constrained CPL parameters, we investigate its future cosmological evolution. The oscillating Quintom scenario exhibits alternating phases of cosmic expansion and contraction, demonstrating that this scenario can produce a richer evolutionary behavior for the Universe.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.25071",
+   "title": "Cosmic birefringence tomography with radio galaxies II: Constraints on dark energy induced birefringence and its frequency independence",
+   "url": "https://arxiv.org/abs/2612.25071",
+   "authors": [
+    "Fumihiro Naokawa",
+    "Toshiya Namikawa"
+   ],
+   "label": "arXiv:2612.25071v1",
+   "primary_category": "astro-ph.CO",
+   "date": "2026-12-16",
+   "summary": {
+    "one_liner": "Constrains the redshift evolution of dark-energy-induced cosmic birefringence (rotation of light polarization) using radio galaxy polarization samples, rejects nonzero n-pi phase ambiguities, and bounds the frequency dependence (spectral index d) of the late-time signal.",
+    "plain": "Light from distant sources is thought to have its polarization plane slightly twisted as it travels through the universe, and some proposals link this twist to dark energy. This paper uses measurements of polarized light from radio galaxies at different distances to test whether such a twist changes over cosmic time. It finds no clear twist: the best estimate is consistent with zero, and the data also test how the twist depends on radio frequency.",
+    "why": "If real, a dark-energy-linked rotation of light would be a new window onto the nature of dark energy and could help explain earlier hints of polarization rotation in cosmic microwave background data. The text reports a result consistent with zero, so it narrows the possibilities rather than confirming a signal; the wider implications depend on systematic calibration errors the authors say remain possible.",
+    "background": "- Polarization: the orientation of the wave's oscillation; \"birefringence\" means a medium rotates this orientation.\n- Cosmic birefringence: a hypothetical rotation of polarized light across cosmological distances.\n- Radio galaxies: distant galaxies whose radio emission is polarized, used as light sources at known redshifts (distances).\n- Redshift: a measure of how far back in time and space a source is observed.\n- CMB (cosmic microwave background): the afterglow of the early universe, used as a reference for the rotation angle beta.\n- n pi ambiguity: polarization angles are only measured modulo pi, so the true rotation could differ by whole multiples of pi.\n- Spectral index d: describes how the rotation scales with radio frequency; Faraday rotation (a known effect in magnetized plasma) corresponds to d = -2.\n- Miscalibration angle: an instrument-orientation error that can mimic a rotation.\n- Sigma: standard deviations, a measure of statistical confidence.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "We constrain the redshift evolution of cosmic birefringence induced by dark energy using the standard cross samples obtained by Battye, Jackson \\& Browne (2026). We conclude that dark-energy-induced birefringence for nonzero integer values of $n$ associated with the $n\\pi$ phase ambiguity are rejected. If $n=0$, we obtain $\\beta_{\\mathrm{CMB}} = -0.3 \\pm 1.3~\\mathrm{deg}$ that could still include systematics from miscalibration angle. This result is consistent with zero but also includes the values of $\\beta_{\\mathrm{CMB}}$ reported from CMB observations within $1\\sigma$. We further investigate the frequency dependence of the reported cosmic birefringence signal using our dataset, and obtain the most stringent constraint on the spectral index for the late time cosmic birefringence, $d = -0.11^{+0.39}_{-0.33}$, excluding Faraday rotation ($d=-2$) at more than $5\\sigma$.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.19242",
    "title": "A unified framework for exotic injections on the cosmic microwave background I. A novel treatment for spectral distortions after reionization",
@@ -15,12 +62,12 @@
    "primary_category": "astro-ph.CO",
    "date": "2026-12-15",
    "summary": {
-    "one_liner": "This paper extends the DarkHistory energy-injection code to compute post-reionization (1+z < 4) spectral distortions of the CMB from exotic energy injection, where cooling is slower than cosmic expansion, and validates it against DarkHistory up to 100 GeV injection energies.",
-    "plain": "This paper is about how the cosmic microwave background, the faint afterglow of the Big Bang, could be slightly reshaped by energy released from exotic sources, such as hypothetical dark matter particles, in the relatively recent universe. The authors build a new calculation that covers the period after the universe became fully ionized, when the gas was thinner and cooled more slowly. They check their new method against an earlier code in the range where both should apply.",
-    "why": "Small distortions in the CMB spectrum can in principle reveal energy releases from unknown physics, so accurate predictions matter for interpreting future measurements. The text does not show any observed signal or measured result, so its practical impact depends on later papers in the series and on future observations.",
+    "ai": true,
     "background": "- The cosmic microwave background (CMB) is leftover radiation from the early universe; its spectrum (how intensity varies with frequency) should be a near-perfect blackbody.\n- \"Spectral distortions\" are small deviations from that perfect shape, caused by energy being added to the radiation or gas at various times.\n- \"Exotic energy injection\" means energy released by hypothetical processes beyond standard physics, such as decaying or annihilating dark matter.\n- Reionization is when starlight ionized the hydrogen gas, roughly redshift z of 6 to 10; z < 3 here (1+z < 4) means the much more recent universe.\n- Redshift (z) measures how far back in time we look; larger z means earlier times.\n- Cooling timescale vs. expansion rate: if matter cools faster than the universe expands, it reaches equilibrium; at late times this assumption fails, which is why a new pipeline is needed.\n- DarkHistory is an existing open computer code for modeling these energy-injection effects.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "This paper extends the DarkHistory energy-injection code to compute post-reionization (1+z < 4) spectral distortions of the CMB from exotic energy injection, where cooling is slower than cosmic expansion, and validates it against DarkHistory up to 100 GeV injection energies.",
+    "plain": "This paper is about how the cosmic microwave background, the faint afterglow of the Big Bang, could be slightly reshaped by energy released from exotic sources, such as hypothetical dark matter particles, in the relatively recent universe. The authors build a new calculation that covers the period after the universe became fully ionized, when the gas was thinner and cooled more slowly. They check their new method against an earlier code in the range where both should apply.",
+    "why": "Small distortions in the CMB spectrum can in principle reveal energy releases from unknown physics, so accurate predictions matter for interpreting future measurements. The text does not show any observed signal or measured result, so its practical impact depends on later papers in the series and on future observations."
    },
    "abstract": "This article is the first in a series developing a unified framework for predicting the effects of exotic energy injection on cosmic microwave background (CMB) anisotropies and spectral distortions. We calculate the post-reionization ($1+z < 4$) spectral distortions of the cosmic microwave background (CMB) resulting from exotic energy injection. At these late times, when the universe is fully ionized and relatively less dense, only a few processes are relevant for the cooling of electrons and photons, and the cooling timescales can be comparable to or slower than the expansion rate of the universe. As such, some of the assumptions integral to previous exotic energy deposition codes begin to fail. We therefore furnish the DarkHistory code with a new pipeline that extends the spectral distortion and exotic heating calculation to present times. We validate this new pipeline against DarkHistory up to injection energies of 100 GeV in overlapping regimes of validity.",
    "source": "arxiv"
@@ -37,12 +84,12 @@
    "primary_category": "gr-qc",
    "date": "2026-12-15",
    "summary": {
-    "one_liner": "The paper studies dark energy whose effective density changes sign over time, built within the Markov-Mukhanov framework with non-minimal matter-gravity coupling, and tests three phenomenological models against cosmological data relative to ΛCDM.",
-    "plain": "The paper asks whether the mysterious component driving the universe's accelerating expansion, dark energy, could have a density that flips from positive to negative over cosmic history. The authors build three simple models with a smooth change around a chosen energy scale, then fit them to observational data using Bayesian statistics. They compare how well these models do against the standard ΛCDM model and find that whether a sign switch appears can depend on how the same gravity equations are written.",
-    "why": "A sign change in dark energy would be a departure from the standard cosmological picture, so testing it against data is of interest. The text does not show that the models fit better than ΛCDM, and the result that the sign switch depends on the choice of equation decomposition raises an open question about what the sign switch means observationally.",
+    "ai": true,
     "background": "- Dark energy: the unknown component thought to drive the accelerating expansion of the universe.\n- ΛCDM: the standard \"concordance\" model, with a constant dark energy term (Λ) and cold dark matter.\n- Equation of state: the ratio of pressure to energy density for a component; it summarizes how dark energy behaves over time.\n- Modified gravity / general relativity (GR): Einstein's theory of gravity is the baseline; modified theories change its equations.\n- Non-minimal matter-gravity coupling: matter and gravity exchange influence beyond the standard, uncoupled case.\n- Markov-Mukhanov framework: a reconstruction approach from the literature that links effective dark-energy behaviour to the underlying gravity theory.\n- Cosmographic parameters: quantities describing the expansion history (such as deceleration) without assuming a specific gravity theory.\n- Bayesian parameter estimation: fitting model parameters to data and quantifying how well they are constrained.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The paper studies dark energy whose effective density changes sign over time, built within the Markov-Mukhanov framework with non-minimal matter-gravity coupling, and tests three phenomenological models against cosmological data relative to ΛCDM.",
+    "plain": "The paper asks whether the mysterious component driving the universe's accelerating expansion, dark energy, could have a density that flips from positive to negative over cosmic history. The authors build three simple models with a smooth change around a chosen energy scale, then fit them to observational data using Bayesian statistics. They compare how well these models do against the standard ΛCDM model and find that whether a sign switch appears can depend on how the same gravity equations are written.",
+    "why": "A sign change in dark energy would be a departure from the standard cosmological picture, so testing it against data is of interest. The text does not show that the models fit better than ΛCDM, and the result that the sign switch depends on the choice of equation decomposition raises an open question about what the sign switch means observationally."
    },
    "abstract": "We investigate continuous sign-switching dark energy in a theory with non-trivial matter-gravity coupling in the Markov-Mukhanov framework. We introduce two kinds of models: one with a sign change in the running cosmological term in the modified gravity theory, and one in the effective dark-energy density reconstructed in general relativity (GR). The construction in the Markov-Mukhanov framework is based on two assumptions: matter and gravity are non-minimally coupled, and a characteristic sign-switching scale exists at energy densities higher than the present-day matter density. Within this framework, we introduce three phenomenological models incorporating intermediate-scale corrections around the sign-switching scale. We investigate their cosmological properties, including the effective equation of state, the occurrence of possible singularities, the background expansion history, and the associated cosmographic parameters. We subsequently confront the models with cosmological observations through Bayesian parameter estimation, deriving constraints on the sign-switching scale and examining how well the sharpness of the transition can be constrained. Finally, we assess the observational viability of the proposed models by comparing their performance with that of a baseline $\\Lambda$CDM model. We also show that even the occurrence of a sign switch in dark energy can depend on how the field equations of the same gravitational theory are decomposed, raising the question of what sign-switching dark energy means observationally.",
    "source": "arxiv"

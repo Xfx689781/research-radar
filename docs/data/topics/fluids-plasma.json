@@ -1,7 +1,57 @@
 {
  "slug": "fluids-plasma",
- "updated": "2026-12-15",
+ "updated": "2026-12-16",
  "papers": [
+  {
+   "uid": "arxiv:2612.23607",
+   "title": "Study on the evolution of safety factor and kink modes in tokamak sawtooth discharges under ohmic heating conditions",
+   "url": "https://arxiv.org/abs/2612.23607",
+   "authors": [
+    "Yong Shen",
+    "Jiaqi Dong",
+    "Hongda He",
+    "Zhongbing Shi",
+    "Ruirui Ma",
+    "Jia Li",
+    "Mingkun Han",
+    "Wei Deng"
+   ],
+   "label": "arXiv:2612.23607v1",
+   "primary_category": "physics.plasm-ph",
+   "date": "2026-12-16",
+   "summary": {
+    "one_liner": "Using EFIT equilibrium and GATO stability calculations on HL-2A ohmic sawtooth discharges, this paper scans the axial safety factor q_0 and poloidal beta to show how internal kink modes grow, trigger sawtooth collapses, and set the operational beta limit.",
+    "plain": "Fusion devices called tokamaks heat hot gas (plasma) with electric current, and the core of that plasma often shows a regular sawtooth-shaped rise and sudden crash. This paper studies the HL-2A tokamak and uses computer models of the plasma's shape and stability to see how an internal wobble-like instability, called a kink mode, builds up before each crash. The authors report that the mode appears when the central safety factor q_0 drops below 1 and becomes unstable once the plasma pressure ratio (poloidal beta) exceeds about 0.3, with growth leading to internal disruptions.",
+    "why": "Sawtooth crashes can grow into full plasma disruptions that damage a fusion machine, so knowing when the precursor kink mode becomes unstable helps define safe operating limits. The text is a single abstract-level summary, so details of the models, validation, and generality beyond HL-2A are not available to judge.",
+    "background": "- Tokamak: a doughnut-shaped magnetic device that confines hot plasma for fusion research.\n- Ohmic heating: heating the plasma by running electric current through it.\n- Sawtooth: a periodic cycle in which core temperature slowly rises, then suddenly collapses.\n- Safety factor q: a measure of how much the magnetic field lines twist around the plasma; q_0 is its value at the center.\n- Kink mode: a helical distortion of the plasma column that can grow unstable.\n- Poloidal beta: a ratio comparing plasma pressure to the magnetic pressure from the poloidal field, used as a stability measure.\n- MHD (magnetohydrodynamics): the fluid-like description of plasma used in these stability codes.\n- Disruption: a sudden loss of plasma confinement that can damage the device.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Sawtooth discharge is an important discharge mode in tokamak experiments. Based on ohmic discharge experiments in the HL-2A tokamak and employing the MHD equilibrium code EFIT and stability code GATO, this study investigates the evolution of kink modes in toakamk sawtooth discharges by simulating and scanning the magnetohydrodynamic (MHD) equilibrium and stability at different axial safety factor (q_0) and poloidal beta (\\b{eta}_\"p\" ). The results indicate that during the sawtooth quiescent phase, the q_0 of circular cross-section plasma typically ranges between 0.6 and 0.8, while the q_0 of divertor plasma is slightly less than 1, and it relaxes to slightly above 1 when the sawtooth wave collapses. When q_0<1, an m=1/n=1 internal kink mode appears in the plasma. If \\b{eta}_\"p\" >0.3, the mode becomes unstable. As \\b{eta}_p increases, the instability continues to develop, and at higher \\b{eta}_\"p\" , the growth of kink instability leads to internal disruptions, triggering sawtooth collapse. Sawtooth discharges are in a dynamic process where the plasma oscillates between unstable (when q_0<1) and stable (when q_0>1) states during each sawtooth cycle. As long as the operational \\b{eta} limit is not beyond, internal disruptions caused by kink instability do not lead to major disruptions. Whether the plasma disrupts or not depends on whether the kink mode continues to develop, so the operational \\b{eta} limit is determined on the base of the kink mode \\b{eta} limit when q_0~>1. We explained the internal disruptions and sawtooth collapses from the perspective of evolution of kink modes according to experimental and simulation results.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.24890",
+   "title": "Evaluation of Explicit Algebraic Reynolds Stress Models for Turbulent Flow Simulations",
+   "url": "https://arxiv.org/abs/2612.24890",
+   "authors": [
+    "Thamires das Chagas Silva",
+    "Jo\\~ao Luiz F. Azevedo"
+   ],
+   "label": "arXiv:2612.24890v1",
+   "primary_category": "physics.flu-dyn",
+   "date": "2026-12-16",
+   "summary": {
+    "one_liner": "Evaluates two explicit algebraic Reynolds stress models, nonlinear turbulence closures, within 3-D RANS finite-volume simulations of transonic aeronautical flows involving shock waves, shock-boundary layer interaction and separation.",
+    "plain": "This paper looks at how well a more advanced way of modeling turbulence, the swirling, chaotic motion of air around a moving aircraft, can predict flows where shock waves form. The authors test two related \"explicit algebraic\" turbulence models inside a standard computer simulation method that can handle complicated grids. They report that, on their simplified test cases, these nonlinear models show potential to improve predictions of transonic flows with shocks.",
+    "why": "Predicting shocks and separated airflow accurately matters for aircraft design, and the text suggests more advanced turbulence models could help while remaining affordable for industry use. The text itself only describes the test cases as somewhat simplified, so the extent of the improvement is not established here.",
+    "background": "- Turbulence: chaotic, eddying airflow that is hard to simulate directly.\n- RANS (Reynolds-averaged Navier-Stokes): equations that model the average flow, with a turbulence model supplying the effect of the chaotic part.\n- Reynolds stresses: the extra apparent stresses caused by turbulent fluctuations that the turbulence model must estimate.\n- Algebraic (explicit) models: simpler closures that express these stresses directly as formulas; \"nonlinear\" versions capture more complex behavior than basic eddy-viscosity models.\n- Transonic flow: flow near the speed of sound, where shock waves can form on wings.\n- Shock-boundary layer interaction: a shock wave hitting the thin layer of slowed air near a surface, which can cause separation.\n- Finite volume method on unstructured grids: a way of dividing space into many cells to solve the equations numerically.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Two explicit algebraic Reynolds stress models (EARSMs) are evaluated in the present work to simulate turbulent flows around aeronautical configurations. The paper solves the 3-D Reynolds-averaged Navier-Stokes (RANS) equations, coupled with appropriate turbulence closure models. Equations are discretized using a cell-centered, finite volume method for general unstructured grids. The main thrust of the work is to study the possible improvement in the representation of flight conditions in which there are shock waves, interaction between shock waves and boundary layers, or flows with separation. The present work is part of an effort concerned with evaluating the effects of more advanced turbulence models in the solution of such flows, at the same time that providing for a cost-effective flow simulation capability that could be used by industry. The test cases addressed in the paper, although still somewhat simplified, demonstrate that there is potential for improvement in the representation of transonic flows with shock waves with the use of the nonlinear turbulence models.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.20283",
    "title": "Invalid comparisons and unrealizable controllers in the HydroGym platform for fluid dynamics",
@@ -18,12 +68,12 @@
    "primary_category": "physics.flu-dyn",
    "date": "2026-12-15",
    "summary": {
-    "one_liner": "A critical reexamination of the HydroGym reinforcement-learning platform for fluid flow control, arguing that its headline zero-shot wing drag-reduction advantage over opposition control rests on mismatched flow conditions and that the results cannot be reproduced from the released material.",
-    "plain": "This is a critique of a software platform that uses machine learning to teach control strategies for fluid flows, such as reducing the drag on air moving over a surface. The authors examined the original paper and its public code and report that the claimed advantage over a simpler control method came from comparing cases run under different conditions. Under matched conditions, they say the learned controller reduces wing drag about as much as the simpler method, but uses much larger wall motions and makes abrupt, physically implausible jumps between consecutive actions.",
-    "why": "Drag reduction matters for energy use in transport, so claims about flow control carry practical weight, and a shared benchmark is only useful if its results can be checked. The text suggests this is a reproducibility and fair-comparison issue rather than a new finding about fluids; the broader significance depends on how the original authors respond, which the text does not show.",
+    "ai": true,
     "background": "- Reinforcement learning (RL): a machine-learning method where a program learns a control policy by trying actions and receiving rewards.\n- Flow control: deliberately changing a fluid flow (here via wall blowing and suction) to reduce drag.\n- Skin friction and total drag: the resistance a surface feels from fluid rubbing against it, and the overall resistance including pressure effects.\n- Opposition control: a simple, non-learned strategy that acts against the near-wall flow motion; used here as the baseline.\n- Zero-shot transfer: applying a policy trained in one setting (a channel) to a different one (a wing) without further training.\n- Reproducibility: whether others can rerun the code and data and get the same results.\n- Turbulent wake: the disturbed, chaotic region of fluid trailing behind a body.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "A critical reexamination of the HydroGym reinforcement-learning platform for fluid flow control, arguing that its headline zero-shot wing drag-reduction advantage over opposition control rests on mismatched flow conditions and that the results cannot be reproduced from the released material.",
+    "plain": "This is a critique of a software platform that uses machine learning to teach control strategies for fluid flows, such as reducing the drag on air moving over a surface. The authors examined the original paper and its public code and report that the claimed advantage over a simpler control method came from comparing cases run under different conditions. Under matched conditions, they say the learned controller reduces wing drag about as much as the simpler method, but uses much larger wall motions and makes abrupt, physically implausible jumps between consecutive actions.",
+    "why": "Drag reduction matters for energy use in transport, so claims about flow control carry practical weight, and a shared benchmark is only useful if its results can be checked. The text suggests this is a reproducibility and fair-comparison issue rather than a new finding about fluids; the broader significance depends on how the original authors respond, which the text does not show."
    },
    "abstract": "Lagemann et al. present HydroGym, a platform for reinforcement learning (RL) in fluid dynamics, as \"a common, extensible foundation for reproducible research\". The Article motivates the study by the prospect that advances in flow control \"could dramatically improve energy efficiency globally, for example, reducing fuel consumption in the aviation industry by up to 15% through active drag reduction\". The Article's central demonstration is a zero-shot transfer: a control policy of idealized wall blowing and suction is first trained in a turbulent channel to reduce skin friction and then deployed, without retraining, on a wing. The claimed reduction of the total drag is attributed to the mechanism of \"reorganization of turbulent wakes\". We examined the Article and the published code and challenge its key claims. We find that the reported advantage over opposition control (OC) is based on a comparison under different flow conditions. Under matched conditions, the RL policy reduces the total drag of the wing about as much as OC while using much larger wall velocities and abrupt, unphysical changes between most consecutive actions. The results of the Article are not reproducible from the released material, contradicting the claim of a common, trustworthy benchmark for the fluid-mechanics community.",
    "source": "arxiv"
@@ -40,12 +90,12 @@
    "primary_category": "astro-ph.HE",
    "date": "2026-12-15",
    "summary": {
-    "one_liner": "Numerical study of how injected Alfvén waves decay in magnetized (MHD) turbulence, separating the contributions of the parametric decay instability (PDI) and nonlinear turbulent damping, and how the background turbulence is reconfigured.",
-    "plain": "The paper looks at magnetic-field ripples called Alfvén waves that are sent into a turbulent, electrically conducting fluid, such as a plasma. The waves fade over time, and the authors ask how much of that fading comes from an instability that splits the wave into smaller waves versus from turbulence simply soaking up its energy. They report that both mechanisms matter when the turbulence is sub-Alfvénic (speeds below about 0.2 of the Alfvén speed), while the instability's share becomes negligible only at high Alfvénic Mach numbers.",
-    "why": "Wave decay in turbulent plasmas bears on how energy moves through space plasmas such as the solar wind and interstellar gas, so the question matters for those settings. The text does not establish specific astrophysical applications, so that connection is an inference rather than a reported result.",
+    "ai": true,
     "background": "- Alfvén waves: transverse oscillations of magnetic field lines in a conducting fluid, travelling along the field.\n- MHD (magnetohydrodynamics): fluid description of conducting fluids with magnetic fields.\n- Turbulence: chaotic, multi-scale motion that moves energy between scales.\n- Parametric decay instability (PDI): a wave grows by splitting into two other waves that share its energy.\n- Alfvénic Mach number (M_A): ratio of the flow speed to the Alfvén wave speed; below 1 is sub-Alfvénic.\n- Fast and slow modes: other magnetic wave types that can be generated when the background turbulence is reshaped.\n- The abstract gives only the headline findings; the methods and quantitative details are not in the text provided.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "Numerical study of how injected Alfvén waves decay in magnetized (MHD) turbulence, separating the contributions of the parametric decay instability (PDI) and nonlinear turbulent damping, and how the background turbulence is reconfigured.",
+    "plain": "The paper looks at magnetic-field ripples called Alfvén waves that are sent into a turbulent, electrically conducting fluid, such as a plasma. The waves fade over time, and the authors ask how much of that fading comes from an instability that splits the wave into smaller waves versus from turbulence simply soaking up its energy. They report that both mechanisms matter when the turbulence is sub-Alfvénic (speeds below about 0.2 of the Alfvén speed), while the instability's share becomes negligible only at high Alfvénic Mach numbers.",
+    "why": "Wave decay in turbulent plasmas bears on how energy moves through space plasmas such as the solar wind and interstellar gas, so the question matters for those settings. The text does not establish specific astrophysical applications, so that connection is an inference rather than a reported result."
    },
    "abstract": "We study the evolution of Alfv\\'en waves in the presence of MHD turbulence, which is susceptible to both the parametric decay instability (PDI) and nonlinear damping. Our results demonstrate that both the PDI growth and nonlinear turbulence damping contribute to the decay of injected mother- wave in the case of sub-Alfv\\'enic turbulence with $M_A < 0.2$, while the contribution from PDI becomes negligible only for sufficiently high Alfv\\'enic Mach numbers. We also find that both the growth rate and duration of PDI decrease almost linearly with increasing turbulence intensity. Furthermore, we investigate the influence on the reconfiguration of the background turbulence. Our results disclose substantial generation of fast modes alongside generation of slow modes, particularly in the case of continuous wave injection through the interaction with background turbulence.",
    "source": "arxiv"

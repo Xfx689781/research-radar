@@ -1,7 +1,50 @@
 {
  "slug": "theory-of-computation",
- "updated": "2026-12-15",
+ "updated": "2026-12-16",
  "papers": [
+  {
+   "uid": "arxiv:2612.23285",
+   "title": "Maximum $d$-Clique in Unit Disk Graphs: A Constant-Factor Approximation Algorithm for Arbitrary $d$",
+   "url": "https://arxiv.org/abs/2612.23285",
+   "authors": [
+    "Gautam K. Das",
+    "Kaustav Paul"
+   ],
+   "label": "arXiv:2612.23285v1",
+   "primary_category": "cs.DS",
+   "date": "2026-12-16",
+   "summary": {
+    "one_liner": "The paper gives a constant-factor (independent of d) approximation for Max-d-Clique on unit disk graphs, showing a simple ball-based algorithm achieves ratios 13.2 (even d) and 250.8 (odd d), and a 13.2-approximation for odd d.",
+    "plain": "The paper studies how to find the largest group of points in a network where every two members are within a set distance d of each other, when the network comes from points on a plane with links between nearby points. The authors show a simple method (picking the largest disk of a certain radius) gives a provable answer within a fixed factor of the best possible, and then design a more careful method that reaches a factor of 13.2 for every d. The text reports these factors as the guarantees proved, not as measured performance.",
+    "why": "An earlier open question asked whether any constant approximation exists that does not depend on d, and this paper claims a positive answer for unit disk graphs. Its relevance lies mainly in the theory of geometric graph problems; links to practical network or wireless-coverage settings are plausible but not discussed in the text.",
+    "background": "- Graph: points (vertices) joined by links (edges); distance is the number of links on the shortest path.\n- A d-clique here is a set where every pair is within graph distance d, which is looser than an ordinary clique (distance 1).\n- Approximation algorithm: a fast procedure guaranteed to return a solution within a known factor of the optimum.\n- Approximation factor: how many times larger the optimum can be than the returned answer, in the worst case.\n- Unit disk graph: vertices are points in the plane and two are linked when their distance is at most one unit (like equal-range radio transmitters).\n- NP-hard: a problem believed to have no fast exact algorithm in general; hardness results here limit how good approximations can be on general graphs.\n- Adjacency-list: a standard way of storing a graph as, for each vertex, a list of its neighbours.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Given a graph $G=(V,E)$, a $d$-clique is a set $T\\subseteq V$ such that every pair of vertices in $T$ is at distance at most $d$ in $G$. The problem of finding a maximum $d$-clique in a given graph is known as \\textsc{Max-$d$-Clique} problem. The \\textsc{Max-$d$-Clique} admits an $O(\\sqrt{n})$-approximation on general $n$-vertex graphs for every $d\\ge 2$. For each fixed $d\\ge 2$, approximating the problem within a factor of $n^{1/2-\\varepsilon}$ is NP-hard for every $\\varepsilon>0$ (Asahiro et al. \\emph{Algorithmica} 2018). Abu-Affash et al.\\ (SoCG'18, \\emph{Discrete $\\&$ Computational Geometry} 2021) left open the question of whether the \\textsc{Max-$d$-Clique} problem on unit disk graphs admits a polynomial-time approximation algorithm with a constant approximation factor independent of $d$. Very recently, Abu-Affash et al. (CCCG'25) gave a $3/2$-approximation algorithm for $d=2$ on unit disk graphs and again asked the question for $d\\ge 3$. Hence, the existence of an approximation algorithm with a constant factor independent of $d$ remained open for quite a few years. In this work, we first show that a simple algorithm that returns a largest ball of radius $\\lfloor d/2\\rfloor$ achieves an approximation factor of $13.2$ for even $d$ and $250.8$ for odd $d\\ge 3$, for \\dc. We then design a polynomial-time $13.2$-approximation algorithm for odd $d\\ge 3$, thereby establishing a uniform $13.2$-approximation ratio for every $d\\ge 2$. Both algorithms only use the adjacency-list representation of the input graph.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.24224",
+   "title": "A Faster Algorithm and a Lower Bound for Multiplying a Real Matrix by Its Transpose",
+   "url": "https://arxiv.org/abs/2612.24224",
+   "authors": [
+    "Kisu Yang"
+   ],
+   "label": "arXiv:2612.24224v1",
+   "primary_category": "cs.DS",
+   "date": "2026-12-16",
+   "summary": {
+    "one_liner": "The paper gives a Strassen-type recursive scheme for computing AA^T on 4x4 block matrices with ratio 18/35 relative to a general product, proves real-number lower bounds on the number of general products needed, and reports rounding error and multicore timing results.",
+    "plain": "The paper is about multiplying a large grid of numbers (a matrix) by its own transpose, a common step in statistics, machine learning and numerical linear algebra. The authors find a recursive recipe that does this with a smaller cost, relative to an ordinary matrix product, than the best previously published recipes. They also prove a limit on how cheap such recipes can get over the real numbers and measure the recipe's accuracy and speed on a multicore computer.",
+    "why": "Computing AA^T is a frequent building block, so a lower relative cost could matter for performance-critical numerical software. The reported speedup over an optimised BLAS routine is only for large sizes (n at least 16000) on eight threads, so its practical reach is narrower than the headline ratio suggests.",
+    "background": "- Matrix: a rectangular grid of numbers; AA^T is A multiplied by its transpose (rows and columns swapped).\n- Strassen-type recursion: splitting matrices into blocks and reducing the number of block multiplications, trading them for extra additions, applied recursively.\n- Cost ratio: the cost of AA^T divided by the cost of a general matrix product; lower is cheaper.\n- Lower bound: a proven minimum on how many multiplications any such scheme of a given type must use.\n- Rounding error: small inaccuracies from floating-point arithmetic; single precision has about 24 bits of significand.\n- BLAS and symmetric rank-k update: standard optimised libraries for linear algebra routines.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "We study the cost of computing $AA^T$ for a real matrix $A$ relative to the cost of a general matrix product when both are computed by Strassen-type recursion. The best published algorithms achieve the ratios $8/13 \\approx 0.615$ and, with an additional kind of recursive call, $22/37 \\approx 0.595$. We give a scheme on $4 \\times 4$ block matrices, Gram-18, with $18$ general products and $14$ recursive products of the form $XX^T$, which achieves the ratio $18/35 \\approx 0.514$. We also prove a lower bound: every real scheme on $4 \\times 4$ blocks needs at least $17$ general products, and every real scheme on $b \\times b$ blocks needs at least $b(b-1)$. The bounds do not hold over the complex numbers. We analyse the rounding error of the scheme, derive a variant that loses two to three of the $24$ bits of single precision relative to the conventional algorithm, and measure an implementation on a multicore CPU. For $n \\ge 16000$ on eight threads it computes $AA^T$ in $0.80$ of the time of the symmetric rank-$k$ update of an optimised BLAS and in $0.88$ of the time of the best published scheme.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.20743",
    "title": "A Nearly Logarithmic Lower Bound for Triangle Detection in CONGEST",
@@ -14,12 +57,12 @@
    "primary_category": "cs.DC",
    "date": "2026-12-15",
    "summary": {
-    "one_liner": "The paper proves that detecting a triangle in a distributed network under the CONGEST model needs Omega(log n / log log n) communication rounds, even for randomized algorithms, improving the previous Omega(log log n) lower bound.",
-    "plain": "The paper studies how many rounds of messaging a group of computers spread across a network need to decide whether their network contains a triangle, meaning three machines that are all linked to each other. The authors show that even allowing randomized methods, this takes at least roughly log n / log log n rounds, where n is the number of machines. That is an exponential improvement over the previous known lower bound, which grew only as log log n.",
-    "why": "Triangle detection is the simplest subgraph-detection problem whose distributed complexity was still open, so narrowing the gap matters for the theory of distributed computing. The text notes that the authors' bound is within a log log n factor of the Omega(log n) target that researchers considered realistic, and that stronger bounds would be tied to open questions in circuit complexity.",
+    "ai": true,
     "background": "- CONGEST model: a network where each machine is a node that exchanges small messages with its neighbours in synchronous rounds; the cost is the number of rounds.\n- Triangle: three nodes that are all pairwise connected.\n- Lower bound: a proof that no algorithm can solve the problem faster than a given number of rounds.\n- n: the number of nodes in the network.\n- Log and log log: very slowly growing functions; log log n grows extremely slowly, so the gain here is large in relative terms but the bound is still far below the best known upper bound of about n^(1/3) rounds.\n- Two-party communication complexity: a standard tool for proving such lower bounds, which the text says cannot work for triangles.\n- Circuit complexity: the study of the size of Boolean circuits; the text says stronger bounds would imply advances there.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The paper proves that detecting a triangle in a distributed network under the CONGEST model needs Omega(log n / log log n) communication rounds, even for randomized algorithms, improving the previous Omega(log log n) lower bound.",
+    "plain": "The paper studies how many rounds of messaging a group of computers spread across a network need to decide whether their network contains a triangle, meaning three machines that are all linked to each other. The authors show that even allowing randomized methods, this takes at least roughly log n / log log n rounds, where n is the number of machines. That is an exponential improvement over the previous known lower bound, which grew only as log log n.",
+    "why": "Triangle detection is the simplest subgraph-detection problem whose distributed complexity was still open, so narrowing the gap matters for the theory of distributed computing. The text notes that the authors' bound is within a log log n factor of the Omega(log n) target that researchers considered realistic, and that stronger bounds would be tied to open questions in circuit complexity."
    },
    "abstract": "We prove that triangle detection in the \\CONGEST{} model requires $\\Omega(\\log n/\\log\\log n)$ rounds, even for randomized algorithms. Triangle detection is the simplest subgraph detection problem whose complexity in \\CONGEST{} is open: the fastest algorithms take $\\tilde O(n^{1/3})$ rounds, and the previous best lower bound, due to Assadi and Sundaresan (FOCS 2025), was $\\Omega(\\log\\log n)$ rounds. Our result improves this lower bound exponentially. Proving lower bounds for this problem is notoriously difficult. Reductions from two-party communication complexity, the standard source of \\CONGEST{} lower bounds, provably fail for triangles, and polynomial lower bounds would imply breakthroughs in circuit complexity. In light of these barriers, $\\Omega(\\log n)$ rounds has been identified as the realistic target, and our bound comes within a $\\log\\log n$ factor of it.",
    "source": "arxiv"
@@ -36,12 +79,12 @@
    "primary_category": "cs.DS",
    "date": "2026-12-15",
    "summary": {
-    "one_liner": "The paper gives a deterministic polynomial-time approximation algorithm for Group Steiner Tree on general graphs with ratio O(log^{1+ε} n · log q / (ε log log n)), improving the previous O(log^2 n log q) and O(log n log^2 q) bounds.",
-    "plain": "The problem asks for the cheapest network that connects at least one member of each of several required groups of points, such as choosing wiring that reaches one site from each region. The paper presents a method that finds such a network with cost guaranteed to be within a certain factor of the best possible, and that factor is better than earlier known factors. The method is deterministic, so it does not rely on random choices.",
-    "why": "Group Steiner Tree is a basic network design problem, and a stronger guarantee narrows the gap with known hardness limits. The text says the proof was discovered by \"GPT-6.3 Astra\", which is an unusual attribution; the text gives no further detail on that, so readers should check how the result was produced and verified.",
+    "ai": true,
     "background": "- Graph: points (vertices) joined by links (edges), each with a cost.\n- Tree: a connected network with no loops; a Steiner tree may use extra intermediate vertices.\n- Approximation ratio: how far the found solution's cost can be from the optimum, in the worst case.\n- Groups: the problem requires hitting at least one vertex from each of q sets.\n- Probabilistic tree embedding: approximating a general graph by a tree, with distances stretched by about O(log n) on average.\n- Hardness result: a lower bound showing no efficient algorithm can beat a certain factor on trees, under complexity assumptions.\n- Big-O notation: asymptotic growth ignoring constant factors.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The paper gives a deterministic polynomial-time approximation algorithm for Group Steiner Tree on general graphs with ratio O(log^{1+ε} n · log q / (ε log log n)), improving the previous O(log^2 n log q) and O(log n log^2 q) bounds.",
+    "plain": "The problem asks for the cheapest network that connects at least one member of each of several required groups of points, such as choosing wiring that reaches one site from each region. The paper presents a method that finds such a network with cost guaranteed to be within a certain factor of the best possible, and that factor is better than earlier known factors. The method is deterministic, so it does not rely on random choices.",
+    "why": "Group Steiner Tree is a basic network design problem, and a stronger guarantee narrows the gap with known hardness limits. The text says the proof was discovered by \"GPT-6.3 Astra\", which is an unusual attribution; the text gives no further detail on that, so readers should check how the result was produced and verified."
    },
    "abstract": "In the Group Steiner Tree problem, we are given an undirected graph on $n$ vertices with nonnegative edge costs and $q$ groups of vertices. The goal is to find a minimum-cost tree containing at least one vertex from each group. The best previously known polynomial-time approximation guarantees on general graphs were $O(\\log^2 n\\log q)$ and $O(\\log n\\log^2 q)$. These bounds follow by combining the $O(\\log n)$-distortion probabilistic tree embedding of Fakcharoenphol, Rao, and Talwar~\\cite{FRT04} with the approximation algorithms for tree instances in~\\cite{GKR00} and~\\cite{HKKSW07}, respectively. On the hardness side, Halperin and Krauthgamer~\\cite{HK03} showed that, for every fixed $\\delta>0$, there is no polynomial-time $O(\\log^{2-\\delta} q)$-approximation even on trees, unless $\\mathsf{NP}\\subseteq\\mathsf{ZTIME}(n^{\\operatorname{polylog}(n)})$. In this work, we derive an improved approximation algorithm for Group Steiner Tree. For every fixed $0<\\varepsilon\\leq 1$, the approximation ratio is $O(\\frac{\\log^{1+\\varepsilon} n \\log q}{\\varepsilon \\log\\log n})$. Our algorithm is deterministic and runs in time $n^{O(1/\\varepsilon)}\\operatorname{poly}(q)$. The proof was discovered by GPT-6.3 Astra.",
    "source": "arxiv"

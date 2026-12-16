@@ -1,7 +1,55 @@
 {
  "slug": "quantum",
- "updated": "2026-12-15",
+ "updated": "2026-12-16",
  "papers": [
+  {
+   "uid": "arxiv:2612.24142",
+   "title": "Information bounds on private quantum sensing",
+   "url": "https://arxiv.org/abs/2612.24142",
+   "authors": [
+    "Matteo Rosati",
+    "Marco Barbieri"
+   ],
+   "label": "arXiv:2612.24142v1",
+   "primary_category": "quant-ph",
+   "date": "2026-12-16",
+   "summary": {
+    "one_liner": "The paper derives an information-theoretic bound, in the style of quantum key distribution secret-key rates, that limits how precisely a network of quantum sensors can estimate a parameter when an eavesdropper also gains information, and applies it to qubit and continuous-variable sensor networks using check-round data.",
+    "plain": "The paper is about measuring a physical quantity with a network of quantum sensors while keeping the measurement results private from an eavesdropper. The authors show that how much an eavesdropper learns, compared with the legitimate users, limits how accurate the users' estimate can be relative to the eavesdropper's. They test this on two kinds of sensor networks and report that, for the continuous-variable case, the most effective eavesdropping strategy is a Gaussian attack.",
+    "why": "It offers a common language for two fields, quantum metrology (precise measurement) and quantum communication (secure transmission), which the abstract says have lacked a shared framework. Its relevance beyond this specialised setting is not established by the text, so the broader impact is uncertain.",
+    "background": "- Quantum metrology: using quantum states to estimate a physical parameter more precisely than classical sensors can.\n- Estimation error: how far an estimate typically lies from the true value.\n- Eavesdropper: a third party trying to learn the same information without being detected.\n- Secret-key rate: how many secure bits per use can be shared, a standard measure in quantum cryptography.\n- Qubit: the quantum analogue of a bit, a two-level system.\n- Continuous-variable system: a quantum system described by continuous quantities such as light field amplitudes.\n- Gaussian attack: an eavesdropping strategy using Gaussian-distributed quantum operations, common in continuous-variable analysis.\n- Check rounds: test runs sacrificed to estimate how much an eavesdropper could have learned.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Efforts towards understanding private network quantum sensing are hindered by the lack of a shared conceptual framework between quantum metrology and quantum communications. Here we show that the exponential of the difference of the information held by an eavesdropper and that of the legitimate users bounds the ratio between their estimation errors. The metrological performance is thus evaluated in terms akin to a secret-key rate. Thanks to the general applicability of our method, we evaluate the bound for qubit and continuous-variable sensor networks using check-round data alone; we show that Gaussian attacks are optimal in the latter case, and also limit what untrusted nodes can learn.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.23715",
+   "title": "Single-ion logical qubit with strongly biased errors",
+   "url": "https://arxiv.org/abs/2612.23715",
+   "authors": [
+    "Jameson O'Reilly",
+    "Vikas Buchemmavari",
+    "Oliver Miller",
+    "Ivan H. Deutsch",
+    "David J. Wineland",
+    "David T. C. Allcock"
+   ],
+   "label": "arXiv:2612.23715v1",
+   "primary_category": "quant-ph",
+   "date": "2026-12-16",
+   "summary": {
+    "one_liner": "The paper characterizes the error structure of a Z-basis spin-cat logical qubit encoded in the metastable D5/2 manifold of a single 40Ca+ ion, reporting strong erasure, Pauli phase-flip, and autonomous amplitude-error correction biases during a bias-preserving entangling gate.",
+    "plain": "The paper studies a quantum bit stored in one trapped calcium ion, using a special encoding that spreads the information across several internal energy levels. The authors look at which kinds of errors occur and find that most errors are of a type that can be detected (called erasures), and that the remaining errors are mostly one type (phase flips) rather than the other type (bit flips). They also show that certain amplitude errors can be corrected repeatedly during operation.",
+    "why": "Knowing that errors are lopsided in a predictable way can make quantum error correction need fewer physical resources, which matters for building large, reliable quantum computers. The text claims these biases can all coexist in this encoding and platform, but it does not give the broader consequences in detail, so the practical payoff remains to be shown.",
+    "background": "- Qubit: a quantum bit; unlike a classical bit it can be in a superposition of 0 and 1.\n- Quantum error correction: spreading information over many physical systems so errors can be detected and fixed.\n- Logical qubit: an error-protected qubit built from several physical ones or a larger system.\n- Qudit / high-dimensional system: a unit with more than two levels; here, many levels of one trapped ion.\n- Spin-cat code: an encoding that uses superpositions of two distinct coherent states, here realized in internal atomic levels.\n- Erasure error: an error whose location is known, which is easier to correct than an unknown error.\n- Pauli error bias: one type of error (phase flip or bit flip) occurring much more often than the other.\n- Metastable level: an excited atomic state that lives unusually long, used here to store the qubit.\n- Bias-preserving gate: an operation whose imperfections keep the favored error type dominant.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Encoding logical qubits in high-dimensional qudits provides a mechanism to reduce the resources needed to achieve fault-tolerant error correction. Here, we study the error structure of a $Z$-basis spin-cat encoded in the metastable D$_{5/2}$ manifold of a $^{40}$Ca$^+$ ion. During a bias-preserving maximally-entangling gate, we project a maximum erasure fraction of $>96\\%$, a bias of $\\sim1000$ for those erasure errors to originate from the lower qubit state, and a strong Pauli error bias towards phase flips. Leakage and bit flip errors are negligible due to the simple level structure and selection rules, respectively. Further, we experimentally demonstrate repeated autonomous correction of amplitude errors induced by spontaneous scattering and by single qubit gates, which helps to prevent bit flips across long circuits. The simultaneous presence of all three of these error biases is unique to this encoding and this platform, which maintains its pre-existing compatibility with high-rate error correction codes and potential for ultra high-fidelity control. All of these features are known to enable more efficient quantum error correction on their own and their combination may lead to further gains.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.22530",
    "title": "ArcQML: A Rust-native Quantum Machine Learning Framework",
@@ -22,12 +70,12 @@
    "primary_category": "quant-ph",
    "date": "2026-12-15",
    "summary": {
-    "one_liner": "ArcQML is a Rust-native framework for variational quantum algorithms that provides circuit construction, batched state-vector simulation, Pauli-string observables, and adjoint-based automatic differentiation, benchmarked against four existing quantum machine learning frameworks.",
-    "plain": "Quantum computers can be trained like neural networks: a circuit with adjustable settings is run, its output is scored, and those settings are tuned to improve the score. This paper presents ArcQML, a software toolkit written in the Rust programming language that handles this whole loop, from building the circuit to computing how each setting should change. The authors report that, on their chosen tests, it ran faster and used much less memory than four other popular toolkits.",
-    "why": "Speed and memory use largely decide whether quantum machine learning experiments are practical to run on classical computers, so a more efficient toolkit is useful to researchers. The benchmark figures come from the authors' own test configurations, so how well they carry over to other problems is not established by this text alone.",
+    "ai": true,
     "background": "- Variational quantum algorithm: a quantum circuit with tunable angles whose settings are optimized by a classical computer to minimize a loss function.\n- State vector simulation: running a quantum circuit on an ordinary computer by tracking the full list of complex amplitudes, which grows quickly with qubit count.\n- Qubit: the quantum counterpart of a bit; the number of qubits sets how large the simulated state is.\n- Pauli strings: standard labels for measurements built from the Pauli operators (X, Y, Z) on several qubits; a real linear combination of them describes an observable such as an energy.\n- Automatic differentiation: a method that computes exact derivatives of a program's output with respect to its inputs, used here to get gradients for training.\n- Adjoint differentiation: an efficient way to get gradients of a circuit's output with respect to all its angles at once.\n- VQE (Variational Quantum Eigensolver): a method that estimates the lowest energy of a molecule using a tunable quantum circuit.\n- Baselines: MindQuantum, PennyLane, TensorCircuit and TensorFlow Quantum, existing frameworks for the same kind of work.",
     "difficulty": "intermediate",
-    "ai": true
+    "one_liner": "ArcQML is a Rust-native framework for variational quantum algorithms that provides circuit construction, batched state-vector simulation, Pauli-string observables, and adjoint-based automatic differentiation, benchmarked against four existing quantum machine learning frameworks.",
+    "plain": "Quantum computers can be trained like neural networks: a circuit with adjustable settings is run, its output is scored, and those settings are tuned to improve the score. This paper presents ArcQML, a software toolkit written in the Rust programming language that handles this whole loop, from building the circuit to computing how each setting should change. The authors report that, on their chosen tests, it ran faster and used much less memory than four other popular toolkits.",
+    "why": "Speed and memory use largely decide whether quantum machine learning experiments are practical to run on classical computers, so a more efficient toolkit is useful to researchers. The benchmark figures come from the authors' own test configurations, so how well they carry over to other problems is not established by this text alone."
    },
    "abstract": "Variational Quantum Algorithms (VQAs) combine a quantum ansatz with classical optimization of a task-dependent loss function. To simplify their implementation, we present ArcQML, a quantum machine learning framework implemented natively in Rust. ArcQML provides core capabilities for quantum circuit construction, state vector simulation, observable expectation evaluation, automatic differentiation, and parameter optimization. ArcQML supports single-state and batched-state vector simulation and represents observables as real linear combinations of Pauli strings. During gradient-based optimization, expectation values are returned as differentiable tensors that can be directly composed with classical operations and loss functions. Reverse-mode automatic differentiation propagates the derivatives of loss function through the classical operations, while a customized adjoint backward rule computes the gradients of circuit parameters. ArcQML supports applications including Variational Quantum Eigensolver (VQE), Quantum Neural Network (QNN), quantum state analysis, unitary synthesis, etc. We benchmark ArcQML against four baseline quantum machine learning frameworks: MindQuantum, PennyLane, TensorCircuit, and TensorFlow Quantum. Across 27 shared VQE benchmark configurations covering six molecular systems with 4-14 qubits and 6-134 circuit layers, ArcQML achieves average speedups of up to 4.17x and uses as little as approximately 1/90 of the peak resident memory required by the selected baseline quantum frameworks. For ten-qubit QNN across 25 configurations with 1-40 circuit layers and 4-64 CPU workers, ArcQML achieves average training speedups of up to 51.89x. These results demonstrate ArcQML's high computational efficiency across the evaluated workloads. The source code is available at https://quantumquill.arclightquantum.com/en/modules/arcqml/index.html.",
    "source": "arxiv"
@@ -45,12 +93,12 @@
    "primary_category": "quant-ph",
    "date": "2026-12-15",
    "summary": {
-    "one_liner": "The paper proves fault-tolerance thresholds for single-shot quantum error correction under circuit-level general (non-Pauli, correlated) local channel noise, for qLDPC code families including quantum expander, quantum Tanner, and quantum locally testable codes, using local decoders with linear sequential and constant parallel runtime per cycle.",
-    "plain": "Quantum computers protect information by repeatedly checking for errors, and each check normally takes several rounds of measurement, which costs time. This paper studies \"single-shot\" error correction, where one round of noisy checks per cycle is enough. The authors show that, even when every gate and measurement in the checking circuit can be affected by arbitrary local noise (not just simple random flips), the errors can still be kept under control below a certain noise level for several classes of error-correcting codes.",
-    "why": "Fewer measurement rounds per cycle could lower the time and resource overhead of fault-tolerant quantum computing, which is a central practical bottleneck. The result is a rigorous mathematical guarantee under a more realistic noise model than earlier analyses, though its practical impact on real hardware depends on noise levels and decoder performance that the text does not evaluate.",
+    "ai": true,
     "background": "- Quantum error correction: encoding information across many physical qubits so errors can be detected and fixed.\n- Syndrome measurement: checking for errors indirectly by measuring parity-type checks; these measurements can themselves be faulty.\n- Single-shot: correcting using only one round of noisy checks per cycle instead of repeated rounds.\n- Threshold: a physical error rate below which increasing code size suppresses logical (encoded) errors exponentially.\n- CPTP channel: the general mathematical description of any physical noise or operation on quantum systems, including non-random and coherent errors.\n- qLDPC codes: quantum codes where each check involves few qubits and each qubit is in few checks, enabling low overhead.\n- Expander, Tanner, and locally testable codes: specific mathematical families of qLDPC codes with good structural properties.\n- Decoder: the classical algorithm that infers which error occurred from the check results.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The paper proves fault-tolerance thresholds for single-shot quantum error correction under circuit-level general (non-Pauli, correlated) local channel noise, for qLDPC code families including quantum expander, quantum Tanner, and quantum locally testable codes, using local decoders with linear sequential and constant parallel runtime per cycle.",
+    "plain": "Quantum computers protect information by repeatedly checking for errors, and each check normally takes several rounds of measurement, which costs time. This paper studies \"single-shot\" error correction, where one round of noisy checks per cycle is enough. The authors show that, even when every gate and measurement in the checking circuit can be affected by arbitrary local noise (not just simple random flips), the errors can still be kept under control below a certain noise level for several classes of error-correcting codes.",
+    "why": "Fewer measurement rounds per cycle could lower the time and resource overhead of fault-tolerant quantum computing, which is a central practical bottleneck. The result is a rigorous mathematical guarantee under a more realistic noise model than earlier analyses, though its practical impact on real hardware depends on noise levels and decoder performance that the text does not evaluate."
    },
    "abstract": "Single-shot quantum error correction (QEC) enables reliable error suppression from a single round of noisy syndrome measurements per cycle, substantially reducing time overhead. Existing theoretical analyses of single-shot QEC have focused primarily on phenomenological stochastic noise models. Here we establish single-shot thresholds under circuit-level general channel noise, where every elementary operation in the syndrome extraction and correction circuit is subject to arbitrary local CPTP channel noise. This setting accounts for circuit-level fault propagation, correlated data and readout errors, and coherent or non-Pauli errors across gates and measurements. We prove that any qLDPC code family with linear confinement admits a positive sustainable threshold, independent of the number of correction cycles, below which the logical error is exponentially suppressed in the confinement scale and code distance. Beyond this general guarantee, we establish positive sustainable thresholds with exponential suppression in the code distance for quantum expander, quantum Tanner, and asymptotically good quantum locally testable codes, using efficient local decoders with linear sequential and constant parallel runtime per cycle. Our results rigorously demonstrate general fault tolerance of single-shot QEC, laying the foundation for low-overhead quantum computing on realistic hardware.",
    "source": "arxiv"

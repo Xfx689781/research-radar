@@ -1,7 +1,53 @@
 {
  "slug": "audio-speech",
- "updated": "2026-12-15",
+ "updated": "2026-12-16",
  "papers": [
+  {
+   "uid": "arxiv:2612.25128",
+   "title": "Hearing Notes, Missing Melodies: Why Frontier Audio Models Need Relational Pitch Geometry",
+   "url": "https://arxiv.org/abs/2612.25128",
+   "authors": [
+    "Haochen Luo Qi Liu"
+   ],
+   "label": "arXiv:2612.25128v1",
+   "primary_category": "cs.SD",
+   "date": "2026-12-16",
+   "summary": {
+    "one_liner": "The paper proposes Pitch-RoPE, a side stream that applies rotary position embeddings over log-frequency so that audio language models can represent intervals and chords in a transposition-invariant way, and reports gains on PitchBench, MusicListenBench and unseen instruments.",
+    "plain": "Audio AI models can now name a single note and say which of two notes is higher, but they are much worse at relative pitch: recognising the musical distance between notes (intervals) and the mix of notes in chords. The authors argue the cause is how audio is encoded, and they add a small extra input stream that encodes pitch in a way that treats shifting all notes up or down as the same pattern. Their reported results show gains on pitch benchmarks, with speech and general audio preserved.",
+    "why": "Relative pitch underlies melody and harmony, so a model that handles it could be useful for music understanding tools. The text reports that the recipe also transferred to two other audio language models, but the evidence is from the authors' own benchmarks and synthetic training data, so the practical reach is still unclear.",
+    "background": "- Pitch: how high or low a sound is, tied to frequency; musical pitch is perceived on a logarithmic scale (each octave doubles frequency).\n- Interval: the musical distance between two notes; chords are several notes sounded together.\n- Transposition invariance: a melody keeps its shape when moved to a different key.\n- Rotary position embeddings (RoPE): a way transformer models encode position by rotating vectors; here it is applied along pitch instead of time.\n- Bispectrum: a higher-order statistic of a signal that captures relationships among three frequency components, used here to tell chords apart.\n- Audio language model: a model that takes audio and text and answers questions about it.\n- The text reports results on a model named \"GPT-6.3 Astra\" as a comparison; this is not something the summary can verify.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Audio language models can now name single musical notes and tell which of two notes is higher. Yet their relative pitch, the intervals and chords that make up melody and harmony, lags far behind. We argue that the bottleneck is structural: audio tokens do not expose the translation symmetry of log-frequency pitch. We introduce Pitch-RoPE, a lightweight side stream that brings rotary position embeddings (RoPE) to pitch. It rotates attention by log-frequency, making intervals invariant to transposition. A third-order chroma bispectrum separates chords that share the same pairwise intervals, such as major and minor. A gate reading only the question learns by itself whether a question needs relative pitch, absolute pitch or neither, without routing labels and even for unseen phrasings. Trained on about 49k pitch items from four synthetic waveforms, Pitch-RoPE on Qwen2.5-Omni-7B raises the official PitchBench relative-pitch score from 36.3% for same-data fine-tuning to 51.9% and harmony from 23.2% to 53.5%, leads GPT-6.3 Astra by 47 to 79 points on intervals and chords, and reaches 82.9% and 83.1% on real guitar melodies and chords from MusicListenBench and 86.0% on 34 real instruments never seen in training, while preserving speech and general audio. Ablations confirm that the gain comes from the geometry itself, and the recipe transfers unchanged to other audio language models, as shown on Audio Flamingo 3 and Gemma 4. Code: https://github.com/Haochen-Luo/pitch-rope",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.23634",
+   "title": "Who Speaks, How They Feel, and What Lies Between: TriAD for Speaker-Emotion Disentanglement",
+   "url": "https://arxiv.org/abs/2612.23634",
+   "authors": [
+    "Shi Quan Marcus Foo",
+    "Vi Shean Lim",
+    "Pai Chet Ng",
+    "Xiaoxiao Miao",
+    "Ian McLoughlin"
+   ],
+   "label": "arXiv:2612.23634v1",
+   "primary_category": "eess.AS",
+   "date": "2026-12-16",
+   "summary": {
+    "one_liner": "TriAD is a three-embedding adversarial disentanglement method that jointly trains speaker verification and speech emotion recognition on frozen self-supervised speech backbones, using cross-nuisance metric learning and a residual embedding to separate speaker identity from emotion.",
+    "plain": "Voices carry both who is speaking and how they feel, and the same sound cues often serve both purposes, so a system built to recognize speakers can be thrown off by emotion, and an emotion detector can be thrown off by who is talking. This paper proposes a training method, TriAD, that tries to pull these two pieces of information apart inside the computer's internal representation of a voice. The authors report that across four frozen pretrained speech models, it lowers the speaker-verification error rate and improves emotion recognition compared with a standard joint-training baseline.",
+    "why": "Separating speaker identity from emotion matters for voice security, call-center analytics, and assistive speech tools, where each task can be confused by the other. The text reports gains over a joint multi-task baseline and over single-task baselines, but it is a single-paper evaluation on one held-out dataset (IEMOCAP), so how well the gains generalize is not established by the text.",
+    "background": "- Speaker verification (SV): deciding whether two voice recordings come from the same person; measured by equal error rate (EER), where lower is better.\n- Speech emotion recognition (SER): labeling the emotion in a voice; measured here by unweighted average recall (UAR).\n- Self-supervised learning (SSL) speech models: large models pretrained on unlabeled audio; \"frozen\" means their weights are not updated during this training.\n- Disentanglement: training a representation so that different factors (here, speaker and emotion) are separated into different parts.\n- Adversarial training: a secondary network tries to extract a factor from a representation, and the main model is trained to prevent that.\n- Metric learning: training so that items with a shared property (same speaker, same emotion) sit close together in embedding space.\n- Joint balanced success rate (JBSR): the paper's combined score for doing both tasks well; its exact definition is not given in the text.\n- IEMOCAP: a standard emotional speech dataset with actors; held-out here means excluded from training.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Speaker identity and emotion share acoustic cues, making speaker verification (SV) sensitive to emotional variation and speech emotion recognition (SER) sensitive to speaker variability. Joint learning offers complementary supervision, but does not inherently separate these attributes. We introduce Three-Embedding Adversarial Disentanglement (TriAD), which combines symmetric cross-embedding adversaries with dual cross-nuisance metric learning to specify both what task representations should suppress and what they should preserve. The metric objectives align utterances from the same speaker across emotions and the same emotion across speakers. A residual embedding, coupled with reconstruction and independence regularization, accommodates information beyond the two supervised attributes. We evaluate joint SV--SER under a seven-source, held-out-IEMOCAP protocol with speaker-disjoint partitions and common evaluation probes. Across four frozen SSL backbones, TriAD reduces EER by 2.25--5.04 percentage points, improves UAR by 0.36--6.90 points, and increases joint balanced success rate (JBSR) by 3.32--6.52 points over Joint-MTL, while also improving SV and SER over their respective single-task baselines.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.20486",
    "title": "RepMAP: Representation-Space MAP Training for ASR-Oriented Speech Enhancement",
@@ -17,12 +63,12 @@
    "primary_category": "eess.AS",
    "date": "2026-12-15",
    "summary": {
-    "one_liner": "RepMAP is a maximum a posteriori training objective, defined in a frozen encoder's representation space under Gaussian assumptions, that trains speech enhancement models to produce outputs that automatic speech recognition systems transcribe more accurately.",
-    "plain": "Speech enhancement tools clean up noisy recordings, but the cleanup can introduce distortions that confuse speech recognition software. This paper proposes a new way to train these tools so the cleaned audio works better for machine transcription. The authors report that their method lowers word error rates compared with existing training approaches, with the gains holding across different enhancement designs and noise conditions.",
-    "why": "Speech recognition often runs on audio that has already been enhanced, so training enhancement to suit recognition directly targets a practical failure mode. The text notes that the gains were largest on recognition backends not seen during training, which suggests some transfer, though the text does not establish how broadly this holds in real deployments.",
+    "ai": true,
     "background": "- Speech enhancement: software that removes background noise from audio.\n- Automatic speech recognition (ASR): software that turns speech audio into text.\n- Word error rate: the share of words transcribed wrongly; lower is better.\n- Encoder representation: a learned numerical summary of audio, produced by a fixed neural network; here the encoder is frozen, meaning its weights are not updated.\n- Maximum a posteriori (MAP) training: choosing the model setting that best fits the data while also following a prior expectation.\n- Gaussian assumption: treating the variation in the representations as a bell-curve (normal) distribution, which makes the math tractable.\n- Clean-reference supervision: training against a noise-free recording as the target.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "RepMAP is a maximum a posteriori training objective, defined in a frozen encoder's representation space under Gaussian assumptions, that trains speech enhancement models to produce outputs that automatic speech recognition systems transcribe more accurately.",
+    "plain": "Speech enhancement tools clean up noisy recordings, but the cleanup can introduce distortions that confuse speech recognition software. This paper proposes a new way to train these tools so the cleaned audio works better for machine transcription. The authors report that their method lowers word error rates compared with existing training approaches, with the gains holding across different enhancement designs and noise conditions.",
+    "why": "Speech recognition often runs on audio that has already been enhanced, so training enhancement to suit recognition directly targets a practical failure mode. The text notes that the gains were largest on recognition backends not seen during training, which suggests some transfer, though the text does not establish how broadly this holds in real deployments."
    },
    "abstract": "Speech enhancement can introduce processing artifacts that degrade automatic speech recognition (ASR), motivating training objectives aligned with recognition performance. Existing representation matching losses rely on clean-reference supervision without explicitly modeling a prior over the enhanced representations. We propose RepMAP, a maximum a posteriori training objective defined in the representation space of a frozen encoder. Under Gaussian assumptions, RepMAP combines a clean-reference likelihood with a conditional prior centered on the representation of a partially noisy reference. Experimental results show that RepMAP reduces word error rates compared with clean-reference representation matching and other signal-domain objectives. Further analysis reveals reduced processing artifacts alongside increased residual noise. The recognition gains persist across enhancement architectures and noise conditions and are particularly pronounced on ASR backends not used during training.",
    "source": "arxiv"
@@ -38,12 +84,12 @@
    "primary_category": "cs.SD",
    "date": "2026-12-15",
    "summary": {
-    "one_liner": "Irodori-TTS v5 is an open Japanese text-to-speech model built as a flow-matching diffusion transformer over audio VAE latents, supporting voice cloning, voice design, style and inline tag control, and continuation, plus a four-step MeanFlow-distilled variant.",
-    "plain": "This report describes a new open-source model that turns written Japanese into spoken audio. It can copy a voice from a reference recording of up to two minutes, create a voice from a written description, and follow instructions about delivery style or tags placed inside the text. The authors report 95.1% reading accuracy on a Japanese kanji reading benchmark without reference audio, and they also release a faster version that produces speech in four steps.",
-    "why": "Open Japanese speech models with this range of controls are useful to researchers and developers working outside large companies, and the released code and weights let others check the claims. The text gives only the authors' own benchmark comparison, so how it compares with other systems in practice is not yet established.",
+    "ai": true,
     "background": "- Text-to-speech (TTS): software that reads written text aloud.\n- Diffusion / flow matching: generative methods that build output by gradually refining noise into data; here they generate compressed audio representations.\n- Audio VAE latents: a compressed internal code for sound, produced by a variational autoencoder, which the model predicts instead of raw waveforms.\n- Zero-shot voice cloning: copying a speaker's voice from a short sample without retraining the model.\n- Classifier-free guidance: an extra computation step that strengthens the match to the prompt, at added cost.\n- MeanFlow distillation: training a smaller, faster model to imitate a slower one so it needs fewer generation steps.\n- Reading accuracy: how often the spoken output pronounces the written text correctly, here measured on kanji readings.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "Irodori-TTS v5 is an open Japanese text-to-speech model built as a flow-matching diffusion transformer over audio VAE latents, supporting voice cloning, voice design, style and inline tag control, and continuation, plus a four-step MeanFlow-distilled variant.",
+    "plain": "This report describes a new open-source model that turns written Japanese into spoken audio. It can copy a voice from a reference recording of up to two minutes, create a voice from a written description, and follow instructions about delivery style or tags placed inside the text. The authors report 95.1% reading accuracy on a Japanese kanji reading benchmark without reference audio, and they also release a faster version that produces speech in four steps.",
+    "why": "Open Japanese speech models with this range of controls are useful to researchers and developers working outside large companies, and the released code and weights let others check the claims. The text gives only the authors' own benchmark comparison, so how it compares with other systems in practice is not yet established."
    },
    "abstract": "We present Irodori-TTS v5, an open Japanese text-to-speech model. It is a diffusion transformer trained with flow matching that generates the continuous latents of an audio variational autoencoder (VAE). A single model supports zero-shot voice cloning from up to 120 seconds of reference audio, voice design from a free-form description of the speaker, style control from a description of the delivery, local control through tags written inside the text, and continuation of an existing recording. It is trained on about 123,000 hours of speech whose captions and tags were written by a fine-tuned audio language model. On the Joyo Kanji Yomi Benchmark: Parakeet Edition, Irodori-TTS v5 reaches a reading accuracy of 95.1% without reference audio, the highest among the open models we compare with. We also release a MeanFlow-distilled model that generates in four steps without classifier-free guidance and stays close to the 40-step model in reading accuracy and speaker similarity. Code and weights are available at https://github.com/Aratako/Irodori-TTS and https://huggingface.co/Aratako/Irodori-TTS-v5-Small.",
    "source": "arxiv"

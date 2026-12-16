@@ -1,7 +1,77 @@
 {
  "slug": "immunology-microbiology",
- "updated": "2026-12-15",
+ "updated": "2026-12-16",
  "papers": [
+  {
+   "uid": "biorxiv:10.64898/2026.12.14.773579",
+   "title": "High precision and frequency dietary intake and microbiome data from hematopoietic cell transplantation patients",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.14.773579v1",
+   "authors": [
+    "Jogia, W.",
+    "Dai, A.",
+    "Baichoo, M.",
+    "Waters, N. R.",
+    "Perales, M.-A.",
+    "Adintori, P. A.",
+    "Jenq, R. R.",
+    "van den Brink, M. R. M.",
+    "Peled, J. U.",
+    "Schluter, J."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.12.14.773579 v1",
+   "primary_category": "microbiology",
+   "date": "2026-12-16",
+   "summary": {
+    "one_liner": "A dataset pairing precisely logged inpatient meal records (9,419 meals, 622 food items, 173 hematopoietic cell transplant patients) with 1,009 longitudinal stool samples profiled by 16S rRNA sequencing, 320 of which also had shotgun metagenomics, plus derived microbial and medication tables.",
+    "plain": "Patients who received blood-forming stem cell transplants were fed under close hospital supervision, so what they ate was recorded carefully. Their stool samples were collected repeatedly and analyzed for the gut bacteria they contain. The authors release these linked diet, microbe, and medication records as a shared resource, along with a few example analyses showing how they might be used.",
+    "why": "Diet is a known influence on gut bacteria, but studies of it are often limited by vague food recall, and this dataset offers unusually precise and frequent meal records. It may help researchers test how diet and drugs together shape the microbiome in people whose gut bacteria change quickly, though the text itself does not report new findings about diet effects.",
+    "background": "- Gut microbiome: the community of bacteria living in the digestive tract, measured here from stool samples.\n- 16S rRNA sequencing: a lower-cost method that identifies which bacterial types are present, by reading one standard gene.\n- Shotgun metagenomics: a more detailed method that reads all the DNA in a sample, showing gene content and function.\n- Hematopoietic cell transplantation: a treatment replacing a patient's blood-forming cells, usually with intensive chemotherapy and antibiotics that strongly disturb gut bacteria.\n- Food categorization schemes: What We Eat in America and the Food and Nutrient Database for Dietary Studies, which group foods and estimate nutrient content.\n- Longitudinal data: repeated measurements from the same people over time.\n- Replication rate: how quickly bacteria are dividing inside the gut, inferred from the DNA sequences.",
+    "difficulty": "intermediate",
+    "ai": true
+   },
+   "abstract": "Diet is a well-appreciated source of variance in human gut microbiome compositions, yet quantification of diet-microbiome associations is limited in part by a lack of longitudinal, high-resolution datasets with precisely recorded meal information. Here, we provide dietary records and longitudinal microbiome samples from inpatients undergoing hematopoietic cell transplantation under close supervision. The data comprise 9,419 meals, representing 40,702 consumption events of 622 food items by 173 patients, together with 1,009 stool samples sequenced with 16S rRNA gene sequencing, 320 of which were also sequenced with shotgun metagenomics. We categorized eaten foods by two schemes: What We Eat in America and the Food and Nutrient Database for Dietary Studies, the latter of which imputes macro- and micronutrient content for each food item. We provide tables of microbiome samples including diversity metrics, relative abundance, metabolic pathway analysis, and inferred in situ replication rates, as well as patient metadata including medication exposures. Finally, we provide examples of how these data may be analyzed, enabling investigators to study diet and diet-drug interactions with microbial compositions in highly dynamic microbiomes of HCT patients.",
+   "source": "biorxiv"
+  },
+  {
+   "uid": "biorxiv:10.64898/2026.12.14.773037",
+   "title": "Viral mimicry licenses mRNA cancer vaccine efficacy",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.14.773037v1",
+   "authors": [
+    "Chih, Y.-C.",
+    "Reid Cahn, A.",
+    "Rosenberg, L.",
+    "Rocanin Arjo, A.",
+    "Singh, B.",
+    "Ward, R.",
+    "Mestrallet, G.",
+    "Saffon, A.",
+    "Karekar, N.",
+    "Brown, M.",
+    "Ananthanarayanan, A.",
+    "Sun, S.",
+    "O'Donnell, T.",
+    "Nelson, D.",
+    "Xie, H.",
+    "Solovyov, A.",
+    "Greenbaum, B. D.",
+    "Brown, B.",
+    "Bhardwaj, N.",
+    "VABRET, N."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.12.14.773037 v1",
+   "primary_category": "immunology",
+   "date": "2026-12-16",
+   "summary": {
+    "one_liner": "In mouse tumors, the DNA methyltransferase inhibitor azacitidine triggers a viral-mimicry state (transposable-element RNA/DNA sensed via MAVS and STING, driving type I interferon and antigen presentation), which combined with an mRNA cancer vaccine improves tumor control and survival.",
+    "plain": "Cancer vaccines that use messenger RNA often fail to get immune cells into tumors and keep them working there. This study tested whether a drug that resets how genes are switched off can make tumors look like a virus infection, which alerts the immune system. In mice, the drug made tumors show this alarm signal, helped vaccine-targeted T cells build up inside the tumor, and together with the vaccine it improved tumor control and survival.",
+    "why": "It offers a possible way to make mRNA cancer vaccines work better by pairing them with an existing epigenetic drug, which is relevant to ongoing cancer immunotherapy work. The text reports mouse experiments only, so how well this carries over to patients is not shown here.",
+    "background": "- mRNA vaccines deliver instructions that get cells to make a target antigen, which should prompt T cells (immune killer cells) to attack matching cancer cells.\n- Transposable elements are repetitive DNA sequences that normally sit silent in the genome; when switched on, they can produce nucleic acids that look like viral material.\n- Viral mimicry means cancer cells behaving as if infected, which triggers interferon (an antiviral alarm signal).\n- MAVS and STING are intracellular sensors that detect viral-like nucleic acids and start the interferon response.\n- DNA methyltransferase inhibitors such as azacitidine remove chemical 'silencing' marks from DNA, which can reactivate these elements.\n- Antigen presentation is the process of displaying target fragments on cell surfaces so T cells can recognize them.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Despite recent advances in mRNA-based vaccines for cancer treatment, clinical responses can be limited due to poor tumor immunogenicity, leading to suboptimal T cell infiltration, expansion, and function in tumors. Epigenetic therapy can improve the immunogenicity of cancer cells through the reactivation and subsequent innate sensing of immunogenic nucleic acid structures formed by transposable element (TE) sequences, a phenomenon called viral mimicry. However, the potential of viral mimicry to improve cancer vaccination remains unexplored. Here we show that the DNA methyltransferase inhibitor azacitidine induces a state of viral mimicry in mouse tumors, where TE induction leads to the upregulation of type I interferon responses and antigen presentation. This immunogenic state, mediated by the intracellular MAVS and STING sensing pathways, is required for the reprogramming of the immunosuppressive microenvironment and the expansion of vaccine antigen-specific T cells in the tumor. Combining viral mimicry treatment with therapeutic vaccination significantly improved tumor control and survival. Altogether our findings establish targeting the viral mimicry response as an effective strategy to license therapeutic cancer vaccination.",
+   "source": "biorxiv"
+  },
   {
    "uid": "biorxiv:10.64898/2026.12.08.772197",
    "title": "Magnitude, dynamics, and correlates of the humoral immune response to Shigella infection in Zambian children under 5 years of age",
@@ -23,12 +93,12 @@
    "primary_category": "immunology",
    "date": "2026-12-15",
    "summary": {
-    "one_liner": "A longitudinal study of antibody responses (IgG, IgA, and serum bactericidal activity) to Shigella antigens in Zambian children under five after naturally acquired shigellosis, with correlates of the IpaB-directed IgG response.",
-    "plain": "Shigella is a gut bacterium that causes severe diarrhoea and deaths in young children in poorer countries, and vaccines are being developed against it. This study followed children in Ndola, Zambia who had confirmed Shigella infection and measured their blood antibodies during the illness and again at 4 and 12 weeks. The antibody responses were uneven between children and between targets, and generally modest, with IgG responses clearer than IgA responses.",
-    "why": "Vaccine trials need a realistic picture of what natural infection produces in young children in high-burden areas, and this paper offers that baseline for comparing future candidate vaccines. The link between stronger anti-IpaB antibodies and higher bacterial burden and gut inflammation is an association, so it is unclear whether it says anything about protection.",
+    "ai": true,
     "background": "- Shigella: bacteria that invade the lining of the gut and cause dysentery (bloody diarrhoea).\n- Antibodies: proteins made by the immune system that bind specific targets; IgG is the most common type in blood, IgA is more common at mucosal surfaces.\n- LPS (lipopolysaccharide): a sugar-rich outer coating of the bacterium, used here as an antibody target.\n- IpaB: a protein the bacterium uses to invade cells, another antibody target.\n- ELISA: a lab test that measures how much of a specific antibody is present in blood.\n- Titre: a measure of antibody amount, found by diluting a sample until the signal disappears; here log-transformed.\n- Four-fold rise: a common threshold for calling an antibody response meaningful.\n- Serum bactericidal activity (SBA): a test of whether blood antibodies can kill the bacterium in a lab setting.\n- Correlates: factors (such as bacterial load or stool markers of inflammation) statistically linked to antibody patterns; correlation does not show cause.\n- LAMP: a rapid DNA-based test used to diagnose the infection.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "A longitudinal study of antibody responses (IgG, IgA, and serum bactericidal activity) to Shigella antigens in Zambian children under five after naturally acquired shigellosis, with correlates of the IpaB-directed IgG response.",
+    "plain": "Shigella is a gut bacterium that causes severe diarrhoea and deaths in young children in poorer countries, and vaccines are being developed against it. This study followed children in Ndola, Zambia who had confirmed Shigella infection and measured their blood antibodies during the illness and again at 4 and 12 weeks. The antibody responses were uneven between children and between targets, and generally modest, with IgG responses clearer than IgA responses.",
+    "why": "Vaccine trials need a realistic picture of what natural infection produces in young children in high-burden areas, and this paper offers that baseline for comparing future candidate vaccines. The link between stronger anti-IpaB antibodies and higher bacterial burden and gut inflammation is an association, so it is unclear whether it says anything about protection."
    },
    "abstract": "Background: Shigella is a leading cause of moderate-to-severe diarrhea and related deaths among young children in low- and middle-income countries (LMICs). Yet longitudinal data describing antibody responses after naturally acquired infection in African children remain limited. To inform candidate vaccine evaluation in these settings, we characterized the magnitude, dynamics, functional activity, and correlates of humoral responses following Shigella infection in Zambian children under five years of age. Methods: This immunological study was nested within hospital-based surveillance for diarrhoeal disease in Ndola, Zambia. Children with ipaH LAMP-defined shigellosis were followed from the acute phase to 4 and 12 weeks. Plasma IgG and IgA against S. flexneri 2a, S. flexneri 6, and S. sonnei LPS and IpaB were measured by ELISA. Longitudinal changes in log10-transformed titers were assessed using linear mixed-effects models. Prespecified demographic, clinical, microbiological, and inflammatory correlates were examined using time-by-correlate interactions. Serum bactericidal activity (SBA) was assessed in selected LPS-IgG responders. Results: Among 186 children with LAMP-defined shigellosis, 82 contributed acute-phase antibody measurements; 55 and 45 had measurements at 4 and 12 weeks, respectively. IgG responses differed by antigen. Anti-SF6 IgG increased significantly at 4 and 12 weeks, while anti-IpaB IgG showed the largest rise and was significantly higher at 12 weeks. Four-fold responses at 12 weeks were heterogeneous and most frequent for IpaB. In contrast, systemic IgA responses were limited, with little evidence of sustained convalescent increases. The strongest correlates of IgG response were observed for IpaB: longitudinal trajectories differed by bacterial burden (time x CT p=0.010) and stool PTX3 (p=0.006). Functional responses were much less frequent than LPS-binding IgG responses (4/15; 16%). Conclusions: Natural Shigella infection in young Zambian children elicited heterogeneous and generally modest systemic antibody responses. IgG responses were more evident than IgA responses, and stronger anti-IpaB responses were associated with greater bacterial burden and intestinal inflammation. These findings provide a natural-infection benchmark for evaluating immune responses elicited by candidate Shigella vaccines in young children in high-burden settings.",
    "source": "biorxiv"
@@ -48,12 +118,12 @@
    "primary_category": "microbiology",
    "date": "2026-12-15",
    "summary": {
-    "one_liner": "The paper introduces FRASSAY, a high-throughput assay measuring food preference and consumption volume in individual Drosophila, and uses it to show that gut microbiome state and age differentially shape feeding responses to microbe-derived organic acids.",
-    "plain": "Gut bacteria break down food into chemicals such as acids, and these chemicals may affect what animals choose to eat. The authors built a fast test that tracks how much fruit flies prefer each of several acids and how much they drink, one fly at a time. They found that flies rank these acids in a consistent order, that removing gut microbes with antibiotics increased how much they ate while mostly keeping their taste preferences, and that eating declined with age more than taste did.",
-    "why": "It suggests that what an animal chooses to eat depends partly on its resident microbes, not only on the food's nutrition, which is relevant to understanding diet and behavior. The text does not establish how the mechanism works or whether the findings carry over to other animals, so those links remain open.",
+    "ai": true,
     "background": "- Drosophila melanogaster is the common fruit fly, a widely used model organism in genetics and physiology.\n- The gut microbiome is the community of bacteria living in the gut; it turns dietary material into metabolites (small chemical products of metabolism).\n- Organic acids such as lactic acid and short-chain fatty acids are examples of such metabolites.\n- Taste preference here means which of two food options an animal chooses more often; consumption volume means how much it eats or drinks.\n- Antibiotic treatment is used to deplete the microbiome so its effect can be compared with untreated flies.\n- Single-fly measurements mean each animal is tested individually, allowing links between its own microbes and its choices to be examined.",
     "difficulty": "intermediate",
-    "ai": true
+    "one_liner": "The paper introduces FRASSAY, a high-throughput assay measuring food preference and consumption volume in individual Drosophila, and uses it to show that gut microbiome state and age differentially shape feeding responses to microbe-derived organic acids.",
+    "plain": "Gut bacteria break down food into chemicals such as acids, and these chemicals may affect what animals choose to eat. The authors built a fast test that tracks how much fruit flies prefer each of several acids and how much they drink, one fly at a time. They found that flies rank these acids in a consistent order, that removing gut microbes with antibiotics increased how much they ate while mostly keeping their taste preferences, and that eating declined with age more than taste did.",
+    "why": "It suggests that what an animal chooses to eat depends partly on its resident microbes, not only on the food's nutrition, which is relevant to understanding diet and behavior. The text does not establish how the mechanism works or whether the findings carry over to other animals, so those links remain open."
    },
    "abstract": "The gut microbiome transforms dietary inputs into metabolites that can influence host physiology and behavior, yet its role in shaping feeding decisions remains unclear. Here, we develop FRASSAY, a high-throughput assay that simultaneously quantifies food preference and consumption volume in individual Drosophila melanogaster, and use it to investigate feeding responses to microbe-derived organic acids. We find that flies distinguish among these compounds, exhibiting a structured preference hierarchy in which lactic acid is generally preferred over short-chain fatty acids. Antibiotic-mediated microbiome depletion substantially increased consumption volume while largely preserving relative taste preferences. Across the lifespan, feeding volume declined markedly with age, whereas taste preferences changed more modestly. These behavioral changes accompanied shifts in microbiome composition, and single-fly measurements within age cohorts revealed associations between microbial community composition and preference for specific metabolites. Together, these findings demonstrate that feeding preference and consumption volume are distinct behavioral responses differentially influenced by microbiome state. More broadly, they suggest that feeding decisions reflect not only the nutritional properties of available food but also the microbial communities residing within the host.",
    "source": "biorxiv"

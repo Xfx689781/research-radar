@@ -1,7 +1,57 @@
 {
  "slug": "computer-vision",
- "updated": "2026-12-15",
+ "updated": "2026-12-16",
  "papers": [
+  {
+   "uid": "arxiv:2612.23990",
+   "title": "UW-Evolve: Failure-Driven Recursive Evolution for Underwater Perception and Control",
+   "url": "https://arxiv.org/abs/2612.23990",
+   "authors": [
+    "Chenghao Liu",
+    "Haoyu Liu",
+    "WenKai Zhang",
+    "Yilun Sun",
+    "Yuanxiang Wang"
+   ],
+   "label": "arXiv:2612.23990v1",
+   "primary_category": "cs.CV",
+   "date": "2026-12-16",
+   "summary": {
+    "one_liner": "UW-Evolve is a training-free framework that improves frozen vision-language models for underwater image understanding, video understanding, and closed-loop control by refining a tool-and-memory harness from verified execution failures.",
+    "plain": "Underwater robots and agents need to see objects, follow what happens over time in video, and act on what they see. This paper proposes a way to make an existing AI vision-language model better at these jobs without retraining it: the system wraps the model in a set of tools, workflows, and memory, then automatically revises that wrapper using mistakes it made while trying tasks. The reported results are gains on image and video tests, a rise in boat-following success from 10% to 57.8%, and some improvement for smaller models.",
+    "why": "It offers a way to improve AI agents in a hard, specialized setting without the cost of retraining, and it uses failed attempts as learning signal. Its relevance beyond underwater work is plausible but not shown by the text, which only reports results on underwater tasks.",
+    "background": "- Vision-language model (VLM): an AI system that takes images or video plus text and produces text answers or decisions.\n- Frozen model: a model whose internal weights are not changed; improvements come from surrounding software.\n- Harness: the scaffolding around a model, including tools it can call, step-by-step workflows, and stored memory.\n- Self-evolution: the system revising its own scaffolding automatically based on feedback.\n- Closed-loop control: repeatedly sensing, deciding, and acting, with each action affecting the next observation.\n- Object localization: finding where an object is in an image.\n- Open-weight model: a model whose trained parameters are publicly released.",
+    "difficulty": "intermediate",
+    "ai": true
+   },
+   "abstract": "Vision-language models (VLMs) are evolving from general-purpose visual understanding toward embodied intelligence, enabling agents to perceive, reason, and act in physical environments. However, extending these capabilities to underwater environments remains challenging. Underwater agents require integrated capabilities spanning static scene perception, temporal understanding, and closed-loop decision-making and control, yet existing approaches typically train separate models for individual tasks, lacking a unified framework. Moreover, current agents struggle to adapt to dynamic underwater conditions and rarely leverage costly execution failures for continual improvement. To address these challenges, we introduce UW-Evolve, a unified framework that improves frozen foundation models through verified self-evolution without weight updates. Specifically, we develop UW-Harness, which integrates perception and control tools, workflows, and memory to support image understanding, video understanding, and closed-loop control while adapting agent behavior to underwater conditions. We further propose UW-Evolver, which autonomously refines the harness from execution failures, with verification ensuring reliable improvements. Experiments across these three tasks demonstrate that (i) UW-Evolve improves image and video understanding, surpassing the strongest underwater video understanding baseline by 6.2 points and improving object localization accuracy by 23.1 points; (ii) it increases boat-following success from 10% to 57.8%, outperforming the strongest existing self-evolution method by 21.7 points; and (iii) evolved harnesses transfer across model architectures and scales, improving the performance of small open-weight models.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.23249",
+   "title": "Semantics from Structure: Unsupervised Representation Learning from Multi-View Images via Distillation with Feature Fields",
+   "url": "https://arxiv.org/abs/2612.23249",
+   "authors": [
+    "Jordan A. James",
+    "Wongi Park",
+    "Heather K. Manching",
+    "Amanda M. Hulse-Kemp",
+    "William J. Beksi"
+   ],
+   "label": "arXiv:2612.23249v1",
+   "primary_category": "cs.CV",
+   "date": "2026-12-16",
+   "summary": {
+    "one_liner": "The paper proposes Semantics from Structure, an unsupervised method that trains an image encoder from multi-view images by bidirectionally distilling between a radiance field and a randomly initialized encoder, reporting multi-view consistent semantic features without augmentation or momentum encoders.",
+    "plain": "Computer vision systems usually learn to see by studying huge numbers of images, often with many artificial distortions added to each one. This paper asks whether a model can instead learn useful visual features from a small set of photos of the same scene taken from different angles, using the 3D geometry linking those views. The authors report that their approach learns features that stay consistent across views and perform well on segmentation tasks (labelling regions of an image or 3D scene) without further training.",
+    "why": "Reducing the amount of data needed to learn visual features matters in fields where collecting large image datasets is hard or expensive. The work connects self-supervised learning with 3D scene reconstruction, but the text alone does not show how it compares with established methods on standard benchmarks, so its significance is still uncertain.",
+    "background": "- Unsupervised / self-supervised learning: training a model without human-written labels, usually by creating its own training signal.\n- Data augmentation: artificially altering images (cropping, recoloring) to create more training variety.\n- Multi-view images: several photos of the same scene from different viewpoints.\n- Radiance field (e.g., NeRF-style models): a learned 3D representation of a scene that can render views from new angles.\n- Distillation: transferring what one model has learned into another model.\n- Semantic segmentation: assigning a meaning label to each pixel or 3D point.\n- Momentum encoder: a slowly updated copy of a network, often used in contrastive learning; the paper says it is not needed.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Unsupervised representation learning typically relies on heavy data augmentation and massive datasets. Reducing these dependencies is necessary for applications in domains where large-scale data collection is impractical. To this end, we introduce Semantics from Structure, a novel paradigm for unsupervised representation learning from multi-view observations that leverages 3D geometry to learn robust visual representations from limited data. Central to our methodology is Distillation with Feature Fields, which performs bidirectional distillation between a radiance field and a randomly initialized image encoder. We show that our framework successfully learns multi-view consistent semantic representations from a small collection of images without any augmentation or momentum encoders. The learned representations achieve strong downstream performance on 2D and 3D multi-view segmentation across a variety of scenes with no additional fine-tuning. Our approach demonstrates that learning from structural priors yields robust representations with drastically reduced data requirements.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.20710",
    "title": "Self-supervised deep learning methods for medical image analysis",
@@ -13,12 +63,12 @@
    "primary_category": "cs.CV",
    "date": "2026-12-15",
    "summary": {
-    "one_liner": "A thesis proposing self-supervised representation learning methods tailored to medical imaging challenges (multimodal, 3D, long-tailed disease patterns, and low-contrast images), evaluated on a range of medical tasks with some genomic fusion for cross-modal interpretability.",
-    "plain": "Training AI systems to read medical scans usually needs many expert-labeled examples, which are costly and slow to produce. This thesis looks at ways to let AI learn useful patterns from unlabeled scans first, so that only a smaller set of labels is needed for the actual medical task.",
-    "why": "Reducing the need for expert labels could make AI tools easier to build for clinical uses where labeled data is scarce. The text claims gains in annotation efficiency and performance over many literature approaches, but the summary gives no specific figures, so the strength of those gains cannot be judged from it alone.",
+    "ai": true,
     "background": "- Deep learning: AI models that learn patterns from large amounts of data.\n- Annotation: human-provided labels (for example, \"this scan shows a tumor\") used for supervised training.\n- Self-supervised learning: the model creates its own training signal from unlabeled data, then is fine-tuned on a small labeled set.\n- Modalities: different kinds of medical imaging or data, such as MRI, CT, X-ray, genomics, and clinical records.\n- Long-tail distribution: a few common conditions and many rare ones, so rare cases have few examples.\n- 3D imaging: volumetric scans built from many slices, rather than flat 2D pictures.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "A thesis proposing self-supervised representation learning methods tailored to medical imaging challenges (multimodal, 3D, long-tailed disease patterns, and low-contrast images), evaluated on a range of medical tasks with some genomic fusion for cross-modal interpretability.",
+    "plain": "Training AI systems to read medical scans usually needs many expert-labeled examples, which are costly and slow to produce. This thesis looks at ways to let AI learn useful patterns from unlabeled scans first, so that only a smaller set of labels is needed for the actual medical task.",
+    "why": "Reducing the need for expert labels could make AI tools easier to build for clinical uses where labeled data is scarce. The text claims gains in annotation efficiency and performance over many literature approaches, but the summary gives no specific figures, so the strength of those gains cannot be judged from it alone."
    },
    "abstract": "Deep learning has been widely applied across many domains, mainly for its ability to learn representations from raw data. However, its success has largely depended on the availability of large annotated datasets, a requirement that is difficult to fulfil in domains such as medical imaging. Expert annotation of multimodal patient data at scale is expensive, time-consuming, and non-trivial, which limits the extension of deep learning to clinically relevant use cases. Self-supervised representation learning offers a pertinent solution: it leverages unlabeled data to acquire generic features, enabling downstream tasks to be solved with fewer annotations. Nevertheless, medical images present unique challenges for existing self-supervised approaches, which this thesis addresses: (i) they are multimodal, with modalities such as MRI and CT that are heterogeneous in nature and imbalanced in quantity; (ii) they are often 3D rather than 2D; (iii) disease patterns are numerous and follow a long-tail distribution, so fusing knowledge from other modalities, such as genomics or clinical data, is often essential to capture disease traits comprehensively; and (iv) they usually exhibit more uniform color density distributions than natural images, e.g. dental X-rays. Our proposed self-supervised methods meet these challenges while significantly reducing annotation requirements. We evaluate our methods on a wide array of medical imaging applications and tasks. The results demonstrate gains in both annotation efficiency and performance, with our methods outperforming many approaches from the literature. When fused with genetic modalities, they also enable cross-modal interpretability. This thesis shows not only that self-supervised learning can mitigate manual annotation costs, but also how to better utilize it in medical imaging, helping extend deep learning to clinical scenarios.",
    "source": "arxiv"
@@ -38,12 +88,12 @@
    "primary_category": "cs.CV",
    "date": "2026-12-15",
    "summary": {
-    "one_liner": "ShinySDF reconstructs 3D objects with anisotropic (direction-dependent) specular materials by pairing an interpretable ASG-based directional appearance model with a coarse-to-fine signed distance function surface, and reports the lowest normal errors on synthetic benchmarks.",
-    "plain": "This paper is about recovering the shape and shiny appearance of objects whose highlights stretch in particular directions, like brushed metal or satin fabric, from photographs taken at different angles. Earlier methods that build objects from fuzzy density clouds often produce blurry surfaces and unstable surface directions, so the authors instead model the surface directly and split the shape into a smooth base plus a fine correction layer. On synthetic and real objects, they report the most consistent overall results across rendering and geometry measures, with the lowest surface-direction errors on all synthetic tests and roughly competitive image-synthesis quality.",
-    "why": "Accurate shape and material recovery matters for graphics, product visualization, and digital capture of real objects, and the editable material parameters point toward post-capture relighting or restyling. The text does not show how well the method works beyond the reported benchmarks, so its broader practical impact is unclear.",
+    "ai": true,
     "background": "- Neural rendering: learning a 3D scene from photos so new viewpoints can be drawn.\n- Anisotropic reflectance: shininess that depends on direction, so highlights look stretched, like on brushed metal.\n- Surface normal: the direction a surface faces at a point; errors here make lighting look wrong.\n- Signed distance function (SDF): a function giving distance to the nearest surface, negative inside and positive outside, so the surface is where it equals zero.\n- Coarse-to-fine: first fit a smooth overall shape, then add a residual layer for small details.\n- Spherical Gaussian / von Mises-Fisher distribution: standard mathematical bumps on a sphere of directions used to describe highlights; the paper uses them as a compact encoding.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "ShinySDF reconstructs 3D objects with anisotropic (direction-dependent) specular materials by pairing an interpretable ASG-based directional appearance model with a coarse-to-fine signed distance function surface, and reports the lowest normal errors on synthetic benchmarks.",
+    "plain": "This paper is about recovering the shape and shiny appearance of objects whose highlights stretch in particular directions, like brushed metal or satin fabric, from photographs taken at different angles. Earlier methods that build objects from fuzzy density clouds often produce blurry surfaces and unstable surface directions, so the authors instead model the surface directly and split the shape into a smooth base plus a fine correction layer. On synthetic and real objects, they report the most consistent overall results across rendering and geometry measures, with the lowest surface-direction errors on all synthetic tests and roughly competitive image-synthesis quality.",
+    "why": "Accurate shape and material recovery matters for graphics, product visualization, and digital capture of real objects, and the editable material parameters point toward post-capture relighting or restyling. The text does not show how well the method works beyond the reported benchmarks, so its broader practical impact is unclear."
    },
    "abstract": "Reconstructing objects with anisotropic reflective materials is challenging because their appearance depends jointly on surface geometry, local tangent-frame orientation, and spatially varying specular properties. Density-based neural rendering can reproduce view-dependent effects, but volumetric geometry often yields fuzzy surfaces and unstable normals, limiting accurate anisotropic reconstruction. We introduce an interpretable anisotropic reflectance representation compatible with both density-based and surface-based neural rendering, instantiated by ShinyNeRF and the proposed ShinySDF. The framework uses an Anisotropic Spherical Gaussian (ASG)-based directional encoding parameterized by tangent orientation, specular concentration, and anisotropy strength. A pretrained ASG2vMF module approximates each ASG lobe as a compact mixture of von Mises-Fisher distributions, enabling efficient directional encoding and direct control of highlight orientation, sharpness, and elongation. ShinySDF couples this shared appearance model to a coarse-to-fine signed distance function (SDF) representation. A coarse SDF provides a smooth geometric anchor, while a residual SDF recovers fine-scale surface detail. Surface normals are derived from the refined SDF and, together with the predicted tangent orientation, define coherent local reflection frames that tie anisotropic appearance to the reconstructed geometry. Experiments on synthetic and real-world anisotropic objects show that ShinySDF achieves the most consistent overall performance across rendering and geometry metrics, including the lowest normal errors on all synthetic benchmarks, while remaining competitive in novel-view synthesis. The recovered material parameters also support coherent post-training editing of anisotropic appearance.",
    "source": "arxiv"

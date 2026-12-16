@@ -1,7 +1,63 @@
 {
  "slug": "galaxies",
- "updated": "2026-12-15",
+ "updated": "2026-12-16",
  "papers": [
+  {
+   "uid": "arxiv:2612.23227",
+   "title": "JADES: How Star Formation Histories Trend with Large-Scale Environment Across 0.1 < z < 14",
+   "url": "https://arxiv.org/abs/2612.23227",
+   "authors": [
+    "Tristen Shields",
+    "Yongda Zhu",
+    "Marcia Rieke",
+    "Andrew J. Bunker",
+    "Qiao Duan",
+    "Kevin Hainline",
+    "Yurina Nakazato",
+    "Christopher N. A. Willmer"
+   ],
+   "label": "arXiv:2612.23227v1",
+   "primary_category": "astro-ph.GA",
+   "date": "2026-12-16",
+   "summary": {
+    "one_liner": "Using simulation-based inference SED fitting on about 105,000 GOODS-S galaxies (0.1 < z < 14) with dense-basis non-parametric star formation histories and boundary-corrected weighted KDE environment measures, this paper reports how stellar mass, specific star formation and SFH burstiness trend with local galaxy density.</one_liner>\n<parameter name=\"plain\">The paper asks whether a galaxy's surroundings change how it forms stars, and whether its star formation comes in bursts, across cosmic history from the present back to very early galaxies. The authors estimated properties for about 105,000 galaxies in one well-studied patch of sky using JWST camera images in 17 filters, and measured how crowded each galaxy's neighbourhood is. They report that stellar mass rises with environment at all redshifts, with signs of environmental quenching (star formation shutting down in dense regions) at z < 2 and high mass.",
+    "plain": "",
+    "why": "Relating star formation history and burstiness to environment across most of cosmic time tests how galaxies are shaped by their surroundings, which bears on models of galaxy growth. The text does not show how robust these trends are to modelling choices, so the findings should be read as reported results rather than settled conclusions.",
+    "background": "- Redshift (z): a measure of distance and look-back time; higher z means earlier in the universe. z around 14 is among the earliest galaxies observed.\n- Stellar mass: the total mass of stars in a galaxy.\n- Star formation history (SFH): how a galaxy's star-making rate changed over time.\n- Burstiness: here, the ratio of star formation in the last 10 million years to the last 100 million years; high values mean recent surges.\n- SED fitting: inferring galaxy properties by matching brightness measured through several colour filters to model predictions.\n- Simulation-based inference: a machine-learning method that learns to infer parameters from simulated data instead of computing an explicit likelihood.\n- Kernel density estimation (KDE): a way to estimate how crowded a location is from nearby objects; \"boundary correction\" handles galaxies at the edge of the surveyed field.\n- Environmental quenching: star formation being suppressed by a dense surrounding environment.\n- JWST/NIRCam: the James Webb Space Telescope's near-infrared camera; GOODS-S is a deep-survey field.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Observations from JWST have revealed that high redshift galaxies go through bursts and quiescent periods in their star formation histories (SFHs). It is well-known that observed properties of galaxies are correlated with their environment, with star formation (and possibly bursty star formation) being among them. In this work, we use a simulation-based inference (SBI) approach for SED fitting to infer the SED parameters for ~105,000 galaxies within the GOODS-S field with photometric redshifts $0.1 < z < 14$. We train an SBI model to infer physical galaxy parameters from integrated photometry in 17 JWST/NIRCam filters, with the flexibility to account for missing coverage in different filters. Using the \"dense basis\" non-parametric SFHs to measure star formation averaged on different timescales, and weighted Gaussian kernel density estimation (KDE) with boundary correction to measure galaxy environment, we explore how star formation and the burstiness of SFHs correlate with environment across redshift and stellar mass. Stellar mass trends positively with environment at all redshifts. We find evidence for environmental quenching at $z < 2$ and $M_\\star > 10^8 M_{\\odot}$, while specific star formation trends positively with the environment at most stellar masses at $2 < z < 3$. The burstiness of SFHs, defined as the ratio of SFR in the last 10 Myr to the last 100 Myr, trends positively with the environment at low masses ($M_{\\star} < 10^{7.5} M_{\\odot}$) for redshifts $z < 3$, and at masses $10^7 < M_{\\star} < 10^9 M_{\\odot}$ for redshifts $z > 3$.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.23133",
+   "title": "CampFIRE: massive, bound star clusters dominate star formation in simulated high-redshift galaxies",
+   "url": "https://arxiv.org/abs/2612.23133",
+   "authors": [
+    "Connor A. Painter",
+    "Jenna Samuel",
+    "Michael Boylan-Kolchin",
+    "Marta Reina-Campos",
+    "Robert Feldmann",
+    "Jorge Moreno",
+    "Xuejian Shen",
+    "James S. Bullock"
+   ],
+   "label": "arXiv:2612.23133v1",
+   "primary_category": "astro-ph.GA",
+   "date": "2026-12-16",
+   "summary": {
+    "one_liner": "Using the CampFIRE-800 cosmological simulation (FIRE-3 physics), the paper catalogs 1488 massive bound star clusters at 9 ≲ z ≲ 20 and reports that clustered star formation dominates early star formation, with a shallow cluster mass function (β ≈ −1.23 ± 0.04) and truncation mass ≈ 3×10^6 M☉.",
+    "plain": "This study looks at how stars formed in simulated young galaxies, roughly 150 to 500 million years after the Big Bang. Researchers tracked groups of stars that stay tightly bound together as star clusters. They found that most of the new stars in that early period were born in these large, tight clusters rather than spread out across galaxies.",
+    "why": "If clusters drive early star formation, telescope observations of distant galaxies may need to be read differently, since compact clusters could be mistaken for whole galaxies or unresolved sources. The link to the origin of today's old metal-poor globular clusters is suggested by the authors' comparison, but the text does not test it directly.",
+    "background": "- Redshift z: a measure of how far back in time we look; higher z means earlier in the universe. z≈9 to 20 is roughly 150 to 550 million years after the Big Bang.\n- Star cluster: a group of stars born together and held together by gravity.\n- Globular cluster: a dense, old cluster of stars orbiting a galaxy; the metal-poor ones are thought to have formed early.\n- Cosmological simulation: a computer model that evolves matter and gas over cosmic time, here with FIRE-3, a set of rules for how stars form and explode.\n- Gas surface density: how much gas is packed into a given area; high values favor dense clusters.\n- Mass function: how many clusters exist at each mass; a slope β describes how quickly numbers fall off with mass.\n- Truncation mass: the approximate mass above which clusters become rare.\n- Comoving Mpc: a distance unit that accounts for cosmic expansion.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Theoretical expectations and recent observational results point to an increasing contribution of massive, bound clusters to star formation as gas surface densities increase, a condition expected to be common in galaxies at cosmic dawn. We analyze $1488$ bound star clusters with masses of $M_{\\rm cl} \\gtrsim 4 \\times 10^4\\,M_\\odot$ (corresponding to $\\ge 50$ particles) identified at $9 \\lesssim z \\lesssim 20$ in CampFIRE-800, a cosmological simulation of galaxy formation implementing FIRE-3 physics over a ($5\\,{\\rm comoving\\,Mpc})^3$ volume. Cluster initial masses ($M_{\\mathrm{cl}} = 10^4\\mathrm{-}10^7\\,M_{\\odot}$), age spreads ($\\sigma_{\\mathrm{age}} = 0.2\\mathrm{-}5\\,\\mathrm{Myr}$), and sizes ($R_{\\mathrm{cl},50} = 1\\mathrm{-}10\\,\\mathrm{pc}$) are consistent with recent observations of high-$z$ compact single-burst star clusters and expected progenitors of local metal-poor globular clusters. The simulated clusters are long-lived: $79\\%$ of identified clusters survive to the simulation end at $z=8.9$ (with a corresponding maximum age of $\\sim 350\\,\\mathrm{Myr}$). Simulation-wide, star formation is dominated by massive, bound clusters: $72\\%$ of $z>9$ star formation originates in clusters with $M_{\\mathrm{cl}} \\ge 4 \\times 10^4\\,M_{\\odot}$ and $48\\%$ comes from clusters with $M_{\\mathrm{cl}} \\ge 10^6\\,M_{\\odot}$. The global cluster mass function has a shallow slope of $\\beta \\approx -1.23 \\pm 0.04$ and truncation mass of $M_{\\mathrm{crit}} \\approx 3 \\times 10^6\\,M_{\\odot}$. Intriguingly, $\\gtrsim 50\\%$ of star formation before $z=11$ occurs in isolated star-cluster-like dwarf galaxies, which have similar physical properties to clusters in other galaxies but occupy their own dark matter halo. These results underscore the importance of understanding clustered star formation in systems with high gas surface densities when interpreting observations of high-redshift galaxies.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.21884",
    "title": "Are \"Changing-look\" Active Galactic Nuclei Special in the Coevolution of Supermassive Black Holes and their Hosts? III. Statistics of a Large Sample",
@@ -17,12 +73,12 @@
    "primary_category": "astro-ph.GA",
    "date": "2026-12-15",
    "summary": {
-    "one_liner": "Using a compiled sample of 153 local changing-look AGNs, this paper uses turn-off spectra with AGN continuum removal to show that CL-AGN host galaxies tend to have intermediate-age circumnuclear stellar populations (D_n(4000) about 1.4–1.8), and argues CL-AGNs may mark a feast-to-famine transition in black hole fueling.",
-    "plain": "Some active galaxies with central black holes change their appearance over years to decades, switching between bright and dim states. This paper gathers 153 such nearby objects from the published literature and studies the starlight from their central regions, after subtracting the glare of the black hole's emission. The authors report that these galaxies tend to have stars of intermediate age near the centre, which they link to a possible transitional phase in how the black hole is fed.",
-    "why": "Changing-look AGNs are poorly understood, and whether they differ from ordinary AGNs in their host galaxies bears on how black holes and their galaxies grow together. The claim is tied to a feast-versus-famine picture that the text presents as a likely interpretation, not a settled result; the sample is larger than earlier work but its selection effects are only partly addressed by the authors' own checks.",
+    "ai": true,
     "background": "- Active galactic nucleus (AGN): a supermassive black hole at a galaxy's centre that is actively accreting gas and shining brightly.\n- Changing-look AGN: an AGN whose spectrum shifts type (e.g., broad emission lines appear or vanish) within years to decades.\n- Turn-off spectrum: the spectrum taken when the AGN has dimmed, so the host galaxy's starlight is more visible.\n- Starlight decomposition: separating the galaxy's stellar light from the AGN's continuum glow.\n- D_n(4000) (4000 Å break index): a spectral measure of stellar age; larger values indicate older stars, and values around 1.4–1.8 are usually read as intermediate ages.\n- Feast/famine modes: a conceptual picture in which a black hole is either steadily fed with gas or starved of it.\n- Coevolution: the idea that black holes and their host galaxies grow in linked ways.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "Using a compiled sample of 153 local changing-look AGNs, this paper uses turn-off spectra with AGN continuum removal to show that CL-AGN host galaxies tend to have intermediate-age circumnuclear stellar populations (D_n(4000) about 1.4–1.8), and argues CL-AGNs may mark a feast-to-famine transition in black hole fueling.",
+    "plain": "Some active galaxies with central black holes change their appearance over years to decades, switching between bright and dim states. This paper gathers 153 such nearby objects from the published literature and studies the starlight from their central regions, after subtracting the glare of the black hole's emission. The authors report that these galaxies tend to have stars of intermediate age near the centre, which they link to a possible transitional phase in how the black hole is fed.",
+    "why": "Changing-look AGNs are poorly understood, and whether they differ from ordinary AGNs in their host galaxies bears on how black holes and their galaxies grow together. The claim is tied to a feast-versus-famine picture that the text presents as a likely interpretation, not a settled result; the sample is larger than earlier work but its selection effects are only partly addressed by the authors' own checks."
    },
    "abstract": "The attractive ``changing-look'' (CL) phenomenon in active galactic nuclei (AGNs), characterized by spectral-type transitions within years to decades, is still poorly understood at present. It remains an open issue whether CL-AGNs are special in their host galaxies compared with non-CL-AGNs, mainly due to the limited sample size. To address this issue, we compiled a sample of 153 local CL-AGNs from the literature. For these objects, we used their turn-off spectra to measure starlight emission, after removing the underlying AGN's continuum by different methods. Based on this largest sample to date, and by reinforcing and confirming our previous results, subsequent spectral analysis reveals that the CL-AGNs tend to be associated with circumnuclear stellar populations with intermediate age, as suggested by a concentration of the widely used 4000\\AA\\ break Lick index of $D_n(4000) = 1.4$--$1.8$. After examining several potential selection effects on the CL-AGNs, the associated special stellar populations imply an evolutionary role of CL-AGNs, in which CL-AGNs are likely in a key transitional phase where the central supermassive black holes shift from a gas-rich, steadily accreting ``feast'' mode to a gas-depleted, unstable ``famine'' mode.",
    "source": "arxiv"
@@ -39,12 +95,12 @@
    "primary_category": "astro-ph.GA",
    "date": "2026-12-15",
    "summary": {
-    "one_liner": "A search of Gaia DR4 for a tidal stream around the ultra-faint Milky Way satellite Ursa Major III/UNIONS 1 finds no significant stellar excess, disfavoring the least-massive surviving star-cluster models and leaving a dwarf-galaxy interpretation open.",
-    "plain": "Astronomers are trying to decide whether a very faint, compact group of stars orbiting our Milky Way is a leftover star cluster or the smallest kind of galaxy, one dominated by dark matter. If it were a shredded cluster, it should trail a faint line of stripped stars, and the authors searched the new Gaia DR4 star catalogue for that trail and found none significant. That points toward the object being a galaxy, or else having arrived on its current orbit only recently.",
-    "why": "Whether this object is a star cluster or a dark-matter galaxy matters for how small galaxies form and for what dark matter can be. The paper's dwarf-galaxy reading would constrain dark-matter particle physics, but the text itself frames this as an inference from a non-detection, so it should be weighed as suggestive rather than settled.",
+    "ai": true,
     "background": "- Ultra-faint satellites: very faint, sparse star systems orbiting the Milky Way; hard to tell star clusters from small galaxies.\n- Dark matter: invisible mass inferred from gravity; galaxies of this kind are thought to be dominated by it.\n- Tidal stream: a trail of stars pulled off a satellite by the Milky Way's gravity, as a cluster gets torn apart.\n- N-body simulations: computer models of many gravitating bodies used to predict how clusters evolve and lose stars.\n- Gaia DR4: a future data release from the European Gaia space telescope, which measures positions and motions of stars precisely.\n- Gravitational potential: the model of the Milky Way's mass distribution that sets how objects orbit; the authors test several.\n- Phase-space uncertainties: the measurement errors in an object's position and velocity, which the authors sampled over.\n- 95% confidence: a standard statistical threshold for excluding a model.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "A search of Gaia DR4 for a tidal stream around the ultra-faint Milky Way satellite Ursa Major III/UNIONS 1 finds no significant stellar excess, disfavoring the least-massive surviving star-cluster models and leaving a dwarf-galaxy interpretation open.",
+    "plain": "Astronomers are trying to decide whether a very faint, compact group of stars orbiting our Milky Way is a leftover star cluster or the smallest kind of galaxy, one dominated by dark matter. If it were a shredded cluster, it should trail a faint line of stripped stars, and the authors searched the new Gaia DR4 star catalogue for that trail and found none significant. That points toward the object being a galaxy, or else having arrived on its current orbit only recently.",
+    "why": "Whether this object is a star cluster or a dark-matter galaxy matters for how small galaxies form and for what dark matter can be. The paper's dwarf-galaxy reading would constrain dark-matter particle physics, but the text itself frames this as an inference from a non-detection, so it should be weighed as suggestive rather than settled."
    },
    "abstract": "Ursa Major III/UNIONS 1 (UMaIII/U1) is the most extreme ultra-faint satellite system known around the Milky Way. It remains uncertain whether this system is a star cluster or the nearest, tiniest dark-matter-dominated dwarf galaxy. N-body simulations predict that for a star cluster to survive over the $\\gtrsim 10$ Gyr stellar age of the system, UMaIII/U1 is the stripped remnant of a much more massive cluster that lost most of its stars. These stripped stars should be detectable as a tidal stream around the remnant. We perform a search for this stream in Gaia DR4, sampling over the phase-space uncertainties of the system across several models of the Milky Way's gravitational potential. No significant excess of stars is found along any plausible stream track, excluding at $95\\%$ confidence the least-massive surviving star cluster models by a factor of five in stream stellar mass. These results imply that either the system arrived on its present orbit within the past 3 Gyr - implausible given its inner-halo orbit - or that it is a dwarf galaxy tidally protected by dark matter. The dwarf galaxy nature of UMaIII/U1 would place some of the tightest constraints on the particle physics of dark matter, motivating more detailed spectroscopic observations of similar systems at the threshold of galaxy formation.",
    "source": "arxiv"

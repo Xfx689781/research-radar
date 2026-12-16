@@ -1,7 +1,60 @@
 {
  "slug": "neuroscience",
- "updated": "2026-12-15",
+ "updated": "2026-12-16",
  "papers": [
+  {
+   "uid": "biorxiv:10.64898/2026.12.14.773828",
+   "title": "Substantia nigra dopamine reshapes inhibition in the amygdala to allow fear extinction plasticity and learning",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.14.773828v1",
+   "authors": [
+    "Patel, S. D.",
+    "Rafiei, N.",
+    "Wang, R.",
+    "Kalra, M.",
+    "Gilchrist, S. R.",
+    "Gregoriou, G. C.",
+    "Kissiwaa, S. A.",
+    "Falon, J.",
+    "Winters, B. L.",
+    "McNally, G. P.",
+    "Bagley, E. E."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.12.14.773828 v1",
+   "primary_category": "neuroscience",
+   "date": "2026-12-16",
+   "summary": {
+    "one_liner": "In rats, the paper maps a substantia nigra-to-amygdala dopamine pathway in which D1-receptor signaling reduces local GABAergic inhibition in the ITCav cell cluster, enabling potentiation of basolateral amygdala-ITCav synapses and fear extinction learning.",
+    "plain": "Fear extinction is the process by which an animal learns that a previously feared warning signal no longer predicts a shock, so the fear fades. This study asks how the brain's dopamine signal helps make that learning possible. In rats, the authors found that dopamine from a midbrain region (substantia nigra) reduces local braking signals in a small group of amygdala cells, and that blocking this dopamine input during missed shocks weakened both the synaptic strengthening and later recall of extinction.",
+    "why": "It offers a circuit-level account of how dopamine could gate the updating of fear memories, which is relevant to anxiety and trauma-related disorders. The text also links the pathway to MDMA's extinction-enhancing effects, though this is framed as a possible substrate (\"suggesting a potential substrate\") rather than a established mechanism.",
+    "background": "- Fear extinction: learning to stop responding to a cue once it is repeatedly not followed by a shock; it is studied as a model for exposure-based therapy.\n- Amygdala: a brain region central to fear and emotional learning; the basolateral amygdala (BLA) and the intercalated cell clusters (ITC) regulate its output.\n- Substantia nigra: a midbrain region that releases dopamine, a chemical messenger involved in motivation and learning.\n- D1 receptors: dopamine receptors that modulate how neurons respond to signals.\n- GABAergic inhibition: signaling by GABA, the brain's main \"brake\" chemical, which quiets neurons.\n- Synaptic potentiation: a lasting strengthening of connections between neurons, thought to underlie learning.\n- Optogenetics: using light to switch specific neurons or pathways on or off in experimental animals.\n- MDMA: the recreational drug (\"ecstasy\"), which has been studied for possible effects on fear extinction in therapy settings.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Fear extinction updates threat memories, but how dopamine enables this process remains unclear. Here we identify a substantia nigra-amygdala pathway that supports extinction learning in rats. Combining synaptic physiology, pharmacology, optogenetics and dopamine imaging, we show that endogenous dopamine acts through D1 receptors to reshape the local environment synaptic environment. Dopamine reduces the amplitude and duration of local GABAergic inhibition in the anteroventral intercalated cell cluster (ITCav), without directly hyperpolarizing neurons, potentially creating a permissive environment for synaptic strengthening. Inhibiting nigral terminals during shock omission prevented extinction-associated potentiation of basolateral amygdala-ITCav synapses and impaired extinction learning and subsequent recall. MDMA increased the magnitude and duration of nigral dopamine signals in the ITCav, suggesting a potential substrate for its extinction-enhancing effects. These findings establish nigral input as a regulator of extinction-related amygdala plasticity and support a model in which dopamine-mediated disinhibition enables the updating of threat memories.",
+   "source": "biorxiv"
+  },
+  {
+   "uid": "biorxiv:10.64898/2026.12.10.773086",
+   "title": "Cognitive engagement and psychological well-being predict cognitive functioning across the lifespan: quantifying shared variance with multimodal MRI and age",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.10.773086v1",
+   "authors": [
+    "Konopkina, K.",
+    "Pat, N."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.12.10.773086 v1",
+   "primary_category": "neuroscience",
+   "date": "2026-12-16",
+   "summary": {
+    "one_liner": "In 444 adults aged 21 to 96 from the Dallas Lifespan Brain Study, cognitive engagement and psychological well-being jointly predicted cognition (r = .50), mostly through stable between-person differences, and multimodal MRI captured most of that shared variance, largely overlapping with age.",
+    "plain": "Researchers asked whether how mentally active people are and how well they feel psychologically relate to how well they think across adulthood. Using repeated measurements from 444 adults aged 21 to 96, they found these lifestyle and well-being measures explained about a fifth of differences in cognitive performance. Most of that link reflected differences between people that stayed fairly stable, rather than changes within the same person over time.",
+    "why": "The paper suggests that everyday mental engagement and well-being track with thinking ability, which could inform how cognitive health is thought about across life. Because most of the shared variance also overlapped with age and brain MRI measures, the findings may be hard to separate from general aging, so the practical implications remain uncertain.",
+    "background": "- Cognition here means thinking abilities such as memory, attention and reasoning.\n- Cognitive engagement: how often people take part in mentally demanding activities (e.g., enjoying puzzles or learning new things).\n- Psychological well-being: a sense of purpose, personal growth and positive functioning.\n- r = .50 is a correlation coefficient; squaring it gives roughly 21% of variance explained.\n- Between-person vs within-person: whether differences reflect people being different from each other, or one person changing over time.\n- Commonality analysis: a method that splits explained variance into the part unique to each predictor and the part shared among them.\n- Multimodal MRI: brain scans combining several imaging types to measure brain structure and function.\n- Longitudinal data: the same people measured repeatedly over time.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Maintaining cognitive health across adulthood has been linked to cognitive engagement and psychological well-being, yet their relative and combined contributions remain unclear. Using longitudinal data from 444 adults aged 21-96 years in the Dallas Lifespan Brain Study, we examined how well these measures predicted cognitive functioning, whether associations reflected between-person or within-person differences, and how much associated cognitive variance overlapped with multimodal MRI prediction. Combined measures predicted cognition moderately well (r = .50), explaining approximately 21% of cognitive variance. Cognitive engagement was a stronger predictor than psychological well-being alone (r = .48 vs .32), with perceived busyness, need for cognition, personal growth, and novel information-processing activities showing the strongest individual associations with cognition. Prediction primarily reflected stable differences between individuals (27.8%) rather than within-person change (3.6%). Commonality analyses showed that multimodal MRI captured 87.8% of the cognitive variance associated with the combined prediction, most of which was shared with age.",
+   "source": "biorxiv"
+  },
   {
    "uid": "biorxiv:10.64898/2026.12.11.773326",
    "title": "Uncued rewards prevent cortical plasticity during learning through local serotonin signaling",
@@ -21,12 +74,12 @@
    "primary_category": "neuroscience",
    "date": "2026-12-15",
    "summary": {
-    "one_liner": "In mice learning a whisker-based sensory association task, adding uncued water rewards blocked thalamocortical synaptic strengthening in primary sensory cortex, and local serotonin depletion restored it.",
-    "plain": "The study asks how the brain decides whether a sensory cue actually causes a reward, and how that decision changes the wiring of the sensory cortex. Mice learned to link a whisker touch with water; when extra water arrived at random times, the learning and the strengthening of the input connections in the cortex disappeared. Reducing serotonin in that cortical region brought the strengthening back, which suggests serotonin helps stop the brain from crediting unreliable cues.",
-    "why": "It links a concrete circuit change (strengthening of thalamic inputs onto cortical dendrites) to a broader idea about causal inference and how serotonin signals uncertainty. The text does not show how far the finding generalizes beyond this task and mouse model, so its wider significance remains to be tested.",
+    "ai": true,
     "background": "- Thalamus: a brain hub that relays sensory signals (here from the whiskers) to the cortex.\n- Primary sensory cortex (S1BF): the cortical region processing whisker input.\n- Layer 1 dendrites of layer 2/3 pyramidal neurons: the branches where incoming input synapses are located; \"synaptic plasticity\" means these connections get stronger or weaker with experience.\n- Anticipatory licking: mice lick before the reward arrives, a measure of learned expectation.\n- Causal inference: working out whether one event actually produces another.\n- Serotonin: a brain chemical messenger; here it is depleted by destroying local serotonin fibers.\n- Uncued reward: reward delivered without any preceding signal.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "In mice learning a whisker-based sensory association task, adding uncued water rewards blocked thalamocortical synaptic strengthening in primary sensory cortex, and local serotonin depletion restored it.",
+    "plain": "The study asks how the brain decides whether a sensory cue actually causes a reward, and how that decision changes the wiring of the sensory cortex. Mice learned to link a whisker touch with water; when extra water arrived at random times, the learning and the strengthening of the input connections in the cortex disappeared. Reducing serotonin in that cortical region brought the strengthening back, which suggests serotonin helps stop the brain from crediting unreliable cues.",
+    "why": "It links a concrete circuit change (strengthening of thalamic inputs onto cortical dendrites) to a broader idea about causal inference and how serotonin signals uncertainty. The text does not show how far the finding generalizes beyond this task and mouse model, so its wider significance remains to be tested."
    },
    "abstract": "Causal inference is an important function of intelligent systems, implemented by cortical circuitry in the mammalian brain. We investigated how stimulus-reward contingencies modulate input- and target-specific synaptic plasticity in mice learning a whisker-dependent sensory association task (Sensory Association Training; SAT), a form of causal inference learning. When the sensory stimulus perfectly predicted water reward during SAT, thalamocortical inputs onto the layer 1 (L1) dendrites of L2/3 pyramidal neurons in primary sensory cortex strengthened and mice developed strong anticipatory licking to the predictive stimulus. Addition of uncued rewards during training (all-reward SAT; AR-SAT) abolished learning and prevented thalamocortical plasticity. Uncued rewards create uncertainty about causal interactions, and uncertainty has been linked to increased serotonin. Accordingly, local depletion of serotonin fibers in S1BF was sufficient to restore training-related thalamocortical plasticity during AR-SAT. Thus, during conditions where sensory cues are unreliable predictors of reward outcome, serotonin signaling prevents cortical circuit plasticity. These data indicate that serotonin signaling during uncued rewards may be critical in suppressing causal attribution to unreliable sensory cues.",
    "source": "biorxiv"
@@ -45,12 +98,12 @@
    "primary_category": "neuroscience",
    "date": "2026-12-15",
    "summary": {
-    "one_liner": "In 26 adults napping for 120 minutes between associative memory tests, sleep spindles were linked to shifts in aperiodic (non-rhythmic) cortical activity, with post-spindle excitability tracking Shannon entropy, memory outcomes and evoked potentials.",
-    "plain": "This study asks whether the background, non-rhythmic part of brain activity during sleep helps explain how memories are strengthened. Twenty-six participants learned word-pair associations, took a nap, and were tested again, while their brain signals were recorded. The authors report that brief bursts of sleep spindles (short waves of brain activity) were followed by a rise in what they interpret as neuronal excitability, and that this rise tracked with measures of signal complexity and with memory performance.",
-    "why": "Most sleep-and-memory work has focused on rhythmic oscillations, and the authors also note replicability problems in that area, so a new measure that predicts memory outcomes is of interest. The text does not show how well these findings would replicate, and the link between \"excitability\" and the measured signal is an interpretation rather than something directly tested here.",
+    "ai": true,
     "background": "- Sleep spindles: brief bursts of rhythmic brain activity during light (NREM stage 2) sleep, thought to help memory consolidation.\n- NREM sleep: non-REM sleep, the deeper phases of sleep without rapid eye movements.\n- Aperiodic activity: the irregular, non-repeating background component of brain signals, often summarised by a slope; it is distinct from rhythmic oscillations.\n- Shannon entropy: a measure of how unpredictable or varied a signal is.\n- Evoked potentials: small electrical responses recorded from the scalp after a stimulus, used to index processes such as attention and recollection.\n- Associative memory task: learning that two items go together, tested by recognition.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "In 26 adults napping for 120 minutes between associative memory tests, sleep spindles were linked to shifts in aperiodic (non-rhythmic) cortical activity, with post-spindle excitability tracking Shannon entropy, memory outcomes and evoked potentials.",
+    "plain": "This study asks whether the background, non-rhythmic part of brain activity during sleep helps explain how memories are strengthened. Twenty-six participants learned word-pair associations, took a nap, and were tested again, while their brain signals were recorded. The authors report that brief bursts of sleep spindles (short waves of brain activity) were followed by a rise in what they interpret as neuronal excitability, and that this rise tracked with measures of signal complexity and with memory performance.",
+    "why": "Most sleep-and-memory work has focused on rhythmic oscillations, and the authors also note replicability problems in that area, so a new measure that predicts memory outcomes is of interest. The text does not show how well these findings would replicate, and the link between \"excitability\" and the measured signal is an interpretation rather than something directly tested here."
    },
    "abstract": "While it is established that NREM oscillatory activity supports memory consolidation, the role of aperiodic activity in sleep-based memory consolidation is unclear. Relatedly, recent works have highlighted issues with the replicability of findings linking oscillatory features of NREM sleep with episodic memory. Here, we link sleep spindle-locked aperiodic activity with Shannon entropy, memory outcomes and task-evoked potentials. Twenty-six participants (23F; median age = 21) completed an associative memory task, with immediate and delayed recognition tests either side of a 120-minute afternoon nap. Sleep spindles were detected from NREM stage 2 sleep. Aperiodic activity was sampled before, during and after detected spindles. We revealed that sleep spindles modulate aperiodic activity, whereby there is an increase in neuronal excitability post spindle events. This increase in excitability was strongly associated with increases in Shannon Entropy and was predictive of both behavioural memory outcomes and evoked potentials related to attention, schema-conformance and episodic recollection. Collectively, these results highlight the importance of considering aperiodic activity in understanding the effects of sleep on human memory consolidation.",
    "source": "biorxiv"

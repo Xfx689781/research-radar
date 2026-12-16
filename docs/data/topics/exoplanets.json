@@ -1,7 +1,84 @@
 {
  "slug": "exoplanets",
- "updated": "2026-12-15",
+ "updated": "2026-12-16",
  "papers": [
+  {
+   "uid": "arxiv:2612.24344",
+   "title": "Spatially Resolved Gas Surface Densities in the HD 169142 disc from Pressure-broadened CO Line Wings",
+   "url": "https://arxiv.org/abs/2612.24344",
+   "authors": [
+    "Tomohiro C. Yoshida",
+    "Hideko Nomura",
+    "Sean M. Andrews",
+    "Jaehan Bae",
+    "Marcelo Barraza-Alfaro",
+    "Myriam Benisty",
+    "Alice S. Booth",
+    "Gianni Cataldi",
+    "Pietro Curone",
+    "Ian Czekala",
+    "Stefano Facchini",
+    "Daniele Fasano",
+    "Kenji Furuya",
+    "Cassandra Hall",
+    "Iain Hammond",
+    "Andr\\'es F. Izquierdo",
+    "Giuseppe Lodato",
+    "Cristiano Longarini",
+    "Munetake Momose",
+    "Giovanni Rosotti",
+    "Jochen Stadler",
+    "Richard Teague",
+    "Takashi Tsukagoshi",
+    "David J. Wilner",
+    "Andrew J. Winter"
+   ],
+   "label": "arXiv:2612.24344v1",
+   "primary_category": "astro-ph.EP",
+   "date": "2026-12-16",
+   "summary": {
+    "one_liner": "Using pressure-broadened CO J=2-1 line wings from a deep, concatenated ALMA image cube, the authors constrain the radial gas surface density profile of the 10 Myr-old HD 169142 protoplanetary disc, finding a gas ring near 64 au with spirals suggesting gravitational self-regulation.",
+    "plain": "This paper looks at the gas around a young star, HD 169142, which is a disc of gas and dust where planets may form. Gas is hard to weigh directly, so the team used the faint, broad shape of a carbon monoxide signal, which spreads out when molecules are squeezed by collisions with hydrogen. From this they mapped how much gas sits at each distance from the star and found a ring of gas near 64 astronomical units (roughly twice Neptune's distance from the Sun).",
+    "why": "The reported gas mass in a 10-million-year-old disc is larger than standard models, which assume gas largely disappears within the first few million years, so if the numbers hold it could extend the time window for planet formation. The text gives estimated ranges rather than single values, so the result should be read as a measurement with real uncertainty, not a settled answer.",
+    "background": "- Protoplanetary discs: rotating disks of gas and dust around young stars, where planets form.\n- Gas surface density: how much gas mass lies per unit area at a given distance from the star; a key input for whether planets can form.\n- ALMA: the Atacama Large Millimeter/submillimeter Array, a radio telescope network in Chile that observes molecular emission from discs.\n- CO line: carbon monoxide emission at a specific radio frequency, used as a tracer of gas.\n- Pressure broadening: collisions with surrounding molecular hydrogen widen a spectral line's wings, so their shape reveals gas density.\n- Gravitational instability: when a disc is massive enough that its own gravity drives clumping and spiral structure; the paper says the gas is near this threshold.\n- Herbig Ae star: a young, intermediate-mass star.\n- au and Jupiter masses: astronomical unit (Earth–Sun distance) and the mass of Jupiter, used as units.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Characterizing the physical and chemical structures of protoplanetary discs is fundamental to understanding the processes of planet formation. In particular, the gas surface density is a critical parameter, as it determines the quantitative potential for planet formation and the gas regulates physical and chemical processes within the disc. However, it has been challenging to observationally measure the gas surface densities with conventional methods. We aim to constrain the radial profile of the gas surface density in the nearby protoplanetary disc surrounding the 10 Myr-old Herbig Ae star HD 169142 and discuss its planet formation potential in terms of its gas content. We produced a deep image cube of the CO $J=2-1$ line at 0.15 arcsec resolution by concatenating all available archival Atacama Large Millimeter/submillimeter Array (ALMA) data. Our analysis focuses on the Lorentzian line wings resulting from pressure broadening, which is sensitive to the volume density of molecular hydrogen. We detect radially resolved pressure-broadened line wings and constrain the radial profile of the total gas surface density. The gas surface density shows a ring-like structure and peaks at $r=64$ au with a value of $13-51$ g cm$^{-2}$. The gas ring is colocated with the outer ring of the dust continuum disc. The gas mass within the ring at $r\\sim64$ au is substantial and is estimated to be $22-90\\ M_{\\rm Jup}$. The gas surface density is around the threshold for gravitational instability. We also detect tightly wound spirals in the CO disc, implying that the disc is in a gravitationally self-regulated state. The detection of a significant reservoir of gas in a 10 Myr-old disc is not fully consistent with standard disc evolution scenarios, in which the gas disc is typically assumed to dissipate within the first few Myr. This may also extend the planet formation window beyond previous expectations.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.23150",
+   "title": "The Search for the Planet Predicted by a Velocity Kink in the HD 97048 Protoplanetary Disk",
+   "url": "https://arxiv.org/abs/2612.23150",
+   "authors": [
+    "Camryn Mullin",
+    "Ruobing Dong",
+    "Jarron Leisenring",
+    "Doug Johnstone",
+    "Gabriele Cugno",
+    "Kellen Lawson",
+    "Yu-Chia Lin",
+    "Miles Lucas",
+    "Kevin Wagner",
+    "Schuyler G. Wolff",
+    "Michael R. Meyer",
+    "Marcia Rieke"
+   ],
+   "label": "arXiv:2612.23150v1",
+   "primary_category": "astro-ph.EP",
+   "date": "2026-12-16",
+   "summary": {
+    "one_liner": "JWST/NIRCam coronagraphic imaging (F200W and F444W, with ADI and RDI reductions) tests whether a kinematically predicted planet in the HD 97048 protoplanetary disk can be directly imaged, finding a 5.3σ F200W candidate that is offset 34° from the predicted position and cannot yet be confirmed as a planet.",
+    "plain": "Young stars are often surrounded by disks of gas and dust where planets may be forming. Researchers inferred from the way the gas moves in the disk of the star HD 97048 that a giant planet should sit at a specific spot, and they pointed the James Webb Space Telescope at that spot to try to see it. They found a faint blob at a nearby position in one infrared filter, but it is not at the predicted location and it did not show up in the other filter, so the team cannot yet say it is a planet.",
+    "why": "If gas motion can reliably reveal hidden newborn planets, that would be a useful new way to find them. This paper is a careful test of that idea: it reports a candidate and also the reasons it cannot be trusted yet, which helps judge how dependable the method is.",
+    "background": "- Protoplanetary disk: a rotating disk of gas and dust around a young star, where planets form.\n- Kink (velocity kink): a local change in how the disk gas moves, which may be pushed by a nearby planet's gravity.\n- Direct imaging: photographing a planet by blocking the star's glare with a coronagraph; this is hard because planets are very faint next to their star.\n- JWST/NIRCam: the James Webb Space Telescope's infrared camera; F200W and F444W are two of its infrared color filters.\n- ADI and RDI: two ways of subtracting starlight from images, one using the telescope's own rotation over time and one using images of other stars as reference.\n- Sigma (σ): a measure of how unlikely a signal is to be noise; 5.3σ is a fairly strong but not conclusive signal once systematic errors are considered.\n- Jupiter mass (M_Jup): the unit used for planet masses; the candidate's mass estimate depends on assumed evolutionary models of young planets.\n- Scattered light: starlight reflected off the disk's dust, which can mimic or hide faint sources.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Localized kinks in protoplanetary disk gas kinematics offer a promising indirect route to discovering newborn planets, yet independent confirmation of these candidates remains elusive. We present the latest targeted direct-imaging test of the kink-planet paradigm using JWST/NIRCam observations of HD 97048, a benchmark system wherein a $2$-$3$$\\,M_{\\rm Jup}$ planet has been predicted at a projected separation of $0.45^{\\prime\\prime}$. We perform coronagraphic imaging with the F200W and F444W filters using angular differential imaging (ADI) and reference star differential imaging (RDI). The F200W ADI results reveal a $5.3\\sigma$ companion candidate offset by $34^\\circ$ in position angle from the predicted planet location, with a clump at the same position in the F200W RDI data, but no corresponding detection in F444W with either method. The F200W flux of $4.5\\times10^{-4}$Jy indicates a planet mass of $9.2\\,M_{\\rm Jup}$ for a 1 Myr planet under AMES-Cond evolutionary models and assuming no local disk extinction. The F444W upper limit is compatible with this photometric interpretation. Residual ADI systematics and structured scattered light from the disk prevent us from confirming the planetary nature of this source. At the outer edge of the scattered-light disk, our F200W data reach a detection limit of $1.7\\times10^{-6}$ Jy, corresponding to $0.4\\,M_{\\rm Jup}$ under the same evolutionary model assumptions. The RDI analysis further resolves the disk rings in total intensity and reveals azimuth-dependent brightness asymmetries that may trace shadows or intrinsic nonaxisymmetric structure.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.22639",
    "title": "From protoplanetary disks to the elemental diversity of planets I. The imprint of amorphous carbon release on disk compositional evolution",
@@ -16,12 +93,12 @@
    "primary_category": "astro-ph.EP",
    "date": "2026-12-15",
    "summary": {
-    "one_liner": "A model of how amorphous carbon grains are chemically destroyed by gas-grain reactions (chemisputtering) in protoplanetary disks, tested for its effects on disk carbon and C/O ratios and compared with Solar System and JWST constraints.",
-    "plain": "Young planet-forming disks of gas and dust around newborn stars seem to contain warm hydrocarbon gas, and the Solar System's chondrite meteorites are short on carbon. This paper asks whether a very stable form of solid carbon, amorphous carbon, could be released into gas during the disk's hot phase to explain both. The authors build a compositional model for planet-formation studies and find that without early inward gas inflow the release is confined to the innermost fraction of an astronomical unit and is brief. Adding inner-disk infall lets significant carbon be released and carried outward, reaching C/O ratios up to 1.5, but later stages tend to fall back to about 1, and very high C/O looks hard to reach around cooler M dwarf stars.",
-    "why": "It links a specific chemical process to two puzzles: missing carbon in meteorites and the carbon-rich gas JWST sees in disks. The text itself frames the results as hints and notes that several model assumptions would need to change before colder disks match observations, so the conclusions are provisional.",
+    "ai": true,
     "background": "- Protoplanetary disk: a rotating disk of gas and dust around a young star, where planets form.\n- Amorphous carbon: a disordered, very stable solid form of carbon in dust grains.\n- Chemisputtering: gas-grain chemical reactions that strip material off solid grains and release it into gas.\n- Refractory: a material that resists vaporizing or breaking down at high temperature.\n- C/O ratio: the ratio of carbon to oxygen atoms in gas or solids; it affects which planets' chemistry is likely.\n- Chondrites: primitive meteorites that preserve the early Solar System's composition.\n- Infall: material falling inward onto a disk from the surrounding cloud.\n- JWST: the James Webb Space Telescope, used here to measure disk gas.\n- M dwarf: a small, cool, common type of star.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "A model of how amorphous carbon grains are chemically destroyed by gas-grain reactions (chemisputtering) in protoplanetary disks, tested for its effects on disk carbon and C/O ratios and compared with Solar System and JWST constraints.",
+    "plain": "Young planet-forming disks of gas and dust around newborn stars seem to contain warm hydrocarbon gas, and the Solar System's chondrite meteorites are short on carbon. This paper asks whether a very stable form of solid carbon, amorphous carbon, could be released into gas during the disk's hot phase to explain both. The authors build a compositional model for planet-formation studies and find that without early inward gas inflow the release is confined to the innermost fraction of an astronomical unit and is brief. Adding inner-disk infall lets significant carbon be released and carried outward, reaching C/O ratios up to 1.5, but later stages tend to fall back to about 1, and very high C/O looks hard to reach around cooler M dwarf stars.",
+    "why": "It links a specific chemical process to two puzzles: missing carbon in meteorites and the carbon-rich gas JWST sees in disks. The text itself frames the results as hints and notes that several model assumptions would need to change before colder disks match observations, so the conclusions are provisional."
    },
    "abstract": "About half of the ISM carbon budget is locked in a refractory phase that is not readily released from solids and may even leave refractory residue upon thermal processing, implying solid carbon at high temperatures in disks, inconsistent with Solar System data. JWST observations of protoplanetary disks reveal abundant, warm gas phase hydrocarbons. The release of refractory carbon might explain that. Here, we investigate release of highly refractory amorphous carbon via gas--grain chemical (chemisputtering) reactions while introducing a comprehensive compositional model for planet formation studies. Solids are treated with the two-population dust model; phase changes are solved explicitly and a physical limit to the maximum diffusive flux is imposed. Without early mass infall, chemisputtering is confined to the innermost fractions of an au, producing, at most, short initial bursts of released carbon that are not observable in evolved systems. The carbon destruction front lies inward of 1 au which would over-enrich the inner Solar System in carbon. With inner disk infall, significant carbon depletion is achieved and released hydrocarbons can diffuse outward, remaining in the gas phase for longer due to the irreversible nature of the process and aiding at obtaining C/O ratios up to 1.5. However, the latest stages are typically dominated by CO, bringing the C/O back to unity. The results hint at a hot inner disk as the melting pot for carbon release explaining at the same time the Solar System chondrites' carbon depletion. A very high C/O ratio in disk as hinted at by JWST observations is challenging to achieve, especially around colder M dwarfs. A base composition more favorable to thermal destruction, inclusion of additional destruction mechanisms, or a likely more mixed makeup, would also allow colder disks to match observational constraints. (abridged)",
    "source": "arxiv"
@@ -37,12 +114,12 @@
    "primary_category": "astro-ph.IM",
    "date": "2026-12-15",
    "summary": {
-    "one_liner": "A conference review of ESA's planned Ariel mission (launch 2031), outlining the science questions it aims to answer about exoplanet atmospheres and the stellar-astrophysics challenges and opportunities it raises.",
-    "plain": "This is a conference write-up on Ariel, a European Space Agency telescope planned to launch in 2031 to study the atmospheres of planets orbiting other stars. It works by watching planets pass in front of, and slip behind, their stars, and by measuring the light that gets filtered through or emitted from their air. The text outlines why the mission matters, what questions it hopes to answer, and how the host star's behavior can complicate the measurements.",
-    "why": "Ariel is meant to survey a large number of exoplanet atmospheres in one program, so its results could help compare planets as a population. The text stresses that stellar activity is a key complication, which links the work to stellar astrophysics; beyond this, the text does not give specific results, so the scale of its eventual impact is unclear.",
+    "ai": true,
     "background": "- Exoplanets: planets orbiting stars other than the Sun.\n- Transit: a planet crossing in front of its star, briefly dimming the starlight.\n- Eclipse: a planet passing behind its star, so its own light can be measured by subtraction.\n- Spectroscopy: splitting light into its colors to detect which gases are present.\n- Transmission vs. emission spectroscopy: starlight passing through a planet's air versus heat or light coming from the planet itself.\n- Photometry: measuring brightness, here in several color bands.\n- Stellar activity: spots and flares on a star that can change its brightness and distort atmospheric measurements.\n- Mission specs in the text: 1-meter primary mirror, wavelengths 0.5 to 7.8 microns.",
     "difficulty": "intermediate",
-    "ai": true
+    "one_liner": "A conference review of ESA's planned Ariel mission (launch 2031), outlining the science questions it aims to answer about exoplanet atmospheres and the stellar-astrophysics challenges and opportunities it raises.",
+    "plain": "This is a conference write-up on Ariel, a European Space Agency telescope planned to launch in 2031 to study the atmospheres of planets orbiting other stars. It works by watching planets pass in front of, and slip behind, their stars, and by measuring the light that gets filtered through or emitted from their air. The text outlines why the mission matters, what questions it hopes to answer, and how the host star's behavior can complicate the measurements.",
+    "why": "Ariel is meant to survey a large number of exoplanet atmospheres in one program, so its results could help compare planets as a population. The text stresses that stellar activity is a key complication, which links the work to stellar astrophysics; beyond this, the text does not give specific results, so the scale of its eventual impact is unclear."
    },
    "abstract": "ESA's Ariel mission will launch in 2031 to perform a survey of exoplanet atmospheres via transit, eclipse and phase-resolved spectroscopy. With a 1-meter primary mirror and multi-band optical photometry and infrared spectroscopy spanning 0.5-7.8 micron, Ariel will perform transmission and emission spectroscopy of a large number of large exoplanets. This conference proceeding is based on an invited review talk about the Ariel mission. I outline the motivation for the mission, the sorts of scientific questions we hope to answer with Ariel, ongoing work to sharpen the science, and particular challenges and opportunities related to stellar astrophysics.",
    "source": "arxiv"

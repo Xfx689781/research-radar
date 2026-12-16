@@ -1,7 +1,67 @@
 {
  "slug": "genetics-genomics",
- "updated": "2026-12-15",
+ "updated": "2026-12-16",
  "papers": [
+  {
+   "uid": "biorxiv:10.64898/2026.12.12.773537",
+   "title": "Decoding B-Cell Malignancy Susceptibility Through Integrative 3D Epigenomics",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.12.773537v1",
+   "authors": [
+    "Lopez-Marti, P.",
+    "Robert-Finestra, T.",
+    "Medvedeva, G.",
+    "Calsina, M.",
+    "Martinez-Miralles, J.",
+    "de Haro-Blazquez, R.",
+    "Tomas-Daza, L.",
+    "Fanlo-Escudero, L.",
+    "Nieto-Aliseda, A.",
+    "Valero, B.",
+    "Panarotto, M.",
+    "Wittibschlager, S.",
+    "Chapuy, B.",
+    "Seruggia, D.",
+    "Valencia, A.",
+    "Wallace, C.",
+    "Javierre, B. M."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.12.12.773537 v1",
+   "primary_category": "genomics",
+   "date": "2026-12-16",
+   "summary": {
+    "one_liner": "This paper combines a 3D gene-regulatory map of human B-cell development with genome-wide association studies of seven B-cell malignancies, using a new method called epiCOGS to fine-map causal variants and prioritize target genes.",
+    "plain": "Inherited risk for blood cancers that arise from B cells, a type of immune cell, mostly sits in stretches of DNA that do not code for proteins, so it is unclear which genetic variants matter and which genes they affect. The authors linked a map of how B cells develop with genetic association studies of seven such cancers, and report a method that flagged more high-confidence candidate variants than standard analysis did. They also list 840 candidate protein-coding genes, including 89 that could be targeted by drugs, and point to ETS2, PSMG1 and HMGN1 as possible susceptibility genes for childhood B-cell acute lymphoblastic leukemia.",
+    "why": "Most disease-linked variants lie in noncoding DNA, so connecting them to specific genes is a central bottleneck for understanding and eventually treating these cancers. The finding that candidate genes are often far from the variants (a mean of 187 kb) and that different cancers converge on shared genes may matter for how researchers interpret genetic studies, though the clinical translation the authors hope for is not yet shown in this text.",
+    "background": "- B-cell malignancies: cancers of B lymphocytes, a type of white blood cell that makes antibodies, including leukemias and lymphomas.\n- Genome-wide association study (GWAS): a scan of many people's genomes to find genetic variants statistically linked to a disease.\n- Fine-mapping: narrowing a broad disease-linked region down to the most likely causal variant(s).\n- Noncoding DNA and enhancers: much of the genome does not encode proteins; enhancers are noncoding stretches that switch nearby genes on or off.\n- 3D epigenomics: how DNA folds in the nucleus to bring enhancers into contact with distant genes, along with chemical marks that regulate gene activity.\n- Druggable gene: a gene whose protein product could plausibly be targeted by a medicine.\n- Variant-to-gene distance: how far a variant sits from the gene it is assigned to; the authors note that nearest-gene assignment can be misleading.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Inherited risk for B-cell malignancies (BCM) maps largely to noncoding regions, yet causal variants, target genes and developmental contexts remain poorly understood. Here, we integrated a gene-regulatory roadmap of human B-cell differentiation with genome-wide association studies of seven BCM using epiCOGS, a framework we developed for functional fine-mapping and gene prioritization. Compared with standard fine-mapping, our approach identified 1.4-fold more high-confidence candidate variants, refined credible sets, and prioritized novel variants that were subsequently functionally validated. Candidate causal variants were highly enriched in active enhancers at the normal cellular counterparts, but also showed unexpected enrichment at earlier B-cell differentiation stages. We prioritized 840 protein-coding genes, including 89 druggable ones, with a mean variant-to-gene distance of 187 kb, revealing challenges of proximity-based assignment. Across BCM, independent candidate causal variants and regulatory mechanisms converged on shared target genes, uncovering cross-disease convergence beyond variant-level pleiotropy. Finally, intronic variants at the ERG locus implicated ETS2, PSMG1, and HMGN1 as new candidate pediatric B-ALL susceptibility genes. Together, these findings illuminate the complex genetic architecture underlying BCM susceptibility and provide a foundation for its clinical translation.",
+   "source": "biorxiv"
+  },
+  {
+   "uid": "biorxiv:10.64898/2026.12.11.773359",
+   "title": "Transposable elements alter the variability rather than the mean of adjacent gene expression in Drosophila",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.11.773359v1",
+   "authors": [
+    "Guo, R.",
+    "Shukla, H. G.",
+    "Lee, G. Y."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.12.11.773359 v1",
+   "primary_category": "genomics",
+   "date": "2026-12-16",
+   "summary": {
+    "one_liner": "Using single-nucleus transcriptomes from Drosophila adult tissues, the authors report that genes near transposable elements show higher cell-to-cell expression noise without lower mean expression, and that this effect is stronger for RNA-based and evolutionarily young TEs.",
+    "plain": "Mobile DNA sequences called transposable elements can jump around genomes, and cells silence them with chemical marks that sometimes spread into nearby genes. Earlier studies found that these nearby genes are not usually expressed at lower average levels, which left unclear how this spreading harms the organism. The authors looked at fruit fly single-cell gene activity data and found that genes near these elements varied more from cell to cell, while their average activity stayed about the same.",
+    "why": "It suggests a possible hidden cost of transposable elements: making gene activity less uniform across cells rather than simply turning it down, which could be a target of natural selection. The text is based on correlations in existing data, so the causal link to epigenetic spreading and fitness is a hypothesis supported indirectly rather than tested directly.",
+    "background": "- Transposable elements (TEs): DNA segments that can copy or move within a genome and are often parasitic in effect.\n- Epigenetic silencing: chemical marks on DNA or its packaging proteins that switch genes or elements off without changing the DNA sequence.\n- Heterochromatin: tightly packed, mostly silent regions of chromosomes.\n- Expression mean vs. noise: mean is the average activity of a gene across cells; noise is how much that activity differs from cell to cell.\n- Single-nucleus transcriptomics: measuring which genes are active in individual cell nuclei, here from the Fly Cell Atlas.\n- Evolutionary age of TEs: younger insertions are generally more recent and may be under different selective pressure.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Transposable elements (TEs) are widespread genomic parasites whose activity is commonly suppressed by host-directed enrichment of repressive epigenetic marks. While this epigenetic silencing prevents TE replication, repressive marks at silenced TEs frequently spread into adjacent sequences, impairing host fitness across diverse organisms. Intriguingly, studies have found no consistent reduction in the expression level of genes near silenced TEs, raising the question of where the fitness cost of this inadvertent spreading of repressive marks originates. Because the spreading of the same repressive marks from constitutive heterochromatin is known to be stochastic and differs between cells, we hypothesized that this TE-mediated effect instead increases cell-to-cell variability in the expression (expression noise) of adjacent genes, thereby impairing host fitness. Using single-nucleus transcriptomic data from Drosophila adult tissues in the Fly Cell Atlas, we compared the expression mean and noise of genes near and far from TEs. Consistent with bulk-transcriptomic studies, TEs were not associated with reduced mean expression. In contrast, genes near TEs consistently showed higher expression noise across tissues and cell types. This effect was stronger for RNA-based TEs known to induce more extensive spreading of repressive marks, suggesting an epigenetic origin. Moreover, evolutionarily young TEs were associated with larger increases in the expression noise of neighboring genes, indicating selection against TE-mediated increases in expression noise. Together, our findings suggest that TE-associated epigenetic effects may destabilize nearby gene expression without reducing its mean, highlighting increased expression noise as an underappreciated consequence of TE insertions and a potential target of selection.",
+   "source": "biorxiv"
+  },
   {
    "uid": "biorxiv:10.64898/2026.12.12.773111",
    "title": "Regulatory INDEL Prioritization in SNV-Dominated Immune-Associated GWAS Loci",
@@ -15,12 +75,12 @@
    "primary_category": "genomics",
    "date": "2026-12-15",
    "summary": {
-    "one_liner": "A computational study that jointly scores single-nucleotide variants and short insertions/deletions at immune-associated GWAS loci using shift-aware TREDNetV2 enhancer models, validated against a massively parallel reporter assay in K562 cells.",
-    "plain": "Genetic studies often flag regions of DNA linked to immune disease, but most analyses only look at single-letter changes (SNVs) and skip small insertions and deletions (INDELs) that travel with them. This paper scores both types of change with deep-learning models that predict effects on gene switches (enhancers), then checks those predictions against lab measurements. The authors report that INDELs were sometimes the top-ranked candidate in a block of linked variants where every nearby single-letter change scored lower.",
-    "why": "Picking which of many linked variants actually changes gene regulation is a central bottleneck after genome-wide association studies, so including INDELs could point follow-up experiments at different candidates. The lab-based check (predictions matched measured effects across 4,542 INDELs, P < 10^-72) gives some support, but the work is computational and the reported gains are relative to the authors' own models and one cell type.",
+    "ai": true,
     "background": "- GWAS (genome-wide association study): scans many people's genomes to find DNA regions statistically linked to a trait or disease.\n- Lead variant and proxies: the top-scoring variant in a region, and nearby variants that are inherited together with it (linkage disequilibrium).\n- SNV vs INDEL: a single-letter DNA change vs. an insertion or deletion of one or more letters.\n- Enhancer: a DNA stretch that boosts nearby gene activity; models predict how a variant changes this.\n- K562: a common immortalized blood cell line used in lab experiments.\n- Massively parallel reporter assay (MPRA): tests thousands of DNA sequences at once in cells to measure their regulatory activity.\n- Shift augmentation: training trick that slightly shifts input sequence positions so models are less sensitive to exact alignment.\n- Direction concordance: whether predicted increase or decrease in activity matches the measured one.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "A computational study that jointly scores single-nucleotide variants and short insertions/deletions at immune-associated GWAS loci using shift-aware TREDNetV2 enhancer models, validated against a massively parallel reporter assay in K562 cells.",
+    "plain": "Genetic studies often flag regions of DNA linked to immune disease, but most analyses only look at single-letter changes (SNVs) and skip small insertions and deletions (INDELs) that travel with them. This paper scores both types of change with deep-learning models that predict effects on gene switches (enhancers), then checks those predictions against lab measurements. The authors report that INDELs were sometimes the top-ranked candidate in a block of linked variants where every nearby single-letter change scored lower.",
+    "why": "Picking which of many linked variants actually changes gene regulation is a central bottleneck after genome-wide association studies, so including INDELs could point follow-up experiments at different candidates. The lab-based check (predictions matched measured effects across 4,542 INDELs, P < 10^-72) gives some support, but the work is computational and the reported gains are relative to the authors' own models and one cell type."
    },
    "abstract": "Interpreting noncoding variation connects disease associations to regulatory mechanisms. Analyses focused on single-nucleotide variants (SNVs) can result in linked insertions and deletions (INDELs) being unaccounted for. We compared shift-aware TREDNetV2 training strategies and jointly scored SNVs and INDELs at genome-wide association study (GWAS) loci. Among 6,472 immune-associated GWAS lead INDELs with all proxies in strong linkage disequilibrium scored, 400 uniquely met a pooled predicted-effect threshold. In 374 blocks, the INDEL passed while all linked SNV proxies fell short. Prioritization increased with INDEL length, although 78.3% altered five or fewer bases. Across three K562-trained enhancer models, top-ranked INDELs showed higher enrichment estimates for immune and blood-cancer GWAS associations than top-ranked SNVs. Prioritized INDELs and SNVs highlighted shared immune programs; top-ranked INDELs showed greater FOXO3 and FUS binding disruptions than SNVs. Across 4,542 INDELs measured by a massively parallel reporter assay in K562-active elements, regulatory-impact predictions matched measured effects (P < 10^(-72)). Under shift augmentation, direction concordance rose from 53.9% overall to 76.8% in the top 5% by absolute predicted effect. In particular, predictions recovered the disruptive direction of a causal GATA2 enhancer deletion. These findings support joint SNV-INDEL scoring to prioritize regulatory candidates for functional follow-up.",
    "source": "biorxiv"
@@ -50,12 +110,12 @@
    "primary_category": "genomics",
    "date": "2026-12-15",
    "summary": {
-    "one_liner": "A large genome-wide association study of about 1,000 Acropora cf. spathulata corals from four western Pacific populations finds few strong heat-tolerance signals, suggesting a polygenic basis that limits genomic prediction accuracy.",
-    "plain": "Corals are being killed in growing numbers by repeated marine heatwaves, so researchers want to know whether their heat tolerance is written in their genes and whether that can be predicted from DNA. This study tested about 1,000 colonies from four Pacific populations, using both lab heat tests and observations during a natural heatwave, and compared them with the thermal history of each reef. It found few genes with large effects, several candidate variants that point the same way across measures, and results that did not transfer well between populations.",
-    "why": "Predicting which corals can survive heat could guide restoration and conservation, so the paper's finding that this will need far larger samples and better-targeted variants is a useful reality check. The text does not show whether the candidate variants will hold up, since functional validation is still needed.",
+    "ai": true,
     "background": "- GWAS (genome-wide association study): scans the genome for DNA variants that statistically go with a trait, such as bleaching.\n- Polygenic: a trait shaped by many genes, each with a small effect, rather than a few large ones.\n- Genomic prediction: estimating an organism's trait value from its DNA markers alone.\n- Genotype-environment association (GEA): finding genetic variants that track environmental conditions, here reef temperature history.\n- Effective population size (Ne): a measure of how much genetic diversity a population keeps across generations; large values weaken genetic signals of selection.\n- Acropora: a reef-building coral; broadcast spawners release eggs and sperm into the water.\n- Intragenic variant: a DNA change located inside a gene.\n- Bleaching: corals expelling their symbiotic algae under heat stress, often leading to death.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "A large genome-wide association study of about 1,000 Acropora cf. spathulata corals from four western Pacific populations finds few strong heat-tolerance signals, suggesting a polygenic basis that limits genomic prediction accuracy.",
+    "plain": "Corals are being killed in growing numbers by repeated marine heatwaves, so researchers want to know whether their heat tolerance is written in their genes and whether that can be predicted from DNA. This study tested about 1,000 colonies from four Pacific populations, using both lab heat tests and observations during a natural heatwave, and compared them with the thermal history of each reef. It found few genes with large effects, several candidate variants that point the same way across measures, and results that did not transfer well between populations.",
+    "why": "Predicting which corals can survive heat could guide restoration and conservation, so the paper's finding that this will need far larger samples and better-targeted variants is a useful reality check. The text does not show whether the candidate variants will hold up, since functional validation is still needed."
    },
    "abstract": "Recurrent marine heatwaves have driven severe declines in coral populations, sparking interest in the genetic basis of heat-adaptive traits. Yet, the discovery of causal variants and genomic prediction of heat tolerance remain limited by scarce large-scale genotype-phenotype datasets. Here, we combine genome-wide association studies (GWAS) of heat tolerance phenotypes measured through ex situ controlled assays and in situ observations during a natural marine heatwave, with genotype-environment associations (GEAs) with reef thermal histories, across {approx}1,000 Acropora cf. spathulata colonies from four western Pacific populations. Despite large sample sizes for a non-model organism, we detect few significant GWAS signals, indicating an absence of large-effect variants and a polygenic basis of heat tolerance. Yet, several intragenic variants show concordant associations with heat tolerance traits and reef thermal histories, representing promising candidates for functional validation. Across populations, heat-adaptation signals are largely non-parallel, suggesting limited marker transferability. The polygenic architectures and large effective population sizes (Ne) limit genomic prediction accuracy, although prioritising GEA candidates improves bleaching prediction in the wild. In broadcast spawners with large populations, sample sizes of tens to hundreds of thousands and functional variant prioritisation will thus be necessary to realise the promise of genomic prediction for coral conservation and restoration.",
    "source": "biorxiv"

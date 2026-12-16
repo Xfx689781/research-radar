@@ -1,7 +1,55 @@
 {
  "slug": "differential-geometry",
- "updated": "2026-12-15",
+ "updated": "2026-12-16",
  "papers": [
+  {
+   "uid": "arxiv:2612.24917",
+   "title": "Homogeneous Lorentzian four-manifolds and Lie groups",
+   "url": "https://arxiv.org/abs/2612.24917",
+   "authors": [
+    "E. Garc\\'ia-R\\'io",
+    "I. Guti\\'errez-Rodr\\'iguez",
+    "R. Rodr\\'iguez-Gigirey",
+    "R. V\\'azquez-Lorenzo"
+   ],
+   "label": "arXiv:2612.24917v1",
+   "primary_category": "math.DG",
+   "date": "2026-12-16",
+   "summary": {
+    "one_liner": "The paper classifies four-dimensional homogeneous Lorentzian manifolds, showing each is locally symmetric, a Lorentzian Lie group, a homogeneous plane wave, or a non-reductive homogeneous space, and uses this to finish the classification of non-trivial conformally Einstein ones.",
+    "plain": "The paper studies four-dimensional spaces with a Lorentzian (space-time-like) geometry that look the same from every point, meaning they have enough symmetry that you cannot tell where you are inside them. The authors show that every such space falls into one of a few named families. They also use this list to complete the classification of which of these spaces are conformally Einstein, meaning they can be rescaled in a way that makes them satisfy Einstein's field equations in vacuum-like form.",
+    "why": "The result gives a complete list rather than a partial one, which is what makes it useful for anyone who needs to know all the possible symmetric space-time geometries of this dimension. The text does not say more about wider applications, so the connection beyond this classification is not clear from the given material.",
+    "background": "- Manifold: a smooth curved space that locally looks like flat space.\n- Lorentzian metric: a way of measuring distances with one time-like and three space-like directions, as in general relativity.\n- Homogeneous: the geometry looks the same at every point, because symmetries move any point to any other.\n- Lie group: a continuous group of symmetries, such as rotations, that is also a smooth space.\n- Locally symmetric: the curvature is unchanged as you move around the space.\n- Plane wave: a specific type of Lorentzian space that models gravitational waves.\n- Reductive / non-reductive: a structural property of how the symmetry group acts on the space, used to sort the cases.\n- Conformally Einstein: the metric can be multiplied by a scaling factor so that the result satisfies the Einstein condition on its Ricci curvature.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "We show that every four-dimensional homogeneous Lorentzian manifold is either locally symmetric or locally isometric to a Lorentzian Lie group, a homogeneous plane wave or a non-reductive homogeneous space. As an application, we complete the classification of non-trivial conformally Einstein homogeneous Lorentzian four-manifolds.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.24465",
+   "title": "A sandbox for infinite dimensional Riemannian geometry",
+   "url": "https://arxiv.org/abs/2612.24465",
+   "authors": [
+    "Sylvain Arguillere",
+    "Martin Bauer",
+    "Sadashige Ishida",
+    "Peter W. Michor"
+   ],
+   "label": "arXiv:2612.24465v1",
+   "primary_category": "math.DG",
+   "date": "2026-12-16",
+   "summary": {
+    "one_liner": "The paper introduces a family of diagonal Sobolev metrics on Sobolev sequence spaces, inspired by a metric of Magnani and Tiberio, as a simple test setting for studying geodesics, geodesic distance and curvature in infinite-dimensional Riemannian geometry.",
+    "plain": "Geometry normally describes curved spaces where distances and shortest paths are measured. This paper looks at the version of that theory for spaces with infinitely many dimensions, where some surprising behaviours are known but have only been shown in complicated, scattered examples. The authors build a simple, general model space in which these behaviours can be studied side by side, so their connections are easier to see.</plain>\n<parameter name=\"why\">Several features of infinite-dimensional geometry differ from the familiar finite-dimensional case, and a single clear framework could make it easier to compare them. The text does not claim any specific new result or application, so its value is mainly as a organising tool; its wider impact is not shown in the text.",
+    "why": "",
+    "background": "- Riemannian metric: a rule for measuring lengths and angles on a curved space, which defines distances and shortest paths (geodesics).\n- Curvature: a measure of how a space bends, which governs how nearby geodesics drift apart or together.\n- Infinite-dimensional space: a space needing infinitely many coordinates to describe a point, such as a space of functions.\n- Sobolev spaces: function spaces that control both the size of a function and how rapidly it changes, measured by its derivatives.\n- Diagonal metric: a metric where each coordinate is measured separately, which keeps the calculations simple.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Many phenomena that distinguish infinite-dimensional Riemannian geometry from the finite-dimensional theory are known only through technically involved examples spread across different settings. This article presents a simple sandbox in which these phenomena can be studied in a unified manner. Inspired by a Riemannian metric introduced by Magnani and Tiberio, we introduce a family of diagonal Sobolev metrics on Sobolev sequence spaces. This family is sufficiently general to model different behaviors of geodesics, geodesic distance, and curvature. The central motivation of this article is not the study of a particular geometry tied to a specific application but the introduction of a simple framework for investigating these phenomena, making their relations to one another transparent.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.22244",
    "title": "The sharp isoperimetric inequality for minimal surfaces in arbitrary codimension",
@@ -15,12 +63,12 @@
    "primary_category": "math.DG",
    "date": "2026-12-15",
    "summary": {
-    "one_liner": "The paper proves the sharp isoperimetric inequality 4πA ≤ L² for compact immersed minimal surfaces of any codimension in Euclidean space R^n (n ≥ 2), with equality exactly for embedded round planar disks, and obtains matching sharp Sobolev inequalities.",
-    "plain": "This paper is about a classic question: among shapes with a given boundary length, which one encloses the most area? For soap-film-like surfaces (minimal surfaces, which locally minimize area), the authors prove that the familiar circle bound still holds in any number of dimensions. The only surfaces reaching the bound with equality are flat, round, embedded disks.",
-    "why": "The result extends a sharp geometric bound from the simplest setting to surfaces sitting in higher-dimensional space, which is a natural generalization. The text also mentions corresponding sharp Sobolev inequalities, which are standard tools in analysis and PDE theory; the wider significance beyond that is not described in the text.",
+    "ai": true,
     "background": "- Isoperimetric inequality: a bound relating a shape's area A to its boundary length L; for a flat plane region the circle is optimal, giving 4πA ≤ L².\n- Minimal surface: a surface whose mean curvature is zero, like a soap film; it locally minimizes area under its boundary constraint.\n- Immersed surface: a surface allowed to overlap itself in space, not necessarily a non-intersecting embedded one.\n- Codimension: how many extra dimensions the surface has beyond its own; \"arbitrary codimension\" means the surface may sit in R^n for any n.\n- Sobolev inequality: a bound controlling how a function's size is limited by its gradient, closely related to isoperimetric bounds.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The paper proves the sharp isoperimetric inequality 4πA ≤ L² for compact immersed minimal surfaces of any codimension in Euclidean space R^n (n ≥ 2), with equality exactly for embedded round planar disks, and obtains matching sharp Sobolev inequalities.",
+    "plain": "This paper is about a classic question: among shapes with a given boundary length, which one encloses the most area? For soap-film-like surfaces (minimal surfaces, which locally minimize area), the authors prove that the familiar circle bound still holds in any number of dimensions. The only surfaces reaching the bound with equality are flat, round, embedded disks.",
+    "why": "The result extends a sharp geometric bound from the simplest setting to surfaces sitting in higher-dimensional space, which is a natural generalization. The text also mentions corresponding sharp Sobolev inequalities, which are standard tools in analysis and PDE theory; the wider significance beyond that is not described in the text."
    },
    "abstract": "We prove the sharp isoperimetric inequality $4\\pi A\\le L^2$ for compact immersed minimal surfaces in $\\R^n$ for every $n\\ge 2$. Equality characterizes embedded round planar disks. We also obtain corresponding sharp Sobolev inequalities.",
    "source": "arxiv"
@@ -36,12 +84,12 @@
    "primary_category": "math.DG",
    "date": "2026-12-15",
    "summary": {
-    "one_liner": "The paper characterizes when left invariant sprays on Lie groups have isotropic Riemann curvature operator, reducing the question to the Lie algebra, giving a complete answer for bi-invariant sprays, and producing further examples via an operator ansatz.",
-    "plain": "The paper studies a geometric object called a spray on a Lie group, a space with both smooth structure and a compatible group multiplication, and asks when its curvature looks the same in every direction (the \"isotropic\" condition). The authors show this property can be checked on the group's associated algebra of infinitesimal motions, which turns the question into algebra. For the simplest symmetric case they give a complete answer, and for the general case they build examples using an algebraic ansatz.",
-    "why": "The text does not say what applications or wider consequences follow, so its importance beyond the specific classification problem is unclear. It is a focused contribution to the curvature theory of sprays, a generalization of Riemannian geometry.",
+    "ai": true,
     "background": "- Lie group: a smooth space that is also a group, such as rotations in space.\n- Lie algebra: the tangent space at the identity, which encodes the group's local structure as linear algebra.\n- Spray: a generalization of a geodesic (shortest-path) structure, used in Finsler geometry, where length can depend on direction.\n- Riemann curvature operator: a linear map measuring how geodesics diverge; isotropic means it has the same character in all directions.\n- Left invariant: the structure is unchanged when the group is translated from the left.\n- Bi-invariant: unchanged under both left and right translation.\n- Operator ansatz: an assumed algebraic form for an operator, used to construct examples.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The paper characterizes when left invariant sprays on Lie groups have isotropic Riemann curvature operator, reducing the question to the Lie algebra, giving a complete answer for bi-invariant sprays, and producing further examples via an operator ansatz.",
+    "plain": "The paper studies a geometric object called a spray on a Lie group, a space with both smooth structure and a compatible group multiplication, and asks when its curvature looks the same in every direction (the \"isotropic\" condition). The authors show this property can be checked on the group's associated algebra of infinitesimal motions, which turns the question into algebra. For the simplest symmetric case they give a complete answer, and for the general case they build examples using an algebraic ansatz.",
+    "why": "The text does not say what applications or wider consequences follow, so its importance beyond the specific classification problem is unclear. It is a focused contribution to the curvature theory of sprays, a generalization of Riemannian geometry."
    },
    "abstract": "The concern of this paper is when a left invariant spray on a Lie group exhibits isotropic curvature. That is, when its Riemann curvature operator is isotropic. We first show that this quality is determined in the Lie algebra of the Lie group. We use this to localize the study to the Lie algebra and from there develop algebraic characterizations of isotropic curvature. For the bi-invariant spray of a Lie group, we give a complete characterization. For the broader case, we use an operator ansatz to build left invariant sprays that may be approached algebraically. This gives us more characterizations and examples of isotropic curvature among the left invariant sprays.",
    "source": "arxiv"

@@ -1,7 +1,58 @@
 {
  "slug": "infectious-diseases",
- "updated": "2026-12-15",
+ "updated": "2026-12-16",
  "papers": [
+  {
+   "uid": "medrxiv:10.64898/2026.12.14.26370421",
+   "title": "Brazilian clinicians' perspectives on bacteriophage therapy for bacterial infections: awareness, acceptance, and implementation requirements",
+   "url": "https://www.medrxiv.org/content/10.64898/2026.12.14.26370421v1",
+   "authors": [
+    "Sousa, C. E. M. d.",
+    "Silva-Junior, E. J. d.",
+    "Carvalho, L. M. d.",
+    "Girardello, R.",
+    "Martins, W. M. B. S."
+   ],
+   "label": "medRxiv doi:10.64898/2026.12.14.26370421 v1",
+   "primary_category": "infectious diseases",
+   "date": "2026-12-16",
+   "summary": {
+    "one_liner": "A cross-sectional online survey of 319 Brazilian clinicians found that awareness of bacteriophage therapy varied sharply by specialty, and that among aware respondents, willingness to consider it was high but conditional on more clinical evidence, funding, and production infrastructure.",
+    "plain": "This study asked doctors and other clinicians in Brazil what they know about using viruses that infect bacteria (called phages) to treat infections. About half had heard of it before, and infectious disease specialists were far more likely to know about it than other doctors. Nearly all of those who knew about it said they would consider it when appropriate, but they said more proof from studies, money, and production facilities would be needed first.",
+    "why": "Antibiotic-resistant infections are a growing concern, and phage therapy is one of the alternatives being explored. The survey shows that clinician awareness and acceptance are part of what would decide whether it reaches patients, which may inform training and research priorities; its findings are limited to one country and to self-reported views.",
+    "background": "- Bacteriophages (phages): viruses that infect and kill specific bacteria; they are not active against humans.\n- Phage therapy: using these viruses as a treatment, one possible option when standard antibiotics fail against resistant bacteria.\n- Antimicrobial resistance: bacteria evolving so common antibiotics no longer work well.\n- Cross-sectional survey: a one-time questionnaire taken at a single point in time, showing associations but not cause and effect.\n- Chi-square / Fisher's exact tests: standard statistical tests comparing group proportions to judge whether differences are likely not due to chance.\n- Diabetic foot infections, prosthetic device infections: examples of hard-to-treat infections often mentioned as possible targets for phage therapy.\n- The survey was run July–August 2024; results reflect opinions, not measured clinical outcomes.",
+    "difficulty": "introductory",
+    "ai": true
+   },
+   "abstract": "Background: Bacteriophage therapy has gained renewed attention as a potential strategy against antimicrobial-resistant bacterial infections. However, its clinical implementation depends partly on healthcare professionals' awareness and acceptance. Objectives: To assess Brazilian clinicians' awareness and perceptions of bacteriophage therapy and identify perceived requirements for its clinical implementation. Methods: A cross-sectional online survey was conducted among Brazilian clinicians between July and August 2024. The questionnaire assessed professional characteristics, awareness, willingness to consider phage therapy, potential clinical indications, and perceived implementation requirements. Associations were evaluated using chi-square or Fisher's exact tests, as appropriate. Results: Among 319 clinicians from all five geographical regions of Brazil, 167 (52.4%) reported previous awareness of bacteriophage therapy. Awareness was significantly higher among infectious disease specialists than among clinicians from other specialties (96.0% vs 44.2%; P < 0.001). Among previously aware respondents, 166/167 (99.4%) expressed willingness to consider bacteriophage therapy when clinically indicated. The most frequently identified potential indications were diabetic foot infections (51.5%), skin infections (39.5%), and prosthetic and orthopaedic device infections (26.3%). Within this subgroup, additional clinical evidence (76.0%), financial investment (38.3%), and phage-production infrastructure (30.5%) were the leading perceived implementation requirements. Conclusions: Awareness of bacteriophage therapy varied across medical specialties and professional backgrounds. Despite high willingness to consider its clinical use among previously aware respondents, important scientific and organisational requirements were identified. These findings may inform professional education, research priorities, and discussions on the potential integration of phage therapy into healthcare in Brazil.",
+   "source": "medrxiv"
+  },
+  {
+   "uid": "medrxiv:10.64898/2026.12.14.26370398",
+   "title": "Improving patient-centered communication and antibiotic use with information sheets for acute respiratory tract infections: study protocol for a pragmatic cluster randomized trial in Danish general practice (INFO-ARTI).",
+   "url": "https://www.medrxiv.org/content/10.64898/2026.12.14.26370398v1",
+   "authors": [
+    "Eggers-Kaas, L.",
+    "Jarboel, D. E.",
+    "Mygind, A.",
+    "Falborg, A. Z.",
+    "Thomsen, J. L.",
+    "Hansen, M. P."
+   ],
+   "label": "medRxiv doi:10.64898/2026.12.14.26370398 v1",
+   "primary_category": "infectious diseases",
+   "date": "2026-12-16",
+   "summary": {
+    "one_liner": "This is a study protocol for a pragmatic cluster-randomized trial testing whether three patient information sheets on acute respiratory tract infections, used in Danish general practice, reduce antibiotic prescribing at the first consultation and improve patient-centered communication.",
+    "plain": "Doctors often prescribe antibiotics for colds-like infections of the throat, sinuses and airways, even though these are often viral and antibiotics do not help. This protocol describes a planned study in Denmark where some family practices will give patients three written information sheets about these infections, while others carry on as usual, and then compare how often antibiotics are prescribed. The study has not yet produced results; the text only describes the plan.",
+    "why": "Antibiotic overuse is linked to antibiotic resistance, which makes infections harder to treat, so simple ways to cut unnecessary prescribing matter. The text only describes a planned trial, so it shows no evidence yet on whether the sheets work.",
+    "background": "- Antibiotics kill bacteria but not viruses, which cause most sore throats, sinus infections and bronchitis.\n- Antimicrobial resistance: bacteria that evolve to survive antibiotics, so each unnecessary course adds to the problem.\n- General practice (family doctor care) accounts for about 75% of antibiotic prescriptions in Denmark, per the text.\n- Cluster-randomized trial: whole practices, not individual patients, are randomly assigned to the intervention or usual care.\n- Patient-centered communication: discussing with patients the benefits and risks of treatment and involving them in decisions.\n- Protocol: a published plan written before the trial runs, which fixes the methods in advance.",
+    "difficulty": "intermediate",
+    "ai": true
+   },
+   "abstract": "Abstract Background Facing a post-antibiotic era in which antibiotics will no longer be effective against bacterial infections, identifying strategies to reduce antibiotic use becomes critical, given that any use contributes to the development of antimicrobial resistance. In Denmark, general practice is responsible for about 75% of antibiotic prescriptions, with acute respiratory tract infections (ARTIs) consisting one of the most common indications. Patient-centered communication has shown potential to reduce antibiotic prescribing for ARTIs. To support patient-centered communication, when managing ARTIs, three information sheets have been developed. The information sheets can be used when patients present in general practice with symptoms of acute pharyngotonsillitis, acute rhinosinusitis or acute bronchitis. The primary aim of this project is to assess the impact of introducing three information sheets on the proportion of antibiotics prescribed during the initial consultation for patients presenting with symptoms of ARTI in Danish general practice. Secondary, we aim to evaluate the effects on patient-centered communication. Methods This protocol outlines a pragmatic, two-arm, parallel-group, cluster-randomized trial. Patients will be recruited from Danish general practice, which will be randomized in a 1:1 allocation to either the intervention group, receiving the information sheets, or the control group receiving usual care. Eligible participants are individuals aged [&ge;]18 years who present with symptoms of ARTI in general practice. Discussion The project has the potential to facilitate patient-centered communication regarding the benefits and risks of antibiotic treatment for ARTIs, thereby increasing awareness of the consequences associated with excessive antibiotic use. This may ultimately support healthcare professionals, in collaboration with their patients, in making more informed decisions regarding antibiotics in the future. Trial registration ClinicalTrials.gov: NCT07383350. Registered 01.26.2026. Medical Research Ethics Committee, Denmark: 16-0500-9/16-0500-34. Keywords Acute respiratory tract infections, Antibiotics, General practice, Patient-centered communication, Information sheets.",
+   "source": "medrxiv"
+  },
   {
    "uid": "medrxiv:10.64898/2026.12.10.26370143",
    "title": "Gut profiles of asymptomatic Salmonella carriers suggest that microbiota composition may prevent disease",

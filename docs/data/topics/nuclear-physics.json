@@ -1,7 +1,53 @@
 {
  "slug": "nuclear-physics",
- "updated": "2026-12-15",
+ "updated": "2026-12-16",
  "papers": [
+  {
+   "uid": "arxiv:2612.24766",
+   "title": "Leading-order flavor diffusion for hot and dense QCD",
+   "url": "https://arxiv.org/abs/2612.24766",
+   "authors": [
+    "Isabella Danhoni",
+    "Guy D. Moore"
+   ],
+   "label": "arXiv:2612.24766v1",
+   "primary_category": "hep-ph",
+   "date": "2026-12-16",
+   "summary": {
+    "one_liner": "This paper extends leading-order weak-coupling calculations of quark flavor diffusion in hot QCD to finite baryon chemical potential, and examines how the diffusion coefficient, in matrix form, changes as density increases.",
+    "plain": "The paper studies how different kinds of quarks (the building blocks of protons and neutrons) spread out and mix inside a very hot, dense soup of matter called the quark-gluon plasma. Such matter may be produced in intermediate-energy heavy-ion collisions or when neutron stars merge. The authors extend an earlier calculation, which assumed little net matter density, to situations with more density, and look at how the mixing changes.",
+    "why": "Heavy-ion experiments and neutron-star mergers may probe this high-density regime, so transport properties like flavor diffusion could matter for interpreting them. The text does not state specific numerical results or experimental comparisons, so the practical impact is unclear from this excerpt alone.",
+    "background": "- Quark-gluon plasma (QGP): a state of matter where quarks and gluons are no longer locked inside protons and neutrons, typically at extreme temperatures.\n- Quarks come in flavors (up, down, strange, etc.); flavor diffusion describes how these types spread through the medium.\n- Weak-coupling: a calculation approach valid when the interactions between particles are weak enough to treat perturbatively; \"leading order\" is the simplest such approximation.\n- Baryon chemical potential (μ): a measure of the excess of baryons (like protons and neutrons) over antibaryons; large μ means a dense system.\n- Diffusion coefficient matrix: because several flavors mix with each other, transport is described by a matrix rather than a single number.\n- Heavy-ion collisions: experiments that smash large nuclei together to create short-lived hot, dense matter.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Intermediate-energy heavy ion collisions and merging neutron stars may explore the Quark-Gluon Plasma in a regime where baryon chemical potentials are large. Here, we extend the leading order weak-coupling diffusion calculations of QCD to finite $\\mu$, and study how flavor diffusion changes in a system with increasing density, including the matrix form of the diffusion coefficient in such systems.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.23329",
+   "title": "Scaling models for the EMC effect and its isospin dependence",
+   "url": "https://arxiv.org/abs/2612.23329",
+   "authors": [
+    "Abhyuday Sharda",
+    "John Arrington",
+    "Nadia Fomin",
+    "David Gaskell"
+   ],
+   "label": "arXiv:2612.23329v1",
+   "primary_category": "nucl-th",
+   "date": "2026-12-16",
+   "summary": {
+    "one_liner": "The paper tests several simple hypotheses for the origin of the EMC effect (the suppression of quark distributions in bound nucleons) using ab initio calculations in light nuclei, and derives their predicted A and isospin dependence, including flavor-asymmetric effects.",
+    "plain": "Protons and neutrons inside a nucleus do not carry quarks in exactly the same way as free ones; this shift is called the EMC effect. The paper compares a few simple ideas about what causes it, and calculates how each one would play out in light nuclei using detailed nuclear-structure computations. The authors find that several of these ideas give nearly the same overall effect, but they predict different differences between how up and down quarks are affected.",
+    "why": "If the models differ mainly in how they treat up and down quarks, measurements of light nuclei with different proton-to-neutron ratios could tell them apart. This may also bear on the reported link between the EMC effect and short-range correlations, though the text does not establish the underlying cause.",
+    "background": "- Parton distribution functions (PDFs): probability maps of how much momentum quarks carry inside a proton or neutron.\n- EMC effect: a measured reduction of these quark distributions in nuclei compared with free nucleons, first seen in the 1980s.\n- Mass number A: the total count of protons and neutrons in a nucleus; the EMC effect was long described as a function of A or average density.\n- Ab initio calculations: nuclear-structure computations built from basic interactions between nucleons, without fitting to the target observable.\n- Short-range correlations (SRCs): brief, intense pairings of nucleons at close range inside a nucleus.\n- Isospin: the proton-versus-neutron character of a nucleon; flavor-dependence means up and down quarks may be affected differently.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "While the EMC effect has historically been parameterized as a function of nuclear mass or average nuclear density, modern calculations and new measurements of the A dependence in light nuclei suggest a more complicated connection to nuclear structure. The observation that the EMC effect scales with the contribution of short-range correlations in nuclei suggests that there may also be a flavor dependence to the EMC effect, which has generally been neglected. In this paper, we take a variety of simple hypotheses for the origin of the EMC effect and evaluate their impact in light nuclei using ab initio nuclear structure calculations. From this, we can predict both the A dependence of the EMC effect in light nuclei and the isospin dependence for each of these hypotheses. These provide an estimate of the range of potential flavor-dependent effects in nuclear pdfs, as well as predictions that can be tested using recent measurements of a range of light nuclei. We find that multiple models predict very similar results for the EMC effect in stable and even unstable light nuclei, making it difficult to separate these different physical pictures. However, while the overall EMC effect of these models is very similar, they make very different predictions for the flavor-asymmetry of the EMC effect, providing a way to distinguish between different underlying mechanisms, and the possibility of explaining the underlying cause of the correlation between the EMC effect and SRCs.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.22074",
    "title": "Probing vorticity evolution in heavy-ion collisions with multi-strange hyperons",
@@ -18,12 +64,12 @@
    "primary_category": "nucl-th",
    "date": "2026-12-15",
    "summary": {
-    "one_liner": "A UrQMD-model study of Λ, Ξ⁻ and Ω⁻ hyperon polarization and effective temperature in Au+Au collisions at 7.7 GeV, proposing that the different freeze-out times of these particles can be used to infer the vorticity at successive stages of the collision.",
-    "plain": "When two heavy nuclei collide off-centre at high energy, the debris can swirl like a whirlpool, and the particles produced carry a tilt in their spin that lines up with this swirl. This paper uses a computer simulation (the UrQMD model) of gold-on-gold collisions to look at three kinds of strange particles that stop interacting at different times. It finds that the Omega particle is more strongly polarized than the Xi and Lambda, which the authors attribute mainly to it leaving the collision earlier, so it carries information about the swirl's earlier, stronger phase.",
-    "why": "Measuring how the swirl (vorticity) of the hot matter fades over time would help constrain the properties of the quark-gluon plasma that forms in these collisions. The approach of using particles with different freeze-out times as a sort of clock is an interesting idea, but the summary gives only a model-based result, so its reliability against real data is not established here.",
+    "ai": true,
     "background": "- Heavy-ion collisions: nuclei smashed together at high energy to briefly create a very hot, dense state of matter (quark-gluon plasma).\n- Vorticity: the local swirling or rotation of a fluid; here, the rotation of the collision fireball.\n- Global polarization: the average alignment of particle spins with the system's angular momentum, used as a proxy for vorticity.\n- Hyperons: heavier cousins of protons and neutrons containing strange quarks (Λ, Ξ⁻, Ω⁻); Ω⁻ has spin 3/2, the others are spin-1/2 or spin-0 in the usual sense used here.\n- Freeze-out: the point where particles stop interacting and fly off to detectors.\n- Effective temperature: a temperature-like measure of particle energy spread at freeze-out.\n- UrQMD: a transport simulation model used to describe the evolving collision.\n- The relation ω ≈ 2T𝒫 links vorticity ω, temperature T and polarization 𝒫.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "A UrQMD-model study of Λ, Ξ⁻ and Ω⁻ hyperon polarization and effective temperature in Au+Au collisions at 7.7 GeV, proposing that the different freeze-out times of these particles can be used to infer the vorticity at successive stages of the collision.",
+    "plain": "When two heavy nuclei collide off-centre at high energy, the debris can swirl like a whirlpool, and the particles produced carry a tilt in their spin that lines up with this swirl. This paper uses a computer simulation (the UrQMD model) of gold-on-gold collisions to look at three kinds of strange particles that stop interacting at different times. It finds that the Omega particle is more strongly polarized than the Xi and Lambda, which the authors attribute mainly to it leaving the collision earlier, so it carries information about the swirl's earlier, stronger phase.",
+    "why": "Measuring how the swirl (vorticity) of the hot matter fades over time would help constrain the properties of the quark-gluon plasma that forms in these collisions. The approach of using particles with different freeze-out times as a sort of clock is an interesting idea, but the summary gives only a model-based result, so its reliability against real data is not established here."
    },
    "abstract": "The vorticity of non-central heavy-ion collisions decreases with time, making the global polarization of early-emission particles larger than that of later emitted ones. The freeze-out hierarchy of (multi-)strange hyperons therefore offers an opportunity to obtain time differential information on the evolution of the created vorticity. Using the UrQMD model to describe thermal-vorticity-induced polarization, we study the effective temperature, global polarization, and vorticity of $\\Lambda$, $\\Xi^-$, and $\\Omega^-$ hyperons in Au+Au reactions at $\\sqrt {s_{NN}}=7.7$ GeV. It is found that the global polarization of $\\Omega^-$ hyperon is larger than that of $\\Xi^-$ and $\\Lambda$ hyperons, not only due to the higher spin of $\\Omega$ hyperon ($S_\\Omega = 3/2$) but more importantly due to its earlier decoupling time, carrying information from the earlier stages of the reaction. This emission hierarchy allows to infer the vorticity at different times of the evolution from the temperature and the (measured) global polarization via $\\omega \\approx 2 T\\mathcal{P}$.",
    "source": "arxiv"
@@ -39,12 +85,12 @@
    "primary_category": "nucl-th",
    "date": "2026-12-15",
    "summary": {
-    "one_liner": "The paper introduces an iterative heat-bath selection algorithm that picks the most important basis configurations for nuclear configuration interaction calculations, benchmarks it on small nuclei, and applies it to ground and excited states of 16O with chiral two- and three-nucleon forces.",
-    "plain": "Nuclear physicists model atomic nuclei by summing over huge numbers of possible arrangements of their protons and neutrons, and that list grows so fast it quickly becomes unmanageable. This paper proposes a way to keep only the arrangements that matter most, so the calculation stays small while the answer stays close to the full result. The authors test the method on small nuclei where exact answers are feasible, then use it for the oxygen-16 nucleus, including its ground and excited states.",
-    "why": "Making these calculations cheaper could let researchers study heavier nuclei with the same first-principles approach, which the text says is the stated goal. The text does not report how large the savings are or how the method compares with other techniques, so its wider impact is uncertain.",
+    "ai": true,
     "background": "- Atomic nucleus: a dense core of protons and neutrons; its properties are studied in nuclear physics.\n- Configuration interaction (CI): a method that expresses a many-particle state as a weighted sum of simpler basis states (called determinants or configurations) and finds the best weights.\n- Configuration space growth: the number of basis states rises exponentially with system size, which is the main bottleneck.\n- Heat-bath selection: an iterative truncation that keeps basis states with the largest couplings to the current approximate solution; here it is used to discard the rest.\n- Chiral two- and three-nucleon interactions: forces between nucleons derived from an effective field theory of quantum chromodynamics, used as inputs.\n- No-core calculation: treats all nucleons as active particles rather than a frozen core.\n- 16O: doubly magic oxygen isotope with 8 protons and 8 neutrons, a standard test case.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The paper introduces an iterative heat-bath selection algorithm that picks the most important basis configurations for nuclear configuration interaction calculations, benchmarks it on small nuclei, and applies it to ground and excited states of 16O with chiral two- and three-nucleon forces.",
+    "plain": "Nuclear physicists model atomic nuclei by summing over huge numbers of possible arrangements of their protons and neutrons, and that list grows so fast it quickly becomes unmanageable. This paper proposes a way to keep only the arrangements that matter most, so the calculation stays small while the answer stays close to the full result. The authors test the method on small nuclei where exact answers are feasible, then use it for the oxygen-16 nucleus, including its ground and excited states.",
+    "why": "Making these calculations cheaper could let researchers study heavier nuclei with the same first-principles approach, which the text says is the stated goal. The text does not report how large the savings are or how the method compares with other techniques, so its wider impact is uncertain."
    },
    "abstract": "Configuration interaction (CI) is a well-established many-body approach for exploring the rich phenomenology of atomic nuclei. However, its applicability is severely limited by the exponential growth of the configuration space. In this work, a novel iterative heat-bath selection algorithm is introduced that identifies the most relevant determinants in the many-body configuration space. By retaining only the most important configurations, our approach drastically reduces the dimensionality of the many-body Hilbert space while keeping the resulting errors in nuclear observables small and systematically controllable. We benchmark the method in small systems for which exact solutions are computationally feasible and perform large-scale calculations of ground and excited states of $^{16}$O using chiral two- and three-nucleon interactions. The presented framework opens up new possibilities for extending large-scale CI calculations to heavier nuclei in no-core applications.",
    "source": "arxiv"

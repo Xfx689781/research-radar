@@ -1,7 +1,60 @@
 {
  "slug": "bioengineering",
- "updated": "2026-12-15",
+ "updated": "2026-12-16",
  "papers": [
+  {
+   "uid": "biorxiv:10.64898/2026.12.14.773958",
+   "title": "Phylogeny-guided framework for combinatorial natural product diversification",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.14.773958v1",
+   "authors": [
+    "Gonschorek, P.",
+    "Bode, H. B."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.12.14.773958 v1",
+   "primary_category": "synthetic biology",
+   "date": "2026-12-16",
+   "summary": {
+    "one_liner": "A platform combining DNA-level and protein-level combinatorics to build hybrid non-ribosomal peptide synthetases at scale, showing that hybrid success tracks evolutionary relatedness of the fused parts and that thioesterase sequence similarity predicts functionality.",
+    "plain": "Microbes build many useful molecules, some of them medicines, using giant enzyme assembly lines. Researchers want to mix and match parts of these lines to make new molecules, but it is hard to predict which combinations will still work. This paper describes a method for building many such mixed assembly lines quickly and reports that combinations of more closely related parts worked more often.",
+    "why": "Being able to predict which engineered enzyme hybrids will function could make it cheaper to design new natural-product-like compounds, which matter for drug discovery. The text reports a 2.3-fold difference in likelihood of function and a simple sequence-similarity score, but it does not show how well this generalizes beyond the single scaffold studied here.",
+    "background": "- Natural products: small molecules made by microbes, many used as drugs or drug leads.\n- Non-ribosomal peptide synthetases (NRPSs): large modular enzymes that build peptides step by step, each module adding one building block, like an assembly line.\n- Hybrid enzyme: an engineered enzyme made by joining parts from two different NRPSs.\n- Thioesterase: the final enzyme module that releases the finished molecule from the assembly line.\n- Combinatorics: systematically building many variants by mixing parts, then testing which work.\n- Phylogeny / evolutionary relatedness: how closely two enzymes share ancestry, usually inferred from sequence similarity.\n- Depsipeptide: a cyclic molecule built from amino acids and acid units linked by ester as well as amide bonds.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Non-ribosomal peptide synthetases (NRPSs) are biosynthetic assembly lines that generate diverse natural products with often promising biological activities. Due to their modular nature, NRPSs can be engineered applying synthetic biology methods, but engineering success is still difficult to predict. Here, we developed a scalable platform combining DNA- and protein-level combinatorics for high-throughput construction of hybrid NRPS enzymes. This platform provided the experimental scale needed to uncover NRPS compatibility patterns. Systematic diversification of a cyclic depsipeptide scaffold revealed that engineering success strongly correlates with evolutionary relatedness between the two fused NRPSs. Hybrids derived from related NRPS parts were 2.3-fold more likely to be functional than those from distant NRPSs, indicating that NRPS engineerability is constrained by assembly-line context and evolutionary history. Thioesterase sequence similarity proved to be a robust predictor of hybrid functionality, providing a simple metric of assembly-line compatibility. By integrating scalable assembly with compatibility scoring, our platform establishes a generalizable framework for diversifying natural products.",
+   "source": "biorxiv"
+  },
+  {
+   "uid": "biorxiv:10.64898/2026.12.09.771168",
+   "title": "GOLDFISH-X for multimodal and sub-kilobase genome imaging",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.09.771168v1",
+   "authors": [
+    "Chen, P.-T.",
+    "Shang, T.",
+    "Rybczynski, A.",
+    "Wong, B. J.",
+    "Zhang, Q.",
+    "DeCleene, E.",
+    "Vega-Mendoza, D.",
+    "Hur, S.",
+    "Rowe, J.",
+    "Moffitt, J. R.",
+    "Ha, T."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.12.09.771168 v1",
+   "primary_category": "bioengineering",
+   "date": "2026-12-16",
+   "summary": {
+    "one_liner": "GOLDFISH-X is a DNA fluorescence in situ hybridization (FISH) method that uses exonuclease digestion instead of heat denaturation, enabling detection of short genomic targets and concurrent imaging of RNA and protein in single nuclei.",
+    "plain": "Scientists often light up specific spots on a cell's DNA with glowing probes to see where genes sit inside the nucleus. The usual method uses heat to open up the DNA, which can damage the RNA and proteins that researchers also want to see. This paper describes a gentler version that skips the heat step, and reports that it can reliably spot DNA stretches as short as about 1 kilobase and also show nearby RNA and proteins at the same time.",
+    "why": "Being able to see DNA location, active transcription and protein activity together in the same cell at single-gene resolution could help link how a genome is folded to what genes are doing. The text reports example applications (distances between a promoter and enhancer in mouse T cells, RAD51 near a light-induced DNA break, Fos transcription in brain sections), but how far these findings generalize is not established from this summary alone.",
+    "background": "- DNA FISH: attaching fluorescent probes to a specific DNA sequence so it can be seen under a microscope.\n- Denaturation: normally separating the two DNA strands with heat so probes can bind; this can degrade RNA and proteins.\n- Exonuclease: an enzyme that chews through DNA or RNA ends; here it is used to prepare the DNA without heat.\n- Allele detection efficiency: the fraction of individual gene copies (one per chromosome copy) that give a detectable signal.\n- Nascent RNA: newly made RNA at the gene, a marker of active transcription.\n- Promoter and enhancer: DNA regions that switch a gene on; their 3D distance can hint at regulation.\n- Kilobase (kb): 1,000 DNA building blocks (bases).",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "DNA fluorescence in situ hybridization (FISH) maps genome organization in single nuclei, but detecting short targets is difficult and heat denaturation can weaken RNA and protein signals. We present exonuclease-based GOLDFISH (GOLDFISH-X), which avoids heat denaturation. Within one nonrepetitive region, estimated allele detection efficiency was 92.0% at 2.3 kb, nearly 90% at 1 kb and nearly 70% at 656 bp. We imaged genomic loci, RNA and proteins concurrently, detecting nascent RNA at 31.6% of RIC8A loci, compared with 16.3% in a conventional DNA FISH workflow. Two-color GOLDFISH-X measured 3D distances between the Pdcd1 promoter and its enhancer 23.8 kb upstream, with medians differing by tens of nanometers across primary mouse T-cell populations. We mapped RAD51 relative to DNA flanking a light-induced ACTB break. In mouse brain sections, we quantified nascent transcription at individual Fos loci. GOLDFISH-X simplifies multimodal imaging for studying how genome organization relates to nuclear processes at individual loci.",
+   "source": "biorxiv"
+  },
   {
    "uid": "biorxiv:10.64898/2026.12.07.771818",
    "title": "Liquid-flow laser capture microdissection enables deep proteomic analysis of archival tissue",
@@ -16,12 +69,12 @@
    "primary_category": "bioengineering",
    "date": "2026-12-15",
    "summary": {
-    "one_liner": "Eluflow couples laser capture microdissection with a liquid-flow flow cell so that tissue regions cut from a section are carried into a multiwell plate on one instrument, enabling proteomic and low-pass DNA profiling from small archival tissue regions.",
-    "plain": "Researchers often want to study the molecules inside a specific area of a tissue slide, such as one small patch seen under a microscope. A laser cuts out that patch, but the cut piece usually drops by gravity and is easily lost to static or air currents. This paper describes Eluflow, which keeps the cut piece in a stream of liquid that carries it into a well plate, and reports that this worked better than gravity collection in their tests.</plain>\n<parameter name=\"why\">Being able to collect a chosen tissue region reliably from old preserved samples could make molecular studies of disease more practical for existing archives. The text reports collection rates and protein counts from one tissue type (human spleen) but does not show clinical use, so its wider impact is still uncertain.</why>\n<parameter name=\"background\">- Tissue sections: thin slices of tissue mounted on glass slides for microscopy.\n- Laser capture microdissection: a microscope-guided laser that cuts out a chosen region of a section.\n- Proteomics: measuring the proteins in a sample; \"protein groups\" are the distinct protein identifications counted.\n- Formalin-fixed archival tissue: routinely preserved clinical samples stored for years, which are chemically cross-linked and harder to analyze.\n- Cell equivalents: a rough measure of how much material, expressed as the number of cells it corresponds to.\n- Low-pass DNA sequencing: a cheap, shallow sequencing method used to estimate gains and losses of chromosome segments (copy-number profile).\n- Collection rate: the fraction of cut pieces that actually reach the collection well (97% with the flow cell vs 53% by gravity, per the text).",
-    "why": "",
+    "ai": true,
     "background": "",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "Eluflow couples laser capture microdissection with a liquid-flow flow cell so that tissue regions cut from a section are carried into a multiwell plate on one instrument, enabling proteomic and low-pass DNA profiling from small archival tissue regions.",
+    "plain": "Researchers often want to study the molecules inside a specific area of a tissue slide, such as one small patch seen under a microscope. A laser cuts out that patch, but the cut piece usually drops by gravity and is easily lost to static or air currents. This paper describes Eluflow, which keeps the cut piece in a stream of liquid that carries it into a well plate, and reports that this worked better than gravity collection in their tests.</plain>\n<parameter name=\"why\">Being able to collect a chosen tissue region reliably from old preserved samples could make molecular studies of disease more practical for existing archives. The text reports collection rates and protein counts from one tissue type (human spleen) but does not show clinical use, so its wider impact is still uncertain.</why>\n<parameter name=\"background\">- Tissue sections: thin slices of tissue mounted on glass slides for microscopy.\n- Laser capture microdissection: a microscope-guided laser that cuts out a chosen region of a section.\n- Proteomics: measuring the proteins in a sample; \"protein groups\" are the distinct protein identifications counted.\n- Formalin-fixed archival tissue: routinely preserved clinical samples stored for years, which are chemically cross-linked and harder to analyze.\n- Cell equivalents: a rough measure of how much material, expressed as the number of cells it corresponds to.\n- Low-pass DNA sequencing: a cheap, shallow sequencing method used to estimate gains and losses of chromosome segments (copy-number profile).\n- Collection rate: the fraction of cut pieces that actually reach the collection well (97% with the flow cell vs 53% by gravity, per the text).",
+    "why": ""
    },
    "abstract": "Resolving the molecular composition of image-defined tissue regions can greatly increase our understanding of disease. Such regions are isolated with laser capture microdissection, but gravity-based collection is sensitive to static charge and airflow. Collection follows imaging, annotation, and dissection, often on separate instruments and software. Here we introduce Eluflow, which runs these steps on one instrument. The workflow is built around a flow cell enclosing the section, with liquid flow carrying excised material to a multiwell plate. On a standard microdissection instrument, collection was 97% with the flow cell and 53% by gravity. Regions of about 40-50 cell equivalents isolated with Eluflow from formalin-fixed human spleen yielded a median of 2,556 protein groups, similar to 2,666 from standard microdissection. From a larger Eluflow-isolated region of about 100-130 cell equivalents, low-pass DNA sequencing gave a genome-wide copy-number profile. We believe Eluflow will ease molecular profiling of image-defined regions in archival tissue.",
    "source": "biorxiv"
@@ -53,12 +106,12 @@
    "primary_category": "bioengineering",
    "date": "2026-12-15",
    "summary": {
-    "one_liner": "De novo designed miniprotein agonists (novocortins) for the MC4R melanocortin receptor, generated with RFdiffusion from only 32 tested designs, showing G protein and beta-arrestin signaling bias, cryo-EM structures matching the design models, and a physiological effect in an obese mouse model.",
-    "plain": "Researchers used a computer design tool to invent small synthetic proteins that switch on a receptor in the brain called MC4R, which helps control appetite and body weight. Only 32 designs were actually made and tested, and three worked as agonists (receptor activators), two of them strongly and selectively. One of these produced a measurable physiological response in obese mice.",
-    "why": "It suggests that AI-based protein design can produce drug-like binders for cell-surface receptors with few rounds of lab testing, and that the designs can be tuned to favor some signaling pathways over others. Its relevance to obesity treatment is still early, since the text reports only a single mouse model and no clinical data.",
+    "ai": true,
     "background": "- GPCRs (G protein-coupled receptors) are cell-surface receptors that relay signals into cells; many drugs act on them.\n- An agonist is a molecule that activates a receptor; a full agonist produces the maximum response.\n- MC4R is a melanocortin receptor involved in appetite and energy balance; its natural ligands are small peptides.\n- Miniproteins are small, compact proteins, often a few dozen amino acids long.\n- RFdiffusion is a generative AI tool that designs protein structures from scratch.\n- Biased signaling means a receptor-binding molecule favors some downstream pathways (e.g., cAMP, beta-arrestin, ERK, RhoA) over others.\n- cAMP and beta-arrestin-2 are intracellular signaling pathways; ERK and RhoA are further downstream pathways.\n- Cryo-EM is an electron microscopy method for determining molecular 3D structures.\n- Nanomolar potency means the agonist is active at very low concentrations.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "De novo designed miniprotein agonists (novocortins) for the MC4R melanocortin receptor, generated with RFdiffusion from only 32 tested designs, showing G protein and beta-arrestin signaling bias, cryo-EM structures matching the design models, and a physiological effect in an obese mouse model.",
+    "plain": "Researchers used a computer design tool to invent small synthetic proteins that switch on a receptor in the brain called MC4R, which helps control appetite and body weight. Only 32 designs were actually made and tested, and three worked as agonists (receptor activators), two of them strongly and selectively. One of these produced a measurable physiological response in obese mice.",
+    "why": "It suggests that AI-based protein design can produce drug-like binders for cell-surface receptors with few rounds of lab testing, and that the designs can be tuned to favor some signaling pathways over others. Its relevance to obesity treatment is still early, since the text reports only a single mouse model and no clinical data."
    },
    "abstract": "De novo protein design has enabled the generation of miniproteins targeting G protein-coupled receptors (GPCRs), but designing agonists with desired pharmacological properties remains challenging and often requires screening large miniprotein libraries or optimizing initially identified binders. Here, we introduce novocortins (NVCs), a class of de novo miniprotein agonists targeting the melanocortin 4 receptor (MC4R). Using free RFdiffusion and experimentally testing only 32 designs, we identify three agonists, of which NVC4-20 and NVC4-3 are full agonists with nanomolar potencies and no detectable activity at the other melanocortin receptors tested. Both agonists robustly activate cAMP signaling and recruit {beta}-arrestin-2, while eliciting limited ERK and RhoA activation compared with an endogenous MC4R agonist. Cryo-EM structures of both agonists bound to MC4R closely match their design models. NVC4-3 also produces a physiological response in an obese mouse model. Our results indicate that de novo protein design can yield GPCR miniprotein agonists with favorable pharmacological profiles from a limited number of experimentally tested designs.",
    "source": "biorxiv"

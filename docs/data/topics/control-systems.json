@@ -1,7 +1,55 @@
 {
  "slug": "control-systems",
- "updated": "2026-12-15",
+ "updated": "2026-12-16",
  "papers": [
+  {
+   "uid": "arxiv:2612.23996",
+   "title": "Amortized Nonlinear Model Predictive Control with High-Order Control Barrier Function Safety",
+   "url": "https://arxiv.org/abs/2612.23996",
+   "authors": [
+    "Francesco Pillitteri",
+    "Flavia Sofia Acerbo",
+    "Alex Gonz\\'alez-Garc\\'ia",
+    "Alberto Bemporad"
+   ],
+   "label": "arXiv:2612.23996v1",
+   "primary_category": "eess.SY",
+   "date": "2026-12-16",
+   "summary": {
+    "one_liner": "A neural network is trained to produce a strictly convex quadratic approximation of a nonlinear model predictive control objective, with safety constraints built from high-order control barrier functions, so that the controller can run as a fast quadratic program instead of a slow nonlinear program.",
+    "plain": "Advanced controllers for robots and ships often must solve a hard optimization problem many times per second, which can be too slow. This paper trains a neural network to stand in for that hard problem with a simpler one that a fast solver can handle, while keeping safety rules such as collision avoidance. The authors report results on a surface vessel and a robotic arm.",
+    "why": "Running model predictive control in real time is a common bottleneck, so a method that keeps closer to the true optimal cost while being much faster could matter for robotics and autonomous vehicles. The text reports speed-ups of 20x to 118x on nominal benchmarks and up to 256x at longer horizons, but these are the authors' own benchmark figures and I have not checked how they generalize beyond the two test systems.",
+    "background": "- Model predictive control (MPC): at each time step, the controller plans ahead over a short horizon by solving an optimization problem, then applies the first step.\n- Nonlinear programming (NLP) vs quadratic programming (QP): NLP handles curved, general relationships and is slow; QP has a simpler quadratic cost and linear constraints and is fast.\n- Control barrier functions (CBFs): mathematical safety conditions that keep a system inside a safe region, such as staying away from obstacles. High-order versions handle constraints that depend on higher derivatives of position.\n- Control-affine model: a system whose dynamics are linear in the control input.\n- Convexity: a shape guarantee that makes optimization reliable; strict convexity means a unique best solution.\n- Cholesky factor: a matrix decomposition used here to guarantee a valid (positive definite) cost matrix whatever the network outputs.\n- Differentiable QP layer: a solver step inside a neural network that lets training adjust the network through the optimization.\n- Safety filter (BarrierNet): a method that modifies a controller's commands minimally to enforce safety.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "To approximate a complex nonlinear model predictive control (NMPC) law so that it can be solved online by quadratic programming (QP) instead of nonlinear programming (NLP), we propose an architecture based on a neural network that generates a strictly convex quadratic approximation of the finite-horizon objective function, with safety constraints analytically assembled as high-order control barrier functions (HOCBFs) from a continuous-time control-affine model. Training is performed through a differentiable QP layer to jointly learn a Cholesky-factor residual, which guarantees strict convexity for any network output, and the barrier coefficients. On a surface vessel and a robotic manipulator, the method substantially closes the cost gap to the underlying NLP relative to a minimally invasive safety filter such as BarrierNet, while satisfying the collision-avoidance constraints, achieving 20x-118x speed-ups over NMPC on the nominal benchmarks and up to 256x at longer prediction horizons.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.24270",
+   "title": "Deep State Space Model Predictive Control for Quadrotor Trajectory Tracking",
+   "url": "https://arxiv.org/abs/2612.24270",
+   "authors": [
+    "KyungSoo Kim",
+    "Minseon Gwak",
+    "Hae Seong Lee",
+    "PooGyeon Park"
+   ],
+   "label": "arXiv:2612.24270v1",
+   "primary_category": "eess.SY",
+   "date": "2026-12-16",
+   "summary": {
+    "one_liner": "The paper proposes DSSMPC, a model predictive control framework that uses a deep state space model learned purely from closed-loop trajectory data to predict full quadrotor states and compute constrained optimal control inputs, tested for trajectory tracking in the RotorPy simulator.",
+    "plain": "Drones like quadrotors are hard to steer precisely because their physics is complicated. This paper describes a way to teach a neural network a model of a quadrotor's motion using only recorded flight data, without writing in known physics, and then use that model to plan control commands that keep the drone on a desired path. The authors report testing this in a high-fidelity drone simulator, where it tracked trajectories.",
+    "why": "Combining learned models with predictive control could help control systems that are too complex to model by hand, and the paper claims to be the first to join deep state space models with model predictive control. The text does not give quantitative comparisons with other methods, so its practical advantage is not yet established from this description alone.",
+    "background": "- State-space model: a description of a system using a set of state variables (such as position and velocity) and how they change over time.\n- Model predictive control (MPC): at each step, a controller uses a model to predict future behavior and picks the best control inputs over a short horizon, while respecting limits.\n- Deep state space model: a neural network that contains state-space-style dynamics as building blocks, originally used for sequence modeling.\n- Quadrotor: a four-rotor drone, a standard example of a nonlinear, fast-moving system.\n- Trajectory tracking: making a system follow a prescribed path over time.\n- Closed-loop data: recordings from a system already running under feedback control.\n- Simulator (RotorPy): software that simulates drone physics for testing before hardware.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "State-space representations have been widely used to mathematically model the dynamics of systems. Embedding state-space modules within neural architectures, deep state space models (DSSMs), have demonstrated significant success in sequence modeling. Through the DSSM, in this paper, we propose a deep state space model predictive control (DSSMPC), a novel model predictive control (MPC) framework that pro- vides full-state prediction and optimal control for a quadrotor, a complex dynamical system, along with detailed discussions with a control-theoretic perspective on DSSMs. The prediction model is trained exclusively on trajectory data obtained from a closed- loop control system without incorporating any prior physical knowledge. By formulating an optimization problem based on the prediction model, DSSMPC provides optimal control inputs while ensuring constraint satisfaction. To the best of our knowl- edge, this is the first attempt to integrate DSSMs with MPC, providing a data-driven approach to optimal control of complex systems. The overall Python-based implementation details are illustrated step-by-step. Finally, the DSSMPC is tested on the high-fidelity quadrotor simulator, RotorPy, demonstrating the effectiveness of the proposed method in trajectory tracking tasks.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.19495",
    "title": "Multi-Agent Cautious Model Predictive Control via Distributed Gaussian Processes",
@@ -14,12 +62,12 @@
    "primary_category": "eess.SY",
    "date": "2026-12-15",
    "summary": {
-    "one_liner": "A distributed Gaussian process model predictive control method that lets multiple agents jointly learn residual dynamics via ADMM hyperparameter consensus and robust Bayesian committee aggregation, feeding a cautious MPC formulation, demonstrated on up to twelve quadrotors.",
-    "plain": "This paper looks at how a group of robots, here up to twelve small quadrotor drones, can control themselves well when their models of the physics are imperfect and they affect each other. Each drone learns the gap between its simple model and what actually happens, and the drones share what they learn so they all build a common picture. The authors report better tracking, faster adjustment, a larger safety gap between drones, and control fast enough to run in real time.",
-    "why": "Multi-robot systems in shared airspace or warehouses need controllers that both adapt to unknown effects and stay safely apart, so the approach is relevant to that practical problem. The text reports simulation-style numerical experiments with a theoretical claim about reduced uncertainty; how well it transfers to physical hardware or other settings is not stated.",
+    "ai": true,
     "background": "- Model predictive control (MPC): at each moment, the controller plans a short future path using a model, applies the first step, and repeats.\n- Residual dynamics: the difference between a simple physics model and real behavior, which the method learns from data.\n- Gaussian process (GP): a statistical learning method that predicts a value and also how uncertain that prediction is.\n- Distributed learning: several agents each hold local data and combine results without a central computer.\n- ADMM (alternating direction method of multipliers): an iterative algorithm for agreeing on shared parameters across agents.\n- Robust Bayesian committee machine: a way of merging several local predictions into one global prediction.\n- Cautious MPC: a controller that accounts for prediction uncertainty to keep a safety margin.\n- Quadrotor: a small drone with four rotors.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "A distributed Gaussian process model predictive control method that lets multiple agents jointly learn residual dynamics via ADMM hyperparameter consensus and robust Bayesian committee aggregation, feeding a cautious MPC formulation, demonstrated on up to twelve quadrotors.",
+    "plain": "This paper looks at how a group of robots, here up to twelve small quadrotor drones, can control themselves well when their models of the physics are imperfect and they affect each other. Each drone learns the gap between its simple model and what actually happens, and the drones share what they learn so they all build a common picture. The authors report better tracking, faster adjustment, a larger safety gap between drones, and control fast enough to run in real time.",
+    "why": "Multi-robot systems in shared airspace or warehouses need controllers that both adapt to unknown effects and stay safely apart, so the approach is relevant to that practical problem. The text reports simulation-style numerical experiments with a theoretical claim about reduced uncertainty; how well it transfers to physical hardware or other settings is not stated."
    },
    "abstract": "Multi-agent control under uncertainty is challenging due to model mismatch, disturbances, and inter-agent interactions. We propose a Distributed Gaussian Process-based Model Predictive Control (DGP-MPC) method that enables collaborative learning of residual dynamics while preserving real-time control. The method introduces a two-layer asynchronous coupled architecture that separates distributed GP learning from high-frequency control. Agents achieve consensus on GP hyperparameters using the alternating direction method of multipliers and aggregate local predictions using the robust Bayesian committee machine to obtain a global GP model. The resulting predictive mean and uncertainty are incorporated into a cautious MPC formulation. We further prove that the aggregated predictive uncertainty is reduced relative to local models under mild information conditions. Numerical experiments with up to twelve quadrotors demonstrate improved tracking performance, faster adaptation, a larger inter-agent separation margin, and real-time multi-agent control.",
    "source": "arxiv"
@@ -40,12 +88,12 @@
    "primary_category": "eess.SY",
    "date": "2026-12-15",
    "summary": {
-    "one_liner": "The paper proposes FAIL-MPC, a state-control model predictive controller that learns a state-control invariant set from constraint violations, for deterministic linear systems with polytopic constraints and unknown dynamics.",
-    "plain": "The paper looks at how a controller can keep a machine within safe limits when its exact behavior is not fully known. The authors' method updates a learned \"safe region\" each time the controller would break a constraint, so the same kind of failure is not repeated. They report proofs of several properties and a simple numerical test on a double integrator (a textbook cart-like system).",
-    "why": "Keeping a system safe while learning its dynamics is a central concern in control and robotics, so the approach may be relevant there. The text supports only the claims stated: theoretical guarantees plus validation on one simple example, so its practical reach beyond that setting is unclear.",
+    "ai": true,
     "background": "- Model predictive control (MPC): at each time step, the controller plans a short sequence of future actions over a prediction horizon and applies only the first one.\n- Constraints: limits on states (e.g., position) and controls (e.g., force), here described as polytopes (regions bounded by flat faces).\n- Invariant set: a region where, once the system starts inside, it can stay inside while obeying constraints. A control invariant set allows some control action to keep it there.\n- State-control space: treating the system's state and its input actions together as one combined space.\n- Iterative learning: improving a controller or constraint set using information from past trials.\n- Linear time-invariant system: dynamics described by linear equations that do not change over time; deterministic means no random noise.\n- Double integrator: a simple benchmark system where a point's acceleration is controlled.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The paper proposes FAIL-MPC, a state-control model predictive controller that learns a state-control invariant set from constraint violations, for deterministic linear systems with polytopic constraints and unknown dynamics.",
+    "plain": "The paper looks at how a controller can keep a machine within safe limits when its exact behavior is not fully known. The authors' method updates a learned \"safe region\" each time the controller would break a constraint, so the same kind of failure is not repeated. They report proofs of several properties and a simple numerical test on a double integrator (a textbook cart-like system).",
+    "why": "Keeping a system safe while learning its dynamics is a central concern in control and robotics, so the approach may be relevant there. The text supports only the claims stated: theoretical guarantees plus validation on one simple example, so its practical reach beyond that setting is unclear."
    },
    "abstract": "In this paper, we address the problem of learning invariant sets with model predictive control (MPC) when the dynamics are unknown. We formulate MPC in the joint state-control space and show that constraining the predicted state-control pairs to the maximal state-control invariant set is equivalent to state-space MPC with a terminal maximal control invariant set. We then show that imposing this constraint at every time step ensures safety under any nominal model. Building on this property, we develop FAIL-MPC, which pairs state-control MPC with Failure-Aware Iterative Learning (FAIL) for deterministic linear time-invariant systems with polytopic constraints, so that the constraint set is updated whenever the controller violates the constraints. We prove that FAIL-MPC does not repeat a learned failure, never excludes an admissible invariance-preserving pair, and satisfies the constraints for every nominal model once the learned set is state-control invariant. Numerical experiments on a double integrator validate the proposed approach.",
    "source": "arxiv"

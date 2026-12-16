@@ -1,7 +1,83 @@
 {
  "slug": "embodied-ai",
- "updated": "2026-12-15",
+ "updated": "2026-12-16",
  "papers": [
+  {
+   "uid": "arxiv:2612.24999",
+   "title": "Hierarchical Policy Learning for Dexterous Manipulation: Status and Future",
+   "url": "https://arxiv.org/abs/2612.24999",
+   "authors": [
+    "Yunsong Zhou",
+    "Kailin Li",
+    "Xiaosong Jia",
+    "Xuekun Jiang",
+    "Hangxu Liu",
+    "Chaojian Shi",
+    "Kaipeng Fang",
+    "Jinchuan Shi",
+    "Kaifeng Zhang",
+    "Yunzhe Pan",
+    "Guanqi He",
+    "Xinyu Chen",
+    "Letian Wang",
+    "Jianyu Chen",
+    "Lixin Xu",
+    "Hongyang Li",
+    "Dong Wang",
+    "Lue Fan",
+    "Lixin Yang",
+    "Hongzi Zhu",
+    "Minyi Guo",
+    "Cewu Lu",
+    "Junchi Yan",
+    "Yugang Jiang",
+    "Zhaoxiang Zhang",
+    "Bin Zhao",
+    "Weinan Zhang"
+   ],
+   "label": "arXiv:2612.24999v1",
+   "primary_category": "cs.RO",
+   "date": "2026-12-16",
+   "summary": {
+    "one_liner": "A survey that organizes dexterous robot-hand manipulation into three layers (task decision-making, motion generation, and contact execution), reviews methods and interfaces at each, and argues for contact data and a reusable contact-execution layer as future priorities.",
+    "plain": "This is a review of how robots with multi-fingered, human-like hands learn to handle objects. The authors split such a robot's control system into three levels: deciding what to do, planning how the arm and hand move, and handling the physical contact between fingers and objects. They describe methods at each level and how the levels connect, and they argue that the main difficulty is moving from understanding tasks toward getting physical contact right.",
+    "why": "Dexterous hands are often treated as the key tool for general-purpose robots, so a systems-level map of where current methods sit may help researchers decide where to focus. The paper's claims are the authors' own views rather than tested results, and whether contact data becomes the main bottleneck is something the text argues for but does not establish.",
+    "background": "- Dexterous manipulation: a robot using a multi-fingered hand to grasp, reposition, and use objects.\n- Reinforcement learning: training by trial and error in simulation, rewarded for good outcomes.\n- Learning from demonstration: training a robot by imitating recorded human or teleoperated examples.\n- Vision-language-action (VLA) models: large AI models that map camera images and language instructions to robot actions.\n- World action models (WAMs): models that predict how the world will change in response to actions, used to guide robot behavior.\n- System 0/1/2: a borrowed picture from cognitive science, where System 2 is slow deliberate reasoning, System 1 is fast intuitive motion, and here System 0 denotes low-level contact control.\n- Contact data: recordings of forces, touches, and slips between fingers and objects.",
+    "difficulty": "intermediate",
+    "ai": true
+   },
+   "abstract": "Modeled on the human hand, multi-fingered dexterous hands can directly reuse the tools and manipulation strategies designed for human hands, and are therefore regarded as the key end effector for general-purpose embodied manipulation, whether mounted on humanoid robots or on robot arms. In recent years, simulation-based reinforcement learning, learning from demonstration, and foundation models such as vision-language-action (VLA) models and world action models (WAMs) have each driven the development of dexterous manipulation; however, these works act on different levels of the system, and existing surveys have rarely examined them from a system perspective. This survey divides a dexterous manipulation system into System~2 for task decision-making, System~1 for motion generation, and System~0 for contact execution. We review representative methods at each layer and the interfaces linking adjacent layers, then examine how task annotations, motion trajectories and contact data support training at each layer. On this basis, we put forward three views: a dexterous manipulation system should be layered by responsibility and feedback-loop structure, with System~1 and System~0 separated by the interaction-feedback loop and System~2 and System~1 separated by responsibility; the capability bottleneck of dexterous manipulation is moving down from task understanding at the upper layers to contact execution at the lowest layer; and contact data will become the key resource constraining further progress. Finally, we discuss the construction of a reusable contact-execution layer and the corresponding data and evaluation infrastructure, with the aim of informing future research.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.23888",
+   "title": "INVAR: Randomization-Invariant Visual Representations for Zero-Shot Sim-to-Real",
+   "url": "https://arxiv.org/abs/2612.23888",
+   "authors": [
+    "Sunshine Jiang",
+    "Shuo Cheng",
+    "Francois Robert Hogan",
+    "Matthew Chang",
+    "Tingfan Wu",
+    "Jitendra Malik",
+    "Karen Liu",
+    "Nur Muhammad Mahi Shafiullah",
+    "Akash Sharma"
+   ],
+   "label": "arXiv:2612.23888v1",
+   "primary_category": "cs.RO",
+   "date": "2026-12-16",
+   "summary": {
+    "one_liner": "INVAR trains a self-supervised visual encoder by self-distilling over simulated and robot data under many randomizations, so that a policy trained on plain simulation images with the frozen encoder transfers zero-shot to real robots for dexterous and parallel-gripper manipulation.",
+    "plain": "Robots trained in simulation often fail when moved to the real world because camera images look different in the two settings. This paper proposes a way to teach a robot's vision system to ignore appearance differences, so the robot's decisions depend on what matters for the task. The authors report that policies built on this encoder succeeded about twice as often on real hardware as policies built on standard pretrained encoders trained with conventional domain randomization (0.61 vs. 0.30 mean success for dexterous manipulation, 0.65 vs. 0.32 for parallel-gripper manipulation).",
+    "why": "Sim-to-real transfer is a major bottleneck in robot learning, and the paper suggests that a task-agnostic visual encoder could be reused across tasks instead of redoing randomization for each one. The results are reported on real robots, but the text gives only the summary success rates, so how broadly they generalize to other tasks or robots is not established here.",
+    "background": "- Simulation: computer-generated training environments where robots can practice cheaply.\n- Sim-to-real transfer: moving a policy learned in simulation onto a physical robot; \"zero-shot\" means no extra real-world training.\n- Domain randomization: deliberately varying lighting, textures, and other visual details in simulation so a policy cannot overfit to one look.\n- Visual encoder: the part of a neural network that turns camera images into a compact set of numbers for the decision-making policy.\n- Self-supervised learning and self-distillation: training a network without human labels by having a teacher and student version of the model agree on different views of the same scene.\n- Frozen encoder: a pretrained vision component whose weights are kept fixed while the policy is trained on top of it.\n- Dexterous manipulation: multi-fingered robot hand control; parallel-gripper manipulation: simpler two-jaw grippers.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Humans know to act consistently across real and simulated environments because they can abstract away visual appearance to what matters for the task. Can robots achieve similar visual invariance? We present INVAR, a visual representation for zero-shot sim-to-real transfer. While classic sim-to-real methods rely on task-specific domain randomization (DR) to train visual encoders and action policies, INVAR distills diverse simulation randomizations into an invariant visual encoder that is self-supervised and scalable. It leverages self-distillation over an unlabeled corpus of simulated play data and robot rollouts without requiring real-world images during representation learning. A policy trained purely on nominal simulation data with a frozen INVAR encoder transfers zero-shot to the real world. INVAR nearly doubles the success rate of identical policies built on state-of-the-art pretrained encoders trained with standard DR, across both dexterous manipulation (0.61 vs. 0.30 mean success) and parallel-gripper manipulation (0.65 vs. 0.32). These results demonstrate that decoupling visual invariance into a task-agnostic encoder unlocks scalable, zero-shot sim-to-real transfer, similar to humans. Our website is available at https://xinyunsunshine.github.io/INVAR/.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.21380",
    "title": "DriveDistill: A Unified Distillation Framework for Real-Time Autonomous Driving with Vision-Language-Action Models",
@@ -18,12 +94,12 @@
    "primary_category": "cs.CV",
    "date": "2026-12-15",
    "summary": {
-    "one_liner": "DriveDistill is a unified knowledge-distillation framework that compresses vision-language-action driving models into lightweight students, separating fast vision-only action prediction from optional language generation, and reports results on SimLingo and OmniDrive.",
-    "plain": "Self-driving systems that can also explain their decisions in language are often too heavy to run in real time on a car. This paper describes a way to shrink these large models into smaller \"student\" versions that learn from the original \"teacher\" model. The driving action part runs separately from the slower language explanation, so the car can drive quickly and still produce commentary when needed.",
-    "why": "Real-time driving needs fast decisions, and the authors report that the distilled driving model keeps nearly the same driving score as its teacher on Bench2Drive while running at about 17.48 ms per frame. Whether the approach generalizes beyond the two models tested is something the text claims but only supports with two examples.",
+    "ai": true,
     "background": "- Vision-language-action (VLA) model: a neural network that takes camera input and text, and outputs driving actions plus, optionally, words explaining them.\n- Knowledge distillation: training a smaller model to imitate a larger one, so it keeps most of the performance at lower cost.\n- Inference latency (ms/frame): the time to process one camera frame; under about 33 ms is often needed for ~30 frames per second.\n- Bench2Drive and nuScenes: standard driving benchmarks used to test simulated and real-world driving performance.\n- Driving score: a benchmark metric combining route completion and safety penalties; higher is better.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "DriveDistill is a unified knowledge-distillation framework that compresses vision-language-action driving models into lightweight students, separating fast vision-only action prediction from optional language generation, and reports results on SimLingo and OmniDrive.",
+    "plain": "Self-driving systems that can also explain their decisions in language are often too heavy to run in real time on a car. This paper describes a way to shrink these large models into smaller \"student\" versions that learn from the original \"teacher\" model. The driving action part runs separately from the slower language explanation, so the car can drive quickly and still produce commentary when needed.",
+    "why": "Real-time driving needs fast decisions, and the authors report that the distilled driving model keeps nearly the same driving score as its teacher on Bench2Drive while running at about 17.48 ms per frame. Whether the approach generalizes beyond the two models tested is something the text claims but only supports with two examples."
    },
    "abstract": "Vision-Language-Action (VLA) models enable autonomous driving with interpretable language reasoning, yet their computational demands hinder real-time deployment. We introduce DriveDistill, a unified distillation framework that preserves driving and reasoning capabilities in lightweight student models while decoupling time-critical action prediction from optional post-hoc language generation. Validated across two structurally distinct VLAs, SimLingo and OmniDrive, DriveDistill achieves 4.5x and 8.1x faster vision-language inference, respectively, while accelerating vision-only driving by up to 60.4x and 12.3x relative to full teacher inference. On Bench2Drive benchmark, the distilled vision-only SimLingo retains a driving score of 87.08 versus 87.75 for the teacher, achieving real-time inference at 17.48 ms/frame while allowing post-hoc language explanation. Similarly, on nuScenes, the distilled OmniDrive maintains competitive planning performance while improving language commentary quality. These results establish DriveDistill as a generalizable framework for efficient autonomous driving across diverse VLA architectures while retaining comparable driving and language capabilities.",
    "source": "arxiv"
@@ -45,12 +121,12 @@
    "primary_category": "cs.RO",
    "date": "2026-12-15",
    "summary": {
-    "one_liner": "Reins is an evaluation harness that lets general-purpose AI agents, given camera views and perception tools, write code and output trajectories for closed-loop driving benchmarks in CARLA (Bench2Drive, Fail2Drive), reporting camera-only results and an ablation suggesting trajectory execution matters more than perception.",
-    "plain": "The paper asks whether a general-purpose AI agent, the kind that writes software and runs experiments, can also drive a simulated car. The authors give agents camera images and perception tools, let them write their own code, and have them commit to a driving path in a car simulator. They report that one model does well on two driving test suites using cameras alone, and that with perfect perception every agent drives nearly flawlessly.",
-    "why": "It suggests that general AI agents may be able to handle physical control tasks through tools rather than dedicated driving systems, which is a notable direction if it holds up. The text is a summary, so the strength of the comparisons and how fair the agent setup is cannot be judged from it alone.",
+    "ai": true,
     "background": "- Closed-loop driving benchmark: the car's own actions change what it sees next, tested in a simulator rather than on recorded video.\n- CARLA: an open-source driving simulator; Bench2Drive and Fail2Drive are test suites built on it, the latter focusing on rare, hard scenarios.\n- Camera-only vs. sensor fusion: some driving systems also use LiDAR (laser distance sensing); this paper's headline claim is about camera-only performance.\n- Privileged perception: the agent is given ground-truth information about the scene that a real car would not have, used as an upper-bound check.\n- Trajectory: the planned path and speed the car is commanded to follow.\n- Agentic harness: a wrapper that gives a language-model agent tools, a loop, and a way to submit outputs.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "Reins is an evaluation harness that lets general-purpose AI agents, given camera views and perception tools, write code and output trajectories for closed-loop driving benchmarks in CARLA (Bench2Drive, Fail2Drive), reporting camera-only results and an ablation suggesting trajectory execution matters more than perception.",
+    "plain": "The paper asks whether a general-purpose AI agent, the kind that writes software and runs experiments, can also drive a simulated car. The authors give agents camera images and perception tools, let them write their own code, and have them commit to a driving path in a car simulator. They report that one model does well on two driving test suites using cameras alone, and that with perfect perception every agent drives nearly flawlessly.",
+    "why": "It suggests that general AI agents may be able to handle physical control tasks through tools rather than dedicated driving systems, which is a notable direction if it holds up. The text is a summary, so the strength of the comparisons and how fair the agent setup is cannot be judged from it alone."
    },
    "abstract": "Agents autonomously write software and run experiments, yet struggle to drive, a skill most humans learn in hours. We show that with a simple harness and access to tools, they drive competitively from sensor inputs alone. To evaluate Agentic Autonomous Driving, Reins runs a general-purpose agent on existing closed-loop driving benchmarks: the agent looks at the cameras, calls perception tools, writes its own code, and commits to a driving trajectory. In the CARLA simulator, Gemini 4 Neon sets a new camera-only state-of-the-art result on Bench2Drive ahead of GPT-6.2 Sol and Claude Opus 5.5, and sets a new state-of-the-art on Fail2Drive's long-tail scenarios, ahead of every method that drives from sensors, LiDAR included. With privileged perception, every agent drives nearly perfectly. Explaining how the controller executes trajectories matters more than improving perception. Our code is publicly available at https://valeoai.github.io/Reins/",
    "source": "arxiv"

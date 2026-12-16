@@ -1,7 +1,49 @@
 {
  "slug": "logic",
- "updated": "2026-12-15",
+ "updated": "2026-12-16",
  "papers": [
+  {
+   "uid": "arxiv:2612.24828",
+   "title": "Expanding Universes \\`a la Tarski",
+   "url": "https://arxiv.org/abs/2612.24828",
+   "authors": [
+    "Joseph Eremondi"
+   ],
+   "label": "arXiv:2612.24828v1",
+   "primary_category": "cs.PL",
+   "date": "2026-12-16",
+   "summary": {
+    "one_liner": "A type-theory paper on modelling universes of types à la Tarski inside type theory in an extensible way, combining a category-theoretic criterion for well-founded induction with sized inductive-recursive descriptions.",
+    "plain": "This paper is about how to describe the \"collection of all types\" inside a formal logic system, in a way that can be extended later. The authors split the problem into two parts: a general method for proving that such a collection has a given algebraic structure, and a way of building the collection using descriptions of inductive-recursive data. The text provided is only a short summary, so it does not show the actual results or proofs.",
+    "why": "Type theory underpins many proof assistants and programming languages, so ways of making its foundations extensible may matter to people building them. The excerpt does not say how far the approach reaches, so its significance beyond this setting is unclear.",
+    "background": "- Type theory: a formal logic in which statements are expressed as types and proofs as programs.\n- Universe of types: a type whose elements are themselves types, used to talk about many types at once.\n- Tarski-style universe: a universe where types are coded by separate codes plus a decoding function, as opposed to being directly the elements.\n- Well-founded induction: a proof principle for structures built in layers with no infinite descent.\n- Inductive-recursive definitions: data types defined together with a function over them.\n- Category theory: a framework about objects and structure-preserving maps, used here to state general conditions.\n- Algebraic structure: extra operations and rules on a collection, such as those a model of a logic must satisfy.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "This work examines the problem of modelling type theory in type theory, in a way that is extensible, and how one can go about proving that a universe of types has certain algebraic structures. In doing so, we break the problem into three the following parts: (1) Using category theory to express generic sufficient criteria for when well-founded induction can be used to show an object has some algebraic structure (2) Using descriptions of inductive recursive datatypes to make a sized notion of Universe \\`a la Tarski Tarski, and showing that this makes it a candidate for the generic construction in (1).",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.24449",
+   "title": "The Greatest Unsaturated Hintikka Set for Extensional Type Theory",
+   "url": "https://arxiv.org/abs/2612.24449",
+   "authors": [
+    "Alexander Steen"
+   ],
+   "label": "arXiv:2612.24449v1",
+   "primary_category": "math.LO",
+   "date": "2026-12-16",
+   "summary": {
+    "one_liner": "In extensional type theory with equality as the only logical primitive, the paper identifies the greatest unsaturated acceptable Hintikka set H+ (Steen's construction), gives four equivalent characterizations, and proves decidability and uniqueness results for its Henkin model.",
+    "plain": "This paper studies a formal logic used to check mathematical and computer-verified reasoning. It looks at a specific collection of \"consistent\" sets of statements, due to Steen, and shows there is a largest one. It also shows that a statement fails to belong to this largest collection exactly when a short, mechanical chain of simplifying steps turns it into a plain contradiction.",
+    "why": "The text claims that membership in this largest set is decidable for effective signatures and that it has a unique extensional Henkin model, which is standard and has one individual. It also says earlier presentations by Brown and by Benzmüller, Brown and Kohlhase have no greatest unsaturated Hintikka set, so the result corrects or sharpens those accounts. Its wider relevance beyond this formal setting is not discussed in the text.",
+    "background": "- Type theory: a formal logic in which every term has a type, such as individuals or functions between types.\n- Extensional type theory: functions are equal when they give equal outputs for all inputs; equality is the only logical primitive here.\n- Hintikka set: a set of sentences that is closed under certain rules and is a candidate for describing a model; \"acceptable\" and \"unsaturated\" are technical variants of this notion.\n- Henkin model: a standard kind of semantic model for higher-order logic, used to prove completeness.\n- Beta-eta conversion: rewriting rules for simplifying terms in the lambda calculus.\n- Decidable: there is a mechanical procedure that always answers yes or no.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "In extensional type theory with equality as the sole logical primitive, Steen's unsaturated acceptable Hintikka sets have a greatest member $H^+$ over each signature with a closed individual term. The same maximum is obtained from four conditions. A sentence lies outside $H^+$ precisely when it leads to $\\bot$ by a finite sequence of $\\beta\\eta$-conversions, Boolean projections and functional instantiations at one fixed argument per type. Thus a single sentence witnesses failure of unsaturated extension. Membership in $H^+$ is decidable for effective signatures. Up to isomorphism, $H^+$ has a unique extensional Henkin model. It is standard and has one individual. In the presentations of Brown and of Benzm\\\"uller, Brown and Kohlhase the unsaturated Hintikka sets have no greatest member.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.21609",
    "title": "Order-types of uncountable models of Peano arithmetic",
@@ -13,12 +55,12 @@
    "primary_category": "math.LO",
    "date": "2026-12-15",
    "summary": {
-    "one_liner": "The paper shows that there is a nonstandard model of Peano arithmetic whose order type differs from that of every model of true arithmetic.",
-    "plain": "Peano arithmetic is the standard set of axioms describing the natural numbers 0, 1, 2, and so on. Mathematicians study \"models\" of these axioms, which are other number systems that obey the same rules, and the shape of their ordering can be examined. This paper reports that one such system exists whose ordering shape cannot be matched by any model of true arithmetic. The text given is only a single statement of this result, so the details of how it was proved are not shown here.",
-    "why": "It answers a question about which ordering shapes are possible for number systems that satisfy the basic rules of arithmetic. Its wider connections are not described in the text, so I cannot say more with confidence.",
+    "ai": true,
     "background": "- Peano arithmetic (PA): the standard axioms for the natural numbers.\n- Model: a structure that satisfies a given set of axioms; there can be many non-standard ones.\n- Order type: the shape of a collection under its ordering, ignoring what the elements are.\n- Isomorphic: having the same structure, so that one can be mapped onto the other preserving order.\n- Model of true arithmetic: a model in which every true statement of arithmetic holds, i.e. the standard natural numbers.\n- Uncountable: too large to be listed in a sequence.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The paper shows that there is a nonstandard model of Peano arithmetic whose order type differs from that of every model of true arithmetic.",
+    "plain": "Peano arithmetic is the standard set of axioms describing the natural numbers 0, 1, 2, and so on. Mathematicians study \"models\" of these axioms, which are other number systems that obey the same rules, and the shape of their ordering can be examined. This paper reports that one such system exists whose ordering shape cannot be matched by any model of true arithmetic. The text given is only a single statement of this result, so the details of how it was proved are not shown here.",
+    "why": "It answers a question about which ordering shapes are possible for number systems that satisfy the basic rules of arithmetic. Its wider connections are not described in the text, so I cannot say more with confidence."
    },
    "abstract": "There is a model of PA whose order is not isomorphic to that of any model of true arithmetic.",
    "source": "arxiv"
@@ -34,12 +76,12 @@
    "primary_category": "math.LO",
    "date": "2026-12-15",
    "summary": {
-    "one_liner": "The paper studies first-order theories of type III₁ von Neumann factors within the continuous model theory framework of Ando, Ozawa (the author), Goldbring, Hart, and Sinclair, giving axiomatizations, stratifying theories by asymptotic ratio set, and settling several complexity and classification questions.",
-    "plain": "The paper looks at the logical \"rulebooks\" that describe certain infinite-dimensional algebraic structures called III₁ factors, which come from quantum physics and operator algebra. It writes down explicit rules that characterize these structures and shows that there are infinitely many different universal rule sets and continuum-many different complete theories. It also shows the full theory is effectively enumerable but undecidable, and it finishes an argument showing no complete theory of a III₁ factor is model complete.",
-    "why": "It settles open questions posed by Goldbring and Houdayer and completes an argument of Farah, Jekel, and Pi, so it sharpens our picture of how many distinct logical descriptions these algebras admit. The text does not discuss applications beyond operator algebras and model theory.",
+    "ai": true,
     "background": "- Von Neumann algebras: operator algebras of bounded operators on Hilbert space, the mathematical setting of quantum mechanics.\n- Factors: von Neumann algebras with trivial centre; they are classified into types I, II and III, with type III the most non-commutative-like.\n- III₁ factors: a subclass of type III factors; the asymptotic ratio set is an invariant that separates them.\n- Powers factors: a family of specific type III factors, used as building blocks.\n- Model theory: the study of mathematical structures via first-order logic; a \"theory\" is the set of sentences true in a structure.\n- Universal and ∀∃-axioms: sentence forms describing which substructures or extensions exist; a complete theory decides every sentence.\n- Decidability and model completeness: whether an algorithm can decide truth of all sentences, and whether embeddings between models preserve all truths.\n- Continuous logic: a version of model theory suited to metric structures where truth values vary continuously.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The paper studies first-order theories of type III₁ von Neumann factors within the continuous model theory framework of Ando, Ozawa (the author), Goldbring, Hart, and Sinclair, giving axiomatizations, stratifying theories by asymptotic ratio set, and settling several complexity and classification questions.",
+    "plain": "The paper looks at the logical \"rulebooks\" that describe certain infinite-dimensional algebraic structures called III₁ factors, which come from quantum physics and operator algebra. It writes down explicit rules that characterize these structures and shows that there are infinitely many different universal rule sets and continuum-many different complete theories. It also shows the full theory is effectively enumerable but undecidable, and it finishes an argument showing no complete theory of a III₁ factor is model complete.",
+    "why": "It settles open questions posed by Goldbring and Houdayer and completes an argument of Farah, Jekel, and Pi, so it sharpens our picture of how many distinct logical descriptions these algebras admit. The text does not discuss applications beyond operator algebras and model theory."
    },
    "abstract": "We study theories of $\\mathrm{III}_{1}$ factors in the model theory framework of Ando, the author, Goldbring, Hart, and Sinclair. We give an effective axiomatization of the class of $\\mathrm{III}_{1}$ factors and explicit $\\forall\\exists$-axioms for non-fullness of $\\mathrm{III}_{\\lambda}$ factors for $0 < \\lambda \\leq 1$ and for tensorial absorption of Powers factors by separable $\\mathrm{III}_{1}$ factors. The latter axioms give a stratification of the space of theories of $\\mathrm{III}_{1}$ factors in terms of the asymptotic ratio set. We show that there are infinitely many distinct universal theories of $\\mathrm{III}_{1}$ factors and that the theory of $\\mathrm{III}_{1}$ factors is effectively enumerable but undecidable among other computability-theoretic results. Answering a question of Goldbring and Houdayer, we show that there are continuum many distinct complete theories of $\\mathrm{III}_{1}$ factors. In fact, there are continuum many such theories even among non-full $\\mathrm{III}_{1}$ factors absorbing no Powers factor and having a common universal theory. Finally, we complete an argument of Farah, Jekel, and Pi showing that no complete theory of a $\\mathrm{III}_{1}$ factor is model complete.",
    "source": "arxiv"

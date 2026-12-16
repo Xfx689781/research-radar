@@ -1,7 +1,61 @@
 {
  "slug": "chemistry",
- "updated": "2026-12-15",
+ "updated": "2026-12-16",
  "papers": [
+  {
+   "uid": "arxiv:2612.23659",
+   "title": "A compact physical representation for learning the Kohn-Sham potential",
+   "url": "https://arxiv.org/abs/2612.23659",
+   "authors": [
+    "Jialin Li",
+    "Zechen Tang",
+    "Yang Li",
+    "Yuxiang Wang",
+    "Boheng Zhao",
+    "Honggeng Tao",
+    "Zixu Wang",
+    "Ruijie Xue",
+    "Qiyu Zeng",
+    "Baochun Wu",
+    "Chen Si",
+    "Wenhui Duan",
+    "Yong Xu"
+   ],
+   "label": "arXiv:2612.23659v1",
+   "primary_category": "cond-mat.mtrl-sci",
+   "date": "2026-12-16",
+   "summary": {
+    "one_liner": "The paper introduces a compact, physics-motivated representation of the Kohn-Sham potential, built on the resolution-of-identity method, and integrates it with the DeepH deep-learning Hamiltonian framework to predict electronic structure across a chemically diverse dataset.",
+    "plain": "Computer simulations of materials need to know how electrons are arranged, which is costly to calculate for each new structure. This paper proposes a more compact way to describe the key electronic energy term, cutting the data size by about a factor of 100 while keeping accuracy nearly unchanged. Combined with a neural network, the authors report accurate predictions across tens of thousands of structures containing more than 20 elements, with a reported Hamiltonian error of 0.18 meV.",
+    "why": "Learning electronic structure that transfers across many chemistries would make materials simulation faster for AI-driven discovery. The text suggests the representation design, rather than the model alone, is what matters, but the broader impact is not assessed here.",
+    "background": "- Density functional theory (DFT): a standard quantum-mechanical method for computing a material's electrons and energies.\n- Kohn-Sham potential: the effective energy landscape that electrons feel in DFT.\n- Hamiltonian: the matrix encoding how electrons interact and move in a system; predicting it lets you get electronic properties without a full calculation.\n- Resolution-of-identity (RI) method: a mathematical trick that approximates complicated electron interactions using a smaller set of basis functions.\n- Density functional perturbation theory: extends DFT to respond to small changes such as atomic displacements.\n- Deep learning / neural networks: models trained on data to predict quantities such as the Hamiltonian.\n- Mean absolute error (MAE): the average size of prediction errors, here in meV (millielectronvolts, a very small energy unit).",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Developing universal materials models is central to AI-driven materials discovery, yet transferable learning of electronic structures across vast chemical and structural spaces remains a major challenge. Here we introduce a compact physical representation of the Kohn-Sham potential based on the resolution-of-identity (RI) method, reducing the data size by two orders of magnitude with negligible loss of accuracy. By integrating this representation with the deep-learning density functional theory Hamiltonian (DeepH) framework, we develop DeepH-RI and demonstrate highly accurate, efficient, and transferable electronic-structure learning for both density functional theory and density functional perturbation theory. Remarkably, DeepH-RI achieves state-of-the-art prediction accuracy on a chemically diverse dataset comprising tens of thousands of structures spanning more than 20 elements, yielding a Hamiltonian mean absolute error of only 0.18 meV. These results highlight the key role of physical representation design in advancing universal materials models.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.24821",
+   "title": "Kohn-Sham Density Functional Theory on a Grid Is Ordinary Calculus: From Quadrature Weights to Nuclear Forces",
+   "url": "https://arxiv.org/abs/2612.24821",
+   "authors": [
+    "Shadan Ghassemi Tabrizi"
+   ],
+   "label": "arXiv:2612.24821v1",
+   "primary_category": "physics.chem-ph",
+   "date": "2026-12-16",
+   "summary": {
+    "one_liner": "A tutorial that treats Kohn-Sham density functional theory as a finite, grid-based calculation, deriving the potential, Kohn-Sham matrix, and nuclear gradients by differentiating the computed energy, with notes on grid errors and a small neural-network illustration.",
+    "plain": "This tutorial looks at how standard quantum chemistry software actually computes the energy of molecules. Real programs add up contributions at a finite set of points in space rather than working with abstract mathematical functions. The author shows that, once the grid and basis are fixed, the computed energy is an ordinary function of a finite list of numbers, so the usual rules of calculus apply to it.",
+    "why": "Many practitioners compute forces and matrices with formulas that are not exact derivatives of the energy the program actually reports, so a clear account of what the code is differentiating can help in checking implementations and understanding grid errors. The text does not report new numerical results, and its broader impact is not established from the excerpt alone.",
+    "background": "- Kohn-Sham density functional theory: a standard method for estimating a molecule's electronic energy using an electron density rather than the full wavefunction.\n- Exchange-correlation energy: the hard-to-write-exactly part of that energy, usually approximated by a formula.\n- Quadrature grid: a set of sample points in space with weights, used to approximate integrals numerically.\n- Basis set: a set of mathematical building blocks used to represent electron orbitals.\n- Nuclear gradient (force): the slope of the energy with respect to atomic positions; it drives geometry optimization and molecular dynamics.\n- Stationarity: the condition that the energy does not change to first order under small changes, which yields the equations to solve.\n- Cusp: a sharp kink in a function; a smooth-looking fit can miss it.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Kohn-Sham density functional theory is taught in the language of functional calculus, but a program sums the exchange-correlation energy over grid points and builds matrices and nuclear gradients from derivatives of the energy density. This tutorial starts from the program. Once basis set and quadrature rule are fixed, the computed energy is an ordinary function of finitely many numbers. The partial derivative of the local exchange energy with respect to the density at a grid point, divided by the quadrature weight, is the exchange potential. Derivatives of the computed energy give the Kohn-Sham matrix without second derivatives of the density, the Kohn-Sham equations as stationarity conditions, and nuclear gradients that include the moving grid points and changing weights. On a coarse grid, omitting these terms can bring a gradient closer to the converged value, although it is no longer the derivative of the computed energy: differences of energies on one grid test the implementation, refining the grid tests the grid. A small neural network shows how stationarity simplifies parameter derivatives and how a close fit can hide a cusp.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.20725",
    "title": "A simple and interpretable parameterization route to more accurate density functionals",
@@ -14,12 +68,12 @@
    "primary_category": "physics.chem-ph",
    "date": "2026-12-15",
    "summary": {
-    "one_liner": "A density functional correction built from atom, atom-pair and atom-triple terms, fitted under exact constraints and applied self-consistently, reduces the GMTKN55 WTMAD-2 error of ωB97M-V from 3.239 to 2.389 kcal/mol.",
-    "plain": "Computer models that predict how atoms bond and how molecules behave rely on a formula called a density functional, and even the best versions make consistent mistakes in certain chemical situations. This paper adds a simple, interpretable correction to one of the most accurate existing formulas, built from terms tied to individual atoms and to small groups of nearby atoms. The authors report that this removes about a quarter of the error on a standard benchmark set of chemical reactions.",
-    "why": "Better and more transparent corrections to widely used chemistry models could make routine molecular calculations more reliable, which matters for drug and materials work. The text reports that the gain comes mainly from bond-like element-pair terms, while bond lengths, dipole moments and polarizabilities stay close to the parent functional, but it does not show how well the correction transfers beyond the benchmarks tested.",
+    "ai": true,
     "background": "- Density functional theory (DFT): a standard quantum-mechanics method for estimating molecular energies using the electron density, the cloud of electrons around atoms.\n- Hybrid functional: a DFT formula that mixes in some exact-exchange physics to improve accuracy.\n- ωB97M-V: a specific, highly accurate hybrid-type functional; the paper's starting point.\n- GMTKN55: a benchmark collection of about 55 test sets of chemical energies, summarized by a weighted error score (WTMAD-2, in kcal/mol; lower is better).\n- Fitting and overfitting: the correction's coefficients are tuned to data; the paper tests whether gains hold when training and test molecules are kept separate.\n- Self-consistent: the correction is included in the calculation's iterative solution, not just added afterward.\n- Skala: a machine-learned functional used by the authors as a comparison point.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "A density functional correction built from atom, atom-pair and atom-triple terms, fitted under exact constraints and applied self-consistently, reduces the GMTKN55 WTMAD-2 error of ωB97M-V from 3.239 to 2.389 kcal/mol.",
+    "plain": "Computer models that predict how atoms bond and how molecules behave rely on a formula called a density functional, and even the best versions make consistent mistakes in certain chemical situations. This paper adds a simple, interpretable correction to one of the most accurate existing formulas, built from terms tied to individual atoms and to small groups of nearby atoms. The authors report that this removes about a quarter of the error on a standard benchmark set of chemical reactions.",
+    "why": "Better and more transparent corrections to widely used chemistry models could make routine molecular calculations more reliable, which matters for drug and materials work. The text reports that the gain comes mainly from bond-like element-pair terms, while bond lengths, dipole moments and polarizabilities stay close to the parent functional, but it does not show how well the correction transfers beyond the benchmarks tested."
    },
    "abstract": "Density functional theory underpins much of computational chemistry, yet even the best hybrid functionals err systematically for recurring chemical environments. Here we show that a density functional correction expanded over atoms, atom pairs and atom triples, built on a partition of the electron density into overlapping atomic contributions, removes about a quarter of the error of one of the most accurate hybrid functionals. Linear in its element-specific coefficients, the functional correction is fitted under exact constraints and applied self-consistently. Applied to {\\omega}B97M-V, the resulting {\\lambda}B97M-V density functional lowers the GMTKN55 weighted mean absolute deviation (WTMAD-2) from 3.239 to 2.389 kcal/mol, to 2.393 kcal/mol when no training reaction reuses a polyatomic GMTKN55 molecule, and to 2.519 kcal/mol under the stricter fragment-level rule of the machine-learned functional Skala, which reaches 2.813 kcal/mol. The gain is carried mainly by element-pair terms that act as bond corrections, while bond lengths, dipole moments and polarizabilities stay close to those of the parent functional.",
    "source": "arxiv"
@@ -40,12 +94,12 @@
    "primary_category": "physics.chem-ph",
    "date": "2026-12-15",
    "summary": {
-    "one_liner": "A finite-field extension of the MB-pol water potential, run with classical and quantum-nuclear (path-integral and ring-polymer) molecular dynamics, maps how strong static electric fields order bulk water, arrest its hydrogen-bond network, and destabilize the simulation at field strengths near field-emitter ionization thresholds.",
-    "plain": "Water molecules are tiny electric dipoles, so a strong electric field lines them up, much like a compass needle. This paper uses computer simulations of water under increasingly strong fields to show how the molecules first align, then lock into ice-like arrangements, and finally become unstable. When nuclear quantum effects (the fuzziness of light atoms such as hydrogen) are included, the simulation loses stability at a lower field than when they are ignored.",
-    "why": "The authors connect the simulated instability to field strengths reported in field-emitter experiments, where strong fields are known to ionize matter, so the result bears on how water behaves under extreme fields. The link is only suggestive: the MB-pol model does not describe molecules breaking apart, and the authors frame the instability as a possible sign of an approach to a dissociative regime rather than a demonstrated one.",
+    "ai": true,
     "background": "- Liquid water: molecules form a flexible network of hydrogen bonds, which are weak attractions between a hydrogen on one molecule and an oxygen on another.\n- Electric field and dipole: a field pushes on the positive and negative ends of polar molecules, aligning them; here fields are around 0.3 to 0.5 volts per angstrom (a very strong field).\n- Molecular dynamics (MD): simulating how atoms move over time using a force model; here the force model is MB-pol, a highly accurate description of water's interactions.\n- Path-integral MD (PIMD) and ring-polymer MD (RPMD): approximate ways to include nuclear quantum effects, where light nuclei are treated as spread-out quantum objects rather than points.\n- Ice-like order and six-membered rings: local arrangements of molecules resembling ordinary ice, a sign of partial crystallization.\n- Structure factor: a measure of how regularly molecules are spaced, used to detect order.\n- Ionization and dissociation: tearing electrons off, or splitting molecules apart; MB-pol does not model this.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "A finite-field extension of the MB-pol water potential, run with classical and quantum-nuclear (path-integral and ring-polymer) molecular dynamics, maps how strong static electric fields order bulk water, arrest its hydrogen-bond network, and destabilize the simulation at field strengths near field-emitter ionization thresholds.",
+    "plain": "Water molecules are tiny electric dipoles, so a strong electric field lines them up, much like a compass needle. This paper uses computer simulations of water under increasingly strong fields to show how the molecules first align, then lock into ice-like arrangements, and finally become unstable. When nuclear quantum effects (the fuzziness of light atoms such as hydrogen) are included, the simulation loses stability at a lower field than when they are ignored.",
+    "why": "The authors connect the simulated instability to field strengths reported in field-emitter experiments, where strong fields are known to ionize matter, so the result bears on how water behaves under extreme fields. The link is only suggestive: the MB-pol model does not describe molecules breaking apart, and the authors frame the instability as a possible sign of an approach to a dissociative regime rather than a demonstrated one."
    },
    "abstract": "The response of liquid water to intense electric fields couples molecular polarization, cooperative hydrogen-bond (HB) reorganization, and proton transfer. Here, we develop a finite-field implementation of MB-pol to investigate bulk water using classical molecular dynamics (MD) and path-integral molecular dynamics (PIMD), supplemented by ring-polymer molecular dynamics (RPMD) for approximate quantum dynamics. A static homogeneous field progressively aligns the molecular dipoles and enhances their magnitudes, promotes tetrahedral and six-membered-ring order, suppresses HB exchange and translational motion, and produces persistent orientational correlations. At 0.3 V/A, no sustained translational diffusion is resolved over the analyzed time interval, and orientational and HB correlations become long-lived. Analysis of the oxygen structure factor, local environments, crystalline-cluster connectivity, and HB-ring topology reveals extensive, connected ice-like local order in PIMD simulations at 0.4 V/A, consistent with partial crystallization, with nearly 90% of molecules in ice-like environments and \\sim93% of HB rings being six-membered. This state differs from the amorphous ferroelectric glassy water (f-GW) state previously obtained from ab initio molecular dynamics simulations at 0.15 V/A, showing that field-induced arrest can lead to distinct microscopic structures. MB-pol simulations including quantum fluctuations lose stability between 0.4 and 0.5 V/A, compared with approximately 0.9 V/A with classical nuclei. Although MB-pol does not describe molecular dissociation, its PIMD trajectories lose stability at field strengths close to the ionization thresholds reported in field-emitter experiments. This proximity, together with the observed enhancement of proton-sharing fluctuations, suggests that the loss of stability may signal the approach to a dissociative regime.",
    "source": "arxiv"

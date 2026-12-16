@@ -1,7 +1,49 @@
 {
  "slug": "operator-algebras",
- "updated": "2026-12-15",
+ "updated": "2026-12-16",
  "papers": [
+  {
+   "uid": "arxiv:2612.23100",
+   "title": "Automatic maximality of subdiagonal algebras",
+   "url": "https://arxiv.org/abs/2612.23100",
+   "authors": [
+    "Guoxing Ji"
+   ],
+   "label": "arXiv:2612.23100v1",
+   "primary_category": "math.OA",
+   "date": "2026-12-16",
+   "summary": {
+    "one_liner": "The paper proves that every σ-weakly closed subdiagonal algebra inside a von Neumann algebra, taken with respect to a faithful normal conditional expectation, is automatically maximal.",
+    "plain": "This is a result about special collections of operators, the mathematical objects that generalise matrices acting on spaces. A subdiagonal algebra is a kind of \"triangular\" subcollection of a larger collection of operators, defined relative to a way of averaging them. The paper shows that such a collection, if it is closed in a particular sense, cannot be enlarged without breaking its defining property.",
+    "why": "The text gives only the statement and does not show the proof or its consequences, so its wider importance is unclear from this excerpt. It is likely of interest to specialists studying the structure of operator algebras, where maximality results help classify such subalgebras.",
+    "background": "- Operators: linear maps acting on a space, generalising matrices.\n- Von Neumann algebra: a closed collection of operators that contains the identity and is closed under addition, multiplication and adjoints, in a topology based on weak convergence.\n- Subalgebra: a smaller collection of operators that is itself closed under the algebra operations.\n- Conditional expectation: a projection-like averaging map that sends operators to simpler ones while preserving part of their structure.\n- Subdiagonal algebra: a generalisation of triangular matrices, defined by a conditional expectation.\n- Maximal: no strictly larger subalgebra with the same defining property exists.\n- σ-weakly closed: closed under a standard limit notion for operators.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Let $\\mathcal M$ be a von Neumann algebra and $\\mathfrak A$ a $\\sigma$-weakly closed subdiagonal algebra of $\\mathcal M$ with respect to a faithful normal conditional expectation $\\Phi$. We prove that $\\mathfrak A$ is automatically maximal.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.23201",
+   "title": "Hyperreflexivity and tensor products",
+   "url": "https://arxiv.org/abs/2612.23201",
+   "authors": [
+    "G. K. Eleftherakis"
+   ],
+   "label": "arXiv:2612.23201v1",
+   "primary_category": "math.OA",
+   "date": "2026-12-16",
+   "summary": {
+    "one_liner": "The paper studies how hyperreflexivity and complete hyperreflexivity behave under weak* closed spatial tensor products, proving stability results for abelian von Neumann algebras, injective von Neumann algebras, and a related counterexample on weak* closures of increasing unions.",
+    "plain": "The paper is about a property of collections of operators (linear maps on a space of operators) that says they are fully determined by \"local\" pieces, and about how this property survives when two such collections are combined in a specific way. The authors show that combining with a commutative (abelian) von Neumann algebra keeps the property, with a controlled constant, and that combining with an injective von Neumann algebra keeps the stronger \"complete\" version. They also build a sequence of such algebras with bounded constants whose union fails the property after taking closure.",
+    "why": "The text does not say how these results will be used elsewhere, so their wider importance is unclear from the abstract alone. They refine what is known about when a structural property of operator algebras is preserved by tensor products, which matters for specialists in operator algebra theory.",
+    "background": "- Operator algebra: a closed algebra of bounded linear operators on a Hilbert space (a space with a notion of length and angle).\n- von Neumann algebra: an operator algebra closed in the weak* (pointwise-type) topology; \"abelian\" means its operators commute with each other.\n- Weak* closure: the set of limits taken in a weak topology, enlarging a set of operators.\n- Spatial (tensor) product: a way of combining two operator spaces acting on separate Hilbert spaces into one.\n- Hyperreflexivity: a property saying an operator space is determined by the \"local\" operators that leave its invariant subspaces unchanged, up to a constant; the constant measures how strong this is.\n- Injective von Neumann algebra: a von Neumann algebra with a particularly well-behaved extension property for maps.\n- Complete hyperreflexivity: a matrix-level (operator-space) version of hyperreflexivity.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "We investigate the behaviour of hyperreflexivity and complete hyperreflexivity under the formation of weak* closed spatial tensor products. We show that the tensor product of an abelian von Neumann algebra M and a hyperreflexive operator space X is hyperreflexive, with hyperreflexivity constant at most k(X) + 4. In the case where M is a separably acting maximal abelian selfadjoint algebra and X is a separably acting dual operator algebra, we establish the converse implication. Furthermore, we prove that the tensor product of an injective von Neumann algebra and a completely hyperreflexive operator space is completely hyperreflexive, and obtain an estimate for its complete hyperreflexivity constant. Finally, we construct an increasing sequence of hyperreflexive dual operator algebras with uniformly bounded hyperreflexivity constants whose union has a non-hyperreflexive weak* closure.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.21612",
    "title": "Primeness for von Neumann algebras arising from negatively curved groups",
@@ -13,12 +55,12 @@
    "primary_category": "math.OA",
    "date": "2026-12-15",
    "summary": {
-    "one_liner": "The paper proves that group von Neumann algebras of countable nonamenable exact groups admitting an unbounded quasi-cocycle into a mixing weakly-ℓ² representation (including all countable exact acylindrically hyperbolic groups) are prime, and establishes the infinite-index conjecture from CKP for these groups and their group measure space analogues.",
-    "plain": "This is about operator algebras, which are infinite-dimensional analogues of matrix algebras built from symmetries of a group. The paper asks when such an algebra cannot be split into two independent \"diffuse\" (non-atomic) pieces combined as a tensor product, and it proves that this is impossible for a broad class of groups with negative-curvature-like geometry. The authors also prove a stronger version of a conjecture from earlier work for these groups.",
-    "why": "Primeness results settle whether these algebras have a hidden product structure, which shapes how they can be classified. The text does not indicate wider applications beyond this structural question, so the broader significance is unclear from this text alone.",
+    "ai": true,
     "background": "- Group von Neumann algebra L(G): an algebra of operators built from a countable group G, acting on a Hilbert space.\n- Tensor product: a way of combining two algebras into a larger one, similar to forming pairs of independent systems.\n- Prime: cannot be written as a tensor product of two diffuse (non-atomic, infinite-dimensional-like) algebras.\n- Exact group: a group with a certain approximation property for its operator algebra.\n- Nonamenable group: a group that is 'large' enough that averaging-based invariant measures do not exist.\n- Acylindrically hyperbolic group: a group with negative-curvature-like geometry, generalising free groups and hyperbolic groups.\n- Quasi-cocycle and mixing weakly-ℓ² representation: technical tools from geometric group theory and spectral theory used to encode the geometry.\n- Group measure space algebra L^∞(X,μ) ⋊ G: the analogue built from a measure-preserving action of G on a probability space.\n- Spectral gap argument and infinite-index conjecture: the cited prior techniques and conjecture (CKP) that this paper strengthens.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The paper proves that group von Neumann algebras of countable nonamenable exact groups admitting an unbounded quasi-cocycle into a mixing weakly-ℓ² representation (including all countable exact acylindrically hyperbolic groups) are prime, and establishes the infinite-index conjecture from CKP for these groups and their group measure space analogues.",
+    "plain": "This is about operator algebras, which are infinite-dimensional analogues of matrix algebras built from symmetries of a group. The paper asks when such an algebra cannot be split into two independent \"diffuse\" (non-atomic) pieces combined as a tensor product, and it proves that this is impossible for a broad class of groups with negative-curvature-like geometry. The authors also prove a stronger version of a conjecture from earlier work for these groups.",
+    "why": "Primeness results settle whether these algebras have a hidden product structure, which shapes how they can be classified. The text does not indicate wider applications beyond this structural question, so the broader significance is unclear from this text alone."
    },
    "abstract": "We prove that the group von Neumann algebra $\\mathrm L(G)$ of every countable nonamenable exact group $G$ admitting an unbounded quasi-cocycle into a mixing weakly-$\\ell^2$ orthogonal representation is prime, i.e., it cannot be decomposed as a tensor product of two diffuse von Neumann algebras. In fact, we establish the stronger infinite-index conjecture from \\cite{CKP} for all exact groups in this class, as well as its analogue for group measure space von Neumann algebras $L^\\infty(X,\\mu)\\rtimes G$ arising from free ergodic probability measure preserving actions $G\\curvearrowright(X,\\mu)$. In particular, our results apply to all countable exact acylindrically hyperbolic groups. Our approach combines techniques from geometric group theory developed in \\cite{DGO,HO} and the spectral gap argument from \\cite{CS} with a new averaging technique over one tensor factor.",
    "source": "arxiv"
@@ -34,12 +76,12 @@
    "primary_category": "math.OA",
    "date": "2026-12-15",
    "summary": {
-    "one_liner": "A streamlined C*-algebraic treatment of coherent states on compact quantum groups (covering stabilizer subgroups, resolution of identity, and reproducing kernels), followed by a non-compact example built from an infinite-dimensional representation of the quantum group E_q(2).",
-    "plain": "Coherent states are special families of quantum \"wave\" states that are indexed by points of a space and can be used to rebuild any state as a weighted average. This paper gives a clean, self-contained account of this theory for compact quantum groups, which are noncommutative analogues of symmetry groups. It then builds a new example of such a family on E_q(2), a non-compact quantum version of the Euclidean plane's symmetries, and studies its properties.",
-    "why": "The abstract presents the work mainly as a streamlining of existing theory plus one worked example beyond the compact case, so its value lies in technical groundwork rather than a claimed major result. It may matter to researchers working on quantum symmetry, noncommutative geometry, or quantum physics models, but the text does not say what applications it enables.",
+    "ai": true,
     "background": "- Quantum group: a noncommutative generalization of a symmetry group, studied with operator algebras instead of ordinary functions on a space.\n- C*-algebra: a algebra of bounded operators closed under adjoints and norms; the basic setting for \"operator algebra\" methods.\n- Coherent state: a family of states indexed by points of a homogeneous space, typically generated by rotating or transforming one fixed vector.\n- Stabilizer subgroup: the part of the symmetry group that leaves a given state unchanged; it determines the quotient \"homogeneous space.\"\n- Resolution of identity: an integral formula writing the identity operator as a weighted sum of projections onto coherent states.\n- Reproducing kernel: a function that lets one recover values of functions in the associated space from inner products.\n- Compact vs. non-compact: compact groups have finite total \"volume\" (as in rotations); non-compact ones, like the plane's motions, do not, which creates technical difficulties.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "A streamlined C*-algebraic treatment of coherent states on compact quantum groups (covering stabilizer subgroups, resolution of identity, and reproducing kernels), followed by a non-compact example built from an infinite-dimensional representation of the quantum group E_q(2).",
+    "plain": "Coherent states are special families of quantum \"wave\" states that are indexed by points of a space and can be used to rebuild any state as a weighted average. This paper gives a clean, self-contained account of this theory for compact quantum groups, which are noncommutative analogues of symmetry groups. It then builds a new example of such a family on E_q(2), a non-compact quantum version of the Euclidean plane's symmetries, and studies its properties.",
+    "why": "The abstract presents the work mainly as a streamlining of existing theory plus one worked example beyond the compact case, so its value lies in technical groundwork rather than a claimed major result. It may matter to researchers working on quantum symmetry, noncommutative geometry, or quantum physics models, but the text does not say what applications it enables."
    },
    "abstract": "We present a self-contained and thoroughly streamlined account of the theory of coherent states on compact quantum groups on $\\mathrm{C}^*$-algebra level specifically addressing issues such as the stabilizer (quantum) subgroup of a state and the corresponding quantum homogeneous space, the resolution of identity and the reproducing kernel associated with a family of coherent states. Next, motivated by this theory we construct an example of a family of coherent states on the non-compact locally compact quantum group $\\mathrm{E}_q(2)$. There coherent states arise from a vector in an infinite-dimensional irreducible representation of $\\mathrm{E}_q(2)$. We study the stabilizer subgroup prove the resolution of identity formula and discuss the behavior of the associated reproducing kernel paying close attention to various technical issues arising in the operator algebraic framework.",
    "source": "arxiv"

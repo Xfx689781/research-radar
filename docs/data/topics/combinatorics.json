@@ -1,7 +1,52 @@
 {
  "slug": "combinatorics",
- "updated": "2026-12-15",
+ "updated": "2026-12-16",
  "papers": [
+  {
+   "uid": "arxiv:2612.24401",
+   "title": "Four vertices with $k$ openly disjoint cycles in digraphs",
+   "url": "https://arxiv.org/abs/2612.24401",
+   "authors": [
+    "Junran Yu",
+    "Hong-Jian Lai",
+    "Xiaoyan Zhang"
+   ],
+   "label": "arXiv:2612.24401v1",
+   "primary_category": "math.CO",
+   "date": "2026-12-16",
+   "summary": {
+    "one_liner": "The paper proves Mader's conjecture that in a strongly (k-1)-connected simple digraph with minimum semidegree at least k≥3, at least four vertices each lie on k directed cycles that pairwise share only those two vertices, with four shown to be best possible via Mader's examples.",
+    "plain": "This paper is about networks of one-way links (directed graphs), where the question is how many points sit on several separate one-way loops that touch only at those points. Mader had shown that at least two such points always exist under certain connectivity conditions and guessed that at least four always exist. The paper confirms that guess, and Mader's own examples show that four cannot be improved.",
+    "why": "It settles a specific conjecture of Mader's from 2010, with a sharp bound, so the count of four is exact rather than just an estimate. The text does not say what wider applications it might have, so any connection beyond graph theory is unclear.",
+    "background": "- Graph: a set of points (vertices) joined by links (edges).\n- Digraph: a graph whose links have a direction, like one-way streets.\n- Directed cycle: a closed loop that follows the link directions.\n- Strongly k-connected: removing fewer than k vertices cannot break every directed path between any two vertices.\n- Minimum semidegree: the smallest number of incoming (or outgoing) links over all vertices.\n- Openly disjoint cycles: cycles that share only a designated set of vertices, here exactly two.\n- Conjecture: a claim believed likely but not yet proved; here the paper proves it.\n- Best possible: no larger number works in general, shown by a specific counterexample family.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Let $D$ be a finite simple strongly $(k-1)$-connected digraph with minimum semidegree $\\delta(D)$ at least $k\\ge 3$. Mader proved that at least two vertices of $D$ each lie on $k$ directed cycles that pairwise only these two vertices in common (J. Graph Theory. 63 (2010), 93-105) and conjectured that at least four vertices of $D$ have this property. The bound of four is best possible, as shown by examples of Mader. In this paper, we confirm this conjecture.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.23473",
+   "title": "Mutually disjoint Steiner systems $S(5, 8, 24)$ and $5$-$(24,12,48)$ designs, II",
+   "url": "https://arxiv.org/abs/2612.23473",
+   "authors": [
+    "Makoto Araya",
+    "Masaaki Harada"
+   ],
+   "label": "arXiv:2612.23473v1",
+   "primary_category": "math.CO",
+   "date": "2026-12-16",
+   "summary": {
+    "one_liner": "The paper uses supports of weight-8 and weight-12 codewords of the binary extended Golay code to build 100 mutually disjoint S(5,8,24) Steiner systems and 39 mutually disjoint 5-(24,12,48) designs, including the first simple 5-(24,12,6m) designs for m = 288, 296, 304 and 312.",
+    "plain": "This paper is about arranging many combinatorial designs, which are ways of choosing groups of points from a fixed set so that every small group of points appears in the same number of blocks. Using a known error-correcting code built on 24 positions, the authors build large collections of such designs that share no blocks with one another. The text reports the counts of these collections and says the second construction gives the first examples for four specific sizes.",
+    "why": "Its value lies in explicit constructions and counts within design theory, a field that asks which combinatorial structures exist and how many. The text does not say how these results affect other areas, so any wider connection is unclear from the text alone.",
+    "background": "- Combinatorial design: a collection of blocks (subsets) of a set of points, arranged so that every t-element subset of points lies in the same number of blocks.\n- Steiner system S(5,8,24): a design on 24 points with blocks of size 8, where every 5 points lie in exactly one block.\n- 5-(24,12,48) design: a design on 24 points with blocks of size 12, where every 5 points lie in exactly 48 blocks.\n- Binary extended Golay code: a classical error-correcting code of length 24; its codewords of weight 8 and 12 (number of ones) have supports (sets of positions) that serve as blocks.\n- Mutually disjoint: no two designs in a collection share a block.\n- Simple design: one in which no block is repeated.\n- The \"II\" in the title indicates this is a follow-up to an earlier paper.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Using the supports of codewords of weights $8$ and $12$ in the binary extended Golay code, we construct $100$ mutually disjoint Steiner systems $S(5,8,24)$ and $39$ mutually disjoint $5$-$(24,12,48)$ designs. The second construction yields the first examples of simple $5$-$(24,12,6m)$ designs for $m=288$, $296$, $304$ and $312$.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2608.30869",
    "title": "Exponential random graph models with soft clique constraints",
@@ -14,12 +59,12 @@
    "primary_category": "math.CO",
    "date": "2026-12-15",
    "summary": {
-    "one_liner": "For an exponential random graph model that softly penalises r-cliques (with r at least 3), the paper shows that almost every graph on n vertices is asymptotically (r-1)-partite, and that the model's distributions obey a 0-1 law for first-order logic, for any positive weight, including the multi-clique-size extension.",
-    "plain": "The paper studies a random model for networks, where each possible graph (a set of points joined by links) gets a probability that goes down the more small fully-connected groups of size r it contains. The weight that controls how strongly this is enforced can be any positive number, but it is never zero, so no graph is ruled out. The authors prove that, as the network gets large, a typical random graph from this model splits into r-1 groups with no links inside each group, and that the model's behaviour on simple yes/no logical statements becomes certain (either almost always true or almost always false).",
-    "why": "The result shows that a soft constraint on small cliques still forces a very rigid large-scale structure, and that this structure does not depend on the exact strength of the penalty. It connects extremal graph theory (the multipartite structure of clique-free graphs) with probabilistic logic, where 0-1 laws are a standard way to describe what random structures look like. The text itself does not discuss applications beyond these theoretical links.",
+    "ai": true,
     "background": "- Graph: a set of vertices (points) with edges (links) between some pairs.\n- Clique of size r: r vertices that are all pairwise linked.\n- Exponential random graph model: a probability distribution over graphs where each graph's weight is an exponential of a score, here based on the number of r-cliques; a larger score means lower probability.\n- (r-1)-partite: the vertices can be split into r-1 groups with no edges inside any group.\n- Asymptotically almost surely: with probability tending to 1 as the number of vertices n grows.\n- First-order logic 0-1 law: every statement in a standard logical language about the graph becomes either almost certainly true or almost certainly false as n grows.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "For an exponential random graph model that softly penalises r-cliques (with r at least 3), the paper shows that almost every graph on n vertices is asymptotically (r-1)-partite, and that the model's distributions obey a 0-1 law for first-order logic, for any positive weight, including the multi-clique-size extension.",
+    "plain": "The paper studies a random model for networks, where each possible graph (a set of points joined by links) gets a probability that goes down the more small fully-connected groups of size r it contains. The weight that controls how strongly this is enforced can be any positive number, but it is never zero, so no graph is ruled out. The authors prove that, as the network gets large, a typical random graph from this model splits into r-1 groups with no links inside each group, and that the model's behaviour on simple yes/no logical statements becomes certain (either almost always true or almost always false).",
+    "why": "The result shows that a soft constraint on small cliques still forces a very rigid large-scale structure, and that this structure does not depend on the exact strength of the penalty. It connects extremal graph theory (the multipartite structure of clique-free graphs) with probabilistic logic, where 0-1 laws are a standard way to describe what random structures look like. The text itself does not discuss applications beyond these theoretical links."
    },
    "abstract": "Let $r\\geq3$ be fixed, and let $\\mathbf{G}_n$ be the set of all simple graphs with vertex set $[n]=\\{1,\\ldots,n\\}$. We consider an exponential random graph model which gives higher probability to $G \\in \\mathbf{G}_n$ than to $H \\in \\mathbf{G}_n$ if $G$ has fewer $r$-cliques than $H$. But all graphs in $\\mathbf{G}_n$ have positive probability. The degree to which graphs with fewer $r$-cliques are given higher probability is determined by a fixed positive weight $w$ (which rewards $r$-tuples which are not cliques of $r$ different vertices). We prove that, with the exponential random graph model with parameters $r$ and $w$, asymptotically almost surely as $n \\to \\infty$, a random graph from $\\mathbf{G}_n$ is $(r-1)$-partite. It follows that the sequence of probability distributions, as $n\\to\\infty$, defined by the exponential random graph model with parameters $r$ and $w$ satisfies a 0-1 law for first-order logic. The asymptotic structural properties are independent of the weight $w$ as long as it is positive. We also extend the result to the context of several clique sizes, each one with its own positive weight, and derive that, asymptotically almost surely, a random graph is $(r-1)$-partite where $r$ is the size of the smallest clique, and the sequence of distributions determined by the exponential random graph model with given clique sizes satisfies a 0-1 law for first-order logic.",
    "source": "arxiv"
@@ -35,12 +80,12 @@
    "primary_category": "math.CO",
    "date": "2026-12-15",
    "summary": {
-    "one_liner": "The paper proves that any two non-isomorphic (structurally different) trees are not Ramsey equivalent, meaning no two distinct trees have the same Ramsey properties.",
-    "plain": "This is about graphs, which are networks of dots joined by lines, and in particular trees, which are graphs with no loops. Two graphs are \"Ramsey equivalent\" if they force the same colour patterns when you colour their edges with a fixed number of colours. The paper shows that no two different trees behave this way: every pair of distinct trees can be told apart by this test.",
-    "why": "The text gives only the main statement, so its full scope and methods are not visible here. It belongs to the study of which graph properties Ramsey theory can detect, and a result of this kind settles a question about whether that test identifies trees uniquely.",
+    "ai": true,
     "background": "- Graph: dots (vertices) joined by lines (edges).\n- Tree: a connected graph with no cycles; isomorphic means the same shape up to relabelling.\n- Ramsey theory: the study of how much order must appear when a structure is coloured; a graph G is arrowed by a colour count when every colouring of its edges yields a single-coloured copy of a target graph.\n- Ramsey equivalence: two graphs G and H are equivalent if, for every graph F, G arrows F exactly when H arrows F.\n- Combinatorics: the mathematics of counting and arranging discrete objects.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The paper proves that any two non-isomorphic (structurally different) trees are not Ramsey equivalent, meaning no two distinct trees have the same Ramsey properties.",
+    "plain": "This is about graphs, which are networks of dots joined by lines, and in particular trees, which are graphs with no loops. Two graphs are \"Ramsey equivalent\" if they force the same colour patterns when you colour their edges with a fixed number of colours. The paper shows that no two different trees behave this way: every pair of distinct trees can be told apart by this test.",
+    "why": "The text gives only the main statement, so its full scope and methods are not visible here. It belongs to the study of which graph properties Ramsey theory can detect, and a result of this kind settles a question about whether that test identifies trees uniquely."
    },
    "abstract": "We prove that no two non-isomorphic trees are Ramsey equivalent.",
    "source": "arxiv"

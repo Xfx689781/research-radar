@@ -1,7 +1,51 @@
 {
  "slug": "dynamical-systems",
- "updated": "2026-12-15",
+ "updated": "2026-12-16",
  "papers": [
+  {
+   "uid": "arxiv:2612.24540",
+   "title": "Positive entropy and asymptotic action",
+   "url": "https://arxiv.org/abs/2612.24540",
+   "authors": [
+    "David Bechara Senior"
+   ],
+   "label": "arXiv:2612.24540v1",
+   "primary_category": "math.DS",
+   "date": "2026-12-16",
+   "summary": {
+    "one_liner": "For smooth area-preserving maps of the closed disk with positive topological entropy, the asymptotic mean action (which exists almost everywhere) fails to converge on a set of full Bowen entropy in the disk's interior, with Hausdorff dimension above one and equal to two when area has positive metric entropy.",
+    "plain": "The paper studies how the average \"action\" of a point moving under a repeated area-preserving stirring rule (a map of a disk) behaves over very long times. It is known that this long-run average settles down for almost every starting point. The authors show that when the stirring is chaotic enough (positive topological entropy), there is a large, exceptionally thin-looking set of starting points inside the disk where the average never settles.",
+    "why": "It sharpens the picture of where the usual \"almost every point converges\" guarantee stops, showing the exceptions can be large in a dimension-theoretic sense while still being invisible to every invariant probability measure. The text does not say what wider applications it may have, so its reach beyond this setting is unclear.",
+    "background": "- Area-preserving diffeomorphism: a smooth, invertible map of a region that keeps areas unchanged, like a stirring rule that never compresses fluid.\n- Closed disk: the region including its boundary circle; the paper imposes no boundary condition.\n- Asymptotic mean action: the long-run time average of an action function along orbits of the map.\n- Topological entropy: a measure of how fast orbits diverge or how complex the dynamics is; positive means chaotic-like behaviour.\n- Bowen entropy and Hausdorff dimension: ways of measuring the size of fractal-like sets; dimension can be non-integer, and \"full Bowen entropy\" means the set is as large as the dynamics allows.\n- Invariant probability measure: a way of weighting the space that the map leaves unchanged; \"measure zero for every such measure\" means the set is invisible to all of them.\n- Metric entropy: the entropy of the map with respect to a particular invariant measure (here, area).",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "For a smooth area-preserving diffeomorphism of the closed disk the asymptotic mean action exists almost everywhere. We show that if the map has positive topological entropy, the limit fails to exist on a set of full Bowen entropy in the interior of the disk. This set has measure zero for every invariant probability measure. Its Hausdorff dimension is strictly greater than one, and equals two if area has positive metric entropy. No boundary condition is imposed.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.23825",
+   "title": "Measures of Maximal Entropy for Markov tree-shifts",
+   "url": "https://arxiv.org/abs/2612.23825",
+   "authors": [
+    "Jung-Chao Ban",
+    "Guan-Yu Lai",
+    "Cheng-Yu Tsai"
+   ],
+   "label": "arXiv:2612.23825v1",
+   "primary_category": "math.DS",
+   "date": "2026-12-16",
+   "summary": {
+    "one_liner": "The paper constructs and characterizes measures of maximal entropy for totally transitive Markov tree-shifts with spectral radius one, and proves an escape-rate identity for holes in such systems under positivity and transitivity assumptions.",
+    "plain": "The paper studies symbolic systems whose sequences are arranged on branching trees rather than on a single line, where each branch follows rules set by a transition table. It looks for the most \"spread out\" or maximally random way to choose such configurations, the measure of maximal entropy. It builds such measures, describes them through their behaviour at the endpoints of the trees, and relates how fast trajectories leak through a removed region to a difference in entropy.",
+    "why": "Tree-shifts generalize the familiar shift spaces of dynamical systems to branching structures, so results here extend a well-developed theory to a harder setting. The escape-rate identity links entropy to leakage through holes, a theme that appears in open-system dynamics, though the text does not itself make broader application claims.",
+    "background": "- Entropy (here): a measure of how many distinct patterns a system can produce per unit of size; \"topological entropy\" counts all patterns, \"measure-theoretic entropy\" is for a particular probability distribution.\n- Shift space: the set of all infinite sequences over a finite alphabet that obey forbidden-pattern or transition rules.\n- Tree-shift: the analogue where symbols sit on the nodes of a branching tree instead of a line.\n- Markov measure: a random configuration where each symbol depends only on its parent or neighbour through a transition matrix.\n- Spectral radius one and transitivity: technical conditions on the transition matrix ensuring a unique, well-behaved maximal-entropy structure.\n- Hole and survivor system: removing a set of patterns leaves a subsystem; the escape rate measures how fast orbits leave the original system.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "We study measures of maximal entropy for totally transitive Markov tree-shifts whose generator matrix has no zero row or column and has spectral radius one. Using measure-theoretic entropy normalized by the size of finite subtrees, we construct Markov measures of maximal entropy. We also characterize these measures within the class whose transition matrices depend only on the generator, in terms of their transition matrices on the sinks. Finally, under suitable positivity and transitivity assumptions, we prove that the escape rate through a hole equals the difference between the topological entropies of the original and survivor systems.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.21268",
    "title": "A transitive three dimensional flow with two ergodic measures of maximal entropy",
@@ -14,12 +58,12 @@
    "primary_category": "math.DS",
    "date": "2026-12-15",
    "summary": {
-    "one_liner": "The paper constructs a transitive C-infinity flow with positive speed on a closed smooth 3-dimensional Riemannian manifold that has exactly two ergodic measures of maximal entropy.",
-    "plain": "This is about the long-run behaviour of systems that move steadily through a space, such as a fluid or a clock-like rule applied continuously. The authors build a specific smooth example of such a motion, in three dimensions, in which the most \"typical\" ways of mixing up the motion are exactly two in number. The text itself gives only the statement of the construction, not the details of how it was done.",
-    "why": "Counting the maximal-entropy measures of a system is a way of asking how many distinct equally-complex statistical patterns it can have, and this example shows that the count can be as small as two for a transitive flow. The text does not say more about wider implications, so the broader significance is unclear from this excerpt alone.",
+    "ai": true,
     "background": "- Flow: a continuous rule that moves every point of a space forward in time, like a current in water.\n- Closed smooth 3-dimensional Riemannian manifold: a smooth, bounded, curved 3D space with a way of measuring distances (for example, a 3D torus).\n- Transitive: starting from almost any point, the flow eventually gets arbitrarily close to every other point.\n- Invariant measure: a way of assigning \"how much time\" the flow spends in regions that does not change as the flow runs.\n- Topological entropy: a number measuring how fast the flow creates distinguishable orbits; a measure of maximal entropy is an invariant measure that achieves the largest such rate.\n- Ergodic: an invariant measure that cannot be split into smaller invariant pieces; typical orbits sample it faithfully.\n- C-infinity: infinitely many times continuously differentiable (very smooth).",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The paper constructs a transitive C-infinity flow with positive speed on a closed smooth 3-dimensional Riemannian manifold that has exactly two ergodic measures of maximal entropy.",
+    "plain": "This is about the long-run behaviour of systems that move steadily through a space, such as a fluid or a clock-like rule applied continuously. The authors build a specific smooth example of such a motion, in three dimensions, in which the most \"typical\" ways of mixing up the motion are exactly two in number. The text itself gives only the statement of the construction, not the details of how it was done.",
+    "why": "Counting the maximal-entropy measures of a system is a way of asking how many distinct equally-complex statistical patterns it can have, and this example shows that the count can be as small as two for a transitive flow. The text does not say more about wider implications, so the broader significance is unclear from this excerpt alone."
    },
    "abstract": "This paper constructs a transitive $C^\\infty$ flow with positive speed on a closed three dimensional smooth Riemannian manifold with exactly two ergodic measures of maximal entropy.",
    "source": "arxiv"
@@ -36,12 +80,12 @@
    "primary_category": "math.DS",
    "date": "2026-12-15",
    "summary": {
-    "one_liner": "A KAM theorem for torus flows shows that Diophantine-frequency flows admit C^1 linearization under small, merely continuous, lacunary-Fourier perturbations, with the Fourier support and norm fixed independently of the frequency.",
-    "plain": "The paper studies whether a smooth, quasi-periodic motion on a donut-shaped surface (a torus) keeps its simple, regular behavior when it is slightly disturbed. The authors show that this holds even when the disturbance is only continuous, meaning it can be jagged, provided the disturbance has a special sparse frequency structure. They build a space of such disturbances, including ones that violate any prescribed continuity limit in every direction, and prove that small ones in this space can still be straightened out by a correction term.",
-    "why": "Classical KAM theory usually requires the perturbation to be smooth enough, so this work pushes the regularity requirement down to bare continuity, a lowest level compatible with C^1 conjugacy. The text does not establish wider consequences, so its broader significance beyond this setting is uncertain.",
+    "ai": true,
     "background": "- Torus flow: motion that winds around a donut-shaped surface at a set of frequencies, like a point moving on a rotating wheel.\n- KAM theory: a body of results saying that quasi-periodic motions survive small perturbations if the frequencies are sufficiently non-resonant.\n- Diophantine frequency: a frequency vector that is not too close to rational relations, quantified by an exponent.\n- Continuity and modulus of continuity: how fast a function's values can change over small distances; a modulus mu bounds this rate.\n- C^1 linearization / conjugacy: a smooth change of coordinates that turns the perturbed motion into a simple rigid rotation, preserving time.\n- Fourier series and lacunary (sparse) support: writing a function as a sum of waves, where only widely spaced frequencies appear.\n- Averaging method: a technique that removes fast oscillating parts step by step to simplify the dynamics.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "A KAM theorem for torus flows shows that Diophantine-frequency flows admit C^1 linearization under small, merely continuous, lacunary-Fourier perturbations, with the Fourier support and norm fixed independently of the frequency.",
+    "plain": "The paper studies whether a smooth, quasi-periodic motion on a donut-shaped surface (a torus) keeps its simple, regular behavior when it is slightly disturbed. The authors show that this holds even when the disturbance is only continuous, meaning it can be jagged, provided the disturbance has a special sparse frequency structure. They build a space of such disturbances, including ones that violate any prescribed continuity limit in every direction, and prove that small ones in this space can still be straightened out by a correction term.",
+    "why": "Classical KAM theory usually requires the perturbation to be smooth enough, so this work pushes the regularity requirement down to bare continuity, a lowest level compatible with C^1 conjugacy. The text does not establish wider consequences, so its broader significance beyond this setting is uncertain."
    },
    "abstract": "Beyond the usual arithmetic and regularity conditions, we identify the Fourier structure of the perturbation as a third fundamental factor in classical KAM theory. By exploiting this structure, we establish a KAM theorem for torus flows at the lowest regularity compatible with $C^1$ conjugacy, namely continuity. For any prescribed modulus of continuity $\\mu$, we construct a space of lacunary Fourier series on $\\mathbb{T}^n$, $n\\geqslant2$, containing arbitrarily small perturbations that violate $\\mu$ in every coordinate direction. Nevertheless, for each Diophantine frequency, every sufficiently small perturbation in this space admits a time-preserving $C^1$ linearization via a modifying term. Moreover, both the Fourier support and the norm are fixed independently of the frequency and its Diophantine exponent. A key technical innovation in the proof is a new blockwise averaging--KAM scheme. To our knowledge, this is the first KAM theorem for such a class of merely continuous perturbations.",
    "source": "arxiv"

@@ -1,7 +1,62 @@
 {
  "slug": "signal-processing",
- "updated": "2026-12-15",
+ "updated": "2026-12-16",
  "papers": [
+  {
+   "uid": "arxiv:2612.23943",
+   "title": "An AI scientist for verifiable wireless communications research",
+   "url": "https://arxiv.org/abs/2612.23943",
+   "authors": [
+    "Yuan Guo",
+    "Zixiang Ren",
+    "Xianghao Yu",
+    "Han Hu",
+    "Liang Hong",
+    "Jie Xu"
+   ],
+   "label": "arXiv:2612.23943v1",
+   "primary_category": "cs.AI",
+   "date": "2026-12-16",
+   "summary": {
+    "one_liner": "WiScientist is an AI research agent that pairs an off-the-shelf LLM coding agent with a separate controller and research contract to autonomously run, verify, and document wireless communications studies using statistical channel models and ray tracing.",
+    "plain": "This paper describes an AI system that tries to do wireless communications research on its own: it picks open questions, runs simulations, and writes up manuscripts. The authors add a supervising \"controller\" and a set of written rules that force the AI to fix its benchmarks in advance, check its results, and link every reported number to the code that produced it. Across six 6G wireless topics, the system completed 40 studies, and the authors report that all 40 could be traced and rerun.",
+    "why": "It is a concrete attempt to make AI-generated research checkable rather than just fluent, which matters as automated science spreads. The text reports comparisons against the same agent without the controller, but the evaluation relies on language models as graders and on a single set of six topics, so the broader reliability is not yet established.",
+    "background": "- 6G: the proposed sixth generation of cellular wireless networks.\n- Statistical channel model: a mathematical description of how radio signals randomly fade and scatter, used instead of measuring every case.\n- Ray tracing: simulating radio propagation by following rays through a digital map of a specific site, such as buildings in a city.\n- Optimization-based system design: choosing system settings (like power or beam direction) to maximize a performance measure.\n- LLM coding agent: a large language model that writes and runs code with some autonomy.\n- Traceability and reproducibility: whether each reported number links to its computation, and whether rerunning the code gives the same result.\n- Preregistration: fixing the benchmarks and pass criteria before experiments run, to limit cherry-picking.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Automating wireless communications research requires mathematically and physically consistent models, realistic channel simulations, and verifiable results. Here we present WiScientist, a wireless AI scientist that autonomously identifies open problems in the literature, conducts studies, and produces manuscripts accompanied by code, numerical data, and verification records. WiScientist supports optimization-based system design and performance analysis using statistical channel models and site-specific ray tracing. It pairs an off-the-shelf large language model coding agent with an independent research harness comprising a research contract and a controller. The contract governs problem identification and formulation, algorithm design, code generation, and tool use, and requires simulation-based validation of all analytical results. The controller enforces the contract, preregisters benchmarks and performance criteria before experimentation, verifies results, and links each reported numerical result to its computation. Across six research topics in sixth-generation (6G) wireless communications, WiScientist completed 40 studies, of which 34 resulted in manuscripts recommended for acceptance by the Stanford Agentic Reviewer. All 40 studies yielded results that were traceable to their underlying computations and reproducible by rerunning the associated code. Without the controller, the same coding agent achieved traceability in 29 of 35 completed studies and reproducibility in 17. Given only research problem statements, the agent achieved traceability in 6 of 40 studies and reproducibility in 24. On a 100-point rubric assessing manuscript quality, traceability, and reproducibility, evaluations by eight language models yielded a mean score of 81.4 for WiScientist, compared with 74.5 for the agent without the controller and 70.2 for the agent given only problem statements.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.24040",
+   "title": "InFORM: InSAR Foundation Model for Observation and Risk Monitoring",
+   "url": "https://arxiv.org/abs/2612.24040",
+   "authors": [
+    "Ashutosh Tiwari",
+    "Manoochehr Shirzaei",
+    "Jonathan Lucy",
+    "Carmen Atkins",
+    "Mahmoud Reshadati Jobeni",
+    "Oluwaseyi Dasho",
+    "Abhishek Anand",
+    "Leonard Ohenhen",
+    "Susanna Werth"
+   ],
+   "label": "arXiv:2612.24040v1",
+   "primary_category": "eess.SP",
+   "date": "2026-12-16",
+   "summary": {
+    "one_liner": "The paper introduces InFORM, a foundation model aimed at learning from multi-temporal satellite InSAR ground-deformation time series rather than from ordinary satellite imagery, for use across regions and monitoring applications.",
+    "plain": "Satellites with radar can measure how the ground slowly moves over time, for example near cities, coastlines, volcanoes and fault lines. This paper describes a general-purpose model built to learn from these ground-movement records instead of from ordinary photographs of the surface. The provided text is only the opening motivation, so it does not say what the model achieves.",
+    "why": "Most existing large Earth-observation models are trained on images, which capture how the surface looks rather than how it moves, so a model trained on displacement records could be relevant to hazard and infrastructure monitoring. The text does not show any results, so its practical value is unconfirmed.",
+    "background": "- InSAR (interferometric synthetic aperture radar): a satellite technique that compares radar passes over the same area to detect millimetre-to-centimetre changes in ground height.\n- Ground deformation: slow sinking, rising or sliding of the Earth's surface, caused by things like groundwater pumping, volcanic activity, earthquakes or landslides.\n- Time series: a sequence of measurements taken repeatedly over time at the same place.\n- Foundation model: a large model trained on broad data so it can be adapted to many downstream tasks.\n- Earth-observation models: AI models trained on satellite data for environmental and geographic tasks.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Satellite interferometric synthetic aperture radar (InSAR) records ground deformation across cities, coasts, volcanoes and fault zones, yet its multi-temporal observations remain difficult to exploit across regions and applications. Most Earth-observation foundation models learn from satellite imagery rather than geodetic displacement time series, capturing surface appearance and spatial context rather than the evolution of crustal or structural motion.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.22156",
    "title": "Correlated Rayleigh Fading Modeling and Evaluation of Near-Field XL-MIMO Systems",
@@ -14,12 +69,12 @@
    "primary_category": "eess.SP",
    "date": "2026-12-15",
    "summary": {
-    "one_liner": "The paper proposes a correlation-based stochastic channel model for near-field XL-MIMO links, with closed-form spatial correlation matrices for uniform planar arrays and an effective degrees-of-freedom analysis under Rayleigh fading.",
-    "plain": "Future wireless systems may use very large antenna arrays, which pushes communication into the \"near-field\" zone close to the array, where simple far-field assumptions break down. This paper builds a statistical model of how radio signals behave in that zone, including scattering from multiple clusters of objects and correlated shadowing that follows 3GPP standards. The authors derive formulas for how the antenna elements are correlated, which are cheap to compute, and analyze the effective degrees of freedom.",
-    "why": "Accurate channel models are needed to test and design the large arrays that next-generation networks may rely on, and cheap closed-form expressions make system-level simulation practical. The text does not report simulation results or comparisons with measurements, so its practical impact is not yet established from this description alone.",
+    "ai": true,
     "background": "- Antenna array: a group of antennas that work together to send and receive signals.\n- MIMO (multiple-input multiple-output): using many antennas at both ends of a link to carry more data.\n- XL-MIMO: an extremely large version with very many antenna elements.\n- Near-field vs far-field: close to an array, wave curvature matters and the distance to each element differs; far away, waves can be treated as flat.\n- Rayleigh fading: a standard statistical model of signal strength fluctuating randomly due to reflections when there is no dominant direct path.\n- Spatial correlation: how similar the signals at nearby antennas are.\n- Shadowing: slow signal variation caused by large obstacles; \"spatially consistent\" means nearby users see similar shadowing.\n- 3GPP: the standards body for cellular networks.\n- Degrees of freedom: roughly, the number of independent signal channels a link can support.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The paper proposes a correlation-based stochastic channel model for near-field XL-MIMO links, with closed-form spatial correlation matrices for uniform planar arrays and an effective degrees-of-freedom analysis under Rayleigh fading.",
+    "plain": "Future wireless systems may use very large antenna arrays, which pushes communication into the \"near-field\" zone close to the array, where simple far-field assumptions break down. This paper builds a statistical model of how radio signals behave in that zone, including scattering from multiple clusters of objects and correlated shadowing that follows 3GPP standards. The authors derive formulas for how the antenna elements are correlated, which are cheap to compute, and analyze the effective degrees of freedom.",
+    "why": "Accurate channel models are needed to test and design the large arrays that next-generation networks may rely on, and cheap closed-form expressions make system-level simulation practical. The text does not report simulation results or comparisons with measurements, so its practical impact is not yet established from this description alone."
    },
    "abstract": "Traditional wireless communication systems have predominantly operated in the far-field region of antenna arrays. However, the deployment of extremely large multiple-input multiple-output (XL-MIMO) arrays is expected to shift future wireless communication toward the radiative near-field, which may extend over distances of several hundred meters. This transition introduces new challenges and opportunities for improving wireless network capacity. One major challenge is the absence of stochastic channel models that accurately characterize the propagation environment and enable reliable statistical performance evaluation. This issue is particularly relevant at lower carrier frequencies, where modeling the near-field channel using only a small number of propagation paths may not adequately reflect realistic propagation conditions. To address this limitation, this paper develops a novel correlation-based stochastic near-field channel model. The proposed model characterizes key spatial properties of the channel by incorporating multiple scattering clusters across both the angular and distance domains, and accounting for spatially consistent correlated shadowing in accordance with 3GPP specifications. Closed-form expressions for the spatial correlation matrix of a uniform planar array are developed, offering extremely low computational complexity and enabling efficient large-scale system-level performance evaluation, which is essential for algorithm design and optimization in XL-MIMO systems. Moreover, a theoretical analysis of the effective degrees-of-freedom is devised, showcasing the performance limits of near-field communication over a fading channel.",
    "source": "arxiv"
@@ -36,12 +91,12 @@
    "primary_category": "eess.SP",
    "date": "2026-12-15",
    "summary": {
-    "one_liner": "The paper introduces POEM, an estimator that jointly recovers the sparsity order and the component variances of a sparse signal from repeated compressed measurements taken with one fixed sparse binary sensing matrix.",
-    "plain": "The paper addresses a practical problem in compressed sensing: a signal is measured in a compressed way, but the number of important components (its sparsity) and their strengths are unknown. The authors use the energy of each measurement row, which follows a mixture of chi-squared distributions, to estimate how many components matter and how strong they and the background noise are. The text reports simulation results, including an error of about 2% for 20 dB SNR and 125 observation rounds with a known-noise version of the estimator.",
-    "why": "Knowing the sparsity in advance is often assumed in compressed sensing, so estimating it from the measurements themselves could matter for applications where it is unknown, such as the channel and microscopy examples the paper mentions. The text does not establish how well it works outside the simulated cases, and the comparisons are described only as favourable for the tested cases.",
+    "ai": true,
     "background": "- Compressed sensing: recovering a signal from far fewer measurements than its length, provided the signal is sparse (mostly zeros).\n- Sparsity order: the number of nonzero (significant) components in the signal.\n- Sparse binary sensing matrix: a measurement matrix whose entries are mostly 0 with a few 1s, so each measurement sums a small subset of signal entries.\n- Row degree: the number of 1s in each row of that matrix; here it is constant.\n- Orthogonal Matching Pursuit (OMP): a standard greedy algorithm for reconstructing sparse signals.\n- Chi-squared distribution: the distribution of a sum of squared Gaussian values, used here for the energy of each measurement row.\n- SNR (signal-to-noise ratio), in dB: a measure of signal strength relative to noise; 20 dB means signal power is 100 times noise power.\n- Monte Carlo simulation: repeated random trials used to estimate performance numerically.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The paper introduces POEM, an estimator that jointly recovers the sparsity order and the component variances of a sparse signal from repeated compressed measurements taken with one fixed sparse binary sensing matrix.",
+    "plain": "The paper addresses a practical problem in compressed sensing: a signal is measured in a compressed way, but the number of important components (its sparsity) and their strengths are unknown. The authors use the energy of each measurement row, which follows a mixture of chi-squared distributions, to estimate how many components matter and how strong they and the background noise are. The text reports simulation results, including an error of about 2% for 20 dB SNR and 125 observation rounds with a known-noise version of the estimator.",
+    "why": "Knowing the sparsity in advance is often assumed in compressed sensing, so estimating it from the measurements themselves could matter for applications where it is unknown, such as the channel and microscopy examples the paper mentions. The text does not establish how well it works outside the simulated cases, and the comparisons are described only as favourable for the tested cases."
    },
    "abstract": "The number of measurements required to reconstruct a signal using compressed sensing is dependent on the signal's sparsity order. In many applications, the true sparsity order of the signal of interest as well as the coefficients' distribution are unknown. In this paper, we develop a method called POEM (Profile Occupancy Energy Mixture) to estimate the sparsity order of a sparse signal as well as the variances of its components from multiple measurements with the same fixed sparse binary sensing matrix (BSM) of constant row degree. The coefficients of the signal are assumed to be independent Gaussian random variables, with distinct variances for the significant and background coefficients. Then, the row energies of the measurements have a hypergeometric mixture of chi-squared distributions. The parameters of this mixture, namely, the variance of the non-zero coefficients and the variance of the background noise, as well as the sparsity order of the signal, are estimated simultaneously. An empirical equation, obtained from the results of several Monte Carlo simulations, is used to determine the number of Gaussian measurements that are required to reconstruct a signal of given dimension and sparsity order using the Orthogonal Matching Pursuit (OMP) algorithm. The error of the sparsity order estimate using the 'known noise' estimator is about 2% for 20 dB SNR and 125 observation rounds. Comparatively, other methods such as BSOE and KBSOE have lower estimation errors than Ravazzi's methods for the test cases considered in this paper. The proposed estimator is also tested on signals with time-varying sparsity, compressible DeepMIMO channel responses, and single-molecule localization microscopy (SMLM) images.",
    "source": "arxiv"

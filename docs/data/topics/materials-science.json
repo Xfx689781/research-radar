@@ -1,7 +1,59 @@
 {
  "slug": "materials-science",
- "updated": "2026-12-15",
+ "updated": "2026-12-16",
  "papers": [
+  {
+   "uid": "arxiv:2612.24453",
+   "title": "Rethinking the amplified spontaneous emission threshold in semiconductor thin films",
+   "url": "https://arxiv.org/abs/2612.24453",
+   "authors": [
+    "Georg Merklin",
+    "Enzo Jean-Woldemar",
+    "Isabelle Hantonne",
+    "Fabrice Mathevet",
+    "Chihaya Adachi",
+    "Arnaud Jollivet",
+    "S\\'ebastien Forget",
+    "S\\'ebastien Ch\\'enais"
+   ],
+   "label": "arXiv:2612.24453v1",
+   "primary_category": "physics.optics",
+   "date": "2026-12-16",
+   "summary": {
+    "one_liner": "The paper argues that experimentally measured amplified spontaneous emission (ASE) thresholds in optically pumped organic, perovskite, and quantum-dot thin films are measurement-dependent pseudo-thresholds, and proposes analytical conversion to an intrinsic waveguide-transparency threshold supported by combined experiments and numerical modeling.",
+    "plain": "Researchers developing new light-emitting materials often judge their laser potential by the point where a thin film starts to emit strongly amplified light when hit by a pulsed light source. This paper says that point depends on how the measurement is set up, so it can overstate the true value by more than tenfold. The authors use experiments on organic semiconductors and computer simulations to define a more rigorous threshold and show how to convert measured numbers into a standard, comparable value.",
+    "why": "Thresholds like this guide which materials get pursued for electrically driven lasers, so a biased benchmark could send effort in the wrong direction. The text suggests the proposed conversion could make cross-study comparisons more reliable, though its practical uptake is not shown here.",
+    "background": "- Amplified spontaneous emission (ASE): light from a material that is strongly boosted as it travels through it, a step before full laser action.\n- Threshold: the pump intensity at which this amplified output begins; a common figure of merit for lasing potential.\n- Pump: the external light pulse that excites the material.\n- Stripe: a narrow band of excitation light; its length and width shape how light is guided and amplified.\n- Waveguide loss: how much light is lost per unit length as it travels in a passive film.\n- Transparency threshold: the pump level at which the material neither absorbs nor amplifies light overall, treated here as the intrinsic value.\n- Pseudo-threshold: an apparent threshold that depends on the setup rather than the material itself.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "In the race towards electrically driven lasers based on organic semiconductors, hybrid perovskites, or colloidal quantum dots, the Amplified Spontaneous Emission (ASE) threshold is widely used to evaluate the lasing potential and guide material development. However, the lack of a rigorous physical definition limits its reliability as a quantitative figure of merit and may lead to erroneous measurements. Here we combine experiments on organic semiconductors with predictive numerical modeling to establish a framework for defining and determining ASE thresholds in optically pumped thin films excited by a narrow stripe. We show that the experimental ASE onset is a measurement-dependent pseudo-threshold rather than an intrinsic material property and can exceed the true value by more than one order of magnitude. While we identify waveguide transparency as the natural ASE threshold, pseudo-thresholds are governed by the product of stripe length and passive waveguide loss coefficient, while the stripe width only has a minor influence. The pump pulse duration affects transparency in a predictable manner. Finally, we show that measured thresholds can be converted into an intrinsic transparency threshold by simple analytical expressions, enabling ASE thresholds to become a robust metric for benchmarking emerging lasing materials.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.24955",
+   "title": "Enhancement of exchange interactions and spin-driven polarization at iodine vacancies in monolayer NiI$_2$",
+   "url": "https://arxiv.org/abs/2612.24955",
+   "authors": [
+    "Ali Ghojavand",
+    "Eric Bousquet",
+    "Cem Sevik",
+    "Milorad V. Milo\\v{s}evi\\'c"
+   ],
+   "label": "arXiv:2612.24955v1",
+   "primary_category": "cond-mat.mtrl-sci",
+   "date": "2026-12-16",
+   "summary": {
+    "one_liner": "First-principles and extended spin-Hamiltonian calculations show that iodine vacancies in monolayer NiI2 raise the neighboring exchange coupling about fifteenfold, switch on Dzyaloshinskii-Moriya interactions, and increase the spin-induced polarization, with the net polarization rising 44% when vacancy concentration goes from 0.15% to 1.4%.",
+    "plain": "This paper looks at a two-dimensional magnet, a single atomic layer of nickel and iodine, that can also carry an electric polarization because of how its magnetic spins are arranged. The authors study what happens when an iodine atom is missing from the lattice, using computer simulations of the electronic structure and of the magnetic interactions. They report that a missing iodine makes the nearby magnetic coupling much stronger and lets a twisting magnetic interaction appear that is absent in the perfect crystal, which boosts the local electric polarization.",
+    "why": "Weak electric polarization is a known limit for spin-driven multiferroics, so a defect-based way to strengthen it, if it holds up, could matter for designing thin-film magnetoelectric devices. The text is a theory and simulation study only; it reports no experiments, so how well these predictions transfer to real samples is not established here.",
+    "background": "- Multiferroic: a material with more than one ordered property, here magnetic order and electric polarization at once.\n- Type-II multiferroic: electric polarization is produced by a specific magnetic spin arrangement, not present independently.\n- Magnetoelectric coupling: linkage between magnetic and electric behavior, so a magnetic change can shift polarization and vice versa.\n- Exchange interaction: the energy term that makes neighboring spins align or anti-align; a stronger value means more robust magnetic order.\n- Dzyaloshinskii-Moriya interaction: a twisting interaction between spins that tends to produce tilted or chiral spin patterns; it is forbidden in the perfect lattice here by symmetry.\n- Vacancy: a missing atom in a crystal lattice; these are native defects that form during growth.\n- First-principles calculations: quantum-mechanical simulations that compute material properties from basic physics without fitted experimental inputs.\n- Spin Hamiltonian: a simplified energy model describing how spins interact on a lattice.\n- e_g states: a set of nickel d-orbital electron states that sit near the band gap and are affected by the vacancy.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Type-II multiferroics, in which ferroelectricity is driven by spin order, offer intrinsically strong magnetoelectric coupling but suffer from a weak electric polarization. Using monolayer NiI$_2$ as a model system, we show that native iodine vacancies can overcome this limitation. Combining first-principles calculations with an extended spin Hamiltonian, we find that an iodine vacancy pulls Ni $e_g$ states into the band gap, boosting the neighboring exchange fifteenfold and switching on Dzyaloshinskii--Moriya interactions forbidden in the pristine lattice. This local reconstruction triples the spin-induced polarization at the vacancy. Remarkably, this atomic-scale amplification persists at the macroscopic scale, where raising the vacancy concentration from 0.15\\% to 1.4\\% enhances the net polarization by 44\\%, establishing the vacancy density as a control parameter for engineering 2D multiferroics.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.19557",
    "title": "AIMS-Matter: An AI Agent for First-Principles Calculations in Materials Science",
@@ -19,12 +71,12 @@
    "primary_category": "cs.AI",
    "date": "2026-12-15",
    "summary": {
-    "one_liner": "AIMS-Matter is an LLM-driven agent that plans and runs first-principles (DFT-style) electronic-structure workflows by calling tools for structure building, input preparation, cluster job management, and result analysis, demonstrated on bulk silicon bands, H adsorption on Pt(111), and silicon phonons and lattice thermal conductivity.",
-    "plain": "Computer simulations that predict how materials behave at the atomic level take a lot of tedious setup, checking, and running on computing clusters. This paper describes an AI assistant that lets a researcher describe such a simulation in ordinary language; a language model then plans the steps and uses software tools to build the atomic model, prepare the input files, run the jobs, and analyze the output. The authors show it on three examples: the electronic band structure of silicon, hydrogen sticking to a platinum surface, and the vibrations and heat conduction of silicon.",
-    "why": "Routine simulation setup is slow and error-prone, so a tool that automates it while keeping results traceable to the underlying calculations could save researchers time. The text presents it as infrastructure for materials research; it does not report measured speed-ups or accuracy comparisons, so its practical value is not yet established from this text alone.",
+    "ai": true,
     "background": "- First-principles calculation: predicting material properties directly from quantum mechanics, without fitted experimental parameters.\n- Electronic band structure: how electron energy levels vary with direction in a crystal; it determines whether a material conducts electricity.\n- Adsorption on a surface: a molecule such as hydrogen binding to a solid surface, here a platinum (111) crystal face; important in catalysis.\n- Phonons: quantized lattice vibrations; they govern heat flow, and lattice thermal conductivity measures how well a solid conducts heat through them.\n- Defects and lattice dynamics: imperfections in crystals and how atoms move; these are two of the three research domains the tool supports.\n- Large language model (LLM) agent: an AI system that interprets requests and chooses which software tools to call, in sequence.\n- Compute cluster: shared networked computers on which large simulation jobs are queued and run.",
     "difficulty": "intermediate",
-    "ai": true
+    "one_liner": "AIMS-Matter is an LLM-driven agent that plans and runs first-principles (DFT-style) electronic-structure workflows by calling tools for structure building, input preparation, cluster job management, and result analysis, demonstrated on bulk silicon bands, H adsorption on Pt(111), and silicon phonons and lattice thermal conductivity.",
+    "plain": "Computer simulations that predict how materials behave at the atomic level take a lot of tedious setup, checking, and running on computing clusters. This paper describes an AI assistant that lets a researcher describe such a simulation in ordinary language; a language model then plans the steps and uses software tools to build the atomic model, prepare the input files, run the jobs, and analyze the output. The authors show it on three examples: the electronic band structure of silicon, hydrogen sticking to a platinum surface, and the vibrations and heat conduction of silicon.",
+    "why": "Routine simulation setup is slow and error-prone, so a tool that automates it while keeping results traceable to the underlying calculations could save researchers time. The text presents it as infrastructure for materials research; it does not report measured speed-ups or accuracy comparisons, so its practical value is not yet established from this text alone."
    },
    "abstract": "We present AIMS-Matter, an AI agent that lets researchers use natural language to set up and run first-principles calculations. A large language model interprets user requests and plans workflows. AIMS-Matter then calls specialized tools to build atomic structures, prepare and check input files, manage cluster jobs, and analyze results. Researchers can use these tools individually or combine them in an end-to-end workflow. Currently, AIMS-Matter supports foundational electronic-structure calculations alongside three active research domains---catalysis, defects, and lattice dynamics. We illustrate these workflows with three examples: band-structure calculations for bulk silicon, hydrogen adsorption on Pt(111), and calculations of silicon phonons and lattice thermal conductivity. AIMS-Matter automates routine setup, execution, and analysis while allowing researchers to specify the physical model and trace reported results back to the underlying calculations. By connecting reusable tools for first-principles calculations, AIMS-Matter aims to serve as computational infrastructure for materials research.",
    "source": "arxiv"
@@ -41,12 +93,12 @@
    "primary_category": "cond-mat.mtrl-sci",
    "date": "2026-12-15",
    "summary": {
-    "one_liner": "Evaluates whether DFT+U+J corrections with linear-response parameters, and three practical ways of handling environment-dependent U and J values, can give reliable point-defect formation energies, transition levels and concentrations in non-magnetic ZrO2, HfO2 and TiO2.",
-    "plain": "Computer simulations of materials often struggle to predict the tiny imperfections, called defects, that control how an oxide material behaves electrically. This paper tests a cheaper simulation correction, DFT+U+J, on three oxides: zirconia, hafnia and titania. The authors found that three practical ways of setting the correction's parameters gave reasonable results for zirconia and hafnia, while the simplest default approach gave physically implausible numbers.",
-    "why": "Hybrid functionals are accurate but expensive, so a cheaper method that works for defects could save substantial computing time. The text reports that the titania results still differ from the most reliable literature for shallow defect levels, so the method is not yet a general replacement.",
+    "ai": true,
     "background": "- Density functional theory (DFT): a standard quantum-mechanical method for estimating material energies from first principles.\n- Hubbard U and Hund J: extra correction terms that improve how DFT treats electrons in d or f orbitals; here they are computed by linear response rather than fitted to experiment.\n- Band gap: the energy needed to make a material conduct electricity; accurate gaps matter for defect physics.\n- Point defect: a single missing, extra or swapped atom in a crystal, e.g. an oxygen vacancy.\n- Formation energy and transition level: the energy cost of creating a defect, and the energies at which it changes charge state; these set defect concentrations.\n- Hybrid functional: a more accurate but computationally costly alternative to DFT+U+J.\n- Shallow defect level: a defect state lying close to a band edge, where electrons are only weakly bound.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "Evaluates whether DFT+U+J corrections with linear-response parameters, and three practical ways of handling environment-dependent U and J values, can give reliable point-defect formation energies, transition levels and concentrations in non-magnetic ZrO2, HfO2 and TiO2.",
+    "plain": "Computer simulations of materials often struggle to predict the tiny imperfections, called defects, that control how an oxide material behaves electrically. This paper tests a cheaper simulation correction, DFT+U+J, on three oxides: zirconia, hafnia and titania. The authors found that three practical ways of setting the correction's parameters gave reasonable results for zirconia and hafnia, while the simplest default approach gave physically implausible numbers.",
+    "why": "Hybrid functionals are accurate but expensive, so a cheaper method that works for defects could save substantial computing time. The text reports that the titania results still differ from the most reliable literature for shallow defect levels, so the method is not yet a general replacement."
    },
    "abstract": "Recent advances have shown that first-principles DFT+U techniques, such as DFT+U+J with parameters from linear response, are capable of high bandgap accuracy in transition metal oxides at a fraction of the computational cost of hybrid functionals. Extending the use of these functionals to defect calculations could save computational resources, but there is limited knowledge on whether such techniques are capable of reliably modelling defect energies. Furthermore, the use of separate U and J values for the same atomic species in different chemical environments, within the same system, can introduce significant errors into formation energy calculations. In this work, for ZrO2, HfO2, and TiO2, we compare calculated defect properties for PBE, DFT+U+J, and prior results from the literature. For ZrO2 and HfO2, we identify three different practical methods that address the environment-dependent U and J value problem acceptably well, unlike the default na\\\"ive approach that yields unphysical defect formation energies. Our proposed techniques all yield formation energies, transition levels and defect concentration predictions that, while not identical to each other, are qualitatively in line with literature values. In TiO2, the formation energies are reasonably accurate, yet the localisation behaviour differs from that of the most reliable literature comparators, indicating a remaining difficulty for DFT+U+J with shallow defect levels.",
    "source": "arxiv"

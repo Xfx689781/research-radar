@@ -1,7 +1,50 @@
 {
  "slug": "pde",
- "updated": "2026-12-15",
+ "updated": "2026-12-16",
  "papers": [
+  {
+   "uid": "arxiv:2612.24927",
+   "title": "Dispersion for the wave equation outside a general strictly convex obstacle in R^3 - with Dirichlet or Neumann boundary conditions",
+   "url": "https://arxiv.org/abs/2612.24927",
+   "authors": [
+    "Oana Ivanovici"
+   ],
+   "label": "arXiv:2612.24927v1",
+   "primary_category": "math.AP",
+   "date": "2026-12-16",
+   "summary": {
+    "one_liner": "The paper proves frequency-localized dispersive (pointwise decay) estimates for the three-dimensional wave equation outside a smooth strictly convex obstacle with Dirichlet boundary conditions, and a free-space dispersive estimate for the Neumann problem that yields loss-free global Strichartz estimates.",
+    "plain": "This is about how waves, such as sound or light, spread out after bouncing around a smooth, rounded object in three-dimensional space. The authors show that the wave's strength at a point decays in a controlled way over time, for any pair of starting and observed points, which earlier work had left open for this setting. For the alternative boundary condition (Neumann), they obtain a related decay result that gives a clean set of space-time bounds with no loss.",
+    "why": "Decay estimates of this kind are the basic tools for proving that solutions behave well over long times, so closing a gap left open by Smith and Sogge matters for the field. The text does not discuss applications beyond the mathematics itself, so wider significance is unclear from the abstract alone.",
+    "background": "- Wave equation: a PDE describing how waves propagate through space and time.\n- Obstacle problem: waves travel in the region outside a solid body, which reflects them.\n- Strictly convex: the obstacle is rounded everywhere, with no flat or concave parts.\n- Dirichlet and Neumann boundary conditions: two standard rules for what happens at the obstacle's surface (the solution vanishes there, or its normal derivative vanishes there).\n- Dispersive estimate: a bound showing that the wave's size at a point decays as time grows.\n- Strichartz estimates: space-time integrability bounds for waves, indexed by pairs (p, q); the critical line 1/p + 1/q = 1/2 is a special family of these pairs.\n- Frequency localization: restricting attention to waves of a chosen oscillation rate.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "We consider the wave equation outside a smooth strictly convex obstacle in dimension three. The Strichartz estimates of Smith and Sogge for the Dirichlet problem left open the question of pointwise decay in this setting. We prove the frequency-localized estimate uniformly in the source and observation points and for all times. We also obtain the free-space dispersive estimate for the Neumann problem. For Neumann waves this yields global Strichartz estimates without loss, including all finite pairs on the critical line 1/p+1/q=1/2.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.23578",
+   "title": "An Elementary Derivation of the Fundamental Solution of the Wave Equation in All Dimensions",
+   "url": "https://arxiv.org/abs/2612.23578",
+   "authors": [
+    "Ming Yang",
+    "Xiao-Liu Wang"
+   ],
+   "label": "arXiv:2612.23578v1",
+   "primary_category": "math.AP",
+   "date": "2026-12-16",
+   "summary": {
+    "one_liner": "The paper gives a self-contained, elementary derivation of the fundamental solution of the wave equation in every integer dimension, using spherical coordinates in Fourier space, exponential regularization, and the complex power function, and explains Huygens' principle through the branching of z^((n-1)/2).",
+    "plain": "The wave equation describes how waves such as sound or light spread out from a point source. This paper shows how to find its basic building-block solution, the \"fundamental solution,\" in any number of spatial dimensions using only single-variable calculus rather than specialized tools. It also explains why waves behave differently in odd and even dimensions: in odd dimensions a sharp wavefront passes through and leaves, while in even dimensions a lingering wake remains.",
+    "why": "The author claims the derivation needs no Bessel functions, distribution theory, or radial transform formulas, which may make this standard result accessible to students. The text does not discuss applications or new results beyond the derivation itself, so its wider significance is unclear from the excerpt.",
+    "background": "- A \"wave equation\" is a differential equation describing how disturbances travel through space and time.\n- A \"fundamental solution\" is the response to a single sharp point impulse, from which other solutions can be built.\n- \"Dimension\" here means the number of spatial directions (1D, 2D, 3D, and so on).\n- Fourier space: a way of rewriting a function in terms of its frequencies, which makes some differential equations easier to solve.\n- Dirac delta: an idealized point impulse, handled by limits of smooth approximations.\n- Huygens' principle: the idea that a wave's effect at a point can be understood from wavefronts; sharp fronts occur in odd dimensions and wakes in even ones.\n- Complex power function: raising a complex number to a fractional power, which can have branches (multiple values around a loop).",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "We give an elementary, self-contained derivation of the fundamental solution for the wave equation in every integer dimension. The argument uses only single-variable calculus: spherical coordinates in Fourier space, exponential regularization, and the complex power function. Huygens' principle---sharp wavefronts in odd dimensions, wakes in even ones---is seen to arise from the single-valuedness or branching of $z^{(n-1)/2}$, because the exponent $(n-1)/2$ is an integer when $n$ is odd and a half-integer when $n$ is even (Figure~\\ref{fig:branch}). No Bessel functions, special-function identities, the theory of tempered distributions, or radial transform formulas are needed; the only limiting processes used are the classical approximate identities for the Dirac delta, and the passage to the limit is justified by explicit elementary estimates.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.22659",
    "title": "Regularity theory for nonhomogeneous nonlocal equations with degenerate weights",
@@ -14,12 +57,12 @@
    "primary_category": "math.AP",
    "date": "2026-12-15",
    "summary": {
-    "one_liner": "The paper proves regularity results (local boundedness, Harnack and weak Harnack inequalities, local Hölder continuity, and semicontinuity) for solutions of nonhomogeneous purely nonlocal weighted fractional p-Laplace equations with Muckenhoupt A_p weights, using De Giorgi–Moser techniques.",
-    "plain": "This is a mathematical paper about a family of equations that describe how a quantity spreads or balances when interactions happen at a distance, with the spreading rate and the \"weight\" of the space changing from place to place. The authors give conditions on the extra forcing term that let them show that solutions stay bounded, behave in a controlled way across neighborhoods, and vary smoothly enough (Hölder continuously). According to the text, they also obtain new weak Harnack inequalities and semicontinuity results, even for the simpler version of the equation without the forcing term.",
-    "why": "Results of this kind are the foundation that tells you when solutions of these equations are well-behaved, which matters for any analysis that relies on them. The text says the work extends this theory to the nonhomogeneous case and to new weak Harnack and semicontinuity results; I cannot judge from the abstract alone how far this goes beyond prior work in the field.",
+    "ai": true,
     "background": "- Partial differential equations (PDEs): equations relating a function to its rates of change in space.\n- Nonlocal operators: the value at one point depends on values across a region, not just nearby points, unlike the ordinary Laplacian.\n- Fractional p-Laplacian: a nonlocal, nonlinear generalization of the usual diffusion operator; the exponent p controls how the diffusion speed depends on the gradient, and s in (0,1) sets the order of nonlocality.\n- Muckenhoupt A_p weights: a class of weight functions that can vary in space while keeping key analytic (averaging and inequality) properties.\n- Nonhomogeneous term F(x,u): an extra forcing term added to the equation.\n- Regularity: properties such as boundedness and continuity of solutions.\n- De Giorgi–Moser theory: classical technique for deriving these regularity bounds from energy-type estimates.\n- Harnack inequality: a two-sided control stating that a nonnegative solution's values at nearby points are comparable.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The paper proves regularity results (local boundedness, Harnack and weak Harnack inequalities, local Hölder continuity, and semicontinuity) for solutions of nonhomogeneous purely nonlocal weighted fractional p-Laplace equations with Muckenhoupt A_p weights, using De Giorgi–Moser techniques.",
+    "plain": "This is a mathematical paper about a family of equations that describe how a quantity spreads or balances when interactions happen at a distance, with the spreading rate and the \"weight\" of the space changing from place to place. The authors give conditions on the extra forcing term that let them show that solutions stay bounded, behave in a controlled way across neighborhoods, and vary smoothly enough (Hölder continuously). According to the text, they also obtain new weak Harnack inequalities and semicontinuity results, even for the simpler version of the equation without the forcing term.",
+    "why": "Results of this kind are the foundation that tells you when solutions of these equations are well-behaved, which matters for any analysis that relies on them. The text says the work extends this theory to the nonhomogeneous case and to new weak Harnack and semicontinuity results; I cannot judge from the abstract alone how far this goes beyond prior work in the field."
    },
    "abstract": "In this article, we establish regularity results for the following class of purely nonlocal weighted quasilinear equations induced by the fractional $p$-Laplace operator with Muckenhoupt $A_p$ weights $w$, that is $$ (-\\Delta_{p,w})^s\\,u=\\mathcal{F}(x,u)\\text{ in }\\Omega, $$ where $(-\\Delta_{p,w})^s$ is the weighted fractional $p$-Laplace operator and $\\Omega\\subset \\mathbb{R}^n$ is a bounded domain with $n\\geq 2$, and the parameters $s\\in(0,1)$,\\, $p\\in(1,\\infty)$. We provide sufficient conditions on the nonhomogeineity $\\mathcal{F}$ to deduce regularity results including local boundedness, Harnack inequalities, local H\\\"older continuity, and semicontinuity properties. These results significantly advances the regularity theory for nonlocal weighted equations by addressing the nonhomogeneous setting and establishing new weak Harnack inequalities and semicontinuity results even for the associated homogeneous equation. Our approach is based on the De-Giorgi-Moser theory.",
    "source": "arxiv"
@@ -35,12 +78,12 @@
    "primary_category": "math.AP",
    "date": "2026-12-15",
    "summary": {
-    "one_liner": "The paper proves Schaeffer's generic regularity conjecture for the classical obstacle problem in dimension six: for almost every parameter in a suitable continuous family of solutions, the interior free boundary is locally real analytic.",
-    "plain": "The obstacle problem asks for the shape of an elastic membrane pressed against a fixed obstacle, and the boundary where the membrane separates from the obstacle is the free boundary. This paper studies that boundary in six-dimensional space and shows that, for almost all members of a suitable family of such solutions, the boundary is smooth in the strong sense of being locally real analytic.",
-    "why": "The result settles a conjecture of Schaeffer for one specific dimension, which tells us the \"generic\" smoothness picture holds there. The text does not say how far the methods extend to other dimensions, so its wider reach is unclear.",
+    "ai": true,
     "background": "- Obstacle problem: finding the lowest-energy surface constrained to stay above a fixed obstacle; it models elastic membranes, fluid filtration and some optimal-control problems.\n- Free boundary: the unknown interface between the region where the solution touches the obstacle and the region where it does not.\n- Regularity: how smooth a boundary or solution is; \"locally real analytic\" means it is locally given by convergent power series, which is very smooth.\n- Generic / for almost every parameter: holding for all parameter values except a set of measure zero (in a sense, a negligible set).\n- Dimension six: the number of spatial coordinates in which the problem is posed.\n- Schaeffer's conjecture: a conjecture from the 1970s-era literature that such free boundaries are generically analytic; the text attributes it to Schaeffer without further detail.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The paper proves Schaeffer's generic regularity conjecture for the classical obstacle problem in dimension six: for almost every parameter in a suitable continuous family of solutions, the interior free boundary is locally real analytic.",
+    "plain": "The obstacle problem asks for the shape of an elastic membrane pressed against a fixed obstacle, and the boundary where the membrane separates from the obstacle is the free boundary. This paper studies that boundary in six-dimensional space and shows that, for almost all members of a suitable family of such solutions, the boundary is smooth in the strong sense of being locally real analytic.",
+    "why": "The result settles a conjecture of Schaeffer for one specific dimension, which tells us the \"generic\" smoothness picture holds there. The text does not say how far the methods extend to other dimensions, so its wider reach is unclear."
    },
    "abstract": "We prove Schaeffer's generic regularity conjecture for the classical obstacle problem in dimension six. For continuous increasing families of solutions whose boundary data increase at least linearly on compact subsets of their positivity sets, the interior free boundary is locally real analytic for almost every parameter.",
    "source": "arxiv"

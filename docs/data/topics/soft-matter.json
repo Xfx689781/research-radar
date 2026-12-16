@@ -1,7 +1,56 @@
 {
  "slug": "soft-matter",
- "updated": "2026-12-15",
+ "updated": "2026-12-16",
  "papers": [
+  {
+   "uid": "arxiv:2612.24461",
+   "title": "Symmetry breaking and directed motion of vesicle-based modular microswimmers",
+   "url": "https://arxiv.org/abs/2612.24461",
+   "authors": [
+    "Niklas Glatthorn",
+    "Selcan Karaz",
+    "Robin Bebon",
+    "Gaurav Gardi",
+    "Metin Sitti",
+    "Thomas Speck"
+   ],
+   "label": "arXiv:2612.24461v1",
+   "primary_category": "cond-mat.soft",
+   "date": "2026-12-16",
+   "summary": {
+    "one_liner": "A schematic model shows that a giant unilamellar vesicle (GUV) paired with a passive microparticle can self-propel under an electric field when non-reciprocal electrohydrodynamic flows and steric contacts break the symmetry of the assembly.",
+    "plain": "Researchers study tiny, cell-like bubbles of fatty membrane (vesicles) that, when paired with small particles in an electric field, can move on their own. Recent experiments showed these pairings form swimming units, but the physics behind the motion was unclear. This paper builds a simplified model of the electric-field fluid flows and physical contact between the parts, and finds that uneven flows around the pair can push the structure in one direction.",
+    "why": "Getting soft, deformable compartments to move autonomously is a real challenge for microrobotics, and the paper offers a theoretical explanation for a recently observed effect. The text describes only a schematic model, so how well it matches real experiments is not established here.",
+    "background": "- Giant unilamellar vesicle (GUV): a micron-scale sphere enclosed by a single fatty membrane, often used as a simple model of a cell.\n- Microparticle: a tiny passive bead that does not move by itself.\n- Electrohydrodynamic flow: fluid motion induced when an electric field acts on charges in the surrounding liquid.\n- Non-reciprocal interaction: a force where A pushes B differently than B pushes A, which can produce net motion even with no external driving.\n- Steric interaction: the physical repulsion that occurs when two objects cannot overlap.\n- Symmetry breaking: when a symmetric arrangement becomes asymmetric, allowing a preferred direction of motion to appear.\n- Modular microswimmer: a swimmer built from separate interchangeable parts that are assembled together.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Giant unilamellar vesicles (GUVs) constitute a promising platform for microrobotic applications, yet achieving autonomous motility of these highly deformable compartments remains challenging. Recent experiments [Adv. Mater. 38, e12036 (2026)] demonstrate that under applied electric fields, GUVs and passive microparticles can self-assemble into self-propelling modular microswimmers. Nevertheless, the physical mechanisms driving this emergent directed motion remain theoretically elusive. Here, we study a schematic model combining planar electrohydrodynamic flows with direct steric interactions to model these GUV--microparticle assemblies. We demonstrate that self-propulsion can emerge through non-reciprocal hydrodynamic forces arising from asymmetric field-induced flows around the composite structure. Our results offer a framework for exploiting non-reciprocal interactions in soft active matter and informing the design of reconfigurable, cell-like microrobots.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.23253",
+   "title": "Topology-Aware Neural Graph Operator (TANGO): Learning the topology-mechanics map of disordered polymer networks",
+   "url": "https://arxiv.org/abs/2612.23253",
+   "authors": [
+    "Arman Moussavi",
+    "Ahmet Burak Yildirim",
+    "Sinan Keten"
+   ],
+   "label": "arXiv:2612.23253v1",
+   "primary_category": "cond-mat.soft",
+   "date": "2026-12-16",
+   "summary": {
+    "one_liner": "TANGO is a graph-based neural operator that takes the undeformed connectivity of an end-linked polymer network plus a strain value and predicts the resulting stress, trained on coarse-grained mechanical simulations, and is used for screening and inverse design of network topologies.",
+    "plain": "The paper looks at how the tangled, randomly connected web of molecular links inside a rubber-like polymer determines how it stretches, stiffens, and breaks. The authors train a machine-learning model on simulations of such networks so that, given a network's starting layout and a stretch level, it predicts the stress the network will feel. They report that the model handles stretching, stiffening under strain, and fracture in one pass, and that it can search for network layouts whose separately simulated behavior matches a target curve.",
+    "why": "",
+    "background": "- Polymer network: long molecular chains joined at crosslinks, as in rubber or hydrogels.\n- Topology: which chains connect to which, not the exact shape; entanglements are chains that cannot pass through each other.\n- Stress-strain curve: how much force per area a material resists as it is stretched; its shape shows stiffness, strain hardening and fracture.\n- Coarse-grained simulation: a simplified molecular model that trades fine atomic detail for speed.\n- Surrogate model: a fast learned approximation of a slow simulation.\n- Graph neural network: a model that operates on nodes and links, suited to networks of connections.\n- Inverse design: starting from a desired property and searching for a structure that produces it.\n- Predictive uncertainty: the model's estimate of how confident it is, flagging unfamiliar structures.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "The disordered molecular connectivity of crosslinks and entanglements governs polymer network mechanics, making their topology-to-constitutive-response relationship difficult to model and exploit for design. Molecular simulation can resolve this relationship but remains costly for design-scale exploration. Machine-learning models typically compress network structure into averaged variables or predict individual properties. We introduce TANGO, a topology-aware neural graph operator that learns from coarse-grained end-linked polymer mechanical deformation simulations to map an undeformed topology, conditioned on strain, to its stress response. TANGO captures elasticity, strain hardening, and fracture in a single forward pass with predictive uncertainty. Its learned representation organizes networks by constraint density and connectivity, revealing when structural novelty limits reliability. TANGO evaluates 20,000 topologies at over seven orders of magnitude lower cost than simulation. Most importantly, TANGO enables inverse design from mechanics to molecular structure, identifying networks whose independently simulated responses reproduce target curves.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.21698",
    "title": "Quantification of elastic anisotropy for differentiating myoblasts based on nematic liquid crystal modeling",
@@ -15,12 +64,12 @@
    "primary_category": "physics.bio-ph",
    "date": "2026-12-15",
    "summary": {
-    "one_liner": "The paper quantifies how the elastic anisotropy (direction-dependent stiffness toward splay versus bend deformation) of differentiating myoblasts changes, by fitting cell alignment data around a topological defect to a nematic liquid crystal model.",
-    "plain": "Muscle precursor cells (myoblasts) line up in patterns that resemble the molecules in liquid crystals, the material in LCD screens. The authors looked at how these cells align around a point where the pattern swirls, before and after they begin to mature into muscle cells. By fitting a mathematical model to the measured alignment, they estimated that the cells' preference for bending over splaying decreases as differentiation proceeds.",
-    "why": "Cell alignment in tissues is often explained with models borrowed from liquid crystals, and those models usually assume fixed material properties. This work suggests the properties may shift during differentiation, and that the shift is consistent with growing actin filaments, though the text itself only offers this as a suggestion.",
+    "ai": true,
     "background": "- Nematic liquid crystal: a state where rod-like units align along a common direction, as in LCD displays.\n- Topological defect: a point or line where the alignment pattern cannot be smoothly continued, such as a swirl or vortex in the pattern.\n- Splay and bend: two ways an aligned pattern can be distorted; splay fans lines apart, bend curves them.\n- Elastic anisotropy: the difference in stiffness between these distortions; a ratio of their costs.\n- Myoblast differentiation: the process by which muscle precursor cells mature and elongate.\n- Actin filaments: long protein fibers in the cell skeleton that help set cell shape and can grow longer.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The paper quantifies how the elastic anisotropy (direction-dependent stiffness toward splay versus bend deformation) of differentiating myoblasts changes, by fitting cell alignment data around a topological defect to a nematic liquid crystal model.",
+    "plain": "Muscle precursor cells (myoblasts) line up in patterns that resemble the molecules in liquid crystals, the material in LCD screens. The authors looked at how these cells align around a point where the pattern swirls, before and after they begin to mature into muscle cells. By fitting a mathematical model to the measured alignment, they estimated that the cells' preference for bending over splaying decreases as differentiation proceeds.",
+    "why": "Cell alignment in tissues is often explained with models borrowed from liquid crystals, and those models usually assume fixed material properties. This work suggests the properties may shift during differentiation, and that the shift is consistent with growing actin filaments, though the text itself only offers this as a suggestion."
    },
    "abstract": "In the field of active nematics, significant attention has recently been focused on modeling myoblast alignment as nematic liquid crystals, where the nematic alignment is determined by elastic anisotropy based on splay and bend deformations. Although existing studies assumed constant elastic anisotropy, the elastic anisotropy of myoblasts may vary as they elongate during differentiation, similar to the case of the polymerization of actin filaments. Here, we quantify the elastic anisotropy of myoblasts during differentiation by fitting experimental data on cell alignment around a topological defect to a theoretical model. We observed a difference in cell alignment around a topological defect before and after differentiation. Furthermore, our results reveal a statistically significant decrease in elastic anisotropy, indicating that cell populations change toward favoring bend deformation as differentiation progresses. Our findings suggest that the decrease in elastic anisotropy during myoblast differentiation is consistent with an actin filament system, considering the elongation of cytoskeletal filaments.",
    "source": "arxiv"
@@ -40,12 +89,12 @@
    "primary_category": "cond-mat.soft",
    "date": "2026-12-15",
    "summary": {
-    "one_liner": "A continuum model with one-way coupling between a Belousov–Zhabotinsky reaction–diffusion system and growth mechanics shows how a traveling chemical wave redistributes twist in a pre-twisted self-oscillating gel, and how the resulting torque–rotation cycle can yield net mechanical work.",
-    "plain": "This paper studies a soft gel strip that is twisted in advance and driven by a chemical wave that travels along it, making parts of the gel swell and shrink in turn. Using computer simulations and a simplified mathematical model, the authors reproduce the twist pattern seen in experiments and find that swelling can sometimes make a region twist less rather than more. They also report that the twisting motion traces a repeating torque-versus-rotation loop, which in principle lets the gel do net mechanical work each cycle.",
-    "why": "The work addresses how local swelling in a soft material can be turned into directional, repeated motion, which is relevant to designing soft actuators. The text supports the modeling and design claims, but it does not show a working device, so practical impact remains unclear from this text alone.",
+    "ai": true,
     "background": "- Self-oscillating gel: a polymer gel that swells and shrinks periodically on its own when a chemical reaction runs through it.\n- Belousov–Zhabotinsky (BZ) reaction: a chemical reaction whose products form traveling waves, like rings or fronts moving through a liquid.\n- Reaction–diffusion: a model of how chemicals react and spread through space, producing such waves.\n- Pre-twist: the gel is already twisted before the wave starts, so swelling changes how much it twists.\n- Torsional rigidity: how strongly a rod resists being twisted.\n- Torque and rotation: the twisting force applied and the angle the gel turns through.\n- Finite element simulation: a numerical method that splits a shape into small pieces to compute how it deforms.\n- One-way coupling: the chemistry affects the mechanics, but the mechanics do not feed back into the chemistry.\n- Net mechanical work over a cycle: a closed loop in torque–rotation space means energy is output each repetition.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "A continuum model with one-way coupling between a Belousov–Zhabotinsky reaction–diffusion system and growth mechanics shows how a traveling chemical wave redistributes twist in a pre-twisted self-oscillating gel, and how the resulting torque–rotation cycle can yield net mechanical work.",
+    "plain": "This paper studies a soft gel strip that is twisted in advance and driven by a chemical wave that travels along it, making parts of the gel swell and shrink in turn. Using computer simulations and a simplified mathematical model, the authors reproduce the twist pattern seen in experiments and find that swelling can sometimes make a region twist less rather than more. They also report that the twisting motion traces a repeating torque-versus-rotation loop, which in principle lets the gel do net mechanical work each cycle.",
+    "why": "The work addresses how local swelling in a soft material can be turned into directional, repeated motion, which is relevant to designing soft actuators. The text supports the modeling and design claims, but it does not show a working device, so practical impact remains unclear from this text alone."
    },
    "abstract": "Belousov--Zhabotinsky (BZ) gels are self-oscillating materials in which chemical waves drive the propagation of swollen regions. Pre-twisting allows this traveling swelling to generate local oscillatory rotation, but how twist is redistributed and whether the motion can produce net mechanical work remain unclear. Here, we address these questions using a minimal continuum model of a pre-twisted BZ gel. Finite element simulations with one-way coupling between a reaction--diffusion model and growth mechanics qualitatively reproduce the experimentally observed twist redistribution as a chemical wave travels along the gel. It also shows that swelling-induced softening can reverse the local twist response. A reduced analytical model yields a criterion for this reversal based on the competing effects of swelling-induced expansion and softening on torsional rigidity: swollen regions gain twist when softening dominates and lose twist when expansion dominates. Under the prescribed loading, torque depends primarily on local swelling, whereas rotation depends on the spatial distribution of swelling. These distinct responses produce a torque--rotation loop, enabling net mechanical work extraction over each cycle. These findings suggest that pre-strain, structural design, and boundary conditions can convert local isotropic material responses into directional motion and mechanical work, providing additional design freedom for soft actuators alongside the choice of responsive materials.",
    "source": "arxiv"

@@ -1,7 +1,66 @@
 {
  "slug": "biochemistry",
- "updated": "2026-12-15",
+ "updated": "2026-12-16",
  "papers": [
+  {
+   "uid": "biorxiv:10.64898/2026.12.12.773620",
+   "title": "Chain Length-Dependent Atypical Kinetics in the CYP4F-Catalyzed ω-Oxidation of Benzalkonium Chlorides",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.12.773620v1",
+   "authors": [
+    "Zhu, L.",
+    "Seguin, R. P.",
+    "Lang, D.",
+    "jungmann, N.",
+    "Stefanik, K.",
+    "Xu, L."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.12.12.773620 v1",
+   "primary_category": "biochemistry",
+   "date": "2026-12-16",
+   "summary": {
+    "one_liner": "In vitro study of how the body's cytochrome P450 enzymes CYP4F2 and CYP4F11 metabolize C12, C14 and C16 benzalkonium chlorides, showing atypical high-concentration inhibition that human serum albumin relieves and non-competitive inhibition of CYP1A2 and CYP3A4.",
+    "plain": "Benzalkonium chlorides are common antiseptic chemicals that people are routinely exposed to, and the body clears them with liver enzymes. This study tested how fast three versions of these chemicals, differing in chain length, are broken down by human liver preparations and by two specific enzymes, and how a blood protein changes that process. The researchers found that at high concentrations the breakdown slowed in an unusual way, that albumin (a blood protein) largely removed this effect, and that the chemicals can block other liver enzymes in a non-competitive way.",
+    "why": "Because these antiseptics are used widely, understanding how the body clears them matters for estimating exposure and for predicting drug interactions. The text suggests the role of blood protein in such predictions, though its wider implications are not established here, and the authors state the underlying mechanism remains to be elucidated.",
+    "background": "- Benzalkonium chlorides (BACs): quaternary ammonium antiseptics with an alkyl chain of varying length (C12, C14, C16) found in disinfectants and consumer products.\n- Cytochrome P450 (CYP) enzymes: liver enzymes that chemically modify foreign compounds so the body can clear them; CYP4F2 and CYP4F11 hydroxylate the chain's end (omega-oxidation).\n- Human liver microsomes (HLM) and recombinant enzymes (rCYP): lab preparations of liver cell membranes and single purified enzymes used to measure metabolism.\n- Michaelis-Menten kinetics: the standard model where reaction speed rises with substrate and levels off; substrate inhibition means speed drops at high concentrations.\n- Non-competitive inhibition: a blocker binds somewhere other than the active site, reducing activity regardless of how much substrate is present.\n- Human serum albumin (HSA): the most abundant blood protein, which can bind small molecules and change their free concentration.\n- Intrinsic clearance: a measure of how readily an enzyme removes a compound, normalized to enzyme amount.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Benzalkonium chlorides (BACs) are widely used antimicrobials with everyday human exposure. While it is established that BACs are cleared by cytochrome P450 (CYP)-mediated {omega}-/({omega}-1)-hydroxylation, the kinetics of their metabolism by CYPs remain poorly characterized. This study investigated the metabolism of C12, C14, and C16 alkyl chain-length BACs utilizing human liver microsomes (HLM) and recombinant CYP (rCYP) enzymes rCYP4F2 and rCYP4F11, in the presence and absence of human serum albumin (HSA). We demonstrate that BACs exhibit decreased reaction velocity at high substrate concentrations in both HLM and rCYP systems that mimic atypical substrate inhibition kinetics yet appear kinetically distinct. Interestingly, adding HSA to the incubations mitigated this inhibition and restored classical Michaelis-Menten kinetics. We found that rCYP4F11 is the higher-efficiency enzyme for metabolizing shorter-chain BACs, whereas rCYP4F2 plays a more important role in metabolizing longer-chain BACs. While rCYP4F11 exhibited higher in vitro intrinsic clearance for all three BACs, physiological protein abundance suggests that CYP4F2 and CYP4F11 isoforms cooperatively metabolize the longer-chain substrates (C14, C16). Finally, we explored the mechanism by which BACs produce kinetic plots that resemble, yet are distinct from, substrate inhibition kinetics. We demonstrate that BACs inhibit non-BAC-metabolizing CYP1A2 and 3A4 through a non-competitive mechanism. Such non-competitive inhibition could explain apparent substrate inhibition kinetics and may reflect a broader ability of BACs to interfere with CYP catalysis, although the mechanism remains to be elucidated. Together, these findings reveal a complex, non-classical inhibitory mechanism and highlight the importance of physiological protein in predicting BAC clearance.",
+   "source": "biorxiv"
+  },
+  {
+   "uid": "biorxiv:10.64898/2026.12.12.773604",
+   "title": "Structural basis of R-loop mediated cGAS-STING immune surveillance",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.12.773604v1",
+   "authors": [
+    "Liu, X.",
+    "Joseph, J.-A.",
+    "Furney, A.",
+    "Hoang, H. M.",
+    "Lasanajak, Y.",
+    "Kharytonchyk, S.",
+    "Pak, J.",
+    "Holland, A.",
+    "White, T. S.",
+    "Chen, G. D.",
+    "Xuezheng, S.",
+    "Roberts, B.",
+    "Bou-Nader, C."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.12.12.773604 v1",
+   "primary_category": "biochemistry",
+   "date": "2026-12-16",
+   "summary": {
+    "one_liner": "A structural study of how the innate immune sensor cGAS binds DNA-RNA hybrids (R-loop products), showing four binding sites, a distinct binding geometry, and mutations that separate hybrid sensing from dsDNA sensing.",
+    "plain": "The immune system uses a sensor called cGAS to detect stray genetic material that should not be in the wrong place, which can trigger inflammation. This paper looks at one kind of stray material: hybrid strands made of one DNA strand paired with one RNA strand, which can form when R-loops go wrong. The authors solved the 3D structure of cGAS holding such a hybrid and found how it grips the hybrid differently from ordinary double-stranded DNA.",
+    "why": "It suggests that cGAS can be tuned to respond to hybrids while not responding to normal DNA, and that some tumor-linked mutations weaken this response. The text does not show whether this has clinical use, so the link to cancer or therapy remains a possibility rather than a demonstrated result.",
+    "background": "- cGAS is a cell sensor that detects foreign or misplaced DNA and makes a signal molecule that activates STING, starting an immune response.\n- dsDNA is ordinary double-stranded DNA; a DNA-RNA hybrid is a double helix with one DNA and one RNA strand.\n- R-loops are structures where RNA pairs with DNA and displaces the other DNA strand; when regulated poorly, they can leave hybrids behind.\n- A-form and B-form are two shapes of double helix; B-form is typical DNA, while A-form is the more compact shape that RNA-containing hybrids adopt.\n- Structure determination (such as X-ray or cryo-EM) gives atomic-level maps of how molecules fit together.\n- Steric exclusion means one molecule is physically blocked from binding because of another's shape or bulk.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "The cGAS-STING-dependent immune response is activated by dsDNA or DNA-RNA hybrids, with the latter produced by R-loop dysregulation. To understand how heteroduplexes stimulate cGAS, we determined its structure bound to a DNA-RNA hybrid revealing that four distinct sites on cGAS engage hybrids for activation. Three of these sites overlap with the dsDNA-binding interface but are non-identical, with residues contacting either dsDNA or heteroduplexes or both. The fourth site is uniquely required for DNA-RNA hybrid sensing with tumor-associated mutations reducing cGAS stimulation, thus increased multivalent interactions expands cGAS specificity. cGAS binds the heteroduplex in the A-form geometry with a distinct trajectory relative to B-form dsDNA to avoid steric exclusion. DNA-RNA hybrid recognition induces conformational changes in cGAS enzymatic core distinct from those triggered by dsDNA binding, driving different stimulatory inputs. Structure-guided substitutions selectively abolished cGAS activation by DNA-RNA hybrids in vitro and in cellulo. Such separation between cGAS dual functionality highlights a strategy broadly applicable to promiscuous nucleic acid binders.",
+   "source": "biorxiv"
+  },
   {
    "uid": "biorxiv:10.64898/2026.12.14.773633",
    "title": "Targeting the methionine cycle to inhibit Hepatitis B virus replication",
@@ -18,12 +77,12 @@
    "primary_category": "biochemistry",
    "date": "2026-12-15",
    "summary": {
-    "one_liner": "In HBV-replicating HepG2-derived UP7-4 cells, the MAT2A inhibitor AG-270 and methionine restriction both reduced HBV DNA, preC/pgRNA and HBeAg, with metabolomic shifts in purine and glycerophospholipid pathways.",
-    "plain": "Chronic hepatitis B is a long-lasting liver infection affecting roughly 254 million people, and current drugs suppress the virus but rarely cure it. This study asks whether the virus depends on the host cell's methionine metabolism, a chemical pathway that makes a key molecule called SAM. In cultured liver cells, blocking the enzyme that makes SAM, or limiting methionine, reduced the virus's genetic material and viral proteins.",
-    "why": "It suggests a host-directed approach rather than a drug aimed at the virus itself, and the authors note MAT2A inhibitors are already in clinical testing for other conditions. Whether this holds in patients or animals is not shown in the text, which describes only cell-culture work.",
+    "ai": true,
     "background": "- Hepatitis B virus (HBV) infects liver cells and can persist for life; current nucleos(t)ide analogs control replication but seldom clear infection.\n- Viruses often hijack host metabolism to get building blocks such as nucleotides, amino acids and lipids.\n- Methionine is an amino acid; the enzyme MAT2A converts it into SAM (S-adenosylmethionine), a molecule used in many methylation and biosynthesis reactions.\n- HBx is a viral protein that raises MAT2A expression.\n- Metabolomics measures many small molecules in cells to see which pathways change.\n- Purine nucleotides (e.g., from hypoxanthine and inosine) are building blocks of DNA and RNA; phosphatidylcholine is a major membrane lipid.\n- Cell-culture results do not by themselves show effects in people.",
     "difficulty": "intermediate",
-    "ai": true
+    "one_liner": "In HBV-replicating HepG2-derived UP7-4 cells, the MAT2A inhibitor AG-270 and methionine restriction both reduced HBV DNA, preC/pgRNA and HBeAg, with metabolomic shifts in purine and glycerophospholipid pathways.",
+    "plain": "Chronic hepatitis B is a long-lasting liver infection affecting roughly 254 million people, and current drugs suppress the virus but rarely cure it. This study asks whether the virus depends on the host cell's methionine metabolism, a chemical pathway that makes a key molecule called SAM. In cultured liver cells, blocking the enzyme that makes SAM, or limiting methionine, reduced the virus's genetic material and viral proteins.",
+    "why": "It suggests a host-directed approach rather than a drug aimed at the virus itself, and the authors note MAT2A inhibitors are already in clinical testing for other conditions. Whether this holds in patients or animals is not shown in the text, which describes only cell-culture work."
    },
    "abstract": "Chronic Hepatitis B virus infection affects approximately 254 million individuals worldwide. Current treatments using nucleos(t)ide analogs are efficient in inhibiting viral replication, however these treatments are not effective against most cases of chronic infection. An alternative approach could be to target metabolism, as viruses rewire host metabolism to obtain nucleotides, amino acids and lipids required for replication. One potential metabolic target is the methionine cycle. The hepatitis B virus X protein (HBx) induces expression of MAT2A , the enzyme that converts methionine to SAM, suggesting that HBV upregulates methionine metabolism during infection, but it is not known whether this represents a targetable vulnerability. To directly test this, we used two approaches: 1. Inhibiting the conversion of methionine to SAM using the small-molecule MAT2A inhibitor AG-270; and 2. Methionine restriction. In UP7-4 cells (HBV replicating derivative from HepG2), AG-270 reduced the labeled SAM levels in a dose-dependent manner while maintaining methionine levels, suggesting on-target inhibition. Metabolomic profiling showed changes beyond SAM: hypoxanthine and inosine levels were reduced the most, whereas glycerophospholipid metabolism was the only pathway increased at both doses, with accumulation of CDP-choline and phosphoethanolamine. AG-270 reduced intracellular HBV DNA, preC/pgRNA, and HBeAg at concentrations that did not impair cell proliferation, and methionine restriction phenocopied these effects. Our findings reveal methionine metabolism as a requirement for HBV replication and suggest that MAT2A inhibition limits two resources the virus depends on, purine nucleotides and phosphatidylcholine synthesis. Because MAT2A inhibitors are already in clinical testing, targeting host methionine metabolism represents a potential therapeutic strategy against HBV.",
    "source": "biorxiv"
@@ -41,12 +100,12 @@
    "primary_category": "biochemistry",
    "date": "2026-12-15",
    "summary": {
-    "one_liner": "Cryo-EM and biochemical reconstitution of the R2 non-LTR retrotransposon show how a second copy of the same enzyme is recruited to cleave the opposite DNA strand and then switch into a polymerase state to complete target-primed reverse transcription.",
-    "plain": "This paper looks at how a mobile genetic element, a piece of DNA that copies itself into new places in a genome, finishes inserting its new copy. The starting step makes an RNA-based intermediate, and the authors find that a first enzyme holds onto it while a second enzyme is brought in from the other side of the target DNA. That second enzyme first cuts the other DNA strand and then reshapes itself so it can copy DNA.",
-    "why": "It addresses a problem the authors describe as long-standing in retrotransposon biology, namely how the insertion is completed while the partly inserted product is kept intact. The text reports that one enzyme is reused in two different roles, which may matter for understanding how compact molecular machines expand their functions; the wider relevance beyond R2 is not established in the text.",
+    "ai": true,
     "background": "- Retrotransposons: mobile DNA elements that copy themselves via an RNA intermediate and insert the copy elsewhere in a genome.\n- Non-LTR retrotransposons (such as R2): a class that inserts directly at a target site using a single multifunctional enzyme.\n- TPRT (target-primed reverse transcription): the process in which the insertion site's DNA primes conversion of RNA into DNA.\n- Reverse transcriptase: an enzyme that builds DNA from an RNA template; the polymerase activity referred to in the text.\n- Nuclease: an enzyme that cuts DNA strands; the second enzyme supplies this cutting site.\n- Cryo-EM: a method that freezes molecules and images them with electrons to reveal their 3D structure.\n- Biochemical reconstitution: rebuilding a process from purified parts in a test tube to test which components are required.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "Cryo-EM and biochemical reconstitution of the R2 non-LTR retrotransposon show how a second copy of the same enzyme is recruited to cleave the opposite DNA strand and then switch into a polymerase state to complete target-primed reverse transcription.",
+    "plain": "This paper looks at how a mobile genetic element, a piece of DNA that copies itself into new places in a genome, finishes inserting its new copy. The starting step makes an RNA-based intermediate, and the authors find that a first enzyme holds onto it while a second enzyme is brought in from the other side of the target DNA. That second enzyme first cuts the other DNA strand and then reshapes itself so it can copy DNA.",
+    "why": "It addresses a problem the authors describe as long-standing in retrotransposon biology, namely how the insertion is completed while the partly inserted product is kept intact. The text reports that one enzyme is reused in two different roles, which may matter for understanding how compact molecular machines expand their functions; the wider relevance beyond R2 is not established in the text."
    },
    "abstract": "Genome insertion by non-LTR retrotransposons requires conversion of an RNA-templated first-strand intermediate into a completed double-stranded DNA insertion while preserving the partially integrated product, but how this transition is achieved has remained unresolved. Here, using the R2 retrotransposon, we capture the structural pathway that completes TPRT and reveal an asymmetric two-enzyme handoff. Cryo-EM structures show that the initiating R2 enzyme remains anchored to the first-strand cDNA, while remodeling of the bound 3' UTR RNA exposes a surface that recruits a second R2 enzyme to the opposite side of the target DNA. The recruited enzyme first provides the nuclease active site for opposite-strand cleavage, with inter-enzyme geometry specifying the cleavage position. Following cleavage, the recruited enzyme undergoes a large-scale reorganization that repositions its reverse-transcriptase domain for complementary-strand synthesis. Biochemical reconstitution further shows that R2 retrotransposon itself provides the polymerase activity and that processing of the post-cleavage intermediate licenses entry into the synthesis state. Together, these findings resolve a long-standing problem in retrotransposon biology by defining the structural mechanism of TPRT completion. They further reveal how a compact molecular machine expands its catalytic repertoire by repurposing a second copy of the same multifunctional enzyme across distinct nuclease and polymerase states.",
    "source": "biorxiv"

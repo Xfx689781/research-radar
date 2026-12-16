@@ -1,7 +1,49 @@
 {
  "slug": "topology",
- "updated": "2026-12-15",
+ "updated": "2026-12-16",
  "papers": [
+  {
+   "uid": "arxiv:2612.24768",
+   "title": "Renormalization Group Flow in Persistent Homology",
+   "url": "https://arxiv.org/abs/2612.24768",
+   "authors": [
+    "Jeff Murugan"
+   ],
+   "label": "arXiv:2612.24768v1",
+   "primary_category": "hep-th",
+   "date": "2026-12-16",
+   "summary": {
+    "one_liner": "The paper builds a renormalisation-group-style flow on the space of persistence diagrams, in which filtration scales contract and short-lived features are removed, and studies a persistent entropy as a monotone quantity along that flow.",
+    "plain": "Topological data analysis looks for shapes in data that stay visible across many zoom levels; features that vanish quickly are usually treated as noise. This paper borrows a idea from physics, the renormalisation group, which describes how a system looks when you repeatedly coarse-grain it. The author constructs such a \"flow\" on persistence diagrams, so that short-lived features are removed step by step and only long-lived ones survive.",
+    "why": "It gives persistence a dynamical interpretation and proposes a link between data topology and critical phenomena in physics. The text claims the non-trivial fixed points are power-law measures with a critical exponent tied to the persistent-homology fractal dimension, but the excerpt gives no worked examples or validation on real data, so how far this connection holds is unclear from the text alone.",
+    "background": "- Persistent homology: a method that tracks holes and loops in data as a scale parameter grows, recording when each feature appears (birth) and disappears (death).\n- Persistence diagram: a plot of those birth and death pairs; features far from the diagonal are \"long-lived\".\n- Renormalisation group: a physics framework where a system is repeatedly coarse-grained and one studies how its description changes; fixed points describe scale-independent behaviour.\n- Power-law: a relationship where one quantity scales as a fixed power of another, so no single characteristic scale dominates.\n- c-function: a quantity that decreases (or increases) monotonically along an RG flow, used as a measure of effective degrees of freedom.\n- Fractal dimension and critical exponent: numbers describing how structure scales with size; here used in an analogy to physical critical behaviour.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "In topological data analysis, a feature is considered meaningful if it persists across scales. In physics, this same criterion is encoded in the renormalisation group (RG). In this article, we make this correspondence precise by constructing an RG flow on the space of persistence diagrams, under which filtration scales contract and short-lived features are decimated. Persistence thereby acquires a dynamical meaning in that long-lived features are exactly those that survive course-graining, and the full RG apparatus follows quite naturally. We also define a persistent entropy and identify it as a genuine c-function. It is monotonic along the flow and stationary precisely at fixed points. The non-trivial fixed points are power-law persistence measures whose exponent is the persistent-homology fractal dimension, here recast as a critical exponent, with anomalous decay of total persistence as a computable signature. Datasets thus organise into universality classes according to the topology that coarse-graining cannot destroy.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.23757",
+   "title": "Absolutely exotic fillings of 3-manifolds",
+   "url": "https://arxiv.org/abs/2612.23757",
+   "authors": [
+    "Rustam Sadykov"
+   ],
+   "label": "arXiv:2612.23757v1",
+   "primary_category": "math.GT",
+   "date": "2026-12-16",
+   "summary": {
+    "one_liner": "The paper shows that every nonempty closed orientable 3-manifold bounds infinitely many pairwise nondiffeomorphic compact connected orientable smooth 4-manifolds that are homeomorphic relative to the boundary, and gives n+1 such fillings for nonorientable 3-manifolds.",
+    "plain": "This is about shapes in mathematics: a 3-dimensional closed space (like the surface of a ball, but one dimension up) can be the edge of several different 4-dimensional solids. The paper shows that for any such 3-dimensional space, there are infinitely many 4-dimensional solids that have the same edge in a flexible sense but are still structurally different in their smooth geometry.",
+    "why": "It strengthens known results on \"exotic\" smooth structures in dimension four, where unusual variations are known to appear, and it is a claim about infinitely many distinct examples rather than a single one. The text does not say how it connects to wider applications, so any further significance is unclear from this passage alone.",
+    "background": "- Manifold: a space that locally looks like ordinary Euclidean space, such as a surface or a higher-dimensional analogue.\n- Closed: compact with no boundary; orientable: has a consistent notion of \"inside\" and \"outside\" (nonorientable spaces, like the Möbius strip, do not).\n- Filling: a higher-dimensional manifold whose boundary is the given 3-manifold.\n- Homeomorphic relative to Y: the two fillings can be continuously deformed into each other while keeping the boundary fixed, ignoring smooth structure.\n- Diffeomorphic: smoothly equivalent; \"nondiffeomorphic\" means the smooth structures genuinely differ.\n- Exotic: two spaces that are topologically the same but smoothly different; this phenomenon is distinctive to dimension four.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "We show that every nonempty closed orientable $3$-manifold $Y$ bounds infinitely many compact connected orientable smooth $4$-manifolds which are homeomorphic relative to $Y$ and pairwise nondiffeomorphic. For nonorientable $Y$ and every positive integer $n$ we obtain $n+1$ pairwise nondiffeomorphic fillings homeomorphic relative to $Y$.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.21693",
    "title": "On the Value of Chromatic Information in Persistent Homology",
@@ -15,12 +57,12 @@
    "primary_category": "cs.CG",
    "date": "2026-12-15",
    "summary": {
-    "one_liner": "An empirical study testing whether the chromatic \"six-pack\" of persistence diagrams, which encodes how differently colored point classes interleave, improves classification, regression, and ranking over classical persistent homology summaries on synthetic and real datasets.",
-    "plain": "Researchers study a way of describing the shape of data made of points with labels or colors, such as two types of cells mixed together. The paper asks whether keeping track of how the colors are mixed actually helps computers make better predictions than standard shape-description tools. The authors report that, across several tasks and both fake and real datasets, the colored version did better, with improvements they say were checked by statistical tests.",
-    "why": "Most shape-analysis methods ignore labels on points, so showing that label mixing carries useful signal is a practical question for data scientists. The text does not show how broadly the gains hold beyond the datasets tested, and the public code allows others to check the results.",
+    "ai": true,
     "background": "- Point cloud: a set of points in space, such as measurements or coordinates.\n- Persistent homology: a method that tracks holes and loops in data across many scales of connection, summarized in \"persistence diagrams.\"\n- Chromatic persistent homology: a variant where each point has a color or class, so the analysis can track how colors sit relative to each other.\n- Six-pack: a specific set of persistence diagrams built from the colored data, which captures how the colors mingle.\n- Classification, regression, ranking: standard prediction tasks (assign a category, predict a number, order items).\n- Statistical significance: a test of whether an observed difference is likely real rather than due to chance.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "An empirical study testing whether the chromatic \"six-pack\" of persistence diagrams, which encodes how differently colored point classes interleave, improves classification, regression, and ranking over classical persistent homology summaries on synthetic and real datasets.",
+    "plain": "Researchers study a way of describing the shape of data made of points with labels or colors, such as two types of cells mixed together. The paper asks whether keeping track of how the colors are mixed actually helps computers make better predictions than standard shape-description tools. The authors report that, across several tasks and both fake and real datasets, the colored version did better, with improvements they say were checked by statistical tests.",
+    "why": "Most shape-analysis methods ignore labels on points, so showing that label mixing carries useful signal is a practical question for data scientists. The text does not show how broadly the gains hold beyond the datasets tested, and the public code allows others to check the results."
    },
    "abstract": "Persistent homology, a central concept in topological data analysis (TDA), provides tools for extracting topological structure from point-cloud data. However, standard constructions in persistent homology largely ignore how different classes or colors of points in a point cloud are arranged relative to one another. This limitation has motivated the development of chromatic persistent homology, within which the six-pack of persistence diagrams or simply the six-pack has recently been proposed. However, whether the inter-color mingling information captured by the six-pack actually improves performance on practical data-analysis tasks beyond what is achieved using classical persistent homology has not yet been systematically investigated. This is the first work to systematically evaluate this question. Namely, this work provides broad empirical evidence that the six-pack can outperform classical persistent homology summaries in data-analysis tasks, including classification, regression, and ranking, on both synthetic and real-world datasets, with the observed improvements supported by statistical significance tests. One of our experiments is to reproduce an experiment that appears from the existing literature, which uses classical persistent homology for bi-chromatic point clouds, and compare the results with those obtained using the six-pack, while keeping all other experimental settings fixed. All code for our experiments is available at this GitHub repository.",
    "source": "arxiv"
@@ -38,12 +80,12 @@
    "primary_category": "math.AG",
    "date": "2026-12-15",
    "summary": {
-    "one_liner": "The paper studies signature varieties (algebraic varieties of signature tensors) of naive, landscape and envelope persistence paths, focusing on their dimension and number of irreducible components.",
-    "plain": "The paper concerns ways of turning a set of topological features found in data (a \"barcode\", a list of intervals) into a curve, called a persistence path, that a machine learning method can use. The authors describe these curves using a mathematical summary called the signature tensor, and they study the shape of the set of all such summaries for three families of curves. They report results about how big these sets are and how many separate pieces they break into.</plain>\n<parameter name=\"why\">Some ways of building these curves are better at preserving the original information, while others are cheaper to compute, so understanding their mathematical structure may help in choosing between them. The text does not say how the geometric results translate into practical gains, so that link should be treated as unverified.</plain>\n<parameter name=\"background\">Persistent homology: a method that finds topological features (such as loops or clusters) in data at many scales, summarized as a barcode of intervals. Persistence map: a rule that converts a barcode into a path. Signature tensor: a sequence of multi-index arrays computed from a path, which records its iterated integrals and is used to describe paths in data science. Algebraic variety: the solution set of polynomial equations; its dimension and number of irreducible components describe its size and how many separate pieces it has.",
-    "why": "",
+    "ai": true,
     "background": "",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The paper studies signature varieties (algebraic varieties of signature tensors) of naive, landscape and envelope persistence paths, focusing on their dimension and number of irreducible components.",
+    "plain": "The paper concerns ways of turning a set of topological features found in data (a \"barcode\", a list of intervals) into a curve, called a persistence path, that a machine learning method can use. The authors describe these curves using a mathematical summary called the signature tensor, and they study the shape of the set of all such summaries for three families of curves. They report results about how big these sets are and how many separate pieces they break into.</plain>\n<parameter name=\"why\">Some ways of building these curves are better at preserving the original information, while others are cheaper to compute, so understanding their mathematical structure may help in choosing between them. The text does not say how the geometric results translate into practical gains, so that link should be treated as unverified.</plain>\n<parameter name=\"background\">Persistent homology: a method that finds topological features (such as loops or clusters) in data at many scales, summarized as a barcode of intervals. Persistence map: a rule that converts a barcode into a path. Signature tensor: a sequence of multi-index arrays computed from a path, which records its iterated integrals and is used to describe paths in data science. Algebraic variety: the solution set of polynomial equations; its dimension and number of irreducible components describe its size and how many separate pieces it has.",
+    "why": ""
    },
    "abstract": "In topological data analysis, barcodes are set of intervals characterizing some topological features of point clouds. There are several ways to associate a path to a barcode, called persistence maps. The resulting persistence paths carry different information of the original features, and are employed to analyze the point cloud via machine learning methods. Some persistence maps are preferable for being faithful descriptors, whereas other ones for their computational efficiency. In this paper we study these paths by looking at their signature tensors. In particular, we consider the signature varieties of these classes of paths, namely of naive, landscape and envelope persistence paths. We study the geometry of these varieties, specifically their dimension and the number of their irreducible components.",
    "source": "arxiv"

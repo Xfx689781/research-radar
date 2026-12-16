@@ -1,7 +1,65 @@
 {
  "slug": "epidemiology",
- "updated": "2026-12-15",
+ "updated": "2026-12-16",
  "papers": [
+  {
+   "uid": "medrxiv:10.64898/2026.12.14.26370409",
+   "title": "Adjusting for premorbid differences partly attenuates the association between traumatic brain injury and dementia: a prospective cohort study in UK Biobank",
+   "url": "https://www.medrxiv.org/content/10.64898/2026.12.14.26370409v1",
+   "authors": [
+    "Alabdulsalam, A.",
+    "West, S.",
+    "Kirkwood, M. L.",
+    "Lyall, L. M.",
+    "Hastie, C. E.",
+    "Canning, J.",
+    "Robertson, K.",
+    "Strawbridge, R. J.",
+    "Cox, S. R.",
+    "Evans, J. J.",
+    "Stewart, W.",
+    "Lyall, D. M."
+   ],
+   "label": "medRxiv doi:10.64898/2026.12.14.26370409 v1",
+   "primary_category": "epidemiology",
+   "date": "2026-12-16",
+   "summary": {
+    "one_liner": "In UK Biobank, a prospective cohort, adjusting for baseline predictors of hospital-recorded traumatic brain injury (TBI) partly attenuated the association between pre-baseline TBI and later all-cause dementia (HR 2.00 falling to 1.68).",
+    "plain": "People who have had a head injury are more likely to later develop dementia, but the authors ask whether this is because injured people already differed from others before the injury. Using health records from about 500,000 UK adults, they found that factors such as depression, male sex, certain heart and metabolic medications, and risk-taking were linked to a higher chance of head injury. Accounting for these pre-existing differences reduced the injury-dementia link by about a third, though it did not remove it.",
+    "why": "It suggests that studies comparing brain health after head injury may overstate the injury's direct effect if they ignore who was injured in the first place. The authors also point to shared risk factors as possible targets for prevention, though the text does not test any intervention.",
+    "background": "- Traumatic brain injury (TBI): a head injury; here identified only from hospital diagnosis codes, so milder injuries are likely missed.\n- Dementia: a progressive loss of memory and thinking ability.\n- UK Biobank: a large research database following volunteers' health records over time.\n- Cox regression: a statistical method estimating how much a factor raises the rate of an event; a hazard ratio (HR) above 1 means higher risk, and below 1 means lower risk.\n- Confounding: when a third factor makes two things look linked even if the link is partly due to that factor.\n- Attenuation: a weakening of an estimated association after adjustment.\n- The cohort is healthier and less deprived than the general UK population, which may limit how well results generalise.\n- Results are observational and show association, not proof of cause.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Background: Traumatic brain injury (TBI) is consistently associated with later dementia. People who sustain TBI may differ from those who do not, before any injury. However, to date, little attention has been paid to the role that various demographic, lifestyle and wider health factors might contribute to an individual's risk of TBI and, in turn, whether these might play a part in the reported association between TBI and dementia. Methods and findings: In UK Biobank we tested 13 baseline sociodemographic, lifestyle, health, cognitive, personality and mental health variables as predictors of incident hospital-recorded TBI (ICD-10 codes), using Cox regressions individually adjusted for baseline age and sex, then a fully-adjusted multivariable model. Thereafter, in participants aged [&ge;]55 years, we tested for association between pre-baseline TBI and incident all-cause dementia, before and after adjustment for the TBI predictors. Of 500,130 participants (mean age 56.5 years; 45.5% male), 5,895 (1.18%) had a hospital-recorded TBI during a median 13.6 years of follow-up. Most predictors increased TBI risk, and most of these were also dementia risk factors: deprivation, obesity, neuroticism, lower educational attainment, slower reaction time, cardiometabolic medication use and depression. The largest associations for TBI risk were for depression (hazard ratio [HR] 2.09, 95% CI 1.92-2.28), male sex (HR 1.49, 95% CI 1.41-1.57), cardiometabolic medication use (HR 1.48, 95% CI 1.40-1.56) and self-reported risk-taking (HR 1.25, 95% CI 1.18-1.33), all of which remained significant in the multivariable model (all P<0.001). Degree-level education was protective in males only (HR 0.77, 95% CI 0.71-0.83). Among older participants ([&ge;]55 years), 8,992/307,741 (2.92%) developed all-cause dementia. Pre-baseline TBI was associated with dementia (HR 2.00, 95% CI 1.57-2.54). However, adjustment for significant TBI predictors attenuated this to HR 1.68 (95% CI 1.22-2.32) - a 32% reduction. Limitations include hospital-based TBI ascertainment, which misses milder injuries, and a cohort that is healthier and less deprived than the general UK population. Conclusions: These data suggest that approximately one-third of the excess dementia risk following TBI might be attributable to various demographic, lifestyle and wider health variables that are common risk factors for both TBI and dementia. Given this, studies exploring brain health after TBI should consider premorbid differences, which might also present targets for intervention.",
+   "source": "medrxiv"
+  },
+  {
+   "uid": "medrxiv:10.64898/2026.12.11.26370286",
+   "title": "Erythrocyte delta-6 desaturase index and PREVENT-predicted 10-year heart failure risk: NHANES 2021-2023",
+   "url": "https://www.medrxiv.org/content/10.64898/2026.12.11.26370286v1",
+   "authors": [
+    "Yu, B.",
+    "Cheng, Z.",
+    "Chen, G.",
+    "Xu, Q.",
+    "Zhang, Z.",
+    "Ding, L."
+   ],
+   "label": "medRxiv doi:10.64898/2026.12.11.26370286 v1",
+   "primary_category": "epidemiology",
+   "date": "2026-12-16",
+   "summary": {
+    "one_liner": "In a cross-sectional NHANES 2021-2023 sample of 3,831 adults without prior cardiovascular disease, higher erythrocyte D6D index (DGLA/LA ratio) was associated with higher PREVENT-calculated 10-year heart failure risk, with attenuation after adjustment for hsCRP.",
+    "plain": "This study looks at a blood marker of how the body processes fats and asks whether it tracks with a calculated estimate of a person's chance of developing heart failure over the next decade. Using a large US national health survey, the researchers found that people with a higher ratio of two fatty acids in their red blood cells tended to have higher estimated risk. The result comes from a calculation, not from watching people actually develop heart failure.",
+    "why": "Fatty acid balance in blood cells is a possible window into metabolism that might relate to heart disease, and the paper tests this against a standard risk equation. Its link to real heart failure outcomes is not yet shown, and the authors say prospective studies are needed; the reduced association after adjusting for inflammation (hsCRP) suggests part of the link may run through inflammation.",
+    "background": "- Heart failure: a condition where the heart cannot pump blood effectively; a major cause of illness in older adults.\n- PREVENT equations: a risk calculator from the American Heart Association that estimates 10-year risk of cardiovascular events, including heart failure, from routine clinical measures.\n- Erythrocyte (red blood cell) fatty acids: the fat composition of red blood cells reflects longer-term dietary and metabolic intake than a single meal.\n- D6D (delta-6 desaturase) index: an enzyme-activity proxy calculated as the ratio of dihomo-gamma-linolenic acid (DGLA) to linoleic acid (LA), a dietary fat.\n- hsCRP: high-sensitivity C-reactive protein, a blood marker of inflammation.\n- Cross-sectional study: data collected at one point in time, so it shows association, not cause or future events.\n- Logit transformation and survey weighting: statistical adjustments for expressing risk as a proportion and for making a national survey representative.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Background The association between the erythrocyte delta-6 desaturase (D6D) index, a marker of fatty acid metabolism, and calculated heart failure (HF) risk remains unclear. Methods We conducted a cross-sectional analysis of 3,831 adults aged 30-79 years without prevalent cardiovascular disease in the National Health and Nutrition Examination Survey (NHANES), August 2021-August 2023. The erythrocyte D6D index was the ratio of dihomo-{gamma}-linolenic acid (DGLA) to linoleic acid (LA). Ten-year HF risk was estimated using the Predicting Risk of Cardiovascular Disease EVENTs (PREVENT) base equations. Survey-weighted linear regression and restricted cubic splines were used to assess associations of ln(D6D) with logit-transformed risk, with adjustment for age, sex, race and ethnicity, education, poverty-to-income ratio, alcohol use, and physical activity. Results The survey-weighted mean age was 51.2 years, and 52% were women. After adjustment, each 1-unit increase in ln(D6D) was associated with higher logit-transformed predicted risk ({beta}=0.31, 95% CI, 0.19-0.42; P<0.001). Compared with the lowest quartile, the highest D6D quartile had higher logit-transformed risk ({beta}=0.18, 95% CI, 0.11-0.26; P for trend<0.001). The corresponding adjusted difference on the untransformed risk scale was 0.32 percentage points (95% CI, 0.004-0.63). There was no statistical evidence of nonlinearity (P=0.514). Higher DGLA and lower LA were each associated with higher predicted risk. Additional adjustment for high-sensitivity C-reactive protein (hsCRP) reduced the D6D coefficient to 0.14 (95% CI, 0.03-0.24). Conclusions Higher erythrocyte DGLA/LA was associated with higher PREVENT-predicted 10-year HF risk. Prospective studies with observed HF events are needed to determine its prognostic value beyond established risk factors.",
+   "source": "medrxiv"
+  },
   {
    "uid": "medrxiv:10.64898/2026.12.11.26370203",
    "title": "Estimating human-animal contact patterns relevant to zoonotic disease transmission in the general population",
@@ -18,12 +76,12 @@
    "primary_category": "epidemiology",
    "date": "2026-12-15",
    "summary": {
-    "one_liner": "A nationwide French online survey (n = 7,815, 2025) quantifies how often members of the general population touch animals, and how occupation, age and animal type shape those contacts, to build contact matrices for zoonotic transmission risk.",
-    "plain": "Diseases that jump between animals and people depend partly on how often people actually touch animals. Until now most studies looked only at high-risk groups such as farmers or vets, so little was known about everyday contact in the wider population. The authors surveyed people across France online, then used statistical models to estimate how many animal contacts people had and what drove them.",
-    "why": "Knowing typical contact rates gives public health teams a baseline for judging zoonotic risk beyond occupational groups, and the authors suggest it can serve as a benchmark for studying specific subgroups. The text does not report any outbreak or direct disease-risk estimate, so its practical impact is best treated as a methodological foundation rather than a finding about any particular pathogen.</why>\n<parameter name=\"background\">- Zoonotic pathogen: a microbe that passes between animals and humans.\n- Contact matrix: a table giving how often people in one group have contact with people or animals in another group, used in disease modelling.\n- Regression model: a statistical method that estimates how factors (age, job, setting) relate to an outcome (number of contacts).\n- Online survey: questionnaire completed over the internet; sampling may not perfectly represent the population.\n- Occupational vs non-occupational contact: contact through work versus contact in everyday life.\n- Key numbers from the text: 68.3% reported contact on a given day; 87.1% of contacts were with pets; occupational contacts were 1.7 times (cats) and 3.9 times (dogs) higher; adults working with domestic ruminants had a median range of 5.5 to 22.2 farm-animal contacts.</background>\n<parameter name=\"difficulty\">intermediate",
+    "ai": true,
     "background": "",
     "difficulty": "",
-    "ai": true
+    "one_liner": "A nationwide French online survey (n = 7,815, 2025) quantifies how often members of the general population touch animals, and how occupation, age and animal type shape those contacts, to build contact matrices for zoonotic transmission risk.",
+    "plain": "Diseases that jump between animals and people depend partly on how often people actually touch animals. Until now most studies looked only at high-risk groups such as farmers or vets, so little was known about everyday contact in the wider population. The authors surveyed people across France online, then used statistical models to estimate how many animal contacts people had and what drove them.",
+    "why": "Knowing typical contact rates gives public health teams a baseline for judging zoonotic risk beyond occupational groups, and the authors suggest it can serve as a benchmark for studying specific subgroups. The text does not report any outbreak or direct disease-risk estimate, so its practical impact is best treated as a methodological foundation rather than a finding about any particular pathogen.</why>\n<parameter name=\"background\">- Zoonotic pathogen: a microbe that passes between animals and humans.\n- Contact matrix: a table giving how often people in one group have contact with people or animals in another group, used in disease modelling.\n- Regression model: a statistical method that estimates how factors (age, job, setting) relate to an outcome (number of contacts).\n- Online survey: questionnaire completed over the internet; sampling may not perfectly represent the population.\n- Occupational vs non-occupational contact: contact through work versus contact in everyday life.\n- Key numbers from the text: 68.3% reported contact on a given day; 87.1% of contacts were with pets; occupational contacts were 1.7 times (cats) and 3.9 times (dogs) higher; adults working with domestic ruminants had a median range of 5.5 to 22.2 farm-animal contacts.</background>\n<parameter name=\"difficulty\">intermediate"
    },
    "abstract": "Accurately evaluating zoonotic pathogen transmission requires formally quantifying human-animal contacts. Current studies focus on high-risk groups and lack quantitative information, hindering assessment of zoonotic transmission risk for the general population. Here, we collected data on human-animal contacts nationwide in France in 2025 using online surveys, fitted a series of statistical regression models to estimate the number and determinants of human-animal contacts, and produced relevant contact matrices. Out of 7,815 participants, 68.3% reported have contact on a given day. Most contacts occurred with pets (87.1%), although contacts with a diversity of farm animals were also reported. Animal touching occurred mainly at home with pets, similarly for all age groups, while an increased number of contacts occurred in occupational settings, particularly for those working in the animal health, conservation, training and breeding sectors. Contacts were 1.7 and 3.9 times higher in the occupational group compared with the non-occupational group, for cats and dogs respectively, with the non-occupational group touching one animal or less on a given day. Regarding farm animals, the number of contacts peaked for adults working with domestic ruminants (median range 5.5-22.2), whilst most non-occupational contacts concerned poultry. We illustrate that large-scale data collection on human-animal contacts from the general population can improve zoonotic transmission risk assessment, and provides a benchmark to investigate further specific subgroups or socio-cultural settings.",
    "source": "medrxiv"

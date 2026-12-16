@@ -1,7 +1,50 @@
 {
  "slug": "information-theory",
- "updated": "2026-12-15",
+ "updated": "2026-12-16",
  "papers": [
+  {
+   "uid": "arxiv:2612.24957",
+   "title": "Second-order duality of entanglement-assisted quantum channel coding and simulation",
+   "url": "https://arxiv.org/abs/2612.24957",
+   "authors": [
+    "Mario Berta",
+    "Hao-Chung Cheng"
+   ],
+   "label": "arXiv:2612.24957v1",
+   "primary_category": "quant-ph",
+   "date": "2026-12-16",
+   "summary": {
+    "one_liner": "The paper derives second-order (finite-size correction) expansions for entanglement-assisted classical communication and channel simulation over memoryless quantum channels, proves that entangling inputs across channel uses cannot improve the second-order term, and shows a one-shot duality linking coding and simulation through the same hypothesis testing problem.",
+    "plain": "The paper studies how many bits a noisy quantum communication channel can carry, and how many bits it takes to imitate that channel, when the sender and receiver share quantum entanglement. It looks at the small correction terms that appear for finite-length use rather than the idealized long-run rate. The authors find that linking many channel uses together with entanglement does not help that correction term, which settles a conjecture from earlier work.",
+    "why": "It answers an open question posed by Datta, Tomamichel and Wilde, and it ties two tasks (communication and simulation) to one statistical testing problem. The text does not indicate applications beyond this theoretical link.",
+    "background": "- Channel coding: encoding messages so they survive noise, measured in bits per channel use.\n- Entanglement assistance: sender and receiver share pre-existing entangled quantum particles, which can change achievable rates.\n- Second-order expansion: the rate plus a correction that scales with the inverse square root of the number of uses; it describes performance at realistic, finite block lengths.\n- Channel simulation: reproducing a channel's input-output behaviour using a limited amount of communication.\n- Hypothesis testing and log-likelihood ratio: deciding between two possible states; the key quantity controlling error trade-offs.\n- Purified distance: a standard measure of closeness between quantum states, with error parameter epsilon.\n- Non-signalling assistance: a hypothetical resource, stronger than quantum physics allows, used as a theoretical benchmark.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "We derive second-order expansions for the number of classical bits that a memoryless quantum channel can transmit and the number needed to simulate it. Both tasks allow shared entanglement. At fixed decoding error, entangling inputs across channel uses cannot improve the second-order term. This resolves a conjecture of Datta, Tomamichel, and Wilde [Quantum Inf. Process. \\textbf{15}, 2569 (2016)]. Our converse uses permutation symmetry to reduce the analysis of the quantum log-likelihood ratio to a Gaussian comparison for sums of correlated measurement outcomes. A one-shot duality relates coding and simulation to the same hypothesis testing problem. In particular, the cost of simulation at purified distance $\\epsilon\\in(0,1)$ and the number of bits that can be sent at error probability $1-\\epsilon^2$ agree to second order. Both expansions also hold with quantum non-signalling assistance.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.24778",
+   "title": "A counterexample to the conjectured optimality of Gaussian Han-Kobayashi coding",
+   "url": "https://arxiv.org/abs/2612.24778",
+   "authors": [
+    "Robin Wydaeghe"
+   ],
+   "label": "arXiv:2612.24778v1",
+   "primary_category": "cs.IT",
+   "date": "2026-12-16",
+   "summary": {
+    "one_liner": "The paper shows by counterexample that Gaussian Han-Kobayashi coding does not always reach sum capacity on the two-sided Gaussian interference channel, once coded time sharing and power control are allowed, and the claim is verified in Lean.",
+    "plain": "The paper concerns a long-standing conjecture about how to send two independent messages over a shared noisy channel, where each sender's signal interferes with the other receiver. The conjectured best strategy uses standard bell-curve-shaped (Gaussian) signals with a specific layered encoding. The authors show this strategy is not always the best: letting senders use other signal shapes for a tiny fraction of the time gives a slightly higher total rate.",
+    "why": "It overturns a conjectured optimality result in a central area of network information theory, so it matters for how researchers think about the limits of interference channels. The margin is very small (about 4.9 times 10^-15 nats per channel use), so its practical impact is probably negligible; its main significance is conceptual and as a machine-checked proof.",
+    "background": "- Interference channel: two sender-receiver pairs sharing one medium, so each receiver hears the other sender too.\n- Channel capacity: the maximum reliable data rate; \"sum capacity\" is the best total rate of both pairs together.\n- Gaussian input: a signal whose values follow a normal (bell-curve) distribution; it is the usual default in analysing wireless channels.\n- Han-Kobayashi coding: a scheme where each sender splits its message into a part decoded by both receivers and a private part, which is the conjectured optimal approach among Gaussian schemes.\n- Time sharing and power control: alternating between strategies over time and adjusting transmit power.\n- Nats: a unit of information, like bits but using natural logarithms.\n- Lean: a proof assistant that checks mathematical proofs mechanically.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Gaussian Han-Kobayashi coding does not always achieve sum capacity on the two-sided Gaussian interference channel. We allow coded time sharing and power control. In our example, the senders use non-Gaussian inputs for about $0.44\\%$ of channel uses. Their sum rate exceeds every Gaussian Han-Kobayashi sum rate by at least $4.921\\times10^{-15}$ nats per channel use. We give a formal proof in Lean.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.19100",
    "title": "A BIT-TOKEN Theory of Artificial Intelligence",
@@ -13,12 +56,12 @@
    "primary_category": "cs.IT",
    "date": "2026-12-15",
    "summary": {
-    "one_liner": "A long monograph proposing a three-level \"BIT-TOKEN\" framework that places classical bit-based information theory (Shannon and Kolmogorov views) alongside token-based semantic and pragmatic information theory to analyze LLMs, with claims about Transformer attention, feed-forward layers, mixture-of-experts and embodiment.",
-    "plain": "This is a theory monograph that tries to explain large language models using information theory, the mathematics of measuring and transmitting information. It sorts the subject into three levels: classical information measured in bits, semantic information carried by \"tokens\" (the word-like pieces LLMs process), and pragmatic information used to act. The text summarizes the framework and lists many claimed results and open problems, but the excerpt given shows only section titles and one-line statements, not the proofs or experiments behind them.",
-    "why": "It aims to connect the engineering of LLMs to established information-theory ideas such as bottlenecks and compression, which could matter to researchers who want a principled account of why scaling works and where it stops. Whether the claimed results hold up cannot be judged from this text alone, so it is best treated as a proposal to be checked against the full document.",
+    "ai": true,
     "background": "- Information theory: Shannon's measure of information, and Kolmogorov complexity (the shortest program that produces a string).\n- Autoregressive prediction: a model predicts the next token from the ones before it.\n- Transformer architecture: attention layers plus feed-forward (FFN) layers.\n- Information bottleneck: compressing an input while keeping what is relevant to a target.\n- Mixture-of-experts (MoE): a model that routes inputs to specialist sub-networks.\n- Neyman-Pearson test: a classic statistical rule for deciding between two hypotheses.\n- Terms like \"Granger causality,\" \"Hopfield network,\" and \"Levin complexity\" are specialist tools; the text uses them without explanation.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "A long monograph proposing a three-level \"BIT-TOKEN\" framework that places classical bit-based information theory (Shannon and Kolmogorov views) alongside token-based semantic and pragmatic information theory to analyze LLMs, with claims about Transformer attention, feed-forward layers, mixture-of-experts and embodiment.",
+    "plain": "This is a theory monograph that tries to explain large language models using information theory, the mathematics of measuring and transmitting information. It sorts the subject into three levels: classical information measured in bits, semantic information carried by \"tokens\" (the word-like pieces LLMs process), and pragmatic information used to act. The text summarizes the framework and lists many claimed results and open problems, but the excerpt given shows only section titles and one-line statements, not the proofs or experiments behind them.",
+    "why": "It aims to connect the engineering of LLMs to established information-theory ideas such as bottlenecks and compression, which could matter to researchers who want a principled account of why scaling works and where it stops. Whether the claimed results hold up cannot be judged from this text alone, so it is best treated as a proposal to be checked against the full document."
    },
    "abstract": "Despite the successes of LLMs, the prevailing paradigm sustains itself only by ever-escalating expenditures of compute and data. This monograph advances a BIT-TOKEN Theory structured as Weaver's three levels crossed with Shannon and Kolmogorov axes. Level A reviews Classical Information Theory and its Kolmogorov dual, where the atom is the BIT and the task is to recover it. Level B opens the LLM black box with Semantic Information Theory, where the atom becomes the TOKEN and the task is to predict it. Tokens are semantic vectors on which the Transformer is a non-linear vector autoregression for next-token prediction (NTP) (B.0); directed information yields an NTP-Granger thesis, whose cost dual, token complexity, floors inference (B.1); the Attention-FFN split is optimal via the sequential information bottleneck (IB) and Fisher-Rao geometry (B.2); Attention is a first-order optimal IB encoder via Hirschfeld-Gebelein-Renyi modal decomposition and maximum entropy (B.3.1), and the FFN an approximate IB decoder whose Hopfield form exposes an Attention-FFN capacity mismatch (B.3.2); reachability is an algorithmic-threshold question (B.3.3); MoE meets the CEO problem (B.4); open problems and three cross-formalism conjectures close Level B (B.oo). B-level statements admit algorithmic duals via Solomonoff's prior and Levin complexity. Level C turns to Pragmatic Information Theory, where the task is to act and both atoms are required - tokens carry the intent, bits execute it. The decision layer is axiomatized by the Neyman-Pearson test (C.0); effectiveness fuses probabilistic prediction with logical guarantees, its specification priced in tokens (C.1); embodiment completes the action loop in a unified IB framework (C.2); and the dictionary's logical corner completes a global equivalence (C.oo). Whereas the BIT defined the Information Era, the TOKEN will define the AI Era.",
    "source": "arxiv"
@@ -34,12 +77,12 @@
    "primary_category": "quant-ph",
    "date": "2026-12-15",
    "summary": {
-    "one_liner": "The paper reports a proof-of-concept store-and-query task on 10-qubit IBM superconducting processors that certifies quantum information advantage, using a bound that a heralded pre-query acceptance probability α costs at most log2(1/α) bits of certificate.",
-    "plain": "The paper asks whether a quantum memory can hold more usable information than a classical one with the same number of bits. A receiver stores data, then a later question picks which part matters, and the authors test this on IBM's superconducting quantum chips with 10 qubits. They report that two runs without storage certify 24.69 and 22.68 bits of advantage, and two heralded runs (where a pre-query check is kept) certify 11.84 and 18.16 bits, with only the second exceeding the 12 stored qubits.",
-    "why": "It is a claimed first of this kind on superconducting hardware, following a trapped-ion experiment, and it comes with an explicit bound on how much a pre-query check can weaken the certificate. Its relevance to large communication networks is speculative and depends on fault-tolerant hardware, loading and storage times, which the text itself lists as unsolved.",
+    "ai": true,
     "background": "- Qubit: a quantum bit; with n qubits a quantum memory holds 2^n amplitudes but only n qubits' worth of classical-style bits.\n- Quantum information advantage: a task where a quantum memory beats any classical memory of the same size, certified by a score that classical protocols provably cannot reach without more bits.\n- Store-and-query: data is stored first, and only later does a question determine which computation to run on it.\n- Stabilizer basis: a family of measurement directions commonly used in quantum error correction and quantum experiments.\n- Heralded/acceptance probability: a pre-query check that succeeds with probability α; the paper bounds its cost to the certificate.\n- Standard errors: a measure of statistical uncertainty; 5 standard errors is a strong statistical margin.\n- Noise model and loading fidelity: calibrated estimates of hardware errors and how accurately data is written into the qubits; the 20-qubit results are simulations under assumed fidelities.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The paper reports a proof-of-concept store-and-query task on 10-qubit IBM superconducting processors that certifies quantum information advantage, using a bound that a heralded pre-query acceptance probability α costs at most log2(1/α) bits of certificate.",
+    "plain": "The paper asks whether a quantum memory can hold more usable information than a classical one with the same number of bits. A receiver stores data, then a later question picks which part matters, and the authors test this on IBM's superconducting quantum chips with 10 qubits. They report that two runs without storage certify 24.69 and 22.68 bits of advantage, and two heralded runs (where a pre-query check is kept) certify 11.84 and 18.16 bits, with only the second exceeding the 12 stored qubits.",
+    "why": "It is a claimed first of this kind on superconducting hardware, following a trapped-ion experiment, and it comes with an explicit bound on how much a pre-query check can weaken the certificate. Its relevance to large communication networks is speculative and depends on fault-tolerant hardware, loading and storage times, which the text itself lists as unsolved."
    },
    "abstract": "Store-and-query problems arise when a receiver must keep data until a later input selects the computation. A trapped-ion experiment recently certified quantum information advantage: classical protocols reaching a quantum memory's score provably need more bits than its qubits. We present, to our knowledge, the first quantum information advantage on superconducting IBM processors, certified under trusted isolation and stated loopholes in a proof-of-concept store-and-query task. Its 10 qubits amplitude-encode $2^{10}$ unstructured Gaussian records. A query names a random stabilizer basis; the score rates the records' energy at the reported graph frequency. We prove that a herald set before the query, with acceptance probability $\\alpha$, costs the certificate at most $\\log_2(1/\\alpha)$ bits. Two runs without storage certify 24.69 and 22.68 bits at 5 standard errors. Two heralded runs certify 11.84 and 18.16 bits after 16.64 and 8.32 $\\mu$s, only the second above its 12 stored qubits. A calibration-based noise model deviates from the mean scores by about 17%. A simulated heralded 20-qubit register would certify 9435 and 96 bits at assumed loading fidelities 1 and 0.1. The design points to exponentially larger memory advantages for receivers in massive communication networks if challenges of fault-tolerant hardware, loading, and storage times are solved.",
    "source": "arxiv"

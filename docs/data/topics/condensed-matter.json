@@ -1,7 +1,60 @@
 {
  "slug": "condensed-matter",
- "updated": "2026-12-15",
+ "updated": "2026-12-16",
  "papers": [
+  {
+   "uid": "arxiv:2612.24942",
+   "title": "The Kagome Heisenberg Antiferromagnet May Be a Gapped Spin Liquid: Evidence from Memory-Efficient Parallelized Tensor-Network Calculations",
+   "url": "https://arxiv.org/abs/2612.24942",
+   "authors": [
+    "Arpit Arora",
+    "Paavai Pari",
+    "Addison D. S. Richards",
+    "Paul Springer",
+    "Daniel Lowell",
+    "Prineha Narang",
+    "Brucek Khailany",
+    "Taylor L. Patti"
+   ],
+   "label": "arXiv:2612.24942v1",
+   "primary_category": "cond-mat.str-el",
+   "date": "2026-12-16",
+   "summary": {
+    "one_liner": "A memory-efficient, multi-GPU implementation of full-update iPEPS tensor-network calculations pushes the spin-1/2 kagome Heisenberg antiferromagnet to bond dimension D=22, and the authors argue its ground state is a gapped Z2 spin liquid.",
+    "plain": "The paper asks what quantum state the ground state (lowest-energy state) of a magnetic material modeled as a kagome lattice of tiny spins settles into. The authors make a classical computer simulation of this model feasible at much larger accuracy settings by splitting the calculation into slices and spreading them over many graphics processors. They report that at higher settings the magnetic order seems to give way to a spin liquid, a state with no fixed magnetic pattern, and that its correlation length levels off.",
+    "why": "The kagome Heisenberg antiferromagnet is a long-standing test case for whether the ground state is gapped or gapless, and it is also a benchmark for quantum simulation, so the question matters beyond this model. The conclusion rests on extrapolation trends in a single numerical method at finite bond dimension, so it should be read as a claimed signature rather than settled fact; the text does not establish how robust it is against other methods.",
+    "background": "- Spin: a tiny quantum magnet attached to each lattice site; spin-1/2 is the simplest case.\n- Kagome lattice: a pattern of corner-sharing triangles, which makes neighboring spins frustrated (they cannot all point in opposite directions).\n- Heisenberg antiferromagnet: neighboring spins prefer to point oppositely; the model is the standard starting point for this physics.\n- Spin liquid: a quantum state in which spins stay disordered even at zero temperature, with no fixed magnetic pattern.\n- Gapped vs gapless: a gapped state has an energy cost to the lowest excitation; a gapless one does not.\n- Z2 vs U(1) Dirac spin liquid: two candidate types of spin liquid, distinguished by their low-energy excitations.\n- Tensor network / iPEPS: a way to represent a quantum state on an infinite 2D lattice; the bond dimension D sets how much entanglement it can capture, and larger D is more accurate but costlier.\n- Correlation length: how far spin-spin influence extends; the text reports about 2 unit cells.\n- Néel order vs valence-bond order: two competing kinds of ordered states the paper contrasts with the liquid.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Whether the ground state of spin-$1/2$ kagome Heisenberg antiferromagnet is a gapped $\\mathbb{Z}_2$ or a gapless U(1) Dirac spin liquid is both an open question for condensed matter physics and a touchstone problem for quantum simulation. While two-dimensional tensor networks, such as infinite projected entangled-pair states (iPEPS), can simulate these systems without imposed symmetries or finite-size bias, optimizing iPEPS with their full environment has proven too memory-intensive beyond small, and thus often overly approximate, bond dimensions $D$. We remove this memory bottleneck by slicing the dominant corner-transfer-matrix and full-update contractions, and then computing the slices across multiple GPU nodes without introducing added approximation. We benchmark our simulations up to $D=24$, achieving a ${\\sim}1000$-fold memory reduction and $115\\times$ speedup over traditional iPEPS calculations. Using our efficient simulations and up to 64 NVIDIA GB200 GPUs, we perform the largest full-update iPEPS kagome Heisenberg antiferromagnet simulations ($D=22$) achieved to-date, a dramatic improvement over previous techniques that were limited to $D \\leq 6$. Remarkably, simulations in this extended range of $D$ capture a reorganization of the state at $D\\approx10$, transitioning from a $120^\\circ$ N\\'eel order to a quantum spin liquid with no valence-bond order. At $D\\ge20$, we find that the correlation length nearly saturates. Based on these signatures, we conclude that the kagome Heisenberg antiferromagnet ground state is a gapped $\\mathbb{Z}_2$ spin liquid with a correlation length of $\\approx 2$ unit cells. This work demonstrates that the advancement of classical high-performance computing continues to resolve long-standing questions in the quantum sciences, including those once believed to be intractable for classical processors.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.23539",
+   "title": "Accurate and scalable simulation of quantum many-body dynamics by pooling across time",
+   "url": "https://arxiv.org/abs/2612.23539",
+   "authors": [
+    "Yi-Ran Xue",
+    "Chenan Wei",
+    "Yuxuan Zhang",
+    "Baigeng Wang",
+    "Rui Wang"
+   ],
+   "label": "arXiv:2612.23539v1",
+   "primary_category": "quant-ph",
+   "date": "2026-12-16",
+   "summary": {
+    "one_liner": "LAMP (lag-corrected moment pooling) reduces the finite-sample bias in neural-network quantum state time evolution by pooling quantum geometric tensor and variational force estimates across time steps and correcting for the resulting lag, and is benchmarked against a quantum annealer and tensor networks on several many-body dynamics problems.",
+    "plain": "This paper is about simulating how quantum systems made of many interacting particles change over time, a task that is very hard for ordinary computers. The authors use a neural network to represent the quantum state, and their method, LAMP, reduces a systematic error that builds up when the network is updated using a limited number of random samples. The text reports that LAMP stays accurate for longer simulations and larger systems than standard neural-network approaches, and that it compares favourably with a quantum annealer on the tested cases.",
+    "why": "Claims of quantum advantage depend on showing that classical methods cannot keep up, so better classical simulators directly bear on that debate. The work may matter for researchers studying entangled dynamics in materials, though the text alone does not establish how broadly the method will generalise beyond the test systems.",
+    "background": "- Quantum many-body dynamics: how the joint state of many interacting quantum particles evolves in time.\n- Entanglement: quantum correlations between particles; highly entangled states are hard to store on a classical computer.\n- Neural-network quantum states (NQS): using a neural network as a compact stand-in for the full quantum state.\n- Finite-sample noise: estimates built from a finite number of random measurements are slightly off, and the errors can accumulate over many time steps.\n- Quantum geometric tensor and variational force: quantities used to update the network parameters so the simulated state follows the true dynamics.\n- Quantum annealer: a special-purpose quantum device that solves optimisation-type problems; used here as a benchmark.\n- Tensor networks: another classical method for quantum states, which becomes inefficient for highly entangled states.\n- Time crystal: a driven many-body system whose behaviour repeats with a period different from the drive.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Simulating the real-time dynamics of quantum many-body systems is a long-standing challenge, particularly in higher dimensions and at late times, where entanglement can grow rapidly. Neural-network quantum states (NQS) can represent highly entangled states, yet a fundamental obstacle has long persisted: finite-sample noise biases each variational update, and the accumulation of these biases limits the accessible evolution time. Here we introduce lag-corrected moment pooling (LAMP), which suppresses this bias by pooling estimates of the quantum geometric tensor and variational force across successive time steps and correcting for the resulting lag. On the three-dimensional diamond lattices used to claim quantum advantage, LAMP is more accurate than the quantum annealer and reaches a thousand spins with independently cross-validated accuracy. On densely connected bicliques with volume-law entanglement, where traditional tensor networks are no longer efficient, LAMP still outperforms the quantum annealer, reaching sizes beyond the quantum annealer's embedding limit, with polynomial cost scaling over the sizes studied. In time-crystal simulations, LAMP reaches times at which standard neural-network evolution diverges, at an order of magnitude lower cost. Applications to moir\\'e materials and molecules demonstrate its broader scope. These results expand the range of strongly entangled dynamics accessible to classical simulation and raise the bar for demonstrating quantum advantage.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.19688",
    "title": "Enhanced spin-polarized photocurrent and topological phase transitions in a Floquet altermagnetic Lieb lattice",
@@ -14,12 +67,12 @@
    "primary_category": "cond-mat.mes-hall",
    "date": "2026-12-15",
    "summary": {
-    "one_liner": "A theoretical study of a d-wave four-band altermagnetic Lieb lattice under high-frequency Floquet driving, predicting light-induced quantum spin Hall and quantum anomalous Hall phases and a spin-polarized third-order photocurrent that is enhanced near the topological phase transition boundary.",
-    "plain": "This paper is a theory study of a special magnetic material design on a honeycomb-like lattice of atoms. The authors show that shining rapidly oscillating light on it can switch its electronic state into topological phases, which are states whose electronic behavior is protected by the overall shape of their electron energy landscape. They also predict that adding a second, slower light can produce an electric current whose electrons all carry the same spin direction, and that this current grows noticeably as the first light is pushed close to the point where the topological state changes.",
-    "why": "It proposes an all-optical way to control both the topological state and the spin of a current in altermagnets, a class of magnets that has drawn interest for spintronics. The text is a theoretical prediction only; it reports no experiment, so its practical relevance is uncertain.",
+    "ai": true,
     "background": "- Altermagnet: a magnet whose opposite-spin electrons are arranged so the net magnetization is zero, yet spin splitting still occurs in the electron energies (here with d-wave symmetry).\n- Lieb lattice: a two-dimensional lattice of sites arranged like a square grid with an extra site on each bond; it has four electronic bands here.\n- Floquet driving: periodic light that is so fast it effectively reshapes a material's electronic properties, creating a \"light-dressed\" state.\n- Topological phase: a material state with robust edge or surface behavior fixed by the global structure of its electron bands.\n- Quantum spin Hall / quantum anomalous Hall phases: topological states where edge electrons carry opposite spins (spin Hall) or a single spin direction without external field (anomalous Hall).\n- Third-order photocurrent: a DC current generated by light, scaling with the cube of the light's electric field strength.\n- Spin-polarized current: a current in which electrons predominantly share one spin orientation.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "A theoretical study of a d-wave four-band altermagnetic Lieb lattice under high-frequency Floquet driving, predicting light-induced quantum spin Hall and quantum anomalous Hall phases and a spin-polarized third-order photocurrent that is enhanced near the topological phase transition boundary.",
+    "plain": "This paper is a theory study of a special magnetic material design on a honeycomb-like lattice of atoms. The authors show that shining rapidly oscillating light on it can switch its electronic state into topological phases, which are states whose electronic behavior is protected by the overall shape of their electron energy landscape. They also predict that adding a second, slower light can produce an electric current whose electrons all carry the same spin direction, and that this current grows noticeably as the first light is pushed close to the point where the topological state changes.",
+    "why": "It proposes an all-optical way to control both the topological state and the spin of a current in altermagnets, a class of magnets that has drawn interest for spintronics. The text is a theoretical prediction only; it reports no experiment, so its practical relevance is uncertain."
    },
    "abstract": "We study the topological phase transitions of a d-wave four-band altermagnetic Lieb lattice under high-frequency Floquet driving. It is shown that a quantum spin Hall phase and a quantum anomalous Hall phase can be induced by the Floquet light. It is predicted that under an additional low-frequency light a spin-polarized third-order photocurrent will emerge, and can be significantly enhanced as the driving amplitude of the Floquet light approaches the topological phase transition boundary. These results provide an all-optical method for controlling the topological phase and the spin polarization of the photocurrent in altermagnets.",
    "source": "arxiv"
@@ -37,12 +90,12 @@
    "primary_category": "cond-mat.str-el",
    "date": "2026-12-15",
    "summary": {
-    "one_liner": "The paper introduces neural-network backflow RVB states, which generalize resonating valence bond wavefunctions by learning a transformation of the pairing matrix, and tests them on frustrated spin models including the Kitaev honeycomb and J1-J2 Heisenberg models.",
-    "plain": "Physicists want to compute the lowest-energy quantum state of magnetic materials made of tiny spins that interact in competing ways. This paper proposes a flexible mathematical description, built from a neural network, that extends an older and well-known family of spin-liquid descriptions. The authors report that it reaches the exact answer for two test models where standard neural-network methods struggle, and gives a new best variational energy for one square-lattice model.",
-    "why": "Frustrated quantum magnets are hard to simulate, and the text claims a clear improvement over traditional neural-network approaches on specific models, which is useful for the field. Whether the method scales to other materials or doped systems is only suggested in the text, not demonstrated in detail.",
+    "ai": true,
     "background": "- Quantum spin: a tiny magnetic moment whose state is described by a wavefunction assigning an amplitude to each spin configuration.\n- Quantum spin liquid: a magnetically disordered state where spins remain strongly entangled even at very low temperature.\n- Resonating valence bond (RVB) state: a spin-liquid description built from superpositions of pairings between neighboring spins.\n- Neural-network quantum state (NQS): using a neural network as a compact, trainable way to represent a wavefunction.\n- Backflow: a transformation that modifies the pairing matrix before it is used, here learned by the network.\n- Frustration: competing interactions that prevent all spin pairs from settling into their preferred arrangement.\n- Variational energy: the energy of a trial wavefunction; lower is closer to the true ground state.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The paper introduces neural-network backflow RVB states, which generalize resonating valence bond wavefunctions by learning a transformation of the pairing matrix, and tests them on frustrated spin models including the Kitaev honeycomb and J1-J2 Heisenberg models.",
+    "plain": "Physicists want to compute the lowest-energy quantum state of magnetic materials made of tiny spins that interact in competing ways. This paper proposes a flexible mathematical description, built from a neural network, that extends an older and well-known family of spin-liquid descriptions. The authors report that it reaches the exact answer for two test models where standard neural-network methods struggle, and gives a new best variational energy for one square-lattice model.",
+    "why": "Frustrated quantum magnets are hard to simulate, and the text claims a clear improvement over traditional neural-network approaches on specific models, which is useful for the field. Whether the method scales to other materials or doped systems is only suggested in the text, not demonstrated in detail."
    },
    "abstract": "We introduce a new class of neural-network quantum states (NQS) that generalizes resonating valence bond (RVB) states, standard descriptions of quantum spin liquids, through a learned backflow transformation of the pairing matrix. The resulting ansatz reaches the exact ground state of two models on which traditional NQS, which map each spin configuration directly to its amplitude, typically fail, namely the Kitaev honeycomb model, which hosts a quantum spin liquid, and the rotated cluster model, whose long-range conditional correlations hinder the optimization. Moreover, this construction allows us to exploit physically motivated RVB states as a mean-field bias for the backflow pairing matrix, guiding the optimization toward an expected phase. Specifically, with the $\\mathbb{Z}_2$ Dirac spin liquid as bias, we obtain a new state-of-the-art variational energy for the $J_1$-$J_2$ Heisenberg model on the $10\\times10$ square lattice at $J_2/J_1=0.5$. Our construction extends naturally to other strongly correlated spin systems, such as the Kitaev-Heisenberg model, and, with a projector that only excludes doubly occupied sites, to doped Mott insulators.",
    "source": "arxiv"

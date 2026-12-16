@@ -1,7 +1,57 @@
 {
  "slug": "game-theory",
- "updated": "2026-12-15",
+ "updated": "2026-12-16",
  "papers": [
+  {
+   "uid": "arxiv:2612.24912",
+   "title": "Computing thin flows in dynamic equilibria via linear exchange markets",
+   "url": "https://arxiv.org/abs/2612.24912",
+   "authors": [
+    "Roberto Cominetti",
+    "Jos\\'e Correa",
+    "Andr\\'es Cristi",
+    "Neil Olver",
+    "Tim Oosterwijk",
+    "Laura Vargas Koch"
+   ],
+   "label": "arXiv:2612.24912v1",
+   "primary_category": "cs.GT",
+   "date": "2026-12-16",
+   "summary": {
+    "one_liner": "The note gives a strongly polynomial algorithm for computing a thin flow with resetting in the fluid queueing model of dynamic traffic, by reducing it to a linear exchange market.",
+    "plain": "The paper studies how traffic spreads over roads when queues build up and clear over time, and when each driver picks the route that is quickest given those queues. It shows that one repeated sub-problem in finding such a stable traffic pattern, computing a \"thin flow with resetting,\" can be solved by translating it into a simple market-trading model. The text describes this as a reduction that gives an algorithm whose running time grows steadily with problem size.",
+    "why": "Finding equilibria in dynamic traffic is a hard computational task, so a provably efficient way to compute one of its core steps is useful to people working on routing and congestion. The link to exchange markets may let tools from market equilibrium theory be applied to traffic, though the text does not develop this beyond the reduction itself.",
+    "background": "- Dynamic traffic flow: flow over a network where roads have capacities and queues form over time.\n- Fluid queueing model: treats traffic as a continuous stream rather than individual cars, with queues forming when inflow exceeds capacity.\n- Dynamic equilibrium: a state where every user's chosen route is among the fastest available, given the delays the overall flow causes.\n- Thin flow: a special kind of flow pattern on a network, used here as the direction of change of the equilibrium within one phase.\n- Resetting: a rule that restarts the flow pattern at certain points, which is part of the sub-problem.\n- Linear exchange market: a trading model in which buyers and sellers exchange goods at prices that adjust toward balance; a well-studied route to computing equilibria.\n- Strongly polynomial algorithm: a method whose number of steps grows polynomially with problem size, independent of the numbers' sizes.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "In the fluid queueing model of dynamic traffic, an equilibrium (where each user's chosen route is quickest, given the queueing delays induced by the overall flow) evolves in a sequence of linear phases. In each phase, the direction of the equilibrium is the solution of a thin flow with resetting, so computing equilibria reduces to repeatedly computing thin flows. This note describes a strongly polynomial algorithm for computing a thin flow with resetting via a (simple in hindsight) reduction to linear exchange markets. The reduction was obtained by Fable 5.2 and Astra 6.2.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.24649",
+   "title": "When Theory of Mind Becomes Bargaining Power: Behavioral Profiles of LLM Negotiators",
+   "url": "https://arxiv.org/abs/2612.24649",
+   "authors": [
+    "Peter van den Bempt",
+    "Dennis Chong Yi Wu",
+    "Harmen de Weerd",
+    "Yftah Ziser"
+   ],
+   "label": "arXiv:2612.24649v1",
+   "primary_category": "cs.CL",
+   "date": "2026-12-16",
+   "summary": {
+    "one_liner": "The paper uses recursive Theory-of-Mind (ToM) computational models to classify the behavioral profiles of LLM negotiators in the Colored Trails game and tests whether those profiles predict which model gains the upper hand in bargaining.",
+    "plain": "Large language models are starting to negotiate on people's behalf, so which model is chosen may affect who ends up with the better deal. The authors ask whether differences in how these models act, specifically whether they reason about what the other side wants, can predict who wins in a structured trading game with hidden goals.",
+    "why": "If a model's play can be matched to a simple model of opponent reasoning, that gives a measurable way to anticipate bargaining advantages between AI agents. The evidence is limited to one game, a small set of models and a specific set of boards, so the wider significance is unclear.",
+    "background": "- Theory of Mind (ToM): the ability to model what others believe or want; here, a computational label for strategies that reason about an opponent's hidden goals.\n- Recursive levels: ToM0 responds without modeling the opponent; ToM1 models the opponent's likely moves; ToM2 models the opponent modeling you.\n- Shadow agents: fixed reference strategies run alongside the LLM's recorded actions to see which one makes those actions most likely.\n- Random Effects Bayesian Model Selection: a statistical method for deciding which strategy best explains behavior across many games, allowing for variation between players.\n- Colored Trails: a mixed-motive trading game in which players have private goals and visible resources.\n- Mixed-motive negotiation: a setting where the two sides both gain from cooperating but also compete over the split.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "As LLMs become negotiation agents, model choice can shape who gains and who concedes. We ask whether these bargaining asymmetries are predicted by functional Theory-of-Mind-like behavior: not whether a model can describe beliefs, but whether its actions align with recursive opponent modeling over hidden goals and likely responses. We study this in Colored Trails, a controlled mixed-motive negotiation game with private goals, observable resources, and an established hierarchy of computational ToM agents. For each LLM action trace, passive shadow agents implementing ToM0, ToM1, ToM2, and random strategies compute action likelihoods; Random Effects Bayesian Model Selection identifies the best-fitting recursive profile. The inferred profiles reveal consequential asymmetries. GPT-OSS and Claude-Sonnet-4.6 are best explained by first-order ToM-like strategies, while Gemini-2.5-Pro is consistently best explained by a second-order ToM-like strategy. On diagnostic boards, after paired invalid-board exclusions, Gemini reaches the high-payoff trade in 84/94 valid games against a ToM1 baseline, compared to 35/94 for Claude. In direct Gemini-Claude diagnostic matchups, Gemini obtains 383.23 average utility gain, while Claude obtains only 79.66. These results show that ToM-like behavioral profiles can predict bargaining power between LLM negotiators. Our code is publicly available at https://github.com/petervdbempt/Theory-of-Mind-in-LLMs",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.20956",
    "title": "LoopGT: A Discovery Loop for Game Theory Research",
@@ -13,12 +63,12 @@
    "primary_category": "cs.GT",
    "date": "2026-12-15",
    "summary": {
-    "one_liner": "LoopGT is an open-source framework in which language-model agents formalise game-theory models in Lean, reproduce known results, and collect machine-checked proofs of new bounds on open questions such as the price of anarchy in congestion games and maximin-share guarantees for fair division.",
-    "plain": "This paper describes a system that uses AI agents to do game-theory research. The agents write down common mathematical models in a proof-checking language called Lean, reproduce known results, and look for open problems. The authors report 26 results with machine-checked proofs across five areas, including a bound on congestion games that matches a known lower bound for all numbers of players, and an improved fairness guarantee for three agents dividing indivisible goods.",
-    "why": "Machine-checked proofs give a reliable way to verify AI-generated mathematical claims, and the authors aim for a shared, growing collection of formal models and results. Whether this approach speeds up research in practice is not shown by the text alone.",
+    "ai": true,
     "background": "- Game theory studies how rational agents make choices when outcomes depend on each other's choices.\n- Price of anarchy: how much worse the outcome of selfish behaviour can be compared with the best coordinated outcome.\n- Congestion games: models where players sharing a resource (like a road) slow each other down.\n- Maximin share (fair division): a fairness benchmark saying each of n agents should get at least what they could guarantee by splitting goods into n bundles and taking the worst one.\n- Indivisible goods: items that cannot be split, such as a house or a car.\n- Lean: a programming language and proof assistant that checks whether a mathematical proof is valid.\n- Upper and lower bounds: a guaranteed limit from above and a showing that no better limit is possible in general.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "LoopGT is an open-source framework in which language-model agents formalise game-theory models in Lean, reproduce known results, and collect machine-checked proofs of new bounds on open questions such as the price of anarchy in congestion games and maximin-share guarantees for fair division.",
+    "plain": "This paper describes a system that uses AI agents to do game-theory research. The agents write down common mathematical models in a proof-checking language called Lean, reproduce known results, and look for open problems. The authors report 26 results with machine-checked proofs across five areas, including a bound on congestion games that matches a known lower bound for all numbers of players, and an improved fairness guarantee for three agents dividing indivisible goods.",
+    "why": "Machine-checked proofs give a reliable way to verify AI-generated mathematical claims, and the authors aim for a shared, growing collection of formal models and results. Whether this approach speeds up research in practice is not shown by the text alone."
    },
    "abstract": "We present LoopGT, an open-source framework for automated research in game theory. Many questions in game theory share a common mathematical model, and progress on one question often suggests others. LoopGT is designed to make this process cumulative. Starting from a paper or a stated question, language-model agents formalise the model in Lean, reproduce known results and survey the literature for open problems. Selected questions become formal challenges whose definitions are tested against examples and published results before proof search begins. Researchers and agents can improve bounds or settle conjectures on these challenges. Agents can also propose new claims for independent review. Lean checks the proofs, and subsequent rounds of research build on the results and models already established. As of December 2026, LoopGT has produced 26 results with Lean proofs across five areas of game theory. For symmetric k-uniform congestion games with affine costs, our upper bound on the pure price of anarchy matches the known asymptotic lower bound of 1.35188... and holds for every number of players. For three agents with additive valuations over indivisible goods, the maximin-share guarantee improves from 11/12 to 24/25. Our long-term goal is to build an open collection of formal models, theorems and research questions that researchers and agents can continue to extend.",
    "source": "arxiv"
@@ -37,12 +87,12 @@
    "primary_category": "cs.GT",
    "date": "2026-12-15",
    "summary": {
-    "one_liner": "This note gives a substantially shorter proof of the known lower bound of 1 - 1/e^2 (about 0.8647) on the Price of Anarchy for first-price auctions, originally established by Jin and Lu (JACM'23).",
-    "plain": "The paper is about auctions where each bidder pays what they bid, and how well such auctions perform when bidders act selfishly rather than cooperatively. A known result says that, in the worst case, the outcome reaches at least about 86.5% of the best possible value. This note does not change that number; it gives a much shorter argument for why the bound holds.",
-    "why": "Efficiency guarantees for auctions matter for how platforms like ad exchanges are designed, so a simpler proof of a known bound can make the result easier to check and teach. The text itself does not discuss applications, so this is an inference rather than a claim made by the authors.",
+    "ai": true,
     "background": "- Price of Anarchy: the ratio between the value of the outcome when self-interested players reach an equilibrium and the best achievable value; closer to 1 means less loss from selfishness.\n- First-price auction: the highest bidder wins the item and pays their own bid.\n- Equilibrium (Nash-style): a state where no bidder gains by unilaterally changing their bid.\n- Lower bound: a guarantee that the ratio is never worse than a stated value; here 1 - 1/e^2 ≈ 0.8647.\n- The result being shortened comes from Jin and Lu's 2023 journal paper, which the text cites but does not describe.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "This note gives a substantially shorter proof of the known lower bound of 1 - 1/e^2 (about 0.8647) on the Price of Anarchy for first-price auctions, originally established by Jin and Lu (JACM'23).",
+    "plain": "The paper is about auctions where each bidder pays what they bid, and how well such auctions perform when bidders act selfishly rather than cooperatively. A known result says that, in the worst case, the outcome reaches at least about 86.5% of the best possible value. This note does not change that number; it gives a much shorter argument for why the bound holds.",
+    "why": "Efficiency guarantees for auctions matter for how platforms like ad exchanges are designed, so a simpler proof of a known bound can make the result easier to check and teach. The text itself does not discuss applications, so this is an inference rather than a claim made by the authors."
    },
    "abstract": "Jin and Lu (JACM'23) established that the Price of Anarchy (PoA) for first-price auctions is $1 - 1/e^{2} \\approx 0.8647$. This note presents a substantially shorter proof of the lower bound.",
    "source": "arxiv"

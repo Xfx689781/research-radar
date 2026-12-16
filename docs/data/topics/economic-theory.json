@@ -1,7 +1,51 @@
 {
  "slug": "economic-theory",
- "updated": "2026-12-15",
+ "updated": "2026-12-16",
  "papers": [
+  {
+   "uid": "arxiv:2612.24148",
+   "title": "Inefficiency and Redistribution in a Partial-Information Relative-Performance Portfolio Game",
+   "url": "https://arxiv.org/abs/2612.24148",
+   "authors": [
+    "Aditya Chouhan",
+    "Thirumulanathan D"
+   ],
+   "label": "arXiv:2612.24148v1",
+   "primary_category": "q-fin.MF",
+   "date": "2026-12-16",
+   "summary": {
+    "one_liner": "A partial-information relative-performance portfolio game in which a fund of funds shares terminal wealth with finitely many mean-variance managers through budget-balanced linear contracts, showing equilibrium inefficiency, a bound s ≤ 1 via a Gaussian-channel relative-entropy inequality, and that the optimal contract is also a commitment.",
+    "plain": "This paper studies a group of investment managers who are judged against each other's returns and who must learn an unknown expected stock return from market prices. A fund of funds that owns their money cannot trade for them, but it can split their final wealth using contracts that pay out no more than they bring in. The authors find that the managers' own equilibrium is inefficient, and they describe the best such contract, which turns out to depend on a single learning-related number.",
+    "why": "It combines portfolio theory, strategic games among agents and learning from prices, which bears on how incentive contracts work when people are compared with peers. The text does not say how far the results extend beyond its own model, so their wider relevance is uncertain.",
+    "background": "- Mean-variance portfolio selection: choosing investments to trade off expected gain against risk (variance).\n- Relative performance criteria: each manager is rewarded according to how she does compared with the average of her peers.\n- Nash-type equilibrium in a game: a set of strategies where no manager gains by changing her own strategy alone.\n- Partial information and learning from prices: managers do not observe the stock's true expected return and infer it from prices over time.\n- Budget-balanced linear contract: a sharing rule where the total payouts equal the total wealth, with each manager's share a linear function of her wealth.\n- Gaussian channel and relative entropy: a noisy-signal model with normal noise; relative entropy measures how far one distribution is from another.\n- Commitment: the contract is fixed in advance and cannot be revised as the situation evolves.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "This paper considers a fund of funds that delegates its capital to finitely many managers. As in Huang and Sun (2026), the managers perform mean-variance portfolio selection under relative performance criteria, and they learn the unobserved expected return of the stock from prices. We first show that their equilibrium is inefficient: when a manager weighs the peer average differently in the mean and in the variance of her criterion, her trading affects the other managers' criteria, an effect she ignores. The fund of funds cannot trade for the managers, but it can share their terminal wealth through budget-balanced linear contracts. The equilibrium induced by any such contract keeps the Huang-Sun form and is unique in a natural class; a contract acts only through the share of manager's own wealth which she keeps, and the best contract has a closed form. Learning enters only through one number $s$, the ratio of the mean to the variance of the gain from the equilibrium trading, which multiplies the target of the contract. We show that $s\\leq 1$ by proving a general fact about Gaussian channels: when the signal is bounded and independent of the noise, the relative entropy of the noise with respect to the output is at most the reverse one. By lowering the target, learning can reverse how the contract treats a manager, and the contract that would be best with nothing to learn can then be worse than no contract. Because $s$ changes as the managers learn, the best contract is also a commitment. Both effects appear in a calibrated market.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.23214",
+   "title": "Non-median outcomes in the subgame perfect equilibria of a model of sequential electoral competition: counterexamples to a conjecture",
+   "url": "https://arxiv.org/abs/2612.23214",
+   "authors": [
+    "Jos\\'e Correa (Universidad de Chile)",
+    "Martin J. Osborne (University of Toronto)"
+   ],
+   "label": "arXiv:2612.23214v1",
+   "primary_category": "econ.TH",
+   "date": "2026-12-16",
+   "summary": {
+    "one_liner": "This paper shows by explicit counterexamples that Osborne's mid-1980s conjecture about subgame perfect equilibria in a sequential one-dimensional electoral entry game does not hold, including its weaker existence version.",
+    "plain": "The paper studies a model where candidates enter a race one after another and voters are spread along a single left-right line. An earlier conjecture said that in every stable outcome of this game only the first and last entrants would join, both at the median voter's position. The authors build a four-player example that breaks this claim and a five-player example that breaks the weaker claim that such a stable outcome exists at all.",
+    "why": "Median-voter results are a cornerstone of models of party competition, so showing where a long-standing conjecture fails clarifies when those predictions hold. The text does not say how far the counterexamples extend beyond these specific games.",
+    "background": "- Electoral competition models: parties or candidates choose positions to win votes, often on a single left-right scale.\n- Median voter: the voter whose ideal position splits the electorate in half; a classic prediction is that candidates converge there.\n- Extensive-form game: a game played in ordered stages, where later players see earlier choices.\n- Subgame perfect equilibrium: a strategy profile where every player's choice is optimal at every point of the game, so no one wants to back out later.\n- Conjecture: a claim believed but not proven; a counterexample shows it is false.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "In the mid-1980s, Osborne conjectured that in every subgame perfect equilibrium of an extensive game that models sequential entry into a one-dimensional electoral competition, only the first and the last players enter, both at the median of the distribution of the voters' favorite positions. We provide an example with four players that shows that the conjecture is false, and an example with five players that shows that the weaker conjecture that the game has such a subgame perfect equilibrium is also false.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.19578",
    "title": "Joint Mechanism and Information Design: Information, Incentives, and Economic Coordination",
@@ -13,12 +57,12 @@
    "primary_category": "econ.TH",
    "date": "2026-12-15",
    "summary": {
-    "one_liner": "A theoretical paper that jointly designs mechanisms and information structures under hidden information, hidden actions, partial verification, and disclosure, deriving a revelation principle, incentive characterizations, and linear-programming results for finite disclosure.",
-    "plain": "This paper studies how institutions should decide both who gets what and what information is gathered, verified, and shared, when people hold private knowledge and can act unobserved. The authors work through several settings (screening, hidden effort, partial checking, and choosing what to disclose) and ask which classic results still hold when these pieces are designed together. They report a revelation principle, conditions for incentive compatibility, and some claims about when different institutional tools can replace one another.",
-    "why": "The text claims that information design and mechanism design have been studied separately and that designing them jointly changes some established conclusions, with applications suggested for AI oversight, fund ratings, and procurement. The abstract gives no empirical tests or numerical results, so how far these applications hold up is unclear from the text alone.",
+    "ai": true,
     "background": "- Mechanism design: setting rules (contracts, auctions, procedures) so that people with private information choose to report it truthfully.\n- Information design: choosing what information is produced, verified, or disclosed to influence others' decisions.\n- Revelation principle: a standard result that any outcome achievable by a complex scheme can be achieved by one where agents honestly report their information.\n- Hidden information vs. hidden actions: others cannot see what you know (screening) versus what you do (effort).\n- Partial verification: an authority can check some claims but not all.\n- Linear programming: a method for optimizing a linear objective under linear constraints; the paper says finite disclosure keeps this structure.\n- Hayek, Hurwicz, Coase, Williamson: economists on knowledge use in markets, mechanism design, firm boundaries, and transaction costs.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "A theoretical paper that jointly designs mechanisms and information structures under hidden information, hidden actions, partial verification, and disclosure, deriving a revelation principle, incentive characterizations, and linear-programming results for finite disclosure.",
+    "plain": "This paper studies how institutions should decide both who gets what and what information is gathered, verified, and shared, when people hold private knowledge and can act unobserved. The authors work through several settings (screening, hidden effort, partial checking, and choosing what to disclose) and ask which classic results still hold when these pieces are designed together. They report a revelation principle, conditions for incentive compatibility, and some claims about when different institutional tools can replace one another.",
+    "why": "The text claims that information design and mechanism design have been studied separately and that designing them jointly changes some established conclusions, with applications suggested for AI oversight, fund ratings, and procurement. The abstract gives no empirical tests or numerical results, so how far these applications hold up is unclear from the text alone."
    },
    "abstract": "Economic coordination involves three interdependent dimensions: knowledge, incentives, and economic organization. Integrating insights from Hayek, Hurwicz, Coase, and Williamson, we study joint mechanism and information design with hidden information, screening, hidden actions, private learning, partial verification, endogenous information-production technology, and disclosure. Guided by structural invariance and genuine implementation, we examine which established theoretical results survive, which change and why, and what new economic relationships emerge. We establish a revelation principle and characterize joint incentives through choice obedience and global integral monotonicity. Under additional conditions, we obtain choice first-order conditions and a reporting envelope with a verification wedge; under quasilinearity and regularity, we derive verification-adjusted virtual surplus. The epistemic and incentive values of information need not coincide; institutional value ordering follows from replication of contractual information across truthful and jointly deviating paths. Information technology and disclosure share a common payoff-and-incentive valuation, but independent information production can limit the applicability of convex optimization, whereas finite conditional disclosure retains its linear-programming structure. We identify when institutional instruments can substitute for one another and when selective disclosure has independent economic value. Applications to AI oversight, fund ratings, and procurement reveal new relationships among information, implementation costs, and economic allocation. Joint design thus deepens our understanding of economic coordination and provides a theoretical foundation for more effective institutions.",
    "source": "arxiv"
@@ -37,12 +81,12 @@
    "primary_category": "eess.SP",
    "date": "2026-12-15",
    "summary": {
-    "one_liner": "The paper formulates rational inattention (costly, limited information acquisition) for decision makers who observe noisy data, derives the optimal decision strategy, and illustrates it with a stock trading example.",
-    "plain": "The paper asks how a person should make decisions when the information they can get is costly to obtain and also blurred by noise, whether from measurement errors or from data that was deliberately distorted to protect secrets. Using a stock trading example, the authors report that as the noise grows, the chance of making the correct decision falls, and the decision maker earns less. They also describe how the noise level and the cost of information can be estimated from the model.",
-    "why": "Real decisions often rely on imperfect data, and the paper links a formal model of limited attention to that situation, which may matter for privacy-preserving data release and for finance. The text does not show how the results compare with existing empirical evidence, so its practical reach is uncertain.",
+    "ai": true,
     "background": "- Rational inattention: a theory (from Christopher Sims and others) saying people choose how much information to acquire, treating attention as a costly resource.\n- Noisy data: observations that differ from the true values because of errors or deliberate distortion.\n- Payoff and decision strategy: the rule a decision maker uses to map what they observe into an action, chosen to maximise expected reward.\n- Information cost parameter: a number expressing how expensive it is to gather or process information.\n- Estimation: inferring unknown model parameters, such as noise level, from observed behaviour or data.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The paper formulates rational inattention (costly, limited information acquisition) for decision makers who observe noisy data, derives the optimal decision strategy, and illustrates it with a stock trading example.",
+    "plain": "The paper asks how a person should make decisions when the information they can get is costly to obtain and also blurred by noise, whether from measurement errors or from data that was deliberately distorted to protect secrets. Using a stock trading example, the authors report that as the noise grows, the chance of making the correct decision falls, and the decision maker earns less. They also describe how the noise level and the cost of information can be estimated from the model.",
+    "why": "Real decisions often rely on imperfect data, and the paper links a formal model of limited attention to that situation, which may matter for privacy-preserving data release and for finance. The text does not show how the results compare with existing empirical evidence, so its practical reach is uncertain."
    },
    "abstract": "Rational inattention of decision makers to costly data and information and resources affects their optimal decision making strategies. The theory of rational inattention has found applications in several areas such as economics, finance and psychology. In this paper, we study scenarios where the available data is noisy. The noise may have been generated because of inaccuracies or errors in data collection methods, or the data may have been intentionally distorted to protect private or secret information. Here we introduce a formulation for rationally inattentive decision making when the data is noisy, and derive its optimal decision making strategy. Using a stock trading problem as an example, we demonstrate that as the noise level in the data increases, probability of correct decision decreases. This results in less payoff for the decision maker, when using noisy data. We also show how the noise level and information cost parameters can be estimated using the developed formulation. The results are useful for developing decision making strategies, when using noisy data.",
    "source": "arxiv"

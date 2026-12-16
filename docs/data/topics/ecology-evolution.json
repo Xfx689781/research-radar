@@ -1,7 +1,70 @@
 {
  "slug": "ecology-evolution",
- "updated": "2026-12-15",
+ "updated": "2026-12-16",
  "papers": [
+  {
+   "uid": "biorxiv:10.64898/2026.12.11.773295",
+   "title": "Meloidogyne Mitochondrial Phylogeny: Establishing a New Species Identification Strategy for Root-Knot Nematodes",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.11.773295v1",
+   "authors": [
+    "El Khatib, M.",
+    "Dahlin, P.",
+    "Susic, N.",
+    "Geric Stare, B.",
+    "Zotta Mota, A. P.",
+    "Danchin, E. G."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.12.11.773295 v1",
+   "primary_category": "evolutionary biology",
+   "date": "2026-12-16",
+   "summary": {
+    "one_liner": "Phylogenetic reconstruction from 126 Meloidogyne mitogenomes across 15 species, identifying a ~5 kb mitochondrial region proposed as a barcode for species identification with a long-PCR and long-read sequencing pipeline.",
+    "plain": "Root-knot nematodes are tiny worms that damage a wide range of crops, but their species are hard to tell apart and to place on a family tree, partly because some carry several copies of their nuclear genome from hybridization. This study used the small, maternally inherited mitochondrial genome instead, combining 126 sequences from 15 species. It found a roughly 5,000-base stretch that carries many informative differences and could serve as a practical identifier.",
+    "why": "Reliable species identification matters for managing crop pests, and the authors propose a concrete workflow for it. The text reports successful primer amplification in representatives from three main clades, but it does not describe field testing, so the practical value remains to be shown.",
+    "background": "- Root-knot nematodes (genus Meloidogyne) are soil worms that parasitize plant roots and harm many crops.\n- Phylogeny: a family tree showing evolutionary relationships, built here with Maximum Likelihood.\n- Mitochondria: small energy-producing structures with their own DNA, usually passed down from the mother only.\n- Nuclear markers vs. mitogenomes: nuclear DNA is inherited from both parents; the mitochondrial genome is a smaller, separate sequence.\n- Polyploidy: having more than two sets of chromosomes, which here likely arose from hybridization and complicates nuclear-based trees.\n- Barcode: a short standard DNA region used to identify species.\n- Long-PCR and long-read sequencing: methods to copy and read long DNA stretches.\n- Monophyletic: a group containing all descendants of one common ancestor. The paper questions this for M. arenaria.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Root-knot nematodes (RKNs) belonging to the genus Meloidogyne are arguably among the most damaging polyphagous plant parasites. Phylogenetic relationships using nuclear markers among members of this genus, remain unresolved, mostly because of polyploidy in some species that most likely resulted from interspecific hybridization events. In this study, we assessed whether reconstructing the phylogeny of RKNs based on the maternally inherited mitochondria could overcome the limitations of nuclear markers and resolve relationships among different species. A total of 126 Meloidogyne mitogenomes from 15 different species were assembled from raw sequence data or collected from the NCBI database, followed by annotation and phylogenetic reconstruction using Maximum Likelihood. The results showcase the promising capacity of their mitogenomes to resolve relationships between different species, including those with complex polyploid hybrid genomes. Although most species formed monophyletic groups, the monophyletic status of some, namely Meloidogyne arenaria is questioned. Based on the phylogeny and multiple sequence alignment results, we identified a [~]5 kb region in the mitogenomes that presented a concentration of phylogenetically informative sites. This region constitutes a promising barcode for the accurate identification of these species. Primers were designed for this barcode region followed by successful amplification in representatives from the three main RKNs clades included in this study. This was complemented with in-silico phylogenetic placement of the barcode region on the reconstructed whole mitogenome phylogenetic tree. Based on our results we propose a new pipeline for accurate species identification in RKNs where this [~]5 kb region is amplified via long-PCR in an unknown Meloidogyne sample, sequenced via long-read sequencing and placed on the reconstructed mitogenome tree, allowing reliable species identification.",
+   "source": "biorxiv"
+  },
+  {
+   "uid": "biorxiv:10.64898/2026.12.12.773560",
+   "title": "Synthesis of ecological, phenotypic, chemical, and genetic data supports the stepwise evolution of pathogenicity in a fungal lineage containing multiple clinically relevant species",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.12.773560v1",
+   "authors": [
+    "Sauters, T. A. C.",
+    "Gumilang, A.",
+    "Rinker, D. C.",
+    "Riedling, O. L.",
+    "Rocha, P.",
+    "Rangel-Grimaldo, M.",
+    "Cope, A. L.",
+    "dos Reis, T. F.",
+    "Raja, H. A.",
+    "Rong, Z.",
+    "Graf, T. N.",
+    "Danis, T.",
+    "Figueiredo Pinzan, C.",
+    "Houbraken, J.",
+    "Oberlies, N. H.",
+    "Goldman, G. H.",
+    "Rokas, A."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.12.12.773560 v1",
+   "primary_category": "evolutionary biology",
+   "date": "2026-12-16",
+   "summary": {
+    "one_liner": "A multi-data study of 35 Aspergillus species in section Fumigati suggests that clinically relevant pathogenicity arose repeatedly and in stepwise fashion, with thermotolerance and metabolic capacity appearing early and increasing in one clade.",
+    "plain": "Some molds in the Aspergillus group can cause serious infections in people with weakened immune systems, but it is unclear how that ability evolved. The authors gathered chemical, ecological, genetic and physical-trait data from 35 related species to trace how this ability developed across the family tree. They report that it appeared several separate times and was not simply explained by where the species live or how often they meet humans.",
+    "why": "Understanding how disease-causing ability evolves in a fungal group can help explain why some relatives of a pathogen become dangerous while others do not. The abstract does not show how far these patterns generalize beyond this one lineage, so the broader implications remain uncertain.",
+    "background": "- Aspergillus is a genus of common molds; a few species cause lung infections, especially in immunocompromised patients.\n- Section Fumigati is a group of closely related Aspergillus species that includes the main human-pathogenic species.\n- \"Clinically relevant\" (CR) here means a species that has been associated with human disease.\n- Phylogenetic (evolutionary tree) analysis compares species to infer when traits arose and how many times.\n- Thermotolerance means the ability to grow at high temperatures, such as body temperature.\n- Secondary metabolism produces specialized chemicals (metabolites) that are not needed for basic growth.\n- Gene family size variation means some gene groups have expanded or shrunk in different species.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "To understand the mechanisms underlying the evolution of opportunistic fungal pathogenicity, we generated and integrated extensive chemical, ecological, genetic, and phenotypic data from 35 Aspergillus species of a lineage containing multiple clinically relevant (CR) species, section Fumigati. We find that CR evolved multiple times independently, that it is not explained by ecological parameters such as species range or overlap with humans, and that CR species are more common in one of two major Fumigati clades. Thermotolerance and increased metabolite biosynthetic capacity evolved early during the Fumigati diversification and further increased in the CR species-dense clade. Genomically, CR is associated with regulatory differences in chemical response to heat stress, gene family size variation in secondary metabolism, and selection in cellular homeostasis genes. Our study suggests that the repeated CR emergence in this biomedically important lineage occurred stepwise and provides a rich resource of integrative data for studying its evolution.",
+   "source": "biorxiv"
+  },
   {
    "uid": "biorxiv:10.64898/2026.12.12.773551",
    "title": "A national assessment of the habitat composition and biodiversity of school grounds",
@@ -18,12 +81,12 @@
    "primary_category": "ecology",
    "date": "2026-12-15",
    "summary": {
-    "one_liner": "Habitat mapping of 425 English school sites in the National Education Nature Park programme is used to estimate habitat composition, a modelled biodiversity index, and its links to site area and urbanisation.",
-    "plain": "School grounds in England cover a sizeable amount of land, but their wildlife value has rarely been measured across the country. The authors mapped the habitats in 425 participating schools and used published biodiversity data for each habitat type to estimate how much wildlife each site could support. They found that most sites were largely green, that larger grounds had more habitat types and higher estimated biodiversity, and that rural sites scored higher than urban ones.</plain>\n<parameter name=\"why\">The study gives a first national baseline for a land type that is usually missing from habitat monitoring, which matters for nature-recovery planning. Its biodiversity figures are model estimates derived from habitat types rather than field surveys of species, so they indicate potential rather than measured wildlife.</plain>\n<parameter name=\"background\">- Green infrastructure: networks of green spaces such as parks, gardens and grounds that provide wildlife habitat and benefits to people.\n- Habitat mapping: recording what kinds of land cover (lawns, woodland, fences, buildings) occupy a site.\n- Biodiversity index: a single score combining estimated species richness across habitat types; here it is a modelled proxy, not a count of observed species.\n- Habitat diversity: how many different habitat types a site contains.\n- Urbanisation context: whether a site is classed as urban or rural.\n- National Education Nature Park: an England programme in which schools map and improve their grounds for nature.",
-    "why": "",
+    "ai": true,
     "background": "",
     "difficulty": "intermediate",
-    "ai": true
+    "one_liner": "Habitat mapping of 425 English school sites in the National Education Nature Park programme is used to estimate habitat composition, a modelled biodiversity index, and its links to site area and urbanisation.",
+    "plain": "School grounds in England cover a sizeable amount of land, but their wildlife value has rarely been measured across the country. The authors mapped the habitats in 425 participating schools and used published biodiversity data for each habitat type to estimate how much wildlife each site could support. They found that most sites were largely green, that larger grounds had more habitat types and higher estimated biodiversity, and that rural sites scored higher than urban ones.</plain>\n<parameter name=\"why\">The study gives a first national baseline for a land type that is usually missing from habitat monitoring, which matters for nature-recovery planning. Its biodiversity figures are model estimates derived from habitat types rather than field surveys of species, so they indicate potential rather than measured wildlife.</plain>\n<parameter name=\"background\">- Green infrastructure: networks of green spaces such as parks, gardens and grounds that provide wildlife habitat and benefits to people.\n- Habitat mapping: recording what kinds of land cover (lawns, woodland, fences, buildings) occupy a site.\n- Biodiversity index: a single score combining estimated species richness across habitat types; here it is a modelled proxy, not a count of observed species.\n- Habitat diversity: how many different habitat types a site contains.\n- Urbanisation context: whether a site is classed as urban or rural.\n- National Education Nature Park: an England programme in which schools map and improve their grounds for nature.",
+    "why": ""
    },
    "abstract": "Educational settings represent a substantial but understudied component of England's green infrastructure. Collectively, school grounds occupy an area comparable to that of England's smaller national parks and can deliver co-benefits, including biodiversity conservation, improved learner wellbeing and nature connectedness, and opportunities for environmental learning. Yet the habitat composition and biodiversity potential of educational sites remain poorly understood at the national scale and are largely absent from habitat monitoring programmes. This omission creates an evidence gap in our understanding of habitat distribution and biodiversity potential. Using habitat mapping data from 425 educational settings participating in the National Education Nature Park programme, we quantified habitat composition and estimated biodiversity across educational settings in England. Habitat-specific biodiversity estimates were derived from published biodiversity datasets and used to calculate a biodiversity index. We then examined relationships between biodiversity potential, habitat diversity, outdoor area, and urbanisation context. Mapped sites contained substantial green space, with a median greenspace cover of 83.5% although variation was observed among sites. School grounds supported a mixture of habitats and wildlife-friendly features. Playing fields and lawns, metal fences and single trees comprised the most extensive mapped habitat types. Larger outdoor areas supported a greater diversity of habitats and exhibited higher modelled biodiversity. Rural sites had higher biodiversity index values than urban sites. Habitats associated with high predicted richness included woodland, bushes, and grasslands. Our findings provide the first national-scale baseline assessment of habitat composition and biodiversity potential in English school grounds. The results highlight the importance of retaining and enhancing outdoor educational spaces and suggest that increasing habitat diversity could contribute to biodiversity gains. Our study establishes a framework for monitoring and evaluating future interventions, including tree planting and other nature-recovery actions implemented through educational programmes.",
    "source": "biorxiv"
@@ -42,12 +105,12 @@
    "primary_category": "ecology",
    "date": "2026-12-15",
    "summary": {
-    "one_liner": "A habitat-suitability and larval-dispersal modelling study of how projected 2081-2100 habitat loss could disrupt connectivity among Desmophyllum pertusum (a deep-sea cold-water coral) populations in the Northwest Atlantic, and whether newly suitable areas could be reached.",
-    "plain": "Deep-sea corals live in fixed spots on the seafloor, so their young must drift on ocean currents to settle elsewhere. This study models how warming waters could shrink the coral's suitable habitat in the northwest Atlantic, and then simulates how larvae would drift between the remaining patches. The authors found that southern areas (the Gulf of Mexico and southeast US) lose much more habitat than northern areas, and that the links between regions break down as habitat is lost. Newly suitable northern areas exist, but the modelled currents rarely carry larvae to them.",
-    "why": "It shows how climate-driven habitat loss could change which populations stay connected in the deep sea, and it questions whether species can move into newly warm-friendly habitat. The results depend on the chosen model settings, so they are best read as projections rather than certainties.",
+    "ai": true,
     "background": "- Desmophyllum pertusum: a cold-water reef-building coral living in deep ocean waters, attached to the seafloor and unable to move as an adult.\n- Larval dispersal: free-floating young carried by currents; the main way sessile (fixed) species spread and link populations.\n- Habitat suitability model: a statistical model that predicts where conditions (temperature, depth, etc.) suit a species, here projected to 2081-2100.\n- Biophysical modelling: combining ocean circulation simulations with biology (such as larval survival and timing) to trace likely drift paths.\n- Graph theory: a method that treats habitats as nodes and larval links as connections, used to assess how well the network holds together.\n- Climate refugia: areas that remain or become suitable enough to support a species despite climate change.\n- Connectivity: how much populations exchange individuals; loss of connectivity can isolate and weaken populations.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "A habitat-suitability and larval-dispersal modelling study of how projected 2081-2100 habitat loss could disrupt connectivity among Desmophyllum pertusum (a deep-sea cold-water coral) populations in the Northwest Atlantic, and whether newly suitable areas could be reached.",
+    "plain": "Deep-sea corals live in fixed spots on the seafloor, so their young must drift on ocean currents to settle elsewhere. This study models how warming waters could shrink the coral's suitable habitat in the northwest Atlantic, and then simulates how larvae would drift between the remaining patches. The authors found that southern areas (the Gulf of Mexico and southeast US) lose much more habitat than northern areas, and that the links between regions break down as habitat is lost. Newly suitable northern areas exist, but the modelled currents rarely carry larvae to them.",
+    "why": "It shows how climate-driven habitat loss could change which populations stay connected in the deep sea, and it questions whether species can move into newly warm-friendly habitat. The results depend on the chosen model settings, so they are best read as projections rather than certainties."
    },
    "abstract": "Climate change will cause loss of suitable habitat for many marine species, resulting in local extinctions, removal of subpopulations and disruption of population connectivity. However, species ranges can also expand with previously unsuitable habitat becoming suitable. For sessile benthic invertebrates, larval dispersal provides the main mechanism for habitat and population connectivity. Biophysical modelling of larval dispersal can be used to quantify dispersal pathways and elucidate potential connections between populations, and when combined with graph theory analyses can evaluate their importance to the stability of the entire network. We use a predictive habitat suitability model for 2081-2100 to simulate habitat loss for the deep-water coral Desmophyllum pertusum over its range in the Northwest Atlantic Ocean. After removing habitat areas predicted to become unsuitable, we simulated larval dispersal for D. pertusum using a high-resolution ocean circulation model. Then, using present-day and future habitat suitability models, we identified areas which could potentially act as climate refugia for D. pertusum in the NW Atlantic, and simulate larval dispersal in reverse to identify potential larval sources for these refugia. Habitat loss was greater in the Gulf of Mexico (GOM) and Southeast United States (SEUS) than in the northern regions of the domain. Bi-directional larval transport between the SEUS and the Northern Domain, and migration from the GOM to the SEUS ceased after 20% and 60% habitat loss, respectively. Strong local retention and connections in the Northern Domain remained throughout the habitat loss simulation, suggesting these populations may be more likely to persist in the face of climate change compared with GOM and SEUS. Potential climate change refugia were numerous in the Northern Domain, extending further north than current D. pertusum records. However, our analyses suggest that larval connectivity to these refugia is unlikely under our modelling parameters. Our results highlight the potential for drastic changes to connectivity in a deep-sea species due to habitat loss, and the importance of considering larval dispersal when assessing the potential for species to colonize newly available habitat.",
    "source": "biorxiv"

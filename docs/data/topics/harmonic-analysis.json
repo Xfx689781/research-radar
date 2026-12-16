@@ -1,7 +1,52 @@
 {
  "slug": "harmonic-analysis",
- "updated": "2026-12-15",
+ "updated": "2026-12-16",
  "papers": [
+  {
+   "uid": "arxiv:2612.23089",
+   "title": "Rough Oscillatory Singular Integrals",
+   "url": "https://arxiv.org/abs/2612.23089",
+   "authors": [
+    "Laith Hawawsheh",
+    "Ahmad Al-Salman",
+    "Yibiao Pan"
+   ],
+   "label": "arXiv:2612.23089v1",
+   "primary_category": "math.CA",
+   "date": "2026-12-16",
+   "summary": {
+    "one_liner": "The paper completely settles L^p boundedness (1<p<∞) of a rough oscillatory singular integral with a radial, averaged-integrability kernel modulation h, with bounds uniform in the polynomial's coefficients but allowed to depend on its degree.",
+    "plain": "The paper studies a averaging-type operator: a weighted \"smoothing\" rule that takes a function f and combines its values with a rapidly spinning phase factor and a direction-dependent weight. The question is for which sizes of inputs (the L^p scales) this rule keeps outputs under control. The authors claim to give a full answer for every p strictly between 1 and infinity.",
+    "why": "Oscillatory singular integrals sit at the crossroads of harmonic analysis, Fourier analysis and PDE, so a complete characterization is a clean result within that area. The text does not indicate applications beyond this field, so any wider connection is unclear from the abstract alone.",
+    "background": "- Singular integral: an operator that averages a function against a kernel with a 1/|x|^n type singularity, the basic tool for controlling derivatives of solutions to equations.\n- L^p boundedness: whether the operator keeps the function's L^p size (a way of measuring how large a function is) under control, i.e. the output is bounded by a constant times the input.\n- Oscillatory factor e^{iP(x,y)}: a complex phase that spins rapidly, with P a polynomial in two variables; oscillation often makes such integrals better behaved.\n- Rough kernel: the direction-dependent factor Omega only needs an integrability condition (L log L) and mean zero, rather than smoothness.\n- Radial modulation h: a weight depending only on distance, required only to be integrable in an averaged sense.\n- Only the abstract is given; the proofs and detailed hypotheses are not in the text.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Let $P$ be a real polynomial on $\\mathbb{R}^{n}\\times \\mathbb{R}^{n}$, let $% \\Omega \\in L\\log L$ have mean zero, and let $h$ be a radial function satisfying only the averaged integrability condition $\\sup_{R>0}R^{-1}% \\int_{0}^{R}|h(t)|^{\\gamma }\\,dt<\\infty $ for some $\\gamma >1$. We provide a complete solution of the $L^{p}(\\mathbb{R}^{n})$ boundedness problem for the oscillatory singular integral $T_{P,\\Omega ,h}f(x)=\\int_{\\mathbb{R}^{n}}e^{iP(x,y)}\\,\\frac{h(|x-y|)\\,\\Omega (x-y)}{|x-y|^{n}}\\,f(y)\\,dy$ for all $1<p<\\infty $, with a bound independent of the coefficients of $P$ but possibly depending on its degree.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.23589",
+   "title": "Persistence and shadowing for linear operators",
+   "url": "https://arxiv.org/abs/2612.23589",
+   "authors": [
+    "C. A. Morales",
+    "H. Villavicencio"
+   ],
+   "label": "arXiv:2612.23589v1",
+   "primary_category": "math.FA",
+   "date": "2026-12-16",
+   "summary": {
+    "one_liner": "The paper studies persistence, shadowing and L-shadowing for linear operators on Banach and Hilbert spaces, proving non-persistence results for expansive and equicontinuous operators and comparing these notions with topological stability.",
+    "plain": "The paper looks at a question from dynamical systems: when you repeatedly apply a rule (here, a linear map acting on a space of infinitely many dimensions), do small errors in the process stay close to some true orbit? It shows that certain kinds of such maps cannot have this \"persistence\" property, and that for linear maps two related notions of tracking errors coincide.",
+    "why": "The results sharpen which linear operators can and cannot be stable under small perturbations, a question that connects operator theory with the study of stability in dynamical systems. The text alone does not show wider applications, so the broader significance is unclear from this summary.",
+    "background": "- Linear operator: a map on a vector space that respects addition and scaling, such as a matrix acting on vectors but in a more general setting.\n- Banach space: a complete normed vector space; a Hilbert space is a special case with an inner product.\n- Expansive operator: one under which distinct nearby points move apart under iteration.\n- Equicontinuous operator: iterates of the map are uniformly well-behaved, so they do not spread points apart.\n- Persistence (Lewowicz): every sufficiently small perturbation of the iteration process (a pseudo-orbit) stays close to a true orbit.\n- Shadowing: small errors can be tracked by an exact orbit; L-shadowing is a variant where the tracking orbit is required to satisfy a specific form.\n- Topological stability: the dynamics are preserved under small continuous changes of the map.\n- Normal operator: one that commutes with its adjoint, a well-studied class in Hilbert spaces.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "We prove that an expansive linear operator on an infinite-dimensional Banach space is not persistent in the sense of Lewowicz \\cite{l}. The same holds for an equicontinuous linear operator on any Banach space. We show that shadowing and $L$-shadowing are equivalent for linear operators and that strong persistence implies both properties. No normal operator on an infinite-dimensional Hilbert space is strongly persistent. We also compare persistence with topological stability and shadowing on closed smooth manifolds and Banach spaces.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.20851",
    "title": "The Lebesgue Differentiation Theorem under Renorming in Infinite Dimensions",
@@ -13,12 +58,12 @@
    "primary_category": "math.FA",
    "date": "2026-12-15",
    "summary": {
-    "one_liner": "The paper gives necessary and sufficient conditions for the Lebesgue differentiation theorem to hold in infinite-dimensional Banach spaces under arbitrary equivalent renormings, and relates these to dimension-free estimates in harmonic analysis.",
-    "plain": "The paper asks when a basic result about averaging over small shrinking regions still holds in spaces with infinitely many dimensions, once the way distance is measured is changed in an equivalent way. The abstract says the authors found exact conditions for this to hold. It also reads these results as an infinite-dimensional version of estimates that do not depend on the number of dimensions.",
-    "why": "The abstract presents this as a first step toward linking measure theory in infinite dimensions with the geometry of Banach spaces, a link that may matter to researchers in both areas. The text is only an abstract, so I cannot judge how broad or deep the results are.",
+    "ai": true,
     "background": "- Lebesgue differentiation theorem: averages of a function over small balls around a point converge to the function's value at almost every point; in finite dimensions this is classical.\n- Banach space: a complete normed vector space, which can be infinite-dimensional.\n- Renorming: changing the norm (the way length is measured) to an equivalent one, so the space's topology stays the same but its geometry changes.\n- Dimension-free estimates: bounds that do not grow with the number of dimensions, a central theme in harmonic analysis.\n- Infinite-dimensional measure theory: the difficulty that there is no standard analogue of Lebesgue measure in infinitely many dimensions.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The paper gives necessary and sufficient conditions for the Lebesgue differentiation theorem to hold in infinite-dimensional Banach spaces under arbitrary equivalent renormings, and relates these to dimension-free estimates in harmonic analysis.",
+    "plain": "The paper asks when a basic result about averaging over small shrinking regions still holds in spaces with infinitely many dimensions, once the way distance is measured is changed in an equivalent way. The abstract says the authors found exact conditions for this to hold. It also reads these results as an infinite-dimensional version of estimates that do not depend on the number of dimensions.",
+    "why": "The abstract presents this as a first step toward linking measure theory in infinite dimensions with the geometry of Banach spaces, a link that may matter to researchers in both areas. The text is only an abstract, so I cannot judge how broad or deep the results are."
    },
    "abstract": "This paper constitutes a first step toward establishing a connection between measure theory in infinite dimensions and the geometry of Banach spaces. To this end, we establish necessary and sufficient conditions for the validity of the Lebesgue differentiation theorem under arbitrary equivalent renormings of infinite-dimensional spaces. Our results also provide an infinite-dimensional interpretation of dimension-free estimates in classical harmonic analysis.",
    "source": "arxiv"
@@ -36,12 +81,12 @@
    "primary_category": "math.CA",
    "date": "2026-12-15",
    "summary": {
-    "one_liner": "The paper shows that maximal operators built from Fourier projections onto unions of dyadic rectangles have the same L^p and weak-L^p norms, up to constants depending only on d and p, as the corresponding maximal operators built from the d-dimensional Haar system, and it applies this transference to obtain a sharp (log N)^{d/2} bound for N dyadic block multipliers.",
-    "plain": "The paper studies a way of cutting a signal into frequency pieces and then taking the largest result over many such cuts. It compares that \"largest result\" operator to a simpler version built from Haar functions, which are the simplest wavelet-like building blocks. The main finding is that the two behave the same in size, so the simpler Haar case can be used to understand the harder Fourier case.",
-    "why": "The result gives a transference principle: bounds for a simpler, more tractable model carry over to Fourier projections over dyadic blocks, with a sharp logarithmic bound as a concrete consequence. The text does not indicate further connections beyond harmonic analysis, so wider relevance is unclear from this excerpt alone.",
+    "ai": true,
     "background": "- Fourier transform: rewriting a function as a sum of waves at different frequencies; a Fourier projection keeps only the frequencies in a chosen set.\n- Dyadic rectangles: boxes in frequency space whose side lengths are powers of two, so they nest in a regular grid.\n- Haar functions: the simplest wavelets, step functions that take values on dyadic intervals.\n- Maximal operator: for a family of operators, the pointwise supremum of their outputs over the family.\n- L^p and weak L^p norms: standard measures of how large an operator's output is relative to its input, in the sense of integrability.\n- Transference principle: a method of deducing bounds for one family of operators from bounds for another.\n- Sharp bound (log N)^{d/2}: a growth rate in the number N of multipliers that cannot be improved.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The paper shows that maximal operators built from Fourier projections onto unions of dyadic rectangles have the same L^p and weak-L^p norms, up to constants depending only on d and p, as the corresponding maximal operators built from the d-dimensional Haar system, and it applies this transference to obtain a sharp (log N)^{d/2} bound for N dyadic block multipliers.",
+    "plain": "The paper studies a way of cutting a signal into frequency pieces and then taking the largest result over many such cuts. It compares that \"largest result\" operator to a simpler version built from Haar functions, which are the simplest wavelet-like building blocks. The main finding is that the two behave the same in size, so the simpler Haar case can be used to understand the harder Fourier case.",
+    "why": "The result gives a transference principle: bounds for a simpler, more tractable model carry over to Fourier projections over dyadic blocks, with a sharp logarithmic bound as a concrete consequence. The text does not indicate further connections beyond harmonic analysis, so wider relevance is unclear from this excerpt alone."
    },
    "abstract": "Let $\\{G_k\\}_{k\\ge1}$ be a sequence of subsets of $\\mathbb{R}^d$, each of which is a union of dyadic rectangles $D_{\\mathbf{n}}=\\{\\xi:\\ 2^{n_j}<|\\xi_j|\\le 2^{n_j+1},\\ 1\\le j\\le d\\}$, $\\mathbf{n}\\in\\mathbb{Z}^d$, and let $\\mathcal{T}_{G_k}$ be the Fourier projection $\\widehat{\\mathcal{T}_{G_k}f}=\\mathbf{1}_{G_k}\\widehat f$. We prove that the maximal operator $\\mathcal{T}^*f=\\sup_k|\\mathcal{T}_{G_k}f|$ has the same $L^p$ and $L^{p,\\infty}$ operator norms, up to constants depending only on $d$ and $p$, as the corresponding maximal operator $\\mathcal{H}^*f=\\sup_k|\\sum_{\\mathbf{n}:\\,D_{\\mathbf{n}}\\subset G_k}\\Delta H_{\\mathbf{n}} f|$ associated with the $d$-dimensional Haar system, where $\\Delta H_{\\mathbf{n}}$ is the orthogonal projection onto the $\\mathbf{n}$-th block of Haar functions. More generally, the same transference principle holds for an arbitrary family of multipliers that are constant on dyadic rectangles, and for a broad class of kernel operators. As applications we obtain the sharp bound $(\\log N)^{d/2}$ for the maximal operators over $N$ dyadic block multipliers on $\\mathbb{R}^d$.",
    "source": "arxiv"

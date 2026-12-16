@@ -1,7 +1,68 @@
 {
  "slug": "cancer-biology",
- "updated": "2026-12-15",
+ "updated": "2026-12-16",
  "papers": [
+  {
+   "uid": "biorxiv:10.64898/2026.12.09.772271",
+   "title": "EnviroTag identifies Kupffer cells as architects of microenvironmental immunosuppression in liver metastasis",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.09.772271v1",
+   "authors": [
+    "Bonis, V.",
+    "Abgottspon, L.",
+    "Kumar, N.",
+    "Mair, F.",
+    "Rotankova, N.",
+    "Gehart, H."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.12.09.772271 v1",
+   "primary_category": "cancer biology",
+   "date": "2026-12-16",
+   "summary": {
+    "one_liner": "This paper introduces EnviroTag, a receptor-based labeling method that maps tumor-microenvironment interactions in colorectal cancer liver metastasis from the first cell seeding onward, and links an early tumor-Kupffer cell contact to later immunosuppression.",
+    "plain": "Cancer that spreads to the liver often begins with just a few cells landing in a new organ, and the nearby tissue around them changes quickly. This paper describes a new tagging tool, called EnviroTag, that can label the surrounding cells that interact with these very early tumor cells. The authors report that a brief contact with liver immune cells called Kupffer cells, about 12 hours after tumor cells arrive, starts a chain of changes that pushes the local environment toward suppressing the immune system.",
+    "why": "Most of the early steps of metastasis are hard to observe because the relevant interactions are rare and short-lived, so this method may help study them directly. The text suggests that blocking this early contact or the resulting IL-1β signal prevented immune suppression and made some metastases responsive to checkpoint immunotherapy, which could point to new treatment timing. These are results from the paper's own experiments, and whether they carry over to patients is not established by the text.",
+    "background": "- Metastasis: cancer cells spreading from the original tumor to distant organs; it is the main cause of cancer death.\n- Colorectal cancer (CRC): bowel cancer, which often spreads to the liver.\n- Liver metastasis: tumor growth inside the liver after cells arrive there.\n- Kupffer cells: immune cells that live inside the liver and filter blood.\n- Tumor microenvironment: the surrounding cells and signals that a tumor interacts with.\n- Immunosuppression: a state in which the immune system is held back from attacking cancer.\n- Immune checkpoint inhibitors: drugs that release a brake on immune cells so they can attack tumors.\n- IL-1β: an inflammatory signaling protein (cytokine) used by immune cells to communicate.\n- Micro-metastasis: a very small cluster of tumor cells, too small to see on routine imaging.\n- The text is an abstract only; methods, sample sizes, and detailed data are not included, so the claims cannot be checked from this text alone.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Metastasis remains the main cause of cancer-related death. Dissecting the earliest steps of metastasis has been constrained by technologies incapable of capturing inherently rare and transient tumor-microenvironment interactions. To overcome this limitation, we developed EnviroTag, a highly sensitive, receptor-based niche-labeling system, enabling identification of microenvironments even at the micro-metastatic stage. Using EnviroTag, we reconstructed co-evolution of colorectal cancer (CRC) cells and their microenvironment during liver metastasis from the point of initial cell seeding. Our data revealed a transient tumor-Kupffer cell interaction 12 hours after extravasation as necessary initiation event for a cascade of cellular interactions that ultimately reprogram the microenvironment from an inflammatory to a highly immunosuppressive state. Disruption of tumor-Kupffer cell interactions at this critical timepoint or transiently blocking the resulting IL1{beta} response prevented development of immunosuppressive features and led to clearance of otherwise refractory CRC metastases upon immune checkpoint inhibition. Thus, EnviroTag revealed a Kupffer-cell-dependent checkpoint that irreversibly altered the trajectory of metastatic development and offers new opportunities to reprogram metastatic disease.",
+   "source": "biorxiv"
+  },
+  {
+   "uid": "biorxiv:10.64898/2026.12.14.773800",
+   "title": "Metastatic-state dependence on the NONO RNA-binding protein regulon drives metastatic angiogenesis in breast cancer",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.14.773800v1",
+   "authors": [
+    "Pinzaru, A. M.",
+    "Reinehr, A. M.",
+    "Santhanam, B.",
+    "Oikonomou, P.",
+    "Passarelli, M. C.",
+    "Liu, I.",
+    "Lovisa, A. F.",
+    "Millet, A.",
+    "Mei, W.",
+    "Karner, H.",
+    "Yambire, K. F.",
+    "Liu, X.",
+    "Goodarzi, H.",
+    "Tavazoie, S.",
+    "Tavazoie, S. F."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.12.14.773800 v1",
+   "primary_category": "cancer biology",
+   "date": "2026-12-16",
+   "summary": {
+    "one_liner": "In a mouse-based breast cancer progression model, the RNA-binding protein NONO is shown to be required more by highly metastatic cells than by poorly metastatic isogenic counterparts, where it drives IGFBP2 and VEGFA expression and metastatic angiogenesis.",
+    "plain": "Cancer spreads in stages, and the few cells that make it to distant sites may rely on different internal control switches than the cells that stay put. This study looked for proteins that help control gene activity after a gene is copied, and used pooled genetic screens in living animals to find which ones the most aggressive cells depend on. The authors identified NONO as one such protein: switching it off hurt spreading much more in the aggressive cells, and NONO helped turn on genes (IGFBP2 and VEGFA) that support blood vessel growth around the spreading tumor.",
+    "why": "It points to a possible way to target the most dangerous phase of cancer, where spread to other organs is the main cause of death, by exploiting a dependence that exists only in metastatic-state cells. The text does not show that this would work in patients, and the claim of \"therapeutic precision\" is a hypothesis the abstract proposes rather than a tested treatment.",
+    "background": "- Metastasis: cancer cells spreading from the original tumor to distant organs; the main cause of cancer deaths.\n- RNA-binding proteins (RBPs): cellular proteins that control which messages copied from DNA are processed, stabilized, or translated; they shape gene activity without changing the DNA itself.\n- Pooled CRISPR screen: a method that knocks out many genes at once in a population of cells, then tracks which knockouts reduce or increase survival or spread, here inside living animals.\n- Isogenic cells: genetically matched cell lines that differ mainly in a trait of interest, here metastatic ability.\n- Angiogenesis: formation of new blood vessels; VEGFA is a known signal that promotes it, and IGFBP2 is a secreted protein linked to growth signaling.\n- Regulon: a set of genes controlled together by one regulator.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "During cancer progression, rare cancer subpopulations acquire extreme transcriptional states enabling successive stages of metastasis. We hypothesized that as cancer cells traverse distinct microenvironmental niches, they become selectively dependent on post-transcriptional regulators for establishing expression programs that overcome stage-specific pressures. We identified gene modules regulated by specific RNA-binding proteins (RBPs) whose presence in tumor data associated with reduced breast cancer patient survival and performed in vivo pooled CRISPR screens targeting human RBPs in a breast cancer progression model. Integrating experimental and computational findings identified NONO as an RBP on which highly metastatic cells develop a state-dependent reliance. NONO depletion suppressed metastasis more effectively in highly metastatic cells than in isogenic poorly metastatic counterparts. NONO drove IGFBP2 and VEGFA expression, enhanced metastatic angiogenesis, and promoted metastatic outgrowth of disseminated cells. Such metastasis-specific regulons create emergent vulnerabilities in advanced disease, offering therapeutic precision against the most lethal phase of cancer.",
+   "source": "biorxiv"
+  },
   {
    "uid": "biorxiv:10.64898/2026.12.12.773556",
    "title": "Melanoma cells become more dependent upon iron-sulfur cluster assembly during metastasis to suppress immunogenicity",
@@ -23,12 +84,12 @@
    "primary_category": "cancer biology",
    "date": "2026-12-15",
    "summary": {
-    "one_liner": "In vivo CRISPR screens in mice show that melanoma cells traveling through the blood depend more on iron-sulfur cluster assembly (via Aasdhppt and Ndufab1), and that losing these clusters raises immune visibility through PAF and inflammatory cytokines.",
-    "plain": "When skin cancer cells spread through the bloodstream, they must survive attack from the immune system. This study used genetic screens in mice with and without a working immune system to find which cell metabolism genes the cancer needed. Two genes, Aasdhppt and Ndufab1, were needed only in mice with immunity, and losing them depleted iron-sulfur clusters, small metal-containing parts of proteins, which made the cells trigger inflammation that natural killer immune cells could detect.",
-    "why": "It suggests that the high oxygen level in blood may weaken iron-sulfur proteins in circulating melanoma cells, helping them hide from immunity, which could point to new ways to target metastasis. The text does not show whether this applies to humans or other cancers, so that link is untested here.",
+    "ai": true,
     "background": "- Metastasis: cancer spreading from a primary tumor to distant organs, often via the blood.\n- CRISPR screen: a method that knocks out genes one by one across many cells to see which ones matter for survival or growth in a setting.\n- Immunocompetent vs. immunocompromised mice: mice with a working immune system versus mice lacking one, used to test immune involvement.\n- Iron-sulfur (Fe-S) clusters: small iron and sulfur units that many proteins need to function, especially in mitochondria (the cell's energy compartments).\n- Acyl carrier protein and post-translational modification: a protein that must be chemically tagged to become active, here by Aasdhppt, to help build Fe-S clusters.\n- PAF (platelet-activating factor): an inflammatory signaling lipid.\n- Natural killer (NK) cells: immune cells that destroy abnormal cells.\n- Cytokines: signaling proteins that drive inflammation.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "In vivo CRISPR screens in mice show that melanoma cells traveling through the blood depend more on iron-sulfur cluster assembly (via Aasdhppt and Ndufab1), and that losing these clusters raises immune visibility through PAF and inflammatory cytokines.",
+    "plain": "When skin cancer cells spread through the bloodstream, they must survive attack from the immune system. This study used genetic screens in mice with and without a working immune system to find which cell metabolism genes the cancer needed. Two genes, Aasdhppt and Ndufab1, were needed only in mice with immunity, and losing them depleted iron-sulfur clusters, small metal-containing parts of proteins, which made the cells trigger inflammation that natural killer immune cells could detect.",
+    "why": "It suggests that the high oxygen level in blood may weaken iron-sulfur proteins in circulating melanoma cells, helping them hide from immunity, which could point to new ways to target metastasis. The text does not show whether this applies to humans or other cancers, so that link is untested here."
    },
    "abstract": "We performed in vivo CRISPR screens to identify metabolic mechanisms that regulate melanoma cell immunogenicity during metastasis through the blood. Most metabolic genes were not more necessary for tumor formation in immunocompetent C57BL mice as compared to immunocompromised NSG mice. In contrast, Aasdhppt and Ndufab1 were required for tumor formation in C57BL but not NSG mice. Ndufab1 encodes the mitochondrial acyl carrier protein, which is post-translationally modified by Aasdhppt to promote iron-sulfur (Fe-S) cluster assembly. Melanoma cells deficient for Aasdhppt or Ndufab1 were depleted for certain Fe-S cluster proteins and produced platelet-activating factor (PAF) and other inflammatory cytokines. PAF inhibition or natural killer cell depletion partially rescued tumor formation by Aasdhppt-deficient and Ndufab1-deficient cells. Fe-S cluster protein depletion was sufficient to induce inflammatory cytokine production and this could be rescued by culture in low oxygen, which restored Fe-S cluster protein levels. Consistent with Fe-S cluster protein depletion by elevated oxygen levels in the blood, some Fe-S cluster proteins were depleted in metastatic as compared to primary tumors. Moreover, genes that regulate iron uptake and Fe-S cluster assembly, including Aasdhppt and Ndufab1, were more highly expressed by melanoma cells in the blood than in primary tumors. Fe-S cluster proteins are thus depleted during metastasis through the blood, increasing melanoma cell immunogenicity and rendering metastasizing cells particularly dependent upon Fe-S cluster assembly.",
    "source": "biorxiv"
@@ -57,12 +118,12 @@
    "primary_category": "cancer biology",
    "date": "2026-12-15",
    "summary": {
-    "one_liner": "In melanoma cell and blood-immune-cell co-cultures, the neutrophil-derived peptide HNP-1 shifted the microenvironment toward inflammation and anti-tumour signalling, with CD14 monocytes as its main direct targets, and the authors propose HNPs as candidate predictors of immune checkpoint therapy response.",
-    "plain": "Immune checkpoint drugs help some melanoma patients but not others, so doctors want markers that predict who will respond. This study looked at a small immune protein called HNP-1, made by a type of white blood cell, and asked whether it helps the immune system attack melanoma. In lab experiments mixing melanoma cells with human blood immune cells, HNP-1 increased inflammatory signals and changes linked to tumour attack, mainly acting on one type of monocyte.",
-    "why": "If HNP levels truly track response to immunotherapy, they could help select patients, but the text itself says this is only mechanistic support and needs testing in prospective clinical cohorts. The melanoma link is still preliminary: the response trend across public datasets is described as a \"consistent trend\" rather than a established predictive result.",
+    "ai": true,
     "background": "- Immune checkpoint inhibitors (ICIs): drugs that release the brakes on the immune system so it can attack cancer.\n- Melanoma: a skin cancer; metastatic melanoma has spread to other organs.\n- HNPs (human neutrophil peptides): small antimicrobial proteins released by neutrophils, a common type of white blood cell. HNP-1 is one of them, encoded by the DEFA1 gene.\n- Biomarker: a measurable signal, such as a gene or protein level, used to predict or track disease or treatment outcome.\n- PBMCs: peripheral blood mononuclear cells, a mix of blood immune cells used in lab co-culture experiments.\n- Monocytes (CD14+): white blood cells that can become macrophages and help coordinate immune responses.\n- Cytokines and chemokines: signalling proteins that direct immune cells to act or move.\n- Tertiary lymphoid structures: clusters of immune cells that form inside tumours and are linked to better immunotherapy outcomes.\n- Transcriptomics / RNA sequencing: measuring which genes are switched on in cells.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "In melanoma cell and blood-immune-cell co-cultures, the neutrophil-derived peptide HNP-1 shifted the microenvironment toward inflammation and anti-tumour signalling, with CD14 monocytes as its main direct targets, and the authors propose HNPs as candidate predictors of immune checkpoint therapy response.",
+    "plain": "Immune checkpoint drugs help some melanoma patients but not others, so doctors want markers that predict who will respond. This study looked at a small immune protein called HNP-1, made by a type of white blood cell, and asked whether it helps the immune system attack melanoma. In lab experiments mixing melanoma cells with human blood immune cells, HNP-1 increased inflammatory signals and changes linked to tumour attack, mainly acting on one type of monocyte.",
+    "why": "If HNP levels truly track response to immunotherapy, they could help select patients, but the text itself says this is only mechanistic support and needs testing in prospective clinical cohorts. The melanoma link is still preliminary: the response trend across public datasets is described as a \"consistent trend\" rather than a established predictive result."
    },
    "abstract": "Introduction Human neutrophil peptides (HNPs), belonging to the -defensin family have recently emerged as potential biomarkers of response to immune checkpoint inhibitors (ICIs) in non-small cell lung cancer. Whether HNPs contribute to anti-tumour immunity and predict immunotherapy response in melanoma remains unclear.Methods Public datasets from patients with metastatic melanoma treated with ICIs were analysed for HNP expression. Functional effects of HNP-1 were investigated using melanoma (SK-MEL-28) and peripheral blood mononuclear cell (PBMC) co-cultures, cytokine profiling, cell sorting, RNA sequencing, and complementary analyses of purified monocytes and NK cells.Results Across independent melanoma datasets, DEFA1/HNP-1 expression showed a consistent trend towards higher levels in responders to ICI therapy. In melanoma-PBMC co-cultures, HNP-1 induced sustained secretion of CXCL8, IL-1{beta}, IL-17 and IFN-{gamma}, indicating enhanced inflammatory and anti tumour signalling. Transcriptomic profiling revealed broad immune activation characterized by upregulation of chemokines involved in recruitment of anti-tumoral leukocytes, increased expression of cytokines and cytotoxic effector genes, and induction of tertiary lymphoid structure-associated mediators (CXCL13, CCL19, LTA). Concurrently, melanoma cells downregulated tumour-promoting genes (EGF, ADAMTS16, BCL11A) and increased expression of apoptosis-associated caspases. Mechanistic studies identified CD14 monocytes as primary targets of HNP-1, which directly induced inflammatory, chemotactic and immune-organizing transcriptional programs. In contrast, HNP-1 did not directly activate NK cells.Conclusion HNP-1 promotes a pro-inflammatory, immune-permissive melanoma microenvironment and links innate immune activation to anti-tumour effector pathways. These findings provide mechanistic support for HNPs as candidate predictive biomarkers of ICI response in melanoma and warrant further validation in prospective clinical cohorts.",
    "source": "biorxiv"

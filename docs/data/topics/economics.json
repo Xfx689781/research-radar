@@ -1,7 +1,64 @@
 {
  "slug": "economics",
- "updated": "2026-12-15",
+ "updated": "2026-12-16",
  "papers": [
+  {
+   "uid": "arxiv:2612.24954",
+   "title": "Generic Identification of Finite Luce Mixtures from Menu Variation",
+   "url": "https://arxiv.org/abs/2612.24954",
+   "authors": [
+    "Elchin Suleymanov"
+   ],
+   "label": "arXiv:2612.24954v1",
+   "primary_category": "econ.TH",
+   "date": "2026-12-16",
+   "summary": {
+    "one_liner": "The paper shows that a finite mixture of Luce (logit-type) choice rules, with unknown utilities and unknown type weights, is generically identified from aggregate choice probabilities over menus once the number of alternatives is large relative to the number of types, and gives a constructive recovery procedure.",
+    "plain": "The paper asks whether we can work out, from overall shares of choices, how a mixed population of decision-makers is made up. Each hidden group (\"type\") has its own preferences and its own share of the population, and an analyst only sees how often each option is picked from each set of options offered. The author argues that, if there are enough options, the hidden preferences and group shares can be uniquely recovered for almost all preference values, and describes a step-by-step procedure for doing so.",
+    "why": "Many empirical studies pool different kinds of consumers into one set of market data, so whether the mixture can be untangled matters for interpreting that data. The text does not say how this connects to specific applications, so the practical reach of the result is unclear from this summary alone.",
+    "background": "- Choice probabilities: the share of times an option is picked when offered from a given menu (set of options).\n- Luce rule: a standard model where each option's chance of being picked is proportional to a positive \"utility\" weight, a common basis for logit models.\n- Finite mixture: a population made of a fixed, finite number of hidden types, each with its own preferences and population weight.\n- Identification: whether the hidden parameters can be uniquely determined from the observable data.\n- Generic: holding for almost all parameter values, excluding only special coincidences.\n- Constructive proof: one that also gives an explicit procedure for computing the answer, not just showing one exists.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "This paper studies the identification of finite mixtures of Luce rules from aggregate choice data. I consider a population of agents that consists of finitely many types with unknown utilities and unknown weights. An analyst observes only the aggregate choice probabilities of this population on a collection of menus. I show that, as long as the number of alternatives is large enough relative to the number of types, the model is identified for generic utilities and every strictly positive weight vector. The proof is constructive and provides a procedure that recovers the utilities and the weights from the data.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.24667",
+   "title": "Useful, Ubiquitous, Uneven: Findings from Google's AI & Economy ATLAS 2.0",
+   "url": "https://arxiv.org/abs/2612.24667",
+   "authors": [
+    "Rossi Abi-Rafeh",
+    "Guillaume Aimard",
+    "Yiyuan Chen",
+    "Mihai Codreanu",
+    "Zanna Iscenko",
+    "Joseph Levine",
+    "Shree Pandya",
+    "Vivek Sampathkumar",
+    "Scott Strand",
+    "Jacob Light",
+    "Natalia Ordaz Reynoso",
+    "Arthur Turrell",
+    "Daniel Rock",
+    "Anu Madgavkar",
+    "Fabien Curto Millet",
+    "James Manyika"
+   ],
+   "label": "arXiv:2612.24667v1",
+   "primary_category": "econ.GN",
+   "date": "2026-12-16",
+   "summary": {
+    "one_liner": "A large Google-internal usage study (ATLAS 2.0) that uses privacy-preserving analysis of 60 million de-identified AI interactions across 151 countries to measure how broadly and deeply AI is used at work, at home, across countries and regions, and for adult learning.",
+    "plain": "This paper looks at how people actually use AI tools, such as Google's Gemini chatbot and its AI search mode, and how that use is spread across jobs, countries, age groups and cities. The authors analyzed 60 million anonymized user interactions from 151 countries. Their main finding is that AI use is wide but shallow: it touches most jobs, but usually only a small part of each job's tasks.",
+    "why": "The study offers a large, data-based picture of AI adoption that could inform debates about jobs, digital inequality and education. It comes from a company analyzing its own product usage, so the results describe Google's users and may not represent everyone; the text itself does not address that limitation in detail.",
+    "background": "- O*NET: a US government database that breaks jobs into detailed work activities (here, 2,083 of them).\n- Per capita: a rate calculated per person in a population, so countries of different sizes can be compared.\n- AI reach vs. AI depth: reach is how many people use AI each week; depth is how many conversations each user has.\n- Internet access as a control: a statistical adjustment that removes the effect of differences in connectivity when comparing countries.\n- De-identified data: records with names and identifying details removed.\n- Subnational: differences within a country, such as urban versus rural areas.",
+    "difficulty": "intermediate",
+    "ai": true
+   },
+   "abstract": "This paper presents Google's AI & Economy ATLAS 2.0 (Activity, Task, Landscape, and Adoption Study). Using privacy-preserving methods, we analyze 60 million de-identified interactions, four times the scale of ATLAS 1.0, from the Gemini App, Google AI Mode, and Gemini API across 151 countries. We find that AI diffusion remains broad but shallow: at work, AI touches most jobs, but rarely most of a job. Just 250 of 2,083 O*NET detailed work activities generate 73% of work-related AI usage. They appear in 78% of occupations, yet cover at least half of a job's activities in only 11% of jobs. Nine in ten consumer conversations happen outside work, with growing productive household use. We also present new findings on international and subnational diffusion, and on the use of AI for adult learning. Over 90% of cross-country differences in conversational AI usage per capita reflect weekly users per capita (AI reach), rather than conversations per user (AI depth). Controlling for Internet access reduces the AI reach gap between the top and bottom 20% of countries from 26x to 7x. Globally, young adults aged 18-34 adopt AI at twice the per capita rate of adults aged 45-64, and up to more than three times the rate in lower-adoption countries. Within the US and Europe, subnational gaps in AI reach are smaller: urban areas average 1.3 to 1.7x as many weekly users per capita as rural areas, and work-related AI usage mirrors local economic activity. Finally, over 70% of US adult learning and education queries involve self-directed learning rather than formal coursework, particularly around languages and history.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.21272",
    "title": "A Covariance Structure Approach to Identification and Estimation in Short Linear Panel Regressions with Dynamics, Endogeneity, and Interactive Fixed Effects",
@@ -14,12 +71,12 @@
    "primary_category": "econ.EM",
    "date": "2026-12-15",
    "summary": {
-    "one_liner": "The paper shows that the structural parameters of short linear panel regressions with lagged dependence, endogenous regressors, and interactive fixed effects are locally identified from second-moment (variance and covariance) restrictions alone, and proposes a quasi-maximum likelihood estimator built on those restrictions.",
-    "plain": "The paper studies how to estimate cause-and-effect relationships from data that track the same units over only a few time periods, when those units are affected by hidden shared shocks and by their own past values. The authors show that the key parameters can be recovered from the variances and covariances of the observed variables, without needing outside instruments. They also find that some covariance-related parameters for the most recent periods cannot be identified, and they fix this with a reparametrization (a change in how the parameters are defined).",
-    "why": "Short panels with hidden shocks and endogeneity are common in applied economics, and finding an estimator that avoids hunting for valid instruments could be useful to applied researchers. The claim is limited to local identification and asymptotic properties, supported in the text only by Monte Carlo simulations, so its practical value depends on how well those results carry over to real data.",
+    "ai": true,
     "background": "- Panel data: repeated observations of the same individuals or firms over time.\n- Short panel: few time periods relative to the number of units.\n- Endogeneity: a regressor is correlated with the error term, so ordinary regression is biased.\n- Interactive fixed effects: unobserved shocks whose effects vary across units and over time, more general than standard fixed effects.\n- Instrumental variables (IV) and GMM: standard estimation methods that rely on instruments or moment conditions.\n- Local identification: parameters are uniquely pinned down by the data in a neighbourhood of the true values.\n- Quasi-maximum likelihood: a likelihood-based estimator that may use a possibly misspecified distribution while remaining consistent.\n- Second moments: variances and covariances of variables.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The paper shows that the structural parameters of short linear panel regressions with lagged dependence, endogenous regressors, and interactive fixed effects are locally identified from second-moment (variance and covariance) restrictions alone, and proposes a quasi-maximum likelihood estimator built on those restrictions.",
+    "plain": "The paper studies how to estimate cause-and-effect relationships from data that track the same units over only a few time periods, when those units are affected by hidden shared shocks and by their own past values. The authors show that the key parameters can be recovered from the variances and covariances of the observed variables, without needing outside instruments. They also find that some covariance-related parameters for the most recent periods cannot be identified, and they fix this with a reparametrization (a change in how the parameters are defined).",
+    "why": "Short panels with hidden shocks and endogeneity are common in applied economics, and finding an estimator that avoids hunting for valid instruments could be useful to applied researchers. The claim is limited to local identification and asymptotic properties, supported in the text only by Monte Carlo simulations, so its practical value depends on how well those results carry over to real data."
    },
    "abstract": "We study identification and estimation in short linear panel regression models that allow for dynamics, endogenous regressors, and interactive fixed effects. We show that the structural parameters are locally identified using only second-moment information on the dependent and explanatory variables, even in the presence of endogeneity. Our approach is based on the covariance structure of the observed variables, and neither identification nor estimation requires instruments to be selected or constructed. Instead, the restrictions on the variances and covariances of the dependent and explanatory variables are used jointly, including the restriction that the regressors are uncorrelated with future innovations, which underlies IV and GMM estimators. We also show that the parameters that determine the covariances between the regressors and the error term in the last few periods are not identified, and we resolve this problem by an innocuous reparametrization. Building on this identification result, we propose a quasi-maximum likelihood estimator that exploits these second-moment restrictions and derive its asymptotic properties. Monte Carlo simulations illustrate the finite-sample performance of the proposed approach.",
    "source": "arxiv"
@@ -35,12 +92,12 @@
    "primary_category": "econ.EM",
    "date": "2026-12-15",
    "summary": {
-    "one_liner": "The paper presents ssiv, an open-source Python package that implements exposure-robust inference, Rotemberg weights, share-as-instrument estimators, and the diagnostic checklists of Borusyak, Hull and Jaravel for shift-share (Bartik) instrumental variable designs.",
-    "plain": "Researchers often estimate the effect of a local shock, such as a factory closing or a trade surge, by combining national industry shocks with how exposed each region was to them. This paper describes a free Python software package that carries out the statistical checks and estimates for this kind of design, which previously were spread across several R and Stata packages. The authors check the package against 211 published numbers, and 210 match to the printed precision; the one remaining value differs by 0.05 in its last digit.",
-    "why": "Shift-share designs are widely used in applied economics, so a single tool that gathers the recommended checks in one language may make the recommended practices easier to follow. The text does not show how widely the package has been adopted, so its practical reach is unclear.",
+    "ai": true,
     "background": "- Instrumental variables: using a source of variation that is unrelated to other causes to isolate a cause-and-effect link.\n- Shift-share (Bartik) instrument: national sector shocks weighted by each region's past sector mix (its exposure shares).\n- Standard errors: estimates of how uncertain a result is; the paper argues conventional ones are too small for these designs.\n- Rotemberg weights: numbers showing which sectors drive an estimate, used as a diagnostic.\n- Balance tests: checks that the shocks or shares are unrelated to pre-existing regional traits.\n- Validation against published results: re-running earlier published numbers to confirm the software reproduces them.",
     "difficulty": "intermediate",
-    "ai": true
+    "one_liner": "The paper presents ssiv, an open-source Python package that implements exposure-robust inference, Rotemberg weights, share-as-instrument estimators, and the diagnostic checklists of Borusyak, Hull and Jaravel for shift-share (Bartik) instrumental variable designs.",
+    "plain": "Researchers often estimate the effect of a local shock, such as a factory closing or a trade surge, by combining national industry shocks with how exposed each region was to them. This paper describes a free Python software package that carries out the statistical checks and estimates for this kind of design, which previously were spread across several R and Stata packages. The authors check the package against 211 published numbers, and 210 match to the printed precision; the one remaining value differs by 0.05 in its last digit.",
+    "why": "Shift-share designs are widely used in applied economics, so a single tool that gathers the recommended checks in one language may make the recommended practices easier to follow. The text does not show how widely the package has been adopted, so its practical reach is unclear."
    },
    "abstract": "Shift-share (Bartik) instruments combine sector-level shocks with regional exposure shares. Recent econometric work has shown that such instruments can identify causal effects in two different ways, through many as-good-as-random shocks or through exogenous shares, that conventional standard errors are too small, and that each route comes with its own diagnostics; Borusyak, Hull and Jaravel (2025) condense these results into two practical checklists. The tools that implement them are spread over several R and Stata packages. This paper describes ssiv, an open-source Python package that implements exposure-robust AKM and AKM0 inference, shock-level estimation, Rotemberg weights, estimators that use the shares as instruments, and the balance tests and shock summaries of both checklists, with formula syntax, absorbed fixed effects and publication tables. We validate the package against 211 numbers published with ShiftShareSE, ssaggregate, Goldsmith-Pinkham, Sorkin and Swift (2020) and Borusyak, Hull and Jaravel (2022): 210 agree to the printed precision, and the remaining one differs by 0.05 in its last digit. On the Autor, Dorn and Hanson (2013) data, both checklists take about forty lines of Python and run in a few seconds.",
    "source": "arxiv"

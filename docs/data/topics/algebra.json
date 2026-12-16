@@ -1,7 +1,51 @@
 {
  "slug": "algebra",
- "updated": "2026-12-15",
+ "updated": "2026-12-16",
  "papers": [
+  {
+   "uid": "arxiv:2612.24972",
+   "title": "Commutative post-Lie algebra structures on solvable Lie algebras with naturally graded filiform nilradical",
+   "url": "https://arxiv.org/abs/2612.24972",
+   "authors": [
+    "Zohida Raxmatova"
+   ],
+   "label": "arXiv:2612.24972v1",
+   "primary_category": "math.RA",
+   "date": "2026-12-16",
+   "summary": {
+    "one_liner": "Classifies commutative post-Lie algebra structures on complex solvable Lie algebras whose nilradicals are naturally graded filiform Lie algebras of two types, covering nine families and their derivation algebras.",
+    "plain": "This paper is about a precise algebra problem: given certain families of abstract algebraic structures (solvable Lie algebras built on a particular kind of \"nearly nilpotent\" core), it asks how many distinct ways a second, related operation can be defined on them. The authors work through nine families by explicit calculation and sort the possibilities into isomorphism classes, meaning versions that are essentially the same up to relabelling.",
+    "why": "The text reports a complete classification for these nine families, including a finite count of isomorphism classes for each, and notes some exceptional cases with larger families and non-nilpotent examples. Its wider relevance to other areas is not stated in the text, so any connection beyond this specialist setting is uncertain.",
+    "background": "- Lie algebra: an algebraic structure with a bracket operation that measures how elements fail to commute; it underlies the study of continuous symmetries.\n- Solvable Lie algebra: one that can be built up through a chain of simpler pieces, roughly \"almost commutative\".\n- Nilradical: the largest nilpotent (strongly \"non-commutative-in-a-limited-way\") ideal inside a solvable Lie algebra.\n- Filiform algebra: a nilpotent algebra that is as close to abelian as possible while not being abelian; \"naturally graded\" refers to a specific standard layering of its parts.\n- Derivation algebra: the set of symmetry-like maps that respect the bracket; it is used to find all possible structures.\n- Post-Lie structure: an extra product on a Lie algebra, linked to the bracket, arising in areas such as pre-Lie algebras and certain integration theories; \"commutative\" means the extra product is symmetric.\n- Isomorphism class: a set of structures regarded as the same after a change of basis.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "We study commutative post-Lie algebra structures (CPA structures) on complex solvable Lie algebras whose nilradicals are naturally graded filiform Lie algebras of two types. We consider nine families of such algebras and determine their full derivation algebras through explicit computations. Using these results, we classify all CPA structures on each family and describe their isomorphism classes. In most cases, the structures form a one-parameter family and take values in the centre of the nilradical. We also identify exceptional cases that admit larger families of CPA structures, including non-nilpotent structures. Finally, we show that each algebra of these families has finitely many isomorphism classes of CPA structures and determine their numbers.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.24221",
+   "title": "$C_4$-freeness of enhanced power graphs of finite groups",
+   "url": "https://arxiv.org/abs/2612.24221",
+   "authors": [
+    "Daniela Bubboloni",
+    "Francesco Fumagalli",
+    "Cheryl Praeger"
+   ],
+   "label": "arXiv:2612.24221v1",
+   "primary_category": "math.GR",
+   "date": "2026-12-16",
+   "summary": {
+    "one_liner": "The paper characterises which finite nonabelian simple groups have an enhanced power graph with no induced 4-cycle (C4-free).",
+    "plain": "The paper studies a graph built from a finite group: each element of the group is a point, and two points are joined when they generate the same cyclic subgroup (a repeating pattern of powers). It asks which simple groups, the basic building blocks of finite group theory, give graphs with no four-point loop that is \"induced,\" meaning no extra shortcut edges. The text states that the authors give a full list of such groups.",
+    "why": "The text gives only the abstract, so the exact list and its proof are not shown here. The question sits where group theory meets graph theory, and graph-structure conditions like \"no induced 4-cycle\" are a common way to classify graphs, but I have not checked how this connects to other work.",
+    "background": "- Finite group: a set of finitely many elements with a rule for combining them, such as symmetries of a shape.\n- Simple group: a group with no nontrivial normal subgroups; these are the basic building blocks of finite groups.\n- Cyclic subgroup: the set of all powers of one element.\n- Graph: points (vertices) joined by lines (edges).\n- Induced 4-cycle: four points joined in a loop, with no diagonal edges between opposite points.\n- Enhanced power graph: the graph described above, linking elements that generate a common cyclic subgroup.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "The enhanced power graph, $\\mathcal{E}(G)$, of a group $G$ has vertex set $G$ and two elements are adjacent if they generate a cyclic subgroup. We characterise the finite nonabelian simple groups $G$ whose enhanced power graph is $C_4$-free, namely it has no induced $4$-cycles.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.22919",
    "title": "A sharp nilpotency bound for flat symplectic Lie algebras",
@@ -16,12 +60,12 @@
    "primary_category": "math.DG",
    "date": "2026-12-15",
    "summary": {
-    "one_liner": "The paper proves that flat symplectic Lie algebras have nilpotency class at most four, characterizes flatness for split cotangent extensions of left-symmetric algebras, and gives an 18-dimensional example of class exactly four showing the bound is sharp.",
-    "plain": "The paper studies a special family of algebraic structures, called flat symplectic Lie algebras, which combine a geometric form (a symplectic structure) with a compatibility condition. It shows that every such structure is \"nilpotent\" in a bounded sense: repeatedly taking brackets eventually gives zero, and the number of steps needed is at most four. The authors also build an explicit 18-dimensional example that needs exactly four steps, so the bound cannot be lowered.",
-    "why": "The result gives a precise, sharp limit on how complicated these structures can be, which is the kind of fact that helps classify them. The text does not say what wider applications it may have, so any connection beyond algebra is unclear from this text alone.",
+    "ai": true,
     "background": "- Lie algebra: a vector space with an operation (bracket) that is antisymmetric and satisfies the Jacobi identity; it models infinitesimal symmetries.\n- Nilpotency class: how many nested brackets are needed before everything vanishes; a smaller class means a \"simpler\" structure.\n- Symplectic form: a non-degenerate skew-symmetric bilinear form, the algebraic core of classical mechanics' phase space.\n- Left-symmetric (pre-Lie) algebra: an algebra whose associator is symmetric in its first two arguments; it arises from flat affine geometry.\n- Flat: here, the symplectic product is left-symmetric, a compatibility condition between the two structures.\n- Cotangent extension: a standard construction that builds a symplectic space from a given algebra and its dual.\n- Sharp bound: a limit that is attained by an example, so it cannot be improved.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The paper proves that flat symplectic Lie algebras have nilpotency class at most four, characterizes flatness for split cotangent extensions of left-symmetric algebras, and gives an 18-dimensional example of class exactly four showing the bound is sharp.",
+    "plain": "The paper studies a special family of algebraic structures, called flat symplectic Lie algebras, which combine a geometric form (a symplectic structure) with a compatibility condition. It shows that every such structure is \"nilpotent\" in a bounded sense: repeatedly taking brackets eventually gives zero, and the number of steps needed is at most four. The authors also build an explicit 18-dimensional example that needs exactly four steps, so the bound cannot be lowered.",
+    "why": "The result gives a precise, sharp limit on how complicated these structures can be, which is the kind of fact that helps classify them. The text does not say what wider applications it may have, so any connection beyond algebra is unclear from this text alone."
    },
    "abstract": "A symplectic Lie algebra is called flat if its natural symplectic product is left-symmetric. In this paper, we prove that every flat symplectic Lie algebra has nilpotency class at most four. Moreover, we characterize flatness for split cotangent extensions of left-symmetric algebras. Finally, using this characterization, we construct an explicit $18$-dimensional example whose nilpotency class is exactly four, showing that the bound is sharp.",
    "source": "arxiv"
@@ -37,12 +81,12 @@
    "primary_category": "math.QA",
    "date": "2026-12-15",
    "summary": {
-    "one_liner": "The paper proves that the universal cosovereign Hopf algebras of Kac type are distribution separated, meaning their augmentation ideal is residually nilpotent, over an arbitrary base field, extending a complex-field result of Franz, Freslon and Skalski.",
-    "plain": "This is a pure mathematics paper about a family of algebraic structures called Hopf algebras, which are used to describe symmetry in a generalized sense. The authors study a particular \"separation\" property: roughly, whether a certain collection of algebraic pieces, when repeatedly reduced, eventually vanishes. They show this property holds for these structures over any base field, not only the complex numbers, where it was previously known.",
-    "why": "The text only gives the main statement and its generalization, so its wider importance is unclear from this summary alone. It likely matters to researchers working on quantum groups and noncommutative symmetry, but the text does not say what applications it may have.",
+    "ai": true,
     "background": "- Hopf algebra: an algebraic structure combining multiplication, a compatible way to split elements, and a notion of symmetry; used in quantum group theory.\n- Universal cosovereign Hopf algebra of Kac type: a specific, canonically defined Hopf algebra built from a given set of data; the \"Kac type\" refers to a particular class of such constructions.\n- Augmentation ideal: the set of elements that vanish under the standard \"counit\" map, a basic object in the structure.\n- Residually nilpotent: repeatedly taking powers of the augmentation ideal and intersecting, the result is zero; equivalently, the structure is well separated by its finite quotients.\n- Base field: the number system (e.g. complex numbers) over which the algebra is defined.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The paper proves that the universal cosovereign Hopf algebras of Kac type are distribution separated, meaning their augmentation ideal is residually nilpotent, over an arbitrary base field, extending a complex-field result of Franz, Freslon and Skalski.",
+    "plain": "This is a pure mathematics paper about a family of algebraic structures called Hopf algebras, which are used to describe symmetry in a generalized sense. The authors study a particular \"separation\" property: roughly, whether a certain collection of algebraic pieces, when repeatedly reduced, eventually vanishes. They show this property holds for these structures over any base field, not only the complex numbers, where it was previously known.",
+    "why": "The text only gives the main statement and its generalization, so its wider importance is unclear from this summary alone. It likely matters to researchers working on quantum groups and noncommutative symmetry, but the text does not say what applications it may have."
    },
    "abstract": "We show that the universal cosovereign Hopf algebras of Kac type are distribution separated, in the sense that their augmentation ideal is residually nilpotent. This holds over any base field, and generalizes a previous result of Franz, Freslon and Skalski, who worked over the field of complex numbers.",
    "source": "arxiv"

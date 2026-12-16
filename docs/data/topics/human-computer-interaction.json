@@ -1,7 +1,55 @@
 {
  "slug": "human-computer-interaction",
- "updated": "2026-12-15",
+ "updated": "2026-12-16",
  "papers": [
+  {
+   "uid": "arxiv:2612.23752",
+   "title": "How Does Generative AI Improve Scientific Research Design? Mechanisms of Human-AI Collaboration",
+   "url": "https://arxiv.org/abs/2612.23752",
+   "authors": [
+    "Lijie Zhou",
+    "Junyu Ji",
+    "Peiran Wang",
+    "Xiaoting Xu",
+    "Jiang Li"
+   ],
+   "label": "arXiv:2612.23752v1",
+   "primary_category": "cs.HC",
+   "date": "2026-12-16",
+   "summary": {
+    "one_liner": "A mixed-methods study of 30 researchers and 25 blinded domain experts examining how generative AI changes the design of research proposals, via paired-proposal preference ratings, interaction logs, interviews, and expert comments.",
+    "plain": "This paper asks how using a generative AI tool helps scientists plan their research, meaning the proposal for what they will study and how. Thirty researchers wrote proposals with AI help, and 25 outside experts judged them without knowing which version used AI. The experts generally preferred the AI-assisted designs in 29 paired comparisons.",
+    "why": "It offers evidence, from a small study, that AI may help research design in ways that go beyond polish, and it proposes a way to separate better presentation from better substance. Its exploratory findings about career stage and disclosing existing plans to the AI are tentative and would need confirmation in larger studies.",
+    "background": "- Generative AI: software (such as large language models) that produces text or other content in response to prompts.\n- Research design: the plan for a study, including its question, methods, and data sources.\n- Mixed-methods study: combines numerical measurements with interviews and written observations.\n- Blinded evaluation: judges do not know which item came from which condition, which limits bias.\n- Paired comparison: each AI-assisted proposal is judged against a matching proposal, and the judge picks a preference.\n- Permutation testing: a statistical check that shuffles the data to see whether a result could arise by chance.\n- Career stage: the study compares senior and other researchers.\n- Complementarity: the idea that humans and AI contribute different strengths that combine well.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Although generative artificial intelligence (AI) is increasingly used in scientific research, how it improves research design remains insufficiently understood. This mixed-methods study involved 30 researchers and blinded evaluations by 25 domain experts. Evaluations of 29 paired proposals revealed a significant preference for AI-assisted designs. Drawing on research proposals, human-AI interaction records, interviews, and expert comments, we develop an empirically grounded framework distinguishing representational improvement through articulation from substantive improvement through exploration and refinement. Exploratory comparisons show that senior researchers and participants who disclosed their existing designs to AI received greater overall preference advantages than their respective comparison groups. The career-stage difference was particularly evident for data sources. The disclosure association with overall preference was sensitive to statistical adjustment and permutation testing. These findings advance a process-oriented account of human-AI complementarity by distinguishing knowledge possession, disclosure, and integration. Research organizations should support differentiated collaboration strategies, strengthen researchers' evaluation and integration capabilities, and distinguish presentation improvements from substantive contributions.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.24266",
+   "title": "A Lightweight Standalone VR Environment for Procedural Lunar Gateway Training: Design, Implementation and Preliminary Evaluation",
+   "url": "https://arxiv.org/abs/2612.24266",
+   "authors": [
+    "Azamat Maraimbekov",
+    "Maciej Grzeszczuk",
+    "Kinga Skorupska"
+   ],
+   "label": "arXiv:2612.24266v1",
+   "primary_category": "cs.HC",
+   "date": "2026-12-16",
+   "summary": {
+    "one_liner": "A proof-of-concept, modular VR training environment for standalone headsets that recreates selected Lunar Gateway procedures (zero-gravity movement, emergency response, EVA tasks) with in-context instructional prompts, evaluated in an exploratory study with 10 non-astronauts.",
+    "plain": "Astronauts must learn standard procedures for the Lunar Gateway, a planned space station orbiting the Moon, and virtual reality is often used for this training, but many systems need expensive hardware and instructors. This paper describes a lighter training program that runs on a self-contained VR headset and walks users through scenarios such as moving without gravity, handling emergencies, and spacewalk tasks, with hints shown at the moment they are needed. A small test with 10 people who had no spaceflight experience looked at how they felt about the system, how well they completed tasks, and how much they remembered right after.",
+    "why": "It shows that a useful procedural training environment can run on modest, standalone hardware, which could lower the cost and staffing needed for training. The authors frame it as groundwork for future adaptive training that tracks human performance, but the text itself reports only a small, exploratory study, so its broader value is not yet established.",
+    "background": "- VR headset: a head-mounted display; \"standalone\" means it runs its own computer and needs no external PC.\n- Lunar Gateway: a planned NASA-led space station in orbit around the Moon.\n- EVA: extravehicular activity, i.e., a spacewalk.\n- Zero-gravity locomotion: how people move while floating in weightlessness.\n- Just-in-time instruction: guidance given at the moment a user needs it, rather than in advance.\n- Procedural training: learning step-by-step standard operating procedures.\n- Preliminary/exploratory study: a small first test meant to find problems and suggest directions, not to prove effectiveness.",
+    "difficulty": "introductory",
+    "ai": true
+   },
+   "abstract": "Space exploration missions require astronauts to perform standardized operational procedures under demanding environmental conditions, and VR has therefore become an important component of astronaut training. Many existing solutions, however, rely on high-end hardware and instructor-intensive workflows. This paper presents a lightweight, modular proof-of-concept training environment designed specifically for standalone VR headsets. The system recreates selected Lunar Gateway operational scenarios, including zero-gravity locomotion, emergency response and EVA procedures, with contextual just-in-time instructional support. An initial user study (n=10) with participants without prior spaceflight experience examined user experience, task execution and immediate knowledge recall. Although the~study is exploratory and limited by its sample size, it demonstrates the feasibility of delivering a modular VR environment on resource-constrained standalone hardware and lays the groundwork for future adaptive training environments incorporating continuous human-performance assessment.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.21189",
    "title": "The UDV Card Deck: A Collaborative Design Framework to Facilitate Urban Visualization Conversations",
@@ -15,12 +63,12 @@
    "primary_category": "cs.HC",
    "date": "2026-12-15",
    "summary": {
-    "one_liner": "This paper introduces the UDV (urban data visualization) card deck, a set of design cards that summarize key considerations for urban visualizations and structure collaborative workshop activities, and reports feedback from four case studies.",
-    "plain": "Cities increasingly use maps and charts built from data, but the people who make them often lack a shared way to talk through design choices with residents, officials, and other stakeholders. This paper presents a deck of cards, drawn from existing research and a series of expert workshops, meant to guide structured, inclusive group discussions about how to design such visualizations. According to the authors, workshop participants found the deck a supportive and reflective tool.",
-    "why": "It offers a practical, low-cost format for bringing diverse urban stakeholders into visualization design, an area where theory and practice often diverge. The text reports only participant feedback from four case studies, so its value for wider practice remains to be tested.",
+    "ai": true,
     "background": "- Urban data visualization: turning city data (traffic, housing, air quality) into maps and graphics.\n- Participatory design: involving the people affected by a design in making it.\n- Design cards: printed prompts used in workshops to spark discussion, similar to a structured brainstorming aid.\n- Reflective practice: pausing to examine one's own assumptions and choices during design work.\n- The text does not give details of the card contents or the specific feedback collected.",
     "difficulty": "introductory",
-    "ai": true
+    "one_liner": "This paper introduces the UDV (urban data visualization) card deck, a set of design cards that summarize key considerations for urban visualizations and structure collaborative workshop activities, and reports feedback from four case studies.",
+    "plain": "Cities increasingly use maps and charts built from data, but the people who make them often lack a shared way to talk through design choices with residents, officials, and other stakeholders. This paper presents a deck of cards, drawn from existing research and a series of expert workshops, meant to guide structured, inclusive group discussions about how to design such visualizations. According to the authors, workshop participants found the deck a supportive and reflective tool.",
+    "why": "It offers a practical, low-cost format for bringing diverse urban stakeholders into visualization design, an area where theory and practice often diverge. The text reports only participant feedback from four case studies, so its value for wider practice remains to be tested."
    },
    "abstract": "This article presents the urban data visualization (UDV) card deck, a tool designed to facilitate reflective discussions and inform the collaborative design process of urban data visualization. The UDV card deck was developed to bridge the gap between theoretical knowledge and practice in workshop settings, fostering inclusive and reflective approaches to visualization design. Drawing from urban visualization design literature and the results from a series of expert workshops, these cards summarize key considerations when designing urban data visualizations. The card deck guides different activities in an engaging, collaborative, and structured format, promoting inclusion of diverse urban actors. We introduce the card deck and its goals, demonstrate its use in four case studies, and discuss our findings. Feedback from workshop participants indicates that the urban data visualization card deck can serve as a supportive and reflective tool for urban data visualization researchers, designers, and practitioners.",
    "source": "arxiv"
@@ -38,12 +86,12 @@
    "primary_category": "cs.HC",
    "date": "2026-12-15",
    "summary": {
-    "one_liner": "This paper proposes a framework that decides where in an automated AI pipeline humans should sit, ranking placements by \"leverage\" (how many downstream decisions one human action changes) and scoring configurations with a Sustainable Intervention Point Score (SIPS).",
-    "plain": "The paper looks at a common setup where an AI system does a task and a person checks each output. It argues that this per-output checking has known weaknesses, such as people over-trusting the machine, losing focus, and losing the skills needed to catch errors. Instead, the authors suggest placing people at points where one decision shapes many later outcomes, such as setting the rules the system works under, and they offer a scoring method to compare these options.",
-    "why": "Most work on human oversight of AI focuses on making each review easier, and this paper asks a different question: where the human should be placed at all. The text gives no empirical results, only a framework and two illustrative examples (credit risk assessment and content management), so its practical value is still to be tested.",
+    "ai": true,
     "background": "- Automation bias: the tendency for people to trust a machine's output too readily.\n- Vigilance decline: people's attention to a repetitive monitoring task drops over time.\n- Human-AI collaboration: research on how people and AI systems work together, often on interfaces and explanations.\n- Pipeline: a sequence of steps in which an AI system handles a task from input to output.\n- Non-stationary environment: conditions that change over time, so past patterns may stop applying.\n- Credit risk assessment: judging how likely a borrower is to fail to repay a loan.\n- Leverage (as defined here): the number of later decisions a single human action materially changes.",
     "difficulty": "intermediate",
-    "ai": true
+    "one_liner": "This paper proposes a framework that decides where in an automated AI pipeline humans should sit, ranking placements by \"leverage\" (how many downstream decisions one human action changes) and scoring configurations with a Sustainable Intervention Point Score (SIPS).",
+    "plain": "The paper looks at a common setup where an AI system does a task and a person checks each output. It argues that this per-output checking has known weaknesses, such as people over-trusting the machine, losing focus, and losing the skills needed to catch errors. Instead, the authors suggest placing people at points where one decision shapes many later outcomes, such as setting the rules the system works under, and they offer a scoring method to compare these options.",
+    "why": "Most work on human oversight of AI focuses on making each review easier, and this paper asks a different question: where the human should be placed at all. The text gives no empirical results, only a framework and two illustrative examples (credit risk assessment and content management), so its practical value is still to be tested."
    },
    "abstract": "When AI is used to automate a workflow, the standard approach to human oversight is to have a human reviewer checking the system's outputs. This approach has well-documented limitations: reviewers develop automation bias, vigilance declines within minutes, and the skills needed to detect errors degrade over time. The operating environment is also non-stationary: distributions shift, regulations update, and new failure modes emerge. Most research on human-AI collaboration focuses on improving the review interaction itself, through better explanations or calibration aids, without questioning where in the pipeline humans should be placed. We call this placement variable leverage: the number of downstream decisions materially changed by a single human action. Our framework defines four tiers of human involvement organized by leverage, from individual output review to strategic constraint specification, and introduces the Sustainable Intervention Point Score (SIPS) to compare configurations across quality, cognitive load, skill preservation, learning signal, and human error amplification. Because the best configuration depends on the specific system and changes as it evolves, the framework is designed for repeated empirical evaluation. We illustrate with credit risk assessment and AI-assisted content management.",
    "source": "arxiv"

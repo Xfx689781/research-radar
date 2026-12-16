@@ -1,7 +1,60 @@
 {
  "slug": "large-language-models",
- "updated": "2026-12-15",
+ "updated": "2026-12-16",
  "papers": [
+  {
+   "uid": "arxiv:2612.23508",
+   "title": "Training LLM Agents to Recover from Tool-Response Interruptions",
+   "url": "https://arxiv.org/abs/2612.23508",
+   "authors": [
+    "Sirui Chen",
+    "Yutian Chen",
+    "Yuting Luo",
+    "Yu Wang",
+    "Beier Zhu",
+    "Hanwang Zhang",
+    "Shengjie Zhao",
+    "Chaochao Lu"
+   ],
+   "label": "arXiv:2612.23508v1",
+   "primary_category": "cs.CL",
+   "date": "2026-12-16",
+   "summary": {
+    "one_liner": "TRIAL is an interruption-aware reinforcement learning framework that trains LLM tool-using agents to recover from timeouts, malformed tool responses, and inconsistent content, alongside clean tool-use trajectories, and reports gains over base and GRPO baselines across three model scales.",
+    "plain": "AI assistants often use outside tools, such as software functions or web services, to finish a task. Those tools sometimes fail: they time out, return garbled output, or return information that contradicts itself. This paper builds a classification of these failures and trains language models with a reward-based learning method so they can keep going after such problems, not just when everything works.",
+    "why": "Real tools are not always reliable, so an agent that only works when responses are clean is fragile in practice. The paper reports that its method improves average performance and recovery, and that trained models keep general performance on seven out-of-domain benchmarks; the text does not show how well these results hold outside the authors' test setup.",
+    "background": "- LLM agent: a language model that plans steps and calls external tools (APIs, code runners, search) to complete tasks.\n- Tool-use trajectory: the full sequence of tool calls and responses in one task.\n- Reinforcement learning (RL): training by rewarding good outcomes and penalizing bad ones, rather than by fixed examples alone.\n- GRPO: a specific RL training method used here as a baseline for comparison.\n- Out-of-domain benchmark: a test on tasks different from those used in training, used to check whether skills transfer or are lost.\n- Base model: the model before this extra training is applied.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Recent advances in large language models (LLMs) have substantially improved agents' ability to solve complex tasks through tool using. However, even an otherwise valid tool-use trajectory can be interrupted by a timeout, malformed response, or inconsistent content. Existing tool-use training methods primarily improve general tool-use capabilities under reliable responses, leaving recovery from such interruptions underexplored. To address this gap, we introduce an operational taxonomy of tool-response interruptions comprising runtime execution, response integrity, and content consistency. Building on this taxonomy, we propose TRIAL, an interruption-aware reinforcement learning (RL) framework that jointly learns recovery from controlled tool-response interruptions and tool use from clean trajectories. Experiments across three model scales on five benchmarks spanning general tool use and recovery from tool-side perturbations show that TRIAL achieves higher average performance than the corresponding base and GRPO baselines. In the recovery-focused evaluation, TRIAL also recovers more often from perturbations and incurs lower additional interaction costs than both baselines. Across seven out-of-domain benchmarks, the TRIAL-trained models also retain general-task performance.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.23759",
+   "title": "SMF-Bench: Measuring and Closing the Knowledge Gaps of Large Language Models in Sheet Metal Forming",
+   "url": "https://arxiv.org/abs/2612.23759",
+   "authors": [
+    "Zahra Sadeghi",
+    "Danish Tiro Galebotswe",
+    "Naichen Shi",
+    "Jian Cao",
+    "Ping Guo"
+   ],
+   "label": "arXiv:2612.23759v1",
+   "primary_category": "cs.CL",
+   "date": "2026-12-16",
+   "summary": {
+    "one_liner": "SMF-Bench is a 2,839-question knowledge benchmark for sheet metal forming, used to test ten proprietary and open-weight large language models on recall, mechanism explanation, and process-choice judgment, with and without supplied source documents.",
+    "plain": "Factories that stamp metal into car panels and similar parts need precise know-how, such as the right blank size, number of draw steps, or die radius, because mistakes tear parts and damage tools. This paper builds a large quiz of 2,839 questions on that know-how, each linked to a page in its source material, and uses it to check how well ten AI language models know and apply it. The models were good at recalling facts but less reliable at explaining why something works or choosing a process, and they became much more reliable when the relevant documents were included with the question.",
+    "why": "It offers a concrete way to test whether AI assistants can be trusted with manufacturing decisions before they are used for them, and the paper reports that benchmark scores predict performance on process-planning tasks. Its reach beyond this one metal-forming domain is not shown in the text.",
+    "background": "- Sheet metal forming: shaping flat metal sheets into parts by pressing them into dies.\n- Blank: the flat piece of sheet metal before it is formed.\n- Draw: one stage of pressing a sheet into a cup-like shape; more draws are needed for deep parts.\n- Die radius: the curvature of the tool edge, which affects whether the metal tears.\n- Large language model (LLM): an AI system trained on text that answers questions in natural language.\n- Open-weight model: a model whose trained parameters are publicly released, so it can be run locally.\n- Benchmark: a standardized set of test questions used to compare systems.\n- Retrieval with source documents: giving the model relevant reference pages alongside the question.",
+    "difficulty": "intermediate",
+    "ai": true
+   },
+   "abstract": "Large language models (LLMs) are increasingly asked for the domain knowledge that manufacturing process planning requires, yet how much of this knowledge they hold, and how reliably they apply it, has not been measured. We address this question for sheet metal forming, where a wrong blank size, number of draws or die radius leads to torn parts and damaged tools. We introduce SMF-Bench, the first LLM knowledge benchmark for sheet metal forming, with 2,839 questions that are each traced to a page of their source, and use it to assess ten proprietary and open-weight LLMs. The models recall facts well but are much less reliable when they explain a mechanism or judge a process choice. Their reliability improves substantially when the relevant documents are supplied with the question, which also allows locally run open-weight models to approach proprietary ones. Benchmark scores predict performance on process-planning tasks, and the pattern of failures shows where knowledge is missing. The benchmark thus allows an LLM to be assessed and improved before the model is trusted with knowledge-intensive forming decisions.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.20129",
    "title": "Sindhi-English Conversational Parallel Corpus for Low-Resource Neural Machine Translation",
@@ -14,12 +67,12 @@
    "primary_category": "cs.CL",
    "date": "2026-12-15",
    "summary": {
-    "one_liner": "The paper builds a 35,411-pair conversational Sindhi-English parallel corpus from scanned novels and short stories, and reports that LoRA adaptation of NLLB-200 (1.3B) raises SacreBLEU from 26.74 to 53.90 on a held-out conversational test set.",
-    "plain": "Sindhi is a language spoken by many people, but machine translation tools were mostly trained on formal and web text, so they handle everyday dialogue poorly. The authors scanned 142 printed Sindhi books, extracted the text with OCR, and used rules plus a large language model to pair Sindhi dialogue with English translations. Fine-tuning a translation model on this data raised its score on their test set substantially.",
-    "why": "It targets a gap for a low-resource language: conversational speech is underrepresented in training data for many languages, so the released corpus and model weights may be useful to others. The reported gain is measured only on the authors' own held-out test set, which was built the same way as the training data, so how well it transfers to other conversational Sindhi is not shown here.",
+    "ai": true,
     "background": "- Machine translation: software that converts text from one language to another, often trained on large collections of paired sentences (parallel corpora).\n- Low-resource language: a language with little digital text available for training AI systems.\n- NLLB-200: a multilingual translation model from Meta that covers 200 languages, including Sindhi.\n- LoRA (low-rank adaptation): a cheap way to fine-tune a large model by training a small add-on set of parameters instead of the whole model.\n- OCR (optical character recognition): software that turns images of printed text into digital text.\n- BLEU / SacreBLEU: a standard automatic score comparing machine translations to human reference translations; higher is better, but it is an imperfect proxy for quality.\n- Hallucination: when a model produces fluent output that is not supported by the input.\n- Unicode normalization: standardizing how characters are encoded so visually similar characters are treated consistently.",
     "difficulty": "intermediate",
-    "ai": true
+    "one_liner": "The paper builds a 35,411-pair conversational Sindhi-English parallel corpus from scanned novels and short stories, and reports that LoRA adaptation of NLLB-200 (1.3B) raises SacreBLEU from 26.74 to 53.90 on a held-out conversational test set.",
+    "plain": "Sindhi is a language spoken by many people, but machine translation tools were mostly trained on formal and web text, so they handle everyday dialogue poorly. The authors scanned 142 printed Sindhi books, extracted the text with OCR, and used rules plus a large language model to pair Sindhi dialogue with English translations. Fine-tuning a translation model on this data raised its score on their test set substantially.",
+    "why": "It targets a gap for a low-resource language: conversational speech is underrepresented in training data for many languages, so the released corpus and model weights may be useful to others. The reported gain is measured only on the authors' own held-out test set, which was built the same way as the training data, so how well it transfers to other conversational Sindhi is not shown here."
    },
    "abstract": "Multilingual neural machine translation models such as NLLB-200 support Sindhi, but their training data are dominated by formal and web-crawled text, limiting their ability to translate conversational and dialogue-oriented Sindhi. To the best of our knowledge, no publicly available conversational Sindhi-English parallel corpus has been developed specifically for this setting. We address this gap by constructing a conversational Sindhi-English parallel corpus from 142 printed Sindhi books, comprising novels and short stories. The corpus construction pipeline combines image preprocessing, Tesseract-based OCR, rule-based dialogue filtering, and large language model (LLM)-assisted correction, translation, and contextual labelling. The resulting corpus contains 35{,}411 sentence pairs distributed across ten context categories. We further adapt the 1.3B-parameter NLLB-200 model using low-rank adaptation (LoRA) on a single NVIDIA T4 GPU. Before training, we perform Unicode normalization to correct visually confusable characters and rebalance the training data across context categories. On a held-out conversational test set, the adapted model achieves a SacreBLEU score of 53.90, compared with 26.74 for the unadapted NLLB-200 model, representing an absolute improvement of 27.16 BLEU points. Qualitative analysis further shows that adaptation reduces the generation of hallucinated and archaic English observed for idiomatic Sindhi inputs. We release the corpus and adapted model weights and discuss the limitations of the proposed resource and approach.",
    "source": "arxiv"
@@ -45,12 +98,12 @@
    "primary_category": "cs.CL",
    "date": "2026-12-15",
    "summary": {
-    "one_liner": "A layer-by-layer geometric analysis of last-token activations from six open-weight multilingual LLMs over 79 languages (FLORES+), using silhouette scores and dendrograms, finds that Residual Post MLP extraction points give the clearest and most stable trajectories and that cross-lingual clustering depends on linguistic and architectural factors.",
-    "plain": "Large language models read text in many languages, and researchers want to know where inside the model the meaning of a sentence stops depending on its language. This paper takes sentences in 79 languages, records the model's internal numbers at each processing layer, and measures how well languages group together. It reports that one particular place to take these readings gives the most reliable picture, and that the grouping depends on both the languages involved and how each model is built.",
-    "why": "Knowing where a model shifts from language-specific to language-neutral processing matters for interpreting and improving multilingual systems, which serve many non-English speakers. The text does not show direct applications beyond this analysis, so the practical payoff is uncertain.",
+    "ai": true,
     "background": "- Large language models (LLMs): neural networks trained on text that generate and analyze language.\n- Layers: a model processes input through a stack of stages; each stage produces internal numbers called activations.\n- Activations / last-token representation: the internal vector recorded for the final word piece of an input at a given layer.\n- Interpretability: studying what a model's internal numbers represent.\n- Silhouette score: a measure of how tightly items cluster with their own group versus others (higher means cleaner separation).\n- Dendrogram: a tree diagram showing which items are most similar to each other.\n- FLORES+: a standard multilingual benchmark of parallel sentences across many languages.\n- Open-weight models: models whose trained parameters are publicly released, so their internals can be inspected.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "A layer-by-layer geometric analysis of last-token activations from six open-weight multilingual LLMs over 79 languages (FLORES+), using silhouette scores and dendrograms, finds that Residual Post MLP extraction points give the clearest and most stable trajectories and that cross-lingual clustering depends on linguistic and architectural factors.",
+    "plain": "Large language models read text in many languages, and researchers want to know where inside the model the meaning of a sentence stops depending on its language. This paper takes sentences in 79 languages, records the model's internal numbers at each processing layer, and measures how well languages group together. It reports that one particular place to take these readings gives the most reliable picture, and that the grouping depends on both the languages involved and how each model is built.",
+    "why": "Knowing where a model shifts from language-specific to language-neutral processing matters for interpreting and improving multilingual systems, which serve many non-English speakers. The text does not show direct applications beyond this analysis, so the practical payoff is uncertain."
    },
    "abstract": "Interpretability studies of multilingual large language models (LLMs) have suggested a recurring layer wise hierarchy in which language-dependent signals dominate the early and late layers, while intermediate layers tend to encode more language independent semantics. However, a systematic study that identifies where representations converge and diverge, particularly across diverse open-weight large language model families, remains limited. We analyze multilingual text representations from FLORES+ by extracting last token activations across layers and measuring cross-lingual representational geometry using silhouette scores, complemented by dendrograms. We study 79 languages spanning diverse linguistic properties and evaluate 6 LLMs varying in architecture and property. We find that Residual Post MLP representations yield clearer and more stable trajectories than other extraction points, making multilingual interpretability analysis more reliable. We also show that interactions among multilingual text representations depend on certain specific factors related to both the linguistic features of the inputs and the architectural design choices of the models. Our study establishes a foundation for large-scale model interpretability analysis and provides groundwork insights for the further development of large language models.",
    "source": "arxiv"

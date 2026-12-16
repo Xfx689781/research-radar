@@ -1,7 +1,53 @@
 {
  "slug": "statistical-methods",
- "updated": "2026-12-15",
+ "updated": "2026-12-16",
  "papers": [
+  {
+   "uid": "arxiv:2612.24862",
+   "title": "A Convolutional Framework for Outlier-Resistant Time Series Distance Measures",
+   "url": "https://arxiv.org/abs/2612.24862",
+   "authors": [
+    "Andr\\'e Brito",
+    "Nathan Kirk",
+    "Paula Patr\\'icio",
+    "Regina Bispo"
+   ],
+   "label": "arXiv:2612.24862v1",
+   "primary_category": "stat.OT",
+   "date": "2026-12-16",
+   "summary": {
+    "one_liner": "The paper proposes the Convolutional Proximity Framework, a lag-dependent kernel slid along the diagonal of a cross-comparison matrix, and instantiates it as the Kernel Attraction Distance, evaluated for outlier resistance on 128 UCR datasets.",
+    "plain": "Measuring how different two time series are can be thrown off by brief glitches such as a sensor fault or a corrupted transmission, which can inflate the distance far beyond how long the glitch lasted. This paper proposes a new way to compare series that scores each moment by how well its nearby neighbourhood agrees, rather than by one point at a time or by stretching the series to line up. On 128 benchmark datasets, the authors report that their distance (KAD) was more resistant to a single outlier than the Euclidean, Manhattan and elastic measures they tested, and its classification accuracy held up when up to 20% of each test series was contaminated.",
+    "why": "Outliers in sensor and monitoring data are common, so distance measures that are robust to brief faults matter for clustering and classification. The reported results are for one benchmark collection and one instantiation, so the wider significance is not established by the text alone.",
+    "background": "- A time series is a sequence of measurements taken over time, such as sensor readings.\n- A distance measure gives a single number for how different two series are; many classification methods depend on it.\n- Lock-step measures (e.g., Euclidean, Manhattan) compare values at the same time index; elastic measures (e.g., Dynamic Time Warping) stretch series to align them.\n- A kernel is a small weighting window slid along the data, a common tool in signal processing.\n- An outlier is a value that departs sharply from the rest; here, a transient spike or fault.\n- The UCR archive is a standard collection of benchmark time series datasets.\n- Nearest-neighbour classification labels a series by its closest match under the distance measure.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Transient outliers, such as sensor faults or transmission errors, can distort the distance between two time series out of proportion to their duration. Lock-step measures such as the Euclidean distance magnify every such discrepancy, while elastic measures such as Dynamic Time Warping (DTW) may absorb it by aligning unrelated segments. We propose the Convolutional Proximity Framework (CPF), which slides a lag-dependent kernel along the main diagonal of the cross-comparison matrix between two series, scoring each time index by the agreement of its temporal neighbourhood rather than by a single pointwise comparison or alignment. We state when measures built on CPF are valid, symmetric dissimilarities, show that they are computable in time linear in the series length, and handle missing data without imputation. We instantiate CPF as the Kernel Attraction Distance (KAD), which recovers the Euclidean and Manhattan distances as its zero-window case, and prove that it attenuates an isolated spike by a factor of order of the window size. On all 128 UCR datasets, against eight measures and two smoothing baselines, the absolute-base KAD was more resistant than every lock-step and elastic measure: its distance grew with a single outlier at a third of the Manhattan distance's rate, and its nearest-neighbour classification accuracy did not fall with up to 20% of each test series contaminated, whereas DTW lost 39%. Threshold-based measures were more resistant at the distance level, smoothing with a moving median resisted isolated outliers but not in classification, and KAD's clean accuracy stayed below that of elastic measures.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.24098",
+   "title": "CUSUM tests of common-break models",
+   "url": "https://arxiv.org/abs/2612.24098",
+   "authors": [
+    "Hans Manner",
+    "Sven Otto"
+   ],
+   "label": "arXiv:2612.24098v1",
+   "primary_category": "econ.EM",
+   "date": "2026-12-16",
+   "summary": {
+    "one_liner": "The paper develops CUSUM-based tests of whether several time series share the same structural break dates, using a projection-based test and residual-based tests, with asymptotic null distributions that account for estimated break dates and parameters.",
+    "plain": "Many economic series change their behaviour at some point in time, and analysts often assume that a group of related series all change at the same moments. This paper builds statistical tests that check whether that shared-timing assumption holds, while allowing for different kinds of changes such as temporary shifts or gradual ones. The authors report tests with theoretical null distributions and simulation results, and apply them to disaggregated US inflation, where they find the common-break specification fits some series better than others.",
+    "why": "Assuming breaks happen together can make change detection more powerful and precise, so checking that assumption matters for anyone pooling related time series. The text does not indicate impact beyond this methodological and inflation application.",
+    "background": "- Structural break (changepoint): a moment when a series' average level or behaviour shifts.\n- Multivariate time series: several series recorded over the same time periods, such as prices of many goods.\n- CUSUM test: a test that tracks the running sum of deviations from a fitted model; a large excursion signals a change.\n- Common break: a break that happens at the same date across all series in the group.\n- Projection / linear combination: a weighted average of the series chosen to cancel out the shared break, reducing the problem to fewer dimensions.\n- Asymptotic null distribution: the approximate distribution of a test statistic in large samples when the assumption holds, used to set critical values.\n- Local power: how well a test detects alternatives that are close to the null hypothesis.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "We develop CUSUM tests for assessing the adequacy of common-break models for multivariate time series. Multivariate changepoint procedures can detect breaks with greater power and estimate their locations more precisely than separate univariate analyses, but assume that breaks occur at the same time across series. We propose tests of this assumption with power against a broad range of alternatives, including different break dates, temporary shifts and smooth changes. One approach treats common breaks as a common feature and uses linear combinations of the data to eliminate them. Maximizing the standardized CUSUM statistic over these linear combinations leads to a projection-based test. We also develop residual-based tests that remove the estimated common breaks directly. The tests extend to multivariate regression models with stable slope coefficients and multiple common intercept breaks. We derive asymptotic null distributions that account for estimation of the common break dates and model parameters and allow critical values to be tabulated. Local power analysis shows that projection can improve power by reducing dimension, but has no local power against additional changes in the common-break direction, which the residual tests can detect. We examine finite-sample performance through Monte Carlo simulations. An application to disaggregated US inflation reveals heterogeneity in the adequacy of common-break specifications, even when allowing for multiple breaks.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.21991",
    "title": "Quantitative causal inference in terms of information flow through significance test",
@@ -14,12 +60,12 @@
    "primary_category": "cs.AI",
    "date": "2026-12-15",
    "summary": {
-    "one_liner": "The paper proposes a significance test for subspace-wise information flow (a measure of directed causal influence between variables), with a large-sample variance formula for independent stationary Gaussian pairs and a HAC-style extension for single-trajectory estimators, and applies it to squall line weather systems.",
-    "plain": "Scientists often want to know whether one part of a system drives another, but measured influence is almost never exactly zero, so chance alone can suggest a link that isn't there. This paper builds a statistical test that tells apart real influence from noise. The authors use it to check whether the surrounding large-scale flow of the atmosphere influences squall lines, a destructive kind of storm, and find that the test rules out such a link.",
-    "why": "The test addresses a known weakness of information-flow causality analysis, which can report spurious causal links, and the squall line result, if it holds, points to where forecasting effort should go (subgrid process parameterization rather than refining the ambient flow). The text does not show how widely the conclusion generalizes, so its practical impact is uncertain until others replicate it.",
+    "ai": true,
     "background": "- Information flow: a measure of how much knowing one time series reduces uncertainty about the future of another, used as a directed causal measure.\n- Significance test: a procedure that asks whether a measured value is larger than what chance alone would produce.\n- Gaussian process: a random process whose values follow bell-curve (normal) distributions; the theory assumes this.\n- Stationary: the statistical properties do not change over time.\n- Heteroskedasticity and autocorrelation (HAC): the variance of data changes over time and neighboring values are correlated; HAC-consistent methods correct for this when estimating uncertainty from a single recording.\n- Subgrid parameterization: in weather models, approximations of small-scale processes too fine for the model grid to resolve.\n- Squall line: a long line of thunderstorms that can produce strong winds and heavy rain.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The paper proposes a significance test for subspace-wise information flow (a measure of directed causal influence between variables), with a large-sample variance formula for independent stationary Gaussian pairs and a HAC-style extension for single-trajectory estimators, and applies it to squall line weather systems.",
+    "plain": "Scientists often want to know whether one part of a system drives another, but measured influence is almost never exactly zero, so chance alone can suggest a link that isn't there. This paper builds a statistical test that tells apart real influence from noise. The authors use it to check whether the surrounding large-scale flow of the atmosphere influences squall lines, a destructive kind of storm, and find that the test rules out such a link.",
+    "why": "The test addresses a known weakness of information-flow causality analysis, which can report spurious causal links, and the squall line result, if it holds, points to where forecasting effort should go (subgrid process parameterization rather than refining the ambient flow). The text does not show how widely the conclusion generalizes, so its practical impact is uncertain until others replicate it."
    },
    "abstract": "Causality analysis based on information flow (IF) is incomplete without a faithful significance test, as an ideally nil IF in realistic problems is more often than not nonzero by computation, and hence would lead to spurious causal inference. Here, we establish a rigorous significance test for the estimation of subspace-wise IF. The main theorem supplies a large-sample variance formula for independent stationary Gaussian pairs; for IF estimators based on a single trajectory, a practical heteroskedasticityand-autocorrelation consistent extension is constructed for the theorem to apply. The theory has been validated in a variety of systems which are prone to spurious causal inference, and then applied to investigating squall line, one of the most destructive weather hazards which is still beyond the capabilities of weather forecasting systems. Our significance test unambiguously excludes a causal link from the ambient flow to squall line; in other words, this destructive weather system does not store its predictability in its ambient flow. This finding, which would be otherwise impossible to obtain without the significance test, is important in its implication that, in order to forecast squall line, a modeler should focus more on the subgrid process parameterization, rather than, as usual, the refining of the ambient flow simulation.",
    "source": "arxiv"
@@ -37,12 +83,12 @@
    "primary_category": "stat.ME",
    "date": "2026-12-15",
    "summary": {
-    "one_liner": "The paper reviews the congeniality requirement for multiple imputation used to correct exposure misclassification in inverse probability weighting, and uses Monte Carlo simulations to show how uncongenial imputation and analysis models can distort results.",
-    "plain": "Studies often try to compare groups, for example people who were exposed to something versus those who were not, but the exposure may be recorded wrongly. This paper looks at a statistical fix: treat the wrong records as missing data and fill them in several times with plausible values (multiple imputation). It shows, using computer simulations, that the filling-in model must be consistent with the analysis model, otherwise the corrected estimates can go wrong.",
-    "why": "Mismeasured exposures are common in observational research, so guidance on when a correction method can be trusted is practically useful. The text is a short abstract-level description, so the details of the simulation designs and size of the errors are not visible here.",
+    "ai": true,
     "background": "- Observational study: data collected without random assignment, so groups may differ in other ways (confounding).\n- Inverse probability weighting (IPW): reweights people so that the groups look more alike, based on estimated propensity scores (the modelled chance of being exposed).\n- Exposure misclassification: the recorded exposure status is sometimes wrong.\n- Measurement error treated as missing data: the true exposure is treated as unobserved and is imputed.\n- Multiple imputation: creating several completed datasets with plausible values, then combining the results.\n- Congeniality: the requirement that the imputation model and the analysis model make compatible assumptions.\n- Monte Carlo simulation: repeatedly generating artificial data with known truth to test how a method performs.",
     "difficulty": "intermediate",
-    "ai": true
+    "one_liner": "The paper reviews the congeniality requirement for multiple imputation used to correct exposure misclassification in inverse probability weighting, and uses Monte Carlo simulations to show how uncongenial imputation and analysis models can distort results.",
+    "plain": "Studies often try to compare groups, for example people who were exposed to something versus those who were not, but the exposure may be recorded wrongly. This paper looks at a statistical fix: treat the wrong records as missing data and fill them in several times with plausible values (multiple imputation). It shows, using computer simulations, that the filling-in model must be consistent with the analysis model, otherwise the corrected estimates can go wrong.",
+    "why": "Mismeasured exposures are common in observational research, so guidance on when a correction method can be trusted is practically useful. The text is a short abstract-level description, so the details of the simulation designs and size of the errors are not visible here."
    },
    "abstract": "Inverse probability weighting (IPW) is commonly used to address confounding in observational studies. A key assumption is that the exposure is measured without error. Exposure misclassification can distort the estimated propensity scores and effect estimate. Recasting measurement error as a missing data problem motivates the use of multiple imputation to correct for misclassification. Like multiple imputation for missing data, multiple imputation for measurement error relies on congenial models, i.e., restrictions encoded in the imputation and analysis models are aligned. To highlight the importance of congeniality when using imputation to address measurement error, we review the congeniality assumption. We demonstrate the issues that can result from uncongenial models in measurement error settings with IPW using Monte Carlo simulation experiments. These simulations illustrate the importance of imputation model specification.",
    "source": "arxiv"

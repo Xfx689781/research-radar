@@ -1,7 +1,51 @@
 {
  "slug": "particle-physics",
- "updated": "2026-12-15",
+ "updated": "2026-12-16",
  "papers": [
+  {
+   "uid": "arxiv:2612.24755",
+   "title": "Are neutrinos their own antiparticles? The quest for neutrinoless double beta decay",
+   "url": "https://arxiv.org/abs/2612.24755",
+   "authors": [
+    "Frank F. Deppisch"
+   ],
+   "label": "arXiv:2612.24755v1",
+   "primary_category": "hep-ph",
+   "date": "2026-12-16",
+   "summary": {
+    "one_liner": "A perspective-style overview arguing that searches for neutrinoless double beta decay, a hypothesized nuclear process that would show neutrinos are Majorana particles (their own antiparticles), are a leading route to probing physics beyond the Standard Model.",
+    "plain": "The paper asks whether neutrinos, the nearly massless particles that barely interact with matter, are their own antiparticles. It focuses on a rare hypothetical radioactive process, neutrinoless double beta decay, that would reveal this. The text is a short overview and does not report new experimental results.",
+    "why": "The text argues that this search could help explain why neutrinos have mass and why the universe contains more matter than antimatter, which the Standard Model of particle physics cannot account for. Whether the search succeeds is not something this text can tell us, so its importance rests on the authors' argument rather than on demonstrated results.",
+    "background": "- Standard Model: the current theory of the known elementary particles and forces; the text says it is successful but incomplete.\n- Neutrino: a very light, electrically neutral particle that rarely interacts with ordinary matter.\n- Antiparticle: a counterpart particle with opposite charge-related properties; a Majorana particle is one that is its own antiparticle.\n- Beta decay: a nucleus emits an electron and a neutrino; \"double\" means two such changes happen at once.\n- Neutrinoless double beta decay: the hypothesized version with no neutrinos emitted, which would only happen if neutrinos are their own antiparticles.\n- Matter-antimatter asymmetry: the puzzle of why the universe has far more matter than antimatter.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "The Standard Model is astonishingly successful, yet incomplete. It cannot explain neutrino masses or the universe's matter-antimatter asymmetry. The search for neutrinoless double beta decay is our most promising path to unlock these mysteries. In probing the fundamental nature of the neutrino, it will decide on the fate of the Standard Model.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.24595",
+   "title": "Coordinate-space representation of the hadronic vacuum polarization in lattice QCD: a tree-level analysis of cut-off effects",
+   "url": "https://arxiv.org/abs/2612.24595",
+   "authors": [
+    "Georg von Hippel",
+    "Harvey B. Meyer",
+    "Cornelia T\\\"olle"
+   ],
+   "label": "arXiv:2612.24595v1",
+   "primary_category": "hep-lat",
+   "date": "2026-12-16",
+   "summary": {
+    "one_liner": "A tree-level lattice perturbation theory analysis of the covariant coordinate-space (CCS) method for the hadronic vacuum polarization, showing that the O(a^2 log(aQ)) cut-off artifacts present in the time-momentum representation are absent, together with numerical results for tree-level improvement.",
+    "plain": "This paper looks at how a numerical simulation method for a quantum-physics quantity, the hadronic vacuum polarization, behaves as the simulation grid is made finer. The quantity feeds into predictions of the muon's magnetic moment. The authors compare two ways of organizing the calculation and report that, at the simplest level of approximation, one of them (the coordinate-space method) avoids a particular kind of grid-spacing error that the older standard method has.",
+    "why": "Controlling the continuum extrapolation is a known systematic issue in lattice calculations used for Standard Model predictions of the muon's anomalous magnetic moment and the running electromagnetic coupling. The text suggests the coordinate-space approach could make such extrapolations easier, but the result is at tree level only, so its impact on full simulations is not established here.",
+    "background": "- Lattice QCD: simulating the strong force on a discrete grid of points in space and time, with grid spacing a; results must be extrapolated to a→0 (the continuum limit).\n- Hadronic vacuum polarization (HVP): a quantum correction from quark-antiquark effects that is a major uncertainty in the muon's g-2 prediction.\n- Time-momentum representation (TMR) vs covariant coordinate space (CCS): two ways of organizing the same HVP integral.\n- Cut-off effects: errors that scale with powers of the grid spacing a; O(a^2 log) means a squared-spacing error with a logarithmic enhancement.\n- Tree-level / lattice perturbation theory: an leading-order approximation in the coupling, ignoring loop corrections.\n- Wilson propagator: the discretized description of a quark moving between two grid points.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Lattice QCD calculations of the hadronic vacuum polarization (HVP) represent an important ingredient for Standard Model predictions of the muon anomalous magnetic moment and the running of the electromagnetic coupling. An important source of systematic error is the continuum extrapolation, which in the case of the established time-momentum representation (TMR) method is known to suffer from logarithmically enhanced cut-off effects. In the present paper we analyze the continuum limit of the covariant coordinate space (CCS) method to leading order in lattice perturbation theory, where in contrast to TMR we find $O(a^2\\log(aQ))$ artifacts to be absent. For this analysis we derive explicit expressions for the continuum expansion of the Wilson propagator in position space using a more general framework that gives insights into the structure of position-space continuum expansions. We also present numerical results which can be used for tree-level improvement in full lattice QCD computations. Both analytical and numerical results reveal that space-time integrals can in principle be discretized without cut-off effects. These findings lead us to expect the continuum extrapolation of short-distance dominated HVP observables to be facilitated by the CCS representation.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.19291",
    "title": "How heavy can thermal self-interacting dark matter be?",
@@ -13,12 +57,12 @@
    "primary_category": "hep-ph",
    "date": "2026-12-15",
    "summary": {
-    "one_liner": "Using partial-wave calculations of velocity-dependent self-scattering, the paper derives upper bounds on the mass of thermal, self-interacting dark matter annihilating into a light mediator, fitted to dwarf-galaxy, galaxy-group and cluster data.",
-    "plain": "The paper asks how heavy dark matter can be if it is a leftover from the early universe that interacts with itself through a light force carrier. Dark matter that bounces off itself more strongly at low speeds could explain the shapes of halos around galaxies, but if its interaction strength is also set by how much dark matter survived the early universe, the mass gets capped. The authors calculate the scattering rates and compare them with inferred cross sections from many systems, finding upper mass limits of about 34 GeV (Majorana, scalar mediator) and 66 GeV (Dirac, scalar mediator) at 95% confidence.",
-    "why": "It turns a model-dependent question into a limit that follows from the velocity dependence of the interaction alone, so it can be checked against astrophysical data and other searches. Whether the limits hold depends on the cluster data and on how the systematic scatter in inferred cross sections is treated, so the numbers should be read as conditional on those choices.",
+    "ai": true,
     "background": "- Dark matter: unseen matter whose gravity shapes galaxies; a \"thermal relic\" is one whose abundance was set by annihilation in the early universe.\n- Self-interacting dark matter: dark particles that scatter off each other; the scattering is stronger at low speeds, which may explain dense galaxy centers.\n- Mediator: a light particle that carries the force between dark particles (scalar or vector here).\n- Partial waves: a standard way to decompose quantum scattering by angular momentum; \"converged\" means enough terms were included for accuracy.\n- Spin statistics: quantum rules for identical versus distinguishable fermions that change the scattering rate.\n- Majorana vs Dirac fermions: Majorana particles are their own antiparticles; Dirac particles are not.\n- N_eff: effective number of neutrino species, a cosmological bound limiting extra light particles.\n- Confidence level (95%, 99.7%): how sure one is that the true value lies within the stated limit.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "Using partial-wave calculations of velocity-dependent self-scattering, the paper derives upper bounds on the mass of thermal, self-interacting dark matter annihilating into a light mediator, fitted to dwarf-galaxy, galaxy-group and cluster data.",
+    "plain": "The paper asks how heavy dark matter can be if it is a leftover from the early universe that interacts with itself through a light force carrier. Dark matter that bounces off itself more strongly at low speeds could explain the shapes of halos around galaxies, but if its interaction strength is also set by how much dark matter survived the early universe, the mass gets capped. The authors calculate the scattering rates and compare them with inferred cross sections from many systems, finding upper mass limits of about 34 GeV (Majorana, scalar mediator) and 66 GeV (Dirac, scalar mediator) at 95% confidence.",
+    "why": "It turns a model-dependent question into a limit that follows from the velocity dependence of the interaction alone, so it can be checked against astrophysical data and other searches. Whether the limits hold depends on the cluster data and on how the systematic scatter in inferred cross sections is treated, so the numbers should be read as conditional on those choices."
    },
    "abstract": "Self-interacting dark matter with a light mediator produces a cross section that falls with velocity, as suggested by the inner structure of halos from dwarf galaxies to galaxy clusters. If the dark matter is a thermal relic that annihilates into the mediator, the coupling is not free but fixed by the relic abundance as a function of the dark matter mass. We show that this implies an upper limit on the dark matter mass that follows from the shape of the velocity dependence alone. We compute the self-scattering cross sections from converged partial waves, including the spin statistics of identical and distinguishable fermions for both attractive and repulsive potentials, and fit them to the cross sections inferred from dwarf galaxies to galaxy clusters. For Majorana dark matter with a scalar mediator we find $m_\\chi<34$ GeV at $95\\%$ confidence level, and for Dirac dark matter with a scalar mediator $m_\\chi<66$ GeV. The limit is set by the cluster data and disappears without them. For Dirac dark matter with a vector mediator, whose $s$-wave annihilation requires a coupling about five times smaller, no mass reproduces the data with a mediator heavy enough to satisfy the $N_{\\rm eff}$ bound. Including galaxy groups, whose cross sections are inferred from lensing and stellar kinematics, tightens the $99.7\\%$ CL limits from $50$ and $81$ GeV to $41$ and $69$ GeV. A systematic floor on the scatter of the inferred cross sections, in contrast, relaxes the $95\\%$ CL limits to $57$ and $88$ GeV. The limits apply to any model in which a fermion freezes out by annihilation into the light mediator that also mediates its self-interaction.",
    "source": "arxiv"
@@ -36,12 +80,12 @@
    "primary_category": "hep-ph",
    "date": "2026-12-15",
    "summary": {
-    "one_liner": "A renormalizable extension of the Standard Model generates a dark-sector particle-antiparticle asymmetry via CP-violating decays of heavy Majorana fermions, transfers it to visible quarks through neutron-portal interactions, and yields a dark matter candidate stabilized by baryon number conservation.",
-    "plain": "The paper asks how the universe ended up with more matter than antimatter in its quarks, the building blocks of protons and neutrons, without breaking the rule that protons are stable. The authors propose adding a new complex scalar particle and a Dirac fermion, both hidden from ordinary forces. Heavy particles decaying unevenly create an imbalance in this hidden sector, which then passes into ordinary quarks through interactions with neutrons.",
-    "why": "It links three open questions, the matter-antimatter imbalance, the identity of dark matter, and proton stability, in one model. The abstract only describes the model and its collider signatures in general terms, so its value depends on details not given here, such as whether the predictions survive experimental limits.",
+    "ai": true,
     "background": "- Matter-antimatter asymmetry: the universe contains far more matter than antimatter, and the cause is unknown.\n- Sakharov conditions: three ingredients needed to generate such an imbalance, including baryon number violation (changing the count of quarks minus antiquarks). This model avoids that ingredient.\n- Baryon number: a conserved count of quarks minus antiquarks; conservation keeps protons stable.\n- CP violation: a difference between how matter and antimatter behave, needed for the imbalance.\n- Majorana fermion: a particle that is its own antiparticle; heavy ones decaying out of equilibrium drive the asymmetry here.\n- Renormalizable: a model whose structure stays consistent at high energies in the standard quantum field theory framework.\n- Portal interaction: a coupling that links a hidden sector to ordinary particles.\n- Colored scalar mediator: a hypothetical particle carrying color charge (felt by the strong force) that mediates the neutron portal; relevant for collider searches at particle accelerators.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "A renormalizable extension of the Standard Model generates a dark-sector particle-antiparticle asymmetry via CP-violating decays of heavy Majorana fermions, transfers it to visible quarks through neutron-portal interactions, and yields a dark matter candidate stabilized by baryon number conservation.",
+    "plain": "The paper asks how the universe ended up with more matter than antimatter in its quarks, the building blocks of protons and neutrons, without breaking the rule that protons are stable. The authors propose adding a new complex scalar particle and a Dirac fermion, both hidden from ordinary forces. Heavy particles decaying unevenly create an imbalance in this hidden sector, which then passes into ordinary quarks through interactions with neutrons.",
+    "why": "It links three open questions, the matter-antimatter imbalance, the identity of dark matter, and proton stability, in one model. The abstract only describes the model and its collider signatures in general terms, so its value depends on details not given here, such as whether the predictions survive experimental limits."
    },
    "abstract": "We construct a renormalizable model in which the observed quark-antiquark asymmetry of the Universe is generated without the Sakharov's condition of baryon number violation. The model extends the Standard Model by a complex scalar and a Dirac fermion, both singlets under the Standard Model gauge group and carrying baryon number. A particle-antiparticle asymmetry is generated in the dark sector through the out-of-equilibrium, baryon conserving but CP-violating decays of heavy Majorana fermions. This asymmetry is subsequently transferred to the visible sector through neutron portal interactions. The model also predicts a dark matter candidate whose stability is ensured by the baryon number conservation, thereby establishing a connection between the quark-antiquark asymmetry, the existence of dark matter, and the stability of the proton. We further investigate the collider signatures of the model, focusing on the production of the colored scalar mediator responsible for the neutron portal interaction.",
    "source": "arxiv"

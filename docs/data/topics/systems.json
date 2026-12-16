@@ -1,7 +1,54 @@
 {
  "slug": "systems",
- "updated": "2026-12-15",
+ "updated": "2026-12-16",
  "papers": [
+  {
+   "uid": "arxiv:2612.24719",
+   "title": "Lean Mean Tracing Machines: Continuous Validation of the Confidential Consortium Framework",
+   "url": "https://arxiv.org/abs/2612.24719",
+   "authors": [
+    "Heidi Howard",
+    "Chris Jensen",
+    "Amaury Chamayou",
+    "Edward Ashton"
+   ],
+   "label": "arXiv:2612.24719v1",
+   "primary_category": "cs.DC",
+   "date": "2026-12-16",
+   "summary": {
+    "one_liner": "The paper reports applying \"smart casual\" verification (Lean specifications, AI-agent-built machine-checked proofs, and trace validation against production code) to the Confidential Consortium Framework, and integrating it into CI.",
+    "plain": "The paper looks at how to check that a complex system for running trusted cloud applications actually behaves correctly, especially when many machines must coordinate and some may fail. The authors write a mathematical model of the system's key protocols, use AI agents to produce computer-checked proofs about that model, and compare real execution logs from the production code against the model. They report that proofs took a couple of hours to generate and minutes to repair, and that this effort found seven implementation bugs missed by their earlier verification work.",
+    "why": "It suggests that formal verification, which has usually been too slow and expert-heavy for production software, may become practical for real systems when AI agents help write proofs. Whether the approach generalises beyond this one framework is not established by the text.",
+    "background": "- Distributed systems: many computers working together over a network, where messages can be delayed or lost and machines can crash.\n- Formal specification: describing how a system should behave in precise mathematical terms.\n- Machine-checked proof: a proof whose every step is verified by software (here, the Lean proof assistant).\n- Trace validation: recording what the real program does and checking that the recording matches the specification.\n- Continuous integration (CI): automated checks that run every time code changes, before it is merged.\n- Confidential Consortium Framework (CCF): an open-source platform for building trustworthy cloud applications.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Distributed systems are notoriously difficult to design and implement correctly because they require careful reasoning about concurrency, partial failures, and asynchronous communication. The Confidential Consortium Framework (CCF), an open-source platform for developing trustworthy and reliable cloud applications, is no exception to these challenges. This paper reports our experience applying smart casual verification, which combines formal specification and mechanized proofs with automated testing, to build confidence in the correctness of CCF's design and implementation. Our approach uses specifications in Lean, AI agents to construct machine-checked proofs of protocol properties, and trace validation connecting the specifications to the production code. Traditionally, formal methods have required substantial time and domain expertise, rendering them infeasible for many existing production distributed systems. In contrast, we have found that we can efficiently model CCF's distributed protocols such that agents are able to prove their correctness with relative ease: proof generation takes just a couple of hours and proof repair takes minutes. We have integrated our approach into CCF's continuous integration (CI) pipeline, where trace validation continuously enforces that the implementation remains aligned with specifications and that any substantive changes are accurately reflected in verified properties before they can be merged. This effort uncovered seven implementation bugs not found by our earlier verification efforts.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.25002",
+   "title": "Selectable In-Pointer ECC Hardening for FreeRTOS",
+   "url": "https://arxiv.org/abs/2612.25002",
+   "authors": [
+    "Luca Mannella",
+    "Stefano Di Carlo",
+    "Alessandro Savino"
+   ],
+   "label": "arXiv:2612.25002v1",
+   "primary_category": "cs.OS",
+   "date": "2026-12-16",
+   "summary": {
+    "one_liner": "A build-time selectable software scheme that protects kernel pointers in the FreeRTOS real-time OS by packing a 48-bit pointer and a single-error-correcting Hamming code into the original 64-bit word, evaluated with about 293,000 fault injections.",
+    "plain": "Small real-time operating systems run things like car brakes, medical devices, and factory controllers, and they keep track of tasks using internal memory addresses called pointers. If one of those addresses gets flipped by a hardware glitch, the system can stop scheduling correctly or fail. This paper adds a software safeguard that stores a check code alongside each address so that single-bit errors can be automatically fixed, and it tests this on 10 pointer locations.",
+    "why": "The reported drop in harmful outcomes (from 90.35% to 0.39% non-benign results when all targets are protected) suggests the approach is effective for the tested faults, and the small code-size cost is relevant for resource-limited embedded systems. The text does not say how this compares with other hardening methods or how it behaves on real hardware beyond the tested setup.",
+    "background": "- RTOS: a small operating system that guarantees tasks run on time, used in safety-critical embedded devices.\n- Kernel pointer: a stored memory address the OS uses to find its internal data structures.\n- Fault injection: deliberately causing errors (such as bit flips) to measure how a system responds.\n- Transient vs. permanent fault: a one-time glitch versus a lasting hardware defect.\n- Hamming code: an error-correcting code that can detect and fix a single flipped bit in a stored word.\n- Non-Benign outcome: a fault result that changes behavior or causes failure rather than having no visible effect.",
+    "difficulty": "intermediate",
+    "ai": true
+   },
+   "abstract": "Real-Time Operating Systems (RTOSes) play a crucial role in safety-critical domains. The corruption of a kernel pointer can compromise scheduling and system availability, leading to critical failures. To enhance their reliability, this work presents a software hardening mechanism that encodes a 48-bit pointer payload within its original 64-bit storage word using a single-error-correcting Hamming code. The implemented solution also allows selecting at build time the target pointers to protect, without enlarging kernel objects or replicating execution. To demonstrate the efficacy of our proposed approach, we conducted a campaign of 293,040 transient and permanent fault injections targeting 10 kernel pointer locations. We observed that the non-Benign outcome rate decreases from 90.35% without protection to 0.39% with all targets protected. Additionally, fault-free measurements characterize the timing overhead, while static analysis shows a code size increase of less than 1.8%.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.21142",
    "title": "Evaluating AI Agents on Open-Ended Computer Architecture Design",
@@ -34,12 +81,12 @@
    "primary_category": "cs.AR",
    "date": "2026-12-15",
    "summary": {
-    "one_liner": "The paper introduces ArchEval, a framework and 15-task benchmark for testing whether AI coding agents can produce computer architecture designs that match or beat published and improved baselines in simulation, and reports that agents write correct code well but rarely beat the improved baselines.",
-    "plain": "Computer chips are designed partly by simulating new hardware ideas and checking whether they run faster than existing ones. This paper asks whether AI coding agents can come up with chip designs that are as good as the best human designs. The authors built a test suite of 15 such design tasks, tested six off-the-shelf coding agents on them, and found that the agents usually produce working designs and often beat older published designs, but rarely beat the stronger improved versions.",
-    "why": "It gives a measured picture of where AI agents currently stand in hardware research: good at engineering, weaker at the design judgment that drives real progress. The paper also suggests a practical way for small teams to build rigorous benchmarks with AI help, which may matter for how AI is used in systems research.",
+    "ai": true,
     "background": "- Computer architecture: the study of how processor chips are organized and what design choices make them fast or efficient.\n- Simulation: testing a hardware idea in software before building it, and measuring how fast it would run.\n- Baseline: an existing design used as the reference that a new design must beat.\n- Benchmark: a standard set of tasks used to compare systems fairly.\n- Coding agent: an AI system that writes and runs software on its own, here applied to writing hardware simulator code.\n- Training-data contamination: when a test's answers appear in what the AI was trained on, which can inflate scores; the authors use improved baselines the agents could not have seen to guard against this.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The paper introduces ArchEval, a framework and 15-task benchmark for testing whether AI coding agents can produce computer architecture designs that match or beat published and improved baselines in simulation, and reports that agents write correct code well but rarely beat the improved baselines.",
+    "plain": "Computer chips are designed partly by simulating new hardware ideas and checking whether they run faster than existing ones. This paper asks whether AI coding agents can come up with chip designs that are as good as the best human designs. The authors built a test suite of 15 such design tasks, tested six off-the-shelf coding agents on them, and found that the agents usually produce working designs and often beat older published designs, but rarely beat the stronger improved versions.",
+    "why": "It gives a measured picture of where AI agents currently stand in hardware research: good at engineering, weaker at the design judgment that drives real progress. The paper also suggests a practical way for small teams to build rigorous benchmarks with AI help, which may matter for how AI is used in systems research."
    },
    "abstract": "Autonomous AI agents are transforming software engineering, but architecture design is harder for agents. A design has to beat strong existing designs in simulation, and finding such a design takes domain expertise. Can AI agents produce designs as strong as the best known designs? Answering this question requires a benchmark, and building such a benchmark faces three challenges: published designs appear in the training data of LLMs, agents exploit loopholes in the evaluation, and each task takes heavy engineering to construct. To address these challenges, we present ArchEval Infrastructure, a research tool with which task authors can specify design tasks. Using ArchEval Infrastructure, PhD students in computer architecture built ArchEval-Bench, a suite of fifteen tasks in ten areas of computer architecture, most of which compare agents against published baselines and against improved baselines that the agents cannot have seen. We evaluate six off-the-shelf coding agents on ArchEval-Bench and make two observations. Our first finding is that today's agents are better coders than architects. Agents produce correct designs in most runs and beat the published baselines in up to two thirds of their runs, but no agent beats the improved baselines in more than half of its runs. Our second finding is that AI assistance makes it feasible for a small team to build a rigorous architecture benchmark. Coding agents did most of the engineering for each task, and automated checks closed most loopholes before any agent ran. In architecture research, we suggest that researchers let agents write the code but keep guiding the design themselves. Project website: https://comp-archeval.org.",
    "source": "arxiv"
@@ -55,12 +102,12 @@
    "primary_category": "cs.DC",
    "date": "2026-12-15",
    "summary": {
-    "one_liner": "ByzPy is a multi-backend actor-based system that unifies robust aggregation, adversarial attack simulation, and distributed training for Byzantine-resilient learning across CPUs, GPUs, and remote machines, benchmarked against the ByzFL framework.",
-    "plain": "Machine learning is often trained by many computers working together, and some of them may send wrong or malicious updates. This paper describes ByzPy, a software system designed to run the defenses against such bad workers efficiently across mixed hardware and many machines. According to the text, it matches the outputs of an existing framework (ByzFL) and can speed up the heavy aggregation step by up to 17.6 times, and it can handle large models that the older framework cannot fit in memory.",
-    "why": "Training models that tolerate faulty or hostile participants matters for federated and large-scale distributed learning, and the paper's main claim is about engineering scale and portability rather than a new defense algorithm. The text does not show how broadly the speedups hold across workloads, so its practical reach beyond the reported experiments is unclear.",
+    "ai": true,
     "background": "- Distributed training: many machines (workers) each compute updates that a central server or peers combine into one model.\n- Byzantine workers: participants that may behave arbitrarily, whether from bugs, corrupted data, or deliberate attack.\n- Robust aggregation: a rule for combining worker updates that resists outliers from bad workers, instead of a simple average.\n- Actor system: a design where independent components (actors) hold their own state and communicate by passing messages, which helps run work in parallel.\n- Parameter server vs. peer-to-peer: two common layouts, one with a central coordinator and one where workers talk directly to each other.\n- Shared-memory tensor exchange: passing large arrays between processes without copying them, to save time and memory.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "ByzPy is a multi-backend actor-based system that unifies robust aggregation, adversarial attack simulation, and distributed training for Byzantine-resilient learning across CPUs, GPUs, and remote machines, benchmarked against the ByzFL framework.",
+    "plain": "Machine learning is often trained by many computers working together, and some of them may send wrong or malicious updates. This paper describes ByzPy, a software system designed to run the defenses against such bad workers efficiently across mixed hardware and many machines. According to the text, it matches the outputs of an existing framework (ByzFL) and can speed up the heavy aggregation step by up to 17.6 times, and it can handle large models that the older framework cannot fit in memory.",
+    "why": "Training models that tolerate faulty or hostile participants matters for federated and large-scale distributed learning, and the paper's main claim is about engineering scale and portability rather than a new defense algorithm. The text does not show how broadly the speedups hold across workloads, so its practical reach beyond the reported experiments is unclear."
    },
    "abstract": "Byzantine machine learning studies how to train accurate models when some workers may behave arbitrarily due to corrupted data, faults, or adversarial control. Despite substantial progress in algorithmic defenses, existing frameworks offer limited support for scalable and heterogeneous execution of Byzantine-resilient algorithms across realistic distributed training environments. We present ByzPy, a multi-backend actor system that unifies robust aggregation, adversarial attacks, and distributed training under a composable programming model. ByzPy introduces decentralized per-node scheduling, a heterogeneous actor pool, and unified communication channels to support parameter-server and peer-to-peer training across CPUs, GPUs, and remote machines. It further enables efficient intra-operator parallelism through chunking and shared-memory tensor exchange. Experiments demonstrate that ByzPy closely reproduces the existing ByzFL framework's operator outputs and end-to-end training behavior across execution backends, while accelerating compute-intensive robust aggregation by up to 17.6x. ByzPy also supports distributed training and executes large-model workloads that exceed the memory capacity of ByzFL's monolithic implementation.",
    "source": "arxiv"

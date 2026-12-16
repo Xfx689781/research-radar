@@ -1,7 +1,61 @@
 {
  "slug": "ml-for-molecules",
- "updated": "2026-12-15",
+ "updated": "2026-12-16",
  "papers": [
+  {
+   "uid": "arxiv:2612.24693",
+   "title": "Local path spectral learning for protein-ligand binding affinity prediction",
+   "url": "https://arxiv.org/abs/2612.24693",
+   "authors": [
+    "Hongsong Feng",
+    "Jian Liu"
+   ],
+   "label": "arXiv:2612.24693v1",
+   "primary_category": "q-bio.BM",
+   "date": "2026-12-16",
+   "summary": {
+    "one_liner": "The paper introduces persistent local path Laplacian (PLPL) descriptors, built from directed molecular graphs at several distance thresholds, and feeds them to machine learning models to predict protein-ligand binding affinity on six benchmark datasets.",
+    "plain": "Drug discovery often needs to know how strongly a candidate molecule (a ligand) will stick to a target protein. This paper describes a new mathematical way of turning the structure of a protein-ligand pair into a numerical fingerprint, which is then used by standard machine learning to estimate that binding strength. The authors report that it performs competitively with or better than existing methods on six public benchmark datasets.",
+    "why": "Better ways to predict binding strength could make early drug screening cheaper and faster, so the work is relevant to structure-based drug design. The text reports benchmark results only; it does not show that the method works in real drug development or beats all alternatives in every case.",
+    "background": "- Protein-ligand binding affinity: how tightly a small molecule binds a protein, usually measured experimentally and used to rank drug candidates.\n- Molecular graph: a molecule represented as atoms (nodes) joined by bonds (edges); \"directed\" means each connection carries a direction.\n- Distance threshold: atoms closer than a chosen cutoff are considered connected; using several cutoffs captures structure at several scales.\n- Path complex and Laplacian: tools from topology and linear algebra that describe how points and connections form higher-order structures; the Laplacian's spectrum (its eigenvalues) is a compact numerical summary.\n- Benchmark datasets: standard public collections (PDBbind versions, LBA, CSAR) used to compare prediction methods.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Developing informative molecular representations of protein--ligand interactions is essential for accurate binding affinity prediction and remains a challenging problem in structure-based drug discovery. In this work, we develop a mathematical framework, termed the persistent local path Laplacian (PLPL), that constructs local path complexes from directed molecular graphs across multiple distance thresholds, allowing localized and directional structural relationships to be characterized through spectral information. The resulting multiscale descriptors encode structural and chemical characteristics of protein--ligand interactions and are integrated with machine learning algorithms for binding affinity prediction. We systematically evaluate PLPL on six benchmark datasets, including PDBbind-v2007, PDBbind-v2013, PDBbind-v2016, LBA30, LBA60, and CSAR-NRC-HiQ, where it achieves strong predictive performance that is competitive with or superior to existing approaches, demonstrating the effectiveness of local path spectral representations for protein--ligand binding affinity prediction and highlighting their potential for broader applications in structure-based molecular learning.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.23832",
+   "title": "FACTO-ACKS2: A charge-density-informed machine learning interatomic potential for reactive electrode-electrolyte interfaces",
+   "url": "https://arxiv.org/abs/2612.23832",
+   "authors": [
+    "Taiping Hu",
+    "Runze Liu",
+    "Li Fu",
+    "Chang Han",
+    "Siyuan Liu",
+    "Tianze Zheng",
+    "Sheng Gong",
+    "Bin Jin",
+    "Xinyan Wang",
+    "Wen Yan",
+    "Kuang Yu",
+    "Shenzhen Xu"
+   ],
+   "label": "arXiv:2612.23832v1",
+   "primary_category": "cond-mat.mtrl-sci",
+   "date": "2026-12-16",
+   "summary": {
+    "one_liner": "FACTO-ACKS2 is a machine learning interatomic potential that couples a local equivariant model with a self-consistent, charge-equilibrating electrostatic module, trained on charge densities, energies and forces to simulate reactive lithium-battery electrode-electrolyte interfaces.",
+    "plain": "Lithium-ion batteries work through chemical reactions at the boundary between the electrode and the liquid electrolyte, and simulating those reactions accurately on a computer is hard. This paper presents a machine learning model that learns how atoms interact, including how electric charge shifts between them, and was trained on a dataset of over 124,000 interface configurations. The authors report that it stays accurate across long simulations, larger systems, and solvent and additive molecules it never saw during training.",
+    "why": "Better simulations of the solid-electrolyte interphase, the thin layer that forms on battery electrodes, could help researchers understand battery aging and design electrolytes. The text is a preprint-style abstract, so its claims of generalization and accuracy rest on evaluations I cannot check from the abstract alone; its wider impact is unclear.",
+    "background": "- Interatomic potential: a fast learned formula that predicts the forces between atoms, standing in for expensive quantum calculations.\n- Machine learning potential (MLIP): such a formula learned from quantum-chemistry reference data.\n- Solid-electrolyte interphase (SEI): a thin, reactive layer that forms where a battery electrode meets its electrolyte; it strongly affects battery life.\n- Charge density: the spatial distribution of electrons around atoms; it describes how charge is shared.\n- Electrostatics and charge equilibration: how electric charges on atoms adjust to one another, which matters when charge moves during reactions.\n- Equivariant model: a neural network whose predictions rotate consistently with the molecule, a common design choice in atomistic machine learning.\n- Density functional theory (DFT): the standard quantum-mechanical method used to generate reference training data.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Machine learning interatomic potentials (MLIPs) have substantially advanced atomistic simulations of bulk materials, yet their application to lithium-ion battery solid-electrolyte interfaces (SEIs) remains challenging. Electrochemical reactions involve charge transfer, interfacial polarization, and variable ionic charge states, thus demanding an explicitly long-range electrostatic interaction formulation, whereas existing electrostatic MLIPs rely either on arbitrary partial-charge partitioning or on latent charges without self-consistent charge equilibration. Here we introduce FACTO-ACKS2, a charge-density-informed framework that couples a local equivariant FACTO model with our proposed core-valence Atom-Condensed Kohn-Sham DFT Approximated to Second Order (ACKS2) nonlocal self-consistent electrostatic module. The framework is trained end-to-end against smeared reciprocal-space charge densities together with total energies and atomic forces, without requiring partition-derived atomic charge labels. We further construct a dataset containing more than 124 thousand interfacial configurations for metallic Li, lithiated graphite, and lithiated silicon anodes, paired with electrolyte formulations covering 3 common lithium salts, 20 primary electrolyte solvents, and 20 additives. Extensive evaluations demonstrate that FACTO-ACKS2 not only achieves high accuracy within explored formulation spaces, but also generalizes robustly across long-timescale reactive trajectories, large-size interfacial systems, and even solvent and additive molecules unseen in our training set. Overall, by integrating reciprocal-space charge density, energy, and force supervision, FACTO-ACKS2 enables predictive, first-principles-accurate simulations of complex electrochemical interfaces while maintaining explicit electronic fidelity.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.19282",
    "title": "An LLM Agentic Workflow for Building Martini 3 Coarse-Grained Models of Small and Drug-Like Molecules",
@@ -13,12 +67,12 @@
    "primary_category": "physics.chem-ph",
    "date": "2026-12-15",
    "summary": {
-    "one_liner": "An LLM-agent workflow, bounded by a deterministic harness, that chooses Martini 3 coarse-grained bead mappings and bead types and fits bonded parameters for small and drug-like molecules (up to about 40 heavy atoms).",
-    "plain": "Simulating large molecular systems is faster when each molecule is simplified into a few large \"beads\" instead of every atom, but deciding how to group atoms and what kind of bead each group should be has usually needed an experienced chemist. This paper builds a set of AI language-model agents that make those choices, working from examples in published models, with a fixed computer routine that supplies the evidence and fits the remaining numbers. The authors report that the workflow produces usable models for molecules up to about 40 heavy atoms.",
-    "why": "Automating a step that normally takes expert judgment could make it practical to build simulation models for many drug-like molecules at low cost, about one to three cents per molecule according to the text. The reported consistency across different LLMs and repeated runs suggests the choices are fairly stable, though the text gives no direct test against expert-built models beyond that.",
+    "ai": true,
     "background": "- Molecular dynamics: computer simulation of how atoms move over time, often using force fields (rules for how atoms attract and repel).\n- Coarse-graining: representing groups of atoms as single \"beads\" to simulate larger systems or longer times.\n- Martini 3: a widely used coarse-graining force field with published guidelines and bead types.\n- Mapping and bead typing: deciding which atoms form each bead and which interaction category each bead belongs to.\n- Bonded parameters: the numbers describing bonds, angles and twists between beads, fitted here to all-atom reference simulations.\n- LLM agent: a language model that takes actions in a loop, here constrained by a deterministic harness that the code controls.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "An LLM-agent workflow, bounded by a deterministic harness, that chooses Martini 3 coarse-grained bead mappings and bead types and fits bonded parameters for small and drug-like molecules (up to about 40 heavy atoms).",
+    "plain": "Simulating large molecular systems is faster when each molecule is simplified into a few large \"beads\" instead of every atom, but deciding how to group atoms and what kind of bead each group should be has usually needed an experienced chemist. This paper builds a set of AI language-model agents that make those choices, working from examples in published models, with a fixed computer routine that supplies the evidence and fits the remaining numbers. The authors report that the workflow produces usable models for molecules up to about 40 heavy atoms.",
+    "why": "Automating a step that normally takes expert judgment could make it practical to build simulation models for many drug-like molecules at low cost, about one to three cents per molecule according to the text. The reported consistency across different LLMs and repeated runs suggests the choices are fairly stable, though the text gives no direct test against expert-built models beyond that."
    },
    "abstract": "Parameterization of a coarse-grained molecular model, for example with the Martini 3 force field, requires two chemistry decisions: grouping atoms into beads and assigning each bead an interaction type. Both tasks often rely on the judgment of an experienced computational chemist. Here, an agentic workflow is developed in which large language model (LLM) agents make these chemistry decisions, as a chemist would: they choose among candidate mappings proposed from published Martini 3 models and assign bead types from the evidence of those models following the Martini 3 guidelines. A deterministic harness is designed to supply mapping and typing evidence to the LLM agents and to fit the bonded parameters to reference structures from all-atom simulation trajectories. The workflow is tested on small and drug-like molecules, and the agents, bounded by the harness, are found to reliably produce topologies for molecules with up to 40 heavy atoms. Different LLMs, and repeated runs of the same LLM, yield the same mapping for nearly all molecules tested and the same bead type for about 93\\% of the beads. At a cost of about one to three cents per molecule, the workflow offers a practical route to build Martini 3 models for small and drug-like molecules.",
    "source": "arxiv"
@@ -38,12 +92,12 @@
    "primary_category": "cs.LG",
    "date": "2026-12-15",
    "summary": {
-    "one_liner": "CatalytOne is a graph-and-text multimodal large language model that both predicts properties of catalytic materials and generates crystal structure files (CIFs) for target properties, using a shared representation and a two-stage training scheme (supervised fine-tuning, then GRPO with a multi-objective reward).",
-    "plain": "Researchers are trying to design new materials that speed up chemical reactions, called catalysts. Today, one AI model often proposes a candidate atomic structure while a separate model judges how well it would work, and the two can disagree. This paper describes a single model, CatalytOne, that does both jobs: it predicts a material's properties and also writes out a structure aimed at a desired property.",
-    "why": "Using one model for both directions could make the design-and-check loop more consistent, which matters for finding catalysts faster. The text reports \"strong performance\" on both tasks but gives no specific figures in the abstract, so how much better it is than existing methods is not yet clear.",
+    "ai": true,
     "background": "- Catalyst: a material that speeds up a chemical reaction without being used up.\n- Property prediction: estimating a material's properties from its structure.\n- Inverse design: going the other way, starting from a desired property and generating a structure that might have it.\n- CIF (Crystallographic Information File): a standard text file describing a crystal's atoms and their positions.\n- Graph-text multimodal model: a language model that also reads structures represented as graphs (atoms as nodes, bonds as links).\n- Distribution shift: when a model is applied to data unlike what it was trained on, so its judgments become less reliable.\n- GRPO (Group Relative Policy Optimization): a reinforcement-learning method that tunes a model by comparing groups of its own outputs against a reward score.\n- Multi-objective reward: a scoring rule combining several goals, here including physical plausibility of generated structures.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "CatalytOne is a graph-and-text multimodal large language model that both predicts properties of catalytic materials and generates crystal structure files (CIFs) for target properties, using a shared representation and a two-stage training scheme (supervised fine-tuning, then GRPO with a multi-objective reward).",
+    "plain": "Researchers are trying to design new materials that speed up chemical reactions, called catalysts. Today, one AI model often proposes a candidate atomic structure while a separate model judges how well it would work, and the two can disagree. This paper describes a single model, CatalytOne, that does both jobs: it predicts a material's properties and also writes out a structure aimed at a desired property.",
+    "why": "Using one model for both directions could make the design-and-check loop more consistent, which matters for finding catalysts faster. The text reports \"strong performance\" on both tasks but gives no specific figures in the abstract, so how much better it is than existing methods is not yet clear."
    },
    "abstract": "Property prediction and inverse design are two core tasks in data-driven materials discovery, yet existing methods typically model them separately. In mainstream closed-loop inverse design systems, structure generation and property evaluation are often performed by two independent models. Differences in their representation spaces and data distributions may lead to mismatched domains of applicability, introducing distribution shifts and evaluation biases that reduce the reliability and stability of the generation-evaluation process. In this work, we propose CatalytOne, a graph-text multimodal large language model that unifies catalytic material property prediction and CIF-level inverse generation within a shared representation space. CatalytOne adopts a two-stage training strategy. In the first stage, multimodal supervised fine-tuning jointly learns property prediction and inverse design, capturing the bidirectional relationship between catalytic configurations and target properties within a shared representation space. In the second stage, Group Relative Policy Optimization (GRPO) is introduced together with a multi-objective reward function that accounts for factors such as the physical plausibility of generated CIFs, thereby improving structural quality. Experimental results demonstrate that CatalytOne achieves strong performance on both property prediction and inverse design tasks.",
    "source": "arxiv"

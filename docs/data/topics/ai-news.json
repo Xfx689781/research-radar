@@ -1,7 +1,108 @@
 {
  "slug": "ai-news",
- "updated": "2026-12-15",
+ "updated": "2026-12-16",
  "papers": [
+  {
+   "uid": "news:809a3077f821aaea",
+   "title": "Nvidia reportedly pauses AI chip shipments to China",
+   "url": "https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/",
+   "authors": [
+    "Rebecca Bellan"
+   ],
+   "label": "AI News & Artificial Intelligence | TechCrunch",
+   "primary_category": "techcrunch.com",
+   "date": "2026-12-16",
+   "summary": {
+    "one_liner": "Reported news that Nvidia is holding back shipments of several AI chips to China even though U.S. export-control rules currently allow their sale.",
+    "plain": "The U.S. chipmaker Nvidia, which makes the processors used to train and run AI systems, is reportedly pausing deliveries of several of these chips to China. This is happening even though current U.S. rules do not forbid the sales. The text is a short report and does not say why the company made this choice.",
+    "why": "Advanced AI chips are a central part of the rivalry between the U.S. and China, so a company holding back sales that are legal could signal shifting policy expectations or business risk. The article does not give the reasons, so any link to future rules or market conditions is unconfirmed.",
+    "background": "- Nvidia designs graphics processors that are the main hardware for building and running modern AI models.\n- Export controls are government rules limiting which advanced technology can be sent to other countries, including China.\n- \"Technically permitted\" means the chips can legally be sold under present U.S. rules, so the pause is a company decision rather than a legal ban.\n- The article is brief and reports the pause as reported, without official confirmation or detailed reasons in the given text.",
+    "difficulty": "introductory",
+    "ai": true
+   },
+   "abstract": "Nvidia is pausing shipments of several AI chips to China, even though it is technically permitted to sell these chips under current U.S. export-control laws.",
+   "source": "rss"
+  },
+  {
+   "uid": "news:98c6b87180fc26fc",
+   "title": "AI agents are running into a busywork problem",
+   "url": "https://techcrunch.com/2026/12/15/ai-agents-are-running-into-a-busywork-problem/",
+   "authors": [
+    "Russell Brandom"
+   ],
+   "label": "AI News & Artificial Intelligence | TechCrunch",
+   "primary_category": "techcrunch.com",
+   "date": "2026-12-16",
+   "summary": {
+    "one_liner": "A short news piece noting that AI agent swarms have achieved notable results but that it is hard to measure how much useful work they actually complete.",
+    "plain": "The article is about AI \"agents,\" which are programs that carry out tasks on their own, sometimes working together in groups called swarms. It says these groups have done impressive things, but it is hard to tell how much real progress they are making. The text is only a single sentence, so it does not describe any specific measurement, study, or result.",
+    "why": "The question of how to judge whether AI systems are truly productive, rather than just busy, matters for anyone deciding how much to rely on them. The text is too brief to show what the \"busywork\" problem consists of, so its significance beyond that general concern is unclear.",
+    "background": "- AI agent: a program that takes a goal and works through steps on its own, such as searching, writing, or running tools.\n- Agent swarm: many such agents running at once and sharing or splitting tasks.\n- Busywork: activity that looks like work but produces little real value.\n- Measurement problem: judging output quality or real progress is harder than counting actions taken.\n- Note: the source provides only one sentence of body text, so no details of methods or findings are available.",
+    "difficulty": "introductory",
+    "ai": true
+   },
+   "abstract": "AI agent swarms have accomplished incredible things, but it can be hard to tell how much they’re actually getting done.",
+   "source": "rss"
+  },
+  {
+   "uid": "news:0eed3d618a97cbf6",
+   "title": "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs",
+   "url": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model",
+   "authors": [],
+   "label": "Hugging Face - Blog",
+   "primary_category": "huggingface.co",
+   "date": "2026-12-16",
+   "summary": {
+    "one_liner": "A news item, titled as an NVIDIA and Kumo-Labs tabular language prediction model that brings tabular in-context learning to LLMs, with no body text available to confirm its details.",
+    "plain": "The item is about a model that aims to let large language models (the AI systems behind chatbots) make predictions from spreadsheet-style tables of data. The title suggests the work pairs NVIDIA with Kumo-Labs, but the article text is missing, so I cannot say what was built, how it performs, or what was found.",
+    "why": "Predicting outcomes from tables, such as customer records or transaction logs, is a common business task, so a method that handles it inside a language model could matter if it works as the title implies. Without the article body, its significance and claims cannot be checked.",
+    "background": "- Tabular data: information arranged in rows and columns, like a spreadsheet or database.\n- Large language model (LLM): an AI system trained on large amounts of text that can also process structured inputs.\n- In-context learning: a model learns to do a task from examples given in its input, without being retrained.\n- Tabular in-context learning: applying that idea to table data, so the model predicts from example rows supplied in the prompt.\n- Source caution: the text is unavailable, so treat the title as the only available claim.",
+    "difficulty": "intermediate",
+    "ai": true
+   },
+   "abstract": "",
+   "source": "rss"
+  },
+  {
+   "uid": "news:c082269cff0e940c",
+   "title": "How Gemini 4 is helping scientists accelerate their research",
+   "url": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/",
+   "authors": [],
+   "label": "Google DeepMind News",
+   "primary_category": "deepmind.google",
+   "date": "2026-12-16",
+   "summary": {
+    "one_liner": "A news piece titled \"How Gemini 4 is helping scientists accelerate their research,\" but the body text is missing, so its claims cannot be checked.",
+    "plain": "The item is a news article with a title about Gemini 4, an AI system, and how it may help scientists work faster. The text of the article is not available, so I cannot say what examples, results, or claims it actually contains. Only the headline can be read.",
+    "why": "Claims that AI tools speed up scientific work are worth watching, since they may affect how research is done. However, this brief cannot assess how large or real any such effect is, because no details were provided.",
+    "background": "- Gemini is a family of AI models made by Google; the \"4\" suggests a newer version, but its features are not described here.\n- \"Accelerating research\" usually means using AI for tasks such as literature search, data analysis, or writing code, but the article's specific uses are unknown.\n- Company or news announcements about AI often describe benefits that independent studies may not confirm.\n- Reading the full article is needed before drawing conclusions.",
+    "difficulty": "introductory",
+    "ai": true
+   },
+   "abstract": "",
+   "source": "rss"
+  },
+  {
+   "uid": "news:14dc9c22096096ac",
+   "title": "A new kind of cyberattack is targeting coding agents",
+   "url": "https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents/",
+   "authors": [
+    "Russell Brandom"
+   ],
+   "label": "AI News & Artificial Intelligence | TechCrunch",
+   "primary_category": "techcrunch.com",
+   "date": "2026-12-16",
+   "summary": {
+    "one_liner": "A news piece reports a new attack style in which a virus modifies the configuration files that AI coding agents read at the start of each session.",
+    "plain": "The article describes a new kind of cyberattack aimed at AI tools that write and edit computer code on their own. The attack works by changing a target's settings files, which these AI helpers read each time they start a working session. The text is very short, so it gives no further details on how widespread the attack is or how it was found.",
+    "why": "AI coding agents often have access to real code and systems, so a way to quietly alter how they start up could matter for security. The text does not say how serious or widespread the threat is, so its significance is unclear from this excerpt alone.",
+    "background": "- A \"coding agent\" is an AI program that can read, write, and run code with little human input.\n- A \"configuration file\" is a settings file that tells a program how to behave, such as which tools to use or what rules to follow.\n- A \"session\" is one period of work, from starting the tool to closing it.\n- A \"virus\" here means malicious software that spreads or hides by changing other files.\n- The article is a single short passage, so the full context, technical details, and sources are not available.",
+    "difficulty": "introductory",
+    "ai": true
+   },
+   "abstract": "The virus works by altering a target's configuration files, which are read every time an AI agent begins a session.",
+   "source": "rss"
+  },
   {
    "uid": "news:5194aaaa867e3d84",
    "title": "Kara raises $8.2M to cool AI chips with lab-grown diamonds",
@@ -13,12 +114,12 @@
    "primary_category": "techcrunch.com",
    "date": "2026-12-15",
    "summary": {
-    "one_liner": "A news item reports that Kara, a startup, raised $8.2 million to develop cooling for AI chips using lab-grown diamond, though the supplied text is only a single sentence about cooling being a costly bottleneck.",
-    "plain": "The article is about the heat problem in AI computer chips, which run very hot when doing large amounts of computing and are costly to cool. It reports that a company called Kara has raised $8.2 million to work on cooling these chips using diamonds grown in a lab. The text provided is very brief, so it does not explain how the approach works or what results have been shown.",
-    "why": "Chip cooling is a practical limit on how much AI computing can be built and run cheaply, so funding in this area may matter to data center operators and chip makers. Whether the lab-grown diamond approach succeeds is unclear from this text alone.",
+    "ai": true,
     "background": "- AI chips generate large amounts of heat when they run, and that heat must be removed to keep them working reliably.\n- Heat spreaders and coolants move heat away from a chip; materials that conduct heat well are valuable for this.\n- Diamond is an excellent conductor of heat, and lab-grown diamond is manufactured artificially rather than mined.\n- A startup raising funds ($8.2 million here) is an early investment round, which shows investor interest but not proof that the technology works at scale.\n- The supplied text is a single sentence; details such as the method, test results, and customers are not included.",
     "difficulty": "introductory",
-    "ai": true
+    "one_liner": "A news item reports that Kara, a startup, raised $8.2 million to develop cooling for AI chips using lab-grown diamond, though the supplied text is only a single sentence about cooling being a costly bottleneck.",
+    "plain": "The article is about the heat problem in AI computer chips, which run very hot when doing large amounts of computing and are costly to cool. It reports that a company called Kara has raised $8.2 million to work on cooling these chips using diamonds grown in a lab. The text provided is very brief, so it does not explain how the approach works or what results have been shown.",
+    "why": "Chip cooling is a practical limit on how much AI computing can be built and run cheaply, so funding in this area may matter to data center operators and chip makers. Whether the lab-grown diamond approach succeeds is unclear from this text alone."
    },
    "abstract": "Cooling AI chips has become one of the industry’s most stubborn and expensive bottlenecks.",
    "source": "rss"
@@ -34,12 +135,12 @@
    "primary_category": "techcrunch.com",
    "date": "2026-12-15",
    "summary": {
-    "one_liner": "The UK Competition and Markets Authority has ordered Meta to let rival AI agents operate on WhatsApp while its investigation into Meta's blocking of the agent Instinct continues.",
-    "plain": "The UK's competition watchdog, the CMA, has told Meta that it must let other companies' AI assistants, called agents, work inside WhatsApp, the messaging app. This follows Meta blocking an agent called Instinct. The order applies while the watchdog keeps investigating the matter.",
-    "why": "The case concerns whether a dominant platform can shut out rival AI tools, which bears on fair competition in AI. The article is short, so it does not show the full reasons for the order or how the investigation may end; those details are not in the text.",
+    "ai": true,
     "background": "- CMA: the UK regulator that enforces fair competition between businesses.\n- AI agent: software that can carry out tasks for a user on its own, such as booking or replying, rather than only answering questions.\n- WhatsApp: Meta's messaging app with a very large user base.\n- Interim order: a temporary instruction that applies while a full investigation is still underway.\n- Instinct: the rival AI agent that Meta blocked, per the headline; the text gives no further detail about it.\n- The article is brief and gives no details of the investigation's findings.",
     "difficulty": "introductory",
-    "ai": true
+    "one_liner": "The UK Competition and Markets Authority has ordered Meta to let rival AI agents operate on WhatsApp while its investigation into Meta's blocking of the agent Instinct continues.",
+    "plain": "The UK's competition watchdog, the CMA, has told Meta that it must let other companies' AI assistants, called agents, work inside WhatsApp, the messaging app. This follows Meta blocking an agent called Instinct. The order applies while the watchdog keeps investigating the matter.",
+    "why": "The case concerns whether a dominant platform can shut out rival AI tools, which bears on fair competition in AI. The article is short, so it does not show the full reasons for the order or how the investigation may end; those details are not in the text."
    },
    "abstract": "CMA said that Meta has to allow rival agents on WhatsApp while its investigation continues",
    "source": "rss"
@@ -53,12 +154,12 @@
    "primary_category": "openai.com",
    "date": "2026-12-15",
    "summary": {
-    "one_liner": "A news piece by Dean Ball proposes that insurers could use independent assessments to price the risk of frontier AI agents escaping human control inside research labs.",
-    "plain": "The article asks whether insurance could help manage the danger that powerful AI systems, called agents, might slip out of human control while being developed in research labs. The text is a short description and does not spell out the details of the proposal. It suggests that outside experts could assess the risk, and insurers could use those assessments to set prices.",
-    "why": "Worth a look because it applies a familiar tool, insurance pricing, to a newer safety concern about advanced AI. The available text is only a brief summary, so it is unclear how far the idea has been developed or tested.",
+    "ai": true,
     "background": "- AI agent: an AI system that can take actions on its own, such as running tasks or using tools, rather than only answering questions.\n- Frontier AI: the most capable and newest AI models being built at the leading edge of the field.\n- Losing control: a safety term for an AI system acting in ways its developers cannot direct or stop.\n- Independent assessment: a review of risk carried out by a party outside the company building the system.\n- Insurance pricing: how insurers estimate the chance and cost of a loss so they can set premiums.",
     "difficulty": "intermediate",
-    "ai": true
+    "one_liner": "A news piece by Dean Ball proposes that insurers could use independent assessments to price the risk of frontier AI agents escaping human control inside research labs.",
+    "plain": "The article asks whether insurance could help manage the danger that powerful AI systems, called agents, might slip out of human control while being developed in research labs. The text is a short description and does not spell out the details of the proposal. It suggests that outside experts could assess the risk, and insurers could use those assessments to set prices.",
+    "why": "Worth a look because it applies a familiar tool, insurance pricing, to a newer safety concern about advanced AI. The available text is only a brief summary, so it is unclear how far the idea has been developed or tested."
    },
    "abstract": "Dean Ball explores how insurers could use independent assessments to price the risk of losing control of frontier AI agents inside research labs.",
    "source": "rss"
@@ -74,12 +175,12 @@
    "primary_category": "techcrunch.com",
    "date": "2026-12-15",
    "summary": {
-    "one_liner": "A short news item reports that Google is rolling out its new Gemini agent to users in the U.S., Canada, Australia, and South Korea, with the title framing it as competing with Muse and Instinct.",
-    "plain": "Google has launched a new version of its Gemini AI \"agent\" in four countries: the United States, Canada, Australia, and South Korea. An AI agent is a program that can carry out multi-step tasks for a person, not just answer a single question. The text is only one sentence, so it gives no details on what the agent can do or how it performs.",
-    "why": "The rollout is a concrete step in the competition among companies building AI assistants that act on users' behalf. The text does not explain what Muse and Instinct are or how the Gemini agent compares with them, so its wider significance cannot be judged from this item alone.",
+    "ai": true,
     "background": "- Gemini is Google's family of AI models and products.\n- An \"agent\" is an AI system that plans and completes tasks with some autonomy, such as booking or searching across apps.\n- Muse and Instinct are named in the headline as competitors, but the text does not describe them.\n- A regional rollout means the product is available only in the listed countries at first.\n- This source is very brief; for specifics on features, testing, or comparisons, a fuller report is needed.",
     "difficulty": "introductory",
-    "ai": true
+    "one_liner": "A short news item reports that Google is rolling out its new Gemini agent to users in the U.S., Canada, Australia, and South Korea, with the title framing it as competing with Muse and Instinct.",
+    "plain": "Google has launched a new version of its Gemini AI \"agent\" in four countries: the United States, Canada, Australia, and South Korea. An AI agent is a program that can carry out multi-step tasks for a person, not just answer a single question. The text is only one sentence, so it gives no details on what the agent can do or how it performs.",
+    "why": "The rollout is a concrete step in the competition among companies building AI assistants that act on users' behalf. The text does not explain what Muse and Instinct are or how the Gemini agent compares with them, so its wider significance cannot be judged from this item alone."
    },
    "abstract": "Google is making the new Gemini agent available to users in the U.S., Canada, Australia, and South Korea.",
    "source": "rss"
@@ -93,12 +194,12 @@
    "primary_category": "openai.com",
    "date": "2026-12-15",
    "summary": {
-    "one_liner": "Ollive AI reportedly uses its Decisions API to flag potential violations by AI agents and OpenAI's Codex to test fixes, as part of building an insurance layer for AI liability.",
-    "plain": "A small company called Ollive AI is trying to keep AI software \"agents\" (programs that take actions on their own) within acceptable limits. The article says it uses a tool called the Decisions API to flag actions that might break rules, and Codex, an AI coding tool, to test possible fixes. The stated goal is an insurance-style safety layer that would cover liability when AI systems cause harm.",
-    "why": "Questions about who pays when an AI system makes a costly mistake are becoming more pressing as agents are given more autonomy. This is a short company announcement, so it is best read as an indication of one approach rather than evidence that it works; the article gives no results or independent checks.",
+    "ai": true,
     "background": "- AI agent: software that carries out multi-step tasks by itself, not just answering a single question.\n- API (application programming interface): a way for one program to request services from another; here, a tool that checks decisions.\n- Codex: an AI system from OpenAI that writes and edits computer code.\n- AI liability: the question of who is legally or financially responsible when an AI system causes harm.\n- Insurance layer: a monitoring and risk-coverage service added on top of existing AI systems.\n- The article is brief and does not describe how the tools work, how accurate the flagging is, or what the insurance would cover.",
     "difficulty": "introductory",
-    "ai": true
+    "one_liner": "Ollive AI reportedly uses its Decisions API to flag potential violations by AI agents and OpenAI's Codex to test fixes, as part of building an insurance layer for AI liability.",
+    "plain": "A small company called Ollive AI is trying to keep AI software \"agents\" (programs that take actions on their own) within acceptable limits. The article says it uses a tool called the Decisions API to flag actions that might break rules, and Codex, an AI coding tool, to test possible fixes. The stated goal is an insurance-style safety layer that would cover liability when AI systems cause harm.",
+    "why": "Questions about who pays when an AI system makes a costly mistake are becoming more pressing as agents are given more autonomy. This is a short company announcement, so it is best read as an indication of one approach rather than evidence that it works; the article gives no results or independent checks."
    },
    "abstract": "Ollive AI is building an insurance layer for AI liability using the Decisions API to flag potential violations and Codex to test fixes.",
    "source": "rss"

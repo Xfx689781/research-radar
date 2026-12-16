@@ -1,7 +1,56 @@
 {
  "slug": "biology",
- "updated": "2026-12-15",
+ "updated": "2026-12-16",
  "papers": [
+  {
+   "uid": "biorxiv:10.64898/2026.12.09.771351",
+   "title": "Evidential Graph Neural Networks for Explainable and Uncertainty-Aware Thermostability Prediction",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.09.771351v1",
+   "authors": [
+    "Sjoeberg, D.",
+    "Koenekoop, L.",
+    "Aqvist, J.",
+    "Gutierrez de Teran, H."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.12.09.771351 v1",
+   "primary_category": "bioinformatics",
+   "date": "2026-12-16",
+   "summary": {
+    "one_liner": "GUESSER is an evidential graph neural network that predicts how single and double mutations change protein thermostability, reports per-prediction uncertainty, and attributes both predictions and uncertainty to physicochemical and energetic descriptors of local structure.",
+    "plain": "Proteins can be made more or less heat-stable by swapping one or two of their building blocks, and scientists want computer models that predict these changes. This paper describes a model that not only gives a predicted stability change but also says how confident it is and which physical features of the protein's structure drove the answer. The authors report that it approaches the accuracy of stronger pretrained models for single mutations, matches them for double mutations on the MegaScale benchmark, and that its confidence scores help flag unreliable predictions.",
+    "why": "Predictions that come with honest confidence and a physical explanation are more useful to protein engineers deciding which variants to test in the lab. The work is worth watching for that reason, though the text alone does not show how it performs in real experimental workflows.",
+    "background": "- Protein thermostability: how resistant a protein is to unfolding under heat; measured as a change in stability when a mutation is introduced.\n- Single vs. double mutation: changing one amino acid versus two at once; double mutations can interact (epistasis), so effects are not simply additive.\n- Graph neural network: a model that treats a protein's structure as a network of connected residues and learns from that network.\n- Evidential learning: a method where the model outputs not just a prediction but a measure of how uncertain it is.\n- Pretrained embeddings: numerical representations learned from very large sets of protein sequences, used as inputs to predictors.\n- Attribution: methods that estimate how much each input feature contributed to a prediction.\n- Descriptors such as hydrophobicity (tendency to avoid water), cavity formation (empty space created in the core), and charge burial (placing charged groups in the protein interior).",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Predicting how mutations change protein stability is central to protein engineering and variant interpretation. Recent deep-learning predictors achieve high accuracy using pretrained embeddings, yet most neither quantify confidence nor explain which physical interactions drive predictions. We present GUESSER, an evidential graph neural network predicting stability changes and uncertainty for single and double mutations from explicit physicochemical and energetic descriptors of local protein structure. Across benchmarks, GUESSER approaches pretrained single-mutant predictors while matching double-mutant accuracy on MegaScale and capturing close-contact epistasis. For single mutations, uncertainty ranks errors, cuts false positives when selecting neutral or stabilizing variants, and maps error-prone positions onto 3D structure; across single and double mutations, protein-averaged uncertainty flags poorly ranked targets. Attributing both predictions and uncertainty reveals burial-dependent rules for hydrophobicity, cavity formation, and charge burial, with lower confidence where these rules are less decisive. Predictive confidence and physical attribution make stability predictions and their limits interpretable.",
+   "source": "biorxiv"
+  },
+  {
+   "uid": "biorxiv:10.64898/2026.12.11.773404",
+   "title": "Interpretable determinants of protein thermostability in protein design and foundation models",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.11.773404v1",
+   "authors": [
+    "Hameedi, M. A.",
+    "Martinez, Z. A.",
+    "Schaus, L.",
+    "Thomson, M.",
+    "Mayo, S. L."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.12.11.773404 v1",
+   "primary_category": "bioinformatics",
+   "date": "2026-12-16",
+   "summary": {
+    "one_liner": "Sparse autoencoders applied to latent representations of protein design and foundation models recover established thermostability determinants, and an assembled dictionary of these features competes with supervised models at flagging stabilizing residues.",
+    "plain": "Heat-tolerant proteins are shaped by known structural and chemical features, and AI models that design or analyse proteins seem to have picked up these features internally, but their internal workings are hard to read. This paper trains a tool called a sparse autoencoder on those internal representations to split them into separate, human-readable pieces. The authors report that some of these pieces match thermostability features already known to biologists, and that a set built from them can identify stabilizing residues about as well as supervised models, according to the abstract.",
+    "why": "It offers a way to look inside protein AI models and check whether they have learned real biophysical rules, which matters for designing stable enzymes and therapeutics. The text is an abstract only, so the size of the gains and the scope of the evaluation are not visible here.",
+    "background": "- Thermostability: how well a protein keeps its folded shape at high temperature.\n- Thermophilic adaptation: changes in proteins from heat-loving organisms that help them survive heat.\n- Latent representation: the numerical internal summary a neural network builds for each protein.\n- Sparse autoencoder: a model that re-expresses a complicated internal signal as a small set of separate, mostly-off features, so each may correspond to one concept.\n- Foundation model: a large model trained on huge datasets (here, protein sequences or structures) that is reused for many tasks.\n- Supervised learning: training a model on labelled examples; used here as the benchmark.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Protein thermostability is determined by favourable and unfavourable structural and sequence interactions. Protein machine-learning models have demonstrably learned these thermostabilizing interactions, as they can generate stable proteins. Such interactions may be superimposed with other, unrelated protein concepts within the latent representations of these models and are hard to directly interpret. In this work, we show that protein design and foundation model latent representations are predictive of thermophilic adaptation. Sparse Autoencoders trained on these latent representations discover interpretable, established thermostability determinants. A dictionary assembled from these thermostability determinants is competitive with state-of-the-art supervised learning models at identifying stabilizing residues within protein structures and sequences. This represents a novel method for identifying known thermostability determinants within proteins.",
+   "source": "biorxiv"
+  },
   {
    "uid": "biorxiv:10.64898/2026.12.09.771872",
    "title": "Reconciling AI and X-ray with FoldXPro, repair it first",
@@ -18,12 +67,12 @@
    "primary_category": "bioinformatics",
    "date": "2026-12-15",
    "summary": {
-    "one_liner": "The paper reports that AlphaFold-3 and Boltz-2 protein models are too uniform in local bond geometry compared with ≤1 Å X-ray structures, and introduces FoldXPro, a FoldX update that repairs backbone and side-chain geometry to improve mutation stability (ΔΔG) predictions for both experimental and AI-generated structures.",
-    "plain": "AI tools can now predict the 3D shape of proteins, the chains of molecules that do most of the work in cells. This paper finds that these predicted shapes look slightly too smooth: their small local bond lengths and angles vary less than in very high-resolution X-ray measurements of real proteins. The authors built a repair tool, FoldXPro, that adds back some of that natural wiggle, and it improved estimates of how mutations change protein stability.",
-    "why": "Predicted protein structures are increasingly used to design and engineer proteins, so small geometric errors can affect the energy estimates built on them. The reported gain, where repaired AI models approach the accuracy of experimental structures on the same benchmark, suggests a practical fix, though the text does not show how broadly it transfers beyond its benchmark of 2,427 mutations in 122 proteins.",
+    "ai": true,
     "background": "- Protein structure prediction: AI models (such as AlphaFold-3 and Boltz-2) that predict 3D protein shapes from sequence.\n- X-ray crystallography: an experimental method that determines atomic positions; 1 Å (angstrom) resolution is about one ten-millionth of a millimetre, fine enough to see individual atoms.\n- Bond lengths and angles: local geometric measurements of how atoms are spaced and arranged; real structures show natural variation here.\n- ΔΔG (delta delta G): the change in folding stability caused by a mutation; used in protein engineering.\n- FoldX: an existing software suite for estimating protein energies and repairing structures.\n- Backbone and side chains: the main chain of a protein and the groups hanging off it.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The paper reports that AlphaFold-3 and Boltz-2 protein models are too uniform in local bond geometry compared with ≤1 Å X-ray structures, and introduces FoldXPro, a FoldX update that repairs backbone and side-chain geometry to improve mutation stability (ΔΔG) predictions for both experimental and AI-generated structures.",
+    "plain": "AI tools can now predict the 3D shape of proteins, the chains of molecules that do most of the work in cells. This paper finds that these predicted shapes look slightly too smooth: their small local bond lengths and angles vary less than in very high-resolution X-ray measurements of real proteins. The authors built a repair tool, FoldXPro, that adds back some of that natural wiggle, and it improved estimates of how mutations change protein stability.",
+    "why": "Predicted protein structures are increasingly used to design and engineer proteins, so small geometric errors can affect the energy estimates built on them. The reported gain, where repaired AI models approach the accuracy of experimental structures on the same benchmark, suggests a practical fix, though the text does not show how broadly it transfers beyond its benchmark of 2,427 mutations in 122 proteins."
    },
    "abstract": "Artificial intelligence has revolutionized protein structure prediction, generating models with accuracy approaching that of experimentally determined structures. Here, we show that these models are, paradoxically, too perfect when compared with X-ray structures determined at atomic resolution ([&le;]1 [A]). AlphaFold-3 and Boltz-2 models accurately reproduce average backbone geometries but exhibit substantially reduced variability in bond lengths and angles, a feature not captured by confidence scores or global accuracy measures. To overcome this limitation, we developed FoldXPro, a new version of the FoldX suite that incorporates local backbone movements using fragments derived from X-ray protein structures, with the regions to be repaired detected by a sequence-context-dependent torsional energy term (TorX). By combining backbone relaxation with side-chain optimization, FoldXPro partially restores the geometric variability observed in experimental structures, increasing their structural realism. It also improves predictions of mutation-induced stability changes ({Delta}{Delta}G) for both experimental and AI-generated structures, in a manually curated benchmark of 2,427 mutations in 122 proteins with X-ray structures and reliable experimental {Delta}{Delta}G values. Importantly, repairing AI-generated structures reduced prediction errors approaching the accuracy achieved using experimental structures. Our results demonstrate that structural repair with experimentally derived backbone flexibility improves the suitability of both experimental and AI-generated structures for energetic calculations and protein engineering, narrowing the gap between AI predictions and X-ray data. The algorithm is publicly available for academics under the name of FoldXPro at https://crg.eu.",
    "source": "biorxiv"
@@ -42,12 +91,12 @@
    "primary_category": "bioinformatics",
    "date": "2026-12-15",
    "summary": {
-    "one_liner": "HEISN is a hierarchical graph neural network that jointly infers cell-cell communication and gene regulatory networks at single-cell or spot resolution from spatial transcriptomics data, with the two layers co-updated during training.",
-    "plain": "Cells in a tissue talk to each other through chemical signals, and each cell also runs its own internal gene switches, and both vary across location. This paper presents a computer method, HEISN, that tries to estimate both of these layers together from maps of gene activity in tissue. The authors report that it outperforms existing methods on simulated data and show example applications to oral squamous cell carcinoma and Alzheimer's disease.",
-    "why": "Most existing tools analyze either between-cell signaling or within-cell gene regulation, often at coarse resolution, so linking the two in space could help explain where disease-related gene responses come from. The text supports the simulated-data comparison and the two disease applications, but says little about how well the disease findings hold up or how they were validated.",
+    "ai": true,
     "background": "- Spatial transcriptomics: measures which genes are active at different locations in a tissue slice, either per cell or per small spot.\n- Cell-cell communication (CCC): signaling where one cell releases a ligand molecule that binds a receptor on a neighboring cell.\n- Gene regulatory network (GRN): a map of which genes or regulatory factors switch other genes on or off inside a cell.\n- Graph neural network: a machine learning model that works on networks of connected nodes (here cells or genes) and passes information along the links.\n- Hierarchical: the model has two linked levels, an outer one for signals between cells and an inner one for regulation within cells.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "HEISN is a hierarchical graph neural network that jointly infers cell-cell communication and gene regulatory networks at single-cell or spot resolution from spatial transcriptomics data, with the two layers co-updated during training.",
+    "plain": "Cells in a tissue talk to each other through chemical signals, and each cell also runs its own internal gene switches, and both vary across location. This paper presents a computer method, HEISN, that tries to estimate both of these layers together from maps of gene activity in tissue. The authors report that it outperforms existing methods on simulated data and show example applications to oral squamous cell carcinoma and Alzheimer's disease.",
+    "why": "Most existing tools analyze either between-cell signaling or within-cell gene regulation, often at coarse resolution, so linking the two in space could help explain where disease-related gene responses come from. The text supports the simulated-data comparison and the two disease applications, but says little about how well the disease findings hold up or how they were validated."
    },
    "abstract": "Cellular behavior in tissue microenvironments arises from tightly coupled extracellular signaling and intracellular gene regulation that vary across space. Jointly considering these spatially varying processes is essential for capturing the signaling-regulatory mechanisms, whereas existing methods treat them in isolation or at coarse resolution, obscuring the origins of transcriptional responses and limiting the characterization of microenvironment-driven heterogeneity. Here, we introduce HEISN (Hierarchical Extracellular-Intracellular Signaling Network), enabling jointly inferring single-cell or spot-level cell-cell communication (CCC) and gene regulatory networks (GRNs) from spatial transcriptomics data. HEISN integrates intracellular regulatory graphs with intercellular ligand-receptor signaling graphs, enabling these two levels of signaling and regulation to dynamically interact and co-update during model training. On simulated data, HEISN outperforms existing methods in accuracy and robustness. Applications to oral squamous cell carcinoma and Alzheimer's disease reveal spatially organized cellular activity patterns and disease-associated changes, highlighting heterogeneous signaling and regulatory programs across disease contexts.",
    "source": "biorxiv"

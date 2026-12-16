@@ -1,7 +1,52 @@
 {
  "slug": "financial-markets",
- "updated": "2026-12-15",
+ "updated": "2026-12-16",
  "papers": [
+  {
+   "uid": "arxiv:2612.22985",
+   "title": "Modeling and optimization of financial networks mediated by a Central Counterparty using delay differential equations",
+   "url": "https://arxiv.org/abs/2612.22985",
+   "authors": [
+    "Alessandro Alla",
+    "Michael Herty",
+    "Jiehong Liu",
+    "Gabriella Puppo"
+   ],
+   "label": "arXiv:2612.22985v1",
+   "primary_category": "q-fin.TR",
+   "date": "2026-12-16",
+   "summary": {
+    "one_liner": "The paper recasts a discrete-time DebtRank model of shock propagation through a central counterparty clearing network as a continuous neutral time-delay differential equation system, adds margin requirements, and calibrates systemic parameters via multi-objective optimization.",
+    "plain": "The paper looks at how a problem in one part of a financial network can spread to others when a central clearing house (a central counterparty, or CCP) sits between trading firms. The authors rewrite an existing step-by-step model of this spread as a smooth, continuous-time model that also includes margin requirements, which are the collateral firms must post. They report that the continuous and step-by-step versions agree in numerical tests and use the continuous model to search for parameter settings that could guide how a CCP intervenes.",
+    "why": "Central clearing houses are a major point of systemic risk in modern markets, so tools that show how shocks move through them and how to tune safeguards are relevant to regulators and risk managers. The text does not show how the proposed interventions would perform in real markets, so its practical value is not yet established.",
+    "background": "- Central counterparty (CCP): a clearing house that stands between buyers and sellers of financial contracts and guarantees trades.\n- Margin requirement: collateral that traders must deposit to cover possible losses.\n- DebtRank: a network measure that estimates how much distress spreads from one institution to others through their exposures.\n- Discrete-time model: updates the system in fixed steps (for example, each day).\n- Delay differential equation: a continuous-time model in which the rate of change depends on past states; neutral variants also depend on past rates of change.\n- Stability: whether the system returns to equilibrium after a disturbance.\n- Multi-objective optimization: finding parameter values that balance several goals at once, such as limiting losses and limiting collateral costs.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "We propose a continuous model based on neutral time delay differential equations (NDDEs) to improve a DebtRank discrete-time dynamical model proposed to simulate the propagation of shocks in financial markets regulated by a Central Counterparty (CCP). The model incorporating margin requirements provides a complete trajectory of the system revealing the state dynamics between discrete intervals and enables a more rigorous theoretical analysis including stability and the derivation of analytical solutions under specific conditions. The equivalence between the discrete and continuous formulations is demonstrated through numerical testing. Furthermore, we perform a multi-objective optimization problem based on the continuous NDDEs model to calibrate key systemic parameters. The results provide actionable intervention strategies for CCPs to manage clearing markets and enhance systemic resilience.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.22990",
+   "title": "When Fabricated Risk Histories Alter LLM Trading Decisions",
+   "url": "https://arxiv.org/abs/2612.22990",
+   "authors": [
+    "Weicheng Xue"
+   ],
+   "label": "arXiv:2612.22990v1",
+   "primary_category": "q-fin.TR",
+   "date": "2026-12-16",
+   "summary": {
+    "one_liner": "A controlled study of LLM trading agents shows that altering the recalled copies of their own past risk events (without changing the broker's journal) shifts how often the agents act, while returns and drawdowns show no consistent direction.",
+    "plain": "AI trading agents are often shown summaries of their own past trades, rejected orders, and risk limit warnings. This paper asks what happens if that remembered history reports violations that never actually appeared in the official trade log. The authors ran paired simulations, with identical starting portfolios and price paths, comparing clean and falsified histories.",
+    "why": "It points to a practical integrity issue: an agent's memory of its own events can drift from the execution record and change its behavior. The text reports that reconciling recalled events against the journal removed the detected hold shift in one DeepSeek check, but the scope is limited to two models and synthetic markets, so broader significance is unclear.",
+    "background": "- LLM (large language model): an AI system that generates text, here used to make trading decisions.\n- Broker-side journal: the official, machine-kept record of orders and fills held by the brokerage or execution system.\n- Read-time intervention: altering the copies of history the agent reads, without changing the underlying record.\n- Paired runs: two simulations started identically, differing only in the treatment being tested, so differences can be attributed to it.\n- Closed-loop trajectory: a sequence where each decision feeds into later states and later decisions.\n- Corruption dose: the share or intensity of falsified entries in the recalled history (0.75 is the level reported).\n- Synthetic market regimes: artificially generated price paths (upward, trendless, downward) rather than real market data.\n- q-value: a multiple-comparison-adjusted significance measure; values at or below .0127 are reported for the main effects.\n- Drawdown: the drop from a portfolio's peak value to a later low.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "LLM trading agents often receive summaries of their own fills, rejected orders, and risk interventions. We ask what happens when that recalled history reports violations that never entered the broker-side journal. A read-time intervention alters recalled copies without rewriting the journal. Paired runs start from the same portfolio, follow the same generated prices and execution rules, and then evolve as closed-loop trajectories. Across 1,620 runs with DeepSeek-v4-pro and GLM-5, we compare clean and fabricated histories under two user prompts and three synthetic market regimes. In the directive-removed batches, a 0.75 corruption dose is associated with less active decisions by both models on upward and trendless paths. These API contrasts assume stable provider behavior across arm collection dates. All eight primary effects in those two regimes have $q\\leq .0127$; no effect is detected on downward paths. The instructed estimates are larger, but the prompt modes were collected sequentially, so that difference is a batch comparison rather than an identified prompt effect. Returns and drawdowns show no common direction. In a separately collected DeepSeek check, no hold shift is detected after recalled events are reconciled with the journal. These results make the link between a recalled event and the execution record a practical integrity boundary for financial agents.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.19077",
    "title": "Implementing Topological Data Analysis to Optimize Forecasting of Short-Horizon Volatility in High Frequency Cryptocurrency Markets",
@@ -13,12 +58,12 @@
    "primary_category": "q-fin.ST",
    "date": "2026-12-15",
    "summary": {
-    "one_liner": "The paper adds twelve persistent-homology summary features from one-minute BTC/USDT and ETH/USDT return point clouds to HAR-RV (linear) and XGBoost (nonlinear) realized-volatility forecasts, and reports a residual QLIKE gain of 3.2 to 5.9 percent after controlling for a finer-frequency confound.",
-    "plain": "The paper asks whether a branch of geometry called topological data analysis can help predict how much bitcoin and ether prices will swing over the next short stretch of time. The authors turn recent price movements into shapes, summarize those shapes with twelve numbers, and feed them into standard forecasting models. They find that about half of the apparent gain comes from the topology features simply using finer-grained price data, but a smaller gain remains, mostly during turbulent market periods.",
-    "why": "Volatility forecasting matters for risk management and trading in crypto markets, and the paper is careful to separate a likely artifact from a real effect, which makes its modest claim more credible. It is a single study on two assets over 2020 to 2023, so its usefulness beyond this setting is not established by the text.",
+    "ai": true,
     "background": "- Volatility: how much an asset's price fluctuates; realized volatility is measured from high-frequency price changes.\n- Forecasting with models: HAR-RV is a standard linear model for realized volatility; XGBoost is a nonlinear machine-learning method built from decision trees.\n- Topological data analysis and persistent homology: a way to describe the shape of a cloud of data points, tracking features such as loops and clusters across scales.\n- Point cloud: a set of points formed by embedding a rolling window of returns into a higher-dimensional space.\n- QLIKE loss: a standard score for volatility forecast errors; lower is better.\n- Diebold-Mariano test: a statistical test for whether one forecast is significantly more accurate than another.\n- Frequency confound: the topology features used finer-grained data than the baseline, so some gain could come from that extra detail rather than from topology.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The paper adds twelve persistent-homology summary features from one-minute BTC/USDT and ETH/USDT return point clouds to HAR-RV (linear) and XGBoost (nonlinear) realized-volatility forecasts, and reports a residual QLIKE gain of 3.2 to 5.9 percent after controlling for a finer-frequency confound.",
+    "plain": "The paper asks whether a branch of geometry called topological data analysis can help predict how much bitcoin and ether prices will swing over the next short stretch of time. The authors turn recent price movements into shapes, summarize those shapes with twelve numbers, and feed them into standard forecasting models. They find that about half of the apparent gain comes from the topology features simply using finer-grained price data, but a smaller gain remains, mostly during turbulent market periods.",
+    "why": "Volatility forecasting matters for risk management and trading in crypto markets, and the paper is careful to separate a likely artifact from a real effect, which makes its modest claim more credible. It is a single study on two assets over 2020 to 2023, so its usefulness beyond this setting is not established by the text."
    },
    "abstract": "This paper builds upon the novel introduction of Topological Data Analysis as a feature in machine learning models used to trade equities. Specifically, we aim to improve upon current industry-standard realized-volatility models within high-frequency cryptocurrency markets. We do this by adding various topological features derived from persistent homology, in an aim to improve forecasting performance during volatile periods. Using one-minute BTC/USDT and ETH/USDT data spanning 2020-2023, we embed rolling windows of returns as point clouds, compute persistence diagrams, and extract twelve topological summary features that augment both a linear (HAR-RV) and a nonlinear (XGBoost) benchmark. We identify and correct for a frequency confound: because topological features are computed on finer-frequency returns than the baseline models observe, part of their apparent benefit is attributable to frequency information rather than topology itself. After controlling for this with a ladder of robust one-minute volatility estimators, we find that the naive six-to-fourteen percent reduction in QLIKE loss shrinks by roughly half, but a statistically decisive residual gain of 3.2 to 5.9 percent survives (Diebold-Mariano statistics between 7.6 and 9.9). This residual gain concentrates in turbulent regimes and nonlinear models, and is carried in part by a scale-invariant topological feature. We therefore provide evidence that persistent homology contributes genuine, non-redundant information for forecasting realized volatility in high-frequency cryptocurrency markets during turbulent periods, provided the frequency confound is properly controlled.",
    "source": "arxiv"
@@ -34,12 +79,12 @@
    "primary_category": "q-fin.ST",
    "date": "2026-12-15",
    "summary": {
-    "one_liner": "Compares a linear regression with four tree-based machine learning models for valuing USD investment-grade corporate bonds, and tests how well each model's valuations translate into trading-strategy returns and portfolio turnover.",
-    "plain": "The paper asks whether the choice of statistical model used to estimate what a corporate bond should be worth changes how well it explains bond spreads and how well an investment strategy built on it performs. The authors compare a simple linear regression against four tree-based machine learning models using dollar-denominated investment-grade bonds. They find that boosting-based models fit the data better, but better fit does not clearly lead to better investment results.",
-    "why": "The gap between statistical fit and investment performance is a useful point for anyone using machine learning to price assets or pick investments. The text does not say how strong or robust the investment results are, so the practical weight of the findings is uncertain from this summary alone.",
+    "ai": true,
     "background": "- Corporate bond: a loan to a company that pays interest; investment-grade means the issuer is considered relatively low-risk.\n- Spread: the extra yield a bond pays over a safe benchmark, used to reflect credit risk.\n- Valuation model: a method that estimates a bond's fair value from its characteristics.\n- Linear regression: a simple model that predicts an outcome as a weighted sum of inputs.\n- Tree-based models: machine learning methods that split data into branches by rules; boosting combines many small trees in sequence.\n- Similar bonds approach: picking bonds whose model-based characteristics resemble each other, rather than using the model's estimated value directly.\n- Turnover: how much of a portfolio is bought and sold over time; lower turnover usually means lower trading costs.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "Compares a linear regression with four tree-based machine learning models for valuing USD investment-grade corporate bonds, and tests how well each model's valuations translate into trading-strategy returns and portfolio turnover.",
+    "plain": "The paper asks whether the choice of statistical model used to estimate what a corporate bond should be worth changes how well it explains bond spreads and how well an investment strategy built on it performs. The authors compare a simple linear regression against four tree-based machine learning models using dollar-denominated investment-grade bonds. They find that boosting-based models fit the data better, but better fit does not clearly lead to better investment results.",
+    "why": "The gap between statistical fit and investment performance is a useful point for anyone using machine learning to price assets or pick investments. The text does not say how strong or robust the investment results are, so the practical weight of the findings is uncertain from this summary alone."
    },
    "abstract": "This study examines how corporate bond valuation model choice affects spread explanatory power, relative valuation, and investment performance. Using USD-denominated investment-grade corporate bonds, we compare a linear regression model and four tree-based models. Boosting-based models achieve superior estimation performance, but estimation performance is not clearly associated with investment performance. Investment strategies based on similar bonds identified by trained models tend to outperform those based on model-estimated values, particularly from 2010 onward. Portfolio turnover decreases monotonically with the number of similar bonds. These findings highlight the importance of both model selection and how information from trained models is utilized.",
    "source": "arxiv"

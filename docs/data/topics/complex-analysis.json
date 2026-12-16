@@ -1,7 +1,53 @@
 {
  "slug": "complex-analysis",
- "updated": "2026-12-15",
+ "updated": "2026-12-16",
  "papers": [
+  {
+   "uid": "arxiv:2612.24584",
+   "title": "Entire curves on surfaces of general type",
+   "url": "https://arxiv.org/abs/2612.24584",
+   "authors": [
+    "Bin Guo",
+    "Lei Hou",
+    "Song-Yan Xie"
+   ],
+   "label": "arXiv:2612.24584v1",
+   "primary_category": "math.CV",
+   "date": "2026-12-16",
+   "summary": {
+    "one_liner": "The paper claims a proof of the Green–Griffiths–Lang conjecture for smooth complex projective surfaces of general type, showing that the images of all nonconstant entire curves lie in a finite union of rational and elliptic curves.",
+    "plain": "The paper is about curves that stretch forever across a certain kind of geometric surface: shapes defined by polynomial equations over the complex numbers. The authors study whether such endless curves can be spread out over the whole surface, and they claim to show they cannot for surfaces of general type, where the images of all such curves are confined to a finite collection of simple curves. The text is an abstract-style summary, so the full argument is not visible here.",
+    "why": "This settles, as claimed, a long-standing conjecture in the hyperbolicity theory of complex geometry, which links the shape of a space to how much room it leaves for entire curves. The abstract also sketches a route through foliations and averaging of disks, but the text is too brief to judge how complete or robust that argument is.",
+    "background": "- Complex projective surface: a two-dimensional space given by polynomial equations over complex numbers, compactified so it is closed and bounded in a suitable sense.\n- Surface of general type: a surface whose canonical bundle is \"large\" enough that it carries many holomorphic differential forms; roughly, a generic surface of high complexity.\n- Entire curve: a holomorphic map from the whole complex plane into the surface; a curve that never ends or hits a boundary.\n- Green–Griffiths–Lang conjecture: a predicted statement that entire curves on such surfaces must lie inside a proper algebraic subvariety, i.e., be confined to special curves.\n- Zariski dense: not contained in any proper algebraic subset; the opposite of being confined.\n- Foliation: a decomposition of a space into families of non-crossing curves called leaves.\n- Hyperbolicity: a geometric property meaning there is no room for entire curves to spread out.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "We prove the Green--Griffiths--Lang conjecture for smooth complex projective surfaces of general type. The images of all nonconstant entire curves form a finite union of rational and elliptic curves. From a Zariski dense entire curve we would obtain, by lifting and averaging disks, a measured family of leaves of a foliation. Almost every marked point would lie on a leaf biholomorphic to $\\mathbb{C}$, with disk area asymptotic to a positive multiple of the radius. A parallel flag would force the circular mean of the log norm of every nonzero parallel normal vector to grow at least linearly. For one such vector, comparison with nearby leaves makes even the mean of the positive part sublinear along dyadic radii.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.24605",
+   "title": "Density of Ideals and the Topological Hilbert Nullstellensatz in Hardy Spaces",
+   "url": "https://arxiv.org/abs/2612.24605",
+   "authors": [
+    "Shuyan Chen",
+    "Kunyu Guo",
+    "Kai Wang"
+   ],
+   "label": "arXiv:2612.24605v1",
+   "primary_category": "math.FA",
+   "date": "2026-12-16",
+   "summary": {
+    "one_liner": "The paper characterizes when finitely generated ideals of holomorphic functions are dense in the Hardy space H^2 over certain strongly pseudoconvex domains, and settles the Douglas–Paulsen conjecture for polydiscs and unit balls.",
+    "plain": "The paper studies a question about which families of well-behaved functions on a region in complex space can approximate every function in a larger function space. For a specific class of regions, the authors show that a finitely generated family of such functions is dense (can be approximated arbitrarily closely) exactly when its generators have no common zero inside the region. This answers a known open question for the simplest cases: the polydisc and the unit ball in any dimension.",
+    "why": "The result gives a clean, checkable criterion (absence of common zeros) for density, and it resolves a named conjecture in the stated cases. Its wider significance depends on how the methods extend beyond these domains, which the summary text does not establish.",
+    "background": "- Holomorphic function: a function of complex variables that is differentiable in the complex sense, locally given by power series.\n- Hardy space H^2 over a domain: a space of holomorphic functions with square-integrable boundary values; it is a standard setting for approximation questions.\n- Ideal: a set of functions closed under addition and multiplication by any holomorphic function; \"generated by finitely many functions\" means it is all combinations of those few functions.\n- Dense: every function in the bigger space can be approximated arbitrarily well by functions from the ideal.\n- Common zero: a point where all the generating functions vanish simultaneously.\n- Strongly pseudoconvex domain: a smooth region in complex space whose boundary curves \"outward\" in a strong complex sense, similar to a ball.\n- Douglas–Paulsen conjecture: a named open problem about density of such ideals, referenced here without its full statement in the text.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "We study the density of ideals in the Hardy space $H^2(\\Omega)$, where $\\Omega$ is a finite product of bounded strongly pseudoconvex domains with real-analytic boundaries. We prove that an ideal of $A^\\infty(\\Omega)$ generated by finitely many functions holomorphic on a neighborhood of $\\overline{\\Omega}$ is dense in $H^2(\\Omega)$ if and only if its generators have no common zero in $\\Omega$. As a consequence, we settle the Douglas--Paulsen conjecture for polydiscs and unit balls of arbitrary dimension.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.22871",
    "title": "Measured uniformization on the Demailly-Semple tower",
@@ -13,12 +59,12 @@
    "primary_category": "math.CV",
    "date": "2026-12-15",
    "summary": {
-    "one_liner": "The paper builds families of Riemann surfaces from positive dd^c-closed currents on the Demailly-Semple tower of a compact complex manifold with a holomorphic subbundle, and uses them to derive a curvature bound for jets, Demailly's conjecture on negative jet curvature, and a characterization of hyperbolicity via the Dinh-Nguyen-Vu geometric index when V = T_X on compact Kähler manifolds.",
-    "plain": "The paper is about whether a complex space (a manifold with a notion of \"complex curves\" through its points) is hyperbolic, meaning its curves are tightly constrained, as in negatively curved geometry. The authors start from certain mathematical objects called currents on a tower of spaces that records higher-order jets, and they reconstruct a family of Riemann surfaces from them. They then average these surfaces to obtain a probability-like measure, and use this to get curvature bounds and to prove a stated equivalence for the case of the full tangent bundle on compact Kähler manifolds.",
-    "why": "Hyperbolicity and jet curvature are central questions in complex geometry and relate to Demailly's conjectures, which constrain how curves can sit inside a space. The abstract claims a proof of Demailly's conjecture and of an equivalence with the Dinh-Nguyen-Vu index, but I have only the abstract, so I cannot judge how complete or general these results are.",
+    "ai": true,
     "background": "- Complex manifold: a space that locally looks like complex numbers, with holomorphic (smoothly complex-differentiable) maps.\n- Riemann surface: a one-dimensional complex manifold, such as a curve or a disk.\n- Holomorphic subbundle: a smoothly varying family of tangent directions inside the tangent bundle.\n- Hyperbolicity: roughly, the space carries no entire curves (complex lines) and its curves are negatively curved; the disk is the model case.\n- Jets and the Demailly-Semple tower: spaces that record a curve's Taylor expansion (its jets) at each point and direction, iterated to higher order.\n- Currents: generalized surfaces or integrals used as weak objects in analysis.\n- Curvature bound and Poincaré area: measuring size with the hyperbolic metric of the disk.\n- Kähler: a compatibility condition between the complex structure and a metric, common in geometry.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The paper builds families of Riemann surfaces from positive dd^c-closed currents on the Demailly-Semple tower of a compact complex manifold with a holomorphic subbundle, and uses them to derive a curvature bound for jets, Demailly's conjecture on negative jet curvature, and a characterization of hyperbolicity via the Dinh-Nguyen-Vu geometric index when V = T_X on compact Kähler manifolds.",
+    "plain": "The paper is about whether a complex space (a manifold with a notion of \"complex curves\" through its points) is hyperbolic, meaning its curves are tightly constrained, as in negatively curved geometry. The authors start from certain mathematical objects called currents on a tower of spaces that records higher-order jets, and they reconstruct a family of Riemann surfaces from them. They then average these surfaces to obtain a probability-like measure, and use this to get curvature bounds and to prove a stated equivalence for the case of the full tangent bundle on compact Kähler manifolds.",
+    "why": "Hyperbolicity and jet curvature are central questions in complex geometry and relate to Demailly's conjectures, which constrain how curves can sit inside a space. The abstract claims a proof of Demailly's conjecture and of an equivalence with the Dinh-Nguyen-Vu index, but I have only the abstract, so I cannot judge how complete or general these results are."
    },
    "abstract": "Let $X$ be a compact complex manifold and $V\\subset T_X$ a holomorphic subbundle of positive rank. We show how to recover a family of Riemann surfaces from a compatible system of positive directed $dd^c$-closed currents on the Demailly-Semple tower of $(X,V)$. The traces of the currents give a probability distribution on Taylor series of local graphs. If the tautological degrees are bounded above, almost every series converges. Moving the centre along a convergent graph and along its successive lifts gives a surface of immersed curve germs at each level. A cusp in $X$, for instance, may already be smooth on the first lift. Tangent lift embeds each surface as an open subset of the next. Their union is a Riemann surface over $X$. If, in addition, $(X,V)$ is hyperbolic, we take the universal covering disk of each such surface. We pass from base area to Poincar\\'e area and average over rotations. This gives a stationary measure on the projected disks. Its mass is half the limiting degree. If the system is extreme, logarithmic averages of the lifts of a single disk recover all the currents simultaneously. The least limiting degree gives the optimal curvature bound for the dual tautological bundles in the directed directions. We deduce Demailly's conjecture on negative jet curvature for holomorphic subbundles. For $V=T_X$ and $X$ compact K\\\"ahler, we prove that hyperbolicity is equivalent to positivity of the geometric index of Dinh, Nguyen and Vu.",
    "source": "arxiv"
@@ -35,12 +81,12 @@
    "primary_category": "math.MG",
    "date": "2026-12-15",
    "summary": {
-    "one_liner": "The paper proves a conjecture of Karlsson and Nussbaum: for a fixed-point-free nonexpansive map on a finite-dimensional Hilbert metric space, all accumulation points of every orbit lie in a single convex subset of the boundary, in the spirit of the Denjoy-Wolff theorem.",
-    "plain": "The paper concerns repeated application of a rule that moves points inside a bounded region, without ever landing on a fixed point. Such repeated moves are known to drift toward the region's edge, and the question is where on the edge they settle. The author proves that the settling points for all starting points fall within one convex piece of that edge, which was a conjecture by Karlsson and Nussbaum.",
-    "why": "It resolves a open conjecture that was modeled on a classical result from complex dynamics, which links the work to the study of iterated maps. The text does not say how broadly the result will be used beyond this setting, so its wider significance is uncertain.",
+    "ai": true,
     "background": "- Hilbert metric: a way of measuring distance inside a convex region, where the distance blows up near the boundary.\n- Nonexpansive map: a map that never increases distances between points.\n- Fixed point: a point the map leaves unchanged; \"fixed-point-free\" means no such point exists.\n- Orbit: the sequence of points x, f(x), f(f(x)), ... produced by repeated application of the map.\n- Accumulation point: a limit point that an orbit gets arbitrarily close to infinitely often.\n- Boundary and convex set: the edge of the region, and a set where any segment between two of its points stays inside it.\n- Denjoy-Wolff theorem: a classical result in complex analysis about where iterates of a holomorphic self-map of the disc converge.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The paper proves a conjecture of Karlsson and Nussbaum: for a fixed-point-free nonexpansive map on a finite-dimensional Hilbert metric space, all accumulation points of every orbit lie in a single convex subset of the boundary, in the spirit of the Denjoy-Wolff theorem.",
+    "plain": "The paper concerns repeated application of a rule that moves points inside a bounded region, without ever landing on a fixed point. Such repeated moves are known to drift toward the region's edge, and the question is where on the edge they settle. The author proves that the settling points for all starting points fall within one convex piece of that edge, which was a conjecture by Karlsson and Nussbaum.",
+    "why": "It resolves a open conjecture that was modeled on a classical result from complex dynamics, which links the work to the study of iterated maps. The text does not say how broadly the result will be used beyond this setting, so its wider significance is uncertain."
    },
    "abstract": "Given a fixed-point-free nonexpansive mapping $f$ on a finite-dimensional Hilbert metric space $D$, it is known that all accumulation points of each orbit $\\mathcal{O}(f;x)=\\{f^n(x): n\\geq 0\\}$ lie inside $\\partial D$. In analogy to the classical Denjoy-Wolff theorem in complex dynamics, it was conjectured by Karlsson and Nussbaum independently that there exists a convex subset of $\\partial D$ that contains all the accumulation points of all orbits. In this note we present a proof of this conjecture, which was discovered using AI tools.",
    "source": "arxiv"

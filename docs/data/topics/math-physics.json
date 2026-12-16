@@ -1,7 +1,50 @@
 {
  "slug": "math-physics",
- "updated": "2026-12-15",
+ "updated": "2026-12-16",
  "papers": [
+  {
+   "uid": "arxiv:2612.25050",
+   "title": "The Distribution of Eigenvector Overlaps for Complex Eigenvalues of Real I.I.D. Matrices",
+   "url": "https://arxiv.org/abs/2612.25050",
+   "authors": [
+    "Mohammed Osman"
+   ],
+   "label": "arXiv:2612.25050v1",
+   "primary_category": "math.PR",
+   "date": "2026-12-16",
+   "summary": {
+    "one_liner": "The paper computes the limiting distribution of diagonal eigenvector overlaps for bulk complex eigenvalues of real i.i.d. random matrices, finding agreement with the complex Ginibre ensemble away from the real axis and a different behaviour near it, expressed via an integral over U(4).",
+    "plain": "The paper studies large grids of random numbers, called random matrices, and how sensitive their eigenvalues (special numbers describing how the matrix stretches space) are to small disturbances. It looks at matrices whose entries are real numbers, and asks how the related \"eigenvector overlaps\" are distributed for eigenvalues that are not on the real line. Far from the real line the answer matches the known behaviour for matrices with complex entries, but close to the real line it differs, and the authors describe that difference with a specific integral.",
+    "why": "Eigenvector overlaps measure how non-normal, and so how fragile, an eigenvalue is, which matters for numerical stability and for stability of systems modelled by random matrices. The text only gives the main result and does not show its wider applications, so the connections beyond random matrix theory are not established here.",
+    "background": "- Random matrix: a matrix whose entries are drawn at random; studied for its typical statistical behaviour as size grows.\n- Eigenvalue and eigenvector: numbers and directions that a matrix only scales when it acts on them; they characterise its behaviour.\n- i.i.d. entries: entries that are independent and identically distributed.\n- Complex Ginibre ensemble: the standard reference model where entries are complex random numbers; a benchmark for comparison.\n- Eigenvector overlap: a measure of how much an eigenvalue's left and right eigenvectors align; small overlaps signal high sensitivity.\n- Bulk and real axis: the bulk is the main region of eigenvalues in the complex plane; the real axis is the line where real eigenvalues cluster.\n- U(4): the group of 4-by-4 unitary (complex, length-preserving) matrices; the integral is taken over it.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "We compute the limiting distribution of the diagonal eigenvector overlaps corresponding to bulk complex eigenvalues of real random matrices with i.i.d. entries. Away from the real axis, the limit agrees with that found for the complex Ginibre ensemble. Near the real axis there is a different behaviour, which we express in terms of an integral over U(4).",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.24209",
+   "title": "Observables at infinity and the asymptotic relative commutant of the quasi-local algebra",
+   "url": "https://arxiv.org/abs/2612.24209",
+   "authors": [
+    "Carmine De Rosa",
+    "Christiaan Josef Farielda van de Ven"
+   ],
+   "label": "arXiv:2612.24209v1",
+   "primary_category": "math-ph",
+   "date": "2026-12-16",
+   "summary": {
+    "one_liner": "The paper studies the C*-algebra of observables at infinity (the relative commutant of the quasi-local algebra in a quotient of the full product of local algebras), showing it is non-separable, identifying its center for quantum spin systems, and characterizing primary states and GNS centers via it.",
+    "plain": "In statistical mechanics, physicists model large systems as many small pieces, and some quantities depend only on what happens \"at infinity\", far from any finite region. This paper builds on a recent representation-free construction of such global quantities and studies their mathematical structure. It proves the algebra of these global observables is non-separable, and for quantum spin systems identifies its center as the families that are asymptotically scalar.",
+    "why": "It gives a precise structural account of observables at infinity, which underlie phase structure and symmetry breaking in statistical mechanics. The connection to the tail sigma-algebra in the classical case is a link to familiar probability, but the text does not show how far these results reach into applications.",
+    "background": "- Quasi-local algebra: the closure of observables supported in finite regions of an infinite lattice system (e.g., spins).\n- C*-algebra: a closed algebra of bounded operators or functions with an adjoint operation; the basic setting for quantum and classical observables.\n- Commutant and relative commutant: the elements that commute with a given algebra (relative to a larger algebra).\n- Central sequence algebra: the analogue in operator algebra theory of sequences that asymptotically commute with everything.\n- Center of an algebra: elements commuting with all elements; a primary state has a trivial center in its GNS representation.\n- GNS representation: a standard way to turn a state into a concrete representation on a Hilbert space.\n- Ultrafilter: a way of taking limits along a large family of sets, used to extend states.\n- Tail sigma-algebra: events in probability that depend only on the far-away behavior of a random process.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "In a recent work by van de Ven, a canonical, representation-free construction of global observables, also called observables at infinity, was introduced for both quantum and classical statistical mechanics. The resulting C^*-algebra, of global observables, is the relative commutant of the quasi-local algebra (canonically embedded via local families) in the quotient of the full C^*-product of the local algebras by the ideal of families vanishing along the net of finite regions. It is a net-indexed analogue of the central sequence algebra. We prove that this algebra is non-separable and, for quantum spin systems, that its center consists precisely of the classes of asymptotically scalar families. We further characterize primary states on the quasi-local algebra by a clustering property of their ultrafilter extensions with respect to global observables, and show that global observables exhaust the center of every GNS representation. In addition, we show that macroscopic averages generate a commutative C^*-subalgebra of the algebra of global observables. Finally, we discuss the commutative case and relate the construction to the tail sigma-algebra familiar from classical statistical mechanics.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.20175",
    "title": "On a conjecture of Vu concerning the singular value spectrum of symmetric random matrices",
@@ -15,12 +58,12 @@
    "primary_category": "math.PR",
    "date": "2026-12-15",
    "summary": {
-    "one_liner": "The paper proves that a symmetric random matrix with subgaussian i.i.d.-type entries (up to symmetry) almost surely-in-the-limit has no repeated singular values, answering a question of Vu.",
-    "plain": "The paper studies large grids of random numbers that are mirror-symmetric, and asks whether their \"stretch factors\" (singular values) are all different from one another. It shows that, as the grid gets larger, the chance that any two of these stretch factors coincide goes to zero. This settles a question posed by Van Vu, a researcher in random matrix theory.",
-    "why": "Whether eigen- or singular-value spectra have repeated values is a basic structural question about random matrices, which appear in statistics, numerical analysis and physics. The text only states the result and the question it answers; it does not say what broader applications it has, so I cannot say more about its reach.",
+    "ai": true,
     "background": "- Symmetric matrix: a square table of numbers that equals its own transpose (entry i,j matches entry j,i).\n- Random matrix: a matrix whose entries are random draws; one studies its typical properties as size grows.\n- Singular values: nonnegative numbers measuring how much a matrix stretches vectors; for symmetric matrices they are the absolute values of the eigenvalues.\n- Subgaussian: a technical condition saying the random entries have tails no heavier than a Gaussian (bell curve), so large values are very unlikely.\n- \"With probability tending to 1\": the event holds with chance approaching certainty as n grows.\n- Conjecture: a plausible statement not yet proved, here posed by Vu.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The paper proves that a symmetric random matrix with subgaussian i.i.d.-type entries (up to symmetry) almost surely-in-the-limit has no repeated singular values, answering a question of Vu.",
+    "plain": "The paper studies large grids of random numbers that are mirror-symmetric, and asks whether their \"stretch factors\" (singular values) are all different from one another. It shows that, as the grid gets larger, the chance that any two of these stretch factors coincide goes to zero. This settles a question posed by Van Vu, a researcher in random matrix theory.",
+    "why": "Whether eigen- or singular-value spectra have repeated values is a basic structural question about random matrices, which appear in statistics, numerical analysis and physics. The text only states the result and the question it answers; it does not say what broader applications it has, so I cannot say more about its reach."
    },
    "abstract": "Let $A_n$ be an $n \\times n$ symmetric random matrix whose entries on and above the diagonal are independent copies of a zero-mean, unit-variance, subgaussian random variable. Answering a question of Vu, we prove that, with probability tending to $1$ as the dimension $n$ tends to infinity, $A_n$ does not have repeated singular values.",
    "source": "arxiv"
@@ -38,12 +81,12 @@
    "primary_category": "hep-th",
    "date": "2026-12-15",
    "summary": {
-    "one_liner": "The paper extends the gauge-theory-to-gravity \"double copy\" to curved backgrounds in 3D Euclidean gravity, deriving an off-shell Kodaira-Spencer-type action from a 6D complex-geometry origin and giving a geometric criterion for when a background admits a double copy.",
-    "plain": "The paper studies a known idea that relates gravity to the \"square\" of a gauge theory (the kind of theory behind the forces other than gravity), which has so far been worked out mainly for flat space. Here the authors work with curved three-dimensional space and show that the construction can be derived from a six-dimensional geometric setting. They also state that the gravitational background is encoded in a geometric structure, which gives a test for when a given background admits this construction.",
-    "why": "The double copy has attracted interest because it links gravity and gauge theory, so extending it beyond flat space and giving it a geometric origin is a useful step. The text does not show concrete applications or results beyond the 3D case, so its wider significance is unclear from this abstract alone.",
+    "ai": true,
     "background": "- Gauge theory: the mathematical framework behind non-gravitational forces, such as electromagnetism.\n- Double copy: a proposed correspondence in which gravity amplitudes (scattering calculations) are obtained by \"squaring\" gauge theory ones.\n- Scattering amplitudes: predictions for what happens when particles collide, usually computed in flat (unbent) spacetime.\n- Curved background: a space whose geometry is not flat, here a 3D Euclidean space solving Einstein's equations with or without a cosmological constant.\n- Chern-Simons theory: a simple topological field theory in three dimensions, used as the flat-space starting point.\n- Kodaira-Spencer theory: a field theory on complex manifolds that describes deformations of their complex structure.\n- Complex manifold and Kähler metric: geometric objects in complex geometry; a Kähler metric is a special, well-behaved choice of distance measure.\n- Off-shell action: an action functional whose field equations are not all imposed, used to organize a calculation.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The paper extends the gauge-theory-to-gravity \"double copy\" to curved backgrounds in 3D Euclidean gravity, deriving an off-shell Kodaira-Spencer-type action from a 6D complex-geometry origin and giving a geometric criterion for when a background admits a double copy.",
+    "plain": "The paper studies a known idea that relates gravity to the \"square\" of a gauge theory (the kind of theory behind the forces other than gravity), which has so far been worked out mainly for flat space. Here the authors work with curved three-dimensional space and show that the construction can be derived from a six-dimensional geometric setting. They also state that the gravitational background is encoded in a geometric structure, which gives a test for when a given background admits this construction.",
+    "why": "The double copy has attracted interest because it links gravity and gauge theory, so extending it beyond flat space and giving it a geometric origin is a useful step. The text does not show concrete applications or results beyond the 3D case, so its wider significance is unclear from this abstract alone."
    },
    "abstract": "The double copy relates gravity to the ``square'' of gauge theory and it is usually formulated for scattering amplitudes in flat space. We study it on curved backgrounds in 3D Euclidean gravity and show that it has a natural 6D origin. For every solution of the Einstein equations we construct an off-shell action of Kodaira-Spencer type that describes the nonlinear deformations of both the frame and the spin connection for negative cosmological constant, and at fixed spin connection for vanishing cosmological constant. In flat space the action reduces to the known double copy of Chern-Simons theory. These 3D theories are symmetry-reduced sectors of Kodaira-Spencer theory on 6D complex manifolds fibred over 3D space. In this picture the gravitational background is encoded in the complex structure and the gauge fixing required by the double copy corresponds to an invariant K\\\"ahler metric. This gives a geometric criterion for when a background admits a double copy.",
    "source": "arxiv"

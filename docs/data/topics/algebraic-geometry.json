@@ -1,7 +1,50 @@
 {
  "slug": "algebraic-geometry",
- "updated": "2026-12-15",
+ "updated": "2026-12-16",
  "papers": [
+  {
+   "uid": "arxiv:2612.24393",
+   "title": "The elliptic Hall algebra and quarter turns on compactified Jacobians",
+   "url": "https://arxiv.org/abs/2612.24393",
+   "authors": [
+    "Niccol\\`o Giacomini"
+   ],
+   "label": "arXiv:2612.24393v1",
+   "primary_category": "math.AG",
+   "date": "2026-12-16",
+   "summary": {
+    "one_liner": "The paper relates a Fourier–Mukai autoequivalence of the derived category of relative compactified Jacobians (with Arinkin's sheaf as kernel) to a 90-degree rotation automorphism of the elliptic Hall algebra, proposing operators that conjecturally give a categorical action of the algebra and proving the statements over the smooth-curve locus.",
+    "plain": "This is a research paper in algebraic geometry about two different kinds of symmetry: one acting on geometric objects built from curves, and one acting on an algebraic structure from combinatorics. The authors propose a precise link between them, based on a 90-degree rotation of a chosen set of generators. They prove the link where the curves are smooth, and state a conjecture for the general case.",
+    "why": "It connects a geometric symmetry with an algebraic structure that appears in several areas of mathematics, which is why specialists care about it. The text does not establish wider consequences, and the general (singular-curve) case remains conjectural.",
+    "background": "- Algebraic curve: a solution set of polynomial equations; \"smooth\" means it has no pinch points or cusps.\n- Compactified Jacobian: a space parametrising certain sheaves (roughly, generalised line bundles) on a curve, extended to include singular ones.\n- Derived category: a refined bookkeeping framework for complexes of sheaves, in which symmetries are studied as equivalences.\n- Fourier–Mukai autoequivalence: a symmetry of the derived category given by integrating against a fixed kernel object, analogous to a Fourier transform.\n- Arinkin's sheaf: a specific kernel object from arXiv:1001.3868 used to define the symmetry.\n- Elliptic Hall algebra: an algebra with generators and relations, arising in combinatorics and representation theory; a 90-degree rotation is an automorphism of it.\n- Categorical action: a way of realising an algebraic structure by functors and operators on a derived category.\n- Hecke–Wilson compatibility: a compatibility condition between the two symmetries, stated in the paper's generalised form.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "This paper proposes a precise relation between two different symmetries. On the one hand we have a Fourier--Mukai autoequivalence of the derived category of relative compactified Jacobians whose kernel object is Arinkin's sheaf arXiv:1001.3868. On the other hand we have an automorphism of the elliptic Hall algebra $\\mathbb{E}$ induced by a $90$ degree rotation of a particular set of generators. We define operators on the derived category of relative compactified Jacobians which conjecturally induce a categorical action of $\\mathbb{E}$. This action is expected to intertwine the aforementioned symmetries under a generalized Hecke--Wilson compatibility. We give precise formulations of these statements and we prove them over the locus of smooth curves.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.24293",
+   "title": "Beyond Oort's conjecture I: Dimension of moduli of abelian varieties with extra automorphisms",
+   "url": "https://arxiv.org/abs/2612.24293",
+   "authors": [
+    "Ryosuke Shimada",
+    "Teppei Takamatsu"
+   ],
+   "label": "arXiv:2612.24293v1",
+   "primary_category": "math.AG",
+   "date": "2026-12-16",
+   "summary": {
+    "one_liner": "The paper computes the dimensions of the loci in the moduli space of principally polarized abelian varieties over characteristic-p algebraically closed fields where the automorphism group is strictly larger than {±1}, and of the corresponding supersingular locus minus the generic locus, for all genus g≥2 and all primes p.",
+    "plain": "This paper is about the space of all shapes of a certain kind of geometric object (abelian varieties, the higher-dimensional relatives of elliptic curves) over a finite-field-style setting. Most such objects have only the trivial symmetry, meaning the sign flip, and the authors ask how large the set of special objects with extra symmetry is. They determine these sizes for every dimension g of at least 2 and every prime p.",
+    "why": "Oort's conjecture concerns how the generic member of this space behaves, and this paper extends that line of work by giving exact dimension counts for the special, symmetric cases. The text given does not say what wider applications these counts have, so any connection beyond this area is unclear from the text alone.",
+    "background": "- Abelian variety: a higher-dimensional analogue of an elliptic curve, a smooth geometric object with a group structure.\n- Moduli space: a space whose points parametrize isomorphism classes of such objects.\n- Principal polarization: an extra structure that fixes a canonical kind of duality on the object.\n- Automorphism group: the symmetries of an object that preserve its structure; generically this is just {±1}.\n- Characteristic p and supersingular locus: working over fields where arithmetic mod a prime p behaves specially; the supersingular locus is a special, small-dimensional subset.\n- Dimension: the number of independent parameters describing a family of such objects.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Let $\\mathscr A_g$ be the moduli space of $g$-dimensional principally polarized abelian varieties over $\\overline{\\mathbb F}_p$. Let $V$ be the open locus in $\\mathscr A_g$ where the automorphism group is $\\{\\pm1\\}$. Let $\\mathscr S_g$ be the supersingular locus in $\\mathscr A_g$. We determine the dimensions of $\\mathscr A_g\\setminus V$ and $\\mathscr S_g\\setminus V$ for every $g\\geq2$ and every prime $p$.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.20281",
    "title": "Rouquier dimension of gluings of curve-like categories",
@@ -14,12 +57,12 @@
    "primary_category": "math.AG",
    "date": "2026-12-15",
    "summary": {
-    "one_liner": "The paper shows that many ruled surfaces, including products C×P^1 and all rational surfaces, have Rouquier dimension two, confirming Orlov's conjecture for them, by constructing fast classical generators for triangulated categories built from semi-orthogonal decompositions into curve-like pieces.",
-    "plain": "The paper studies a number to measure how complicated the derived category of a geometric shape is, meaning how many steps are needed to build every object from a small set of building blocks. Orlov conjectured in 2009 that this number equals the dimension of the shape, and it was already known for curves. The authors show the conjecture holds for many surfaces, including all rational surfaces, and for some higher-dimensional examples.",
-    "why": "It extends a known result from curves to a substantial class of surfaces, which supports Orlov's conjecture beyond the original case. The text does not say how far the method reaches beyond the examples it lists, so the wider scope is uncertain.",
+    "ai": true,
     "background": "- Derived category of coherent sheaves D^b_coh(X): a algebraic way to package all the vector bundles and sheaves on a variety X into one structure.\n- Rouquier dimension: the minimum number of steps (using cones and shifts) needed to build any object from a fixed generator; a measure of complexity.\n- Orlov's conjecture (2009): Rouquier dimension of D^b_coh(X) equals dim X; known for curves.\n- Smooth projective variety: a smooth geometric object defined by polynomial equations in projective space; a curve has dimension one, a surface dimension two.\n- Ruled surface / rational surface: surfaces that are birational to a product of a curve with a projective line, or to the projective plane.\n- Semi-orthogonal decomposition: a way of splitting a triangulated category into pieces that interact in a controlled order.\n- Triangulated category: an abstract framework for stable, cone-based constructions used in homological algebra.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The paper shows that many ruled surfaces, including products C×P^1 and all rational surfaces, have Rouquier dimension two, confirming Orlov's conjecture for them, by constructing fast classical generators for triangulated categories built from semi-orthogonal decompositions into curve-like pieces.",
+    "plain": "The paper studies a number to measure how complicated the derived category of a geometric shape is, meaning how many steps are needed to build every object from a small set of building blocks. Orlov conjectured in 2009 that this number equals the dimension of the shape, and it was already known for curves. The authors show the conjecture holds for many surfaces, including all rational surfaces, and for some higher-dimensional examples.",
+    "why": "It extends a known result from curves to a substantial class of surfaces, which supports Orlov's conjecture beyond the original case. The text does not say how far the method reaches beyond the examples it lists, so the wider scope is uncertain."
    },
    "abstract": "Orlov conjectured in 2009 that for any smooth projective variety $X$ the Rouquier dimension of the bounded derived category of coherent sheaves $D^{b}_{\\mathrm{coh}}(X)$ is equal to the dimension of $X$, and proved this conjecture in the case of curves. Using his techniques and their more recent developments, we show that many ruled surfaces, including product surfaces $C \\times \\mathbb{P}^1$ and all rational surfaces, have Rouquier dimension two and thus satisfy Orlov's conjecture. These surfaces, as well as some higher-dimensional examples, are handled by a construction of fast classical generators for some triangulated categories admitting semi-orthogonal decompositions where all components are derived categories of curves.",
    "source": "arxiv"
@@ -36,12 +79,12 @@
    "primary_category": "math.AG",
    "date": "2026-12-15",
    "summary": {
-    "one_liner": "The paper computes explicit examples of virtual fundamental classes on specific KSBA moduli spaces of stable surfaces over the complex numbers, offering evidence for a construction based on moduli stacks of lci covers.",
-    "plain": "The paper studies the spaces that parametrize families of certain well-behaved surfaces, the kind of geometric shapes that mathematicians use as building blocks in algebraic geometry. The authors work out several concrete examples of a counting tool called a virtual fundamental class on these spaces. Their calculations are presented as support for a general way of building such classes.",
-    "why": "Virtual fundamental classes are a way to assign meaningful counts to moduli spaces that may be singular or have the wrong dimension, so explicit examples help test whether a general construction is correct. The text only says the examples give \"strong evidence\" for the construction in the cited reference; it does not show how far that evidence extends.",
+    "ai": true,
     "background": "- Moduli space: a geometric space whose points each represent one object of a given type, such as a surface up to isomorphism.\n- Stable surface (KSBA): a surface with mild singularities and ample canonical behavior, the class of surfaces that KSBA moduli spaces parametrize.\n- Virtual fundamental class: a substitute for the fundamental class of a space that may be too singular or oddly shaped, used to define enumerative counts.\n- lci cover: a local covering by \"locally complete intersection\" pieces, a technical way of describing singularities via equations.\n- Moduli stack: a refined version of a moduli space that keeps track of automorphisms (symmetries) of each object.\n- Working over C: the calculations are done over the complex numbers.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The paper computes explicit examples of virtual fundamental classes on specific KSBA moduli spaces of stable surfaces over the complex numbers, offering evidence for a construction based on moduli stacks of lci covers.",
+    "plain": "The paper studies the spaces that parametrize families of certain well-behaved surfaces, the kind of geometric shapes that mathematicians use as building blocks in algebraic geometry. The authors work out several concrete examples of a counting tool called a virtual fundamental class on these spaces. Their calculations are presented as support for a general way of building such classes.",
+    "why": "Virtual fundamental classes are a way to assign meaningful counts to moduli spaces that may be singular or have the wrong dimension, so explicit examples help test whether a general construction is correct. The text only says the examples give \"strong evidence\" for the construction in the cited reference; it does not show how far that evidence extends."
    },
    "abstract": "We compute several examples of virtual fundamental classes on specific KSBA moduli spaces over $\\CC$. The calculation provides strong evidence for the construction of virtual fundamental classes using moduli stack of lci covers in \\cite{J1}.",
    "source": "arxiv"

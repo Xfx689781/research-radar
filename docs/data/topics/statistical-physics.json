@@ -1,7 +1,52 @@
 {
  "slug": "statistical-physics",
- "updated": "2026-12-15",
+ "updated": "2026-12-16",
  "papers": [
+  {
+   "uid": "arxiv:2612.24240",
+   "title": "Interpolation is all you need: mean-field spin-glasses beyond convexity",
+   "url": "https://arxiv.org/abs/2612.24240",
+   "authors": [
+    "Francesco Camilli",
+    "Pierluigi Contucci",
+    "Emanuele Mingione"
+   ],
+   "label": "arXiv:2612.24240v1",
+   "primary_category": "cond-mat.dis-nn",
+   "date": "2026-12-16",
+   "summary": {
+    "one_liner": "The paper shows that the free energy (pressure) of mean-field multispecies spin glasses, including non-convex cases, can be obtained by an interpolation argument, with an inf-sup variational formula and a finite-size error bound for centered multispecies Ising models.",
+    "plain": "The paper is about a mathematical way to calculate the average energy of a large system of many interacting magnetic-like units whose couplings are random. Earlier versions of this kind of calculation needed an extra condition on how the randomness is structured; the authors report that a gradual \"morphing\" argument (interpolation) works without that condition. The authors also say the leftover error is kept under control, and that the method extends to a few related models.",
+    "why": "Spin glasses are a standard model in statistical physics and have links to optimization and to learning in neural networks, so a method that drops an assumption could widen the class of models whose behaviour can be pinned down exactly. The text itself does not discuss those applications, so the wider connections are a guess rather than a claim of the paper.",
+    "background": "- Spin glass: a model of many interacting units (like tiny magnets) whose interaction strengths are random and fixed.\n- Mean-field: each unit feels the average effect of all the others, which makes large systems tractable.\n- Pressure (free energy): a per-unit quantity summarizing the system's behaviour in the large-size limit; it is the object being computed.\n- Interpolation: a method that gradually morphs one system into another and tracks how a quantity changes along the way.\n- Convexity: a shape condition on a function (it curves upward everywhere); earlier results typically needed it.\n- Overlap: a measure of how similar two configurations of the system are.\n- Variational formula (inf-sup): an expression that gives the answer as an optimum over choices, here a minimum over one quantity of a maximum over another.\n- Brascamp-Lieb inequality: a tool from analysis used to show quantities stay close to their averages.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "We show that the pressure of mean-field multispecies spin glasses can be computed by interpolation alone, with no assumption of convexity on the covariance. The interacting system is compared with a one-body system carrying Guerra's hierarchical random field, along a path that is not prescribed in advance but adapts to the system through an ordinary differential equation. The remainder of the comparison, which has a sign only when the covariance is convex, is controlled in size: the overlaps concentrate once they are conditioned on the levels of the hierarchy, a property that follows from the Brascamp-Lieb inequality. For centered multispecies Ising models, convex or not, the limit of the pressure is given by a variational formula of inf-sup type, with a bound on the finite-size correction. The method extends to models in which the disorder has a multiscale structure and to the bipartite model with Ising and spherical spins.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.24590",
+   "title": "Temporal topology and Dyson anomaly in disordered chiral time-varying media",
+   "url": "https://arxiv.org/abs/2612.24590",
+   "authors": [
+    "Thomas F. Allard",
+    "Paloma A. Huidobro"
+   ],
+   "label": "arXiv:2612.24590v1",
+   "primary_category": "physics.optics",
+   "date": "2026-12-16",
+   "summary": {
+    "one_liner": "A theoretical study of wave scattering in time-varying media with chiral-symmetric disorder, reporting a temporal analogue of Dyson's zero-energy anomalous localization and a disorder-induced temporal topological Anderson insulator with a protected interface state.",
+    "plain": "This paper asks what happens when a material's properties change randomly and quickly in time, rather than in space, and how that randomness interacts with topology, a kind of robust structure that resists small changes. The authors study waves passing through such time-varying media and report a tunable dip in transmission inside a spectrum that is otherwise amplified. They also show that a two-layer pattern of random modulation can produce a topologically protected state localized at a temporal interface.",
+    "why": "Time-varying media are an active area in photonics and wave physics, and the paper links disorder and topology in that setting, which the text says has not been explored before. The authors state that the effects should survive when the special chiral symmetry is removed, which they suggest makes experiments more plausible, but the text itself does not report any experimental test.",
+    "background": "- Disorder here means random variation in a system's properties; Anderson localization is the trapping of waves by such randomness.\n- Chiral symmetry is a mathematical symmetry of a system that tends to pin certain energy levels at zero; Dyson's anomaly refers to unusual localization behavior at that zero energy in disordered chains.\n- Topological insulators are materials whose edge or interface states are protected against small perturbations.\n- Time-varying media are materials whose properties are switched or modulated in time; modulation faster than a wave's period produces effects with no static counterpart, such as temporal reflection and momentum gaps.\n- The paper is theoretical; the abstract describes modeling, not measured data.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Time-varying media whose properties are modulated on timescales shorter than the period of the waves propagating within them feature phenomena with no counterpart in static media. Notable examples include temporal reflection and momentum gaps, as well as disorder-induced wave amplification or temporal topological localization. The possible interplay between disorder and topology in these systems is however unexplored. Here, we address this question by studying wave scattering in time-varying media with chiral-symmetric disorder, a temporal analogue of disordered chiral chains. We identify the temporal counterpart of Dyson's zero-energy anomalous localization, which manifests as a tunable transmission dip within an otherwise amplified spectrum. Moreover, through a bilayer disordered modulation, we drive the system into a temporal topological Anderson insulator phase, allowing us to engineer a disorder-induced topologically protected temporal interface state. Crucially, we show that signatures of these features survive once the chiral symmetry constraint is lifted, placing them within potential reach of state-of-the-art experimental platforms. Besides exploring the fundamental properties of disordered and topological time-varying media, our work may provide new routes to spectral filtering and wave control.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.20820",
    "title": "Phase transitions from holography to spin glass via a spontaneous symmetry breaking in $d$-commuting SYK model",
@@ -15,12 +60,12 @@
    "primary_category": "hep-th",
    "date": "2026-12-15",
    "summary": {
-    "one_liner": "Solves saddle-point equations for the d-commuting SYK model to map its phases (a homogeneous holographic phase, an S_d-breaking inhomogeneous phase, and a spin glass phase at lower temperature) and the transitions between them.",
-    "plain": "This paper studies a toy model of many interacting quantum particles, the d-commuting SYK model, and how its behavior changes with temperature. The authors find that above a critical temperature the model looks like a holographic (gravity-dual) system, while below it a symmetry spontaneously breaks and the model becomes a different, non-holographic phase. At still lower temperatures it enters a spin glass phase, a disordered magnetic-like state.",
-    "why": "The paper claims a new mechanism linking holographic behavior to spin glass physics through spontaneous symmetry breaking, and it reports the order of the transition (second-order at d=2, first-order for d≥3). Its significance depends on the earlier prediction it is said to confirm (arXiv:2411.12806), which I have not seen, so the broader connection should be read as the authors' claim.",
+    "ai": true,
     "background": "- SYK model: a solvable model of many randomly interacting quantum particles, used as a toy model for black-hole-like behavior.\n- Holography: the idea that some quantum systems have a dual description involving gravity in an extra dimension.\n- Lyapunov exponent: a rate at which small disturbances grow over time; a measure of quantum chaos and how fast information scrambles.\n- Spontaneous symmetry breaking: a system settles into a state that does not share the full symmetry of its governing rules, as when a magnet picks a direction.\n- Saddle point: an approximate dominant solution used to evaluate large-system equations.\n- Spin glass: a disordered magnetic material whose spins are frozen in random orientations; measured with the Parisi order parameter.\n- Replica method: a mathematical technique used to analyze disordered systems such as spin glasses.\n- Second-order vs first-order transition: second-order changes smoothly; first-order shows a sudden jump.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "Solves saddle-point equations for the d-commuting SYK model to map its phases (a homogeneous holographic phase, an S_d-breaking inhomogeneous phase, and a spin glass phase at lower temperature) and the transitions between them.",
+    "plain": "This paper studies a toy model of many interacting quantum particles, the d-commuting SYK model, and how its behavior changes with temperature. The authors find that above a critical temperature the model looks like a holographic (gravity-dual) system, while below it a symmetry spontaneously breaks and the model becomes a different, non-holographic phase. At still lower temperatures it enters a spin glass phase, a disordered magnetic-like state.",
+    "why": "The paper claims a new mechanism linking holographic behavior to spin glass physics through spontaneous symmetry breaking, and it reports the order of the transition (second-order at d=2, first-order for d≥3). Its significance depends on the earlier prediction it is said to confirm (arXiv:2411.12806), which I have not seen, so the broader connection should be read as the authors' claim."
    },
    "abstract": "In this work we study detailed structures of different phases in the $d$-commuting SYK model (dcSYK), as predicted in our previous analysis arXiv:2411.12806, as well as the transition between them. Solving the saddle-point equations, we uncover rich phase structures: above a $d$-dependent critical temperature $\\beta_c$, the phase is described by a homogeneous saddle, which has a permutation $S_d$ symmetry and is holographic given the same thermodynamics, two-point functions and quantum chaos as the large-$p$ SYK model; going across $\\beta_c$ the system experiences a phase transition to a phase governed by an inhomogeneous saddle, where the $S_d$ symmetry is spontaneously broken to $S_{d-1}$, and the model becomes non-holographic in the conventional sense. The critical temperature $\\beta_c$ for large $d$ scales as $\\beta_{c}\\sim \\frac{27}{8}d$. Interestingly, this spontaneous symmetry breaking (SSB) phase is fast-scrambling as it still has a nontrivial Lyapunov exponent, which decays like $\\sim e^{-\\beta^{2}/12d}$ as we lower the temperature further. This phase transition is second-order at $d=2$ and first-order for $d\\geq 3$, which is also indicated by a continuous and discontinuous change of Lyapunov exponent at $\\beta_c$ respectively. This SSB phase can be effectively described by a commuting SYK model, or a $p$-spin SK model, in the low temperature limit, and the corresponding dominant states are spin states with a preferred spin color due to the SSB. As the temperature further decreases, the model enters a spin glass phase through an additional phase transition at $\\beta_{sg}\\sim O(p)\\gg \\beta_c$. This is confirmed by both numeric computations of the Parasi order parameter and analytic replica analysis. This work therefore confirms the integrable-chaos transition predicted in arXiv:2411.12806 and demonstrates a new mechanism to connect holography to spin glass via SSB.",
    "source": "arxiv"
@@ -40,12 +85,12 @@
    "primary_category": "cond-mat.dis-nn",
    "date": "2026-12-15",
    "summary": {
-    "one_liner": "A Bayesian statistical-physics theory of learning in low-rank recurrent neural networks, deriving in closed form the distribution of learned connection weights self-consistently with low-dimensional collective dynamics, and showing a first-order transition in correlations followed by non-Gaussian, activation-shaped unit subpopulations as task pressure grows.",
-    "plain": "The paper asks what structure appears in the connections of a network (biological or artificial) after it learns a task. The authors build a probability-based theory for a specific, simplified kind of network whose overall behavior is captured by a few summary variables. For large networks they derive a formula for how the learned connection strengths are distributed, and they report that as the task demands more, the connections become correlated and then split into groups of units that take on specialized roles.",
-    "why": "It offers a formal account of how learning organizes connectivity, which may help interpret structure seen in brains and trained AI models. The text alone does not show how far the results carry beyond the simplified network class studied, so that link is uncertain.",
+    "ai": true,
     "background": "- Recurrent neural network: a network whose units feed back into each other, so activity evolves over time.\n- Connectivity weights: the numerical strengths of connections between units; learning changes them.\n- Low-rank network: connectivity built from only a few underlying patterns, so behavior reduces to a few collective variables.\n- Bayesian theory: treats learned weights as a probability distribution constrained by the task, rather than a single fitted solution.\n- Self-consistency: the weight distribution and the network dynamics must agree with each other.\n- First-order transition: an abrupt change in a system's state as a parameter crosses a threshold, as in water freezing, rather than a gradual one.\n- Non-Gaussian distribution: a spread of values that is not a simple bell curve, here indicating distinct subgroups.\n- Activation function: the nonlinear rule mapping a unit's input to its output.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "A Bayesian statistical-physics theory of learning in low-rank recurrent neural networks, deriving in closed form the distribution of learned connection weights self-consistently with low-dimensional collective dynamics, and showing a first-order transition in correlations followed by non-Gaussian, activation-shaped unit subpopulations as task pressure grows.",
+    "plain": "The paper asks what structure appears in the connections of a network (biological or artificial) after it learns a task. The authors build a probability-based theory for a specific, simplified kind of network whose overall behavior is captured by a few summary variables. For large networks they derive a formula for how the learned connection strengths are distributed, and they report that as the task demands more, the connections become correlated and then split into groups of units that take on specialized roles.",
+    "why": "It offers a formal account of how learning organizes connectivity, which may help interpret structure seen in brains and trained AI models. The text alone does not show how far the results carry beyond the simplified network class studied, so that link is uncertain."
    },
    "abstract": "As biological and artificial networks learn tasks, their connectivity and activity acquire structure. What does this structure look like? We develop a Bayesian theory of learning in low-rank recurrent networks, whose dynamics are described by a few collective variables. For large networks, we derive the distribution of learned connectivity weights in closed form, self-consistently with these dynamics. As task pressure grows, the connectivity distribution develops correlations at a first-order transition, then becomes non-Gaussian, forming subpopulations of functionally specialized units shaped by the activation function.",
    "source": "arxiv"

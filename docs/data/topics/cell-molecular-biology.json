@@ -1,7 +1,64 @@
 {
  "slug": "cell-molecular-biology",
- "updated": "2026-12-15",
+ "updated": "2026-12-16",
  "papers": [
+  {
+   "uid": "biorxiv:10.64898/2026.12.10.770433",
+   "title": "Pre-clinical model of bone marrow mesenchymal stem cell-mediated niche defense against platinum toxicity of hematopoietic progenitors",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.10.770433v1",
+   "authors": [
+    "Pathak, L.",
+    "Dutta, P. J.",
+    "Pal, B.",
+    "Dutta, P.",
+    "Sarmah, U.",
+    "Das, N. R.",
+    "Mokhtari, R. B.",
+    "Tsuchida, R.",
+    "Yeger, H.",
+    "Das, B."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.12.10.770433 v1",
+   "primary_category": "cell biology",
+   "date": "2026-12-16",
+   "summary": {
+    "one_liner": "A two-compartment, low-oxygen human bone marrow culture model tests whether mesenchymal stem cell spheroids protect hematopoietic progenitors after cisplatin exposure, and reports transient squalene, glutathione and cytokine changes alongside later apoptosis and senescence markers.",
+    "plain": "Cisplatin is a chemotherapy drug that can damage bone marrow, where blood cells are made. This paper describes a laboratory model in which human bone marrow supporting cells, grown as spheroids, were kept physically separate from blood-forming stem cells while both were exposed to the drug. The authors report that the supporting cells and their survivors showed a temporary protective-looking response, including higher levels of the molecule squalene, before signs of cell stress and aging appeared later.",
+    "why": "The work offers a controlled way to study how supporting cells in the bone marrow niche might shield blood-forming cells from chemotherapy damage, which bears on recovery after treatment. The text does not show that squalene causes protection or that the model predicts effects in patients, so these links remain to be tested.",
+    "background": "- Bone marrow contains blood-forming stem and progenitor cells, which sit in a supportive \"niche\" made partly of mesenchymal stem cells (MSCs).\n- Cisplatin is a platinum-based chemotherapy drug that can injure these cells.\n- Spheroids are small 3D clusters of cells grown together.\n- \"Non-contact\" means the two cell groups share the culture medium but do not touch.\n- Squalene is a natural fatty molecule; glutathione is an antioxidant that protects cells from damage.\n- Markers mentioned: CD271 and ABCG2 (cell-surface markers for MSC-like cells); caspase-3 activity (a sign of programmed cell death); BrdU incorporation (a measure of cell division); senescence-associated beta-galactosidase (a sign of aging cells).\n- Hypoxic (1% oxygen) culture is used to mimic the low-oxygen conditions of bone marrow.\n- The work is a pre-clinical, laboratory study, not a clinical trial.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Platinum-induced bone marrow injury provides an experimental setting for investigating stem cell niche defense and squalene-mediated cytoprotection. We previously characterized a serum-free, hypoxic human bone marrow culture platform and a two-compartment, non-contact stem cell niche defense assay to examine mesenchymal stem cell (MSC)-supported hematopoietic stem cell (HSC) recovery following cisplatin exposure. Here, a two-phase suspension culture system was maintained under 1% O2 and adapted to a two-compartment configuration separating MSC spheroids from HSCs. Both compartments underwent 4 M cisplatin exposure for 72 h, followed by washout and assessment of hematopoietic recovery. In parallel adherent cultures, human BM-MSC viability exceeded 92% after the same exposure. CD271+/ABCG2+/CD45- cells recovered from co-culture spheroids exhibited transient expansion, increased altruistic stem cell (ASC)-associated gene expression, and elevated extracellular squalene, glutathione, and selected cytokines and growth factors relative to untreated controls. ASC-associated molecular and secretory changes persisted through day 14. By days 19-21, floating cells showed increased apoptosis-associated caspase-3 activity and p53-pathway-associated gene expression, whereas adherent survivors exhibited reduced BrdU incorporation and increased senescence-associated {beta}-galactosidase activity. These findings characterize a platform for studying MSC-mediated niche defense following cisplatin injury and identify extracellular squalene as a component of a transient ASC-associated response accompanying hematopoietic support.",
+   "source": "biorxiv"
+  },
+  {
+   "uid": "biorxiv:10.64898/2026.12.13.773689",
+   "title": "A combinatorial code for Cajal-Retzius cell specification in human cerebral organoids",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.13.773689v1",
+   "authors": [
+    "Ramis-Bravo, E.",
+    "Salmon, I.",
+    "Sgualdino, F.",
+    "Abdel Fattah, A. R.",
+    "Poovathingal, S.",
+    "Davie, K.",
+    "Ranga, A."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.12.13.773689 v1",
+   "primary_category": "developmental biology",
+   "date": "2026-12-16",
+   "summary": {
+    "one_liner": "Single-cell RNA profiling and immunostaining of human cerebral organoids identify Cajal-Retzius-like cells, a previously unreported progenitor state, and three subpopulations marked by TP73, MEIS2, PBX3 and NFIX, with comparison to human fetal brain and organoid atlases.",
+    "plain": "Cajal-Retzius cells are among the first nerve cells formed in the developing brain, and they help organize the outer layer of the cortex. This paper uses lab-grown mini-brains (cerebral organoids) to find these cells in humans, sort them into subgroups based on which genes they switch on, and show that similar cells and subgroups appear in existing human fetal brain and organoid datasets. The authors also say these cells have often been mislabeled in reference datasets, which their work aims to correct.",
+    "why": "Human Cajal-Retzius cells have been hard to pin down, so a clearer marker set and a model system for studying them could help researchers probe how the human cortex is wired. The text does not show clinical or therapeutic implications, so any link to brain disorders would be speculative.",
+    "background": "- Cerebral organoids: small three-dimensional clumps of brain-like tissue grown from stem cells in a dish.\n- Cajal-Retzius (CR) cells: early-born neurons in the developing cortex that help guide how other neurons arrange themselves.\n- Single-cell RNA sequencing (scRNAseq): a method that reads which genes are active in each individual cell, used to group cells into types and states.\n- Immunohistochemistry: staining tissue with antibodies to see which proteins are present and where.\n- Transcription factors (TP73, MEIS2, PBX3, NFIX): regulatory proteins that control which genes a cell turns on, used here as markers of subtypes.\n- Progenitor: a cell that can divide and give rise to other cell types.\n- Reference atlases: published, shared collections of gene-activity data used to label cell types in new studies.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Cajal Retzius (CR) cells are one of the earliest born neurons during brain development and serve as key regulators of cortical organization. However, CR cell heterogeneity remains poorly characterized in humans, and their identity has remained ambiguous. Notably, this population is often misannotated in reference transcriptomic datasets. Here, we used immunohistochemistry and scRNAseq analysis to identify a CR population in human cerebral organoids and resolve CR population heterogeneity. We identify a previously unreported progenitor state in humans and three subpopulations distinguished by TP73, MEIS2, PBX3 and NFIX expression. We identify this CR cell population across human fetal brain and cerebral organoid atlases, where it shows strong transcriptional similarity to our identified CR cells and where similar CR subpopulation heterogeneity is resolved. Our results demonstrate that cerebral organoids recapitulate key features of human CR cells, including marker expression, heterogeneity, and transcriptional identity. Together, these results provide a comprehensive framework for studying human CR cells and their role in cortical development.",
+   "source": "biorxiv"
+  },
   {
    "uid": "biorxiv:10.64898/2026.12.13.773647",
    "title": "Systemic Pathologies Induce a Distinct Quiescent State in Tissue-Resident Stem Cells",
@@ -36,12 +93,12 @@
    "primary_category": "cell biology",
    "date": "2026-12-15",
    "summary": {
-    "one_liner": "Influenza infection and non-metastatic tumors push skeletal muscle stem cells, fibro-adipogenic progenitors and neural stem cells into a pathology-associated quiescent state (GPath) in which cells fail to efficiently enter S phase, with the block linked to STAT3/SMAD signaling, altered chromatin accessibility and inflammatory cytokines such as TNF.",
-    "plain": "Stem cells normally rest in a dormant state and wake up when the body needs repair. This paper looks at what happens to such resting stem cells in muscle and brain when a distant illness, such as a flu infection or a tumor elsewhere in the body, is present. The authors report that these cells settle into a different resting state that is smaller, less metabolically active and holds back at the point where cells would begin copying their DNA.",
-    "why": "It suggests that a disease in one part of the body can quietly reduce the body's capacity to repair tissue elsewhere, which may matter for muscle wasting and recovery in sick patients. The text does not show whether this applies to humans or whether it can be reversed in practice, so its wider relevance is still unclear.",
+    "ai": true,
     "background": "- Quiescence: a reversible resting state in which cells are alive but not dividing.\n- Stem cells in tissues (muscle stem cells, neural stem cells) are kept in quiescence and activated to repair tissue.\n- S-phase: the stage of the cell cycle when DNA is copied before a cell divides.\n- Ki67 and EdU: lab markers used to detect cells that are actively dividing or copying DNA.\n- STAT3 and SMAD: intracellular signaling pathways that can block cell division; TNF is an inflammatory cytokine (immune signaling molecule).\n- Chromatin accessibility: how open or closed DNA packaging is, which affects gene activity.\n- Myofibre atrophy: shrinking of muscle fibres; soluble activin receptor IIB is a molecule used to block a signal linked to muscle loss.\n- Mouse models are implied by the methods described; the abstract alone does not state species details.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "Influenza infection and non-metastatic tumors push skeletal muscle stem cells, fibro-adipogenic progenitors and neural stem cells into a pathology-associated quiescent state (GPath) in which cells fail to efficiently enter S phase, with the block linked to STAT3/SMAD signaling, altered chromatin accessibility and inflammatory cytokines such as TNF.",
+    "plain": "Stem cells normally rest in a dormant state and wake up when the body needs repair. This paper looks at what happens to such resting stem cells in muscle and brain when a distant illness, such as a flu infection or a tumor elsewhere in the body, is present. The authors report that these cells settle into a different resting state that is smaller, less metabolically active and holds back at the point where cells would begin copying their DNA.",
+    "why": "It suggests that a disease in one part of the body can quietly reduce the body's capacity to repair tissue elsewhere, which may matter for muscle wasting and recovery in sick patients. The text does not show whether this applies to humans or whether it can be reversed in practice, so its wider relevance is still unclear."
    },
    "abstract": "Cellular quiescence is fundamental across organisms, but how systemic pathologies alter quiescent stem cells in distal tissues remains poorly understood. Here, influenza virus infection and non-metastatic tumors induce a distinct pathology-associated quiescent state (GPath) in skeletal muscle stem cells (MuSCs), fibro-adipogenic progenitors (FAPs), and neural stem cells (NSCs). Unlike canonical quiescence, GPath cells downregulate multiple quiescence regulators yet fail to progress efficiently into the cell cycle; they instead display reduced cell size, diminished metabolic activity, extracellular matrix disruption, and an immune-associated signature. In MuSCs, timed EdU incorporation, Ki67 kinetics, phospho-RB accumulation, and live imaging place the dominant defect before S-phase, revealing a mechanistic uncoupling between activation licensing, early events marking quiescence exit, and proliferative execution where commitment to productive cell-cycle progression follows through early G1 into S phase. This execution block is enforced by coordinated STAT3- and SMAD-dependent inhibitory signaling and accompanied by altered chromatin accessibility. Elevated inflammatory cytokines, including TNF, partially reproduce the phenotype, while reducing myofibre atrophy through soluble activin receptor type IIB signaling attenuates GPath features. These findings establish GPath as a pathology-induced state in which systemic inflammatory disease selectively restrains proliferative execution across tissue-resident stem cell compartments, identifying a mechanism by which distal pathology regulates regenerative competence.",
    "source": "biorxiv"
@@ -60,12 +117,12 @@
    "primary_category": "cell biology",
    "date": "2026-12-15",
    "summary": {
-    "one_liner": "Live-cell imaging of ERK kinase activity pulses in primary human keratinocytes shows that Notch signaling lowers ERK pulse frequency, while ERK activity in turn maintains expression of Notch ligands DLL1 and JAG1, suggesting reciprocal coupling between the two pathways.",
-    "plain": "Skin stem cells must decide when to stop dividing and start specializing, and two signaling systems, ERK and Notch, help control that choice. This study watched ERK activity in living human skin cells using a fluorescent reporter and found that blocking Notch made ERK signals pulse more often, while switching Notch on made them pulse less. It also found that ERK signaling helps keep the Notch \"signal-sending\" proteins present, which points to a two-way feedback loop.",
-    "why": "The work suggests that the timing pattern of ERK signals, not just their overall level, may be part of how skin cells exit the stem-cell pool. This is relevant to understanding skin renewal and differentiation, but the text does not show how far the findings extend beyond these cultured cells, so the wider significance is uncertain.",
+    "ai": true,
     "background": "- ERK: a protein relay (MAPK pathway) inside cells that relays growth and survival signals; its activity can rise and fall in brief pulses.\n- Notch: a signaling pathway in which neighboring cells touch via ligand proteins (such as DLL1 and JAG1) that activate a receptor, releasing an intracellular fragment (NICD) that changes gene expression; it often promotes differentiation.\n- Keratinocytes: the main cell type of the outer skin layer; primary means cells taken directly from people and grown in a dish.\n- Live-cell imaging with a kinase translocation reporter: a fluorescent sensor that moves between nucleus and cytoplasm depending on ERK activity, allowing pulses to be tracked in single cells over time.\n- DAPT: a chemical that blocks Notch activation; neddylation inhibition and NICD overexpression were used here as ways to activate Notch.\n- DUSP6, DUSP10, PPP3CA: phosphatase enzymes that switch off signaling; their levels were measured as markers of commitment.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "Live-cell imaging of ERK kinase activity pulses in primary human keratinocytes shows that Notch signaling lowers ERK pulse frequency, while ERK activity in turn maintains expression of Notch ligands DLL1 and JAG1, suggesting reciprocal coupling between the two pathways.",
+    "plain": "Skin stem cells must decide when to stop dividing and start specializing, and two signaling systems, ERK and Notch, help control that choice. This study watched ERK activity in living human skin cells using a fluorescent reporter and found that blocking Notch made ERK signals pulse more often, while switching Notch on made them pulse less. It also found that ERK signaling helps keep the Notch \"signal-sending\" proteins present, which points to a two-way feedback loop.",
+    "why": "The work suggests that the timing pattern of ERK signals, not just their overall level, may be part of how skin cells exit the stem-cell pool. This is relevant to understanding skin renewal and differentiation, but the text does not show how far the findings extend beyond these cultured cells, so the wider significance is uncertain."
    },
    "abstract": "ERK MAPK and Notch signaling both play important roles in regulating the epidermal stem cell compartment, with ERK activity required for stem cell maintenance and Notch activation promoting the onset of differentiation. To investigate how these two pathways interact and on what timescale, we performed live-cell imaging using a kinase translocation reporter to monitor ERK dynamics in primary human keratinocytes. We found that DAPT-mediated Notch inhibition increased ERK pulse frequency. In contrast, two independent Notch-activating perturbations, inhibition of neddylation and overexpression of the NOTCH1 intracellular domain, reduced it. In each perturbation, pulse frequency and differentiation marker expression changed in opposite directions. Notch perturbations also affected levels of commitment-associated protein phosphatases, with DAPT treatment decreasing expression of DUSP6 and PPP3CA and Notch activation increasing DUSP10. MEK inhibition reduced expression of the Notch ligands DLL1 and JAG1 before the onset of differentiation. Presentation of immobilized DLL1 or JAG1 reduced mean ERK activity in receiving cells without altering pulse frequency. Together, these results indicate that Notch and ERK are reciprocally coupled in primary human keratinocytes. The two features of ERK activity respond to different Notch inputs, with perturbations downstream of ligand binding acting on pulse frequency and ligand presentation acting on mean activity. This suggests that a feedback loop between ERK and Notch pathways could control exit from the stem cell compartment.",
    "source": "biorxiv"
