@@ -3,53 +3,52 @@
  "updated": "2026-12-17",
  "papers": [
   {
-   "uid": "arxiv:2612.23923",
-   "title": "Accessible Slide Presentation via Intelligent Real-time Editing: Insights from a Wizard-of-Oz Study",
-   "url": "https://arxiv.org/abs/2612.23923",
+   "uid": "arxiv:2612.25249",
+   "title": "TimeFolder: An Adaptive Compression Framework for Time-Oriented Data Visualization",
+   "url": "https://arxiv.org/abs/2612.25249",
    "authors": [
-    "Azizul Haque",
-    "Jonggi Hong"
+    "Ut Gong",
+    "Tan Tang",
+    "Weichen Sun",
+    "Shuhan Liu",
+    "Yang Liu",
+    "Yingcai Wu"
    ],
-   "label": "arXiv:2612.23923v1",
+   "label": "arXiv:2612.25249v1",
    "primary_category": "cs.HC",
    "date": "2026-12-17",
    "summary": {
-    "one_liner": "A Wizard-of-Oz study with four blind participants tests whether a short delay buffer on live presentation audio, used to cut redundant speech and insert concise slide descriptions, improves slide accessibility.",
-    "plain": "Live talks often rely on speakers saying things like \"as you can see here,\" which leaves blind and low-vision audiences without the slide content. The authors delay the speaker's audio slightly, trim filler and repeated words, and insert short spoken descriptions of the slide (number, title, image description) into the gaps. Four blind participants watched edited and unedited versions of pre-recorded talks and described their experiences afterward.",
-    "why": "It addresses a practical gap in access to live spoken content, and the authors suggest near-real-time editing could be a lightweight option. The sample is very small (four participants) and the edits were simulated on pre-recorded videos rather than done live, so the findings are preliminary.",
-    "background": "- Blind and low-vision (BLV) audiences cannot see slides, so they depend on what the speaker says.\n- A \"Wizard-of-Oz\" study means a human secretly performs the system's role, here by simulating real-time editing ahead of time.\n- A temporal buffer is a short delay on the live audio stream, giving the system time to edit before it plays.\n- Screen-reader and audio-description practices are the usual context for describing visual content aloud.\n- The study is qualitative: participants reported impressions in interviews, and the text gives no measured performance figures.",
-    "difficulty": "introductory",
+    "one_liner": "TimeFolder is an MDL-based, visualization-aware compression framework for ultra-long time-series data that defines four task-specific visual information functions and is compared against PAA and RNNA on airport scheduling and temperature trend case studies.",
+    "plain": "Very long time-based data, such as a year of flight schedules or decades of temperature readings, becomes a cluttered blur when drawn on a screen. This paper proposes TimeFolder, a way to shrink such data before plotting so that the patterns a viewer cares about stay visible. The authors report that it kept essential patterns better than standard shrinking methods in two real examples, though the text gives few specifics on the measurements.",
+    "why": "Plotting very long time records is a common problem in operations, climate, and monitoring work, so a compression step that is designed around what the viewer needs to see could be useful. The abstract does not give enough detail to judge how large the improvement is or how well it generalizes beyond the two cases.",
+    "background": "- Time-oriented data: measurements recorded over time, such as flight times or daily temperatures.\n- Overplotting: when so many points are drawn on top of each other that the chart becomes unreadable.\n- Data compression: reducing data to a smaller summary; here the goal is to keep what looks important on screen.\n- Minimum Description Length (MDL): a principle from information theory that prefers the shortest description of data that still captures its structure.\n- PAA (Piecewise Aggregate Approximation) and RNNA: standard reduction methods the paper uses as baselines; the text does not describe them.\n- Visual information functions: scoring rules the authors define to reflect different viewing goals.",
+    "difficulty": "research-level",
     "ai": true
    },
-   "abstract": "Live presentations often pose accessibility challenges for blind and low vision (BLV) audiences due to limited verbal references to slide content. We propose a novel approach that introduces a short temporal buffer to the live stream, enabling the removal of redundant speech (such as filler phrases, repetitions, and side remarks) and the insertion of concise slide descriptions in the resulting gaps. To explore the effectiveness of this method, we conducted a Wizard-of-Oz-inspired study using pre-recorded videos that simulate real-time editing using edited presentation videos that included slide numbers, titles, and image descriptions. Four blind participants viewed both edited and unedited versions and shared their experiences in post-task interviews. Participants reported clearer transitions, better comprehension of slide content, and improved ability to mentally visualize slide layouts in the edited condition. We also analyze the types of removable speech and outline key design and technical challenges in building a real-time, automated version of the system. Our findings highlight the potential of near-real-time editing as a lightweight strategy to enhance the accessibility of live spoken content. While the study simulates live accessibility using pre-recorded content, it provides valuable insight into future real-time applications.",
+   "abstract": "Visualizing ultra-long time-oriented data presents challenges such as overplotting and obscured patterns, while traditional compression techniques often fail to preserve critical visual details. To address these challenges, we introduce TimeFolder, a general-purpose data compression framework grounded in the Minimum Description Length (MDL) principle. TimeFolder treats compression as a visual communication task, minimizing visual information loss while adapting to different visualization contexts. To demonstrate its general applicability, we define four Visual Information (VI) functions, each tailored to a specific visualization goal, showing how TimeFolder customizes compression based on analytical needs. We evaluate the framework through two real-world case studies, airport scheduling and temperature trend analysis, comparing its performance against standard techniques such as PAA and RNNA. Quantitative and qualitative results demonstrate that TimeFolder consistently preserves essential visual patterns while improving interpretability and maintaining compression efficiency. This work advances visualization-aware compression as an approach to making complex temporal data more accessible and meaningful across diverse domains.",
    "source": "arxiv"
   },
   {
-   "uid": "arxiv:2612.24802",
-   "title": "From Task Taxonomies to Questions with Ground Truth",
-   "url": "https://arxiv.org/abs/2612.24802",
+   "uid": "arxiv:2612.25165",
+   "title": "Let's Get Them All: Towards More Inclusive Marketing of Software Engineering Education",
+   "url": "https://arxiv.org/abs/2612.25165",
    "authors": [
-    "Roxana Bujack",
-    "Huyen N. Nguyen",
-    "Li-Ta Lo",
-    "Pascal Grosset",
-    "Aayush Shresta",
-    "Yash Garg",
-    "Sarosij Bose",
-    "Christian Heine"
+    "Sonja Hyrynsalmi",
+    "Aino Heimonen",
+    "Ella Peltonen"
    ],
-   "label": "arXiv:2612.24802v1",
-   "primary_category": "cs.HC",
+   "label": "arXiv:2612.25165v1",
+   "primary_category": "cs.CY",
    "date": "2026-12-17",
    "summary": {
-    "one_liner": "The paper proposes a compositional framework that generates visualization questions together with stimuli, parameters, and deterministically computed ground-truth answers, demonstrated with a tool (Scalar Task Studio) for two-dimensional scalar colormaps.",
-    "plain": "Researchers want to check whether a chart or color map shows the information a viewer needs. One way is to ask a person or an AI model questions about the picture and compare their answers with the correct answers from the underlying data. This paper describes a way to generate such questions automatically, along with the images and the correct answers, by combining four reusable steps: operation, selection, aggregation, and action.",
-    "why": "Automatically producing questions with known correct answers could make evaluating visualizations scalable instead of relying on hand-written tasks. The text only shows a proof of concept for one visualization type, so its broader value for evaluating charts or vision models is not yet established.",
-    "background": "- Visualization taxonomy: a classification of the kinds of tasks people perform with charts (e.g., finding a value, comparing regions).\n- Colormap: a mapping from numbers to colors, used to show scalar data such as temperature on a heat map.\n- Ground truth: the known correct answer computed directly from the data, used to score responses.\n- Deterministic computation: the same inputs always produce the same computed answer.\n- Composition: building complex tasks by chaining simpler operators whose outputs match the next step's inputs.\n- Vision model: an AI system that takes images as input and answers questions about them.",
-    "difficulty": "intermediate",
+    "one_liner": "A study of how Finnish software engineering degree programmes use inclusive marketing, alongside official university recruitment, to attract more diverse students, with a focus on equality, accessibility and flexible study pathways.",
+    "plain": "The paper looks at how university programmes that teach software engineering (the skill of building computer programs and systems) try to recruit a wider range of students, especially women and other groups that are underrepresented in the tech industry. The authors interviewed or gathered views from people involved in these Finnish programmes about the marketing they do beyond official university advertising. Participants said that promoting equality, accessibility and flexible routes into study that suit different backgrounds was important for making the field more appealing.",
+    "why": "Who gets recruited into computing degrees shapes who later works in the software industry, so how programmes advertise themselves is a practical question for education and workforce diversity. The text does not report measured enrolment outcomes, so its effect on actual diversity is unknown from this summary alone.",
+    "background": "- Software engineering: designing and building software systems, taught in university degree programmes.\n- Underrepresented groups: people such as women who are much less present in a field than in the general population.\n- Student recruitment marketing: the outreach universities do (open days, social media, school visits, personal contact) to attract applicants.\n- Inclusive marketing: promotion designed to show a realistic and varied picture of a field so that more kinds of people see it as open to them.\n- Flexible study pathways: entry routes or study schedules that accommodate students with different prior experience or circumstances.\n- Context: the study is set in Finland, so findings reflect that national education system.",
+    "difficulty": "introductory",
     "ai": true
    },
-   "abstract": "How can we tell whether an automatically generated visualization shows what we need to understand? One approach is to ask a person or vision model to solve tasks from the image and check the answers against the data. To make this approach scalable, we need to automate the generation of the questions, their stimuli, parameters, and correct answers together. To this end, we have collected task families from visualization taxonomies and identified a recurring structure. Many tasks can be written as a combination of four stages: operation, selection, aggregation, and action. We formalize these stages as mathematically precisely defined operators and combine them when their inputs and outputs fit. The individual operators are tied to executable functions that allow deterministic computation of the ground truth answer for any combination. As a proof of concept, we build Scalar Task Studio for two-dimensional scalar colormapping. It supports 462 compatible stage combinations and exports images, prompts, parameters, and computed reference answers. For twelve inputs and thirteen colormaps, the nominal parameter space contains up to $9.13\\times10^{18}$ fully discrete settings and additional families with continuous thresholds.",
+   "abstract": "To increase the representation of women and other underrepresented groups in the software industry, attention should be paid to how these groups are recruited into relevant higher education programmes. Modern student recruitment marketing aims to create a multifaceted yet realistic picture of the field and to reach more diverse target groups. We seek to understand how SE study programmes in Finland utilise different inclusive marketing strategies alongside the official university branding and student recruitment. With regard to diversity, the results particularly emphasised equality, accessibility, and flexible study pathways that take into account students' different backgrounds. Participants viewed the development and promotion of diversity marketing as important for increasing the field's appeal and accessibility. The results show how marketing run by software engineering programme staff and faculty members complements official student recruitment through multiple channels, including social media and more personal marketing activities.",
    "source": "arxiv"
   },
   {

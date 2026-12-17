@@ -327,7 +327,7 @@
     "cs.CL",
     "cs.AI"
    ],
-   "new_today": 1
+   "new_today": 2
   },
   {
    "slug": "ai4math",
@@ -535,7 +535,7 @@
    "categories": [
     "physics.bio-ph"
    ],
-   "new_today": 1
+   "new_today": 2
   },
   {
    "slug": "climate-earth",
@@ -660,7 +660,7 @@
    "categories": [
     "biochemistry"
    ],
-   "new_today": 0
+   "new_today": 2
   },
   {
    "slug": "pharmacology",
@@ -684,7 +684,7 @@
     "systems biology",
     "biophysics"
    ],
-   "new_today": 0
+   "new_today": 2
   },
   {
    "slug": "neuroscience",
@@ -695,7 +695,7 @@
    "categories": [
     "neuroscience"
    ],
-   "new_today": 0
+   "new_today": 2
   },
   {
    "slug": "genetics-genomics",
@@ -779,7 +779,7 @@
     "bioengineering",
     "synthetic biology"
    ],
-   "new_today": 0
+   "new_today": 2
   },
   {
    "slug": "quantitative-biology",
@@ -799,7 +799,7 @@
     "q-bio.SC",
     "q-bio.TO"
    ],
-   "new_today": 0
+   "new_today": 2
   },
   {
    "slug": "epidemiology",
@@ -810,7 +810,7 @@
    "categories": [
     "epidemiology"
    ],
-   "new_today": 0
+   "new_today": 2
   },
   {
    "slug": "infectious-diseases",
@@ -821,7 +821,7 @@
    "categories": [
     "infectious diseases"
    ],
-   "new_today": 0
+   "new_today": 2
   },
   {
    "slug": "public-health",
@@ -834,7 +834,7 @@
     "health policy",
     "health economics"
    ],
-   "new_today": 0
+   "new_today": 2
   },
   {
    "slug": "mental-health",
@@ -846,7 +846,7 @@
     "psychiatry and clinical psychology",
     "neurology"
    ],
-   "new_today": 0
+   "new_today": 2
   },
   {
    "slug": "oncology",
@@ -857,7 +857,7 @@
    "categories": [
     "oncology"
    ],
-   "new_today": 0
+   "new_today": 2
   },
   {
    "slug": "health-informatics",
@@ -868,7 +868,7 @@
    "categories": [
     "health informatics"
    ],
-   "new_today": 0
+   "new_today": 2
   },
   {
    "slug": "economics",
@@ -880,7 +880,7 @@
     "econ.EM",
     "econ.GN"
    ],
-   "new_today": 0
+   "new_today": 2
   },
   {
    "slug": "economic-theory",
@@ -891,7 +891,7 @@
    "categories": [
     "econ.TH"
    ],
-   "new_today": 0
+   "new_today": 2
   },
   {
    "slug": "game-theory",
@@ -902,7 +902,7 @@
    "categories": [
     "cs.GT"
    ],
-   "new_today": 0
+   "new_today": 2
   },
   {
    "slug": "quantitative-finance",
@@ -916,7 +916,7 @@
     "q-fin.CP",
     "q-fin.RM"
    ],
-   "new_today": 0
+   "new_today": 2
   },
   {
    "slug": "financial-markets",
@@ -931,7 +931,7 @@
     "q-fin.GN",
     "q-fin.EC"
    ],
-   "new_today": 0
+   "new_today": 2
   },
   {
    "slug": "signal-processing",
@@ -942,7 +942,7 @@
    "categories": [
     "eess.SP"
    ],
-   "new_today": 0
+   "new_today": 2
   },
   {
    "slug": "audio-speech",
@@ -954,7 +954,7 @@
     "eess.AS",
     "cs.SD"
    ],
-   "new_today": 0
+   "new_today": 2
   },
   {
    "slug": "control-systems",
@@ -965,7 +965,7 @@
    "categories": [
     "eess.SY"
    ],
-   "new_today": 0
+   "new_today": 2
   }
  ]
 }

@@ -3,54 +3,53 @@
  "updated": "2026-12-17",
  "papers": [
   {
-   "uid": "arxiv:2612.22994",
-   "title": "Let Solvers Reason and Models Understand: Proof-Obligation-Guided Bridging",
-   "url": "https://arxiv.org/abs/2612.22994",
+   "uid": "arxiv:2612.26424",
+   "title": "Formally Verifying Signal's Security at the Machine-Code Level",
+   "url": "https://arxiv.org/abs/2612.26424",
    "authors": [
-    "Huan Sun",
-    "Zhongyu Huang",
-    "Chaozhou Li",
-    "Zhekai Chen",
-    "Youbang Sun",
-    "ChaoChao Lu",
-    "Xia Hu"
+    "Swarat Chaudhuri",
+    "Andrew Ferraiuolo",
+    "Anton Kovsharov",
+    "Tej Chajed",
+    "Sam Schlesinger",
+    "Karn Seth",
+    "Jonathan Katz",
+    "Charles Sutton",
+    "Pushmeet Kohli"
    ],
-   "label": "arXiv:2612.22994v1",
+   "label": "arXiv:2612.26424v1",
    "primary_category": "cs.AI",
    "date": "2026-12-17",
    "summary": {
-    "one_liner": "POGB is a neuro-symbolic method that keeps a grounding table linking formal predicates to their natural-language meanings, so an LLM can propose and judge semantic bridges when a symbolic solver hits an unresolved proof obligation, while the solver alone performs all logical reasoning.",
-    "plain": "Many systems turn a word problem into formal logic with a language model and then let a logic solver do the reasoning. This paper points out that related phrases can end up as unrelated symbols, so the solver gets stuck even though the translation looked correct. The proposed method keeps a record of what each symbol means in plain language and, when stuck, asks a language model to judge possible links between symbols; the paper reports that it performs better on diverse logical reasoning benchmarks.",
-    "why": "It addresses a specific failure mode of LLM-plus-solver pipelines: correct-looking translations that still cannot be reasoned over. The text claims a soundness proof and benchmark gains, but the abstract gives no figures, so the size of the improvement is unclear from this text alone.",
-    "background": "- Autoformalization: using a language model to translate natural-language statements into formal logical expressions.\n- Symbolic solver: a program that performs strict logical deduction on formal statements, such as a theorem prover or SAT/SMT-style solver.\n- Proof obligation: a sub-goal the solver must establish before it can finish a proof; here, one that cannot yet be resolved.\n- Predicate: a formal symbol standing for a property or relation (e.g., \"is a mammal\").\n- Soundness: the guarantee that the system never derives a conclusion that does not follow from the premises.\n- Neuro-symbolic: combining neural networks (flexible, language-aware) with symbolic logic (rigorous, but brittle to wording).",
+    "one_liner": "The paper introduces AlphaProof Code, a human-AI workflow that writes Lean specifications and has autonomous agents produce machine-checked proofs of security properties for the compiled Arm machine code of libsignal, Signal's reference cryptographic implementation.",
+    "plain": "Software that protects private messages is hard to prove correct, and checking it all the way down to the machine instructions the computer actually runs is harder still. This paper reports that people and AI agents together wrote formal rules for Signal's cryptographic library, and AI agents then produced proofs, checked by a computer, that the compiled code meets key security properties. The proofs run to about 4 million lines of Lean, a proof-checking language.",
+    "why": "The text claims these are the first security proofs for the unmodified compiled code of a widely deployed cryptographic implementation, which would matter for trust in secure messaging software. Whether the approach scales to other software is not shown by this text alone, so its wider significance remains an open question.",
+    "background": "- Formal verification: using mathematical logic to prove a program meets a precise specification, rather than only testing it.\n- Machine code: the low-level instructions a processor executes, produced by a compiler from human-written source code.\n- Lean: a proof assistant, a software tool in which mathematical and logical statements are written and checked by computer.\n- Specification: a precise statement of what the software is supposed to do, here written by humans with AI help.\n- libsignal: the reference implementation of the Signal messaging protocol's cryptography.\n- Arm semantics: a formal model of how Arm processor instructions behave, which the authors built as a reusable 15,000-line component.\n- Security properties: guarantees such as secrecy or integrity; the text does not list which specific properties were proved.",
     "difficulty": "research-level",
     "ai": true
    },
-   "abstract": "Neuro-symbolic approaches aim to combine the flexible language understanding of neural models with the rigorous reasoning of symbolic solvers. These approaches typically use a large language model (LLM) to translate the problem expressed in natural language (NL) into formal representations and a symbolic solver to reason over these representations. However, even when individual NL statements are faithfully formalized, their semantically related expressions may still be mapped to symbolically unrelated predicates, leading to failures in downstream symbolic reasoning. To overcome this challenge, we propose Proof-Obligation-Guided Bridging (POGB). During autoformalization, POGB maintains a grounding table that records the NL semantic grounding for each formal element. When the solver encounters an unresolved proof obligation, POGB identifies candidate semantic bridges and uses an LLM to evaluate them against the recorded grounding information, thereby recovering semantic relations missing from the formal representations. This design keeps all logical reasoning under the solver's control while restricting the LLM's role to autoformalization and the evaluation of candidate semantic bridges. By letting solvers reason and models understand, POGB leverages their complementary strengths to advance neuro-symbolic integration. Theoretical analysis proves the soundness of POGB, and extensive experiments on diverse logical reasoning benchmarks demonstrate its superior performance.",
+   "abstract": "Formal verification is an approach to software correctness in which one mathematically proves that a program satisfies a logical specification. While the method provides rigorous guarantees, it has historically been difficult to scale to real-world software. Here we show that advances in AI-based mathematical reasoning can help overcome this barrier. We introduce AlphaProof Code, a framework in which humans and AI agents collaborate on writing mathematical specifications in the Lean proof assistant, and autonomous agents write machine-checked proofs. We used AlphaProof Code to verify key security properties of the compiled machine code of libsignal, the reference implementation of the Signal messaging protocol. The proofs comprise about 4.0 million lines of Lean and rest on about 15,000 lines of human-vetted, Signal-specific specifications, alongside a reusable 15,000-line formalization of Arm machine-code semantics. These are the first security proofs for the unmodified compiled code of a widely deployed cryptographic implementation, and show that contemporary AI agents can verify real-world software down to machine code.",
    "source": "arxiv"
   },
   {
-   "uid": "arxiv:2612.24448",
-   "title": "Beyond the Diagram: Probing VLMs on Bangla Geometry",
-   "url": "https://arxiv.org/abs/2612.24448",
+   "uid": "arxiv:2612.25641",
+   "title": "FormalTraffic: Formalizing the Fundamentals of Traffic Flow Theory",
+   "url": "https://arxiv.org/abs/2612.25641",
    "authors": [
-    "Farihan Israq",
-    "Shatabdi Dutta Chowdhury",
-    "Mousumi Akter",
-    "Tanzima Hashem"
+    "Wissam Kontar"
    ],
-   "label": "arXiv:2612.24448v1",
-   "primary_category": "cs.CL",
+   "label": "arXiv:2612.25641v1",
+   "primary_category": "cs.AI",
    "date": "2026-12-17",
    "summary": {
-    "one_liner": "The paper introduces BanglaGeo, a 9,693-problem Bangla geometry benchmark with a 1,114-problem diagram-based subset (VisGeo), and evaluates eight open-source vision-language models under English and Bangla prompting with and without diagram text descriptions.",
-    "plain": "Many AI systems that read pictures and text are tested on geometry, but almost always in English or other widely spoken languages. This paper builds a large set of Bangla geometry problems, some of which need a diagram to solve, and checks how eight open-source models handle them. The authors find that models often reason better when instructed in English, that adding text descriptions of a diagram helps some models but not others, and that no single model leads on every task.",
-    "why": "It shows that math reasoning ability in AI does not carry over evenly across languages, which matters for fair tools in lower-resource languages. The text gives no evidence beyond these benchmark results, so its wider impact is uncertain.",
-    "background": "- Vision-language model (VLM): an AI system that takes both images and text as input and produces text.\n- Benchmark: a standard test set used to compare systems on the same questions.\n- Zero-shot prompting: asking a model a question with no worked examples first.\n- Chain-of-thought (CoT): asking the model to write out its reasoning step by step before answering.\n- Diagram-dependent problem: a question that cannot be answered from the words alone and needs the figure.\n- Human-annotated error analysis: people reviewing model answers and labeling the kinds of mistakes made.\n- Bangla: the language of Bangladesh and parts of India, with far fewer AI resources than English.",
-    "difficulty": "intermediate",
+    "one_liner": "FormalTraffic is a Lean 4 library that encodes the foundational definitions of traffic flow theory as machine-checkable formal statements, and the paper demonstrates AI-agent-assisted knowledge discovery on top of it.",
+    "plain": "This paper is about turning the basic ideas of traffic flow theory, the science of how cars move along roads, into a precise form that a computer can check step by step. The authors built a library in Lean 4, a software tool for writing and verifying mathematical proofs, where each concept is defined as the literature defines it, along with the conditions it must meet. They also show, through one example, how AI agents might use this library to help find new knowledge.",
+    "why": "Traffic theory builds on earlier results, so making its foundations machine-checkable could make later work easier to verify and extend. The text does not report concrete new traffic findings, so its practical payoff is still uncertain and rests on the example it describes.",
+    "background": "- Traffic flow theory: mathematical models of how vehicles move, interact and jam on roads, often using quantities like flow, density and speed.\n- Formal mathematics: writing statements and proofs in a strict language so that software can check every step.\n- Proof assistant (Lean 4): a programming language and checker for formal proofs, with a library of definitions and theorems built up over time.\n- AI agents in science: software systems that propose and test mathematical or theoretical claims with limited human guidance.\n- Machine-checkable theory: the idea that a scientific model is stated precisely enough that a computer can confirm its internal logic.",
+    "difficulty": "research-level",
     "ai": true
    },
-   "abstract": "Despite growing progress in evaluating vision-language models (VLMs) on geometric reasoning, their capabilities in Bangla remain largely unexplored. Existing geometry benchmarks predominantly target high-resource languages, while Bangla mathematical reasoning benchmarks focus on text-based arithmetic and algebra, leaving geometry, particularly diagram-dependent problems, unaddressed. To bridge this gap, we introduce BanglaGeo, a benchmark of 9,693 curriculum-aligned Bangla geometry problems across five topics and multiple task settings, including VisGeo, a subset of 1,114 diagram-based problems. We evaluate eight open-source VLMs using zero-shot and chain-of-thought (CoT) prompting in English and Bangla. On VisGeo, we compare diagrams, textual descriptions, and their combination, complemented by human-annotated error analysis across four dimensions. Our results reveal three key findings: English CoT outperforms Bangla CoT for most models, highlighting sensitivity to instruction language; textual diagram descriptions yield model-dependent gains, with limited benefits for models already proficient in visual interpretation; and no model dominates across all tasks, although Gemma-3 performs well on text-based tasks and achieves the highest overall human evaluation score.",
+   "abstract": "Traffic flow theory is a cumulative effort of scientific discovery, in which past theory is the fundamental building block of what follows it. Scientific discovery as a whole is moving from open-ended reasoning to formal mathematical reasoning, with proofs checked by machines. A theory-driven science can take part in this change, and expand with it, only if its scientific blocks are stated in a form that a machine can check. It is thus the intention of this work to transform the fundamentals of traffic flow theory into such a form. FormalTraffic is a library written in the Lean~4 proof assistant. Each concept is defined as the literature defines it, with the conditions it must satisfy. The paper introduces the framework at large, describes the library, and shows in an example how it can be leveraged for knowledge discovery assisted by AI agents.",
    "source": "arxiv"
   },
   {

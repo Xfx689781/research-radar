@@ -3,51 +3,48 @@
  "updated": "2026-12-17",
  "papers": [
   {
-   "uid": "arxiv:2612.24853",
-   "title": "How recurrent networks learn from many patterns: a forward-backward dynamical mean-field theory",
-   "url": "https://arxiv.org/abs/2612.24853",
+   "uid": "arxiv:2612.25896",
+   "title": "Learning spatiotemporal features of absorbing-state phase transitions with a CNN--Transformer network",
+   "url": "https://arxiv.org/abs/2612.25896",
    "authors": [
-    "Mauricio Diaz-Ortiz Jr",
-    "Christian Keup",
-    "Pietro Rotondo",
-    "Alessandro Ingrosso"
+    "Feng Gao",
+    "Jianmin Shen",
+    "Wei Li"
    ],
-   "label": "arXiv:2612.24853v1",
-   "primary_category": "cond-mat.dis-nn",
-   "date": "2026-12-17",
-   "summary": {
-    "one_liner": "A dynamical mean-field theory of Bayesian learning in recurrent networks trained on many patterns comparable in number to neurons, showing that learning reduces to a T-by-T covariance matrix via a forward-backward self-consistency, with exact results for linear units and a Gaussian-equivalence extension to nonlinear ones.",
-    "plain": "This paper studies how a network of connected artificial neurons, which feeds its own output back into itself over time, adjusts its internal connection strengths when it is trained on a large number of example sequences. The authors build a theory that works even when the number of examples is about the same as the number of neurons, a regime where earlier theories did not apply. Their main finding is that the whole learning process can be summarized by a single small matrix whose size depends only on the number of time steps, not on the number of examples.",
-    "why": "Many existing theories of learning assume far more neurons or far fewer training examples than real settings, so a theory covering the comparable-size regime fills a gap. The text reports that the theory predicts the learned low-rank structure and the generalization error, and that good generalization can occur without outlier eigenvalues in the weight spectrum; whether this matters for practical recurrent models is not established by the text.",
-    "background": "- Recurrent network: a network whose neurons feed back into each other across time steps, so its weights govern dynamics.\n- Bayesian learning: updating beliefs about the weights using training data, here yielding a posterior distribution over weights.\n- Mean-field theory: a method that replaces the many interacting parts of a large system with averaged, effective quantities.\n- Low-rank structure: a change in weights that can be described by only a few underlying directions.\n- Spectrum and outliers: the set of eigenvalues of a weight matrix; outliers are eigenvalues separated from the random bulk.\n- Generalization error: how badly the trained network performs on new, unseen data.\n- Gaussian equivalence: a technique that approximates a nonlinear network's behavior by a simpler linear-like model with matched statistics.",
-    "difficulty": "research-level",
-    "ai": true
-   },
-   "abstract": "Recurrent networks learn by reshaping the weights that govern their dynamics, and how they do so, when the number of training patterns is comparable to the number of neurons, has remained beyond the reach of existing theories. In this work, we develop a dynamical mean-field theory of Bayesian learning in this regime. For linear networks trained on sequences of T steps, learning is described by a single T x T matrix, the covariance of the readout weights carried backward through the dynamics, whose size does not depend on the number of patterns. This matrix is determined by a forward-backward self-consistency that balances the fit to the targets against the cost of generating these back-propagated readouts with the same recurrent weights at every step. Our theory explains how learning imprints a low-rank structure on the full-rank recurrent weights, predicts this structure together with the generalization error, and for linear units gives the exact distribution of this covariance at any finite number of neurons. Good generalization does not require outliers in the spectrum of the recurrent weights, since the learned time scales can also stay hidden in its random bulk. Further, through a Gaussian equivalence on the given training data, we extend the theory to nonlinear networks. Several earlier approaches to linear recurrent networks and to deep feedforward networks are recovered as special cases.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2612.22489",
-   "title": "Collective control of acidification in metabolically heterogeneous cell populations",
-   "url": "https://arxiv.org/abs/2612.22489",
-   "authors": [
-    "Daniele Carichini",
-    "Anna Paola Muntoni",
-    "Andrea De Martino",
-    "Enzo Marinari"
-   ],
-   "label": "arXiv:2612.22489v1",
+   "label": "arXiv:2612.25896v1",
    "primary_category": "cond-mat.stat-mech",
    "date": "2026-12-17",
    "summary": {
-    "one_liner": "A solvable mean-field model of a bacterial population in which fermenting cells excrete acid that respiring cells consume, showing a clean-versus-acidic transition, latent overflow, and acid-driven bistability.",
-    "plain": "Bacteria like E. coli often dump acid, such as acetate, into their surroundings even when oxygen is available, and other cells can later eat that acid. This paper builds a simplified mathematical model of a mixed population of acid-producing and acid-consuming cells. It finds two regimes: a clean state where the acid produced is eaten as fast as it is made, and an acidic state where consumption maxes out and acid builds up in the medium.",
-    "why": "It offers a theoretical account of why acid can pile up in a medium even when the population looks metabolically balanced, and the authors report that it reproduces several published E. coli datasets. The model is a theory-level study, so its relevance to real cultures rests on how well those comparisons hold, which the brief text does not detail.",
-    "background": "- Overflow metabolism: fast-growing cells ferment sugar into acids (acetate, lactate) even with oxygen present.\n- Respiration vs. fermentation: respiring cells use oxygen efficiently; fermenting cells produce acid less efficiently.\n- Mean-field model: a simplified model that treats each cell as seeing the average population state, making it analytically solvable.\n- Phase transition: a sharp switch between two qualitatively different states as a parameter changes.\n- Bistability and hysteresis: the system can sit in either of two stable states depending on its history.",
+    "one_liner": "A hybrid 1D CNN–Transformer network learns spatial patterns in each snapshot and temporal correlations across snapshots to locate critical densities of absorbing-state transitions in the Manna, CTTP, and conserved lattice gas models.",
+    "plain": "The paper looks at systems of simple particles on a line that, past a tipping point, fall into a frozen, inactive state where all motion stops. The authors trained a neural network on sequences of raw snapshots of these systems over time to estimate where that tipping point lies. They report estimated critical densities of 0.949564 (Manna) and 0.930219 (CTTP), and for the conserved lattice gas the estimates stay near its known exact value of 0.5.",
+    "why": "Locating tipping points from raw snapshots, without relying on hand-picked order parameters, is a general problem in nonequilibrium physics, so the approach may be of interest to people working on machine-learning methods for phase transitions. The text does not show how well the method generalizes beyond these three one-dimensional models.",
+    "background": "- Phase transition: a sudden change in a system's overall behavior at a threshold, like water freezing, here between an active and an inactive state.\n- Absorbing state: a configuration from which the system can never escape, such as no particles moving.\n- Critical density: the particle density at which the transition happens.\n- Finite-size scaling: a method that infers behavior of infinitely large systems from simulations of finite ones.\n- Convolutional neural network (CNN): a network that detects local spatial patterns in data, here within each snapshot.\n- Transformer: a network using self-attention to weigh relationships across a sequence, here across time steps.\n- Attention weights: numbers showing which time stages the network focuses on when making its prediction.",
     "difficulty": "research-level",
     "ai": true
    },
-   "abstract": "Fast-growing cells tend to excrete fermentation products like acetate or lactate even in the presence of oxygen, a phenomenon known as `overflow metabolism'. When the acids excreted by one cell can be taken up and respired by other cells, the environmental acid level reflects the balance of acid production and consumption within the population. We study a solvable mean-field model of a metabolically heterogeneous population in which fermenting cells excrete acid that respiring cells can consume. The population self-organizes in two distinct phases: a clean phase in which acid consumption matches supply, and an acidic phase in which consumption saturates and excess acid production accumulates in the environment. Heterogeneous populations can therefore display substantial latent overflow when the medium is clean. While the transition point is fixed by the mean cellular respiratory investment relative to the glycolytic drive, population density, uptake affinity, and metabolic heterogeneity control the sharpness of the transition, the amount of acid exchanged, and the relaxation rate of the acid level. Results are robust to several extensions and reproduce different empirical datasets characterizing overflow in Escherichia coli. Finally, we show that acid-driven repression of respiration can induce bistability and hysteresis at high density and/or acid toxicity.",
+   "abstract": "Identifying critical points of nonequilibrium phase transitions from the spatiotemporal evolution of microscopic configurations is an important problem in statistical physics. In this work, we propose a hybrid neural network combining a one-dimensional convolutional neural network (CNN) with a Transformer to investigate absorbing-state phase transitions in the one-dimensional fixed-energy Manna model, the conserved threshold transfer process (CTTP), and the conserved lattice gas (CLG). The network takes sequences of raw configurations sampled at discrete time steps as input. A multiscale CNN extracts spatial features from individual configurations, while the Transformer captures temporal correlations among different stages of the dynamical evolution through a self-attention mechanism. By combining neural network predictions with finite-size scaling analysis, we obtain critical densities of $\\zeta_c=0.949564$ and $\\zeta_c=0.930219$ for the Manna and CTTP models, respectively. For the CLG model, the estimated pseudocritical densities remain close to the exact critical density of $\\zeta_c=0.5$. Furthermore, an analysis of the attention weights for the Manna model reveals that the network assigns greater attention to later stages of the evolution in the subcritical and near-critical regimes than in the supercritical regime. These results demonstrate the potential of jointly learning spatial structures and temporal correlations for identifying critical points of absorbing-state phase transitions.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.26635",
+   "title": "Bose-Einstein-like condensation of fuel-limited swimmers in random landscapes",
+   "url": "https://arxiv.org/abs/2612.26635",
+   "authors": [
+    "Jonas Berx",
+    "Mathias S. Heltberg"
+   ],
+   "label": "arXiv:2612.26635v1",
+   "primary_category": "cond-mat.stat-mech",
+   "date": "2026-12-17",
+   "summary": {
+    "one_liner": "A theoretical and simulation study showing that catalytic swimmers sharing a limited fuel supply form a Bose-Einstein-like condensate at the bottom of a potential, with closed-form phase boundaries for flat and disordered landscapes.",
+    "plain": "The paper studies tiny self-propelled particles that all draw on one shared pool of fuel. When the fuel near a group runs out, extra particles stop moving and pile up in the lowest spot of their surroundings, a bit like particles crowding into the same quantum state. The authors derive where this pile-up begins for a flat surface and for a bumpy, randomly shaped one, and check the predictions with computer simulations.</plain>\n<parameter name=\"why\">The work offers an explicit mechanism, fuel conservation, for the \"diffusivity edge\" that earlier active-matter models assumed, which may help explain condensation in other driven systems. Its real-world reach beyond the simulated model is not established by the text.</plain>\n<parameter name=\"background\">- Active matter: systems of self-propelled units (such as catalytic micro-swimmers) that consume energy to move.\n- Diffusivity: how quickly particles spread out; here it drops to zero above a critical density.\n- Bose-Einstein condensation: a quantum effect where many particles settle into the same lowest-energy state; this paper describes a classical analogy.\n- External potential: an energy landscape (like hills and valleys) that pushes particles toward low points.\n- Quenched disorder: a fixed random landscape that does not change over time.\n- Effective temperature: a measure of how strongly random motion shakes the particles.\n- Phase boundary: the set of conditions (fuel level, temperature) where the behavior changes sharply.</plain>\n<parameter name=\"difficulty\">research-level",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": true
+   },
+   "abstract": "Active matter with a collective diffusivity that vanishes above a critical density can undergo a condensation transition in an external potential, formally akin to Bose-Einstein condensation. However, the physical origin of such diffusivity edges and their consequences in disordered landscapes remain poorly understood. Here, we show that a diffusivity edge emerges naturally from fuel conservation in catalytic swimmers powered by a shared fuel source: the active flux saturates when the local fuel supply is exhausted, forcing excess swimmers to stall and accumulate in a condensate at the global potential minimum. For a flat landscape, we derive the condensation phase boundary in the plane of fuel concentration and effective temperature in closed form. In a landscape with quenched disorder, we obtain the gas capacity exactly, revealing a random condensation threshold with a distinct fuel-scaling law. We further show that condensates exchange swimmers at a fuel-limited rate independent of their masses. Explicit particle simulations incorporating a dynamical fuel field confirm all predictions without fit parameters.",
    "source": "arxiv"
   },
   {

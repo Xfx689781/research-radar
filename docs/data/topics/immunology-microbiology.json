@@ -3,6 +3,32 @@
  "updated": "2026-12-17",
  "papers": [
   {
+   "uid": "biorxiv:10.64898/2026.12.15.774343",
+   "title": "An antibacterial drug sustains antiviral immune responses through Tlr3 signaling",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.15.774343v1",
+   "authors": [
+    "Young, H. J.",
+    "Hubbard, N. W.",
+    "Bressler, N. M.",
+    "Janik, A.",
+    "Roh-Johnson, M.",
+    "Elde, N. C."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.12.15.774343 v1",
+   "primary_category": "immunology",
+   "date": "2026-12-17",
+   "summary": {
+    "one_liner": "A zebrafish reporter screen of a drug library identifies dequalinium chloride, an antibacterial compound, which prolongs interferon-stimulated antiviral gene expression in larvae via a TLR3–TRIF–TBK1 pathway and appears to involve release of mitochondrial double-stranded RNA.",
+    "plain": "Researchers wanted to find drugs that boost the body's antiviral defenses, and tested many compounds in live zebrafish larvae rather than only in cell cultures. They found that dequalinium chloride, an existing antibacterial drug, kept antiviral immune genes switched on for about three days, while common immune triggers faded within roughly 12 hours. Treated larvae also had lower levels of a zebrafish picornavirus.",
+    "why": "It shows that screening drugs in a whole living animal can reveal effects that cell-culture screens might miss, and it proposes an unexpected link between an antibacterial drug and mitochondrial signals that drive antiviral responses. The text does not establish whether this would translate to mammals or humans, so that remains an open question.",
+    "background": "- Interferons are signaling proteins that alert cells to viruses and switch on \"interferon-stimulated genes\" that resist infection.\n- Zebrafish larvae are transparent and were engineered to glow green (GFP) when interferon signaling is active, so drug effects can be seen in the whole animal.\n- Toll-like receptor 3 (TLR3) and the adaptor TRIF are sensors and relay proteins that detect viral-like RNA and trigger interferon production; TBK1 is a kinase in that relay.\n- JAK-STAT is the chain of signaling steps cells use to respond to interferons.\n- Mitochondria contain their own DNA and RNA; when cells are damaged, these can leak out and be mistaken for viral material by immune sensors.\n- Picornaviruses are a family of small RNA viruses that includes many human pathogens such as poliovirus and rhinoviruses.\n- The text is an abstract-level summary; methods, doses, and effect sizes are not given here.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "High throughput drug screens play a vital role for discovering immune modulatory compounds but are typically performed in cultured cells that lack the complexity of whole animals. To better capture the complexity of infection biology with mucosal barriers, diverse cell types, and immune effectors in high-throughput screens of small molecules, we engineered zebrafish to express GFP in response to interferon signaling. Our screen of the Prestwick Chemical Library identified the quaternary ammonium cation, dequalinium chloride (DEQ) as a potent activator of systemic immunity as judged by extensive GFP signal in various tissues. Larvae treated with DEQ sustained elevated levels of interferon stimulated gene expression for three days following treatment, in contrast to the stimulation of pattern recognition receptors with known agonists that induce transcriptional responses that resolve around 12 hours. Pre-treatment with DEQ reduces zebrafish picornavirus 1 levels in larval zebrafish through canonical Janus Kinase - Signal Transducers and Activation of Transcription (JAK-STAT) signaling. The interferon response induced by DEQ depends on toll-like receptor 3 (TLR3), TIR domain-containing adaptor-inducing interferon-{beta} (Trif), and Tank binding kinase (Tbk) 1. Muted immune responses in cells lacking mitochondrial nucleic acids suggest that DEQ induces release of mitochondrial double-stranded RNA from damaged cells following DEQ treatment. These results highlight the value of organism-based drug screens and suggest an intriguing link between antibacterial compounds and mitochondrial based immune responses for extended courses of antiviral immune stimulation.",
+   "source": "biorxiv"
+  },
+  {
    "uid": "biorxiv:10.64898/2026.12.16.773191",
    "title": "A scalable cell line-derived MVA vaccine induces robust immunogenicity and confers protection against monkeypox virus in preclinical models",
    "url": "https://www.biorxiv.org/content/10.64898/2026.12.16.773191v1",
@@ -23,44 +49,14 @@
    "primary_category": "immunology",
    "date": "2026-12-17",
    "summary": {
-    "one_liner": "Preclinical study comparing an MVA-based vaccine (TG-MVA_CL) made in a continuous avian AGE1.CR.pIX cell line against a chicken-embryo-fibroblast-made version and the licensed MVA-BN vaccine, for immunogenicity, protection against mpox virus clade Ia in mice and non-human primates, and safety.",
-    "plain": "Mpox has returned as a recurring public health threat, and smallpox preparedness still matters. This study asks whether a vaccine made in a continuous cell line, which can be easier to scale up and cheaper to produce than the traditional chicken-embryo cells, works as well as the conventional version. The authors report that in mice and monkeys the cell-line vaccine produced similar antibody and T-cell responses, similar protection against mpox virus, and a comparable safety profile.",
-    "why": "A manufacturing route that is scalable and less dependent on fertilised eggs could matter for how many doses can be made during an outbreak or for stockpiling. The text reports only preclinical (animal) data, so it does not by itself show how the vaccine performs in people.",
-    "background": "- Mpox (monkeypox) is a viral disease related to smallpox; clade Ia is one of its viral lineages.\n- MVA (Modified Vaccinia Ankara) is a weakened relative of vaccinia virus used as a smallpox/mpox vaccine; MVA-BN is the licensed version named here.\n- Vaccines are grown in living cells; traditional MVA uses chicken embryo fibroblasts (cells from chick embryos), while this study uses a continuous avian cell line that can be grown in large, consistent batches.\n- Neutralizing antibodies block a virus from infecting cells; T-cell responses are another arm of immunity.\n- Preclinical means tested in animals (mice, non-human primates) before human trials.",
+    "one_liner": "Preclinical study comparing an MVA vaccine made in a continuous avian cell line (TG-MVA_CL) with the same vaccine made in primary chicken embryo fibroblasts and with licensed MVA-BN, testing immunogenicity, protection against clade Ia monkeypox virus in mice and non-human primates, and safety.",
+    "plain": "Mpox has returned as a recurring public health threat, and smallpox vaccine stockpiles remain a concern. This study asks whether a vaccine based on the modified vaccinia Ankara virus can be grown in a continuous cell line, which would be easier to scale up than the chicken-embryo cells traditionally used. The authors report that the cell-line version produced immune responses, protection, and safety comparable to the chicken-cell version and to the licensed MVA-BN vaccine, in mice and monkeys.",
+    "why": "Vaccine manufacturing capacity limits how quickly doses can reach people during outbreaks, so a production method that is scalable and cost-effective could matter for mpox and smallpox preparedness. The text reports comparability between production methods in animal models only; it does not show human results, so the practical impact remains to be tested in clinical trials.",
+    "background": "- Mpox (monkeypox) is a viral disease related to smallpox; clade Ia is one of its more severe lineages.\n- MVA (modified vaccinia Ankara) is a weakened, non-replicating relative of the vaccinia virus used as a vaccine platform; MVA-BN is a licensed version.\n- Vaccines are grown in host cells; traditional MVA uses primary chicken embryo fibroblasts, which are hard to scale. A continuous cell line (AGE1.CR.pIX) can be grown indefinitely in culture.\n- Neutralizing antibodies block viral entry; T-cell responses help clear infected cells. Both are measured as markers of vaccine immunogenicity.\n- Preclinical models: BALB/c and CAST/Ei mice, and non-human primates (NHP), used before human trials.\n- Comparability claims rest on animal data; manufacturing equivalence and human safety need separate evidence.",
     "difficulty": "research-level",
     "ai": true
    },
    "abstract": "The resurgence of mpox as a recurring public health threat and the persistent biodefence needs related to smallpox highlight the importance of scalable and cost-effective manufacturing platforms for vaccines against orthopoxviruses. Here, we evaluated TG-MVA_CL, a Modified Vaccinia Ankara (MVA) vaccine produced using the continuous avian AGE1.CR.pIX cell line, and compared its immunogenicity, efficacy, and safety with a conventional chicken embryo fibroblast (CEF) -produced counterpart (TG-MVA_CEF) and the licensed MVA-BN vaccine in preclinical models. In BALB/c mice all three vaccines developed similar levels of vaccinia virus (VACV)-specific neutralizing antibodies (Nab) and T-cells response. The vaccines induced comparable protection against a highly pathogenic monkeypox virus (MPXV) clade Ia in lethal challenge models in CAST/Ei mice and non-human primates (NHP). In NHP, all vaccinated animals exhibited markedly attenuated systemic viral burden in blood, a reduced number of lesions and developed broad and comparable vaccine-induced neutralizing and binding antibody responses against VACV and MPXV antigens as well as cellular immune response. Safety assessments, including clinical observations, local reactogenicity, hematology, and serum biochemistry, demonstrated a favorable and comparable safety profile across the three MVA-based vaccines, regardless of the manufacturing platform. Collectively, these findings demonstrate that transition of TG-MVA manufacturing to the AGE1.CR.pIX cell line preserves the immunogenicity, protective efficacy, and safety profile of the vaccine while providing a scalable production platform to support future mpox and smallpox preparedness.",
-   "source": "biorxiv"
-  },
-  {
-   "uid": "biorxiv:10.64898/2026.12.14.773579",
-   "title": "High precision and frequency dietary intake and microbiome data from hematopoietic cell transplantation patients",
-   "url": "https://www.biorxiv.org/content/10.64898/2026.12.14.773579v1",
-   "authors": [
-    "Jogia, W.",
-    "Dai, A.",
-    "Baichoo, M.",
-    "Waters, N. R.",
-    "Perales, M.-A.",
-    "Adintori, P. A.",
-    "Jenq, R. R.",
-    "van den Brink, M. R. M.",
-    "Peled, J. U.",
-    "Schluter, J."
-   ],
-   "label": "bioRxiv doi:10.64898/2026.12.14.773579 v1",
-   "primary_category": "microbiology",
-   "date": "2026-12-17",
-   "summary": {
-    "one_liner": "A dataset pairing precisely recorded inpatient meal histories (9,419 meals, 622 food items, 173 patients) with 1,009 stool samples (320 also shotgun-sequenced) from people undergoing hematopoietic cell transplantation, with derived microbiome and nutrient tables.",
-    "plain": "Researchers followed patients in a hospital who were receiving a bone marrow or stem cell transplant, and recorded exactly what they ate under close supervision. They also collected many stool samples over time and analyzed the gut bacteria in them. The paper releases these linked diet and microbiome records so other scientists can study how food and medicines relate to gut microbes.",
-    "why": "Diet is a major known influence on gut bacteria, but studies have struggled to measure it accurately over time; this dataset is designed to address that gap. Its main value is as a shared resource for testing diet and diet-drug effects on microbes in patients whose gut communities change quickly, though the text itself does not report new findings about those effects.",
-    "background": "- Gut microbiome: the community of bacteria living in the intestines, measured here from stool samples.\n- 16S rRNA sequencing: a common, cheaper method that identifies which bacterial groups are present; shotgun metagenomics sequences all the DNA in a sample and gives more detail.\n- Hematopoietic cell transplantation: a treatment replacing a patient's blood-forming cells, often for blood cancers; patients are hospitalized and their diet and drugs are tightly controlled.\n- Diet categorization schemes: What We Eat in America and the Food and Nutrient Database for Dietary Studies, which group foods and estimate nutrient content.\n- Relative abundance and diversity: how much of each bacterial type is present and how varied the community is.\n- Replication rate: how fast bacteria are dividing, inferred from sequencing data.",
-    "difficulty": "intermediate",
-    "ai": true
-   },
-   "abstract": "Diet is a well-appreciated source of variance in human gut microbiome compositions, yet quantification of diet-microbiome associations is limited in part by a lack of longitudinal, high-resolution datasets with precisely recorded meal information. Here, we provide dietary records and longitudinal microbiome samples from inpatients undergoing hematopoietic cell transplantation under close supervision. The data comprise 9,419 meals, representing 40,702 consumption events of 622 food items by 173 patients, together with 1,009 stool samples sequenced with 16S rRNA gene sequencing, 320 of which were also sequenced with shotgun metagenomics. We categorized eaten foods by two schemes: What We Eat in America and the Food and Nutrient Database for Dietary Studies, the latter of which imputes macro- and micronutrient content for each food item. We provide tables of microbiome samples including diversity metrics, relative abundance, metabolic pathway analysis, and inferred in situ replication rates, as well as patient metadata including medication exposures. Finally, we provide examples of how these data may be analyzed, enabling investigators to study diet and diet-drug interactions with microbial compositions in highly dynamic microbiomes of HCT patients.",
    "source": "biorxiv"
   },
   {

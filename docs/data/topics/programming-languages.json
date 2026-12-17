@@ -3,53 +3,46 @@
  "updated": "2026-12-17",
  "papers": [
   {
-   "uid": "arxiv:2612.24169",
-   "title": "PL-Bench: Can LLM Agents Construct Mechanized Proofs of Type System Metatheory?",
-   "url": "https://arxiv.org/abs/2612.24169",
+   "uid": "arxiv:2612.26414",
+   "title": "Graph-Based Representation and Similarity Matching of C Programs with ACSL Specifications",
+   "url": "https://arxiv.org/abs/2612.26414",
    "authors": [
-    "Zihao Zhang",
-    "Yi Fang",
-    "Siyuan He",
-    "Songlin Jia",
-    "Qianchuan Ye",
-    "Yuan Yao",
-    "Zhe Zhou",
-    "Tao Xie"
+    "Arshad Beg"
    ],
-   "label": "arXiv:2612.24169v1",
-   "primary_category": "cs.PL",
-   "date": "2026-12-17",
-   "summary": {
-    "one_liner": "PL-Bench is a benchmark of 100 tasks (145 theorems) drawn from Rocq artifacts of type-system papers, testing whether LLM agents can produce mechanized proofs of type-system metatheory within five hours per task.",
-    "plain": "This paper asks whether AI agents can write the formal, machine-checked proofs that computer scientists use to show a programming language's type rules behave correctly. The authors built a set of 100 such proof tasks from published research and reported that four of five tested agents solved at least 90 of them, with the top agent solving 99. They also report that the agents' proofs were often shorter than the original authors' proofs.",
-    "why": "It is a concrete, reproducible test of AI on formal verification of programming languages, a field where proofs are slow to write by hand. The results are self-reported by the authors on their own benchmark, so how far they generalize beyond these tasks is open; the release of tasks and code lets others check.",
-    "background": "- Type system: the set of rules a programming language uses to check that a program's pieces fit together before it runs.\n- Metatheory: proofs about the type system itself, such as \"well-typed programs do not go wrong\" (type safety).\n- Proof assistant (Rocq, Lean 4, Isabelle/HOL): software that checks every step of a formal proof mechanically, so a proof either passes or fails.\n- Mechanized proof: a proof written in such a tool and verified by the computer rather than by reading.\n- Variable-binding encodings (locally nameless, de Bruijn indices): different ways to represent variables in program syntax, which affect how hard proofs are to write.\n- LLM agent: a language model that works through multi-step tasks, such as writing and running proof code, with tools.",
-    "difficulty": "research-level",
-    "ai": true
-   },
-   "abstract": "Large language model (LLM) agents can assist mathematical research, but their ability to prove theorems about programming language type systems is less well understood. Mathematics competitions and well-known open problems provide common benchmarks for evaluating agents. Type-system research lacks a similarly established collection of proof problems. We introduce PL-Bench, a benchmark of 100 tasks covering 145 theorems drawn from the Rocq artifacts of type-system papers published over the past decade. Each task supplies the authors' definitions and theorem statements and requires mechanized proofs. The tasks range from type safety to the correctness of algorithms used in proof-assistant kernels. With five hours per task, four of five agents solved at least 90 tasks, and GPT-6.2 Astra solved 99. Each of these four agents used fewer lines of proof code than the original authors on over 80% of its solved tasks. GPT-6.2 Sol solved more tasks in Rocq and Lean 4 than in Isabelle/HOL. Across five variable-binding encodings in Rocq, Sol generally found proofs fastest with the locally nameless representation or de Bruijn indices. These results show that once researchers specify a type system and its intended properties, they can delegate most of the formal proof work to leading LLM agents. We release the benchmark tasks and evaluation code at https://github.com/zzhisthebest/PL-Benchmark.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2612.24854",
-   "title": "Some Rude Prompts Beat Polite Ones After Retries in Multilingual Code Generation and Repair",
-   "url": "https://arxiv.org/abs/2612.24854",
-   "authors": [
-    "Saman Sarker Joy",
-    "Cleo Sarker"
-   ],
-   "label": "arXiv:2612.24854v1",
+   "label": "arXiv:2612.26414v1",
    "primary_category": "cs.SE",
    "date": "2026-12-17",
    "summary": {
-    "one_liner": "An empirical study of how the politeness or rudeness of prompts in four South Asian languages affects code generation and repair by five language models on 250 MBPP Python tasks, measured across up to ten attempts.",
-    "plain": "Researchers asked AI models to write or fix short Python programs, using requests phrased with different levels of politeness in Bengali, Hindi, Nepali and Urdu. They gave each model up to ten tries to produce code that passed all the tests. Polite requests did somewhat better than blunt or hostile ones by the tenth try, though the size of the effect varied by model and language.",
-    "why": "Prompt wording can change how well AI coding tools perform, and that matters for non-English speakers who rely on these tools. The text does not say how far the findings generalize beyond these five models, four languages, and this benchmark, so the wider significance is uncertain.",
-    "background": "- MBPP (Mostly Basic Python Problems): a public set of short programming tasks used to test whether AI-written code works.\n- Code generation vs. repair: writing a program from a description, versus fixing a broken one.\n- Prompt: the text instruction given to an AI model.\n- Retries / attempts: the model gets another chance after failing; the paper counts success by attempt ten.\n- Percentage points: the difference between two percentages (e.g., 94.8% minus 90.4% is 4.4 points).\n- Baseline gaps: the first-attempt results are compared with later ones; retries narrowed some gaps.",
+    "one_liner": "The paper presents a pipeline that turns C programs with ACSL specifications into typed, attributed graphs by combining abstract syntax tree parsing with SentenceTransformer-based semantic embeddings, as a groundwork step toward similarity matching for reusing verification artifacts.",
+    "plain": "Software teams that prove programs correct write extra notes (specifications) saying what the code should do, and reusing those proofs across similar programs is hard to do by hand. This paper describes a way to convert a C program and its notes into a labeled network diagram that records both how the code is built and what the notes mean. The authors report that these diagrams can be built consistently across different languages and note styles, but the text does not give detailed measurements of this.",
+    "why": "Reusing verification work could make formal proofs of software cheaper to maintain, so the graph representation is a plausible foundation for that goal. The text frames this as an early step; it does not show that the later matching or reuse steps work, so its practical impact is still unclear.",
+    "background": "- C: a widely used programming language for low-level software.\n- ACSL (ANSI/ISO C Specification Language): a notation for writing formal specifications (logical conditions such as preconditions and invariants) as comments in C code.\n- Formal verification: using mathematical reasoning to prove that a program meets its specification.\n- Abstract syntax tree (AST): a tree showing the grammatical structure of source code.\n- Graph representation: encoding a program as nodes and edges, with labels (types) and extra information (attributes).\n- Semantic embedding: converting text into numeric vectors that capture meaning; SentenceTransformer is a common tool for this.\n- Approximate graph matching: finding graphs that are similar but not identical.",
     "difficulty": "research-level",
     "ai": true
    },
-   "abstract": "We test how prompt tone affects code generation and repair on 250 Mostly Basic Python Problems (MBPP). MBPP-SA-Tone gives each task eight phrasings in Bengali, Hindi, Nepali and Urdu. Five models see one example and have up to ten attempts to pass the full test suite. By attempt ten, polite requests led blunt or hostile requests by 1.14 percentage points on average. The politest request led the rudest by 5.8 points for Qwen3 in Urdu. The rudest finished ahead in four of five Hindi comparisons. Hindi GLM-4.6 tied on the first attempt and finished at 94.8% with the rudest request and 90.4% with the politest. Retries also narrowed some gaps. Mistral Nemotron's 6.4-point first-attempt advantage for the politest request in Nepali fell to 4.0 points.",
+   "abstract": "Reusing verification artifacts requires identifying structural and semantic similarities across programs and their specifications. In this paper, we focus on graph construction as a foundational step toward this goal. We present a pipeline that converts imperative programs and their annotations into typed, attributed graphs. Our experiments cover dataset including C with ACSL annotations. The pipeline integrates abstract syntax tree parsing with semantic embeddings derived from SentenceTransformer model. This enables the generation of graph representations that capture both structural relationships and semantic context. Our results show that consistent graph representations can be constructed across different languages and annotation styles. This work provides a practical basis for future steps in semantic enrichment and approximate graph matching for scalable verification artifact reuse.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.25996",
+   "title": "Software Engineering 3.0: A Specification-Driven Agentic Engineering Paradigm",
+   "url": "https://arxiv.org/abs/2612.25996",
+   "authors": [
+    "Shaomin Zhu",
+    "Chunrong Fang"
+   ],
+   "label": "arXiv:2612.25996v1",
+   "primary_category": "cs.SE",
+   "date": "2026-12-17",
+   "summary": {
+    "one_liner": "Proposes \"Software Engineering 3.0,\" a conceptual framework for AI-agent-driven software development built on specifications, controlled agent execution, and verifiable evidence, plus a planned empirical protocol to test it.",
+    "plain": "Software tools now use AI agents that write and change code with little human direction, but finishing a task does not show the agent understood the system or left trustworthy proof of its work. This paper proposes a new way of organizing that work: start from written specifications, let agents carry out delegated steps, keep humans in charge of decisions, and require checkable evidence for quality. It describes the framework and a research plan for testing it, but it does not report measured results.",
+    "why": "As AI agents take on more of software development, there is a practical question of how to judge whether their output is correct, maintainable, and accountable. The paper connects to ongoing work on agent-based coding, specification-driven development, and AI risk governance, though the text alone does not show how widely this framework would be adopted.",
+    "background": "- Large language model (LLM): an AI system trained on text that can generate and edit code.\n- Agent: an AI system that takes multi-step actions, such as running tools or editing files, rather than answering a single prompt.\n- Specification: a precise written statement of what a system should do and what constraints it must respect.\n- Repository-level task: a change that spans a whole software project, not a single function.\n- Verification and evidence: tests, checks, and records that show whether an output meets its requirements.\n- Embedded software: programs that control physical devices such as cars, appliances, or sensors.\n- Proposal status: the paper is a conceptual framework; its effectiveness is stated to be an open empirical question.",
+    "difficulty": "intermediate",
+    "ai": true
+   },
+   "abstract": "Large language models (LLMs) and tool-using agents are changing software development from human-directed code production toward delegated, multi-step engineering execution. Yet repository-level task success does not by itself establish that an agent has understood the intended system, respected engineering constraints, produced maintainable artifacts, or generated trustworthy evidence. This paper proposes Software Engineering 3.0 (SE 3.0), a specification-driven agentic engineering paradigm that integrates the quality of engineering inputs, the control of agent execution, and the assurance of engineering outputs. Its central principle is: specifications provide the engineering basis; agents perform delegated execution; humans retain decision authority and accountability; and verifiable evidence supports quality decisions. We introduce three complementary engineering disciplines: Spec Engineering, Harness Engineering, and Quality Engineering, supported by a shared Engineering Cognition System (ECS). We define a minimal engineering meta-model that connects intent, specifications, constraints, tasks, agents, execution episodes, artifacts, verification obligations, evidence, risks, and decisions. We distinguish this architecture from prior work on repository-level agents, multi-agent software development, specification-driven development, agent harnesses, software supply-chain provenance, and AI risk governance. We further specify an end-to-end lifecycle, quality-gate semantics, human-led organizational arrangements, and testable research propositions. Finally, we present a pre-registerable empirical research protocol using embedded-software repositories, with controlled comparisons, factorial ablations, fault injection, and artifact-level evaluation. SE 3.0 is proposed as an integrative conceptual framework; its effectiveness remains an empirical question rather than an established result.",
    "source": "arxiv"
   },
   {

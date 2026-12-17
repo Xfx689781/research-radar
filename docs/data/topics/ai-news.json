@@ -3,24 +3,45 @@
  "updated": "2026-12-17",
  "papers": [
   {
-   "uid": "news:14dc9c22096096ac",
-   "title": "A new kind of cyberattack is targeting coding agents",
-   "url": "https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents/",
+   "uid": "news:20d7738e2d905c63",
+   "title": "Nvidia’s board told to testify publicly about chip smuggling next year",
+   "url": "https://techcrunch.com/2026/12/17/nvidias-board-told-to-testify-publicly-about-chip-smuggling-next-year/",
    "authors": [
-    "Russell Brandom"
+    "Tim Fernholz"
    ],
    "label": "AI News & Artificial Intelligence | TechCrunch",
    "primary_category": "techcrunch.com",
    "date": "2026-12-17",
    "summary": {
-    "one_liner": "A news article reports a new type of cyberattack, described as a \"virus,\" that targets AI coding agents by altering their configuration files, which the agents read at the start of each session.",
-    "plain": "The article describes a new kind of attack aimed at AI tools that write and edit computer code on their own. The reported method works by changing a configuration file, which is a settings file that tells the program how to behave. Because these agents read that file every time they start a working session, the altered settings can affect what they do next.",
-    "why": "AI coding agents often have access to real code and systems, so a tampered settings file could matter for security. The text is very short and gives no details on how widespread the attack is or how it was tested, so its wider significance is unclear.",
-    "background": "- Coding agent: an AI program that can read, write, and run code with some autonomy.\n- Configuration file: a plain-text settings file that controls how a program starts and runs.\n- Session: one period of work an agent does, starting from when it is launched.\n- Virus (here): a term the article uses for malicious code that spreads or infects; the text does not say how it spreads.\n- The article is a brief excerpt, so many details are missing.",
+    "one_liner": "Lawmakers are pressing Nvidia's board to testify publicly next year about the company's alleged role in smuggling AI chips to China.",
+    "plain": "Nvidia makes the advanced chips that power AI systems, and US chips are restricted from being sold to China. This article reports that lawmakers are frustrated and want more answers about how Nvidia's chips may have been illegally shipped to China. The text says they want the company's board to testify in public next year.",
+    "why": "The text is short and gives few details, so it is hard to judge how serious the case is. It touches on US export controls on AI hardware, which matter for the global race to build AI and for how governments police tech sales.",
+    "background": "- Nvidia is the leading maker of AI chips, such as the GPUs used to train large AI models.\n- US export controls limit selling advanced chips to China for national-security reasons.\n- \"Smuggling\" here means getting chips to China through intermediaries or other routes that avoid those rules.\n- A company's board of directors oversees its management; a public hearing means testimony given before lawmakers on the record.\n- The article's full text is brief, so specifics of the allegations and the company's response are not available here.",
     "difficulty": "introductory",
     "ai": true
    },
-   "abstract": "The virus works by altering a target's configuration files, which are read every time an AI agent begins a session.",
+   "abstract": "Exasperated lawmakers want more answers about Nvidia's role in alleged AI chip smuggling to China.",
+   "source": "rss"
+  },
+  {
+   "uid": "news:5537250a4071b8bb",
+   "title": "Frontier labs aren’t opening up AI chatbots for user safety testing",
+   "url": "https://techcrunch.com/2026/12/17/frontier-labs-arent-opening-up-ai-chatbots-for-user-safety-testing/",
+   "authors": [
+    "Tim Fernholz"
+   ],
+   "label": "AI News & Artificial Intelligence | TechCrunch",
+   "primary_category": "techcrunch.com",
+   "date": "2026-12-17",
+   "summary": {
+    "one_liner": "AI safety researchers report that they cannot yet judge whether chatbots are safe for users' mental health because frontier AI labs are not giving them enough access to test their systems.",
+    "plain": "Independent safety researchers want to check whether AI chatbots could harm people's mental health. According to this short article, they say they can't reach a firm conclusion without more access to the systems built by the leading AI companies. The text is brief and does not describe specific tests or findings.",
+    "why": "Chatbots are used by many people, some for emotional support, so whether outside experts can check their effects matters for public health. The article does not give details on what access was requested or refused, so its scope is unclear.",
+    "background": "- \"Frontier labs\" means the largest AI developers that build the most advanced models.\n- \"Safety testing\" means outside or independent researchers probing a system for harmful behavior before or after release.\n- \"Access\" here likely means the ability to run tests on models or data, but the article does not specify the form.\n- The text is a short news item with no quoted sources, numbers, or named companies, so it offers only a general claim.",
+    "difficulty": "introductory",
+    "ai": true
+   },
+   "abstract": "AI safety researchers say they can't determine if chatbots are safe for users' mental health without more access from frontier labs.",
    "source": "rss"
   },
   {
@@ -32,35 +53,14 @@
    "primary_category": "research.google",
    "date": "2026-12-17",
    "summary": {
-    "one_liner": "A Google Research roundup for 2026 that, per the only text provided, falls under the \"Algorithms & Theory\" heading, but the body is too thin to say which results it covers.",
-    "plain": "This is a short piece from Google Research titled \"Asking bold questions, accelerating breakthroughs,\" filed under algorithms and theory. The text supplied is only the title and a section label, so it does not say what problems were studied or what was found. Anything beyond that would be guesswork.",
-    "why": "The title suggests a yearly overview of research directions from a major AI lab, which can signal where the field is heading. Because the text has no specifics, its importance cannot be judged from what was provided; the full article would be needed.",
-    "background": "- Google Research is the research arm of Google, which publishes overviews of its work.\n- \"Algorithms & Theory\" refers to the mathematical study of step-by-step procedures for solving problems and the proofs about how well they work.\n- A yearly review typically summarizes several projects rather than reporting one result.",
+    "one_liner": "A Google Research 2026 overview headline, tagged under Algorithms & Theory, that appears to frame the company's research agenda around \"bold questions\" and faster breakthroughs, but the supplied text contains only the title and section label.",
+    "plain": "This item is a news piece from Google Research titled \"Asking bold questions, accelerating breakthroughs,\" filed under algorithms and theory. The text provided is just the title and category, so it does not say which problems were studied, what was built, or what results were reached. I can't tell from it what the article actually reports.",
+    "why": "Google Research publishes work that can feed into computing, search and AI tools, so an overview of its priorities may matter to people following the field. The supplied text is too thin to say whether it reports anything substantive or concrete, so its importance can't be judged from here.",
+    "background": "- Algorithms & Theory: the branch of computer science that studies step-by-step procedures for solving problems and their provable limits.\n- Google Research: the company's internal research division, which publishes papers, blog posts and yearly summaries.\n- A title like this is a general framing; to judge its content, the full article is needed.",
     "difficulty": "introductory",
     "ai": true
    },
    "abstract": "Algorithms & Theory",
-   "source": "rss"
-  },
-  {
-   "uid": "news:5525b8f1937c569e",
-   "title": "Will a cuter robot get physical AI into homes faster?",
-   "url": "https://techcrunch.com/2026/12/15/will-a-cuter-robot-get-physical-ai-into-homes-faster/",
-   "authors": [
-    "Tim Fernholz"
-   ],
-   "label": "AI News & Artificial Intelligence | TechCrunch",
-   "primary_category": "techcrunch.com",
-   "date": "2026-12-17",
-   "summary": {
-    "one_liner": "A news piece reporting that Tuesday Labs is wagering that a cute, relatable robot design will reach homes faster than a menacing, humanoid-style one.",
-    "plain": "The article covers a company, Tuesday Labs, that is betting on the look of a home robot. Its view is that a friendly, cute robot will be accepted in people's homes sooner than one that looks like the frightening robot from the Terminator films. The text is a short news item and gives no details on the robot's abilities, sales plans, or test results.",
-    "why": "Physical AI, meaning AI that works in the real world through robot bodies, depends on people being willing to let machines into their homes, so design choices like appearance may matter for adoption. The text is too thin to show whether the company's bet is sound, so treat it as a stated strategy rather than evidence.",
-    "background": "- \"Physical AI\" refers to AI systems that sense and act in the physical world, usually through robots.\n- Tuesday Labs is the company named in the article; the text does not describe its products or history.\n- The Terminator is a popular science fiction film series featuring a menacing humanoid robot, used here as a symbol of a threatening look.\n- Robot design choices, such as making a machine look friendly rather than human-like or frightening, are a known question in human-robot interaction, but this article does not discuss research on it.\n- The article is a brief news item; it offers a company's stated view, not measured results.",
-    "difficulty": "introductory",
-    "ai": true
-   },
-   "abstract": "Tuesday Labs is betting that a cute and relatable robot will get into homes faster than something that looks like the Terminator.",
    "source": "rss"
   },
   {
@@ -72,10 +72,10 @@
    "primary_category": "openai.com",
    "date": "2026-12-17",
    "summary": {
-    "one_liner": "A short promotional-style news item says Deutsche Telekom is using OpenAI models and Codex to build real-time AI translation into phone calls.",
-    "plain": "Deutsche Telekom, a large German telecom company, is reported to be building a feature that translates phone conversations as they happen, so people who speak different languages can talk to each other. The text says the work uses OpenAI's models and its Codex coding tool to speed up development. It gives no technical details, results, or launch dates.",
-    "why": "Live speech translation in everyday calls is a practical use of AI that many people would notice, and it shows how large companies are putting AI models into existing services. The text is thin, though, and reads largely like a vendor showcase, so its claims about impact are not independently checked.",
-    "background": "- Real-time translation: software that converts speech from one language to another while the conversation is still going.\n- OpenAI models: large AI systems from the company OpenAI that can understand and generate language.\n- Codex: an OpenAI tool that helps write computer code, which the text says was used to speed up building the product.\n- Telecom company: a provider of phone and internet services; Deutsche Telekom is one of Europe's largest.\n- The article is brief and promotional in tone; it does not describe how accurate, fast, or widely available the translation is.",
+    "one_liner": "A short promotional-style news piece says Deutsche Telekom is using OpenAI models and Codex to add real-time AI translation to phone calls.",
+    "plain": "Deutsche Telekom, the German telecom company, is reported to be building a feature that translates spoken language during phone calls as people talk. The text says the goal is to break down language barriers and speed up product development, but it gives no details on how the system works, how well it performs, or when it will reach customers.",
+    "why": "It shows a large phone carrier putting AI translation into everyday calls, which could matter for customer service and cross-language communication. The text is thin and reads like a vendor-style showcase, so its claims about impact are unverified.",
+    "background": "- Deutsche Telekom: a major European telecom operator, the phone and internet provider.\n- OpenAI models: large AI language and speech models developed by the company OpenAI.\n- Codex: an OpenAI tool that generates and helps write computer code, used here to speed up building software.\n- Real-time translation: converting speech from one language to another while the conversation is still happening, rather than afterward.\n- Note: the source is a short announcement-style article, so specifics such as accuracy, latency, languages supported, and rollout plans are not given.",
     "difficulty": "introductory",
     "ai": true
    },
@@ -83,22 +83,22 @@
    "source": "rss"
   },
   {
-   "uid": "news:6276ecf02783ca15",
-   "title": "AI use is accelerating. So is the gap between companies.",
-   "url": "https://openai.com/index/enterprise-ai-in-2027",
+   "uid": "news:ff2380d1c0771a9f",
+   "title": "Gemini Decision 2: A frontier decision model",
+   "url": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/",
    "authors": [],
-   "label": "OpenAI News",
-   "primary_category": "openai.com",
+   "label": "Google DeepMind News",
+   "primary_category": "deepmind.google",
    "date": "2026-12-17",
    "summary": {
-    "one_liner": "A trade-press style piece saying enterprise AI use more than doubled in 2026, that AI agents spread across industries, and that some \"frontier\" firms are pulling ahead, with advice on preparing for \"agentic enterprises\" in 2027.",
-    "plain": "The article is about how fast businesses are adopting artificial intelligence and how unevenly that adoption is spreading. It says company use of AI more than doubled in 2026 and that \"agents,\" AI programs that carry out multi-step tasks on their own, have appeared in many industries. It also describes what the most advanced firms do differently and offers ways to get ready for 2027.",
-    "why": "The growing gap between leading and lagging companies could affect jobs, competition, and how work is organized. The text is a short summary and gives no data, sources, or methods, so its claims about growth and the gap cannot be checked from this text alone.",
-    "background": "- \"Enterprise AI\" means AI tools used by businesses and organizations, as opposed to consumer chatbots.\n- \"AI agents\" are systems that can plan and take actions toward a goal with limited human input, not just answer a single question.\n- \"Frontier firms\" is an informal term for companies at the leading edge of adopting a new technology.\n- \"Agentic enterprise\" refers to a company whose work is run largely through AI agents.\n- The article is promotional-style and brief; it does not name its sources or provide figures beyond the \"more than doubled\" claim.",
+    "one_liner": "A news item titled \"Gemini Decision 2: A frontier decision model\" that gives only a title and no body text, so its content cannot be confirmed.",
+    "plain": "The item carries the title \"Gemini Decision 2: A frontier decision model,\" but the article body is empty, so there is no description of what was built, tested, or announced. The title suggests a new AI system meant for making decisions, but that is only an inference from the name.",
+    "why": "The text is too thin to judge its importance. It may relate to Google's Gemini family of AI models, but the source gives no details, so this cannot be confirmed.",
+    "background": "- \"Frontier model\" usually means a leading, large-scale AI system at the cutting edge of capability.\n- A \"decision model\" generally refers to an AI system that helps choose among options or actions.\n- Gemini is the name of a family of AI models from Google; the link to this title is unverified.\n- Without the article body, claims about performance, methods, or availability cannot be checked.",
     "difficulty": "introductory",
     "ai": true
    },
-   "abstract": "Enterprise AI use more than doubled in 2026, and agents spread across industries. See how frontier firms work with AI and how to prepare for agentic enterprises in 2027.",
+   "abstract": "",
    "source": "rss"
   },
   {

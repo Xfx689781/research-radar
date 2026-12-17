@@ -3,6 +3,69 @@
  "updated": "2026-12-17",
  "papers": [
   {
+   "uid": "medrxiv:10.64898/2026.12.15.26370151",
+   "title": "Distinct profiles of ghrelin dysregulation in a cross-sectional study of Parkinson's disease, Lewy body dementias, and Alzheimer's disease",
+   "url": "https://www.medrxiv.org/content/10.64898/2026.12.15.26370151v1",
+   "authors": [
+    "Austin-Muttitt, K.",
+    "David, B.",
+    "Sassi, M.",
+    "Lirani-Silva, E.",
+    "Bailey, L.",
+    "Stoneman, J.",
+    "Mohamed, B.",
+    "Thomas, F.",
+    "Donaghy, P.",
+    "Yarnall, A. J.",
+    "Morgan, A. H.",
+    "Davies, J. S."
+   ],
+   "label": "medRxiv doi:10.64898/2026.12.15.26370151 v1",
+   "primary_category": "neurology",
+   "date": "2026-12-17",
+   "summary": {
+    "one_liner": "A multi-site clinical trial (n=78 analysed) compares fasting and post-meal profiles of acylated and unacylated ghrelin across Parkinson's disease, Parkinson's disease dementia, dementia with Lewy bodies, Alzheimer's disease and controls, reporting that the acylated-to-unacylated ratio is lower in Parkinson's dementia and partly separates it from the other groups.",
+    "plain": "Researchers asked whether a blood measure of a gut hormone called ghrelin could tell apart people with Parkinson's disease, Parkinson's disease with dementia, Lewy body dementia and Alzheimer's disease. Blood samples were taken after fasting and at several times after a meal in 78 people. The main finding is that one ratio of two ghrelin forms was lower in people with Parkinson's dementia, and this ratio was linked to cognitive decline.",
+    "why": "A simple blood test that separates these related conditions could help identify people at risk of cognitive decline and sort patients for clinical trials, which is a real unmet need. The authors also suggest that drugs targeting the ghrelin system might one day slow cognitive decline, but the text does not test this, so that idea remains speculative.",
+    "background": "- Parkinson's disease: a movement disorder; many patients later develop dementia (PDD).\n- Dementia with Lewy bodies (DLB) and PDD are both \"Lewy body\" diseases, caused by abnormal clumps of a protein in the brain; Alzheimer's disease is a different dementia.\n- Ghrelin: a hormone made mainly in the stomach that influences hunger and metabolism. It circulates in two forms, acylated (AG) and unacylated (UAG); the ratio between them is the measure studied here.\n- Post-prandial: the period after eating; samples were taken at 5, 60 and 180 minutes after a meal.\n- Cross-sectional: data are collected at one point in time, so they show associations rather than cause and effect.\n- Validation: the main PDD result was checked in a pooled independent cohort, but the cohort is small. The classifier was 76% accurate at separating PDD from DLB, which is modest for a diagnostic test.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "The development of blood-based biomarkers of age-related neurodegenerative diseases has the potential to rapidly enhance our understanding of disease mechanisms and the development of new therapies where there is significant unmet need. However, readily accessible circulating biomarkers that distinguish neurodegenerative disease states are currently lacking. In this study, we conducted a multi-site clinical trial to determine whether circulating profiles of both the acylated and unacylated isoforms of the stomach hormone, ghrelin, across a baseline fasting timepoint and three post-prandial timepoints (5, 60 and 180 minute) could distinguish Parkinson[prime]s disease (PD) from Parkinson[prime]s disease dementia (PDD) (primary aim), and whether it distinguishes between similar but distinct dementias, including dementia with Lewy bodies (DLB) and Alzheimer[prime]s disease (AD) (secondary aim) (ClinicalTrials.gov ID: NCT05381090). 84 participants completed the trial and following quality control, 78 were analysed (17 in PD, 10 in PDD, 17 in DLB, 14 in AD, and 20 in control groups). We report that the acylated to unacylated ghrelin (AG:UAG) ratio was reduced in PDD compared to PD and was linked to cognitive decline. This finding was validated via pooled analysis with an independent cohort (36 in PD, 18 in PDD). Notably, AG:UAG distinguished PDD from DLB and AD; a classification model trained on AG and UAG was 76% accurate in separating PDD from DLB. In summary, circulating ghrelin profiles could help identify individuals at-risk of cognitive decline and stratify PD, PDD and DLB for clinical trials. Excitingly, we suggest the possibility of disease modifying therapies targeting the ghrelin system to slow or prevent cognitive decline in Lewy body disease.",
+   "source": "medrxiv"
+  },
+  {
+   "uid": "medrxiv:10.64898/2026.12.11.26370244",
+   "title": "Imaging and clinical features associated with epilepsy in glioblastoma: an exploratory consensus feature-selection analysis",
+   "url": "https://www.medrxiv.org/content/10.64898/2026.12.11.26370244v1",
+   "authors": [
+    "Herrmann, B.",
+    "Schmick, A.",
+    "Rizoudis, A.",
+    "Roth, P.",
+    "Weller, M.",
+    "Le Rhun, E.",
+    "Todea, R.-A.",
+    "Menze, B.",
+    "Kramer, F.",
+    "Kofler, F.",
+    "Müller, D."
+   ],
+   "label": "medRxiv doi:10.64898/2026.12.11.26370244 v1",
+   "primary_category": "neurology",
+   "date": "2026-12-17",
+   "summary": {
+    "one_liner": "An exploratory study of preoperative MRI in 176 glioblastoma patients that uses a consensus of three feature-selection methods to look for imaging and clinical features linked to epilepsy, finding only two weak, unstable candidates.",
+    "plain": "Many people with a brain tumor called glioblastoma have seizures, but it is unclear which features of the tumor or patient go with them. The researchers looked at brain scans and clinical details from 176 patients, about 107 of whom had epilepsy, and screened about 950 measurements of tumor size, location, texture and clinical traits. Only two measures were picked out by all three screening methods, and both were weak links.",
+    "why": "Knowing which tumor features relate to seizures could eventually help predict or manage them, but this study is explicit that its findings are only hypotheses. The two candidate features were unstable across resampling and were mainly tied to seizures present at diagnosis, so they should not yet be treated as a usable marker.</why>\n<parameter name=\"background\">- Glioblastoma: an aggressive, common malignant brain tumor.\n- Epilepsy: a tendency to have recurrent seizures; here, seizures at presentation or appearing after diagnosis.\n- Preoperative MRI: brain scans taken before surgery.\n- Radiomics: computer-extracted measurements of image texture and shape.\n- Segmentation: outlining the tumor region on a scan, here by combining four published algorithms.\n- Feature selection: statistical screening to pick the measurements most linked to an outcome.\n- Correlation (|r|): strength of a linear link, where values near 0 are weak; here |r| was at most 0.29.\n- False discovery rate correction: an adjustment for the risk of false positives when many tests are run.\n- XGBoost with SHAP: a machine-learning model and a method for explaining which inputs drove its predictions.\n- Consensus/intersection: keeping only features that all methods agree on.</why>\n<parameter name=\"difficulty\">research-level",
+    "background": "",
+    "difficulty": "",
+    "ai": true
+   },
+   "abstract": "Epileptic seizures are a frequent symptom of glioblastoma, yet it remains unclear which features are associated with epilepsy, as clinical, volumetric, spatial, and radiomic descriptors are usually examined separately. We analyzed preoperative MRI of 176 patients with glioblastoma (107 with epilepsy, which manifested at presentation in 64 and after diagnosis in 43). We segmented the tumors by fusing the outputs of four BraTS challenge algorithms and extracted 952 features from six complementary families, ranging from morphology and anatomical localization to radiomics and clinical variables. Features were selected by a consensus of univariate correlation, univariate logistic regression, and XGBoost with SHAP. Two features were selected by all three methods: a smaller enhancing tissue volume and a lower large area emphasis of the gray-level size zone matrix of the enhancing tissue were associated with epilepsy; both associations were weak (|r| [&le;] 0.29). This intersection required a relaxed, post hoc threshold for logistic regression and was unstable: in the correlation analysis, no feature passed false discovery rate correction in 57% of 1,000 random 80% subsamples. Both features were associated mainly with epilepsy at presentation. For epilepsy that manifested after diagnosis, no feature passed false discovery rate correction. These features are hypotheses for validation in time-resolved analyses and independent cohorts and do not form a reproducible marker set.",
+   "source": "medrxiv"
+  },
+  {
    "uid": "medrxiv:10.64898/2026.12.14.26370410",
    "title": "Aperiodic neural activity predicts the effect of dopaminergic medication on Parkinson's disease symptom laterality",
    "url": "https://www.medrxiv.org/content/10.64898/2026.12.14.26370410v1",

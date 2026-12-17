@@ -3,48 +3,47 @@
  "updated": "2026-12-17",
  "papers": [
   {
-   "uid": "arxiv:2612.24346",
-   "title": "Maintaining Temporal Edge Covers",
-   "url": "https://arxiv.org/abs/2612.24346",
+   "uid": "arxiv:2612.25558",
+   "title": "Kernelization lower bounds under $\\mathrm{NP}\\ne\\mathrm{coNP}$",
+   "url": "https://arxiv.org/abs/2612.25558",
    "authors": [
-    "Duncan Adamson",
-    "George B. Mertzios",
-    "Paul G. Spirakis"
+    "Fedor V. Fomin",
+    "Petr A. Golovach"
    ],
-   "label": "arXiv:2612.24346v1",
-   "primary_category": "cs.DS",
+   "label": "arXiv:2612.25558v1",
+   "primary_category": "cs.CC",
    "date": "2026-12-17",
    "summary": {
-    "one_liner": "This paper extends the edge cover problem to temporal graphs, studying how to pick a sequence of edge covers across time snapshots while minimising how often edges are newly added, and gives hardness results, approximation algorithms and parameterised algorithms.",
-    "plain": "The paper studies a network whose connections change over time, such as a schedule of links that are on or off at each moment. The goal is to choose, at each time step, a set of links so that every node is touched by at least one chosen link, while keeping the number of times a link must be newly selected as low as possible. The authors show this is computationally hard in general, even for tree-shaped networks, and they give algorithms that find good but not always optimal solutions, plus some special cases that can be solved exactly.",
-    "why": "Static edge covers are easy to compute, so the finding that the temporal version is NP-complete, even on trees of radius 3, shows that adding time changes the problem's difficulty sharply. The text does not describe applications, so any link to practical uses such as scheduling or monitoring is something the reader would need to check elsewhere.",
-    "background": "- Graph: nodes (vertices) joined by links (edges).\n- Edge cover: a set of edges so that every node is touched by at least one edge in the set.\n- Temporal graph: a sequence of graph snapshots, one per time step, where edges switch on and off.\n- NP-complete: a class of problems believed to have no efficient exact algorithm in general.\n- Approximation algorithm: an efficient method guaranteed to return a solution within a known factor of the optimum (e.g. 2-approximation means at most twice the best possible cost).\n- PTAS: a family of approximation schemes that get arbitrarily close to optimal.\n- Parameterised complexity: studying hardness in terms of a secondary quantity k, asking whether the problem is efficient when k is small. FPT means fixed-parameter tractable; W[1]-hard is evidence that it is not.\n- Tree with radius r: a tree whose nodes are all within r steps of a central node.",
+    "one_liner": "The paper shows that deterministic OR- and AND-cross-compositions give kernelization lower bounds (no polynomial kernels or compressions) under the weaker assumption NP ≠ coNP, instead of the usual NP ⊄ coNP/poly, and also gives degree bounds and lossy-kernel extensions.",
+    "plain": "The paper is about proving that certain computational shortcuts cannot exist. A \"kernel\" is a way to shrink a hard problem instance down to a small core before solving it, and the question is whether that shrinking can be done in polynomial time with a size guaranteed to be small. The authors show that, for a particular proof technique using deterministic (non-random) reductions, the usual proofs of impossibility go through under the weaker and more widely believed assumption NP ≠ coNP.",
+    "why": "This strengthens a central tool in parameterized complexity, which tells us which problems can be preprocessed efficiently. The authors also claim their proofs are considerably simpler than earlier compression lower bounds, and the text suggests the same approach yields quantitative degree bounds and extends to lossy kernels; the text does not go further on wider impact.",
+    "background": "- NP and coNP: classes of decision problems; NP ≠ coNP is a widely believed but unproven assumption, and it is considered weaker than the assumption NP ⊄ coNP/poly used in the classical framework.\n- Parameterized complexity: problems come with a numeric parameter k in addition to input size n; the question is whether they can be solved or shrunk efficiently in terms of k.\n- Kernelization: polynomial-time preprocessing that shrinks an instance to a size bounded by a function of the parameter; a polynomial kernel has size polynomial in k.\n- Compression: a related shrinking notion where the output may be a different kind of object; lower bounds rule these out too.\n- Cross-composition: a reduction that packs many instances of an NP-hard problem into one instance of the target parameterized problem, with a small parameter; OR and AND variants combine instances by disjunction or conjunction.\n- Lossy kernels: shrinking that allows a controlled loss in solution quality.",
     "difficulty": "research-level",
     "ai": true
    },
-   "abstract": "An edge cover on a (static) graph is a collection of edges such that each vertex in the graph is incident to at least one edge in this set. In this paper, we generalise the edge cover problem to temporal graphs, introducing the \\emph{temporal edge cover sequence problem}. In this problem, we ask for a sequence of edge covers for a temporal graph, with the $t^{th}$ edge cover covering the $t^{th}$ snapshot of the graph. As an optimisation problem, our goal is to minimise the number of times an edge is \\emph{added} to a cover, with edges being automatically removed from the cover in any snapshot in which they are inactive. We show that this problem is NP-complete even when the underlying graph is a tree with radius~3, and that there exists no PTAS in the same setting (unless P = NP). This contrasts with the edge cover problem for static graphs, where a cover of minimum cardinality can be found in polynomial time. On the positive side, we first show that, if the underlying graph is a path or cycle, we can compute an optimal solution in $O(nT)$ time, and we present a general $2$-approximation algorithm running in $O(nT + L)$ time, where $L$ is the sum of the number of active edges per snapshot. We further provide several improved approximation algorithms, giving a $(2 - 1/(2\\ell))$-approximation, where $\\ell$ is the longest sequence of snapshots in which the same edge is active, and a $55/28$-approximation when the underlying graph is a tree. Finally, we look at parameterised complexity, focusing on the number $k$ of vertices with \\textit{degree at least three} in the underlying graph. We show $\\Wone$-hardness for $k$ alone (even on trees with radius 4), while providing for general graphs FPT-algorithms for $k + \\ell$, and for $k + \\Delta$, where $\\Delta$ is the maximum degree in any snapshot of the graph.",
+   "abstract": "The classical framework for proving kernelization lower bounds, developed by Bodlaender, Downey, Fellows, and Hermelin and based on the results of Fortnow and Santhanam and of Drucker, rules out polynomial kernels under the assumption that NP$\\not\\subseteq$ coNP/poly. We show that, for deterministic OR- and AND-cross-compositions, the same lower bounds hold under the weaker assumption NP$\\ne$ coNP. More precisely, if an NP-hard language admits a deterministic OR- or AND-cross-composition into a parameterized problem $Q$, then the existence of a deterministic polynomial compression for $Q$ implies NP=coNP. We also obtain quantitative lower bounds on the degree of polynomial kernels and extend our approach to lossy kernels. Our proofs are considerably simpler than the previous proofs of compression lower bounds.",
    "source": "arxiv"
   },
   {
-   "uid": "arxiv:2612.24935",
-   "title": "Inapproximability of minmax regret optimization problems with interval costs",
-   "url": "https://arxiv.org/abs/2612.24935",
+   "uid": "arxiv:2612.26025",
+   "title": "Computational Complexity of Counting I. Groups, Graphs and Orbits",
+   "url": "https://arxiv.org/abs/2612.26025",
    "authors": [
-    "Adam Kasperski",
-    "Pawel Zielinski"
+    "Igor Pak",
+    "Sylvester W. Zhang"
    ],
-   "label": "arXiv:2612.24935v1",
-   "primary_category": "cs.DS",
+   "label": "arXiv:2612.26025v1",
+   "primary_category": "cs.CC",
    "date": "2026-12-17",
    "summary": {
-    "one_liner": "This paper proves approximation hardness results for minmax regret versions of linear programming, assignment, and spanning tree problems with interval costs, including a Unique Games Conjecture-based bound for two of them and an unconditional NP-hardness bound for spanning trees.",
-    "plain": "Many planning problems become much harder when each cost is only known to lie within a range, and the goal is to pick a solution that minimizes the worst-case regret. This paper studies three such problems and shows that, unless certain widely believed complexity conjectures fail, no efficient method can get very close to the best answer. It also shows that finding the exact best answer for a linear program is strongly NP-hard, even when costs are restricted to the intervals [0,0] or [0,1].",
-    "why": "The text states that these problems already have a simple 2-approximation based on the midpoint scenario, so the new lower bounds show how close to optimal one can hope to get. The results are theoretical limits; the text does not indicate direct practical applications.",
-    "background": "- Optimization problem: choosing the best solution (e.g., a route, assignment, or tree) under a cost measure.\n- Interval costs: each cost is known only to lie in a range [low, high], not as an exact number.\n- Minmax regret: choose the solution whose worst-case shortfall versus the best possible solution (for the realized costs) is as small as possible.\n- NP-hard: a class of problems believed to have no fast exact algorithm; \"strongly\" NP-hard means hardness holds even when numbers are small.\n- Approximation factor: how far an efficient algorithm's answer can be from the optimum, measured as a multiplicative ratio.\n- Inapproximability: a proof that no efficient algorithm can achieve a given ratio, typically under a conjecture (here, Unique Games) or unconditionally.\n- Spanning tree: a way of connecting all nodes of a network with no cycles, with minimum total edge cost.",
+    "one_liner": "The paper studies the computational complexity of counting orbits of finite group actions, giving upper and lower bounds, with applications to conjugacy classes, double cosets, group homomorphisms, representations over finite fields, and Nielsen classes.",
+    "plain": "This paper asks how hard it is for a computer to count distinct objects when some symmetry makes many of them equivalent. Think of counting necklaces or arrangements where rotating or relabeling counts as \"the same.\" The authors give both upper and lower bounds on how hard these counting problems are, and show how the results apply to several standard counting questions in algebra.",
+    "why": "Counting up to symmetry is a basic task across combinatorics and mathematics, and knowing its computational cost helps separate problems that are efficiently solvable from those that are likely not. The text is only an abstract, so I cannot judge how sharp or novel the bounds are; the paper is presented as the first part of a series.",
+    "background": "- A group is a set of symmetries (like rotations of a square) that can be combined.\n- A group action describes how a group moves or relabels objects.\n- An orbit is the set of objects that one symmetry operation can turn into each other; counting orbits means counting objects up to symmetry.\n- Computational complexity classifies how hard a counting problem is for algorithms, e.g., whether it can be done in polynomial time.\n- Upper bounds show a problem can be solved within a certain cost; lower bounds show it cannot be solved much faster, under standard assumptions.\n- Conjugacy classes, double cosets, and Nielsen classes are specific algebraic objects that are counted up to symmetry.",
     "difficulty": "research-level",
     "ai": true
    },
-   "abstract": "Many polynomially solvable optimization problems become strongly NP-hard under the minmax regret criterion with interval costs. Nevertheless, they admit a simple 2-approximation algorithm based on the midpoint scenario. In this paper, we establish approximation lower bounds for three fundamental minmax regret optimization problems. Assuming the Unique Games Conjecture, we show that the minmax regret linear programming and assignment problems are hard to approximate within factors smaller than $(12+2\\sqrt{2})/(13+\\sqrt{2})$ and $4/3$, respectively. We also prove that computing an optimal minmax regret solution to a linear program is strongly NP-hard, even when all cost intervals are either $[0,0]$ or $[0,1]$. Finally, we establish an unconditional NP-hardness of approximation result with a factor of $1.00256937$ for the minmax regret spanning tree problem, even when all edge costs belong to the same interval $[0,1]$, which improves the best previously known bound.",
+   "abstract": "Motivated by questions about combinatorial interpretations, we study the complexity of counting objects in the presence of symmetry. Our main results concern counting orbits of finite group actions, for which we give both upper and lower complexity bounds. Further applications include conjugacy classes, double cosets, group homomorphisms, representations over finite fields, and Nielsen classes.",
    "source": "arxiv"
   },
   {

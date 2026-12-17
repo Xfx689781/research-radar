@@ -3,6 +3,56 @@
  "updated": "2026-12-17",
  "papers": [
   {
+   "uid": "biorxiv:10.64898/2026.12.11.773404",
+   "title": "Interpretable determinants of protein thermostability in protein design and foundation models",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.11.773404v1",
+   "authors": [
+    "Hameedi, M. A.",
+    "Martinez, Z. A.",
+    "Schaus, L.",
+    "Thomson, M.",
+    "Mayo, S. L."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.12.11.773404 v1",
+   "primary_category": "bioinformatics",
+   "date": "2026-12-17",
+   "summary": {
+    "one_liner": "Sparse autoencoders trained on latent representations of protein design and foundation models recover established thermostability determinants, and an assembled dictionary of these features competes with supervised models at flagging stabilizing residues.",
+    "plain": "Heat-tolerant proteins hold together because of specific patterns in their building blocks and shapes. Modern protein AI models seem to have learned these patterns internally, but the signals are mixed up with many unrelated features and are hard to read. This paper uses a tool that splits those internal signals into separate, human-readable pieces, and finds that several of them match known reasons proteins stay stable when hot.",
+    "why": "It offers a way to look inside protein AI models and check whether they have learned real biology, which matters for designing stable proteins. The text does not show how far the approach generalizes beyond the cases reported, so its broader usefulness remains unclear.",
+    "background": "- Protein thermostability: how well a protein keeps its folded shape at high temperature.\n- Thermophilic adaptation: the evolutionary changes that let organisms living in hot environments keep their proteins working.\n- Latent representations: the internal numerical summaries a neural network builds from its input.\n- Sparse autoencoder: a method that re-expresses a network's internal signals as a larger set of mostly-off features, so each feature ideally corresponds to one concept.\n- Foundation model: a large model trained on broad data (here, protein sequences or structures) and then reused for specific tasks.\n- Supervised learning model: a model trained on labelled examples, used here as the benchmark.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Protein thermostability is determined by favourable and unfavourable structural and sequence interactions. Protein machine-learning models have demonstrably learned these thermostabilizing interactions, as they can generate stable proteins. Such interactions may be superimposed with other, unrelated protein concepts within the latent representations of these models and are hard to directly interpret. In this work, we show that protein design and foundation model latent representations are predictive of thermophilic adaptation. Sparse Autoencoders trained on these latent representations discover interpretable, established thermostability determinants. A dictionary assembled from these thermostability determinants is competitive with state-of-the-art supervised learning models at identifying stabilizing residues within protein structures and sequences. This represents a novel method for identifying known thermostability determinants within proteins.",
+   "source": "biorxiv"
+  },
+  {
+   "uid": "biorxiv:10.64898/2026.12.08.772017",
+   "title": "PyGAGE: A python package for generally applicable gene set enrichment",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.08.772017v1",
+   "authors": [
+    "Buchan, A.",
+    "Malik, S.",
+    "Figueroa, J. L.",
+    "Brouwer, C.",
+    "White, R. A."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.12.08.772017 v1",
+   "primary_category": "bioinformatics",
+   "date": "2026-12-17",
+   "summary": {
+    "one_liner": "PyGAGE is a pure-Python port of the R-based GAGE gene set enrichment method, offering pip installation, a command-line interface, a importable module, plotting tools, and support for several common differential-expression inputs.",
+    "plain": "Scientists often ask whether a group of related genes, such as those in one biological pathway, is more active in one group of samples than another, for example sick versus healthy. This software tool brings an established method for doing that test, originally written in the R programming language, into Python, which many researchers use for data work. The authors report that the Python version matches the original's results to machine precision and ranks gene sets identically on the datasets they tested.",
+    "why": "Making a widely cited enrichment method available in Python lets it run inside existing Python analysis pipelines without switching languages. The text is a software announcement and reports agreement with the R version on benchmarked data, but it gives no details on those benchmarks or on how it compares with other enrichment tools.",
+    "background": "- Gene set enrichment analysis (GSEA): a statistical test asking whether a predefined set of genes (a pathway or ontology term) shows consistent changes between two conditions.\n- GAGE: a published enrichment method, implemented in R, that is widely used for this test.\n- Python vs. R: two programming languages popular in data science; a port means reimplementing the same method in the other language.\n- Differential expression inputs: outputs from common tools (DESeq2, edgeR, limma) that measure how much each gene's activity changed between conditions.\n- Pathway and ontology databases: KEGG, Gene Ontology, Reactome, and MSigDB, which list the gene sets tested.\n- Machine precision: the limit of numerical accuracy in computer arithmetic; agreement to this level means the numbers are effectively identical.\n- Command-line interface (CLI) and pip: a text-based way to run a program, and Python's standard package installer.",
+    "difficulty": "intermediate",
+    "ai": true
+   },
+   "abstract": "Motivation Gene set enrichment analysis (GSEA) is a fundamental computational analysis across multiple disciplines (e.g., genomics and multi-omics). It statistically tests whether a set of genes, a pathway, or whether a gene ontology is significant between comparators (e.g., a disease). The original Generally Applicable Gene-set Enrichment (GAGE), an implementation in R, is one of the most cited and highly utilized tools for statistical gene-set comparisons. While R is still widely adopted, Python outnumbers global users for data science, bioinformatics, and computational biology. Thus, we present PyGAGE, a Python implementation of GAGE for GSEA, via a flexible access, easy install, via command-line interface (CLI), importable Python module, and graphical representations. Results PyGAGE provides a pure Python implementation of GAGE R that is flexible, easy to install, and reproduces to machine precision ([~]1 x 1015) across all output columns and returns identical gene-set rankings for benchmarked datasets. PyGAGE includes support for DESeq2, EdgeR, Limma, pre-ranked, AnnData, and raw matrix data inputs, and natively tables in a highly robust manner while retrieving gene sets from KEGG, Go, Reactome and MiSegDB for any organism. PyGAGE also provides in-house visualization tools and multi-threading for shared/HPC environments. The implementation of GAGE in Python will allow for a seamless integration of GAGE within Python workflows and pipelines. Availability and implementation PyGAGE is written in Python and is under a Creative Commons Attribution NonCommercial (CC-BY-NC-4.0) license. The source code for PyGAGE is freely available to academics at https://github.com/raw-lab/pygage. PyGAGE is compatible with Python3 on MacOSX and Linux operating systems. It installed easily with a single Python pip command: pip install pygage.",
+   "source": "biorxiv"
+  },
+  {
    "uid": "biorxiv:10.64898/2026.12.13.773678",
    "title": "An Evolutionary Algorithm for the Discovery and Refinement of Gene Regulatory Networks",
    "url": "https://www.biorxiv.org/content/10.64898/2026.12.13.773678v1",

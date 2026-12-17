@@ -3,6 +3,54 @@
  "updated": "2026-12-17",
  "papers": [
   {
+   "uid": "biorxiv:10.64898/2026.12.15.774319",
+   "title": "A split enzyme reporter for fast-acting, sensitive biosensors",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.15.774319v1",
+   "authors": [
+    "Patterson, A. T.",
+    "Liebendorfer, K. M.",
+    "Styczynski, M. P."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.12.15.774319 v1",
+   "primary_category": "synthetic biology",
+   "date": "2026-12-17",
+   "summary": {
+    "one_liner": "The authors re-engineer the E. coli beta-galactosidase (LacZ) colorimetric reporter by screening new split sites, aiming to make split-LacZ biosensors faster, more sensitive, and semi-quantitative.",
+    "plain": "Biosensors built from engineered cells often signal their results with a reporter enzyme that changes color. The standard reporter has problems: it can be noisy even without a target, responds slowly, and is not very sensitive, which makes it hard to use outside a lab. The authors redesigned this enzyme by choosing new places to split it into two pieces, and report that the improved version can be plugged into many different biosensors.",
+    "why": "Cheap, equipment-free detection of substances in the field is a practical goal for diagnostics and environmental monitoring, and this work targets a specific bottleneck in that path. The abstract does not report quantitative performance figures or specific test applications, so the size of the improvement and its real-world value are not yet clear from this text alone.",
+    "background": "- Biosensor: engineered cells or molecular circuits that produce a measurable signal when they detect a target substance.\n- Reporter: a molecule, often an enzyme, whose output (such as color) shows that the sensor has been triggered.\n- Enzyme: a protein that speeds up a chemical reaction; beta-galactosidase breaks down a sugar-like substrate, producing a colored product.\n- Split enzyme: an enzyme cut into two fragments that are inactive alone and become active when brought together, so activity only appears when the sensor fires.\n- Background activity: signal produced when no target is present, which reduces sensitivity.\n- Point-of-care: testing done at the site of need (clinic, field) rather than in a central lab.",
+    "difficulty": "intermediate",
+    "ai": true
+   },
+   "abstract": "Commonly used reporters for synthetic biology-based biosensors are poorly suited for point-of-care translation due to limited sensitivity, reliance on specialized equipment, or the need for expensive substrates. To overcome these critical limitations, we characterized and re-engineered the most commonly used colorimetric reporter, the E. coli {beta}-galactosidase enzyme (LacZ). We first showed that the widely-used split LacZ system places severe constraints on the biosensors in which it is used due to high background activity, poor sensitivity, and slow response time. To mitigate these issues, we rationally designed and screened novel split sites in LacZ that, when used in biosensors, dramatically improve sensor performance. The improved split enzyme can be modularly deployed across a wide variety of biosensors to reduce response time, increase sensitivity, and enable semi-quantification, bringing these systems closer to point-of-care translation.",
+   "source": "biorxiv"
+  },
+  {
+   "uid": "biorxiv:10.64898/2026.12.15.774219",
+   "title": "Confined coacervation redistributes mechanical dissipation across timescales in elastin-like recombinamer hydrogels",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.15.774219v1",
+   "authors": [
+    "Lorenzo, S.",
+    "Acosta, S.",
+    "Quintanilla-Sierra, L.",
+    "Alonso, M.",
+    "Rodriguez-Cabello, J. C."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.12.15.774219 v1",
+   "primary_category": "bioengineering",
+   "date": "2026-12-17",
+   "summary": {
+    "one_liner": "Incorporating a thermoresponsive elastin-like protein that forms condensates into an RGD-bearing covalent ELR hydrogel raises its shear loss modulus at 5 Hz by up to 16-fold at physiological temperature while leaving storage modulus broadly comparable, and shifts fibroblast spreading toward rounder morphologies.",
+    "plain": "Cells sense how stiff and how squishy-yet-springy their surrounding gel is, and that affects how they behave. This paper describes a gel built from a synthetic, protein-based material in which tiny protein-rich droplets (condensates) form when warmed to body temperature. Adding more of these droplets made the gel lose more energy when shaken back and forth, while its springiness stayed about the same, and human skin cells on it tended to spread out less.",
+    "why": "It offers a new way to tune how gels flow versus spring back without changing their overall stiffness, which matters for studying how cells respond to their environment. The text does not show applications beyond the lab, so its relevance to tissue engineering or regenerative medicine remains prospective.",
+    "background": "- Viscoelastic: a material that both springs back (storage modulus, elastic) and dissipates energy like a thick liquid (loss modulus, viscous).\n- Shear loss modulus at 5 Hz: a measure of how much energy the gel dissipates when rapidly sheared at 5 cycles per second.\n- Stress retention: how much internal stress remains when the gel is held at a fixed deformation over time.\n- Elastin-like recombinamer (ELR): an engineered protein polymer that mimics elastin, a natural stretchy tissue protein; \"thermoresponsive\" means it changes behavior with temperature.\n- Protein condensates: droplet-like, protein-rich phases that separate from water, similar to oil in vinegar.\n- RGD: a short peptide sequence that lets cells attach to a material.\n- Covalent hydrogel: a water-swollen network held together by permanent chemical bonds.\n- Multiphase matrix: a material containing more than one distinct phase, here the gel plus condensates.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Cells sense and respond to changes in the viscoelastic properties of their extracellular matrix, thus influencing complex processes such as tumor cell invasion or stem cell differentiation. Investigating these responses requires biomaterial platforms with precisely tunable viscoelastic properties. Here, protein condensates are introduced as a means of regulating matrix viscoelasticity. A thermoresponsive elastin-like recombinamer (ELR) that forms condensates in aqueous solution at physiological temperature is incorporated into an RGD-bearing covalent ELR hydrogel. At physiological temperature, increasing its loading raises the shear loss modulus at 5 Hz by up to 16-fold, while the storage modulus remains broadly comparable. Condensate incorporation also increases stress retention under sustained deformation. These changes in matrix viscoelasticity are accompanied by changes in cell morphology. Human fibroblasts cultured on the hydrogel surface tend to show reduced spreading and more rounded morphologies at higher condensate loadings. This strategy establishes protein condensation as a design principle for engineering multiphase matrices with tailored viscoelastic responses, expanding the material design space for mechanobiology, tissue engineering, and regenerative medicine.",
+   "source": "biorxiv"
+  },
+  {
    "uid": "biorxiv:10.64898/2026.12.14.773958",
    "title": "Phylogeny-guided framework for combinatorial natural product diversification",
    "url": "https://www.biorxiv.org/content/10.64898/2026.12.14.773958v1",

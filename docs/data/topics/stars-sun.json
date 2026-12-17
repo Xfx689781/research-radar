@@ -3,50 +3,52 @@
  "updated": "2026-12-17",
  "papers": [
   {
-   "uid": "arxiv:2612.24882",
-   "title": "XPOB3: A catalog of 1 million OB stars in the Galactic Disk from Gaia DR3 XP spectrophotometry and 3D dust maps",
-   "url": "https://arxiv.org/abs/2612.24882",
+   "uid": "arxiv:2612.25416",
+   "title": "When Do Star Clusters Become the Field?",
+   "url": "https://arxiv.org/abs/2612.25416",
    "authors": [
-    "Alexander Laroche",
-    "Joshua S. Speagle",
-    "Maria R. Drout"
+    "Andrew W. Boyle",
+    "Luke G. Bouma",
+    "Andrew W. Mann"
    ],
-   "label": "arXiv:2612.24882v1",
-   "primary_category": "astro-ph.GA",
-   "date": "2026-12-17",
-   "summary": {
-    "one_liner": "XPOB3 is a catalog of about 1.04 million OB-type stars in the Galactic Disk, derived from Gaia DR3 XP low-resolution spectrophotometry, parallaxes and 3D dust maps, with empirically calibrated effective temperatures validated against SDSS-V, LAMOST and IACOB.",
-    "plain": "Hot, massive stars (the \"OB\" class) are rare and short-lived, and until now there were few large lists of them in the Milky Way's disk. This paper uses low-resolution light-spectrum data from the Gaia satellite, together with maps of interstellar dust, to identify about a million such stars and estimate their temperature, brightness, distance and related properties. Compared with the SDSS-V survey, the authors report the selection is 95% pure and 96% complete above 12,000 K, though the disagreement is concentrated near the 10,000 K boundary used to define the class.",
-    "why": "A catalog this large, roughly sixteen times the size of the previous largest spectroscopic sample of Galactic OB stars according to the authors, could support studies of massive star evolution, star formation and supernova rates, and nearby young star groups. The authors also suggest it can serve as the starting sample for finding stripped helium stars left after binary interaction, though that search is described as future work.",
-    "background": "- OB stars: very hot, luminous, massive stars (roughly 10,000 K and above, with masses several times the Sun's).\n- Gaia DR3 XP spectra: low-resolution spectra of about two hundred million stars' light, from the Gaia space telescope's third data release.\n- Effective temperature (Teff): the surface temperature of a star, which sets its colour and spectral type.\n- Extinction and 3D dust maps: interstellar dust dims and reddens starlight; maps of its distribution in 3D are needed to correct brightness and colour and estimate distance.\n- Isochrones: theoretical curves of brightness versus temperature for stars of a given age, used to infer mass and age for single stars.\n- Binary stars: pairs of stars that can interact and change each other's properties; the paper notes these are hard to spot with XP spectra and flags candidates instead.\n- Validation against spectroscopic surveys (SDSS-V, LAMOST, IACOB): comparison with independent, more detailed measurements to test accuracy.",
-    "difficulty": "research-level",
-    "ai": true
-   },
-   "abstract": "OB stars live fast and furiously, shape galaxy evolution, trace star formation, and usually experience binary interaction. We present XPOB3, a catalog of OB-type stars in the Galactic Disk, built from Gaia DR3 XP spectrophotometry, parallaxes and 3D dust maps. We derive extinction, intrinsic brightness, color and distance, with data-driven templates. We calibrate and validate $T_{\\rm eff}$ empirically with SDSS-V, LAMOST and IACOB. We also estimate mass, age, and luminosity from single-star isochrones, but we flag binary star candidates, although OB binaries are difficult to detect with XP. Relative to SDSS-V, we are 95% pure and 96% complete above 12 kK, with disagreement concentrated at the definitional 10 kK boundary. Our catalog contains 1,035,489 OB-type stars, $\\sim$16$\\times$ bigger than the largest spectroscopic sample of Galactic OB stars to date, reaches $G=17.65$ and inherits the Gaia selection function. We provide highlights for the wide range of science our catalog will enable, from massive star evolution, to disk flaring, to star formation and supernova rates, to nearby OB associations. Binary-stripped helium stars more massive than 1.6 $M_\\odot$ should be bright enough to enter the catalog, so XPOB3 is the parent sample for a future search for Galactic stripped stars. Parameters for all 6,791,798 fitted stars are publicly available (doi:10.5281/zenodo.25023736; code: https://github.com/AlexanderLaroche/XPOB3), and we will apply our method to Gaia DR4.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2612.24725",
-   "title": "Enhanced Mass Loss in Off-Axis Stellar Collisions Involving Terminal-Age Main-Sequence Stars",
-   "url": "https://arxiv.org/abs/2612.24725",
-   "authors": [
-    "Julian Leon Saling",
-    "Michela Mapelli",
-    "M. Paola Vaccaro",
-    "Irene Paulus"
-   ],
-   "label": "arXiv:2612.24725v1",
+   "label": "arXiv:2612.25416v1",
    "primary_category": "astro-ph.SR",
    "date": "2026-12-17",
    "summary": {
-    "one_liner": "High-resolution SPH simulations show that off-axis collisions between a 60 solar-mass terminal-age main-sequence primary and lower-mass companions unbind far more mass than existing semi-analytical prescriptions predict, while zero-age collisions match them.",
-    "plain": "Dense star clusters sometimes see stars crash into each other, and these crashes can make bright \"blue straggler\" stars or seed heavy black holes. This paper uses detailed computer simulations of such crashes involving very massive stars near the end of their hydrogen-burning life. It finds that when the collision is glancing rather than head-on, a surprisingly large share of the material, up to about a quarter of the total, can be flung off, far more than the simple formulas used in cluster models predict.",
-    "why": "Cluster simulations that track these collisions rely on formulas calibrated on low-mass stars, so this result suggests they may misjudge how much mass is lost in collisions involving massive, evolved stars. That matters for predicting the stars and black holes that such collisions produce, though the text alone does not show how large the effect is in full cluster models.",
-    "background": "- Main-sequence star: a star fusing hydrogen into helium in its core; zero-age (ZAMS) means just starting this phase, terminal-age (TAMS) means near its end.\n- Blue straggler: a star that appears younger and hotter than its neighbours in a cluster, often thought to form from mergers.\n- Intermediate-mass black hole: a black hole of roughly hundreds to thousands of solar masses, between stellar and supermassive sizes.\n- N-body simulation: a computer model tracking the gravitational motion of many stars in a cluster.\n- Smoothed-particle hydrodynamics (SPH): a simulation method that represents gas as moving particles to model fluid flow and collisions.\n- Mass ratio q: companion mass divided by primary mass.\n- Impact parameter: the offset of a collision path from head-on; zero is head-on.\n- Parabolic encounter: a close pass on an unbound, just-barely-capturing trajectory.\n- Critical velocity: the spin speed at which a star's surface would begin to shed material from rotation.",
+    "one_liner": "Using empirical color-magnitude and rotation ages for 541,336 stars within 500 pc from the TESS All-Sky Rotation Survey, this paper measures, star by star, the fraction of stars still in bound open clusters or cataloged associations as a function of age, finding that most stars leave their birth groups within tens of megayears.",
+    "plain": "Stars are born in groups, but those groups fall apart over time, and until now nobody had directly measured how many stars are still in a group at each age. The authors estimated ages for a large sample of nearby stars, including ones with no known group, and tracked what fraction still belong to a cluster or association. They found that about 20% of stars are in bound clusters at 5 to 10 million years, about 1% by 500 to 900 million years, and that by about 100 million years most stars are indistinguishable in position and motion from field stars.",
+    "why": "Young star clusters are the main reference points for measuring stellar ages, which in turn underpin how we understand star and planet evolution. The finding that most stars are outside bound clusters by a few tens of megayears suggests that studies limited to group members, including some searches for young planets, miss most stars of those ages; the text itself makes this point, and the wider impact depends on how the field adopts these corrections.",
+    "background": "- Open star cluster: a loosely bound group of stars born together that gravity and galactic tides slowly disperse.\n- Stellar association: a looser, unbound group of co-moving young stars, which may be catalogued but is not gravitationally tied together.\n- Field stars: stars not belonging to any identified group.\n- Color-magnitude diagram: a plot of star brightness against color; its shape changes with age, so it gives ages for stars.\n- Rotation age: stars spin down as they age, so spin rate gives an age estimate.\n- Megayear (Myr): one million years; 1 parsec (pc) is about 3.26 light-years.\n- TESS: NASA's Transiting Exoplanet Survey Satellite, whose sky survey supplied the rotation data.",
     "difficulty": "research-level",
     "ai": true
    },
-   "abstract": "Stellar collisions are frequent in dense star clusters and may produce blue stragglers and intermediate-mass black hole progenitors. $N$-body cluster simulations usually treat these events with sticky-sphere approximations or fitting formulae calibrated on collisions between low-mass main-sequence stars, and the mass loss from collisions involving massive, evolved stars is poorly constrained. We present high-resolution smoothed-particle hydrodynamics (SPH) simulations of collisions of a $60\\,\\mathrm{M}_\\odot$ primary at zero-age (ZAMS) or terminal-age (TAMS) main sequence with secondaries of the same age. We explore mass ratios $0.2\\leq q\\leq1$ (ZAMS) and $0.01\\leq q\\leq0.6$ (TAMS) in head-on and off-axis (with impact parameter $\\xi=0.2$) parabolic encounters. We find that ZAMS collisions eject less than $5\\%$ of the total mass, consistent with established semi-analytical prescriptions for mass loss. In contrast, off-axis collisions with TAMS primaries behave very differently, unbinding up to $\\sim 24\\%$ of the total stellar mass in collisions with low-mass companions ($q\\simeq0.2$), up to a factor of $\\sim20$ more than predicted by previous semi-analytical formulas. Existing prescriptions severely underestimate the mass loss of these off-axis encounters, and fail at describing its trend with $q$. This enhanced mass loss proceeds in two phases: repeated close encounters, each dynamically ejecting material from the system, followed by a gradual mass loss phase after coalescence, likely sustained by rotation, angular momentum transport, and thermal pressure support from spiral shock heating. The remnants of TAMS-primary collisions have extended envelopes and rotate up to $60\\%$ of the critical velocity in their central regions.",
+   "abstract": "Star clusters and associations provide precise stellar ages, which anchor our understanding of how young stars and planets evolve. However, these groups disperse, and the fraction of stars that remain in clusters at a given age has not been measured directly. Existing estimates rely on counts of clusters, because a star-by-star measurement requires ages for stars with no known group, which membership cannot provide. Here, we measure the fraction of stars in bound clusters and known associations as a function of age, using empirical color-magnitude diagram and rotation ages for 541,336 stars within 500 pc from the TESS All-Sky Rotation Survey. We find that about 20% of stars lie inside bound open clusters at 5-10 Myr, 6% at 15-150 Myr, and about 1% by 500-900 Myr. Membership in cataloged associations lasts longer but also declines: nearly all stars belong to an association at 10 Myr, about half at 30 Myr, and 20-30% at 100 Myr. Stars outside bound clusters spread out quickly, and by about 100 Myr their positions and velocities are similar to those of field stars. The field is therefore built early, with four in five stars already outside a bound cluster at 10 Myr. Beyond a few tens of megayears, most stars cannot be connected to their birth association, so studies limited to spatiokinematic members, including searches for young planets, miss most stars of those ages. We release our empirical age code, our selection corrections, and ages for every star in the catalog.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.27177",
+   "title": "Coronal Magnetic Field Measurements of Solar Flare Loops",
+   "url": "https://arxiv.org/abs/2612.27177",
+   "authors": [
+    "Ryan J. French",
+    "Alin R. Paraschiv",
+    "Dana W. Longcope",
+    "Maria D. Kazachenko",
+    "Thomas A. Schad",
+    "Lucas A. Tarr"
+   ],
+   "label": "arXiv:2612.27177v1",
+   "primary_category": "astro-ph.SR",
+   "date": "2026-12-17",
+   "summary": {
+    "one_liner": "Using DKIST's Cryo-NIRSP, the authors report the first circular-polarization (Stokes V) measurements of coronal Fe XIII 1074.7 and 1079.8 nm emission from flare loops during the decay phase of a long-duration X-class flare on 2025 March 28, yielding line-of-sight field strengths of 10 to 45 G.",
+    "plain": "This paper looks at a large solar flare, a sudden burst of energy from the Sun, on March 28, 2025. The team used a very large solar telescope to measure the magnetic field in the hot gas (plasma) of the flare's loops as the flare was fading. Their measurements, which they say match a computer model of the field that includes a current sheet, put the field strength at roughly 10 to 45 gauss.",
+    "why": "Magnetic fields drive how flares release energy, but they are very hard to measure directly in the Sun's outer atmosphere, so a working measurement method is useful. The text does not say how widely this technique will apply beyond this one event, so its broader impact remains to be seen.",
+    "background": "- Solar flare: a sudden, intense release of magnetic energy from the Sun's atmosphere; \"X-class\" is the strongest category.\n- Decay phase: the later stage when the flare is fading.\n- Corona: the Sun's outermost, very hot atmospheric layer.\n- Coronal loops / looptops: arcs of hot plasma following magnetic field lines; looptops are their upper parts.\n- Spectropolarimetry: measuring both the colors (spectrum) and the polarization (orientation of light's wave vibration) of light; polarization encodes magnetic information.\n- Stokes V: the circular-polarization signal, the part most sensitive to magnetic field along the line of sight.\n- Fe XIII lines: near-infrared light emitted by iron atoms that have lost 12 electrons, produced in very hot coronal gas.\n- Gauss (G): a unit of magnetic field strength; Earth's surface field is about 0.5 G.\n- Current sheet: a thin layer where magnetic field direction reverses sharply, thought to be involved in flare energy release.\n- DKIST / Cryo-NIRSP: the Daniel K. Inouye Solar Telescope and its infrared spectropolarimeter instrument.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Solar flares are powered by the conversion of coronal magnetic energy into the acceleration of particles, heating of plasma, and emission across the electromagnetic spectrum. However, despite magnetism being the key driver of solar flare evolution, there are very few demonstrated techniques allowing the measurement of coronal magnetic fields in flares. In this work, we present observations of the decay phase of a long-duration X-class solar flare on 2025 March 28, using the U.S. National Science Foundation's Daniel K. Inouye Solar Telescope (DKIST) Cryogenic Near-Infrared Spectropolarimeter (Cryo-NIRSP). We capture spectropolarimetric measurements of the coronal infrared Fe XIII 1074.7 and 1079.8 nm lines, and report the first measurements of Fe XIII circular polarization Stokes V from flare loops in both Fe XIII lines. At many locations in the flare looptops, the magnetic geometry allows us to assume that BLOS ~ B, with magnetic field values of 10 to 45 G. We find our measurements and assumed magnetic field orientation to be consistent with a photospheric field extrapolation containing a current sheet.",
    "source": "arxiv"
   },
   {

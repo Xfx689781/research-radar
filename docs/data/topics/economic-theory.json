@@ -3,6 +3,52 @@
  "updated": "2026-12-17",
  "papers": [
   {
+   "uid": "arxiv:2612.25569",
+   "title": "Consumer Profiling via Information Design",
+   "url": "https://arxiv.org/abs/2612.25569",
+   "authors": [
+    "Itay P. Fainmesser",
+    "Andrea Galeotti",
+    "Ruslan Momot",
+    "Ludovic Renou"
+   ],
+   "label": "arXiv:2612.25569v1",
+   "primary_category": "econ.TH",
+   "date": "2026-12-17",
+   "summary": {
+    "one_liner": "A theory paper modeling a platform that learns consumer valuations from purchase histories and uses information design to shape successive short-lived sellers' prices, characterizing what it can learn and the attainable consumer/producer surplus trade-offs as the platform becomes arbitrarily patient.",
+    "plain": "This paper looks at a platform that tracks what consumers buy and then chooses what information to pass on to sellers who come and go. Because the sellers' prices change what consumers buy, the platform gets new purchase data and can build better profiles over time. The authors find that with short-lived consumers, the platform can learn how much people value the product only when that value is below a certain threshold, but it cannot tell apart valuations above it.</plain>\n<parameter name=\"why\">It addresses how data collection and the disclosure of information can reshape prices and who gains from them, a question relevant to debates on personalized pricing and data markets. The text is a short abstract, so the specific model assumptions and how far the results extend are not visible here.</why>\n<parameter name=\"background\">- Information design: choosing what information to reveal to others (here, sellers) to influence their decisions.\n- Consumer profiling: building a model of each buyer's willingness to pay from their past purchases.\n- Valuation: the most a consumer would be willing to pay for the product.\n- Short-lived vs. long-lived consumers: short-lived ones care only about the current purchase; long-lived ones consider future purchases too.\n- Consumer and producer surplus: the gains to buyers and to sellers from trade.\n- Arbitrarily patient: the platform places nearly equal weight on the future, a limiting case often used in dynamic models.</background>\n<parameter name=\"difficulty\">research-level",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": true
+   },
+   "abstract": "A platform profiles consumers using their purchase histories and selectively discloses information to successive short-lived sellers. By shaping sellers' prices, the platform generates new purchase data and improves its profiles. With short-lived consumers, the platform can learn valuations below a threshold but cannot distinguish valuations above it. The threshold is the lowest price that sellers would not want to raise for any consumer, even if they knew that all consumers would accept it. With long-lived consumers, the platform can learn every valuation. We also characterize attainable combinations of consumer and producer surplus as the platform becomes arbitrarily patient.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.26748",
+   "title": "Correlated Equilibrium: Anything Goes",
+   "url": "https://arxiv.org/abs/2612.26748",
+   "authors": [
+    "Yu Awaya",
+    "Vijay Krishna"
+   ],
+   "label": "arXiv:2612.26748v1",
+   "primary_category": "econ.TH",
+   "date": "2026-12-17",
+   "summary": {
+    "one_liner": "The paper's text states that almost every joint distribution over actions is a strict correlated equilibrium of some common-interest game, a claim about how much freedom correlated equilibria allow.",
+    "plain": "In game theory, players sometimes take cues from a shared random signal, like a referee who privately suggests moves. This paper's claim is that, for nearly any pattern of joint play you could write down, there is a game where all players have the same payoffs and that pattern is a stable way to play. The text is only a one-line summary, so the details of the construction and proof are not available here.",
+    "why": "It suggests correlated equilibrium, a solution concept used widely in economics, is far less restrictive than it might look, since almost any joint outcome can be supported. Whether this changes how economists apply it is not something the text shows.",
+    "background": "- Game: a situation where several decision-makers each choose actions and get payoffs that depend on everyone's choices.\n- Common-interest game: all players receive the same payoff, so their goals align.\n- Joint distribution: a probability pattern over everyone's actions taken together.\n- Correlated equilibrium: a set of recommendations from a shared signal such that no player gains by ignoring its own recommendation, given what it reveals.\n- Strict: no player is exactly indifferent between following and deviating.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Almost every joint distribution is a strict correlated equilibrium of a common-interest game.",
+   "source": "arxiv"
+  },
+  {
    "uid": "arxiv:2612.24148",
    "title": "Inefficiency and Redistribution in a Partial-Information Relative-Performance Portfolio Game",
    "url": "https://arxiv.org/abs/2612.24148",

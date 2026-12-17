@@ -3,47 +3,46 @@
  "updated": "2026-12-17",
  "papers": [
   {
-   "uid": "arxiv:2612.24728",
-   "title": "Towards mod $p$ local-global compatibility for partial weight one Hilbert modular forms",
-   "url": "https://arxiv.org/abs/2612.24728",
+   "uid": "arxiv:2612.27129",
+   "title": "Mirrors of $q$-Painlev\\'e surfaces and mock modularity",
+   "url": "https://arxiv.org/abs/2612.27129",
    "authors": [
-    "Kalyani Kansal",
-    "Brandon Levin",
-    "David Savitt"
+    "Yuma Mizuno"
    ],
-   "label": "arXiv:2612.24728v1",
-   "primary_category": "math.NT",
+   "label": "arXiv:2612.27129v1",
+   "primary_category": "math.AG",
    "date": "2026-12-17",
    "summary": {
-    "one_liner": "Proves local-global compatibility at a prime p above p for mod p Hilbert modular eigenforms of prime-to-p level and weights (k,l) with 1 ≤ k_τ ≤ p+1, conditional on compatibility in regular weights, and describes intersections of reduced special fibres of crystalline loci in the Emerton–Gee stack for GL_2.",
-    "plain": "This is a research paper in number theory about modular forms: special functions with symmetries that encode information about prime numbers and equations. It asks whether two ways of attaching data to these forms, one through their Fourier-type coefficients (Hecke eigenvalues) and one through Galois representations (symmetries of solutions to polynomial equations mod p), agree at primes above p. The authors show this agreement for a broad range of weights, assuming it already holds in regular weights, and also give an unconditional result for the case of parallel weight one at such a place.",
-    "why": "Compatibility between automorphic forms and Galois representations is a central problem in the Langlands program, which links number theory, representation theory and geometry. The text does not say how far these results would advance that program beyond the stated cases, so their wider significance is uncertain from this abstract alone.",
-    "background": "- Totally real field F: a generalisation of the rational numbers to a finite extension where all embeddings into the real numbers are real; Q is the case excluded here.\n- Hilbert modular form: a generalisation of classical modular forms to such fields, with weight (k,l) recording how the form transforms under symmetries.\n- Mod p: arithmetic done with remainders on division by a prime p; a mod p eigenform is a form whose coefficients are reduced mod p.\n- Local-global compatibility: the requirement that the local data at a prime (here above p) matches the global Galois representation attached to the form.\n- Galois representation: a way of encoding symmetries of solutions to polynomial equations as matrices.\n- Crystalline locus and Emerton–Gee stack: geometric objects parametrising p-adic Galois representations with prescribed local behaviour at p; the paper describes their special fibres (mod p reductions).\n- Weight one and Hodge type: small weights where the forms are closely tied to Galois representations of low complexity; Hodge type describes the p-adic symmetry data of such representations.",
+    "one_liner": "The paper studies mirror symmetry for q-Painlevé surfaces, showing convergence of genus-0 log Gromov–Witten series and theta-basis structure constants for a range of characters, and linking the completed series to weak mixed mock Jacobi forms.",
+    "plain": "The paper works with a specific kind of geometric surface, a rational surface with a special closed loop of curves whose self-intersection is zero, which is tied to equations from the q-Painlevé family. The authors show that certain counting series attached to this surface converge (give finite values) for a stated range of parameters, and that they can be built into a smooth family whose boundary is an elliptic curve. After normalization, these series are shown to satisfy transformation rules of the kind found in mock modular forms.",
+    "why": "It connects algebraic geometry of mirror symmetry with the theory of mock modular forms, a rich area of number theory. The text itself does not say what further consequences this connection has, so the broader significance is unclear from the abstract alone.",
+    "background": "- Rational surface: a surface birational to the projective plane, built by blowing up points.\n- Anticanonical nodal cycle: a closed loop of curves with nodes (crossing points) that is tied to the surface's canonical class; D^2=0 means its self-intersection is zero.\n- q-Painlevé surface: a surface associated with discrete, q-deformed Painlevé equations.\n- Gromov–Witten invariants: counts of curves in a space, organized into generating series.\n- Mirror algebra and theta basis: the algebra on the mirror side of mirror symmetry, with a distinguished basis.\n- Characters of Pic(Y): multiplicative maps from the group of line bundles to nonzero complex numbers.\n- Mock modular / mock Jacobi forms: functions with modular-type transformation laws up to correction terms; holomorphic anomaly equations describe those corrections.",
     "difficulty": "research-level",
     "ai": true
    },
-   "abstract": "Let $p\\geq7$ and let $F\\ne\\mathbf{Q}$ be totally real and unramified at $p$. Fix a place $v \\mid p$. We prove local-global compatibility at $v$ for mod $p$ Hilbert modular eigenforms of prime-to-$p$ level and weight $(k,l)$, with $1\\leq k_\\tau\\leq p+1$ for each $\\tau: F_v \\hookrightarrow \\overline{\\mathbf{Q}}_p$, assuming compatibility in regular weights for Hilbert and certain quaternionic modular forms. We also obtain a Hecke-algebra-valued version of local-global compatibility as well as an unconditional result in the case of parallel weight one at a place above $p$. Our methods give explicit descriptions of the intersections of reduced special fibers of crystalline loci of $p$-bounded Hodge types in the Emerton--Gee stack for $\\mathrm{GL}_2$.",
+   "abstract": "We consider a $q$-Painlev\\'e surface (a rational surface $Y$ with a nef anticanonical nodal cycle $D$ satisfying $D^2=0$). We show that the genus-$0$ log Gromov--Witten generating series and the structure constants of the theta basis of the mirror algebra converge absolutely for every character $\\chi:\\operatorname{Pic}(Y)\\to\\mathbb{C}^\\times$ satisfying $0<|\\chi(D)|<1$. From this mirror algebra we construct a flat projective family with a smooth elliptic curve as boundary. After a suitable normalization, these series admit completions satisfying holomorphic anomaly equations and Jacobi transformation laws, and are weak mixed mock Jacobi forms.",
    "source": "arxiv"
   },
   {
-   "uid": "arxiv:2612.25022",
-   "title": "On an eleventh order Mock Theta Conjecture of Garvan",
-   "url": "https://arxiv.org/abs/2612.25022",
+   "uid": "arxiv:2612.27136",
+   "title": "An unconditional $5/12$ saving for Fourier coefficients of Siegel cusp forms of degree two",
+   "url": "https://arxiv.org/abs/2612.27136",
    "authors": [
-    "Patrick Nasri-Roudsari"
+    "Haowu Wang",
+    "Shaoyun Yi"
    ],
-   "label": "arXiv:2612.25022v1",
+   "label": "arXiv:2612.27136v1",
    "primary_category": "math.NT",
    "date": "2026-12-17",
    "summary": {
-    "one_liner": "The paper proves five identities linking higher-order mock theta functions, Dyson rank modulo 11, and hypergeometric series coefficients, including an eleventh-order mock theta conjecture of Garvan, by completing indefinite theta series and applying the valence formula to weakly holomorphic modular forms.",
-    "plain": "This paper is about a family of special infinite sums from number theory, called mock theta functions, and a counting statistic called the Dyson rank, which sorts integer partitions into groups. The authors prove five equations relating these objects, including a conjecture about eleventh-order mock theta functions that Garvan had proposed. The method is to add correction terms that cancel the messy leftover pieces, so that the equations reduce to statements about cleaner modular forms, which are then settled by a counting argument.",
-    "why": "The paper settles a specific conjecture posed by Garvan and extends a research program on how partition statistics relate to modular forms. The text does not say how far the results reach beyond these identities, so their wider significance is uncertain.",
-    "background": "- Integer partitions: ways of writing a whole number as a sum of positive whole numbers.\n- Dyson rank: a statistic on partitions (largest part minus number of parts) used to study partition congruences.\n- Mock theta functions: Ramanujan's last-letter functions, which behave like modular forms but with a non-holomorphic correction term.\n- Modular forms: functions with strong symmetry under a family of transformations of the complex plane.\n- Weakly holomorphic modular forms: modular forms allowed to have poles at certain points.\n- Indefinite theta series: sums over lattice points of an indefinite quadratic form, which can be completed to be modular via the Rohrig-Zwegers theory.\n- Hypergeometric series: power series whose coefficients follow a ratio of products, often used to encode special functions.\n- Valence formula: a counting identity that counts zeros of a modular form, used to show two such forms are equal.",
-    "difficulty": "research-level",
+    "one_liner": "The paper proves an unconditional bound of exponent 5/12 (improving Kohnen's 13/36) on the size of Fourier coefficients of degree-two Siegel cusp forms, via a Petersson norm estimate for Fourier-Jacobi coefficients obtained by averaging over torsion points on elliptic curves and using Hecke operators.",
+    "plain": "This paper is about the sizes of the numbers that encode certain special symmetric functions of two complex variables, called Siegel cusp forms, which appear throughout modern number theory. The authors prove a new upper limit on how large these numbers can be, improving an earlier limit from 1992 from exponent 13/36 to 5/12. They get there by studying certain averages over special points on elliptic curves and using a standard tool called Hecke operators to control the contributions.</plain>\n<parameter name=\"why\">Bounds on Fourier coefficients govern how fast these forms can grow, which matters for questions about their arithmetic and for the Ramanujan-type conjectures about them. The text does not say what further consequences the improvement has, so its wider significance beyond this sharper exponent is unclear from the abstract alone.</why>\n<parameter name=\"background\">- Siegel modular forms of degree two: analogues of classical modular forms, but functions of two complex variables with a large symmetry group Sp_4(Z).\n- Fourier coefficients a_F(T): the numbers indexed by positive definite 2x2 half-integral matrices T that describe the form.\n- Binary quadratic form and minimum mu(T): a quadratic expression attached to T; mu(T) is its smallest nonzero value.\n- Determinant det T and weight k: the parameters that set the size scale of the bound.\n- Fourier-Jacobi coefficients and Petersson norm: pieces of the form and a standard measure of their size.\n- Elliptic curves and torsion points: points of finite order on these curves, over which the averaging is done.\n- Hecke operators: symmetry operators on modular forms used to control sums.\n- Exponents like 5/12 and 13/36 measure how strong a bound is; smaller exponents mean stronger savings.</background>\n<parameter name=\"difficulty\">research-level",
+    "why": "",
+    "background": "",
+    "difficulty": "",
     "ai": true
    },
-   "abstract": "We prove five identities related to higher order mock theta functions, Dyson ranks modulo 11, and coefficients of certain hypergeometric series. These identities include an eleventh order mock theta conjecture of Garvan. We use the theory of R\\\"ohrig and Zwegers to complete the underlying polynomial-weighted indefinite theta series that occur in the identities. When we combine these completions with the rank-related functions, the nonholomorphic terms cancel. This leaves identities between weakly holomorphic modular forms. We complete the proof by the valence formula.",
+   "abstract": "Let $F$ be a Siegel cusp form of integral weight $k$ for $\\mathrm{Sp}_4(\\mathbb{Z})$. For every positive definite half-integral matrix $T$ of order two, we prove that $a_F(T) \\ll_{F,\\varepsilon} \\mu(T)^{1/6} (\\det T)^{(k-1)/2+\\varepsilon}$, where $\\mu(T)$ is the minimum of the associated binary quadratic form. This improves Kohnen's 1992 uniform determinant saving from $13/36$ to $5/12$ for arbitrary content and discriminant. To obtain this saving, we establish the estimate $\\lVert \\phi_m \\rVert^2 \\ll_F m^{k-2/3} \\sigma_0(m)^3$ for the Petersson norm of the $m$th Fourier-Jacobi coefficient, where $\\sigma_0(m)$ is the number of divisors of $m$. Our approach is to average over neighborhoods of torsion points on elliptic curves and to use Hecke operators to bound the total contribution of the points of each order.",
    "source": "arxiv"
   },
   {

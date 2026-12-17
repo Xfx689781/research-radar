@@ -3,49 +3,59 @@
  "updated": "2026-12-17",
  "papers": [
   {
-   "uid": "arxiv:2612.23128",
-   "title": "Lectures on Advanced General Relativity",
-   "url": "https://arxiv.org/abs/2612.23128",
+   "uid": "arxiv:2612.25486",
+   "title": "Unbounded superradiance in string-inspired black holes",
+   "url": "https://arxiv.org/abs/2612.25486",
    "authors": [
-    "Grant N. Remmen"
+    "Oskar Borgvall Gonz\\'alez",
+    "Filipe Moura"
    ],
-   "label": "arXiv:2612.23128v1",
+   "label": "arXiv:2612.25486v1",
    "primary_category": "hep-th",
    "date": "2026-12-17",
    "summary": {
-    "one_liner": "A set of graduate-level lecture notes reviewing advanced general relativity, spanning geodesic congruences and singularity theorems, black hole thermodynamics, holographic entropy and gravitational charges, perturbative gravity and scattering amplitudes, gravity as an effective field theory, differential-forms methods, and special topics such as lower-dimensional black holes and black hole perturbation theory.",
-    "plain": "These are course notes from a series of lectures on Einstein's theory of gravity, written for advanced graduate students in theoretical physics. They survey many topics at once, from the mathematics of black holes and how they behave to how gravity interacts with particle physics and with holographic ideas. The text is an outline of the course contents rather than a report of new findings.",
-    "why": "The notes gather many advanced gravity topics into one reference, which may help students bridge general relativity, particle-physics amplitude methods, and holography. The text does not present new results, so its value is as a teaching review rather than a research advance.",
-    "background": "- Basic general relativity: curved spacetime, metrics, and geodesics (paths of freely falling objects)\n- Black holes at a basic level, including the idea of event horizons\n- Quantum field theory basics, such as particles, fields, and scattering\n- Familiarity with differential geometry or tensor calculus is helpful\n- Awareness of holography (the idea that a gravity theory can be described by a theory without gravity on a boundary)",
+    "one_liner": "Study of superradiant scattering of a charged, massive scalar field off static spherically symmetric black holes in Einstein-Gauss-Bonnet gravity with Born-Infeld electrodynamics, in four and higher dimensions, using the test-field approximation.",
+    "plain": "This paper looks at how black holes in a modified theory of gravity, with a particular nonlinear type of electric field added, interact with waves that pass near them. The authors compute how much of an incoming wave is absorbed at very low frequencies, and they report that this behaviour depends on the number of spacetime dimensions. In four dimensions, the nonlinear electric field opens a range of near-extremal charges where waves can be amplified without limit, a range that does not exist for ordinary charged black holes.",
+    "why": "Superradiance, where a wave leaves a black hole with more energy than it entered with, is a basic question about black hole physics, and the paper shows that the modified gravity and field choices change where it happens. The text does not say what physical consequence this has or whether it would be observable, so the wider significance is uncertain.",
+    "background": "- Black hole: a region where gravity is strong enough that nothing, not even light, escapes.\n- Superradiance: a wave scattering off a rotating or charged black hole can come out stronger than it went in, gaining energy from the black hole.\n- Test-field approximation: the wave is treated as a small probe that does not change the black hole's geometry.\n- Klein-Gordon field: a standard equation describing a spinless particle-like field; \"massive\" and \"charged\" refer to its mass and electric charge.\n- Absorption cross section: a measure of how much of an incoming wave a black hole soaks up, as an effective target area.\n- Gauss-Bonnet gravity: a extension of Einstein's gravity with extra terms that matter mainly in higher dimensions or strong curvature.\n- Born-Infeld electrodynamics: a nonlinear theory of electric fields that caps field strength, originally proposed to make electron self-energy finite and inspired by string theory.\n- Extremal charge: the largest charge a black hole can carry before it would have no horizon.",
     "difficulty": "research-level",
     "ai": true
    },
-   "abstract": "These lectures comprise a course given at the Galileo Galilei Institute for LACES 2026 (Lezioni Avanzate di Campi e Stringhe / Advanced Lectures on Fields and Strings) and provide a review of a series of advanced topics in general relativity. Covering as many gravitational subjects as possible that are important for graduate students in theoretical physics to know, with a wide-ranging scope while retaining technical detail, the outlook of these lectures combines aspects of mathematical relativity, scattering amplitudes and particle physics, and holography. Topics covered include the geometry of geodesic congruences and consequences, such as singularity theorems and the black hole area theorem; derivation of black hole thermodynamics and Hawking radiation; the calculation of holographic entropy and definition of charges in general relativity, such as ADM, BMS, and quasilocal energy; perturbative gravity and scattering amplitudes, including spinor-helicity formalism and special field bases as well as Weinberg's soft theorem and bootstrapping general relativity; gravity as an effective field theory, including higher-derivative operators, field redefinitions, and interactions with photons; differential forms and applications such as torsion and fermions in curved spacetime; and various other special topics including black holes in lower dimensions, compactification, and black hole perturbation theory.",
+   "abstract": "We investigate superradiant scattering around static, spherically symmetric black holes in Einstein-Gauss-Bonnet gravity coupled to Born-Infeld electrodynamics in four and higher dimensions. We use black hole perturbation theory in the test-field approximation for a charged, massive Klein-Gordon field. The low-momentum behaviour of the absorption cross section is shown to depend qualitatively on spacetime dimension. In four dimensions, Born-Infeld electrodynamics modifies the horizon potential and extremal charge, opening a near-extremal region of unbounded superradiance that is absent for Reissner-Nordstr\\\"om black holes. In five dimensions, the inverse-square asymptotic potential produces parameter-dependent power laws, while Gauss-Bonnet and Born-Infeld corrections enlarge the region compatible with unbounded superradiance. In six and higher dimensions, the $\\ell=0$ contribution generically dominates and diverges as the inverse momentum.",
    "source": "arxiv"
   },
   {
-   "uid": "arxiv:2612.24785",
-   "title": "Towards a Non-Linear Black Hole Ringdown",
-   "url": "https://arxiv.org/abs/2612.24785",
+   "uid": "arxiv:2612.26995",
+   "title": "New hardware-accelerated and accurate waveform approximants for fast gravitational wave parameter estimation",
+   "url": "https://arxiv.org/abs/2612.26995",
    "authors": [
-    "Junquan Su",
-    "Neev Khera",
-    "Abhishek Chowdhuri",
-    "Marc Casals",
-    "Huan Yang"
+    "Robin Chan",
+    "Harsh Narola",
+    "Thomas C. K. Ng",
+    "Thomas C. K. Ng",
+    "Thibeau Wouters",
+    "Leonardo Ricca",
+    "Samson H. W. Leong",
+    "Metha Prathaban",
+    "James Alvey",
+    "Fabian Gittins",
+    "Chris Van Den Broeck",
+    "Bruno Bertrand",
+    "Archisman Ghosh",
+    "Justin Janquart"
    ],
-   "label": "arXiv:2612.24785v1",
+   "label": "arXiv:2612.26995v1",
    "primary_category": "gr-qc",
    "date": "2026-12-17",
    "summary": {
-    "one_liner": "The paper proposes a Green function framework that splits black hole ringdown signals into linear and nonlinear pieces order by order in perturbation theory, and illustrates it by computing second- and third-order signals from a Gaussian matter source plunging into a Schwarzschild black hole.",
-    "plain": "After two black holes merge, the newly formed black hole \"rings\" as it settles, sending out gravitational waves. This paper offers a systematic way to break that ringing signal into simpler building blocks and to add up the effects of how those building blocks interact with each other. The authors test the method on a simple case: a blob of matter with a bell-shaped distribution falling into a non-spinning black hole.",
-    "why": "Most ringdown analyses assume the signal is a sum of simple decaying tones, which works only at leading order; the nonlinear terms these authors compute are what future detectors may need to see. The text does not show how large these effects are for real mergers, so their practical significance is still an open question.",
-    "background": "- Ringdown: the final, decaying vibration of a black hole after a merger, emitted as gravitational waves.\n- Quasinormal modes: the characteristic \"tones\" of a black hole, each with a frequency and a decay rate.\n- Schwarzschild black hole: the simplest, non-spinning, uncharged black hole in general relativity.\n- Perturbation theory: solving a problem as a series of corrections, first order, second order, and so on; nonlinear terms come from products of the small corrections.\n- Green function: a standard tool that gives the response of a system to a localized kick or source, here used to build the signal.\n- Tail: a slowly decaying contribution to the signal that is not a pure tone.",
+    "one_liner": "The paper ports several gravitational waveform models in the ripple library to JAX so they run on GPUs and support automatic differentiation, and benchmarks their accuracy against the LAL reference implementations and their speed in parameter estimation.",
+    "plain": "Gravitational wave detectors such as LIGO pick up ripples in spacetime from merging black holes and neutron stars, and scientists compare each signal against large libraries of predicted waveforms, which is slow. This paper rewrites several of these prediction models so they run on graphics processors (GPUs), which handle many calculations in parallel. The authors report that the rewritten versions match the original code closely, and that analysing the GW170817 neutron star merger took about 1.5 hours.",
+    "why": "Analysis cost is expected to keep growing as detectors improve and more events are recorded, so faster analysis matters for the field. The text reports speedups of roughly 100 to 1000 times for generating waveforms and about 5 times over a standard CPU sampler for one event; these are the authors' own benchmarks, and how well they carry over to other setups is not shown here.",
+    "background": "- Gravitational waves: tiny distortions of spacetime emitted by accelerating massive objects, detected by observatories such as LIGO.\n- Waveform model: a formula or code that predicts the expected signal for given source properties (masses, spins, etc.).\n- Parameter estimation: inferring source properties by comparing data with many model waveforms, typically with sampling algorithms.\n- GPU: a processor built for running many simple calculations in parallel; often much faster than a CPU for this kind of work.\n- JAX: a Python library for fast numerical code on GPUs that can also compute derivatives automatically (autodifferentiation).\n- LAL: the established reference software library for gravitational wave analysis.\n- Machine precision: the smallest rounding-level differences that computers can represent; \"consistent to machine precision\" means agreement at that level.\n- Neutron star tides (matter effects): distortions of neutron stars during a merger that subtly change the signal.",
     "difficulty": "research-level",
     "ai": true
    },
-   "abstract": "We propose a Green function-based framework to decompose and assemble generic ringdown signals after black hole mergers, order by order in perturbation theory. This includes the dynamically-excited quasinormal modes, direct part and tail at linear order, and nonlinear signals generated by their cross couplings at the second and third perturbation orders. We illustrate this proposal by explicitly computing ringdown signals from a Gaussian distributed matter source plunging into a Schwarzschild black hole. At second order, quadratic dynamic quasinormal modes, quadratic direct parts and mode-direct part coupling signals are obtained. At third order, dynamic cubic quasinormal modes and other cross coupling signals are also computed. This paves the way towards the construction of a nonlinear ringdown waveform beyond black hole spectroscopy.",
+   "abstract": "With the ever-increasing number of detections made by gravitational wave observatories, the improvement of detector sensitivity and the refinement of theoretical models, the computational cost of gravitational wave data analysis grows rapidly. To address this issue, we present the GPU-compatible JAX implementation of several state-of-the-art gravitational waveform models in the ripple library. This includes the first GPU-compatible and autodifferentiable implementation of IMRPhenomXPHM as well as the most recent phenomenological extension for matter effects, Phenom_NRTidalv3. We show that the waveform implementations in ripple are consistent with their original LAL versions to machine precision in most cases, with the outliers being explained by algorithmic instabilities or the use of autodifferentiation. We obtain an $\\mathcal{O}(10^2) - \\mathcal{O}(10^3)$ acceleration over single-core CPU-based models when generating $10^6$ waveforms and can analyse GW170817 in $\\sim 1.5$ hours with IMRPhenomXP_NRTidalv3 in conjunction with the Jim package, roughly $5\\times$ faster than bilby-dynesty on 32 CPU cores. The accurate GPU-compatible implementation of the latest phenomenological waveforms provides a reliable baseline for future gravitational wave data analysis where scalability will be paramount.",
    "source": "arxiv"
   },
   {

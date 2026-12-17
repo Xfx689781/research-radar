@@ -3,6 +3,52 @@
  "updated": "2026-12-17",
  "papers": [
   {
+   "uid": "arxiv:2612.25661",
+   "title": "Oligopolistic Kyle Models: Discrete-Time Limits and Continuous-Time Admissibility",
+   "url": "https://arxiv.org/abs/2612.25661",
+   "authors": [
+    "Seongjin Kim",
+    "Jin Hyuk Choi",
+    "Byung Hwa Lim"
+   ],
+   "label": "arXiv:2612.25661v1",
+   "primary_category": "q-fin.TR",
+   "date": "2026-12-17",
+   "summary": {
+    "one_liner": "Studies Kyle-type insider-trading models with several competing market makers, proving existence and uniqueness of linear equilibria in discrete time, deriving convergence rates, and showing that continuous-time equilibria arise as limits of discrete ones under a finite-variation restriction on the informed trader's strategies.",
+    "plain": "This paper looks at a standard model of how prices form in a market where one trader knows some private information and several market makers set prices against the order flow. The authors show that the model has a well-defined solution when trading happens in discrete steps, and they check how quickly that solution settles as the number of steps grows. For continuous-time trading, where the simple price formulas break down, they describe equilibria through a belief process and show that the continuous-time versions are the limits of the discrete-time ones.",
+    "why": "The text reports that the continuous-time version needs a restriction on the informed trader's strategies, and that this restriction can be justified by whether noise trading is observable. It also reports that with several market makers, prices show temporary price impact and negative autocorrelation, and that the restriction moves profits from the informed trader to the market makers. The text does not say how these results compare with other work, so the wider significance is unclear from the abstract alone.",
+    "background": "- Kyle model: a standard game-theoretic model of a market with an informed trader, uninformed \"noise\" traders, and market makers who set prices from total order flow.\n- Linear equilibrium: a solution in which prices and trades are linear functions of the underlying random quantities.\n- Discrete time vs. continuous time: trading in fixed steps versus at every instant; the paper takes the number of steps to infinity.\n- Belief process: a random process describing market makers' evolving estimate of the hidden information.\n- Finite variation: a smoothness condition on a path, meaning its total up-and-down movement is finite; a martingale component is a random, unpredictable drift with zero expected change.\n- Price impact and autocorrelation: a trade moves the price, and price changes are correlated with earlier changes (here, negatively).",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "We study Kyle-type models with imperfect competition among market makers. In discrete time we prove existence and uniqueness of linear equilibria both when the informed trader observes noise trades and when noise is not observable, and we derive explicit convergence rates as the number of trading periods increases. To resolve the ill-posedness of prices in continuous time, we formulate equilibria in terms of a belief process, obtaining two versions depending on admissibility, namely the finite-variation restriction on the informed trader's strategy class and the unrestricted case with a martingale component. We show that the continuous-time equilibria arise as precise limits of their discrete-time counterparts, thereby giving the finite-variation restriction an informational foundation based on noise observability. Under imperfect competition, temporary price impact and negative autocorrelation arise, and admissibility shifts profits from the informed trader to market makers.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.26674",
+   "title": "On the Geometry of Signal-Driven Allocations: Between Mean-Variance and Isotropy",
+   "url": "https://arxiv.org/abs/2612.26674",
+   "authors": [
+    "Louis Jeannerod",
+    "Maxime Lapides",
+    "Florent Segonne"
+   ],
+   "label": "arXiv:2612.26674v1",
+   "primary_category": "q-fin.PM",
+   "date": "2026-12-17",
+   "summary": {
+    "one_liner": "The paper places several robust signal-driven portfolio allocations (Mean-Variance, Eigenrisk Parity, Geometric-Mean, Principal Portfolios, and a new Isotropic-Mean) in a single whitened-coordinate geometry, where risk, expected return and diversification can be compared, and derives a family trading return against diversification.",
+    "plain": "Investment portfolios built from predictive signals (forecasts of which assets will do well) tend to be fragile, because small errors in those forecasts get magnified and pile risk into a few directions. This paper takes several existing fixes, each developed separately in its own mathematical language, and shows they can be described as different points in one common framework. It also proposes a new allocation, the Isotropic-Mean, which sits between the classic Mean-Variance approach and a fully spread-out, evenly diversified allocation.",
+    "why": "It offers a common language for comparing portfolio methods that were previously hard to put side by side, which may help practitioners and researchers choose among them. The results are purely theoretical under idealized assumptions (known covariances, Gaussian returns) and the text explicitly makes no claim about real out-of-sample performance, so its practical value is not yet established.",
+    "background": "- Portfolio allocation: deciding how much capital to put into each asset.\n- Mean-Variance: the classic approach that balances expected return against risk (variance), using the inverse of the covariance matrix (how assets move together).\n- Predictive signals: forecasts or indicators used to guess future returns.\n- Whitening: a change of coordinates that removes correlations between assets so they can be treated on equal footing.\n- Diversification measures: anisotropy (how unevenly risk is spread across directions) and the effective number of bets (roughly how many independent sources of risk a portfolio really has).\n- Isotropic: spread evenly across all directions; a partial isometry is a map that preserves lengths along some directions and may collapse others.\n- Population results: stated for the true underlying quantities, not estimated from data; out-of-sample means performance on new, unseen data.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Mean-Variance portfolios constructed from predictive signals are notoriously fragile: correlated signal errors are amplified by inverse covariances, concentrating risk on the modes most exposed to mis-specification. Several allocations have been proposed to make signal-driven portfolios more robust, each derived from its own argument and written in its own coordinates, which makes them hard to compare. We show that they can be interpreted as points of one geometry. In whitened coordinates a strategy linear in the signals is a single matrix, whose norm is its risk and whose alignment with the normalized predictability matrix is its expected return, and diversification, measured by the anisotropy or by an effective number of bets, no longer depends on the asset basis. In this setting, Mean-Variance, Eigenrisk Parity (ERP), the Geometric-Mean allocation and Principal Portfolios differ by their frame and by the weights they place in it, relative to the canonical directions and correlations of the predictability matrix. The isotropic allocations are the partial isometries. The best-aligned one, the Isotropic-Mean, extends ERP to more signals than assets, removes its dependence on the asset basis, and coincides with Principal Portfolios when the bounding ball is drawn in whitened coordinates. Between Mean-Variance and the Isotropic-Mean, a family of allocations trades expected return against diversification; each member reduces to $n$ scalar equations, cubics for Isotropy-Regularized Mean-Variance (IRMV). The results are stated in population, under Gaussian assumptions and with the covariances and the predictability taken as known. They are illustrated on a worked example and make no claim on out-of-sample performance.",
+   "source": "arxiv"
+  },
+  {
    "uid": "arxiv:2612.22985",
    "title": "Modeling and optimization of financial networks mediated by a Central Counterparty using delay differential equations",
    "url": "https://arxiv.org/abs/2612.22985",

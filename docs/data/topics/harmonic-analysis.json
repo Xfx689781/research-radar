@@ -3,45 +3,49 @@
  "updated": "2026-12-17",
  "papers": [
   {
-   "uid": "arxiv:2612.24671",
-   "title": "Non-commutative phase space transforms. A unifying approach",
-   "url": "https://arxiv.org/abs/2612.24671",
+   "uid": "arxiv:2612.26937",
+   "title": "Endpoint weak-type bounds for the discrete spherical maximal function",
+   "url": "https://arxiv.org/abs/2612.26937",
    "authors": [
-    "Jens Wirth"
+    "Xudong Lai",
+    "Siyu Liu"
    ],
-   "label": "arXiv:2612.24671v1",
-   "primary_category": "math.FA",
+   "label": "arXiv:2612.26937v1",
+   "primary_category": "math.CA",
    "date": "2026-12-17",
    "summary": {
-    "one_liner": "Review notes on abstract harmonic analysis on homogeneous spaces, proposing phase space transforms and associated function spaces for rank one cases, with examples on spheres, Euclidean space as a space of rigid motions, and hyperbolic space.",
-    "plain": "This paper is a set of lecture-style notes about how to break down functions defined on symmetric shapes such as spheres, flat space and hyperbolic space into simpler pieces, in the spirit of the Fourier transform. The authors also propose a new way of transforming functions on these spaces, which they call phase space transforms, and work through examples to illustrate it. The abstract gives no concrete results or numerical findings beyond these examples.",
-    "why": "Tools that decompose functions on symmetric spaces underpin areas such as signal processing on spheres, quantum mechanics on curved spaces and the analysis of geometric data. The abstract does not say how the proposed transforms compare with existing ones or what they enable, so its practical value is unclear from the text alone.",
-    "background": "- Fourier transform: rewriting a function as a sum or integral of simple waves, which reveals its frequency content.\n- Homogeneous space: a space, such as a sphere, where a group of symmetries (rotations, motions) acts so that every point looks the same.\n- Equivariant operator: an operation that commutes with those symmetries, so it respects the geometry.\n- Rank one: a symmetric space whose structure is governed by a single parameter, the simplest case of the theory.\n- Function spaces: collections of functions with a common size or smoothness measure.\n- Group of rigid motions: the transformations of Euclidean space made of translations and rotations.",
+    "one_liner": "The paper proves a weak-type (p_d, p_d) endpoint bound at p_d = d/(d-2) for the discrete spherical maximal operator on Z^d (d ≥ 5, integer squared radii), extending Ionescu's characteristic-function estimate to all ℓ^{p_d} functions.",
+    "plain": "The paper studies a averaging tool that takes, at each integer point, the average of a function over the integer lattice points lying on a sphere of some integer squared radius, then takes the largest such average. It shows that this tool is \"weak-type\" bounded at one specific critical exponent, d/(d-2), for every dimension d of at least 5. The result extends an earlier special case that only covered indicator functions (yes/no inputs) to general inputs.",
+    "why": "Bounds like this determine how well averages over spheres can be controlled, which matters for questions about pointwise convergence of averages in number theory and analysis. The text does not say what further consequences follow, so the broader connections are unclear from this abstract alone.",
+    "background": "- Maximal function: at each point, the largest average of a function over a family of shapes (here, spheres) centred there.\n- Lattice Z^d: points with integer coordinates in d dimensions; the discrete version uses sums over lattice points instead of integrals.\n- ℓ^p space: functions whose p-th powers summed over all lattice points are finite; p controls how strongly a function is \"spread out\".\n- Weak-type (p,p) bound: the operator maps ℓ^p into a weaker space that controls how often large values occur, a standard endpoint result short of full strong-type boundedness.\n- Endpoint: the exact critical exponent where the general (strong) bound typically fails and only the weaker bound holds.\n- Ionescu's estimate and Magyar–Stein–Wainger classification: earlier results on this operator that the paper builds on.",
     "difficulty": "research-level",
     "ai": true
    },
-   "abstract": "In these notes we review some basic ideas of abstract harmonic analysis to better understand the structure of functions and invariant / equivariant operators on homogeneous spaces. We also propose some phase space transforms on rank one homogeneous spaces giving rise to associated function spaces. This is complemented by some explicit examples on spheres, the Euclidean spaces as homogeneous space of the group of rigid motions and the hyerbolic space.",
+   "abstract": "For every integer $d\\ge5$, we prove that the discrete spherical maximal operator on $\\Z^d$, with the supremum taken over all positive integral squared radii, is of weak type $(p_d,p_d)$ at $p_d=d/(d-2)$. This extends Ionescu's endpoint estimate for characteristic functions to all $f\\in\\ell^{p_d}(\\Z^d)$ and completes the classification of diagonal $\\ell^u$ bounds begun by Magyar, Stein and Wainger.",
    "source": "arxiv"
   },
   {
-   "uid": "arxiv:2612.23606",
-   "title": "A maximal trace estimate and Hardy inequality in cylindrical geometry",
-   "url": "https://arxiv.org/abs/2612.23606",
+   "uid": "arxiv:2612.25621",
+   "title": "Dimension-free bounds for Hardy-Littlewood maximal functions over unconditional convex bodies",
+   "url": "https://arxiv.org/abs/2612.25621",
    "authors": [
-    "Ming-Yuan Chang"
+    "Mariusz Mirek",
+    "Jakub Niksi\\'nski",
+    "Tomasz Z. Szarek",
+    "B{\\l}a\\.zej Wr\\'obel"
    ],
-   "label": "arXiv:2612.23606v1",
-   "primary_category": "math.AP",
+   "label": "arXiv:2612.25621v1",
+   "primary_category": "math.FA",
    "date": "2026-12-17",
    "summary": {
-    "one_liner": "The paper proves maximal trace and weighted Hardy-type inequalities for gradients in cylindrical geometry under a vanishing first angular moment condition, and applies them to a continuation criterion for axisymmetric three-dimensional Navier-Stokes solutions.",
-    "plain": "The paper studies how a function's size near a line (the axis of a cylinder) is controlled by how fast it changes in the radial direction, with a weight that emphasizes points close to that axis. The authors show that a logarithmic correction usually needed for such estimates can be weakened when the function has zero first angular average on each cross-sectional sphere. They use this to state a condition under which axisymmetric fluid flow solutions cannot break down in finite time.",
-    "why": "Hardy-type inequalities are basic tools in analysis of partial differential equations, and the question of whether singularities form in the Navier-Stokes equations is a long-standing open problem. The text does not say how strong the continuation criterion is relative to existing results, so its significance beyond this setting is uncertain.",
-    "background": "- Hardy inequality: a bound saying a weighted average of a function's size is controlled by its derivative; the weight is typically a power of the distance to a point or line.\n- Critical power and logarithmic correction: at one special power the plain bound fails and an extra log factor in the weight is needed.\n- Cylindrical (axisymmetric) geometry: coordinates (r, z) with r the distance from an axis; functions depend on these, not on the angle around the axis.\n- Maximal trace estimate: a bound where a supremum over radius is taken inside the norm, giving control on a whole family of slices at once.\n- Lp norm: a generalized size measure of a function, with exponent p.\n- Navier-Stokes equations: equations describing viscous fluid flow; a continuation criterion says that if a certain quantity stays bounded, the solution can be extended in time, so no blow-up occurs.\n- Angular moment / swirl: the first angular moment and the quantity Gamma (likely the swirl component of velocity) are the specific objects the condition refers to; the text does not define them fully.",
+    "one_liner": "The paper proves dimension-free L^p bounds for Hardy-Littlewood maximal functions associated with averages over unconditional convex bodies, resolving Stein's question for that class via Fourier multiplier estimates and a boundary square-function inequality extending Bourgain's cube method.",
+    "plain": "The paper studies a standard tool that measures how large local averages of a function can get, when the averages are taken over shapes like boxes or symmetric convex blobs in many dimensions. It shows that for one broad family of shapes, those unchanged by flipping the sign of any coordinate, the tool stays under control in every dimension, with bounds that do not blow up as the dimension grows. The authors say this answers a question Stein posed in the 1980s for that family.",
+    "why": "Whether these bounds can be made independent of dimension is a known open question in harmonic analysis, and the paper settles it for a substantial class of shapes. The text says the approach rests on coordinate product structure and a new boundary square-function inequality, which may be useful for related problems, though the text does not claim further consequences.",
+    "background": "- Maximal function: takes the largest average of a function over a family of shrinking or moving shapes centred at each point; boundedness on L^p means it does not grow too badly in size for functions in that space.\n- L^p spaces: families of functions whose p-th power is integrable; p between 1 and infinity is the range considered.\n- Convex body: a solid, convex shape in space; unconditional means it is symmetric under flipping signs of coordinates (for example, a cube or cross-polytope).\n- Dimension-free bound: a constant that does not depend on the number of dimensions d.\n- Stein's question: a 1980s question about whether such maximal bounds hold uniformly in dimension for general convex bodies.\n- Bourgain's approach: Bourgain's earlier method for cubes, which this paper extends.\n- Fourier multiplier: an operator defined by multiplying the Fourier transform of a function by a fixed function; used to estimate averaging operators.",
     "difficulty": "research-level",
     "ai": true
    },
-   "abstract": "The classical Hardy inequality bounds a radially weighted $L^p$ norm of a function in terms of its radial derivative, and at the critical radial power the weight requires a logarithmic correction. We show that this correction can be weakened for gradients in cylindrical geometry under the assumption that the scalar has vanishing first angular moment on each sphere transverse to the axis. For $1\\le p\\le2$, we obtain a maximal trace estimate in which the radial supremum is taken inside the $L^p$ norm. For $p>2$, the optimal logarithmic power in the Hardy weight improves from $p$ to $p/2$. We also prove a weighted inequality in terms of the cumulative radial mass of the weight along each ray. As an application, we obtain a continuation criterion for the three-dimensional axisymmetric Navier-Stokes equations, assuming $\\sup_{t,z}(\\int^{r}_{r/2}|\\Gamma|^2\\frac{ds}{s})^{1/2}$ is bounded by $c\\log(1/r)^{-5/4}$ near the axis, with $c>0$ sufficiently small.",
+   "abstract": "We prove that the Hardy-Littlewood maximal functions associated with averaging operators over unconditional convex bodies, that is, convex bodies invariant under coordinatewise sign changes, are bounded on $L^p(\\mathbb{R}^d)$ for every $p\\in(1,\\infty)$, with bounds uniform in both the convex body and the dimension. This resolves Stein's question from the 1980s for the class of unconditional convex bodies. The key mechanism behind our proof is that unconditional convex bodies exhibit enough coordinate product structure to establish new estimates for the corresponding Fourier multipliers. These estimates, combined with a new boundary square-function inequality, allow us to extend Bourgain's approach for cubes to this more general setting.",
    "source": "arxiv"
   },
   {

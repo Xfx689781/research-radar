@@ -3,28 +3,46 @@
  "updated": "2026-12-17",
  "papers": [
   {
-   "uid": "arxiv:2612.23694",
-   "title": "What's Lost in Leaderboards? Use-Case-Specific Criteria for Preference-Based LLM Leaderboards",
-   "url": "https://arxiv.org/abs/2612.23694",
+   "uid": "arxiv:2612.26960",
+   "title": "Generative Artificial Intelligence",
+   "url": "https://arxiv.org/abs/2612.26960",
    "authors": [
-    "Rachel M. Kim",
-    "Megan Li",
-    "Anna Kawakami",
-    "Fernando Diaz",
-    "Hoda Heidari"
+    "Rapha\\\"el Milli\\`ere",
+    "Cameron Buckner"
    ],
-   "label": "arXiv:2612.23694v1",
+   "label": "arXiv:2612.26960v1",
    "primary_category": "cs.CL",
    "date": "2026-12-17",
    "summary": {
-    "one_liner": "A mixed-methods study (24 think-aloud interviews plus a survey of 448 LLM users) derives use-case-specific criteria behind binary human preference judgments for three LLM uses: information search, text editing, and personal-relationship reflection.",
-    "plain": "Public leaderboards rank AI chatbots by which answer people pick in head-to-head comparisons, but they do not record why people picked it. This paper asks what reasons people use when choosing, for three common chatbot tasks: looking up information, editing text, and talking through personal relationships. The authors interviewed people while they thought aloud and then surveyed 448 users to build and check a set of evaluation criteria for each task.",
-    "why": "The text suggests that a single preference score can hide what matters for a given task, so rankings may be hard to interpret or use. It may matter for how AI leaderboards are designed, though the text does not show how much leaderboards change as a result.",
-    "background": "- Preference-based leaderboard: a ranking of AI models built from users' head-to-head votes on which response they prefer.\n- Large language model (LLM): an AI system trained on large amounts of text to generate responses to prompts.\n- Think-aloud interview: a method where participants speak their thoughts while doing a task, revealing their reasoning.\n- Mixed-methods design: combining qualitative work (interviews) with quantitative work (a survey of many people).\n- Evaluation criteria: the standards people use to judge whether a response is good.\n- Use case: a specific kind of task the AI is used for, here information search, text editing, and relationship reflection.",
+    "one_liner": "A philosophical Element that evaluates language models and their variants against explicit criteria, using evidence from how they are built, their behavior across tasks, and mechanistic interpretability, and asks what this implies for meaning, world models, reasoning, agency, and consciousness.",
+    "plain": "This is a philosophy text about generative AI, the kind of systems that produce text and other content, such as chatbots. Instead of simply praising or dismissing these systems, the author checks them against stated criteria, using three kinds of evidence: how they are built and trained, what they can and cannot do on tasks, and what is happening inside them that causes their outputs. The text then asks what that evidence suggests about questions like whether these systems mean what they say, whether they reason, and whether they could be conscious.",
+    "why": "The question of what these systems actually do internally, versus what they appear to do in tests, matters for how they are trusted and regulated. The text's framing ties together machine learning, the philosophy of mind, and the study of language, though the excerpt gives no specific findings to judge how strong its conclusions are.",
+    "background": "- Generative AI: models that produce new text or other outputs after training on large amounts of data.\n- Deep learning: training large layered networks of numerical weights to fit patterns in data.\n- Transformer: the network design behind most current language models, which processes text by letting each part attend to others.\n- Memorization vs. generalization: repeating training examples versus applying patterns to new cases.\n- Behavioral evaluation: judging a system by its outputs on tests, without looking inside.\n- Mechanistic interpretability: studying the internal parts of a network and how they cause particular outputs.\n- Levels of analysis and causal abstraction: philosophical tools for deciding which description of a system's internal workings counts as explaining its behavior.",
     "difficulty": "intermediate",
     "ai": true
    },
-   "abstract": "Human preference-based leaderboards have become a central approach for evaluating generative AI (GenAI) models. However, these leaderboards record only which response users prefer while obscuring the reasons why, limiting the interpretability, usefulness, and validity of rankings. In this paper, we investigate the criteria underlying binary preference judgments in leaderboard-like settings across three common large language model (LLM) use cases: searching for specific information, editing provided text, and reflecting on personal relationships. Using an exploratory mixed-methods design combining 24 think-aloud interviews and a survey of 448 LLM users, we derive and validate comprehensive evaluation criteria for each use case. We find that most criteria are unique to specific use cases, rather than shared across use cases. Through a comparative analysis, we find that users surface unique criteria which are neither captured in previous papers nor derivable using computational methods from prior work. Based on our findings, we discuss recommendations for leaderboards conditioned on use cases and exploring alternative methods of eliciting diverse prompts from users in leaderboard interfaces.",
+   "abstract": "This Element offers a philosophical analysis of generative artificial intelligence, with a focus on language models and their variants. Rather than meeting these systems with uncritical enthusiasm or blanket dismissal, we evaluate them against explicit criteria, drawing on three sources of evidence: facts about how generative models are built and trained, behavioral evidence about what they can and cannot do across tasks, and mechanistic evidence about the internal causal structures that produce their outputs. After introducing the technical foundations of deep learning and the transformer architecture, we distinguish rote memorization from local and broad generalization and examine the limits of purely behavioral evaluation. We then turn to mechanistic interpretability, drawing on philosophical work on levels of analysis, representation, and causal abstraction, and ask what this evidence implies for meaning and reference, world models and grounding, reasoning, agency, and consciousness.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.25547",
+   "title": "Motor Imagery EEG Signal Classification Using Machine Learning for Brain-Computer Interfaces: A Comparative Analysis",
+   "url": "https://arxiv.org/abs/2612.25547",
+   "authors": [
+    "Subrato Bharati"
+   ],
+   "label": "arXiv:2612.25547v1",
+   "primary_category": "cs.LG",
+   "date": "2026-12-17",
+   "summary": {
+    "one_liner": "A comparative benchmark of six models (CNN, LSTM, EEGNet, hybrid CNN-LSTM, Random Forest, SVM) for classifying motor-imagery EEG signals in brain-computer interfaces, with calibration, error analysis, interpretability, and a FastAPI deployment check.",
+    "plain": "This paper looks at whether computer models can tell, from brain-wave recordings (EEG taken from the scalp), which movement a person is only imagining, such as moving a hand. The authors trained six different models on the same data and compared them. They report that a hybrid model combining a convolutional network and an LSTM did best on every metric they measured.",
+    "why": "Reliable decoding of imagined movement could help people with motor disabilities control devices and support rehabilitation, which is the stated motivation. The text gives no detail on dataset size, scores, or how strong the comparison is, so the size of the advantage is unclear.",
+    "background": "- EEG: electrical activity of the brain recorded by electrodes on the scalp; noisy and varies between people.\n- Motor imagery: a person mentally rehearses a movement without doing it; the brain signal changes in a recognizable way.\n- Brain-computer interface (BCI): a system that turns brain signals into commands for a computer or device.\n- CNN / LSTM / EEGNet: neural network types suited to patterns in time and space; EEGNet is designed specifically for EEG.\n- Random Forest / SVM: classic machine-learning methods that need less data and computing power.\n- Confusion matrix: a table showing which classes a model mixes up.\n- Calibration curve: checks whether a model's stated confidence matches how often it is right.\n- FastAPI: a tool for wrapping a model as a web service so other software can call it.",
+    "difficulty": "intermediate",
+    "ai": true
+   },
+   "abstract": "This paper focuses on the classification of motor imagery for EEG-based brain-computer interface (BCI) applications using machine learning. This technology will assist patients with motor disabilities, support rehabilitation and diagnosis, and open the path to future human-computer interactions. This paper presents a comprehensive comparative analysis of six different models with the combination of deep learning and traditional machine learning models within a unified processing framework, covering CNN, LSTM, EEGNet, hybrid CNN-LSTM, Random Forest, and SVM models. Extensive experiments on motor-imagery EEG data demonstrate that the hybrid CNN-LSTM achieves superior performance, outperforming all other models in terms of all evaluation metrics. A detailed quantitative and qualitative analysis is performed based on confusion matrices, class-wise error rates, misclassification trends, calibration curves, feature-importance analysis, and model interpretability, providing a robust understanding of model behavior and reliability. This paper also demonstrates a rigorous evaluation pipeline and interpretability-driven insights. Finally, we deploy a FastAPI pipeline to observe reproducibility and compare the testing results of the API with those obtained without the API for all six models used.",
    "source": "arxiv"
   },
   {

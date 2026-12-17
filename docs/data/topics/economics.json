@@ -3,6 +3,53 @@
  "updated": "2026-12-17",
  "papers": [
   {
+   "uid": "arxiv:2612.25815",
+   "title": "Formalizing fundamentals of econometrics in Lean",
+   "url": "https://arxiv.org/abs/2612.25815",
+   "authors": [
+    "James Brand",
+    "Paul Goldsmith-Pinkham",
+    "Apoorva Lal"
+   ],
+   "label": "arXiv:2612.25815v1",
+   "primary_category": "econ.EM",
+   "date": "2026-12-17",
+   "summary": {
+    "one_liner": "MetricsLib is a Lean 4 library formalizing core econometric results from Hansen's textbook (Chapters 2-13), including Frisch-Waugh-Lovell, central limit theorems, and GMM consistency and inference, plus three research applications.",
+    "plain": "This paper describes a computer-checked library that writes standard statistics and econometrics proofs in Lean, a program that verifies each logical step. The authors formalized many results from a widely used econometrics textbook and applied the library to three recent research results. They also report that some printed theorems needed extra assumptions or corrected conclusions to be fully correct.",
+    "why": "Machine-checked proofs can catch gaps in published econometric arguments and make results easier to reuse with confidence. The text does not say how widely the library is being adopted, so its broader impact is uncertain.",
+    "background": "- Econometrics: statistical methods for estimating economic relationships from data.\n- Frisch-Waugh-Lovell theorem: a result showing a regression coefficient can be computed by first removing the effect of other controls from both variables.\n- GMM (generalized method of moments): an estimation approach that chooses parameters so sample averages of model conditions are close to zero.\n- Consistency and central limit theorems: results saying estimates converge to true values and have approximately normal distributions in large samples.\n- Lean 4: a proof assistant, a software system in which mathematical statements and proofs are written and checked by computer.\n- Formalization: rewriting a mathematical proof in precise machine-readable form.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "MetricsLib is a Lean 4 library of econometric results, developed while formalizing results from Chapters 2-13 of Bruce Hansen's Econometrics. It includes the Frisch-Waugh-Lovell theorem, central limit theorems, and consistency and inference results for generalized method of moments estimators. Research applications formalize the contamination-bias decomposition of Goldsmith-Pinkham et al. (2024), the ranking reversal condition of Lal (2024), and the identification characterization of Navjeevan et al. (2026). The development also records cases where printed theorems require additional assumptions or corrected conclusions.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.25877",
+   "title": "Generalized Regression Discontinuity Extrapolation",
+   "url": "https://arxiv.org/abs/2612.25877",
+   "authors": [
+    "Yu-Chin Hsu",
+    "Ying-Ying Lee",
+    "Shu Shen",
+    "Takuya Ura"
+   ],
+   "label": "arXiv:2612.25877v1",
+   "primary_category": "econ.EM",
+   "date": "2026-12-17",
+   "summary": {
+    "one_liner": "The paper proposes a semi-parametric method for regression discontinuity extrapolation, which estimates policy effects at points away from the running-variable cutoff, and applies it to college academic probation data from Lindo, Sanders, and Oreopoulos (2010).",
+    "plain": "The paper asks how a policy affects students who are not right at the cutoff for the policy, not just those who sit exactly on it. Here the policy is academic probation, which a university imposes when a student's grades fall below a set line. The authors extend an earlier study of this policy and report that probation makes students more likely to leave after their first year, and that this effect grows the further a student's grades fell below the line.",
+    "why": "Regression discontinuity designs usually only say something about people right at the cutoff, so a method that extends their reach to nearby students could matter for many policy evaluations. The abstract says the approach rests on weaker assumptions than earlier work and reduces to the classic estimate as the distance from the cutoff shrinks; the text does not show how it performs beyond this one application.",
+    "background": "- Regression discontinuity (RD): a method that compares outcomes just above and just below a cutoff on a score (the \"running variable\") to estimate a policy's effect at that cutoff.\n- Extrapolation: using the data and assumptions to estimate effects at points farther from the cutoff, where there are fewer comparable observations and the answer depends more on modeling choices.\n- Semi-parametric: a model that makes some assumptions about shape (parametric) and leaves other parts flexible (nonparametric).\n- Academic probation: a status given to university students whose grade average falls below a threshold, often with consequences for continuing studies.\n- First-year and second-year GPA: grade point averages used as the running variable and as an outcome, measured in grade points.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "This paper studies the identification and estimation of regression discontinuity (RD) extrapolation processes that measure policy effects away from the running variable cutoff. Our proposed semi-parametric identification strategy uses weaker assumptions than those previously adopted in the literature and, at the same time, enjoys a new robustness property of reducing to classic nonparametric RD identification when the magnitude of extrapolation goes to zero. We apply our proposed method to extend the empirical analysis in Lindo, Sanders, and Oreopoulos (2010) on college academic probation to students who are not exactly at the probation GPA cutoff. We find that probation increases the probability of leaving university after the first year. This discouragement effect, which Lindo et al. (2010) documented at the cutoff, becomes larger as students' first-year GPA falls further below the probation cutoff. In contrast, the improvement in the second-year GPA of students who stay in college after being placed on probation is statistically significant only for students within about 0.2 to 0.25 grade points of the cutoff.",
+   "source": "arxiv"
+  },
+  {
    "uid": "arxiv:2612.24954",
    "title": "Generic Identification of Finite Luce Mixtures from Menu Variation",
    "url": "https://arxiv.org/abs/2612.24954",

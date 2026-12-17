@@ -3,58 +3,54 @@
  "updated": "2026-12-17",
  "papers": [
   {
-   "uid": "arxiv:2612.24694",
-   "title": "Machine-learning inference of high-order moir\\'e modulations in van der Waals heterostructures",
-   "url": "https://arxiv.org/abs/2612.24694",
+   "uid": "arxiv:2612.25929",
+   "title": "Multidimensional and Anharmonic Effects on Carrier Capture Rates at Point Defects",
+   "url": "https://arxiv.org/abs/2612.25929",
    "authors": [
-    "Liwei Jing",
-    "Ale\\v{s} Cahl\\'{\\i}k",
-    "Ziying Wang",
-    "Mohammad Amini",
-    "B\\\"{u}\\c{s}ra Gamze Arslan",
-    "Antti Karjasilta",
-    "Yuxiao Ding",
-    "Anshika Mishra",
-    "Javaria Arshad",
-    "Robert Drost",
-    "Shawulienu Kezilebieke",
-    "Peter Liljeroth",
-    "Adolfo O. Fumega"
+    "Akilan Sankaran",
+    "Normand A. Modine",
+    "Stephen R. Lee",
+    "William R. Wampler"
    ],
-   "label": "arXiv:2612.24694v1",
+   "label": "arXiv:2612.25929v1",
    "primary_category": "cond-mat.mtrl-sci",
    "date": "2026-12-17",
    "summary": {
-    "one_liner": "A plane-wave model of how primary lattice wavevectors combine into higher-order moiré periodicities in van der Waals heterostructures, implemented in the open-source package mylattice and paired with neural networks that infer model parameters from synthetic-trained STM image analysis of epitaxial samples.",
-    "plain": "Stacking two-dimensional crystal layers at a slight mismatch creates large repeating patterns called moiré patterns, and when several length scales overlap the patterns can become layered and hard to read. This paper offers a method to describe these nested patterns mathematically and to fit the model's parameters to scanning tunneling microscope images using neural networks trained on simulated images. The authors report that the approach recovers high-order moiré modulations in real STM scans of epitaxially grown heterostructures.",
-    "why": "Moiré patterns are a main way researchers tune electronic behavior in stacked 2D materials, so an automated way to identify complicated patterns in microscope data could speed up characterization. The text does not show how broadly the method generalizes beyond the samples examined, so its wider impact is unclear.",
-    "background": "- Van der Waals heterostructure: layers of two-dimensional crystals (such as graphene or transition-metal dichalcogenides) stacked on each other, held by weak forces.\n- Moiré pattern: a large-scale interference pattern produced when two periodic lattices are slightly mismatched or rotated.\n- Higher-order moiré modulation: a longer-period pattern arising from combinations of the basic periodicities, like beats between several rhythms.\n- Wavevector / Fourier spectrum: a way of describing a repeating pattern by its spatial frequencies; peaks in the spectrum mark its periodicities.\n- Scanning tunneling microscopy (STM): an instrument that maps a surface's electronic structure atom by atom, producing images.\n- Charge density wave: a periodic modulation of electron density in a material, one of the length scales mentioned.\n- Neural network trained on synthetic data: a machine-learning model taught with simulated images, then applied to real measurements.",
+    "one_liner": "A first-principles theory of nonradiative carrier capture at point defects that keeps multidimensional and anharmonic lattice effects, giving high- and low-temperature forms and interpolants, and applying it to hole capture at the cadmium-vacancy defect in CdTe.",
+    "plain": "The paper concerns how electrons or holes (charge carriers) get trapped by tiny flaws in a semiconductor crystal, a process that wastes energy as heat and can hurt solar cells and other devices. Standard calculations often treat the crystal's vibrations as movement along a single direction, and these estimates often miss experiment by large factors. The authors instead keep the full multi-directional and non-simple (anharmonic) vibration behavior and derive formulas for high and low temperatures, plus a way to bridge between them.",
+    "why": "The text reports that for the cadmium-vacancy defect in CdTe, including these effects raises the calculated hole-capture rate by about 10^7 compared with the one-coordinate approximation, which suggests the simpler method may be badly off for such defects. Its relevance to device performance is implied by the setting, but the text does not spell out specific device consequences.",
+    "background": "- Point defect: a single missing, extra, or swapped atom in a crystal lattice.\n- Carrier capture: a defect trapping an electron or hole; if it occurs without emitting light, the energy becomes heat (nonradiative).\n- Configuration coordinate / energy surfaces: a picture where the energy of the defect is plotted against how the atoms move; the two charge states each have a curve, and capture happens near where the curves cross.\n- Harmonic vs. anharmonic: harmonic means vibrations behave like ideal springs; anharmonic means real, non-ideal bonds.\n- Multidimensional: many atomic motions contribute, not just one.\n- Arrhenius form: a rate that rises exponentially with temperature, governed by an energy barrier.\n- First-principles: calculations from quantum mechanics without fitted empirical parameters.\n- CdTe: cadmium telluride, a semiconductor used in thin-film solar cells.",
     "difficulty": "research-level",
     "ai": true
    },
-   "abstract": "Moir\\'e superlattices serve as a powerful tool for engineering emergent quantum phenomena in stacked two-dimensional materials. When several intrinsic length scales coexist, such as different atomic lattices or charge density wave phases, the resulting spatial patterns often display complex higher-order moir\\'e modulations whose identification and interpretation remain challenging. Here, we introduce a general methodology to characterize the hierarchy of spatial modulations that emerge in vdW heterostructures. A plane-wave formalism captures how primary lattice wavevectors combine into higher-order periodicities, with the weights of all orders set by two physical parameters: the strength of the nonlinear response and the interlayer coupling. We implement it in the open-source package \\emph{mylattice}, which computes the exact Fourier spectrum of the model, and combine it with neural networks trained on synthetic scanning tunneling microscopy (STM) images to infer the parameters of the model directly from measured scans. Applied to STM images of epitaxially grown vdW heterostructures, the framework uncovers the high-order moir\\'e modulations arising from the interplay of multiple length scales, enabling automated fine characterization of moir\\'e-engineered materials.",
+   "abstract": "First-principles treatments of nonradiative capture at point defects that reduce the vibrational problem to a single harmonic coordinate often deviate from experiment by orders of magnitude. Here, we retain multidimensional, anharmonic structure, deriving high- and low-temperature forms and all-temperature interpolants in a small set of defect parameters. In high-temperature regimes, capture follows an Arrhenius form, with energy barrier set by the minimum crossing point of energy surfaces; applied to CdTe:$V_{\\rm Cd}$, our methods raise hole-capture rates by $10^7$ over one-coordinate values.",
    "source": "arxiv"
   },
   {
-   "uid": "arxiv:2612.24558",
-   "title": "Electron-phonon scattering and thermal transport in hcp Mg and the Mg-Zn-Y W phase",
-   "url": "https://arxiv.org/abs/2612.24558",
+   "uid": "arxiv:2612.25580",
+   "title": "Unraveling hidden structures in embedded nanoparticle Moir\\'e patterns using multislice electron ptychography",
+   "url": "https://arxiv.org/abs/2612.25580",
    "authors": [
-    "Nonoka Mikita",
-    "Takao Tsumuraya"
+    "Aaditya Bhat",
+    "Junghwa Kim",
+    "Yeghishe Tsaturyan",
+    "Nazar Delegan",
+    "Bonnie Lin",
+    "David D. Awschalom",
+    "James M. LeBeau"
    ],
-   "label": "arXiv:2612.24558v1",
+   "label": "arXiv:2612.25580v1",
    "primary_category": "cond-mat.mtrl-sci",
    "date": "2026-12-17",
    "summary": {
-    "one_liner": "First-principles calculation of electron-phonon scattering and Boltzmann-transport electronic and lattice heat conduction in hcp Mg and the Heusler-type W phase of Mg-Zn-Y alloys, with a decomposition attributing the W phase's lower electronic conductivity to its smaller weighted mean-square electron group velocity.",
-    "plain": "This paper studies how heat moves through two solid parts of a magnesium alloy: pure hcp magnesium and a secondary crystal phase called the W phase, which forms when zinc and yttrium are added. The authors used computer quantum-mechanical calculations to estimate how fast electrons carry heat and how strongly they bump into vibrations of the crystal lattice. They report that the W phase has fewer available electrons near the energy level that matters, yet its electrons scatter more strongly, and that electrons carry most of the heat in both phases.",
-    "why": "Heat conduction in magnesium alloys affects how they are processed and used, and the work breaks that behavior down phase by phase. The text does not say how these numbers compare with measurements or with full alloy behavior, so its practical reach is uncertain.",
-    "background": "- Magnesium alloys are metals made of several crystal phases; each phase can conduct heat differently.\n- hcp: hexagonal close-packed, a common way atoms stack in a crystal.\n- Heusler-type phase: an ordered crystal structure with a specific atomic arrangement.\n- Fermi level: the highest electron energy occupied at low temperature; properties near it dominate conduction.\n- Density of states (DOS): how many electron states exist at each energy; a \"pseudogap\" is a dip in it.\n- Phonons: quantized lattice vibrations; electrons scatter off them, which limits electrical and heat flow.\n- Boltzmann transport theory: a standard framework for computing how carriers move under gradients.\n- First-principles (density-functional) calculations: simulations built from basic quantum mechanics, without fitted experimental inputs.",
+    "one_liner": "Multislice electron ptychography applied to silicon carbide nanoparticles embedded in silicon-on-insulator, to resolve depth-dependent atomic structure, defects, strain and interfacial distortion hidden by Moiré contrast in conventional STEM imaging.",
+    "plain": "Tiny crystal particles of silicon carbide are buried inside a thin film of silicon, and they may be useful for quantum technologies. Looking at them with a normal electron microscope produces overlapping stripe patterns (Moiré patterns) that hide the real atomic arrangement. The authors used a computational imaging method that reconstructs the structure layer by layer through the sample, and report several kinds of defects, strain, and distortions around the particles.",
+    "why": "Defects and strain in these particles affect the optical and spin behavior that makes them attractive for quantum devices, so being able to see them clearly matters for fabrication. The text does not report device-level tests, so the link to quantum performance is a prospect rather than a demonstrated result.",
+    "background": "- Electron microscopy (STEM): focusing a beam of electrons through a very thin sample to image its atoms.\n- Electron ptychography: recording many diffraction patterns while scanning the beam, then computationally reconstructing the sample's phase, which reveals light atoms and fine detail.\n- Multislice: a reconstruction that models the sample as stacked thin slices, giving depth-resolved structure.\n- Moiré pattern: an interference-like pattern from two overlapping, slightly mismatched crystal lattices, which can obscure the real structure.\n- Silicon carbide (SiC) nanoparticles in silicon-on-insulator (SOI): the host material with a buried insulating layer; SiC particles can host single-photon emitters and spin qubits (light sources and quantum bits).\n- Stacking fault and point defect: small disruptions in atomic ordering or missing/extra atoms in a crystal.",
     "difficulty": "research-level",
     "ai": true
    },
-   "abstract": "Understanding thermal transport in individual intermetallic phases helps clarify heat conduction in multiphase Mg alloys. We investigate electronic and lattice thermal transport in hexagonal close-packed (hcp) Mg and the Heusler-type W phase in Mg-Zn-Y alloys using first-principles calculations and Boltzmann transport theory. Electronic relaxation times are determined from electron-phonon scattering using density-functional perturbation theory and Wannier interpolation. Despite its lower electronic density of states (DOS) near the Fermi level due to a pseudogap, the W phase shows higher electron-phonon scattering rates near the Fermi level than hcp Mg, which is consistent with stronger coupling to low-frequency phonons. Electronic heat conduction dominates in both phases. A thermal-transport-weighted decomposition shows that the lower electronic thermal conductivity of the W phase relative to hcp Mg is mainly due to its smaller weighted mean-square electron group-velocity component. Its lower DOS and shorter relaxation time also contribute.",
+   "abstract": "Embedding nanoparticles in crystalline films offers the opportunity to engineer new material properties into well-established platforms. However, understanding the defects within and around these particles is required to predict behavior and guide fabrication. A particularly compelling material platform is silicon-on-insulator (SOI) with embedded silicon carbide (SiC) nanoparticles, where the latter hosts single-photon emitters and optically addressable spin qubits relevant for quantum technologies. Such a material platform can serve as a model system in which the atomic structure of particles, interfaces, and defects shape the quantum landscape. Here, we investigate the SiC-SOI composite via aberration-corrected scanning transmission electron microscopy (STEM) and multislice electron ptychography (MEP). In conventional transmission electron microscopy, Moir\\'e patterns arise from overlapping, mismatched SiC and silicon structures, obscuring the underlying crystal structure, defects, and distortions. To overcome this, we use MEP to quantify the depth-resolved structure of the particles and surrounding matrix. We identify several defect types within the particles, ranging from point defects to stacking faults that are otherwise hidden in the Moir\\'e pattern of conventional imaging. We also measure the strain and interfacial distortions accompanying the nanoparticles. Observations across multiple nanoparticles highlight the rich diversity of structural features present in this system, which can guide further simulation and engineering efforts.",
    "source": "arxiv"
   },
   {

@@ -3,47 +3,48 @@
  "updated": "2026-12-17",
  "papers": [
   {
-   "uid": "arxiv:2612.24660",
-   "title": "A counterexample to classical freeness at a boundary admissible level",
-   "url": "https://arxiv.org/abs/2612.24660",
+   "uid": "arxiv:2612.26996",
+   "title": "Shifted affine quantum groups and crystals",
+   "url": "https://arxiv.org/abs/2612.26996",
    "authors": [
-    "Tomoyuki Arakawa",
-    "Xuanzhong Dai"
+    "Michela Varagnolo",
+    "Eric Vasserot"
    ],
-   "label": "arXiv:2612.24660v1",
-   "primary_category": "math.QA",
-   "date": "2026-12-17",
-   "summary": {
-    "one_liner": "The paper shows that the boundary admissible affine vertex algebra L_{-3n/4}(sl_n) for odd n≥3 is not classically free, locating the kernel of the arc-algebra-to-Li-graded map on the complement of the dense nilpotent orbit and computing its first nonzero component for the subregular Drinfeld–Sokolov reduction.",
-    "plain": "The paper studies a family of algebraic structures called vertex algebras, which arise in the mathematics of symmetry and in physics models. The authors show that one specific member of the family, at a special value of a parameter (called the level), fails to be \"classically free,\" meaning a simplified version of it does not behave like a free, unconstrained object. They then pin down the first place where this failure shows up, and report its size: a two-dimensional piece at conformal weight 45/2.",
-    "why": "The result is a concrete counterexample to an expected freeness property at a boundary case, with an exact computation of where the failure first appears. The text does not say what broader consequences it has, so its wider significance is unclear from this text alone.",
-    "background": "- Affine vertex algebra: an algebraic object built from a Lie algebra (here sl_n, the traceless n×n matrices) with a parameter called the level.\n- Admissible level: a special family of level values where the algebra has a well-understood structure; \"boundary\" marks an extreme case within it.\n- Classical freeness: roughly, whether a simplified (\"classical\" or associated graded) version of the algebra has no hidden relations; here the failure is measured by a kernel of a natural map.\n- Arc algebra and Li associated graded: two simplified versions of the algebra used to compare structure.\n- Nilpotent orbit: a special geometric set of matrices; the kernel is supported off the dense one.\n- Drinfeld–Sokolov reduction: a standard procedure that turns the algebra into a related one, here the subregular case.\n- Conformal weight and charge: grading labels that organize the pieces of the algebra.",
-    "difficulty": "research-level",
-    "ai": true
-   },
-   "abstract": "We show that for every odd $n\\ge3$ the boundary admissible affine vertex algebra $L_{-3n/4}(\\mathfrak{sl}_n)$ is not classically free. On the associated scheme, the support of the kernel of the canonical map from the arc algebra to the Li associated graded is precisely the complement of the dense nilpotent orbit. For $n=3$ the kernel survives localization at a root current. For the subregular Drinfeld--Sokolov reduction we determine the first nonzero component of the corresponding kernel by an exact rank computation. It has conformal weight $45/2$ and dimension two, with one dimension in each of charges $\\pm1$.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2612.23965",
-   "title": "Bounded $n$-derived categories of $n$-abelian categories",
-   "url": "https://arxiv.org/abs/2612.23965",
-   "authors": [
-    "Jing He",
-    "Jin He"
-   ],
-   "label": "arXiv:2612.23965v1",
+   "label": "arXiv:2612.26996v1",
    "primary_category": "math.RT",
    "date": "2026-12-17",
    "summary": {
-    "one_liner": "The paper defines an intrinsic bounded n-derived category for an n-abelian category, shows it exists exactly when the canonical abelian envelope has homological dimension at most n, proves uniqueness up to (n+2)-angulated equivalence, and gives examples where the obstruction to existence appears.",
-    "plain": "This paper is about a generalization of a standard tool in algebra: the bounded derived category, which organizes a collection of objects and their chains of relations into one structure. It extends this idea to \"n-abelian\" categories, a higher-dimensional version of the familiar abelian setting. The authors give a precise condition for when such a construction exists and show that, when it does, it is essentially unique.",
-    "why": "The text gives the existence criterion and uniqueness result but does not say what applications it has, so its wider importance is unclear from this text alone. It may matter for researchers building higher-dimensional homological algebra, where the authors' examples show a concrete obstruction to existence.",
-    "background": "- Abelian category: a setting (like modules over a ring) where kernels, cokernels and exact sequences behave as usual.\n- Derived category: a construction that turns a category into one where chains of maps are treated up to homotopy-like equivalence; the bounded version restricts to finitely many nonzero places.\n- n-abelian category: a higher-dimensional analogue of an abelian category, with n-term exact sequences replacing short exact sequences (Jasso's framework).\n- Homological dimension: a measure of how far objects are from being projective, i.e. how long resolutions must be.\n- (n+2)-angulated category: a higher analogue of a triangulated category, the structure carried by the derived-type construction.\n- Yoneda extension: a way of describing higher extensions between objects via chains of maps.\n- Stalk embedding: the functor placing an object in a single degree of a complex.",
+    "one_liner": "The paper embeds the crystal of simple objects in the Coulomb truncation of category O for a shifted affine quantum group of finite type into a monomial crystal of unfolded symmetric type, characterizes the image recursively via lowering crystal operators, and defines a change-of-truncation functor.",
+    "plain": "This is a research paper in algebra about a combinatorial bookkeeping structure, called a crystal, attached to a family of algebraic objects (representations of a certain shifted affine quantum group). The authors give an explicit way to place this structure inside a simpler, known combinatorial model, and describe exactly which elements land in that model using a recursive rule. They also introduce a way to change the truncation used to cut down the category.",
+    "why": "The text does not state wider applications. It connects representation theory of quantum groups, crystal bases and quiver Hecke algebras, and it reports that the Grothendieck group of the truncated category becomes a finite-dimensional module over an unfolded simple Lie algebra. Its significance beyond this area is unclear from the text alone.",
+    "background": "- Quantum group: a deformed version of a symmetry group (Lie algebra) used to study representations.\n- Category O: a standard family of representations of a Lie algebra or quantum group, studied through its simple objects.\n- Crystal: a combinatorial graph (with arrows labeled by operators) that records how simple objects behave, a shadow of a quantum object at q = 0.\n- Monomial crystal: a concrete combinatorial model of a crystal built from monomials.\n- Grothendieck group: an algebraic invariant that collects classes of objects, here a module over a Lie algebra.\n- Quiver Hecke algebra: a graded algebra built from a directed graph, used to categorify quantum group representations.\n- Unfolded symmetric type: a construction that relates the symmetry type to a symmetric one via a folding/unfolding of the underlying diagram.\n- Kashiwara-Saito crystal: a specific crystal from Kashiwara and Saito's work, used as a tool in the proof.",
     "difficulty": "research-level",
     "ai": true
    },
-   "abstract": "We introduce an intrinsic notion of a bounded $n$-derived category for an $n$-abelian category. It recovers the usual bounded derived category for $n=1$. For $n\\geq2$, we prove that such a category exists precisely when the canonical abelian envelope has homological dimension at most $n$. When it exists, it is unique up to $(n+2)$-angulated equivalence compatible with the stalk embeddings. For every $n\\geq2$, we exhibit the obstruction to existence in examples that realize all Yoneda extensions in an ambient $(n+2)$-angulated category.",
+   "abstract": "We construct an explicit embedding of the crystal of simple objects in the Coulomb truncation $\\scrO^\\rho$ of category $\\scrO$ of a shifted affine quantum group of finite type into a monomial crystal of unfolded symmetric type. We characterize its image recursively using lowering crystal operators. The proof uses the Kashiwara-Saito crystal and our previous work where we provided an equivalence of $\\scrO^\\rho$ with a module category over some quiver Hecke algebras. At the decategorified level, it identifies the Grothendieck group of $\\scrO^\\rho$ with a finite dimensional module over the unfolded simple Lie algebra. We also define a change of truncation functor on $\\scrO^\\rho$.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.26935",
+   "title": "Deligne's interpolation category in positive characteristic",
+   "url": "https://arxiv.org/abs/2612.26935",
+   "authors": [
+    "Karthik Ganapathy",
+    "Nate Harman",
+    "Andrew Snowden"
+   ],
+   "label": "arXiv:2612.26935v1",
+   "primary_category": "math.RT",
+   "date": "2026-12-17",
+   "summary": {
+    "one_liner": "The paper develops Deligne's pre-Tannakian interpolation category of symmetric groups in positive characteristic p (with a p-adic parameter t), proves its universal property, classifies abelianizations of its category of Young modules, and introduces an interpolation category of polynomial functors, emphasizing links to representation stability.",
+    "plain": "Mathematicians have a way of building a single family of symmetry-related objects that depends continuously on one number t, so that plugging in different values of t recovers the representation theory of symmetric groups (groups of rearrangements of n items). This paper carries that construction over to the setting where arithmetic is done modulo a prime p, using a p-adic integer in place of the number t. The text says the authors develop the theory in detail, prove a universal property for it, and classify certain abelian quotients of its Young modules.</plain>\n<parameter name=\"why\">The text frames the work as connecting these interpolation categories to representation stability, a theme that concerns how sequences of symmetric-group representations behave as n grows. The abstract does not say how far these connections reach beyond the stated results, so the broader significance is not clear from this text alone.",
+    "why": "",
+    "background": "- Symmetric group: the group of all rearrangements of n objects.\n- Representation theory: studying a group by how it acts as linear transformations on vector spaces.\n- Tensor category: a collection of objects that can be combined with a product that behaves like multiplication of vector spaces.\n- Pre-Tannakian category: a tensor category with enough structure to be studied via group-like symmetry; treat as a technical label.\n- Positive characteristic: arithmetic modulo a prime p, where usual linear algebra behaves differently than over the complex numbers.\n- p-adic integer: a number system extending the integers, used here as the interpolation parameter.\n- Young modules: a standard family of representations of symmetric groups in positive characteristic.\n- Abelianization: a quotient that keeps only the commutative part of a structure.\n- Representation stability: the study of how representations of symmetric groups change in a consistent pattern as n increases.\n- Polynomial functors: functors built from polynomial-type constructions on vector spaces.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Deligne introduced a pre-Tannakian tensor category $\\underline{\\mathrm{Rep}}(\\mathfrak{S}_t)$ depending on a complex parameter $t$ that \"interpolates\" the complex representation theory of finite symmetric groups. In characteristic $p$, there is an analogous pre-Tannakian category depending on a $p$-adic integer $t$. We develop the theory of this category in detail. As a consequence, we establish its universal property and classify the abelianizations of its category of Young modules. We also introduce an interpolation category $\\underline{\\mathrm{Pol}}_t$ of polynomial functors. An important theme of this work is the connection between interpolation categories and representation stability.",
    "source": "arxiv"
   },
   {

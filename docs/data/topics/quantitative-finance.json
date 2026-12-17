@@ -3,6 +3,49 @@
  "updated": "2026-12-17",
  "papers": [
   {
+   "uid": "arxiv:2612.26659",
+   "title": "Robust hedging of variance-budget claims with fixed-date variance options",
+   "url": "https://arxiv.org/abs/2612.26659",
+   "authors": [
+    "Wenqing Zhang"
+   ],
+   "label": "arXiv:2612.26659v1",
+   "primary_category": "q-fin.MF",
+   "date": "2026-12-17",
+   "summary": {
+    "one_liner": "The paper studies robust superhedging of an equity claim that pays once accumulated variance hits a budget, when the hedger can only trade the stock until its stopping time and can use variance options settling on fixed dates, characterizing attainable joint laws and calibration under an interior condition.",
+    "plain": "The paper looks at a payoff tied to how much a stock's price has jumped around, which pays out once a running total of that variance reaches a set budget. Stock trading stops at some point, but the related variance options settle on fixed dates, so the hedger has to cover both. The authors describe which combinations of timing and final stock price are possible, give an exact step-by-step method for a finite set of dates, and show how to fit such models to market option prices.",
+    "why": "Hedging payoffs that depend on variance is central to pricing volatility products, and the question of how fixed-date variance options can or cannot reduce superhedging prices bears on how such products are priced in practice. The text does not indicate its wider impact or any comparison with prior work, so its significance beyond this setting is unclear.",
+    "background": "- Variance: a measure of how much a price fluctuates over time; a variance option pays based on realized variance.\n- Superhedging: finding the cheapest portfolio of tradable assets guaranteed to cover a payoff in every scenario, without assuming one particular price model.\n- Robust approach: pricing that works across many possible models rather than one assumed model.\n- Stopping time (maturity): a random time when the stock trading ends, determined by when the variance budget is reached.\n- Joint law: the combined probability distribution of two quantities, here the maturity time and terminal stock price.\n- Calibration: adjusting a model so it reproduces observed market option prices.\n- Interior condition: a technical requirement that quote vectors lie strictly inside the set of attainable prices.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "An equity claim pays when accumulated variance reaches a budget. Stock trading then ends, but variance options settle on fixed dates. We characterize attainable joint laws of maturity and terminal stock price and derive an exact recursion for finitely many maturities. For options settling at or after the latest maturity, we characterize compatible maturity laws and extend every admissible stock and clock model with such a law to fit the quotes. Under an interior condition on attainable quote vectors, calibrated expectations converge, whereas sampled variance-option portfolios give no reduction in superhedging prices on sufficiently fine grids.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.25190",
+   "title": "Decoupled Schur Allocation: A Two-Channel Bridge between Risk Parity and Minimum Variance",
+   "url": "https://arxiv.org/abs/2612.25190",
+   "authors": [
+    "Petar Kne\\v{z}evi\\'c",
+    "Petra Posedel \\v{S}imovi\\'c"
+   ],
+   "label": "arXiv:2612.25190v1",
+   "primary_category": "q-fin.PM",
+   "date": "2026-12-17",
+   "summary": {
+    "one_liner": "A two-parameter recursive portfolio scheme that interpolates between hierarchical risk parity and unconstrained minimum-variance allocation, studying its exact endpoint recovery, spectral bounds, normalization failures on a one-parameter diagonal, and out-of-sample volatility results across seven empirical universes.",
+    "plain": "This paper studies a way of splitting money across investments so that it sits between two known strategies: one that spreads risk evenly across groups of assets, and one that simply aims for the lowest overall price swing (volatility). The authors prove the scheme reproduces both endpoint strategies exactly and show that, for some parameter settings, the usual step of scaling weights to sum to 100% can fail. Tested on seven groups of real assets, the best hand-picked setting lowered volatility compared with the benchmark, but the gain from an intermediate setting was significant in only one group and did not hold up after correcting for testing several groups.",
+    "why": "It offers a mathematical link between two widely used portfolio methods, and it is candid that the empirical gains are selected after the fact and weaken under leverage limits. Its practical value is uncertain; the text supports interest for researchers in portfolio construction rather than a clear case for use.",
+    "background": "- Portfolio allocation: deciding what share of money goes into each asset.\n- Volatility: how much a portfolio's value swings; lower is usually treated as less risky.\n- Minimum-variance portfolio: the mix of assets with the smallest possible volatility, given their historical covariances.\n- Risk parity / hierarchical risk parity (HRP): methods that spread risk roughly evenly, using a tree that clusters similar assets.\n- Covariance matrix: a table of how pairs of assets have moved together.\n- Schur complement: a matrix operation that removes one asset's influence from the rest, used here in a recursive step.\n- Normalization: rescaling weights so they sum to 1 (fully invested).\n- Leverage constraint: a limit on borrowing or on weights exceeding 100% or going negative.\n- Multiple-comparison correction: adjusting significance levels when many groups are tested at once.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "We study a recursive allocation scheme that connects hierarchical risk parity with the unconstrained minimum-variance portfolio. The construction propagates a Schur-complement covariance and a residualized target separately, allowing the deformation of the risk metric and the residualization of the target to be controlled by two parameters. For the specified recursion, we prove exact recovery of both endpoints, spectral bounds at every depth and real-analyticity of the unnormalized allocation. Budget normalization can nevertheless fail at finitely many points on the one-parameter diagonal. We characterize this failure for two assets and show that, when target residualization is switched off, the portfolio is strictly long-only for every value of the metric parameter. Numerical experiments distinguish this normalization mechanism from deterioration in matrix conditioning. In a study of seven empirical universes, the best retrospectively selected diagonal allocation reduces volatility relative to the tree-matched HRP benchmark by 7.4% to 40.0%. An interior parameter improves significantly on minimum variance within one universe, although the finding does not remain significant after correction across universes. Leverage constraints remove much of the improvement in several cases. The results clarify both the mathematical connection between hierarchical and minimum-variance allocation and the conditions under which an intermediate allocation can be useful.",
+   "source": "arxiv"
+  },
+  {
    "uid": "arxiv:2612.25119",
    "title": "Pareto Optimality for Distortion Risk Measures Beyond Risk Aversion",
    "url": "https://arxiv.org/abs/2612.25119",

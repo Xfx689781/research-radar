@@ -3,50 +3,51 @@
  "updated": "2026-12-17",
  "papers": [
   {
-   "uid": "arxiv:2612.24359",
-   "title": "Formation of hexagonal binary crystals in additive hard disk mixtures",
-   "url": "https://arxiv.org/abs/2612.24359",
+   "uid": "arxiv:2612.25840",
+   "title": "Line Tension of a Liquid Lens: The Mechanical Route Is Consistent, the Angle Route Is Not",
+   "url": "https://arxiv.org/abs/2612.25840",
    "authors": [
-    "Appala Naidu Rayavarapu",
-    "Navid Panchi",
-    "Michael Engel",
-    "Praveen K. Bommineni"
+    "Jos\\'e M. Carlos-P\\'erez",
+    "Martha A. Lemus-Solorio",
+    "Alfonso Lemus-Solorio",
+    "Mariana Ramos-Estrada",
+    "Jos\\'e L. Rivera"
    ],
-   "label": "arXiv:2612.24359v1",
+   "label": "arXiv:2612.25840v1",
    "primary_category": "cond-mat.soft",
    "date": "2026-12-17",
    "summary": {
-    "one_liner": "Event-driven molecular dynamics simulations study how a two-dimensional binary hard-disk mixture spontaneously forms the H2 hexagonal binary crystal, and how it competes with one-component hexagonal phases and may nucleate via non-classical, metastable-intermediate pathways.",
-    "plain": "This paper looks at how a flat layer of two sizes of hard, non-overlapping discs can organize itself into a regular crystal with two kinds of particles. The authors simulated this on a computer and report that the ordered crystal forms on its own only under certain conditions, such as equal numbers of each size and a near-ideal size ratio. At intermediate densities, the mixture instead tends to form simpler single-type crystals first, which slows or blocks the ordered phase.",
-    "why": "Predicted binary crystals are hard to get to form in simulation, so knowing when and how they actually appear helps guide experiments with colloids and granular materials. The text suggests a link to entropy-driven self-assembly and non-classical nucleation, but it does not show how far these findings extend beyond this idealized 2D model.",
-    "background": "- Hard disks: idealized 2D particles that cannot overlap and interact in no other way; their arrangement is driven only by packing and entropy.\n- Packing fraction: the share of a surface covered by the discs; higher means more crowded.\n- Binary mixture: a system with two particle sizes or types.\n- Crystal phases: ordered arrangements, such as hexagonal lattices, that differ in how the two species are arranged.\n- Event-driven molecular dynamics: a simulation method that advances the system from one particle collision to the next.\n- Nucleation: the initial formation of a small ordered cluster that grows into a crystal; \"non-classical\" pathways involve intermediate states beyond the simple one-step picture.\n- Colloids: tiny particles suspended in a fluid, often used as models for atoms.",
+    "one_liner": "Molecular dynamics simulations estimate the line tension of a liquid lens on a free-standing film using a mechanical (stress-based) route, avoiding contact angles, and find a negative value for three liquid pairs.",
+    "plain": "This paper looks at the small \"edge energy\" that sits where a tiny droplet of one liquid meets a thin film of another, a quantity that decides how such nanoscale lenses hold their shape. The authors simulate the atoms directly and measure this edge energy from the internal forces (stresses) in a strip spanning the contact lines, rather than from the angle at which the droplet meets the film. They report that the angle-based approach gives results that shift strongly depending on how the boundaries are drawn, while the stress-based approach does not.",
+    "why": "Measured values of this edge energy have disagreed even in sign, and the text argues the contact-angle methods used so far can give spurious results, so a more reliable route matters for designing nanoscale liquid lenses. The text does not go beyond this to claim wider applications.",
+    "background": "- Surface tension: the energy per unit area of a liquid surface, which pulls a surface to contract.\n- Line tension: the analogous energy per unit length along the boundary where three phases meet (here, a lens edge), typically tiny and relevant only at nanoscale.\n- Liquid lens: a droplet sitting on another liquid or film, shaped by the balance of surface tensions.\n- Contact angle: the angle at which a liquid surface meets a solid or another liquid; used in older methods to infer line tension.\n- Molecular dynamics: computer simulation that tracks the motion of individual atoms under interatomic forces.\n- Lennard-Jones units: a reduced unit system for simulations; the text gives argon-based conversion (about -2 pN).\n- Neumann triangle and Kelvin relation: force-balance and thermodynamic relations linking surface tensions, contact angles, and line tension.",
     "difficulty": "research-level",
     "ai": true
    },
-   "abstract": "The hard disk model is a foundational system for understanding two-dimensional phase behavior. Its extension to binary mixtures introduces additional structural complexity and kinetic constraints that hinder the formation of ordered phases. Although geometric constructions predict a variety of binary crystals at high densities, these phases often fail to self-assemble in simulations due to slow dynamics and competing phase separation. Here, we investigate the spontaneous formation of the H$_2$ hexagonal binary hard disk crystal in additive mixtures using event-driven molecular dynamics. We show that crystallization is highly sensitive to thermodynamic conditions, requires long equilibration, and is facilitated by particle swap moves. Despite its high packing fraction, the H$_2$ crystal forms spontaneously at equimolar composition and near-ideal size ratio but is kinetically hindered at intermediate densities by the formation of competing one-component hexagonal phases. Our results identify the conditions under which H$_2$ binary crystals spontaneously form and show that their emergence can proceed through non-classical nucleation pathways involving metastable intermediates. These findings offer new insights into entropy-driven self-assembly in two-dimensional mixtures and inform strategies for realizing complex order in colloidal and granular materials.",
+   "abstract": "The line tension of a droplet resting on another liquid controls the stability and shape of nanoscale lenses, yet measured values disagree in sign and magnitude, and contact-angle routes can give spurious results. Here we measure the line tension of a liquid lens on a free-standing liquid film by molecular dynamics, using the mechanical route. A band with straight contact lines gives it from the stress along and across the band, with no contact angle and no reference film, once the independently measured planar tensions of the lens are subtracted. The estimator is independent of the dividing surfaces within 0.04 reduced units, whereas angle-based tensions change it by 1. For three liquid pairs with contact angles from 40 to 93 degrees, the line tension is negative, -0.3 to -0.5 in Lennard-Jones units (about -2 pN in argon units). The Neumann triangle and the Kelvin relation hold with independently measured tensions.",
    "source": "arxiv"
   },
   {
-   "uid": "arxiv:2612.23200",
-   "title": "Local Wave Representation of Nonlocal Stress in Hard-Sphere Fluids",
-   "url": "https://arxiv.org/abs/2612.23200",
+   "uid": "arxiv:2612.26823",
+   "title": "Structure-Based Prediction of Jamming in Binary Hard-Sphere Mixtures",
+   "url": "https://arxiv.org/abs/2612.26823",
    "authors": [
-    "Yury A. Budkov",
-    "Yan A. Maliavko",
-    "Nikolai N. Kalikin"
+    "Kenneth W. Desmond",
+    "Andr\\'es Santos",
+    "Mariano L\\'opez de Haro"
    ],
-   "label": "arXiv:2612.23200v1",
+   "label": "arXiv:2612.26823v1",
    "primary_category": "cond-mat.soft",
    "date": "2026-12-17",
    "summary": {
-    "one_liner": "The paper derives an exact local wave-based expression for the nonlocal stress in Rosenfeld's fundamental measure theory of hard-sphere fluids, using a double-curl potential with a compactly supported bilinear kernel that avoids inverting the Laplacian.",
-    "plain": "The paper concerns how to compute the internal pressure inside a fluid made of hard spheres, such as a colloid, where the force at one point depends on particles some distance away. The authors rewrite this spread-out (\"nonlocal\") stress as a local quantity built from wave-like fields, so it can be evaluated at each point rather than summed over distant pairs. They report that the result gives the same net forces as before and that the full pressure field can be reconstructed faster in their colloid tests.",
-    "why": "Getting an accurate local stress field for dense fluids matters for simulating and designing colloidal and soft materials, and the text claims a speed gain on benchmarks. The text does not say how large the speed gain is or how the method performs beyond the cases shown, so its wider usefulness is unclear from this abstract alone.",
-    "background": "- Fluid pressure/stress: a tensor describing forces across an imagined surface inside a material.\n- Hard-sphere fluid: a model where particles are impenetrable spheres; a standard model for colloids.\n- Density functional theory: computing a fluid's free energy from its density, then deriving forces from it.\n- Fundamental measure theory (Rosenfeld): a specific free-energy functional for hard spheres, built from geometric measures of the particle shapes.\n- Nonlocal vs local: a nonlocal quantity depends on the field over a finite range, not just at one point.\n- Stress gauge freedom: different mathematically valid stress expressions can give the same forces; the paper uses this freedom.\n- Laplacian and kernel: the Laplacian is a differential operator; a kernel is a weighting function in an integral; a compactly supported kernel is zero outside a finite range.",
+    "one_liner": "A structure-based correction to a thermodynamic density relation for disordered binary hard-sphere packings, with the coefficient fitted using radical Voronoi geometry around large spheres and tested on 1,613 simulated packings.",
+    "plain": "The paper asks how densely a random pile of hard balls of two different sizes will pack, given only the sizes. An existing formula gets this roughly right but consistently underestimates the density when the size difference is moderate. The authors adjust one coefficient in that formula using the local arrangement of small particles around each large one, and the adjusted formula fits their simulated packings more closely.",
+    "why": "Predicting packing density from particle sizes matters for granular materials and amorphous solids, where density controls behaviour such as jamming. The work links a local geometric picture to a bulk property, though the text reports only simulations and does not show how well it transfers to real materials.",
+    "background": "- Hard-sphere packing: idealised solid balls that cannot overlap, packed randomly; packing fraction is the share of volume they fill.\n- Jamming: the point where a disordered packing becomes rigid and can no longer flow.\n- Binary mixture: a packing with two particle sizes; the size ratio is how much bigger the large one is.\n- Size-distribution moments: summary statistics of the particle sizes (averages of powers of the diameters).\n- Voronoi tessellation: dividing space into cells around each particle; the radical version uses particle sizes when drawing the cell boundaries.\n- Dilute-inclusion limit: the case where large spheres are rare and far apart from each other.",
     "difficulty": "research-level",
     "ai": true
    },
-   "abstract": "We derive an exact local representation of nonlocal stress in Rosenfeld's fundamental measure theory. A constrained free-energy variation gives a symmetric pressure tensor whose nonlocal part is a radial integral of products of derivatives of direct and adjoint wave fields. An explicit double-curl potential with a compactly supported bilinear kernel relates the wave and chord tensors without inversion of the Laplacian. This construction exploits stress gauge freedom while preserving mechanical balance. Colloid benchmarks demonstrate equal net forces and faster full-field reconstruction.",
+   "abstract": "Predicting the density of disordered hard-sphere packings from particle sizes remains a central challenge in the physics of granular and amorphous materials. A thermodynamically motivated relation addresses this by mapping the packing fraction onto a ratio of three moments of the size distribution, scaled by a coefficient that is exact only as the size ratio diverges, but at finite ratios it underestimates the packing fraction. Here we correct that coefficient using the local geometry around a large sphere, measured by radical Voronoi tessellation. In the dilute-inclusion limit, the correction is associated predominantly with the excess volume in the surrounding layer of small particles; its interfacial geometry provides a scaling explanation for a leading inverse-size-ratio dependence. Nearly all of 1,613 simulated packings lie above the uncorrected trend. The corrected coefficient brings them onto it with reduced scatter, to a root-mean-square deviation of 0.29% of the mean packing fraction. These results link local structure to a macroscopic density and offer a geometrical route to predicting packing in size-disparate mixtures.",
    "source": "arxiv"
   },
   {

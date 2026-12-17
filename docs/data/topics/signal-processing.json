@@ -3,6 +3,56 @@
  "updated": "2026-12-17",
  "papers": [
   {
+   "uid": "arxiv:2612.25174",
+   "title": "K-Radar+: 4D Radar Raw ADC Dataset and Array-Informed Network for Autonomous Driving",
+   "url": "https://arxiv.org/abs/2612.25174",
+   "authors": [
+    "Dong-Hee Paek",
+    "Seung-Hyun Song",
+    "Woong-Chan Byun",
+    "Seung-Hyun Kong"
+   ],
+   "label": "arXiv:2612.25174v1",
+   "primary_category": "eess.SP",
+   "date": "2026-12-17",
+   "summary": {
+    "one_liner": "The paper releases K-Radar+, a 4D radar dataset with raw ADC samples plus antenna-array geometry and phase calibration, and proposes 4DRAIN, an end-to-end radar detector whose beamforming is conditioned on explicit array coordinates.",
+    "plain": "Self-driving cars use radar, a sensor that bounces radio waves off objects and still works in fog, rain, and snow when cameras and laser sensors struggle. Most public radar datasets only give processed outputs, which throw away the raw signal and the information about the antenna layout. This paper releases a dataset that keeps the raw signal and the antenna geometry, and builds a neural network that uses that layout directly to detect objects.",
+    "why": "Keeping the raw radar signal and the antenna layout lets a learning system use information that processed datasets discard, which may matter for bad-weather perception in driving. The text reports a 7.0% gain in 3D mean average precision over prior radar networks and performance comparable to LiDAR- and camera-based detectors, but these are the paper's own results and have not been independently checked here.",
+    "background": "- Radar: sends radio waves and measures echoes; 4D adds elevation and speed to range and direction.\n- ADC (analog-to-digital converter): the stage that turns the received analog signal into digital samples; raw ADC data is the earliest usable form.\n- Antenna array: a set of receiving antennas whose spacing and positions let the system work out the direction of an echo.\n- Beamforming: combining signals from many antennas to focus on a chosen direction.\n- Phase: the timing offset of a wave; keeping it preserves directional information.\n- Steering basis: the set of expected phase patterns for each direction, used to focus the array.\n- mAP (mean average precision): a standard score for how well objects are detected and localized; higher is better.\n- LiDAR: a laser-based range sensor.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Four-dimensional (4D) radar remains robust under adverse weather that degrades cameras and LiDAR, yet most public datasets are tapped far downstream of the signal-processing chain---point clouds or power-only tensors---irreversibly discarding phase and any use of the antenna array. This paper presents two contributions built on one principle: expose the array physics to learning. (1) We release K-Radar+, a multimodal 4D radar dataset spanning four weather conditions and, to our knowledge, the first to provide raw analog-to-digital-converter (ADC) samples with explicit array information (antenna-array coordinates and phase calibration)---a $39.5 \\times 43.5\\,\\lambda$ aperture delivering truly 4D imaging. (2) We propose the 4D Radar Array-Informed Network (4DRAIN), to our knowledge the first fully end-to-end 4D radar detector whose beamforming is driven by explicit antenna-array coordinates: Array-Informed Neural Beamforming (AINB) injects the released array information through parameter-free operations, and learns only a zero-initialized Residual Steering (RS) on the physical steering basis. 4DRAIN improves ${\\rm mAP}_{3D}$ by $7.0\\%$ over prior radar networks and performs comparably to LiDAR- and camera-based detectors. Because the array is an explicit input, a single trained 4DRAIN serves both the standard and a $180^\\circ$-rolled mounting by switching only the antenna-array coordinates. K-Radar+ and all code will be publicly available.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.26273",
+   "title": "Gait-Aware Signal Processing Approach to Wrist PPG Heart Rate Estimation with Per-Second Confidence",
+   "url": "https://arxiv.org/abs/2612.26273",
+   "authors": [
+    "Mahdi Pirayesh Shirazi Nejad",
+    "MohammadNavid Tarighat",
+    "Ning Miao",
+    "Zequan Liang",
+    "Edwin Kay",
+    "Houman Homayoun"
+   ],
+   "label": "arXiv:2612.26273v1",
+   "primary_category": "eess.SP",
+   "date": "2026-12-17",
+   "summary": {
+    "one_liner": "WFPV-GA extends the Wiener filter and phase vocoder method for wrist PPG heart rate with a gait-cancellation module, an HMM tracker, and a per-second confidence output, evaluated without training data against ECG on several datasets.",
+    "plain": "Smartwatches estimate heart rate from light reflected off the skin, but during walking and running the arm and footstep motions create light signals that look like the heartbeat, so the readings often fail. This paper describes a method that detects walking from the accelerometer, removes the signal parts tied to the motion, and tracks heart rate over time, also reporting how confident it is each second. On the test sets described, it gave errors of about 2 to 5 beats per minute and was more accurate than the watch and wristband readings it was compared against on the same windows.",
+    "why": "Heart rate during movement is a common weak spot of wrist wearables, and a per-second confidence signal could help decide when to trust a reading. The method needs no training data, which may make it easier to adopt, but the results come from a small set of participants and specific datasets, so generalization is not yet established.",
+    "background": "- Photoplethysmography (PPG): an optical sensor that detects blood-volume changes under the skin, used in smartwatches to estimate pulse.\n- Electrocardiogram (ECG): an electrical recording of the heart, used here as the reference (\"ground truth\").\n- Accelerometer: a motion sensor; here it is used to detect walking and running.\n- Motion artifact: unwanted signal caused by movement, which can mimic the heartbeat.\n- Wiener filter and phase vocoder: signal-processing tools for separating and tracking a periodic component over time.\n- Hidden Markov model (HMM): a statistical model that tracks a hidden state (here, heart rate) from noisy observations, with a prior that encodes expected changes.\n- BPM: beats per minute; MAE: mean absolute error, the average size of the mistake.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Wrist photoplethysmography (PPG) gives a reliable heart rate (HR) at rest, but it often fails during walking and running, when arm swing and foot strikes produce optical components close to the cardiac frequency. Most estimators also never indicate when a value is likely to be wrong. We present WFPV-GA, which needs no training data and extends the Wiener filter and phase vocoder (WFPV) method with a gait module that detects walking from the accelerometer, cancels the PPG components locked to the gait phase, and tracks HR with a hidden Markov model whose prior lets HR rise faster than it falls. The posterior of this model gives a confidence every second, and WFPV-GA reports a value only when it passes the WFPV rejection gate and its confidence is at least 0.5. One parameter setting, designed on 11 GalaxyPPG participants, was tested against ECG on 12 unseen GalaxyPPG participants, the IEEE Signal Processing Cup 2015 training and test sets, and PPG-DaLiA, giving mean absolute errors of 2.19, 2.05, 2.47 and 5.06 BPM with 81%, 94%, 63% and 67% of windows reported. On seconds where both reported, WFPV-GA was more accurate than the Samsung Galaxy Watch's own HR for all 12 test participants (1.68 vs. 3.22 BPM), and on the treadmill it gave a value within 10 BPM of the ECG in 66% of seconds against 26% for the watch. On PPG-DaLiA it was more accurate than the Empatica E4's own HR on the same windows for 14 of 15 participants (5.06 vs. 9.14 BPM), and 88% of its values were within 10 BPM of the ECG, against 69% for the E4.",
+   "source": "arxiv"
+  },
+  {
    "uid": "arxiv:2612.23943",
    "title": "An AI scientist for verifiable wireless communications research",
    "url": "https://arxiv.org/abs/2612.23943",

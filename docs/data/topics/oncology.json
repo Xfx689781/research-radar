@@ -3,6 +3,70 @@
  "updated": "2026-12-17",
  "papers": [
   {
+   "uid": "medrxiv:10.64898/2026.12.15.26370512",
+   "title": "Combined proton-photon treatment for prostate cancer with a horizontal fixed proton beamline",
+   "url": "https://www.medrxiv.org/content/10.64898/2026.12.15.26370512v1",
+   "authors": [
+    "Marc, L.",
+    "Subedi, K. P.",
+    "Bondi, A.",
+    "Candinas, G.",
+    "Fabiano, S.",
+    "Lomax, A. J.",
+    "Unkelbach, J."
+   ],
+   "label": "medRxiv doi:10.64898/2026.12.15.26370512 v1",
+   "primary_category": "oncology",
+   "date": "2026-12-17",
+   "summary": {
+    "one_liner": "A simulation study of combined proton-photon treatment for prostate cancer (including pelvic lymph nodes) using a horizontal fixed proton beamline inside a standard photon treatment room, with three patients planned.",
+    "plain": "Proton radiotherapy machines are expensive and large, so few hospitals have them. This paper looks at a cheaper route: a proton beam fixed horizontally in a normal radiation room, with ordinary X-ray (photon) beams added to the same treatment. Planning was done for three prostate cancer patients, and the mix of protons and photons gave a more conformal plan than protons alone, with about 28% less dose to healthy tissue than photons alone.",
+    "why": "It suggests a possible way to make proton therapy available to more patients at lower cost, which matters because proton gantries are the main bottleneck. The evidence is a planning study on only three patients, so it shows feasibility in computer plans, not clinical benefit.",
+    "background": "- Proton therapy delivers radiation that stops at a set depth, so it can spare healthy tissue, but it needs a large rotating gantry that is costly.\n- A fixed horizontal beamline (FBL) cannot rotate, so proton beams are limited to one plane (coronal, front-to-back-side).\n- Photon (X-ray) beams from a LINAC can come from any angle, which is used here to make up for the proton angle limits.\n- Intensity-modulated beams shape dose by varying beam strength across the field.\n- Range uncertainty: the exact depth a proton stops can shift slightly, so plans are made robust to this with probabilistic methods.\n- PTV margin: an extra safety border around the tumour target for setup and motion error.\n- Integral dose: total energy deposited in healthy tissue, a summary measure of side effects.\n- Elective nodal irradiation: treating lymph nodes at risk even if not visibly involved.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Background: Proton therapy is a limited resource, mainly due to the size and cost of the proton gantry. Treatment with a horizontal fixed proton beamline (FBL) may provide a route for more widespread installation of proton therapy facilities at reduced cost. Proton therapy in upright position represents one approach to make use of an FBL. Purpose: In this work, we investigate combined proton-photon treatment (CPPT) as an alternative approach that makes use of an FBL. We consider an FBL integrated into a conventional photon treatment room equipped with a LINAC and a robotic treatment couch. This allows protons and photons to be delivered in the same fraction, using standard immobilization devices for treatment in lying position. Although proton beam angles are restricted to a coronal plane, photon beams may compensate for the restrictions in proton beam angles. The concept is investigated for three prostate cancer patients including elective nodal irradiation. Methods: The optimal CPPT is determined through simultaneous optimization of intensity-modulated proton and photon beams based on their cumulative physical dose. A hybrid robust planning approach is used, applying a PTV margin for setup/motion uncertainty and a probabilistic approach for handling proton range uncertainties. Photon beams are selected evenly spaced in an axial plane, while protons are delivered using four beams in the coronal plane. The nodal clinical target volume includes the obturator, external, internal, and common iliac lymph node stations. Treatment planning aims at minimizing the dose to rectum, bladder and the integral dose to the normal tissue affected by the large elective volumes. Results: Protons and photons in CPPT contribute approximately the same amount of dose to the target volume. The proton component results in an integral dose reduction in the healthy tissue for CPPT compared to a photon-only treatment by approximately 28%. Photons are mainly delivered through anterior and posterior beams, which are not deliverable with a horizontal FBL in lying position. In particular, photon beams are used to improve the conformity and robustness of the dose distribution of CPPT against proton range uncertainties at the interface of target volume and rectum. This improves treatment plan quality compared to proton-only treatment with an FBL. Conclusion: CPPT with an FBL may make protons available to a larger patient population including prostate cancer patients. It may reduce normal tissue dose compared to photon-only treatment and may improve conformity and robustness compared to proton-only treatment with an FBL.",
+   "source": "medrxiv"
+  },
+  {
+   "uid": "medrxiv:10.64898/2026.12.14.26368994",
+   "title": "Assessing levels of circulating tumor genome in gynecological cancers",
+   "url": "https://www.medrxiv.org/content/10.64898/2026.12.14.26368994v1",
+   "authors": [
+    "Wigler, M.",
+    "Kendall, J.",
+    "Barrett Moffit, A.",
+    "Alexander, J.",
+    "Stepansky, A.",
+    "Wang, Z.",
+    "Ranade, N.",
+    "Ronemus, M.",
+    "Rothnie, K.",
+    "Moss, M. A.",
+    "Podszus, C.",
+    "B Lakshmi, B.",
+    "Rishi, A.",
+    "Krasnitz, A.",
+    "Levy, D.",
+    "Frimer, M.",
+    "Goldberg, G."
+   ],
+   "label": "medRxiv doi:10.64898/2026.12.14.26368994 v1",
+   "primary_category": "oncology",
+   "date": "2026-12-17",
+   "summary": {
+    "one_liner": "Measures low levels of tumor-derived cell-free DNA in blood from ovarian and endometrial cancer patients before and after surgery using the MASQ multiplex assay, and argues that about tenfold better sensitivity is needed for clinical use.",
+    "plain": "This study looks at tiny traces of DNA that cancers shed into the bloodstream, in women with ovarian or endometrial (womb-lining) cancer. Researchers drew blood just before surgery from 46 patients and some weeks after surgery from 14, and counted tumor DNA fragments. Most pre-surgery samples had detectable tumor DNA, and the amount fell after surgery in about half of cases but usually did not disappear.",
+    "why": "The text suggests that current blood-based tumor DNA tests may not yet be sensitive enough to be clinically useful, and it proposes that cancer cells may persist or shed quietly even before the main tumor is removed. This is a measured finding from a modest patient group, so its broader implications would need confirmation in larger studies.",
+    "background": "- Circulating tumor DNA (ctDNA): short pieces of DNA released by tumor cells into blood plasma; a \"liquid biopsy\" signal.\n- Variant loci: specific spots in the genome with tumor-linked mutations that can be counted to detect the tumor's DNA.\n- Sensitivity: how small an amount of tumor DNA a test can reliably detect.\n- Sequencing errors and sampling noise: random or technical errors that can look like tumor signal at very low levels, so separating them from real signal is the central challenge.\n- Prognosis: the likely course or outcome of disease; here, the study found no clear prognostic link for detected levels.\n- MASQ: the multiplex accurate sensitive quantitation method used to count the DNA.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Accurate interpretation of low levels of circulating tumor DNA (ctDNA) requires separating true tumor signal from stochastic sampling and sequence context-dependent errors. We measured circulating cell-free tumor DNA (ctDNA) in patients with ovarian and endometrial cancers, sampling blood just before (46 patients) and several weeks after (14 patients) surgery using multiplex accurate sensitive quantitation (MASQ). Patients had up to a three-year clinical follow-up. Using ~30 variant loci per patient, genome counts spanned three orders of magnitude. Positive counts were detected in preoperative plasma samples from 36 patients, but did not show any clear prognostic significance. The remaining 10 patients had no detectable signal, and all had very favorable outcomes. ctDNA diminished following surgery in about half of cases but was largely still detectable, and even increased in one case. To explain these findings, we propose that ctDNA often arises from largely asymptomatic shedding of cancer cells which persist in the body, and this may account for some of the signal in blood even prior to removal of primary tumors. To achieve greater clinical utility, at least ten-fold higher sensitivity would be needed, and we provide a pathway to achieving that.",
+   "source": "medrxiv"
+  },
+  {
    "uid": "medrxiv:10.64898/2026.12.14.26369294",
    "title": "Integrated genomic and transcriptomic profiling of advanced early-onset colorectal cancer",
    "url": "https://www.medrxiv.org/content/10.64898/2026.12.14.26369294v1",

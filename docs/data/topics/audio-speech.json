@@ -3,6 +3,53 @@
  "updated": "2026-12-17",
  "papers": [
   {
+   "uid": "arxiv:2612.26262",
+   "title": "AcousticCompass: Matched Representations Reveal Gain Direction in Audio Language Models",
+   "url": "https://arxiv.org/abs/2612.26262",
+   "authors": [
+    "Jiaming Li",
+    "Zilu Zong",
+    "Xin Deng"
+   ],
+   "label": "arXiv:2612.26262v1",
+   "primary_category": "cs.SD",
+   "date": "2026-12-17",
+   "summary": {
+    "one_liner": "AcousticCompass probes frozen audio language models for gain (loudness) direction by comparing matched recording pairs through state differences or order-sensitive paired representations, rather than single hidden states.",
+    "plain": "The paper asks whether AI models that listen to audio internally encode which of two recordings is louder. The authors argue that loudness direction only makes sense relative to a reference recording, so they compare matched pairs of recordings instead of looking at one internal snapshot. Across two frozen models and two speech datasets, the paired methods identified direction far more reliably than single-snapshot methods.",
+    "why": "It shows that how a probe is set up can change what appears to be encoded inside a model, which matters for interpreting audio models. The text also reports that the models' own explicit A/B loudness answers stay near chance despite high probe accuracy, a gap worth examining; the broader implications are not stated in the text.",
+    "background": "- Audio language model: an AI system that takes sound (often speech) as input and processes it with a neural network.\n- Hidden state: the internal numerical representation a network produces at some layer; a \"probe\" is a simple classifier trained on these numbers to test what information they contain.\n- Frozen model: the network's weights are not changed during the experiment.\n- Gain: the amplitude or volume change applied to a recording; gain direction means whether one recording is louder or quieter than another.\n- Matched recordings: pairs of versions of the same underlying audio that differ only in the gain condition.\n- Within-class variance ratio: a measure of how spread out the data is within each category, scaled for gain; the paper reports the order-sensitive component's ratio as 0.80–1.07%.\n- A/B judgment: a direct question asking the model which of two clips is louder.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Gain direction is defined relative to a source recording, yet acoustic probes often use a single hidden state. We introduce AcousticCompass, which compares matched recordings through independent state differences or order-sensitive paired representations. Across two frozen Audio Language Models and two speech corpora, matched probes achieve 82.79--97.71% accuracy versus 53.36--64.05% for single-state probes. The order-sensitive component has a scale-corrected within-class variance ratio of 0.80--1.07%. Despite high probe accuracy, the models' native A/B loudness judgments remain near chance.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.25574",
+   "title": "Deepfake Speech Detection in German: The Effects of Bona Fide Speech Sources and Synthesis Methods",
+   "url": "https://arxiv.org/abs/2612.25574",
+   "authors": [
+    "Ad\\'ela Skryjov\\'a",
+    "Lam Pham",
+    "David Fischinger",
+    "Martin Boyer"
+   ],
+   "label": "arXiv:2612.25574v1",
+   "primary_category": "cs.SD",
+   "date": "2026-12-17",
+   "summary": {
+    "one_liner": "A survey and cross-dataset study of German deepfake speech detection, showing how bona fide speech sources and synthesis methods in training data affect a WavLM-based detector's generalization, and how the decision threshold should be chosen.",
+    "plain": "This paper looks at software that tells real human voices apart from AI-generated fake speech, focusing on German. The authors trained a detector on two German datasets, then tested it on five other collections to see what makes it work on unfamiliar audio. They found that training data should cover many kinds of fake-speech generators and many sources of real speech, and that the cutoff score used to label a clip as fake should be chosen by checking performance across several datasets.",
+    "why": "Voice deepfakes can be used for fraud and impersonation, so detectors that hold up outside their training data matter. The paper's practical advice on training data and threshold choice may be useful for anyone building or evaluating such tools, though the text alone does not show how well these findings carry over to other languages.",
+    "background": "- Deepfake speech: audio generated or altered by AI to sound like a specific real or synthetic voice.\n- Bona fide speech: genuine, human-recorded speech used as the \"real\" class.\n- Detector: a machine-learning model that classifies audio as real or fake.\n- WavLM-Large: a large pretrained speech model used as the detector's base.\n- Generalization: how well a model performs on data different from what it was trained on.\n- Equal error rate (EER): the error rate at the point where false alarms and misses are equal; lower is better.\n- Decision threshold: the score cutoff that turns a detector's output into a real-or-fake label.",
+    "difficulty": "intermediate",
+    "ai": true
+   },
+   "abstract": "German-language benchmarks for deepfake speech detection differ in their sources of bona fide speech and in the methods used to generate spoofed utterances. We therefore survey publicly available benchmarks that include German speech and investigate how these differences affect detector performance across speech sources, synthesis methods, datasets, and languages. To this end, we first train a WavLM-Large-based detector with attentive statistics pooling, cross entropy loss, and center contrastive loss on the German subsets of ML-DF and CVoiceFake, both separately and jointly. We then evaluate the proposed models on diverse datasets and corpus of SCDF, HQ-MPSD, XMAD-Bench, TUDA-De corpus, and RVG1 corpus. Through extensive experiments, we identify two key factors in training a generalizable model for deepfake speech detection. First, the training dataset should encompass a diverse range of generator types and bona fide speech sources. Second, the decision threshold for inference should be selected after evaluating the model on different datasets and thoroughly analyzing the equal error rates (EERs) and their corresponding thresholds.",
+   "source": "arxiv"
+  },
+  {
    "uid": "arxiv:2612.25128",
    "title": "Hearing Notes, Missing Melodies: Why Frontier Audio Models Need Relational Pitch Geometry",
    "url": "https://arxiv.org/abs/2612.25128",

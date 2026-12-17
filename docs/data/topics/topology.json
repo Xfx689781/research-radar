@@ -3,50 +3,49 @@
  "updated": "2026-12-17",
  "papers": [
   {
-   "uid": "arxiv:2612.23588",
-   "title": "An FS-Lattice Need Not Be a Linear Retract of an Algebraic FS-Lattice",
-   "url": "https://arxiv.org/abs/2612.23588",
+   "uid": "arxiv:2612.27066",
+   "title": "Almost flat manifolds bound",
+   "url": "https://arxiv.org/abs/2612.27066",
    "authors": [
-    "Xiaoyong Xi",
-    "Chong Shen",
-    "Dongsheng Zhao"
+    "Fei Han",
+    "Ruizhi Huang",
+    "Kefeng Liu",
+    "Xueyuan Wan"
    ],
-   "label": "arXiv:2612.23588v1",
-   "primary_category": "math.GN",
+   "label": "arXiv:2612.27066v1",
+   "primary_category": "math.DG",
    "date": "2026-12-17",
    "summary": {
-    "one_liner": "The paper shows, by a counterexample, that an FS-lattice need not be a linear retract of an algebraic FS-lattice, answering a question posed by Huth, Jung and Keimel.",
-    "plain": "This is a pure mathematics paper about ordered structures called lattices, which are used to model topology and logic. The authors respond to an open question from other researchers by showing that one kind of lattice (an FS-lattice) cannot always be embedded in a larger, nicer kind (an algebraic FS-lattice) in a way that keeps the structure intact. The abstract states only this result; it gives no further details of the construction.",
-    "why": "It settles a specific open question, so it narrows what is possible for these structures. The abstract does not say how it connects to wider applications, so any broader significance is unclear from the text.",
-    "background": "- Lattice: a partially ordered set where any two elements have a least upper bound and a greatest lower bound.\n- FS-lattice: a lattice of a particular type related to the Frink/Scott-style ordered structures used in domain theory (exact definition not given in the text).\n- Algebraic lattice: a lattice built from \"compact\" elements, in which every element is a limit of compact ones.\n- Linear retract: a substructure that can be mapped back onto from the larger structure by a map that preserves the relevant structure, with the map fixing the substructure.\n- Domain theory and topology: the study of ordered spaces used to model computation and continuity.",
+    "one_liner": "The paper proves the Farrell-Zdravkovska-Yau conjecture that every closed almost flat manifold of positive dimension is a boundary of a compact smooth manifold.",
+    "plain": "The paper is about a question in topology, the study of shapes and how they can be connected. It asks whether a certain broad family of closed shapes, called \"almost flat\" manifolds, can always be filled in as the surface of a solid object of the same kind. The authors state that they prove this for every such shape of positive dimension, which settles a conjecture made by Farrell, Zdravkovska and Yau.",
+    "why": "Settling a named conjecture closes a long-open question about a well-studied family of spaces. The text does not say what further consequences the result has, so its wider impact is unclear from this abstract alone.",
+    "background": "- Manifold: a space that locally looks like ordinary Euclidean space, such as a circle or a sphere surface.\n- Closed manifold: a manifold with no edge or boundary of its own.\n- Bounding: a closed manifold \"bounds\" if it is exactly the boundary of some compact solid manifold one dimension higher. This is a question about whether the shape is trivial in a certain cobordism sense.\n- Almost flat manifold: a manifold that can be built, up to a small error in its geometry, from flat pieces; the text does not define it further.\n- Conjecture: a statement believed to be true but not yet proven; the paper proves this one.",
     "difficulty": "research-level",
     "ai": true
    },
-   "abstract": "We answer a question of Huth, Jung and Keimel by showing that an \\mbox{FS-lattice} need not be a linear retract of an algebraic one.",
+   "abstract": "We prove the Farrell-Zdravkovska-Yau conjecture that every closed almost flat manifold of positive dimension bounds a compact smooth manifold.",
    "source": "arxiv"
   },
   {
-   "uid": "arxiv:2612.24216",
-   "title": "A cohomology theory for singquandles and state-sum invariants of singular links",
-   "url": "https://arxiv.org/abs/2612.24216",
+   "uid": "arxiv:2612.26934",
+   "title": "Shared Matrix Reduction for Filtration Families",
+   "url": "https://arxiv.org/abs/2612.26934",
    "authors": [
-    "V. G. Bardakov",
-    "M. Elhamdadi",
-    "T. A. Kozlovskaya",
-    "I. M. Nikonov"
+    "Michael Kerber",
+    "Paul Leon Itzlinger"
    ],
-   "label": "arXiv:2612.24216v1",
-   "primary_category": "math.AT",
+   "label": "arXiv:2612.26934v1",
+   "primary_category": "cs.CG",
    "date": "2026-12-17",
    "summary": {
-    "one_liner": "The paper develops algebraic structures (singquandles, singracks) tied to the Reidemeister moves of singular knot diagrams, gives a 3-groupoid description and a new cohomology theory, and shows that certain cocycles yield state-sum invariants of singular links.",
-    "plain": "The paper studies a mathematical tool for telling apart knots and links that have extra \"singular\" crossings, where two strands are glued at a point rather than crossing. The authors build a new algebraic system for these diagrams, check which of its rules are needed, and define a cohomology theory, a way of assigning counting-style scores to the diagrams. They then use these scores to build state-sum invariants, which are numbers that stay the same under the allowed moves on the diagram.",
-    "why": "The text reports that the cohomology theory is developed for singracks and singquandles for the first time, and that explicit singular knots with equal numbers of colorings are distinguished by the state-sum invariant. This suggests a more refined tool for singular knot theory, though the text does not say how widely it will be used.",
-    "background": "- Knot and link: closed loops (or several loops) tangled in space, studied through diagrams with crossings.\n- Reidemeister moves: local edits to a diagram (twists, slides) that do not change the knot; invariants must survive them.\n- Singular knot: a knot where some strands are joined at a point instead of crossing.\n- Quandle / singquandle: algebraic systems whose rules mirror the Reidemeister moves; \"colorings\" are labelings of diagram arcs that respect these rules.\n- Groupoid, 3-groupoid: algebraic structures with objects and arrows (and higher arrows) that encode composition and consistency.\n- Cohomology: a method that assigns algebraic invariants to a structure by studying functions on its pieces and whether they are consistent.\n- State-sum invariant: a total computed by summing weights over all colorings of a diagram.",
+    "one_liner": "The paper extends persistence matrix reduction from single filtrations to partial orders, so that many similar barcodes from a continuous family of filtrations can share preprocessing of the boundary matrix.",
+    "plain": "Topological data analysis describes the shape of data by tracking features as a scale or threshold changes. Often one needs to repeat this computation for many closely related settings, which is slow. This paper proposes doing a shared preprocessing step once on a common matrix, then reusing it for each setting, and reports experiments on two examples where the upfront cost pays off quickly.",
+    "why": "Computing many similar summaries of shape is a common bottleneck, so a way to reuse work across them could matter in practice. The text reports experiments showing the preprocessing cost is recovered even for a small number of samples, but it does not give broader claims about impact.",
+    "background": "- Topological data analysis: studying the shape of data using features (such as connected pieces or loops) that appear and disappear across a scale parameter.\n- Filtration: a nested sequence of spaces indexed by a growing parameter.\n- Persistent homology and barcodes: a summary listing when each feature is born and when it dies.\n- Boundary matrix and matrix reduction: the standard linear-algebra step (column operations over a field) used to compute barcodes from a filtration.\n- Partial order: a way of ordering items where some pairs may be incomparable, generalizing the ordering of a single parameter line.\n- Persistent homology transform: a shape descriptor built from barcodes taken over many directions.\n- Multi-parameter persistence: filtrations indexed by more than one parameter at once.",
     "difficulty": "research-level",
     "ai": true
    },
-   "abstract": "Singquandles are algebraic systems whose axioms come from the oriented Reidemeister moves of diagrams of singular knots and links. We give an equivalent definition of an oriented singquandle as a 3-groupoid, show that one of its axioms is redundant, and study verbal singquandles on groups. These include singquandles on conjugation quandles and on core quandles; for core quandles of free groups, we relate them to palindromes. Furthermore, we develop, for the first time, a cohomology theory for singracks and singquandles. We show that singquandle 2-cocycles and the singular shadow 3-cocycles arising from shadow colorings are exactly the cocycles of this theory that satisfy some compatibility condition, and that each of them gives a state-sum invariant of singular links. We also study extensions of singquandles by quandle modules and dynamical cocycles. Finally, we provide explicit examples of singular knots that have the same number of singquandle colorings but are distinguished by the state-sun invariant.",
+   "abstract": "Several modern concepts in topological data analysis consider continuous families of $1$-parameter filtrations. Approximating such structures usually requires the computation of many persistent barcodes which are combinatorially similar to each other. In such cases, it is beneficial to preprocess the boundary matrix to avoid repeating the same matrix operations per barcode. Our work provides the theoretical foundations for this idea, defining matrix reduction for partial orders. Applying our framework to computing the persistent homology transform in $\\mathbb{R}^2$ and $1$-parameter restrictions in multi-parameter persistence, we show experimentally that the cost of preprocessing the matrix is quickly amortized by the more efficient barcode computation, even for a small number of samples.",
    "source": "arxiv"
   },
   {

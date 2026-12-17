@@ -3,6 +3,69 @@
  "updated": "2026-12-17",
  "papers": [
   {
+   "uid": "medrxiv:10.64898/2026.12.15.26370566",
+   "title": "Integrating Large Language Models and Machine Learning for Venous Thromboembolism Phenotyping Using Notes and Claims",
+   "url": "https://www.medrxiv.org/content/10.64898/2026.12.15.26370566v1",
+   "authors": [
+    "Gu, B.",
+    "Pradhan, R.",
+    "Langer, A.",
+    "Pillai, H.",
+    "Lii, J.",
+    "Mahesri, M.",
+    "Scarnecchia, D.",
+    "Smith, J. C.",
+    "Lee, T.",
+    "Jones, J. T.",
+    "Forshee, R.",
+    "Shebl, F. M.",
+    "Hernandez-Munoz, J. J.",
+    "Zhou, M.",
+    "Dublin, S.",
+    "Cronkite, D. J.",
+    "Gatto, N. M.",
+    "Yang, J.",
+    "Desai, R. J."
+   ],
+   "label": "medRxiv doi:10.64898/2026.12.15.26370566 v1",
+   "primary_category": "health informatics",
+   "date": "2026-12-17",
+   "summary": {
+    "one_liner": "This study tests whether large language models (LLMs) are better used to generate training labels for supervised classifiers, or used directly, when identifying venous thromboembolism (blood clots in veins) from linked insurance claims and electronic health records.",
+    "plain": "Drug-safety monitoring often needs to find patients who had a specific condition, such as a blood clot, using routine records. The authors compared two ways of using LLMs for this: having the LLM label imaging reports to train simpler classifiers, and having the LLM classify cases directly. They report that LLM-generated training labels raised precision, while direct LLM classification gave low precision and needed much more computing power.",
+    "why": "Finding the right patients in large health databases is a routine but costly task for monitoring medicine safety, so a cheaper way to use LLMs could matter. The evaluation was internal, on a modest set of 150 adjudicated events and 344 non-cases, so how well it generalizes to other health systems is not shown in the text.",
+    "background": "- Computable phenotype: a rule or model that identifies patients with a given condition from records.\n- Venous thromboembolism: a blood clot that forms in a vein, such as in the leg or lung.\n- Claims data: billing records from insurance, often used in drug-safety studies.\n- Silver labels: automatically generated, imperfect labels used to train a model in place of expert-checked ones.\n- Positive predictive value (PPV): of the cases the system flags, the share that are truly cases.\n- Recall: of the true cases, the share the system finds. Raising PPV often lowers recall.\n- Logistic regression: a simple, widely used statistical classifier.\n- Large language model (LLM): an AI system trained on large amounts of text that can read and classify written notes.",
+    "difficulty": "intermediate",
+    "ai": true
+   },
+   "abstract": "Medical product safety surveillance relies on computable phenotypes; however, the most efficient approach to integrate large language models (LLMs) in phenotyping remains uncertain. We evaluated LLMs for generating training labels and directly classifying venous thromboembolism using linked claims and electronic health records. Three supervised models were trained on composite silver labels derived from claims and clinical criteria or LLM-generated silver labels from imaging reports, using claims features alone or augmented with clinical concepts. Internal testing included 150 manually adjudicated candidate events and 344 matched non-cases. LLM-generated labels improved positive predictive value (PPV), with logistic regression achieving 78.38% PPV (95% CI, 65.71-90.70%) at an 80% probability threshold. Model recall was generally compromised when selecting a threshold for higher PPV. Direct LLM classification achieved PPVs below 45% and required substantially greater computational resources. Using LLMs for training-label generation therefore offers a more computationally efficient approach than direct LLM classification.",
+   "source": "medrxiv"
+  },
+  {
+   "uid": "medrxiv:10.64898/2026.12.15.26370449",
+   "title": "Integrating Multi-Modal Data with Large Language Model (LLM) and Retrieval-Augmented Generation (RAG) for Clinical Decision Support",
+   "url": "https://www.medrxiv.org/content/10.64898/2026.12.15.26370449v1",
+   "authors": [
+    "Fathima, K.",
+    "Kim, H.-C.",
+    "Ali, H.",
+    "Khalid, A. R."
+   ],
+   "label": "medRxiv doi:10.64898/2026.12.15.26370449 v1",
+   "primary_category": "health informatics",
+   "date": "2026-12-17",
+   "summary": {
+    "one_liner": "A system that combines XGBoost prediction models on MIMIC-IV multimodal embeddings (HAIM subset) with an LLM and retrieval-augmented generation via LangChain, backed by a GraphDB and API-based literature retrieval, to support patient-specific and general clinical queries.",
+    "plain": "Hospitals hold many kinds of patient information, such as records, doctors' notes, lab-style data and scans, and it is hard for staff to use it all at once. This paper describes a prototype decision-support tool that predicts risks (like death within 48 hours or readmission) from that data and then uses a language-model chatbot to pull in patient notes and medical literature to answer questions. The authors report prediction scores for mortality and readmission, but the text gives few details on how the chatbot's answers were checked.",
+    "why": "Combining risk prediction with a language model that cites retrieved evidence is an active direction in clinical AI, and it bears on how clinicians might get explanations alongside predictions. The text itself is a high-level abstract, though, so its practical value and reliability cannot be judged from it alone.",
+    "background": "- Electronic health records (EHR): digital patient charts, including notes and measurements.\n- MIMIC-IV: a public, de-identified hospital database used for research.\n- HAIM: a framework for combining different data types (text, time series, images) into one representation for machine learning.\n- XGBoost: a common machine learning method for prediction from tabular data.\n- AUC: a 0 to 1 score for how well a model separates high-risk from low-risk cases; 0.5 is chance, 1.0 is perfect.\n- Large language model (LLM): an AI system that generates text, prone to confident errors.\n- Retrieval-augmented generation (RAG): the LLM is given relevant documents fetched from a database before answering, to ground its replies.\n- LangChain: a software toolkit for building LLM applications; GraphDB: a database that stores linked data.",
+    "difficulty": "intermediate",
+    "ai": true
+   },
+   "abstract": "Integrating multimodal data, such as electronic health records (EHR), text, time series, and medical imaging, transforms modern healthcare by delivering data-driven insights to clinicians. This paper presents an advanced Clinical Decision Support System (CDSS) leveraging the Machine Learning models, Large Language Models (LLMs), and Retrieval-Augmented Generation (RAG) methodologies through LangChain framework for real-time, evidence-based support. The system employs specialized pipelines to address patient-specific queries based on the MIMIC-IV dataset, incorporating demographics, clinical notes, and predictions from XGBoost models trained on multimodal embeddings from the HAIM subset. These models achieved strong performance, with an AUC of 0.95 for 48-hour mortality prediction, 0.93 for hospital readmission, and higher accuracies for key disease diagnoses. Length of stay predictions showed well-calibrated outputs with strong alignment between actual and predicted values. Enhanced by an RAG pipeline, the LLM dynamically retrieves data from the demographics and clinical notes pipelines which are in turn connected to a GraphDB for faster retrieval based on the HAIM IDs from the subset. It also retrieves relevant case studies and medical literature for patients based on the predicted disease label with the use of API-based retrieval to access the latest evidence-backed studies, while robust ranking ensures accurate, contextually relevant insights. The LLM also generates precise responses to general medical queries, drawing from domain-specific literature. This CDSS delivers a comprehensive solution for personalized and general clinical inquiries by integrating predictive accuracy with robust retrieval capabilities. Its potential to enhance patient outcomes and streamline workflows highlights the transformative power of AI in healthcare.",
+   "source": "medrxiv"
+  },
+  {
    "uid": "medrxiv:10.64898/2026.12.11.26370269",
    "title": "Large Language Models for Statistical Analysis in Electronic Health Record-Based Real-World Evidence Generation",
    "url": "https://www.medrxiv.org/content/10.64898/2026.12.11.26370269v1",

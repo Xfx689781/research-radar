@@ -3,51 +3,48 @@
  "updated": "2026-12-17",
  "papers": [
   {
-   "uid": "arxiv:2612.24152",
-   "title": "Sensitivity of Distributionally Robust Optimization in the Adapted Bures--Wasserstein Space",
-   "url": "https://arxiv.org/abs/2612.24152",
+   "uid": "arxiv:2612.25633",
+   "title": "Maximum principle for discrete-time mean-field control problems driven by fractional noises",
+   "url": "https://arxiv.org/abs/2612.25633",
    "authors": [
-    "Beatrice Acciaio",
-    "Daniel Bartl",
-    "Annemarie Grass",
-    "Songyan Hou",
-    "Gudmund Pammer"
+    "Yuecai Han",
+    "Yuhang Li"
    ],
-   "label": "arXiv:2612.24152v1",
+   "label": "arXiv:2612.25633v1",
    "primary_category": "math.OC",
    "date": "2026-12-17",
    "summary": {
-    "one_liner": "The paper derives explicit first-order expansions of optimal values for multiperiod stochastic optimization and optimal stopping problems under small perturbations of Gaussian models in finite discrete time, measured by the adapted Wasserstein distance, using the adapted Bures–Wasserstein geometry and a randomized-control compactification that avoids uniqueness assumptions on optimal controls.",
-    "plain": "The paper asks how much the best achievable result of a multi-step decision problem changes when the underlying random model is nudged slightly. The decisions can include choosing when to stop, and the nudges are restricted so the model keeps its structure, here Gaussian (bell-curve-type) randomness evolving over time. The authors give explicit formulas for the first-order change in the optimal value and prove them with a probabilistic reformulation that does not need the best strategy to be unique.",
-    "why": "Robustness to model error matters wherever decisions are made under uncertain forecasts, such as finance and control. The text only covers a specific Gaussian, finite-time setting, so its wider reach is unclear from this excerpt alone.",
-    "background": "- Stochastic optimization: choosing a strategy to maximize or minimize an expected outcome when parts of the future are random.\n- Optimal stopping: deciding the best time to take an action (for example, sell an asset), based on information revealed so far.\n- Wasserstein distance: a way to measure how far apart two probability models are, by the cost of moving one distribution's mass onto the other.\n- Adapted (nested) Wasserstein distance: a version that respects the flow of information over time, so a model cannot \"peek\" at the future.\n- Bures–Wasserstein geometry: a geometric structure on Gaussian distributions, described via their covariance matrices.\n- First-order expansion: a linear approximation of how a value changes for small perturbations.\n- Distributionally robust optimization: optimizing against the worst model within a set of plausible models.",
+    "one_liner": "Derives a discrete-time stochastic maximum principle for mean-field control problems driven by fractional noise (Hurst parameter H in (0,1)), built on well-posedness of mean-field backward stochastic difference equations with memory terms.",
+    "plain": "The paper studies how to steer a randomly changing system over discrete time steps when the system's behavior depends on the overall distribution of its states, and when the randomness has long memory rather than being purely independent at each step. The authors first show that a certain class of backward-running equations has a unique solution, and then use that to derive necessary conditions for an optimal control strategy. They illustrate the results on a mean-field linear-quadratic problem and a regional air-pollution control model.",
+    "why": "Optimal control under long-memory noise and population-level (mean-field) interactions is a niche but active area, with possible relevance to large-scale systems such as pollution management. The text does not indicate how the discrete-time results compare with existing continuous-time work, so its wider significance is unclear from the abstract alone.",
+    "background": "- Optimal control: choosing actions over time to minimize a cost, here with a \"maximum principle\" giving necessary conditions for an optimal choice.\n- Discrete-time models: time moves in steps rather than continuously, so equations are difference equations rather than differential equations.\n- Mean-field: the system's dynamics depend on the distribution (average behavior) of many states, not just individual ones.\n- Fractional noise: random noise with memory, where the Hurst parameter H measures persistence (H=1/2 gives ordinary independent-increment noise).\n- Backward stochastic difference equations: equations solved backward from a terminal condition, used to express optimality conditions.\n- Linear-quadratic problem: a standard benchmark where dynamics are linear and costs are quadratic.",
     "difficulty": "research-level",
     "ai": true
    },
-   "abstract": "We study the sensitivity of multiperiod stochastic optimization and optimal stopping problems to small perturbations of the underlying probabilistic model. In many applications, such perturbations should preserve structural properties of the reference model. For Gaussian processes in finite discrete time, endowed with the adapted Wasserstein distance, we derive explicit first-order expansions of the corresponding optimal values. Our analysis builds on the recently established geometry of the adapted Bures--Wasserstein space. The proof also employs a probabilistic compactification via randomized controls and stopping times, allowing us to circumvent the restrictive uniqueness assumptions on optimal controls imposed in earlier works.",
+   "abstract": "This paper study a discrete-time mean-field stochastic control problem driven by fractional noise with Hurst parameter $H\\in(0,1)$, where the coefficients depend on the joint law of the state and control. We establish existence and uniqueness for a class of mean-field backward stochastic difference equations whose generators incorporate both distributional dependence and conditional history terms arising from fractional noise memory. Based on this well-posedness result, we derive a stochastic maximum principle for the discrete-time mean-field stochastic control problem driven by fractional noise. As applications, a mean-field linear-quadratic problem and a regional air-pollution control model are investigated.",
    "source": "arxiv"
   },
   {
-   "uid": "arxiv:2612.24318",
-   "title": "A coercivity framework for stability and numerical solution of elliptic optimal control problems",
-   "url": "https://arxiv.org/abs/2612.24318",
+   "uid": "arxiv:2612.26320",
+   "title": "Convergence Analysis for a Class of Nonmonotone Descent Methods in Nonconvex Optimization",
+   "url": "https://arxiv.org/abs/2612.26320",
    "authors": [
-    "Herbert Egger",
-    "Stefan Takacs",
-    "Benedikt Oppeneiger"
+    "Pengjie Liu",
+    "Boris S. Mordukhovich",
+    "Haonan Shen"
    ],
-   "label": "arXiv:2612.24318v1",
+   "label": "arXiv:2612.26320v1",
    "primary_category": "math.OC",
    "date": "2026-12-17",
    "summary": {
-    "one_liner": "The paper gives coercivity-based conditions guaranteeing well-posedness of linear-quadratic optimal control problems in Hilbert spaces, with locality and size-independent constants, and shows Krylov solvers with Riesz-map and overlapping Schwarz preconditioners (no coarse solver) for the resulting systems.",
-    "plain": "The paper studies how to steer a system described by partial differential equations, such as heat or diffusion processes, using a finite number of actuators while observing it through sensors. It sets out mathematical conditions under which the best-control problem has a unique, stable solution, and these conditions are tied to whether the system can be stabilized and observed. The authors also describe how the resulting large equations can be solved efficiently with iterative methods and preconditioners, and they illustrate the theory with numerical experiments.",
-    "why": "Designing control for large spatial systems often becomes computationally expensive as the problem grows, so conditions that hold with constants independent of problem size could matter for scalable numerical methods. The text does not show how broadly the framework applies beyond the examples given, so its practical reach is uncertain from this summary alone.",
-    "background": "- Optimal control: choosing inputs (controls) that make a system's behaviour close to a target at minimal cost.\n- Linear-quadratic problem: a standard setup where the system is linear and the cost is quadratic (sum of squared errors and effort).\n- Hilbert space: an infinite-dimensional space of functions generalising ordinary geometry, used for PDEs.\n- Coercivity: a condition that an operator is bounded away from zero in a strong sense, which guarantees solvability and stability.\n- Stabilizability and detectability: whether unstable parts of a system can be controlled, and whether they can be inferred from measurements.\n- Galerkin approximation: replacing an infinite-dimensional problem with a finite-dimensional one for computation.\n- Krylov subspace methods and preconditioners: iterative solvers for large linear systems, with preconditioners speeding convergence.\n- Riesz mapping and overlapping Schwarz methods: specific tools for building such preconditioners by splitting the domain into overlapping pieces.",
+    "one_liner": "The paper extends convergence guarantees for monotone descent methods to nonmonotone ones using the Grippo-Lampariello-Lucidi line search, under generalized metric subregularity and Polyak-Łojasiewicz-Kurdyka (PLK) conditions, with rate results ranging from finite to sublinear convergence.",
+    "plain": "This is a mathematical study of iterative methods that search for the lowest point of a function when the function may be bumpy and not smooth. The usual methods only accept steps that lower the function value at every step, whereas these \"nonmonotone\" methods allow temporary increases within a controlled window. The authors show that the sequence of points still settles toward a critical point, and they state how quickly it does so under several conditions.",
+    "why": "Allowing temporary increases can make an algorithm more flexible while keeping its guarantees, which matters for the numerical optimization that underlies much of machine learning and engineering. The text claims faster convergence rates than prior analyses under the PLK condition, but the text does not show practical performance, so the real-world impact is unclear.",
+    "background": "- Optimization: finding inputs that minimize a function; a \"critical point\" is a candidate minimum where the slope is zero or the step can no longer make progress.\n- Descent method: an iterative algorithm that moves to lower function values at each step.\n- Nonmonotone line search: a rule for choosing step sizes that permits occasional increases in the function value, using a recent window of past values (Grippo-Lampariello-Lucidi).\n- Lower semicontinuous function: a broad class of functions with no sudden upward jumps at a point; it need not be smooth or convex.\n- Metric subregularity and PLK condition: geometric conditions bounding how fast the function value or distance to solutions changes near critical points; they control convergence speed.\n- Convergence rates: finite (exact in finitely many steps), superlinear, linear, and sublinear describe how quickly the error shrinks.",
     "difficulty": "research-level",
     "ai": true
    },
-   "abstract": "We study linear-quadratic optimization problems in Hilbert spaces covering a wide class of applications, including the optimal control of partial differential equations or graph Laplacians. The well-posedness of the optimization problems and the associated optimality systems is established under coercivity conditions on certain operators, closely related to the control-theoretic concepts of stabilizability and detectability. Our abstract framework is motivated by infinite-dimensional systems that are controlled with a finite but possibly large number of actuators and sensors, which are sufficiently well distributed in space. For such problems, the coercivity conditions required for our analysis hold locally and then also globally with constants independent of the problem size. Since we formulate the well-posedness in terms of coercivity conditions, well-posedness and all further results carry over immediately to finite-dimensional problems obtained by Galerkin approximation of the state equation. We will further show that the resulting problems can be solved efficiently via Krylov subspace methods with appropriate preconditioners, including approximate Riesz mappings and overlapping Schwarz methods without coarse solver. The latter is a direct consequence of the above-mentioned locality. The theoretical findings are further illustrated with numerical experiments.",
+   "abstract": "In this paper, we investigate a class of nonmonotone descent methods employing the Grippo-Lampariello-Lucidi nonmonotone line search for minimizing a proper lower semicontinuous function without constraints. We extend the convergence analysis for monotone descent methods developed in Mathematics of Operations Research (2026, DOI: 10.1287/moor.2024.0570) to the sequences generated by these nonmonotone methods. Under generalized metric subregularity and suitable assumptions, we show that the iterate sequence converges to a critical point at a superlinear rate. Under the Polyak-{\\L}ojasiewicz-Kurdyka (PLK) condition, allowing general sufficient decrease and relative error conditions, we show that the iterate sequence converges superlinearly under a mild condition. When the PLK condition holds with an exponent, we establish convergence rates of the iterates of nonmonotone descent methods, including finite, superlinear, linear, and sublinear convergence. In particular, we obtain superlinear convergence whenever the exponent lies below a threshold determined by the powers of the functions in the sufficient decrease and relative error conditions. In contrast, existing analyses of nonmonotone descent methods under the PLK condition require a quadratic sufficient decrease condition and a linear relative error condition, and establish at most linear convergence.",
    "source": "arxiv"
   },
   {

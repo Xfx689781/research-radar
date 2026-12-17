@@ -3,56 +3,53 @@
  "updated": "2026-12-17",
  "papers": [
   {
-   "uid": "arxiv:2612.23258",
-   "title": "Defining the Effective Length of Bloch Waves via the Uncertainty Principle",
-   "url": "https://arxiv.org/abs/2612.23258",
+   "uid": "arxiv:2612.25531",
+   "title": "Deep coherent anti-Stokes Raman scattering imaging via wavefront shaping",
+   "url": "https://arxiv.org/abs/2612.25531",
    "authors": [
-    "Kliment V. Semushev",
-    "Zhibzema E. Munkueva",
-    "Ekaterina E. Maslova",
-    "Sergey A. Babin",
-    "Alexander V. Dostovalov",
-    "Mikhail V. Rybin"
+    "Shupeng Zhao",
+    "Sylvain Gigan",
+    "Hilton B. de Aguiar"
    ],
-   "label": "arXiv:2612.23258v1",
+   "label": "arXiv:2612.25531v1",
    "primary_category": "physics.optics",
    "date": "2026-12-17",
    "summary": {
-    "one_liner": "The paper uses the uncertainty principle and Fourier analysis to define an effective length for Bloch waves in finite photonic structures, below which momentum uncertainty smears band edges until photonic bandgaps merge, and reports a closed-form criterion checked by transfer-matrix simulations and experiments on fiber Bragg gratings.",
-    "plain": "Crystals and periodic optical structures are usually described as if they repeat forever, but real devices are finite. This paper asks how short a periodic structure can be before its light-blocking gaps (bandgaps) stop being well defined. The authors give a formula for this cutoff length, which they check with computer simulations of high- and low-contrast structures and with fiber Bragg gratings they actually made.",
-    "why": "Many practical photonic devices, such as gratings in optical fibers and gradient or non-uniform structures, are finite, so a simple length-based design rule could be useful to engineers. The text does not show how broadly the criterion applies beyond the systems tested, so its wider significance is uncertain.",
-    "background": "- Bloch theorem: in a perfectly repeating structure, waves take a form that repeats with the lattice, and their allowed energies form bands separated by gaps.\n- Photonic bandgap: a range of light frequencies that cannot propagate through a periodic structure.\n- Photonic crystal: a material with a repeating refractive-index pattern that controls light.\n- Fiber Bragg grating: a short section of optical fiber with a periodic refractive-index pattern that reflects a narrow band of light.\n- Uncertainty principle: a finite spatial extent limits how precisely a wave's momentum can be defined, which broadens features in the spectrum.\n- Fourier analysis: splitting a signal into its frequency components, used here to relate length to momentum spread.\n- Transfer-matrix method: a standard numerical technique for computing how light passes through layered structures.",
+    "one_liner": "The paper uses the non-resonant background of coherent anti-Stokes Raman scattering (CARS) as a label-free feedback signal, driven by a single spatial light modulator, to jointly focus pump and Stokes beams through scattering media and extend imaging beyond the optical memory-effect range.",
+    "plain": "Light gets scrambled when it passes through cloudy material such as biological tissue, which blurs microscope images. This paper uses a light-based chemical imaging method (CARS) that needs no dye as a guide, and shows that a shaped light beam can be tuned to focus through scattering layers. The authors report recovering images of polymer beads and chemical spectra through scattering layers, and imaging at a nominal depth of about 700 micrometers in biological tissue.",
+    "why": "Most earlier methods for focusing through tissue needed fluorescent labels that fade over time and cover only small areas, so a dye-free, dense feedback signal could widen the field of view for chemical imaging. Whether this scales to routine biomedical use is not established by the text, which reports only the demonstrations described.",
+    "background": "- Scattering: when light bounces randomly in tissue, it blurs focus and limits imaging depth.\n- Wavefront shaping: a device (here a spatial light modulator) pre-shapes the light so that scattered paths recombine into a sharp focus.\n- Guidestar: a reference signal, emitted from inside the sample, that tells the system how well the focus is working.\n- Fluorescence labeling and photobleaching: dyes glow under light but fade over time; they also mark only some structures (sparse labeling).\n- Optical memory effect: a range over which a single shaped correction stays valid; it limits how wide an area can be corrected at once.\n- Raman spectroscopy: identifies molecules by how they scatter light at characteristic frequencies; CARS is a fast, nonlinear version of this.\n- Non-resonant background: a usually unwanted, uniform glow in CARS that here serves as the feedback signal.",
     "difficulty": "research-level",
     "ai": true
    },
-   "abstract": "The Bloch theorem underlies the physics of periodic media, yet real photonic structures are finite. Employing the uncertainty principle and Fourier analysis, we define the effective length of Bloch waves: below it, momentum uncertainty broadens band edges until photonic bandgaps merge. A closed-form criterion captures this crossover, verified by transfer-matrix simulations in high-contrast photonic crystals and in low-contrast fiber Bragg gratings, and confirmed experimentally in the latter by grating inscription, yielding a design rule for finite, gradient, and non-uniform photonic devices.",
+   "abstract": "Light scattering limits high-resolution optical imaging deep inside biological tissues. Wavefront shaping has emerged as a powerful approach to increase the penetration depth of optical microscopy, typically relying on fluorescence guidestars. However, fluorescence-based wavefront shaping suffers from two major limitations: photobleaching and sparse labeling, the latter limiting the accessible field of view due to the finite optical memory-effect range. Here, we demonstrate wavefront shaping guided by coherent anti-Stokes Raman scattering (CARS), a label-free nonlinear optical signal that is intrinsically immune to photobleaching and provides dense and ubiquitous feedback through its non-resonant response. We develop a single-spatial-light-modulator approach that jointly focuses the pump and Stokes fields in scattering media through alternating wavefront optimization. By exploiting the nonresonant background, conventionally considered undesirable in vibrational spectroscopy, as a ubiquitous label-free guidestar for successive wavefront optimizations, we extend imaging beyond the optical memory-effect range. We demonstrate the recovery of polymer bead images and chemically specific Raman spectra through scattering layers, as well as imaging at a nominal depth of approximately 700~$\\mu$m in biological tissues. These results establish CARS as a feedback mechanism for label-free wavefront shaping and provide a scalable route toward large-field-of-view chemical imaging through scattering media.",
    "source": "arxiv"
   },
   {
-   "uid": "arxiv:2612.23377",
-   "title": "Two-dimensional coherent spectroscopy of semiconductor Rydberg excitons",
-   "url": "https://arxiv.org/abs/2612.23377",
+   "uid": "arxiv:2612.26723",
+   "title": "Self-organized soliton crystals in exceptional-point semiconductor lasers",
+   "url": "https://arxiv.org/abs/2612.26723",
    "authors": [
-    "Mariam Harati",
-    "Lukas Fiene",
-    "Marc A{\\ss}mann",
-    "Julian Heck\\\"otter",
-    "Ned Wheaton",
-    "Meera M. Parish",
-    "Jesper Levinsen"
+    "Artem Prokoshin",
+    "Saud Alabdulal",
+    "Xiangpeng Ou",
+    "Mikhail Mishevskii",
+    "Nikita Kondratiev",
+    "Aram Mkrtchyan",
+    "Yating Wan"
    ],
-   "label": "arXiv:2612.23377v1",
-   "primary_category": "cond-mat.mes-hall",
+   "label": "arXiv:2612.26723v1",
+   "primary_category": "physics.optics",
    "date": "2026-12-17",
    "summary": {
-    "one_liner": "Two-dimensional coherent spectroscopy is used to probe coherent couplings and off-diagonal peaks between P-envelope Rydberg excitons of adjacent principal quantum numbers in Cu2O, with a model based on coherent exciton-exciton interactions that partly matches the data.",
-    "plain": "Rydberg excitons are very large, loosely bound pairs of an electron and a hole inside a crystal, and they push strongly on each other when packed close together. The authors used a laser-based technique that spreads spectra over two frequency axes to see how these excitons in copper oxide couple to one another. They found clear cross-peaks linking neighboring energy levels, and a simple model that includes only coherent interactions reproduces the main features but not all of them, which they attribute to extra energy-losing scattering.",
-    "why": "The work shows that multidimensional coherent spectroscopy can reveal many-body interactions in a solid-state system with a rich set of excited levels, which may matter for quantum simulation or quantum information schemes built on Rydberg-like states. The text does not establish any such application, so that link remains speculative.",
-    "background": "- Excitons: bound electron-hole pairs in a semiconductor that behave like a hydrogen-atom-like particle.\n- Rydberg states: very highly excited states with large spatial size, which interact strongly with neighbors.\n- Cu2O (cuprous oxide): the semiconductor crystal in which these excitons are studied.\n- P-envelope states: a family of exciton states labeled by angular-momentum shape (p-like), indexed by principal quantum number.\n- Two-dimensional coherent spectroscopy: a pump-probe laser method that correlates excitation and emission frequencies; off-diagonal peaks indicate coupling between different transitions.\n- Homogeneous vs. inhomogeneous linewidth: intrinsic blur of a single transition (set by dephasing time) versus blur from sample-to-sample variation.",
+    "one_liner": "Coupling two electrically pumped quantum-dot lasers gives anomalous-dispersion windows and an exceptional point, where a parametric-gain instability self-organizes the device into a dark-soliton crystal with electrically tunable comb spacing (24-428 GHz) and central wavelength.",
+    "plain": "The paper looks at whether a pair of coupled semiconductor lasers can make a regular train of short light pulses (a \"soliton crystal\") without extra components. The authors report that coupling two quantum-dot lasers produces the conditions for this, and that the pulse spacing is set by the laser dynamics itself. They observe such combs with spacings from 24 to 428 GHz, which can be tuned electrically.",
+    "why": "A laser that makes its own pulse train from electrical pumping, with tunable spacing and wavelength, could be useful as a compact multi-wavelength source for optical communication; the text demonstrates a 32 Gbps per channel link. Its wider significance beyond these devices is not established in the text.",
+    "background": "- Optical soliton: a light pulse that keeps its shape while travelling, arising from a balance of effects in a medium.\n- Soliton crystal: a regular, evenly spaced array of such pulses in a resonator, roughly a frequency comb.\n- Dispersion: how different colours of light travel at different speeds; \"anomalous\" dispersion is the regime needed for bright solitons.\n- Mode-locking: making many laser modes (colours) lock in phase to form short pulses.\n- Exceptional point: a special condition in coupled systems where two modes merge and behave unusually, typically with strong sensitivity.\n- Parametric gain instability: a process where pairs of light modes are amplified, which can seed the pattern.\n- Quantum dots: tiny semiconductor crystals that act as the light-emitting material in the lasers.\n- Fabry-Pérot and ring lasers: two standard laser cavity shapes.",
     "difficulty": "research-level",
     "ai": true
    },
-   "abstract": "The strong mutual interactions between Rydberg excitons in semiconductors can give rise to pronounced coherent many-body phenomena. Here, we investigate coherent couplings between $P$-envelope Rydberg excitons in Cu$_2$O using two-dimensional coherent spectroscopy. The experimental spectra reveal pronounced off-diagonal peaks between $P$ exciton states of adjacent principal quantum numbers. Our theoretical model accounting solely for coherent exciton-exciton interactions reproduces the main spectral features, while deviations point toward additional inelastic scattering processes. We determine the homogeneous linewidths and corresponding optical coherence times and quantify the inhomogeneous broadening. Our results demonstrate that multidimensional coherent spectroscopy provides access to coherent many-body physics in semiconductor Rydberg systems with a rich excitonic level structure.",
+   "abstract": "Bright optical solitons generally require anomalous dispersion, while soliton crystals additionally require a mechanism that selects their pulse spacing. A semiconductor laser provides neither by itself. Here, we show that evanescently coupling two electrically pumped quantum-dot lasers supplies both from the laser dynamics alone. Mode hybridization creates anomalous dispersion windows, enabling soliton generation via mode-locking without a saturable absorber. The same coupling creates an exceptional point (EP). Near it, a parametric-gain instability of the single-mode state drives self-organization into a soliton crystal. The pulse spacing is selected dynamically by the parametric-gain maximum at a finite mode number, rather than by a fixed spectral feature or cavity geometry. Across coupled Fabry-P\\'erot and ring lasers, we observe dark fundamental solitons and soliton crystals up to sixth order with comb spacings of 24-428 GHz. The comb repetition rate and central wavelength are electrically reconfigurable, and the combs serve as a multi-wavelength source for optical communication at 32 Gbps per channel.",
    "source": "arxiv"
   },
   {

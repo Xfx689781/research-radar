@@ -3,6 +3,59 @@
  "updated": "2026-12-17",
  "papers": [
   {
+   "uid": "biorxiv:10.64898/2026.12.09.772631",
+   "title": "Population coding of sound at single-cell resolution in the living cochlea",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.09.772631v1",
+   "authors": [
+    "Presker, M. A.",
+    "Lin, S.",
+    "Molina, G.",
+    "Ohlemiller, K. K.",
+    "Han, E. B.",
+    "Holy, T. E.",
+    "Kim, J."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.12.09.772631 v1",
+   "primary_category": "neuroscience",
+   "date": "2026-12-17",
+   "summary": {
+    "one_liner": "Two-photon calcium imaging in the intact, hearing cochlea of living animals resolves sound-evoked responses of individual inner hair cells, revealing their population tuning, level-dependent recruitment, and best-frequency shifts that match traveling-wave model predictions.",
+    "plain": "The ear's inner hair cells turn sound into electrical signals, and many of them respond to the same sound at once. This paper describes watching those cells one by one, in a living and still-hearing cochlea, using a microscope that detects calcium signals inside the cells. The authors report that each cell is sharply tuned to pitch, that louder sounds recruit more cells, and that the group still carries pitch information as volume changes.",
+    "why": "Hearing must keep fine pitch discrimination across a very wide range of loudness, and this work looks at that problem at the level of single sensory cells rather than averaged nerve signals. It may help link cochlear mechanics to how the brain later decodes sound, though the text alone does not show how far the findings generalize beyond the species and preparation used.",
+    "background": "- The cochlea is the spiral, fluid-filled organ of the inner ear that sorts sound by frequency (pitch), with different places responding to different pitches (tonotopy).\n- Inner hair cells are the main sensory receptors; they pass signals to the auditory nerve.\n- Characteristic frequency: the pitch a cell or fiber responds to most sensitively. Best frequency: the pitch that gives the largest response at a given loudness; it can shift as loudness rises.\n- Traveling-wave: the mechanical wave along the cochlea's membrane whose peak location depends on sound frequency and level.\n- Two-photon calcium imaging: a laser microscope method that lights up cells when their calcium levels rise, used here as a proxy for activity.\n- Population code: information carried jointly by many cells rather than by one.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Sensory systems rely on population coding to accurately represent complex external stimuli. A fundamental challenge for the auditory system is to preserve fine frequency discrimination across an extraordinary range of sound levels. This challenge begins in the cochlea, where a single acoustic stimulus engages multiple inner hair cells (IHCs), the primary sensory receptors of the auditory system, which have overlapping frequency selectivity and level-dependent responses. Yet how these responses are organized into a population code remains largely unknown because of the technical challenges of accessing the cochlea while preserving hearing function. Here, using two-photon calcium imaging in the intact, functional cochlea, we resolved sound-evoked population activity at single-cell resolution in vivo. Individual IHCs exhibited sharp, uniform frequency tuning comparable to auditory nerve population responses. Spatial mapping of these responses revealed cellular-scale tonotopy, with increasing sound level progressively recruiting a broader population of IHCs. Across IHCs, these responses exhibited a shared low-dimensional structure whose dominant variation followed cochlear tonotopy. Notably, with increasing sound level, responses preferentially plateaued near the characteristic frequency (frequency of greatest sensitivity) but often continued to increase at lower frequencies. This differential response growth produced systematic downward shifts in best frequency (frequency of maximal response) with increasing sound level, closely matching predictions from cochlear traveling-wave models. Despite these shifts, collective IHC activity patterns preserved frequency information across sound levels for stimuli, with decoding accuracy improving as more cells were included. By revealing how individual sensory receptor responses are organized into a population code in vivo, our work bridges a critical gap between cochlear mechanics and auditory neural coding.",
+   "source": "biorxiv"
+  },
+  {
+   "uid": "biorxiv:10.64898/2026.12.13.748830",
+   "title": "Persistent spines mark dynamic neighborhoods during continual motor learning",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.13.748830v1",
+   "authors": [
+    "Adhikari, P.",
+    "Liu, T.-H.",
+    "Tsai, Z.-B.",
+    "Wu, P.-Y.",
+    "Chueh, S.-Y.",
+    "Wu, Y.-W."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.12.13.748830 v1",
+   "primary_category": "neuroscience",
+   "date": "2026-12-17",
+   "summary": {
+    "one_liner": "Longitudinal two-photon imaging of dendritic spines in mouse motor cortex during a two-stage joystick task compares how spines formed during an initial push-learning stage persist and cluster when mice either extend the push or learn an added inward turn.",
+    "plain": "Animals were trained to move a joystick along a path, first learning a straight push and then either lengthening it or adding a curved turn. The researchers tracked tiny connection points on nerve cells in the motor part of the brain over time with microscopy. They found that movements that looked most like the practiced path did not always give the best success, and that spines formed early on tended to persist and cluster near sites that were remodeled later.",
+    "why": "It links the physical turnover of synaptic connections on individual neurons to how an old skill is reshaped for a new goal, a question about how the brain builds on prior learning. The text does not establish how general these findings are beyond this task and mouse cohort, so the connection to broader learning mechanisms remains a hypothesis.",
+    "background": "- Motor cortex: the brain region that plans and controls voluntary movement.\n- Dendritic spines: small protrusions on nerve-cell branches where most excitatory connections (synapses) sit; their formation and loss are one proxy for learning-related rewiring.\n- Two-photon imaging: a microscope method that images deep tissue in living animals, allowing the same spines to be followed across days.\n- Longitudinal study: the same animals are measured repeatedly over time.\n- Continual learning: acquiring a new variant of a skill without losing the old one.\n- Persistence and clustering: whether early-formed spines stay put and whether later changes happen near them.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Continual motor learning often requires adapting a familiar action to a new goal. How connections established during prior learning shape subsequent plasticity remains unclear. We combined a two-stage joystick task with longitudinal two-photon imaging of dendritic spines in mouse primary motor cortex. Mice learned a straight push and then either extended it or added an inward turn. Both tasks doubled the prescribed path length. Movement similarity and task success were dissociated. Mice extending the push initially reproduced the practiced trajectory more closely yet achieved lower success rates than those learning the turn. Across mice, larger drops in successful-trial counts were associated with higher early spine formation rates. The search for new ways to obtain a familiar reward may therefore drive spine formation. A larger fraction of spines formed and stabilized during initial learning persisted through push extension than through turn learning. Pooling dendrites across tasks revealed that subsequent remodeling was concentrated near these earlier spine sites. During turn learning, new spines that persisted were also enriched nearby. These findings suggest that dendritic neighborhoods shaped by prior learning can incorporate new connections as familiar actions are adapted to new goals.",
+   "source": "biorxiv"
+  },
+  {
    "uid": "biorxiv:10.64898/2026.12.14.773828",
    "title": "Substantia nigra dopamine reshapes inhibition in the amygdala to allow fear extinction plasticity and learning",
    "url": "https://www.biorxiv.org/content/10.64898/2026.12.14.773828v1",

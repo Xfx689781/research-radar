@@ -3,6 +3,49 @@
  "updated": "2026-12-17",
  "papers": [
   {
+   "uid": "arxiv:2612.26547",
+   "title": "Online Fair Division with Unreliable Predictions",
+   "url": "https://arxiv.org/abs/2612.26547",
+   "authors": [
+    "Tianqi Chen"
+   ],
+   "label": "arXiv:2612.26547v1",
+   "primary_category": "cs.GT",
+   "date": "2026-12-17",
+   "summary": {
+    "one_liner": "Studies deterministic online fair division of indivisible goods with multiplicatively erroneous predictions, giving tight smoothness and robustness trade-offs for PROP1, a 1/3-consistent MMS algorithm with optimal smoothness for fixed n, and optimal smoothness for EFX.",
+    "plain": "The paper looks at how to split a stream of items among a few people when the items arrive one at a time and each must be handed out right away, without later changes. The allocator is given forecasts of how much each person values the items, but those forecasts can be off by up to a factor E that is unknown. The authors work out how well an allocation method can do under different accuracy levels of the forecasts, and how much the forecast errors can hurt it in the worst case.",
+    "why": "Fairness guarantees for online allocation are hard to get when a method must be safe against bad input, and this work sets out precise limits on how much a prediction can help. It is of interest to researchers in algorithmic fairness and learning-augmented algorithms; the text alone does not show its wider practical impact.",
+    "background": "- Fair division: splitting goods among agents so each feels they got a fair share, e.g. proportionality (PROP1), envy-freeness up to one good (EFX), and maximin share (MMS).\n- Online setting: goods arrive one by one and each must be assigned immediately and irrevocably.\n- Additive valuations: an agent's value for a bundle is the sum of its item values.\n- Learning-augmented algorithms: methods that use predictions, judged by consistency (performance when predictions are accurate), robustness (worst-case performance when they are wrong), and smoothness (how performance degrades as error grows).\n- Multiplicative error E: predictions may be off by a factor between 1/E and E.\n- Asymptotic notation (Theta, ln): describes growth rates up to constant factors.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "We study deterministic online fair division among $n \\ge 2$ agents with nonnegative additive valuations, where $m$ indivisible goods arrive in arbitrary order and are assigned irrevocably as their values are revealed. The algorithm receives predictions of each agent's total value or her value for each good, with two-sided multiplicative error at most $E$ for some unknown $E \\ge 1$. For proportionality up to one good (PROP1) with predicted totals and fixed $n$, we simultaneously achieve optimal smoothness $\\Theta(1/\\ln\\ln E)$ and robustness $\\Theta(1/\\ln m)$ at any fixed consistency level $0 < c < 1$, but exact consistency rules out both rates. With item-value predictions, we design a $1/3$-consistent algorithm for the maximin share (MMS) that achieves optimal smoothness $\\Theta(1/E)$ for fixed $n$. For envy-freeness up to any good (EFX), the optimal smoothness is $\\Theta(1/E^2)$.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2602.20929",
+   "title": "Fair Division with Soft Conflicts",
+   "url": "https://arxiv.org/abs/2602.20929",
+   "authors": [
+    "Hirotaka Yoneda",
+    "Masataka Yoneda"
+   ],
+   "label": "arXiv:2602.20929v2",
+   "primary_category": "cs.GT",
+   "date": "2026-12-17",
+   "summary": {
+    "one_liner": "The paper gives a deterministic linear-time algorithm for EF1 fair division of indivisible goods under soft pairwise conflicts (graph edges), achieving at most |E|/n + o(|E|) conflict violations for n ≥ 3 agents with general additive valuations, and an |E|/n bound for identical valuations or two agents, via a new \"geometric balancer\" framework extending Biswas and Barman (2018).",
+    "plain": "The paper studies how to split a set of indivisible items among several people when some pairs of items should ideally not go to the same person. Such conflicts are \"soft\": they may be broken, but the authors want to keep the number of broken pairs small while making sure no one envies another by more than one item. They describe a fast, deterministic method that achieves this, and show the number of broken pairs is close to a stated worst-case target.</plain>\n<parameter name=\"why\">Fair division with conflicts models real allocation problems where some items cannot comfortably be bundled together, so the trade-off between fairness and conflict is practically relevant. The text gives a matching worst-case bound for the leading term, which suggests the result is tight in that respect, but its wider impact beyond this line of theory is not discussed in the text.</plain>\n<parameter name=\"background\">- Fair division: allocating indivisible goods among agents with additive valuations (each agent values a bundle as the sum of its items).\n- EF1 (envy-free up to one good): no agent would prefer another's bundle after removing at most one item from it.\n- Conflict graph: items are vertices and a conflict is an edge; a \"violation\" is an edge whose two endpoints land with the same agent.\n- Biswas and Barman (2018): prior algorithmic framework for EF1 allocations that this work generalizes.\n- Big-O notation: |E|/n + o(|E|) means the excess over |E|/n is a lower-order term as the graph grows.</background>\n<parameter name=\"difficulty\">research-level",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": true
+   },
+   "abstract": "We study fair division of indivisible goods with conflicts between pairs of goods, represented by a graph $G = (V, E)$. We consider \"soft\" conflicts: assigning two adjacent goods to the same agent is allowed, but we seek allocations that are envy-free up to one good (EF1) while keeping the number of such conflict violations small. We propose a deterministic linear-time algorithm for general additive valuations that finds an EF1 allocation with at most $|E|/n + o(|E|)$ violations, for any constant number of agents $n \\geq 3$. The leading term $|E|/n$ matches the worst-case bound on the number of violations. To solve this, we substantially extend the framework of Biswas and Barman (2018) and propose a novel framework, geometric balancer, that controls the number of violations by a geometric \"closest points\" argument. For identical additive valuations and general additive valuations with two agents, we propose a simple algorithm that finds an EF1 allocation with at most $|E|/n$ violations.",
+   "source": "arxiv"
+  },
+  {
    "uid": "arxiv:2612.24912",
    "title": "Computing thin flows in dynamic equilibria via linear exchange markets",
    "url": "https://arxiv.org/abs/2612.24912",

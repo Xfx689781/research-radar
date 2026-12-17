@@ -3,47 +3,49 @@
  "updated": "2026-12-17",
  "papers": [
   {
-   "uid": "arxiv:2612.23167",
-   "title": "The complete arithmetic transition for the almost Mathieu operator",
-   "url": "https://arxiv.org/abs/2612.23167",
+   "uid": "arxiv:2612.25292",
+   "title": "Gauge Theory in The Space of Theories",
+   "url": "https://arxiv.org/abs/2612.25292",
    "authors": [
-    "Svetlana Jitomirskaya",
-    "Wencai Liu"
+    "Andrea Antinucci",
+    "Devon Stockall",
+    "Matthew Yu"
    ],
-   "label": "arXiv:2612.23167v1",
-   "primary_category": "math-ph",
-   "date": "2026-12-17",
-   "summary": {
-    "one_liner": "The paper gives an explicit arithmetic formula for the exponent R(α,θ) at which the spectral type of the almost Mathieu operator changes, proving singular continuous spectrum below it and localization above it, and leaving only the boundary case open.",
-    "plain": "This is about a standard model of a quantum particle hopping on a one-dimensional lattice with a quasi-periodic background, the almost Mathieu operator. The paper gives a precise number-theoretic formula that predicts where the particle's behavior switches from spreading out to getting stuck. The authors prove the behavior on either side of that switching point, but not exactly at it.",
-    "why": "The result pins down a transition that had been understood only in parts, which is why it matters to specialists in spectral theory and quasi-periodic operators. The text does not say how far the arithmetic formula extends to other models, so any wider connection is unclear from this abstract alone.",
-    "background": "- Operator/spectrum: a mathematical operator whose spectrum is the set of energies a quantum system can take.\n- Almost Mathieu operator: a discrete Schrödinger operator with a cosine-type potential whose frequency α is irrational; λ sets the strength of the potential.\n- Localization: eigenstates decay exponentially, so the particle stays trapped near one place.\n- Singular continuous spectrum: a spectral type with no point eigenstates and no normal spreading, an intermediate, \"critical-like\" behavior.\n- Small divisors: quantities measuring how close α or the phase θ comes to rational numbers; they control the arithmetic exponent R.\n- Subcritical/critical/supercritical: regimes of the coupling λ relative to 1; the transition here lies in the supercritical regime.",
-    "difficulty": "research-level",
-    "ai": true
-   },
-   "abstract": "We give an explicit arithmetic formula for the spectral transition of the almost Mathieu operator. For every irrational frequency \\(\\alpha\\) and phase \\(\\theta\\), the formula defines an exponent \\(R(\\alpha,\\theta)\\) through a product of frequency and phase small divisors. We prove purely singular continuous spectrum for \\(0<\\ln|\\lambda|<R\\) and localization for \\(\\ln|\\lambda|>R\\). Together with the known subcritical and critical results, this determines the spectral type except at the supercritical transition boundary \\(\\ln|\\lambda|=R>0\\).",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2612.23221",
-   "title": "Adding edges to type-0A superstrings I: The matrix integral",
-   "url": "https://arxiv.org/abs/2612.23221",
-   "authors": [
-    "Saptaswa Ghosh",
-    "Sounak Pal"
-   ],
-   "label": "arXiv:2612.23221v1",
+   "label": "arXiv:2612.25292v1",
    "primary_category": "hep-th",
    "date": "2026-12-17",
    "summary": {
-    "one_liner": "The paper builds a zero-dimensional matrix integral for two-dimensional type-0A superstring theory with matter central charge 3/2, computes its spectral curve and closed-string amplitudes via topological recursion, and checks the genus-one one-point amplitude against a worldsheet computation that fixes one normalization constant.",
-    "plain": "The paper studies a simplified toy model of string theory in two dimensions, where a theory of strings is described by a matrix integral (a kind of averaged sum over random matrices). The authors build such a matrix integral for a version of the theory with fermions, and derive its predictions for how closed strings behave. They then compare one of these predictions with a direct calculation on the string's worldsheet (the two-dimensional surface the string sweeps out), and use the match to pin down a constant that the worldsheet calculation left open.",
-    "why": "It tests a proposed link between three descriptions of the same physics: the string worldsheet, a matrix quantum mechanics, and this zero-dimensional matrix integral. Whether that proposed correspondence holds beyond the cases checked here is not something the text settles.",
-    "background": "- String theory: models in which particles are tiny vibrating strings; \"two-dimensional\" means a toy version with one space and one time direction.\n- Superstrings and fermions: strings with fermion-like partners; the \"type 0A\" label refers to a specific version of the theory.\n- Matrix integral: an integral over matrices, used as a compact generating device whose expansion encodes string amplitudes.\n- Topological recursion: a recipe that builds these amplitudes systematically from a curve, here x = cos^2 z, y = sqrt(2) tan z.\n- Genus: the number of handles of a surface; genus one means a torus, and a one-point amplitude means one closed string is involved.\n- Spin structures and GSO projection: choices of how fermions wrap around a torus, and a rule that selects which states the theory keeps.\n- Resurgence: a mathematical framework relating perturbative series to their non-perturbative corrections.",
+    "one_liner": "The paper proposes a functorial framework, modeled on topological quantum field theory constructions, in which a gauging functor takes a parameter space and a target category of theories and outputs gauge theories with prescribed global symmetries, including predicted non-invertible symmetries.",
+    "plain": "Physicists often build a quantum theory with a certain symmetry and then \"gauge\" it, which means turning that symmetry into a local redundancy. This paper describes a general recipe for doing this that treats theories as objects in a mathematical space and uses only two inputs: a parameter space and a category of theories. The authors show several examples where the recipe builds gauge theories with the intended symmetries and also predicts some unusual symmetries that are hard to get by other routes.",
+    "why": "It offers a systematic, structural way to construct gauge theories and their symmetries, rather than building each one by hand. The text suggests a link between homotopy theory and the study of symmetries, and it also hints at what the space of quantum field theories should look like, though the abstract alone does not show how far this reaches.",
+    "background": "- Quantum field theory: a mathematical description of particles and forces as fields.\n- Global vs. gauge symmetry: a global symmetry acts the same everywhere; a gauge symmetry is a local redundancy that is \"gauged,\" as in electromagnetism.\n- Non-invertible symmetry: a generalized symmetry whose operations cannot be simply undone, going beyond ordinary group symmetries.\n- Category and functor: category theory is a language of objects and maps between them; a functor is a structure-preserving map between categories.\n- Homotopy theory: a branch of topology studying continuous deformations of spaces, here used to organize theories.\n- Topological quantum field theory: a simplified class of quantum theories whose predictions depend only on global shape, used as the inspiration for the construction.",
     "difficulty": "research-level",
     "ai": true
    },
-   "abstract": "We construct a zero-dimensional matrix integral for two-dimensional superstring theory with matter central charge $(c_{\\mathrm{m}}=\\frac{3}{2})$ on time-independent backgrounds. In terms of a covering coordinate $z$, the spectral curve takes the form $x(z)=\\cos^{2}z$ and $y(z)=\\sqrt{2}\\tan z$ at zero RR flux. We compute the spectral differentials by topological recursion and obtain the closed-string amplitudes from their residues. This construction allows us to explore a proposed resurgent triality among the closed-string worldsheet theory, its dual matrix quantum mechanics, and the zero-dimensional matrix integral. At genus one, the residues at the regular points and the hard edges give a closed expression for the one-point amplitude. We independently compute the corresponding torus one-point amplitude for a Neveu-Schwarz-Neveu-Schwarz (NS-NS) state by implementing the type 0A Gliozzi-Scherk-Olive (GSO) projection in the worldsheet spin-structure sum. We isolate the contribution of the unique odd spin structure, for which the worldsheet fermions are periodic around both cycles of the torus. Matching the worldsheet amplitude to the matrix-integral prediction fixes the combination of worldsheet normalization constants that multiplies this odd-spin contribution.",
+   "abstract": "We present a functorial approach for realizing gauge theories with prescribed global symmetries. Inspired by the construction of topological quantum field theories, we formulate a general gauging proposal via a gauging functor depending on only two inputs: a parameter space and a target category of theories. This perspective identifies gauge theories as a distinguished class of quantum field theories whose underlying structure is intrinsically homotopical, thereby establishing homotopy theory as a natural framework for their construction and for the systematic study of their symmetries. At the same time, the proposal sheds light on some of the structure that the space of QFTs should possess. To illustrate the gauging proposal, we present several nontrivial examples demonstrating that it both constructs gauge theories with prescribed symmetries and naturally predicts the emergence of non-invertible symmetries that are difficult to realize by other methods.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.26118",
+   "title": "Resurgence of topological string, 4d/5d gauge theories and $\\tau$-functions",
+   "url": "https://arxiv.org/abs/2612.26118",
+   "authors": [
+    "Simon Douaud",
+    "Jie Gu",
+    "Gengbei Guo"
+   ],
+   "label": "arXiv:2612.26118v1",
+   "primary_category": "hep-th",
+   "date": "2026-12-17",
+   "summary": {
+    "one_liner": "The paper studies the resurgence (the large-order structure of divergent perturbative series, Borel singularities and Stokes constants) of topological string free energies for seven 4d and 5d gauge theories, testing whether it is governed by BPS spectra, and links these to Painlevé tau-functions and the Nekrasov partition function.",
+    "plain": "Physicists often expand quantities in power series that keep going without converging, and the way those series blow up carries hidden information. This paper examines such series for a family of quantum field theories and the related string-theory quantities. The authors compare the patterns they find with known counts of particle-like states (BPS states), and they test numerically and analytically whether the two match. They also make a conjecture for the 4d case about how two standard objects should be equal.",
+    "why": "It connects the mathematics of divergent series and exact solutions of Painlevé equations with the physics of supersymmetric gauge theories and their BPS spectra, a link that is an active research area. The text presents the comparisons as tests of a conjecture, so the findings should be read as supporting evidence rather than settled results.",
+    "background": "- Perturbative series: an expansion in a small parameter that often diverges; the growth of its coefficients encodes extra information.\n- Resurgence: the theory describing how these divergent series are linked to exponentially small corrections.\n- Borel singularities and Stokes constants: the locations and strengths of the features that determine those corrections.\n- BPS states: special particle-like states in supersymmetric theories whose counts are protected and can be computed.\n- Topological string free energy: a generating function from string theory used to count curves and states in geometry.\n- Painlevé equations: nonlinear differential equations whose solutions define special functions; tau-functions are their associated generating functions.\n- Nekrasov partition function: an exact formula for the partition function of a supersymmetric gauge theory.\n- Donaldson–Thomas invariants and spectral networks: mathematical counts of BPS states and a tool to compute them.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "We study the resurgence of the topological string free energy on seven gauge theories: the 4d $\\mathcal{N}=2$ $SU(2)$ supersymmetric gauge theories with $N_f=1,2,3$ fundamental hypermultiplets, the $\\mathcal{H}_0,\\mathcal{H}_1,\\mathcal{H}_2$ Argyres-Douglas theories, and the 5d $\\mathcal{N}=1$ $SU(2)$ pure SYM corresponding to local $\\mathbb{F}_0$. The dual topological partition functions of those theories are $\\tau$-functions of ordinary Painlev\\'e or $q$-Painlev\\'e equations. We use analytical and numerical tools to test the conjecture that the resurgence structure of topological string is controlled by the spectrum of BPS states. We compare Borel singularities with normalized central charges and Stokes constants with Donaldson--Thomas invariants computed using spectral networks and wall crossing. We discuss how this resurgence structure naturally arises in the context of isomonodromic system and the Painlev\\'e/Gauge theory correspondence. In addition, we compare the Nekrasov partition function with a certain Borel re-summation of the perturbative free energy, and in the 4d case we conjecture that the two should be equal.",
    "source": "arxiv"
   },
   {

@@ -3,46 +3,52 @@
  "updated": "2026-12-17",
  "papers": [
   {
-   "uid": "arxiv:2612.23657",
-   "title": "New insights into relaxation and soliton formation in self-interacting wave dark matter",
-   "url": "https://arxiv.org/abs/2612.23657",
+   "uid": "arxiv:2612.25300",
+   "title": "Dark Matter and Leptogenesis in a Dynamical Scotogenic Linear and Inverse Seesaw Model",
+   "url": "https://arxiv.org/abs/2612.25300",
    "authors": [
-    "Jiajun Chen",
-    "Hong-Yi Zhang"
+    "Asmaa Abada",
+    "Nicol\\'as Bernal",
+    "A. E. C\\'arcamo Hern\\'andez",
+    "Nicol\\'as A. P\\'erez-Julve",
+    "Salvador Urrea"
    ],
-   "label": "arXiv:2612.23657v1",
-   "primary_category": "astro-ph.CO",
+   "label": "arXiv:2612.25300v1",
+   "primary_category": "hep-ph",
    "date": "2026-12-17",
    "summary": {
-    "one_liner": "Theoretical and simulation study of how long self-interacting wave dark matter takes to relax and form a central soliton core, and how repulsive self-interactions can delay that formation.",
-    "plain": "This paper asks how quickly a hypothetical, extremely light form of dark matter can settle into a dense, gravity-held blob at the center of a galaxy. The authors estimate the time it takes for the particles' collisions to shuffle their motions around, and they test how that time depends on the strength of the interactions in computer simulations. They find that strong repulsion can make it harder for the blob to form, which could change how many galaxies or mini-clumps end up with one.",
-    "why": "Predicting how many halos host these cores matters for using them as probes of what dark matter is. The text does not indicate how the results compare with observations, so their broader significance is uncertain.",
-    "background": "- Dark matter: unseen matter that makes up most of the mass in galaxies, detected only through gravity.\n- Ultralight dark matter: a hypothetical particle so light that it behaves like a wave rather than a point-like particle.\n- Soliton: a stable, self-gravitating lump of wave-like matter, here at the center of a halo.\n- Halo: the large cloud of dark matter surrounding a galaxy; axion miniclusters are smaller clumps of such matter.\n- Relaxation time: the time for particle collisions or interactions to redistribute momentum and let the system settle.\n- Self-interaction: particles pushing or attracting one another; repulsion makes binding a lump harder.\n- Simulation: a computer model used to test the predicted scaling with interaction strength.",
+    "one_liner": "A two-loop \"dynamical scotogenic\" extension of the Standard Model, with a local U(1)' gauge symmetry and Z3 x Z4 discrete symmetries, that generates small neutrino masses through a mix of linear and inverse seesaw mechanisms and studies multi-component dark matter and TeV-scale leptogenesis.",
+    "plain": "This paper proposes an extension of the known particle-physics model to explain two puzzles at once: why neutrinos have tiny masses and what dark matter is. The authors use a computer search (the MultiNest algorithm) to find settings of the model's free parameters that give the observed amount of dark matter and also agree with neutrino, lepton-flavor, direct-detection and collider limits. They also report that, in some of these settings, heavy neutrinos can produce the matter-antimatter imbalance needed at the TeV energy scale.",
+    "why": "If correct, the model ties neutrino masses, dark matter and the origin of matter together in one framework that could be tested by experiments. The text does not show how robust the viable regions are, so the scope of the claim should be read with care.",
+    "background": "- Standard Model: the established theory of known particles and forces; it predicts neutrinos are massless, which experiments contradict.\n- Seesaw mechanisms: ways to give neutrinos tiny masses by introducing heavy partner particles; \"linear\" and \"inverse\" are two variants.\n- Scotogenic models: neutrino masses are generated only through loop diagrams involving extra particles, which also can make a dark matter candidate stable.\n- Two-loop level: the mass-generating process involves two quantum loops, making it suppressed and naturally small.\n- Dark matter relic abundance: the amount of dark matter left over from the early universe, measured astronomically.\n- Leptogenesis: a proposed process where heavy particle decays create an imbalance between matter and antimatter, later converted into the matter we see.\n- Local U(1)' and discrete symmetries: an extra force-like gauge symmetry and rule-based symmetries that restrict which interactions are allowed.\n- Pseudo-Dirac neutrinos: heavy neutrinos that pair up into nearly degenerate states.\n- MultiNest: a numerical algorithm for scanning many model parameters efficiently.",
     "difficulty": "research-level",
     "ai": true
    },
-   "abstract": "Ultralight dark matter could form dense, self-gravitating cores called solitons. These cores could serve as probes of dark matter, and predicting their abundance requires an estimate of their formation time. We calculate the time for scattering to redistribute momentum in a halo with local and density-gradient self-interactions and test its coupling dependence in simulations. We argue that, with Newtonian gravity alone, solitons can form on this relaxation time scale if a coherent seed binds promptly. Strong repulsive interactions can make fluctuations harder to bind and delay core formation. We give a simple criterion for when repulsion significantly raises the mass required for binding. In this regime, using the relaxation time as the formation time could overestimate the fraction of galactic halos or axion miniclusters that host a soliton.",
+   "abstract": "We investigate the dark matter and leptogenesis phenomenology of a dynamical scotogenic model in which active neutrino masses arise from the interplay of the linear and inverse seesaw mechanisms at the two-loop level. The model extends the Standard Model symmetry by a local $U(1)'$ and discrete $\\mathbb{Z}_3 \\otimes \\mathbb{Z}_4$ symmetries. The residual discrete symmetries ensure the radiative nature of the dynamical seesaw mechanism as well as the stability of two independent dark sectors, allowing for multi-component dark matter involving scalar and fermionic candidates. Using the MultiNest algorithm, we identify regions of parameter space reproducing the observed dark matter relic abundance while satisfying neutrino oscillation, charged lepton flavor violation, direct detection and collider constraints. Furthermore, we show that the pseudo-Dirac heavy neutrinos can accommodate successful leptogenesis at the TeV scale in regions of parameter space consistent with the observed dark matter relic abundance.",
    "source": "arxiv"
   },
   {
-   "uid": "arxiv:2612.23154",
-   "title": "Why neutrino intensity interferometry does not work",
-   "url": "https://arxiv.org/abs/2612.23154",
+   "uid": "arxiv:2612.25336",
+   "title": "M\\\"ossbauer Emission Beating and Phase Modulation by Ultralight Scalar and Axion-like Dark Matter",
+   "url": "https://arxiv.org/abs/2612.25336",
    "authors": [
-    "Mauricio Bustamante"
+    "Haoming Nie",
+    "Yu Gao",
+    "Wei Xu",
+    "Huaqiao Zhang"
    ],
-   "label": "arXiv:2612.23154v1",
-   "primary_category": "hep-th",
+   "label": "arXiv:2612.25336v1",
+   "primary_category": "hep-ph",
    "date": "2026-12-17",
    "summary": {
-    "one_liner": "The paper argues that neutrino intensity interferometry, a proposed way to measure source sizes from closely spaced neutrino pairs, is not viable with any known source or detector because of Pauli blocking and weak interactions, and estimates the pair rates as far too low to measure.",
-    "plain": "Astronomers and physicists have proposed using pairs of neutrinos, ghostly particles that pass through matter almost unseen, to measure how big a source is, such as a dying star or a reactor. This paper checks that idea and finds that very few neutrino pairs would actually interfere with each other. Its estimate for a supernova 10 kiloparsecs away is about 10^-13 interfering pairs in Hyper-Kamiokande, which the authors say is 10^17 times fewer than earlier estimates.</plain>\n<parameter name=\"why\">If correct, it rules out a set of proposed neutrino measurements, including measuring supernova cores, looking for anomalies in reactors, and testing whether neutrinos are Majorana particles. The text does not show how the earlier estimates went wrong beyond the two stated reasons, so readers should check the full calculation.</why>\n<parameter name=\"background\">- Intensity interferometry: measuring the size of a source by comparing how often pairs of particles arrive close together in time or space. It was first used with light to measure star sizes.\n- Neutrinos: nearly massless particles that interact with matter only weakly, so detectors catch a tiny fraction of those passing through.\n- Fermions: a class of particles, including neutrinos, that obey the Pauli exclusion principle, meaning no two can occupy the same quantum state. This limits how many identical neutrinos a source can emit into the same state.\n- Majorana fermion: a hypothetical type of particle that is its own antiparticle; testing this is one of the proposed uses.\n- Supernova, proto-neutron star, Hyper-Kamiokande: a stellar explosion, the hot dense core left behind, and a large Japanese neutrino detector, respectively.\n- kpc (kiloparsec): a distance unit of about 3,260 light-years; 10 kpc is roughly 30,000 light-years.</background>\n<parameter name=\"difficulty\">research-level",
-    "why": "",
-    "background": "",
-    "difficulty": "",
+    "one_liner": "A theoretical proposal that ultralight scalar and axion-like dark matter could modulate the decay of excited Mössbauer nuclei, producing both quantum beats in decay timing and periodic phase shifts readable by interferometry at synchrotron sources, with projected sensitivities quoted for several coupling types.",
+    "plain": "The paper asks whether a very light form of dark matter could leave a trace in the light emitted by special atomic nuclei. The idea is that the oscillating dark matter field slightly shifts the nuclear energy levels, which changes the timing and phase of the photons released when the nuclei decay. The authors calculate this effect and propose an interferometer-based measurement that tracks the shifting pattern of interference fringes.",
+    "why": "Ultralight dark matter is a candidate that existing detectors struggle to probe, so a new detection route using synchrotron X-ray facilities is of interest to that search. The text reports projected sensitivities rather than measured limits, so how the method performs in practice is untested here.",
+    "background": "- Dark matter: unseen matter that makes up most of the mass of galaxies; its particle nature is unknown.\n- Ultralight dark matter: hypothetical particles with extremely small mass (below about 10^-11 eV here), behaving like an oscillating field.\n- Scalar and axion-like fields: two proposed kinds of such fields that could couple to photons, gluons, quarks, or nucleons.\n- Mössbauer nuclei: atomic nuclei that emit very sharp, well-defined gamma rays, making tiny energy shifts detectable.\n- Quantum beats: oscillations in the decay rate over time arising from interfering quantum states.\n- Interferometry: combining light waves to produce interference fringes whose position reveals small phase changes.\n- Synchrotron source: a large facility producing intense X-rays.",
+    "difficulty": "research-level",
     "ai": true
    },
-   "abstract": "Intensity interferometry infers the size of a source from pairs of emitted particles detected close to each other. It is used with photons, to measure stellar radii, and in particle collisions, to measure the sizes of interaction regions. With neutrinos, it has been proposed as a way to measure proto-neutron stars in supernovae, to locate anomalies in nuclear reactors, and to test whether neutrinos are Majorana fermions. We show that neutrino intensity interferometry is not viable with any known source or detector. Far too few pairs of detected neutrinos interfere, for two reasons. First, neutrinos are fermions, so a source emits at most one into each quantum state. Second, neutrinos interact weakly, so a detector records only a minuscule fraction of those that cross it. As a result, each detected neutrino interferes, on average, with far fewer than one other detected neutrino, regardless of neutrino mass, wave-packet spreading, and oscillations. A supernova 10 kpc away would yield about $10^{-13}$ pairs of neutrinos that interfere in Hyper-Kamiokande, $10^{17}$ times fewer than previously estimated. The Sun, reactors, the atmosphere, and accelerators yield far fewer. A viable measurement is unfeasible: it would require a detector with the mass of the Earth.",
+   "abstract": "We investigate new detection schemes for scalar and axion-like ultralight dark matter (ULDM) modulated decay of excited M\\\"ossbauer nuclei. The oscillating dark matter field shifts nuclear energy levels and thereby modulates the emitted photons. We perform a semi-quantum calculation of the modulated decay process, and the dark matter signal in the emitted photons comes in two-fold: When the photon emission depends on the photon energy, the decay rate exhibits quantum beats in the time domain that is suppressed by the dark matter mass. In addition, the phase modulation of the emitted photons can be revealed as the periodic motion of interference fringes with interferometry measurements. We propose a phase-resolving interferometry scheme, and demonstrate that the sensitivity to the scalar ULDM coupling to photon, gluon, and quark can reach $10^{-40}\\text{--}10^{-20}\\,\\text{GeV}^{-1}$ for ULDM masses below $10^{-11}\\,\\text{eV}$, respectively; while the sensitivity to the axion-like ULDM coupling to nucleons can reach $10^{-12}\\text{--}10^{-9}\\,\\text{GeV}^{-1}$ for masses below $10^{-17}\\,\\text{eV}$. This study open a new avenue of phase-resolving measurement for ULDM search at high energy synchrotron photon source facilities.",
    "source": "arxiv"
   },
   {

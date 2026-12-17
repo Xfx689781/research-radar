@@ -3,6 +3,51 @@
  "updated": "2026-12-17",
  "papers": [
   {
+   "uid": "arxiv:2612.26651",
+   "title": "A Stage-Structured Model for Studying the Polyendocrine Metabolic Ovarian Syndrome",
+   "url": "https://arxiv.org/abs/2612.26651",
+   "authors": [
+    "Edilbert Christhuraj",
+    "Claudio Iuliano",
+    "Alexander Lange"
+   ],
+   "label": "arXiv:2612.26651v1",
+   "primary_category": "q-bio.QM",
+   "date": "2026-12-17",
+   "summary": {
+    "one_liner": "A physiologically-structured population model couples follicle size and developmental stage, extending a bovine follicle model to human ovaries and proposing that weakened competition between follicles explains polyendocrine metabolic ovarian syndrome (PMOS).",
+    "plain": "The paper builds a mathematical model of how the many small egg-containing sacs (follicles) in the ovary grow and compete, with the aim of explaining polycystic-type ovarian syndrome in women. The authors adapt an earlier cow follicle model to humans and tune its parameters so that competition between follicles is weakened. They report that this setting reproduces the maximal size of anovulatory (non-ovulating) follicles seen in PMOS, and they suggest weak competition is the cause.",
+    "why": "Ovarian syndromes are common and their mechanisms are debated, so a model linking follicle competition to the disorder may be useful for guiding comparison with future clinical data. The text does not show validation against human data yet; the authors themselves say the numerical solutions provide a basis for comparison with future histomorphological data, so the claim remains a hypothesis.",
+    "background": "- Ovarian follicles are fluid-filled sacs that develop over time; most stop growing, and a few are selected to ovulate each cycle.\n- PMOS is a disorder in which follicles develop but fail to ovulate normally, with hormone imbalance.\n- Physiologically-structured population models track a population of individuals (here follicles) described by continuous traits such as size and maturity, using partial differential-type equations.\n- \"Stage\" means a follicle's developmental state (pre-antral, antral, dominant, ovulatory), linked to hormone output such as estradiol.\n- Ultrasound measures follicle size; histology is microscopic tissue analysis, used for future validation.\n- Fixed-point analysis studies steady states of the equations, used here to construct the model.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Physiologically-structured population models (PSPMs) provide a framework for describing ovarian follicle development by representing the continuous evolution of cellular maturity within each follicle. This allows follicular development to be characterized by two macroscopic quantities: size, which reflects the geometric dimensions observable via ultrasonography, and physiological stage, which encodes the follicle's developmental state (e.g., pre-antral, antral, recruited, dominant, or ovulatory) and is related to hormonal production. Building on this framework and extending a previous PSPM studying bovine follicle development, we develop constructive principles for coupled size-stage models that capture hormonal and competitive mechanisms, with explicit applicability to the human species and to pathological conditions such as polyendocrine metabolic ovarian syndrome (PMOS). Based on the fixed-point structure of the size and stage equations, we construct an explicit model and show how specific parameter values affect follicular development and in particular, if they turn down the competitive interaction between follicles, give rise to PMOS. The resulting population dynamics are solved numerically, providing a basis for comparison with future histomorphological data. Besides an improved description of follicle and estradiol data for cows, we show how the new model predicts the maximal size of anovulatory follicles in woman with PMOS. Our study suggests that PMOS is caused by a weakened competitive follicular interaction, which under healthy circumstances is responsible for selecting the right number of dominant follicles.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.25540",
+   "title": "Skuld: a prokaryotic gene caller that weighs evidence from the genome, protein profiles and a protein language model",
+   "url": "https://arxiv.org/abs/2612.25540",
+   "authors": [
+    "Lauren Michelle Lui",
+    "Torben Noerup Nielsen"
+   ],
+   "label": "arXiv:2612.25540v1",
+   "primary_category": "q-bio.GN",
+   "date": "2026-12-17",
+   "summary": {
+    "one_liner": "Skuld is an open-source prokaryotic gene caller that combines genome coding and start-site statistics with protein profile and protein language model evidence in one probabilistic model, benchmarked against Prodigal and GeneMarkS-2 on 611 held-out complete genomes.",
+    "plain": "Gene callers are programs that scan a bacterial or archaeal genome and mark where the protein-coding genes start and stop. This paper presents Skuld, a new tool that weighs several kinds of evidence together, including known protein families and a protein language model, before deciding whether a stretch of DNA is a gene. On 611 complete genomes from species not used in its development, the authors report that it misses fewer conserved genes and makes fewer false calls than two widely used tools, Prodigal and GeneMarkS-2.",
+    "why": "Accurate gene calls are the starting point for annotating almost every newly sequenced microbial genome, so fewer missed or wrongly placed genes could matter for downstream work. The reported gains are measured by the authors on their own benchmark sets, and the text does not show how they carry over to other genome types or to independent evaluations.",
+    "background": "- Gene caller: software that finds protein-coding genes in raw DNA sequence.\n- Prokaryotes: single-celled organisms without a cell nucleus, such as bacteria and archaea.\n- Start codon: the short DNA signal where a gene's protein-building instructions begin; picking the wrong one gives a wrong N-terminus.\n- Protein profile: a statistical summary of a family of related protein sequences, used to recognise known proteins.\n- Protein language model: a machine-learning model trained on huge numbers of protein sequences, used here as another source of evidence about whether a sequence looks like a real protein.\n- Probabilistic model: a framework that combines several uncertain pieces of evidence into one overall probability.\n- Conserved gene: a gene that is found across many species, so it is a reliable test of accuracy.\n- Ribosomal-protein genes: a well-known set of genes present in nearly all bacteria, used here as a check.\n- Patescibacteriota: a large, unusual group of bacteria, used as a difficult test set.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "We present Skuld, an open-source prokaryotic gene caller and extensible framework that combines evidence about genes in one probabilistic model. Skuld weighs the genome's coding and start statistics, with evidence from known proteins (protein profiles and a protein language model), against a threshold calibrated for each genome on simulated intergenic DNA. On 611 complete genomes of species not used in development, Skuld is better than Prodigal and GeneMarkS-2, the two most popular prokaryotic genome gene callers, on four main measures: (1) conserved genes missed, (2) short conserved genes missed, (3) long false calls on reversed DNA and (4) false calls in shuffled-intergenic islands. Skuld misses 792 of 1,322,717 conserved genes, against 2,339 for GeneMarkS-2 and 2,692 for Prodigal, and 1,880 of 57,565 short conserved genes, against 3,489 and 3,657. It makes 2.3 false calls per Mb of shuffled intergenic DNA, against 21.2 and 194.9, and misses 14 of 33,641 annotated ribosomal-protein genes, against 703 and 694. Among genes with experimentally determined N-termini, Skuld chooses 427 wrong starts and Prodigal 644 on the 9,995 both call; Skuld 423 and GeneMarkS-2 588 on the 9,864 both call. In 184 public complete Patescibacteriota genomes, Skuld calls ribosomal-protein genes that GeneMarkS-2 and Prodigal miss in most genomes.",
+   "source": "arxiv"
+  },
+  {
    "uid": "arxiv:2612.23793",
    "title": "Environmental fluctuations can undermine microbial cooperative resistance in chemostat models",
    "url": "https://arxiv.org/abs/2612.23793",

@@ -3,52 +3,58 @@
  "updated": "2026-12-17",
  "papers": [
   {
-   "uid": "arxiv:2612.24529",
-   "title": "Spatiotemporal observation of quantum coherent energy transfer in a single donor-acceptor molecular pair",
-   "url": "https://arxiv.org/abs/2612.24529",
+   "uid": "arxiv:2612.25754",
+   "title": "Molecule-to-film discovery of hosts for n-type charge-generation layers in tandem OLEDs",
+   "url": "https://arxiv.org/abs/2612.25754",
    "authors": [
-    "Caiyun Chen",
-    "Michele Pisarra",
-    "Giulio Cerullo",
-    "Klaus Kern",
-    "Fernando Martin",
-    "Manish Garg"
+    "Jaehoon Kim",
+    "Jaesun Kim",
+    "Jinmu You",
+    "Jisu Kim",
+    "Seungwu Han"
    ],
-   "label": "arXiv:2612.24529v1",
-   "primary_category": "physics.chem-ph",
+   "label": "arXiv:2612.25754v1",
+   "primary_category": "cond-mat.mtrl-sci",
    "date": "2026-12-17",
    "summary": {
-    "one_liner": "Using a scanning tunneling microscope to place a single platinum phthalocyanine (donor) and a single zinc phthalocyanine (acceptor) molecule at controlled distances, the authors report femtosecond-scale quantum coherent oscillations of excitation energy between them, with the period tuned by changing the spacing.",
-    "plain": "Plants and solar cells move energy between molecules very quickly, and whether quantum wave-like effects play a role in that motion has been debated. This paper studies a single pair of molecules, placed a controlled distance apart with a microscope tip, and tracks how an energy packet sloshes back and forth between them on a timescale of tens to hundreds of femtoseconds (quadrillionths of a second). Moving the molecules closer shortened the period of this back-and-forth motion from about 100 fs to about 70 fs.",
-    "why": "Direct, real-space and real-time observation of wave-like energy transfer between two individual molecules speaks to a long-standing question about how light-harvesting and charge-transfer processes work. The text does not show how far the findings generalise to bulk materials or devices, so the connection to applications is unverified.",
-    "background": "- Energy transfer: an excited molecule passing its excitation energy to a neighbouring molecule, which is central to photosynthesis and organic solar cells.\n- Exciton: a bound pair of an excited electron and the hole it left behind; it acts as the carrier of the excitation energy.\n- Quantum coherence: a state in which wave-like phases are maintained, so the system oscillates rather than hopping incoherently.\n- Scanning tunneling microscope (STM): an instrument with a sharp tip that can image and manipulate single molecules on a surface.\n- Femtosecond (fs): 10^-15 seconds; ultrashort laser pulses are used to start and probe these dynamics.\n- Phthalocyanines: flat, dye-like organic molecules containing a metal atom (here Pt or Zn).",
+    "one_liner": "A machine-learning-guided search over about 1.7 million phenanthroline-derived molecules, followed by atomistic simulations of amorphous films, to find electron-transporting hosts for lithium-doped n-type charge-generation layers in tandem OLEDs.",
+    "plain": "This paper is about finding better materials for the internal layers that feed electrons into stacked light-emitting units in tandem OLED screens. The authors started from one known molecule, expanded the pool of candidates to about 1.7 million with machine learning, and then simulated how 40 of them pack together in thin solid films. They report that electron mobility depends mainly on how well the molecules connect to one another for electrons to hop between them, and that some candidates beat established hosts on their scores and mobility.",
+    "why": "Tandem OLEDs are a way to get brighter displays at a given current, and their stability depends on these charge-generation layers. The work's main point is that realistic amorphous films, not isolated molecules, should guide host selection; whether this improves real devices is not shown in the text.",
+    "background": "- OLED: organic light-emitting diode, a thin carbon-based layer that emits light when current flows through it.\n- Tandem OLED: several light-emitting units stacked in series, joined by charge-generation layers, so one current produces more light.\n- Host: the material that carries charge in a layer; here an electron-transporting host doped with lithium.\n- Amorphous film: a solid with disordered, glass-like molecular packing rather than a regular crystal.\n- Electron mobility and hopping: how easily electrons move, modeled as jumps between neighboring molecules.\n- Machine learning, active learning: software that predicts molecular properties and chooses which new molecules to compute next.\n- Machine-learning interatomic potential: a fast learned stand-in for quantum calculations of atomic forces, used here to build and relax films.\n- Gap states: energy levels inside the band gap that can trap or shift charges.",
     "difficulty": "research-level",
     "ai": true
    },
-   "abstract": "The quantum coherent mechanism of charge and energy transfer in photophysical processes in nature has been hotly debated; nonetheless, it is difficult to investigate and establish in lossy bulk phase molecular systems. Here, we demonstrate direct real space-time probing of intermolecular energy transfer between a single donor (platinum phthalocyanine, PtPc) and a single acceptor (zinc phthalocyanine, ZnPc) molecule, where the separations between the molecules were precisely controlled in a scanning tunneling microscope (STM). Long-lived quantum coherent oscillations between the excited states of the donor-acceptor molecules, lasting as much as ~800 fs, were measured with typical periods of ~70 fs. Underlying these oscillations were also the excitonic coherences (quantum beatings) of both molecules (~2 fs), corroborating the wavelike exciton-mediated energy transfer between them. Excitons launched by ultrashort laser pulses oscillate between the molecules, leading to coherent transfer of the electronic excitation energy between them. Reducing the intermolecular separation from ~2.1 nm to ~1.4 nm provided a knob for modulating the period of wavelike energy transfer from ~100 fs to ~70 fs. Direct experimental access to the phase of the energy transfer oscillations and the spectral amplitude of the involved electronic states enabled us to reconstruct the excitonic wavepacket motion between the molecules.",
+   "abstract": "Tandem organic light-emitting diodes (OLEDs) achieve higher luminance at a given current density by stacking emitting units in series and linking them via charge generation junctions. The n-type charge-generation layer (n-CGL) injects electrons into one unit, and the p-type charge-generation layer (p-CGL) injects holes into the other. Molecular screening can guide the search for n-CGL hosts, but electron transport and lithium doping are governed by how the molecules pack and how lithium coordinates within the amorphous solid film. Here we develop a molecule-to-film framework that integrates active exploration of molecular space guided by machine learning (ML) with atomistic film modeling. Starting from 1,10-phenanthroline, we construct a chemical space of 1.2 million molecules. Our active exploration strategy expands the chemical space to 1.7 million by combining uncertainty-guided active learning (AL) with an active augmentation (AA) algorithm that generates new promising candidate molecules. By simulating pristine films of 40 candidates, we show that electron mobility tracks hopping-path connectivity, not molecular reorganization energy, and identify several that surpass established hosts in both molecular score and mobility. Using SevenNet-Nano, a universal machine-learning interatomic potential (uMLIP), we then generate lithium-doped amorphous films of host candidates. We find that the variety of host-lithium complexes broadens the distribution of gap states and that lithium binds more strongly when nitrogen atoms from neighboring hosts participate in its coordination, which can help prevent lithium migration and improve OLED stability. Our framework provides a more realistic basis for n-CGL host discovery by accounting for the amorphous film environment of tandem OLEDs.",
    "source": "arxiv"
   },
   {
-   "uid": "arxiv:2612.24181",
-   "title": "Molecular Polarizabilities and Raman Activities in Optical Cavities from Linear-Response Coupled-Cluster Theory",
-   "url": "https://arxiv.org/abs/2612.24181",
+   "uid": "arxiv:2612.25761",
+   "title": "Multi-objective molecular inverse design through weighted and autonomous preference optimization",
+   "url": "https://arxiv.org/abs/2612.25761",
    "authors": [
-    "Szabolcs G\\'oger",
-    "Laurenz Monzel",
-    "Stella Stopkowicz"
+    "Andrew Salij",
+    "Taylor A. Cole",
+    "Megan C. Davis",
+    "R. Seaton Ullberg",
+    "Ryan C. Fortenberry",
+    "Edward F. Holby",
+    "Christopher J. Snyder",
+    "Ivana Matanovic",
+    "Cristina Garcia Cardona",
+    "Wilton J. M. Kort-Kamp"
    ],
-   "label": "arXiv:2612.24181v1",
+   "label": "arXiv:2612.25761v1",
    "primary_category": "physics.chem-ph",
    "date": "2026-12-17",
    "summary": {
-    "one_liner": "The paper extends linear-response coupled-cluster theory to molecules inside polarized and unpolarized optical cavities, computing frequency-dependent polarizabilities and Raman activities that include electron and electron-photon correlation.",
-    "plain": "Molecules placed inside a tiny optical cavity, a pair of mirrors that traps light, can have their light-scattering behavior changed by the trapped light. This paper develops a quantum-chemistry method to calculate how a molecule's response to light (its polarizability) and its Raman signal, which is the light it scatters at shifted colors, change under such confinement. For N2, HF and CO, the authors report that the changes to Raman activity are slight in the static limit, but tuning the cavity near the laser markedly increases Raman activity even without an electronic resonance of the bare molecule.",
-    "why": "Cavity-controlled molecular properties are an active research direction, and this offers a way to compute them with a high-accuracy method. The text does not compare against experiments or other methods, so its practical significance for cavity spectroscopy or materials design is something to judge from the full paper.",
-    "background": "- Polarizability: how easily a molecule's electron cloud is distorted by an electric field; it sets how strongly the molecule responds to light.\n- Raman activity: how strongly a vibration changes the polarizability, which determines whether it shows up in Raman scattering.\n- Optical cavity: two mirrors that trap light at a chosen frequency; the trapped photons couple strongly to molecules, forming hybrid light-matter states called polaritons.\n- Polariton 'Rabi splitting': the energy gap that opens when light and matter states mix strongly.\n- Coupled-cluster theory: a high-accuracy quantum-chemistry method for electron correlation; 'linear response' extends it to how systems respond to small perturbations such as light.\n- Pre-resonance: the situation where a laser frequency is close to, but not at, a resonance, boosting the signal.",
+    "one_liner": "A generative molecular design method that uses weighted pairwise preferences in direct preference optimization to balance several molecular properties at once, with preference weights that can be adjusted automatically toward property targets during training.",
+    "plain": "Researchers want AI models that invent new molecules with several desired traits at once, such as being drug-like, binding carbon dioxide, or being suitable as energetic materials, without losing variety in the molecules produced. This paper describes a way to tell the model how much to prioritize each trait by weighting comparisons between candidate molecules during training. The authors report that these weights steer the properties of the generated molecules and help keep the molecules varied, and that the weights can also be adjusted automatically toward specified targets.",
+    "why": "Balancing competing properties is a central difficulty in designing molecules for drugs, materials and energy uses, so a tunable way to do this is worth following. The text does not give enough detail to judge how large the gains are or how it compares with existing methods, so its significance is still open.",
+    "background": "- Generative molecular design: AI models that propose new molecules, often written as text strings (such as SMILES notation).\n- Inverse design: starting from desired properties and working backward to a molecule that has them.\n- Preference optimization (such as direct preference optimization, DPO): training a model by showing it pairs of outputs and which one is better, instead of giving it a numeric score.\n- Multi-objective trade-off: improving one property can hurt another, so the design goals must be balanced.\n- Molecular uniqueness: the share of generated molecules that are distinct from one another; a model that overfits to one goal may produce many near-duplicates.\n- The abstract gives no numerical results, benchmarks or baselines, so specifics of performance cannot be assessed from it alone.",
     "difficulty": "research-level",
     "ai": true
    },
-   "abstract": "We extend linear-response coupled-cluster theory to molecules coupled to polarized and unpolarized optical cavities, enabling the analytic calculation of frequency-dependent dipole--dipole polarizabilities including electron and electron--photon correlation. Polaritonic states appear as poles of the dynamic polarizability: Rabi splittings can be read off from their positions and transition strengths from their residues. Off resonance, the dipole self-energy contracts the electron density and lowers the polarizability, an effect partly offset by electron--photon correlation. The reduction is strongest along the cavity polarization, which renders the polarizability anisotropy tunable. In the static limit, these changes alter the Raman activities of diatomic N2, HF and CO molecules only slightly. Tuning the cavity close to the laser, however, brings the photon-like polariton into pre-resonance with the laser and markedly enhances the Raman activities, without any electronic resonance of the bare molecule.",
+   "abstract": "We introduce a framework for generative molecular inverse design that uses weighted preferences to balance competing properties. The weights control how molecular comparisons are combined for direct preference optimization, translating design priorities into a training signal. This allows the model to pursue several desired properties while limiting losses in one as another improves. We demonstrate that weighted preferences steer generated property distributions while mitigating the loss of molecular uniqueness associated with more restrictive objectives across drug-like molecules, carbon dioxide-binding compounds, and energetic materials systems. We further show that preference weights can be updated autonomously in response to specified property targets, allowing the balance between objectives to change during training. These results establish structured preference optimization as a powerful approach for translating multiobjective molecular design requirements into generative models and directing them to favor molecules with preferred combinations of properties.",
    "source": "arxiv"
   },
   {

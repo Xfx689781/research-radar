@@ -3,50 +3,49 @@
  "updated": "2026-12-17",
  "papers": [
   {
-   "uid": "arxiv:2612.24112",
-   "title": "The Warm Cosmological Collider: An Open Effective Field Theory Approach",
-   "url": "https://arxiv.org/abs/2612.24112",
+   "uid": "arxiv:2612.26889",
+   "title": "ADELINE simulations. I. The impact of dark energy on the properties of massive galaxy clusters",
+   "url": "https://arxiv.org/abs/2612.26889",
    "authors": [
-    "Wenqi Yu",
-    "Ching Fong",
-    "Bowei Zhang",
-    "Thomas Colas"
+    "Felix Tornatore",
+    "Pier-Stefano Corasaniti",
+    "Amandine M. C. Le Brun",
+    "Yohan Dubois"
    ],
-   "label": "arXiv:2612.24112v1",
-   "primary_category": "hep-th",
-   "date": "2026-12-17",
-   "summary": {
-    "one_liner": "The paper extends the Open Effective Field Theory of Inflation to fluctuation-dissipation relations beyond Gaussian order, then computes the scalar power spectrum and bispectra to predict how a massive particle coupled to a thermal bath during inflation would imprint a cosmological collider signal.",
-    "plain": "The paper asks whether the early universe, during its rapid expansion (inflation), had a hot environment that could make signs of heavy particles easier to see in the pattern of primordial fluctuations. The authors model a heavy particle that keeps exchanging energy with such a warm bath, and work out the predicted statistical patterns in the fluctuations. Their main finding, based on their calculations, is that thermal fluctuations can strengthen the particle's signal compared with predictions for a vacuum, while dissipation (energy loss to the bath) shifts its oscillation frequency and weakens correlations between widely separated scales.",
-    "why": "If correct, the predicted signals give concrete targets for searches in the Cosmic Microwave Background, the leftover light from the early universe, for heavy particles and for hot conditions during inflation. The text is a theoretical study and does not report observational data, so its relevance to real measurements remains to be tested.",
-    "background": "- Inflation: a very brief phase of extremely rapid expansion in the early universe that seeded the later structure of galaxies.\n- Primordial non-Gaussianity: deviations from perfectly random (Gaussian) patterns in early fluctuations; the bispectrum measures correlations among three fluctuations and is one way to detect such deviations.\n- Cosmological collider: the idea that heavy particles present during inflation leave oscillating imprints in these correlations, because they can be produced in pairs and their energy is not fully lost.\n- Thermal bath / warm inflation: a scenario in which the expanding universe's fields are in a hot, locally equilibrated environment that continuously adds fluctuations.\n- Open effective field theory: a framework for describing a system (here a particle) that exchanges energy with an environment, so it can lose or gain energy rather than evolving in isolation.\n- Fluctuation-dissipation relation: a link between random noise from an environment and how strongly a system is damped by it; here extended beyond the simplest (Gaussian) level.\n- Power spectrum: a measure of how fluctuation strength varies with scale.",
-    "difficulty": "research-level",
-    "ai": true
-   },
-   "abstract": "Primordial non-Gaussianities can reveal how fluctuations were generated during inflation and which particles participated in their evolution. A thermal bath, as in warm inflation, supplies additional fluctuations and can enhance massive-particle signals suppressed in the vacuum. Imposing local thermal equilibrium on the environment, we derive fluctuation-dissipation relations beyond Gaussian order in the Open Effective Field Theory of Inflation and compute the scalar power spectrum and bispectra. Our main phenomenological result is the cosmological collider signal of a massive particle interacting continuously with the bath. Thermal fluctuations can substantially enhance the signal relative to vacuum predictions, while dissipation changes its oscillation frequency and suppresses correlations between widely separated scales. The signal thus carries information about both the massive particle and the properties of its environment. These results provide new targets for Cosmic Microwave Background searches for dissipative non-Gaussianities and tests of thermal environments during inflation.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2612.23424",
-   "title": "Nonlinear Scales in Luminal Horndeski II: Introducing PyREFT",
-   "url": "https://arxiv.org/abs/2612.23424",
-   "authors": [
-    "Dani de Boe",
-    "Stan Verhoeve",
-    "Alessandra Silvestri"
-   ],
-   "label": "arXiv:2612.23424v1",
+   "label": "arXiv:2612.26889v1",
    "primary_category": "astro-ph.CO",
    "date": "2026-12-17",
    "summary": {
-    "one_liner": "PyREFT is a Python code that computes nonlinear matter power spectra for Vainshtein-screened luminal Horndeski modified-gravity theories by combining the halo-model reaction framework with one-loop perturbation theory, and checks it against N-body simulations for two model families.",
-    "plain": "Astronomers map how matter clumps together across the universe, and modified-gravity theories predict slightly different clumping patterns than standard gravity. This paper presents a software tool, PyREFT, that predicts those patterns on small and medium scales, where the simple equations stop working and detailed approximations are needed. The authors compare its predictions with large computer simulations of the universe and report agreement at the 1% level for scales up to about 0.4 h per Mpc, and 2% up to about 0.8 h per Mpc, with 3–5% deviations at smaller scales near 1–3 h per Mpc.",
-    "why": "Future galaxy surveys will need accurate theory predictions to test whether gravity departs from Einstein's theory, and this tool aims to provide them for a specific class of modified-gravity models. It is a follow-up to an earlier paper in the series, and its usefulness depends on how well the stated accuracy holds for other models and survey analyses, which the text does not establish.</problem>\n<parameter name=\"background\">- Lambda-CDM: the standard cosmological model with dark energy as a cosmological constant and cold dark matter.\n- Matter power spectrum: a measure of how strongly matter clusters at different spatial scales; the main observable compared with galaxy surveys.\n- Modified gravity / Horndeski theories: general classes of alternative gravity theories with extra scalar fields; \"luminal\" means gravitational waves travel at the speed of light.\n- Vainshtein screening: a mechanism that hides the extra gravitational force inside dense regions such as galaxies and the Solar System.\n- Nonlinear scales: small scales where density fluctuations have grown large, so linear theory fails and perturbation theory or simulations are needed.\n- Halo model and one-loop perturbation theory (SPT / EFTofLSS): analytic methods for approximating clustering on nonlinear scales.\n- N-body simulations: computer simulations of gravitating particles used as the reference \"truth\".\n- Einstein–Boltzmann solver: software that computes linear cosmological perturbations, such as CLASS or CAMB.",
-    "background": "",
+    "one_liner": "Hydrodynamical zoom-in simulations of nine massive galaxy clusters under ΛCDM and two constant-equation-of-state dark energy models (quintessence w=-0.8, phantom w=-1.2) examine how dark energy shapes cluster formation, structure, and observable scaling relations from z=3 to today.",
+    "plain": "This paper uses computer simulations to ask how the nature of dark energy, the unknown force driving the universe's accelerating expansion, leaves marks on the largest structures in the universe, galaxy clusters. The authors simulated nine clusters under three dark energy assumptions, matching starting conditions so that differences come from the physics being tested. They report that the differences are largest early in cosmic history, shrink but do not disappear by today, and are entangled with how gas and stars behave inside the clusters.",
+    "why": "Galaxy clusters are used as probes of dark energy, so knowing which signals come from dark energy and which from messy gas and star physics matters for interpreting future surveys. The text indicates that the Y500-M500 relation looks stable across models while the LX-M500 relation shows a weak dependence on w, but it does not establish how these results would bear on specific observations.",
+    "background": "- Dark energy: an unknown component driving cosmic acceleration; often modelled by an equation-of-state parameter w (ΛCDM corresponds to w=-1).\n- Quintessence (w > -1) and phantom (w < -1) are two classes of dark energy models.\n- Galaxy clusters: the largest gravitationally bound objects, mostly dark matter, with hot X-ray-emitting gas.\n- Zoom-in simulation: a method that re-simulates a chosen region at high resolution inside a larger cosmological box.\n- Baryonic physics: ordinary matter processes such as gas cooling, star formation and AGN (active galactic nucleus) feedback.\n- σ8: a measure of how clumpy matter is on a fixed scale today.\n- Compton-Y and X-ray luminosity: observable gas signatures used to estimate cluster masses; M500 is the mass within the radius where density is 500 times the critical density.",
     "difficulty": "research-level",
     "ai": true
    },
-   "abstract": "Precision tests of gravity with large-scale structure require accurate predictions for the nonlinear matter power spectrum beyond $\\Lambda$CDM. We present PyREFT, a Python implementation of the halo-model reaction framework, which combines spherical collapse and the halo model with one-loop perturbation theory. The reaction calculation is decoupled from its inputs: the background, linear perturbations, and linear power spectrum can be computed internally for benchmark models or supplied externally (e.g., by an Einstein--Boltzmann solver), while the one-loop spectrum can be provided by an external code, supporting both standard perturbation theory (SPT) and the effective field theory of large-scale structure (EFTofLSS). The current implementation targets Vainshtein-screened luminal Horndeski theories in both the EFTofDE and covariant formulations. Comparisons with $N$-body simulations of the cubic Galileon and EFTofDE $\\alpha_i\\propto\\Omega_{\\rm DE}$ models show agreement at the $1\\%$ level for $k\\lesssim0.4\\,h\\,{\\rm Mpc}^{-1}$ and at the $2\\%$ level for $k\\lesssim0.8\\,h\\,{\\rm Mpc}^{-1}$, with deviations of $3$-$5\\%$ at $k\\sim1$-$3\\,h\\,{\\rm Mpc}^{-1}$.",
+   "abstract": "We introduce the ADELINE simulations: high-resolution zoom-in hydrodynamical simulations of 9 massive galaxy clusters evolved in a $\\Lambda$CDM and two $w$CDM dark energy models with constant equation of state, $w=-0.8$ (quintessence) and $w=-1.2$ (phantom). Using phase-matched initial conditions, cosmological parameters fixed to the Planck-2018 best-fit values, and consistent baryonic physics, including AGN feedback, we investigate the impact of dark energy on cluster formation, internal structure, and global properties from $z=3$ to the present. Quintessence and phantom cosmologies lead to earlier and later mass assembly, respectively, causing differences in DM, stellar and gas mass distributions, largest at high redshift. These reflect the different initial fluctuation amplitudes required to match the same present-day $\\sigma_8$. Although the differences decrease towards the present, they do not vanish, indicating that non-linear structure formation retains a memory of the cosmological growth history, especially in cluster inner regions. The baryonic response is more complex: a coupling between AGN feedback and dark energy modelling strongly amplifies stellar mass differences in certain systems. The intracluster medium's thermodynamic properties, especially pressure and temperature distributions, also retain dark energy signatures. Variations in $w$ significantly affect the mean Compton-Y parameter and X-ray luminosity at high redshift, but more modestly at low $z$. The $Y_{500}$-$M_{500}$ relation is remarkably stable across cosmologies, with small differences at low masses, whereas the $L_{X,500}$-$M_{500}$ relation exhibits a stronger, though still weak, dependence on $w$. Our results highlight the redshift- and observable-dependent impact of dark energy on galaxy clusters and the importance of accounting for baryonic physics when interpreting these signatures.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.25343",
+   "title": "Super-heavy annihilating dark matter at present and upcoming neutrino telescopes",
+   "url": "https://arxiv.org/abs/2612.25343",
+   "authors": [
+    "Marco Cirelli",
+    "Arpan Kar"
+   ],
+   "label": "arXiv:2612.25343v1",
+   "primary_category": "astro-ph.HE",
+   "date": "2026-12-17",
+   "summary": {
+    "one_liner": "Places constraints on the annihilation cross-section of super-heavy dark matter (masses above about 100 TeV, up to a few EeV) using existing IceCube neutrino data and projecting reach for future neutrino telescopes, including a reading as limits on composite dark matter size.",
+    "plain": "This paper asks whether dark matter, the unseen material thought to make up most of the mass of galaxies, could be made of extremely heavy particles that annihilate (destroy each other) and leave behind neutrinos. The authors estimate how many neutrinos such annihilations would produce in the Milky Way and in the wider universe, and compare those predictions with data from the IceCube neutrino detector in Antarctica. They report that current IceCube data already rule out parts of the range of allowed values between about 1 PeV and 1 EeV, and that future detectors could probe more.",
+    "why": "Neutrino telescopes are one of the few ways to look for dark matter at masses far above what particle colliders can reach, so the work shows what existing and planned detectors can test. The text does not compare these limits against other experiments in detail, so how strong they are relative to other searches is not established here.",
+    "background": "- Dark matter: invisible matter inferred from its gravitational effects; its particle identity is unknown.\n- Annihilation: two dark matter particles meet and convert into other particles, here assumed to yield neutrinos among others.\n- Cross-section: a measure of how likely such an annihilation is; the paper constrains its upper limit.\n- Unitarity bound: a theoretical limit (about 100 TeV here) beyond which simple particle interactions stop making mathematical sense, so heavier candidates need special treatment.\n- PeV / EeV: energy units; 1 PeV is a million billion electron-volts, 1 EeV a thousand times more.\n- Galactic vs extra-galactic: signals from dark matter in our own galaxy versus the diffuse glow from the rest of the universe.\n- Composite dark matter: dark matter made of smaller constituents; the size of such a object can be bounded by these limits.\n- Neutrino telescopes: large detectors (IceCube, and planned ICECUBE-GEN2, GRAND, P-ONE, TRIDENT) that sense neutrinos, usually via faint light from their collisions in water or ice.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "We consider the signals in neutrino telescopes of the annihilations of super-heavy Dark Matter (DM), i.e. particles with a mass beyond the unitarity bound of $\\sim$ 100 TeV and up to a few EeV. We include the galactic as well as extra-galactic component, we consider different possible annihilation channels and we assess the impact of astrophysical uncertainties. We find that the current data from ICECUBE allow to constrain the DM annihilation cross-section in significant portions of the parameter space that were allowed by previous bounds, between $\\sim$1 PeV and 1 EeV. The results from upcoming telescopes such as ICECUBE-GEN2, GRAND, P-ONE and TRIDENT will allow to explore the parameter space further, both at smaller and larger DM masses. We also interpret the results as constraints on the size of composite DM.",
    "source": "arxiv"
   },
   {

@@ -3,49 +3,52 @@
  "updated": "2026-12-17",
  "papers": [
   {
-   "uid": "arxiv:2612.19320",
-   "title": "Planar counter-examples to the convexity conjecture of electronic structure theory: A step toward experimental realisation of a surprising phenomenon",
-   "url": "https://arxiv.org/abs/2612.19320",
+   "uid": "arxiv:2612.26559",
+   "title": "Interpretive Approach to Transfer Learning Molecular Potential Energy Surfaces",
+   "url": "https://arxiv.org/abs/2612.26559",
    "authors": [
-    "Tim Gould",
-    "Andrew C. Burgess",
-    "David D. O'Regan",
-    "Leeor Kronik"
+    "Kham Lek Chaton",
+    "Silvan K\\\"aser",
+    "Klaus-Robert M\\\"uller",
+    "Markus Meuwly"
    ],
-   "label": "arXiv:2612.19320v1",
+   "label": "arXiv:2612.26559v1",
    "primary_category": "physics.chem-ph",
    "date": "2026-12-17",
    "summary": {
-    "one_liner": "This paper proposes planar molecular and atomic systems, including a (LiCl)2(O2)2(CS2)2 supramolecular complex and 34 atom-based candidates, as counter-examples to the convexity conjecture in electronic structure theory, and reports several unusual associated features.",
-    "plain": "The paper concerns a long-held rule in quantum chemistry: removing an electron from a molecule or atom should always cost more energy than adding one gains. A recent study by Gonzales and Ayers reported the first electronic counter-examples to this rule. The authors report that several flat (planar) systems, including a specific LiCl/O2/CS2 complex and 34 atom-based candidates, also appear to break it.",
-    "why": "If confirmed, such systems would test whether quantum \"super selection\" rules hold, and the flat geometry is suggested to make an experimental test feasible through optical tweezing. The text does not show experimental results, so the practical relevance remains to be established.",
-    "background": "- Ionization energy: energy needed to remove an electron from a system.\n- Electron affinity: energy gained when a system adds an electron.\n- Convexity conjecture: the long-standing assumption that ionization energy always exceeds electron affinity.\n- Size-consistency (energy extensivity): the principle that identical separated subsystems should have additive energies when combined.\n- Super selection rules: principles that forbid quantum superpositions between certain classes of states.\n- Optical tweezing: using focused laser light to trap and move small particles.\n- Negative fundamental gap: a situation where the energy gap between ionization and affinity has the opposite sign from usual.\n- Quasiparticles such as trions and pentons: collective excitations made of several bound electrons and holes.",
+    "one_liner": "The paper analyzes how transfer learning from Hartree-Fock to CCSD(T) reshapes the learned atomic and molecular feature representations of a machine-learned potential energy surface for malonaldehyde, and links those representations to energies, atomic forces, and local chemical environments.",
+    "plain": "Computer models that predict how a molecule's energy changes with its shape are often trained on expensive, accurate calculations, and transfer learning is a shortcut that starts from cheaper calculations and adapts. This paper looks inside such a model for malonaldehyde, a small molecule in which a hydrogen atom hops between two sites. The authors report that the model first learns the height of the energy barrier for that hop and then corrects the overall energy and finer details, and that its internal representations track energy, atomic contributions, and forces in chemically meaningful ways.",
+    "why": "Understanding what a machine-learning model has actually encoded matters for judging whether it can be trusted away from the cases it was trained on. The text presents the approach as general, but its evidence comes from one molecule, so wider applicability is not yet shown.",
+    "background": "- Potential energy surface: a function giving a molecule's energy for every arrangement of its atoms; forces are its slopes.\n- Transfer learning: reusing a model trained on cheap data as a starting point for training on fewer, more expensive data.\n- Hartree-Fock (HF) and CCSD(T): quantum chemistry methods; HF is cheaper and less accurate, CCSD(T) is a widely used gold standard for accuracy.\n- Feature vector / representation: the numerical summary a model builds internally for each atom or molecule.\n- Malonaldehyde: a small molecule whose hydrogen can hop between two oxygen atoms, making it a common test case.\n- Scalar product: a single number measuring how aligned two vectors are.",
     "difficulty": "research-level",
     "ai": true
    },
-   "abstract": "A foundational principle in physical sciences is that replicating a system should not change its properties. In the quantum theory of molecules this feature is known as \"size-consistency\" and is closely tied to a long-standing \"convexity conjecture\", namely that the energy required to remove an electron from a molecular system is always greater than the energy gained by adding one. Very recent work by Gonz\\'ales and Ayers [J. Phys. Chem. Lett. 17, 9, 2524-2529 (2026)] has provided the first electronic counter-examples to the convexity conjection, which had previously survived intensive experimental and theoretical scrutiny since Mendeleev's pioneering work in the 1860s. Here, we reveal the existence of multiple planar counter-examples, in the form of a (LiCl)$_2$(O$_2$)$_2$(CS$_2$)$_2$ supra-molecular complex, as well as 34 additional candidates based on atoms. Importantly, such planar counter-examples provide a stringent test of quantum super selection rules in an experimentally favourable setting, because the planar structure makes them amenable to optical tweezing and they macroscopically differ depending on whether super selection holds. These convexity-violating systems also exhibit many unusual features, including negative fundamental gaps, trion and penton quasiparticles, negative generalized exciton binding energy, and violation of size-consistency, i.e., of energy extensivity.",
+   "abstract": "Transfer learning (TL) enables efficient construction of high-level machine learning- based potential energy surfaces, but how it modifies learned molecular representations remains unclear. TL from HF to CCSD(T) for malonaldehyde proceeds through two distinct stages: first the barrier height for the H-transfer is learned, followed by cor- recting the total energy and adjusting finer details. Analysis of the learned representa- tions reveals physically and chemically meaningful structure: molecular feature vector norms track changes in total molecular energy, whereas atomic feature vectors are linked to atomic energy contributions. More prominently, gradients of atomic feature vector scalar products correlate with atomic forces, connecting latent representations to chemical bonding. Scalar products between representations of different structures further quantify changes in local chemical environments, and individual feature com- ponents responsible for these changes can be identified. The approach is general and provides a systematic framework for assessing how machine learning representations encode chemical information and for evaluating model robustness and trustworthiness.",
    "source": "arxiv"
   },
   {
-   "uid": "arxiv:2612.23615",
-   "title": "The Phase Diagram of Piecewise-Linearity-Based Optimal-Tuning Outcomes in Dielectric-Screened Range-Separated Hybrid Functionals",
-   "url": "https://arxiv.org/abs/2612.23615",
+   "uid": "arxiv:2612.26876",
+   "title": "Stereodynamics of hydrogen atoms scattering off hydrogen-covered tungsten surfaces",
+   "url": "https://arxiv.org/abs/2612.26876",
    "authors": [
-    "Slater T. Bakenhaster",
-    "Barry D. Dunietz"
+    "Raidel Martin-Barrios",
+    "Ra\\'ul Bomb\\'in",
+    "Oihana Galparsoro",
+    "C\\'edric Crespos",
+    "Pascal Larregaray"
    ],
-   "label": "arXiv:2612.23615v1",
-   "primary_category": "physics.chem-ph",
+   "label": "arXiv:2612.26876v1",
+   "primary_category": "cond-mat.mtrl-sci",
    "date": "2026-12-17",
    "summary": {
-    "one_liner": "The paper maps how optimal tuning of dielectric-screened range-separated hybrid functionals behaves across the short-range exact-exchange weight and dielectric constant, and finds a critical weight at which finite tuning and piecewise linearity coincide.",
-    "plain": "Computational chemists use approximate equations, called density functionals, to predict how electrons are arranged in molecules, and these approximations have a known flaw that makes their energies wrong when electrons are added or removed. This paper studies a method that adjusts a tuning parameter in these equations for molecules sitting in a solvent-like medium with a set dielectric constant. It maps out when that tuning works, when it fails, and when it blows up, and finds one special mixing value where the different routes to a good tuning agree.",
-    "why": "Getting electron removal and addition energies right matters for predicting ionization, redox behavior and optical properties of molecules in solution. The text reports that four separately derived criteria give the same critical mixing value, which suggests a structural rule rather than a coincidence, but the text does not show how far the result extends beyond the systems studied.",
-    "background": "- Density functional theory (DFT): a common way to compute molecular electron structure from an approximate energy formula.\n- Self-interaction error: a spurious effect where an electron partly interacts with itself, distorting energies.\n- Piecewise linearity: the ideal behavior in which energy varies in straight-line segments as electron count changes between whole numbers; the exact-theory expectation.\n- Range-separated hybrid functional: a functional that mixes in exact exchange differently at short and long distances.\n- Optimal tuning: choosing the range-separation parameter so that frontier orbital energies match electron removal and addition energies.\n- Polarizable continuum model (PCM): represents a solvent as a uniform dielectric material around the molecule; the dielectric constant measures how strongly it screens charges.\n- Exact-exchange weight (alpha): the fraction of exact exchange mixed into the short-range part of the functional.",
+    "one_liner": "Quasi-classical molecular dynamics simulations with electronic friction examine how H atoms lose energy when scattering off hydrogen-covered W(110) and W(100) surfaces, varying incident energy, angles, and hydrogen coverage.",
+    "plain": "This study looks at what happens when hydrogen atoms bounce off a tungsten metal surface that is already partly covered with hydrogen. Using computer simulations, the authors tracked how much energy the incoming atoms lose depending on their speed, angle of approach, and how many hydrogen atoms sit on the surface. They report that the surface's atomic arrangement matters a lot, and that on one tungsten face a new type of bounce-back path appears under certain conditions.",
+    "why": "Hydrogen–tungsten interactions matter for fusion reactor walls and plasma-facing materials, so simulations of this kind may inform those settings, though the text does not make that link explicitly. The authors themselves say the results call for new experiments to test the high-dimensional interatomic potentials used in the simulations.",
+    "background": "- Scattering: sending a particle at a surface and measuring how it bounces off, including its direction and energy.\n- Surface coverage: the fraction of surface sites occupied by adsorbed atoms (here hydrogen).\n- W(110) and W(100): labels for two crystal face orientations of tungsten, which differ in how open their atomic arrangement is.\n- Energy loss: how much of an atom's energy is transferred to the surface during a collision.\n- Quasi-classical molecular dynamics: simulating atomic motion with classical physics plus an approximate quantum treatment of the atoms' properties.\n- Electronic friction: a model of energy drained from moving atoms into the metal's electrons.\n- Interatomic potential: a mathematical description of the forces between atoms, used to drive the simulation.",
     "difficulty": "research-level",
     "ai": true
    },
-   "abstract": "Mitigating self-interaction error (SIE) and recovering piecewise linearity (PWL) of the total energy remain central challenges in the development of density functional approximations. Optimally tuned range-separated hybrid (RSH) functionals address these challenges through frontier-orbital alignment with electron removal and addition energies. In dielectric environments described by the polarizable continuum model (PCM), dielectric-screened RSH (SRSH) functionals mitigate the collapse of the optimal range-separation parameter encountered with conventional RSH functionals. Yet the physical principles underlying optimal-tuning behavior remain unclear. We investigate SRSH-PCM optimal tuning as a function of the short-range exact-exchange weight $\\alpha$ and dielectric constant $\\varepsilon$, identifying, in addition to the familiar finite optimal-tuning and collapse regimes, a previously unreported blow-up regime of the range-separation parameter $\\omega$. The resulting phase diagram identifies a critical weight $\\alpha_c$ at which finite optimal tuning is achieved across dielectric environments. This value agrees with those obtained independently from minimization of the frontier-orbital alignment error with respect to the exact-exchange weight in the global-hybrid limit, minimization of the SRSH-PCM tuning error, and recovery of PWL. The agreement among these four values establishes a characteristic $\\alpha_c$ determined by the molecular system and functional rather than the dielectric environment. These findings demonstrate the central role of PWL in minimizing the tuning error and defining the boundaries between tuning regimes.",
+   "abstract": "We investigate energy transfer during the scattering of H atoms from hydrogen-covered W(110) and W(100) surfaces using quasi-classical molecular dynamics simulations including electronic friction. The effects of incident energy, polar and azimuthal incidence angles, and hydrogen coverage are systematically explored. While increasing coverage suppresses deep scattering on W(110), the more open W(100) surface exhibits broader energy-loss distributions and a non-monotonic coverage dependence. At grazing incidence, low incident energies, and high coverage, a previously unreported reflection channel emerges on W(100), associated with a repulsive potential above the hollow sites and characterized by reduced energy transfer and enhanced reflection probability. The azimuthal incidence angle has only a minor effect on the scattering dynamics while increasing the incident energy helps to discern low-energy contributions in the energy loss spectra. These findings highlight the sensitivity of hydrogen scattering to surface geometry and adsorbate arrangement, underscoring the need for new experiments to validate high-dimensional interatomic potentials.",
    "source": "arxiv"
   },
   {

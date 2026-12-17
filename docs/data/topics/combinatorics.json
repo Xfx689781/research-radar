@@ -3,47 +3,47 @@
  "updated": "2026-12-17",
  "papers": [
   {
-   "uid": "arxiv:2612.23299",
-   "title": "Disordered monomer-dimer ground states on bipartite graphs",
-   "url": "https://arxiv.org/abs/2612.23299",
+   "uid": "arxiv:2612.26435",
+   "title": "Ramsey threshold for matchings in random graphs",
+   "url": "https://arxiv.org/abs/2612.26435",
    "authors": [
-    "Mihyun Kang",
-    "Mike Liu"
+    "Zijian Ren",
+    "Zhifei Yan"
    ],
-   "label": "arXiv:2612.23299v1",
-   "primary_category": "math.PR",
-   "date": "2026-12-17",
-   "summary": {
-    "one_liner": "The paper constructs a local, unimodular description of the unique ground state of the disordered monomer-dimer model on random bipartite graphs with i.i.d. vertex and continuous edge weights, and shows under a convexity assumption that the unimodularity constraint can be dropped, using loopy belief propagation on the limit object; the approach extends to b-matchings and flow problems.",
-    "plain": "This paper is about a pairing problem on networks: choose which nodes are paired up along edges (dimers) or left single (monomers) so the total weight is as favourable as possible, with random weights on nodes and edges. The authors describe how the optimal arrangement looks locally, as seen from a typical point in a large random network. Under a convexity condition on the weight distributions, they show the local description is the right one without needing the extra \"uniform rooting\" constraint, and the method also covers related matching and flow problems.",
-    "why": "It addresses why a class of disordered optimisation problems that physicists long treated as well behaved (replica symmetric) can be understood rigorously via local limits and belief propagation. The text does not establish wider consequences beyond this model and its generalisations, so its reach beyond these settings is unclear from the abstract alone.",
-    "background": "- Graph: nodes (vertices) joined by edges; a bipartite graph splits nodes into two classes with edges only between classes.\n- Matching: a set of edges no two sharing a node; a dimer covers two nodes, a monomer covers one; a b-matching allows up to b edges per node.\n- Ground state: the lowest-energy (here, best-weight) configuration in a disordered system with random weights.\n- Local limit: the picture of a large random graph as seen from a typical vertex or edge.\n- Unimodularity: a symmetry condition on random rooted graphs, a generalisation of choosing the root uniformly at random.\n- Belief propagation: a message-passing algorithm on graphs, exact on trees and used heuristically elsewhere; \"replica symmetry\" is a physics notion about the uniqueness of such solutions.\n- i.i.d.: independent and identically distributed random variables.",
-    "difficulty": "research-level",
-    "ai": true
-   },
-   "abstract": "It is well known that the ground state of disordered monomer-dimer configurations on weighted graphs can be solved in polynomial time. In the physics literature, this led to the conviction that this class of optimisation problems is replica symmetric, which itself finds its explanation in the fact that an underlying belief propagation procedure has a unique solution and can be locally approximated. For many classes of random graphs, a local limit can be constructed, representing the local shape around a specified vertex or edge. When rooted uniformly, this limit must satisfy a well-known generalisation of uniform rooting called unimodularity. In this paper, we first provide a local and almost sure construction of the unique unimodular ground state of the disordered monomer-dimer model on any random unimodular bipartite graph with i.i.d.~vertex weights and i.i.d.~edge weights under the assumption that the edge weights are continuous. We then prove that, under a convexity assumption on the weight distributions, the unimodular constraint can be safely removed. This proof relies on a loopy belief propagation procedure on the limiting object, and extends to $b$-matchings and related flow problems.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2612.25134",
-   "title": "The Multicolour Ramsey Number of Triangle-free Graphs with Bounded Degree",
-   "url": "https://arxiv.org/abs/2612.25134",
-   "authors": [
-    "Sean Jaffe",
-    "Daniel Naylor"
-   ],
-   "label": "arXiv:2612.25134v1",
+   "label": "arXiv:2612.26435v1",
    "primary_category": "math.CO",
    "date": "2026-12-17",
    "summary": {
-    "one_liner": "The paper proves an upper bound of the form 2^{Δ^{1+o(1)}}·|H| on the multicolour Ramsey number of a bounded-degree graph H whose edges each lie in few triangles.",
-    "plain": "Ramsey theory asks how big a network must be before any colouring of its connections in a few colours is forced to contain a particular pattern. This paper studies a sparse pattern H (each point has few connections, and each connection sits in only a few small triangles) and gives an upper limit on how large the network must be, when the connections are coloured in r colours. The bound is exponential in the maximum number of connections per point, with the exponent only slightly off from linear.",
-    "why": "Ramsey numbers are notoriously hard to pin down, so bounds that stay manageable for sparse patterns are of interest to specialists. The text does not say how the result compares with earlier bounds or what applications it has, so its wider significance is unclear from this text alone.",
-    "background": "- A graph is a set of points (vertices) joined by lines (edges).\n- Maximum degree Δ: the largest number of edges meeting at any one vertex.\n- A triangle is three vertices all joined to each other; the paper restricts how many triangles each edge can belong to.\n- r-colour Ramsey number R_r(H): the smallest N such that any r-colouring of the edges of the complete graph on N vertices contains a copy of H in a single colour.\n- |H| denotes the number of vertices of H.\n- Notation o(1) means a quantity that goes to 0 as Δ grows, so Δ^{1+o(1)} is roughly Δ up to lower-order factors.",
+    "one_liner": "The paper finds the sharp random-graph threshold at which the Cockayne–Lorimer bound for monochromatic matchings in r-edge-colourings of K_n is guaranteed to hold in G(n,p), including a hitting-time version for the random graph process.",
+    "plain": "The question is how many links a random network needs before it is certain that, however its links are coloured with r colours, some colour contains a large set of disjoint pairs (a matching). The paper gives an exact probability cutoff for this in the case where the number of vertices is a multiple of r+1, and says the cutoff is reached at the moment a specific blocking pattern disappears from the random graph.",
+    "why": "It sharpens a classical extremal result (Cockayne and Lorimer) from complete graphs to random graphs, which is the usual direction of current work on Ramsey-type problems. The text does not say what wider applications it has, so its significance beyond this area is unclear.",
+    "background": "- Graph: a set of vertices joined by edges; K_n is the complete graph on n vertices.\n- Edge-colouring with r colours: assigning each edge one of r colours.\n- Matching: a set of edges no two of which share a vertex; its size is the number of edges.\n- Ramsey theory: the study of which structures must appear under any colouring.\n- Random graph G(n,p): each edge is present independently with probability p.\n- Threshold: the value of p above which a property holds with high probability.\n- Random graph process: edges are added one at a time in random order; hitting time is when a property first appears.\n- Common non-neighbours: vertices joined to none of a given set of vertices.",
     "difficulty": "research-level",
     "ai": true
    },
-   "abstract": "We show that if $H$ is a graph of maximum degree $\\Delta$ and every edge of $H$ is contained in at most $\\Delta^{o(1)}$ triangles, then the $r$-colour Ramsey number $R_r(H)$ satisfies \\[ R_r(H) \\le 2^{\\Delta^{1 + o(1)}}|H| ,\\] where the $o(1)$ tends to $0$ as $\\Delta \\to \\infty$.",
+   "abstract": "Cockayne and Lorimer proved that every $r$-edge-colouring of $K_n$ contains a monochromatic matching of size $\\lfloor(n+r-1)/(r+1)\\rfloor$. We determine the sharp threshold for this exact bound appearing in $G(n,p)$. For $r\\ge2$ and $n=(r+1)m$, the threshold for $G(n,p)$ containing a monochromatic matching of size $m$ in any $r$-edge-colouring is $$ p_0=1-\\left(\\frac{2}{r+1}\\right)^{1/r}. $$ The obstruction is an independent $r$-set with at least $2m-1$ common non-neighbours outside the set. We also give a hitting-time characterization: with high probability, the matching property first holds in the random graph process when the last such obstruction disappears.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.26620",
+   "title": "Universality thresholds in random graphs via polynomial transfer",
+   "url": "https://arxiv.org/abs/2612.26620",
+   "authors": [
+    "Jie Han",
+    "Feihao Zhan"
+   ],
+   "label": "arXiv:2612.26620v1",
+   "primary_category": "math.CO",
+   "date": "2026-12-17",
+   "summary": {
+    "one_liner": "The paper gives bounds on the edge density p at which a random graph G(n,p) becomes universal for a family of bounded-degree graphs, and determines the exponents of n and log n in that threshold for certain monotone classes, using a polynomial transfer method on centred edge indicators.",
+    "plain": "The question is how dense a random network must be before it is guaranteed to contain every graph from a given family of target patterns. The authors give a general upper bound on this density in terms of a simple per-pattern quantity, and for certain families they pin down the exact power of n (the number of vertices) that governs the threshold. Examples include all spanning graphs of bounded maximum degree and planar graphs of bounded degree.",
+    "why": "Universality thresholds tell us how much randomness or density is needed for a network to contain a whole class of structures at once, which is a basic question in extremal and probabilistic combinatorics. The text does not indicate applications beyond this theory, so the wider significance is unclear from the abstract alone.",
+    "background": "- A random graph G(n,p): n vertices, each pair of vertices joined by an edge independently with probability p.\n- Universality: a random graph is universal for a family if it contains a copy of every graph in the family.\n- Maximum degree: the largest number of edges meeting any one vertex; \"bounded degree\" means this is capped by a constant D.\n- Spanning graph: one that uses all n vertices.\n- Threshold: the value of p (as a function of n) where containment typically starts to hold.\n- Expected copy count: the average number of copies of a small pattern H appearing in the random graph.\n- Exponent of n or log n: the power of n (or of log n) in the threshold, describing how fast it shrinks as n grows.\n- K_{D+1}-factor: a set of disjoint copies of the complete graph on D+1 vertices covering all vertices.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "How large must $p$ be for one random graph $G(n,p)$ to contain every member of a family $\\mathcal H$? For a graph $H$ on at most $n$ vertices, let $q_n(H)$ be the least $p$ for which every subgraph of $H$ has expected copy count at least $1/2$. If the maximum degrees are at most $D$, we bound the median threshold for universality by $C_D\\max_{H\\in\\mathcal H}\\{q_n(H)\\log(2+e(H))\\}$. For monotone classes of bounded degree closed under adjoining isolated vertices, we determine the exponent of $n$ in the universality threshold. If the supremum of the $1$-densities of graphs that can be repeated arbitrarily often exceeds the supremum of the ordinary densities, we also determine the exponent of $\\log n$. In particular, the threshold for all spanning graphs of maximum degree at most $D$ has the order of the $K_{D+1}$-factor threshold. For planar graphs of maximum degree at most a fixed $D\\ge6$ the order is $n^{-1/3}$. We expand embedding counts in centred edge indicators and prove a single estimate on the host that makes all these counts positive.",
    "source": "arxiv"
   },
   {

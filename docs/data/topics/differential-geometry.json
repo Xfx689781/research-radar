@@ -3,46 +3,46 @@
  "updated": "2026-12-17",
  "papers": [
   {
-   "uid": "arxiv:2612.23916",
-   "title": "Approximating sigma models on groups",
-   "url": "https://arxiv.org/abs/2612.23916",
+   "uid": "arxiv:2612.26535",
+   "title": "Complete Riemannian manifolds admitting no complete Ricci flow",
+   "url": "https://arxiv.org/abs/2612.26535",
    "authors": [
-    "Andrew Kuzovchikov"
+    "Luke T. Peachey"
    ],
-   "label": "arXiv:2612.23916v1",
-   "primary_category": "hep-th",
-   "date": "2026-12-17",
-   "summary": {
-    "one_liner": "The paper shows that one-dimensional sigma models on the compact classical Lie groups U(n), SO(n) and Sp(n) can be approximated by single-site spin systems on Grassmannians, matching classical geodesic flow and a finite truncation of the Laplace-Beltrami operator at the quantum level.",
-    "plain": "The paper looks at a mathematical model in which a point moves over a curved space shaped like a symmetric group of matrices, such as rotations. It shows that this motion can be imitated by a simpler system of spins, each sitting at one site and pointing in a direction on a Grassmannian (a space of subspaces). At large spin the simpler system recovers the full set of energy levels of the original model.",
-    "why": "The result gives a concrete finite-dimensional way to reproduce a continuous geometric quantum problem, which may matter for quantum simulation and spin-based models. The text does not say what applications are intended, so the wider connections are uncertain.",
-    "background": "- Sigma model: a field theory whose configurations are maps into a fixed curved space; here the space is a compact Lie group.\n- Lie group: a continuous group of symmetries, such as unitary or rotation matrices.\n- Geodesic flow: the motion of a free particle along shortest paths on a curved surface.\n- Laplace-Beltrami operator: the quantum energy operator for a particle on a curved space; its eigenspaces are its energy levels.\n- Grassmannian: the space of all k-dimensional subspaces of a vector space, used here as the spin space.\n- Spin parameter: sets the size of the spin, which controls how finely the discrete system approximates the continuous one.\n- Gaudin Hamiltonians: a family of commuting operators from integrable systems, used here for a special family of metrics.",
-    "difficulty": "research-level",
-    "ai": true
-   },
-   "abstract": "We show how to approximate one-dimensional sigma models on the compact classical Lie groups $\\mathrm{U}(n)$, $\\mathrm{SO}(n)$ and $\\mathrm{Sp}(n)$ by single-site spin systems on Grassmannians. At the classical level, the spin dynamics reproduces the geodesic flow for a left-invariant metric on the corresponding group, with a momentum bound set by the spin parameter. At the quantum level, the spin Hamiltonian is unitarily equivalent to a finite-dimensional truncation of the Laplace-Beltrami operator $-\\Delta$. Each eigenspace of $-\\Delta$ is recovered in full at sufficiently large spin. For a family of metrics of Manakov-Mishchenko-Fomenko type on $\\mathrm{U}(n)$, we reduce the spectral problem for $-\\Delta$ to the simultaneous diagonalization of rational Gaudin Hamiltonians.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2612.25087",
-   "title": "Tangent bundles of orbit spaces",
-   "url": "https://arxiv.org/abs/2612.25087",
-   "authors": [
-    "Isaac Cinzori",
-    "Jordan Watts"
-   ],
-   "label": "arXiv:2612.25087v1",
+   "label": "arXiv:2612.26535v1",
    "primary_category": "math.DG",
    "date": "2026-12-17",
    "summary": {
-    "one_liner": "For proper Lie group actions, the diffeological internal tangent space at each point of the orbit space matches the stratified tangent space there, and the paper examines how the resulting tangent bundle structures compare (a compatible triple, but not reflexive, with topologies that may differ).",
-    "plain": "The paper studies how to define a \"direction of motion\" at each point when a symmetry group acts on a space and we look at the space of its orbits (the distinct sets of points that the symmetry moves around together). It compares two different ways of building these tangent directions, one based on smooth-looking maps in a framework called diffeology and one based on a traditional stratified framework. The main finding is that, for proper group actions, the two give the same tangent space at every point, but the full bundles they form do not always fit together perfectly.",
-    "why": "Orbit spaces arise wherever symmetry is quotiented out, so having a reliable notion of tangent space there matters for the geometry of such quotients. The text does not say what applications it may connect to, and the reader should note that the result is a structural comparison rather than a new tool with stated uses.</why>\n<parameter name=\"background\">- Lie group: a continuous group of symmetries, such as rotations, acting smoothly on a space.\n- Proper action: a symmetry action where nearby points cannot be pushed together by far-away group elements; it keeps orbit spaces well behaved.\n- Orbit space: the space obtained by identifying all points lying on the same orbit under the group action.\n- Tangent space / tangent bundle: the set of possible velocity directions at a point, and the collection of these over all points.\n- Diffeology: a generalisation of smooth manifolds that uses which maps from simple shapes count as smooth, allowing singular spaces to be handled.\n- Stratified space: a space split into pieces of different dimension that fit together, such as a cone or a quotient with fixed points.\n- Compatible / reflexive triple: a technical way of saying the different structures agree with each other and can be recovered from one another.</background>\n<parameter name=\"difficulty\">research-level",
-    "background": "",
-    "difficulty": "",
+    "one_liner": "Constructs, for each dimension n ≥ 3 and each ε > 0, a complete metric on R×S^{n-1} with curvature operator bounded below by −ε and uniformly positive scalar curvature, on which no complete Ricci flow exists, making a previously proposed example by Topping rigorous.",
+    "plain": "The paper studies whether a curved space can be smoothly \"evolved\" over time by Ricci flow, a process that smooths out curvature much like heat spreading out a bumpy surface. The authors build a specific smooth, endlessly extending curved space for which no such complete evolution is possible. They prove this by combining a recent local smoothing-control result of Huang and Peng with an estimate about thin necks in the geometry.",
+    "why": "It shows that a natural curvature condition is not enough to guarantee that Ricci flow can start from a given complete space, which matters for how far the flow method can be applied. The text does not say what wider consequences follow beyond making Topping's proposed example rigorous.",
+    "background": "- Riemannian manifold: a smooth space with a way of measuring distances and angles, described by curvature.\n- Complete: the space has no edges or missing points; geodesics can be extended indefinitely.\n- Ricci flow: a time-dependent deformation of a metric that tends to smooth curvature, introduced by Hamilton and used by Perelman.\n- Curvature operator and scalar curvature: ways of summarizing how a space bends; \"bounded below by −ε\" means the bending is never worse than a small negative amount.\n- Pseudolocality: a result saying that if curvature is nearly bounded in a small region, the flow behaves well there despite distant irregularities.\n- R×S^{n-1}: a cylinder-like space, the real line times an (n−1)-dimensional sphere.",
+    "difficulty": "research-level",
     "ai": true
    },
-   "abstract": "Given a proper Lie group action, we show that the diffeological internal tangent space at each point of the orbit space is isomorphic to the stratified tangent space at that point. In terms of the traditional Sikorski structure on the stratified tangent bundle, this and the diffeological internal tangent bundle structure form a compatible triple. However, in general, this is not a reflexive triple, and the induced topologies do not coincide.",
+   "abstract": "For every $n \\geq 3$ and $\\varepsilon>0$, we construct a smooth complete Riemannian metric on $\\mathbb{R}\\times S^{n-1}$ with curvature operator bounded below by $-\\varepsilon I$ and uniformly positive scalar curvature, from which no complete Ricci flow can emanate. The proof combines the recent pseudolocality theorem of Huang and Peng with a local neck estimate, making rigorous a non-existence example proposed by Topping.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.26422",
+   "title": "Scalar curvature rigidity of bi-invariant metrics on compact semisimple Lie groups",
+   "url": "https://arxiv.org/abs/2612.26422",
+   "authors": [
+    "Chengzhang Sun",
+    "Yukai Sun"
+   ],
+   "label": "arXiv:2612.26422v1",
+   "primary_category": "math.DG",
+   "date": "2026-12-17",
+   "summary": {
+    "one_liner": "For a compact connected semisimple Lie group G with a bi-invariant metric, the paper shows that a nonzero-degree, area-nonincreasing spin map from a closed spin manifold of the same dimension onto G is a local isometry whenever the scalar curvature of the domain is at least that of G, via a twisted Dirac operator on the product with a torus and a sharp Casimir estimate.",
+    "plain": "The paper studies when a shape can be mapped onto a symmetric curved space (a Lie group such as a group of rotations) without stretching distances, while keeping the domain's overall curvature at least as large. The authors show that under these conditions the map cannot squeeze or bend distances anywhere: it must preserve local lengths exactly. The proof uses a spin-geometry tool, a twisted Dirac operator, which is an analytic device whose invertibility is checked with an estimate on the group's Casimir operator.",
+    "why": "This is a rigidity result: it says the group's metric is extremal in a precise sense, which strengthens known scalar-curvature comparison theory. It sits at the crossing of index theory, Lie theory and Gromov-style curvature questions, but the text alone does not show how far its methods extend beyond this setting.",
+    "background": "- Scalar curvature: a single number at each point summarizing how space bends on average; \"at least that of G\" compares curvatures.\n- Area-nonincreasing map: a smooth map that never enlarges areas or lengths in any direction.\n- Degree: an integer counting how many times a map wraps the target; nonzero degree means it is topologically substantial.\n- Local isometry: a map that preserves distances locally.\n- Spin manifold: a space admitting a consistent notion of spinors, needed for Dirac operators.\n- Dirac operator and chiral index: an analytic operator on spinors whose index is a topological invariant; invertibility rules out certain obstructions.\n- Compact semisimple Lie group and bi-invariant metric: a symmetric group of continuous transformations with a metric unchanged by left and right multiplication.\n- Casimir operator: a standard operator from representation theory whose eigenvalues measure representation size.\n- K-theory: a tool classifying vector bundles up to stable equivalence.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Let $G$ be a compact connected semisimple Lie group with a bi-invariant metric, and let $M$ be a closed connected spin manifold of the same dimension as $G$. We prove that any smooth area-nonincreasing map $f\\colon M\\to G$ of nonzero degree is a local isometry if the scalar curvature of $M$ is at least that of $G$. Suspending the fundamental-representation classes in odd $K$-theory gives a twisted Dirac operator of nonzero chiral index on the product of $M$ with a torus. A sharp Casimir estimate forces this operator to be invertible for a sufficiently large torus unless $f$ is a local isometry.",
    "source": "arxiv"
   },
   {

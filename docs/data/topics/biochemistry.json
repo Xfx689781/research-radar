@@ -3,6 +3,59 @@
  "updated": "2026-12-17",
  "papers": [
   {
+   "uid": "biorxiv:10.64898/2026.12.13.773665",
+   "title": "Talin isoforms confer specificity in integrin-β subunit recognition and cellular function",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.13.773665v1",
+   "authors": [
+    "Wu, J.",
+    "Gao, T."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.12.13.773665 v1",
+   "primary_category": "biochemistry",
+   "date": "2026-12-17",
+   "summary": {
+    "one_liner": "Crystal-structure and biochemical study showing how talin-2's head domain recognizes the cytoplasmic tails of integrin β2, β3 and β7 through two distinct binding modes, with an isoform-specific serine (S392) contributing to β2 and β7 binding and to NK-cell killing.",
+    "plain": "Cells stick to and act on their surroundings using adhesion receptors called integrins, which must be switched on from the inside by a protein called talin. Talin comes in several versions (isoforms), and this paper asks how each version picks out the right integrin partner. The authors solved the 3D structures of talin-2's head bound to three integrin tails and found two different ways of binding, plus one specific amino acid that matters for the β2 and β7 partners.",
+    "why": "It gives a molecular explanation for why closely related talin versions can behave differently, and a functional test (NK-cell cytotoxicity) links one residue to immune-cell killing. The text does not establish clinical relevance, so its wider significance for immunology or adhesion disease is unclear.",
+    "background": "- Integrins: cell-surface receptors made of α and β subunits; their cytoplasmic (inside-the-cell) tails must be activated to bind outside ligands.\n- Talin: a large adaptor protein whose head domain binds integrin β tails to activate them; it exists in isoforms (talin-1, talin-2).\n- Juxtamembrane and NPxY regions: short motifs in the β tail that talin contacts.\n- Crystal structure: an atomic-resolution 3D model of how two proteins fit together.\n- NK cells: immune cells that kill infected or abnormal cells, partly using β2 integrins.\n- Isoform-specific residue: an amino acid (here S392, a serine) present in one talin version and used to tell versions apart.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Talin binding to integrin {beta} cytoplasmic tails is central to integrin activation, but the structural basis for selective recognition by talin isoforms remains unclear. Here, we report the first structure of an intact talin head bound to a complete integrin talin-binding segment containing both the juxtamembrane and NPxY regions. Structures of the talin-2 head domain (T2HD) bound to {beta}2, {beta}3, and {beta}7 reveal two distinct recognition modes. {beta}2 and {beta}7 share a Mode B conformation with closely positioned F2 and F3 domains, whereas {beta}3 adopts a distinct Mode A conformation. {beta}2 and {beta}7 form a conserved interaction with talin-2 S392, an isoform-specific residue at the integrin-binding interface. Biochemical analyses reveal distinct integrin-binding preferences of talin isoforms. NK-cell cytotoxicity assays demonstrate that talin-2 S392 contributes to {beta}2-dependent immune-cell function. Together, these findings establish a structural basis for talin isoform-specific integrin recognition and its functional significance. Integrin activation is essential for cell adhesion, migration, and immune function, yet how distinct talin isoforms selectively recognize integrin {beta} subunits remains poorly understood.",
+   "source": "biorxiv"
+  },
+  {
+   "uid": "biorxiv:10.64898/2026.12.11.773416",
+   "title": "A suite of genetically encoded bidirectional manipulators of S-adenosylmethionine",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.11.773416v1",
+   "authors": [
+    "Dean, T. S.",
+    "Bi, S.",
+    "Wang, S.",
+    "Jhawar, A.",
+    "Cohen, K. A.",
+    "Chen, M.",
+    "Kapelczak, E. D.",
+    "Sun, M. J.",
+    "Andrikopoulous, A.",
+    "Schmitt, D. L.",
+    "TeSlaa, T."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.12.11.773416 v1",
+   "primary_category": "biochemistry",
+   "date": "2026-12-17",
+   "summary": {
+    "one_liner": "The paper reports two genetically encoded tools, SAMulator (raises intracellular S-adenosylmethionine) and SAMeater (lowers it), and characterizes their effects on methionine cycle flux, global methylation, and RNA abundance in mammalian cells.",
+    "plain": "SAM is a small molecule cells use as a universal \"methyl donor,\" a chemical tag that gets attached to DNA, RNA, and proteins to switch their behavior. Researchers wanted a way to turn cellular SAM levels up or down on purpose, rather than relying on diet or drugs that act broadly. They built two genetic tools for this: one set that raises SAM levels (SAMulator) and one that lowers them (SAMeater). In mammalian cells, changing SAM levels shifted the flow through the methionine cycle and changed RNA abundance in a concentration-dependent way, while global methylation readouts changed little.",
+    "why": "Changes in SAM have been linked to stem cell pluripotency, lifespan, and liver health, but few tools can test directly whether SAM levels cause these effects. If the tools work as described, they could let researchers separate the role of SAM from other effects of metabolism. The text does not establish any clinical or therapeutic application.",
+    "background": "- SAM (S-adenosylmethionine): a small molecule made in the methionine cycle and used by cells as the main donor of methyl groups.\n- Methylation: adding a methyl group (CH3) to DNA, RNA, or proteins; this can change gene activity.\n- Methionine cycle: the set of metabolic reactions that makes and recycles SAM; \"flux\" means how fast material moves through it.\n- Genetically encoded tool: a sensor or control element built from genes a cell can express, so it can be introduced into living cells rather than added as a chemical.\n- Control vs. manipulation: the paper compares engineered cells to control cells, and the reported changes are relative to that control.\n- The abstract gives fold-changes (e.g., over 50-fold, 20-fold, over 10-fold, about half) but not the underlying measurement details, so the strength of these numbers cannot be judged from this text alone.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "S-adenosylmethionine (SAM), is the universal methyl donor across all domains of life. SAM, synthesized in the methionine cycle, methylates a wide range of biomolecules to regulate diverse cellular processes, including gene expression, redox homeostasis, and cell fate decisions. Alterations in the levels of SAM have been linked to changes in stem cell pluripotency, organismal lifespan, and liver health. Despite the known role of SAM in metabolism, few tools exist that can mechanistically dissect the role of SAM in influencing cell function. To address this knowledge gap, we report the development of two novel genetically encoded tools, SAMulator and SAMeater, that enable precise bidirectional manipulation of SAM levels. We identified two SAMulators that increase intracellular SAM levels by more than 50-fold and 20-fold relative to control, and two SAMeaters that decrease intracellular SAM levels by more than 10-fold and by approximately half relative to control. In mammalian cells, we find that SAM manipulation precisely influences methionine cycle flux. We find limited impact on global readouts of methylation, but instead find SAM concentration-dependent changes in RNA abundance. Together, these findings establish SAMulator and SAMeater as effective tools for precise, intracellular SAM manipulation, enabling direct mechanistic investigation of how SAM levels influence cell function.",
+   "source": "biorxiv"
+  },
+  {
    "uid": "biorxiv:10.64898/2026.12.12.773620",
    "title": "Chain Length-Dependent Atypical Kinetics in the CYP4F-Catalyzed ω-Oxidation of Benzalkonium Chlorides",
    "url": "https://www.biorxiv.org/content/10.64898/2026.12.12.773620v1",

@@ -3,50 +3,47 @@
  "updated": "2026-12-17",
  "papers": [
   {
-   "uid": "arxiv:2612.23647",
-   "title": "Monte Carlo and Mixed Finite Element Schemes for Heterogeneous Subdiffusion",
-   "url": "https://arxiv.org/abs/2612.23647",
+   "uid": "arxiv:2612.25426",
+   "title": "Capturing High-Frequency Features Using HF-Boost Based Spectrally Adaptive Physics-Informed Neural Networks",
+   "url": "https://arxiv.org/abs/2612.25426",
    "authors": [
-    "Daniel Han",
-    "William McLean"
+    "Ridham Patel"
    ],
-   "label": "arXiv:2612.23647v1",
-   "primary_category": "math.NA",
+   "label": "arXiv:2612.25426v1",
+   "primary_category": "cs.LG",
    "date": "2026-12-17",
    "summary": {
-    "one_liner": "The paper presents a Monte Carlo random-walk simulation and a mixed finite element scheme, solved in Laplace space with quadrature inversion, for subdiffusion whose fractional exponent varies with position.",
-    "plain": "The paper looks at how particles spread through a material when the way they spread changes from place to place, a pattern called anomalous diffusion. The authors compute both the particle density and the flux (the rate of movement), using two methods: direct random-walk simulation, which is slow but serves as a check, and a faster numerical scheme based on a pair of equations. They report that the scheme works on several one- and two-dimensional examples.</plain>\n<parameter name=\"why\">Standard fast methods for anomalous diffusion assume the spreading behaviour is the same everywhere, so this work addresses a harder, more realistic case where it varies with position. The text does not say what specific applications it targets, so its wider significance is uncertain from this summary alone.</why>\n<parameter name=\"background\">- Diffusion: the spreading of particles from high to low concentration over time.\n- Anomalous (subdiffusion): spreading that is slower than ordinary diffusion, often modelled with fractional time derivatives (a memory-based way of writing time dependence).\n- Continuous-time random walk: a simulated particle that waits random times between random moves.\n- Finite element method: splitting a region into small pieces and solving an approximate equation on them.\n- Raviart–Thomas and discontinuous piecewise-constant elements: specific choices of approximating functions for flux and density; the flux is kept consistent so mass is conserved locally.\n- Laplace transform and numerical inversion: converting a time problem into an algebraic one and then back, using a quadrature (weighted sum) approximation.</background>\n<parameter name=\"difficulty\">research-level",
-    "why": "",
-    "background": "",
-    "difficulty": "",
-    "ai": true
-   },
-   "abstract": "We describe two numerical methods for computing the density and flux of particles undergoing spatially heterogeneous anomalous diffusion. Numerical methods for the spatially homogeneous case can exploit the fact that the fractional time derivative commutes with the spatial derivatives, a property that breaks down if the fractional exponent is permitted to be a function of position. Our first method uses direct stochastic simulation of the underlying continuous-time random walk, and is computationally expensive even at low resolutions but provides an independent comparator for our second method. The latter works with the continuum description of anomalous diffusion in the form of a coupled pair of partial differential equations. A mixed finite element method discretises this system in space to yield a large, sparse and stiff system of ordinary integro-differential equations that is reduced, via Laplace transformation, to a system of algebraic equations, some of whose coefficients are functions of the transform variable. The density and flux are then recovered at selected times using a quadrature approximation to the Laplace inversion formula. Thus, for each quadrature point in the complex plane, a linear system must be solved to obtain the transforms of the density and flux. Several numerical examples in one and two dimensions demonstrate the effectiveness of our mixed finite element scheme. The flux is approximated using lowest-order Raviart--Thomas elements, and the density with piecewise constants (that is, discontinuous $P_0$ elements). Local conservation of mass holds and the scheme is robust to jumps in the fractional exponent and equation coefficients across element boundaries. Such jumps generally cause the density to be discontinuous across the same interfaces, making the use of discontinuous elements advantageous.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2612.23977",
-   "title": "Periodic and Divergence-Free Neural Networks: Approximation Theory and Applications to Nonlocal PDEs",
-   "url": "https://arxiv.org/abs/2612.23977",
-   "authors": [
-    "Elie Abdo",
-    "Lihui Chai",
-    "Joe Germany",
-    "Ruimeng Hu",
-    "Xu Yang"
-   ],
-   "label": "arXiv:2612.23977v1",
-   "primary_category": "math.NA",
-   "date": "2026-12-17",
-   "summary": {
-    "one_liner": "The paper proves Sobolev approximation theorems for periodic neural network constructions (Fourier Feature and Fourier Truncation Networks) and their divergence-free variants, then applies them to error analysis for 2D Navier–Stokes and a fractional advection–diffusion equation.",
-    "plain": "The paper studies neural networks built so that their outputs are periodic (they repeat smoothly over a fixed box) and, for flow problems, automatically have zero divergence, meaning no sources or sinks, as incompressible fluid does. The authors prove these networks can approximate such functions arbitrarily well in a standard smoothness sense, and they derive total error bounds for two equations, 2D Navier–Stokes (fluid flow) and a fractional advection–diffusion equation. Their experiments suggest that building the constraints directly into the network beats a penalty-based physics-informed network of similar size and cost, at least for Navier–Stokes in their tests.",
-    "why": "Hard-wiring physical constraints like periodicity and incompressibility into a network, rather than hoping a penalty term enforces them, is a design choice that affects accuracy and reliability in scientific machine learning. The paper's theory covers both approximation and error sources, though its numerical evidence is limited to the experiments reported, so the practical scope is not yet clear.",
-    "background": "- Neural network: a parameterized function fitted to data or to an equation; \"approximation\" means how closely it can match a target function.\n- Periodic function: repeats itself over a fixed interval, like a wave pattern on a torus.\n- Divergence-free vector field: a flow with no net creation or loss of fluid at any point, as in incompressible fluid.\n- Sobolev space H^m: a measure of smoothness counting both function values and derivatives up to order m.\n- Fourier features: sine and cosine waves of increasing frequency used as inputs; truncation means keeping only finitely many of them.\n- Navier–Stokes equations: the standard equations for viscous fluid flow.\n- Fractional Laplacian: a nonlocal diffusion operator, where a point is affected by distant points, not just neighbors; truncating it introduces an approximation error.\n- Physics-informed neural network (PINN): a network trained with a penalty term that asks it to nearly satisfy the governing equation.",
+    "one_liner": "HF-Boost is a physics-informed neural network training scheme that monitors the PDE residual in Fourier bands and raises the PDE-loss weight when high-frequency residual energy is prominent, reportedly improving high-frequency accuracy on Burgers' equation and other benchmark PDEs versus fixed-weight baselines.",
+    "plain": "Neural networks tend to learn smooth, slowly varying patterns before fine, rapidly changing ones, which is a problem when solving physics equations whose answers contain sharp features like shock fronts or thin boundary layers. This paper proposes a training method that checks how much of the remaining error sits in fast-changing components and gives those errors more weight during training. The authors report that this improves accuracy in the high-frequency regions compared with training that keeps the weighting fixed, tested on Burgers' equation and some other benchmark problems.",
+    "why": "Sharp, oscillating features are hard to capture in simulations used in engineering and science, so a training method that targets them could matter for scientific machine learning. The text gives only a short summary, so the size of the gains, the cost of the method, and how well it generalizes beyond the tested problems are not clear from it.",
+    "background": "- Physics-informed neural network (PINN): a neural network trained to satisfy a differential equation, with the equation's leftover error (the residual) added to the training loss.\n- Partial differential equation (PDE): an equation describing how a quantity changes across space and time, such as fluid flow or heat.\n- Burgers' equation: a standard simplified test PDE for fluid-like behavior that can form sharp fronts.\n- Spectral bias: the tendency of neural networks to fit low-frequency (smooth) patterns faster than high-frequency (fine, rapidly changing) ones.\n- Fourier bands: splitting a signal into frequency ranges, like separating bass from treble in audio.\n- Loss weight: how strongly one part of the training error counts relative to others.",
     "difficulty": "research-level",
     "ai": true
    },
-   "abstract": "In this paper, we establish approximation theorems for two neural network constructions that strictly impose periodicity: Fourier Feature Networks and Fourier Truncation Networks. We prove Sobolev approximation results for both methods and study the approximation properties and limitations of sine-only features. We prove that the divergence-free versions of both constructions approximate periodic, divergence-free vector fields arbitrarily well in $H^m$ for every integer $m \\geq 0$. We then derive generalization and total error estimates for the two-dimensional Navier--Stokes system and a fractional advection--diffusion equation, including the error caused by truncating the fractional Laplacian. Numerical experiments illustrate the approximation results and show that, for the Navier--Stokes equations, the exactly constrained networks are more accurate than a penalty-based physics-informed network of comparable size and cost in our experiments.",
+   "abstract": "Neural networks are known to exhibit spectral bias, often learning low-frequency components faster than high-frequency components. This limitation is especially important in scientific machine learning, where sharp gradients, boundary layers, shocks, and oscillatory solutions may carry substantial high-frequency content. We propose HF-Boost, a spectrally adaptive physics-informed neural network (PINN) training strategy that monitors the PDE residual in Fourier bands and increases the PDE-loss weight when high-frequency residual energy is prominent. On Burgers' equation and additional benchmark PDEs, the method improves high-frequency-region accuracy relative to fixed-weight PINN baselines.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.25923",
+   "title": "Error Estimates of the Morley Finite Element Method for Nonlinear Plates with Stretching-Bending Blended Energy",
+   "url": "https://arxiv.org/abs/2612.25923",
+   "authors": [
+    "Yimi Ai",
+    "Shuo Yang",
+    "Yi Zhu"
+   ],
+   "label": "arXiv:2612.25923v1",
+   "primary_category": "math.NA",
+   "date": "2026-12-17",
+   "summary": {
+    "one_liner": "A priori error estimates for a quadratic Morley finite element discretization of a preasymptotic stretching-bending blended energy for nonlinear prestrained plates, with local-existence and global-minimizer results under two different regimes of metric defect and thickness.",
+    "plain": "The paper studies how accurately a computer simulation can approximate the shape of a thin, pre-stressed plate that bends and stretches under load. The authors prove mathematical error bounds for a specific finite element scheme (the Morley method), describing how the error shrinks as the mesh is refined and how it depends on the plate's thickness. Three numerical test cases are reported as checks of the predicted convergence rates.",
+    "why": "Thin prestrained plates, such as those that curl or buckle into shapes, are a setting where simulations can give unreliable results if the thickness and mesh size interact badly, so rigorous error bounds of this kind help tell users when a discretization can be trusted. The text does not describe specific applications beyond these numerical benchmarks, so its wider relevance is unclear from the abstract alone.",
+    "background": "- Finite element method: approximating a continuous problem by piecewise polynomials on a mesh of small cells.\n- Morley element: a nonconforming finite element for plate bending that uses quadratic polynomials and does not require continuous slopes across cell edges.\n- A priori error estimate: a proven bound on the difference between the computed and true solution, derived before computing, usually stated as a power of the mesh size h.\n- Plate thickness parameter (theta): small theta means a thin plate; the stretching energy is scaled by theta^-2 and so becomes stiff and sensitive as theta gets small.\n- Prestrain and metric defect: the plate has a built-in, stress-free shape that differs from its flat reference; the defect measures this mismatch.\n- Stationary point and minimizer: a state where the energy is balanced; a global minimizer is the lowest-energy such state.\n- Coercivity: the energy curves up in every direction near the solution, which guarantees uniqueness and stability.\n- Broken H^2 norm: a measure of error in second derivatives, summed over mesh cells.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "We establish a priori error estimates for a quadratic Morley finite element approximation of a preasymptotic stretching-bending blended energy for nonlinear prestrained plates of thickness $\\theta \\in (0,1]$. The nonconvex stretching term, weighted by $\\theta^{-2}$, and the external load are discretized via a local $H^1$-conforming quadratic Lagrange reconstruction, yielding a $\\theta$-independent first-order nonconforming consistency error. For an $H^3$-regular stationary point whose metric defect scales as ${O}(\\theta^\\gamma)$ with $\\gamma \\geq 1$, we develop two complementary error analyses. First, when the second variation is uniformly coercive in a state-dependent energy norm combining bending and $\\theta^{-1}$-weighted linearized stretching, we prove local existence and uniqueness of a discrete stationary point near the Morley interpolant, together with a broken $H^2$ error estimate achieving the optimal ${O}(h)$ rate for fixed $\\theta$ under mesh-thickness resolution conditions. Second, when the compressive part of the metric defect is sufficiently small of order ${O}(\\theta^2)$, an exact energy expansion establishes global quadratic energy growth and yields, without any mesh-thickness restriction, an ${O}(h+\\theta^{-1}h^2)$ bound on both the broken $H^2$ error and the $\\theta^{-1}$-weighted metric-defect error for every global discrete minimizer. Three benchmark numerical experiments validate the theoretical convergence rates and illustrate the mesh-thickness behavior.",
    "source": "arxiv"
   },
   {
