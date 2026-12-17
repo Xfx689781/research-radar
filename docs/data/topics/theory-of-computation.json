@@ -1,7 +1,52 @@
 {
  "slug": "theory-of-computation",
- "updated": "2026-12-16",
+ "updated": "2026-12-17",
  "papers": [
+  {
+   "uid": "arxiv:2612.24346",
+   "title": "Maintaining Temporal Edge Covers",
+   "url": "https://arxiv.org/abs/2612.24346",
+   "authors": [
+    "Duncan Adamson",
+    "George B. Mertzios",
+    "Paul G. Spirakis"
+   ],
+   "label": "arXiv:2612.24346v1",
+   "primary_category": "cs.DS",
+   "date": "2026-12-17",
+   "summary": {
+    "one_liner": "This paper extends the edge cover problem to temporal graphs, studying how to pick a sequence of edge covers across time snapshots while minimising how often edges are newly added, and gives hardness results, approximation algorithms and parameterised algorithms.",
+    "plain": "The paper studies a network whose connections change over time, such as a schedule of links that are on or off at each moment. The goal is to choose, at each time step, a set of links so that every node is touched by at least one chosen link, while keeping the number of times a link must be newly selected as low as possible. The authors show this is computationally hard in general, even for tree-shaped networks, and they give algorithms that find good but not always optimal solutions, plus some special cases that can be solved exactly.",
+    "why": "Static edge covers are easy to compute, so the finding that the temporal version is NP-complete, even on trees of radius 3, shows that adding time changes the problem's difficulty sharply. The text does not describe applications, so any link to practical uses such as scheduling or monitoring is something the reader would need to check elsewhere.",
+    "background": "- Graph: nodes (vertices) joined by links (edges).\n- Edge cover: a set of edges so that every node is touched by at least one edge in the set.\n- Temporal graph: a sequence of graph snapshots, one per time step, where edges switch on and off.\n- NP-complete: a class of problems believed to have no efficient exact algorithm in general.\n- Approximation algorithm: an efficient method guaranteed to return a solution within a known factor of the optimum (e.g. 2-approximation means at most twice the best possible cost).\n- PTAS: a family of approximation schemes that get arbitrarily close to optimal.\n- Parameterised complexity: studying hardness in terms of a secondary quantity k, asking whether the problem is efficient when k is small. FPT means fixed-parameter tractable; W[1]-hard is evidence that it is not.\n- Tree with radius r: a tree whose nodes are all within r steps of a central node.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "An edge cover on a (static) graph is a collection of edges such that each vertex in the graph is incident to at least one edge in this set. In this paper, we generalise the edge cover problem to temporal graphs, introducing the \\emph{temporal edge cover sequence problem}. In this problem, we ask for a sequence of edge covers for a temporal graph, with the $t^{th}$ edge cover covering the $t^{th}$ snapshot of the graph. As an optimisation problem, our goal is to minimise the number of times an edge is \\emph{added} to a cover, with edges being automatically removed from the cover in any snapshot in which they are inactive. We show that this problem is NP-complete even when the underlying graph is a tree with radius~3, and that there exists no PTAS in the same setting (unless P = NP). This contrasts with the edge cover problem for static graphs, where a cover of minimum cardinality can be found in polynomial time. On the positive side, we first show that, if the underlying graph is a path or cycle, we can compute an optimal solution in $O(nT)$ time, and we present a general $2$-approximation algorithm running in $O(nT + L)$ time, where $L$ is the sum of the number of active edges per snapshot. We further provide several improved approximation algorithms, giving a $(2 - 1/(2\\ell))$-approximation, where $\\ell$ is the longest sequence of snapshots in which the same edge is active, and a $55/28$-approximation when the underlying graph is a tree. Finally, we look at parameterised complexity, focusing on the number $k$ of vertices with \\textit{degree at least three} in the underlying graph. We show $\\Wone$-hardness for $k$ alone (even on trees with radius 4), while providing for general graphs FPT-algorithms for $k + \\ell$, and for $k + \\Delta$, where $\\Delta$ is the maximum degree in any snapshot of the graph.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.24935",
+   "title": "Inapproximability of minmax regret optimization problems with interval costs",
+   "url": "https://arxiv.org/abs/2612.24935",
+   "authors": [
+    "Adam Kasperski",
+    "Pawel Zielinski"
+   ],
+   "label": "arXiv:2612.24935v1",
+   "primary_category": "cs.DS",
+   "date": "2026-12-17",
+   "summary": {
+    "one_liner": "This paper proves approximation hardness results for minmax regret versions of linear programming, assignment, and spanning tree problems with interval costs, including a Unique Games Conjecture-based bound for two of them and an unconditional NP-hardness bound for spanning trees.",
+    "plain": "Many planning problems become much harder when each cost is only known to lie within a range, and the goal is to pick a solution that minimizes the worst-case regret. This paper studies three such problems and shows that, unless certain widely believed complexity conjectures fail, no efficient method can get very close to the best answer. It also shows that finding the exact best answer for a linear program is strongly NP-hard, even when costs are restricted to the intervals [0,0] or [0,1].",
+    "why": "The text states that these problems already have a simple 2-approximation based on the midpoint scenario, so the new lower bounds show how close to optimal one can hope to get. The results are theoretical limits; the text does not indicate direct practical applications.",
+    "background": "- Optimization problem: choosing the best solution (e.g., a route, assignment, or tree) under a cost measure.\n- Interval costs: each cost is known only to lie in a range [low, high], not as an exact number.\n- Minmax regret: choose the solution whose worst-case shortfall versus the best possible solution (for the realized costs) is as small as possible.\n- NP-hard: a class of problems believed to have no fast exact algorithm; \"strongly\" NP-hard means hardness holds even when numbers are small.\n- Approximation factor: how far an efficient algorithm's answer can be from the optimum, measured as a multiplicative ratio.\n- Inapproximability: a proof that no efficient algorithm can achieve a given ratio, typically under a conjecture (here, Unique Games) or unconditionally.\n- Spanning tree: a way of connecting all nodes of a network with no cycles, with minimum total edge cost.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Many polynomially solvable optimization problems become strongly NP-hard under the minmax regret criterion with interval costs. Nevertheless, they admit a simple 2-approximation algorithm based on the midpoint scenario. In this paper, we establish approximation lower bounds for three fundamental minmax regret optimization problems. Assuming the Unique Games Conjecture, we show that the minmax regret linear programming and assignment problems are hard to approximate within factors smaller than $(12+2\\sqrt{2})/(13+\\sqrt{2})$ and $4/3$, respectively. We also prove that computing an optimal minmax regret solution to a linear program is strongly NP-hard, even when all cost intervals are either $[0,0]$ or $[0,1]$. Finally, we establish an unconditional NP-hardness of approximation result with a factor of $1.00256937$ for the minmax regret spanning tree problem, even when all edge costs belong to the same interval $[0,1]$, which improves the best previously known bound.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.23285",
    "title": "Maximum $d$-Clique in Unit Disk Graphs: A Constant-Factor Approximation Algorithm for Arbitrary $d$",
@@ -14,12 +59,12 @@
    "primary_category": "cs.DS",
    "date": "2026-12-16",
    "summary": {
-    "one_liner": "The paper gives a constant-factor approximation (13.2, independent of d) for Max-d-Clique on unit disk graphs, answering an open question, using a simple largest-ball baseline plus a refined algorithm for odd d.",
-    "plain": "The paper studies a problem about networks of points: given points that are linked when they are close, find the largest group in which every two members are within a set distance d of each other along the network. The authors show that a simple method, picking the largest ball of a fixed radius, gets within a known factor of the best answer, and that a more careful method brings the factor down to 13.2 for odd d. This means the guaranteed accuracy does not get worse as d grows, which earlier work had left as an open question.</plain>\n<parameter name=\"why\">Earlier results were either limited to d = 2 or had guarantees that depended on d, so a bound that holds for every d is a meaningful step on an open question. The text does not say how it compares to practical applications, so its wider impact is unclear.",
-    "why": "",
+    "ai": true,
     "background": "- A graph is a set of points (vertices) with links (edges) between some pairs.\n- Distance in a graph is the smallest number of links needed to travel between two points.\n- A d-clique here is a group where every pair is within graph distance d (not necessarily adjacent).\n- A unit disk graph links two points when they lie within one unit of each other in the plane, modeling wireless or sensor networks.\n- An approximation algorithm runs in polynomial time and returns a solution guaranteed to be within a stated factor of the optimum; a factor of 13.2 means at most 13.2 times too small.\n- NP-hardness suggests no fast exact method is expected; the paper works around this with guarantees.\n- The \"adjacency-list\" note means the algorithms only need the standard list of each point's neighbours as input.</background>\n<parameter name=\"difficulty\">research-level",
     "difficulty": "",
-    "ai": true
+    "one_liner": "The paper gives a constant-factor approximation (13.2, independent of d) for Max-d-Clique on unit disk graphs, answering an open question, using a simple largest-ball baseline plus a refined algorithm for odd d.",
+    "plain": "The paper studies a problem about networks of points: given points that are linked when they are close, find the largest group in which every two members are within a set distance d of each other along the network. The authors show that a simple method, picking the largest ball of a fixed radius, gets within a known factor of the best answer, and that a more careful method brings the factor down to 13.2 for odd d. This means the guaranteed accuracy does not get worse as d grows, which earlier work had left as an open question.</plain>\n<parameter name=\"why\">Earlier results were either limited to d = 2 or had guarantees that depended on d, so a bound that holds for every d is a meaningful step on an open question. The text does not say how it compares to practical applications, so its wider impact is unclear.",
+    "why": ""
    },
    "abstract": "Given a graph $G=(V,E)$, a $d$-clique is a set $T\\subseteq V$ such that every pair of vertices in $T$ is at distance at most $d$ in $G$. The problem of finding a maximum $d$-clique in a given graph is known as \\textsc{Max-$d$-Clique} problem. The \\textsc{Max-$d$-Clique} admits an $O(\\sqrt{n})$-approximation on general $n$-vertex graphs for every $d\\ge 2$. For each fixed $d\\ge 2$, approximating the problem within a factor of $n^{1/2-\\varepsilon}$ is NP-hard for every $\\varepsilon>0$ (Asahiro et al. \\emph{Algorithmica} 2018). Abu-Affash et al.\\ (SoCG'18, \\emph{Discrete $\\&$ Computational Geometry} 2021) left open the question of whether the \\textsc{Max-$d$-Clique} problem on unit disk graphs admits a polynomial-time approximation algorithm with a constant approximation factor independent of $d$. Very recently, Abu-Affash et al. (CCCG'25) gave a $3/2$-approximation algorithm for $d=2$ on unit disk graphs and again asked the question for $d\\ge 3$. Hence, the existence of an approximation algorithm with a constant factor independent of $d$ remained open for quite a few years. In this work, we first show that a simple algorithm that returns a largest ball of radius $\\lfloor d/2\\rfloor$ achieves an approximation factor of $13.2$ for even $d$ and $250.8$ for odd $d\\ge 3$, for \\dc. We then design a polynomial-time $13.2$-approximation algorithm for odd $d\\ge 3$, thereby establishing a uniform $13.2$-approximation ratio for every $d\\ge 2$. Both algorithms only use the adjacency-list representation of the input graph.",
    "source": "arxiv"
@@ -35,12 +80,12 @@
    "primary_category": "cs.DS",
    "date": "2026-12-16",
    "summary": {
-    "one_liner": "The paper gives a Strassen-type recursive scheme for computing AA^T on 4x4 block matrices that uses 18 general products and 14 recursive self-products, achieves a cost ratio of 18/35 relative to general matrix multiplication, proves real-number lower bounds on the number of products, and reports rounding-error analysis and multicore timings.",
-    "plain": "Multiplying a grid of numbers (a matrix) by its own transpose is a common step in statistics and machine learning, and it can be made cheaper than a general matrix product. This paper finds a new recipe for doing it with fewer multiplications, and shows that a certain number of multiplications is the minimum possible for real-number schemes of this kind. The authors also check how much accuracy the faster method loses and time an implementation on a multicore processor.",
-    "why": "Speeding up a basic operation like AA^T is useful wherever large matrices are used, and the reported timings suggest a practical gain over an optimised library routine for large sizes. The text does not say how widely the method would be adopted, so its broader impact is uncertain.",
+    "ai": true,
     "background": "- Matrix: a rectangular grid of numbers; A^T (transpose) flips rows and columns.\n- Block matrix: a matrix cut into smaller sub-matrices, treated as entries.\n- Strassen-type recursion: splitting a product into fewer sub-products by clever algebra, then applying the same idea recursively.\n- Cost ratio: the cost of AA^T divided by the cost of a general product; lower is better.\n- Lower bound: a proven minimum number of multiplications any scheme of a given type must use.\n- Rounding error and single precision: computers store numbers with limited bits; the paper measures how many bits of accuracy are lost.\n- BLAS and symmetric rank-k update: standard optimised numerical libraries and the routine specialised for AA^T.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The paper gives a Strassen-type recursive scheme for computing AA^T on 4x4 block matrices that uses 18 general products and 14 recursive self-products, achieves a cost ratio of 18/35 relative to general matrix multiplication, proves real-number lower bounds on the number of products, and reports rounding-error analysis and multicore timings.",
+    "plain": "Multiplying a grid of numbers (a matrix) by its own transpose is a common step in statistics and machine learning, and it can be made cheaper than a general matrix product. This paper finds a new recipe for doing it with fewer multiplications, and shows that a certain number of multiplications is the minimum possible for real-number schemes of this kind. The authors also check how much accuracy the faster method loses and time an implementation on a multicore processor.",
+    "why": "Speeding up a basic operation like AA^T is useful wherever large matrices are used, and the reported timings suggest a practical gain over an optimised library routine for large sizes. The text does not say how widely the method would be adopted, so its broader impact is uncertain."
    },
    "abstract": "We study the cost of computing $AA^T$ for a real matrix $A$ relative to the cost of a general matrix product when both are computed by Strassen-type recursion. The best published algorithms achieve the ratios $8/13 \\approx 0.615$ and, with an additional kind of recursive call, $22/37 \\approx 0.595$. We give a scheme on $4 \\times 4$ block matrices, Gram-18, with $18$ general products and $14$ recursive products of the form $XX^T$, which achieves the ratio $18/35 \\approx 0.514$. We also prove a lower bound: every real scheme on $4 \\times 4$ blocks needs at least $17$ general products, and every real scheme on $b \\times b$ blocks needs at least $b(b-1)$. The bounds do not hold over the complex numbers. We analyse the rounding error of the scheme, derive a variant that loses two to three of the $24$ bits of single precision relative to the conventional algorithm, and measure an implementation on a multicore CPU. For $n \\ge 16000$ on eight threads it computes $AA^T$ in $0.80$ of the time of the symmetric rank-$k$ update of an optimised BLAS and in $0.88$ of the time of the best published scheme.",
    "source": "arxiv"

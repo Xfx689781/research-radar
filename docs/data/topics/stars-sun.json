@@ -1,7 +1,54 @@
 {
  "slug": "stars-sun",
- "updated": "2026-12-16",
+ "updated": "2026-12-17",
  "papers": [
+  {
+   "uid": "arxiv:2612.24882",
+   "title": "XPOB3: A catalog of 1 million OB stars in the Galactic Disk from Gaia DR3 XP spectrophotometry and 3D dust maps",
+   "url": "https://arxiv.org/abs/2612.24882",
+   "authors": [
+    "Alexander Laroche",
+    "Joshua S. Speagle",
+    "Maria R. Drout"
+   ],
+   "label": "arXiv:2612.24882v1",
+   "primary_category": "astro-ph.GA",
+   "date": "2026-12-17",
+   "summary": {
+    "one_liner": "XPOB3 is a catalog of about 1.04 million OB-type stars in the Galactic Disk, derived from Gaia DR3 XP low-resolution spectrophotometry, parallaxes and 3D dust maps, with empirically calibrated effective temperatures validated against SDSS-V, LAMOST and IACOB.",
+    "plain": "Hot, massive stars (the \"OB\" class) are rare and short-lived, and until now there were few large lists of them in the Milky Way's disk. This paper uses low-resolution light-spectrum data from the Gaia satellite, together with maps of interstellar dust, to identify about a million such stars and estimate their temperature, brightness, distance and related properties. Compared with the SDSS-V survey, the authors report the selection is 95% pure and 96% complete above 12,000 K, though the disagreement is concentrated near the 10,000 K boundary used to define the class.",
+    "why": "A catalog this large, roughly sixteen times the size of the previous largest spectroscopic sample of Galactic OB stars according to the authors, could support studies of massive star evolution, star formation and supernova rates, and nearby young star groups. The authors also suggest it can serve as the starting sample for finding stripped helium stars left after binary interaction, though that search is described as future work.",
+    "background": "- OB stars: very hot, luminous, massive stars (roughly 10,000 K and above, with masses several times the Sun's).\n- Gaia DR3 XP spectra: low-resolution spectra of about two hundred million stars' light, from the Gaia space telescope's third data release.\n- Effective temperature (Teff): the surface temperature of a star, which sets its colour and spectral type.\n- Extinction and 3D dust maps: interstellar dust dims and reddens starlight; maps of its distribution in 3D are needed to correct brightness and colour and estimate distance.\n- Isochrones: theoretical curves of brightness versus temperature for stars of a given age, used to infer mass and age for single stars.\n- Binary stars: pairs of stars that can interact and change each other's properties; the paper notes these are hard to spot with XP spectra and flags candidates instead.\n- Validation against spectroscopic surveys (SDSS-V, LAMOST, IACOB): comparison with independent, more detailed measurements to test accuracy.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "OB stars live fast and furiously, shape galaxy evolution, trace star formation, and usually experience binary interaction. We present XPOB3, a catalog of OB-type stars in the Galactic Disk, built from Gaia DR3 XP spectrophotometry, parallaxes and 3D dust maps. We derive extinction, intrinsic brightness, color and distance, with data-driven templates. We calibrate and validate $T_{\\rm eff}$ empirically with SDSS-V, LAMOST and IACOB. We also estimate mass, age, and luminosity from single-star isochrones, but we flag binary star candidates, although OB binaries are difficult to detect with XP. Relative to SDSS-V, we are 95% pure and 96% complete above 12 kK, with disagreement concentrated at the definitional 10 kK boundary. Our catalog contains 1,035,489 OB-type stars, $\\sim$16$\\times$ bigger than the largest spectroscopic sample of Galactic OB stars to date, reaches $G=17.65$ and inherits the Gaia selection function. We provide highlights for the wide range of science our catalog will enable, from massive star evolution, to disk flaring, to star formation and supernova rates, to nearby OB associations. Binary-stripped helium stars more massive than 1.6 $M_\\odot$ should be bright enough to enter the catalog, so XPOB3 is the parent sample for a future search for Galactic stripped stars. Parameters for all 6,791,798 fitted stars are publicly available (doi:10.5281/zenodo.25023736; code: https://github.com/AlexanderLaroche/XPOB3), and we will apply our method to Gaia DR4.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.24725",
+   "title": "Enhanced Mass Loss in Off-Axis Stellar Collisions Involving Terminal-Age Main-Sequence Stars",
+   "url": "https://arxiv.org/abs/2612.24725",
+   "authors": [
+    "Julian Leon Saling",
+    "Michela Mapelli",
+    "M. Paola Vaccaro",
+    "Irene Paulus"
+   ],
+   "label": "arXiv:2612.24725v1",
+   "primary_category": "astro-ph.SR",
+   "date": "2026-12-17",
+   "summary": {
+    "one_liner": "High-resolution SPH simulations show that off-axis collisions between a 60 solar-mass terminal-age main-sequence primary and lower-mass companions unbind far more mass than existing semi-analytical prescriptions predict, while zero-age collisions match them.",
+    "plain": "Dense star clusters sometimes see stars crash into each other, and these crashes can make bright \"blue straggler\" stars or seed heavy black holes. This paper uses detailed computer simulations of such crashes involving very massive stars near the end of their hydrogen-burning life. It finds that when the collision is glancing rather than head-on, a surprisingly large share of the material, up to about a quarter of the total, can be flung off, far more than the simple formulas used in cluster models predict.",
+    "why": "Cluster simulations that track these collisions rely on formulas calibrated on low-mass stars, so this result suggests they may misjudge how much mass is lost in collisions involving massive, evolved stars. That matters for predicting the stars and black holes that such collisions produce, though the text alone does not show how large the effect is in full cluster models.",
+    "background": "- Main-sequence star: a star fusing hydrogen into helium in its core; zero-age (ZAMS) means just starting this phase, terminal-age (TAMS) means near its end.\n- Blue straggler: a star that appears younger and hotter than its neighbours in a cluster, often thought to form from mergers.\n- Intermediate-mass black hole: a black hole of roughly hundreds to thousands of solar masses, between stellar and supermassive sizes.\n- N-body simulation: a computer model tracking the gravitational motion of many stars in a cluster.\n- Smoothed-particle hydrodynamics (SPH): a simulation method that represents gas as moving particles to model fluid flow and collisions.\n- Mass ratio q: companion mass divided by primary mass.\n- Impact parameter: the offset of a collision path from head-on; zero is head-on.\n- Parabolic encounter: a close pass on an unbound, just-barely-capturing trajectory.\n- Critical velocity: the spin speed at which a star's surface would begin to shed material from rotation.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Stellar collisions are frequent in dense star clusters and may produce blue stragglers and intermediate-mass black hole progenitors. $N$-body cluster simulations usually treat these events with sticky-sphere approximations or fitting formulae calibrated on collisions between low-mass main-sequence stars, and the mass loss from collisions involving massive, evolved stars is poorly constrained. We present high-resolution smoothed-particle hydrodynamics (SPH) simulations of collisions of a $60\\,\\mathrm{M}_\\odot$ primary at zero-age (ZAMS) or terminal-age (TAMS) main sequence with secondaries of the same age. We explore mass ratios $0.2\\leq q\\leq1$ (ZAMS) and $0.01\\leq q\\leq0.6$ (TAMS) in head-on and off-axis (with impact parameter $\\xi=0.2$) parabolic encounters. We find that ZAMS collisions eject less than $5\\%$ of the total mass, consistent with established semi-analytical prescriptions for mass loss. In contrast, off-axis collisions with TAMS primaries behave very differently, unbinding up to $\\sim 24\\%$ of the total stellar mass in collisions with low-mass companions ($q\\simeq0.2$), up to a factor of $\\sim20$ more than predicted by previous semi-analytical formulas. Existing prescriptions severely underestimate the mass loss of these off-axis encounters, and fail at describing its trend with $q$. This enhanced mass loss proceeds in two phases: repeated close encounters, each dynamically ejecting material from the system, followed by a gradual mass loss phase after coalescence, likely sustained by rotation, angular momentum transport, and thermal pressure support from spiral shock heating. The remnants of TAMS-primary collisions have extended envelopes and rotate up to $60\\%$ of the critical velocity in their central regions.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.23291",
    "title": "EWOCS-X: Interstellar extinction and photometric evidence of CO ice in the direction of the supermassive star cluster Westerlund 1",
@@ -25,12 +72,12 @@
    "primary_category": "astro-ph.GA",
    "date": "2026-12-16",
    "summary": {
-    "one_liner": "JWST/NIRCam narrowband photometry of the supermassive cluster Westerlund 1 maps its line-of-sight extinction, sorts members into A_V populations via Gaussian mixture models, and reports photometric hints of CO ice absorption toward three A_V > 20 mag regions, one linked to a cold molecular cloud.</one_liner>\n<parameter name=\"plain\">Astronomers studied a very dense cluster of young stars in our galaxy that is hidden behind dust. Using the James Webb Space Telescope, they measured how much dust lies between us and each star and built a rough 3D picture of the gas and dust along that line of sight. They also found signs that a dark, cold cloud near the cluster may contain frozen carbon monoxide.",
-    "plain": "",
-    "why": "Westerlund 1 is one of the most studied massive star clusters, so knowing how much dust hides it matters for estimating its basic properties. The possible frozen carbon monoxide in a cold cloud is a tentative photometric signal, not a direct spectroscopic detection, so it should be treated as a lead rather than a confirmed result.",
+    "ai": true,
     "background": "- Westerlund 1: a very massive, young star cluster in the Milky Way's disk, about several thousand light-years away.\n- Extinction (A_V): how much starlight is dimmed by dust, measured in magnitudes; higher means more dust in the way.\n- Photometry and colour: measuring star brightness through different filters; the difference between two filters (a colour) is used to infer dust amount.\n- Narrowband filter: a filter that passes a very narrow slice of infrared wavelengths, used here to look for absorption features.\n- CO ice: frozen carbon monoxide on dust grains in cold clouds; it absorbs light at specific infrared wavelengths.\n- Gaussian mixture models and the Bayesian information criterion: statistical tools that split data points into groups and pick the most likely number of groups.\n- JWST: the James Webb Space Telescope, an infrared observatory.\n- EWOCS: the survey program this paper belongs to; this is its tenth paper.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "JWST/NIRCam narrowband photometry of the supermassive cluster Westerlund 1 maps its line-of-sight extinction, sorts members into A_V populations via Gaussian mixture models, and reports photometric hints of CO ice absorption toward three A_V > 20 mag regions, one linked to a cold molecular cloud.</one_liner>\n<parameter name=\"plain\">Astronomers studied a very dense cluster of young stars in our galaxy that is hidden behind dust. Using the James Webb Space Telescope, they measured how much dust lies between us and each star and built a rough 3D picture of the gas and dust along that line of sight. They also found signs that a dark, cold cloud near the cluster may contain frozen carbon monoxide.",
+    "plain": "",
+    "why": "Westerlund 1 is one of the most studied massive star clusters, so knowing how much dust hides it matters for estimating its basic properties. The possible frozen carbon monoxide in a cold cloud is a tentative photometric signal, not a direct spectroscopic detection, so it should be treated as a lead rather than a confirmed result."
    },
    "abstract": "Westerlund 1 is one of the most studied supermassive star clusters in the Milky Way. Because of its location in the Galactic plane, it suffers from high and patchy extinction, which must be characterized to constrain its fundamental parameters. In this paper, the tenth of the Extended Westerlund 1 and 2 Open Clusters Survey (EWOCS) series, we present JWST/NIRCam narrowband observations of Westerlund 1 to characterize the 3D distribution of the interstellar medium along the line of sight. From the [F150W]-[F200W] color of the stellar content we derived an extinction map, and we used the [F444W]-[F466N] color to search for CO ice absorption. Applying Gaussian mixture models and the Bayesian information criterion to the [F277W]-[F444W] vs. [F150W]-[F200W] color-color diagram, we divided the sources into populations with similar $A_V$ and, from their spatial distributions, reconstructed the stratification of the interstellar medium along the line of sight. The medium appears highly inhomogeneous, with a west-to-east extinction gradient across the field. The extinction of Westerlund 1 is $A_V \\simeq 10$ mag, with members spanning $A_V \\simeq 9$-12 mag. We identify three regions with $A_V > 20$ mag that also show photometric evidence of CO ice absorption. One of them, covered by JWST/MIRI images, coincides with a dark cloud-like structure consistent with being located in the environment of the cluster. This suggests the presence of a cold molecular cloud with an estimated mass of 5-11 $M_\\odot$, for which we find photometric evidence consistent with CO ice absorption in the environment of Westerlund 1.",
    "source": "arxiv"
@@ -48,12 +95,12 @@
    "primary_category": "astro-ph.SR",
    "date": "2026-12-16",
    "summary": {
-    "one_liner": "The paper proposes using SBM1 trigger events recorded by the RPW instrument on Solar Orbiter as markers of compression regions and other irregularities in the solar wind, based on example intervals.",
-    "plain": "The solar wind is a constant stream of charged particles from the Sun, and sudden changes in it can cause space weather effects near Earth. This paper asks whether a specific kind of automatic event flag recorded by the RPW radio and plasma instrument on Solar Orbiter can serve as a marker that the spacecraft is inside a compressed region of this stream. The authors report that several such flags within a window of up to four hours appear to reveal fine-scale structure in large-scale changes in solar wind properties.",
-    "why": "Spotting compression regions in the solar wind matters because they drive disturbances toward Earth's magnetosphere, and a low-cost onboard signal could help track them. The text only presents examples, so how general the approach is remains unclear from this abstract alone.",
+    "ai": true,
     "background": "- Solar wind: a continuous outflow of plasma (ionized gas) from the Sun, carrying a magnetic field.\n- Compression region: a zone where fast and slow solar wind streams collide and the plasma density and field strengthen; a source of space weather disturbances.\n- Solar Orbiter: an ESA/NASA spacecraft studying the Sun and inner heliosphere.\n- RPW (Radio and Plasma Waves) instrument: measures electric and magnetic waves and plasma; SBM1 is one of its onboard burst or trigger modes that fire on detected wave events.\n- Trigger event: an automatic detection that starts recording data at high resolution.\n- Space weather: changes in the near-Earth environment caused by solar activity that can affect satellites, power grids and communications.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The paper proposes using SBM1 trigger events recorded by the RPW instrument on Solar Orbiter as markers of compression regions and other irregularities in the solar wind, based on example intervals.",
+    "plain": "The solar wind is a constant stream of charged particles from the Sun, and sudden changes in it can cause space weather effects near Earth. This paper asks whether a specific kind of automatic event flag recorded by the RPW radio and plasma instrument on Solar Orbiter can serve as a marker that the spacecraft is inside a compressed region of this stream. The authors report that several such flags within a window of up to four hours appear to reveal fine-scale structure in large-scale changes in solar wind properties.",
+    "why": "Spotting compression regions in the solar wind matters because they drive disturbances toward Earth's magnetosphere, and a low-cost onboard signal could help track them. The text only presents examples, so how general the approach is remains unclear from this abstract alone."
    },
    "abstract": "Discontinuities and irregularities in large-scale solar wind (SW) structures are one of the main sources of disturbances that are transferred from the Sun to the Earth's magnetosphere and cause various space weather phenomena. The paper analyzes the possibility of using SBM1 trigger events of the RPW instrument of the Solar Orbiter space mission as markers of the presence of compression regions and other irregularities in the SW streams. Using examples, it is shown that multiple SBM1 trigger events over an interval of up to four hours show the fine structure of large-scale variations in the SW parameters, and such trigger events can be used as a marker of the spacecraft location in the compression region.",
    "source": "arxiv"

@@ -1,7 +1,51 @@
 {
  "slug": "operator-algebras",
- "updated": "2026-12-16",
+ "updated": "2026-12-17",
  "papers": [
+  {
+   "uid": "arxiv:2612.25065",
+   "title": "Tracial almost-normality for approximately spherical commuting operators",
+   "url": "https://arxiv.org/abs/2612.25065",
+   "authors": [
+    "Alexandru Chirvasitu"
+   ],
+   "label": "arXiv:2612.25065v1",
+   "primary_category": "math.FA",
+   "date": "2026-12-17",
+   "summary": {
+    "one_liner": "Quantitative L²-stability results showing that finite commuting operator tuples that are almost spherical (sum of a_i*a_i almost scalar) lie close to commuting normal tuples, in tracial W*-algebras and in matrix algebras with dimension-independent, Hyers-Ulam-type estimates.",
+    "plain": "The paper studies collections of matrices (or more general operators) that commute with each other and whose \"sum of squared sizes\" is nearly a constant multiple of the identity, a rough analogue of lying on a sphere. The author shows that such a collection can be replaced by a nearby collection that behaves nicely (commuting and normal), with the closeness measured in an averaged, size-based sense. The main quantitative bound is that the distance is controlled by the square root of a small \"spread\" number D, and in matrices the bound does not depend on the matrix dimension.",
+    "why": "Stability results of this kind, where approximate solutions of algebraic relations are close to exact ones with dimension-free bounds, are central to operator algebra and approximation theory. The result is stated as generalizing earlier work by Fraas and by the author, and the exactly spherical case in tracial von Neumann algebras; the text does not say what further applications it has.",
+    "background": "- Operators/matrices: linear maps (or grids of numbers) that can be multiplied; order matters in general.\n- Commuting: two operators commute if AB = BA; normal: A*A = AA*, a well-behaved class that includes self-adjoint and unitary operators.\n- Adjoint a*: the conjugate-transpose of a matrix.\n- Tracial W*-algebra / von Neumann algebra: a generalized matrix-like algebra with a trace (a way of averaging sizes) in place of ordinary counting of dimensions.\n- L²-closeness: distance measured by the average squared size of differences, normalized by the trace.\n- Numerical-range diameter: a measure of how spread out the values ⟨ξ, Tξ⟩ are over unit vectors; small means nearly scalar.\n- Hyers-Ulam stability: if an equation holds approximately, an exact solution exists nearby.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "We prove two results concerning the $L^2$-closeness of almost-spherical finite commuting operator tuples $(a_i)$ to commuting normal tuples $(b_i)$: (1) if $\\sum_{i=1}^m a_i^* a_i$ is almost-scalar in a tracial $W^*$-algebra in the sense that its numerical-range diameter $D$ is small, the $b_i$ can be chosen $\\sqrt{D}$-$L^2$-close to the $a_i$; and (2) in matrix algebras, the $L^2$-smallness of $\\sum_{i=1}^m a_i^* a_i-1$ entails $L^2$-closeness to commuting normal tuples with estimates independent of the matrix size, providing a Hilbert-Schmidt stability result of Hyers-Ulam type. (1), in particular, generalizes results of Fraas (exact spherical matrix tuples) and the author's (matrix ambient space), as well as the exactly spherical analogue in tracial von Neumann algebras available in the literature.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.24204",
+   "title": "Stable rank of $C^*$-algebras of real rank zero",
+   "url": "https://arxiv.org/abs/2612.24204",
+   "authors": [
+    "Qingnan An",
+    "Guihua Gong",
+    "Zhichao Liu"
+   ],
+   "label": "arXiv:2612.24204v1",
+   "primary_category": "math.OA",
+   "date": "2026-12-17",
+   "summary": {
+    "one_liner": "The paper constructs, for each integer n ≥ 2, a simple, separable, unital, stably finite C*-algebra that has real rank zero and stable rank n.",
+    "plain": "The paper is about a classification-style question in operator algebras, the mathematics of collections of bounded operators on a space. The authors build, for every whole number n of at least 2, a specific example of such an algebra with a prescribed \"stable rank\" (a measure of how many independent generators are needed to approximate invertible elements) while keeping other structural properties in place. The text summarized here is only the abstract, so the details of the construction are not available to judge.",
+    "why": "It settles existence: the stated result shows that every finite stable rank value from 2 upward occurs among simple, stably finite algebras of real rank zero. Its significance for wider mathematics is not described in the text, so I cannot say more about its reach.",
+    "background": "- C*-algebra: a closed algebra of bounded operators (generalizing matrices) with a notion of adjoint.\n- Simple: has no nontrivial two-sided ideals, i.e. no proper \"pieces\" that can be quotiented out.\n- Separable and unital: countable in a suitable sense, and containing an identity element.\n- Stably finite: a finiteness property about whether one-sided inverses are automatically two-sided, preserved when matrices are formed.\n- Real rank zero: every self-adjoint element can be approximated by ones with finite spectrum, a strong approximation property.\n- Stable rank: an invariant measuring how easily invertible-type elements can be approximated; the question is which values occur.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "For every positive integer $n\\geq 2$, we construct a simple, separable, unital, stably finite $C^*$-algebra of real rank zero and stable rank $n$.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.23100",
    "title": "Automatic maximality of subdiagonal algebras",
@@ -13,12 +57,12 @@
    "primary_category": "math.OA",
    "date": "2026-12-16",
    "summary": {
-    "one_liner": "The paper shows that every σ-weakly closed subdiagonal algebra in a von Neumann algebra, relative to a faithful normal conditional expectation, is automatically maximal.",
-    "plain": "This is a result about special collections of operators (mathematical objects acting on a space, like matrices but infinite-dimensional). The authors look at a certain kind of subcollection called a subdiagonal algebra, which sits inside a larger collection called a von Neumann algebra and is tied to it by a \"averaging\" map. They prove that these subcollections cannot be enlarged while staying in the same form, which is what \"maximal\" means here.",
-    "why": "The text gives only the main statement, so its wider significance is unclear from this excerpt. It is a structural fact about a well-studied class of operator algebras, and it may matter for later work on classifying such algebras, but the text does not say so.",
+    "ai": true,
     "background": "- Operator algebra: a collection of bounded linear operators on a Hilbert space closed under addition, multiplication and scaling.\n- von Neumann algebra: an operator algebra closed under a suitable topology (weak operator topology), often seen as the infinite-dimensional analogue of a matrix algebra.\n- σ-weakly closed: closed under limits in a particular weak topology.\n- Faithful normal conditional expectation: a projection-like map onto a smaller subalgebra that preserves positivity and the trace-like structure, and is faithful (loses no information) and normal (respects limits).\n- Subdiagonal algebra: a generalization of upper-triangular matrices inside a von Neumann algebra, defined through such an expectation.\n- Maximal: no strictly larger subdiagonal algebra of the same kind contains it.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The paper shows that every σ-weakly closed subdiagonal algebra in a von Neumann algebra, relative to a faithful normal conditional expectation, is automatically maximal.",
+    "plain": "This is a result about special collections of operators (mathematical objects acting on a space, like matrices but infinite-dimensional). The authors look at a certain kind of subcollection called a subdiagonal algebra, which sits inside a larger collection called a von Neumann algebra and is tied to it by a \"averaging\" map. They prove that these subcollections cannot be enlarged while staying in the same form, which is what \"maximal\" means here.",
+    "why": "The text gives only the main statement, so its wider significance is unclear from this excerpt. It is a structural fact about a well-studied class of operator algebras, and it may matter for later work on classifying such algebras, but the text does not say so."
    },
    "abstract": "Let $\\mathcal M$ be a von Neumann algebra and $\\mathfrak A$ a $\\sigma$-weakly closed subdiagonal algebra of $\\mathcal M$ with respect to a faithful normal conditional expectation $\\Phi$. We prove that $\\mathfrak A$ is automatically maximal.",
    "source": "arxiv"
@@ -34,12 +78,12 @@
    "primary_category": "math.OA",
    "date": "2026-12-16",
    "summary": {
-    "one_liner": "The paper studies how hyperreflexivity and complete hyperreflexivity behave under weak* closed spatial tensor products, proving stability results for abelian von Neumann algebras, injective von Neumann algebras, and dual operator algebras, and giving a counterexample on increasing unions.",
-    "plain": "The paper asks whether a mathematical structure that is \"rigid\" in a specific sense, called hyperreflexivity, survives when two such structures are combined by a tensor product, a standard way of building a larger object from two smaller ones. The authors show it does in several cases, such as when one piece is an abelian von Neumann algebra, and they give bounds on how the rigidity constant grows. They also build a sequence of such structures whose union fails to be hyperreflexive.",
-    "why": "The results clarify when a property of operator spaces is preserved under tensor products, which is a basic question for the structure theory of these spaces. The text does not say how the results connect to applications beyond this area, so any wider relevance is uncertain.",
+    "ai": true,
     "background": "- Operator algebras: algebras of bounded linear operators on a Hilbert space, here with a weak* topology.\n- von Neumann algebra: a closed operator algebra under the weak operator topology and closed under adjoints; abelian means commutative.\n- Operator space: a Banach space with a compatible family of matrix norms.\n- Reflexivity: an operator space is reflexive if it is determined by the maps (local operators) that preserve its invariant subspaces; hyperreflexivity is a quantitative version where the constant measures how far the distance to such maps can exceed the local distance.\n- Complete hyperreflexivity: the matrix-level version of hyperreflexivity.\n- Spatial tensor product: a way of combining two operator algebras on Hilbert spaces, then taking the weak* closure.\n- Injective von Neumann algebra: a von Neumann algebra with a particularly well-behaved tensor product structure.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The paper studies how hyperreflexivity and complete hyperreflexivity behave under weak* closed spatial tensor products, proving stability results for abelian von Neumann algebras, injective von Neumann algebras, and dual operator algebras, and giving a counterexample on increasing unions.",
+    "plain": "The paper asks whether a mathematical structure that is \"rigid\" in a specific sense, called hyperreflexivity, survives when two such structures are combined by a tensor product, a standard way of building a larger object from two smaller ones. The authors show it does in several cases, such as when one piece is an abelian von Neumann algebra, and they give bounds on how the rigidity constant grows. They also build a sequence of such structures whose union fails to be hyperreflexive.",
+    "why": "The results clarify when a property of operator spaces is preserved under tensor products, which is a basic question for the structure theory of these spaces. The text does not say how the results connect to applications beyond this area, so any wider relevance is uncertain."
    },
    "abstract": "We investigate the behaviour of hyperreflexivity and complete hyperreflexivity under the formation of weak* closed spatial tensor products. We show that the tensor product of an abelian von Neumann algebra M and a hyperreflexive operator space X is hyperreflexive, with hyperreflexivity constant at most k(X) + 4. In the case where M is a separably acting maximal abelian selfadjoint algebra and X is a separably acting dual operator algebra, we establish the converse implication. Furthermore, we prove that the tensor product of an injective von Neumann algebra and a completely hyperreflexive operator space is completely hyperreflexive, and obtain an estimate for its complete hyperreflexivity constant. Finally, we construct an increasing sequence of hyperreflexive dual operator algebras with uniformly bounded hyperreflexivity constants whose union has a non-hyperreflexive weak* closure.",
    "source": "arxiv"

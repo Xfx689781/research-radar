@@ -1,7 +1,53 @@
 {
  "slug": "pde",
- "updated": "2026-12-16",
+ "updated": "2026-12-17",
  "papers": [
+  {
+   "uid": "arxiv:2612.23343",
+   "title": "Amplitude equations for SPDEs driven by rough paths",
+   "url": "https://arxiv.org/abs/2612.23343",
+   "authors": [
+    "Hongjun Gao",
+    "David J. Pr\\\"{o}mel",
+    "Shiduo Qu"
+   ],
+   "label": "arXiv:2612.23343v1",
+   "primary_category": "math.AP",
+   "date": "2026-12-17",
+   "summary": {
+    "one_liner": "The paper derives a rough-path amplitude equation for stochastic PDEs near a stability transition driven by multiplicative fractional Brownian motion with Hurst parameter in (1/3, 1/2), and rigorously bounds the error of the resulting approximation using controlled rough paths.",
+    "plain": "The paper looks at equations that describe how a spatially extended system (such as a pattern-forming chemical or physical field) evolves when it is randomly jolted by noise, specifically at the moment it is about to change its stability. The authors reduce the full system to a simpler equation for the slowly varying size of the dominant pattern, using a mathematical tool for handling very rough random inputs. They then show, with error estimates, that solutions of the simpler equation approximate the original one.",
+    "why": "Reduced \"amplitude\" equations are a standard way to understand pattern formation near instabilities, and extending them to rough, noise-driven settings gives a rigorous footing for such reductions. The text does not discuss applications beyond the three example equations (stochastic Allen-Cahn, Swift-Hohenberg, and Cahn-Hilliard), so its wider impact is unclear from the abstract alone.",
+    "background": "- Stochastic PDE: a partial differential equation (describing change over space and time) with a random noise term.\n- Stability change / bifurcation: the point where a system's steady state stops being stable and new patterns can appear.\n- Amplitude equation: a simpler equation governing the size of the dominant pattern near that point.\n- Fractional Brownian motion: a random process, like jittery noise, whose roughness is set by the Hurst parameter H; smaller H means rougher paths. Here H is between 1/3 and 1/2.\n- Rough path theory: a framework for solving equations driven by paths too irregular for ordinary calculus.\n- Controlled rough path: a class of paths with a local expansion structure, used to measure solutions and errors.\n- Multiplicative noise: randomness whose strength depends on the state of the system.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "In this paper, we study a class of stochastic partial differential equations (SPDEs) near a change of stability, driven by multiplicative fractional Brownian motion with Hurst parameter $H\\in(1/3,1/2)$. With the help of rough path theory, we derive the amplitude equation driven by a rough path that describes the dominant dynamics and use its solution to construct an approximation to the original SPDE. We rigorously justify this approximation by establishing error estimates in the sense of controlled rough paths. We illustrate the results with stochastic Allen-Cahn, Swift-Hohenberg, and Cahn-Hilliard equations driven by nonlinear multiplicative noise.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.23654",
+   "title": "Regularity estimates for a class of parabolic mixed local/nonlocal operators and applications",
+   "url": "https://arxiv.org/abs/2612.23654",
+   "authors": [
+    "Jo\\~ao Vitor da Silva",
+    "Ritabrata Jana",
+    "Pedro Fellype Pontes"
+   ],
+   "label": "arXiv:2612.23654v1",
+   "primary_category": "math.AP",
+   "date": "2026-12-17",
+   "summary": {
+    "one_liner": "Establishes Schauder-type Hölder and Sobolev regularity, interior and boundary, for parabolic equations driven by a mixed local-nonlocal operator of order s in (0,1), with an application to growth at branching points of a two-phase Alt–Phillips problem.",
+    "plain": "This paper studies how smooth the solutions of a certain class of time-evolving equations are, when the rule governing change mixes purely local effects (which depend only on what is happening right next to a point) with long-range effects (which depend on distant points too). The authors show that, when the source terms are nice enough, the solutions are as smooth as one would hope, and they extend this to rougher inputs and to behavior near boundaries. They then use these results to describe how solutions grow near special \"branching\" points of a related free-boundary problem.",
+    "why": "Regularity results like these are the groundwork that other analysis relies on, since knowing a solution is smooth is needed before studying its shape or free boundaries. The text does not indicate applications beyond the two-phase Alt–Phillips problem it mentions, so the wider significance is uncertain from this abstract alone.",
+    "background": "- Parabolic equation: a PDE describing evolution over time, such as heat spreading.\n- Local vs. nonlocal operator: local terms depend only on nearby values (like ordinary diffusion); nonlocal terms integrate over distant values, as in anomalous or jump-type diffusion.\n- Fractional order s in (0,1): a parameter interpolating the strength of the nonlocal part; the paper treats different ranges of s separately.\n- Hölder continuity: a measure of how smooth a function is, controlled by an exponent.\n- Schauder estimate: a bound saying that solutions are at least as regular as the data, with constants controlled.\n- Sobolev estimate: a bound on derivatives in an averaged (integrated) sense.\n- Parabolic boundary: the part of a space-time domain where initial and side conditions are imposed.\n- Alt–Phillips problem: a free-boundary problem about minimizing an energy with a penalty; \"branching points\" are places where the free boundary meets itself in a singular way.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "We establish Schauder-type regularity for parabolic equations governed by a mixed local--nonlocal operator of fractional order $s\\in(0,1).$ For $1/2< s<1$, blow-up arguments yield spatial and temporal H\\\"older regularity for solutions with H\\\"older continuous data, together with an interior a priori Schauder estimate. The same method establishes continuity for merely bounded data. For some range of $s$, we derive higher-order Sobolev estimates for integrable data. For bounded weak solutions with bounded right-hand side, these estimates yield regularity up to the parabolic boundary. In the regime $0<s<1/2$, we also establish the interior and boundary regularity theory for H\\\"older continuous data. As an application, we establish improved growth estimates at interior branching points for a parabolic two-phase Alt--Phillips problem with mixed local and nonlocal diffusion.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.24927",
    "title": "Dispersion for the wave equation outside a general strictly convex obstacle in R^3 - with Dirichlet or Neumann boundary conditions",
@@ -13,12 +59,12 @@
    "primary_category": "math.AP",
    "date": "2026-12-16",
    "summary": {
-    "one_liner": "The paper proves frequency-localized dispersive (pointwise decay) estimates for the three-dimensional wave equation outside a smooth strictly convex obstacle, for Dirichlet boundary conditions, and a free-space dispersive estimate for Neumann boundary conditions, which yields global Strichartz estimates without loss for Neumann waves.",
-    "plain": "This is about how waves, such as sound or light, spread out after bouncing around a smooth, rounded object placed in space. Earlier work on this setting established some bounds on the waves' overall size but left open how fast the wave strength fades at a given point over time. The paper shows that this fading is controlled uniformly for all times, and that for one of the two standard boundary conditions (Neumann) the bounds become sharp enough to hold for all the usual pairs of exponents on a critical line.",
-    "why": "Decay and dispersion estimates are the basic tools for proving that nonlinear wave equations have well-behaved solutions, so these results matter to researchers in that area. The text does not indicate specific applications beyond this technical setting, so the wider significance is uncertain.",
+    "ai": true,
     "background": "- Wave equation: a PDE describing how waves propagate in space over time.\n- Obstacle problem: waves are studied in the region outside a fixed solid body, which they cannot enter.\n- Strictly convex: the obstacle is rounded everywhere, with no flat or concave parts.\n- Dirichlet and Neumann boundary conditions: two standard rules for what happens at the obstacle's surface (wave held at zero, or its normal slope held at zero).\n- Dispersive estimate: a bound showing that the wave's amplitude decays at a known rate as time grows.\n- Strichartz estimates: integrated size bounds on solutions in mixed space-time norms, parametrized by exponent pairs (p, q); the critical line 1/p + 1/q = 1/2 is a specific family of such pairs.\n- Frequency localization: restricting attention to waves of a chosen oscillation rate.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The paper proves frequency-localized dispersive (pointwise decay) estimates for the three-dimensional wave equation outside a smooth strictly convex obstacle, for Dirichlet boundary conditions, and a free-space dispersive estimate for Neumann boundary conditions, which yields global Strichartz estimates without loss for Neumann waves.",
+    "plain": "This is about how waves, such as sound or light, spread out after bouncing around a smooth, rounded object placed in space. Earlier work on this setting established some bounds on the waves' overall size but left open how fast the wave strength fades at a given point over time. The paper shows that this fading is controlled uniformly for all times, and that for one of the two standard boundary conditions (Neumann) the bounds become sharp enough to hold for all the usual pairs of exponents on a critical line.",
+    "why": "Decay and dispersion estimates are the basic tools for proving that nonlinear wave equations have well-behaved solutions, so these results matter to researchers in that area. The text does not indicate specific applications beyond this technical setting, so the wider significance is uncertain."
    },
    "abstract": "We consider the wave equation outside a smooth strictly convex obstacle in dimension three. The Strichartz estimates of Smith and Sogge for the Dirichlet problem left open the question of pointwise decay in this setting. We prove the frequency-localized estimate uniformly in the source and observation points and for all times. We also obtain the free-space dispersive estimate for the Neumann problem. For Neumann waves this yields global Strichartz estimates without loss, including all finite pairs on the critical line 1/p+1/q=1/2.",
    "source": "arxiv"
@@ -35,12 +81,12 @@
    "primary_category": "math.AP",
    "date": "2026-12-16",
    "summary": {
-    "one_liner": "The paper gives a self-contained, elementary derivation of the fundamental solution of the wave equation in every integer dimension, using spherical coordinates in Fourier space, exponential regularization, and the complex power function, with Huygens' principle explained through branching of z^((n-1)/2).",
-    "plain": "The wave equation describes how waves such as sound and light spread through space. This paper shows how to find its basic building-block solution (the response to a single sharp impulse) in any number of spatial dimensions, using only single-variable calculus rather than specialized functions or advanced theory. It also explains why waves in odd and even dimensions behave differently: sharp wavefronts in odd dimensions and lingering wakes in even ones.",
-    "why": "The text presents a more accessible route to a standard result, which may help teaching and make the link between dimension and wave behaviour easier to see. The abstract does not say whether the method extends beyond this case, so any wider significance is unclear.",
+    "ai": true,
     "background": "- Wave equation: a PDE describing how disturbances propagate through space and time.\n- Fundamental solution: the response of the equation to a single concentrated impulse (a Dirac delta, an idealized point burst); other solutions are built from it.\n- Huygens' principle: the idea that a wave from a point source leaves a sharp front behind it in some dimensions, while in others its effects linger as a wake.\n- Fourier space: rewriting a problem in terms of frequencies, where many calculations become simpler.\n- Spherical coordinates and the complex power function z^a, including how it branches when the exponent is not an integer.\n- Approximate identities: sequences of smooth functions that converge to the delta impulse in the limit.",
     "difficulty": "intermediate",
-    "ai": true
+    "one_liner": "The paper gives a self-contained, elementary derivation of the fundamental solution of the wave equation in every integer dimension, using spherical coordinates in Fourier space, exponential regularization, and the complex power function, with Huygens' principle explained through branching of z^((n-1)/2).",
+    "plain": "The wave equation describes how waves such as sound and light spread through space. This paper shows how to find its basic building-block solution (the response to a single sharp impulse) in any number of spatial dimensions, using only single-variable calculus rather than specialized functions or advanced theory. It also explains why waves in odd and even dimensions behave differently: sharp wavefronts in odd dimensions and lingering wakes in even ones.",
+    "why": "The text presents a more accessible route to a standard result, which may help teaching and make the link between dimension and wave behaviour easier to see. The abstract does not say whether the method extends beyond this case, so any wider significance is unclear."
    },
    "abstract": "We give an elementary, self-contained derivation of the fundamental solution for the wave equation in every integer dimension. The argument uses only single-variable calculus: spherical coordinates in Fourier space, exponential regularization, and the complex power function. Huygens' principle---sharp wavefronts in odd dimensions, wakes in even ones---is seen to arise from the single-valuedness or branching of $z^{(n-1)/2}$, because the exponent $(n-1)/2$ is an integer when $n$ is odd and a half-integer when $n$ is even (Figure~\\ref{fig:branch}). No Bessel functions, special-function identities, the theory of tempered distributions, or radial transform formulas are needed; the only limiting processes used are the classical approximate identities for the Dirac delta, and the passage to the limit is justified by explicit elementary estimates.",
    "source": "arxiv"

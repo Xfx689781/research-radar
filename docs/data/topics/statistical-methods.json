@@ -1,7 +1,53 @@
 {
  "slug": "statistical-methods",
- "updated": "2026-12-16",
+ "updated": "2026-12-17",
  "papers": [
+  {
+   "uid": "arxiv:2612.23215",
+   "title": "Preventing Calibration Bias From Item Launches Under Population Change",
+   "url": "https://arxiv.org/abs/2612.23215",
+   "authors": [
+    "Paul A. Jewsbury",
+    "Manqian Liao",
+    "Marco S. Chen",
+    "Steven W. Nydick"
+   ],
+   "label": "arXiv:2612.23215v1",
+   "primary_category": "stat.ME",
+   "date": "2026-12-17",
+   "summary": {
+    "one_liner": "In continuous testing, the paper shows that launching new items while the examinee population drifts over test dates biases item difficulty calibration even under a correctly specified IRT model, and that allowing the latent distribution to differ across time blocks between launches removes the bias.",
+    "plain": "Some testing programs add and retire test questions throughout the year, while the group of people taking the test gradually changes in skill. This paper shows that when a new question is introduced at a time when the test-taker population has shifted, its estimated difficulty can end up systematically wrong, even if the statistical model is otherwise correct. The authors report that the error builds up over repeated launches, and that modeling the population as changing across the periods between launches removes the bias in their simulations.",
+    "why": "Continuous testing is widely used, so biased question difficulty estimates would affect scores and comparisons over time. The paper's specific claim is that the bias comes from ignoring test date, and that accounting for it fixes the problem; the text supports this with simulations, including one based on an operational score trajectory, but the scope beyond those simulations is not stated.",
+    "background": "- Item response theory (IRT): a family of statistical models that estimate both how hard each test question is and how skilled each test-taker is.\n- Calibration: estimating the difficulty parameters of questions from response data.\n- Anchor items: questions already calibrated and kept in use, used to link new estimates to an existing scale.\n- Anchor reliability: how well the anchor items measure the trait; the paper's bias formula scales with one minus this value.\n- Missing at random vs. non-ignorable missingness: data are missing at random given test date, but a model that leaves out test date will treat that missingness as non-ignorable and get biased results.\n- Latent distribution: the underlying distribution of skill in the population, which here shifts with test date.\n- Item parameter drift: a gradual change in an item's estimated parameters over time that is not real, here caused by unmodeled population change.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "In continuous testing programs, items are launched and retired throughout the year while the proficiency distribution changes with test date. We show that this combination can bias item calibration even when the item response model is correctly specified. The missing data created by a launch are missing at random given test date but non-ignorable for calibration models that omit it. A launched item's difficulty is biased by the unmodeled population shift times one minus the anchor reliability, and over repeated launches the bias accumulates until population change appears entirely as item parameter drift. Allowing the latent distribution to differ across time blocks bounded by launches removes the bias. Simulations, including one based on an operational score trajectory, support these results.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.23373",
+   "title": "Bayesian Nonparametric Modeling of Solid Cancer Mortality Among Atomic Bomb Survivors",
+   "url": "https://arxiv.org/abs/2612.23373",
+   "authors": [
+    "A. M. Decker",
+    "R. S. Kemp"
+   ],
+   "label": "arXiv:2612.23373v1",
+   "primary_category": "physics.soc-ph",
+   "date": "2026-12-17",
+   "summary": {
+    "one_liner": "Re-examines the linear no-threshold model of radiation-linked solid cancer mortality in the Life Span Study of atomic bomb survivors, using Bayesian nonparametric methods such as Bayesian Additive Regression Trees and 20-fold cross-validation with PSIS-LOO scoring.",
+    "plain": "This paper looks again at how radiation dose relates to the risk of dying from solid cancers, using health records of atomic bomb survivors from Hiroshima and Nagasaki followed from 1950 to 2003. The authors compared the simple straight-line dose-response shape used in an earlier official report against more flexible statistical models. They found that a straight-line dose response combined with flexible effects for factors like age was the best of the models they tested, though only slightly better and with considerable uncertainty.",
+    "why": "Dose-response shapes at low radiation levels feed directly into radiation protection standards, so checking the straight-line assumption matters for policy. The text says the results are consistent with keeping a linear dose response, but the advantage over alternatives is small and uncertain, so it should be read as supporting rather than settling the question.",
+    "background": "- Life Span Study (LSS): a long-running health follow-up of atomic bomb survivors and a comparison group, used to estimate radiation risks.\n- Excess relative risk: how much more likely a cancer death is in exposed people compared with unexposed people.\n- Linear no-threshold model: assumes risk rises in proportion to dose, with no safe dose level.\n- Bayesian methods: statistical approaches that combine prior assumptions with data and express uncertainty as probability distributions; Markov chain Monte Carlo is a common way to compute them.\n- Nonparametric models (e.g., Bayesian Additive Regression Trees): let the data determine the shape of a relationship rather than fixing a formula in advance.\n- Cross-validation and PSIS-LOO: ways of testing how well a model predicts data it was not fitted on.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Using data from the Life Span Study (1950--2003) of survivors of the atomic bombings of Hiroshima and Nagasaki, we revisit the linear no-threshold model of the excess relative risk of solid cancer death from radiation exposure using a range of parametric and nonparametric Bayesian Markov chain Monte Carlo techniques. Specifically, we evaluate flexible dose-response relationships and flexible effect-modifier relationships using Bayesian Additive Regression Trees and compare our results with the functional forms used by Ozasa et al. in the Life Span Study's Report 14. A linear dose response with nonparametric effect modifiers is the best-performing model based on out-of-sample predictive performance in a 20-fold cross-validation scheme and as measured by the PSIS-LOO metric, though it is only a small improvement with high uncertainty. These results are consistent with the use of a linear dose response for radiation protection standards and demonstrate the possibility of better predicting how individual-level characteristics like age at exposure and attained age affect health outcomes. The code used to produce these analyses is available at https://github.com/amdecker/dose-response-modeling.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.24862",
    "title": "A Convolutional Framework for Outlier-Resistant Time Series Distance Measures",
@@ -16,12 +62,12 @@
    "primary_category": "stat.OT",
    "date": "2026-12-16",
    "summary": {
-    "one_liner": "The paper proposes the Convolutional Proximity Framework, which builds time series distance measures by sliding a lag-dependent kernel along the diagonal of the cross-comparison matrix, and instantiates it as the Kernel Attraction Distance (KAD) to resist transient outliers.",
-    "plain": "Comparing two recorded signals, such as sensor readings, is thrown off when a brief glitch or transmission error appears in one of them. The paper proposes a new way to measure how different two series are, which judges each moment by the agreement of its nearby neighbourhood rather than a single point. On 128 benchmark datasets, the authors report that their variant (KAD) was more resistant to a single outlier than the standard lock-step and elastic measures they tested, and kept its classification accuracy when up to 20% of each test series was contaminated, while DTW lost 39%.",
-    "why": "Robustness to brief faults matters for any field that compares sensor or signal recordings, so the approach may be of practical interest. The text reports that KAD's clean accuracy stayed below that of elastic measures and that threshold-based measures were more resistant at the distance level, so the gains are specific and not universal; the wider impact is not established here.",
+    "ai": true,
     "background": "- Time series: measurements recorded in order over time, such as sensor readings.\n- Distance measure: a rule that gives a number for how different two series are.\n- Lock-step measures (e.g. Euclidean, Manhattan): compare the two series point by point at the same time index.\n- Elastic measures (e.g. Dynamic Time Warping): stretch or shift one series to align it with the other before comparing.\n- Outlier: a value far from the rest, here a brief fault or error.\n- Kernel/window: a small weighting pattern slid over neighbouring time points so each point is judged with its neighbours.\n- Nearest-neighbour classification: labelling a series by the label of the most similar series in a reference set; accuracy measures how often this is right.\n- UCR datasets: a standard public collection of benchmark time series datasets.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The paper proposes the Convolutional Proximity Framework, which builds time series distance measures by sliding a lag-dependent kernel along the diagonal of the cross-comparison matrix, and instantiates it as the Kernel Attraction Distance (KAD) to resist transient outliers.",
+    "plain": "Comparing two recorded signals, such as sensor readings, is thrown off when a brief glitch or transmission error appears in one of them. The paper proposes a new way to measure how different two series are, which judges each moment by the agreement of its nearby neighbourhood rather than a single point. On 128 benchmark datasets, the authors report that their variant (KAD) was more resistant to a single outlier than the standard lock-step and elastic measures they tested, and kept its classification accuracy when up to 20% of each test series was contaminated, while DTW lost 39%.",
+    "why": "Robustness to brief faults matters for any field that compares sensor or signal recordings, so the approach may be of practical interest. The text reports that KAD's clean accuracy stayed below that of elastic measures and that threshold-based measures were more resistant at the distance level, so the gains are specific and not universal; the wider impact is not established here."
    },
    "abstract": "Transient outliers, such as sensor faults or transmission errors, can distort the distance between two time series out of proportion to their duration. Lock-step measures such as the Euclidean distance magnify every such discrepancy, while elastic measures such as Dynamic Time Warping (DTW) may absorb it by aligning unrelated segments. We propose the Convolutional Proximity Framework (CPF), which slides a lag-dependent kernel along the main diagonal of the cross-comparison matrix between two series, scoring each time index by the agreement of its temporal neighbourhood rather than by a single pointwise comparison or alignment. We state when measures built on CPF are valid, symmetric dissimilarities, show that they are computable in time linear in the series length, and handle missing data without imputation. We instantiate CPF as the Kernel Attraction Distance (KAD), which recovers the Euclidean and Manhattan distances as its zero-window case, and prove that it attenuates an isolated spike by a factor of order of the window size. On all 128 UCR datasets, against eight measures and two smoothing baselines, the absolute-base KAD was more resistant than every lock-step and elastic measure: its distance grew with a single outlier at a third of the Manhattan distance's rate, and its nearest-neighbour classification accuracy did not fall with up to 20% of each test series contaminated, whereas DTW lost 39%. Threshold-based measures were more resistant at the distance level, smoothing with a moving median resisted isolated outliers but not in classification, and KAD's clean accuracy stayed below that of elastic measures.",
    "source": "arxiv"
@@ -38,12 +84,12 @@
    "primary_category": "econ.EM",
    "date": "2026-12-16",
    "summary": {
-    "one_liner": "The paper develops CUSUM-based tests of whether several time series share the same break dates, using a projection-based test and residual-based tests, with asymptotic null distributions that account for estimated break dates and parameters.",
-    "plain": "The paper asks whether a group of related data series, such as prices in different categories, all change at the same moments, as many standard models assume. It proposes statistical tests that check this assumption, including tests that combine the series to cancel out shared breaks and tests that remove the estimated breaks directly. The authors also apply the tests to disaggregated US inflation data and report that the adequacy of the common-break assumption varies across series, even after allowing for multiple breaks.",
-    "why": "Assuming that all series break at once can make change detection more powerful, so checking that assumption matters for anyone using such models on economic data. The text reports local power results and simulations, but its broader significance beyond these settings is not something it establishes.",
+    "ai": true,
     "background": "- Structural break (changepoint): a moment when the average or behaviour of a time series shifts permanently or temporarily.\n- Multivariate time series: several related series observed over the same time periods.\n- CUSUM (cumulative sum) statistic: a running total of deviations from the average, used to detect whether something has changed.\n- Projection / linear combinations: weighted averages of several series, chosen so that shared shifts cancel out.\n- Residuals: what remains of the data after a fitted model's predicted pattern is subtracted.\n- Asymptotic null distribution: the approximate distribution of a test statistic in large samples when the assumption holds, used to set critical values.\n- Local power: how well a test detects departures that are small and shrink toward the null as the sample grows.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The paper develops CUSUM-based tests of whether several time series share the same break dates, using a projection-based test and residual-based tests, with asymptotic null distributions that account for estimated break dates and parameters.",
+    "plain": "The paper asks whether a group of related data series, such as prices in different categories, all change at the same moments, as many standard models assume. It proposes statistical tests that check this assumption, including tests that combine the series to cancel out shared breaks and tests that remove the estimated breaks directly. The authors also apply the tests to disaggregated US inflation data and report that the adequacy of the common-break assumption varies across series, even after allowing for multiple breaks.",
+    "why": "Assuming that all series break at once can make change detection more powerful, so checking that assumption matters for anyone using such models on economic data. The text reports local power results and simulations, but its broader significance beyond these settings is not something it establishes."
    },
    "abstract": "We develop CUSUM tests for assessing the adequacy of common-break models for multivariate time series. Multivariate changepoint procedures can detect breaks with greater power and estimate their locations more precisely than separate univariate analyses, but assume that breaks occur at the same time across series. We propose tests of this assumption with power against a broad range of alternatives, including different break dates, temporary shifts and smooth changes. One approach treats common breaks as a common feature and uses linear combinations of the data to eliminate them. Maximizing the standardized CUSUM statistic over these linear combinations leads to a projection-based test. We also develop residual-based tests that remove the estimated common breaks directly. The tests extend to multivariate regression models with stable slope coefficients and multiple common intercept breaks. We derive asymptotic null distributions that account for estimation of the common break dates and model parameters and allow critical values to be tabulated. Local power analysis shows that projection can improve power by reducing dimension, but has no local power against additional changes in the common-break direction, which the residual tests can detect. We examine finite-sample performance through Monte Carlo simulations. An application to disaggregated US inflation reveals heterogeneity in the adequacy of common-break specifications, even when allowing for multiple breaks.",
    "source": "arxiv"

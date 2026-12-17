@@ -1,7 +1,56 @@
 {
  "slug": "security-cryptography",
- "updated": "2026-12-16",
+ "updated": "2026-12-17",
  "papers": [
+  {
+   "uid": "arxiv:2612.23339",
+   "title": "Scalable Runtime Safety Enforcement for Tool-Using LLM Agents via Learned Safety Games",
+   "url": "https://arxiv.org/abs/2612.23339",
+   "authors": [
+    "Ruiyang Xu",
+    "Shimeng Dai",
+    "Xinyu Qiu",
+    "Chuhong Xu",
+    "Bo Su",
+    "Ziyao Chen"
+   ],
+   "label": "arXiv:2612.23339v1",
+   "primary_category": "cs.CR",
+   "date": "2026-12-17",
+   "summary": {
+    "one_liner": "A learned runtime \"shield\" that treats each tool call of an LLM agent as a move in a two-player safety game, trained by self-play and guided tree search, to block prompt-injection-driven harmful actions while staying fast at inference.",
+    "plain": "AI assistants that can take actions through software tools, such as sending messages or running commands, can be tricked by hidden instructions planted in their input (prompt injection). This paper proposes a monitor that sits between the agent and its tools and decides whether each requested action should be allowed or stopped. The authors report that on the AgentDojo benchmark with a live open-weight model, the monitor cut attack success from 24.2% to 0.0% on attacks like those it was trained on.",
+    "why": "Safe execution of actions is a practical concern as agents gain access to real software systems, and the paper reports that its approach stays fast per decision where exact checking becomes too slow. The reported results are limited to one benchmark, a set of controlled experiments, and tested seeds, and the text notes a trade-off with benign task performance, so its wider usefulness is still to be shown.",
+    "background": "- LLM agent: a language model that calls external tools (email, files, web) to carry out tasks.\n- Prompt injection: malicious text hidden in data the agent reads, which tries to make it take harmful actions.\n- Runtime shielding: a guard that checks each action as it happens and blocks unsafe ones.\n- Model checking: exhaustively verifying all possible system states; it becomes infeasible as the state count explodes.\n- Two-player safety game: a framework where the agent and an adversarial or environment player make moves, and the shield tries to keep the system in safe states.\n- Self-play and Monte Carlo tree search: training methods where the system improves by playing against itself and simulating likely futures.\n- Reinforcement learning baseline: a trial-and-error learning method used here for comparison.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Tool-using large language model (LLM) agents increasingly operate as stateful software systems, making safe execution of external actions a key reliability concern. Prompt-injection attacks can induce harmful tool calls, while runtime defenses based on exact model checking face state-space explosion. We propose a scalable runtime shielding framework that formulates tool-call enforcement as a two-player safety game and learns intervention strategies through self-play and policy/value-guided Monte Carlo tree search. On AgentDojo with a live open-weight LLM agent, our shield reduces in-distribution attack success from 24.2% to 0.0%, with protection comparable to a probabilistic-monitoring baseline and more stable results than model-free reinforcement learning in the tested seeds. In controlled scaling experiments, exact graph analysis exceeds a preset 60-second budget beyond six million reachable states; learned-shield inference remains around 230 us per decision, excluding training and other deployment overhead. We further show that specification-free safety policies generalize to unseen attacks, with domain-dependent trade-offs between protection and benign task utility. These results demonstrate a practical approach to scalable runtime monitoring and enforcement for autonomous, tool-using software systems.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.24596",
+   "title": "ZK-HMC: Certifying Sequential Circuit Safety in Zero Knowledge",
+   "url": "https://arxiv.org/abs/2612.24596",
+   "authors": [
+    "Sirui Shen",
+    "Emily Yu",
+    "Chenglu Jin"
+   ],
+   "label": "arXiv:2612.24596v1",
+   "primary_category": "cs.CR",
+   "date": "2026-12-17",
+   "summary": {
+    "one_liner": "ZK-HMC is a zero-knowledge framework that lets a prover certify the unbounded safety of a sequential hardware circuit, via public invariants checked against a committed private transition relation, with a hierarchical ZK-ROM, a ZK-Sim satisfiability protocol, and a VOLE-based refutation proof optimization.",
+    "plain": "Chip designers sometimes need to prove that a circuit with memory (a design whose behavior depends on its current state) will never reach a bad state, without handing over the circuit's blueprint. This paper proposes ZK-HMC, a method for doing that: the designer proves safety using a publicly checkable invariant while the internal logic stays hidden. The authors report that they implemented it and tested it on selected HWMCC'25 benchmark circuits, with the largest having 43,270 AND gates.",
+    "why": "Hardware is often proprietary, so a way to verify it without disclosure could matter for chip sourcing and IP sharing. The text only reports feasibility on selected benchmarks, so its practical reach beyond those cases is not established.",
+    "background": "- Zero-knowledge proof: a method to prove a statement is true without revealing why it is true (here, the hidden circuit).\n- Sequential circuit: hardware whose outputs depend on stored state over time, not just current inputs.\n- Model checking: automatically checking whether a system can ever reach a bad state; \"unbounded\" means for all time, not just a fixed number of steps.\n- Invariant: a property that holds initially and is preserved by every step, which together imply safety.\n- UNSAT obligation: a logical check that no counterexample exists; the three checks cover start state, preservation of the invariant, and absence of bad states.\n- AND gate: the basic logic gate used to measure circuit size.\n- VOLE: vector oblivious linear evaluation, a cryptographic primitive used to build the proofs.\n- HWMCC: the Hardware Model Checking Competition, which supplies standard benchmark circuits.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Sequential model checking provides unbounded safety guarantees for stateful hardware, yet existing privacy-preserving hardware verification frameworks do not support such guarantees for gate-level design. In this paper, we present ZK-HMC, a privacy-preserving framework for certifying the unbounded safety of sequential circuits without revealing their proprietary transition logic. Building on secret-formula property checking, our framework extends zero-knowledge hardware verification from combinational equivalence checking to sequential model checking. ZK-HMC establishes safety by verifying public invariants against the committed private transition relation. Specifically, the protocol validates the invariant certificate by checking three UNSAT obligations corresponding to initialization, inductiveness, and safety. Turning this formulation into a complete privacy-preserving verification framework requires addressing three key challenges: binding witness circuits to the committed design, providing additional functional assurance, and reducing the cost of zero-knowledge refutation checking. We first propose a hierarchical zero-knowledge read-only memory (ZK-ROM) that binds refutations over reduced witness circuits to the complete committed design. For additional functional assurance, we develop ZK-Sim, a zero-knowledge satisfiability-checking protocol that supports simulation of the same committed circuit under multiple verifier-selected inputs. Finally, to improve efficiency, we optimize the VOLE-based zero-knowledge refutation proof by reducing private ZK-ROM reads from three to two per resolution step, lowering the commitment and memory-consistency checking overhead. We implement ZK-HMC and evaluate it on selected HWMCC'25 benchmarks. The results demonstrate the feasibility of ZK-HMC on sequential hardware designs, including circuits with up to 43,270 AND gates.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.23651",
    "title": "DP-Prefix: Differentially Private Prefix Cache Sharing on LLM Serving Systems",
@@ -14,12 +63,12 @@
    "primary_category": "cs.CR",
    "date": "2026-12-16",
    "summary": {
-    "one_liner": "DP-Prefix applies sparse-histogram differential privacy to the admission policy of a shared LLM prefix (KV) cache, aiming to block cross-user timing side channels while keeping most of the cache reuse benefit.",
-    "plain": "Chatbot servers save work by reusing stored results from earlier requests that start with the same text. But if users share that stored memory, a user can tell from response speed whether someone else recently asked something similar, which leaks information. This paper proposes a way to decide what gets stored and reused so that any one person's request has a provable, limited effect on what others can detect.",
-    "why": "Shared caching is a common way to cut the cost of running large language models, so the privacy trade-off matters for real services. The paper's claims are reported as measured speedups and retained cache hits on published traces, and it says the privacy guarantee holds even against an attacker who sees the exact cache state; I have not checked how these results would hold outside the paper's setup.",
+    "ai": true,
     "background": "- Prefix caching: storing the computed internal state (key-value cache) for a text prefix so later requests starting with the same text skip recomputation.\n- Time-to-first-token (TTFT): how long a user waits before the first word of a reply appears; cache hits make it shorter.\n- Timing side channel: an attacker infers private data from how long operations take, not from the data itself.\n- Differential privacy: a formal guarantee that the output reveals only a bounded amount about any single person's data; epsilon is the privacy budget (smaller is stronger), delta is a small allowed failure probability.\n- Sparse histogram mechanism: a differentially private way to release counts over many possible categories, where most counts are zero, by adding noise and suppressing small ones.\n- Cache admission: the rule deciding which new items are allowed into the cache.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "DP-Prefix applies sparse-histogram differential privacy to the admission policy of a shared LLM prefix (KV) cache, aiming to block cross-user timing side channels while keeping most of the cache reuse benefit.",
+    "plain": "Chatbot servers save work by reusing stored results from earlier requests that start with the same text. But if users share that stored memory, a user can tell from response speed whether someone else recently asked something similar, which leaks information. This paper proposes a way to decide what gets stored and reused so that any one person's request has a provable, limited effect on what others can detect.",
+    "why": "Shared caching is a common way to cut the cost of running large language models, so the privacy trade-off matters for real services. The paper's claims are reported as measured speedups and retained cache hits on published traces, and it says the privacy guarantee holds even against an attacker who sees the exact cache state; I have not checked how these results would hold outside the paper's setup."
    },
    "abstract": "Prefix caching allows large language model (LLM) serving systems to reuse key-value (KV) states computed for previous queries, reducing redundant prefill computation. When the prefix cache is shared across users, however, timing differences caused by cache hits can leak information about one user's query to another. Existing defenses either isolate users, forfeiting cross-user reuse, or rely on heuristics without formal privacy guarantees. We present DP-Prefix, a differentially private admission mechanism for shared prefix caches. DP-Prefix builds on sparse histogram mechanisms to bound the information of any individual query or user being leaked through the shared cache state, providing formal query- or user-level differential privacy guarantees. To improve utility under the noisy and limited signals exposed by the admission mechanism, DP-Prefix introduces several optimizations to prefix-cache management. Compared with isolating queries or users (private but inefficient), DP-Prefix improves cache utilization and reduces time-to-first-token (TTFT) by up to $31.61\\times$, even under a strong privacy setting of $\\varepsilon=1$ and $\\delta=N^{-1.1}$ for $N$ queries. Compared with unrestricted prefix sharing (efficient but not private), DP-Prefix keeps, on average, 78% of the cache hits that unrestricted sharing achieves on published traces while providing formal privacy guarantees. We further show that even an attacker with exact knowledge of the prefix-cache state cannot infer private information beyond what is permitted by the differential privacy guarantee.",
    "source": "arxiv"
@@ -35,12 +84,12 @@
    "primary_category": "cs.CR",
    "date": "2026-12-16",
    "summary": {
-    "one_liner": "ShadowNet is a streaming framework that generates synthetic temporal interaction networks under event-level differential privacy, using a private learner that keeps fading-memory statistics and a public generator that works only on those statistics.",
-    "plain": "Many real datasets, such as online messages or bank transfers, arrive as a never-ending stream of timestamped events, and releasing them directly can expose individuals. This paper proposes a way to continuously publish fake-but-realistic versions of such a stream, with a formal privacy guarantee that holds no matter how long the stream runs. The authors report that it keeps basic structural and timing patterns on networks with up to 646 million interactions, at high speed, while some competing methods could not scale.",
-    "why": "Continual private release of streaming data is a practical problem for analytics teams, and the claim that the privacy bound does not grow with stream length is the main technical point. The text gives only a summary of evaluation, so how far the results generalise to other data is unclear.",
+    "ai": true,
     "background": "Differential privacy: a mathematical guarantee that the output of an algorithm changes only slightly whether or not any single individual's record is included. Event-level privacy protects individual events rather than whole users. Temporal network: a graph whose edges (interactions) carry timestamps. Streaming / continual release: publishing results repeatedly as data arrives, so privacy must hold for every prefix of the output. Fading memory: older events count less over time, via decay. Post-processing: any computation on already-private outputs keeps the privacy guarantee, which is why the generator can be public. Synthetic data generator: a model that produces artificial data resembling the real data.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "ShadowNet is a streaming framework that generates synthetic temporal interaction networks under event-level differential privacy, using a private learner that keeps fading-memory statistics and a public generator that works only on those statistics.",
+    "plain": "Many real datasets, such as online messages or bank transfers, arrive as a never-ending stream of timestamped events, and releasing them directly can expose individuals. This paper proposes a way to continuously publish fake-but-realistic versions of such a stream, with a formal privacy guarantee that holds no matter how long the stream runs. The authors report that it keeps basic structural and timing patterns on networks with up to 646 million interactions, at high speed, while some competing methods could not scale.",
+    "why": "Continual private release of streaming data is a practical problem for analytics teams, and the claim that the privacy bound does not grow with stream length is the main technical point. The text gives only a summary of evaluation, so how far the results generalise to other data is unclear."
    },
    "abstract": "Temporal interaction networks in domains like online communication and financial transactions often arrive as unbounded streams of time-stamped events. While real-time access is critical for analytics, releasing raw streams raises privacy concerns. A common workaround is to use data-driven temporal network generators to produce synthetic streams as surrogates. However, existing temporal network generators typically require offline training and offer no formal privacy guarantees for continual release. In this work, we present ShadowNet, a streaming framework for differentially private temporal network generation. ShadowNet decouples privacy from synthesis: a private learner maintains fading-memory statistics, while a public generator produces synthetic streams via post-processing. Joint accounting for decayed activity, event volume, and first appearances yields a horizon-independent event-level differential privacy guarantee: every finite release prefix satisfies the same bound with a fixed noise scale, which also implies privacy of the full countably infinite transcript. Evaluation on networks with up to 646M interactions shows ShadowNet preserves first-order structural and temporal properties with high throughput under strict privacy guarantees, where several baselines fail to scale.",
    "source": "arxiv"

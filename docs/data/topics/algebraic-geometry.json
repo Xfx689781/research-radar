@@ -1,7 +1,49 @@
 {
  "slug": "algebraic-geometry",
- "updated": "2026-12-16",
+ "updated": "2026-12-17",
  "papers": [
+  {
+   "uid": "arxiv:2612.24910",
+   "title": "Virasoro constraints in orbifold Gromov--Witten theory",
+   "url": "https://arxiv.org/abs/2612.24910",
+   "authors": [
+    "Hsian-Hua Tseng"
+   ],
+   "label": "arXiv:2612.24910v1",
+   "primary_category": "math.AG",
+   "date": "2026-12-17",
+   "summary": {
+    "one_liner": "The paper proposes a proof of Virasoro constraints for orbifold (stacky) Gromov–Witten invariants of smooth proper Deligne–Mumford stacks with projective coarse moduli space, using residues of a section of a twisted tangent complex.",
+    "plain": "This work is about counting curves drawn on geometric shapes that have controlled \"orbifold\" singularities, a setting where the counts are packaged into generating functions. The authors propose a proof that these counts obey a family of equations called Virasoro constraints, which come from symmetry ideas in physics. Their method moves one marked point on a curve and reads off the resulting changes from residues, which are local contributions extracted from a mathematical object.",
+    "why": "Virasoro constraints tie together enumerative invariants across genera and insertions, so a proof extending them to orbifold settings would extend a known structure to a broader class of spaces. The text is a short abstract, so I cannot judge how complete or convincing the proof is, and it is a proposal rather than an established result.",
+    "background": "- Gromov–Witten invariants: numbers that count curves of a given type inside a geometric space, organised by genus (number of holes) and marked points.\n- Deligne–Mumford stack: a generalisation of a space that allows symmetric \"orbifold\" points with extra local symmetry.\n- Virasoro constraints: a family of differential equations on the generating function of these counts, inspired by conformal field theory in physics.\n- Coarse moduli space: the ordinary space obtained by forgetting the extra stacky symmetry.\n- Tangent complex and residues: a tangent-type object whose local contributions (residues) are summed to produce the formulas.\n- Hodge grading and age: invariants of the orbifold's symmetry data that enter the correction terms.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "We propose a proof of the Virasoro constraints for a smooth proper Deligne--Mumford stack with projective coarse moduli space. Moving a nonstacky marking on the source of a stable map gives a section of a twisted tangent complex. Its residues on tails and bridges give the changes of insertions and the nodal invariants, respectively. We explain how the Hodge grading and the age enter the formula and compute the genus one constant independently by Riemann--Roch on inertia.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.23333",
+   "title": "Invariant subvarieties, reflection groups, and non-abelian Hodge theory",
+   "url": "https://arxiv.org/abs/2612.23333",
+   "authors": [
+    "Yeuk Hay Joshua Lam"
+   ],
+   "label": "arXiv:2612.23333v1",
+   "primary_category": "math.AG",
+   "date": "2026-12-17",
+   "summary": {
+    "one_liner": "The paper constructs two new GL_2^+(R)-invariant subvarieties of strata of abelian differentials, tied to the reflection groups W(F_4) and W(H_3), yielding a totally geodesic algebraic surface (the Desboves locus) in M_{3,4} with new Teichmüller curves and conjectural links to non-abelian Hodge theory.",
+    "plain": "The paper studies special families of geometric shapes, namely Riemann surfaces, that are closed under a natural continuous deformation. It builds two new such families and combines them into a two-dimensional surface, called the Desboves locus, whose points have a rigid, symmetric structure. The authors also find a hexagonal billiard table linked to this surface and conjecture that these families reflect hidden structure in a related \"character variety\" from non-abelian Hodge theory, supported by numerical evidence.",
+    "why": "The construction gives new explicit Teichmüller curves and a family of surfaces that are totally geodesic in the Weil–Petersson metric without coming from a covering construction, which the authors say would be unusual. The link to non-abelian Hodge theory is a conjecture supported by numerical evidence, not a proven result, so its significance depends on whether those conjectures are later established.</ml:parameter>\n<parameter name=\"background\">- Abelian differentials: holomorphic one-forms on Riemann surfaces, grouped into strata by the orders of their zeros.\n- Teichmüller space and moduli space M_{g,n}: the space of shapes of marked Riemann surfaces, and its quotient by relabeling.\n- GL_2^+(R)-action: a continuous action that deforms flat-surface structures; invariant subvarieties are closed under it.\n- Teichmüller curves: curves in moduli space that are isometrically embedded for the Teichmüller metric; they often arise from billiard tables in polygons.\n- Totally geodesic: a subspace that contains geodesics of the ambient metric whenever it contains their endpoints.\n- Reflection groups W(F_4), W(H_3): finite symmetry groups of geometric figures (in four and three dimensions), used here as organizing data.\n- Character variety and non-abelian Hodge theory: a space of representations of a group into matrices, linked to complex geometry; \"motivic\" and \"Hodge cycles\" are the algebraic-geometry tools for detecting special subvarieties.\n- Weil–Petersson metric: a natural Kähler metric on moduli space.",
+    "background": "",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "We construct two new invariant subvarieties for the $\\mathrm{GL}_2^+(\\mathbb{R})$-action on strata of abelian differentials, which are related to the reflection groups $W(F_4)$ and $W(H_3)$ respectively. As a result, we obtain an algebraic surface, which we call the \\emph{Desboves locus}, inside $\\mathscr M_{3, 4}$ which is totally geodesic for the Teichm\\\"uller metric, contains a dense set of new primitive Teichm\\\"uller curves, and whose universal cover is not isomorphic to any Teichm\\\"uller space; it is analogous to the flex locus in $\\mathscr M_{1,3}$ discovered by McMullen--Mukamel--Wright, which is related to the reflection group $W(G_2)$. The $H_3$ invariant subvariety is conjecturally the one found experimentally by Delecroix--R\\\"uth. In the Desboves case, we find a hexagonal polygonal billiard tables with optimal dynamics, and we show that it is the unique billiard giving rise to a Teichm\\\"uller curve in this invariant subvariety. Using this billiard, we find a new series of explicit Teichm\\\"uller curves. Our motivations come from non-abelian Hodge theory. Indeed, we conjecture that the flex and Desboves loci are loci where the character variety contains extra \\emph{motivic subvarieties}, or, more concretely, extra \\emph{non-abelian Hodge cycles}. This has consequences on the bi-algebraicity and the Weil--Petersson geometry of the flex and Desboves loci: for example, the flex and Desboves loci are conjecturally the first Weil--Petersson totally geodesic subvarieties which do not come from a covering construction. We provide numerical evidence for these conjectures. We speculate that the flex and Desboves loci, along with their many remarkable properties, fit into a general class of invariant subvarieties. Finally, we state several conjectures on general non-abelian Hodge cycles.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.24393",
    "title": "The elliptic Hall algebra and quarter turns on compactified Jacobians",
@@ -13,12 +55,12 @@
    "primary_category": "math.AG",
    "date": "2026-12-16",
    "summary": {
-    "one_liner": "The paper proposes a precise link between a Fourier–Mukai autoequivalence (built from Arinkin's sheaf) on the derived category of relative compactified Jacobians and a 90-degree rotation automorphism of the elliptic Hall algebra, and conjecturally realizes the algebra via categorical operators, proved over the smooth-curve locus.",
-    "plain": "This paper is about two kinds of symmetry that appear in advanced algebra and geometry, and how they should be related. The authors propose a precise statement connecting a symmetry of geometric objects built from curves (their compactified Jacobians) with a symmetry of an algebraic structure called the elliptic Hall algebra. They define operators that they conjecture give a categorical action of that algebra, and they prove the statements over the part of the setting where the curves are smooth.",
-    "why": "The text presents this as a conjectural framework with a proof only in the smooth case, so its broader consequences are not established here. It is of interest to researchers working on links between algebraic geometry, representation theory and combinatorics of elliptic Hall algebras, which is why the conjectural part matters.",
+    "ai": true,
     "background": "- Algebraic curves and Jacobians: the Jacobian of a curve is a geometric space parametrizing its line bundles; compactified Jacobians add boundary points for singular curves.\n- Derived category: a sophisticated bookkeeping framework for geometric objects (complexes of sheaves) and their maps.\n- Fourier–Mukai transform: a way of transforming objects on one space into objects on another via a kernel object; an autoequivalence is a symmetry of the derived category that can be reversed.\n- Arinkin's sheaf: a specific kernel object from the cited arXiv paper used to define the symmetry.\n- Elliptic Hall algebra: an algebra of operators from combinatorics and representation theory, with generators that can be rotated by a 90-degree symmetry.\n- Categorical action: realizing an algebraic structure by functors on derived categories rather than just by numbers or matrices.\n- Smooth-curve locus: the special case where the curves have no singularities, where the authors can give full proofs.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The paper proposes a precise link between a Fourier–Mukai autoequivalence (built from Arinkin's sheaf) on the derived category of relative compactified Jacobians and a 90-degree rotation automorphism of the elliptic Hall algebra, and conjecturally realizes the algebra via categorical operators, proved over the smooth-curve locus.",
+    "plain": "This paper is about two kinds of symmetry that appear in advanced algebra and geometry, and how they should be related. The authors propose a precise statement connecting a symmetry of geometric objects built from curves (their compactified Jacobians) with a symmetry of an algebraic structure called the elliptic Hall algebra. They define operators that they conjecture give a categorical action of that algebra, and they prove the statements over the part of the setting where the curves are smooth.",
+    "why": "The text presents this as a conjectural framework with a proof only in the smooth case, so its broader consequences are not established here. It is of interest to researchers working on links between algebraic geometry, representation theory and combinatorics of elliptic Hall algebras, which is why the conjectural part matters."
    },
    "abstract": "This paper proposes a precise relation between two different symmetries. On the one hand we have a Fourier--Mukai autoequivalence of the derived category of relative compactified Jacobians whose kernel object is Arinkin's sheaf arXiv:1001.3868. On the other hand we have an automorphism of the elliptic Hall algebra $\\mathbb{E}$ induced by a $90$ degree rotation of a particular set of generators. We define operators on the derived category of relative compactified Jacobians which conjecturally induce a categorical action of $\\mathbb{E}$. This action is expected to intertwine the aforementioned symmetries under a generalized Hecke--Wilson compatibility. We give precise formulations of these statements and we prove them over the locus of smooth curves.",
    "source": "arxiv"
@@ -35,12 +77,12 @@
    "primary_category": "math.AG",
    "date": "2026-12-16",
    "summary": {
-    "one_liner": "The paper computes the dimensions of the loci of principally polarized abelian varieties over characteristic-p algebraic closures whose automorphism group is strictly larger than {±1}, and of the supersingular part of that complement, for every genus g ≥ 2 and every prime p.",
-    "plain": "The paper studies a large family of geometric objects, called abelian varieties, which are the higher-dimensional analogues of elliptic curves. Most members of the family have only the trivial symmetries (the identity and the sign flip). The authors measure how large the exceptional members with extra symmetries are, in the sense of how many continuous parameters it takes to describe them, for every size of object and every prime number.",
-    "why": "Knowing the size of these exceptional sets is a basic structural fact about the moduli space, the space that parametrizes these objects, and it builds on a question of Oort about this space. The text itself does not say which further results it feeds into, so any wider connections should be checked in the full paper.",
+    "ai": true,
     "background": "- Abelian variety: a geometric object defined by polynomial equations, generalizing elliptic curves (genus 1) to higher dimension g.\n- Moduli space: a space whose points classify such objects up to isomorphism; its \"dimension\" counts how many independent continuous parameters are needed.\n- Principal polarization: an extra geometric structure that makes the objects easier to classify.\n- Automorphism group: the set of symmetries of an object; here the generic case is {±1}.\n- Characteristic p and F_p-bar: working over an algebraically closed field with prime characteristic p, where arithmetic behaves differently from the complex numbers.\n- Supersingular locus: a special, small subset of the moduli space with unusually many symmetries-type degeneracies in characteristic p.\n- Oort's conjecture: a question about the structure of these moduli spaces that this work extends.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The paper computes the dimensions of the loci of principally polarized abelian varieties over characteristic-p algebraic closures whose automorphism group is strictly larger than {±1}, and of the supersingular part of that complement, for every genus g ≥ 2 and every prime p.",
+    "plain": "The paper studies a large family of geometric objects, called abelian varieties, which are the higher-dimensional analogues of elliptic curves. Most members of the family have only the trivial symmetries (the identity and the sign flip). The authors measure how large the exceptional members with extra symmetries are, in the sense of how many continuous parameters it takes to describe them, for every size of object and every prime number.",
+    "why": "Knowing the size of these exceptional sets is a basic structural fact about the moduli space, the space that parametrizes these objects, and it builds on a question of Oort about this space. The text itself does not say which further results it feeds into, so any wider connections should be checked in the full paper."
    },
    "abstract": "Let $\\mathscr A_g$ be the moduli space of $g$-dimensional principally polarized abelian varieties over $\\overline{\\mathbb F}_p$. Let $V$ be the open locus in $\\mathscr A_g$ where the automorphism group is $\\{\\pm1\\}$. Let $\\mathscr S_g$ be the supersingular locus in $\\mathscr A_g$. We determine the dimensions of $\\mathscr A_g\\setminus V$ and $\\mathscr S_g\\setminus V$ for every $g\\geq2$ and every prime $p$.",
    "source": "arxiv"

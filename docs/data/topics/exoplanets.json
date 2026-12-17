@@ -1,7 +1,70 @@
 {
  "slug": "exoplanets",
- "updated": "2026-12-16",
+ "updated": "2026-12-17",
  "papers": [
+  {
+   "uid": "arxiv:2612.23139",
+   "title": "Constraining the planet formation environment through planet population synthesis I. Comparing different evolutionary models of viscous disc evolution",
+   "url": "https://arxiv.org/abs/2612.23139",
+   "authors": [
+    "Sebastiano Ledda",
+    "Diego Turrini",
+    "Eugenio Schisano",
+    "Danai Polychroni",
+    "Sergio Molinari",
+    "Elenia Pacetti",
+    "Ralf S. Klessen",
+    "Leonardo Testi",
+    "Ugo Lebreuilly",
+    "Eleonora Fiorellino"
+   ],
+   "label": "arXiv:2612.23139v1",
+   "primary_category": "astro-ph.EP",
+   "date": "2026-12-17",
+   "summary": {
+    "one_liner": "Compares how two viscosity-driven protoplanetary disc evolution models, one with steady and one with non-steady gas and dust drift, change the planet populations produced by a pebble-accretion-then-gas-accretion formation model.",
+    "plain": "This paper asks how much the choice of model for how a young planet-forming disc of gas and dust evolves affects the kinds of planets that form in simulations. The authors run planet formation simulations using two different disc models and compare the resulting planets. They find that the non-steady disc model creates regions where dust is relatively more concentrated, which speeds up planet growth and changes the final masses and locations of planets.",
+    "why": "Population synthesis models are used to compare simulated planets with the observed planet census, so a modelling choice that shifts the outcome matters for how those comparisons are read. The authors conclude that one disc model is not enough to reproduce the observed diversity, though the text itself does not show how well either model matches real observations.",
+    "background": "- Protoplanetary disc: the rotating disc of gas and dust around a young star, where planets form.\n- Population synthesis: running many simulated planet formations to build a simulated population to compare with observed exoplanets.\n- Viscous disc evolution: the gas slowly spreads and drifts inward as it loses angular momentum through internal friction (viscosity).\n- Pebble accretion: a growing planet captures small drifting dust particles (\"pebbles\") efficiently.\n- Dust-to-gas ratio: how much solid material there is per unit of gas; enhancements help pebbles clump and accrete faster.\n- Gas giant: a planet with a thick hydrogen-helium envelope, like Jupiter.\n- Migration: a planet's orbit changing as it interacts with the surrounding disc.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Planet population synthesis models aim to reproduce the observed population of planets, but are challenged in capturing its full diversity. We investigate the impact of the adopted evolutionary disc models on the planet populations they produce. We adopted two viscosity-driven disc models characterised by (i) a steady accreting flow, where the disc accretion flow is constant in radius but changes with time and where gas and dust drift at the same rate, and (ii) a non-steady accretion flow that also varies with time but where gas and dust drift due to their own mutual interactions. In our planet formation model, planets form first through pebble accretion and then by gas accretion while migrating in the disc. We found that non-steady discs develop dust-to-gas ratio enhancements that boost pebble accretion, resulting in different final planet masses and locations compared to steady models, where dust-to-gas ratio enhancements are absent. The core masses increase with the initial location of the planetary seeds in steady discs, but this trend is broken by seeds forming in non-steady discs. Consequently, the latter form gas giants with similar core masses, but different formation histories. Non-steady discs are less capable of forming planets within $10-600$ M$_{\\oplus}$ than steady models. Within the framework of pebble accretion, the adopted disc evolutionary models have a strong effect on the emerging planet population and imprint specific signatures on the final population of planets, especially in the gas giant population. The properties of the planets formed in non-steady discs cover regions in the parameter space that are different from those of steady models. We conclude that a single disc model is insufficient to reproduce the complete observed population of planets and that the disc-model-induced signatures should be taken into account in population synthesis models.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.23114",
+   "title": "The Geoscience and Observables of Hot Rocky Exoplanets",
+   "url": "https://arxiv.org/abs/2612.23114",
+   "authors": [
+    "Jacob Lustig-Yaeger",
+    "Claire Marie Guimond",
+    "Hannah Diamond-Lowe",
+    "Avi M. Mandell",
+    "Paul K. Byrne",
+    "Diogo L. Louren\\c{c}o",
+    "Svetlana Berdyugina",
+    "Tilman Spohn",
+    "Renyu Hu",
+    "Francesca Miozzi",
+    "Elsa Ducrot",
+    "Tim Lichtenberg",
+    "Brice-Olivier Demory"
+   ],
+   "label": "arXiv:2612.23114v1",
+   "primary_category": "astro-ph.EP",
+   "date": "2026-12-17",
+   "summary": {
+    "one_liner": "A review linking JWST observational constraints on hot rocky exoplanets, especially those around small M-dwarf stars, to the geology of planetary surfaces, including differentiation, melting, crust formation, and space weathering.",
+    "plain": "This is a review article about small, hot rocky planets orbiting small, dim stars. The authors ask what their surfaces might be made of, and whether they keep any air, using the James Webb Space Telescope as the main tool. Early results point toward airless or very thin-atmosphere worlds, though clear evidence of thicker atmospheres has been hard to get.",
+    "why": "Whether these planets keep atmospheres is a central open question for rocky planets, and the review ties it to surface geology in a way that suggests what JWST should look for next. The text does not show how settled these ideas are, so the value depends on how well future observations test them.",
+    "background": "- Exoplanet: a planet orbiting a star other than the Sun.\n- Transit and secondary eclipse: methods that measure light passing through a planet's atmosphere or light blocked as the planet goes behind its star.\n- M-dwarf: a small, cool, dim star, the most common type in the galaxy.\n- Secondary atmosphere: a gas envelope built up after a planet forms, from volcanic outgassing, rather than one captured from the nebula.\n- Igneous differentiation and melt fraction: how a molten rocky body separates into layers and how much of its rock is liquid.\n- Basalt: the dark volcanic rock that makes up much of Earth's and the Moon's surfaces.\n- Cosmic shoreline: a hypothesized boundary, based on a planet's mass and star's strength, that separates planets able to keep atmospheres from those that cannot.\n- Space weathering: changes to surface material caused by radiation and tiny impacts over time.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "The launch and early success of the James Webb Space Telescope (JWST) have opened the first practical observational window into the atmospheres and surfaces of rocky exoplanets. In the near term, the most accessible targets are warm to hot rocky planets that transit small M-dwarf stars, for which transmission spectra, secondary eclipses, and phase curves can probe the presence or absence of substantial secondary atmospheres. Early JWST observations have produced strong evidence for airless or thin-atmosphere rocky worlds, while robust detections of secondary atmospheres around small M-dwarf planets remain challenging. In this review, we connect these observational constraints to the geoscience of rocky planetary surfaces. We discuss how igneous differentiation, melt fraction, host-star chemical diversity, crustal evolution, and space weathering shape plausible exoplanet surfaces, with Earth-like secondary crusts emerging as a likely common outcome but not the only possible surface state. We review how JWST can test key hypotheses for hot rocky planets, including mapping the cosmic shoreline in M-dwarf systems and assessing whether basaltic surfaces are common. Finally, we highlight the laboratory, Solar System, and observational advances needed to interpret the emerging population of hot rocky worlds.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.24344",
    "title": "Spatially Resolved Gas Surface Densities in the HD 169142 disc from Pressure-broadened CO Line Wings",
@@ -37,12 +100,12 @@
    "primary_category": "astro-ph.EP",
    "date": "2026-12-16",
    "summary": {
-    "one_liner": "Using pressure-broadened CO J=2-1 line wings from concatenated archival ALMA data, the paper constrains the radial gas surface density profile of the 10 Myr-old HD 169142 disc, finding a gas ring near 64 au coincident with the outer dust ring.",
-    "plain": "The paper is about the gas inside a young, planet-forming disc of dust and gas around a star called HD 169142, which is about 10 million years old. Gas is hard to measure directly, so the authors used the faint, wide wings of a carbon monoxide signal, which are broadened by collisions between molecules and are sensitive to how much gas is packed in. They found a ring of gas peaking about 64 astronomical units from the star, sitting where the outer ring of dust is, with a substantial amount of mass.",
-    "why": "Finding a lot of gas in a disc this old is said to be hard to square with standard models, where gas is assumed to disappear within the first few million years, and the authors suggest it could extend the window for planet formation. The text does not show how widely this holds for other discs, so the implication should be treated as a tentative claim from one system.",
+    "ai": true,
     "background": "- Protoplanetary discs: rotating disks of gas and dust around young stars, where planets form.\n- Surface density: how much mass lies per unit area at a given distance from the star; it sets how much material is available for planets.\n- Herbig Ae star: a young, relatively massive star still surrounded by its natal disc.\n- CO (carbon monoxide) line: a radio signal from CO molecules, observed with ALMA (a radio telescope array in Chile). Its wings are broadened by pressure between molecules, which depends on gas density.\n- Gravitational instability: when a disc's self-gravity becomes strong enough to clump material; the paper says the gas is near this threshold and shows spiral arms.\n- Astronomical unit (au): the Earth–Sun distance; Jupiter masses (M_Jup) are used for the gas mass.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "Using pressure-broadened CO J=2-1 line wings from concatenated archival ALMA data, the paper constrains the radial gas surface density profile of the 10 Myr-old HD 169142 disc, finding a gas ring near 64 au coincident with the outer dust ring.",
+    "plain": "The paper is about the gas inside a young, planet-forming disc of dust and gas around a star called HD 169142, which is about 10 million years old. Gas is hard to measure directly, so the authors used the faint, wide wings of a carbon monoxide signal, which are broadened by collisions between molecules and are sensitive to how much gas is packed in. They found a ring of gas peaking about 64 astronomical units from the star, sitting where the outer ring of dust is, with a substantial amount of mass.",
+    "why": "Finding a lot of gas in a disc this old is said to be hard to square with standard models, where gas is assumed to disappear within the first few million years, and the authors suggest it could extend the window for planet formation. The text does not show how widely this holds for other discs, so the implication should be treated as a tentative claim from one system."
    },
    "abstract": "Characterizing the physical and chemical structures of protoplanetary discs is fundamental to understanding the processes of planet formation. In particular, the gas surface density is a critical parameter, as it determines the quantitative potential for planet formation and the gas regulates physical and chemical processes within the disc. However, it has been challenging to observationally measure the gas surface densities with conventional methods. We aim to constrain the radial profile of the gas surface density in the nearby protoplanetary disc surrounding the 10 Myr-old Herbig Ae star HD 169142 and discuss its planet formation potential in terms of its gas content. We produced a deep image cube of the CO $J=2-1$ line at 0.15 arcsec resolution by concatenating all available archival Atacama Large Millimeter/submillimeter Array (ALMA) data. Our analysis focuses on the Lorentzian line wings resulting from pressure broadening, which is sensitive to the volume density of molecular hydrogen. We detect radially resolved pressure-broadened line wings and constrain the radial profile of the total gas surface density. The gas surface density shows a ring-like structure and peaks at $r=64$ au with a value of $13-51$ g cm$^{-2}$. The gas ring is colocated with the outer ring of the dust continuum disc. The gas mass within the ring at $r\\sim64$ au is substantial and is estimated to be $22-90\\ M_{\\rm Jup}$. The gas surface density is around the threshold for gravitational instability. We also detect tightly wound spirals in the CO disc, implying that the disc is in a gravitationally self-regulated state. The detection of a significant reservoir of gas in a 10 Myr-old disc is not fully consistent with standard disc evolution scenarios, in which the gas disc is typically assumed to dissipate within the first few Myr. This may also extend the planet formation window beyond previous expectations.",
    "source": "arxiv"
@@ -69,12 +132,12 @@
    "primary_category": "astro-ph.EP",
    "date": "2026-12-16",
    "summary": {
-    "one_liner": "JWST/NIRCam coronagraphic imaging (F200W and F444W, with ADI and RDI) tests a kinematically predicted planet in the HD 97048 protoplanetary disk and finds a 5.3σ F200W candidate offset by 34° from the predicted position, but no F444W counterpart and no confirmation that it is a planet.",
-    "plain": "Young stars are often surrounded by spinning disks of gas and dust where planets may be forming. Astronomers predicted a planet in the disk of the star HD 97048 by measuring how the gas moves, and this paper points a space telescope at the predicted spot to look for it directly. The team found a faint light source near the disk, but it is in a different direction than predicted and is not confirmed as a planet, since leftover image-processing artifacts and light scattered by the disk could explain it.",
-    "why": "If gas-motion kinks reliably mark newborn planets, this method could find planets that are hard to see directly, but this paper is a test of that idea and so far the result is inconclusive. The text does not say how widely the kink method has been validated beyond this system.",
+    "ai": true,
     "background": "- Protoplanetary disk: a rotating disk of gas and dust around a young star, where planets form.\n- Kink (velocity kink): a local bend in the gas's speed pattern, which can be a sign that a planet's gravity is tugging on the gas.\n- Direct imaging: photographing a planet's own light, usually by blocking the bright star with a coronagraph.\n- JWST/NIRCam: the James Webb Space Telescope's infrared camera; F200W and F444W are its two filters (near- and mid-infrared wavelengths).\n- ADI and RDI: two ways of subtracting the starlight from images, one using the telescope's own rotation over time (angular differential imaging), the other using images of a different reference star (reference star differential imaging).\n- Sigma (σ): a measure of how unlikely a signal is to be noise; 5.3σ is a fairly strong but not conclusive detection.\n- Jupiter mass (M_Jup): a unit for planet mass; the predicted planet is 2–3 Jupiter masses.\n- Evolutionary models (AMES-Cond): theoretical models that convert a young planet's brightness into a mass, assuming an age of about 1 million years.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "JWST/NIRCam coronagraphic imaging (F200W and F444W, with ADI and RDI) tests a kinematically predicted planet in the HD 97048 protoplanetary disk and finds a 5.3σ F200W candidate offset by 34° from the predicted position, but no F444W counterpart and no confirmation that it is a planet.",
+    "plain": "Young stars are often surrounded by spinning disks of gas and dust where planets may be forming. Astronomers predicted a planet in the disk of the star HD 97048 by measuring how the gas moves, and this paper points a space telescope at the predicted spot to look for it directly. The team found a faint light source near the disk, but it is in a different direction than predicted and is not confirmed as a planet, since leftover image-processing artifacts and light scattered by the disk could explain it.",
+    "why": "If gas-motion kinks reliably mark newborn planets, this method could find planets that are hard to see directly, but this paper is a test of that idea and so far the result is inconclusive. The text does not say how widely the kink method has been validated beyond this system."
    },
    "abstract": "Localized kinks in protoplanetary disk gas kinematics offer a promising indirect route to discovering newborn planets, yet independent confirmation of these candidates remains elusive. We present the latest targeted direct-imaging test of the kink-planet paradigm using JWST/NIRCam observations of HD 97048, a benchmark system wherein a $2$-$3$$\\,M_{\\rm Jup}$ planet has been predicted at a projected separation of $0.45^{\\prime\\prime}$. We perform coronagraphic imaging with the F200W and F444W filters using angular differential imaging (ADI) and reference star differential imaging (RDI). The F200W ADI results reveal a $5.3\\sigma$ companion candidate offset by $34^\\circ$ in position angle from the predicted planet location, with a clump at the same position in the F200W RDI data, but no corresponding detection in F444W with either method. The F200W flux of $4.5\\times10^{-4}$Jy indicates a planet mass of $9.2\\,M_{\\rm Jup}$ for a 1 Myr planet under AMES-Cond evolutionary models and assuming no local disk extinction. The F444W upper limit is compatible with this photometric interpretation. Residual ADI systematics and structured scattered light from the disk prevent us from confirming the planetary nature of this source. At the outer edge of the scattered-light disk, our F200W data reach a detection limit of $1.7\\times10^{-6}$ Jy, corresponding to $0.4\\,M_{\\rm Jup}$ under the same evolutionary model assumptions. The RDI analysis further resolves the disk rings in total intensity and reveals azimuth-dependent brightness asymmetries that may trace shadows or intrinsic nonaxisymmetric structure.",
    "source": "arxiv"

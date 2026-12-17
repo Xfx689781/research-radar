@@ -1,7 +1,64 @@
 {
  "slug": "embodied-ai",
- "updated": "2026-12-16",
+ "updated": "2026-12-17",
  "papers": [
+  {
+   "uid": "arxiv:2612.24998",
+   "title": "Grounding Dexterous World Action Models in Physical Representations",
+   "url": "https://arxiv.org/abs/2612.24998",
+   "authors": [
+    "Chaojian Shi",
+    "Xulan Qiu",
+    "Hangxu Liu",
+    "Kaipeng Fang",
+    "Xuekun Jiang",
+    "Jinghao Yan",
+    "Jiafei Cao",
+    "Zhaoyang Lyu",
+    "Jiarong Xu",
+    "Yunsong Zhou"
+   ],
+   "label": "arXiv:2612.24998v1",
+   "primary_category": "cs.RO",
+   "date": "2026-12-17",
+   "summary": {
+    "one_liner": "Sage-DexMan is a world action model for dexterous robot hands that jointly predicts video, 3D hand-object point flow, hand topology, and joint actions, with each link constrained by camera projection, local 3D motion, and forward kinematics, and reports gains over VLA and WAM baselines on 22 simulated and six real tasks.",
+    "plain": "Robots often learn to move by predicting what will happen next, using video generators trained on the physical world. This paper argues that for multi-fingered robot hands, the link between a motor command and the picture of the result is too loose to learn from pixels alone. The authors split that link into intermediate steps (how the hand and object move in 3D, and how the fingers are arranged) and have the model predict these as well as the actions.",
+    "why": "Dexterous hands are much harder to control than simple two-jaw grippers, so a clearer way to tie actions to visible outcomes could matter for general-purpose robot manipulation. The reported gains are measured against the authors' chosen baselines on their own task suites, and the text does not show how well they transfer beyond these experiments.",
+    "background": "- Robot policy: a learned mapping from camera images and goals to motor commands.\n- VLA (vision-language-action model): a large model that takes images and language and outputs robot actions.\n- World model / video generator: a model that predicts future frames; here it supplies prior knowledge of physics.\n- World action model (WAM): a model that predicts future video and actions together.\n- Dexterous hand: a multi-fingered robot hand, as opposed to a parallel gripper with two jaws.\n- Point flow: how 3D points on the hand and object move over time.\n- Forward kinematics: computing where the hand's parts end up given its joint angles.\n- Percentage-point gain: the difference between two success rates, not a relative improvement.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "World action models (WAMs) learn robot policies from the physical priors of video generators by jointly predicting future videos and actions, yet leave the correspondence between the two to be learned implicitly. This suffices for parallel grippers, whose actions translate almost directly into visible motion, but breaks down for dexterous hands, where pixels reflect an action only through hand-object interaction and finger articulation, two processes that images expose only partially. Our key insight is that dexterous video-action correspondence can be physically factorized along these two processes, rather than inferred from underdetermined pixel observations. We present Sage-DexMan, a physically grounded world action model for dexterous manipulation that jointly predicts the chain mediating this correspondence: video, 3D point flow of hand-object interaction, kinematically defined hand topology, and robot actions. Camera projection, local 3D motion, and forward kinematics constrain the three adjacent links, respectively, holding every joint command accountable for the hand and object motion it produces. On 22 simulated and six real-world dexterous manipulation tasks, Sage-DexMan outperforms state-of-the-art VLAs and WAMs, with absolute gains in average success rate over the strongest baseline of 5.6 percentage points in simulation and 16.7 percentage points in real-world experiments.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.23828",
+   "title": "Worlds Teach, Actions Execute: Decoupled World-to-Action Distillation for Robot Manipulation",
+   "url": "https://arxiv.org/abs/2612.23828",
+   "authors": [
+    "Yajie Li",
+    "Bozhou Zhang",
+    "Chun Gu",
+    "Xiaofei Wei",
+    "Nan Song",
+    "Xiatian Zhu",
+    "Li Zhang"
+   ],
+   "label": "arXiv:2612.23828v1",
+   "primary_category": "cs.RO",
+   "date": "2026-12-17",
+   "summary": {
+    "one_liner": "DAWN distills a large video-based world model into a lightweight robot action policy by using the world model only during training, with an auxiliary image-generation branch that absorbs visual-appearance detail so the action model focuses on manipulation-relevant motion.",
+    "plain": "Robots that predict what a scene will look like after their next move tend to run a large video model while they work, which is slow. This paper proposes using that video model only as a teacher during training, then deploying a smaller model that predicts actions directly from what the robot currently sees and the task instruction. The authors report that the deployed model keeps similar success rates on several benchmarks while cutting measured response time on one graphics card by about 46%.",
+    "why": "Making robot control faster without losing task success matters for running policies on real hardware. The approach of training with a heavy model and deploying a light one is a general idea that may apply beyond this specific system, though the text alone does not show how broadly it transfers.",
+    "background": "- World model: a model that predicts future scenes, here typically video-based.\n- Action model / policy: the component that outputs robot movements from camera images and language instructions.\n- Distillation: training a small model to imitate a larger teacher model's internal features or outputs.\n- Latency: the delay between input and output at run time; the paper reports 148.5 ms versus 79.6 ms on an RTX 4090 GPU.\n- Benchmarks used: LIBERO, LIBERO-Plus, RoboTwin 2.0, and six real-world tasks; the abstract gives no exact success numbers.\n- Auxiliary branch: an extra training-only component that models visual appearance so the action model does not spend capacity on background texture.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "World action models improve robot control by learning to predict future scenes alongside robot actions. However, running a large video model during control is costly. Recent methods reduce or skip video generation, but still need to run the video backbone at deployment. We introduce DAWN (Decoupled Action from World kNowledge), which uses a world model only as a training-time teacher and deploys a standalone action model. However, the teacher's future-scene features encode both object and gripper motion and visual appearance, such as background textures. Direct feature matching can therefore divert the action model's capacity toward visual details irrelevant to control. We address this by introducing an auxiliary image-generation branch to model appearance. During training, this branch and the action model jointly reconstruct the teacher's future-scene features, encouraging the action model to focus on changes relevant to manipulation. After training, both the world model and the auxiliary branch are dropped; the action model predicts actions directly from current observations and language instructions. Experiments on LIBERO, LIBERO-Plus, RoboTwin 2.0, and six real-world tasks demonstrate competitive manipulation performance. In our RTX 4090 comparison, DAWN reduces the reported inference latency from 148.5 to 79.6 ms (a 46.4% reduction) in comparison to a variant that always runs the world model, while achieving similar benchmark success rates.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.24999",
    "title": "Hierarchical Policy Learning for Dexterous Manipulation: Status and Future",
@@ -39,12 +96,12 @@
    "primary_category": "cs.RO",
    "date": "2026-12-16",
    "summary": {
-    "one_liner": "A systems-level survey that splits dexterous robot-hand manipulation into three layers (System 2 for task decisions, System 1 for motion generation, System 0 for contact execution), reviews methods and interfaces at each layer, and argues that contact data will be the main constraint on progress.",
-    "plain": "This is a review paper about robot hands with many fingers that are meant to handle objects the way human hands do. The authors organize the field into three levels: deciding what task to do, planning how the arm and hand should move, and the low-level physical contact between fingers and objects. They go through existing methods at each level and how the levels connect, then offer three views on how such systems should be structured and what is holding them back.",
-    "why": "Dexterous hands are often cited as a key piece of general-purpose embodied robots, so a framework that separates responsibilities and points to contact data as a bottleneck may help researchers plan data collection and evaluation. The text itself does not provide quantitative evidence for these claims, so they are the authors' positions rather than established results.",
+    "ai": true,
     "background": "- Dexterous manipulation: using a multi-fingered robot hand to grasp and handle objects in varied ways.\n- Reinforcement learning: a robot learns by trial and error, often first in simulation.\n- Learning from demonstration: a robot learns by imitating recorded human or robot examples.\n- Vision-language-action (VLA) models: large AI models that take camera images and language instructions and output robot actions.\n- World action models (WAMs): models that predict how the world will change in response to actions, used to guide robot behavior.\n- Hierarchical control: splitting a robot's decision-making into layers that work at different speeds and levels of detail.\n- Contact data: recorded information about forces and touch when a hand meets an object.",
     "difficulty": "intermediate",
-    "ai": true
+    "one_liner": "A systems-level survey that splits dexterous robot-hand manipulation into three layers (System 2 for task decisions, System 1 for motion generation, System 0 for contact execution), reviews methods and interfaces at each layer, and argues that contact data will be the main constraint on progress.",
+    "plain": "This is a review paper about robot hands with many fingers that are meant to handle objects the way human hands do. The authors organize the field into three levels: deciding what task to do, planning how the arm and hand should move, and the low-level physical contact between fingers and objects. They go through existing methods at each level and how the levels connect, then offer three views on how such systems should be structured and what is holding them back.",
+    "why": "Dexterous hands are often cited as a key piece of general-purpose embodied robots, so a framework that separates responsibilities and points to contact data as a bottleneck may help researchers plan data collection and evaluation. The text itself does not provide quantitative evidence for these claims, so they are the authors' positions rather than established results."
    },
    "abstract": "Modeled on the human hand, multi-fingered dexterous hands can directly reuse the tools and manipulation strategies designed for human hands, and are therefore regarded as the key end effector for general-purpose embodied manipulation, whether mounted on humanoid robots or on robot arms. In recent years, simulation-based reinforcement learning, learning from demonstration, and foundation models such as vision-language-action (VLA) models and world action models (WAMs) have each driven the development of dexterous manipulation; however, these works act on different levels of the system, and existing surveys have rarely examined them from a system perspective. This survey divides a dexterous manipulation system into System~2 for task decision-making, System~1 for motion generation, and System~0 for contact execution. We review representative methods at each layer and the interfaces linking adjacent layers, then examine how task annotations, motion trajectories and contact data support training at each layer. On this basis, we put forward three views: a dexterous manipulation system should be layered by responsibility and feedback-loop structure, with System~1 and System~0 separated by the interaction-feedback loop and System~2 and System~1 separated by responsibility; the capability bottleneck of dexterous manipulation is moving down from task understanding at the upper layers to contact execution at the lowest layer; and contact data will become the key resource constraining further progress. Finally, we discuss the construction of a reusable contact-execution layer and the corresponding data and evaluation infrastructure, with the aim of informing future research.",
    "source": "arxiv"
@@ -68,12 +125,12 @@
    "primary_category": "cs.RO",
    "date": "2026-12-16",
    "summary": {
-    "one_liner": "INVAR is a self-supervised visual encoder, distilled from many simulation randomizations, that lets a robot policy trained only in simulation transfer zero-shot to real-world dexterous and parallel-gripper manipulation, reportedly roughly doubling success rates over standard domain-randomized pretrained encoders.",
-    "plain": "Robots trained in simulation often fail when moved into the real world, because the camera images look different. This paper proposes a way to teach a robot's vision system to ignore superficial appearance changes and focus on what matters for the task. The authors report that policies built on this kind of encoder succeeded far more often on real robots than policies built on standard pretrained encoders, without needing any real-world images during the vision training.",
-    "why": "Sim-to-real transfer is a long-standing bottleneck in robotics, since real-world data is slow and costly to collect. If the reported gains hold up, a reusable, task-agnostic visual encoder could make it easier to move simulated skills onto physical robots; the summary text gives only the headline numbers, so the strength of the evidence is not yet clear from this description alone.",
+    "ai": true,
     "background": "- Sim-to-real transfer: training a robot controller in a simulator and deploying it on a physical robot.\n- Domain randomization: varying simulated lighting, textures, and so on during training so the policy becomes robust to appearance differences.\n- Visual encoder: the neural network that turns camera images into a compact set of numbers the policy uses.\n- Self-supervised learning: training on unlabeled data by having the model predict its own outputs, with no human labels.\n- Self-distillation: a student network learns to match a teacher network's outputs on differently augmented versions of the same input.\n- Zero-shot transfer: working in the target setting without any training on it.\n- Success rate: fraction of trials in which the robot completes the task.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "INVAR is a self-supervised visual encoder, distilled from many simulation randomizations, that lets a robot policy trained only in simulation transfer zero-shot to real-world dexterous and parallel-gripper manipulation, reportedly roughly doubling success rates over standard domain-randomized pretrained encoders.",
+    "plain": "Robots trained in simulation often fail when moved into the real world, because the camera images look different. This paper proposes a way to teach a robot's vision system to ignore superficial appearance changes and focus on what matters for the task. The authors report that policies built on this kind of encoder succeeded far more often on real robots than policies built on standard pretrained encoders, without needing any real-world images during the vision training.",
+    "why": "Sim-to-real transfer is a long-standing bottleneck in robotics, since real-world data is slow and costly to collect. If the reported gains hold up, a reusable, task-agnostic visual encoder could make it easier to move simulated skills onto physical robots; the summary text gives only the headline numbers, so the strength of the evidence is not yet clear from this description alone."
    },
    "abstract": "Humans know to act consistently across real and simulated environments because they can abstract away visual appearance to what matters for the task. Can robots achieve similar visual invariance? We present INVAR, a visual representation for zero-shot sim-to-real transfer. While classic sim-to-real methods rely on task-specific domain randomization (DR) to train visual encoders and action policies, INVAR distills diverse simulation randomizations into an invariant visual encoder that is self-supervised and scalable. It leverages self-distillation over an unlabeled corpus of simulated play data and robot rollouts without requiring real-world images during representation learning. A policy trained purely on nominal simulation data with a frozen INVAR encoder transfers zero-shot to the real world. INVAR nearly doubles the success rate of identical policies built on state-of-the-art pretrained encoders trained with standard DR, across both dexterous manipulation (0.61 vs. 0.30 mean success) and parallel-gripper manipulation (0.65 vs. 0.32). These results demonstrate that decoupling visual invariance into a task-agnostic encoder unlocks scalable, zero-shot sim-to-real transfer, similar to humans. Our website is available at https://xinyunsunshine.github.io/INVAR/.",
    "source": "arxiv"

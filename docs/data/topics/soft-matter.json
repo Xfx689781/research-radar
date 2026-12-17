@@ -1,7 +1,54 @@
 {
  "slug": "soft-matter",
- "updated": "2026-12-16",
+ "updated": "2026-12-17",
  "papers": [
+  {
+   "uid": "arxiv:2612.24359",
+   "title": "Formation of hexagonal binary crystals in additive hard disk mixtures",
+   "url": "https://arxiv.org/abs/2612.24359",
+   "authors": [
+    "Appala Naidu Rayavarapu",
+    "Navid Panchi",
+    "Michael Engel",
+    "Praveen K. Bommineni"
+   ],
+   "label": "arXiv:2612.24359v1",
+   "primary_category": "cond-mat.soft",
+   "date": "2026-12-17",
+   "summary": {
+    "one_liner": "Event-driven molecular dynamics simulations study how a two-dimensional binary hard-disk mixture spontaneously forms the H2 hexagonal binary crystal, and how it competes with one-component hexagonal phases and may nucleate via non-classical, metastable-intermediate pathways.",
+    "plain": "This paper looks at how a flat layer of two sizes of hard, non-overlapping discs can organize itself into a regular crystal with two kinds of particles. The authors simulated this on a computer and report that the ordered crystal forms on its own only under certain conditions, such as equal numbers of each size and a near-ideal size ratio. At intermediate densities, the mixture instead tends to form simpler single-type crystals first, which slows or blocks the ordered phase.",
+    "why": "Predicted binary crystals are hard to get to form in simulation, so knowing when and how they actually appear helps guide experiments with colloids and granular materials. The text suggests a link to entropy-driven self-assembly and non-classical nucleation, but it does not show how far these findings extend beyond this idealized 2D model.",
+    "background": "- Hard disks: idealized 2D particles that cannot overlap and interact in no other way; their arrangement is driven only by packing and entropy.\n- Packing fraction: the share of a surface covered by the discs; higher means more crowded.\n- Binary mixture: a system with two particle sizes or types.\n- Crystal phases: ordered arrangements, such as hexagonal lattices, that differ in how the two species are arranged.\n- Event-driven molecular dynamics: a simulation method that advances the system from one particle collision to the next.\n- Nucleation: the initial formation of a small ordered cluster that grows into a crystal; \"non-classical\" pathways involve intermediate states beyond the simple one-step picture.\n- Colloids: tiny particles suspended in a fluid, often used as models for atoms.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "The hard disk model is a foundational system for understanding two-dimensional phase behavior. Its extension to binary mixtures introduces additional structural complexity and kinetic constraints that hinder the formation of ordered phases. Although geometric constructions predict a variety of binary crystals at high densities, these phases often fail to self-assemble in simulations due to slow dynamics and competing phase separation. Here, we investigate the spontaneous formation of the H$_2$ hexagonal binary hard disk crystal in additive mixtures using event-driven molecular dynamics. We show that crystallization is highly sensitive to thermodynamic conditions, requires long equilibration, and is facilitated by particle swap moves. Despite its high packing fraction, the H$_2$ crystal forms spontaneously at equimolar composition and near-ideal size ratio but is kinetically hindered at intermediate densities by the formation of competing one-component hexagonal phases. Our results identify the conditions under which H$_2$ binary crystals spontaneously form and show that their emergence can proceed through non-classical nucleation pathways involving metastable intermediates. These findings offer new insights into entropy-driven self-assembly in two-dimensional mixtures and inform strategies for realizing complex order in colloidal and granular materials.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.23200",
+   "title": "Local Wave Representation of Nonlocal Stress in Hard-Sphere Fluids",
+   "url": "https://arxiv.org/abs/2612.23200",
+   "authors": [
+    "Yury A. Budkov",
+    "Yan A. Maliavko",
+    "Nikolai N. Kalikin"
+   ],
+   "label": "arXiv:2612.23200v1",
+   "primary_category": "cond-mat.soft",
+   "date": "2026-12-17",
+   "summary": {
+    "one_liner": "The paper derives an exact local wave-based expression for the nonlocal stress in Rosenfeld's fundamental measure theory of hard-sphere fluids, using a double-curl potential with a compactly supported bilinear kernel that avoids inverting the Laplacian.",
+    "plain": "The paper concerns how to compute the internal pressure inside a fluid made of hard spheres, such as a colloid, where the force at one point depends on particles some distance away. The authors rewrite this spread-out (\"nonlocal\") stress as a local quantity built from wave-like fields, so it can be evaluated at each point rather than summed over distant pairs. They report that the result gives the same net forces as before and that the full pressure field can be reconstructed faster in their colloid tests.",
+    "why": "Getting an accurate local stress field for dense fluids matters for simulating and designing colloidal and soft materials, and the text claims a speed gain on benchmarks. The text does not say how large the speed gain is or how the method performs beyond the cases shown, so its wider usefulness is unclear from this abstract alone.",
+    "background": "- Fluid pressure/stress: a tensor describing forces across an imagined surface inside a material.\n- Hard-sphere fluid: a model where particles are impenetrable spheres; a standard model for colloids.\n- Density functional theory: computing a fluid's free energy from its density, then deriving forces from it.\n- Fundamental measure theory (Rosenfeld): a specific free-energy functional for hard spheres, built from geometric measures of the particle shapes.\n- Nonlocal vs local: a nonlocal quantity depends on the field over a finite range, not just at one point.\n- Stress gauge freedom: different mathematically valid stress expressions can give the same forces; the paper uses this freedom.\n- Laplacian and kernel: the Laplacian is a differential operator; a kernel is a weighting function in an integral; a compactly supported kernel is zero outside a finite range.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "We derive an exact local representation of nonlocal stress in Rosenfeld's fundamental measure theory. A constrained free-energy variation gives a symmetric pressure tensor whose nonlocal part is a radial integral of products of derivatives of direct and adjoint wave fields. An explicit double-curl potential with a compactly supported bilinear kernel relates the wave and chord tensors without inversion of the Laplacian. This construction exploits stress gauge freedom while preserving mechanical balance. Colloid benchmarks demonstrate equal net forces and faster full-field reconstruction.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.24461",
    "title": "Symmetry breaking and directed motion of vesicle-based modular microswimmers",
@@ -18,12 +65,12 @@
    "primary_category": "cond-mat.soft",
    "date": "2026-12-16",
    "summary": {
-    "one_liner": "A schematic model shows that giant unilamellar vesicles (GUVs) paired with passive microparticles under an electric field can self-propel via non-reciprocal hydrodynamic forces from asymmetric planar electrohydrodynamic flows, with steric interactions included.",
-    "plain": "Researchers building tiny robots have found that soft, cell-like bubbles (vesicles) and small beads can join together under an electric field and swim on their own. This paper tries to explain why they move in a set direction, since the mechanism was not yet clear from experiments. The authors use a simplified model and report that the swimming can arise from uneven fluid flows around the joined pair that push on each part differently.",
-    "why": "It offers a theoretical account of self-propulsion in soft, deformable microrobots, which is hard to get from experiments alone. It may also inform the design of reconfigurable, cell-like microrobots and the broader study of non-reciprocal interactions in active matter, though the text does not show how far these ideas extend beyond this model.",
+    "ai": true,
     "background": "- Giant unilamellar vesicles (GUVs): cell-sized spheres made of a single fatty (lipid) membrane, used as simple models of cells.\n- Microparticles: tiny passive beads that do not move on their own.\n- Electrohydrodynamic flow: fluid motion induced when an electric field acts on charges in a liquid.\n- Steric interaction: a physical push-back when two objects would otherwise overlap.\n- Non-reciprocal interaction: A pushes B differently than B pushes A, which can produce net motion for a pair.\n- Symmetry breaking: a shift from a balanced, symmetric arrangement to a one-directional state.\n- Schematic model: a deliberately simplified description meant to capture key physics rather than exact details.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "A schematic model shows that giant unilamellar vesicles (GUVs) paired with passive microparticles under an electric field can self-propel via non-reciprocal hydrodynamic forces from asymmetric planar electrohydrodynamic flows, with steric interactions included.",
+    "plain": "Researchers building tiny robots have found that soft, cell-like bubbles (vesicles) and small beads can join together under an electric field and swim on their own. This paper tries to explain why they move in a set direction, since the mechanism was not yet clear from experiments. The authors use a simplified model and report that the swimming can arise from uneven fluid flows around the joined pair that push on each part differently.",
+    "why": "It offers a theoretical account of self-propulsion in soft, deformable microrobots, which is hard to get from experiments alone. It may also inform the design of reconfigurable, cell-like microrobots and the broader study of non-reciprocal interactions in active matter, though the text does not show how far these ideas extend beyond this model."
    },
    "abstract": "Giant unilamellar vesicles (GUVs) constitute a promising platform for microrobotic applications, yet achieving autonomous motility of these highly deformable compartments remains challenging. Recent experiments [Adv. Mater. 38, e12036 (2026)] demonstrate that under applied electric fields, GUVs and passive microparticles can self-assemble into self-propelling modular microswimmers. Nevertheless, the physical mechanisms driving this emergent directed motion remain theoretically elusive. Here, we study a schematic model combining planar electrohydrodynamic flows with direct steric interactions to model these GUV--microparticle assemblies. We demonstrate that self-propulsion can emerge through non-reciprocal hydrodynamic forces arising from asymmetric field-induced flows around the composite structure. Our results offer a framework for exploiting non-reciprocal interactions in soft active matter and informing the design of reconfigurable, cell-like microrobots.",
    "source": "arxiv"
@@ -41,12 +88,12 @@
    "primary_category": "cond-mat.soft",
    "date": "2026-12-16",
    "summary": {
-    "one_liner": "TANGO is a graph-based neural operator that takes the undeformed connectivity of an end-linked polymer network plus a strain value and predicts the resulting stress, trained on coarse-grained mechanical simulations, with uncertainty estimates and use in inverse design.",
-    "plain": "Rubbery polymer materials are made of long molecular chains tied together at crosslinks, and how those ties are arranged largely decides how the material stretches and breaks. Simulating that arrangement in detail is expensive, so the authors trained a machine-learning model on such simulations to predict the stress response of a network's starting layout under stretching. The text reports that the model covers stiffness, stiffening under strain, and fracture, screens 20,000 layouts far faster than simulation, and can be run in reverse to find structures whose simulated response matches a target curve.",
-    "why": "Relating molecular layout to mechanical behaviour is a central problem for designing tougher or more elastic polymers, and a fast surrogate that flags when it is unreliable could make large design searches practical. The text does not show experimental validation, so its value for real materials is still to be tested.",
+    "ai": true,
     "background": "- Polymer network: many long chains joined at crosslink points; \"end-linked\" means chain ends are tied to junctions.\n- Entanglements: chains that pass through one another and act like temporary ties.\n- Constitutive response: the stress-strain relationship that describes how a material deforms.\n- Strain hardening: a material becoming stiffer as it is stretched further.\n- Coarse-grained simulation: a simplified molecular model that trades detail for speed.\n- Graph neural network / neural operator: a machine-learning model that works on nodes and connections, learning a mapping from one function or structure to another.\n- Predictive uncertainty: the model's estimate of how confident it is in a prediction.\n- Inverse design: searching for a structure that produces a desired property.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "TANGO is a graph-based neural operator that takes the undeformed connectivity of an end-linked polymer network plus a strain value and predicts the resulting stress, trained on coarse-grained mechanical simulations, with uncertainty estimates and use in inverse design.",
+    "plain": "Rubbery polymer materials are made of long molecular chains tied together at crosslinks, and how those ties are arranged largely decides how the material stretches and breaks. Simulating that arrangement in detail is expensive, so the authors trained a machine-learning model on such simulations to predict the stress response of a network's starting layout under stretching. The text reports that the model covers stiffness, stiffening under strain, and fracture, screens 20,000 layouts far faster than simulation, and can be run in reverse to find structures whose simulated response matches a target curve.",
+    "why": "Relating molecular layout to mechanical behaviour is a central problem for designing tougher or more elastic polymers, and a fast surrogate that flags when it is unreliable could make large design searches practical. The text does not show experimental validation, so its value for real materials is still to be tested."
    },
    "abstract": "The disordered molecular connectivity of crosslinks and entanglements governs polymer network mechanics, making their topology-to-constitutive-response relationship difficult to model and exploit for design. Molecular simulation can resolve this relationship but remains costly for design-scale exploration. Machine-learning models typically compress network structure into averaged variables or predict individual properties. We introduce TANGO, a topology-aware neural graph operator that learns from coarse-grained end-linked polymer mechanical deformation simulations to map an undeformed topology, conditioned on strain, to its stress response. TANGO captures elasticity, strain hardening, and fracture in a single forward pass with predictive uncertainty. Its learned representation organizes networks by constraint density and connectivity, revealing when structural novelty limits reliability. TANGO evaluates 20,000 topologies at over seven orders of magnitude lower cost than simulation. Most importantly, TANGO enables inverse design from mechanics to molecular structure, identifying networks whose independently simulated responses reproduce target curves.",
    "source": "arxiv"

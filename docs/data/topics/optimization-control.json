@@ -1,7 +1,55 @@
 {
  "slug": "optimization-control",
- "updated": "2026-12-16",
+ "updated": "2026-12-17",
  "papers": [
+  {
+   "uid": "arxiv:2612.24152",
+   "title": "Sensitivity of Distributionally Robust Optimization in the Adapted Bures--Wasserstein Space",
+   "url": "https://arxiv.org/abs/2612.24152",
+   "authors": [
+    "Beatrice Acciaio",
+    "Daniel Bartl",
+    "Annemarie Grass",
+    "Songyan Hou",
+    "Gudmund Pammer"
+   ],
+   "label": "arXiv:2612.24152v1",
+   "primary_category": "math.OC",
+   "date": "2026-12-17",
+   "summary": {
+    "one_liner": "The paper derives explicit first-order expansions of optimal values for multiperiod stochastic optimization and optimal stopping problems under small perturbations of Gaussian models in finite discrete time, measured by the adapted Wasserstein distance, using the adapted Bures–Wasserstein geometry and a randomized-control compactification that avoids uniqueness assumptions on optimal controls.",
+    "plain": "The paper asks how much the best achievable result of a multi-step decision problem changes when the underlying random model is nudged slightly. The decisions can include choosing when to stop, and the nudges are restricted so the model keeps its structure, here Gaussian (bell-curve-type) randomness evolving over time. The authors give explicit formulas for the first-order change in the optimal value and prove them with a probabilistic reformulation that does not need the best strategy to be unique.",
+    "why": "Robustness to model error matters wherever decisions are made under uncertain forecasts, such as finance and control. The text only covers a specific Gaussian, finite-time setting, so its wider reach is unclear from this excerpt alone.",
+    "background": "- Stochastic optimization: choosing a strategy to maximize or minimize an expected outcome when parts of the future are random.\n- Optimal stopping: deciding the best time to take an action (for example, sell an asset), based on information revealed so far.\n- Wasserstein distance: a way to measure how far apart two probability models are, by the cost of moving one distribution's mass onto the other.\n- Adapted (nested) Wasserstein distance: a version that respects the flow of information over time, so a model cannot \"peek\" at the future.\n- Bures–Wasserstein geometry: a geometric structure on Gaussian distributions, described via their covariance matrices.\n- First-order expansion: a linear approximation of how a value changes for small perturbations.\n- Distributionally robust optimization: optimizing against the worst model within a set of plausible models.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "We study the sensitivity of multiperiod stochastic optimization and optimal stopping problems to small perturbations of the underlying probabilistic model. In many applications, such perturbations should preserve structural properties of the reference model. For Gaussian processes in finite discrete time, endowed with the adapted Wasserstein distance, we derive explicit first-order expansions of the corresponding optimal values. Our analysis builds on the recently established geometry of the adapted Bures--Wasserstein space. The proof also employs a probabilistic compactification via randomized controls and stopping times, allowing us to circumvent the restrictive uniqueness assumptions on optimal controls imposed in earlier works.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.24318",
+   "title": "A coercivity framework for stability and numerical solution of elliptic optimal control problems",
+   "url": "https://arxiv.org/abs/2612.24318",
+   "authors": [
+    "Herbert Egger",
+    "Stefan Takacs",
+    "Benedikt Oppeneiger"
+   ],
+   "label": "arXiv:2612.24318v1",
+   "primary_category": "math.OC",
+   "date": "2026-12-17",
+   "summary": {
+    "one_liner": "The paper gives coercivity-based conditions guaranteeing well-posedness of linear-quadratic optimal control problems in Hilbert spaces, with locality and size-independent constants, and shows Krylov solvers with Riesz-map and overlapping Schwarz preconditioners (no coarse solver) for the resulting systems.",
+    "plain": "The paper studies how to steer a system described by partial differential equations, such as heat or diffusion processes, using a finite number of actuators while observing it through sensors. It sets out mathematical conditions under which the best-control problem has a unique, stable solution, and these conditions are tied to whether the system can be stabilized and observed. The authors also describe how the resulting large equations can be solved efficiently with iterative methods and preconditioners, and they illustrate the theory with numerical experiments.",
+    "why": "Designing control for large spatial systems often becomes computationally expensive as the problem grows, so conditions that hold with constants independent of problem size could matter for scalable numerical methods. The text does not show how broadly the framework applies beyond the examples given, so its practical reach is uncertain from this summary alone.",
+    "background": "- Optimal control: choosing inputs (controls) that make a system's behaviour close to a target at minimal cost.\n- Linear-quadratic problem: a standard setup where the system is linear and the cost is quadratic (sum of squared errors and effort).\n- Hilbert space: an infinite-dimensional space of functions generalising ordinary geometry, used for PDEs.\n- Coercivity: a condition that an operator is bounded away from zero in a strong sense, which guarantees solvability and stability.\n- Stabilizability and detectability: whether unstable parts of a system can be controlled, and whether they can be inferred from measurements.\n- Galerkin approximation: replacing an infinite-dimensional problem with a finite-dimensional one for computation.\n- Krylov subspace methods and preconditioners: iterative solvers for large linear systems, with preconditioners speeding convergence.\n- Riesz mapping and overlapping Schwarz methods: specific tools for building such preconditioners by splitting the domain into overlapping pieces.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "We study linear-quadratic optimization problems in Hilbert spaces covering a wide class of applications, including the optimal control of partial differential equations or graph Laplacians. The well-posedness of the optimization problems and the associated optimality systems is established under coercivity conditions on certain operators, closely related to the control-theoretic concepts of stabilizability and detectability. Our abstract framework is motivated by infinite-dimensional systems that are controlled with a finite but possibly large number of actuators and sensors, which are sufficiently well distributed in space. For such problems, the coercivity conditions required for our analysis hold locally and then also globally with constants independent of the problem size. Since we formulate the well-posedness in terms of coercivity conditions, well-posedness and all further results carry over immediately to finite-dimensional problems obtained by Galerkin approximation of the state equation. We will further show that the resulting problems can be solved efficiently via Krylov subspace methods with appropriate preconditioners, including approximate Riesz mappings and overlapping Schwarz methods without coarse solver. The latter is a direct consequence of the above-mentioned locality. The theoretical findings are further illustrated with numerical experiments.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.23826",
    "title": "Solving the marginal-constrained stochastic inverse problem via optimal transport",
@@ -14,12 +62,12 @@
    "primary_category": "math.OC",
    "date": "2026-12-16",
    "summary": {
-    "one_liner": "The paper studies a stochastic inverse problem with an extra marginal constraint, proposing f-divergence, optimal transport and weak optimal transport projections onto constrained measures closest to the Uniform Ansatz, with existence, uniqueness, characterization and weak-topology stability via Γ-convergence.",
-    "plain": "The paper looks at how to pick a probability distribution over hidden inputs when we know both the distribution of a observed output and a separate required distribution for one part of the inputs. The usual default choice may violate that extra requirement, so the authors define three ways of choosing the nearest valid distribution to the default. They prove such choices exist, are unique under suitable conditions, and depend stably on the data.",
-    "why": "Inverse problems of this kind arise when recovering uncertain inputs from observed outputs, so a principled, stable way to satisfy extra constraints may matter for uncertainty quantification. The text does not describe applications or numerical experiments, so its practical reach is unclear from this excerpt alone.",
+    "ai": true,
     "background": "- Stochastic inverse problem: finding a probability distribution over inputs that, pushed through a map, reproduces a known distribution of outputs.\n- Pushforward: the distribution of outputs induced by a map applied to inputs.\n- Disintegration: splitting a joint distribution into conditional distributions given one component.\n- Maximum-entropy / uniform fibre measure: the least-committal distribution on the set of inputs mapping to each output.\n- f-divergence, optimal transport (cost of reshaping one distribution into another): standard ways to measure how far apart two distributions are.\n- Multimarginal optimal transport: transport with several prescribed marginal distributions at once.\n- Γ-convergence: a notion of convergence of minimization problems that ensures minimizers converge to minimizers of the limit.\n- Weak topology: a notion of convergence of probability measures tested against continuous functions.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The paper studies a stochastic inverse problem with an extra marginal constraint, proposing f-divergence, optimal transport and weak optimal transport projections onto constrained measures closest to the Uniform Ansatz, with existence, uniqueness, characterization and weak-topology stability via Γ-convergence.",
+    "plain": "The paper looks at how to pick a probability distribution over hidden inputs when we know both the distribution of a observed output and a separate required distribution for one part of the inputs. The usual default choice may violate that extra requirement, so the authors define three ways of choosing the nearest valid distribution to the default. They prove such choices exist, are unique under suitable conditions, and depend stably on the data.",
+    "why": "Inverse problems of this kind arise when recovering uncertain inputs from observed outputs, so a principled, stable way to satisfy extra constraints may matter for uncertainty quantification. The text does not describe applications or numerical experiments, so its practical reach is unclear from this excerpt alone."
    },
    "abstract": "In this paper we study the stochastic inverse problem with a marginal constraint. Given a measure $P$ on $\\mathbb{U}\\times\\mathbb{V}$ and its pushforward $P_{\\mathbb{X}} = g_{\\#}P$ on $\\mathbb{X}$, we assume that the $\\mathbb{V}$-marginal of $P$ is a prescribed measure $P_{\\mathbb{V}}$. The \\emph{Uniform Ansatz}---the maximum-entropy measure obtained by disintegrating the uniform measure on each fibre $g^{-1}\\{x\\}$ with respect to $P_{\\mathbb{X}}$---need not satisfy this additional marginal constraint. To resolve this, we propose three ways of selecting a measure for the constrained stochastic inverse problem that is closest to the Uniform Ansatz, based respectively on the $f$-divergence, optimal transport and weak optimal transport. Minimizing these functionals over the set of probability measures satisfying the pushforward and marginal constraints---that is, solving the corresponding projection problems---yields a solution of the inverse problem. Under suitable conditions we prove existence, uniqueness and characterization of the solutions to the three problems. Using $\\Gamma$-convergence, we further show that the solution maps are stable in the weak topology: for any convergent sequence of input data, the associated solutions admit a subsequence converging to a solution of the problem corresponding to the limiting data. In particular, the optimal transport and weak optimal transport projections are computable via multimarginal optimal transport and shadow projection, respectively. As a byproduct of the proofs, we establish the existence of a disintegration family of $P_{\\mathbb{V}}$ with respect to $P_{\\mathbb{X}}$ by a multifunction argument, which is a new result in this literature.",
    "source": "arxiv"
@@ -35,12 +83,12 @@
    "primary_category": "math.OC",
    "date": "2026-12-16",
    "summary": {
-    "one_liner": "The paper proposes NGNR-HB, a heavy-ball method applied to a recursively regularized objective with a negative gradient norm term, claiming improved instance-wise convergence near a local minimizer while keeping worst-case optimality among oblivious first-order methods.",
-    "plain": "The paper is about finding the lowest point of a smooth mathematical function, such as the best setting for a model, by repeatedly taking small steps downhill. The standard \"heavy-ball\" step rule is known to be the best possible in the worst case, but for a specific problem its speed depends on how stretched the valley is (its condition number). The authors propose a modified method that adds a recursively defined regularization term, and report that it can reach superlinear convergence for functions in the considered class when the regularization depth is large enough, without losing the worst-case guarantee.",
-    "why": "Most theory compares methods by their worst case, which can hide how well a method does on the particular problem at hand. The work suggests that a simple change can improve per-problem speed on ill-conditioned problems, though the text alone does not show how practical the approach is at scale or how it compares in experiments.",
+    "ai": true,
     "background": "- Gradient descent: repeatedly moving a function's input in the direction that lowers its value.\n- Heavy-ball method: gradient descent with a \"momentum\" term that reuses the previous step, often faster.\n- Local minimizer and Hessian: a local minimizer is a low point nearby; the Hessian describes the curvature there.\n- Condition number: ratio of largest to smallest curvature; large values mean a badly stretched valley and slow progress.\n- Worst-case vs. instance-wise rate: worst-case bounds hold over a whole function class; instance-wise rates describe performance on one specific function.\n- Linear vs. superlinear convergence: superlinear means the error shrinks faster than any fixed fraction per step.\n- Oblivious first-order method: uses only gradient (slope) information and does not adapt to the problem's structure in a hidden way.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The paper proposes NGNR-HB, a heavy-ball method applied to a recursively regularized objective with a negative gradient norm term, claiming improved instance-wise convergence near a local minimizer while keeping worst-case optimality among oblivious first-order methods.",
+    "plain": "The paper is about finding the lowest point of a smooth mathematical function, such as the best setting for a model, by repeatedly taking small steps downhill. The standard \"heavy-ball\" step rule is known to be the best possible in the worst case, but for a specific problem its speed depends on how stretched the valley is (its condition number). The authors propose a modified method that adds a recursively defined regularization term, and report that it can reach superlinear convergence for functions in the considered class when the regularization depth is large enough, without losing the worst-case guarantee.",
+    "why": "Most theory compares methods by their worst case, which can hide how well a method does on the particular problem at hand. The work suggests that a simple change can improve per-problem speed on ill-conditioned problems, though the text alone does not show how practical the approach is at scale or how it compares in experiments."
    },
    "abstract": "We study the minimization of smooth objective functions under the assumption that the initial point is sufficiently close to a local minimizer satisfying certain regularity conditions on the Hessian. In this setting, the Heavy-Ball (HB) method is known to achieve the optimal worst-case convergence rate among several classes of first-order methods. From the perspective of instance-wise optimal convergence rates, however, the optimal rate achievable by HB is determined by the condition number of the Hessian at the local minimizer. This result reveals a limitation of HB on ill-conditioned problems, despite its worst-case optimality over the considered function class. To overcome this limitation, we propose the Negative Gradient Norm Regularized Heavy-Ball (NGNR-HB) method, which applies HB to a recursively regularized objective function whose gradient is approximated using only first-order oracle information. It is shown that NGNR-HB preserves the worst-case optimality of HB among oblivious first-order methods while improving its achievable instance-wise convergence rate. In particular, for any objective function in the considered function class, NGNR-HB achieves superlinear convergence with a sufficiently large regularization depth. These results demonstrate that negative gradient norm regularization can substantially improve the instance-wise convergence properties of first-order optimization methods without sacrificing their worst-case guarantees.",
    "source": "arxiv"

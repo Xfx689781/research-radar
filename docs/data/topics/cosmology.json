@@ -1,7 +1,54 @@
 {
  "slug": "cosmology",
- "updated": "2026-12-16",
+ "updated": "2026-12-17",
  "papers": [
+  {
+   "uid": "arxiv:2612.24112",
+   "title": "The Warm Cosmological Collider: An Open Effective Field Theory Approach",
+   "url": "https://arxiv.org/abs/2612.24112",
+   "authors": [
+    "Wenqi Yu",
+    "Ching Fong",
+    "Bowei Zhang",
+    "Thomas Colas"
+   ],
+   "label": "arXiv:2612.24112v1",
+   "primary_category": "hep-th",
+   "date": "2026-12-17",
+   "summary": {
+    "one_liner": "The paper extends the Open Effective Field Theory of Inflation to fluctuation-dissipation relations beyond Gaussian order, then computes the scalar power spectrum and bispectra to predict how a massive particle coupled to a thermal bath during inflation would imprint a cosmological collider signal.",
+    "plain": "The paper asks whether the early universe, during its rapid expansion (inflation), had a hot environment that could make signs of heavy particles easier to see in the pattern of primordial fluctuations. The authors model a heavy particle that keeps exchanging energy with such a warm bath, and work out the predicted statistical patterns in the fluctuations. Their main finding, based on their calculations, is that thermal fluctuations can strengthen the particle's signal compared with predictions for a vacuum, while dissipation (energy loss to the bath) shifts its oscillation frequency and weakens correlations between widely separated scales.",
+    "why": "If correct, the predicted signals give concrete targets for searches in the Cosmic Microwave Background, the leftover light from the early universe, for heavy particles and for hot conditions during inflation. The text is a theoretical study and does not report observational data, so its relevance to real measurements remains to be tested.",
+    "background": "- Inflation: a very brief phase of extremely rapid expansion in the early universe that seeded the later structure of galaxies.\n- Primordial non-Gaussianity: deviations from perfectly random (Gaussian) patterns in early fluctuations; the bispectrum measures correlations among three fluctuations and is one way to detect such deviations.\n- Cosmological collider: the idea that heavy particles present during inflation leave oscillating imprints in these correlations, because they can be produced in pairs and their energy is not fully lost.\n- Thermal bath / warm inflation: a scenario in which the expanding universe's fields are in a hot, locally equilibrated environment that continuously adds fluctuations.\n- Open effective field theory: a framework for describing a system (here a particle) that exchanges energy with an environment, so it can lose or gain energy rather than evolving in isolation.\n- Fluctuation-dissipation relation: a link between random noise from an environment and how strongly a system is damped by it; here extended beyond the simplest (Gaussian) level.\n- Power spectrum: a measure of how fluctuation strength varies with scale.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Primordial non-Gaussianities can reveal how fluctuations were generated during inflation and which particles participated in their evolution. A thermal bath, as in warm inflation, supplies additional fluctuations and can enhance massive-particle signals suppressed in the vacuum. Imposing local thermal equilibrium on the environment, we derive fluctuation-dissipation relations beyond Gaussian order in the Open Effective Field Theory of Inflation and compute the scalar power spectrum and bispectra. Our main phenomenological result is the cosmological collider signal of a massive particle interacting continuously with the bath. Thermal fluctuations can substantially enhance the signal relative to vacuum predictions, while dissipation changes its oscillation frequency and suppresses correlations between widely separated scales. The signal thus carries information about both the massive particle and the properties of its environment. These results provide new targets for Cosmic Microwave Background searches for dissipative non-Gaussianities and tests of thermal environments during inflation.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.23424",
+   "title": "Nonlinear Scales in Luminal Horndeski II: Introducing PyREFT",
+   "url": "https://arxiv.org/abs/2612.23424",
+   "authors": [
+    "Dani de Boe",
+    "Stan Verhoeve",
+    "Alessandra Silvestri"
+   ],
+   "label": "arXiv:2612.23424v1",
+   "primary_category": "astro-ph.CO",
+   "date": "2026-12-17",
+   "summary": {
+    "one_liner": "PyREFT is a Python code that computes nonlinear matter power spectra for Vainshtein-screened luminal Horndeski modified-gravity theories by combining the halo-model reaction framework with one-loop perturbation theory, and checks it against N-body simulations for two model families.",
+    "plain": "Astronomers map how matter clumps together across the universe, and modified-gravity theories predict slightly different clumping patterns than standard gravity. This paper presents a software tool, PyREFT, that predicts those patterns on small and medium scales, where the simple equations stop working and detailed approximations are needed. The authors compare its predictions with large computer simulations of the universe and report agreement at the 1% level for scales up to about 0.4 h per Mpc, and 2% up to about 0.8 h per Mpc, with 3–5% deviations at smaller scales near 1–3 h per Mpc.",
+    "why": "Future galaxy surveys will need accurate theory predictions to test whether gravity departs from Einstein's theory, and this tool aims to provide them for a specific class of modified-gravity models. It is a follow-up to an earlier paper in the series, and its usefulness depends on how well the stated accuracy holds for other models and survey analyses, which the text does not establish.</problem>\n<parameter name=\"background\">- Lambda-CDM: the standard cosmological model with dark energy as a cosmological constant and cold dark matter.\n- Matter power spectrum: a measure of how strongly matter clusters at different spatial scales; the main observable compared with galaxy surveys.\n- Modified gravity / Horndeski theories: general classes of alternative gravity theories with extra scalar fields; \"luminal\" means gravitational waves travel at the speed of light.\n- Vainshtein screening: a mechanism that hides the extra gravitational force inside dense regions such as galaxies and the Solar System.\n- Nonlinear scales: small scales where density fluctuations have grown large, so linear theory fails and perturbation theory or simulations are needed.\n- Halo model and one-loop perturbation theory (SPT / EFTofLSS): analytic methods for approximating clustering on nonlinear scales.\n- N-body simulations: computer simulations of gravitating particles used as the reference \"truth\".\n- Einstein–Boltzmann solver: software that computes linear cosmological perturbations, such as CLASS or CAMB.",
+    "background": "",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Precision tests of gravity with large-scale structure require accurate predictions for the nonlinear matter power spectrum beyond $\\Lambda$CDM. We present PyREFT, a Python implementation of the halo-model reaction framework, which combines spherical collapse and the halo model with one-loop perturbation theory. The reaction calculation is decoupled from its inputs: the background, linear perturbations, and linear power spectrum can be computed internally for benchmark models or supplied externally (e.g., by an Einstein--Boltzmann solver), while the one-loop spectrum can be provided by an external code, supporting both standard perturbation theory (SPT) and the effective field theory of large-scale structure (EFTofLSS). The current implementation targets Vainshtein-screened luminal Horndeski theories in both the EFTofDE and covariant formulations. Comparisons with $N$-body simulations of the cubic Galileon and EFTofDE $\\alpha_i\\propto\\Omega_{\\rm DE}$ models show agreement at the $1\\%$ level for $k\\lesssim0.4\\,h\\,{\\rm Mpc}^{-1}$ and at the $2\\%$ level for $k\\lesssim0.8\\,h\\,{\\rm Mpc}^{-1}$, with deviations of $3$-$5\\%$ at $k\\sim1$-$3\\,h\\,{\\rm Mpc}^{-1}$.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.24699",
    "title": "The Fate of the Universe in Quintom Cosmology in Light of DESI DR2",
@@ -17,12 +64,12 @@
    "primary_category": "astro-ph.CO",
    "date": "2026-12-16",
    "summary": {
-    "one_liner": "A study of how the universe could end under \"Quintom\" dark energy models, using DESI DR2 constraints and a two-field oscillating Quintom model whose equation of state repeatedly crosses the cosmological-constant boundary.",
-    "plain": "This paper asks what the far future of the universe might look like if dark energy, the mysterious force speeding up cosmic expansion, changes over time. The authors take recent measurements from the DESI survey, which hint that dark energy may be weakening, and extrapolate them forward. They also study a model with two interacting fields whose dark energy swings back and forth across a key boundary, and report that this model can produce alternating phases of expansion and contraction.",
-    "why": "Recent DESI data have raised the possibility that dark energy is not constant, and the future fate of the universe depends on that behavior. The paper shows what different parametrized models would imply, but the text gives no information on how well those extrapolations hold beyond the observed range, so its conclusions should be treated as model-dependent.",
+    "ai": true,
     "background": "- Dark energy: the unknown component that makes cosmic expansion accelerate.\n- Equation of state (EoS): the ratio of dark energy's pressure to its energy density; a cosmological constant has a fixed value of -1.\n- Quintom: a class of dark energy models where the EoS crosses -1 over time, unlike a fixed constant.\n- CPL parametrization: a standard simple formula (Chevallier–Polarski–Linder) for how the EoS changes with time, used to fit data and extrapolate.\n- DESI DR2: the second data release of the Dark Energy Spectroscopic Instrument, a galaxy-mapping survey whose results are the observational basis here.\n- Accelerated vs. decelerated expansion: whether the universe's expansion is speeding up or slowing down.\n- Extrapolation: projecting a fitted model into the future, which carries uncertainty.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "A study of how the universe could end under \"Quintom\" dark energy models, using DESI DR2 constraints and a two-field oscillating Quintom model whose equation of state repeatedly crosses the cosmological-constant boundary.",
+    "plain": "This paper asks what the far future of the universe might look like if dark energy, the mysterious force speeding up cosmic expansion, changes over time. The authors take recent measurements from the DESI survey, which hint that dark energy may be weakening, and extrapolate them forward. They also study a model with two interacting fields whose dark energy swings back and forth across a key boundary, and report that this model can produce alternating phases of expansion and contraction.",
+    "why": "Recent DESI data have raised the possibility that dark energy is not constant, and the future fate of the universe depends on that behavior. The paper shows what different parametrized models would imply, but the text gives no information on how well those extrapolations hold beyond the observed range, so its conclusions should be treated as model-dependent."
    },
    "abstract": "We investigate the future fate of the Universe in Quintom dark energy scenarios. We first summarize the possible future fates of the Universe corresponding to different parametrized dark energy models. In particular, the Dark Energy Spectroscopic Instrument DR2 constraints favoring a Quintom-B evolution suggest a future transition from accelerated to decelerated expansion under the Chevallier--Polarski--Linder (CPL) extrapolation. We then consider a two-field oscillating Quintom model in which the effective dark energy EoS repeatedly crosses the cosmological constant boundary. By relating the model parameters to the observationally constrained CPL parameters, we investigate its future cosmological evolution. The oscillating Quintom scenario exhibits alternating phases of cosmic expansion and contraction, demonstrating that this scenario can produce a richer evolutionary behavior for the Universe.",
    "source": "arxiv"
@@ -39,12 +86,12 @@
    "primary_category": "astro-ph.CO",
    "date": "2026-12-16",
    "summary": {
-    "one_liner": "Using radio-galaxy polarization samples, the paper constrains redshift-dependent cosmic birefringence induced by dark energy, tests the n·π phase ambiguity, and bounds the frequency dependence (spectral index d) of the late-time signal, with Faraday rotation (d = -2) excluded at more than 5σ.",
-    "plain": "The paper asks whether the plane of polarized light from distant radio galaxies has been twisted as it travels through space, possibly by dark energy, the unknown force driving the universe's accelerating expansion. The authors analyze a sample of these galaxies and find that integer-multiple twists are ruled out, while a zero-twist case gives a result of -0.3 ± 1.3 degrees, consistent with no twist. They also report a limit on how the twist depends on radio frequency, which argues against the twist being ordinary Faraday rotation.",
-    "why": "If dark energy rotates light, that would be a window onto new physics beyond the standard cosmological model, so limits on the effect matter. The text reports that the result is consistent with zero and also with CMB-based values within 1σ, and that systematic errors from instrument angle calibration may remain, so it is a constraint rather than a detection.",
+    "ai": true,
     "background": "- Cosmic birefringence: a rotation of the polarization plane of light as it travels through the universe.\n- Polarization: the orientation of a light wave's oscillation; radio galaxies emit polarized radio waves whose angle can be measured.\n- CMB (cosmic microwave background): the faint afterglow of the early universe, used as another source of birefringence measurements.\n- Dark energy: the unknown component driving accelerated cosmic expansion; here proposed as the source of the rotation.\n- Redshift: a measure of how far back in time (and how much the light has stretched) we are seeing; \"redshift evolution\" means how the effect changes with cosmic time.\n- Phase ambiguity (nπ): the rotation angle is only measured modulo π, so several possible integer values n must be tested.\n- Spectral index d: describes how the rotation scales with frequency; Faraday rotation corresponds to d = -2.\n- Sigma (σ): a measure of statistical confidence; 5σ is a very strong exclusion.\n- This is paper II in a series; it relies on a prior sample paper (Battye, Jackson & Browne 2026).",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "Using radio-galaxy polarization samples, the paper constrains redshift-dependent cosmic birefringence induced by dark energy, tests the n·π phase ambiguity, and bounds the frequency dependence (spectral index d) of the late-time signal, with Faraday rotation (d = -2) excluded at more than 5σ.",
+    "plain": "The paper asks whether the plane of polarized light from distant radio galaxies has been twisted as it travels through space, possibly by dark energy, the unknown force driving the universe's accelerating expansion. The authors analyze a sample of these galaxies and find that integer-multiple twists are ruled out, while a zero-twist case gives a result of -0.3 ± 1.3 degrees, consistent with no twist. They also report a limit on how the twist depends on radio frequency, which argues against the twist being ordinary Faraday rotation.",
+    "why": "If dark energy rotates light, that would be a window onto new physics beyond the standard cosmological model, so limits on the effect matter. The text reports that the result is consistent with zero and also with CMB-based values within 1σ, and that systematic errors from instrument angle calibration may remain, so it is a constraint rather than a detection."
    },
    "abstract": "We constrain the redshift evolution of cosmic birefringence induced by dark energy using the standard cross samples obtained by Battye, Jackson \\& Browne (2026). We conclude that dark-energy-induced birefringence for nonzero integer values of $n$ associated with the $n\\pi$ phase ambiguity are rejected. If $n=0$, we obtain $\\beta_{\\mathrm{CMB}} = -0.3 \\pm 1.3~\\mathrm{deg}$ that could still include systematics from miscalibration angle. This result is consistent with zero but also includes the values of $\\beta_{\\mathrm{CMB}}$ reported from CMB observations within $1\\sigma$. We further investigate the frequency dependence of the reported cosmic birefringence signal using our dataset, and obtain the most stringent constraint on the spectral index for the late time cosmic birefringence, $d = -0.11^{+0.39}_{-0.33}$, excluding Faraday rotation ($d=-2$) at more than $5\\sigma$.",
    "source": "arxiv"

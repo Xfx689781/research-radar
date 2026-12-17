@@ -1,7 +1,82 @@
 {
  "slug": "plant-biology",
- "updated": "2026-12-16",
+ "updated": "2026-12-17",
  "papers": [
+  {
+   "uid": "biorxiv:10.64898/2026.12.09.772550",
+   "title": "Expanding the RHT1 allelic series provides tailored dwarfing variation for wheat improvement",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.09.772550v1",
+   "authors": [
+    "Thomas, S. G.",
+    "Rafter, M.",
+    "Alarcon-Reverte, R.",
+    "Alabdullah, A. K.",
+    "Martignago, D.",
+    "Campbell, M. J.",
+    "Freeman, J.",
+    "Patil, A.",
+    "Huttly, A. K.",
+    "Phillips, A. L.",
+    "Collier, S.",
+    "Leverington-Waite, M.",
+    "Awal, R.",
+    "Sparks, C.",
+    "Steele, D.",
+    "Castle, M.",
+    "Riche, A.",
+    "Hawkesford, M. J.",
+    "Bansod, A.",
+    "Bhosale, R.",
+    "North, T.-L.",
+    "Mead, A.",
+    "Griffiths, S.",
+    "Hedden, P.",
+    "Pearce, S."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.12.09.772550 v1",
+   "primary_category": "plant biology",
+   "date": "2026-12-17",
+   "summary": {
+    "one_liner": "The paper expands the RHT1 (DELLA) dwarfing allele series in wheat using natural, chemically induced and base-edited variants, and tests ten alternative Rht-D1 alleles across four elite backgrounds for plant height and agronomic performance.",
+    "plain": "Modern wheat is short partly because of a few \"Green Revolution\" genes that make plants shorter so they stand up better and yield more. These short versions also have side effects, and breeders have few options for fine-tuning height. This study collected and created many new versions of the same wheat growth genes, some found in nature, some made by chemical mutation, and some made by precise gene editing, and then bred them into four commercial-style wheat lines to see how height and farm performance changed.",
+    "why": "Plant height is a key trait for lodging resistance and yield, so having a wider, better-characterised set of dwarfing options could help breeders tune wheat for different environments. The text reports height and agronomic differences but does not show yield gains in practice, so its breeding value is still to be tested.",
+    "background": "- Wheat has three copies (homoeologues) of each RHT1 gene, one on each subgenome: A, B and D.\n- RHT1 encodes a DELLA protein, a growth brake: it restrains stem growth, and gibberellin (a plant growth hormone) helps remove that brake.\n- Rht-B1b and Rht-D1b are the classic semi-dwarfing alleles (versions of the gene) used in most modern wheat.\n- A \"pleiotropic effect\" means one gene affects several traits at once, so shortening may also change other features.\n- Amino acid substitutions change one building block in a protein; premature stop codons cut a protein short.\n- Base editing is a gene-editing method that changes a single DNA letter without cutting both strands.\n- Chemical mutagenesis creates random mutations using chemicals; introgression means moving a gene into another breeding line by crossing.\n- The DELLA and GRAS domains are structural regions of the protein that matter for its function.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "The Green Revolution semi-dwarfing alleles Rht-B1b and Rht-D1b are widely deployed in modern wheat breeding, but their pleiotropic effects and limited flexibility in controlling plant height highlight the value of alternative dwarfing variants. In the current study, we expanded the RHT1 allelic series through the identification, development and characterisation of natural, chemically induced and genome-edited variants. We identified previously unexploited amino acid substitutions and premature stop codons affecting the N-terminal DELLA domain and distinct regions of the C-terminal GRAS domain across all three RHT1 homoeologues, producing a broad range of plant height phenotypes. We demonstrated the feasibility of using targeted base editing to complement chemical mutagenesis and further expand functional variation at the RHT1 loci. To evaluate their breeding potential, we introgressed ten alternative Rht-D1 alleles into four elite wheat backgrounds, revealing variation in plant height and agronomic performance between alleles and genetic backgrounds, providing a basis for selecting alternative dwarfing variants. Together, these materials provide a diverse, genetically defined resource for investigating DELLA-mediated growth regulation and expanding the range of dwarfing alleles available for wheat improvement.",
+   "source": "biorxiv"
+  },
+  {
+   "uid": "biorxiv:10.64898/2026.12.10.773096",
+   "title": "In vitro Time-resolved FRET-based Quantitative Profiling of Candidate KAI2 Ligands",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.10.773096v1",
+   "authors": [
+    "Nishiyama, K.",
+    "Harada, Y.",
+    "Suzuki, T.",
+    "Takeuchi, J.",
+    "Sun, R.",
+    "Hayashi, K.",
+    "Mashiguchi, K.",
+    "Akiyama, K.",
+    "Yamaguchi, S.",
+    "Seto, Y."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.12.10.773096 v1",
+   "primary_category": "plant biology",
+   "date": "2026-12-17",
+   "summary": {
+    "one_liner": "The paper introduces a time-resolved FRET assay that quantitatively measures how candidate ligands trigger the Arabidopsis KAI2–SMAX1 protein interaction in vitro, and reports that desmethyl-type germinone is a potent agonist while several previously proposed natural ligands did not induce the interaction.",
+    "plain": "Plants use a receptor called KAI2 to sense chemical signals that affect seed germination, growth, and fungal partnerships, but the natural signal it responds to is still unknown. The researchers built a lab test that measures, in a dish rather than inside cells, how strongly candidate chemicals make KAI2 grab onto a repressor protein called SMAX1. Among the synthetic compounds tested, one (desmethyl-type germinone) was strongly active, while several natural compounds that had been proposed as KAI2 signals did not trigger the interaction.",
+    "why": "Having a direct, quantitative readout for KAI2 activity gives a clearer way to compare candidate signal molecules than earlier yeast and pull-down assays, which the authors say did not measure strength systematically. This may help narrow the search for the natural KAI2 ligand, though the text does not establish that the natural ligand has been identified.",
+    "background": "- KAI2 is a plant receptor from the alpha/beta-hydrolase family, a close relative of the strigolactone receptor D14.\n- KAI2 helps plants respond to smoke-derived germination signals (karrikins) and is involved in growth, stress responses, and symbiosis with arbuscular mycorrhizal fungi.\n- SMAX1 is a repressor protein; when a ligand binds KAI2, the KAI2–SMAX1 interaction is thought to signal the pathway's activation.\n- FRET (Förster resonance energy transfer) detects when two labeled molecules come close together; time-resolved FRET reduces background noise, making it suitable for measurements in test tubes or plates.\n- EC50 is the concentration at which a compound produces half of its maximal effect; a nanomolar EC50 means it is active at very low concentrations.\n- The assay is in vitro, so results reflect direct molecular interaction and not cellular metabolism of the compounds.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "KAI2/D14L/HTL, a member of the /{beta}-fold hydrolase superfamily, is a closely related paralog of the strigolactone (SL) receptor, DWARF14 (D14). KAI2 is involved in developmental processes, stress responses, and symbiosis with arbuscular mycorrhizal fungi. Although KAI2 is involved in the perception of smoke-derived germination stimulants called KARRIKINs (KARs), the identity of its proposed endogenous ligand, termed the KAI2 ligand (KL), remains unknown. Assays such as yeast two-hybrid and pull-down assays have been used to evaluate chemicals that modulate KAI2 signaling by monitoring interactions between KAI2 and its signaling partner proteins. However, the binding affinities of these chemicals and their agonistic and antagonistic activities toward KAI2 have not been systematically and quantitatively evaluated. Here, we developed a time-resolved Forster resonance energy transfer (TR-FRET)-based method for the in vitro evaluation of candidate KAI2 agonists. This TR-FRET method enables quantitative, high-throughput, and kinetic measurements of the agonist-induced interaction between Arabidopsis KAI2 and SMAX1, a key repressor of KAI2 signaling, without cellular metabolic conversion of the test compounds. Using this method, we quantitatively evaluated the agonistic activities of previously reported synthetic KAI2 ligands and found that desmethyl-type germinone is a potent agonist that induces the KAI2-SMAX1 interaction with an EC50 value in the nanomolar range. In contrast, naturally occurring compounds previously proposed as KAI2 ligands, including KARs, sesquiterpene lactones (STLs), and the flavonoid daidzin, failed to induce this interaction. Our assay provides a platform for characterizing the intrinsic activity of KAI2 agonists and investigating the molecular mechanisms underlying KL perception by KAI2.",
+   "source": "biorxiv"
+  },
   {
    "uid": "biorxiv:10.64898/2026.12.14.773797",
    "title": "The APC/C activators SlCCS52A1 and SlCCS52A2 regulate cell divisions during plant and fruit development via different mechanisms",
@@ -16,12 +91,12 @@
    "primary_category": "plant biology",
    "date": "2026-12-16",
    "summary": {
-    "one_liner": "In tomato, two CCS52A activator proteins of the APC/C ubiquitin ligase, SlCCS52A1 and SlCCS52A2, both restrain cell division during fruit and plant development, but through different mechanisms.",
-    "plain": "Plant cells divide, and then the cell-cycle machinery must be switched off or redirected at the right moments. This paper studies two closely related proteins in tomato that help tag other cell-cycle proteins for breakdown, and it finds that both hold back cell division while the fruit develops. The first protein mainly supports fruit growth through extra rounds of DNA copying without division and keeps the fruit's flesh tissue from dividing too much. The second helps keep the growing tips of the plant, the stem cell zone and its organizing centre, in good order.",
-    "why": "It shows that two copies of a single regulatory gene family can take on different jobs in the same plant, which matters for understanding how fruit size and plant architecture are controlled. The text does not indicate direct applications to crop breeding, so any such link would be speculative.",
+    "ai": true,
     "background": "- Cell cycle: the sequence of steps by which a cell grows, copies its DNA and divides.\n- APC/C (Anaphase Promoting Complex/Cyclosome): a protein complex that acts as a molecular tag-setter, marking cell-cycle proteins with a ubiquitin label so the cell's proteasome (a recycling machine) destroys them.\n- Activator subunits: smaller partner proteins that decide which targets the APC/C tags.\n- CCS52 proteins: plant APC/C activators; the study compares CCS52A1 and CCS52A2 in tomato, with CCS52B mentioned as a third isoform in Arabidopsis.\n- Endoreduplication: a cell copies its DNA again without dividing, producing larger cells, common in fruit growth.\n- Meristem, stem cell niche and quiescent centre (QC): the growing tip of a plant and its organising cells that keep stem cells healthy.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "In tomato, two CCS52A activator proteins of the APC/C ubiquitin ligase, SlCCS52A1 and SlCCS52A2, both restrain cell division during fruit and plant development, but through different mechanisms.",
+    "plain": "Plant cells divide, and then the cell-cycle machinery must be switched off or redirected at the right moments. This paper studies two closely related proteins in tomato that help tag other cell-cycle proteins for breakdown, and it finds that both hold back cell division while the fruit develops. The first protein mainly supports fruit growth through extra rounds of DNA copying without division and keeps the fruit's flesh tissue from dividing too much. The second helps keep the growing tips of the plant, the stem cell zone and its organizing centre, in good order.",
+    "why": "It shows that two copies of a single regulatory gene family can take on different jobs in the same plant, which matters for understanding how fruit size and plant architecture are controlled. The text does not indicate direct applications to crop breeding, so any such link would be speculative."
    },
    "abstract": "The Anaphase Promoting Complex/Cyclosome (APC/C) is an E3 ubiquitin ligase that controls key steps for cell cycle progression via the 26S proteasome-mediated degradation of important cell cycle effectors. The specific recognition of proteins marked for proteolysis is ensured by different activating subunits. In plants, among such APC/C activators are CELL CYCLE SWITCH 52 (CCS52) proteins. In the model plant Arabidopsis, two types of CCS52 proteins (CCS52A and CCS52B) declined into three isoforms (CCS52A1 and CCS52A2, and CCS52B) coexist. While CCS52B seems specifically involved in the progression throughout mitosis, CCS52A1 and CCS52A2 repress cell divisions in a tissue-specific manner. In the present study, we report the existence of a second CCS52A isoform in tomato, namely SlCCS52A2, and perform a comparative functional characterization of the two CCS52A genes in tomato. Both SlCCS52A1 and SlCCS52A2 acts as cell division inhibitors during fruit development, according to different mechanisms. SlCCS52A1 is not only essential for the endoreduplication-driven fruit growth, but it also contributes to the maintenance of a low cell division activity within the mesocarp tissue and ensures that endoreduplicated cells remain in a non-proliferative status. SlCCS52A2 is involved in meristem maintenance to preserve the structural and cellular organization of both the QC and the stem cell niche, required for plant architecture and development.",
    "source": "biorxiv"
@@ -38,12 +113,12 @@
    "primary_category": "plant biology",
    "date": "2026-12-16",
    "summary": {
-    "one_liner": "Using microCT imaging, this study compares photosynthetic rates of upright (acrocarpous) and prostrate (pleurocarpous) Northeastern US mosses and finds a positive link between maximum CO2 assimilation and shoot surface-area-to-volume ratio across growth habits.",
-    "plain": "Mosses grow in two basic shapes: upright tufts and flat, sprawling mats. This paper asks whether that shape changes how much carbon dioxide the moss can take in for photosynthesis. The authors used micro-CT scanning (a 3D X-ray imaging method) on common Northeastern US mosses and report that the flat-growing kinds photosynthesized more than the upright ones.",
-    "why": "Mosses are a small but widespread part of the carbon cycle, and models often leave their growth shape out. The authors suggest the findings could improve carbon balance models and help judge how well moss works in green infrastructure, though the text does not show how large these effects would be at landscape scale.",
+    "ai": true,
     "background": "- Photosynthesis: plants and mosses take in CO2 and use light to make sugars; the rate of CO2 uptake is a measure of productivity.\n- Acrocarpous mosses: upright, tuft-like growth.\n- Pleurocarpous mosses: prostrate, spreading growth forming mats.\n- MicroCT: X-ray scanning that builds a 3D picture of a structure, here used to measure shoot shape and surface area.\n- Surface-area-to-volume ratio: how much outer surface a shoot has relative to its bulk; a higher ratio means more exposed surface per unit of tissue.\n- Carbon balance models: calculations of how much carbon ecosystems take up and release.\n- Green infrastructure: built or planted systems, such as green roofs, that use vegetation for environmental benefits.\n- The summary is based only on the abstract; species numbers, measurement details and statistics are not given.",
     "difficulty": "intermediate",
-    "ai": true
+    "one_liner": "Using microCT imaging, this study compares photosynthetic rates of upright (acrocarpous) and prostrate (pleurocarpous) Northeastern US mosses and finds a positive link between maximum CO2 assimilation and shoot surface-area-to-volume ratio across growth habits.",
+    "plain": "Mosses grow in two basic shapes: upright tufts and flat, sprawling mats. This paper asks whether that shape changes how much carbon dioxide the moss can take in for photosynthesis. The authors used micro-CT scanning (a 3D X-ray imaging method) on common Northeastern US mosses and report that the flat-growing kinds photosynthesized more than the upright ones.",
+    "why": "Mosses are a small but widespread part of the carbon cycle, and models often leave their growth shape out. The authors suggest the findings could improve carbon balance models and help judge how well moss works in green infrastructure, though the text does not show how large these effects would be at landscape scale."
    },
    "abstract": "Moss photosynthetic productivity is a critical yet understudied component of Earth's carbon balance. Although moss gas exchange has been quantified based on cell, leaf, and canopy characteristics, the implications of moss growth habit for photosynthetic productivity are less understood. Mosses can be readily distinguished by growth habit as either acrocarpous (upright) or pleurocarpous (prostrate). In this study, we used micro-computed tomography (microCT) to understand the relationship between growth habit and photosynthetic productivity in acrocarpous vs. pleurocarpous mosses common to the Northeastern US. Our results indicate higher photosynthesis in pleurocarpous mosses compared to acrocarpous mosses, suggesting divergent productivity according to growth habit. We also found a positive correlation between maximum CO2 assimilation rate and shoot surface area-to-volume ratio across growth habits. This work provides insight into divergent photosynthetic strategies between the two major growth habits, with implications for improved carbon balance models and efficacy of moss in green infrastructure applications.",
    "source": "biorxiv"

@@ -1,7 +1,57 @@
 {
  "slug": "human-computer-interaction",
- "updated": "2026-12-16",
+ "updated": "2026-12-17",
  "papers": [
+  {
+   "uid": "arxiv:2612.23923",
+   "title": "Accessible Slide Presentation via Intelligent Real-time Editing: Insights from a Wizard-of-Oz Study",
+   "url": "https://arxiv.org/abs/2612.23923",
+   "authors": [
+    "Azizul Haque",
+    "Jonggi Hong"
+   ],
+   "label": "arXiv:2612.23923v1",
+   "primary_category": "cs.HC",
+   "date": "2026-12-17",
+   "summary": {
+    "one_liner": "A Wizard-of-Oz study with four blind participants tests whether a short delay buffer on live presentation audio, used to cut redundant speech and insert concise slide descriptions, improves slide accessibility.",
+    "plain": "Live talks often rely on speakers saying things like \"as you can see here,\" which leaves blind and low-vision audiences without the slide content. The authors delay the speaker's audio slightly, trim filler and repeated words, and insert short spoken descriptions of the slide (number, title, image description) into the gaps. Four blind participants watched edited and unedited versions of pre-recorded talks and described their experiences afterward.",
+    "why": "It addresses a practical gap in access to live spoken content, and the authors suggest near-real-time editing could be a lightweight option. The sample is very small (four participants) and the edits were simulated on pre-recorded videos rather than done live, so the findings are preliminary.",
+    "background": "- Blind and low-vision (BLV) audiences cannot see slides, so they depend on what the speaker says.\n- A \"Wizard-of-Oz\" study means a human secretly performs the system's role, here by simulating real-time editing ahead of time.\n- A temporal buffer is a short delay on the live audio stream, giving the system time to edit before it plays.\n- Screen-reader and audio-description practices are the usual context for describing visual content aloud.\n- The study is qualitative: participants reported impressions in interviews, and the text gives no measured performance figures.",
+    "difficulty": "introductory",
+    "ai": true
+   },
+   "abstract": "Live presentations often pose accessibility challenges for blind and low vision (BLV) audiences due to limited verbal references to slide content. We propose a novel approach that introduces a short temporal buffer to the live stream, enabling the removal of redundant speech (such as filler phrases, repetitions, and side remarks) and the insertion of concise slide descriptions in the resulting gaps. To explore the effectiveness of this method, we conducted a Wizard-of-Oz-inspired study using pre-recorded videos that simulate real-time editing using edited presentation videos that included slide numbers, titles, and image descriptions. Four blind participants viewed both edited and unedited versions and shared their experiences in post-task interviews. Participants reported clearer transitions, better comprehension of slide content, and improved ability to mentally visualize slide layouts in the edited condition. We also analyze the types of removable speech and outline key design and technical challenges in building a real-time, automated version of the system. Our findings highlight the potential of near-real-time editing as a lightweight strategy to enhance the accessibility of live spoken content. While the study simulates live accessibility using pre-recorded content, it provides valuable insight into future real-time applications.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.24802",
+   "title": "From Task Taxonomies to Questions with Ground Truth",
+   "url": "https://arxiv.org/abs/2612.24802",
+   "authors": [
+    "Roxana Bujack",
+    "Huyen N. Nguyen",
+    "Li-Ta Lo",
+    "Pascal Grosset",
+    "Aayush Shresta",
+    "Yash Garg",
+    "Sarosij Bose",
+    "Christian Heine"
+   ],
+   "label": "arXiv:2612.24802v1",
+   "primary_category": "cs.HC",
+   "date": "2026-12-17",
+   "summary": {
+    "one_liner": "The paper proposes a compositional framework that generates visualization questions together with stimuli, parameters, and deterministically computed ground-truth answers, demonstrated with a tool (Scalar Task Studio) for two-dimensional scalar colormaps.",
+    "plain": "Researchers want to check whether a chart or color map shows the information a viewer needs. One way is to ask a person or an AI model questions about the picture and compare their answers with the correct answers from the underlying data. This paper describes a way to generate such questions automatically, along with the images and the correct answers, by combining four reusable steps: operation, selection, aggregation, and action.",
+    "why": "Automatically producing questions with known correct answers could make evaluating visualizations scalable instead of relying on hand-written tasks. The text only shows a proof of concept for one visualization type, so its broader value for evaluating charts or vision models is not yet established.",
+    "background": "- Visualization taxonomy: a classification of the kinds of tasks people perform with charts (e.g., finding a value, comparing regions).\n- Colormap: a mapping from numbers to colors, used to show scalar data such as temperature on a heat map.\n- Ground truth: the known correct answer computed directly from the data, used to score responses.\n- Deterministic computation: the same inputs always produce the same computed answer.\n- Composition: building complex tasks by chaining simpler operators whose outputs match the next step's inputs.\n- Vision model: an AI system that takes images as input and answers questions about them.",
+    "difficulty": "intermediate",
+    "ai": true
+   },
+   "abstract": "How can we tell whether an automatically generated visualization shows what we need to understand? One approach is to ask a person or vision model to solve tasks from the image and check the answers against the data. To make this approach scalable, we need to automate the generation of the questions, their stimuli, parameters, and correct answers together. To this end, we have collected task families from visualization taxonomies and identified a recurring structure. Many tasks can be written as a combination of four stages: operation, selection, aggregation, and action. We formalize these stages as mathematically precisely defined operators and combine them when their inputs and outputs fit. The individual operators are tied to executable functions that allow deterministic computation of the ground truth answer for any combination. As a proof of concept, we build Scalar Task Studio for two-dimensional scalar colormapping. It supports 462 compatible stage combinations and exports images, prompts, parameters, and computed reference answers. For twelve inputs and thirteen colormaps, the nominal parameter space contains up to $9.13\\times10^{18}$ fully discrete settings and additional families with continuous thresholds.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.23752",
    "title": "How Does Generative AI Improve Scientific Research Design? Mechanisms of Human-AI Collaboration",
@@ -17,12 +67,12 @@
    "primary_category": "cs.HC",
    "date": "2026-12-16",
    "summary": {
-    "one_liner": "A mixed-methods study of 30 researchers and 25 blinded domain experts examining how generative AI assistance changes the design of research proposals, and through which human-AI interaction mechanisms.",
-    "plain": "Researchers increasingly use generative AI tools when planning studies, but it is unclear how those tools actually make a research plan better. This study had 30 researchers write or revise proposals with AI help, then had outside experts compare 29 pairs of AI-assisted and unassisted designs without knowing which was which. The experts showed a significant preference for the AI-assisted designs.</plain>\n<parameter name=\"why\">The paper offers a process-level account of when and how AI helps scientists, separating better presentation from real substantive gains, which matters for how research organizations set guidelines. The text does not show how far these findings generalize, and some of the subgroup results are described as exploratory.</plain>\n<parameter name=\"background\">- Generative AI: language models that produce text in response to prompts.\n- Research design: the plan for a study, including questions, methods and data sources.\n- Mixed-methods: combines counted results (here, expert preferences) with interviews and interaction logs.\n- Blinded evaluation: judges do not know which proposal used AI, which reduces bias.\n- Paired comparison: each AI-assisted proposal is judged against its non-AI counterpart.\n- Permutation testing and statistical adjustment: checks that a pattern is not a chance result or an artifact of other variables.\n- Complementarity: the idea that humans and AI contribute different things that together do better than either alone.</background>\n<parameter name=\"difficulty\">research-level",
-    "why": "",
+    "ai": true,
     "background": "",
     "difficulty": "",
-    "ai": true
+    "one_liner": "A mixed-methods study of 30 researchers and 25 blinded domain experts examining how generative AI assistance changes the design of research proposals, and through which human-AI interaction mechanisms.",
+    "plain": "Researchers increasingly use generative AI tools when planning studies, but it is unclear how those tools actually make a research plan better. This study had 30 researchers write or revise proposals with AI help, then had outside experts compare 29 pairs of AI-assisted and unassisted designs without knowing which was which. The experts showed a significant preference for the AI-assisted designs.</plain>\n<parameter name=\"why\">The paper offers a process-level account of when and how AI helps scientists, separating better presentation from real substantive gains, which matters for how research organizations set guidelines. The text does not show how far these findings generalize, and some of the subgroup results are described as exploratory.</plain>\n<parameter name=\"background\">- Generative AI: language models that produce text in response to prompts.\n- Research design: the plan for a study, including questions, methods and data sources.\n- Mixed-methods: combines counted results (here, expert preferences) with interviews and interaction logs.\n- Blinded evaluation: judges do not know which proposal used AI, which reduces bias.\n- Paired comparison: each AI-assisted proposal is judged against its non-AI counterpart.\n- Permutation testing and statistical adjustment: checks that a pattern is not a chance result or an artifact of other variables.\n- Complementarity: the idea that humans and AI contribute different things that together do better than either alone.</background>\n<parameter name=\"difficulty\">research-level",
+    "why": ""
    },
    "abstract": "Although generative artificial intelligence (AI) is increasingly used in scientific research, how it improves research design remains insufficiently understood. This mixed-methods study involved 30 researchers and blinded evaluations by 25 domain experts. Evaluations of 29 paired proposals revealed a significant preference for AI-assisted designs. Drawing on research proposals, human-AI interaction records, interviews, and expert comments, we develop an empirically grounded framework distinguishing representational improvement through articulation from substantive improvement through exploration and refinement. Exploratory comparisons show that senior researchers and participants who disclosed their existing designs to AI received greater overall preference advantages than their respective comparison groups. The career-stage difference was particularly evident for data sources. The disclosure association with overall preference was sensitive to statistical adjustment and permutation testing. These findings advance a process-oriented account of human-AI complementarity by distinguishing knowledge possession, disclosure, and integration. Research organizations should support differentiated collaboration strategies, strengthen researchers' evaluation and integration capabilities, and distinguish presentation improvements from substantive contributions.",
    "source": "arxiv"
@@ -40,12 +90,12 @@
    "primary_category": "cs.HC",
    "date": "2026-12-16",
    "summary": {
-    "one_liner": "A proof-of-concept, modular VR training environment for standalone headsets that recreates selected Lunar Gateway procedures (zero-gravity movement, emergency response, EVA tasks) with in-context instructions, evaluated in an exploratory study with 10 non-astronauts.",
-    "plain": "Astronauts must learn standard procedures for the Lunar Gateway, a planned space station orbiting the Moon, and virtual reality is often used for this training, but many systems need expensive equipment and instructors. This paper describes a simpler VR training program that runs on a self-contained headset without a powerful computer, covering scenarios such as moving in zero gravity, responding to emergencies, and spacewalk tasks. A small study with 10 people who had no spaceflight experience looked at how they felt about the system, how well they completed tasks, and how much they remembered right afterward.",
-    "why": "It shows that a useful training simulation may be possible on low-cost, standalone hardware, which could make such training easier to reach. The authors frame the work as groundwork for future training that adapts to a person's performance, but the text does not show that this has been built or tested.",
+    "ai": true,
     "background": "- VR headset: a head-mounted display; \"standalone\" means it runs without a connected PC.\n- Lunar Gateway: a planned lunar-orbiting space station, used here as the setting for the training scenarios.\n- EVA: extravehicular activity, i.e., a spacewalk.\n- Zero-gravity locomotion: how a person moves through weightless surroundings.\n- Just-in-time instruction: help shown at the moment a user needs it, not only before the task.\n- Proof-of-concept, exploratory study: a first test to see whether something is feasible, not a conclusive measure of effectiveness.\n- Sample size n=10: only ten participants, so results are preliminary.",
     "difficulty": "introductory",
-    "ai": true
+    "one_liner": "A proof-of-concept, modular VR training environment for standalone headsets that recreates selected Lunar Gateway procedures (zero-gravity movement, emergency response, EVA tasks) with in-context instructions, evaluated in an exploratory study with 10 non-astronauts.",
+    "plain": "Astronauts must learn standard procedures for the Lunar Gateway, a planned space station orbiting the Moon, and virtual reality is often used for this training, but many systems need expensive equipment and instructors. This paper describes a simpler VR training program that runs on a self-contained headset without a powerful computer, covering scenarios such as moving in zero gravity, responding to emergencies, and spacewalk tasks. A small study with 10 people who had no spaceflight experience looked at how they felt about the system, how well they completed tasks, and how much they remembered right afterward.",
+    "why": "It shows that a useful training simulation may be possible on low-cost, standalone hardware, which could make such training easier to reach. The authors frame the work as groundwork for future training that adapts to a person's performance, but the text does not show that this has been built or tested."
    },
    "abstract": "Space exploration missions require astronauts to perform standardized operational procedures under demanding environmental conditions, and VR has therefore become an important component of astronaut training. Many existing solutions, however, rely on high-end hardware and instructor-intensive workflows. This paper presents a lightweight, modular proof-of-concept training environment designed specifically for standalone VR headsets. The system recreates selected Lunar Gateway operational scenarios, including zero-gravity locomotion, emergency response and EVA procedures, with contextual just-in-time instructional support. An initial user study (n=10) with participants without prior spaceflight experience examined user experience, task execution and immediate knowledge recall. Although the~study is exploratory and limited by its sample size, it demonstrates the feasibility of delivering a modular VR environment on resource-constrained standalone hardware and lays the groundwork for future adaptive training environments incorporating continuous human-performance assessment.",
    "source": "arxiv"

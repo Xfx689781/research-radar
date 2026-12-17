@@ -1,7 +1,50 @@
 {
  "slug": "complex-analysis",
- "updated": "2026-12-16",
+ "updated": "2026-12-17",
  "papers": [
+  {
+   "uid": "arxiv:2612.24208",
+   "title": "Perron-Bremermann envelopes for Banach lattice-valued functions",
+   "url": "https://arxiv.org/abs/2612.24208",
+   "authors": [
+    "Umutcan Erdur",
+    "N\\.ihat G\\\"okhan G\\\"o\\u{g}\\\"u\\c{s}"
+   ],
+   "label": "arXiv:2612.24208v1",
+   "primary_category": "math.CV",
+   "date": "2026-12-17",
+   "summary": {
+    "one_liner": "The paper extends plurisubharmonic functions and Perron-Bremermann envelopes from real- or complex-valued functions to Banach lattice-valued functions on bounded hyperconvex domains, proving maximality and boundary attainment under Dedekind completeness and separation assumptions.",
+    "plain": "The paper studies a classical question from complex analysis: given boundary values on the edge of a region in several complex variables, which \"best\" function fits those values while staying a special kind of smooth-in-a-sense function. The authors generalize this setting so the functions take values in a richer space of ordered quantities (a Banach lattice) rather than ordinary numbers. They show that, under stated conditions on that space, the resulting envelope is maximal and matches the prescribed boundary values on the Shilov boundary, a standard minimal boundary set.",
+    "why": "It extends a well-established tool for the complex Dirichlet problem to vector-valued settings, which is of interest to specialists in pluripotential theory and operator or lattice-valued analysis. The text does not indicate applications beyond this theoretical extension, so its wider significance is uncertain.",
+    "background": "- Complex Dirichlet problem: finding a function on a region of complex space that matches given values on its boundary and satisfies a maximality condition.\n- Plurisubharmonic function: a generalization of convex functions to several complex variables; it is subharmonic along every complex line.\n- Perron-Bremermann envelope: the upper envelope (pointwise supremum) of plurisubharmonic functions that stay below the boundary data; it is a standard route to the generalized solution.\n- Hyperconvex domain: a bounded region admitting a suitable bounded plurisubharmonic exhaustion function; a common setting for this theory.\n- Shilov boundary: a minimal closed boundary subset on which maximum principles for holomorphic functions hold.\n- Banach lattice: a Banach space with a compatible ordering, so one can take pointwise maxima and minima; Dedekind complete means every bounded set has a supremum.\n- Order- and norm-continuous: continuity notions with respect to the lattice order and the norm.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "The generalized solutions of the homogeneous complex Dirichlet problem in a bounded domain in $\\mathbb{C}^n$ are maximal plurisubharmonic. It is also well-known that Perron-Bremermann envelopes, which are upper envelopes of plurisubharmonic functions bounded above not exceeding the boundary data, give the generalized solution. In this paper, we introduce plurisubharmonicity for Banach lattice-valued functions and then consider the upper envelopes of such functions. On a bounded hyperconvex domain, we prove that if the target space is a Dedekind complete Banach lattice whose positive order continuous functionals separate points, then the Perron--Bremermann envelope for order- and norm-continuous boundary data is maximal plurisubharmonic and attains the prescribed boundary values on the Shilov boundary.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.24628",
+   "title": "Parity of fake quadrics isogenous to a product of mixed type",
+   "url": "https://arxiv.org/abs/2612.24628",
+   "authors": [
+    "Do Geun Kim"
+   ],
+   "label": "arXiv:2612.24628v1",
+   "primary_category": "math.AG",
+   "date": "2026-12-17",
+   "summary": {
+    "one_liner": "This paper determines the parity (even or odd) of the intersection forms of the five families of mixed-type reducible fake quadrics, showing all five are even, which completes the parity classification for all reducible fake quadrics.",
+    "plain": "The paper studies a special kind of smooth complex surface, called a fake quadric, that has the same basic counting invariants as an ordinary quadric surface but is not one. Each such surface has an associated integer-valued \"intersection form,\" and a key question is whether this form is even or odd. The authors show that all five families of the mixed type within the reducible class are even, which finishes a sequence of earlier results on this question.",
+    "why": "It completes a classification: together with earlier papers, fourteen of the seventeen families of reducible fake quadrics are now known to be even and three odd. The text does not say what further consequences this has, so its wider significance is unclear from the text alone.",
+    "background": "- Complex surface: a two-dimensional smooth space over the complex numbers, the complex analogue of a surface.\n- Fake quadric: a surface of general type whose counting invariants (p_g = q = 0, K^2 = 8) match those of the ordinary quadric P^1 x P^1, but which is not isomorphic to it.\n- Universal cover and fundamental group: the surface is built as a quotient of the product of two upper half-planes H x H by a discrete group of symmetries; the group is a lattice.\n- Reducible vs irreducible: reducible means the group preserves the product structure (the surface is isogenous to a product of curves); irreducible means it does not.\n- Mixed vs unmixed type: a finer split within the reducible class, based on how the group acts on the two factors.\n- Intersection form: an integer matrix recording how surface curves meet; it is even if all self-intersections of classes are even numbers, and odd otherwise.\n- Parity result: an answer to whether this form is even or odd for each family.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "A fake quadric $S$ is a smooth minimal compact complex surface of general type with the same numerical invariants as the smooth quadric $\\mathbb{P}^1\\times\\mathbb{P}^1$, namely $p_g(S)=q(S)=0$ and $K_S^2=8$. Fake quadrics whose universal cover is the product $\\mathbb{H}\\times\\mathbb{H}$ of two upper half-planes are divided into reducible and irreducible ones, according to whether their fundamental groups are reducible or irreducible lattices in $\\operatorname{Aut}(\\mathbb{H}\\times\\mathbb{H})$. The reducible ones are precisely the fake quadrics isogenous to a product of curves (cf. Catanese, Amer. J. Math. 122 (2000), 1--44). They are further divided into two types: the unmixed type and the mixed type. In arXiv:2501.15589, the authors posed the problem of determining the parity of the intersection forms of fake quadrics and showed that five of the twelve families of unmixed type consist of even fake quadrics. Subsequently, in arXiv:2601.18389, it was shown that the family corresponding to $D_4\\times\\mathbb{Z}/2$ also consists of even fake quadrics. The parity of the intersection forms of all twelve families of unmixed type was determined in arXiv:2611.06077, where it was shown that exactly three families consist of odd fake quadrics. In this paper, we treat the remaining case of mixed type and prove that all five families of this type consist of even fake quadrics. Together with the results of arXiv:2501.15589, arXiv:2601.18389 and arXiv:2611.06077, this completes the determination of the parity of the intersection forms of all reducible fake quadrics: fourteen of the seventeen families consist of even fake quadrics, while the remaining three consist of odd fake quadrics.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.24584",
    "title": "Entire curves on surfaces of general type",
@@ -15,12 +58,12 @@
    "primary_category": "math.CV",
    "date": "2026-12-16",
    "summary": {
-    "one_liner": "The paper claims a proof of the Green–Griffiths–Lang conjecture for smooth complex projective surfaces of general type, showing that the images of all nonconstant entire curves lie in a finite union of rational and elliptic curves.",
-    "plain": "The paper studies whether certain smooth geometric shapes of high complexity, called surfaces of general type, can contain entire curves: stretched-out curves defined over the whole complex plane. The authors state that they prove such curves can only sit inside a finite collection of simple rational and elliptic curves. The text also sketches an argument based on lifting small disks and averaging them into a family of paths that would follow from a curve that is dense in the surface.",
-    "why": "The Green–Griffiths–Lang conjecture is a long-standing open question in the geometry of complex curves, so a proof for surfaces would be a significant claim if it holds. The excerpt gives only the abstract-level statement and a proof outline, so its correctness and how it works in full cannot be judged from this text alone.",
+    "ai": true,
     "background": "- Complex projective surface: a two-dimensional complex shape defined by polynomial equations, the complex analogue of a smooth surface.\n- Surface of general type: a surface with a high degree of \"complexity\" in the classification of surfaces; it has no simple parametrisation by rational functions.\n- Entire curve: a holomorphic map from the whole complex plane into the surface; it is a curve that never has a boundary or singularity.\n- Green–Griffiths–Lang conjecture: a predicted rule that entire curves on sufficiently complicated varieties are confined to a proper subset, here a finite union of rational and elliptic curves.\n- Zariski dense: a curve that is not contained in any proper algebraic subset, so it spreads throughout the surface.\n- Foliation and leaves: a decomposition of a space into families of non-crossing paths, called leaves.\n- Circular mean and growth rate: an average of a quantity over circles of growing radius, used to measure how fast a function can grow.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The paper claims a proof of the Green–Griffiths–Lang conjecture for smooth complex projective surfaces of general type, showing that the images of all nonconstant entire curves lie in a finite union of rational and elliptic curves.",
+    "plain": "The paper studies whether certain smooth geometric shapes of high complexity, called surfaces of general type, can contain entire curves: stretched-out curves defined over the whole complex plane. The authors state that they prove such curves can only sit inside a finite collection of simple rational and elliptic curves. The text also sketches an argument based on lifting small disks and averaging them into a family of paths that would follow from a curve that is dense in the surface.",
+    "why": "The Green–Griffiths–Lang conjecture is a long-standing open question in the geometry of complex curves, so a proof for surfaces would be a significant claim if it holds. The excerpt gives only the abstract-level statement and a proof outline, so its correctness and how it works in full cannot be judged from this text alone."
    },
    "abstract": "We prove the Green--Griffiths--Lang conjecture for smooth complex projective surfaces of general type. The images of all nonconstant entire curves form a finite union of rational and elliptic curves. From a Zariski dense entire curve we would obtain, by lifting and averaging disks, a measured family of leaves of a foliation. Almost every marked point would lie on a leaf biholomorphic to $\\mathbb{C}$, with disk area asymptotic to a positive multiple of the radius. A parallel flag would force the circular mean of the log norm of every nonzero parallel normal vector to grow at least linearly. For one such vector, comparison with nearby leaves makes even the mean of the positive part sublinear along dyadic radii.",
    "source": "arxiv"
@@ -38,12 +81,12 @@
    "primary_category": "math.FA",
    "date": "2026-12-16",
    "summary": {
-    "one_liner": "The paper characterizes when finitely generated ideals of holomorphic functions are dense in the Hardy space H^2 over finite products of bounded strongly pseudoconvex domains with real-analytic boundaries, and settles the Douglas–Paulsen conjecture for polydiscs and unit balls.",
-    "plain": "The paper studies sets of functions, built from a few \"generator\" functions, that are defined on certain bounded regions in complex space. It asks when such a set can come arbitrarily close, in a standard measure of size, to every function in a larger space. The authors show the answer is yes exactly when the generators have no common zero inside the region, and they apply this to settle a long-standing guess for discs-like domains (polydiscs and balls).",
-    "why": "The result gives a clean, checkable criterion (absence of common zeros) for a density property, and it resolves a named conjecture in the area. Its wider connections are not stated in the text, so the reach beyond this specialist setting is unclear.",
+    "ai": true,
     "background": "- Holomorphic function: a complex-valued function of several complex variables that is differentiable in the complex sense.\n- Ideal: a set of functions closed under addition and multiplication by any holomorphic function; \"generated by\" finitely many functions means every member is a combination of those generators.\n- Hardy space H^2: a space of holomorphic functions with a finite boundary-based size norm; \"dense\" means every function in it can be approximated arbitrarily well by members of the ideal.\n- Common zero: a point where all generator functions vanish at once.\n- Strongly pseudoconvex domain: a bounded region with a smooth, curved boundary that bulges outward in a convex-like way in complex directions (the unit ball is an example).\n- Polydisc and unit ball: standard model regions in several complex dimensions.\n- Douglas–Paulsen conjecture: a named open guess about this density question, which the paper says it proves for the polydisc and ball cases.\n- Real-analytic boundary: the boundary is smooth in a strong sense (locally given by convergent power series).",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The paper characterizes when finitely generated ideals of holomorphic functions are dense in the Hardy space H^2 over finite products of bounded strongly pseudoconvex domains with real-analytic boundaries, and settles the Douglas–Paulsen conjecture for polydiscs and unit balls.",
+    "plain": "The paper studies sets of functions, built from a few \"generator\" functions, that are defined on certain bounded regions in complex space. It asks when such a set can come arbitrarily close, in a standard measure of size, to every function in a larger space. The authors show the answer is yes exactly when the generators have no common zero inside the region, and they apply this to settle a long-standing guess for discs-like domains (polydiscs and balls).",
+    "why": "The result gives a clean, checkable criterion (absence of common zeros) for a density property, and it resolves a named conjecture in the area. Its wider connections are not stated in the text, so the reach beyond this specialist setting is unclear."
    },
    "abstract": "We study the density of ideals in the Hardy space $H^2(\\Omega)$, where $\\Omega$ is a finite product of bounded strongly pseudoconvex domains with real-analytic boundaries. We prove that an ideal of $A^\\infty(\\Omega)$ generated by finitely many functions holomorphic on a neighborhood of $\\overline{\\Omega}$ is dense in $H^2(\\Omega)$ if and only if its generators have no common zero in $\\Omega$. As a consequence, we settle the Douglas--Paulsen conjecture for polydiscs and unit balls of arbitrary dimension.",
    "source": "arxiv"

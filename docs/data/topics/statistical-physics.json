@@ -1,7 +1,55 @@
 {
  "slug": "statistical-physics",
- "updated": "2026-12-16",
+ "updated": "2026-12-17",
  "papers": [
+  {
+   "uid": "arxiv:2612.24853",
+   "title": "How recurrent networks learn from many patterns: a forward-backward dynamical mean-field theory",
+   "url": "https://arxiv.org/abs/2612.24853",
+   "authors": [
+    "Mauricio Diaz-Ortiz Jr",
+    "Christian Keup",
+    "Pietro Rotondo",
+    "Alessandro Ingrosso"
+   ],
+   "label": "arXiv:2612.24853v1",
+   "primary_category": "cond-mat.dis-nn",
+   "date": "2026-12-17",
+   "summary": {
+    "one_liner": "A dynamical mean-field theory of Bayesian learning in recurrent networks trained on many patterns comparable in number to neurons, showing that learning reduces to a T-by-T covariance matrix via a forward-backward self-consistency, with exact results for linear units and a Gaussian-equivalence extension to nonlinear ones.",
+    "plain": "This paper studies how a network of connected artificial neurons, which feeds its own output back into itself over time, adjusts its internal connection strengths when it is trained on a large number of example sequences. The authors build a theory that works even when the number of examples is about the same as the number of neurons, a regime where earlier theories did not apply. Their main finding is that the whole learning process can be summarized by a single small matrix whose size depends only on the number of time steps, not on the number of examples.",
+    "why": "Many existing theories of learning assume far more neurons or far fewer training examples than real settings, so a theory covering the comparable-size regime fills a gap. The text reports that the theory predicts the learned low-rank structure and the generalization error, and that good generalization can occur without outlier eigenvalues in the weight spectrum; whether this matters for practical recurrent models is not established by the text.",
+    "background": "- Recurrent network: a network whose neurons feed back into each other across time steps, so its weights govern dynamics.\n- Bayesian learning: updating beliefs about the weights using training data, here yielding a posterior distribution over weights.\n- Mean-field theory: a method that replaces the many interacting parts of a large system with averaged, effective quantities.\n- Low-rank structure: a change in weights that can be described by only a few underlying directions.\n- Spectrum and outliers: the set of eigenvalues of a weight matrix; outliers are eigenvalues separated from the random bulk.\n- Generalization error: how badly the trained network performs on new, unseen data.\n- Gaussian equivalence: a technique that approximates a nonlinear network's behavior by a simpler linear-like model with matched statistics.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Recurrent networks learn by reshaping the weights that govern their dynamics, and how they do so, when the number of training patterns is comparable to the number of neurons, has remained beyond the reach of existing theories. In this work, we develop a dynamical mean-field theory of Bayesian learning in this regime. For linear networks trained on sequences of T steps, learning is described by a single T x T matrix, the covariance of the readout weights carried backward through the dynamics, whose size does not depend on the number of patterns. This matrix is determined by a forward-backward self-consistency that balances the fit to the targets against the cost of generating these back-propagated readouts with the same recurrent weights at every step. Our theory explains how learning imprints a low-rank structure on the full-rank recurrent weights, predicts this structure together with the generalization error, and for linear units gives the exact distribution of this covariance at any finite number of neurons. Good generalization does not require outliers in the spectrum of the recurrent weights, since the learned time scales can also stay hidden in its random bulk. Further, through a Gaussian equivalence on the given training data, we extend the theory to nonlinear networks. Several earlier approaches to linear recurrent networks and to deep feedforward networks are recovered as special cases.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.22489",
+   "title": "Collective control of acidification in metabolically heterogeneous cell populations",
+   "url": "https://arxiv.org/abs/2612.22489",
+   "authors": [
+    "Daniele Carichini",
+    "Anna Paola Muntoni",
+    "Andrea De Martino",
+    "Enzo Marinari"
+   ],
+   "label": "arXiv:2612.22489v1",
+   "primary_category": "cond-mat.stat-mech",
+   "date": "2026-12-17",
+   "summary": {
+    "one_liner": "A solvable mean-field model of a bacterial population in which fermenting cells excrete acid that respiring cells consume, showing a clean-versus-acidic transition, latent overflow, and acid-driven bistability.",
+    "plain": "Bacteria like E. coli often dump acid, such as acetate, into their surroundings even when oxygen is available, and other cells can later eat that acid. This paper builds a simplified mathematical model of a mixed population of acid-producing and acid-consuming cells. It finds two regimes: a clean state where the acid produced is eaten as fast as it is made, and an acidic state where consumption maxes out and acid builds up in the medium.",
+    "why": "It offers a theoretical account of why acid can pile up in a medium even when the population looks metabolically balanced, and the authors report that it reproduces several published E. coli datasets. The model is a theory-level study, so its relevance to real cultures rests on how well those comparisons hold, which the brief text does not detail.",
+    "background": "- Overflow metabolism: fast-growing cells ferment sugar into acids (acetate, lactate) even with oxygen present.\n- Respiration vs. fermentation: respiring cells use oxygen efficiently; fermenting cells produce acid less efficiently.\n- Mean-field model: a simplified model that treats each cell as seeing the average population state, making it analytically solvable.\n- Phase transition: a sharp switch between two qualitatively different states as a parameter changes.\n- Bistability and hysteresis: the system can sit in either of two stable states depending on its history.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Fast-growing cells tend to excrete fermentation products like acetate or lactate even in the presence of oxygen, a phenomenon known as `overflow metabolism'. When the acids excreted by one cell can be taken up and respired by other cells, the environmental acid level reflects the balance of acid production and consumption within the population. We study a solvable mean-field model of a metabolically heterogeneous population in which fermenting cells excrete acid that respiring cells can consume. The population self-organizes in two distinct phases: a clean phase in which acid consumption matches supply, and an acidic phase in which consumption saturates and excess acid production accumulates in the environment. Heterogeneous populations can therefore display substantial latent overflow when the medium is clean. While the transition point is fixed by the mean cellular respiratory investment relative to the glycolytic drive, population density, uptake affinity, and metabolic heterogeneity control the sharpness of the transition, the amount of acid exchanged, and the relaxation rate of the acid level. Results are robust to several extensions and reproduce different empirical datasets characterizing overflow in Escherichia coli. Finally, we show that acid-driven repression of respiration can induce bistability and hysteresis at high density and/or acid toxicity.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.24240",
    "title": "Interpolation is all you need: mean-field spin-glasses beyond convexity",
@@ -15,12 +63,12 @@
    "primary_category": "cond-mat.dis-nn",
    "date": "2026-12-16",
    "summary": {
-    "one_liner": "The paper proves a variational formula for the free energy (pressure) of mean-field multispecies spin glasses, including non-convex covariance cases, using an interpolation argument that follows an adaptive path and a Brascamp-Lieb-based concentration bound on overlaps.",
-    "plain": "The paper is about a standard question in the statistical physics of disordered magnets: how to compute a system's average energy-like quantity, called pressure, when many interacting particles have randomly chosen couplings. The authors show this can be done with a single comparison technique called interpolation, without assuming a particular convexity property of the covariance that earlier proofs relied on. For centered multispecies Ising models they obtain a closed formula for the limit and a bound on the error for finite systems.",
-    "why": "Removing the convexity assumption widens the class of disordered models where exact limits are known, which matters for a long-running theory of spin glasses. The text does not describe applications outside this theory, so wider impact is uncertain.",
+    "ai": true,
     "background": "- Spin glass: a magnet-like model with random, competing interactions between spins (tiny binary or continuous orientations).\n- Mean-field: each particle interacts with all others on average, so the model can be analysed exactly in the large-system limit.\n- Pressure (free energy): a log-scaled partition-function quantity; its limit describes the system's thermodynamics.\n- Covariance: the matrix describing how strongly random couplings are correlated across species; convexity is a shape condition on how it depends on overlaps.\n- Interpolation (Guerra's method): a proof technique that continuously morphs the interacting system into a simpler one and tracks the change in pressure.\n- Overlap: a measure of similarity between two configurations of spins.\n- Brascamp-Lieb inequality: a tool from analysis that bounds how spread out certain probability distributions are.\n- Variational formula of inf-sup type: an expression of the limit as a best-case over one choice and worst-case over another.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The paper proves a variational formula for the free energy (pressure) of mean-field multispecies spin glasses, including non-convex covariance cases, using an interpolation argument that follows an adaptive path and a Brascamp-Lieb-based concentration bound on overlaps.",
+    "plain": "The paper is about a standard question in the statistical physics of disordered magnets: how to compute a system's average energy-like quantity, called pressure, when many interacting particles have randomly chosen couplings. The authors show this can be done with a single comparison technique called interpolation, without assuming a particular convexity property of the covariance that earlier proofs relied on. For centered multispecies Ising models they obtain a closed formula for the limit and a bound on the error for finite systems.",
+    "why": "Removing the convexity assumption widens the class of disordered models where exact limits are known, which matters for a long-running theory of spin glasses. The text does not describe applications outside this theory, so wider impact is uncertain."
    },
    "abstract": "We show that the pressure of mean-field multispecies spin glasses can be computed by interpolation alone, with no assumption of convexity on the covariance. The interacting system is compared with a one-body system carrying Guerra's hierarchical random field, along a path that is not prescribed in advance but adapts to the system through an ordinary differential equation. The remainder of the comparison, which has a sign only when the covariance is convex, is controlled in size: the overlaps concentrate once they are conditioned on the levels of the hierarchy, a property that follows from the Brascamp-Lieb inequality. For centered multispecies Ising models, convex or not, the limit of the pressure is given by a variational formula of inf-sup type, with a bound on the finite-size correction. The method extends to models in which the disorder has a multiscale structure and to the bipartite model with Ising and spherical spins.",
    "source": "arxiv"
@@ -37,12 +85,12 @@
    "primary_category": "physics.optics",
    "date": "2026-12-16",
    "summary": {
-    "one_liner": "A theoretical study of wave scattering in time-varying media with chiral-symmetric disorder, reporting a temporal analogue of Dyson's zero-energy anomalous localization, a disorder-driven temporal topological Anderson insulator phase with an interface state, and robustness of these features when chiral symmetry is lifted.",
-    "plain": "This paper studies how waves behave in materials whose properties change in time rather than in space, fast enough that the changes happen within a single wave cycle. The authors add randomness to these time changes and ask how that randomness interacts with a kind of protected, topological behavior. They report a predicted dip in transmission inside an otherwise amplified spectrum, and a disorder-induced edge-like state in time that is protected against small perturbations.",
-    "why": "It connects two active areas, disorder-driven localization and topological physics, to time-varying wave systems, and the authors argue the effects could survive outside idealized symmetry conditions and be testable on current experimental platforms. The text is a theory abstract, so experimental feasibility is the authors' claim and is not demonstrated here.",
+    "ai": true,
     "background": "- Time-varying media: materials whose properties (e.g., refractive index) are switched or modulated in time; a temporal analogue of spatial structures.\n- Localization: disorder can trap waves so they fail to propagate; Anderson localization is the standard example.\n- Dyson anomaly: in certain one-dimensional chains with chiral (sublattice) symmetry, localization behaves anomalously at zero energy; the paper finds a temporal version.\n- Chiral symmetry: a mathematical symmetry that splits a system into two linked sublattices; it is a requirement of the analysis, which the authors then relax.\n- Topological insulator: a material that is insulating in its interior but carries protected states at its boundary; here the \"boundary\" is in time.\n- Temporal reflection/momentum gaps: frequency or momentum ranges where waves cannot propagate in time-modulated media.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "A theoretical study of wave scattering in time-varying media with chiral-symmetric disorder, reporting a temporal analogue of Dyson's zero-energy anomalous localization, a disorder-driven temporal topological Anderson insulator phase with an interface state, and robustness of these features when chiral symmetry is lifted.",
+    "plain": "This paper studies how waves behave in materials whose properties change in time rather than in space, fast enough that the changes happen within a single wave cycle. The authors add randomness to these time changes and ask how that randomness interacts with a kind of protected, topological behavior. They report a predicted dip in transmission inside an otherwise amplified spectrum, and a disorder-induced edge-like state in time that is protected against small perturbations.",
+    "why": "It connects two active areas, disorder-driven localization and topological physics, to time-varying wave systems, and the authors argue the effects could survive outside idealized symmetry conditions and be testable on current experimental platforms. The text is a theory abstract, so experimental feasibility is the authors' claim and is not demonstrated here."
    },
    "abstract": "Time-varying media whose properties are modulated on timescales shorter than the period of the waves propagating within them feature phenomena with no counterpart in static media. Notable examples include temporal reflection and momentum gaps, as well as disorder-induced wave amplification or temporal topological localization. The possible interplay between disorder and topology in these systems is however unexplored. Here, we address this question by studying wave scattering in time-varying media with chiral-symmetric disorder, a temporal analogue of disordered chiral chains. We identify the temporal counterpart of Dyson's zero-energy anomalous localization, which manifests as a tunable transmission dip within an otherwise amplified spectrum. Moreover, through a bilayer disordered modulation, we drive the system into a temporal topological Anderson insulator phase, allowing us to engineer a disorder-induced topologically protected temporal interface state. Crucially, we show that signatures of these features survive once the chiral symmetry constraint is lifted, placing them within potential reach of state-of-the-art experimental platforms. Besides exploring the fundamental properties of disordered and topological time-varying media, our work may provide new routes to spectral filtering and wave control.",
    "source": "arxiv"

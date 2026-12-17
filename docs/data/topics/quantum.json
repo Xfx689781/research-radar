@@ -1,7 +1,53 @@
 {
  "slug": "quantum",
- "updated": "2026-12-16",
+ "updated": "2026-12-17",
  "papers": [
+  {
+   "uid": "arxiv:2612.25104",
+   "title": "Replica entanglement equals entanglement cost",
+   "url": "https://arxiv.org/abs/2612.25104",
+   "authors": [
+    "Giulia Mazzola",
+    "Renato Renner",
+    "David Sutter"
+   ],
+   "label": "arXiv:2612.25104v1",
+   "primary_category": "quant-ph",
+   "date": "2026-12-17",
+   "summary": {
+    "one_liner": "The paper shows that the entanglement cost of a bipartite quantum state equals its \"replica entanglement,\" using a new superadditivity property of entanglement cost proved via a channel that asymptotically decouples tensor-power states from a reference system.",
+    "plain": "The paper studies how much entanglement (the special quantum correlation shared between two parties) is needed to prepare a shared quantum state. It shows this cost matches a quantity called replica entanglement, which is defined as the smallest possible average entropy on one side over all joint states that agree with the original state on each single copy. The authors also briefly discuss what this implies for a lower bound on the entropy of Hawking radiation from black holes.</plain>\n<parameter name=\"why\">The result ties an operational task (preparing states with entanglement) to a minimization quantity, which may clarify how entanglement measures relate to one another. The Hawking radiation remark links the work to the gravitational replica trick, but the text gives only a brief mention, so its significance for black-hole physics is unclear from the abstract alone.",
+    "why": "",
+    "background": "- Entanglement: a quantum correlation between two systems that cannot be created by local operations and classical communication alone.\n- Entanglement cost: the number of standard entangled pairs needed per copy to prepare many copies of a state, in the limit of many copies.\n- Bipartite state: a quantum state shared between two parties, labeled A and B.\n- Entropy (von Neumann): a measure of how mixed or uncertain a quantum system is; H(A^n) is the entropy of party A's n copies together.\n- Tensor power / n copies: the state of n independent copies, written as a tensor product.\n- Superadditivity: a property where a quantity for combined systems is at least the sum of its parts.\n- Replica trick: a calculational method from gravity and statistical physics that uses integer copies of a system to compute entropies.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "We show that the entanglement cost of a bipartite state $\\rho_{AB}$ equals its replica entanglement, defined as the asymptotic minimum of $\\frac{1}{n}H(A^n)$ over all joint states whose single-copy marginals equal $\\rho_{AB}$. Our proof relies on a new superadditivity property of entanglement cost. At its core lies a channel that asymptotically decouples tensor power states from a reference system while increasing entanglement by at most a sublinear amount. We discuss a lower bound on the entropy of Hawking radiation obtained by the gravitational replica trick.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.23556",
+   "title": "Hybrid Quantum Machine Learning for Passive OS Fingerprinting",
+   "url": "https://arxiv.org/abs/2612.23556",
+   "authors": [
+    "Jae Sung Kim",
+    "La Alsulaim",
+    "Daniel Justice"
+   ],
+   "label": "arXiv:2612.23556v1",
+   "primary_category": "quant-ph",
+   "date": "2026-12-17",
+   "summary": {
+    "one_liner": "A hybrid quantum-classical classifier with 20 qubit inputs and four variational layers is applied to passive OS fingerprinting on CIC-IDS 2017 packet data, reaching rough parity with a feature-matched XGBoost baseline on a single seed while the authors explicitly disclaim quantum advantage.",
+    "plain": "The paper asks whether a small quantum circuit can guess which operating system (such as a particular Windows or Linux version) sent a network packet, just by looking at the packet's header details. The authors turn packet captures into bit patterns, keep 20 useful features, and feed them into a quantum circuit with trainable settings. On 12 OS versions, it scores about the same as a standard classical machine-learning method, and the authors say this small gap is not evidence that quantum is better.",
+    "why": "It is a careful, self-critical test of whether a quantum layer earns its cost on a real security task, and it offers an evaluation protocol others can reuse. The main finding, that the limit is the number of inputs the quantum circuit can take rather than the circuit design, is a useful caution for the field, though the text alone does not show how far it generalises.",
+    "background": "- OS fingerprinting: guessing a device's operating system from how its network packets are built, without actively probing it.\n- Packet capture and CIC-IDS 2017: recorded network traffic from a public security dataset; nPrint turns each packet into a fixed-length row of 0/1 bits.\n- Feature ranking with XGBoost: a classical tree-based method used here to pick the 20 most informative inputs.\n- Qubit: the quantum counterpart of a bit; one feature is loaded into one qubit here.\n- Variational quantum circuit: a quantum circuit with adjustable rotation angles, trained like a neural network, with the input re-loaded in each layer.\n- Macro F1 and accuracy: scores for classification; macro F1 averages performance evenly across all OS classes.\n- Single seed: the result comes from one training run, so variation between runs is not measured.\n- Random vs stratified split: how the data is divided into training and test sets; a random packet split can leak information between sets.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "We apply a hybrid quantum-classical classifier to passive operating system fingerprinting, a task well solved by classical machine learning but not previously attempted with variational quantum circuits. Packets from the CIC-IDS 2017 capture are converted to nPrint bit vectors, stripped of label-leaking columns, and reduced to 20 features by XGBoost gain ranking. The circuit assigns one feature per qubit under a ternary angle encoding, then applies four variational layers, each re-uploading the input and combining trainable $R_Y$ and $R_Z$ rotations with a CNOT ring augmented by fixed long-range shortcuts at offsets 5 and 10. Over 12 OS versions on a stratified held-out split, the model reaches parity with a feature-matched XGBoost baseline (0.365 against 0.348 macro F1; 48.8 against 49.8 percent accuracy). We claim no quantum advantage: the margin is single-seed, and a residual path to the classifier head means the circuit's own contribution is not isolated. Under a random packet split, 20 inputs recover only 52 percent of the macro F1 this data supports, so the binding constraint is register width rather than ansatz design. Beyond the scores, the paper is a worked path from packet captures to qubits, a use of quantum computing in security other than cryptography and an evaluation protocol for testing whether such a layer earns its cost.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.24142",
    "title": "Information bounds on private quantum sensing",
@@ -14,12 +60,12 @@
    "primary_category": "quant-ph",
    "date": "2026-12-16",
    "summary": {
-    "one_liner": "The paper bounds the ratio of estimation errors in private network quantum sensing by the exponential of the information gap between an eavesdropper and legitimate users, and evaluates this for qubit and continuous-variable sensor networks using check-round data.",
-    "plain": "The paper looks at a network of quantum sensors that measure some quantity together while keeping the result private from an eavesdropper. It treats the trade-off between how accurately the honest users can measure and how much an eavesdropper can learn, in terms borrowed from secret-key distribution in quantum communication. The authors report that Gaussian attacks are optimal for continuous-variable sensor networks, and that the bound limits what untrusted nodes can learn.",
-    "why": "Private sensing could matter for secure networks of quantum sensors, and the paper offers a way to connect metrology with quantum cryptography. The text alone does not show how far the bound applies in practice, so its practical reach is unclear.",
+    "ai": true,
     "background": "- Quantum metrology: using quantum states to estimate a physical parameter as precisely as possible.\n- Estimation error: how far an estimate typically lands from the true value.\n- Eavesdropper: a third party trying to learn the measured information without being detected.\n- Secret-key rate: how many secure shared bits per use a communication protocol can produce; used here as an analogy.\n- Qubit: the quantum analogue of a bit; continuous-variable systems use quantities like light field amplitudes instead of two discrete levels.\n- Gaussian attack: an eavesdropping strategy where the intercepted systems behave like Gaussian (bell-curve) noise statistics.\n- Check rounds: test rounds used to estimate how much information leaked.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The paper bounds the ratio of estimation errors in private network quantum sensing by the exponential of the information gap between an eavesdropper and legitimate users, and evaluates this for qubit and continuous-variable sensor networks using check-round data.",
+    "plain": "The paper looks at a network of quantum sensors that measure some quantity together while keeping the result private from an eavesdropper. It treats the trade-off between how accurately the honest users can measure and how much an eavesdropper can learn, in terms borrowed from secret-key distribution in quantum communication. The authors report that Gaussian attacks are optimal for continuous-variable sensor networks, and that the bound limits what untrusted nodes can learn.",
+    "why": "Private sensing could matter for secure networks of quantum sensors, and the paper offers a way to connect metrology with quantum cryptography. The text alone does not show how far the bound applies in practice, so its practical reach is unclear."
    },
    "abstract": "Efforts towards understanding private network quantum sensing are hindered by the lack of a shared conceptual framework between quantum metrology and quantum communications. Here we show that the exponential of the difference of the information held by an eavesdropper and that of the legitimate users bounds the ratio between their estimation errors. The metrological performance is thus evaluated in terms akin to a secret-key rate. Thanks to the general applicability of our method, we evaluate the bound for qubit and continuous-variable sensor networks using check-round data alone; we show that Gaussian attacks are optimal in the latter case, and also limit what untrusted nodes can learn.",
    "source": "arxiv"
@@ -40,12 +86,12 @@
    "primary_category": "quant-ph",
    "date": "2026-12-16",
    "summary": {
-    "one_liner": "The paper characterizes the error structure of a Z-basis spin-cat logical qubit encoded in the metastable D5/2 manifold of a single 40Ca+ ion, reporting strongly biased erasure, phase-flip, and amplitude errors during a bias-preserving entangling gate and demonstrating repeated autonomous correction of amplitude errors.",
-    "plain": "This work looks at how a quantum bit stored in a single charged calcium atom (an ion) makes mistakes, and how to make those mistakes easier to correct. The researchers encode one logical bit across the many energy levels of the ion's long-lived state. They report that most errors show up as detectable \"erasures\" that come mainly from one qubit state, that phase flips dominate over other error types, and that certain amplitude errors can be corrected repeatedly while the circuit runs.",
-    "why": "Error structure matters because quantum computers need error correction, and codes can be cheaper when errors are predictable and mostly of one type. The text argues that having three error biases at once is unique to this encoding and platform, and that these features could make error correction more efficient, but the text does not give the size of any resulting gain, so the practical payoff remains to be shown.",
+    "ai": true,
     "background": "- Qubit: a quantum bit; here, a logical qubit is one protected bit spread over several physical states.\n- Qudit / high-dimensional encoding: using more than two levels of a physical system to store information.\n- Spin-cat code: a encoding that uses superpositions of coherent states of a spin, which here are stored in an ion's metastable energy level.\n- Erasure error: an error whose location is known (for example, the qubit leaked to a level that can be detected), which is easier to correct than an unknown error.\n- Bias: an error channel that is much more likely than others, e.g., phase flips (sign errors) much more common than bit flips (state swaps).\n- Leakage: the qubit escaping into a level outside the computational states.\n- Bias-preserving gate: an entangling operation that keeps the error bias intact rather than mixing error types.\n- Autonomous correction: error correction that happens through the physics itself without explicit measurement-and-feedback steps.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The paper characterizes the error structure of a Z-basis spin-cat logical qubit encoded in the metastable D5/2 manifold of a single 40Ca+ ion, reporting strongly biased erasure, phase-flip, and amplitude errors during a bias-preserving entangling gate and demonstrating repeated autonomous correction of amplitude errors.",
+    "plain": "This work looks at how a quantum bit stored in a single charged calcium atom (an ion) makes mistakes, and how to make those mistakes easier to correct. The researchers encode one logical bit across the many energy levels of the ion's long-lived state. They report that most errors show up as detectable \"erasures\" that come mainly from one qubit state, that phase flips dominate over other error types, and that certain amplitude errors can be corrected repeatedly while the circuit runs.",
+    "why": "Error structure matters because quantum computers need error correction, and codes can be cheaper when errors are predictable and mostly of one type. The text argues that having three error biases at once is unique to this encoding and platform, and that these features could make error correction more efficient, but the text does not give the size of any resulting gain, so the practical payoff remains to be shown."
    },
    "abstract": "Encoding logical qubits in high-dimensional qudits provides a mechanism to reduce the resources needed to achieve fault-tolerant error correction. Here, we study the error structure of a $Z$-basis spin-cat encoded in the metastable D$_{5/2}$ manifold of a $^{40}$Ca$^+$ ion. During a bias-preserving maximally-entangling gate, we project a maximum erasure fraction of $>96\\%$, a bias of $\\sim1000$ for those erasure errors to originate from the lower qubit state, and a strong Pauli error bias towards phase flips. Leakage and bit flip errors are negligible due to the simple level structure and selection rules, respectively. Further, we experimentally demonstrate repeated autonomous correction of amplitude errors induced by spontaneous scattering and by single qubit gates, which helps to prevent bit flips across long circuits. The simultaneous presence of all three of these error biases is unique to this encoding and this platform, which maintains its pre-existing compatibility with high-rate error correction codes and potential for ultra high-fidelity control. All of these features are known to enable more efficient quantum error correction on their own and their combination may lead to further gains.",
    "source": "arxiv"

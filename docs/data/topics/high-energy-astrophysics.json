@@ -1,7 +1,56 @@
 {
  "slug": "high-energy-astrophysics",
- "updated": "2026-12-16",
+ "updated": "2026-12-17",
  "papers": [
+  {
+   "uid": "arxiv:2612.24397",
+   "title": "Weighing a young pulsar and its Be companion with Gaia DR4, VLBI, and pulsar timing",
+   "url": "https://arxiv.org/abs/2612.24397",
+   "authors": [
+    "J. Mold\\'on",
+    "M. Rib\\'o",
+    "J. C. A. Miller-Jones",
+    "A. T. Deller",
+    "P. Ramos"
+   ],
+   "label": "arXiv:2612.24397v1",
+   "primary_category": "astro-ph.HE",
+   "date": "2026-12-17",
+   "summary": {
+    "one_liner": "Joint fit of Gaia DR4 epoch astrometry of the Be star LS 2883 and VLBI pulsar positions, with the pulsar timing orbit held fixed, gives dynamical masses for both components of the eccentric gamma-ray binary PSR B1259-63/LS 2883 and a distance of about 2.2 kpc.</one_liner>\n<parameter name=\"plain\">A young radio pulsar (a spinning neutron star left by a supernova) orbits a rapidly spinning hot star, and the pair is known to emit gamma rays. This paper weighs both objects by measuring how each one wobbles around their shared centre of mass, using precise sky-position data from Gaia and radio telescopes. The authors find the hot star is about 13.8 solar masses and the pulsar about 1.37 solar masses, with the star much less massive than an earlier spectroscopic estimate.</plain>\n<parameter name=\"why\">Dynamical masses are a direct test of models for how massive stars rotate and how neutron stars are born, which is why the pair is useful. The authors say the main uncertainty is a tentative correction to Gaia's parallax (distance-from-angle) zero point, which shifts the masses by 7-8%, so the result depends on that correction being right.</precisely>\n<parameter name=\"background\">- Pulsar: a rapidly spinning neutron star, the dense core left after a supernova; its orbit is tracked by precise radio timing.\n- Be star: a hot, fast-spinning star surrounded by a gas disc that can hide its spectrum.\n- Mass function and inclination: timing gives only part of the orbit; measuring the star's own wobble on the sky (astrometry) fixes the mass ratio and orbit tilt, and so the individual masses.\n- Gaia DR4 and VLBI: Gaia is an ESA sky-mapping satellite; VLBI (very long baseline interferometry) links radio telescopes across the globe to measure positions very precisely.\n- Parallax zero point: a small systematic offset in Gaia's distance-from-angle measurements that must be corrected before converting to distance.\n- Core-collapse supernova: the collapse of a massive star's core that forms a neutron star.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "The eccentric gamma-ray binary PSR B1259-63/LS 2883 pairs a young, non-recycled pulsar with a rapidly rotating Be star. Their dynamical masses test models of rotating massive-star atmospheres, binary evolution, and neutron-star birth masses, but pulsar timing and radio astrometry track only the pulsar and leave the mass ratio and individual masses degenerate. We jointly fit Gaia DR4 epoch astrometry of LS 2883 and published VLBI positions of the pulsar, holding the pulsar timing orbit fixed and accounting for the Gaia parallax zero-point correction. Measuring both reflex orbits yields the mass ratio and inclination, which together with the timing mass function give both component masses. We obtain $M_\\star = 13.8^{+1.2}_{-1.1}\\,M_\\odot$ for LS 2883 and $M_{\\rm p} = 1.37^{+0.15}_{-0.14}\\,M_\\odot$ for the pulsar, with mass ratio $10.10^{+0.81}_{-0.70}$, inclination $149.25^{+0.97}_{-0.99}{}^\\circ$, and distance $2.226^{+0.055}_{-0.053}$ kpc. The largest identified systematic, the tentative Gaia parallax zero-point, shifts both masses by 7-8% and the distance by 3% for a $\\pm 0.015$ mas change. LS 2883 lies near the low-mass end of late-O dwarfs, well below the earlier spectroscopic estimate, yet its published luminosity, rescaled to this distance, is comparable to a $17\\,M_\\odot$ dwarf. The joint orbit predicts a stellar radial-velocity semi-amplitude of $4.59 \\pm 0.34$ km s$^{-1}$. Independent of the disc-veiled spectroscopic surface gravity, this mass and distance constrain rotating-atmosphere and SED models of a Be star in a post-supernova binary, including whether its high luminosity arises from disc emission, rapid rotation, or mass transfer from the pulsar progenitor. The mass of the young, non-recycled pulsar approximates its birth mass and lies within core-collapse predictions. The predicted radial-velocity amplitude sets the precision required for future optical spectroscopy.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.23570",
+   "title": "No Evidence for Kick-Induced Spin in the Observed Pulsar Population",
+   "url": "https://arxiv.org/abs/2612.23570",
+   "authors": [
+    "Zheng Li",
+    "Zhi-Qiang You",
+    "Xiaojin Liu",
+    "Xing-Jiang Zhu"
+   ],
+   "label": "arXiv:2612.23570v1",
+   "primary_category": "astro-ph.HE",
+   "date": "2026-12-17",
+   "summary": {
+    "one_liner": "A Bayesian population-synthesis test of a stochastic natal-kick model finds that observed pulsar periods and transverse velocities (77 isolated pulsars, 47 young ones) do not require a kick-induced contribution to birth spin.",
+    "plain": "When a massive star collapses into a neutron star, the newborn star may be pushed in one direction (a \"kick\") and may also spin at a particular rate. This paper asks whether those two properties are physically linked, using measured spin periods and sideways speeds of pulsars. The authors find that a model where the kick sets the spin fits the data about as well as one without that link, so the data give no sign that such a link exists.",
+    "why": "Birth spin and natal kick affect how supernova explosions are modeled, so a clear observational reference matters for simulations. The text does not say how strongly this result constrains those simulations, so its wider impact is unclear.",
+    "background": "- Pulsar: a rapidly spinning neutron star left after a core-collapse supernova, emitting regular radio pulses.\n- Spin period: time between pulses; young pulsars are often fast spinners.\n- Natal kick: the velocity a neutron star gains at birth, likely from asymmetry in the explosion.\n- Transverse velocity: the sideways speed across the sky, measured from parallax and proper motion.\n- Characteristic age: an estimate of age from spin-down; 10 million years or less here counts as \"young.\"\n- Population synthesis: simulating many pulsars with assumed parameters and comparing with observed populations.\n- Maximum likelihood and Bayesian information criterion (BIC): ways to compare models, with BIC penalizing extra parameters.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Quantifying the physical relation between pulsar spin and natal kick is important for understanding asymmetries in core-collapse supernovae. We develop a stochastic natal-kick model in which the contributions to pulsar spin and velocity accumulate through multiple independent impulses rather than a single off-center kick. Using a Bayesian population-synthesis analysis, we model the joint distribution of observed periods and transverse velocities for 77 isolated pulsars with high-precision parallax measurements, together with a subsample of 47 young objects with characteristic ages $\\tau_c \\le$ 10 Myr. For both samples and all tested configurations, models with and without kick-induced spin yield nearly identical maximum likelihoods. Because including this contribution adds four parameters, the Bayesian information criterion favors the model without it. The data therefore do not require a kick-induced spin contribution, indicating no observational preference for a coupling between birth spin and natal-kick magnitude. This result provides a reference for core-collapse supernova simulations investigating the role of natal kicks in setting neutron-star birth spins.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.23264",
    "title": "A Crustal-Avalanche Mechanism for Repeating Fast Radio Bursts Lacking Earthquake-Like Productivity",
@@ -15,12 +64,12 @@
    "primary_category": "astro-ph.HE",
    "date": "2026-12-16",
    "summary": {
-    "one_liner": "Using 17,025 FAST burst entries from four repeating fast radio burst sources, the authors test whether bigger bursts trigger more follow-on bursts, finding no energy dependence that matches earthquake-like scaling and proposing an Olami-Feder-Christensen crustal-avalanche model that fits the observed productivity exponent and weak clustering.",
-    "plain": "Fast radio bursts are very brief, very bright flashes of radio waves from distant cosmic sources, and some of them repeat. This paper asks whether a stronger flash makes more follow-up flashes come soon after, the way bigger earthquakes tend to have more aftershocks. The authors counted bursts from four sources observed with the FAST radio telescope and found no such energy dependence, while a simple model of a stressed crust that releases energy in avalanches reproduces that lack of dependence.",
-    "why": "If the bursts' aftershock pattern does not scale with energy like earthquakes, that constrains what physically drives repeating bursts, which is an open question in the field. The text supports the measured result and model fit, but whether the crustal-avalanche picture is the right explanation for these sources is not established by this abstract alone.",
+    "ai": true,
     "background": "- Fast radio bursts (FRBs): millisecond-scale radio flashes from far outside our galaxy; some repeat.\n- FAST: the Five-hundred-meter Aperture Spherical radio Telescope in China, a very sensitive radio dish.\n- Aftershocks: smaller quakes that follow a main quake; in earthquake statistics, bigger quakes usually produce more aftershocks, measured by a productivity exponent.\n- Productivity exponent (a_eff): a number describing how strongly the count of follow-on events grows with the energy of the triggering event; near zero means no energy dependence.\n- Forward modeling: simulating earthquake-like sequences, converting their energy into radio energy, and applying the same detection cutoff as the telescope, so the comparison is fair.\n- Olami-Feder-Christensen model: a simple computer model of a stressed, slowly loaded crust that releases stress in avalanches, used here as a stand-in for a burst-producing system.\n- Clustering: the tendency of bursts to arrive in groups in time.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "Using 17,025 FAST burst entries from four repeating fast radio burst sources, the authors test whether bigger bursts trigger more follow-on bursts, finding no energy dependence that matches earthquake-like scaling and proposing an Olami-Feder-Christensen crustal-avalanche model that fits the observed productivity exponent and weak clustering.",
+    "plain": "Fast radio bursts are very brief, very bright flashes of radio waves from distant cosmic sources, and some of them repeat. This paper asks whether a stronger flash makes more follow-up flashes come soon after, the way bigger earthquakes tend to have more aftershocks. The authors counted bursts from four sources observed with the FAST radio telescope and found no such energy dependence, while a simple model of a stressed crust that releases energy in avalanches reproduces that lack of dependence.",
+    "why": "If the bursts' aftershock pattern does not scale with energy like earthquakes, that constrains what physically drives repeating bursts, which is an open question in the field. The text supports the measured result and model fit, but whether the crustal-avalanche picture is the right explanation for these sources is not established by this abstract alone."
    },
    "abstract": "Repeating fast radio bursts show aftershock-like timing, but whether larger bursts trigger more successors, as larger earthquakes do, is poorly constrained. Using 17,025 burst entries from four sources observed with FAST, we count successors beyond the sub-second scale of single bursts and find no energy dependence, with a productivity exponent $a_{\\mathrm{eff}}=-0.030\\pm0.030$. Earthquake-like sequences, forward modeled through a stochastic conversion of quake energy to radio energy and a detection threshold, lie 3.8 sigma - 4.8 sigma above this value, and stay above it over a wide family of conversions. A dissipative crustal avalanche of the Olami-Feder-Christensen class, seen through the same conversion and threshold with parameters fixed without timing data, predicts both $a_{\\mathrm{eff}}=-0.027\\pm0.035$ and the weak clustering of the bursts.",
    "source": "arxiv"
@@ -38,12 +87,12 @@
    "primary_category": "astro-ph.HE",
    "date": "2026-12-16",
    "summary": {
-    "one_liner": "Compares three ways of joining the crust and core of a nonunified neutron-star equation of state and finds that the tidal deformability, though not the mass-radius relation, depends noticeably on which joining method is used.",
-    "plain": "Neutron stars are extremely dense stellar remnants, and computer models of them need a rule for stitching together the outer crust and inner core, where the assumed physics jumps abruptly. This paper tests three different stitching methods and compares the results. It finds that the overall size-versus-mass curve barely changes, but a measure of how easily a star gets squeezed by a companion, called the tidal deformability, shifts by more than 20% for a typical 1.4-solar-mass star depending on the method.",
-    "why": "Tidal deformability is tied to gravitational-wave signals from merging neutron stars, so modelling choices that shift it by 20% matter when those signals are used to constrain dense matter. The text does not show how large this effect is relative to the current measurement uncertainties, so its practical weight is not established here.",
+    "ai": true,
     "background": "- Neutron star: a collapsed star about 1.4 times the Sun's mass packed into roughly 20 km across.\n- Equation of state: the rule relating pressure to density inside the star; it sets its size and structure.\n- Crust and core: the outer shell (a lattice of nuclei and electrons) and the dense interior; models often use different physics for each.\n- Nonunified equation of state: one built from separate crust and core models that do not join smoothly at the boundary.\n- Tidal deformability (Λ): how much a star stretches under another body's gravity; it leaves an imprint on gravitational waves from neutron-star mergers.\n- Direct connection: joining the two parts abruptly at the boundary; crossover: blending them over a range of densities; segmented: splitting into pieces with defined transitions.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "Compares three ways of joining the crust and core of a nonunified neutron-star equation of state and finds that the tidal deformability, though not the mass-radius relation, depends noticeably on which joining method is used.",
+    "plain": "Neutron stars are extremely dense stellar remnants, and computer models of them need a rule for stitching together the outer crust and inner core, where the assumed physics jumps abruptly. This paper tests three different stitching methods and compares the results. It finds that the overall size-versus-mass curve barely changes, but a measure of how easily a star gets squeezed by a companion, called the tidal deformability, shifts by more than 20% for a typical 1.4-solar-mass star depending on the method.",
+    "why": "Tidal deformability is tied to gravitational-wave signals from merging neutron stars, so modelling choices that shift it by 20% matter when those signals are used to constrain dense matter. The text does not show how large this effect is relative to the current measurement uncertainties, so its practical weight is not established here."
    },
    "abstract": "We study the impact of crust-core connection procedures on various neutron-star properties, especially on the tidal deformability. We consider three types of connection procedures to treat the discontinuity in a nonunified equation of state around the crust-core transition: (1) the direct connection procedure, (2) the crossover connection procedure, and (3) the segmented method. Our results indicate that the mass-radius relations of neutron stars are almost unaffected by the details of the connection procedure. However, the tidal deformabilities of neutron stars are sensitive to the crust-core connection procedures. The tidal deformability is closely related to gravitational-wave measurements. For a canonical 1.4$M_\\odot$ neutron star, uncertainties in the tidal deformability $\\Lambda_{1.4}$ from different connection procedures can exceed 20\\%. We find that the direct connection procedure yields significantly larger uncertainties in the tidal deformability, while the segmented method and crossover connection procedure provide relatively stable results.",
    "source": "arxiv"

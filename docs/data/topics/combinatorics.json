@@ -1,7 +1,51 @@
 {
  "slug": "combinatorics",
- "updated": "2026-12-16",
+ "updated": "2026-12-17",
  "papers": [
+  {
+   "uid": "arxiv:2612.23299",
+   "title": "Disordered monomer-dimer ground states on bipartite graphs",
+   "url": "https://arxiv.org/abs/2612.23299",
+   "authors": [
+    "Mihyun Kang",
+    "Mike Liu"
+   ],
+   "label": "arXiv:2612.23299v1",
+   "primary_category": "math.PR",
+   "date": "2026-12-17",
+   "summary": {
+    "one_liner": "The paper constructs a local, unimodular description of the unique ground state of the disordered monomer-dimer model on random bipartite graphs with i.i.d. vertex and continuous edge weights, and shows under a convexity assumption that the unimodularity constraint can be dropped, using loopy belief propagation on the limit object; the approach extends to b-matchings and flow problems.",
+    "plain": "This paper is about a pairing problem on networks: choose which nodes are paired up along edges (dimers) or left single (monomers) so the total weight is as favourable as possible, with random weights on nodes and edges. The authors describe how the optimal arrangement looks locally, as seen from a typical point in a large random network. Under a convexity condition on the weight distributions, they show the local description is the right one without needing the extra \"uniform rooting\" constraint, and the method also covers related matching and flow problems.",
+    "why": "It addresses why a class of disordered optimisation problems that physicists long treated as well behaved (replica symmetric) can be understood rigorously via local limits and belief propagation. The text does not establish wider consequences beyond this model and its generalisations, so its reach beyond these settings is unclear from the abstract alone.",
+    "background": "- Graph: nodes (vertices) joined by edges; a bipartite graph splits nodes into two classes with edges only between classes.\n- Matching: a set of edges no two sharing a node; a dimer covers two nodes, a monomer covers one; a b-matching allows up to b edges per node.\n- Ground state: the lowest-energy (here, best-weight) configuration in a disordered system with random weights.\n- Local limit: the picture of a large random graph as seen from a typical vertex or edge.\n- Unimodularity: a symmetry condition on random rooted graphs, a generalisation of choosing the root uniformly at random.\n- Belief propagation: a message-passing algorithm on graphs, exact on trees and used heuristically elsewhere; \"replica symmetry\" is a physics notion about the uniqueness of such solutions.\n- i.i.d.: independent and identically distributed random variables.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "It is well known that the ground state of disordered monomer-dimer configurations on weighted graphs can be solved in polynomial time. In the physics literature, this led to the conviction that this class of optimisation problems is replica symmetric, which itself finds its explanation in the fact that an underlying belief propagation procedure has a unique solution and can be locally approximated. For many classes of random graphs, a local limit can be constructed, representing the local shape around a specified vertex or edge. When rooted uniformly, this limit must satisfy a well-known generalisation of uniform rooting called unimodularity. In this paper, we first provide a local and almost sure construction of the unique unimodular ground state of the disordered monomer-dimer model on any random unimodular bipartite graph with i.i.d.~vertex weights and i.i.d.~edge weights under the assumption that the edge weights are continuous. We then prove that, under a convexity assumption on the weight distributions, the unimodular constraint can be safely removed. This proof relies on a loopy belief propagation procedure on the limiting object, and extends to $b$-matchings and related flow problems.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.25134",
+   "title": "The Multicolour Ramsey Number of Triangle-free Graphs with Bounded Degree",
+   "url": "https://arxiv.org/abs/2612.25134",
+   "authors": [
+    "Sean Jaffe",
+    "Daniel Naylor"
+   ],
+   "label": "arXiv:2612.25134v1",
+   "primary_category": "math.CO",
+   "date": "2026-12-17",
+   "summary": {
+    "one_liner": "The paper proves an upper bound of the form 2^{Δ^{1+o(1)}}·|H| on the multicolour Ramsey number of a bounded-degree graph H whose edges each lie in few triangles.",
+    "plain": "Ramsey theory asks how big a network must be before any colouring of its connections in a few colours is forced to contain a particular pattern. This paper studies a sparse pattern H (each point has few connections, and each connection sits in only a few small triangles) and gives an upper limit on how large the network must be, when the connections are coloured in r colours. The bound is exponential in the maximum number of connections per point, with the exponent only slightly off from linear.",
+    "why": "Ramsey numbers are notoriously hard to pin down, so bounds that stay manageable for sparse patterns are of interest to specialists. The text does not say how the result compares with earlier bounds or what applications it has, so its wider significance is unclear from this text alone.",
+    "background": "- A graph is a set of points (vertices) joined by lines (edges).\n- Maximum degree Δ: the largest number of edges meeting at any one vertex.\n- A triangle is three vertices all joined to each other; the paper restricts how many triangles each edge can belong to.\n- r-colour Ramsey number R_r(H): the smallest N such that any r-colouring of the edges of the complete graph on N vertices contains a copy of H in a single colour.\n- |H| denotes the number of vertices of H.\n- Notation o(1) means a quantity that goes to 0 as Δ grows, so Δ^{1+o(1)} is roughly Δ up to lower-order factors.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "We show that if $H$ is a graph of maximum degree $\\Delta$ and every edge of $H$ is contained in at most $\\Delta^{o(1)}$ triangles, then the $r$-colour Ramsey number $R_r(H)$ satisfies \\[ R_r(H) \\le 2^{\\Delta^{1 + o(1)}}|H| ,\\] where the $o(1)$ tends to $0$ as $\\Delta \\to \\infty$.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.24401",
    "title": "Four vertices with $k$ openly disjoint cycles in digraphs",
@@ -15,12 +59,12 @@
    "primary_category": "math.CO",
    "date": "2026-12-16",
    "summary": {
-    "one_liner": "Confirms Mader's conjecture that in a strongly (k-1)-connected digraph with minimum semidegree at least k (k≥3), at least four vertices each lie on k directed cycles that pairwise share only those two vertices, with Mader's examples showing four is sharp.",
-    "plain": "This paper is about directed networks, meaning graphs whose connections have one-way arrows. It studies how many points in such a network can each sit on several loops that only meet at those points. Mader had shown that at least two such points always exist and guessed that at least four always exist; this paper proves that guess.",
-    "why": "The result settles a conjecture by Mader and is shown to be the best possible number, based on his examples. The text does not say what wider applications it has, so any link to other areas is unclear from this source alone.",
+    "ai": true,
     "background": "- Digraph: a set of points (vertices) joined by one-way arrows (arcs).\n- Directed cycle: a closed loop that follows the arrow directions.\n- Strongly k-connected: removing fewer than k points cannot break every route from one point to another in both directions.\n- Minimum semidegree: the smallest number of arrows coming in or going out at any point.\n- Openly disjoint cycles: cycles that share only the two chosen points and nothing else.\n- Conjecture: a proposed general statement that is not yet proven; here it is proven and shown sharp by examples.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "Confirms Mader's conjecture that in a strongly (k-1)-connected digraph with minimum semidegree at least k (k≥3), at least four vertices each lie on k directed cycles that pairwise share only those two vertices, with Mader's examples showing four is sharp.",
+    "plain": "This paper is about directed networks, meaning graphs whose connections have one-way arrows. It studies how many points in such a network can each sit on several loops that only meet at those points. Mader had shown that at least two such points always exist and guessed that at least four always exist; this paper proves that guess.",
+    "why": "The result settles a conjecture by Mader and is shown to be the best possible number, based on his examples. The text does not say what wider applications it has, so any link to other areas is unclear from this source alone."
    },
    "abstract": "Let $D$ be a finite simple strongly $(k-1)$-connected digraph with minimum semidegree $\\delta(D)$ at least $k\\ge 3$. Mader proved that at least two vertices of $D$ each lie on $k$ directed cycles that pairwise only these two vertices in common (J. Graph Theory. 63 (2010), 93-105) and conjectured that at least four vertices of $D$ have this property. The bound of four is best possible, as shown by examples of Mader. In this paper, we confirm this conjecture.",
    "source": "arxiv"
@@ -37,12 +81,12 @@
    "primary_category": "math.CO",
    "date": "2026-12-16",
    "summary": {
-    "one_liner": "The paper uses supports of weight-8 and weight-12 codewords of the binary extended Golay code to build 100 mutually disjoint Steiner systems S(5,8,24) and 39 mutually disjoint 5-(24,12,48) designs, and gives the first simple 5-(24,12,6m) designs for m = 288, 296, 304 and 312.</one_liner>\n<parameter name=\"plain\">This paper is about arranging blocks of points in a fixed set of 24 points so that every 5-point group appears in the right way and no two arrangements share a block. Mathematicians call these arrangements designs. The authors build them from the codewords of a famous error-correcting code, the extended Golay code, and report how many mutually non-overlapping copies they found.",
-    "plain": "",
-    "why": "The text reports counts of disjoint designs and the first examples for several specific parameter values, which is the main claim. Its wider significance is not stated in the text, so any link to other areas would be speculative.",
+    "ai": true,
     "background": "- Design (combinatorial design): a collection of subsets, called blocks, of a finite set, chosen so every small group of points lies in a fixed number of blocks.\n- Steiner system S(5,8,24): a design on 24 points where every 5-point subset lies in exactly one 8-point block.\n- 5-(24,12,48) design: a design on 24 points with 12-point blocks in which every 5-point subset lies in the same number (48) of blocks.\n- Mutually disjoint: no two of the designs in a family share a block.\n- Binary extended Golay code: a classical error-correcting code made of 24-bit words; its codewords of weight 8 and 12 (weight = number of 1s) give the blocks used here.\n- Simple design: one that contains no repeated blocks.\n- Parameters 5-(24,12,6m): a family of designs indexed by m, where the count of blocks through each 5-point group is a multiple of 6.\n- \"II\" in the title indicates this is a follow-up to an earlier paper on the same theme.</parameter>\n<parameter name=\"difficulty\">research-level",
     "difficulty": "",
-    "ai": true
+    "one_liner": "The paper uses supports of weight-8 and weight-12 codewords of the binary extended Golay code to build 100 mutually disjoint Steiner systems S(5,8,24) and 39 mutually disjoint 5-(24,12,48) designs, and gives the first simple 5-(24,12,6m) designs for m = 288, 296, 304 and 312.</one_liner>\n<parameter name=\"plain\">This paper is about arranging blocks of points in a fixed set of 24 points so that every 5-point group appears in the right way and no two arrangements share a block. Mathematicians call these arrangements designs. The authors build them from the codewords of a famous error-correcting code, the extended Golay code, and report how many mutually non-overlapping copies they found.",
+    "plain": "",
+    "why": "The text reports counts of disjoint designs and the first examples for several specific parameter values, which is the main claim. Its wider significance is not stated in the text, so any link to other areas would be speculative."
    },
    "abstract": "Using the supports of codewords of weights $8$ and $12$ in the binary extended Golay code, we construct $100$ mutually disjoint Steiner systems $S(5,8,24)$ and $39$ mutually disjoint $5$-$(24,12,48)$ designs. The second construction yields the first examples of simple $5$-$(24,12,6m)$ designs for $m=288$, $296$, $304$ and $312$.",
    "source": "arxiv"

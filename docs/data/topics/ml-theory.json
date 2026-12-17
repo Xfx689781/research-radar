@@ -1,7 +1,53 @@
 {
  "slug": "ml-theory",
- "updated": "2026-12-16",
+ "updated": "2026-12-17",
  "papers": [
+  {
+   "uid": "arxiv:2612.23997",
+   "title": "Bootstrap Localized Conformal Prediction: Decoupling Response Noise from Sample-Induced Uncertainty",
+   "url": "https://arxiv.org/abs/2612.23997",
+   "authors": [
+    "Anran Li",
+    "Dian Jin",
+    "Jiaye Teng"
+   ],
+   "label": "arXiv:2612.23997v1",
+   "primary_category": "stat.ML",
+   "date": "2026-12-17",
+   "summary": {
+    "one_liner": "The paper studies Bootstrap Localized Conformal Prediction (BLCP), a regression interval method that combines a global offset with a calibrated multiple of bootstrap prediction MAD, and asks whether accurately estimating training variability is enough to get locally correct coverage.",
+    "plain": "Prediction intervals are meant to contain the true answer a set fraction of the time, but they can miss more often in some regions of the input space than others. This paper asks whether a better estimate of how much a model's predictions vary across retrainings is enough to fix those local misses. The authors find that, in their main experiment, swapping in a more direct measure of that variation barely changed coverage in the tails, while changing how widths are allowed to vary or how intervals are chosen made much larger differences.",
+    "why": "It challenges a common assumption that better uncertainty estimation automatically gives better local coverage, showing that the width rules and selection objective matter separately. The text does not indicate wider adoption or practical impact beyond the reported experiments, which include neural, multivariate and finite-bootstrap settings.",
+    "background": "- Conformal prediction: a way to wrap a model's point prediction in an interval with a guaranteed long-run coverage rate.\n- Local coverage: the guarantee holding for subgroups or regions of inputs, not just on average.\n- Bootstrap: estimating variability by resampling the training data and refitting many times.\n- MAD (median absolute deviation): a robust spread measure, here applied to bootstrap predictions.\n- Standard deviation (SD) reference: the spread from independent repeated training runs, used here as a benchmark.\n- Heteroscedasticity: noise or uncertainty that changes across inputs; local width adjustment targets this.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Does accurately estimating training variation suffice to allocate local width in conformal regression? We study this question using Bootstrap Localized Conformal Prediction (BLCP), which combines a global offset with a calibrated multiple of bootstrap prediction median absolute deviation (MAD). We separate three layers: estimation of training dispersion, representation of widths through transformations of that source, and the interval-selection objective. We identify the MAD target under a conditional normal approximation, derive a necessary-and-sufficient criterion for local coverage attainable from a fixed scale map, and characterize offset-induced coverage redistribution. In the focal experiment, replacing MAD with an independent repeated-training standard deviation (SD) reference barely changes tail coverage; relaxing width restrictions or changing selection yields much larger improvements. Neural, multivariate and finite-bootstrap experiments examine the scope of these findings. Accurate source estimation alone need not resolve local undercoverage: the permitted widths and selection objective require separate assessment.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.24153",
+   "title": "On Data-Regularized Entropic Optimal Transport and Exponentially-Tilted Joint Diffusion Models",
+   "url": "https://arxiv.org/abs/2612.24153",
+   "authors": [
+    "Marco Bertolini",
+    "Tuan Le",
+    "Djork-Arn\\'e Clevert"
+   ],
+   "label": "arXiv:2612.24153v1",
+   "primary_category": "cs.LG",
+   "date": "2026-12-17",
+   "summary": {
+    "one_liner": "The paper shows that exponentially-tilted diffusion models trained on joint data distributions solve a data-regularized variant of entropic optimal transport, relates it to the classical entropic OT plan via a mutual information identity, and reports near state-of-the-art results on molecular detoxification, single-cell perturbation prediction, and transition path sampling.",
+    "plain": "The paper is about a way of matching one set of objects to another, such as toxic molecules to harmless ones, or cells before and after a drug is applied. The authors show that a single diffusion model (a type of generative AI that learns to turn noise into realistic samples) trained in a standard way can perform this matching. They report that this approach reaches near state-of-the-art results on three chemistry and biology tasks without the complex multi-stage training that such matching usually needs.",
+    "why": "Matching two distributions with optimal transport is widely used but often computationally expensive, so a simpler training route that works on several tasks could matter for chemistry and biology. The text does not establish how broadly the approach will generalize beyond the three reported tasks.",
+    "background": "- Optimal transport: finding the cheapest way to move one distribution of points onto another, given a cost for each move.\n- Entropic regularization: adding a small randomness term to optimal transport so it is easier to compute.\n- Schrödinger Bridge: a related method for finding the most likely random paths between two distributions.\n- Diffusion model: a generative model that learns to reverse a gradual noising process; trained via score matching, which learns the direction in which data density increases.\n- Exponential tilting: reweighting a probability distribution by an exponential factor, here tied to a cost function.\n- Coupling: a joint distribution describing how two sets of samples are paired.\n- Mutual information: a measure of how much knowing one variable tells you about another.\n- Molecular dynamics: computer simulation of how atoms move over time; transition paths are the routes between stable molecular states.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "We show that any exponentially-tilted diffusion model trained on a joint distribution solves an entropy-regularized optimal transport (OT) problem with the data coupling as reference, which we denote ``data-regularized'' entropic OT problem. We show that our proposed solution is optimal with respect to shifted marginals and we derive its exact relation to the classical entropic OT plan through a mutual information identity. Thanks to the flexibility in choosing data couplings and cost functions, our framework readily applies across diverse domains in chemistry and biology that typically require computationally intensive OT or Schr\\\"odinger Bridge algorithms. Crucially, by training a single joint diffusion model with standard score matching, our approach avoids complex iterative training schemes while achieving near state-of-the-art performance on several challenging tasks: molecular detoxification (mapping toxic molecules to inactive counterparts), single-cell perturbation response prediction, and transition path sampling in molecular dynamics.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.24683",
    "title": "Learning Output Partitions for Interpretable and Efficient Multivariate Conformal Prediction",
@@ -16,12 +62,12 @@
    "primary_category": "stat.ML",
    "date": "2026-12-16",
    "summary": {
-    "one_liner": "Proposes Factorized Multivariate Conformal Prediction (FMCP), which builds multi-output prediction sets as Cartesian products of low-dimensional groups of outputs, and studies how the choice of output partition affects set volume and coverage.",
-    "plain": "When a model predicts several numbers at once, a useful answer is a region that contains the true values with a set probability. This paper proposes a way to build such regions by splitting the outputs into small groups and forming the region as a product of simpler pieces, which are easier to inspect and draw. The authors report that, under an elliptical (bell-like, symmetric) distribution assumption, the best grouping is linked to how strongly pairs of outputs depend on each other, and they test two versions on simulated and real regression data.",
-    "why": "Multi-output prediction regions are often either hard to interpret or unnecessarily large, and this work offers a middle path that keeps a visualizable structure while reducing volume compared with simple box-shaped baselines. Its relevance to practice depends on how well the reported experiments generalize, which the brief text alone cannot confirm.",
+    "ai": true,
     "background": "- Conformal prediction: a method that wraps any model to produce prediction sets with guaranteed coverage (e.g., 90% of the time) without strong distributional assumptions.\n- Multivariate output: predicting several quantities jointly, so the prediction set is a region in several dimensions rather than an interval.\n- Prediction-set volume: how large the region is; smaller volume at the same coverage means more informative predictions.\n- Cartesian product: combining regions for separate groups of outputs into one overall region, like a box built from smaller rectangles or shapes.\n- Conditional mutual information: a measure of how much two variables still depend on each other after accounting for other information.\n- Elliptical distribution: a family of symmetric, bell-like distributions that includes the Gaussian.\n- Heteroscedasticity: noise whose size changes with the inputs.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "Proposes Factorized Multivariate Conformal Prediction (FMCP), which builds multi-output prediction sets as Cartesian products of low-dimensional groups of outputs, and studies how the choice of output partition affects set volume and coverage.",
+    "plain": "When a model predicts several numbers at once, a useful answer is a region that contains the true values with a set probability. This paper proposes a way to build such regions by splitting the outputs into small groups and forming the region as a product of simpler pieces, which are easier to inspect and draw. The authors report that, under an elliptical (bell-like, symmetric) distribution assumption, the best grouping is linked to how strongly pairs of outputs depend on each other, and they test two versions on simulated and real regression data.",
+    "why": "Multi-output prediction regions are often either hard to interpret or unnecessarily large, and this work offers a middle path that keeps a visualizable structure while reducing volume compared with simple box-shaped baselines. Its relevance to practice depends on how well the reported experiments generalize, which the brief text alone cannot confirm."
    },
    "abstract": "Multivariate conformal prediction faces a trade-off between flexible, volume-efficient prediction regions and geometrically simple regions that can be inspected directly. We introduce Factorized Multivariate Conformal Prediction (FMCP), a modular framework constructing prediction sets as Cartesian products of lower-dimensional regions. FMCP involves three steps: partitioning output coordinates, choosing groupwise nonconformity scores, and jointly calibrating the regions to achieve finite-sample joint coverage. We study the interplay between these components, including their impact on groupwise balance, and show how FMCP unifies existing multi-output conformal prediction methods. Particular attention is devoted to the output-partition, the main novel component of our framework. Under an elliptical distributional assumption, we establish that the volume-minimizing pairwise output-partition maximizes the sum of conditional mutual information across output pairs. Guided by these findings, we propose two FMCP implementations: one relying on ellipticity and another that is distribution-free. We establish finite-sample coverage guarantees in the oracle setting, coverage bounds with estimated parameters under Gaussianity, and finite-sample guarantees for optimal partition recovery. Experiments on heteroscedastic simulations and real-world regression datasets demonstrate substantial reductions in prediction-set volume compared with hyperrectangular baselines, while retaining an interpretable Cartesian-product structure with directly visualizable low-dimensional components and the flexibility to tailor prediction sets to application-specific requirements.",
    "source": "arxiv"
@@ -38,12 +84,12 @@
    "primary_category": "math.OC",
    "date": "2026-12-16",
    "summary": {
-    "one_liner": "Proposes and analyzes a generalized conditional gradient (Frank-Wolfe-type) method in the flat geometry of probability measures for regularized, possibly non-convex mean-field optimization with entropy, Fisher information, or Lp-norm regularizers, with convergence guarantees and extensions.",
-    "plain": "The paper studies how to find the best probability distribution for a problem where the objective depends on the whole distribution, such as the average behavior of many interacting particles or units. It adds a penalty term (based on entropy, Fisher information, or an Lp norm) to keep the solution well behaved. The authors propose an iterative step-by-step method and prove how fast it converges, then test it on approximating distributions, generative modeling, and neural network training.",
-    "why": "Optimization over distributions underlies a range of machine learning tasks, including training very wide neural networks and sampling-based generative models, so convergence guarantees for such methods are of interest. The text reports theoretical rates and numerical experiments, but the practical significance beyond these experiments is not established in the text provided.",
+    "ai": true,
     "background": "- A probability measure is a way of describing how likely different outcomes or locations are; \"space of measures\" means the set of all such distributions.\n- Mean-field problem: an objective that depends on the overall distribution of many components, not on each one separately.\n- Conditional gradient (Frank-Wolfe) method: an iterative method that, at each step, moves toward a best simple candidate rather than taking a small gradient step.\n- Regularization: adding a penalty term to make the problem easier to solve or the solution more stable. Entropy, Fisher information, and Lp norms are three such penalties.\n- Convexity: a shape property of the objective that makes optimization easier; non-convex problems can have many local optima.\n- Convergence rate (e.g., O(1/n), linear): how quickly the error shrinks as the number of iterations n grows.\n- Flat geometry: a way of measuring changes between distributions that linearizes the objective.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "Proposes and analyzes a generalized conditional gradient (Frank-Wolfe-type) method in the flat geometry of probability measures for regularized, possibly non-convex mean-field optimization with entropy, Fisher information, or Lp-norm regularizers, with convergence guarantees and extensions.",
+    "plain": "The paper studies how to find the best probability distribution for a problem where the objective depends on the whole distribution, such as the average behavior of many interacting particles or units. It adds a penalty term (based on entropy, Fisher information, or an Lp norm) to keep the solution well behaved. The authors propose an iterative step-by-step method and prove how fast it converges, then test it on approximating distributions, generative modeling, and neural network training.",
+    "why": "Optimization over distributions underlies a range of machine learning tasks, including training very wide neural networks and sampling-based generative models, so convergence guarantees for such methods are of interest. The text reports theoretical rates and numerical experiments, but the practical significance beyond these experiments is not established in the text provided."
    },
    "abstract": "We study regularized mean-field optimization problems over the space of probability measures, with possibly non-convex energy functionals and three classes of regularization: entropy, Fisher information, and Lp-norm regularization. We propose a generalized conditional gradient algorithm based on the flat geometry of the space of measures, which linearizes the energy functional while preserving the regularization term. We establish existence of solutions and first-order optimality results and establish convergence rates. In the general non-convex setting, we derive sublinear convergence estimates for the minimum exploitability. Under convexity, we obtain an O(1/n) convergence rate for the primal gap, while relative strong convexity and relative smoothness yield linear convergence rates. We also identify broad classes of energy functionals satisfying these assumptions. Finally, we develop several extensions, including a multi-measure formulation and a stochastic version of the algorithm. Numerical experiments on distribution approximation, generative modeling, and neural network training illustrate the theoretical results and the versatility of the proposed approach.",
    "source": "arxiv"

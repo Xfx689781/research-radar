@@ -1,7 +1,52 @@
 {
  "slug": "algebra",
- "updated": "2026-12-16",
+ "updated": "2026-12-17",
  "papers": [
+  {
+   "uid": "arxiv:2612.24175",
+   "title": "Sylow incidences and Gheri's conjecture",
+   "url": "https://arxiv.org/abs/2612.24175",
+   "authors": [
+    "Francesco Fumagalli",
+    "Pietro Gheri",
+    "Pablo Spiga"
+   ],
+   "label": "arXiv:2612.24175v1",
+   "primary_category": "math.GR",
+   "date": "2026-12-17",
+   "summary": {
+    "one_liner": "The paper proves a product inequality for the Sylow p-subgroup incidence counts of almost simple groups with alternating or sporadic socle, which yields a lower bound on the number of p-elements that Gheri conjectured for all finite groups, and it gives a counterexample (PSU_5(4) at p=5) showing the original general conjecture fails.",
+    "plain": "The paper studies finite groups, which are collections of symmetries, and their special subgroups called Sylow p-subgroups, where p is a prime number. It looks at how many of these subgroups there are and how often each element of one fixed Sylow subgroup sits inside them. The authors prove a bound of this kind for one large family of groups, and use it to get a lower limit on how many elements of prime-power order such groups must contain. They also show that a broader version of this lower limit, conjectured by Gheri, fails for one specific group.</plain>\n<parameter name=\"why\">A general counting bound was conjectured to hold for all finite groups, and the paper confirms it for the alternating and sporadic families while showing it false in general, which sharpens what is known about the conjecture. The text does not indicate wider applications beyond this group-theoretic question.",
+    "why": "",
+    "background": "- Finite group: a finite set of symmetries with a composition rule.\n- Prime p and p-group: a group whose order is a power of the prime p; a p-element has order a power of p.\n- Sylow p-subgroup: a maximal p-subgroup; all of them have the same size and are conjugate.\n- n_p(G): the number of Sylow p-subgroups of G.\n- lambda_G(x): how many Sylow p-subgroups contain the element x.\n- Almost simple group with alternating or sporadic socle: a group closely built from a simple group of alternating-group type or one of the 26 sporadic simple groups.\n- Gheri's conjecture: a proposed lower bound on the number of p-elements in a finite group.\n- PSU_5(4): a specific finite simple group, used as the counterexample.</plain>\n<parameter name=\"difficulty\">research-level",
+    "difficulty": "",
+    "ai": true
+   },
+   "abstract": "For a finite group $G$ and a prime $p$, let $n_p(G)$ be the number of Sylow $p$-subgroups of $G$, and let $\\lambda_G(x)$ be the number of these subgroups containing $x$. We prove that $$\\prod_{x\\in P}\\lambda_G(x)\\leq n_p(G)^{|P|/p}, \\qquad P\\in\\operatorname{Syl}_p(G),$$ whenever $G$ is an almost simple group with alternating or sporadic socle. Consequently, the number of $p$-elements of any such group is at least $|P|n_p(G)^{1-1/p}$. This lower bound was conjectured by Gheri for all finite groups. We also give an explicit counterexample: the simple group $\\mathrm{PSU}_5(4)$ violates the original conjecture at $p=5$, not merely the stronger geometric-mean inequality. Thus the bound holds for the alternating and sporadic socle families but fails in general.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.23534",
+   "title": "Character codegree sets do not determine solvability",
+   "url": "https://arxiv.org/abs/2612.23534",
+   "authors": [
+    "Fang Bian",
+    "Yong Yang"
+   ],
+   "label": "arXiv:2612.23534v1",
+   "primary_category": "math.RT",
+   "date": "2026-12-17",
+   "summary": {
+    "one_liner": "The paper shows that the character codegree set of a finite group does not determine whether the group is solvable, even among groups of equal order, by constructing for every finite group K of order at least 3 a group G with K as a quotient and an abelian group H with |G|=|H| and cod(G)=cod(H).",
+    "plain": "Mathematicians study finite groups, which are sets of symmetries with a combining rule, and attach to each one a list of numbers (its character codegree set) that summarizes some of its structure. This paper asks whether that list alone is enough to tell whether a group is \"solvable,\" a property meaning it can be built up in steps from simple pieces. The authors show the answer is no: a non-solvable-type group and a very simple abelian group can share the same list and the same size.",
+    "why": "This is a statement about what a numerical invariant can and cannot reveal, which matters for research programs that try to recover group structure from such summaries. The text does not say how it connects to wider applications, so its broader significance beyond this line of research is unclear.",
+    "background": "- Finite group: a finite set of symmetries closed under a combining operation.\n- Abelian group: a group where the order of combining does not matter.\n- Quotient: a simpler group obtained by collapsing parts of a larger group.\n- Solvable group: a group built step by step from abelian pieces; a central notion in group theory.\n- Character: a function describing how a group acts on vectors; the codegree of a character measures a size relation tied to its degree.\n- Codegree set: the set of such codegree values across all characters of a group.\n- Order: the number of elements in the group.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "We show that character codegree sets do not determine solvability, even among groups of the same order. More generally, for every finite group K of order at least 3, we construct a group G having K as a quotient and an abelian group H such that |G|=|H| and \\operatorname{cod}(G)=\\operatorname{cod}(H). Their common codegree set is also the codegree set of a cyclic group.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.24972",
    "title": "Commutative post-Lie algebra structures on solvable Lie algebras with naturally graded filiform nilradical",
@@ -13,12 +58,12 @@
    "primary_category": "math.RA",
    "date": "2026-12-16",
    "summary": {
-    "one_liner": "The paper classifies commutative post-Lie algebra structures on complex solvable Lie algebras whose nilradicals are naturally graded filiform Lie algebras of two types, covering nine families and their derivation algebras.",
-    "plain": "The paper studies a mathematical structure called a commutative post-Lie algebra structure, placed on certain families of symmetry-related algebraic objects (solvable Lie algebras). The authors work through nine families explicitly, computing the symmetries of each and listing all such structures up to equivalence. Most structures form a one-parameter family, with exceptions that allow larger families, including some non-nilpotent ones.",
-    "why": "The text reports a complete classification and a finite count of isomorphism classes for each family, which is a concrete, checkable result within this area. It is not clear from the text what wider applications the structures have, so their significance beyond this specialist setting is uncertain.",
+    "ai": true,
     "background": "- Lie algebra: an algebra with a bracket operation that measures how elements fail to commute; it encodes continuous symmetries.\n- Solvable Lie algebra: one built up from abelian pieces in a step-by-step way, loosely \"almost commutative\".\n- Nilradical: the largest nilpotent ideal inside a solvable Lie algebra, roughly its core \"nilpotent\" part.\n- Filiform and naturally graded: special, tightly structured types of nilpotent Lie algebras, graded by levels.\n- Derivation algebra: the set of symmetries (self-maps respecting the bracket) of an algebra.\n- Post-Lie algebra: an algebraic structure combining a Lie bracket with a second product, arising in areas such as numerical methods and operated algebras; \"commutative\" means the extra product is symmetric.\n- Isomorphism class: a grouping of structures that are equivalent after relabelling.\n- Centre: elements that commute with everything in the algebra.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The paper classifies commutative post-Lie algebra structures on complex solvable Lie algebras whose nilradicals are naturally graded filiform Lie algebras of two types, covering nine families and their derivation algebras.",
+    "plain": "The paper studies a mathematical structure called a commutative post-Lie algebra structure, placed on certain families of symmetry-related algebraic objects (solvable Lie algebras). The authors work through nine families explicitly, computing the symmetries of each and listing all such structures up to equivalence. Most structures form a one-parameter family, with exceptions that allow larger families, including some non-nilpotent ones.",
+    "why": "The text reports a complete classification and a finite count of isomorphism classes for each family, which is a concrete, checkable result within this area. It is not clear from the text what wider applications the structures have, so their significance beyond this specialist setting is uncertain."
    },
    "abstract": "We study commutative post-Lie algebra structures (CPA structures) on complex solvable Lie algebras whose nilradicals are naturally graded filiform Lie algebras of two types. We consider nine families of such algebras and determine their full derivation algebras through explicit computations. Using these results, we classify all CPA structures on each family and describe their isomorphism classes. In most cases, the structures form a one-parameter family and take values in the centre of the nilradical. We also identify exceptional cases that admit larger families of CPA structures, including non-nilpotent structures. Finally, we show that each algebra of these families has finitely many isomorphism classes of CPA structures and determine their numbers.",
    "source": "arxiv"
@@ -36,12 +81,12 @@
    "primary_category": "math.GR",
    "date": "2026-12-16",
    "summary": {
-    "one_liner": "The paper characterises which finite nonabelian simple groups have an enhanced power graph with no induced 4-cycle (C4-free).",
-    "plain": "This is about a way of drawing a group as a network: every element of the group is a dot, and two dots are joined when the elements they generate form a cyclic (repeating-pattern) subgroup. The paper asks which simple groups, the basic building blocks of finite groups, give a network with no \"square\" made of four dots that is not filled in by any extra link. The authors give a full list of such groups.</plain>\n<parameter name=\"why\">Classifying graphs of groups by forbidden small patterns is a standard way to connect group structure with graph theory. The text does not say what wider applications it has, so its broader importance is unclear from this summary alone.",
-    "why": "",
+    "ai": true,
     "background": "- Finite group: a set of finitely many elements with a rule for combining them, such as rotations of a shape.\n- Simple group: a group with no nontrivial proper normal subgroups; these are the building blocks of finite groups.\n- Cyclic subgroup: a group generated by repeatedly applying one element, like the multiples of a single number.\n- Graph: dots (vertices) joined by lines (edges).\n- Induced 4-cycle: four dots joined in a loop with no diagonal joins between opposite dots.\n- Enhanced power graph: the graph described above, with edges given by sharing a cyclic subgroup.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The paper characterises which finite nonabelian simple groups have an enhanced power graph with no induced 4-cycle (C4-free).",
+    "plain": "This is about a way of drawing a group as a network: every element of the group is a dot, and two dots are joined when the elements they generate form a cyclic (repeating-pattern) subgroup. The paper asks which simple groups, the basic building blocks of finite groups, give a network with no \"square\" made of four dots that is not filled in by any extra link. The authors give a full list of such groups.</plain>\n<parameter name=\"why\">Classifying graphs of groups by forbidden small patterns is a standard way to connect group structure with graph theory. The text does not say what wider applications it has, so its broader importance is unclear from this summary alone.",
+    "why": ""
    },
    "abstract": "The enhanced power graph, $\\mathcal{E}(G)$, of a group $G$ has vertex set $G$ and two elements are adjacent if they generate a cyclic subgroup. We characterise the finite nonabelian simple groups $G$ whose enhanced power graph is $C_4$-free, namely it has no induced $4$-cycles.",
    "source": "arxiv"

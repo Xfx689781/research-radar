@@ -1,7 +1,50 @@
 {
  "slug": "particle-physics",
- "updated": "2026-12-16",
+ "updated": "2026-12-17",
  "papers": [
+  {
+   "uid": "arxiv:2612.23657",
+   "title": "New insights into relaxation and soliton formation in self-interacting wave dark matter",
+   "url": "https://arxiv.org/abs/2612.23657",
+   "authors": [
+    "Jiajun Chen",
+    "Hong-Yi Zhang"
+   ],
+   "label": "arXiv:2612.23657v1",
+   "primary_category": "astro-ph.CO",
+   "date": "2026-12-17",
+   "summary": {
+    "one_liner": "Theoretical and simulation study of how long self-interacting wave dark matter takes to relax and form a central soliton core, and how repulsive self-interactions can delay that formation.",
+    "plain": "This paper asks how quickly a hypothetical, extremely light form of dark matter can settle into a dense, gravity-held blob at the center of a galaxy. The authors estimate the time it takes for the particles' collisions to shuffle their motions around, and they test how that time depends on the strength of the interactions in computer simulations. They find that strong repulsion can make it harder for the blob to form, which could change how many galaxies or mini-clumps end up with one.",
+    "why": "Predicting how many halos host these cores matters for using them as probes of what dark matter is. The text does not indicate how the results compare with observations, so their broader significance is uncertain.",
+    "background": "- Dark matter: unseen matter that makes up most of the mass in galaxies, detected only through gravity.\n- Ultralight dark matter: a hypothetical particle so light that it behaves like a wave rather than a point-like particle.\n- Soliton: a stable, self-gravitating lump of wave-like matter, here at the center of a halo.\n- Halo: the large cloud of dark matter surrounding a galaxy; axion miniclusters are smaller clumps of such matter.\n- Relaxation time: the time for particle collisions or interactions to redistribute momentum and let the system settle.\n- Self-interaction: particles pushing or attracting one another; repulsion makes binding a lump harder.\n- Simulation: a computer model used to test the predicted scaling with interaction strength.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Ultralight dark matter could form dense, self-gravitating cores called solitons. These cores could serve as probes of dark matter, and predicting their abundance requires an estimate of their formation time. We calculate the time for scattering to redistribute momentum in a halo with local and density-gradient self-interactions and test its coupling dependence in simulations. We argue that, with Newtonian gravity alone, solitons can form on this relaxation time scale if a coherent seed binds promptly. Strong repulsive interactions can make fluctuations harder to bind and delay core formation. We give a simple criterion for when repulsion significantly raises the mass required for binding. In this regime, using the relaxation time as the formation time could overestimate the fraction of galactic halos or axion miniclusters that host a soliton.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.23154",
+   "title": "Why neutrino intensity interferometry does not work",
+   "url": "https://arxiv.org/abs/2612.23154",
+   "authors": [
+    "Mauricio Bustamante"
+   ],
+   "label": "arXiv:2612.23154v1",
+   "primary_category": "hep-th",
+   "date": "2026-12-17",
+   "summary": {
+    "one_liner": "The paper argues that neutrino intensity interferometry, a proposed way to measure source sizes from closely spaced neutrino pairs, is not viable with any known source or detector because of Pauli blocking and weak interactions, and estimates the pair rates as far too low to measure.",
+    "plain": "Astronomers and physicists have proposed using pairs of neutrinos, ghostly particles that pass through matter almost unseen, to measure how big a source is, such as a dying star or a reactor. This paper checks that idea and finds that very few neutrino pairs would actually interfere with each other. Its estimate for a supernova 10 kiloparsecs away is about 10^-13 interfering pairs in Hyper-Kamiokande, which the authors say is 10^17 times fewer than earlier estimates.</plain>\n<parameter name=\"why\">If correct, it rules out a set of proposed neutrino measurements, including measuring supernova cores, looking for anomalies in reactors, and testing whether neutrinos are Majorana particles. The text does not show how the earlier estimates went wrong beyond the two stated reasons, so readers should check the full calculation.</why>\n<parameter name=\"background\">- Intensity interferometry: measuring the size of a source by comparing how often pairs of particles arrive close together in time or space. It was first used with light to measure star sizes.\n- Neutrinos: nearly massless particles that interact with matter only weakly, so detectors catch a tiny fraction of those passing through.\n- Fermions: a class of particles, including neutrinos, that obey the Pauli exclusion principle, meaning no two can occupy the same quantum state. This limits how many identical neutrinos a source can emit into the same state.\n- Majorana fermion: a hypothetical type of particle that is its own antiparticle; testing this is one of the proposed uses.\n- Supernova, proto-neutron star, Hyper-Kamiokande: a stellar explosion, the hot dense core left behind, and a large Japanese neutrino detector, respectively.\n- kpc (kiloparsec): a distance unit of about 3,260 light-years; 10 kpc is roughly 30,000 light-years.</background>\n<parameter name=\"difficulty\">research-level",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": true
+   },
+   "abstract": "Intensity interferometry infers the size of a source from pairs of emitted particles detected close to each other. It is used with photons, to measure stellar radii, and in particle collisions, to measure the sizes of interaction regions. With neutrinos, it has been proposed as a way to measure proto-neutron stars in supernovae, to locate anomalies in nuclear reactors, and to test whether neutrinos are Majorana fermions. We show that neutrino intensity interferometry is not viable with any known source or detector. Far too few pairs of detected neutrinos interfere, for two reasons. First, neutrinos are fermions, so a source emits at most one into each quantum state. Second, neutrinos interact weakly, so a detector records only a minuscule fraction of those that cross it. As a result, each detected neutrino interferes, on average, with far fewer than one other detected neutrino, regardless of neutrino mass, wave-packet spreading, and oscillations. A supernova 10 kpc away would yield about $10^{-13}$ pairs of neutrinos that interfere in Hyper-Kamiokande, $10^{17}$ times fewer than previously estimated. The Sun, reactors, the atmosphere, and accelerators yield far fewer. A viable measurement is unfeasible: it would require a detector with the mass of the Earth.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.24755",
    "title": "Are neutrinos their own antiparticles? The quest for neutrinoless double beta decay",
@@ -13,12 +56,12 @@
    "primary_category": "hep-ph",
    "date": "2026-12-16",
    "summary": {
-    "one_liner": "A short overview framing the search for neutrinoless double beta decay as a test of whether neutrinos are their own antiparticles (Majorana particles), and of what that would mean for the Standard Model.",
-    "plain": "The paper is about a rare hypothetical nuclear decay, called neutrinoless double beta decay, that physicists are trying to detect. If it happens, it would show that neutrinos are their own antiparticles. The text is a brief introduction and does not report any new measurement or result.",
-    "why": "Neutrinos have mass, which the Standard Model of particle physics does not explain, and the matter-antimatter imbalance in the universe is also unexplained. The text suggests this search could help with both, but it gives no evidence for either link, so treat that as the authors' stated hope rather than an established connection.",
+    "ai": true,
     "background": "- Standard Model: the current theory listing the known fundamental particles and their interactions.\n- Neutrino: a very light, electrically neutral particle that rarely interacts with matter.\n- Antiparticle: a partner particle with opposite charge-like properties; matter and antimatter annihilate on contact.\n- Beta decay: a nucleus emits an electron and a neutrino; \"double\" means two such emissions at once.\n- Neutrinoless double beta decay: the hypothetical version with no neutrinos emitted, which would only happen if a neutrino is its own antiparticle.\n- Majorana particle: a fermion that is its own antiparticle.\n- Matter-antimatter asymmetry: the puzzle of why the universe contains far more matter than antimatter.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "A short overview framing the search for neutrinoless double beta decay as a test of whether neutrinos are their own antiparticles (Majorana particles), and of what that would mean for the Standard Model.",
+    "plain": "The paper is about a rare hypothetical nuclear decay, called neutrinoless double beta decay, that physicists are trying to detect. If it happens, it would show that neutrinos are their own antiparticles. The text is a brief introduction and does not report any new measurement or result.",
+    "why": "Neutrinos have mass, which the Standard Model of particle physics does not explain, and the matter-antimatter imbalance in the universe is also unexplained. The text suggests this search could help with both, but it gives no evidence for either link, so treat that as the authors' stated hope rather than an established connection."
    },
    "abstract": "The Standard Model is astonishingly successful, yet incomplete. It cannot explain neutrino masses or the universe's matter-antimatter asymmetry. The search for neutrinoless double beta decay is our most promising path to unlock these mysteries. In probing the fundamental nature of the neutrino, it will decide on the fate of the Standard Model.",
    "source": "arxiv"
@@ -36,12 +79,12 @@
    "primary_category": "hep-lat",
    "date": "2026-12-16",
    "summary": {
-    "one_liner": "A tree-level lattice perturbation theory analysis of the covariant coordinate-space (CCS) method for the hadronic vacuum polarization, showing that its O(a^2 log(aQ)) cut-off artifacts present in the time-momentum representation are absent at leading order, with numerical tree-level improvement data.",
-    "plain": "This paper studies a numerical method used in supercomputer simulations of the strong nuclear force, applied to a quantity that feeds into predictions of the muon's magnetic wobble and how electromagnetism weakens or strengthens with energy. The simulations work on a grid with finite spacing, and the error caused by that spacing has to be removed by extrapolation. The authors show, at leading order in a simplified perturbative calculation, that a position-space version of the method (CCS) avoids a particular logarithmically enhanced error that affects the older time-momentum method.",
-    "why": "Uncertainty from the continuum extrapolation is an important systematic error in lattice predictions of the muon g-2 and the running electromagnetic coupling, so a method with milder discretization errors could make those predictions more reliable. The result is analytic at tree level only, so its benefit in full simulations still needs to be tested; the text does not show that.",
+    "ai": true,
     "background": "- Lattice QCD: simulating quarks and gluons on a discrete four-dimensional grid with spacing a; results must be extrapolated to a→0 (the continuum limit).\n- Hadronic vacuum polarization (HVP): a quantum correction from quark-antiquark loops; its largest uncertainty limits Standard Model predictions of the muon anomalous magnetic moment (g-2).\n- Time-momentum representation (TMR) vs. coordinate-space (CCS): two ways of organizing the same calculation, in time-and-momentum or in position space.\n- Cut-off effects: errors scaling with grid spacing; O(a^2 log) means a squared-spacing error with a logarithm multiplying it.\n- Tree-level / lattice perturbation theory: a leading-order approximation in the coupling, used to find the structure of discretization errors analytically.\n- Wilson propagator: the description of a quark's propagation on the lattice with a specific discretization choice.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "A tree-level lattice perturbation theory analysis of the covariant coordinate-space (CCS) method for the hadronic vacuum polarization, showing that its O(a^2 log(aQ)) cut-off artifacts present in the time-momentum representation are absent at leading order, with numerical tree-level improvement data.",
+    "plain": "This paper studies a numerical method used in supercomputer simulations of the strong nuclear force, applied to a quantity that feeds into predictions of the muon's magnetic wobble and how electromagnetism weakens or strengthens with energy. The simulations work on a grid with finite spacing, and the error caused by that spacing has to be removed by extrapolation. The authors show, at leading order in a simplified perturbative calculation, that a position-space version of the method (CCS) avoids a particular logarithmically enhanced error that affects the older time-momentum method.",
+    "why": "Uncertainty from the continuum extrapolation is an important systematic error in lattice predictions of the muon g-2 and the running electromagnetic coupling, so a method with milder discretization errors could make those predictions more reliable. The result is analytic at tree level only, so its benefit in full simulations still needs to be tested; the text does not show that."
    },
    "abstract": "Lattice QCD calculations of the hadronic vacuum polarization (HVP) represent an important ingredient for Standard Model predictions of the muon anomalous magnetic moment and the running of the electromagnetic coupling. An important source of systematic error is the continuum extrapolation, which in the case of the established time-momentum representation (TMR) method is known to suffer from logarithmically enhanced cut-off effects. In the present paper we analyze the continuum limit of the covariant coordinate space (CCS) method to leading order in lattice perturbation theory, where in contrast to TMR we find $O(a^2\\log(aQ))$ artifacts to be absent. For this analysis we derive explicit expressions for the continuum expansion of the Wilson propagator in position space using a more general framework that gives insights into the structure of position-space continuum expansions. We also present numerical results which can be used for tree-level improvement in full lattice QCD computations. Both analytical and numerical results reveal that space-time integrals can in principle be discretized without cut-off effects. These findings lead us to expect the continuum extrapolation of short-distance dominated HVP observables to be facilitated by the CCS representation.",
    "source": "arxiv"

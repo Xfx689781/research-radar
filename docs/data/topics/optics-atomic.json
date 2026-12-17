@@ -1,7 +1,60 @@
 {
  "slug": "optics-atomic",
- "updated": "2026-12-16",
+ "updated": "2026-12-17",
  "papers": [
+  {
+   "uid": "arxiv:2612.23258",
+   "title": "Defining the Effective Length of Bloch Waves via the Uncertainty Principle",
+   "url": "https://arxiv.org/abs/2612.23258",
+   "authors": [
+    "Kliment V. Semushev",
+    "Zhibzema E. Munkueva",
+    "Ekaterina E. Maslova",
+    "Sergey A. Babin",
+    "Alexander V. Dostovalov",
+    "Mikhail V. Rybin"
+   ],
+   "label": "arXiv:2612.23258v1",
+   "primary_category": "physics.optics",
+   "date": "2026-12-17",
+   "summary": {
+    "one_liner": "The paper uses the uncertainty principle and Fourier analysis to define an effective length for Bloch waves in finite photonic structures, below which momentum uncertainty smears band edges until photonic bandgaps merge, and reports a closed-form criterion checked by transfer-matrix simulations and experiments on fiber Bragg gratings.",
+    "plain": "Crystals and periodic optical structures are usually described as if they repeat forever, but real devices are finite. This paper asks how short a periodic structure can be before its light-blocking gaps (bandgaps) stop being well defined. The authors give a formula for this cutoff length, which they check with computer simulations of high- and low-contrast structures and with fiber Bragg gratings they actually made.",
+    "why": "Many practical photonic devices, such as gratings in optical fibers and gradient or non-uniform structures, are finite, so a simple length-based design rule could be useful to engineers. The text does not show how broadly the criterion applies beyond the systems tested, so its wider significance is uncertain.",
+    "background": "- Bloch theorem: in a perfectly repeating structure, waves take a form that repeats with the lattice, and their allowed energies form bands separated by gaps.\n- Photonic bandgap: a range of light frequencies that cannot propagate through a periodic structure.\n- Photonic crystal: a material with a repeating refractive-index pattern that controls light.\n- Fiber Bragg grating: a short section of optical fiber with a periodic refractive-index pattern that reflects a narrow band of light.\n- Uncertainty principle: a finite spatial extent limits how precisely a wave's momentum can be defined, which broadens features in the spectrum.\n- Fourier analysis: splitting a signal into its frequency components, used here to relate length to momentum spread.\n- Transfer-matrix method: a standard numerical technique for computing how light passes through layered structures.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "The Bloch theorem underlies the physics of periodic media, yet real photonic structures are finite. Employing the uncertainty principle and Fourier analysis, we define the effective length of Bloch waves: below it, momentum uncertainty broadens band edges until photonic bandgaps merge. A closed-form criterion captures this crossover, verified by transfer-matrix simulations in high-contrast photonic crystals and in low-contrast fiber Bragg gratings, and confirmed experimentally in the latter by grating inscription, yielding a design rule for finite, gradient, and non-uniform photonic devices.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.23377",
+   "title": "Two-dimensional coherent spectroscopy of semiconductor Rydberg excitons",
+   "url": "https://arxiv.org/abs/2612.23377",
+   "authors": [
+    "Mariam Harati",
+    "Lukas Fiene",
+    "Marc A{\\ss}mann",
+    "Julian Heck\\\"otter",
+    "Ned Wheaton",
+    "Meera M. Parish",
+    "Jesper Levinsen"
+   ],
+   "label": "arXiv:2612.23377v1",
+   "primary_category": "cond-mat.mes-hall",
+   "date": "2026-12-17",
+   "summary": {
+    "one_liner": "Two-dimensional coherent spectroscopy is used to probe coherent couplings and off-diagonal peaks between P-envelope Rydberg excitons of adjacent principal quantum numbers in Cu2O, with a model based on coherent exciton-exciton interactions that partly matches the data.",
+    "plain": "Rydberg excitons are very large, loosely bound pairs of an electron and a hole inside a crystal, and they push strongly on each other when packed close together. The authors used a laser-based technique that spreads spectra over two frequency axes to see how these excitons in copper oxide couple to one another. They found clear cross-peaks linking neighboring energy levels, and a simple model that includes only coherent interactions reproduces the main features but not all of them, which they attribute to extra energy-losing scattering.",
+    "why": "The work shows that multidimensional coherent spectroscopy can reveal many-body interactions in a solid-state system with a rich set of excited levels, which may matter for quantum simulation or quantum information schemes built on Rydberg-like states. The text does not establish any such application, so that link remains speculative.",
+    "background": "- Excitons: bound electron-hole pairs in a semiconductor that behave like a hydrogen-atom-like particle.\n- Rydberg states: very highly excited states with large spatial size, which interact strongly with neighbors.\n- Cu2O (cuprous oxide): the semiconductor crystal in which these excitons are studied.\n- P-envelope states: a family of exciton states labeled by angular-momentum shape (p-like), indexed by principal quantum number.\n- Two-dimensional coherent spectroscopy: a pump-probe laser method that correlates excitation and emission frequencies; off-diagonal peaks indicate coupling between different transitions.\n- Homogeneous vs. inhomogeneous linewidth: intrinsic blur of a single transition (set by dephasing time) versus blur from sample-to-sample variation.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "The strong mutual interactions between Rydberg excitons in semiconductors can give rise to pronounced coherent many-body phenomena. Here, we investigate coherent couplings between $P$-envelope Rydberg excitons in Cu$_2$O using two-dimensional coherent spectroscopy. The experimental spectra reveal pronounced off-diagonal peaks between $P$ exciton states of adjacent principal quantum numbers. Our theoretical model accounting solely for coherent exciton-exciton interactions reproduces the main spectral features, while deviations point toward additional inelastic scattering processes. We determine the homogeneous linewidths and corresponding optical coherence times and quantify the inhomogeneous broadening. Our results demonstrate that multidimensional coherent spectroscopy provides access to coherent many-body physics in semiconductor Rydberg systems with a rich excitonic level structure.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.24700",
    "title": "Frequency stability transfer between lasers separated by 180 nm through an unbalanced interferometer assisted by an acousto-Optic tunable filter",
@@ -22,12 +75,12 @@
    "primary_category": "physics.optics",
    "date": "2026-12-16",
    "summary": {
-    "one_liner": "The paper demonstrates transferring the frequency stability of one laser to another laser whose wavelength differs by 180 nm, using an unbalanced interferometer with an acousto-optic tunable filter, and verifies the result with electromagnetically induced transparency.",
-    "plain": "Some experiments need several laser colors that are all very steady in frequency, but each laser drifts on its own. This paper describes a way to make one laser copy the steadiness of a reference laser even though the two colors are far apart (180 nm). The authors report the controlled laser stayed stable to better than 1 part in 10 billion over about 2,000 seconds, and that its frequency can be tuned over hundreds of MHz while staying stable.",
-    "why": "Stable lasers at several wavelengths are useful for atomic and quantum experiments, so a compact, low-power way to link them could simplify such setups. The text does not say how this compares with existing methods or how well it scales beyond the demonstrated case, so its wider impact is uncertain.",
+    "ai": true,
     "background": "- Laser frequency stability: how little a laser's color wanders over time; often given as a relative fractional drift.\n- Interferometer: a setup that splits light into two paths and recombines them so that small phase differences show up; \"unbalanced\" means the two path lengths differ on purpose, making the output sensitive to frequency changes.\n- Acousto-optic tunable filter: a crystal driven by sound waves that selects a chosen narrow band of light color, tunable electronically.\n- Frequency locking: using feedback to force one laser's frequency to follow a reference.\n- Electromagnetically induced transparency (EIT): a quantum effect in atoms where a laser that would normally be absorbed passes through, with a sharp transmission feature; used here as a test of stability.\n- Units: nm (nanometer, wavelength), MHz (megahertz, frequency), s (seconds).",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The paper demonstrates transferring the frequency stability of one laser to another laser whose wavelength differs by 180 nm, using an unbalanced interferometer with an acousto-optic tunable filter, and verifies the result with electromagnetically induced transparency.",
+    "plain": "Some experiments need several laser colors that are all very steady in frequency, but each laser drifts on its own. This paper describes a way to make one laser copy the steadiness of a reference laser even though the two colors are far apart (180 nm). The authors report the controlled laser stayed stable to better than 1 part in 10 billion over about 2,000 seconds, and that its frequency can be tuned over hundreds of MHz while staying stable.",
+    "why": "Stable lasers at several wavelengths are useful for atomic and quantum experiments, so a compact, low-power way to link them could simplify such setups. The text does not say how this compares with existing methods or how well it scales beyond the demonstrated case, so its wider impact is uncertain."
    },
    "abstract": "We demonstrate an optical frequency stability transfer between two lasers separated by 180 nm using an unbalanced interferometer and an acousto-optic tunable filter. The controlled laser achieved a relative stability better than $1\\times{}10^{-10}$ up to $2\\times{}10^{3}$s, showcased through the phenomenon of Electromagnetically Induced Transparency. The lock enables frequency tuning over hundreds of MHz while preserving stability and low-frequency noise operation. This method requires minimal laser power and provides continuous and broadband differentiated control over the stabilized lasers, paving the way for a multi-wavelength and compact laser control architecture compatible with quantum applications.",
    "source": "arxiv"
@@ -49,12 +102,12 @@
    "primary_category": "cond-mat.quant-gas",
    "date": "2026-12-16",
    "summary": {
-    "one_liner": "The paper demonstrates site-resolved fluorescence imaging of fermionic 171Yb atoms in a clock-magic 3D optical lattice, prepared into a single 2D layer by direct laser cooling and a matter-wave lens refocusing step, reaching a 3D motional ground-state fraction of 0.95 and a reported 98.40% pinning fidelity over about 7000 sites.</one_liner>\n<parameter name=\"plain\">Researchers want to take snapshots of individual atoms sitting in a grid of laser-made \"bins,\" one atom per spot, to use as a quantum simulator. Here they used a fermionic type of ytterbium atom, cooled it with lasers alone (no evaporative cooling), and squeezed the atoms into a single flat layer by briefly letting them spread and refocus in a laser light sheet. They then imaged the atoms and used a neural network to read out which sites were occupied.",
-    "plain": "",
-    "why": "Imaging single atoms in a lattice is a central tool for quantum simulation, and the text claims the cooling is done in the lattice rather than by evaporation, which could in principle allow atoms to be re-cooled and reused after imaging. Whether this leads to continuous fermionic simulators is a stated aspiration, not something the text shows.",
+    "ai": true,
     "background": "- Optical lattice: a grid of light-created potential wells that trap atoms, like egg cartons for atoms.\n- Fermions: one class of particles (here 171Yb atoms) that obey the Pauli exclusion principle, so two identical ones cannot share a state.\n- Quantum simulator: a controllable quantum system used to model other quantum systems that are hard to compute directly.\n- Laser cooling and magneto-optical trap: using laser light to slow atoms to very low temperatures and hold them.\n- Motional ground state: the lowest vibrational energy state of an atom in its trap; a high fraction means atoms are nearly still.\n- Clock (magic) transition: a very narrow optical transition chosen so that the trapping light does not shift it, making the atoms' energy levels insensitive to the lattice.\n- Matter-wave lens: a light potential that focuses atomic clouds much as an optical lens focuses light.\n- Fluorescence imaging and convolutional autoencoder: taking light-emission pictures of atoms and using a trained neural network to denoise and classify occupancy.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The paper demonstrates site-resolved fluorescence imaging of fermionic 171Yb atoms in a clock-magic 3D optical lattice, prepared into a single 2D layer by direct laser cooling and a matter-wave lens refocusing step, reaching a 3D motional ground-state fraction of 0.95 and a reported 98.40% pinning fidelity over about 7000 sites.</one_liner>\n<parameter name=\"plain\">Researchers want to take snapshots of individual atoms sitting in a grid of laser-made \"bins,\" one atom per spot, to use as a quantum simulator. Here they used a fermionic type of ytterbium atom, cooled it with lasers alone (no evaporative cooling), and squeezed the atoms into a single flat layer by briefly letting them spread and refocus in a laser light sheet. They then imaged the atoms and used a neural network to read out which sites were occupied.",
+    "plain": "",
+    "why": "Imaging single atoms in a lattice is a central tool for quantum simulation, and the text claims the cooling is done in the lattice rather than by evaporation, which could in principle allow atoms to be re-cooled and reused after imaging. Whether this leads to continuous fermionic simulators is a stated aspiration, not something the text shows."
    },
    "abstract": "We demonstrate site-resolved imaging of fermionic $^{171}$Yb in a clock-magic three-dimensional (3D) optical lattice with in-plane lattice constant $a \\sim 380$ nm. The entire preparation of ultracold fermions in a single 2D layer consists of direct laser cooling combined with matter-wave refocusing. We load the atoms from a 3D magneto-optical trap on the 556 nm intercombination line into several planes of the 3D lattice and cool them with in-lattice molasses and with clock sideband cooling along the vertical axis. Released into a tightly focused elliptical light sheet that acts as a matter-wave lens, sufficiently cold atoms refocus at its center after a quarter of the sheet's trap period. Quenching the 3D lattice back on at that instant recaptures them into a single plane, and recooling along all three axes results in a 3D motional ground-state fraction of $0.95^{+0.05}_{-0.17}$. Fluorescence imaging on the broad 399 nm $^1S_0 \\rightarrow {}^1P_1$ transition resolves single lattice sites, with simultaneous Raman sideband cooling on the 556 nm intercombination line under near-magic conditions for the optical pumping transition. The on-site occupations are reconstructed with a fidelity of 99.82(2)% per atom by a convolutional autoencoder trained on experimental snapshots without supervision, and we measure a pinning fidelity of 98.40(3)% per 1 s exposure across a region of about 7000 lattice sites. Since the sample is cooled in the lattice rather than by evaporation, the same cooling could restore the motional ground state after imaging, so that atoms could be reused or replaced from a reservoir, paving the way to continuous fermionic quantum simulators.",
    "source": "arxiv"

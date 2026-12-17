@@ -1,7 +1,57 @@
 {
  "slug": "programming-languages",
- "updated": "2026-12-16",
+ "updated": "2026-12-17",
  "papers": [
+  {
+   "uid": "arxiv:2612.24169",
+   "title": "PL-Bench: Can LLM Agents Construct Mechanized Proofs of Type System Metatheory?",
+   "url": "https://arxiv.org/abs/2612.24169",
+   "authors": [
+    "Zihao Zhang",
+    "Yi Fang",
+    "Siyuan He",
+    "Songlin Jia",
+    "Qianchuan Ye",
+    "Yuan Yao",
+    "Zhe Zhou",
+    "Tao Xie"
+   ],
+   "label": "arXiv:2612.24169v1",
+   "primary_category": "cs.PL",
+   "date": "2026-12-17",
+   "summary": {
+    "one_liner": "PL-Bench is a benchmark of 100 tasks (145 theorems) drawn from Rocq artifacts of type-system papers, testing whether LLM agents can produce mechanized proofs of type-system metatheory within five hours per task.",
+    "plain": "This paper asks whether AI agents can write the formal, machine-checked proofs that computer scientists use to show a programming language's type rules behave correctly. The authors built a set of 100 such proof tasks from published research and reported that four of five tested agents solved at least 90 of them, with the top agent solving 99. They also report that the agents' proofs were often shorter than the original authors' proofs.",
+    "why": "It is a concrete, reproducible test of AI on formal verification of programming languages, a field where proofs are slow to write by hand. The results are self-reported by the authors on their own benchmark, so how far they generalize beyond these tasks is open; the release of tasks and code lets others check.",
+    "background": "- Type system: the set of rules a programming language uses to check that a program's pieces fit together before it runs.\n- Metatheory: proofs about the type system itself, such as \"well-typed programs do not go wrong\" (type safety).\n- Proof assistant (Rocq, Lean 4, Isabelle/HOL): software that checks every step of a formal proof mechanically, so a proof either passes or fails.\n- Mechanized proof: a proof written in such a tool and verified by the computer rather than by reading.\n- Variable-binding encodings (locally nameless, de Bruijn indices): different ways to represent variables in program syntax, which affect how hard proofs are to write.\n- LLM agent: a language model that works through multi-step tasks, such as writing and running proof code, with tools.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Large language model (LLM) agents can assist mathematical research, but their ability to prove theorems about programming language type systems is less well understood. Mathematics competitions and well-known open problems provide common benchmarks for evaluating agents. Type-system research lacks a similarly established collection of proof problems. We introduce PL-Bench, a benchmark of 100 tasks covering 145 theorems drawn from the Rocq artifacts of type-system papers published over the past decade. Each task supplies the authors' definitions and theorem statements and requires mechanized proofs. The tasks range from type safety to the correctness of algorithms used in proof-assistant kernels. With five hours per task, four of five agents solved at least 90 tasks, and GPT-6.2 Astra solved 99. Each of these four agents used fewer lines of proof code than the original authors on over 80% of its solved tasks. GPT-6.2 Sol solved more tasks in Rocq and Lean 4 than in Isabelle/HOL. Across five variable-binding encodings in Rocq, Sol generally found proofs fastest with the locally nameless representation or de Bruijn indices. These results show that once researchers specify a type system and its intended properties, they can delegate most of the formal proof work to leading LLM agents. We release the benchmark tasks and evaluation code at https://github.com/zzhisthebest/PL-Benchmark.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.24854",
+   "title": "Some Rude Prompts Beat Polite Ones After Retries in Multilingual Code Generation and Repair",
+   "url": "https://arxiv.org/abs/2612.24854",
+   "authors": [
+    "Saman Sarker Joy",
+    "Cleo Sarker"
+   ],
+   "label": "arXiv:2612.24854v1",
+   "primary_category": "cs.SE",
+   "date": "2026-12-17",
+   "summary": {
+    "one_liner": "An empirical study of how the politeness or rudeness of prompts in four South Asian languages affects code generation and repair by five language models on 250 MBPP Python tasks, measured across up to ten attempts.",
+    "plain": "Researchers asked AI models to write or fix short Python programs, using requests phrased with different levels of politeness in Bengali, Hindi, Nepali and Urdu. They gave each model up to ten tries to produce code that passed all the tests. Polite requests did somewhat better than blunt or hostile ones by the tenth try, though the size of the effect varied by model and language.",
+    "why": "Prompt wording can change how well AI coding tools perform, and that matters for non-English speakers who rely on these tools. The text does not say how far the findings generalize beyond these five models, four languages, and this benchmark, so the wider significance is uncertain.",
+    "background": "- MBPP (Mostly Basic Python Problems): a public set of short programming tasks used to test whether AI-written code works.\n- Code generation vs. repair: writing a program from a description, versus fixing a broken one.\n- Prompt: the text instruction given to an AI model.\n- Retries / attempts: the model gets another chance after failing; the paper counts success by attempt ten.\n- Percentage points: the difference between two percentages (e.g., 94.8% minus 90.4% is 4.4 points).\n- Baseline gaps: the first-attempt results are compared with later ones; retries narrowed some gaps.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "We test how prompt tone affects code generation and repair on 250 Mostly Basic Python Problems (MBPP). MBPP-SA-Tone gives each task eight phrasings in Bengali, Hindi, Nepali and Urdu. Five models see one example and have up to ten attempts to pass the full test suite. By attempt ten, polite requests led blunt or hostile requests by 1.14 percentage points on average. The politest request led the rudest by 5.8 points for Qwen3 in Urdu. The rudest finished ahead in four of five Hindi comparisons. Hindi GLM-4.6 tied on the first attempt and finished at 94.8% with the rudest request and 90.4% with the politest. Retries also narrowed some gaps. Mistral Nemotron's 6.4-point first-attempt advantage for the politest request in Nepali fell to 4.0 points.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.23848",
    "title": "Optimization-Targeted Fuzzing of Closed-Source CUDA Compilers with Parameterized Templates",
@@ -18,12 +68,12 @@
    "primary_category": "cs.SE",
    "date": "2026-12-16",
    "summary": {
-    "one_liner": "A framework that uses binary analysis and parameterized program templates to fuzz optimization passes in the closed-source NVIDIA CUDA compiler, reporting 69 confirmed or fixed bugs over a two-month campaign.",
-    "plain": "Compilers translate programs into the machine code that runs on graphics chips (GPUs), and they often make code faster by applying optimizations. When an optimization is wrong, the program can give incorrect answers without any visible crash. This paper describes a testing tool for NVIDIA's CUDA compiler, which cannot be inspected as source code, so it works from the compiled binary. The authors report that the tool found 69 bugs in production compilers, all confirmed or fixed by NVIDIA, including one that dates back to CUDA 7 and had persisted for over 11 years.",
-    "why": "GPU code underpins much of modern computing infrastructure, so silent wrong results from a compiler matter for anyone relying on those workloads. The approach of targeting optimization logic in a closed-source compiler without its source code may be useful for testing other proprietary toolchains, though the text does not show how broadly it generalizes.",
+    "ai": true,
     "background": "- Compiler: software that turns human-written code into machine instructions.\n- Optimization pass: a compiler step that rewrites code to run faster; a flaw here can change results silently.\n- GPU kernel: a small program run in parallel by many threads on a graphics processor.\n- Fuzzing: automatically generating many test programs to find inputs that break a system.\n- Closed-source: the compiler's source code is not publicly available, so only compiled binaries can be analyzed.\n- Parameterized template: a fixed program skeleton with blanks that a generator fills with random values or code fragments.",
     "difficulty": "intermediate",
-    "ai": true
+    "one_liner": "A framework that uses binary analysis and parameterized program templates to fuzz optimization passes in the closed-source NVIDIA CUDA compiler, reporting 69 confirmed or fixed bugs over a two-month campaign.",
+    "plain": "Compilers translate programs into the machine code that runs on graphics chips (GPUs), and they often make code faster by applying optimizations. When an optimization is wrong, the program can give incorrect answers without any visible crash. This paper describes a testing tool for NVIDIA's CUDA compiler, which cannot be inspected as source code, so it works from the compiled binary. The authors report that the tool found 69 bugs in production compilers, all confirmed or fixed by NVIDIA, including one that dates back to CUDA 7 and had persisted for over 11 years.",
+    "why": "GPU code underpins much of modern computing infrastructure, so silent wrong results from a compiler matter for anyone relying on those workloads. The approach of targeting optimization logic in a closed-source compiler without its source code may be useful for testing other proprietary toolchains, though the text does not show how broadly it generalizes."
    },
    "abstract": "NVIDIA's CUDA compiler is foundational system software in modern GPU-accelerated infrastructure. To achieve high performance, the CUDA compiler applies aggressive optimizations when lowering parallel kernels into GPU machine code. However, faulty optimizations can silently corrupt kernel results without crashing, threatening the reliability of downstream GPU workloads. Existing GPU compiler fuzzers prioritize general program diversity and rarely preserve the structural conditions required to trigger deep optimizations. Meanwhile, the closed-source nature of the CUDA compiler limits existing optimization-guided fuzzers that require compiler source code. We present a framework for systematically testing the correctness of optimizations in closed-source CUDA compilers. Our framework uses semantic-guided binary analysis to recover optimization conditions and automatically constructs parameterized program templates. Each template locks triggering structures into a fixed skeleton while exposing value and fragment holes. A local typed-IR generator then instantiates these holes to rapidly explore optimization decision spaces. Over a two-month campaign, our framework uncovered 69 distinct bugs in production CUDA compilers, all confirmed or fixed by NVIDIA. The oldest bug dates back to CUDA 7 and has persisted for over 11 years.",
    "source": "arxiv"
@@ -40,12 +90,12 @@
    "primary_category": "cs.PL",
    "date": "2026-12-16",
    "summary": {
-    "one_liner": "The paper evaluates OptWit, an LLM-based tool that uses the suspected optimization pass to generate passing and failing test programs for localizing faults in LLVM compiler source code, and compares it with the RecBi baseline on 59 real bugs.",
-    "plain": "Compilers are programs that translate code into something a computer can run, and they sometimes contain bugs. Finding which part of the compiler's source code causes a bug usually requires many test programs that either pass or fail, and making those tests can be slow. This paper asks whether a large language model (an AI text generator) can write useful test programs when given only a little information, namely the optimization step suspected of being faulty.",
-    "why": "Faster ways to find compiler bugs could make compiler maintenance cheaper, and the study is a practical check of whether LLMs can help with it. The text reports results on one model (GPT-5.2) and one set of 59 bugs, so it is an early, limited comparison rather than a general answer.",
+    "ai": true,
     "background": "- Compiler: software that converts human-written code into machine instructions; LLVM is a widely used open-source compiler.\n- Fault localization: identifying which part of the source code is responsible for a bug.\n- Passing and failing tests: test programs that the buggy compiler handles correctly or incorrectly; comparing them helps point to the fault.\n- Optimization pass: one stage in a compiler that rewrites code to make it faster or smaller; a bug may sit inside one such stage.\n- Large language model (LLM): an AI system that generates text or code from instructions.\n- Top-10: the bug is counted as localized if the true cause ranks among the ten most likely suspects.\n- Baseline: an existing method (here RecBi) used for comparison.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The paper evaluates OptWit, an LLM-based tool that uses the suspected optimization pass to generate passing and failing test programs for localizing faults in LLVM compiler source code, and compares it with the RecBi baseline on 59 real bugs.",
+    "plain": "Compilers are programs that translate code into something a computer can run, and they sometimes contain bugs. Finding which part of the compiler's source code causes a bug usually requires many test programs that either pass or fail, and making those tests can be slow. This paper asks whether a large language model (an AI text generator) can write useful test programs when given only a little information, namely the optimization step suspected of being faulty.",
+    "why": "Faster ways to find compiler bugs could make compiler maintenance cheaper, and the study is a practical check of whether LLMs can help with it. The text reports results on one model (GPT-5.2) and one set of 59 bugs, so it is an early, limited comparison rather than a general answer."
    },
    "abstract": "Compiler fault localization often relies on passing and failing test programs. However, generating these programs can require expensive mutation search and/or program analysis, including control-flow and data-flow graphs. With the advancement of modern large language models (LLMs), there is ongoing research into the effectiveness of LLMs in generating test programs to localize faults in compiler source code. In this work, we investigate whether LLMs can generate effective test programs using limited bug information, particularly the optimization pass suspected of containing the fault. To investigate this question, we developed OptWit, an LLM-based prototype that uses optimization-specific guidance to generate and validate test programs for compiler fault localization. We evaluated OptWit using OpenAI's GPT-5.2 on 59 real LLVM bugs that span 14 optimization types. We compared its fault-localization and runtime performance against a baseline approach, RecBi. OptWit localized 31 of the 59 bugs within Top-10, compared with 29 for RecBi, while achieving approximately 4.5x lower median runtime on the 54 bugs where both approaches successfully generated passing witnesses. These results suggest that LLM-based witness generation with limited optimization-specific information can achieve competitive fault localization at significantly lower runtime.",
    "source": "arxiv"

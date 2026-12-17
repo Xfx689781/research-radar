@@ -1,7 +1,56 @@
 {
  "slug": "ml-for-molecules",
- "updated": "2026-12-16",
+ "updated": "2026-12-17",
  "papers": [
+  {
+   "uid": "arxiv:2612.24529",
+   "title": "Spatiotemporal observation of quantum coherent energy transfer in a single donor-acceptor molecular pair",
+   "url": "https://arxiv.org/abs/2612.24529",
+   "authors": [
+    "Caiyun Chen",
+    "Michele Pisarra",
+    "Giulio Cerullo",
+    "Klaus Kern",
+    "Fernando Martin",
+    "Manish Garg"
+   ],
+   "label": "arXiv:2612.24529v1",
+   "primary_category": "physics.chem-ph",
+   "date": "2026-12-17",
+   "summary": {
+    "one_liner": "Using a scanning tunneling microscope to place a single platinum phthalocyanine (donor) and a single zinc phthalocyanine (acceptor) molecule at controlled distances, the authors report femtosecond-scale quantum coherent oscillations of excitation energy between them, with the period tuned by changing the spacing.",
+    "plain": "Plants and solar cells move energy between molecules very quickly, and whether quantum wave-like effects play a role in that motion has been debated. This paper studies a single pair of molecules, placed a controlled distance apart with a microscope tip, and tracks how an energy packet sloshes back and forth between them on a timescale of tens to hundreds of femtoseconds (quadrillionths of a second). Moving the molecules closer shortened the period of this back-and-forth motion from about 100 fs to about 70 fs.",
+    "why": "Direct, real-space and real-time observation of wave-like energy transfer between two individual molecules speaks to a long-standing question about how light-harvesting and charge-transfer processes work. The text does not show how far the findings generalise to bulk materials or devices, so the connection to applications is unverified.",
+    "background": "- Energy transfer: an excited molecule passing its excitation energy to a neighbouring molecule, which is central to photosynthesis and organic solar cells.\n- Exciton: a bound pair of an excited electron and the hole it left behind; it acts as the carrier of the excitation energy.\n- Quantum coherence: a state in which wave-like phases are maintained, so the system oscillates rather than hopping incoherently.\n- Scanning tunneling microscope (STM): an instrument with a sharp tip that can image and manipulate single molecules on a surface.\n- Femtosecond (fs): 10^-15 seconds; ultrashort laser pulses are used to start and probe these dynamics.\n- Phthalocyanines: flat, dye-like organic molecules containing a metal atom (here Pt or Zn).",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "The quantum coherent mechanism of charge and energy transfer in photophysical processes in nature has been hotly debated; nonetheless, it is difficult to investigate and establish in lossy bulk phase molecular systems. Here, we demonstrate direct real space-time probing of intermolecular energy transfer between a single donor (platinum phthalocyanine, PtPc) and a single acceptor (zinc phthalocyanine, ZnPc) molecule, where the separations between the molecules were precisely controlled in a scanning tunneling microscope (STM). Long-lived quantum coherent oscillations between the excited states of the donor-acceptor molecules, lasting as much as ~800 fs, were measured with typical periods of ~70 fs. Underlying these oscillations were also the excitonic coherences (quantum beatings) of both molecules (~2 fs), corroborating the wavelike exciton-mediated energy transfer between them. Excitons launched by ultrashort laser pulses oscillate between the molecules, leading to coherent transfer of the electronic excitation energy between them. Reducing the intermolecular separation from ~2.1 nm to ~1.4 nm provided a knob for modulating the period of wavelike energy transfer from ~100 fs to ~70 fs. Direct experimental access to the phase of the energy transfer oscillations and the spectral amplitude of the involved electronic states enabled us to reconstruct the excitonic wavepacket motion between the molecules.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.24181",
+   "title": "Molecular Polarizabilities and Raman Activities in Optical Cavities from Linear-Response Coupled-Cluster Theory",
+   "url": "https://arxiv.org/abs/2612.24181",
+   "authors": [
+    "Szabolcs G\\'oger",
+    "Laurenz Monzel",
+    "Stella Stopkowicz"
+   ],
+   "label": "arXiv:2612.24181v1",
+   "primary_category": "physics.chem-ph",
+   "date": "2026-12-17",
+   "summary": {
+    "one_liner": "The paper extends linear-response coupled-cluster theory to molecules inside polarized and unpolarized optical cavities, computing frequency-dependent polarizabilities and Raman activities that include electron and electron-photon correlation.",
+    "plain": "Molecules placed inside a tiny optical cavity, a pair of mirrors that traps light, can have their light-scattering behavior changed by the trapped light. This paper develops a quantum-chemistry method to calculate how a molecule's response to light (its polarizability) and its Raman signal, which is the light it scatters at shifted colors, change under such confinement. For N2, HF and CO, the authors report that the changes to Raman activity are slight in the static limit, but tuning the cavity near the laser markedly increases Raman activity even without an electronic resonance of the bare molecule.",
+    "why": "Cavity-controlled molecular properties are an active research direction, and this offers a way to compute them with a high-accuracy method. The text does not compare against experiments or other methods, so its practical significance for cavity spectroscopy or materials design is something to judge from the full paper.",
+    "background": "- Polarizability: how easily a molecule's electron cloud is distorted by an electric field; it sets how strongly the molecule responds to light.\n- Raman activity: how strongly a vibration changes the polarizability, which determines whether it shows up in Raman scattering.\n- Optical cavity: two mirrors that trap light at a chosen frequency; the trapped photons couple strongly to molecules, forming hybrid light-matter states called polaritons.\n- Polariton 'Rabi splitting': the energy gap that opens when light and matter states mix strongly.\n- Coupled-cluster theory: a high-accuracy quantum-chemistry method for electron correlation; 'linear response' extends it to how systems respond to small perturbations such as light.\n- Pre-resonance: the situation where a laser frequency is close to, but not at, a resonance, boosting the signal.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "We extend linear-response coupled-cluster theory to molecules coupled to polarized and unpolarized optical cavities, enabling the analytic calculation of frequency-dependent dipole--dipole polarizabilities including electron and electron--photon correlation. Polaritonic states appear as poles of the dynamic polarizability: Rabi splittings can be read off from their positions and transition strengths from their residues. Off resonance, the dipole self-energy contracts the electron density and lowers the polarizability, an effect partly offset by electron--photon correlation. The reduction is strongest along the cavity polarization, which renders the polarizability anisotropy tunable. In the static limit, these changes alter the Raman activities of diatomic N2, HF and CO molecules only slightly. Tuning the cavity close to the laser, however, brings the photon-like polariton into pre-resonance with the laser and markedly enhances the Raman activities, without any electronic resonance of the bare molecule.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.24693",
    "title": "Local path spectral learning for protein-ligand binding affinity prediction",
@@ -14,12 +63,12 @@
    "primary_category": "q-bio.BM",
    "date": "2026-12-16",
    "summary": {
-    "one_liner": "The paper introduces persistent local path Laplacian (PLPL) descriptors, built from directed molecular graphs at multiple distance thresholds, and feeds them to machine learning models to predict protein-ligand binding affinity on six benchmark datasets.",
-    "plain": "The paper is about estimating how tightly a small drug-like molecule (a ligand) binds to a target protein, a key step in finding new drugs. The authors describe a new mathematical way to turn the 3D arrangement of atoms in the protein-ligand complex into numerical features, then use standard machine learning to predict binding strength. They report that it performs competitively with or better than existing methods on six public benchmark datasets.",
-    "why": "Better ways to predict binding strength could make computer-aided drug screening cheaper and faster, so the approach is worth watching. The text reports benchmark performance only, so it does not show whether gains would carry over to real drug projects.",
+    "ai": true,
     "background": "- Binding affinity: how strongly a drug molecule (ligand) sticks to a protein, often reported as a measured strength value.\n- Structure-based drug discovery: using 3D structures of proteins and molecules to guide drug design.\n- Molecular representation: converting atoms and bonds into numbers a machine learning model can use.\n- Graph: a set of nodes (atoms) connected by edges (bonds or nearby contacts); \"directed\" means edges have a direction.\n- Laplacian (spectral) methods: a family of techniques that summarize a graph's shape through the eigenvalues of a matrix; \"persistent\" means tracking these summaries across a range of distance cutoffs.\n- Benchmark datasets: standard public collections (PDBbind versions, LBA, CSAR) used to compare methods fairly.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The paper introduces persistent local path Laplacian (PLPL) descriptors, built from directed molecular graphs at multiple distance thresholds, and feeds them to machine learning models to predict protein-ligand binding affinity on six benchmark datasets.",
+    "plain": "The paper is about estimating how tightly a small drug-like molecule (a ligand) binds to a target protein, a key step in finding new drugs. The authors describe a new mathematical way to turn the 3D arrangement of atoms in the protein-ligand complex into numerical features, then use standard machine learning to predict binding strength. They report that it performs competitively with or better than existing methods on six public benchmark datasets.",
+    "why": "Better ways to predict binding strength could make computer-aided drug screening cheaper and faster, so the approach is worth watching. The text reports benchmark performance only, so it does not show whether gains would carry over to real drug projects."
    },
    "abstract": "Developing informative molecular representations of protein--ligand interactions is essential for accurate binding affinity prediction and remains a challenging problem in structure-based drug discovery. In this work, we develop a mathematical framework, termed the persistent local path Laplacian (PLPL), that constructs local path complexes from directed molecular graphs across multiple distance thresholds, allowing localized and directional structural relationships to be characterized through spectral information. The resulting multiscale descriptors encode structural and chemical characteristics of protein--ligand interactions and are integrated with machine learning algorithms for binding affinity prediction. We systematically evaluate PLPL on six benchmark datasets, including PDBbind-v2007, PDBbind-v2013, PDBbind-v2016, LBA30, LBA60, and CSAR-NRC-HiQ, where it achieves strong predictive performance that is competitive with or superior to existing approaches, demonstrating the effectiveness of local path spectral representations for protein--ligand binding affinity prediction and highlighting their potential for broader applications in structure-based molecular learning.",
    "source": "arxiv"
@@ -46,12 +95,12 @@
    "primary_category": "cond-mat.mtrl-sci",
    "date": "2026-12-16",
    "summary": {
-    "one_liner": "FACTO-ACKS2 is a machine learning interatomic potential that couples a local equivariant model with a self-consistent, charge-density-informed long-range electrostatics module, trained on reciprocal-space charge densities, energies and forces to simulate reactive lithium-ion battery electrode-electrolyte interfaces.",
-    "plain": "Batteries work through chemical reactions at the boundary between the metal or carbon electrode and the liquid electrolyte, and that boundary is hard to simulate on a computer with both accuracy and speed. This paper presents a machine learning model that learns how electric charge is spread through these interfaces, so it can track charge transfer during reactions. The authors report that it is accurate for the electrolyte mixtures they trained on and also works, in their tests, on longer simulations, larger systems, and some solvent and additive molecules it never saw in training.",
-    "why": "Solid-electrolyte interfaces strongly affect battery life and safety, so a faster yet first-principles-like simulation tool could help screen electrolytes. The text does not show experimental validation or direct battery performance results, so the practical impact remains to be seen.",
+    "ai": true,
     "background": "- Interatomic potential: a fast learned formula that predicts forces between atoms, standing in for expensive quantum calculations.\n- Machine learning potential (MLIP): such a formula fitted to quantum-chemistry data.\n- Solid-electrolyte interphase (SEI): a thin layer that forms on battery electrodes from electrolyte breakdown; it controls battery stability.\n- Charge density: how electrons are spread through space; the paper trains against this rather than against arbitrary per-atom charge labels.\n- Long-range electrostatics: electric forces that act over distances beyond a model's local neighborhood, important when charge moves across an interface.\n- Density functional theory (DFT): the standard quantum-mechanical method used to generate training labels.\n- Equivariance: a model design that respects rotations of the system in a consistent way.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "FACTO-ACKS2 is a machine learning interatomic potential that couples a local equivariant model with a self-consistent, charge-density-informed long-range electrostatics module, trained on reciprocal-space charge densities, energies and forces to simulate reactive lithium-ion battery electrode-electrolyte interfaces.",
+    "plain": "Batteries work through chemical reactions at the boundary between the metal or carbon electrode and the liquid electrolyte, and that boundary is hard to simulate on a computer with both accuracy and speed. This paper presents a machine learning model that learns how electric charge is spread through these interfaces, so it can track charge transfer during reactions. The authors report that it is accurate for the electrolyte mixtures they trained on and also works, in their tests, on longer simulations, larger systems, and some solvent and additive molecules it never saw in training.",
+    "why": "Solid-electrolyte interfaces strongly affect battery life and safety, so a faster yet first-principles-like simulation tool could help screen electrolytes. The text does not show experimental validation or direct battery performance results, so the practical impact remains to be seen."
    },
    "abstract": "Machine learning interatomic potentials (MLIPs) have substantially advanced atomistic simulations of bulk materials, yet their application to lithium-ion battery solid-electrolyte interfaces (SEIs) remains challenging. Electrochemical reactions involve charge transfer, interfacial polarization, and variable ionic charge states, thus demanding an explicitly long-range electrostatic interaction formulation, whereas existing electrostatic MLIPs rely either on arbitrary partial-charge partitioning or on latent charges without self-consistent charge equilibration. Here we introduce FACTO-ACKS2, a charge-density-informed framework that couples a local equivariant FACTO model with our proposed core-valence Atom-Condensed Kohn-Sham DFT Approximated to Second Order (ACKS2) nonlocal self-consistent electrostatic module. The framework is trained end-to-end against smeared reciprocal-space charge densities together with total energies and atomic forces, without requiring partition-derived atomic charge labels. We further construct a dataset containing more than 124 thousand interfacial configurations for metallic Li, lithiated graphite, and lithiated silicon anodes, paired with electrolyte formulations covering 3 common lithium salts, 20 primary electrolyte solvents, and 20 additives. Extensive evaluations demonstrate that FACTO-ACKS2 not only achieves high accuracy within explored formulation spaces, but also generalizes robustly across long-timescale reactive trajectories, large-size interfacial systems, and even solvent and additive molecules unseen in our training set. Overall, by integrating reciprocal-space charge density, energy, and force supervision, FACTO-ACKS2 enables predictive, first-principles-accurate simulations of complex electrochemical interfaces while maintaining explicit electronic fidelity.",
    "source": "arxiv"

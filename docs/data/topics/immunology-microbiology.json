@@ -1,7 +1,68 @@
 {
  "slug": "immunology-microbiology",
- "updated": "2026-12-16",
+ "updated": "2026-12-17",
  "papers": [
+  {
+   "uid": "biorxiv:10.64898/2026.12.16.773191",
+   "title": "A scalable cell line-derived MVA vaccine induces robust immunogenicity and confers protection against monkeypox virus in preclinical models",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.16.773191v1",
+   "authors": [
+    "Spring-Guisti, C.",
+    "Makhlouf, H.",
+    "Marchand, J.-B.",
+    "Kleinpeter, P.",
+    "Koerper, V.",
+    "Remy, C.",
+    "Sarkar, S.",
+    "Chawla, B.",
+    "Inchauspe, G.",
+    "Bidet-Huang, K.",
+    "Silvestre, N."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.12.16.773191 v1",
+   "primary_category": "immunology",
+   "date": "2026-12-17",
+   "summary": {
+    "one_liner": "Preclinical study comparing an MVA-based vaccine (TG-MVA_CL) made in a continuous avian AGE1.CR.pIX cell line against a chicken-embryo-fibroblast-made version and the licensed MVA-BN vaccine, for immunogenicity, protection against mpox virus clade Ia in mice and non-human primates, and safety.",
+    "plain": "Mpox has returned as a recurring public health threat, and smallpox preparedness still matters. This study asks whether a vaccine made in a continuous cell line, which can be easier to scale up and cheaper to produce than the traditional chicken-embryo cells, works as well as the conventional version. The authors report that in mice and monkeys the cell-line vaccine produced similar antibody and T-cell responses, similar protection against mpox virus, and a comparable safety profile.",
+    "why": "A manufacturing route that is scalable and less dependent on fertilised eggs could matter for how many doses can be made during an outbreak or for stockpiling. The text reports only preclinical (animal) data, so it does not by itself show how the vaccine performs in people.",
+    "background": "- Mpox (monkeypox) is a viral disease related to smallpox; clade Ia is one of its viral lineages.\n- MVA (Modified Vaccinia Ankara) is a weakened relative of vaccinia virus used as a smallpox/mpox vaccine; MVA-BN is the licensed version named here.\n- Vaccines are grown in living cells; traditional MVA uses chicken embryo fibroblasts (cells from chick embryos), while this study uses a continuous avian cell line that can be grown in large, consistent batches.\n- Neutralizing antibodies block a virus from infecting cells; T-cell responses are another arm of immunity.\n- Preclinical means tested in animals (mice, non-human primates) before human trials.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "The resurgence of mpox as a recurring public health threat and the persistent biodefence needs related to smallpox highlight the importance of scalable and cost-effective manufacturing platforms for vaccines against orthopoxviruses. Here, we evaluated TG-MVA_CL, a Modified Vaccinia Ankara (MVA) vaccine produced using the continuous avian AGE1.CR.pIX cell line, and compared its immunogenicity, efficacy, and safety with a conventional chicken embryo fibroblast (CEF) -produced counterpart (TG-MVA_CEF) and the licensed MVA-BN vaccine in preclinical models. In BALB/c mice all three vaccines developed similar levels of vaccinia virus (VACV)-specific neutralizing antibodies (Nab) and T-cells response. The vaccines induced comparable protection against a highly pathogenic monkeypox virus (MPXV) clade Ia in lethal challenge models in CAST/Ei mice and non-human primates (NHP). In NHP, all vaccinated animals exhibited markedly attenuated systemic viral burden in blood, a reduced number of lesions and developed broad and comparable vaccine-induced neutralizing and binding antibody responses against VACV and MPXV antigens as well as cellular immune response. Safety assessments, including clinical observations, local reactogenicity, hematology, and serum biochemistry, demonstrated a favorable and comparable safety profile across the three MVA-based vaccines, regardless of the manufacturing platform. Collectively, these findings demonstrate that transition of TG-MVA manufacturing to the AGE1.CR.pIX cell line preserves the immunogenicity, protective efficacy, and safety profile of the vaccine while providing a scalable production platform to support future mpox and smallpox preparedness.",
+   "source": "biorxiv"
+  },
+  {
+   "uid": "biorxiv:10.64898/2026.12.14.773579",
+   "title": "High precision and frequency dietary intake and microbiome data from hematopoietic cell transplantation patients",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.14.773579v1",
+   "authors": [
+    "Jogia, W.",
+    "Dai, A.",
+    "Baichoo, M.",
+    "Waters, N. R.",
+    "Perales, M.-A.",
+    "Adintori, P. A.",
+    "Jenq, R. R.",
+    "van den Brink, M. R. M.",
+    "Peled, J. U.",
+    "Schluter, J."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.12.14.773579 v1",
+   "primary_category": "microbiology",
+   "date": "2026-12-17",
+   "summary": {
+    "one_liner": "A dataset pairing precisely recorded inpatient meal histories (9,419 meals, 622 food items, 173 patients) with 1,009 stool samples (320 also shotgun-sequenced) from people undergoing hematopoietic cell transplantation, with derived microbiome and nutrient tables.",
+    "plain": "Researchers followed patients in a hospital who were receiving a bone marrow or stem cell transplant, and recorded exactly what they ate under close supervision. They also collected many stool samples over time and analyzed the gut bacteria in them. The paper releases these linked diet and microbiome records so other scientists can study how food and medicines relate to gut microbes.",
+    "why": "Diet is a major known influence on gut bacteria, but studies have struggled to measure it accurately over time; this dataset is designed to address that gap. Its main value is as a shared resource for testing diet and diet-drug effects on microbes in patients whose gut communities change quickly, though the text itself does not report new findings about those effects.",
+    "background": "- Gut microbiome: the community of bacteria living in the intestines, measured here from stool samples.\n- 16S rRNA sequencing: a common, cheaper method that identifies which bacterial groups are present; shotgun metagenomics sequences all the DNA in a sample and gives more detail.\n- Hematopoietic cell transplantation: a treatment replacing a patient's blood-forming cells, often for blood cancers; patients are hospitalized and their diet and drugs are tightly controlled.\n- Diet categorization schemes: What We Eat in America and the Food and Nutrient Database for Dietary Studies, which group foods and estimate nutrient content.\n- Relative abundance and diversity: how much of each bacterial type is present and how varied the community is.\n- Replication rate: how fast bacteria are dividing, inferred from sequencing data.",
+    "difficulty": "intermediate",
+    "ai": true
+   },
+   "abstract": "Diet is a well-appreciated source of variance in human gut microbiome compositions, yet quantification of diet-microbiome associations is limited in part by a lack of longitudinal, high-resolution datasets with precisely recorded meal information. Here, we provide dietary records and longitudinal microbiome samples from inpatients undergoing hematopoietic cell transplantation under close supervision. The data comprise 9,419 meals, representing 40,702 consumption events of 622 food items by 173 patients, together with 1,009 stool samples sequenced with 16S rRNA gene sequencing, 320 of which were also sequenced with shotgun metagenomics. We categorized eaten foods by two schemes: What We Eat in America and the Food and Nutrient Database for Dietary Studies, the latter of which imputes macro- and micronutrient content for each food item. We provide tables of microbiome samples including diversity metrics, relative abundance, metabolic pathway analysis, and inferred in situ replication rates, as well as patient metadata including medication exposures. Finally, we provide examples of how these data may be analyzed, enabling investigators to study diet and diet-drug interactions with microbial compositions in highly dynamic microbiomes of HCT patients.",
+   "source": "biorxiv"
+  },
   {
    "uid": "biorxiv:10.64898/2026.12.14.773782",
    "title": "Antibiotic resistance patterns and presence of blaTEM, blaCTX-M-15, tetA, and mecA resistance genes in bacterial isolates from urine of apparently healthy female university students in southwestern Uganda",
@@ -16,12 +77,12 @@
    "primary_category": "microbiology",
    "date": "2026-12-16",
    "summary": {
-    "one_liner": "A cross-sectional study of urine bacteria from 325 apparently healthy female university students in southwestern Uganda, reporting culture positivity, antibiotic resistance profiles, and PCR detection of blaTEM, blaCTX-M-15, tetA and mecA genes in selected isolates.",
-    "plain": "Researchers looked at urine samples from 325 young women at a Ugandan university who had no obvious urinary symptoms, to see which bacteria were present and whether they resisted common antibiotics. About 1 in 6 samples (57) grew bacteria, most often E. coli, Staphylococcus aureus and Klebsiella, and over 40% of those isolates were resistant to several drug classes. Genetic tests on a subset found resistance genes in most of the tested isolates.",
-    "why": "It gives local data on drug-resistant bacteria in a group not usually sampled, which matters for antibiotic stewardship and surveillance. The associations with urination frequency, recent infections and non-prescribed antibiotic use are unadjusted, and the gene testing covered only 18 isolates, so the findings are preliminary and should not be read as population-wide rates.",
+    "ai": true,
     "background": "- Urine is normally sterile in most people, but some bacteria can live in the female urinary tract without causing symptoms.\n- Antibiotic resistance: bacteria survive drugs that would normally kill them; resistance can spread between bacteria.\n- Resistance genes (e.g., blaTEM and blaCTX-M-15 for beta-lactam drugs like penicillins and cephalosporins, tetA for tetracyclines, mecA for methicillin resistance in Staphylococcus) are DNA sequences that confer resistance.\n- Culture: growing bacteria in a lab dish to identify them. Disk diffusion: placing antibiotic discs on a bacterial lawn and measuring growth inhibition to judge susceptibility.\n- Real-time PCR: a lab method that copies and detects specific DNA sequences to confirm a gene is present.\n- Multidrug-resistant: resistant to at least three drug classes.\n- Cross-sectional study: a single snapshot in time, which cannot show cause and effect.",
     "difficulty": "intermediate",
-    "ai": true
+    "one_liner": "A cross-sectional study of urine bacteria from 325 apparently healthy female university students in southwestern Uganda, reporting culture positivity, antibiotic resistance profiles, and PCR detection of blaTEM, blaCTX-M-15, tetA and mecA genes in selected isolates.",
+    "plain": "Researchers looked at urine samples from 325 young women at a Ugandan university who had no obvious urinary symptoms, to see which bacteria were present and whether they resisted common antibiotics. About 1 in 6 samples (57) grew bacteria, most often E. coli, Staphylococcus aureus and Klebsiella, and over 40% of those isolates were resistant to several drug classes. Genetic tests on a subset found resistance genes in most of the tested isolates.",
+    "why": "It gives local data on drug-resistant bacteria in a group not usually sampled, which matters for antibiotic stewardship and surveillance. The associations with urination frequency, recent infections and non-prescribed antibiotic use are unadjusted, and the gene testing covered only 18 isolates, so the findings are preliminary and should not be read as population-wide rates."
    },
    "abstract": "The female urinary tract can harbor transient or resident bacteria that influence urinary system health. These bacteria can silently acquire antimicrobial resistance genes and may act as reservoirs that contribute to the dissemination of resistant strains. However, little is known about resistance patterns and antimicrobial resistance gene presence in urine bacteria from apparently healthy young women in Uganda. This study assessed antibiotic resistance patterns and detected the presence of selected antimicrobial resistance genes in bacterial isolates from urine of apparently healthy female undergraduate students at Mbarara University of Science and Technology, Uganda. The study was a quantitative cross-sectional study, conducted among 325 participants. Clean-catch midstream urine samples were collected and then subjected to standard urine culture, conventional bacterial identification, and Kirby-Bauer disk diffusion antimicrobial susceptibility testing. We used conventional methods and real-time PCR to detect selected antimicrobial resistance genes: blaTEM, blaCTX-M-15, tetA, and mecA. Data were analysed using Microsoft Excel and R version 4.4.1. Of 325 specimens, 57 (17.5%) showed significant bacterial growth. The predominant isolates were Escherichia coli (17/57, 29.8%), Staphylococcus aureus (15/57, 26.3%), and Klebsiella pneumoniae (12/57, 21.1%). Antibiotic resistance was highest to folate inhibitors/cotrimoxazole (50.9%), penicillins (45.6%), and tetracyclines (36.8%); 24/57 (42.1%) isolates were multidrug-resistant. Culture positivity was associated with urination frequency, UTI episodes in the preceding 12 months, and non-prescribed antibiotic use (p < 0.05), these were unadjusted associations and should be explored further. Real-time PCR analysis of 18 selected isolates showed blaTEM was detected in 18/18, blaCTX-M-15 in 17/18, and tetA in 17/18; mecA was detected in 1/4 Staphylococcus isolates tested. These findings demonstrate the presence of antimicrobial resistance and selected resistance genes among urinary bacterial isolates in apparently healthy female undergraduate students and highlight the need for continued antimicrobial stewardship and surveillance in this population.",
    "source": "biorxiv"
@@ -60,12 +121,12 @@
    "primary_category": "microbiology",
    "date": "2026-12-16",
    "summary": {
-    "one_liner": "Side-by-side comparison of LNP nucleic acid, protein subunit, and VSV-vectored vaccines against Rift Valley fever virus in a lethal mouse challenge model, using machine learning to identify a multivariate antibody-based correlate of protection.",
-    "plain": "Rift Valley fever is a virus spread by mosquitoes that infects livestock and people, and no human vaccine is licensed yet. The researchers tested several vaccine designs in mice and found that two of them, a nucleic acid vaccine delivered in fat-based nanoparticles that encodes the full viral surface proteins and a VSV-based chimeric vaccine, fully protected the animals. Protection seemed to depend on a combination of antibody features rather than on neutralizing activity alone.",
-    "why": "Neutralization titers are a common vaccine benchmark, and the paper argues that they alone did not predict survival, which matters for how vaccines are judged. The authors suggest the approach may help choose platforms and antigens for other emerging bunyaviruses, though that wider applicability is not tested in this text.",
+    "ai": true,
     "background": "- Rift Valley fever virus (RVFV): a mosquito-borne virus that mainly affects livestock and can infect people.\n- Vaccine platform: the delivery technology (here, mRNA-like nucleic acids in lipid nanoparticles, purified protein pieces, or a harmless virus used as a carrier).\n- Glycoproteins Gn/Gc: the proteins on the virus surface that the immune system targets.\n- Neutralizing antibodies: antibodies that block the virus from infecting cells; a standard but imperfect marker of protection.\n- Class-switched IgG: a mature type of antibody that the immune system produces after an early response.\n- Fc gamma receptor (FcγR) engagement: the antibody's tail region binding immune-cell receptors, which can help clear the virus.\n- Machine learning correlate analysis: statistical methods used to find combinations of immune measurements that go with survival.\n- Lethal murine challenge: infecting mice with a dose of virus that would normally kill them, to test protection.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "Side-by-side comparison of LNP nucleic acid, protein subunit, and VSV-vectored vaccines against Rift Valley fever virus in a lethal mouse challenge model, using machine learning to identify a multivariate antibody-based correlate of protection.",
+    "plain": "Rift Valley fever is a virus spread by mosquitoes that infects livestock and people, and no human vaccine is licensed yet. The researchers tested several vaccine designs in mice and found that two of them, a nucleic acid vaccine delivered in fat-based nanoparticles that encodes the full viral surface proteins and a VSV-based chimeric vaccine, fully protected the animals. Protection seemed to depend on a combination of antibody features rather than on neutralizing activity alone.",
+    "why": "Neutralization titers are a common vaccine benchmark, and the paper argues that they alone did not predict survival, which matters for how vaccines are judged. The authors suggest the approach may help choose platforms and antigens for other emerging bunyaviruses, though that wider applicability is not tested in this text."
    },
    "abstract": "Rift Valley fever virus (RVFV) is a mosquito-borne arbovirus with expanding geographic range. No human vaccine is yet licensed, and current veterinary vaccines have important safety and efficacy limitations. Additionally, few head-to-head comparisons of leading vaccine platforms have been reported, limiting qualitative assessment of various vaccine platforms. To address this, we provide side by side comparisons of novel nucleic acid lipid nanoparticle (LNP), protein subunit, and VSV-vectored vaccines, benchmarking each against the live attenuated RVFV-{Delta}NSs{Delta}NSm strain. Using a lethal murine challenge model, we tested multiple antigen designs, profiled the immune response in depth, and applied machine learning pipelines to uncover integrated immune correlates of protection. Nucleic acid LNPs encoding the full Gn/Gc glycoproteins and a VSV-chimeric vaccine emerged as superior vaccine platforms. Both vaccines fully protected mice and produced class-switched IgG with broad Fc gamma receptor engagement. Truncated and single-glycoprotein constructs, along with protein subunit vaccines, failed to generate this optimal immune profile. Using machine learning analyses, protection from lethal RVFV challenge was associated with a multivariate immune signature rather than a single immune parameter: early priming of the antibody response, and class-switched IgG with broad Fc{gamma}R binding, directed at an antigen that includes the receptor-binding portion of Gn, were consistently observed for high-performing vaccines. These findings help to explain why neutralization titers alone failed to predict outcome. Using RVFV as a prototype, our findings may help inform the selection of platforms and antigens for testing vaccines against other emerging bunyaviruses.",
    "source": "biorxiv"

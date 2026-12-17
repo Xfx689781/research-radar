@@ -1,7 +1,49 @@
 {
  "slug": "harmonic-analysis",
- "updated": "2026-12-16",
+ "updated": "2026-12-17",
  "papers": [
+  {
+   "uid": "arxiv:2612.24671",
+   "title": "Non-commutative phase space transforms. A unifying approach",
+   "url": "https://arxiv.org/abs/2612.24671",
+   "authors": [
+    "Jens Wirth"
+   ],
+   "label": "arXiv:2612.24671v1",
+   "primary_category": "math.FA",
+   "date": "2026-12-17",
+   "summary": {
+    "one_liner": "Review notes on abstract harmonic analysis on homogeneous spaces, proposing phase space transforms and associated function spaces for rank one cases, with examples on spheres, Euclidean space as a space of rigid motions, and hyperbolic space.",
+    "plain": "This paper is a set of lecture-style notes about how to break down functions defined on symmetric shapes such as spheres, flat space and hyperbolic space into simpler pieces, in the spirit of the Fourier transform. The authors also propose a new way of transforming functions on these spaces, which they call phase space transforms, and work through examples to illustrate it. The abstract gives no concrete results or numerical findings beyond these examples.",
+    "why": "Tools that decompose functions on symmetric spaces underpin areas such as signal processing on spheres, quantum mechanics on curved spaces and the analysis of geometric data. The abstract does not say how the proposed transforms compare with existing ones or what they enable, so its practical value is unclear from the text alone.",
+    "background": "- Fourier transform: rewriting a function as a sum or integral of simple waves, which reveals its frequency content.\n- Homogeneous space: a space, such as a sphere, where a group of symmetries (rotations, motions) acts so that every point looks the same.\n- Equivariant operator: an operation that commutes with those symmetries, so it respects the geometry.\n- Rank one: a symmetric space whose structure is governed by a single parameter, the simplest case of the theory.\n- Function spaces: collections of functions with a common size or smoothness measure.\n- Group of rigid motions: the transformations of Euclidean space made of translations and rotations.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "In these notes we review some basic ideas of abstract harmonic analysis to better understand the structure of functions and invariant / equivariant operators on homogeneous spaces. We also propose some phase space transforms on rank one homogeneous spaces giving rise to associated function spaces. This is complemented by some explicit examples on spheres, the Euclidean spaces as homogeneous space of the group of rigid motions and the hyerbolic space.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.23606",
+   "title": "A maximal trace estimate and Hardy inequality in cylindrical geometry",
+   "url": "https://arxiv.org/abs/2612.23606",
+   "authors": [
+    "Ming-Yuan Chang"
+   ],
+   "label": "arXiv:2612.23606v1",
+   "primary_category": "math.AP",
+   "date": "2026-12-17",
+   "summary": {
+    "one_liner": "The paper proves maximal trace and weighted Hardy-type inequalities for gradients in cylindrical geometry under a vanishing first angular moment condition, and applies them to a continuation criterion for axisymmetric three-dimensional Navier-Stokes solutions.",
+    "plain": "The paper studies how a function's size near a line (the axis of a cylinder) is controlled by how fast it changes in the radial direction, with a weight that emphasizes points close to that axis. The authors show that a logarithmic correction usually needed for such estimates can be weakened when the function has zero first angular average on each cross-sectional sphere. They use this to state a condition under which axisymmetric fluid flow solutions cannot break down in finite time.",
+    "why": "Hardy-type inequalities are basic tools in analysis of partial differential equations, and the question of whether singularities form in the Navier-Stokes equations is a long-standing open problem. The text does not say how strong the continuation criterion is relative to existing results, so its significance beyond this setting is uncertain.",
+    "background": "- Hardy inequality: a bound saying a weighted average of a function's size is controlled by its derivative; the weight is typically a power of the distance to a point or line.\n- Critical power and logarithmic correction: at one special power the plain bound fails and an extra log factor in the weight is needed.\n- Cylindrical (axisymmetric) geometry: coordinates (r, z) with r the distance from an axis; functions depend on these, not on the angle around the axis.\n- Maximal trace estimate: a bound where a supremum over radius is taken inside the norm, giving control on a whole family of slices at once.\n- Lp norm: a generalized size measure of a function, with exponent p.\n- Navier-Stokes equations: equations describing viscous fluid flow; a continuation criterion says that if a certain quantity stays bounded, the solution can be extended in time, so no blow-up occurs.\n- Angular moment / swirl: the first angular moment and the quantity Gamma (likely the swirl component of velocity) are the specific objects the condition refers to; the text does not define them fully.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "The classical Hardy inequality bounds a radially weighted $L^p$ norm of a function in terms of its radial derivative, and at the critical radial power the weight requires a logarithmic correction. We show that this correction can be weakened for gradients in cylindrical geometry under the assumption that the scalar has vanishing first angular moment on each sphere transverse to the axis. For $1\\le p\\le2$, we obtain a maximal trace estimate in which the radial supremum is taken inside the $L^p$ norm. For $p>2$, the optimal logarithmic power in the Hardy weight improves from $p$ to $p/2$. We also prove a weighted inequality in terms of the cumulative radial mass of the weight along each ray. As an application, we obtain a continuation criterion for the three-dimensional axisymmetric Navier-Stokes equations, assuming $\\sup_{t,z}(\\int^{r}_{r/2}|\\Gamma|^2\\frac{ds}{s})^{1/2}$ is bounded by $c\\log(1/r)^{-5/4}$ near the axis, with $c>0$ sufficiently small.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.23089",
    "title": "Rough Oscillatory Singular Integrals",
@@ -15,12 +57,12 @@
    "primary_category": "math.CA",
    "date": "2026-12-16",
    "summary": {
-    "one_liner": "The paper gives a complete characterization of L^p boundedness, for 1<p<∞, of oscillatory singular integrals with rough (L log L) mean-zero kernels and radial amplitude functions satisfying only an averaged integrability condition, with bounds independent of the polynomial's coefficients.",
-    "plain": "The paper studies a type of averaging operator that takes a function and smooths it with a kernel that both oscillates (like a rapidly turning phase) and is singular at the origin. The authors determine exactly when these operators keep functions within the standard L^p size classes, for every p strictly between 1 and infinity. The bounds they obtain do not depend on the specific coefficients of the phase polynomial, though they may depend on its degree.",
-    "why": "Operators of this kind sit at the core of harmonic analysis and are tied to questions about singular integrals and oscillatory integrals that appear in partial differential equations and related analysis. The text itself does not describe specific applications, so any wider connection is my inference rather than something the paper states.",
+    "ai": true,
     "background": "- L^p spaces: collections of functions whose p-th power is integrable; boundedness means the operator does not blow up the size of functions in this sense.\n- Singular integral: an operator whose kernel is not integrable near the origin, defined with cancellation (mean zero).\n- L log L: a slightly stronger than integrable size condition on the kernel's angular part.\n- Oscillatory integral: an integral with a rapidly varying phase e^{iP(x,y)} for a polynomial P.\n- Radial function: depends only on distance, here h(|x-y|), with an averaged integrability condition instead of a pointwise one.\n- Degree of a polynomial: the highest total power of its variables; the bound may depend on this.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The paper gives a complete characterization of L^p boundedness, for 1<p<∞, of oscillatory singular integrals with rough (L log L) mean-zero kernels and radial amplitude functions satisfying only an averaged integrability condition, with bounds independent of the polynomial's coefficients.",
+    "plain": "The paper studies a type of averaging operator that takes a function and smooths it with a kernel that both oscillates (like a rapidly turning phase) and is singular at the origin. The authors determine exactly when these operators keep functions within the standard L^p size classes, for every p strictly between 1 and infinity. The bounds they obtain do not depend on the specific coefficients of the phase polynomial, though they may depend on its degree.",
+    "why": "Operators of this kind sit at the core of harmonic analysis and are tied to questions about singular integrals and oscillatory integrals that appear in partial differential equations and related analysis. The text itself does not describe specific applications, so any wider connection is my inference rather than something the paper states."
    },
    "abstract": "Let $P$ be a real polynomial on $\\mathbb{R}^{n}\\times \\mathbb{R}^{n}$, let $% \\Omega \\in L\\log L$ have mean zero, and let $h$ be a radial function satisfying only the averaged integrability condition $\\sup_{R>0}R^{-1}% \\int_{0}^{R}|h(t)|^{\\gamma }\\,dt<\\infty $ for some $\\gamma >1$. We provide a complete solution of the $L^{p}(\\mathbb{R}^{n})$ boundedness problem for the oscillatory singular integral $T_{P,\\Omega ,h}f(x)=\\int_{\\mathbb{R}^{n}}e^{iP(x,y)}\\,\\frac{h(|x-y|)\\,\\Omega (x-y)}{|x-y|^{n}}\\,f(y)\\,dy$ for all $1<p<\\infty $, with a bound independent of the coefficients of $P$ but possibly depending on its degree.",
    "source": "arxiv"
@@ -37,12 +79,12 @@
    "primary_category": "math.FA",
    "date": "2026-12-16",
    "summary": {
-    "one_liner": "The paper studies persistence, shadowing and L-shadowing for linear operators on Banach and Hilbert spaces, proving non-persistence results for expansive and equicontinuous operators and comparing these notions with topological stability.",
-    "plain": "The paper asks when a rule that moves points around a space, applied repeatedly, can be \"trusted\": small errors in following it can be corrected by some true orbit of the rule. It works with the simplest such rules, linear operators (maps that stretch and rotate vectors in a space of infinitely many dimensions). The authors show that certain classes of these operators fail this kind of trust test, and that two related trust properties are equivalent for them.",
-    "why": "The results sharpen which linear operators have these stability properties, and they compare the notions with stability on smooth manifolds. The abstract does not say how the results are used beyond this comparison, so the wider reach is unclear from the text alone.",
+    "ai": true,
     "background": "- Linear operator: a linear map from a vector space to itself, such as a matrix acting on vectors, generalized to infinite dimensions.\n- Banach and Hilbert spaces: complete spaces of vectors with a notion of length (Hilbert spaces also have angles).\n- Shadowing: near-orbits (approximate trajectories with small errors) are close to true orbits of the map.\n- Persistence (Lewowicz): a related robustness property for maps under small perturbations; the paper's exact definition is in the cited source, not in the abstract.\n- Expansive and equicontinuous maps: expansive means nearby orbits separate; equicontinuous means nearby points stay close under all iterates.\n- Topological stability: a map stays conjugate to nearby maps under small changes.\n- Normal operator: an operator that commutes with its adjoint.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The paper studies persistence, shadowing and L-shadowing for linear operators on Banach and Hilbert spaces, proving non-persistence results for expansive and equicontinuous operators and comparing these notions with topological stability.",
+    "plain": "The paper asks when a rule that moves points around a space, applied repeatedly, can be \"trusted\": small errors in following it can be corrected by some true orbit of the rule. It works with the simplest such rules, linear operators (maps that stretch and rotate vectors in a space of infinitely many dimensions). The authors show that certain classes of these operators fail this kind of trust test, and that two related trust properties are equivalent for them.",
+    "why": "The results sharpen which linear operators have these stability properties, and they compare the notions with stability on smooth manifolds. The abstract does not say how the results are used beyond this comparison, so the wider reach is unclear from the text alone."
    },
    "abstract": "We prove that an expansive linear operator on an infinite-dimensional Banach space is not persistent in the sense of Lewowicz \\cite{l}. The same holds for an equicontinuous linear operator on any Banach space. We show that shadowing and $L$-shadowing are equivalent for linear operators and that strong persistence implies both properties. No normal operator on an infinite-dimensional Hilbert space is strongly persistent. We also compare persistence with topological stability and shadowing on closed smooth manifolds and Banach spaces.",
    "source": "arxiv"

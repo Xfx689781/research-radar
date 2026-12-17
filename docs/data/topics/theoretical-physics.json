@@ -1,7 +1,53 @@
 {
  "slug": "theoretical-physics",
- "updated": "2026-12-16",
+ "updated": "2026-12-17",
  "papers": [
+  {
+   "uid": "arxiv:2612.23128",
+   "title": "Lectures on Advanced General Relativity",
+   "url": "https://arxiv.org/abs/2612.23128",
+   "authors": [
+    "Grant N. Remmen"
+   ],
+   "label": "arXiv:2612.23128v1",
+   "primary_category": "hep-th",
+   "date": "2026-12-17",
+   "summary": {
+    "one_liner": "A set of graduate-level lecture notes reviewing advanced general relativity, spanning geodesic congruences and singularity theorems, black hole thermodynamics, holographic entropy and gravitational charges, perturbative gravity and scattering amplitudes, gravity as an effective field theory, differential-forms methods, and special topics such as lower-dimensional black holes and black hole perturbation theory.",
+    "plain": "These are course notes from a series of lectures on Einstein's theory of gravity, written for advanced graduate students in theoretical physics. They survey many topics at once, from the mathematics of black holes and how they behave to how gravity interacts with particle physics and with holographic ideas. The text is an outline of the course contents rather than a report of new findings.",
+    "why": "The notes gather many advanced gravity topics into one reference, which may help students bridge general relativity, particle-physics amplitude methods, and holography. The text does not present new results, so its value is as a teaching review rather than a research advance.",
+    "background": "- Basic general relativity: curved spacetime, metrics, and geodesics (paths of freely falling objects)\n- Black holes at a basic level, including the idea of event horizons\n- Quantum field theory basics, such as particles, fields, and scattering\n- Familiarity with differential geometry or tensor calculus is helpful\n- Awareness of holography (the idea that a gravity theory can be described by a theory without gravity on a boundary)",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "These lectures comprise a course given at the Galileo Galilei Institute for LACES 2026 (Lezioni Avanzate di Campi e Stringhe / Advanced Lectures on Fields and Strings) and provide a review of a series of advanced topics in general relativity. Covering as many gravitational subjects as possible that are important for graduate students in theoretical physics to know, with a wide-ranging scope while retaining technical detail, the outlook of these lectures combines aspects of mathematical relativity, scattering amplitudes and particle physics, and holography. Topics covered include the geometry of geodesic congruences and consequences, such as singularity theorems and the black hole area theorem; derivation of black hole thermodynamics and Hawking radiation; the calculation of holographic entropy and definition of charges in general relativity, such as ADM, BMS, and quasilocal energy; perturbative gravity and scattering amplitudes, including spinor-helicity formalism and special field bases as well as Weinberg's soft theorem and bootstrapping general relativity; gravity as an effective field theory, including higher-derivative operators, field redefinitions, and interactions with photons; differential forms and applications such as torsion and fermions in curved spacetime; and various other special topics including black holes in lower dimensions, compactification, and black hole perturbation theory.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.24785",
+   "title": "Towards a Non-Linear Black Hole Ringdown",
+   "url": "https://arxiv.org/abs/2612.24785",
+   "authors": [
+    "Junquan Su",
+    "Neev Khera",
+    "Abhishek Chowdhuri",
+    "Marc Casals",
+    "Huan Yang"
+   ],
+   "label": "arXiv:2612.24785v1",
+   "primary_category": "gr-qc",
+   "date": "2026-12-17",
+   "summary": {
+    "one_liner": "The paper proposes a Green function framework that splits black hole ringdown signals into linear and nonlinear pieces order by order in perturbation theory, and illustrates it by computing second- and third-order signals from a Gaussian matter source plunging into a Schwarzschild black hole.",
+    "plain": "After two black holes merge, the newly formed black hole \"rings\" as it settles, sending out gravitational waves. This paper offers a systematic way to break that ringing signal into simpler building blocks and to add up the effects of how those building blocks interact with each other. The authors test the method on a simple case: a blob of matter with a bell-shaped distribution falling into a non-spinning black hole.",
+    "why": "Most ringdown analyses assume the signal is a sum of simple decaying tones, which works only at leading order; the nonlinear terms these authors compute are what future detectors may need to see. The text does not show how large these effects are for real mergers, so their practical significance is still an open question.",
+    "background": "- Ringdown: the final, decaying vibration of a black hole after a merger, emitted as gravitational waves.\n- Quasinormal modes: the characteristic \"tones\" of a black hole, each with a frequency and a decay rate.\n- Schwarzschild black hole: the simplest, non-spinning, uncharged black hole in general relativity.\n- Perturbation theory: solving a problem as a series of corrections, first order, second order, and so on; nonlinear terms come from products of the small corrections.\n- Green function: a standard tool that gives the response of a system to a localized kick or source, here used to build the signal.\n- Tail: a slowly decaying contribution to the signal that is not a pure tone.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "We propose a Green function-based framework to decompose and assemble generic ringdown signals after black hole mergers, order by order in perturbation theory. This includes the dynamically-excited quasinormal modes, direct part and tail at linear order, and nonlinear signals generated by their cross couplings at the second and third perturbation orders. We illustrate this proposal by explicitly computing ringdown signals from a Gaussian distributed matter source plunging into a Schwarzschild black hole. At second order, quadratic dynamic quasinormal modes, quadratic direct parts and mode-direct part coupling signals are obtained. At third order, dynamic cubic quasinormal modes and other cross coupling signals are also computed. This paves the way towards the construction of a nonlinear ringdown waveform beyond black hole spectroscopy.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.24902",
    "title": "Witnessing entanglement with the S-Matrix",
@@ -15,12 +61,12 @@
    "primary_category": "hep-th",
    "date": "2026-12-16",
    "summary": {
-    "one_liner": "The paper builds an in-in operator framework that turns entanglement witnesses for spin of massive particles into observables computed directly from scattering amplitudes, and applies it to strong, QED and gravitationally mediated interactions.",
-    "plain": "When two particles collide and scatter, they can become quantum-mechanically linked (entangled) in their spins. This paper shows how to detect that link using a quantity computed straight from the standard scattering amplitude, the number physicists normally use to predict collision outcomes, instead of having to reconstruct the full state of the particles. The authors use this to look at collisions in strong nuclear interactions, long-range electromagnetic scattering of fermions, and in principle gravity acting between particles.",
-    "why": "It offers a route to test whether gravity can generate entanglement using quantities that are, in principle, accessible from scattering calculations, which bears on the open question of whether gravity is quantum. The text provides only the abstract, so the strength of the results and their experimental feasibility cannot be judged from it.",
+    "ai": true,
     "background": "- Entanglement: a quantum link between particles such that their properties cannot be described independently; a witness is a measurable test that certifies this link is present.\n- Spin: an intrinsic quantum property of particles, like a tiny built-in magnetic orientation.\n- Scattering amplitude: the quantity in particle physics that gives the probability-like outcome of a collision.\n- In-in formalism: a standard method in quantum field theory for computing expectation values of observables over time evolution, from an initial state to a final measured state.\n- Weak-field gravity: the regime where gravity is small enough to be treated as a perturbation on flat spacetime.\n- Fermions: particles with half-integer spin, such as electrons and quarks.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The paper builds an in-in operator framework that turns entanglement witnesses for spin of massive particles into observables computed directly from scattering amplitudes, and applies it to strong, QED and gravitationally mediated interactions.",
+    "plain": "When two particles collide and scatter, they can become quantum-mechanically linked (entangled) in their spins. This paper shows how to detect that link using a quantity computed straight from the standard scattering amplitude, the number physicists normally use to predict collision outcomes, instead of having to reconstruct the full state of the particles. The authors use this to look at collisions in strong nuclear interactions, long-range electromagnetic scattering of fermions, and in principle gravity acting between particles.",
+    "why": "It offers a route to test whether gravity can generate entanglement using quantities that are, in principle, accessible from scattering calculations, which bears on the open question of whether gravity is quantum. The text provides only the abstract, so the strength of the results and their experimental feasibility cannot be judged from it."
    },
    "abstract": "We develop an in-in operator-based framework for constructing entanglement witnesses observables directly from scattering amplitudes. In particular, we derive an optimal witness for the spin entanglement of massive particles, which we show certifies the entanglement generated by an interaction directly in terms of an ordinary scattering amplitude, without requiring full state reconstruction. We use this setting for different applications from low-energy strong interactions to long-range mediated fermion scattering in QED. Finally, we study entanglement in a gravitationally mediated interaction, assessing its role as a useful probe to test the quantum-informational aspects of gravity in a weak-field setup.",
    "source": "arxiv"
@@ -36,12 +82,12 @@
    "primary_category": "hep-th",
    "date": "2026-12-16",
    "summary": {
-    "one_liner": "The paper studies branch point twist fields for general cyclic permutations of replica copies in 1+1D quantum field theories, and proposes an analytic continuation in the number of copies whose two-point function decays at a universal rate tied to the mass spectrum of A_k affine Toda field theory.",
-    "plain": "This paper is about a mathematical tool physicists use to calculate how quantum systems in one space and one time dimension are entangled. The author looks at a broader family of these tools, built from shifting copies of a system in a cycle, and examines how their correlations fade with distance. The text reports that one analytically continued version fades exponentially at a rate set by a mass scale, and that its finer corrections line up with the known particle masses of a specific integrable model.",
-    "why": "Entanglement measures are a main way to probe quantum field theories, so a new family of replica quantities could give new handles on them. The link to the mass spectrum of A_k affine Toda theory is the notable feature, but the text alone does not show how far this connection generalizes or what it would be used for.",
+    "ai": true,
     "background": "- Quantum field theory in 1+1 dimensions: a quantum field model with one space and one time direction.\n- Entanglement measures: quantities that quantify how strongly parts of a quantum system are correlated; often computed using replica tricks.\n- Replica trick: computing with n identical copies of a system, then continuing the answer to general n.\n- Branch point twist fields: operators that encode how copies are glued together across a cut, described by permutations of copies.\n- Cyclic shift permutation: rearranging copies in a cycle; gcd(n,k)=k is a number-theory condition on n and k.\n- Correlation function and decay rate: how strongly two operators are related at distance r, and how fast that relation vanishes.\n- Affine Toda field theory: an integrable model whose particles have a known mass spectrum, labeled by a root system (here A_k).",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The paper studies branch point twist fields for general cyclic permutations of replica copies in 1+1D quantum field theories, and proposes an analytic continuation in the number of copies whose two-point function decays at a universal rate tied to the mass spectrum of A_k affine Toda field theory.",
+    "plain": "This paper is about a mathematical tool physicists use to calculate how quantum systems in one space and one time dimension are entangled. The author looks at a broader family of these tools, built from shifting copies of a system in a cycle, and examines how their correlations fade with distance. The text reports that one analytically continued version fades exponentially at a rate set by a mass scale, and that its finer corrections line up with the known particle masses of a specific integrable model.",
+    "why": "Entanglement measures are a main way to probe quantum field theories, so a new family of replica quantities could give new handles on them. The link to the mass spectrum of A_k affine Toda theory is the notable feature, but the text alone does not show how far this connection generalizes or what it would be used for."
    },
    "abstract": "Branch point twist fields play a prominent role in the analytic computation of entanglement measures of 1+1D quantum field theories, notably in conformal field theories and integrable quantum field theories. The most frequently used field is a symmetry field associated with cyclic permutation symmetry in a (replica) theory consisting of $n$ copies of a given quantum model. Since such a theory is symmetric under any permutations of copies one can define generalized branch point twist fields corresponding to every possible permutation, including permutations $\\sigma_k$ that shift a particular copy $j$ in the set $\\{1,2,\\ldots,n\\}$ to $j\\mapsto j+k \\,\\, {\\rm{mod}}\\,\\, n$. In this paper I study the properties of some correlation functions involving these more general fields and propose that they be related to replica quantities which generalize known entanglement measures. These quantities carry geometric information about the connectivity of $n$-sheeted Riemann surfaces. I show that a particular analytic continuation in $n$ of the two-point function of fields associated with permutations $\\sigma_1, \\sigma_{n-k}$ for $\\gcd(n,k)=k$ decays exponentially at large distances with universal leading decay rate $2m \\sin\\frac{\\pi}{k+1}$, where $m$ is a mass scale, and that subleading terms have decay rates which reconstruct the mass spectrum of $A_k$ affine Toda field theory.",
    "source": "arxiv"

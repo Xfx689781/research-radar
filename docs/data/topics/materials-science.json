@@ -1,7 +1,62 @@
 {
  "slug": "materials-science",
- "updated": "2026-12-16",
+ "updated": "2026-12-17",
  "papers": [
+  {
+   "uid": "arxiv:2612.24694",
+   "title": "Machine-learning inference of high-order moir\\'e modulations in van der Waals heterostructures",
+   "url": "https://arxiv.org/abs/2612.24694",
+   "authors": [
+    "Liwei Jing",
+    "Ale\\v{s} Cahl\\'{\\i}k",
+    "Ziying Wang",
+    "Mohammad Amini",
+    "B\\\"{u}\\c{s}ra Gamze Arslan",
+    "Antti Karjasilta",
+    "Yuxiao Ding",
+    "Anshika Mishra",
+    "Javaria Arshad",
+    "Robert Drost",
+    "Shawulienu Kezilebieke",
+    "Peter Liljeroth",
+    "Adolfo O. Fumega"
+   ],
+   "label": "arXiv:2612.24694v1",
+   "primary_category": "cond-mat.mtrl-sci",
+   "date": "2026-12-17",
+   "summary": {
+    "one_liner": "A plane-wave model of how primary lattice wavevectors combine into higher-order moiré periodicities in van der Waals heterostructures, implemented in the open-source package mylattice and paired with neural networks that infer model parameters from synthetic-trained STM image analysis of epitaxial samples.",
+    "plain": "Stacking two-dimensional crystal layers at a slight mismatch creates large repeating patterns called moiré patterns, and when several length scales overlap the patterns can become layered and hard to read. This paper offers a method to describe these nested patterns mathematically and to fit the model's parameters to scanning tunneling microscope images using neural networks trained on simulated images. The authors report that the approach recovers high-order moiré modulations in real STM scans of epitaxially grown heterostructures.",
+    "why": "Moiré patterns are a main way researchers tune electronic behavior in stacked 2D materials, so an automated way to identify complicated patterns in microscope data could speed up characterization. The text does not show how broadly the method generalizes beyond the samples examined, so its wider impact is unclear.",
+    "background": "- Van der Waals heterostructure: layers of two-dimensional crystals (such as graphene or transition-metal dichalcogenides) stacked on each other, held by weak forces.\n- Moiré pattern: a large-scale interference pattern produced when two periodic lattices are slightly mismatched or rotated.\n- Higher-order moiré modulation: a longer-period pattern arising from combinations of the basic periodicities, like beats between several rhythms.\n- Wavevector / Fourier spectrum: a way of describing a repeating pattern by its spatial frequencies; peaks in the spectrum mark its periodicities.\n- Scanning tunneling microscopy (STM): an instrument that maps a surface's electronic structure atom by atom, producing images.\n- Charge density wave: a periodic modulation of electron density in a material, one of the length scales mentioned.\n- Neural network trained on synthetic data: a machine-learning model taught with simulated images, then applied to real measurements.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Moir\\'e superlattices serve as a powerful tool for engineering emergent quantum phenomena in stacked two-dimensional materials. When several intrinsic length scales coexist, such as different atomic lattices or charge density wave phases, the resulting spatial patterns often display complex higher-order moir\\'e modulations whose identification and interpretation remain challenging. Here, we introduce a general methodology to characterize the hierarchy of spatial modulations that emerge in vdW heterostructures. A plane-wave formalism captures how primary lattice wavevectors combine into higher-order periodicities, with the weights of all orders set by two physical parameters: the strength of the nonlinear response and the interlayer coupling. We implement it in the open-source package \\emph{mylattice}, which computes the exact Fourier spectrum of the model, and combine it with neural networks trained on synthetic scanning tunneling microscopy (STM) images to infer the parameters of the model directly from measured scans. Applied to STM images of epitaxially grown vdW heterostructures, the framework uncovers the high-order moir\\'e modulations arising from the interplay of multiple length scales, enabling automated fine characterization of moir\\'e-engineered materials.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.24558",
+   "title": "Electron-phonon scattering and thermal transport in hcp Mg and the Mg-Zn-Y W phase",
+   "url": "https://arxiv.org/abs/2612.24558",
+   "authors": [
+    "Nonoka Mikita",
+    "Takao Tsumuraya"
+   ],
+   "label": "arXiv:2612.24558v1",
+   "primary_category": "cond-mat.mtrl-sci",
+   "date": "2026-12-17",
+   "summary": {
+    "one_liner": "First-principles calculation of electron-phonon scattering and Boltzmann-transport electronic and lattice heat conduction in hcp Mg and the Heusler-type W phase of Mg-Zn-Y alloys, with a decomposition attributing the W phase's lower electronic conductivity to its smaller weighted mean-square electron group velocity.",
+    "plain": "This paper studies how heat moves through two solid parts of a magnesium alloy: pure hcp magnesium and a secondary crystal phase called the W phase, which forms when zinc and yttrium are added. The authors used computer quantum-mechanical calculations to estimate how fast electrons carry heat and how strongly they bump into vibrations of the crystal lattice. They report that the W phase has fewer available electrons near the energy level that matters, yet its electrons scatter more strongly, and that electrons carry most of the heat in both phases.",
+    "why": "Heat conduction in magnesium alloys affects how they are processed and used, and the work breaks that behavior down phase by phase. The text does not say how these numbers compare with measurements or with full alloy behavior, so its practical reach is uncertain.",
+    "background": "- Magnesium alloys are metals made of several crystal phases; each phase can conduct heat differently.\n- hcp: hexagonal close-packed, a common way atoms stack in a crystal.\n- Heusler-type phase: an ordered crystal structure with a specific atomic arrangement.\n- Fermi level: the highest electron energy occupied at low temperature; properties near it dominate conduction.\n- Density of states (DOS): how many electron states exist at each energy; a \"pseudogap\" is a dip in it.\n- Phonons: quantized lattice vibrations; electrons scatter off them, which limits electrical and heat flow.\n- Boltzmann transport theory: a standard framework for computing how carriers move under gradients.\n- First-principles (density-functional) calculations: simulations built from basic quantum mechanics, without fitted experimental inputs.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Understanding thermal transport in individual intermetallic phases helps clarify heat conduction in multiphase Mg alloys. We investigate electronic and lattice thermal transport in hexagonal close-packed (hcp) Mg and the Heusler-type W phase in Mg-Zn-Y alloys using first-principles calculations and Boltzmann transport theory. Electronic relaxation times are determined from electron-phonon scattering using density-functional perturbation theory and Wannier interpolation. Despite its lower electronic density of states (DOS) near the Fermi level due to a pseudogap, the W phase shows higher electron-phonon scattering rates near the Fermi level than hcp Mg, which is consistent with stronger coupling to low-frequency phonons. Electronic heat conduction dominates in both phases. A thermal-transport-weighted decomposition shows that the lower electronic thermal conductivity of the W phase relative to hcp Mg is mainly due to its smaller weighted mean-square electron group-velocity component. Its lower DOS and shorter relaxation time also contribute.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.24453",
    "title": "Rethinking the amplified spontaneous emission threshold in semiconductor thin films",
@@ -20,12 +75,12 @@
    "primary_category": "physics.optics",
    "date": "2026-12-16",
    "summary": {
-    "one_liner": "The paper argues that measured amplified spontaneous emission (ASE) thresholds in optically pumped organic and other semiconductor thin films are measurement-dependent pseudo-thresholds, and proposes analytical conversions to an intrinsic waveguide-transparency threshold supported by experiments on organic semiconductors and numerical modeling.",
-    "plain": "Researchers building light sources from thin layers of organic or perovskite materials often use a single \"ASE threshold\" (the pump brightness at which the material starts emitting amplified light) to judge how promising a material is for a laser. This paper shows that the value measured in practice depends on the experimental setup, and can overstate the true threshold by more than tenfold. It proposes a clearer definition and simple formulas to convert measured values into a more reliable, intrinsic number.",
-    "why": "Lasing thresholds are a common yardstick for comparing materials, so a measurement that depends on the setup could mislead material development; the paper's conversion method could make such comparisons more consistent. The text does not show how widely these corrections have been adopted, so their practical impact is uncertain.",
+    "ai": true,
     "background": "- Amplified spontaneous emission (ASE): light emitted by a material that is amplified as it travels through it, a precursor to laser action.\n- Pump: the external light source that excites the material; the threshold is the pump level needed for ASE to appear.\n- Thin film waveguide: a flat layer that guides light along its plane; losses reduce how far light can be amplified.\n- Transparency threshold: the pump level at which gain exactly balances loss, so net absorption of light stops.\n- Stripe excitation: the pump is focused into a narrow strip; its length and width affect the measured threshold.\n- Pseudo-threshold: an apparent threshold that reflects the measurement setup rather than the material itself.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The paper argues that measured amplified spontaneous emission (ASE) thresholds in optically pumped organic and other semiconductor thin films are measurement-dependent pseudo-thresholds, and proposes analytical conversions to an intrinsic waveguide-transparency threshold supported by experiments on organic semiconductors and numerical modeling.",
+    "plain": "Researchers building light sources from thin layers of organic or perovskite materials often use a single \"ASE threshold\" (the pump brightness at which the material starts emitting amplified light) to judge how promising a material is for a laser. This paper shows that the value measured in practice depends on the experimental setup, and can overstate the true threshold by more than tenfold. It proposes a clearer definition and simple formulas to convert measured values into a more reliable, intrinsic number.",
+    "why": "Lasing thresholds are a common yardstick for comparing materials, so a measurement that depends on the setup could mislead material development; the paper's conversion method could make such comparisons more consistent. The text does not show how widely these corrections have been adopted, so their practical impact is uncertain."
    },
    "abstract": "In the race towards electrically driven lasers based on organic semiconductors, hybrid perovskites, or colloidal quantum dots, the Amplified Spontaneous Emission (ASE) threshold is widely used to evaluate the lasing potential and guide material development. However, the lack of a rigorous physical definition limits its reliability as a quantitative figure of merit and may lead to erroneous measurements. Here we combine experiments on organic semiconductors with predictive numerical modeling to establish a framework for defining and determining ASE thresholds in optically pumped thin films excited by a narrow stripe. We show that the experimental ASE onset is a measurement-dependent pseudo-threshold rather than an intrinsic material property and can exceed the true value by more than one order of magnitude. While we identify waveguide transparency as the natural ASE threshold, pseudo-thresholds are governed by the product of stripe length and passive waveguide loss coefficient, while the stripe width only has a minor influence. The pump pulse duration affects transparency in a predictable manner. Finally, we show that measured thresholds can be converted into an intrinsic transparency threshold by simple analytical expressions, enabling ASE thresholds to become a robust metric for benchmarking emerging lasing materials.",
    "source": "arxiv"
@@ -44,12 +99,12 @@
    "primary_category": "cond-mat.mtrl-sci",
    "date": "2026-12-16",
    "summary": {
-    "one_liner": "First-principles and extended spin-Hamiltonian study showing that iodine vacancies in monolayer NiI2 enhance nearest-neighbor exchange (about fifteenfold), activate Dzyaloshinskii–Moriya interactions, and triple the spin-induced polarization locally, with a net polarization increase of 44% as vacancy concentration rises from 0.15% to 1.4%.",
-    "plain": "Some materials can become electrically polarized because their magnetic spins are arranged in a particular pattern, but this effect is usually weak. This paper studies a single-layer form of nickel iodide, a very thin sheet of material, and reports that missing iodine atoms (vacancies) can make the effect stronger. The calculations suggest that the vacancies change how nearby nickel spins interact, which raises the overall electric polarization.",
-    "why": "The work proposes that a common imperfection, rather than perfect material, could be used as a dial to tune magnetoelectric behavior in 2D materials. This is a computational prediction from the text alone, so its relevance to real devices is still untested here.",
+    "ai": true,
     "background": "- Multiferroic: a material with more than one ordered property, here magnetic order and electric polarization.\n- Type-II multiferroic: polarization is produced by a specific magnetic spin pattern, so the two are tightly linked (magnetoelectric coupling).\n- Monolayer: a material only one atom-layer thick; 2D materials behave differently from bulk crystals.\n- Vacancy: a missing atom in the crystal lattice; these occur naturally in real samples.\n- Exchange interaction: the energy term that makes neighboring spins prefer to align or anti-align.\n- Dzyaloshinskii–Moriya interaction: a term that tilts neighboring spins relative to each other, which can allow polarization; here it is absent in the perfect lattice.\n- First-principles calculation: simulation from basic quantum mechanics, with no fitted experimental inputs.\n- Spin Hamiltonian: a simplified energy model describing interactions between spins on a lattice.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "First-principles and extended spin-Hamiltonian study showing that iodine vacancies in monolayer NiI2 enhance nearest-neighbor exchange (about fifteenfold), activate Dzyaloshinskii–Moriya interactions, and triple the spin-induced polarization locally, with a net polarization increase of 44% as vacancy concentration rises from 0.15% to 1.4%.",
+    "plain": "Some materials can become electrically polarized because their magnetic spins are arranged in a particular pattern, but this effect is usually weak. This paper studies a single-layer form of nickel iodide, a very thin sheet of material, and reports that missing iodine atoms (vacancies) can make the effect stronger. The calculations suggest that the vacancies change how nearby nickel spins interact, which raises the overall electric polarization.",
+    "why": "The work proposes that a common imperfection, rather than perfect material, could be used as a dial to tune magnetoelectric behavior in 2D materials. This is a computational prediction from the text alone, so its relevance to real devices is still untested here."
    },
    "abstract": "Type-II multiferroics, in which ferroelectricity is driven by spin order, offer intrinsically strong magnetoelectric coupling but suffer from a weak electric polarization. Using monolayer NiI$_2$ as a model system, we show that native iodine vacancies can overcome this limitation. Combining first-principles calculations with an extended spin Hamiltonian, we find that an iodine vacancy pulls Ni $e_g$ states into the band gap, boosting the neighboring exchange fifteenfold and switching on Dzyaloshinskii--Moriya interactions forbidden in the pristine lattice. This local reconstruction triples the spin-induced polarization at the vacancy. Remarkably, this atomic-scale amplification persists at the macroscopic scale, where raising the vacancy concentration from 0.15\\% to 1.4\\% enhances the net polarization by 44\\%, establishing the vacancy density as a control parameter for engineering 2D multiferroics.",
    "source": "arxiv"

@@ -1,7 +1,54 @@
 {
  "slug": "topology",
- "updated": "2026-12-16",
+ "updated": "2026-12-17",
  "papers": [
+  {
+   "uid": "arxiv:2612.23588",
+   "title": "An FS-Lattice Need Not Be a Linear Retract of an Algebraic FS-Lattice",
+   "url": "https://arxiv.org/abs/2612.23588",
+   "authors": [
+    "Xiaoyong Xi",
+    "Chong Shen",
+    "Dongsheng Zhao"
+   ],
+   "label": "arXiv:2612.23588v1",
+   "primary_category": "math.GN",
+   "date": "2026-12-17",
+   "summary": {
+    "one_liner": "The paper shows, by a counterexample, that an FS-lattice need not be a linear retract of an algebraic FS-lattice, answering a question posed by Huth, Jung and Keimel.",
+    "plain": "This is a pure mathematics paper about ordered structures called lattices, which are used to model topology and logic. The authors respond to an open question from other researchers by showing that one kind of lattice (an FS-lattice) cannot always be embedded in a larger, nicer kind (an algebraic FS-lattice) in a way that keeps the structure intact. The abstract states only this result; it gives no further details of the construction.",
+    "why": "It settles a specific open question, so it narrows what is possible for these structures. The abstract does not say how it connects to wider applications, so any broader significance is unclear from the text.",
+    "background": "- Lattice: a partially ordered set where any two elements have a least upper bound and a greatest lower bound.\n- FS-lattice: a lattice of a particular type related to the Frink/Scott-style ordered structures used in domain theory (exact definition not given in the text).\n- Algebraic lattice: a lattice built from \"compact\" elements, in which every element is a limit of compact ones.\n- Linear retract: a substructure that can be mapped back onto from the larger structure by a map that preserves the relevant structure, with the map fixing the substructure.\n- Domain theory and topology: the study of ordered spaces used to model computation and continuity.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "We answer a question of Huth, Jung and Keimel by showing that an \\mbox{FS-lattice} need not be a linear retract of an algebraic one.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.24216",
+   "title": "A cohomology theory for singquandles and state-sum invariants of singular links",
+   "url": "https://arxiv.org/abs/2612.24216",
+   "authors": [
+    "V. G. Bardakov",
+    "M. Elhamdadi",
+    "T. A. Kozlovskaya",
+    "I. M. Nikonov"
+   ],
+   "label": "arXiv:2612.24216v1",
+   "primary_category": "math.AT",
+   "date": "2026-12-17",
+   "summary": {
+    "one_liner": "The paper develops algebraic structures (singquandles, singracks) tied to the Reidemeister moves of singular knot diagrams, gives a 3-groupoid description and a new cohomology theory, and shows that certain cocycles yield state-sum invariants of singular links.",
+    "plain": "The paper studies a mathematical tool for telling apart knots and links that have extra \"singular\" crossings, where two strands are glued at a point rather than crossing. The authors build a new algebraic system for these diagrams, check which of its rules are needed, and define a cohomology theory, a way of assigning counting-style scores to the diagrams. They then use these scores to build state-sum invariants, which are numbers that stay the same under the allowed moves on the diagram.",
+    "why": "The text reports that the cohomology theory is developed for singracks and singquandles for the first time, and that explicit singular knots with equal numbers of colorings are distinguished by the state-sum invariant. This suggests a more refined tool for singular knot theory, though the text does not say how widely it will be used.",
+    "background": "- Knot and link: closed loops (or several loops) tangled in space, studied through diagrams with crossings.\n- Reidemeister moves: local edits to a diagram (twists, slides) that do not change the knot; invariants must survive them.\n- Singular knot: a knot where some strands are joined at a point instead of crossing.\n- Quandle / singquandle: algebraic systems whose rules mirror the Reidemeister moves; \"colorings\" are labelings of diagram arcs that respect these rules.\n- Groupoid, 3-groupoid: algebraic structures with objects and arrows (and higher arrows) that encode composition and consistency.\n- Cohomology: a method that assigns algebraic invariants to a structure by studying functions on its pieces and whether they are consistent.\n- State-sum invariant: a total computed by summing weights over all colorings of a diagram.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Singquandles are algebraic systems whose axioms come from the oriented Reidemeister moves of diagrams of singular knots and links. We give an equivalent definition of an oriented singquandle as a 3-groupoid, show that one of its axioms is redundant, and study verbal singquandles on groups. These include singquandles on conjugation quandles and on core quandles; for core quandles of free groups, we relate them to palindromes. Furthermore, we develop, for the first time, a cohomology theory for singracks and singquandles. We show that singquandle 2-cocycles and the singular shadow 3-cocycles arising from shadow colorings are exactly the cocycles of this theory that satisfy some compatibility condition, and that each of them gives a state-sum invariant of singular links. We also study extensions of singquandles by quandle modules and dynamical cocycles. Finally, we provide explicit examples of singular knots that have the same number of singquandle colorings but are distinguished by the state-sun invariant.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.24768",
    "title": "Renormalization Group Flow in Persistent Homology",
@@ -13,12 +60,12 @@
    "primary_category": "hep-th",
    "date": "2026-12-16",
    "summary": {
-    "one_liner": "The paper builds a renormalisation-group-style flow on the space of persistence diagrams, in which filtration scales contract and short-lived features are removed, and defines a persistent entropy proposed as a c-function with power-law fixed points.",
-    "plain": "Topological data analysis looks for shapes in data that stay visible across many zoom levels, and physicists use a similar idea, the renormalisation group, to study how systems look at different scales. This paper links the two by defining a procedure that gradually coarse-grains persistence diagrams, removing short-lived features while keeping long-lived ones. The author(s) report that this yields a measure of entropy that changes monotonically along the procedure and settles at fixed points.",
-    "why": "It offers a dynamical, physics-style reading of which topological features count as meaningful, and suggests a route to classifying datasets by the features that survive coarse-graining. The text gives no empirical tests or applications, so its practical value is not yet shown.",
+    "ai": true,
     "background": "- Persistent homology: a method that tracks holes and loops in data as a scale parameter grows; features that last over a long range of scales are called persistent.\n- Persistence diagram: a plot of when each feature appears and disappears.\n- Renormalisation group: a physics framework that describes how a system's description changes when small-scale details are averaged out.\n- Fixed point: a state the flow no longer changes; a c-function is a quantity that decreases or increases monotonically along such a flow, as in physics.\n- Critical exponent and fractal dimension: numbers describing how quantities scale with size, here linked to power-law behaviour.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The paper builds a renormalisation-group-style flow on the space of persistence diagrams, in which filtration scales contract and short-lived features are removed, and defines a persistent entropy proposed as a c-function with power-law fixed points.",
+    "plain": "Topological data analysis looks for shapes in data that stay visible across many zoom levels, and physicists use a similar idea, the renormalisation group, to study how systems look at different scales. This paper links the two by defining a procedure that gradually coarse-grains persistence diagrams, removing short-lived features while keeping long-lived ones. The author(s) report that this yields a measure of entropy that changes monotonically along the procedure and settles at fixed points.",
+    "why": "It offers a dynamical, physics-style reading of which topological features count as meaningful, and suggests a route to classifying datasets by the features that survive coarse-graining. The text gives no empirical tests or applications, so its practical value is not yet shown."
    },
    "abstract": "In topological data analysis, a feature is considered meaningful if it persists across scales. In physics, this same criterion is encoded in the renormalisation group (RG). In this article, we make this correspondence precise by constructing an RG flow on the space of persistence diagrams, under which filtration scales contract and short-lived features are decimated. Persistence thereby acquires a dynamical meaning in that long-lived features are exactly those that survive course-graining, and the full RG apparatus follows quite naturally. We also define a persistent entropy and identify it as a genuine c-function. It is monotonic along the flow and stationary precisely at fixed points. The non-trivial fixed points are power-law persistence measures whose exponent is the persistent-homology fractal dimension, here recast as a critical exponent, with anomalous decay of total persistence as a computable signature. Datasets thus organise into universality classes according to the topology that coarse-graining cannot destroy.",
    "source": "arxiv"
@@ -34,12 +81,12 @@
    "primary_category": "math.GT",
    "date": "2026-12-16",
    "summary": {
-    "one_liner": "The paper shows that every nonempty closed orientable 3-manifold bounds infinitely many pairwise nondiffeomorphic compact connected orientable smooth 4-manifolds that are homeomorphic relative to the boundary, and gives n+1 such fillings for nonorientable 3-manifolds.",
-    "plain": "This is about shapes in pure geometry: given a three-dimensional closed surface-like space (the edge of a four-dimensional solid), the paper asks how many different four-dimensional solids can share that same edge. The result is that there are infinitely many for orientable cases, and at least n+1 for nonorientable cases, where the solids look the same as each other when their shared edge is fixed but cannot be smoothly reshaped into one another.",
-    "why": "It strengthens known results on exotic smooth structures in dimension four, a setting where smooth and topological classification behave very differently from lower dimensions. The text itself does not discuss further applications, so any wider connections are not stated here.",
+    "ai": true,
     "background": "- A 3-manifold: a closed three-dimensional space with no edge, such as a sphere-like shape in 3D.\n- A 4-manifold: the four-dimensional analogue; the 3-manifold is its boundary.\n- Homeomorphic relative to Y: the two 4-manifolds can be continuously deformed into each other while keeping the boundary Y fixed.\n- Diffeomorphic vs. homeomorphic: diffeomorphic means smoothly equivalent (no kinks or tears allowed); homeomorphic allows any continuous stretching.\n- Exotic: same topological shape, but not smoothly equivalent.\n- Orientable: has a consistent notion of left-handed vs. right-handed; nonorientable spaces (like the Möbius strip) do not.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The paper shows that every nonempty closed orientable 3-manifold bounds infinitely many pairwise nondiffeomorphic compact connected orientable smooth 4-manifolds that are homeomorphic relative to the boundary, and gives n+1 such fillings for nonorientable 3-manifolds.",
+    "plain": "This is about shapes in pure geometry: given a three-dimensional closed surface-like space (the edge of a four-dimensional solid), the paper asks how many different four-dimensional solids can share that same edge. The result is that there are infinitely many for orientable cases, and at least n+1 for nonorientable cases, where the solids look the same as each other when their shared edge is fixed but cannot be smoothly reshaped into one another.",
+    "why": "It strengthens known results on exotic smooth structures in dimension four, a setting where smooth and topological classification behave very differently from lower dimensions. The text itself does not discuss further applications, so any wider connections are not stated here."
    },
    "abstract": "We show that every nonempty closed orientable $3$-manifold $Y$ bounds infinitely many compact connected orientable smooth $4$-manifolds which are homeomorphic relative to $Y$ and pairwise nondiffeomorphic. For nonorientable $Y$ and every positive integer $n$ we obtain $n+1$ pairwise nondiffeomorphic fillings homeomorphic relative to $Y$.",
    "source": "arxiv"

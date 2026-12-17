@@ -1,7 +1,51 @@
 {
  "slug": "logic",
- "updated": "2026-12-16",
+ "updated": "2026-12-17",
  "papers": [
+  {
+   "uid": "arxiv:2612.23456",
+   "title": "Sacks's Embedding Conjecture is independent of ZFC",
+   "url": "https://arxiv.org/abs/2612.23456",
+   "authors": [
+    "Keshav Srinivasan"
+   ],
+   "label": "arXiv:2612.23456v1",
+   "primary_category": "math.LO",
+   "date": "2026-12-17",
+   "summary": {
+    "one_liner": "The paper shows, assuming ZFC is consistent, that Sacks's embedding conjecture for height-three locally countable partial orders is independent of ZFC (via Sacks forcing), formalizes this independence proof in Lean, and proves in ZFC an embedding result for orders of size at most the dominating number.",
+    "plain": "The problem concerns whether certain ordered structures can be packed faithfully into the ordering of how hard computational problems are relative to one another (Turing degrees). The paper shows that a long-standing conjecture about this packing is neither provable nor refutable from the standard axioms of set theory, assuming those axioms are consistent. It also checks the independence argument with a computer proof assistant (Lean), and proves a related packing result in standard set theory for smaller structures.",
+    "why": "Sacks's conjecture is one of the oldest open questions in computability theory, so a clean independence result settles what kind of proof could ever resolve it. The Lean formalization is a concrete, checkable record of the argument; how far its methods reach beyond this problem is not stated in the text.",
+    "background": "- Turing degrees: a way of ranking computational problems by how much information one needs to solve another; they form a partial order.\n- Partial order: a set with a \"comes before or equal\" relation that need not compare every pair.\n- Locally countable: each element has only countably many elements below it in a suitable sense (the text does not spell out the exact definition).\n- Embedding: a structure-preserving one-to-one map of one ordered set into another.\n- Continuum and dominating number: cardinal sizes of the real numbers and of a certain family of functions; \"at most the dominating number\" is a size bound.\n- ZFC: the standard axioms of set theory; independence means the statement can be neither proved nor disproved from them.\n- Forcing: a technique for building models of set theory in which a chosen statement holds or fails; Sacks forcing is one specific variant.\n- Lean: a proof assistant that checks formal mathematical proofs by machine.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Sacks's embedding conjecture, one of the oldest problems in computability theory, states that every locally countable partial order of size at most continuum is embeddable into the partial order of Turing degrees. We use Sacks forcing to prove that Sacks's embedding conjecture, even for height three, is independent of ZFC, assuming that ZFC is consistent. We give an end-to-end formalization of this independence proof in Lean with no extra axioms. In the final part of the paper, we prove in ZFC that every locally countable partial order of cardinality at most the dominating number is embeddable into the partial order of the Turing degrees, with one-to-one reductions witnessing the positive comparisons.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.24228",
+   "title": "The strength of killing CH by adding a real",
+   "url": "https://arxiv.org/abs/2612.24228",
+   "authors": [
+    "Mohammad Golshani",
+    "Ralf Schindler",
+    "Shervin Sorouri"
+   ],
+   "label": "arXiv:2612.24228v1",
+   "primary_category": "math.LO",
+   "date": "2026-12-17",
+   "summary": {
+    "one_liner": "Under GCH and the assumption that 0-long does not exist, the paper shows that if adding one real to a GCH model L[A] to get L[A,x] keeps the same cardinals and the continuum is at least λ > ℵ1, then the common core model has at least λ measurable cardinals (or η measurable cardinals in the special case λ = η⁺ with cf(η) = ω).",
+    "plain": "Set theorists study which infinite sizes exist and how many sets of each size there are. This paper asks what happens when a single new real number (a point on the number line) is added to a model of set theory and the continuum, the size of the real numbers, is forced to become large while all cardinal sizes stay the same. The result is a lower bound: the paper shows that such a situation forces the common core model to contain many measurable cardinals, which are large-cardinal objects of a specific strength.",
+    "why": "It measures how much large-cardinal strength is needed to make the continuum large by adding only a real while preserving cardinals, a question about the limits of forcing. The text does not say what broader applications it has, so its wider significance is unclear from this text alone.",
+    "background": "- Set theory models: V and W are universes of sets; L[A] is a model built from a set of parameters A, and L[A,x] adds a real x.\n- Continuum: the cardinality of the real numbers; CH (continuum hypothesis) says it equals ℵ1, and GCH extends this to all cardinals.\n- Cardinals and cofinality: sizes of infinite sets; cf(η) = ω means η is a limit of a countable sequence.\n- Measurable cardinals: a standard large-cardinal notion, stronger than many others; they measure \"consistency strength.\"\n- Core model: a canonical inner model that captures the large cardinals of the universe when they are not too strong.\n- 0-long: a large-cardinal-type hypothesis assumed absent here.\n- Forcing: a technique for extending a model of set theory by adding new sets.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Assume $W = L[A] \\subset V = L[A,x]$ have the same cardinals, where $x$ is a real and $W$ is a model of GCH. Assuming that 0-long does not exist, we show that if the continuum is at least $\\lambda > \\aleph_1$ in $V$, then the common core model has at least $\\lambda$ measurable cardinals, except possibly when $\\lambda =\\eta^+$ and $cf^V({\\eta}) = {\\omega}$, in which case it has at least ${\\eta}$ measurable cardinals.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.24828",
    "title": "Expanding Universes \\`a la Tarski",
@@ -13,12 +57,12 @@
    "primary_category": "cs.PL",
    "date": "2026-12-16",
    "summary": {
-    "one_liner": "The paper studies how to model type theory inside type theory in an extensible way, using category theory to give generic criteria for proving that a universe of types carries algebraic structure, and using inductive-recursive datatype descriptions to build a sized universe à la Tarski.",
-    "plain": "The paper is about writing the rules of logical type systems down inside those same systems, so the description can be extended later. It splits the job into two parts: a general method, drawn from category theory, for proving that a collection of types has certain structure, and a concrete construction of such a collection using a standard way of defining complicated data types.",
-    "why": "Type theory underpins proof assistants and programming languages, so ways of formalising it that can be extended without rewriting everything are of practical interest to that community. The text is a short abstract and does not show the results or how far the general method reaches, so its significance beyond this setting is unclear.",
+    "ai": true,
     "background": "- Type theory: a formal system where types act like propositions and programs, used in proof assistants.\n- Universe of types: a type whose elements are themselves types, letting a system talk about types inside itself.\n- Tarski-style universe: a universe where each type code comes with a separate meaning function that says which actual type it stands for.\n- Sized types: type annotations that track how large or deep a type's construction is, which helps avoid logical paradoxes.\n- Inductive-recursive definitions: data types defined together with a recursive function over them.\n- Category theory: an abstract language of objects and structure-preserving maps, used here to state general conditions.\n- Well-founded induction: a proof method that works on any structure with no infinite descending chains.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The paper studies how to model type theory inside type theory in an extensible way, using category theory to give generic criteria for proving that a universe of types carries algebraic structure, and using inductive-recursive datatype descriptions to build a sized universe à la Tarski.",
+    "plain": "The paper is about writing the rules of logical type systems down inside those same systems, so the description can be extended later. It splits the job into two parts: a general method, drawn from category theory, for proving that a collection of types has certain structure, and a concrete construction of such a collection using a standard way of defining complicated data types.",
+    "why": "Type theory underpins proof assistants and programming languages, so ways of formalising it that can be extended without rewriting everything are of practical interest to that community. The text is a short abstract and does not show the results or how far the general method reaches, so its significance beyond this setting is unclear."
    },
    "abstract": "This work examines the problem of modelling type theory in type theory, in a way that is extensible, and how one can go about proving that a universe of types has certain algebraic structures. In doing so, we break the problem into three the following parts: (1) Using category theory to express generic sufficient criteria for when well-founded induction can be used to show an object has some algebraic structure (2) Using descriptions of inductive recursive datatypes to make a sized notion of Universe \\`a la Tarski Tarski, and showing that this makes it a candidate for the generic construction in (1).",
    "source": "arxiv"
@@ -34,12 +78,12 @@
    "primary_category": "math.LO",
    "date": "2026-12-16",
    "summary": {
-    "one_liner": "In extensional type theory with equality as the only logical primitive, the paper identifies the greatest unsaturated acceptable Hintikka set H+ (per Steen), gives four equivalent characterisations, and shows it has a unique standard extensional Henkin model with one individual.",
-    "plain": "This paper studies a formal logic used to check mathematical proofs, and asks which collection of \"consistent-looking\" statements is the largest one that still behaves well. The author shows that such a largest collection exists, and gives several equivalent ways to describe it. A statement falls outside it exactly when a short, mechanical chain of rewriting and substitution steps reduces it to a contradiction.",
-    "why": "The result is a precise, checkable answer to a question about where automated theorem proving systems for higher-order logic can go wrong, and it contrasts with earlier presentations that said no greatest member exists. The text does not indicate applications beyond this logical setting, so wider significance is unclear.",
+    "ai": true,
     "background": "- Type theory: a logic where every term has a type, such as individuals or functions between types.\n- Extensional type theory: functions are equal when they give equal outputs for all inputs; equality is the only built-in logical connective here.\n- Hintikka set: a set of sentences that is closed under sensible proof rules and describes a possible model; \"unsaturated\" means it need not contain witnesses for every existential claim.\n- Henkin model: a semantic structure for higher-order logic, where quantifiers range over a designated collection of objects.\n- Beta-eta conversion: rewriting rules for function application and abstraction.\n- Decidable: there is a mechanical procedure that always answers the membership question in finite time.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "In extensional type theory with equality as the only logical primitive, the paper identifies the greatest unsaturated acceptable Hintikka set H+ (per Steen), gives four equivalent characterisations, and shows it has a unique standard extensional Henkin model with one individual.",
+    "plain": "This paper studies a formal logic used to check mathematical proofs, and asks which collection of \"consistent-looking\" statements is the largest one that still behaves well. The author shows that such a largest collection exists, and gives several equivalent ways to describe it. A statement falls outside it exactly when a short, mechanical chain of rewriting and substitution steps reduces it to a contradiction.",
+    "why": "The result is a precise, checkable answer to a question about where automated theorem proving systems for higher-order logic can go wrong, and it contrasts with earlier presentations that said no greatest member exists. The text does not indicate applications beyond this logical setting, so wider significance is unclear."
    },
    "abstract": "In extensional type theory with equality as the sole logical primitive, Steen's unsaturated acceptable Hintikka sets have a greatest member $H^+$ over each signature with a closed individual term. The same maximum is obtained from four conditions. A sentence lies outside $H^+$ precisely when it leads to $\\bot$ by a finite sequence of $\\beta\\eta$-conversions, Boolean projections and functional instantiations at one fixed argument per type. Thus a single sentence witnesses failure of unsaturated extension. Membership in $H^+$ is decidable for effective signatures. Up to isomorphism, $H^+$ has a unique extensional Henkin model. It is standard and has one individual. In the presentations of Brown and of Benzm\\\"uller, Brown and Kohlhase the unsaturated Hintikka sets have no greatest member.",
    "source": "arxiv"

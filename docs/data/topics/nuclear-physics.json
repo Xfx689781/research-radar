@@ -1,7 +1,53 @@
 {
  "slug": "nuclear-physics",
- "updated": "2026-12-16",
+ "updated": "2026-12-17",
  "papers": [
+  {
+   "uid": "arxiv:2612.24814",
+   "title": "Going beyond next-to-leading order: quantifying uncertainties in the Fermi liquid description of dense nuclear matter",
+   "url": "https://arxiv.org/abs/2612.24814",
+   "authors": [
+    "Alexandra C. Semposki",
+    "Sudhanva Lalit",
+    "Mia L. Kumamoto"
+   ],
+   "label": "arXiv:2612.24814v1",
+   "primary_category": "nucl-th",
+   "date": "2026-12-17",
+   "summary": {
+    "one_liner": "The paper extends the temperature Sommerfeld expansion of Fermi liquid theory to next-to-next-to-leading order, applies BUQEYE truncation-error estimates to the entropy density of a beyond-mean-field dense nuclear matter equation of state, and uses Borel resummation to extend the expansion to neutron star core temperatures up to 40 MeV.",
+    "plain": "The paper studies how hot, dense nuclear matter, such as the inside of a neutron star, behaves when treated as a Fermi liquid. The authors compute corrections to a low-temperature series more accurately, and estimate how large the error from the terms they dropped could be. They test this on a model equation of state and compare against a full two-loop mean-field calculation, then use a mathematical resummation trick to reach temperatures relevant to supernovae and neutron star mergers.",
+    "why": "Neutron star matter at high temperature matters for modeling supernovae and neutron star mergers, so having error bars with stated confidence on thermal properties is useful for those simulations. The text does not show how the resulting uncertainties compare with observations or other models, so the practical impact is not established here.",
+    "background": "- Fermi liquid theory: a description of many interacting fermions (particles like electrons or neutrons that obey the Pauli exclusion principle) at low temperature, treated as nearly free quasiparticles.\n- Sommerfeld expansion: a series in temperature used to approximate properties of degenerate fermions; \"next-to-leading order\" and \"next-to-next-to-leading order\" refer to successive terms in that series.\n- Equation of state: the relation between pressure, density, energy and temperature of a material.\n- Mean field theory: an approximation where each particle feels an average field from the others; \"beyond mean field\" adds corrections for particle correlations.\n- Entropy density: a measure of disorder per unit volume, here the quantity whose series is analyzed.\n- Uncertainty quantification / BUQEYE: a statistical method that estimates the size of truncated higher-order terms in a series.\n- Borel resummation: a mathematical technique for assigning finite values to divergent or slowly converging series.\n- Neutron star core, supernovae, neutron star mergers: the astrophysical settings where these thermal properties matter.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Fermi liquid theory provides a description of degenerate fermionic matter at low temperature. In this work, we extend the Sommerfeld expansion of Fermi liquid theory in temperature from next-to-leading order to next-to-next-to-leading order, allowing us to access enough orders to perform uncertainty quantification on the series. We apply this extended prescription to a beyond mean field theory equation of state, and quantify the uncertainties from all missing higher orders by employing the BUQEYE truncation error model to the entropy density. This produces statistically rigorous, order-by-order uncertainties that can then be propagated to subsequently computed thermal properties; to demonstrate this we calculate the thermal energy. We compare our results with those of the full two-loop mean field calculation as a proof-of-principle of our workflow, establishing the regime of validity in baryon density and temperature of the temperature expansion within the BUQEYE model. To improve the convergence of Fermi liquid theory at high temperatures relevant for supernovae and neutron star merger calculations, we apply the Borel resummation method to the series, again assessing the truncation error via the BUQEYE model, yielding rigorous uncertainty estimates for the entire neutron star core up to temperatures of 40 MeV.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.22456",
+   "title": "Baryon superfluidity in hyperon-mixed kaon-condensed matter",
+   "url": "https://arxiv.org/abs/2612.22456",
+   "authors": [
+    "Akira Dohi",
+    "Takumi Muto",
+    "Yuuki Sugiyama"
+   ],
+   "label": "arXiv:2612.22456v1",
+   "primary_category": "nucl-th",
+   "date": "2026-12-17",
+   "summary": {
+    "one_liner": "A self-consistent relativistic mean-field study of 1S0 baryon (proton, hyperon) superfluid pairing in hyperon-mixed s-wave kaon-condensed matter, examining how kaon condensation and hyperon couplings (notably the sigma*-Xi- coupling) change pairing gaps and critical temperatures.",
+    "plain": "This paper asks what happens inside the dense core of a neutron star when several kinds of particles appear at once: strange particles called hyperons and a condensate of kaons. It studies whether the particles pair up and become superfluid, which can change how the star cools. The main finding is that the proton-superfluidity boost once suggested for kaon condensation does not occur in this setting, because the proton pairing gap vanishes before kaon condensation starts.",
+    "why": "Neutron-star cooling rates are one of the few observable clues to what dense matter is made of, so whether kaon condensation or hyperons leave a visible signature matters for interpreting those observations. The paper matters mainly because it removes one proposed signature (strong proton superfluidity) and says the Xi- result depends on a coupling that nuclear data cannot currently fix, so it points to hypernuclei experiments as the way forward.",
+    "background": "- Neutron stars: extremely dense remnants of collapsed stars; their interior composition is not known directly.\n- Superfluidity: a state where particles flow without resistance; in stars, paired fermions (like protons or hyperons) form such a state below a critical temperature.\n- 1S0 channel: a specific spin-and-angular-momentum pairing pattern used in the calculation.\n- Pairing gap: the energy scale of the pairing; a gap of zero means no superfluidity.\n- Hyperons: heavier cousins of neutrons and protons containing strange quarks (e.g., Lambda, Xi-).\n- Kaon condensation: a state where kaons (mesons) collectively occupy a single quantum state in dense matter.\n- Relativistic mean-field model: a simplified theory in which particles move in averaged meson fields; the coupling constants (like g_sigma*Xi) are model parameters.\n- Kaon-induced Urca process: a neutrino-emitting reaction that can speed neutron-star cooling.\n- Hypernuclei: atomic nuclei containing at least one hyperon; experiments on them can constrain the couplings.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "We investigate $^1S_0$ baryon superfluidity in hyperon-mixed $s$-wave kaon-condensed ($Y$+$K$) matter with a relativistic mean-field meson-exchange interaction self-consistently. Once kaon condensation appears, the proton fraction generally increases, and thereby proton superfluidity may be enhanced, as previously reported under pure nucleonic matter. We show that this $Y_p$-enhancement mechanism is not seen in $Y$+$K$ matter, because the proton gap vanishes below the onset of kaon condensation. The conjecture of strong proton superfluidity under the $Y$+$K$ phase, which was proposed to make kaon condensation visible in cold neutron stars, is therefore not realized in the $^1S_0$ channel. Regarding hyperon superfluidity, we observe the absence of $\\Xi^-$ superfluidity owing to the strong repulsion mediated by the $\\phi$ meson. However, once a larger $\\sigma^*$--$\\Xi^-$ coupling is considered ($g_{\\sigma^*\\Xi}\\gtrsim9$), $\\Xi^-$ superfluidity is realized, which may affect the efficiency of the kaon-induced Urca process with $\\Xi^-$ hyperons. Hence, future experimental information on hypernuclei is demanded to constrain $g_{\\sigma^*\\Xi}$, which cannot be determined from nuclear saturation properties. We also show that hyperon superfluidity is weakened by kaon condensation. In particular, if the $\\Xi^-$ hyperons appear at a lower density than the onset of kaon condensation, the corresponding critical temperature as a function of density has two peaks. This reflects the non-monotonic density dependence of the $\\Xi^-$ fraction that may be a unique feature in $Y$+$K$ matter.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.24766",
    "title": "Leading-order flavor diffusion for hot and dense QCD",
@@ -14,12 +60,12 @@
    "primary_category": "hep-ph",
    "date": "2026-12-16",
    "summary": {
-    "one_liner": "A leading-order weak-coupling calculation of quark flavor diffusion coefficients in hot QCD is extended to finite baryon chemical potential, with the diffusion coefficient treated as a matrix.",
-    "plain": "The paper asks how quarks of different flavors (types) spread through a very hot, very dense soup of quarks and gluons, the state matter is thought to take in certain high-energy collisions and in merging neutron stars. The authors extend an earlier theoretical calculation, made for hot matter with no net density, to the case where the density is high. The abstract describes how flavor diffusion changes as density increases, and gives the result in matrix form.",
-    "why": "Heavy-ion collisions at intermediate energies and neutron star mergers are cited as places where this high-density regime may be reached, so the calculation bears on how such matter behaves. The text is only the abstract, so I cannot say how large the changes are or how they compare with other approaches.",
+    "ai": true,
     "background": "- QCD (quantum chromodynamics): the theory of the strong force that binds quarks and gluons.\n- Quark-Gluon Plasma: a hot state of matter in which quarks and gluons are not locked inside protons and neutrons.\n- Baryon chemical potential (mu): a measure of how strongly the matter is pushed toward having more baryons (such as protons and neutrons) than antibaryons; large mu means high density.\n- Flavor: the type of quark (up, down, strange, and so on).\n- Diffusion coefficient: a number describing how quickly a quantity spreads out through a medium; here it is a matrix because several flavors mix.\n- Weak-coupling (leading order): an approximation that works when the interaction between particles is weak, which holds at very high temperature.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "A leading-order weak-coupling calculation of quark flavor diffusion coefficients in hot QCD is extended to finite baryon chemical potential, with the diffusion coefficient treated as a matrix.",
+    "plain": "The paper asks how quarks of different flavors (types) spread through a very hot, very dense soup of quarks and gluons, the state matter is thought to take in certain high-energy collisions and in merging neutron stars. The authors extend an earlier theoretical calculation, made for hot matter with no net density, to the case where the density is high. The abstract describes how flavor diffusion changes as density increases, and gives the result in matrix form.",
+    "why": "Heavy-ion collisions at intermediate energies and neutron star mergers are cited as places where this high-density regime may be reached, so the calculation bears on how such matter behaves. The text is only the abstract, so I cannot say how large the changes are or how they compare with other approaches."
    },
    "abstract": "Intermediate-energy heavy ion collisions and merging neutron stars may explore the Quark-Gluon Plasma in a regime where baryon chemical potentials are large. Here, we extend the leading order weak-coupling diffusion calculations of QCD to finite $\\mu$, and study how flavor diffusion changes in a system with increasing density, including the matrix form of the diffusion coefficient in such systems.",
    "source": "arxiv"
@@ -38,12 +84,12 @@
    "primary_category": "nucl-th",
    "date": "2026-12-16",
    "summary": {
-    "one_liner": "The paper tests several simple hypotheses for the origin of the EMC effect (the suppression of quark distributions in bound nucleons relative to free ones) using ab initio calculations in light nuclei, and predicts both the mass-number dependence and the isospin (proton-neutron) dependence of each.",
-    "plain": "Inside a nucleus, the quarks that make up protons and neutrons seem to be distributed a little differently than they are in free protons and neutrons; this is called the EMC effect. The authors take several simple guesses about what causes this, compute how each would look in light nuclei using detailed nuclear structure calculations, and compare the predictions. They report that the overall size of the effect looks similar across these guesses, but the way it differs between protons and neutrons does not.",
-    "why": "The different hypotheses look almost the same in total, so the total effect alone cannot settle the question; the proton-versus-neutron difference offers a possible way to test them against future measurements. The text links this to a observed correlation between the EMC effect and short-range correlations, but it does not establish the cause of that link.",
+    "ai": true,
     "background": "- Nucleus: a cluster of protons and neutrons; \"light nuclei\" means those with few nucleons.\n- Parton distribution function (PDF): a description of how likely a quark carrying a given fraction of a nucleon's momentum is to be found inside it.\n- EMC effect: a measured difference between PDFs in bound nucleons and free ones, first seen in the 1980s, that depends on the nucleus.\n- Mass number (A): the total count of protons and neutrons in a nucleus; \"A dependence\" means how the effect changes with this count.\n- Isospin / flavor asymmetry: the difference between proton and neutron (or up and down quark) behavior; \"flavor dependence\" means this difference.\n- Short-range correlations (SRCs): brief, close pairings of nucleons inside a nucleus.\n- Ab initio calculation: a nuclear-structure calculation built up from the basic interactions between nucleons, with few fitted assumptions.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The paper tests several simple hypotheses for the origin of the EMC effect (the suppression of quark distributions in bound nucleons relative to free ones) using ab initio calculations in light nuclei, and predicts both the mass-number dependence and the isospin (proton-neutron) dependence of each.",
+    "plain": "Inside a nucleus, the quarks that make up protons and neutrons seem to be distributed a little differently than they are in free protons and neutrons; this is called the EMC effect. The authors take several simple guesses about what causes this, compute how each would look in light nuclei using detailed nuclear structure calculations, and compare the predictions. They report that the overall size of the effect looks similar across these guesses, but the way it differs between protons and neutrons does not.",
+    "why": "The different hypotheses look almost the same in total, so the total effect alone cannot settle the question; the proton-versus-neutron difference offers a possible way to test them against future measurements. The text links this to a observed correlation between the EMC effect and short-range correlations, but it does not establish the cause of that link."
    },
    "abstract": "While the EMC effect has historically been parameterized as a function of nuclear mass or average nuclear density, modern calculations and new measurements of the A dependence in light nuclei suggest a more complicated connection to nuclear structure. The observation that the EMC effect scales with the contribution of short-range correlations in nuclei suggests that there may also be a flavor dependence to the EMC effect, which has generally been neglected. In this paper, we take a variety of simple hypotheses for the origin of the EMC effect and evaluate their impact in light nuclei using ab initio nuclear structure calculations. From this, we can predict both the A dependence of the EMC effect in light nuclei and the isospin dependence for each of these hypotheses. These provide an estimate of the range of potential flavor-dependent effects in nuclear pdfs, as well as predictions that can be tested using recent measurements of a range of light nuclei. We find that multiple models predict very similar results for the EMC effect in stable and even unstable light nuclei, making it difficult to separate these different physical pictures. However, while the overall EMC effect of these models is very similar, they make very different predictions for the flavor-asymmetry of the EMC effect, providing a way to distinguish between different underlying mechanisms, and the possibility of explaining the underlying cause of the correlation between the EMC effect and SRCs.",
    "source": "arxiv"

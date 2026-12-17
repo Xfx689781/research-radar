@@ -1,7 +1,51 @@
 {
  "slug": "math-physics",
- "updated": "2026-12-16",
+ "updated": "2026-12-17",
  "papers": [
+  {
+   "uid": "arxiv:2612.23167",
+   "title": "The complete arithmetic transition for the almost Mathieu operator",
+   "url": "https://arxiv.org/abs/2612.23167",
+   "authors": [
+    "Svetlana Jitomirskaya",
+    "Wencai Liu"
+   ],
+   "label": "arXiv:2612.23167v1",
+   "primary_category": "math-ph",
+   "date": "2026-12-17",
+   "summary": {
+    "one_liner": "The paper gives an explicit arithmetic formula for the exponent R(α,θ) at which the spectral type of the almost Mathieu operator changes, proving singular continuous spectrum below it and localization above it, and leaving only the boundary case open.",
+    "plain": "This is about a standard model of a quantum particle hopping on a one-dimensional lattice with a quasi-periodic background, the almost Mathieu operator. The paper gives a precise number-theoretic formula that predicts where the particle's behavior switches from spreading out to getting stuck. The authors prove the behavior on either side of that switching point, but not exactly at it.",
+    "why": "The result pins down a transition that had been understood only in parts, which is why it matters to specialists in spectral theory and quasi-periodic operators. The text does not say how far the arithmetic formula extends to other models, so any wider connection is unclear from this abstract alone.",
+    "background": "- Operator/spectrum: a mathematical operator whose spectrum is the set of energies a quantum system can take.\n- Almost Mathieu operator: a discrete Schrödinger operator with a cosine-type potential whose frequency α is irrational; λ sets the strength of the potential.\n- Localization: eigenstates decay exponentially, so the particle stays trapped near one place.\n- Singular continuous spectrum: a spectral type with no point eigenstates and no normal spreading, an intermediate, \"critical-like\" behavior.\n- Small divisors: quantities measuring how close α or the phase θ comes to rational numbers; they control the arithmetic exponent R.\n- Subcritical/critical/supercritical: regimes of the coupling λ relative to 1; the transition here lies in the supercritical regime.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "We give an explicit arithmetic formula for the spectral transition of the almost Mathieu operator. For every irrational frequency \\(\\alpha\\) and phase \\(\\theta\\), the formula defines an exponent \\(R(\\alpha,\\theta)\\) through a product of frequency and phase small divisors. We prove purely singular continuous spectrum for \\(0<\\ln|\\lambda|<R\\) and localization for \\(\\ln|\\lambda|>R\\). Together with the known subcritical and critical results, this determines the spectral type except at the supercritical transition boundary \\(\\ln|\\lambda|=R>0\\).",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.23221",
+   "title": "Adding edges to type-0A superstrings I: The matrix integral",
+   "url": "https://arxiv.org/abs/2612.23221",
+   "authors": [
+    "Saptaswa Ghosh",
+    "Sounak Pal"
+   ],
+   "label": "arXiv:2612.23221v1",
+   "primary_category": "hep-th",
+   "date": "2026-12-17",
+   "summary": {
+    "one_liner": "The paper builds a zero-dimensional matrix integral for two-dimensional type-0A superstring theory with matter central charge 3/2, computes its spectral curve and closed-string amplitudes via topological recursion, and checks the genus-one one-point amplitude against a worldsheet computation that fixes one normalization constant.",
+    "plain": "The paper studies a simplified toy model of string theory in two dimensions, where a theory of strings is described by a matrix integral (a kind of averaged sum over random matrices). The authors build such a matrix integral for a version of the theory with fermions, and derive its predictions for how closed strings behave. They then compare one of these predictions with a direct calculation on the string's worldsheet (the two-dimensional surface the string sweeps out), and use the match to pin down a constant that the worldsheet calculation left open.",
+    "why": "It tests a proposed link between three descriptions of the same physics: the string worldsheet, a matrix quantum mechanics, and this zero-dimensional matrix integral. Whether that proposed correspondence holds beyond the cases checked here is not something the text settles.",
+    "background": "- String theory: models in which particles are tiny vibrating strings; \"two-dimensional\" means a toy version with one space and one time direction.\n- Superstrings and fermions: strings with fermion-like partners; the \"type 0A\" label refers to a specific version of the theory.\n- Matrix integral: an integral over matrices, used as a compact generating device whose expansion encodes string amplitudes.\n- Topological recursion: a recipe that builds these amplitudes systematically from a curve, here x = cos^2 z, y = sqrt(2) tan z.\n- Genus: the number of handles of a surface; genus one means a torus, and a one-point amplitude means one closed string is involved.\n- Spin structures and GSO projection: choices of how fermions wrap around a torus, and a rule that selects which states the theory keeps.\n- Resurgence: a mathematical framework relating perturbative series to their non-perturbative corrections.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "We construct a zero-dimensional matrix integral for two-dimensional superstring theory with matter central charge $(c_{\\mathrm{m}}=\\frac{3}{2})$ on time-independent backgrounds. In terms of a covering coordinate $z$, the spectral curve takes the form $x(z)=\\cos^{2}z$ and $y(z)=\\sqrt{2}\\tan z$ at zero RR flux. We compute the spectral differentials by topological recursion and obtain the closed-string amplitudes from their residues. This construction allows us to explore a proposed resurgent triality among the closed-string worldsheet theory, its dual matrix quantum mechanics, and the zero-dimensional matrix integral. At genus one, the residues at the regular points and the hard edges give a closed expression for the one-point amplitude. We independently compute the corresponding torus one-point amplitude for a Neveu-Schwarz-Neveu-Schwarz (NS-NS) state by implementing the type 0A Gliozzi-Scherk-Olive (GSO) projection in the worldsheet spin-structure sum. We isolate the contribution of the unique odd spin structure, for which the worldsheet fermions are periodic around both cycles of the torus. Matching the worldsheet amplitude to the matrix-integral prediction fixes the combination of worldsheet normalization constants that multiplies this odd-spin contribution.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.25050",
    "title": "The Distribution of Eigenvector Overlaps for Complex Eigenvalues of Real I.I.D. Matrices",
@@ -13,12 +57,12 @@
    "primary_category": "math.PR",
    "date": "2026-12-16",
    "summary": {
-    "one_liner": "The paper computes the limiting distribution of diagonal eigenvector overlaps for bulk complex eigenvalues of real i.i.d. random matrices, showing agreement with the complex Ginibre ensemble away from the real axis and a different behaviour near it, expressed via an integral over U(4).",
-    "plain": "The paper studies large grids of random numbers, called random matrices, and how sensitive their eigenvalues (special characteristic numbers) are to small disturbances. It looks at matrices whose entries are real numbers, and at the eigenvalues that are not themselves real. The authors find that, away from the real line, the answer matches the known result for matrices with complex random entries, while near the real line it behaves differently.",
-    "why": "Eigenvector overlaps measure how non-normal a matrix is, which controls how unstable its eigenvalues are under small perturbations. The text reports a real-versus-complex difference near the real axis, but it does not spell out wider applications, so the broader significance is unclear from this summary alone.",
+    "ai": true,
     "background": "- Random matrix: a matrix whose entries are drawn from a probability distribution.\n- Eigenvalue: a number λ such that Av = λv for some nonzero vector v; the eigenvalues of a matrix are its characteristic numbers.\n- Eigenvector overlap: a measure of how much the left and right eigenvectors for the same eigenvalue align; small overlaps indicate strong non-normality and eigenvalue sensitivity.\n- i.i.d. entries: independent and identically distributed random entries.\n- Complex Ginibre ensemble: the standard model of random matrices with independent complex Gaussian entries, used as a reference.\n- Bulk eigenvalues: those in the main region of the spectrum, away from its edge.\n- U(4): the group of 4×4 unitary matrices (complex matrices preserving length); integrals over it appear in the formula.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The paper computes the limiting distribution of diagonal eigenvector overlaps for bulk complex eigenvalues of real i.i.d. random matrices, showing agreement with the complex Ginibre ensemble away from the real axis and a different behaviour near it, expressed via an integral over U(4).",
+    "plain": "The paper studies large grids of random numbers, called random matrices, and how sensitive their eigenvalues (special characteristic numbers) are to small disturbances. It looks at matrices whose entries are real numbers, and at the eigenvalues that are not themselves real. The authors find that, away from the real line, the answer matches the known result for matrices with complex random entries, while near the real line it behaves differently.",
+    "why": "Eigenvector overlaps measure how non-normal a matrix is, which controls how unstable its eigenvalues are under small perturbations. The text reports a real-versus-complex difference near the real axis, but it does not spell out wider applications, so the broader significance is unclear from this summary alone."
    },
    "abstract": "We compute the limiting distribution of the diagonal eigenvector overlaps corresponding to bulk complex eigenvalues of real random matrices with i.i.d. entries. Away from the real axis, the limit agrees with that found for the complex Ginibre ensemble. Near the real axis there is a different behaviour, which we express in terms of an integral over U(4).",
    "source": "arxiv"
@@ -35,12 +79,12 @@
    "primary_category": "math-ph",
    "date": "2026-12-16",
    "summary": {
-    "one_liner": "The paper studies the C*-algebra of global observables (observables at infinity) in quantum and classical statistical mechanics, defined representation-free as the relative commutant of the quasi-local algebra inside a quotient of the full product of local algebras, and proves structural results about its non-separability, center, primary states, and commutative subalgebra of macroscopic averages.",
-    "plain": "Physicists describing large systems of many particles often use quantities that depend only on the far edges of the system, not on any finite region. This paper builds a precise mathematical home for such \"observables at infinity,\" following a recent construction by van de Ven, and studies its structure. The author(s) show it is non-separable, identify its center for quantum spin systems as the asymptotically scalar families, and relate its commutative part to the tail sigma-algebra familiar from classical probability.",
-    "why": "Understanding which observables survive at infinity matters for phase transitions, symmetry breaking, and how thermodynamic states are classified (primary and pure states). The text itself does not discuss applications beyond these structural links, so the practical reach is best judged by specialists.",
+    "ai": true,
     "background": "- Observable: a measurable quantity, represented in quantum theory by an operator in a C*-algebra (a closed algebra of bounded operators).\n- Local algebra: observables attached to a finite region of a lattice or system; the quasi-local algebra is the closure of their union.\n- Relative commutant: elements of one algebra that commute with every element of a subalgebra.\n- Center and primary state: the center consists of observables commuting with everything; primary states are those whose GNS representation has trivial center in the appropriate sense.\n- Central sequence algebra: the analogue in operator algebras of sequences that asymptotically commute with everything.\n- Tail sigma-algebra: in probability, events that do not depend on any finite set of random variables.\n- Ultrafilter extension and GNS representation: standard tools for extending states and building Hilbert-space representations of algebras.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The paper studies the C*-algebra of global observables (observables at infinity) in quantum and classical statistical mechanics, defined representation-free as the relative commutant of the quasi-local algebra inside a quotient of the full product of local algebras, and proves structural results about its non-separability, center, primary states, and commutative subalgebra of macroscopic averages.",
+    "plain": "Physicists describing large systems of many particles often use quantities that depend only on the far edges of the system, not on any finite region. This paper builds a precise mathematical home for such \"observables at infinity,\" following a recent construction by van de Ven, and studies its structure. The author(s) show it is non-separable, identify its center for quantum spin systems as the asymptotically scalar families, and relate its commutative part to the tail sigma-algebra familiar from classical probability.",
+    "why": "Understanding which observables survive at infinity matters for phase transitions, symmetry breaking, and how thermodynamic states are classified (primary and pure states). The text itself does not discuss applications beyond these structural links, so the practical reach is best judged by specialists."
    },
    "abstract": "In a recent work by van de Ven, a canonical, representation-free construction of global observables, also called observables at infinity, was introduced for both quantum and classical statistical mechanics. The resulting C^*-algebra, of global observables, is the relative commutant of the quasi-local algebra (canonically embedded via local families) in the quotient of the full C^*-product of the local algebras by the ideal of families vanishing along the net of finite regions. It is a net-indexed analogue of the central sequence algebra. We prove that this algebra is non-separable and, for quantum spin systems, that its center consists precisely of the classes of asymptotically scalar families. We further characterize primary states on the quasi-local algebra by a clustering property of their ultrafilter extensions with respect to global observables, and show that global observables exhaust the center of every GNS representation. In addition, we show that macroscopic averages generate a commutative C^*-subalgebra of the algebra of global observables. Finally, we discuss the commutative case and relate the construction to the tail sigma-algebra familiar from classical statistical mechanics.",
    "source": "arxiv"

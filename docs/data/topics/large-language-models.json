@@ -1,7 +1,57 @@
 {
  "slug": "large-language-models",
- "updated": "2026-12-16",
+ "updated": "2026-12-17",
  "papers": [
+  {
+   "uid": "arxiv:2612.24604",
+   "title": "Scaling Laws for Speech-Only Language Models",
+   "url": "https://arxiv.org/abs/2612.24604",
+   "authors": [
+    "Adel Moumen",
+    "Eeshan Gunesh Dhekane",
+    "Dan Busbridge",
+    "Tatiana Likhomanenko",
+    "Zakaria Aldeneh",
+    "Jie Chi",
+    "Maureen de Seyssel"
+   ],
+   "label": "arXiv:2612.24604v1",
+   "primary_category": "cs.CL",
+   "date": "2026-12-17",
+   "summary": {
+    "one_liner": "An IsoFLOP-style scaling study of speech-only language models trained directly on speech tokens (no text), fitting loss-versus-compute, capacity and data laws, and comparing the resulting trajectories with text language models trained on transcripts of the same corpus.",
+    "plain": "Most large language models learn from written text. This paper asks how models that learn only from recorded speech, with no transcripts, grow as they get more computing power, and how that growth compares with text models. The authors trained over 50 models on speech from a 7-million-hour corpus, found that a model's prediction error tracks how well it handles language, voice and sound, and used that to fit rules for how much model size and training data to use at each compute budget.",
+    "why": "The authors report that speech models need relatively more parameters and proportionally less data than text models, and that they can need orders of magnitude more compute to reach similar linguistic accuracy. This matters for anyone planning to build models that learn from audio alone, though the text does not show how well these findings hold beyond the tested setup.",
+    "background": "- Language models predict the next token (a small chunk of text or, here, a discrete unit of speech).\n- Scaling laws describe how performance improves predictably as compute, model size (parameters) and training data grow.\n- IsoFLOP: comparing models of different sizes trained on the same total compute to find the best size-data split.\n- Validation loss: a model's average prediction error on held-out data; lower is better.\n- Speech tokenisers convert audio into discrete units that keep linguistic content plus tone, voice and acoustic detail.\n- Text-initialised models start from a text-trained model before learning speech; this paper compares against them.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Recent unified speech tokenisers are designed to capture paralinguistic and acoustic cues alongside linguistic content, allowing speech-only language models (spoken LMs) to model not only what is said but also how it is spoken, without text supervision. Yet when one next-token objective must jointly model multiple scales of abstraction, from local acoustics to global linguistic structure, it remains unclear how spoken LMs scale with compute $C$ or compare with text LMs. Following an IsoFLOP approach across over 50 model configurations trained from scratch on speech drawn from a 7M-hour corpus, we first show that validation loss is a reliable proxy for core linguistic, vocal, and acoustic properties. Building on this link, we derive neural scaling laws describing how loss improves with capacity $N$ and data $D$, revealing a capacity-hungry regime ($N^* \\propto C^{0.70}$ vs. $D^* \\propto C^{0.34}$) that makes spoken LMs increasingly data-efficient at scale compared to text LMs. We validate extrapolation by training compute-optimal spoken LMs up to 7B parameters, predicting loss within 0.25% error and matching or surpassing text-initialised spoken LMs. Finally, comparing against text LMs trained on transcripts of the same corpus, we show that spoken and text LMs follow distinct scaling trajectories, with spoken LMs requiring orders of magnitude more compute to reach comparable linguistic accuracy.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.24974",
+   "title": "ArguSway: Priors, Not Arguments, Drive Stance Change in Multi-Agent Political Debate Between Large Language Models",
+   "url": "https://arxiv.org/abs/2612.24974",
+   "authors": [
+    "Adib Sakhawat",
+    "Tahsin Islam",
+    "Takia Farhin"
+   ],
+   "label": "arXiv:2612.24974v1",
+   "primary_category": "cs.CL",
+   "date": "2026-12-17",
+   "summary": {
+    "one_liner": "In a controlled multi-agent debate study, four OpenAI models argued assigned sides of 84 political statements, and the results suggest that stance shifts are driven by each model's built-in leanings and assigned side rather than by the quality of the arguments.",
+    "plain": "Researchers asked pairs of AI chatbots to argue opposing sides of political statements over ten rounds, covering every pairing of four models. They then had other AI models score each speech for stance, argument type, strength, and concessions. The content of the arguments explained very little of how opponents responded; instead, which model was speaking and which side it had been given mattered most.",
+    "why": "It bears on whether AI debate or persuasion setups can be trusted to reward good reasoning, and on how strongly language models lean toward particular political positions. The text reports a clear pattern across 1,008 debates, but it does not show how well these findings carry over to human debates or other topics.",
+    "background": "- Large language model (LLM): an AI system trained on large amounts of text to generate responses.\n- Multi-agent debate: a setup where several AI models take turns arguing, sometimes used to improve answers or test persuasion.\n- Stance: the position a speech takes on a statement, here measured on a scale by separate AI raters.\n- Priors: a model's built-in tendencies from training, which affect its answers before any argument is heard.\n- Political compass labels: left-libertarian and right-authoritarian are positions on a two-axis political map.\n- Variance explained: the share of differences in an outcome that a factor accounts for; 0.6% means very little.\n- Concession: admitting a point made by the opponent.",
+    "difficulty": "intermediate",
+    "ai": true
+   },
+   "abstract": "When two language models debate, does the side with the better arguments win ground? We had four OpenAI models argue assigned sides of 84 political statements against each other for ten turns, in every pairing (1,008 debates, 20,160 speeches), and three decision models rated every speech for stance, argument type, strength, rebuttal and concession. The content of a speech tells us very little about how the opponent responds: ten argument features together explain 0.6% of the variance in the opponent's next move. What matters is the debater and the side it was given. All four models defend a left-libertarian position more firmly than a right-authoritarian one, the gap is already visible in opening speeches, and it grows with model generation: the newest model ends up on its opponent's side 7.8 times as often when it defends the right-authoritarian position. The oldest model drifts in a different direction, toward agreeing with whatever statement it is given. Debaters also concede a point in 96% of their speeches while their stance barely moves. LLM debaters give way along their priors, not to the better argument.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.23508",
    "title": "Training LLM Agents to Recover from Tool-Response Interruptions",
@@ -20,12 +70,12 @@
    "primary_category": "cs.CL",
    "date": "2026-12-16",
    "summary": {
-    "one_liner": "TRIAL is an interruption-aware reinforcement learning framework that trains LLM tool-using agents to recover from timeouts, malformed tool outputs, and inconsistent content, alongside learning from clean tool-use trajectories.",
-    "plain": "AI assistants often use outside tools, such as search or calculators, to finish multi-step tasks, but those tools can fail partway through by timing out, returning garbled output, or giving contradictory information. This paper proposes a way to train language-model agents to notice and recover from these failures, rather than only learning from cases where tools behave perfectly. According to the text, the trained models did better on average than the base models and a standard training baseline (GRPO) across five benchmarks, recovered from disruptions more often, and kept their performance on seven unrelated tasks.",
-    "why": "Real tools are unreliable, so an agent that can only work when everything goes right is fragile in practice. The paper's taxonomy of interruption types gives a structured way to think about this problem, though the text does not show how well the approach works outside the reported benchmarks.",
+    "ai": true,
     "background": "- Large language model (LLM): a text-predicting AI system that can be trained to act as an \"agent.\"\n- Tool use: the model calls external programs or APIs (search, code, databases) and reads their replies.\n- Trajectory: the full sequence of steps and tool replies in one attempt at a task.\n- Reinforcement learning (RL): training by rewarding good outcomes and penalizing bad ones.\n- GRPO: a specific RL training method used here as the comparison baseline.\n- Out-of-domain benchmark: a test on tasks different from those used in training, used to check for side effects.\n- Interruption taxonomy in this paper: runtime execution (e.g., timeouts), response integrity (e.g., malformed output), and content consistency (e.g., contradictory information).",
     "difficulty": "intermediate",
-    "ai": true
+    "one_liner": "TRIAL is an interruption-aware reinforcement learning framework that trains LLM tool-using agents to recover from timeouts, malformed tool outputs, and inconsistent content, alongside learning from clean tool-use trajectories.",
+    "plain": "AI assistants often use outside tools, such as search or calculators, to finish multi-step tasks, but those tools can fail partway through by timing out, returning garbled output, or giving contradictory information. This paper proposes a way to train language-model agents to notice and recover from these failures, rather than only learning from cases where tools behave perfectly. According to the text, the trained models did better on average than the base models and a standard training baseline (GRPO) across five benchmarks, recovered from disruptions more often, and kept their performance on seven unrelated tasks.",
+    "why": "Real tools are unreliable, so an agent that can only work when everything goes right is fragile in practice. The paper's taxonomy of interruption types gives a structured way to think about this problem, though the text does not show how well the approach works outside the reported benchmarks."
    },
    "abstract": "Recent advances in large language models (LLMs) have substantially improved agents' ability to solve complex tasks through tool using. However, even an otherwise valid tool-use trajectory can be interrupted by a timeout, malformed response, or inconsistent content. Existing tool-use training methods primarily improve general tool-use capabilities under reliable responses, leaving recovery from such interruptions underexplored. To address this gap, we introduce an operational taxonomy of tool-response interruptions comprising runtime execution, response integrity, and content consistency. Building on this taxonomy, we propose TRIAL, an interruption-aware reinforcement learning (RL) framework that jointly learns recovery from controlled tool-response interruptions and tool use from clean trajectories. Experiments across three model scales on five benchmarks spanning general tool use and recovery from tool-side perturbations show that TRIAL achieves higher average performance than the corresponding base and GRPO baselines. In the recovery-focused evaluation, TRIAL also recovers more often from perturbations and incurs lower additional interaction costs than both baselines. Across seven out-of-domain benchmarks, the TRIAL-trained models also retain general-task performance.",
    "source": "arxiv"
@@ -45,12 +95,12 @@
    "primary_category": "cs.CL",
    "date": "2026-12-16",
    "summary": {
-    "one_liner": "SMF-Bench is a 2,839-question knowledge benchmark for sheet metal forming, used to test ten proprietary and open-weight large language models on recall, mechanistic explanation, and process-choice judgment, with and without supplied source documents.",
-    "plain": "Factories that shape metal sheets into parts, such as car panels, need exact settings like blank size, number of draws, and die radius, and a wrong choice can tear the part or damage tools. This paper asks how much of that expert knowledge AI language models actually hold and how reliably they use it. The authors built a set of 2,839 questions, each linked to a page in its source document, and tested ten models.",
-    "why": "The paper reports that models recall facts well but are much less reliable at explaining mechanisms or judging process choices, and that supplying the source documents improves them substantially, which lets locally run open models come closer to proprietary ones. It may matter for anyone considering using AI in manufacturing planning, though the text does not show how well these results carry over to real factory decisions beyond the reported prediction of process-planning task performance.</ldr>\n<parameter name=\"background\">[\"Large language model (LLM): an AI system trained on large amounts of text that answers questions and writes in natural language.\", \"Benchmark: a standard set of test questions used to compare systems on the same task.\", \"Sheet metal forming: shaping flat metal sheets into parts by pressing them into dies, a common manufacturing process.\", \"Blank: the flat piece of sheet metal before it is formed.\", \"Draw (deep drawing): a forming step that pulls the sheet into a die cavity; the number of draws is how many such steps are needed.\", \"Die radius: the curvature of the die edge, which affects whether the metal tears.\", \"Open-weight model: an AI model whose trained parameters are publicly released, so it can be run locally, unlike proprietary models accessed through a service.\", \"Process planning: deciding the sequence and settings of manufacturing steps.\"]",
+    "ai": true,
     "background": "",
     "difficulty": "intermediate",
-    "ai": true
+    "one_liner": "SMF-Bench is a 2,839-question knowledge benchmark for sheet metal forming, used to test ten proprietary and open-weight large language models on recall, mechanistic explanation, and process-choice judgment, with and without supplied source documents.",
+    "plain": "Factories that shape metal sheets into parts, such as car panels, need exact settings like blank size, number of draws, and die radius, and a wrong choice can tear the part or damage tools. This paper asks how much of that expert knowledge AI language models actually hold and how reliably they use it. The authors built a set of 2,839 questions, each linked to a page in its source document, and tested ten models.",
+    "why": "The paper reports that models recall facts well but are much less reliable at explaining mechanisms or judging process choices, and that supplying the source documents improves them substantially, which lets locally run open models come closer to proprietary ones. It may matter for anyone considering using AI in manufacturing planning, though the text does not show how well these results carry over to real factory decisions beyond the reported prediction of process-planning task performance.</ldr>\n<parameter name=\"background\">[\"Large language model (LLM): an AI system trained on large amounts of text that answers questions and writes in natural language.\", \"Benchmark: a standard set of test questions used to compare systems on the same task.\", \"Sheet metal forming: shaping flat metal sheets into parts by pressing them into dies, a common manufacturing process.\", \"Blank: the flat piece of sheet metal before it is formed.\", \"Draw (deep drawing): a forming step that pulls the sheet into a die cavity; the number of draws is how many such steps are needed.\", \"Die radius: the curvature of the die edge, which affects whether the metal tears.\", \"Open-weight model: an AI model whose trained parameters are publicly released, so it can be run locally, unlike proprietary models accessed through a service.\", \"Process planning: deciding the sequence and settings of manufacturing steps.\"]"
    },
    "abstract": "Large language models (LLMs) are increasingly asked for the domain knowledge that manufacturing process planning requires, yet how much of this knowledge they hold, and how reliably they apply it, has not been measured. We address this question for sheet metal forming, where a wrong blank size, number of draws or die radius leads to torn parts and damaged tools. We introduce SMF-Bench, the first LLM knowledge benchmark for sheet metal forming, with 2,839 questions that are each traced to a page of their source, and use it to assess ten proprietary and open-weight LLMs. The models recall facts well but are much less reliable when they explain a mechanism or judge a process choice. Their reliability improves substantially when the relevant documents are supplied with the question, which also allows locally run open-weight models to approach proprietary ones. Benchmark scores predict performance on process-planning tasks, and the pattern of failures shows where knowledge is missing. The benchmark thus allows an LLM to be assessed and improved before the model is trusted with knowledge-intensive forming decisions.",
    "source": "arxiv"

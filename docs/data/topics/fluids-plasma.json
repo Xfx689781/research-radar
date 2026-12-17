@@ -1,7 +1,54 @@
 {
  "slug": "fluids-plasma",
- "updated": "2026-12-16",
+ "updated": "2026-12-17",
  "papers": [
+  {
+   "uid": "arxiv:2612.23480",
+   "title": "Alteration of nonlinear cascade topology of turbulence in shear flows: the two-dimensional case",
+   "url": "https://arxiv.org/abs/2612.23480",
+   "authors": [
+    "L. Burdiladze",
+    "G. Mamatsashvili",
+    "G. Chagelishvili",
+    "R. Chanishvili",
+    "F. Stefani"
+   ],
+   "label": "arXiv:2612.23480v1",
+   "primary_category": "physics.flu-dyn",
+   "date": "2026-12-17",
+   "summary": {
+    "one_liner": "In 2D shear-flow turbulence, the paper identifies an anisotropic transverse cascade that moves energy between wavevector orientations, and uses angular and radial integration of nonlinear transfer functions in Fourier space to compare it with the classical inverse cascade.",
+    "plain": "Turbulence is often described as energy moving from large swirls to small ones, or the reverse. This paper argues that in flows with shear (layers sliding past each other) there is an extra pathway: energy is shuffled between the directions of the flow's small-scale patterns rather than only between their sizes. The authors combine direct computer simulations of 2D shear turbulence with an analysis in the Fourier plane (a map of patterns by size and direction) to measure how strong this sideways transfer is compared with the usual inverse cascade.",
+    "why": "The text reports that the shear-induced transverse transfer dominates the inverse cascade over a broad range of wavenumbers, which would change how nonlinear processes are viewed in shear turbulence. It suggests a feedback loop between nonlinear and transient linear growth, and the authors say the method could extend to 3D shear flows; the broader significance beyond this setting is not established in the text.",
+    "background": "- Turbulence: chaotic fluid motion spread across many sizes of swirls.\n- Energy cascade: the process by which energy passes between scales; \"direct\" means toward small scales, \"inverse\" toward large scales.\n- Fourier plane: a way of describing a flow by the sizes and orientations of its wave-like patterns (wavenumber and direction).\n- Shear flow: fluid layers moving at different speeds, which tilts and stretches patterns.\n- Nonmodal (transient) growth: disturbances that temporarily grow in shear even when they would decay in the long run.\n- Direct numerical simulation: solving the fluid equations on a computer without a turbulence model.\n- 2D versus 3D: the study is limited to two-dimensional flows; extension to 3D is proposed, not shown.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Turbulent cascades are conventionally understood mainly as radial transfers of energy across scales in Fourier space. We demonstrate that in shear flows the topology of nonlinear transfers is fundamentally altered: besides the classical direct/inverse cascade, shear gives rise to a non-canonical anisotropic transverse cascade that redistributes energy over wavevector orientations. This angular transfer replenishes perturbation modes capable of transient, or nonmodal growth, thereby providing a positive feedback loop between nonlinear and linear processes in the flow. We study specific properties and quantitative characteristics of the nonlinear inverse and shear-induced transverse cascades in 2D shear flow turbulence by combining direct numerical simulations and analysis in the Fourier plane. To this end, we introduce diagnostic quantities based on angular and radial integration of nonlinear transfer functions in the Fourier plane to quantify and compare the intensities of both types of cascade. We show that the shear-induced transverse cascade dominates over the inverse cascade across a broad range of wavenumbers, while the inverse cascade is weakened by shear. Thus, the nonlinear transverse cascade emerges as the dominant nonlinear process in 2D shear turbulence. The quantitative analysis presented here can be naturally extended to turbulence in 3D shear flows.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.23297",
+   "title": "Multifractal Volterra processes: theory and application to turbulence",
+   "url": "https://arxiv.org/abs/2612.23297",
+   "authors": [
+    "Francois G. Schmitt",
+    "Yongxiang Huang"
+   ],
+   "label": "arXiv:2612.23297v1",
+   "primary_category": "physics.flu-dyn",
+   "date": "2026-12-17",
+   "summary": {
+    "one_liner": "The paper proposes a \"multifractal Volterra process\", a stochastic model built from a fractional-type kernel driven by a Wiener process and modulated by a multiplicative cascade, which reproduces multiscaling moment scaling of the form zeta(q) = qh - K(q/p) for turbulence-like velocity signals.",
+    "plain": "The authors describe a new way to generate artificial random time series that behave like turbulent flows, where the fluctuations are intermittent: calm stretches alternate with violent bursts across many scales. They build the signal as a weighted random integral whose strength is set by a cascade process meant to mimic how energy passes down through eddies. They state that the resulting signals have the scaling behaviour expected of turbulence, and show some simulations as illustration.",
+    "why": "Realistic synthetic turbulence is useful for testing models and for engineering and environmental applications, and the authors suggest it could also extend to finance. The text does not give validation against measured data or comparisons with existing generators, so its practical value is not yet established from this text alone.",
+    "background": "- Turbulence: chaotic fluid motion with energy spread across many sizes of eddies.\n- Intermittency: large fluctuations occur in short, irregular bursts rather than evenly.\n- Multifractal scaling: statistics of fluctuations change with the scale of observation in a family of related exponents, here summarized by a nonlinear moment function zeta(q).\n- Wiener process: the mathematical model of random Brownian motion.\n- Volterra-type stochastic integral: a weighted sum of random increments where past values are weighted by a kernel, a way of building memory into a random process.\n- Multiplicative cascade: a random splitting process that distributes energy across scales in steps, used to model energy flux.\n- Structure-function moments E[|Delta_l V|^q] ~ l^zeta(q): how typical size of increments over lag l scales with l.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "For many applications in the atmospheric or oceanic environments, or in engineering, the generation of stochastic simulations possessing multifractal scaling properties is needed. We propose here a new stochastic algorithm to generate an intermittent time series possessing the relevant multifractal properties: the multifractal Volterra process. This is written through a stochastic integral $V (t)=\\int_0^t K_h(t,s) (\\epsilon(s))^{1/p}dW(s)$ where $h \\in (0,1)$ is a parameter ($h=1/3$ for the Eulerian turbulent velocity field), $\\epsilon(t)$ is a process obtained through a multiplicative cascade that mimics the energy flux, $p>0$, $W(t)$ is a Wiener process and the kernel $K_h (t,s)$ is chosen so that to obtain the relevant scaling properties. We demonstrate that this process has multiscaling properties of the form $ \\mathbb{E}[ \\vert \\Delta_{\\ell} V_h\\vert^q ] \\sim \\ell^{\\zeta(q)}$ where $\\zeta(q)=qh-K(q/p)$ is the nonlinear moment function and $K(q)$ is the departure from linerarity, with $K(1)=0$. We show as illustration some simulations mimicking velocity turbulence. This approach can have applications for non-stationary simulations of multifractal fields in atmospheric and oceanic turbulence, in fluid engineering and also in finance.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.23607",
    "title": "Study on the evolution of safety factor and kink modes in tokamak sawtooth discharges under ohmic heating conditions",
@@ -20,12 +67,12 @@
    "primary_category": "physics.plasm-ph",
    "date": "2026-12-16",
    "summary": {
-    "one_liner": "Using EFIT equilibrium and GATO stability codes on HL-2A ohmic sawtooth discharges, this paper scans the axial safety factor q_0 and poloidal beta to trace how m=1/n=1 internal kink modes grow and trigger sawtooth collapses and internal disruptions.",
-    "plain": "In a fusion tokamak, the plasma periodically builds up and then suddenly collapses in a repeating pattern called a sawtooth. This paper uses computer simulations of experiments on the HL-2A device to study how an internal wobble-like instability (a \"kink mode\") develops during this cycle. The authors report that the instability appears when a key safety-related value drops below 1 and becomes unstable once a pressure-related ratio exceeds about 0.3, and that its growth can cause the internal collapse.",
-    "why": "Sawtooth collapses can affect plasma confinement and, in some cases, lead to full disruptions that stop a fusion discharge, so understanding their trigger matters for reactor operation. The paper's claim that the operating beta limit is set by the kink mode's limit when q_0 is above 1 is a specific proposal; its general applicability beyond the HL-2A ohmic cases is not shown in the text.",
+    "ai": true,
     "background": "- Tokamak: a doughnut-shaped magnetic device that confines hot plasma for fusion research.\n- Ohmic discharge: a plasma heated only by the current flowing through it, with no extra heating beams.\n- Sawtooth: a repeating cycle of slow build-up and sudden collapse in the core temperature and density.\n- Safety factor q: a measure of how much the magnetic field lines twist around the torus; q_0 is its value at the centre.\n- Kink mode / MHD instability: a large-scale distortion of the plasma column, modelled within magnetohydrodynamics (the fluid-like description of plasma).\n- Poloidal beta: a ratio comparing plasma pressure to the magnetic field strength that wraps around the plasma's cross-section.\n- EFIT and GATO: standard computer codes for reconstructing plasma equilibrium and testing its stability.\n- Disruption: a sudden loss of plasma confinement that can end the discharge.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "Using EFIT equilibrium and GATO stability codes on HL-2A ohmic sawtooth discharges, this paper scans the axial safety factor q_0 and poloidal beta to trace how m=1/n=1 internal kink modes grow and trigger sawtooth collapses and internal disruptions.",
+    "plain": "In a fusion tokamak, the plasma periodically builds up and then suddenly collapses in a repeating pattern called a sawtooth. This paper uses computer simulations of experiments on the HL-2A device to study how an internal wobble-like instability (a \"kink mode\") develops during this cycle. The authors report that the instability appears when a key safety-related value drops below 1 and becomes unstable once a pressure-related ratio exceeds about 0.3, and that its growth can cause the internal collapse.",
+    "why": "Sawtooth collapses can affect plasma confinement and, in some cases, lead to full disruptions that stop a fusion discharge, so understanding their trigger matters for reactor operation. The paper's claim that the operating beta limit is set by the kink mode's limit when q_0 is above 1 is a specific proposal; its general applicability beyond the HL-2A ohmic cases is not shown in the text."
    },
    "abstract": "Sawtooth discharge is an important discharge mode in tokamak experiments. Based on ohmic discharge experiments in the HL-2A tokamak and employing the MHD equilibrium code EFIT and stability code GATO, this study investigates the evolution of kink modes in toakamk sawtooth discharges by simulating and scanning the magnetohydrodynamic (MHD) equilibrium and stability at different axial safety factor (q_0) and poloidal beta (\\b{eta}_\"p\" ). The results indicate that during the sawtooth quiescent phase, the q_0 of circular cross-section plasma typically ranges between 0.6 and 0.8, while the q_0 of divertor plasma is slightly less than 1, and it relaxes to slightly above 1 when the sawtooth wave collapses. When q_0<1, an m=1/n=1 internal kink mode appears in the plasma. If \\b{eta}_\"p\" >0.3, the mode becomes unstable. As \\b{eta}_p increases, the instability continues to develop, and at higher \\b{eta}_\"p\" , the growth of kink instability leads to internal disruptions, triggering sawtooth collapse. Sawtooth discharges are in a dynamic process where the plasma oscillates between unstable (when q_0<1) and stable (when q_0>1) states during each sawtooth cycle. As long as the operational \\b{eta} limit is not beyond, internal disruptions caused by kink instability do not lead to major disruptions. Whether the plasma disrupts or not depends on whether the kink mode continues to develop, so the operational \\b{eta} limit is determined on the base of the kink mode \\b{eta} limit when q_0~>1. We explained the internal disruptions and sawtooth collapses from the perspective of evolution of kink modes according to experimental and simulation results.",
    "source": "arxiv"
@@ -42,12 +89,12 @@
    "primary_category": "physics.flu-dyn",
    "date": "2026-12-16",
    "summary": {
-    "one_liner": "Evaluates two explicit algebraic Reynolds stress models (nonlinear turbulence closures) within 3-D RANS finite-volume solvers on unstructured grids for transonic aeronautical flows with shocks, shock-boundary layer interaction, and separation.",
-    "plain": "This paper looks at how to better predict the swirling, chaotic motion of air flowing over aircraft wings and bodies, especially where shock waves form and where airflow detaches from surfaces. The authors tested two simplified but more advanced ways of modeling that turbulence inside a standard computer simulation. They report that the test cases, though still somewhat simplified, suggest these models could improve predictions of transonic flows with shock waves.",
-    "why": "Predicting shocks and separated flow is hard for the simulation tools that aircraft designers use, so better turbulence models could matter for design. The text frames the work as a cost-effective step toward tools industry could use, but it does not give quantitative results, so the size of any gain is unknown from this summary alone.",
+    "ai": true,
     "background": "- Reynolds-averaged Navier-Stokes (RANS) equations: the standard equations for airflow, with the chaotic turbulent part averaged out and modeled.\n- Turbulence closure model: an added set of rules that estimates the effect of turbulence, since it cannot be computed directly at practical cost.\n- Reynolds stresses: the extra momentum transfer caused by turbulent eddies.\n- Explicit algebraic Reynolds stress model (EARSM): a simpler, nonlinear version of a more detailed turbulence model that captures effects standard models miss.\n- Transonic flow and shock waves: air near the speed of sound, where abrupt pressure jumps form on wings.\n- Finite volume method on unstructured grids: a way of dividing the airspace into small cells and solving the equations in each cell.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "Evaluates two explicit algebraic Reynolds stress models (nonlinear turbulence closures) within 3-D RANS finite-volume solvers on unstructured grids for transonic aeronautical flows with shocks, shock-boundary layer interaction, and separation.",
+    "plain": "This paper looks at how to better predict the swirling, chaotic motion of air flowing over aircraft wings and bodies, especially where shock waves form and where airflow detaches from surfaces. The authors tested two simplified but more advanced ways of modeling that turbulence inside a standard computer simulation. They report that the test cases, though still somewhat simplified, suggest these models could improve predictions of transonic flows with shock waves.",
+    "why": "Predicting shocks and separated flow is hard for the simulation tools that aircraft designers use, so better turbulence models could matter for design. The text frames the work as a cost-effective step toward tools industry could use, but it does not give quantitative results, so the size of any gain is unknown from this summary alone."
    },
    "abstract": "Two explicit algebraic Reynolds stress models (EARSMs) are evaluated in the present work to simulate turbulent flows around aeronautical configurations. The paper solves the 3-D Reynolds-averaged Navier-Stokes (RANS) equations, coupled with appropriate turbulence closure models. Equations are discretized using a cell-centered, finite volume method for general unstructured grids. The main thrust of the work is to study the possible improvement in the representation of flight conditions in which there are shock waves, interaction between shock waves and boundary layers, or flows with separation. The present work is part of an effort concerned with evaluating the effects of more advanced turbulence models in the solution of such flows, at the same time that providing for a cost-effective flow simulation capability that could be used by industry. The test cases addressed in the paper, although still somewhat simplified, demonstrate that there is potential for improvement in the representation of transonic flows with shock waves with the use of the nonlinear turbulence models.",
    "source": "arxiv"

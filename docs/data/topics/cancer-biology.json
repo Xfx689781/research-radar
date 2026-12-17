@@ -1,7 +1,68 @@
 {
  "slug": "cancer-biology",
- "updated": "2026-12-16",
+ "updated": "2026-12-17",
  "papers": [
+  {
+   "uid": "biorxiv:10.64898/2026.12.14.773800",
+   "title": "Metastatic-state dependence on the NONO RNA-binding protein regulon drives metastatic angiogenesis in breast cancer",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.14.773800v1",
+   "authors": [
+    "Pinzaru, A. M.",
+    "Reinehr, A. M.",
+    "Santhanam, B.",
+    "Oikonomou, P.",
+    "Passarelli, M. C.",
+    "Liu, I.",
+    "Lovisa, A. F.",
+    "Millet, A.",
+    "Mei, W.",
+    "Karner, H.",
+    "Yambire, K. F.",
+    "Liu, X.",
+    "Goodarzi, H.",
+    "Tavazoie, S.",
+    "Tavazoie, S. F."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.12.14.773800 v1",
+   "primary_category": "cancer biology",
+   "date": "2026-12-17",
+   "summary": {
+    "one_liner": "In a breast cancer progression model, the RNA-binding protein NONO is shown to be needed more by highly metastatic cells than by poorly metastatic isogenic counterparts, where it drives IGFBP2 and VEGFA expression and supports metastatic angiogenesis and outgrowth.",
+    "plain": "Cancer that has spread to distant organs depends on a small set of cellular control proteins that the primary tumour does not need as much. This study used pooled gene-knockout screens in mice and computer analysis of patient tumour data to find one such protein, NONO, which helps highly metastatic breast cancer cells switch on genes for growth factors that build blood vessels and support spread. Blocking NONO reduced metastasis more strongly in the highly metastatic cells than in their less aggressive relatives.",
+    "why": "The idea that advanced cancer cells become dependent on specific control proteins could point to treatments that target late-stage disease while sparing earlier cells. The text does not show whether NONO is a practical drug target or whether this holds in patients, so that remains open.",
+    "background": "- RNA-binding proteins (RBPs): cell proteins that control which gene messages are processed, stabilised or translated after a gene is copied, without changing the DNA itself.\n- Metastasis: spread of cancer from the original tumour to distant organs; the most lethal phase of the disease.\n- Metastatic angiogenesis: growth of new blood vessels that let spreading cancer cells establish and grow in a new site.\n- CRISPR screens: experiments that switch off many genes at once in a pooled population to see which ones a cell needs to survive or spread; \"in vivo\" means done inside living animals.\n- Isogenic: cell lines genetically identical except for the trait under study, here their metastatic ability.\n- IGFBP2 and VEGFA: signalling proteins that influence cell growth and blood vessel formation.\n- Regulon: a group of genes controlled together by one regulator.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "During cancer progression, rare cancer subpopulations acquire extreme transcriptional states enabling successive stages of metastasis. We hypothesized that as cancer cells traverse distinct microenvironmental niches, they become selectively dependent on post-transcriptional regulators for establishing expression programs that overcome stage-specific pressures. We identified gene modules regulated by specific RNA-binding proteins (RBPs) whose presence in tumor data associated with reduced breast cancer patient survival and performed in vivo pooled CRISPR screens targeting human RBPs in a breast cancer progression model. Integrating experimental and computational findings identified NONO as an RBP on which highly metastatic cells develop a state-dependent reliance. NONO depletion suppressed metastasis more effectively in highly metastatic cells than in isogenic poorly metastatic counterparts. NONO drove IGFBP2 and VEGFA expression, enhanced metastatic angiogenesis, and promoted metastatic outgrowth of disseminated cells. Such metastasis-specific regulons create emergent vulnerabilities in advanced disease, offering therapeutic precision against the most lethal phase of cancer.",
+   "source": "biorxiv"
+  },
+  {
+   "uid": "biorxiv:10.64898/2026.12.10.772814",
+   "title": "Pan-lung cancer analysis using guided multi-omics factor analysis reveals cross-histology and within histology heterogeneity",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.10.772814v1",
+   "authors": [
+    "Amerifar, S.",
+    "Moslehi, Z.",
+    "Bogatyrova, O.",
+    "Schelhorn, S.-E.",
+    "Hong, H.",
+    "Buettner, F."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.12.10.772814 v1",
+   "primary_category": "cancer biology",
+   "date": "2026-12-17",
+   "summary": {
+    "one_liner": "A multi-omics factor analysis of 3,353 lung adenocarcinoma, squamous cell and small cell tumors, guided by gene sets, identifies molecular programs shared across histologies, including a neuroendocrine-high program linked to shorter survival and a tertiary-lymphoid-structure-like immune program linked to longer survival, with reproduction in 1,226 independent patients.",
+    "plain": "Lung cancers are traditionally sorted into types by how they look under a microscope, but tumors of the same type can differ a lot at the molecular level. The authors combined genetic and gene-activity data from thousands of patients and looked for groups of biological activity that cut across those microscope-based types. They found two patterns tied to outcome: one linked to fast-growing, immune-quiet tumors with poorer survival, and one linked to immune structures that were associated with longer survival.",
+    "why": "The work suggests that grouping lung tumors by molecular programs, not only by histology, may add useful prognostic information. The text reports that the findings held after adjusting for clinical factors, immune composition and treatment, but it does not show that these patterns should change how patients are treated.",
+    "background": "- Histology: classification of tumor type by microscopic appearance (here, adenocarcinoma, squamous cell carcinoma, small cell lung cancer).\n- Multi-omics: measuring several layers of biology at once, such as genomic mutations and gene expression (transcriptomic) profiles.\n- Factor analysis: a statistical method that finds underlying patterns (factors) shared across many measured variables; \"guided\" here means gene sets were used to steer which patterns are found.\n- Neuroendocrine: a cell type with nerve-like hormone-producing features; a high neuroendocrine program indicates such features are strongly active.\n- Immune-cold: a tumor with few immune cells present.\n- Tertiary lymphoid structure: organized clusters of immune cells that form inside or near a tumor.\n- Prognostic: informative about likely outcome, not necessarily a cause or treatment target.\n- Retrospective, real-world data: the clinical and survival data were collected from existing records rather than a prospective trial.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Histological classification guides lung cancer diagnosis and treatment but does not fully capture molecular heterogeneity within and across histologies. We analyzed genomic and transcriptomic tumor profiles alongside real-world clinical, treatment, and survival data from 3,353 patients with lung adenocarcinoma, squamous cell carcinoma, or small cell lung cancer, with independent evaluation in 1,226 additional patients. Gene-set-guided multi-omics factor analysis identified biological programs shared across histologies while resolving heterogeneity within them. A neuroendocrine-high program, marked by high proliferation and an immune-cold microenvironment, encompassed nearly all small cell tumors but extended into subsets of the other histologies, and was associated with shorter survival. Conversely, a tertiary-lymphoid-structure-like immune program was associated with longer survival across all three histologies. Both remained prognostic after adjustment for clinical characteristics, immune composition, and treatment, and both were reproduced in the independent cohort. These findings identify clinically relevant molecular programs that cross histological boundaries and support molecular stratification as a complement to histology.",
+   "source": "biorxiv"
+  },
   {
    "uid": "biorxiv:10.64898/2026.12.09.772271",
    "title": "EnviroTag identifies Kupffer cells as architects of microenvironmental immunosuppression in liver metastasis",
@@ -18,12 +79,12 @@
    "primary_category": "cancer biology",
    "date": "2026-12-16",
    "summary": {
-    "one_liner": "The paper introduces EnviroTag, a receptor-based niche-labeling method, and uses it to track how colorectal cancer cells and their liver microenvironment interact from the first hours after seeding, implicating Kupffer cells (liver-resident macrophages) and IL-1β signaling in building an immunosuppressive niche.",
-    "plain": "Cancer that spreads to the liver starts from a few cells that arrive and must survive in a new tissue. This study built a tagging tool, called EnviroTag, that can mark the surrounding tissue cells even when the cancer is only a tiny cluster. The authors report that a brief contact between cancer cells and liver immune cells called Kupffer cells, about 12 hours after arrival, appears to start a chain of changes that turns the area into one that suppresses immune attack.",
-    "why": "If the early tumor–Kupffer cell contact is truly the trigger, it points to a narrow early window where treatment might change how liver metastases respond to immune checkpoint drugs. The text reports that blocking this contact or the IL-1β response cleared otherwise resistant metastases when combined with checkpoint inhibition, but the evidence is limited to the abstract, so the size and generality of this effect are unclear.",
+    "ai": true,
     "background": "- Metastasis: cancer cells spreading from the original tumor to distant organs; the liver is a common site for colorectal cancer.\n- Microenvironment (niche): the surrounding tissue cells and signals that a tumor cell interacts with.\n- Kupffer cells: immune cells that normally live in the liver and clear debris and microbes.\n- Immunosuppression: a state where immune cells are held back, letting the tumor grow unchecked.\n- IL-1β: an inflammatory signaling molecule (cytokine) that immune cells release.\n- Immune checkpoint inhibitors: drugs that release the brakes on T cells so they can attack tumors.\n- Extravasation: the process by which cells exit blood vessels into tissue.\n- Abstract only: the text gives no methods detail, sample sizes, or quantitative results.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The paper introduces EnviroTag, a receptor-based niche-labeling method, and uses it to track how colorectal cancer cells and their liver microenvironment interact from the first hours after seeding, implicating Kupffer cells (liver-resident macrophages) and IL-1β signaling in building an immunosuppressive niche.",
+    "plain": "Cancer that spreads to the liver starts from a few cells that arrive and must survive in a new tissue. This study built a tagging tool, called EnviroTag, that can mark the surrounding tissue cells even when the cancer is only a tiny cluster. The authors report that a brief contact between cancer cells and liver immune cells called Kupffer cells, about 12 hours after arrival, appears to start a chain of changes that turns the area into one that suppresses immune attack.",
+    "why": "If the early tumor–Kupffer cell contact is truly the trigger, it points to a narrow early window where treatment might change how liver metastases respond to immune checkpoint drugs. The text reports that blocking this contact or the IL-1β response cleared otherwise resistant metastases when combined with checkpoint inhibition, but the evidence is limited to the abstract, so the size and generality of this effect are unclear."
    },
    "abstract": "Metastasis remains the main cause of cancer-related death. Dissecting the earliest steps of metastasis has been constrained by technologies incapable of capturing inherently rare and transient tumor-microenvironment interactions. To overcome this limitation, we developed EnviroTag, a highly sensitive, receptor-based niche-labeling system, enabling identification of microenvironments even at the micro-metastatic stage. Using EnviroTag, we reconstructed co-evolution of colorectal cancer (CRC) cells and their microenvironment during liver metastasis from the point of initial cell seeding. Our data revealed a transient tumor-Kupffer cell interaction 12 hours after extravasation as necessary initiation event for a cascade of cellular interactions that ultimately reprogram the microenvironment from an inflammatory to a highly immunosuppressive state. Disruption of tumor-Kupffer cell interactions at this critical timepoint or transiently blocking the resulting IL1{beta} response prevented development of immunosuppressive features and led to clearance of otherwise refractory CRC metastases upon immune checkpoint inhibition. Thus, EnviroTag revealed a Kupffer-cell-dependent checkpoint that irreversibly altered the trajectory of metastatic development and offers new opportunities to reprogram metastatic disease.",
    "source": "biorxiv"
@@ -47,12 +108,12 @@
    "primary_category": "cancer biology",
    "date": "2026-12-16",
    "summary": {
-    "one_liner": "In triple-negative breast cancer cells, depolarizing the plasma membrane potential (Vmem) with potassium-channel inhibition enhances paclitaxel's cytotoxicity, reducing viability and invasion via mitochondrial depolarization, lower ATP, reduced ribosome biogenesis, cell cycle arrest, and apoptosis.",
-    "plain": "Cells keep a small electrical voltage across their outer membrane, and this paper asks whether shifting that voltage can make breast cancer cells more vulnerable to chemotherapy. The authors report that, in triple-negative breast cancer cells, making the voltage less negative (depolarizing it) works together with the chemotherapy drug paclitaxel to kill more cells and reduce their ability to invade. They link this to energy-production problems inside the cell's mitochondria.",
-    "why": "Triple-negative breast cancer has limited targeted treatments and often recurs, so a way to make chemotherapy work better would matter if it holds up. The text is an abstract-level summary only, so it does not show how large the effect is or whether it works in animals or patients; the authors' earlier mouse work on related electrical treatments is mentioned but not detailed here.",
+    "ai": true,
     "background": "- Membrane potential (Vmem): the small electrical voltage across a cell's outer membrane, set largely by ion channels that let charged particles such as potassium flow in and out.\n- Depolarization: making that voltage less negative; here it is produced by blocking potassium channels.\n- Triple-negative breast cancer (TNBC): a breast cancer subtype lacking the estrogen, progesterone and HER2 receptors that common targeted drugs act on.\n- Paclitaxel: a standard chemotherapy drug that disrupts cell division.\n- Mitochondria: structures that produce the cell's energy currency, ATP.\n- Ribosome biogenesis, cell cycle arrest, apoptosis: building protein-making machinery, halting cell division, and programmed cell death, respectively.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "In triple-negative breast cancer cells, depolarizing the plasma membrane potential (Vmem) with potassium-channel inhibition enhances paclitaxel's cytotoxicity, reducing viability and invasion via mitochondrial depolarization, lower ATP, reduced ribosome biogenesis, cell cycle arrest, and apoptosis.",
+    "plain": "Cells keep a small electrical voltage across their outer membrane, and this paper asks whether shifting that voltage can make breast cancer cells more vulnerable to chemotherapy. The authors report that, in triple-negative breast cancer cells, making the voltage less negative (depolarizing it) works together with the chemotherapy drug paclitaxel to kill more cells and reduce their ability to invade. They link this to energy-production problems inside the cell's mitochondria.",
+    "why": "Triple-negative breast cancer has limited targeted treatments and often recurs, so a way to make chemotherapy work better would matter if it holds up. The text is an abstract-level summary only, so it does not show how large the effect is or whether it works in animals or patients; the authors' earlier mouse work on related electrical treatments is mentioned but not detailed here."
    },
    "abstract": "Bioelectric dysregulation is a relatively unexplored characteristic of cancer cells that may be leveraged to develop novel treatments. We have shown that changes in Vmem, the cellular membrane potential which is regulated by ion channels, can impact triple-negative breast cancer (TNBC) cell invasion and metastasis, and that membrane-depolarizing electroceuticals which inhibit potassium channels can reduce metastasis in mouse models. Here, we find that Vmem depolarization augments chemotherapy-induced cytotoxicity in TNBC cells, leading to decreased cell viability and invasion. We find that Vmem depolarization of TNBC cells induces mitochondrial membrane depolarization and reduction of ATP production, leading to reduced ribosome biogenesis, cell cycle arrest, and apoptosis. Overall, our results suggest that targeting Vmem may provide a novel strategy to target metabolically vulnerable chemo-resistant cells to reduce metastasis and recurrence in TNBC.",
    "source": "biorxiv"
