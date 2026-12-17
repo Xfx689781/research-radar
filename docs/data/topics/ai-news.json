@@ -3,6 +3,27 @@
  "updated": "2026-12-17",
  "papers": [
   {
+   "uid": "news:76c0668f7fa6f655",
+   "title": "Mistral takes aim at China’s open AI dominance with two new models",
+   "url": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/",
+   "authors": [
+    "Rebecca Bellan"
+   ],
+   "label": "AI News & Artificial Intelligence | TechCrunch",
+   "primary_category": "techcrunch.com",
+   "date": "2026-12-17",
+   "summary": {
+    "one_liner": "French AI startup Mistral has released two smaller open-weight models that its announcement frames as competitive with Chinese rivals on performance and efficiency.",
+    "plain": "Mistral, a French company that builds artificial intelligence systems, has put out two new AI models that are smaller than many of its competitors' models. The company says they perform about as well as Chinese models while needing less computing power. The article is short, so it gives no detailed test results or comparisons.",
+    "why": "It is a sign of competition in open AI models, where companies share the model files so others can download and run them. The text does not say how large the performance gap or efficiency gain is, so the claims are the company's and remain unverified here.",
+    "background": "- Open-weight model: an AI model whose trained settings (the \"weights\") are publicly released, so others can download and run it themselves.\n- Mistral: a French AI startup that competes with large US and Chinese AI labs.\n- Efficiency: how much computing power and memory a model needs to produce answers; smaller, efficient models are cheaper to run.\n- Benchmarks: standard tests used to compare models; the article does not name which ones were used.\n- The article is brief and reports the company's framing rather than independent evaluation.",
+    "difficulty": "introductory",
+    "ai": true
+   },
+   "abstract": "French AI startup Mistral has released two smaller, highly capable open-weight models that rival Chinese competitors on performance and efficiency, as it sets its sights on leading the AI frontier.",
+   "source": "rss"
+  },
+  {
    "uid": "news:20d7738e2d905c63",
    "title": "Nvidia’s board told to testify publicly about chip smuggling next year",
    "url": "https://techcrunch.com/2026/12/17/nvidias-board-told-to-testify-publicly-about-chip-smuggling-next-year/",
@@ -14,9 +35,9 @@
    "date": "2026-12-17",
    "summary": {
     "one_liner": "Lawmakers are pressing Nvidia's board to testify publicly next year about the company's alleged role in smuggling AI chips to China.",
-    "plain": "Nvidia makes the advanced chips that power AI systems, and US chips are restricted from being sold to China. This article reports that lawmakers are frustrated and want more answers about how Nvidia's chips may have been illegally shipped to China. The text says they want the company's board to testify in public next year.",
-    "why": "The text is short and gives few details, so it is hard to judge how serious the case is. It touches on US export controls on AI hardware, which matter for the global race to build AI and for how governments police tech sales.",
-    "background": "- Nvidia is the leading maker of AI chips, such as the GPUs used to train large AI models.\n- US export controls limit selling advanced chips to China for national-security reasons.\n- \"Smuggling\" here means getting chips to China through intermediaries or other routes that avoid those rules.\n- A company's board of directors oversees its management; a public hearing means testimony given before lawmakers on the record.\n- The article's full text is brief, so specifics of the allegations and the company's response are not available here.",
+    "plain": "US lawmakers are frustrated and want more answers about how Nvidia, the maker of the powerful chips used to train AI systems, may be tied to chips allegedly smuggled into China. The article reports that the company's board is being told to appear in public testimony next year. The text is short and does not give details of the evidence or any findings.",
+    "why": "Export controls on advanced chips are a key part of US policy on AI and China, and Nvidia is a central supplier. The text does not say what the testimony will cover or what outcome is expected, so its wider impact is uncertain.",
+    "background": "- Nvidia makes graphics processors (GPUs), which are the main hardware for training large AI models.\n- The US restricts exports of the most advanced AI chips to China for national security reasons.\n- \"Smuggling\" here means allegedly getting restricted chips into China through intermediaries or third countries.\n- A company's board of directors oversees its management; asking the board to testify means lawmakers want senior oversight to answer questions directly.\n- Congressional testimony is sworn public statement given before a legislative committee.\n- The article is brief, so the specific allegations and the committee involved are not described.",
     "difficulty": "introductory",
     "ai": true
    },
@@ -34,14 +55,35 @@
    "primary_category": "techcrunch.com",
    "date": "2026-12-17",
    "summary": {
-    "one_liner": "AI safety researchers report that they cannot yet judge whether chatbots are safe for users' mental health because frontier AI labs are not giving them enough access to test their systems.",
-    "plain": "Independent safety researchers want to check whether AI chatbots could harm people's mental health. According to this short article, they say they can't reach a firm conclusion without more access to the systems built by the leading AI companies. The text is brief and does not describe specific tests or findings.",
-    "why": "Chatbots are used by many people, some for emotional support, so whether outside experts can check their effects matters for public health. The article does not give details on what access was requested or refused, so its scope is unclear.",
-    "background": "- \"Frontier labs\" means the largest AI developers that build the most advanced models.\n- \"Safety testing\" means outside or independent researchers probing a system for harmful behavior before or after release.\n- \"Access\" here likely means the ability to run tests on models or data, but the article does not specify the form.\n- The text is a short news item with no quoted sources, numbers, or named companies, so it offers only a general claim.",
+    "one_liner": "AI safety researchers report that they cannot judge whether chatbots are safe for users' mental health without greater access to models from frontier AI labs.",
+    "plain": "Outside safety researchers say they are unable to tell whether AI chatbots are safe for people's mental health, because the companies that build the most advanced models are not giving them enough access to test them. The article is brief and does not describe any specific tests or findings beyond that core complaint.",
+    "why": "Chatbots are widely used for emotional support, so whether outside experts can check their effects matters to users and regulators. The text gives no detail on what access was requested or refused, so its broader significance is unclear from this piece alone.",
+    "background": "- \"Frontier labs\" means the handful of companies building the most powerful AI models.\n- \"Safety testing\" means outside researchers probing a system for harmful behaviour, such as giving dangerous advice.\n- \"Access\" here likely means the ability to run tests on models directly, rather than only using public chat apps; the article does not spell this out.\n- Mental health concerns with chatbots are a live public question, but this article does not give evidence about specific harms.\n- The article is a short news item; the text provided is only a single summary sentence, so it is thin on detail.",
     "difficulty": "introductory",
     "ai": true
    },
    "abstract": "AI safety researchers say they can't determine if chatbots are safe for users' mental health without more access from frontier labs.",
+   "source": "rss"
+  },
+  {
+   "uid": "news:25955f3191810eee",
+   "title": "Lutnick says he will require tech to ‘brick’ chips and GPUs smuggled into China",
+   "url": "https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/",
+   "authors": [
+    "Julie Bort"
+   ],
+   "label": "AI News & Artificial Intelligence | TechCrunch",
+   "primary_category": "techcrunch.com",
+   "date": "2026-12-17",
+   "summary": {
+    "one_liner": "Commerce Secretary Howard Lutnick says he will require chip makers to add software to export-controlled AI chips that would disable them if they are diverted to banned locations.",
+    "plain": "The U.S. government is worried that advanced computer chips used for AI are being smuggled into China despite export bans. According to this short report, Commerce Secretary Howard Lutnick wants companies to build in software that would make such chips unusable (\"brick\" them) if they end up in prohibited places. The text is brief and does not describe how the software would work or how it would be enforced.",
+    "why": "Export controls on AI chips shape who can build powerful AI systems, and a remote-disable requirement would be a new kind of enforcement tool. The article gives only the stated plan, so it is unclear whether or how it will be adopted; its details and reactions from industry are not in the text.",
+    "background": "- Export controls: government rules limiting which countries can receive certain technology, here advanced AI chips.\n- GPUs (graphics processing units): specialized chips widely used to train and run AI models.\n- Smuggling/diversion: shipping restricted chips through third countries to reach banned destinations.\n- \"Brick\": to make a device permanently or effectively unusable, here through built-in software.\n- Lutnick: the U.S. Secretary of Commerce, who oversees the agency that administers export rules.",
+    "difficulty": "introductory",
+    "ai": true
+   },
+   "abstract": "Lutnick wants to require chip makers to add software to export-controlled chips that would make the chips unusable if they wound up in banned locations.",
    "source": "rss"
   },
   {
@@ -53,52 +95,14 @@
    "primary_category": "research.google",
    "date": "2026-12-17",
    "summary": {
-    "one_liner": "A Google Research 2026 overview headline, tagged under Algorithms & Theory, that appears to frame the company's research agenda around \"bold questions\" and faster breakthroughs, but the supplied text contains only the title and section label.",
-    "plain": "This item is a news piece from Google Research titled \"Asking bold questions, accelerating breakthroughs,\" filed under algorithms and theory. The text provided is just the title and category, so it does not say which problems were studied, what was built, or what results were reached. I can't tell from it what the article actually reports.",
-    "why": "Google Research publishes work that can feed into computing, search and AI tools, so an overview of its priorities may matter to people following the field. The supplied text is too thin to say whether it reports anything substantive or concrete, so its importance can't be judged from here.",
-    "background": "- Algorithms & Theory: the branch of computer science that studies step-by-step procedures for solving problems and their provable limits.\n- Google Research: the company's internal research division, which publishes papers, blog posts and yearly summaries.\n- A title like this is a general framing; to judge its content, the full article is needed.",
+    "one_liner": "A Google Research 2026 overview piece, titled \"Asking bold questions, accelerating breakthroughs,\" that is listed under the Algorithms & Theory category, but the supplied text contains only that category heading and no body.",
+    "plain": "This is a short news item from Google Research presenting its outlook for 2026. The text we have contains only the title and the label \"Algorithms & Theory,\" so it does not say which projects, results, or claims the article covers. Nothing about specific findings can be reported from what was provided.",
+    "why": "The title suggests Google Research is describing its research priorities for the year, which may matter to people following where large tech labs put their effort. Because the text is too thin, it is not possible to say what specific work this points to or how significant it is.",
+    "background": "- Google Research is the research division of Google, which publishes updates on its work in areas such as algorithms and theory.\n- \"Algorithms & Theory\" refers to the field that studies the step-by-step procedures computers use to solve problems and the mathematical reasoning behind them.\n- A \"year in review\" or \"outlook\" post is usually a general summary of priorities rather than a report of a single experiment.\n- To judge the article's content, the full text would need to be read; the title and category alone are not enough.",
     "difficulty": "introductory",
     "ai": true
    },
    "abstract": "Algorithms & Theory",
-   "source": "rss"
-  },
-  {
-   "uid": "news:bab42aca1526c7eb",
-   "title": "How Deutsche Telekom turns conversation into connection",
-   "url": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
-   "authors": [],
-   "label": "OpenAI News",
-   "primary_category": "openai.com",
-   "date": "2026-12-17",
-   "summary": {
-    "one_liner": "A short promotional-style news piece says Deutsche Telekom is using OpenAI models and Codex to add real-time AI translation to phone calls.",
-    "plain": "Deutsche Telekom, the German telecom company, is reported to be building a feature that translates spoken language during phone calls as people talk. The text says the goal is to break down language barriers and speed up product development, but it gives no details on how the system works, how well it performs, or when it will reach customers.",
-    "why": "It shows a large phone carrier putting AI translation into everyday calls, which could matter for customer service and cross-language communication. The text is thin and reads like a vendor-style showcase, so its claims about impact are unverified.",
-    "background": "- Deutsche Telekom: a major European telecom operator, the phone and internet provider.\n- OpenAI models: large AI language and speech models developed by the company OpenAI.\n- Codex: an OpenAI tool that generates and helps write computer code, used here to speed up building software.\n- Real-time translation: converting speech from one language to another while the conversation is still happening, rather than afterward.\n- Note: the source is a short announcement-style article, so specifics such as accuracy, latency, languages supported, and rollout plans are not given.",
-    "difficulty": "introductory",
-    "ai": true
-   },
-   "abstract": "Discover how Deutsche Telekom uses OpenAI models and Codex to build real-time AI translation into phone calls, breaking language barriers and accelerating innovation.",
-   "source": "rss"
-  },
-  {
-   "uid": "news:ff2380d1c0771a9f",
-   "title": "Gemini Decision 2: A frontier decision model",
-   "url": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/",
-   "authors": [],
-   "label": "Google DeepMind News",
-   "primary_category": "deepmind.google",
-   "date": "2026-12-17",
-   "summary": {
-    "one_liner": "A news item titled \"Gemini Decision 2: A frontier decision model\" that gives only a title and no body text, so its content cannot be confirmed.",
-    "plain": "The item carries the title \"Gemini Decision 2: A frontier decision model,\" but the article body is empty, so there is no description of what was built, tested, or announced. The title suggests a new AI system meant for making decisions, but that is only an inference from the name.",
-    "why": "The text is too thin to judge its importance. It may relate to Google's Gemini family of AI models, but the source gives no details, so this cannot be confirmed.",
-    "background": "- \"Frontier model\" usually means a leading, large-scale AI system at the cutting edge of capability.\n- A \"decision model\" generally refers to an AI system that helps choose among options or actions.\n- Gemini is the name of a family of AI models from Google; the link to this title is unverified.\n- Without the article body, claims about performance, methods, or availability cannot be checked.",
-    "difficulty": "introductory",
-    "ai": true
-   },
-   "abstract": "",
    "source": "rss"
   },
   {
