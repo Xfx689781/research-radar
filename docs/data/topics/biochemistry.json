@@ -3,6 +3,29 @@
  "updated": "2026-12-17",
  "papers": [
   {
+   "uid": "biorxiv:10.64898/2026.12.17.774724",
+   "title": "Encoding collective computational functions in protein sequences",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.17.774724v1",
+   "authors": [
+    "Korenkov, E. S.",
+    "Pavlov, A. A.",
+    "Nikitin, M. P."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.12.17.774724 v1",
+   "primary_category": "biochemistry",
+   "date": "2026-12-17",
+   "summary": {
+    "one_liner": "In silico study showing that molecular commutation can encode programmable nonlinear computations (Boolean logic and continuous decision boundaries) into amino acid sequences of short interacting coiled-coil peptides.",
+    "plain": "This paper asks whether the sequence of amino acids in proteins can be chosen so that a network of interacting proteins performs a specific computation, such as a logic operation or sorting input concentrations into regions. The work is computer simulation only, using short coiled-coil peptides as a test case. The authors report that small networks of up to eight peptides could implement all 16 two-input logic functions, including XOR and XNOR, and could approximate chosen decision boundaries, including a three-region banana-shaped dataset at 83.9% test accuracy.",
+    "why": "It suggests that protein sequences might carry collective information-processing functions, not just individual molecular properties, which could matter for synthetic biology and molecular computing. Whether these ideas translate to real peptides is untested in the text, so the practical reach is uncertain.",
+    "background": "- Amino acids are the building blocks of proteins; a sequence determines how a protein folds and binds partners.\n- Coiled coils are paired helical protein segments that bind each other in predictable ways.\n- Molecular commutation (prior work cited) is a mechanism where reversible, all-to-all molecular binding among many species can perform complex computations; it was shown experimentally with DNA and RNA.\n- Boolean functions take two on/off inputs and return an on/off output; XOR is \"one or the other but not both,\" which a single simple threshold cannot produce.\n- A decision boundary is the dividing line in input-concentration space between regions where the network gives different outputs.\n- In silico means carried out by computer simulation rather than in a lab.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Amino acid sequences encode the molecular properties of individual proteins, while many biological functions, including information processing, emerge collectively from protein interaction networks. The discovery of molecular commutation1-3 revealed a general mechanism by which complex computations can emerge from reversible all-to-all molecular interactions, as demonstrated experimentally using DNA and RNA. Although this mechanism is not restricted to nucleic acids, whether and how prescribed computational functions of protein networks can be encoded in specific amino acid sequences has remained unclear. Here, we show in silico that molecular commutation enables complex, programmable nonlinear computations to be encoded in the amino acid sequences of interacting proteins. Using short coiled-coil peptides as a model system, we demonstrate that even such structurally simple proteins can implement the entire repertoire of 16 two-input Boolean functions, including the linearly inseparable XOR and XNOR functions, while retaining the same input and output peptide sequences. Moving beyond Boolean logic to the continuously varying signals characteristic of biological systems, we find peptide networks that can respond selectively to combinations of input concentrations, with nonlinear decision boundaries that closely match nearly any prescribed geometry (e.g., circular and parabolic). We further extend this approach to a considerably more intricate geometry of two nested decision boundaries separating three regions, achieving 83.9% test accuracy on the Banana benchmark dataset, close to the 85.7% reached by the target decision geometry itself. Remarkably, each of these networks comprises no more than eight peptides of 24-35 residues. These findings suggest that protein sequences may encode not only the molecular properties of individual proteins but also complex information-processing functions that emerge collectively from their interactions.",
+   "source": "biorxiv"
+  },
+  {
    "uid": "biorxiv:10.64898/2026.12.13.773665",
    "title": "Talin isoforms confer specificity in integrin-β subunit recognition and cellular function",
    "url": "https://www.biorxiv.org/content/10.64898/2026.12.13.773665v1",
@@ -14,45 +37,14 @@
    "primary_category": "biochemistry",
    "date": "2026-12-17",
    "summary": {
-    "one_liner": "Crystal-structure and biochemical study showing how talin-2's head domain recognizes integrin β2, β3 and β7 tails in two distinct binding modes, with an isoform-specific serine (S392) conferring selectivity that matters for NK-cell killing.",
-    "plain": "Cells switch their surface \"sticky\" proteins, integrins, on and off, and a protein called talin is a key switch that grabs their inner tails. This paper looks at how different versions of talin (isoforms) pick out different integrin subunits. The authors solved structures of talin-2's head bound to three integrin tails and found that a single position in talin-2, serine 392, helps bind β2 and β7 and, in tests on natural killer (immune) cells, contributes to β2-dependent killing.",
-    "why": "It offers a structural explanation for why closely related talin versions treat integrins differently, which could matter for immune and adhesion biology. The text reports only a limited set of structures and assays, so how far the findings generalize to other isoforms or cell types is not established here.",
-    "background": "- Integrins are cell-surface receptors (made of α and β subunits) that let cells stick to surroundings and to each other.\n- Talin is a large cytoplasmic protein that binds the inner tail of the integrin β subunit to switch integrins into an active state.\n- Talin has isoforms (talin-1 and talin-2 here), which are related versions encoded by different genes.\n- The talin head domain (T2HD) is the part that binds integrin tails; \"crystal structure\" means a near-atomic 3D map of how two molecules fit together.\n- Juxtamembrane and NPxY are sequence regions of the integrin tail that talin contacts.\n- NK (natural killer) cells are immune cells that kill infected or abnormal cells; the assay measures that killing.",
+    "one_liner": "Crystal-structure and biochemical study showing how talin-2's head domain recognizes the cytoplasmic tails of integrin β2, β3 and β7 in two distinct modes, with an isoform-specific serine (S392) shaping β2/β7 binding and contributing to NK-cell killing.",
+    "plain": "Cells stick to each other and to surfaces using proteins called integrins, which must be switched \"on\" by a partner protein called talin. There are several talin versions (isoforms), and this paper asks how each one picks out the right integrin. The authors determined structures of talin-2's head bound to three integrin tails and found that one residue unique to talin-2 helps grip two of them; in immune cells, that residue contributed to the cells' ability to kill target cells.",
+    "why": "Explains at the atomic level why closely related talin proteins do different jobs, which could matter for understanding immune cell function and integrin-related disease. The text does not establish clinical implications, so the wider relevance remains unclear.",
+    "background": "- Integrins: cell-surface receptors made of α and β subunits; their β tails inside the cell control whether they bind outside molecules.\n- Talin: a large cell-internal protein whose \"head\" domain binds integrin β tails and switches integrins to an active state.\n- Isoforms: versions of the same protein made from related genes, here talin-1 and talin-2.\n- Crystal structure: a 3D atomic map of a protein complex, obtained from X-ray diffraction.\n- NK cells: immune cells that kill infected or abnormal cells; cytotoxicity assays measure this killing.\n- NPxY and juxtamembrane regions: short sequence motifs in the integrin tail that talin contacts.",
     "difficulty": "research-level",
     "ai": true
    },
    "abstract": "Talin binding to integrin {beta} cytoplasmic tails is central to integrin activation, but the structural basis for selective recognition by talin isoforms remains unclear. Here, we report the first structure of an intact talin head bound to a complete integrin talin-binding segment containing both the juxtamembrane and NPxY regions. Structures of the talin-2 head domain (T2HD) bound to {beta}2, {beta}3, and {beta}7 reveal two distinct recognition modes. {beta}2 and {beta}7 share a Mode B conformation with closely positioned F2 and F3 domains, whereas {beta}3 adopts a distinct Mode A conformation. {beta}2 and {beta}7 form a conserved interaction with talin-2 S392, an isoform-specific residue at the integrin-binding interface. Biochemical analyses reveal distinct integrin-binding preferences of talin isoforms. NK-cell cytotoxicity assays demonstrate that talin-2 S392 contributes to {beta}2-dependent immune-cell function. Together, these findings establish a structural basis for talin isoform-specific integrin recognition and its functional significance. Integrin activation is essential for cell adhesion, migration, and immune function, yet how distinct talin isoforms selectively recognize integrin {beta} subunits remains poorly understood.",
-   "source": "biorxiv"
-  },
-  {
-   "uid": "biorxiv:10.64898/2026.12.11.773416",
-   "title": "A suite of genetically encoded bidirectional manipulators of S-adenosylmethionine",
-   "url": "https://www.biorxiv.org/content/10.64898/2026.12.11.773416v1",
-   "authors": [
-    "Dean, T. S.",
-    "Bi, S.",
-    "Wang, S.",
-    "Jhawar, A.",
-    "Cohen, K. A.",
-    "Chen, M.",
-    "Kapelczak, E. D.",
-    "Sun, M. J.",
-    "Andrikopoulous, A.",
-    "Schmitt, D. L.",
-    "TeSlaa, T."
-   ],
-   "label": "bioRxiv doi:10.64898/2026.12.11.773416 v1",
-   "primary_category": "biochemistry",
-   "date": "2026-12-17",
-   "summary": {
-    "one_liner": "The paper reports two engineered genetic tools, SAMulator (raises intracellular S-adenosylmethionine) and SAMeater (lowers it), and characterizes their effects on methionine cycle flux, global methylation, and RNA abundance in mammalian cells.",
-    "plain": "Cells use a small molecule called SAM as the main supplier of chemical \"methyl tags\" that switch genes and other molecules on or off. Researchers wanted a way to turn the amount of SAM up or down inside cells on purpose, rather than relying on blunt changes to diet or drugs. They built two genetically encoded tools, one that boosts SAM levels (SAMulator) and one that reduces them (SAMeater), and report how they behave in mammalian cells.",
-    "why": "Changes in SAM have been linked to stem cell identity, lifespan, and liver health, so a precise way to control SAM could help test those links directly. The text reports only limited effects on global methylation, but reports SAM-level-dependent shifts in RNA abundance; how far these findings extend to whole organisms or disease is not shown in the text.",
-    "background": "- SAM (S-adenosylmethionine) is the cell's universal methyl donor, made in the methionine cycle.\n- Methylation adds small methyl groups to DNA, RNA, and proteins, affecting gene expression and other processes.\n- \"Genetically encoded\" tools are built from genes the cell itself can express, so they can be switched on in living cells.\n- \"Flux\" means the rate at which material moves through a metabolic pathway, not just its amount.\n- The reported changes are fold-differences relative to control cells (e.g., more than 50-fold increase for one SAMulator, more than 10-fold decrease for one SAMeater), as stated in the abstract.\n- The text is an abstract only; methods and detailed data are not included here.",
-    "difficulty": "research-level",
-    "ai": true
-   },
-   "abstract": "S-adenosylmethionine (SAM), is the universal methyl donor across all domains of life. SAM, synthesized in the methionine cycle, methylates a wide range of biomolecules to regulate diverse cellular processes, including gene expression, redox homeostasis, and cell fate decisions. Alterations in the levels of SAM have been linked to changes in stem cell pluripotency, organismal lifespan, and liver health. Despite the known role of SAM in metabolism, few tools exist that can mechanistically dissect the role of SAM in influencing cell function. To address this knowledge gap, we report the development of two novel genetically encoded tools, SAMulator and SAMeater, that enable precise bidirectional manipulation of SAM levels. We identified two SAMulators that increase intracellular SAM levels by more than 50-fold and 20-fold relative to control, and two SAMeaters that decrease intracellular SAM levels by more than 10-fold and by approximately half relative to control. In mammalian cells, we find that SAM manipulation precisely influences methionine cycle flux. We find limited impact on global readouts of methylation, but instead find SAM concentration-dependent changes in RNA abundance. Together, these findings establish SAMulator and SAMeater as effective tools for precise, intracellular SAM manipulation, enabling direct mechanistic investigation of how SAM levels influence cell function.",
    "source": "biorxiv"
   },
   {
