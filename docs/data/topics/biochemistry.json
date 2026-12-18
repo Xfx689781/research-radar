@@ -3,6 +3,30 @@
  "updated": "2026-12-18",
  "papers": [
   {
+   "uid": "biorxiv:10.64898/2026.12.18.775095",
+   "title": "Expression, purification, and structural characterization of Chelonia mydas G6PC3",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.18.775095v1",
+   "authors": [
+    "hu, h.",
+    "Guo, X.",
+    "Zhang, G.",
+    "Zhang, W."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.12.18.775095 v1",
+   "primary_category": "biochemistry",
+   "date": "2026-12-18",
+   "summary": {
+    "one_liner": "A methods report on expressing, purifying and doing early cryo-EM screening of the green sea turtle ortholog of the ER membrane enzyme G6PC3, including particle dimers and an ALFA-tag nanobody test.",
+    "plain": "This paper is about preparing a protein from the green sea turtle, a version of a human enzyme linked to a blood disorder, so that its three-dimensional shape can be studied. The authors tested several versions from different species and picked the turtle one because it made enough protein and behaved well in a purification step. They then produced, purified, and looked at it with an electron microscope, seeing particles that pair up as dimers.",
+    "why": "Loss of this enzyme in people causes severe congenital neutropenia, a condition with too few neutrophils (infection-fighting white blood cells), so a usable structure could help explain how it works. The text reports only a workflow and early 2D images, not a full structure, so its wider significance is still uncertain.",
+    "background": "- G6PC3 is a membrane enzyme in the endoplasmic reticulum, an internal compartment of the cell.\n- It removes a sugar-like metabolite (1,5-anhydroglucitol-6-phosphate) that can block glycolysis, the cell's sugar-burning pathway, when it builds up.\n- Loss-of-function mutations in the human gene cause severe congenital neutropenia type 4.\n- An ortholog is the same gene in a different species; scientists screen orthologs to find one that is easier to make in the lab.\n- Cryo-EM (cryogenic electron microscopy) freezes molecules and images them to reveal their shape; 2D classification groups the particle images into view types.\n- Membrane proteins must be extracted with detergent-like agents to be purified; an ALFA tag is a small added sequence used to help identify or bind the protein, here via a nanobody (a small antibody fragment).",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Glucose-6-phosphatase catalytic subunit 3 (G6PC3), also known as G6Pase-{beta}, is an endoplasmic reticulum (ER) membrane phosphatase that plays a crucial role in neutrophil function and survival. Together with the glucose-6-phosphate transporter (G6PT), G6PC3 removes 1,5-anhydroglucitol-6-phosphate, a metabolite that inhibits hexokinases and impairs glycolysis when it builds up. Loss-of-function variants in the human G6PC3 gene cause severe congenital neutropenia type 4. Structural studies of G6PC3 require the production of purified, homogeneous protein suitable for cryo-electron microscopy (cryo-EM). Here, we screened G6PC3 orthologs by transient transfection and identified the green sea turtle (Chelonia mydas) G6PC3 ortholog (ChmG6PC3) as a promising candidate based on its expression level and size-exclusion chromatography (SEC) profile. We then expressed ChmG6PC3 in HEK293S GnTI- cells using the pEG-BacMam system and purified it in lauryl maltose neopentyl glycol and cholesteryl hemisuccinate. SEC analysis and cryo-EM two-dimensional (2D) classification revealed particles assembled in dimers. To provide an additional feature for particle analysis, we fused an ALFA tag to the C terminus of ChmG6PC3. Cryo-EM 2D classification of the tagged protein in the presence of an anti-ALFA nanobody showed features consistent with nanobody binding. This workflow provides a starting point for further optimization and structural characterization of G6PC3 by cryo-EM.",
+   "source": "biorxiv"
+  },
+  {
    "uid": "biorxiv:10.64898/2026.12.16.774679",
    "title": "Structure and reconstitution of MARCH5 define a RING-CTE interface required for membrane protein ubiquitylation",
    "url": "https://www.biorxiv.org/content/10.64898/2026.12.16.774679v1",
@@ -21,41 +45,14 @@
    "primary_category": "biochemistry",
    "date": "2026-12-18",
    "summary": {
-    "one_liner": "Cryo-EM and crystal structures of full-length human MARCH5 show a homodimer in which the C-terminal extension of one copy docks onto the RING domain of the other, and mutations at that interface impair ubiquitylation of the membrane protein Fis1 in a reconstituted system.",
-    "plain": "Cells use small tags called ubiquitin to mark damaged or unneeded membrane proteins for disposal, and a family of enzymes called MARCH ligases does much of this tagging. This paper looks at MARCH5, the family member that sits on mitochondria, the cell's energy-producing compartments. The authors determined its three-dimensional shape at near-atomic detail and found that two copies pair up, with one copy's tail fitting onto the other's active \"RING\" region.",
-    "why": "Disrupting this pairing weakened the enzyme's ability to tag Fis1, a membrane protein it normally acts on, so the interface looks functionally important. The authors also suggest that a similar arrangement may exist in yeast and other MARCH enzymes, and that the structure could guide the design of MARCH5 inhibitors; MARCH5 is linked to cancer in the text, but the paper does not test inhibitors, so the practical payoff remains unproven.",
-    "background": "- Ubiquitylation: attaching the small protein ubiquitin to another protein as a tag, often signaling its breakdown.\n- E3 ubiquitin ligase: the enzyme that picks the target and helps attach the tag; MARCH proteins are one such family.\n- RING domain: a compact structural module in many E3 ligases that carries out the tagging step.\n- Membrane protein: a protein embedded in a cell membrane; Fis1 is one such protein on mitochondria.\n- Homodimer: two identical copies of a protein bound together.\n- Cryo-EM and crystal structures: methods for determining a molecule's 3D atomic arrangement; 4.1 Å and 2.4 Å refer to resolution, where smaller numbers mean finer detail.\n- Knockout cells and complementation: cells with the gene removed, then restored with a version of the gene to test which features matter.",
+    "one_liner": "Cryo-EM and crystal structures of full-length human MARCH5 reveal a homodimer whose C-terminal extension docks onto the partner's RING domain, and mutagenesis and reconstitution assays link this RING-CTE interface to dimer integrity and ubiquitylation of the membrane protein Fis1.",
+    "plain": "Cells use small tags called ubiquitin to mark damaged or unneeded proteins for removal, and enzymes called E3 ligases decide which proteins get tagged. This paper studies MARCH5, an E3 ligase anchored in the membrane of mitochondria, the cell's energy-producing compartments. The authors determined its three-dimensional shape at moderate-to-high resolution and found that two copies pair up, with one part of each copy fitting onto the active region of the other.",
+    "why": "MARCH5 affects mitochondrial shape and cell death and has been flagged as a possible cancer vulnerability, so a structural map of how it works may help in designing inhibitors. The text also suggests a similar arrangement may exist in the yeast relative Doa10 and in the related MARCH family, but this is a suggestion from one yeast ortholog rather than a broad demonstration.",
+    "background": "- E3 ubiquitin ligase: an enzyme that attaches ubiquitin tags to target proteins, marking them for disposal or signaling.\n- MARCH family: membrane-anchored E3 ligases that help control quality of membrane proteins in various cell compartments.\n- RING domain: a compact structural module in many E3 ligases that carries out the tagging chemistry.\n- C-terminal extension (CTE): the tail end of the protein chain, here shown to contact the partner copy.\n- Homodimer: two identical protein copies bound together.\n- Cryo-EM and crystal structures: imaging and X-ray methods for determining 3D protein shapes at atomic or near-atomic detail.\n- Fis1: a mitochondrial membrane protein used here as a full-length substrate.\n- Reconstitution: rebuilding the process from purified parts in a test tube to see what each part is needed for.\n- Knockout and complementation: deleting a gene in cells, then restoring a version of it to test which features matter.",
     "difficulty": "research-level",
     "ai": true
    },
    "abstract": "The MARCH family of membrane-anchored RING-CH E3 ubiquitin ligases play key roles in membrane protein quality control across cellular compartments, yet structural information on metazoan family members has been limited. MARCH5, the only mitochondrial member of the family, regulates mitochondrial dynamics and apoptosis and has emerged as a cancer vulnerability. How MARCH5 is organized and regulated has remained unclear. Here, we report a 4.1 angstrom cryo-EM structure of full-length human MARCH5 that reveals a homodimer in which the C-terminal extension (CTE) of one protomer docks onto the RING domain of the other, and a 2.4 angstrom crystal structure that resolves this RING-CTE interface in detail. Using a reconstituted system that exhibits physiological substrate selectivity, we show that disrupting the RING-CTE interface compromises dimer integrity and impairs ubiquitylation of Fis1, a full-length membrane protein substrate. A similar requirement for the CTE in yeast Doa10, the ortholog of MARCH6, suggests that this interface may be shared across MARCH ligases. Structure-guided mutagenesis further implicates a conserved amphipathic helix and auto-ubiquitylation in MARCH5 function, and complementation of MARCH5 knockout cells largely corroborates these findings. Together, our results identify the RING-CTE interface as important for supporting MARCH5 dimer integrity and ligase activity and provide a structural basis for developing MARCH5 inhibitors.",
-   "source": "biorxiv"
-  },
-  {
-   "uid": "biorxiv:10.64898/2026.12.11.773234",
-   "title": "Characterization of a glycoside hydrolase that cleaves the rareGalNAcβ1->2(4,6-O-pyruvyl)Gal motif within a bacterial exopolysaccharide",
-   "url": "https://www.biorxiv.org/content/10.64898/2026.12.11.773234v1",
-   "authors": [
-    "Kietzmann, V. D.",
-    "Mrozek, P.",
-    "Boehlich, G. J.",
-    "Hallgren, H. K.",
-    "Rohr, A. K.",
-    "Westereng, B.",
-    "Vaaje-Kolstad, G."
-   ],
-   "label": "bioRxiv doi:10.64898/2026.12.11.773234 v1",
-   "primary_category": "biochemistry",
-   "date": "2026-12-18",
-   "summary": {
-    "one_liner": "Two GH123 glycoside hydrolases from the bacterium Luteolibacter sp. VK1 are characterized, with one (Lvk1GH123B) shown to cleave a GalNAcβ1→2(4,6-O-pyruvyl)Gal linkage in a bacterial exopolysaccharide and mutagenesis pointing to Asp589 and Glu590 as catalytic residues.",
-    "plain": "Bacteria make long sugar chains, called exopolysaccharides, that coat them and help them live in groups. This paper studies two enzymes from a soil-and-water bacterium that cut up one such chain produced by a lactic acid bacterium. The authors found that one enzyme, Lvk1GH123B, chops the long chain into shorter pieces by breaking a specific sugar link that had not been reported as a target before.",
-    "why": "It adds a previously unreported bond-cutting activity to the GH123 enzyme family, which is useful for understanding how bacteria break down complex sugars. The text does not say what practical uses this might have, so any wider application remains unclear.",
-    "background": "- Exopolysaccharides (EPS): long sugar polymers that bacteria release outside their cells.\n- Glycoside hydrolases (GH): enzymes that cut sugar chains at specific bonds; grouped into families such as GH123.\n- Endo-type cleavage: cutting inside the chain rather than nibbling off ends.\n- GalNAc and Gal: two sugar building blocks (N-acetylgalactosamine and galactose); a pyruvyl group is a small chemical attachment on the galactose.\n- Catalytic residues: specific amino acids (here an aspartate and a glutamate) that take part directly in the bond-cutting reaction.\n- Substrate-assisted mechanism: the sugar substrate itself helps the reaction proceed.\n- Methods named: size-exclusion chromatography (sorting molecules by size), NMR and mass spectrometry (identifying molecular structure and mass).",
-    "difficulty": "research-level",
-    "ai": true
-   },
-   "abstract": "Bacterial exopolysaccharides (EPS) are a diverse group of glycans that can serve a variety of functions in bacterial communities. Their utilization requires carbohydrate-active enzymes capable of depolymerizing the polymer by acting on its backbone to generate smaller products. Here, we report the characterization of two glycoside hydrolases from the Gram-negative bacterium Luteolibacter sp. VK1 that degrade a high-molecular-mass EPS from Lactiplantibacillus pentosus KW1 (EPSLp) by an endo-type mechanism. The two enzymes, designated Lvk1GH123A and Lvk1GH123B, were assigned to the GH123 family based on sequence and structural analyses, with the latter identified as a distant homolog due to its low sequence similarity to known family members. While Lvk1GH123A showed only limited activity, size-exclusion chromatography revealed that Lvk1GH123B rapidly depolymerized EPSLp into smaller oligosaccharides. Nuclear magnetic resonance spectroscopy and mass spectrometry further demonstrated that Lvk1GH123B, cleaved the internal GalNAc{beta}1[-&gt;]2(4,6-O-pyruvyl)Gal linkage in EPSLp, a reaction that has not previously been reported. Substitution of putative active site residues Asp589 and Glu590 markedly reduced activity, supporting their respective roles as the auxiliary aspartate and catalytic glutamate, consistent with the proposed substrate-assisted catalytic mechanism of GH123 enzymes. Together, these findings expand the known catalytic repertoire of GH123 and highlight a previously unreported activity involved in bacterial EPS utilization.",
    "source": "biorxiv"
   },
   {

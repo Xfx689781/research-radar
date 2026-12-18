@@ -3,6 +3,29 @@
  "updated": "2026-12-18",
  "papers": [
   {
+   "uid": "biorxiv:10.64898/2026.12.11.773251",
+   "title": "AI-Driven Drug Repurposing for Glioblastoma with Experimental Validation",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.11.773251v1",
+   "authors": [
+    "Wang, D.",
+    "Song, G.",
+    "Zeng, T. H."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.12.11.773251 v1",
+   "primary_category": "pharmacology and toxicology",
+   "date": "2026-12-18",
+   "summary": {
+    "one_liner": "A computational screen (Boltz-2 and AutoDock Vina docking of 244 FDA-approved drugs against TOP2A, filtered for brain penetration) followed by lab tests of three top hits on GL261 mouse glioblastoma cells, finding amsacrine most potent.",
+    "plain": "Glioblastoma is an aggressive brain cancer with a grim outlook, and finding new uses for existing approved drugs can be faster than developing new ones. The researchers used computer models to predict which approved drugs would bind best to a cancer-linked protein called TOP2A, then tested the top three in mouse glioblastoma cells. All three killed cells in a dose- and time-dependent way, and the order of lab potency matched the order of predicted binding strength.",
+    "why": "The study tests whether a fast computer prediction can serve as a first-pass filter for choosing cancer drugs to test in the lab, which could save time and cost. It flags amsacrine, a drug that has received little attention for this cancer, as a candidate for further work. Whether the approach generalizes beyond these three compounds, one cell line, and one protein is not shown by this text.</why>\n<parameter name=\"background\">- Glioblastoma (GBM): the most common and deadliest primary brain tumor in adults; median survival is about 15 to 18 months.\n- Drug repurposing: finding new uses for drugs already approved for other conditions, which skips some early safety and development steps.\n- Molecular docking: computer simulation of how well a small molecule fits and binds to a protein; more negative kcal/mol values indicate stronger predicted binding.\n- TOP2A (topoisomerase II alpha): an enzyme needed when cells divide; it is more active in tumor tissue here.\n- TCGA and GTEx: public databases of gene activity in tumors and normal tissue, used to compare them.\n- GL261: a mouse brain tumor cell line used as a laboratory model; results in mouse cells do not directly establish effects in humans.\n- Blood-brain barrier: the filter that limits which drugs reach the brain.\n- Dose- and time-dependent: effect grows with higher concentration and longer exposure.\n- Micromolar (µM): a very small concentration unit.</background>\n<parameter name=\"difficulty\">research-level",
+    "background": "",
+    "difficulty": "",
+    "ai": true
+   },
+   "abstract": "Glioblastoma multiforme (GBM) remains the most lethal primary brain malignancy in adults, with a median prognosis of 15 to 18 months. Drug repurposing offers a way for new therapeutics that would bypass the cost and timeframe of de novo development, but candidate prioritization remains a bottleneck. This study asked whether deep learning-based docking affinity predicts cellular efficacy well enough to serve as a first-pass screen for GBM drug candidates. Differential expression analysis of TCGA-GBM against GTEX normal brain tissue identified 17,936 differentially expressed genes from 55,798 tested. Topoisomerase II alpha (TOP2A) was selected as the primary target on the basis of strong upregulation in tumor tissue and a significant association between high expression and reduced overall survival (log-rank p = 0.031). A library of 244 FDA-approved compounds was docked against TOP2A using Boltz-2 with AutoDock Vina as a corroborating method and filtered for predicted blood-brain barrier penetration using CNS Multiparameter Optimization scoring. The three highest-affinity compounds clearing the filter were amsacrine (-10.3 kcal/mol), teniposide (-9.7 kcal/mol), and doxorubicin (-8.9 kcal/mol). All three compounds were tested against GL261 murine glioblastoma cells at 0.04, 0.2, and 1.0 micro Molar over four days, quantified by two independent methods: automated cell counting at the Day 4 endpoint and daily phase-contrast imaging with AI-based segmentation. Every compound reduced viability in a dose- and time-dependent manner, reaching approximately 99% inhibition at 1.0 micro Molar. At the two sub-saturating concentrations, experimental potency ranked amsacrine > teniposide > doxorubicin, matching the rank order of predicted binding affinity, with significant cross-compound differences at both 0.04 micro molar (F = 56.3, p = 1.3 X 10-) and 0.2 micro lolar (F = 11.1, p = 0.0096). The two quantification methods agreed on this order independently. Amsacrine, which has received little attention in the GBM repurposing literature relative to teniposide and doxorubicin, was the most potent compound tested. These results support deep learning docking affinity as a useful prioritization signal for GBM drug repurposing and identify amsacrine as a candidate warranting evaluation in human glioblastoma cell lines and in vivo models.",
+   "source": "biorxiv"
+  },
+  {
    "uid": "biorxiv:10.64898/2026.12.12.773561",
    "title": "Intratumoral microdialysis sampling of abemaciclib in young adults with high-grade glioma",
    "url": "https://www.biorxiv.org/content/10.64898/2026.12.12.773561v1",

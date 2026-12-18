@@ -13,14 +13,54 @@
    "primary_category": "techcrunch.com",
    "date": "2026-12-18",
    "summary": {
-    "one_liner": "Thinking Machines, the AI lab led by Mira Murati, has launched a real-time AI model in limited preview, according to a brief news piece that is thin on technical detail.",
-    "plain": "An AI company run by former OpenAI executive Mira Murati has released its promised real-time AI model, but only to a small group of testers so far. The article describes this as a modest success after a difficult year for the company. It gives no details on how the model works or how well it performs.",
-    "why": "It is a product milestone for a closely watched AI lab that had a rough year, so it may signal whether the company can deliver. The text is too short to say how significant the model itself is.",
-    "background": "- Thinking Machines is an AI company founded by Mira Murati, a former OpenAI executive.\n- \"Real-time\" AI models generally respond to input as it arrives, such as live speech or video, rather than waiting for a full request. The article does not say which kind this is.\n- \"Limited preview\" means the product is available only to a select group of users before a wider release.\n- The article is a short news item with no benchmarks, technical specifications, or independent evaluation.",
+    "one_liner": "Thinking Machines, the AI lab led by Mira Murati, has launched a real-time AI model in limited preview, per a short industry news piece.",
+    "plain": "An AI company called Thinking Machines, run by former OpenAI executive Mira Murati, has released its promised real-time AI model to a small group of users in a limited preview. The article calls it a modest but real success after a difficult year for the company. The text is very brief and gives no details about how the model works or how well it performs.",
+    "why": "It is a product milestone for a closely watched AI startup, so it may matter to people tracking the company's progress. The article does not say what \"real-time\" means here or how the model compares with others, so its wider significance is unclear.",
+    "background": "- Thinking Machines is an AI company founded by Mira Murati, who previously led product work at OpenAI.\n- \"Real-time\" AI usually means the model responds with little delay, such as in live conversation or voice, but the article does not confirm this.\n- A \"limited preview\" means access is restricted to a small set of testers, not the general public.\n- The article is a short news brief with no technical specifics; for full context, the original source or company announcement would be needed.",
     "difficulty": "introductory",
     "ai": true
    },
    "abstract": "After a bumpy year, Murati's Thinking Machines delivered a small but real win — the real-time AI model it said was coming.",
+   "source": "rss"
+  },
+  {
+   "uid": "news:d62a01499d2c9a79",
+   "title": "Anthropic wants to pace AI development. Wall Street is betting on acceleration.",
+   "url": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/",
+   "authors": [
+    "Rebecca Bellan"
+   ],
+   "label": "AI News & Artificial Intelligence | TechCrunch",
+   "primary_category": "techcrunch.com",
+   "date": "2026-12-18",
+   "summary": {
+    "one_liner": "A news piece contrasting financial analysts' projections of very large revenues for Anthropic with calls from the company, safety researchers, and lawmakers to slow the pace of developing more capable AI models.",
+    "plain": "This short article is about a tension in the AI industry. Investors on Wall Street expect Anthropic, an AI company, to earn trillion-dollar revenues, while safety researchers, lawmakers, and the company itself push for limits on how fast powerful AI models are built. The text is a brief summary of this split and does not give detailed figures or specific proposals.",
+    "why": "It highlights a possible conflict between commercial growth expectations and efforts to regulate or slow frontier AI development. The text is too brief to show how far these pressures will go or what policies might result.",
+    "background": "- Anthropic is an AI company that develops large language models (AI systems that generate and understand text).\n- \"Pace of development\" refers to how quickly companies build and release more capable AI models.\n- Safety researchers study how to keep AI systems from causing harm.\n- Lawmakers may propose rules or restrictions on AI development.\n- Revenue projections are estimates by financial analysts, not confirmed results.\n- The article is a short news piece; the provided text is only one introductory paragraph, so specifics are missing.",
+    "difficulty": "introductory",
+    "ai": true
+   },
+   "abstract": "Wall Street projects trillion-dollar revenues for Anthropic, even as the AI company, safety researchers, and lawmakers push for restrictions on the pace of development of increasingly powerful AI models.",
+   "source": "rss"
+  },
+  {
+   "uid": "news:7937d54a3be5daec",
+   "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+   "url": "https://openai.com/index/human-oversight-of-ai-research",
+   "authors": [],
+   "label": "OpenAI News",
+   "primary_category": "openai.com",
+   "date": "2026-12-18",
+   "summary": {
+    "one_liner": "A short OpenAI news item describing a measurement of how much human oversight is present when Codex, an AI coding agent, designs research experiments, by tracking its design decisions and how often researchers can spot them.",
+    "plain": "The article is about keeping people meaningfully involved when an AI agent does research work on its own. OpenAI says it measured this for Codex, its coding-focused AI, as the tool designed experiments. The text reports that the study tracked the choices Codex made and how often the human researchers could notice those choices. The provided text is only a one-line summary, so it does not give the actual results.",
+    "why": "As AI systems take on more of the research process, it matters whether people can still see and steer the choices those systems make. The text does not say what the findings were, so its significance cannot be judged from it alone.",
+    "background": "- Codex: an AI agent from OpenAI that writes and runs code, here used to help design experiments.\n- Agent: an AI system that carries out multi-step tasks with some independence.\n- Human oversight: people checking, reviewing, or steering what the AI does.\n- Experiment design: deciding how a test is set up, such as what to vary and what to measure.\n- The text is a brief summary only; the full report would be needed for methods and results.",
+    "difficulty": "intermediate",
+    "ai": true
+   },
+   "abstract": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them.",
    "source": "rss"
   },
   {
@@ -32,10 +72,10 @@
    "primary_category": "openai.com",
    "date": "2026-12-18",
    "summary": {
-    "one_liner": "A short industry piece claiming enterprise AI use more than doubled in 2026, with AI agents spreading across sectors, and describing how \"frontier\" firms work with AI and how to prepare for \"agentic enterprises\" in 2027.",
-    "plain": "This article is about how businesses are using artificial intelligence. It says that companies' use of AI more than doubled during 2026 and that \"agents\" (AI programs that carry out multi-step tasks on their own) are spreading across many industries. It promises to describe how the most advanced firms work with AI and how companies can get ready for 2027. The text is only a short summary, so it does not show the data or methods behind these claims.",
-    "why": "It points to a widening gap between companies that adopt AI quickly and those that do not, which could matter for competition and jobs. However, the text gives no figures, sources, or examples, so its claims are hard to check and should be treated as the publisher's view.",
-    "background": "- \"Enterprise AI\" means AI tools used by businesses, as opposed to consumers.\n- \"AI agents\" are programs that can plan and complete tasks with limited human input, such as handling emails or running workflows.\n- \"Frontier firms\" is an industry term for the leading, most advanced companies in a field.\n- \"Agentic enterprise\" is a loose term for a company run largely through AI agents; it is not a formal standard.\n- The article is a brief teaser with no detailed data, so read its forecasts for 2027 as opinion, not established fact.",
+    "one_liner": "A short industry piece claiming enterprise AI use more than doubled in 2026, with AI agents spreading across sectors and a look at how \"frontier\" firms use AI and how to prepare for \"agentic\" enterprises in 2027.",
+    "plain": "This article is about how businesses are adopting artificial intelligence. It says company use of AI more than doubled during 2026 and that AI \"agents,\" programs that can carry out multi-step tasks on their own, are spreading across many industries. It also promises to describe what the most advanced companies do differently and how others might get ready for 2027.",
+    "why": "The text is a brief teaser with no supporting data, methods, or named sources, so its claims about growth and the widening gap between companies cannot be checked from it. It may be useful as a signal of how the industry is framing AI adoption, but it should be read as an industry perspective rather than established fact.",
+    "background": "- \"Enterprise AI\" means AI used by businesses and organizations, not individuals.\n- \"AI agents\" are software systems that can plan and take actions toward a goal, such as filling in forms or running a sequence of tasks, instead of only answering one prompt at a time.\n- \"Frontier firms\" is an industry term for companies seen as leaders in adopting new technology.\n- \"Agentic enterprise\" refers to a company that runs much of its work through AI agents.\n- The article gives no figures, sources, or definitions for its claims, so only the headline assertions are known.",
     "difficulty": "introductory",
     "ai": true
    },
@@ -51,52 +91,14 @@
    "primary_category": "huggingface.co",
    "date": "2026-12-18",
    "summary": {
-    "one_liner": "A news item, titled as a study of Arabic automatic speech recognition with NVIDIA's Nemotron 3.5 Transcribe model, examining whether the language specified in the prompt affects transcription, but no body text was available to confirm its findings.",
-    "plain": "This item is about software that turns spoken Arabic into written text, and whether telling the system which language to expect changes how well it works. The title suggests the prompt language matters, but the article text is missing, so I cannot say what was tested or what was found.",
-    "why": "Speech-to-text accuracy for Arabic, which has many spoken dialects and a different script, can be harder for these systems than for English, so the topic is relevant to anyone building or using such tools. I am unsure of the specifics, since the text is empty and only the title is available.",
-    "background": "- Automatic speech recognition (ASR): software that converts audio speech into text.\n- Transcription model: an AI system trained to do this conversion; here, a specific NVIDIA model.\n- Prompt: the instruction or setup given to an AI model before it processes input; here it seems to include a language setting.\n- Arabic varieties: Modern Standard Arabic is used in formal settings, while spoken dialects vary widely by region, which can make recognition harder.\n- Word error rate: a common measure of how many words an ASR system gets wrong, usually compared against a human reference transcript.",
+    "one_liner": "A news item titled \"Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters,\" which suggests a look at how the language specified in the prompt affects Arabic speech recognition with this NVIDIA model, but the article body is unavailable, so its findings cannot be confirmed.",
+    "plain": "This item is about turning spoken Arabic into written text using an NVIDIA speech model called Nemotron 3.5 Transcribe. The title suggests the article looks at whether the language setting given to the model, which the model reads as an instruction, changes how well it transcribes. The text itself is missing, so I can't say what was tested or found.",
+    "why": "Speech-to-text accuracy for Arabic, which has many spoken dialects and a different script, is a practical concern for captioning, search and customer tools. The title hints at a specific tuning choice, but without the article body I can't judge how much it matters or how strong the evidence is.",
+    "background": "- ASR (automatic speech recognition): software that converts recorded speech into text.\n- Prompt: the text instruction or setting given to a model before it runs; here it likely includes the target language.\n- Arabic varieties: Modern Standard Arabic is used in formal writing, while spoken dialects differ widely by region, which makes recognition harder.\n- NVIDIA Nemotron: a family of AI models from NVIDIA; \"3.5 Transcribe\" appears to be a speech-to-text variant, but its details are not given in the source.\n- Word error rate: the usual measure of transcription accuracy, lower is better.",
     "difficulty": "intermediate",
     "ai": true
    },
    "abstract": "",
-   "source": "rss"
-  },
-  {
-   "uid": "news:73dd2a7b8870ab58",
-   "title": "Market beyond your means",
-   "url": "https://openai.com/index/market-beyond-your-means",
-   "authors": [],
-   "label": "OpenAI News",
-   "primary_category": "openai.com",
-   "date": "2026-12-18",
-   "summary": {
-    "one_liner": "A short promotional item announcing a Marketing plugin for ChatGPT that is said to help turn customer research into campaign briefs, emails, ads, and videos.",
-    "plain": "This is a short announcement about a new add-on, called a plugin, for ChatGPT, the AI chat tool. The text says it can help marketing teams go from customer research to drafts of campaign plans, branded emails, ads, and videos. The text gives no details on how it works, how well it performs, or who it is for beyond marketers.",
-    "why": "It shows one way AI chat tools are being packaged for everyday business tasks such as marketing content. The text is too thin to judge its real value, and it reads as a product pitch rather than an independent report.",
-    "background": "- ChatGPT: an AI chatbot that generates text and other content in response to written requests.\n- Plugin: an add-on that lets a general tool carry out specific tasks, often by connecting to other software.\n- Campaign brief: a short document setting out the goal, audience, and message for a marketing push.\n- On-brand: consistent with a company's established look, tone, and style.\n- Customer research: information gathered about what customers want, such as surveys or feedback.",
-    "difficulty": "introductory",
-    "ai": true
-   },
-   "abstract": "Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin.",
-   "source": "rss"
-  },
-  {
-   "uid": "news:bab42aca1526c7eb",
-   "title": "How Deutsche Telekom turns conversation into connection",
-   "url": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
-   "authors": [],
-   "label": "OpenAI News",
-   "primary_category": "openai.com",
-   "date": "2026-12-18",
-   "summary": {
-    "one_liner": "A short promotional-style news item describing how Deutsche Telekom reportedly uses OpenAI models and Codex to add real-time AI translation to phone calls.",
-    "plain": "Deutsche Telekom, a large European telecom company, is said to be building a feature that translates phone conversations as they happen, so people speaking different languages can talk to each other. The text says the work uses OpenAI's AI models and its Codex coding tool to speed up development. The article is brief and gives no technical details, results, or measured outcomes.",
-    "why": "Real-time speech translation on everyday phone calls would be a practical use of AI in communications, which is why it draws interest. However, the text is a short overview with no figures or independent evidence, so the actual reach and quality of the feature cannot be judged from it.",
-    "background": "- Real-time translation: converting speech from one language to another while the person is still talking, rather than after a recording is finished.\n- OpenAI models: large AI systems that process and generate language and other data, offered by the company OpenAI.\n- Codex: an OpenAI tool that uses AI to help write and edit computer code.\n- Telecom company: a provider of phone and internet services, such as Deutsche Telekom in Germany.\n- Promotional content: company-sourced or company-friendly articles often describe plans and partnerships without independent verification.",
-    "difficulty": "introductory",
-    "ai": true
-   },
-   "abstract": "Discover how Deutsche Telekom uses OpenAI models and Codex to build real-time AI translation into phone calls, breaking language barriers and accelerating innovation.",
    "source": "rss"
   },
   {
