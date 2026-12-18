@@ -1,7 +1,69 @@
 {
  "slug": "cell-molecular-biology",
- "updated": "2026-12-17",
+ "updated": "2026-12-18",
  "papers": [
+  {
+   "uid": "biorxiv:10.64898/2026.12.09.769791",
+   "title": "Human pluripotent stem cells are selectively vulnerable to mesendoderm gene activation",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.09.769791v1",
+   "authors": [
+    "Zhang, N.",
+    "Torre, D.",
+    "Cizin, D. M.",
+    "Guo, T.",
+    "Shim, M.",
+    "Zhao, J.",
+    "Luo, R.",
+    "Hu, N.",
+    "Lee, K.",
+    "Norman, T. M.",
+    "Huangfu, D."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.12.09.769791 v1",
+   "primary_category": "developmental biology",
+   "date": "2026-12-18",
+   "summary": {
+    "one_liner": "A CRISPRi Perturb-seq screen of 1,983 transcription factors and chromatin regulators in human pluripotent stem cells and during definitive endoderm differentiation identifies SOX4 and SOX11 as strong restrictors of an endoderm/mesendoderm gene module.",
+    "plain": "Human stem cells that can become any cell type carry genes for early embryo development that must stay switched off until the right moment. This paper screened nearly 2,000 gene regulators to see which ones keep those genes quiet, and found that two related genes, SOX4 and SOX11, are among the strongest. When both were knocked down in stem cells, mesendoderm genes (early genes for gut-lining and related tissues) turned on, while neural-associated genes went down.",
+    "why": "It suggests that the stem-cell state holds back some developmental lineages more firmly than others, which matters for controlling how these cells are directed to become specific tissues. The authors also report that across 230 published stem-cell perturbation experiments, mesendoderm genes were more often switched on than neuroectoderm genes; how far this generalizes beyond the data shown is not established by the text.",
+    "background": "- Pluripotent stem cells can give rise to any cell type; they express pluripotency genes such as NANOG.\n- Definitive endoderm and mesendoderm are early embryonic lineages that give rise to gut-lining and related tissues; neuroectoderm gives rise to nervous system tissue.\n- CRISPRi is a way to switch off genes (without cutting DNA); Perturb-seq pairs such knockdowns with single-cell RNA sequencing to read out the effects.\n- Transcription factors are proteins that switch genes on or off; SOX4 and SOX11 are members of the SOX family.\n- Polycomb and CoREST are gene-silencing protein complexes.\n- Derepression means a gene that was held silent is switched on.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Human pluripotent stem cells (hPSCs) keep developmental genes restrained yet poised for activation. Whether this restraint is equally robust across lineages remains unclear. We performed CRISPRi Perturb-seq to investigate 1,983 transcription factors and chromatin regulators across pluripotency and definitive endoderm differentiation. Diverse perturbations converged on an endoderm gene module during differentiation, with SOX4 and SOX11 among its strongest restrictors. In hPSCs, combined SOX4/11 loss activated mesendoderm genes while reducing neuroectoderm expression, with approximately one quarter of double-knockout cells coexpressing NANOG and SOX17 proteins versus <1% of controls. We propose that SOX4/11 support neural-associated transcription while suppressing mesendoderm genes, in part by sustaining Polycomb and CoREST expression. More broadly, across 230 published hPSC perturbations, mesendoderm genes were upregulated significantly more frequently than neuroectoderm genes, often without coordinated downregulation of pluripotency genes. Thus, developmental gene programs in hPSCs respond asymmetrically to regulatory perturbations, with the pluripotent state selectively vulnerable to mesendoderm derepression.",
+   "source": "biorxiv"
+  },
+  {
+   "uid": "biorxiv:10.64898/2026.12.13.772742",
+   "title": "Neomorphic PAX3::FOXO1 Hubs Suppress Myogenic and Activate Oncogenic Gene Expression in Alveolar Rhabdomyosarcoma",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.13.772742v1",
+   "authors": [
+    "Zhong, Y.",
+    "Di Martino, M.",
+    "LeBlanc, C. J.",
+    "Guo, J.",
+    "Maity, B. K.",
+    "Wang, T.-Y.",
+    "Han, Q.",
+    "Yoshida, S.",
+    "Staller, M. V.",
+    "Chou, T.-F.",
+    "Chong, S."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.12.13.772742 v1",
+   "primary_category": "molecular biology",
+   "date": "2026-12-18",
+   "summary": {
+    "one_liner": "The paper shows that the cancer-driving fusion factor PAX3::FOXO1 forms phase-separated transcriptional hubs at its target genes in alveolar rhabdomyosarcoma cells, via its disordered region, and that boosting these hubs shifts gene expression from myogenic to oncogenic programs.",
+    "plain": "Alveolar rhabdomyosarcoma is a muscle-derived childhood cancer driven by an abnormal fusion protein, PAX3::FOXO1, that switches on some genes and switches off others. This study tracked that protein inside living cancer cells and found it gathers into tiny, dense clusters (\"hubs\") on the genes it controls, which helps keep those genes active. The authors also developed a light-triggered tool that enlarges these clusters, and found that doing so suppresses muscle-development genes while activating cancer-promoting genes.",
+    "why": "It offers a mechanistic link between a new physical property of a cancer fusion protein (clustering into condensates) and its opposing effects on gene expression, which may point to new ways of targeting such transcription factors. The text does not show whether this leads to any treatment, so the therapeutic relevance remains open.",
+    "background": "- Transcription factor: a protein that binds DNA and turns genes on or off.\n- Fusion protein: a hybrid protein made when two genes join through a chromosome rearrangement; here PAX3 and FOXO1 are combined.\n- Alveolar rhabdomyosarcoma (aRMS): an aggressive soft-tissue cancer in children with features of muscle cells.\n- Myogenic genes: genes that direct normal muscle development.\n- Phase separation / hubs: proteins can condense into droplet-like clusters without a membrane, concentrating molecules locally; disordered regions (IDRs) with floppy, repeating sequences often drive this.\n- RNA polymerase II (Ser5-phosphorylated): the enzyme that transcribes genes into RNA; this modified form marks active transcription start sites.\n- Single-molecule imaging: tracking individual protein molecules to measure how long they stay bound to DNA.\n- CRISPR genome editing: a method for precisely modifying genes in cells.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "The oncogenic fusion transcription factor (TF) PAX3::FOXO1 (P3F) rewires gene expression in alveolar rhabdomyosarcoma (aRMS), but how it exerts opposing effects on myogenic and oncogenic transcriptional programs remains unclear. Here, we investigate the behavior and function of P3F using CRISPR-mediated genome editing, quantitative and single-molecule imaging, chemically inducible phase-separation tools, and functional assays. We show that endogenous P3F forms local high-concentration hubs at its target genes in aRMS cells through multivalent interactions mediated by its intrinsically disordered region (IDR), and that neither parental protein exhibits this hub-forming ability. Endogenous P3F hubs average 117 nm in diameter, preferentially enrich Ser5-phosphorylated RNA polymerase II, and play an important role in transcriptional activation. Live-cell single-molecule imaging further reveals that P3F hub formation stabilizes its binding to chromatin. Using PhaseID, we find that the P3F IDR engages a substantially broader multivalent interactome than the PAX3 IDR. We further develop Phase-separation-induced Endogenous hub Amplification (PhasEAmp) to induce TF IDR condensation at endogenous TF hubs. PhasEAmp-mediated enhancement of P3F hub formation suppresses myogenic gene expression while activating oncogenic transcriptional programs, linking a neomorphic property of the fusion protein to its opposing transcriptional effects.",
+   "source": "biorxiv"
+  },
   {
    "uid": "biorxiv:10.64898/2026.12.13.773689",
    "title": "A combinatorial code for Cajal-Retzius cell specification in human cerebral organoids",
@@ -19,12 +81,12 @@
    "primary_category": "developmental biology",
    "date": "2026-12-17",
    "summary": {
-    "one_liner": "Using immunostaining and single-cell RNA sequencing, the authors characterize Cajal-Retzius (CR) cells in human cerebral organoids, identify a previously unreported progenitor state and three CR subpopulations marked by TP73, MEIS2, PBX3 and NFIX, and compare them with human fetal brain and organoid atlases.",
-    "plain": "Cajal-Retzius cells are among the first nerve cells to form in the developing brain, where they help organize the outer layer of the cortex. This paper uses lab-grown mini-brains (cerebral organoids) to study these cells, which are hard to pin down in humans and are often mislabeled in reference datasets. The authors report several distinct subgroups of these cells, defined by the genes they switch on, and find similar cells and subgroups in human fetal brain data and other organoid datasets.",
-    "why": "Cajal-Retzius cells are known to matter for how the cortex is laid out, but their human version has been poorly defined, so a clearer marker-based map could make human studies more reliable. The text suggests organoids reproduce these cells' features, which would support using them as a model, though the abstract does not show functional tests of their role.",
+    "ai": true,
     "background": "- Cerebral organoids: small 3D tissue cultures grown from stem cells that mimic some features of early human brain development.\n- Cajal-Retzius (CR) cells: very early-born neurons in the outermost cortical layer that help guide how other neurons settle into place.\n- Single-cell RNA sequencing (scRNAseq): a method that measures which genes are active in each individual cell, used to group cells into types and subtypes.\n- Immunohistochemistry: staining tissue with antibodies to see which proteins are present and where.\n- Transcription factors (TP73, MEIS2, PBX3, NFIX): proteins that switch sets of genes on or off; their combined presence is used here as a \"code\" to tell subtypes apart.\n- Reference atlases: large public datasets of cell profiles used to label cells in new studies.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "Using immunostaining and single-cell RNA sequencing, the authors characterize Cajal-Retzius (CR) cells in human cerebral organoids, identify a previously unreported progenitor state and three CR subpopulations marked by TP73, MEIS2, PBX3 and NFIX, and compare them with human fetal brain and organoid atlases.",
+    "plain": "Cajal-Retzius cells are among the first nerve cells to form in the developing brain, where they help organize the outer layer of the cortex. This paper uses lab-grown mini-brains (cerebral organoids) to study these cells, which are hard to pin down in humans and are often mislabeled in reference datasets. The authors report several distinct subgroups of these cells, defined by the genes they switch on, and find similar cells and subgroups in human fetal brain data and other organoid datasets.",
+    "why": "Cajal-Retzius cells are known to matter for how the cortex is laid out, but their human version has been poorly defined, so a clearer marker-based map could make human studies more reliable. The text suggests organoids reproduce these cells' features, which would support using them as a model, though the abstract does not show functional tests of their role."
    },
    "abstract": "Cajal Retzius (CR) cells are one of the earliest born neurons during brain development and serve as key regulators of cortical organization. However, CR cell heterogeneity remains poorly characterized in humans, and their identity has remained ambiguous. Notably, this population is often misannotated in reference transcriptomic datasets. Here, we used immunohistochemistry and scRNAseq analysis to identify a CR population in human cerebral organoids and resolve CR population heterogeneity. We identify a previously unreported progenitor state in humans and three subpopulations distinguished by TP73, MEIS2, PBX3 and NFIX expression. We identify this CR cell population across human fetal brain and cerebral organoid atlases, where it shows strong transcriptional similarity to our identified CR cells and where similar CR subpopulation heterogeneity is resolved. Our results demonstrate that cerebral organoids recapitulate key features of human CR cells, including marker expression, heterogeneity, and transcriptional identity. Together, these results provide a comprehensive framework for studying human CR cells and their role in cortical development.",
    "source": "biorxiv"
@@ -44,12 +106,12 @@
    "primary_category": "cell biology",
    "date": "2026-12-17",
    "summary": {
-    "one_liner": "This study compares extracellular vesicles (EV-enriched fractions) from iPSC-derived mesenchymal stromal cells and neural stem cells, tested on PSEN2-mutant Alzheimer's-model brain endothelial cells and astrocytes.",
-    "plain": "Researchers are exploring whether tiny bubbles released by stem cells, called extracellular vesicles, could treat Alzheimer's disease without using whole cells. This study made these bubbles from two kinds of stem cells grown from the same source of human cells and compared them. The two types had similar numbers of particles but differed in protein content and makeup, and each affected some of the cell changes seen in Alzheimer's models, though not all in the same way.",
-    "why": "The findings suggest the stem cell source changes what these vesicles do, which matters for choosing a therapy to develop. Because the work uses lab-grown cells and cell models rather than patients or animals, its relevance to real treatment is still unknown.",
+    "ai": true,
     "background": "- Extracellular vesicles (EVs): small membrane-wrapped particles that cells release, carrying proteins and other molecules between cells.\n- Induced pluripotent stem cells (iPSCs): adult cells reprogrammed back to a flexible state, then guided to become other cell types.\n- Mesenchymal stromal cells (MSCs) and neural stem cells (NSCs): two cell types derived here from the same iPSC line.\n- PSEN2 mutation: a genetic change linked to familial Alzheimer's disease; the models carry it.\n- Amyloid-beta oligomers: small clumps of the protein amyloid-beta thought to harm brain cells in Alzheimer's.\n- Lipopolysaccharide (LPS): a bacterial molecule used to trigger inflammation in cells.\n- Occludin and Claudin-5: proteins that help seal the junctions between brain blood-vessel cells.\n- Nanoparticle tracking analysis, mass spectrometry: lab methods for counting particles and identifying proteins.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "This study compares extracellular vesicles (EV-enriched fractions) from iPSC-derived mesenchymal stromal cells and neural stem cells, tested on PSEN2-mutant Alzheimer's-model brain endothelial cells and astrocytes.",
+    "plain": "Researchers are exploring whether tiny bubbles released by stem cells, called extracellular vesicles, could treat Alzheimer's disease without using whole cells. This study made these bubbles from two kinds of stem cells grown from the same source of human cells and compared them. The two types had similar numbers of particles but differed in protein content and makeup, and each affected some of the cell changes seen in Alzheimer's models, though not all in the same way.",
+    "why": "The findings suggest the stem cell source changes what these vesicles do, which matters for choosing a therapy to develop. Because the work uses lab-grown cells and cell models rather than patients or animals, its relevance to real treatment is still unknown."
    },
    "abstract": "Stem cell-derived extracellular vesicles (EVs) are being investigated as potential cell-free therapeutics for Alzheimer's disease (AD). However, studies outlining the differences between EVs from distinct stem cell sources remain limited. This study compared EV-enriched fractions from human induced pluripotent stem cell (hiPSC)-derived mesenchymal stromal cells (MSCs) and neural stem cells (NSCs) generated from the same hiPSC line. EV fractions were characterized by nanoparticle tracking analysis, transmission electron microscopy, multiplex protein analysis, and mass spectrometry. EV fractions from the two sources had similar particle concentrations but differed in total protein content, recovery of EV-associated proteins, and protein composition. Their effects were evaluated in two hiPSC-derived PSEN2-mutant AD models: brain endothelial cells exposed to lipopolysaccharide and astrocytes exposed to amyloid-{beta} oligomers. Both modulated selected cellular responses. In brain endothelial cells, both EV fractions increased Occludin expression and reduced membrane damage, while only NSC-EV fractions increased Claudin-5. In astrocytes, both altered A{beta}-associated morphological responses, whereas only MSC-EV fractions significantly reduced oxidative nucleic acid damage. These findings demonstrate that parental cell source influences EV characteristics and biological effects, with potentially complementary functions, supporting further evaluation of both sources for AD therapeutic development.",
    "source": "biorxiv"
@@ -1725,53 +1787,6 @@
     "why": "Many human genetic variants found in patients fall outside genes, and it is hard to tell whether they matter. A human-cell test that controls for how many copies of a construct are inserted and where it lands could make such tests more reliable. The text does not report the size of the study or statistical strength, so its general usefulness remains to be seen in wider testing."
    },
    "abstract": "Functional characterization of cis-regulatory elements (CREs) is essential for understanding developmental gene regulation and interpreting human noncoding variation. However, conventional transgenesis assays are limited by integration copy number variability and genomic position effects, while species-specific developmental differences constrain the study of human regulatory sequences in classical model organisms, demanding assays based on human-specific contexts. Here, we developed RepoV, a transgenesis vector enabling single-copy integration of enhancer reporter constructs in the genome of human iPS cells through PhiC31-mediated recombination. Transgenic iPSCs were subsequently used to assess candidate neurodevelopmental enhancers in neural organoids. RepoV recapitulated the expected activity of previously characterized regulatory elements and enabled the evaluation of candidate sequences associated with the neurodevelopmental genes POU3F2 and FOXG1. Notably, two FOXG1 enhancers displayed different activities in zebrafish larvae and human neural organoids. The organoid results were more consistent with endogenous the FOXG1 expression and the pathological phenotypes associated with disease-related regulatory variants identified in patients. Together, these findings establish RepoV transgenesis combined with human organoid cultures as a valuable platform for the functional evaluation of human developmental regulatory sequences.",
-   "source": "biorxiv"
-  },
-  {
-   "uid": "biorxiv:10.64898/2026.11.12.766297",
-   "title": "Force regulates mitotic entry timing during Drosophila gastrulation",
-   "url": "https://www.biorxiv.org/content/10.64898/2026.11.12.766297v1",
-   "authors": [
-    "Sherpa, M.",
-    "Evans, T.",
-    "Martin, A."
-   ],
-   "label": "bioRxiv doi:10.64898/2026.11.12.766297 v1",
-   "primary_category": "developmental biology",
-   "date": "2026-11-17",
-   "summary": {
-    "ai": true,
-    "background": "- Gastrulation: the early embryo stage when a flat layer of cells folds and rearranges to form internal tissues.\n- Mesoderm invagination: the inward folding of a group of cells (mesoderm) that drives this shape change.\n- Mitotic entry: the point at which a cell commits to dividing, controlled by biochemical regulators of the cell cycle.\n- Mitotic domains: stereotyped patches of cells across the embryo that enter division in a coordinated pattern.\n- Adherens junctions: protein connections between neighbouring cells that transmit pulling forces across the tissue.\n- Contractility: the ability of cells to pull on their neighbours via internal molecular motors.",
-    "difficulty": "intermediate",
-    "one_liner": "In Drosophila gastrulation, the authors test whether tissue-scale mechanical forces from mesoderm invagination and adherens-junction-dependent force transmission influence the timing of mitotic entry in stereotyped mitotic domains, with a suggested role for mesoderm invagination in mitotic domain 1 timing.",
-    "plain": "Early in fruit fly development, a sheet of cells folds inward and, at the same time, groups of cells in set regions start dividing. This short text asks whether the physical pulling and folding forces of that movement help set when those cells enter division. The authors disrupted the cell junctions that transmit force across the embryo, and examined mutants that fail to fold the mesoderm, then looked at when cells entered division; they report that the folding appears to matter for timing in one region.",
-    "why": "It asks whether mechanical forces, not only chemical signals, can set when cells divide during tissue shaping, a question relevant to how development stays coordinated. The text is only an abstract-level summary, so the strength of the link is not clear from it alone."
-   },
-   "abstract": "Cell division and cell shape changes drive tissue morphogenesis. Cell division is tightly regulated by biochemical factors that influence the cell cycle. Past work in our lab showed how contractility of mesoderm cells influences cell division orientation during Drosophila gastrulation. Whether contractile forces that drive morphogenetic folding influence the timing of coincident mitotic divisions is unknown. During Drosophila gastrulation, cell division is regulated by mitotic entry of cells in stereotypic regions across the embryo, termed mitotic domains. Here, we examine the role of morphogenesis in the timing of mitotic entry in the mitotic domains. To do this, we disrupted adherens junctions to globally disrupt force transmission across the embryo. In addition, we examined the timing of mitotic entry in mutants that affect mesoderm invagination. Our data suggests a role for mesoderm invagination in mitotic domain 1 timing.",
-   "source": "biorxiv"
-  },
-  {
-   "uid": "biorxiv:10.64898/2026.11.13.765723",
-   "title": "Accessibility-guided targeting of NRF2-responsive long noncoding RNA NMRAL2P alters a distinct gene expression program and reduces non-small cell lung cancer proliferation",
-   "url": "https://www.biorxiv.org/content/10.64898/2026.11.13.765723v1",
-   "authors": [
-    "Bucknor, J. A.",
-    "Bowman, B. M.",
-    "Stein, S. L.",
-    "Weidmann, C. A."
-   ],
-   "label": "bioRxiv doi:10.64898/2026.11.13.765723 v1",
-   "primary_category": "molecular biology",
-   "date": "2026-11-17",
-   "summary": {
-    "ai": true,
-    "background": "- NRF2 is a transcription factor: a protein that switches genes on, mainly genes for antioxidant and detoxifying defenses.\n- Non-small cell lung cancer (NSCLC) is the most common type of lung cancer.\n- Long noncoding RNA (lncRNA) is an RNA molecule that is not translated into protein but can regulate other genes.\n- A pseudogene is a once-functional gene copy that has lost its ability to make protein; this one is derived from such a copy.\n- SHAPE-MaP is a chemical probing method that shows which parts of an RNA are folded or exposed, so researchers can pick accessible sites to target.\n- Antisense gapmers are short synthetic DNA-like strands that bind a target RNA and cause its breakdown.\n- MAPK signaling is a cell pathway relaying growth and stress signals; cell adhesion refers to how cells attach to each other and their surroundings.\n- Cisplatin is a chemotherapy drug that damages DNA.",
-    "difficulty": "research-level",
-    "one_liner": "In lung cancer cells, the stress-response factor NRF2 drives expression of the nuclear pseudogene-derived lncRNA NMRAL2P, whose knockdown with SHAPE-MaP-guided antisense gapmers reduces proliferation, increases cisplatin sensitivity, and alters a restricted cell adhesion and MAPK gene program distinct from NRF2 loss.",
-    "plain": "Lung cancers that are overactive in a cell-protection pathway (NRF2) help tumor cells survive and resist treatment, but the full set of molecules they rely on is not well mapped. This paper studies a non-coding RNA, NMRAL2P, that NRF2 switches on and that stays in the cell nucleus. Reducing its levels with designed antisense molecules slowed lung cancer cell growth and made cells more sensitive to cisplatin, a chemotherapy drug.",
-    "why": "It suggests a possible target downstream of NRF2 that works beyond the well-known antioxidant role, which matters because NRF2-active tumors are hard to treat. The mechanism linking this RNA to cell adhesion and MAPK signaling is not yet worked out, so the link to a therapy is still speculative."
-   },
-   "abstract": "Aberrant activation of the antioxidant transcription factor NRF2 promotes non-small cell lung cancer (NSCLC) survival and therapy resistance, but downstream effectors beyond redox regulation remain incompletely defined. Transcriptome profiling of lung and NSCLC cells identified the pseudogene-derived long noncoding RNA LOC344887/NMRAL2P as consistently associated with NRF2 activity. The NMRAL2P locus produces three predominant, nuclear-localized isoforms whose expression depends on NRF2 across normal lung, lung adenocarcinoma, and lung squamous carcinoma cells. In-cell SHAPE-MaP identified accessible regions within NMRAL2P transcripts, guiding antisense gapmer design. NMRAL2P depletion inhibited NSCLC cell proliferation and increased sensitivity to cisplatin. Transcriptome analysis revealed that NMRAL2P depletion altered a restricted gene expression program involving cell adhesion and MAPK signaling, with responses distinct from those observed following NRF2 depletion. Core NRF2 antioxidant target genes were largely unaffected by NMRAL2P depletion. These findings support a model in which NRF2 induces NMRAL2P to sustain a distinct gene expression program that contributes to NSCLC proliferation and survival. NMRAL2P represents an RNA effector downstream of NRF2 that links oncogenic NRF2 activity to cellular functions beyond canonical antioxidant responses, providing a potential point of intervention in NRF2-active lung cancers and motivating further investigation of the mechanisms connecting this nuclear RNA to signaling pathways.",
    "source": "biorxiv"
   }
  ]

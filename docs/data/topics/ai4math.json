@@ -1,7 +1,54 @@
 {
  "slug": "ai4math",
- "updated": "2026-12-17",
+ "updated": "2026-12-18",
  "papers": [
+  {
+   "uid": "arxiv:2612.28835",
+   "title": "Optimal continual learning, revisited: a machine-checked audit of Optimal Continual Learning has Perfect Memory and is NP-hard, and what it means in practice",
+   "url": "https://arxiv.org/abs/2612.28835",
+   "authors": [
+    "Jeremias Knoblauch",
+    "Tom Diethe"
+   ],
+   "label": "arXiv:2612.28835v1",
+   "primary_category": "cs.LG",
+   "date": "2026-12-18",
+   "summary": {
+    "one_liner": "A machine-checked (Lean 4/Mathlib) audit showing that the hardness and memory claims of a 2020 ICML optimal continual learning paper fail as stated, and that under a weaker notion of optimality, SAT-hardness and a 2n-O(n) memory bound hold for Boolean-clause task families but not for interval families.</one_liner>\n<parameter name=\"plain\">This paper re-examines a 2020 study about learning new tasks one after another without forgetting old ones. The authors wrote every definition and proof into a computer proof checker and found that, under the original paper's definition, several hardness claims are empty or trivial and the memory claim is false, with a counterexample. They then propose a weaker, repaired notion of optimality under which the computational and memory claims do hold for one rich class of tasks, but not for a simpler class.</plain>\n<why>It corrects a published result in a field where claims about what is computationally hard or how much memory is needed matter for designing learning systems. Its use of a formal proof checker to audit a prior paper is also notable, though the text alone does not show how widely this practice is adopted.</why>\n<background>Continual learning: training a model on a sequence of tasks while keeping performance on earlier ones. Solution set: the set of model settings that solve a given task. Finite intersection property: whether every finite group of these solution sets overlaps in at least one common point. NP-hard / SAT: a class of problems believed to be computationally intractable in general; SAT asks whether a Boolean formula can be made true. Bits of state: the amount of memory a learner must carry between tasks. Lean 4 / Mathlib: a formal proof assistant and its maths library, used to check proofs mechanically.</background>\n<difficulty>research-level</difficulty>\n</invoke>",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": true
+   },
+   "abstract": "We formalised the definitions and results of our ICML 2020 paper in Lean 4 with Mathlib and checked every proof. Under the paper's Definition 5, an optimal continual learning (CL) algorithm exists if and only if the tasks' solution sets have the finite intersection property. As a result, the hardness results (Lemma 2, Theorem 1, Corollary 1, Example 1) are vacuous or trivial. Independently, the memory results (Theorem 2, Corollary 2) are false: we give a counterexample in which an optimal algorithm exists. Under a natural repair, weak optimality, we prove that both claims of the title hold for an expressive task class (Boolean clauses): every weakly optimal algorithm decides SAT, and every one needs 2n-O(n) bits of state. Both claims fail for structured classes such as intervals. The practical message is that the computational hardness of optimal CL is inherited from the offline multi-task problem, while the real price of learning sequentially is memory. How much memory is needed depends on the structure of the family of feasible sets, not on the number of tasks.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.25922",
+   "title": "AFTD: An Open Programme for Auto-Formalizing Theoretical Domains",
+   "url": "https://arxiv.org/abs/2612.25922",
+   "authors": [
+    "Xinrun Wang",
+    "Chang Yang",
+    "Shiji Xing",
+    "Runsheng Yu",
+    "Bo Li"
+   ],
+   "label": "arXiv:2612.25922v1",
+   "primary_category": "cs.LO",
+   "date": "2026-12-18",
+   "summary": {
+    "one_liner": "AFTD is an autonomous agent that reads new theoretical CS and economics papers, states their open problems and its own questions in Lean 4, and publishes whatever Lean accepts, with Lean rather than model reports deciding proofs, refutations, campaign progress, and self-modifications.",
+    "plain": "The paper describes an automated system that runs continuously, reading new research papers in computer science and economics, turning their open questions into formal statements, and attempting proofs. A computer proof checker called Lean is the final judge: it alone decides whether a proof is valid, and everything it accepts is published. Over roughly ten weeks, Lean accepted 10,754 theorems the system had stated, with the authors reporting that these settle 69 open problems from papers and 48 the system posed itself.",
+    "why": "It shows one way to let AI do research-style mathematics at scale while keeping results checkable, since every result can be rebuilt and contested. The authors are careful that Lean only confirms correctness: whether formal statements match their sources and whether the results matter has not been independently judged by experts, so the scale of the claims is not yet established.",
+    "background": "- Lean 4 is a proof assistant: a programming language where mathematical statements and proofs are checked mechanically, so a accepted proof is correct by construction.\n- Formalizing a statement means writing it precisely in that language; a checker can confirm the proof but not that the formal statement matches the author's intent.\n- Open problems are questions published in papers that no one has yet answered.\n- Vietoris-Rips complexes are geometric objects built from point sets, used in topological data analysis; a conjecture about their collapsibility is a specific claim about their structure.\n- The paper's significance ratings come from AI agents and were audited by one author; no outside experts have yet judged the results blind.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "AFTD (Auto-Formalizing Theoretical Domains) is an autonomous agent that does mathematics continuously and in public. Each day it reads new papers, mainly in theoretical computer science and economics, lists the open problems they pose, raises questions of its own, states them in Lean 4, proves what it can, and publishes everything Lean accepts. It is built around one rule: no model's report decides what a proof assistant can decide. Lean rules on whether a statement is proved or false, on whether a long proof campaign is advancing, and on whether a change that the system makes to its own prover is kept. Cheap models work around the clock, two frontier coding agents take what needs judgement, and deterministic code stands between them. From 4 October to 15 December 2026, Lean accepted 10,754 theorems that AFTD had stated. The library settles 69 open problems posed in papers and 48 that AFTD posed itself, and refutes claims printed in seven papers. Approved short papers present 215 results: 81 rated low, 129 medium and five top, the first of which settles Shukla's conjecture on the collapsibility of Vietoris-Rips complexes of hypercubes. While the agent judged its own progress, none of its first fifteen campaigns reached its goal; once Lean judged it, and goals had to be general statements, fourteen of the next twenty-five were settled. Lean settles correctness only. Whether a statement says what its source means is checked, not proved; significance is rated by the agents and audited by one of us, and no researcher in the fields has yet judged the results blind. Every result can be rebuilt from source and contested.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.26424",
    "title": "Formally Verifying Signal's Security at the Machine-Code Level",
@@ -21,12 +68,12 @@
    "primary_category": "cs.AI",
    "date": "2026-12-17",
    "summary": {
-    "one_liner": "The paper introduces AlphaProof Code, a human-AI workflow in which AI agents write machine-checked Lean proofs that key security properties hold for the compiled Arm machine code of libsignal, Signal's reference cryptographic library.",
-    "plain": "Software that protects private messages is supposed to be correct, but checking that is hard. This paper describes a method where people write precise mathematical rules for what the software must do, and AI agents write proofs that the compiled machine code actually follows them, with a computer checking every step.",
-    "why": "The authors claim these are the first security proofs for the unmodified compiled code of a widely deployed cryptographic implementation, which would matter for trusting real-world secure messaging. The text does not report how the approach performs beyond this case, so its wider reach is unclear.",
+    "ai": true,
     "background": "- Formal verification: mathematically proving that a program meets a written specification, rather than just testing it.\n- Machine code: the low-level instructions a processor runs, here for the Arm architecture.\n- Lean: a proof assistant, a programming language where a computer checks that each proof step is valid.\n- libsignal: the open-source cryptography library behind the Signal messaging app.\n- Specification: a precise statement of what the software should do, written in logic.\n- The paper's scale: about 4.0 million lines of Lean proofs, resting on about 15,000 lines of human-checked specifications and a reusable 15,000-line model of Arm machine-code behaviour.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The paper introduces AlphaProof Code, a human-AI workflow in which AI agents write machine-checked Lean proofs that key security properties hold for the compiled Arm machine code of libsignal, Signal's reference cryptographic library.",
+    "plain": "Software that protects private messages is supposed to be correct, but checking that is hard. This paper describes a method where people write precise mathematical rules for what the software must do, and AI agents write proofs that the compiled machine code actually follows them, with a computer checking every step.",
+    "why": "The authors claim these are the first security proofs for the unmodified compiled code of a widely deployed cryptographic implementation, which would matter for trusting real-world secure messaging. The text does not report how the approach performs beyond this case, so its wider reach is unclear."
    },
    "abstract": "Formal verification is an approach to software correctness in which one mathematically proves that a program satisfies a logical specification. While the method provides rigorous guarantees, it has historically been difficult to scale to real-world software. Here we show that advances in AI-based mathematical reasoning can help overcome this barrier. We introduce AlphaProof Code, a framework in which humans and AI agents collaborate on writing mathematical specifications in the Lean proof assistant, and autonomous agents write machine-checked proofs. We used AlphaProof Code to verify key security properties of the compiled machine code of libsignal, the reference implementation of the Signal messaging protocol. The proofs comprise about 4.0 million lines of Lean and rest on about 15,000 lines of human-vetted, Signal-specific specifications, alongside a reusable 15,000-line formalization of Arm machine-code semantics. These are the first security proofs for the unmodified compiled code of a widely deployed cryptographic implementation, and show that contemporary AI agents can verify real-world software down to machine code.",
    "source": "arxiv"
@@ -42,12 +89,12 @@
    "primary_category": "cs.AI",
    "date": "2026-12-17",
    "summary": {
-    "one_liner": "FormalTraffic is a Lean 4 library that encodes the foundational definitions of traffic flow theory as machine-checkable formal statements, and the paper demonstrates AI-assisted knowledge discovery on top of it.",
-    "plain": "Traffic flow theory is the body of science that explains how vehicles move together on roads. This paper translates the core ideas of that field into a form a computer proof checker can verify, so each definition and its required conditions are stated precisely. It also shows, through one example, how AI tools can use this library to help find new results.",
-    "why": "It applies the move toward machine-checked mathematics to an applied, theory-driven science, which could make building on past traffic theory more reliable. The text itself does not report new traffic results, so its practical payoff is still an open question.",
+    "ai": true,
     "background": "- Traffic flow theory: mathematical models of vehicle movement, such as how speed, density and flow relate.\n- Formal mathematics: stating definitions and claims in a precise language so a computer can check every step.\n- Proof assistant (Lean 4): a programming language and checker used to write and verify such proofs.\n- Library: a reusable collection of verified definitions and results that others can build on.\n- AI agents: software that proposes and tests steps or conjectures, here used to explore the formalized theory.",
     "difficulty": "intermediate",
-    "ai": true
+    "one_liner": "FormalTraffic is a Lean 4 library that encodes the foundational definitions of traffic flow theory as machine-checkable formal statements, and the paper demonstrates AI-assisted knowledge discovery on top of it.",
+    "plain": "Traffic flow theory is the body of science that explains how vehicles move together on roads. This paper translates the core ideas of that field into a form a computer proof checker can verify, so each definition and its required conditions are stated precisely. It also shows, through one example, how AI tools can use this library to help find new results.",
+    "why": "It applies the move toward machine-checked mathematics to an applied, theory-driven science, which could make building on past traffic theory more reliable. The text itself does not report new traffic results, so its practical payoff is still an open question."
    },
    "abstract": "Traffic flow theory is a cumulative effort of scientific discovery, in which past theory is the fundamental building block of what follows it. Scientific discovery as a whole is moving from open-ended reasoning to formal mathematical reasoning, with proofs checked by machines. A theory-driven science can take part in this change, and expand with it, only if its scientific blocks are stated in a form that a machine can check. It is thus the intention of this work to transform the fundamentals of traffic flow theory into such a form. FormalTraffic is a library written in the Lean~4 proof assistant. Each concept is defined as the literature defines it, with the conditions it must satisfy. The paper introduces the framework at large, describes the library, and shows in an example how it can be leveraged for knowledge discovery assisted by AI agents.",
    "source": "arxiv"
@@ -850,54 +897,6 @@
     "why": "Formally verified tools for probabilistic model checking matter when results must be trusted, for example in safety analysis of systems with randomness. The text does not claim wider impact; its stated goal is a verified foundation that could later be refined into efficient executable code and linked to probabilistic model checkers."
    },
    "abstract": "The classical definition of discrete-time Markov chains maps pairs of states to transition probabilities. An alternative, proposed in the context of path abstraction in probabilistic counterexample refinement, is to view them as a transition kernel on the free monoid on the state space, mapping paths directly to path probabilities. In this paper, we first extend the free monoid view and path abstraction algorithm to cumulative rewards on Markov reward models. We then use Isabelle/HOL to formalise Markov chains and reward models in this view, exploiting the discrete finite-prefix semantics to work with Isabelle's standard HOL-Analysis library. We mechanise the path abstraction algorithm and its key correctness properties of well-definedness and monotonic absorption, establishing the preservation of reachability probabilities and expected rewards. Proving the convergence of these quantities on relevant path sets is aided by our use of the lightweight free monoid semantics in place of the standard measure-theoretic one used in established Isabelle formalisations of Markov models. We obtain a verified abstract implementation of path abstraction in Isabelle/HOL, providing a foundation for refinement to efficient executable code and integration with probabilistic model checkers.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.18494",
-   "title": "ARCHER: From Rationale Imitation to Executable Reasoning in Small Language Models",
-   "url": "https://arxiv.org/abs/2611.18494v1",
-   "authors": [
-    "Dhruv Dixit",
-    "Khushi Patel",
-    "Congcong Xu",
-    "Min Song"
-   ],
-   "label": "arXiv:2611.18494v1",
-   "primary_category": "cs.AI",
-   "date": "2026-11-17",
-   "summary": {
-    "ai": true,
-    "background": "- Language model: an AI system trained to predict and generate text; \"small\" here means under about 10 billion parameters.\n- Chain-of-thought: a model writing out its reasoning in prose before giving an answer.\n- Tool use / calculator call: the model invokes an external program for exact computation instead of estimating it.\n- Reinforcement learning: training by rewarding good outputs and penalizing bad ones, rather than only copying examples.\n- Trajectory reward: a score for an entire sequence of steps, not just the final answer.\n- Benchmarks such as MATH-500 and AIME: standard sets of competition-style math problems used to compare models.\n- Percentage points: the absolute difference between two accuracy scores.",
-    "difficulty": "research-level",
-    "one_liner": "ARCHER trains small language models (under 10B parameters) to solve math problems by turning free-form reasoning into typed action traces with calculator calls and verification steps, then refining them with asymmetric hierarchical reinforcement learning and multi-part trajectory rewards.",
-    "plain": "Small AI language models are cheap to run on a laptop or privately, but they often make mistakes on math. This paper proposes a two-step training method: first, written step-by-step explanations are converted into structured recipes that include reasoning steps, calculator calls, checks, and a final answer; second, the model is further trained with rewards for correct answers, proper calculator use, disciplined steps, and consistency with those recipes. The authors report gains over the strongest tool-using baseline on several math benchmarks.",
-    "why": "It offers a concrete way to make small, local models more reliable and auditable on math by having them call exact tools instead of doing arithmetic in their heads. The reported gains are measured on the authors' own benchmark runs as described in the text, so the size of the benefit in practice is not yet independently checked."
-   },
-   "abstract": "Small language models are attractive for local, low-cost, and privacy-sensitive deployment, but they remain unreliable on mathematical reasoning tasks that require decomposition, exact computation, tool use, and verification. We introduce \\textbf{ARCHER}: \\textbf{A}ction-trace \\textbf{R}einforcement for \\textbf{C}alculator-grounded \\textbf{H}ierarchical \\textbf{E}xecutable \\textbf{R}easoning, a two-stage framework for training small language models (SLMs) to produce executable and auditable reasoning trajectories. In the first stage, ARCHER compiles free-form chain-of-thought rationales into typed action traces containing reasoning steps, calculator calls, deterministic runtime observations, verification actions, and final answers. This shifts the supervision target from imitating explanatory text to learning a tool-grounded reasoning policy. In the second stage, ARCHER refines this policy through asymmetric hierarchical reinforcement learning, using grouped and conditionally gated trajectory rewards for answer correctness, tool grounding, process discipline, and trace alignment. Across five standard sub-10B backbones, ARCHER improves over the strongest tool-augmented baseline by 5.51 percentage points on macro-average across benchmark accuracies, including gains of 8.95 points on MATH-500 and 5.33 and 5.34 points on AIME-2024 and AIME-2025. Evaluations on two additional reasoning-specialized 7B backbones further show that executable grounding remains beneficial after reasoning-focused reinforcement learning or distillation. These results demonstrate that executable supervision and reward-guided behavioral refinement provide a general and effective training paradigm for compact mathematical reasoners.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.19122",
-   "title": "Agent-Guided Process Verification for Mathematical Self-Correction",
-   "url": "https://arxiv.org/abs/2611.19122v1",
-   "authors": [
-    "Rui Zou",
-    "Mengqi Wei",
-    "Xin Zhao",
-    "Ji-Rong Wen"
-   ],
-   "label": "arXiv:2611.19122v1",
-   "primary_category": "cs.AI",
-   "date": "2026-11-17",
-   "summary": {
-    "ai": true,
-    "background": "- Large language model (LLM): an AI system trained on text that can generate step-by-step answers.\n- Multi-step reasoning: solving a problem through a chain of intermediate claims, where one wrong link can spoil the rest.\n- Self-correction: having the model review and fix its own output.\n- Process verification vs. outcome verification: checking each intermediate step versus only checking the final answer.\n- Agent: here, a separate model call given a specific role (verifying, summarizing, or correcting).\n- Toolbox: external helper functions (for example, symbolic computation) that the verifier can call to check a claim.\n- Completeness: whether a solution covers all necessary cases, not just whether its answer fits the conditions.\n- Benchmark accuracy: the share of problems answered correctly on fixed test sets.",
-    "difficulty": "research-level",
-    "one_liner": "AGPV is a process-level verify-and-repair framework for LLM math solutions that checks ordered key claims, stops at the first error, has a correction agent re-derive from that point, and reports 63.8% average accuracy across five datasets and four models.",
-    "plain": "Large language models often make a mistake early in a long math solution and then keep building on it. This paper proposes a method that checks a solution step by step, stops at the first wrong claim, writes up what went wrong, and has the model redo the solution from that point. The authors report an average accuracy of 63.8% on five hard math datasets, which they say beats the best baseline they tested (50.3%) by 13.5 points.",
-    "why": "Self-correction is a central question for making AI reasoning more reliable, and this work targets two specific weaknesses: locating the exact error and checking whether a solution misses necessary cases. The text does not show how well the gains hold beyond the reported benchmarks, and the correctness guarantee is stated only under assumptions (sufficient claim coverage and reliable local checks)."
-   },
-   "abstract": "Large language models have made substantial progress in mathematical reasoning, yet in complex multi-step reasoning, an error at any step may propagate along an incorrect path, and the resulting solution may omit necessary branches. Existing natural-language reflection methods often struggle to locate critical errors precisely, while outcome verification typically checks only whether the available candidate answers satisfy the problem conditions and can therefore overlook necessary branches. To address these limitations, we propose Agent-Guided Process Verification (AGPV) for mathematical self-correction. AGPV decomposes the current solution into an ordered sequence of key claims, verifies them individually while invoking a shared mathematical toolbox when needed, and stops upon detecting the first error. A summarization agent converts the failure evidence into a diagnosis that guides a correction agent to re-derive the subsequent solution from that point; AGPV then adapts the next verification iteration to the revised solution. AGPV also verifies solution completeness. We further prove that AGPV guarantees solution correctness and completeness when key claims provide sufficient coverage and local verification is reliable, provided that all key claims pass verification. The implementation compresses long working contexts and reuses successful tool results within each problem. We evaluate AGPV on five challenging mathematical reasoning datasets with four models from DeepSeek, Qwen, and GPT. AGPV achieves an average accuracy of 63.8%, outperforming the strongest among the representative baselines evaluated (50.3%) by 13.5 percentage points, with higher repair coverage than the programmatic-verification baselines.",
    "source": "arxiv"
   }
  ]

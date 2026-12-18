@@ -1,7 +1,53 @@
 {
  "slug": "combinatorics",
- "updated": "2026-12-17",
+ "updated": "2026-12-18",
  "papers": [
+  {
+   "uid": "arxiv:2612.27872",
+   "title": "Correspondence colourings of dense random graphs",
+   "url": "https://arxiv.org/abs/2612.27872",
+   "authors": [
+    "Meng Chen",
+    "Ruifang Liu",
+    "Zhifei Yan"
+   ],
+   "label": "arXiv:2612.27872v1",
+   "primary_category": "math.CO",
+   "date": "2026-12-18",
+   "summary": {
+    "one_liner": "The paper determines, up to constant factors, the correspondence chromatic number of dense Erdős–Rényi random graphs G(n,p) as Θ(n/log n) with high probability, confirming a conjecture of Dvořák and Yepremyan that had an upper bound of O(n/√log n).",
+    "plain": "The paper studies how many colours are needed to colour a network's points so that neighbouring points get different colours, even when each point has its own list of allowed colours and the rules for conflicts are set in a flexible, matching-based way. It looks at random networks in which every pair of points is joined with a fixed probability p, and shows that, with high probability, the number of colours needed grows like n divided by log n, where n is the number of points.",
+    "why": "It settles a conjectured growth rate for a flexible version of graph colouring and, as a consequence, shows that dense random graphs satisfy the correspondence analogue of Hadwiger's conjecture. The text does not say more about wider implications, so the broader significance is uncertain from this excerpt alone.",
+    "background": "- Graph colouring: assigning colours to vertices so that adjacent vertices differ.\n- List colouring: each vertex has a list of allowed colours; the chromatic (list) number is the smallest list size that always works.\n- Correspondence colouring: a generalisation where each edge carries a matching saying which colour pairs conflict, giving more flexibility than list colouring.\n- Random graph G(n,p): n vertices, each pair joined independently with probability p (fixed, strictly between 0 and 1); \"dense\" refers to this fixed p.\n- \"With high probability\": the chance the statement holds tends to 1 as n grows.\n- Θ(n/log n): the quantity is bounded above and below by constant multiples of n/log n.\n- Hadwiger's conjecture: a graph with no complete minor on k+1 vertices is k-colourable; the correspondence version is the analogue for this colouring notion.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Correspondence colouring generalises list colouring by allowing the pairs of conflicting colours to be specified by a matching on each edge. The correspondence chromatic number $\\chi_{DP}(G)$ is the least list size that guarantees a colouring for every such assignment. We prove that, for every fixed $0<p<1$, with high probability, $$\\chi_{DP}(G(n,p))=\\Theta\\left(\\frac{n}{\\log n}\\right).$$ This confirms a conjecture of Dvo\\v r\\'ak and Yepremyan, who proved an upper bound of $O(n/\\sqrt{\\log n})$. As a consequence, with high probability a dense random graph satisfies the correspondence colouring analogue of Hadwiger's conjecture.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.28215",
+   "title": "A counterexample to the Ramsey expansion conjecture",
+   "url": "https://arxiv.org/abs/2612.28215",
+   "authors": [
+    "Manuel Bodirsky",
+    "Jan Hubi\\v{c}ka",
+    "Mat\\v{e}j Kone\\v{c}n\\'y"
+   ],
+   "label": "arXiv:2612.28215v1",
+   "primary_category": "math.LO",
+   "date": "2026-12-18",
+   "summary": {
+    "one_liner": "The paper gives a relational, finitely bounded class with strong amalgamation that has no precompact Ramsey expansion, refuting the Ramsey expansion conjecture in that setting.",
+    "plain": "This paper is about whether a certain kind of mathematical structure, built from objects and the relations between them, can always be enriched into a more organized version that has a Ramsey property (a property guaranteeing that large enough structures contain orderly, unavoidable patterns). The authors show that for at least one such structure, no enrichment of this kind exists, which answers a conjectured general rule in the negative.</plain>\n<parameter name=\"why\">The result is a counterexample, so its main value is that it rules out a conjecture that researchers had hoped would hold in general. It connects to the study of Ramsey theory and infinite structures, though the abstract alone does not show how far its consequences extend.</plain>\n<parameter name=\"background\">- Ramsey theory: finding unavoidable order in large enough structures, e.g. any large enough group of people contains either a clique of mutual friends or a group of mutual strangers.\n- Amalgamation: gluing two structures together over a shared overlap in a consistent way.\n- Expansion: adding extra relations or labels to a structure without changing its basic objects.\n- Precompact: a topological condition on the symmetry group of the structure, roughly saying it can be approximated by finitely many pieces.\n- Counterexample: a single specific case showing a general claim is false.",
+    "why": "",
+    "background": "",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "We construct a relational finitely bounded strong amalgamation class with no precompact Ramsey expansion.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.26435",
    "title": "Ramsey threshold for matchings in random graphs",
@@ -14,12 +60,12 @@
    "primary_category": "math.CO",
    "date": "2026-12-17",
    "summary": {
-    "one_liner": "The paper gives the sharp random-graph threshold at which the Cockayne–Lorimer monochromatic-matching bound holds in G(n,p) for every r-edge-colouring, and a hitting-time version for the random graph process.",
-    "plain": "The question is how many random connections are needed before a random network is guaranteed to contain a large matching (a set of disjoint pairs) in one colour, no matter how its links are coloured with r colours. The authors identify an exact probability threshold, p0 = 1 − (2/(r+1))^(1/r), at which this guarantee appears when n = (r+1)m. They also show that, as links are added one at a time, the property first holds when the last such blocking configuration disappears.</plain>\n<parameter name=\"why\">It sharpens a classical extremal result (Cockayne and Lorimer) by moving it into the random setting with an exact constant, which is the usual direction of research in Ramsey theory for random graphs. The text does not say how it relates to applications beyond combinatorics, so any wider significance is unclear from this abstract alone.",
-    "why": "",
+    "ai": true,
     "background": "- A graph is a set of vertices joined by edges; K_n is the complete graph on n vertices where every pair is joined.\n- An edge-colouring assigns one of r colours to each edge; a monochromatic matching is a set of disjoint edges all in one colour.\n- G(n,p) is the random graph where each edge appears independently with probability p.\n- A threshold p0 is the value of p at which a property goes from unlikely to likely as n grows.\n- \"With high probability\" means the probability tends to 1 as n grows.\n- The random graph process adds edges one at a time in random order; a hitting time is the moment a property first appears.\n- Ramsey theory studies which structures must appear under any colouring.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The paper gives the sharp random-graph threshold at which the Cockayne–Lorimer monochromatic-matching bound holds in G(n,p) for every r-edge-colouring, and a hitting-time version for the random graph process.",
+    "plain": "The question is how many random connections are needed before a random network is guaranteed to contain a large matching (a set of disjoint pairs) in one colour, no matter how its links are coloured with r colours. The authors identify an exact probability threshold, p0 = 1 − (2/(r+1))^(1/r), at which this guarantee appears when n = (r+1)m. They also show that, as links are added one at a time, the property first holds when the last such blocking configuration disappears.</plain>\n<parameter name=\"why\">It sharpens a classical extremal result (Cockayne and Lorimer) by moving it into the random setting with an exact constant, which is the usual direction of research in Ramsey theory for random graphs. The text does not say how it relates to applications beyond combinatorics, so any wider significance is unclear from this abstract alone.",
+    "why": ""
    },
    "abstract": "Cockayne and Lorimer proved that every $r$-edge-colouring of $K_n$ contains a monochromatic matching of size $\\lfloor(n+r-1)/(r+1)\\rfloor$. We determine the sharp threshold for this exact bound appearing in $G(n,p)$. For $r\\ge2$ and $n=(r+1)m$, the threshold for $G(n,p)$ containing a monochromatic matching of size $m$ in any $r$-edge-colouring is $$ p_0=1-\\left(\\frac{2}{r+1}\\right)^{1/r}. $$ The obstruction is an independent $r$-set with at least $2m-1$ common non-neighbours outside the set. We also give a hitting-time characterization: with high probability, the matching property first holds in the random graph process when the last such obstruction disappears.",
    "source": "arxiv"
@@ -36,12 +82,12 @@
    "primary_category": "math.CO",
    "date": "2026-12-17",
    "summary": {
-    "one_liner": "The paper gives bounds on the edge probability p at which a random graph G(n,p) becomes universal for a family of bounded-degree graphs, expressed via a per-graph threshold q_n(H) and, for monotone classes, exact exponents of n and log n, with a planar-graph case of order n^{-1/3}.",
-    "plain": "The question is how dense a random network must be before it is guaranteed to contain every network from a given family, such as every planar network of limited branching. The authors show that the answer is controlled by a simple quantity computed for each individual network, up to constant and logarithmic factors. For some natural families they pin down the exact power of n, for example n^{-1/3} for planar graphs with maximum degree at most a fixed D of at least 6.",
-    "why": "Universality thresholds for random graphs are a central question in probabilistic combinatorics, and a general reduction from a family to single-graph quantities would make many such thresholds computable at once. The text does not indicate applications beyond combinatorics, and I have not checked how the bounds compare with earlier results.",
+    "ai": true,
     "background": "- Random graph G(n,p): n vertices, each pair of vertices joined independently with probability p.\n- Universality: a random graph that contains every graph in a given family as a subgraph.\n- Spanning graph: a graph using all n vertices; maximum degree is the largest number of edges at any vertex.\n- Density of a graph: edges divided by vertices, with variants (1-density, ordinary density) used in the paper.\n- Expected copy count: the average number of copies of a small graph H appearing in G(n,p).\n- Threshold: the value of p above which the property holds with high probability (here a median version is used).\n- Log and exponent notation: thresholds are stated as n^{-a} times powers of log n.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The paper gives bounds on the edge probability p at which a random graph G(n,p) becomes universal for a family of bounded-degree graphs, expressed via a per-graph threshold q_n(H) and, for monotone classes, exact exponents of n and log n, with a planar-graph case of order n^{-1/3}.",
+    "plain": "The question is how dense a random network must be before it is guaranteed to contain every network from a given family, such as every planar network of limited branching. The authors show that the answer is controlled by a simple quantity computed for each individual network, up to constant and logarithmic factors. For some natural families they pin down the exact power of n, for example n^{-1/3} for planar graphs with maximum degree at most a fixed D of at least 6.",
+    "why": "Universality thresholds for random graphs are a central question in probabilistic combinatorics, and a general reduction from a family to single-graph quantities would make many such thresholds computable at once. The text does not indicate applications beyond combinatorics, and I have not checked how the bounds compare with earlier results."
    },
    "abstract": "How large must $p$ be for one random graph $G(n,p)$ to contain every member of a family $\\mathcal H$? For a graph $H$ on at most $n$ vertices, let $q_n(H)$ be the least $p$ for which every subgraph of $H$ has expected copy count at least $1/2$. If the maximum degrees are at most $D$, we bound the median threshold for universality by $C_D\\max_{H\\in\\mathcal H}\\{q_n(H)\\log(2+e(H))\\}$. For monotone classes of bounded degree closed under adjoining isolated vertices, we determine the exponent of $n$ in the universality threshold. If the supremum of the $1$-densities of graphs that can be repeated arbitrarily often exceeds the supremum of the ordinary densities, we also determine the exponent of $\\log n$. In particular, the threshold for all spanning graphs of maximum degree at most $D$ has the order of the $K_{D+1}$-factor threshold. For planar graphs of maximum degree at most a fixed $D\\ge6$ the order is $n^{-1/3}$. We expand embedding counts in centred edge indicators and prove a single estimate on the host that makes all these counts positive.",
    "source": "arxiv"
@@ -802,51 +848,6 @@
     "why": ""
    },
    "abstract": "We study growth models for random graphs where the growth is established by vertex or edge creations and where there is no dependence between vertices and edges. Creations are logged by time stamps such that the history of the resulting graph can be reconstructed. We investigate two prototypical models, an undirected and a directed one, called undirected independent growth model (UIG-model) and directed independent growth model (DIG-model). The generating functions for the number of histories have radius of convergence equal to zero. In the UIG-model, we express the asymptotic number of histories as a sum that is amenable to the discrete Laplace method. We derive the asymptotic number of histories, study the number of vertices of a random history, and prove a central limit theorem. In the DIG-model we use a rescaled Borel transform to get an entire function. Then we show that this function is Hayman admissible, which enables us to derive the asymptotic number of histories in this model. The counting sequence is closely related to the framework of generalized Legendre-Stirling numbers. To determine the number of vertices in a random history, we prove that the bivariate generating function is e-admissible and infer that again a normal limit law holds. Finally, we discuss a correspondence to set partitions with even block sizes and present an algorithm based on Boltzmann samplers that generates such graphs uniformly at random.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.17989",
-   "title": "The Exact Stabilization Time of Self-Stabilizing Coloring: Mean, Variance, and Distribution",
-   "url": "https://arxiv.org/abs/2611.17989v1",
-   "authors": [
-    "{É}lie de Panafieu",
-    "Fabien Mathieu",
-    "Maria Gradinariu Potop-Butucaru",
-    "S{é}bastien Tixeuil"
-   ],
-   "label": "arXiv:2611.17989v1",
-   "primary_category": "cs.DC",
-   "date": "2026-11-17",
-   "summary": {
-    "ai": true,
-    "background": "- Graph: nodes (vertices) joined by edges; a coloring gives each node a color so that neighbors differ.\n- Self-stabilizing algorithm: starts from any configuration, possibly corrupted, and converges to a correct state on its own.\n- Random central daemon: a scheduler that activates one node at a time, chosen at random.\n- Mean and variance: the average and the spread of a random count.\n- Local maximum: a node whose label beats all its neighbors' labels.\n- Degree (neighbors at distance one), distance-two view, triangles (three mutually adjacent nodes).\n- Closed-form result: an exact formula rather than an estimate.",
-    "difficulty": "research-level",
-    "one_liner": "The paper computes the exact mean, variance and, on several graph families, the full distribution of the number of color changes made by the classical self-stabilizing Delta+1 coloring algorithm under a random central daemon, and relates these quantities to local graph structure (degrees, distance-two view, triangles).",
-    "plain": "The paper studies a simple procedure in which a network of nodes repeatedly fixes colors so that no two neighbors share one. Nodes are picked at random one at a time, and the authors ask how many times colors change on average, how much that number varies, and what its full spread looks like. Their main tool is a reduction: a node changes color at most once, exactly when it is not the largest in a random ordering among its neighbors that started with the same color.",
-    "why": "Worst-case bounds often say little about typical running time, so exact averages and variances for a well-known algorithm are a useful complement. The text indicates the mean from a monochrome start stays within a factor of two of the worst case, while the variance ranges widely, but I have not checked the derivations, and the text does not spell out wider applications."
-   },
-   "abstract": "The worst-case stabilization time of a self-stabilizing algorithm usually says little about its typical behavior beyond the order of magnitude. This paper revisits the classical self-stabilizing $Delta+1$ coloring algorithm with vertices activated at random, one at a time (the random central daemon). Considering the number of color changes as a random variable, we study its mean, variance and, on several families of graphs, its exact distribution. The analysis rests on a reduction: a vertex changes color, at most once, exactly when it is not a local maximum of a uniformly random labeling of the vertices, maxima being taken among the neighbors that share its initial color (the monochrome initial configuration is the slowest case). What can be predicted depends on what is known of the graph. The degree distribution (the view at distance one) gives the mean. The variance needs the view at distance two, in particular the triangles, and the full law needs the whole graph. We give closed-form results, from monochrome and from uniformly random initial configurations, on paths, cycles, random trees, Erdős-R{é}nyi graphs and bipartite random graphs. From a monochrome start, the mean stays within a factor two of the worst case, whereas the variance ranges from zero (disjoint cliques) to order $n^2$ (the star on $n$ vertices)..",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.21894",
-   "title": "Permutation groups, derangements and connections",
-   "url": "https://arxiv.org/abs/2611.21894v1",
-   "authors": [
-    "Scott Harper"
-   ],
-   "label": "arXiv:2611.21894v1",
-   "primary_category": "math.GR",
-   "date": "2026-11-17",
-   "summary": {
-    "ai": true,
-    "background": "- A permutation is a rearrangement of a set of objects, such as shuffling a deck of cards.\n- A fixed point is an object that stays in its original position under the rearrangement.\n- A derangement is a permutation with no fixed points.\n- Permutation group theory studies the collections of rearrangements that are closed under combining them, and their structure.\n- The classic question: the probability that a random permutation is a derangement, which is roughly 1/e (about 37%) for large decks. This value is standard background and is not stated in the text.",
-    "difficulty": "research-level",
-    "one_liner": "A survey of permutation group theory focused on derangements (permutations with no fixed points), covering modern methods, recent results, open problems, and links to combinatorics, graph theory, number theory, representation theory and topology.",
-    "plain": "The paper asks a classic question: if you shuffle a deck of cards at random, what is the chance that no card ends up in its original position? Such shuffles are called derangements, and the paper is a survey, written from a short lecture course, that introduces the area and reviews recent progress and open problems. The text given is only the abstract-style overview, so it does not show specific new results.",
-    "why": "Derangements are a simple-to-state problem with a long history, and the survey is aimed at young researchers entering the field. It is said to connect to graph theory, number theory, representation theory and topology, but the text does not show how far those connections go."
-   },
-   "abstract": "What is the chance that a random shuffling of a deck of cards leaves no card in its original place? More precisely, what is the chance that a random permutation has no fixed points? A permutation with no fixed points is known as a derangement. Questions about derangements, like the ones above, go back centuries, but there are also several unsolved problems in this very active area of permutation group theory. Based on a minicourse given at \"Groups and Algebras in Bicocca for Young Algebraists\" in June 2026, this survey provides a general introduction to permutation group theory, with a specific focus on derangements. The survey features modern methods for studying permutation groups, recent developments and open problems concerning derangements and connections between this topic and other areas, such as combinatorics, graph theory, number theory, representation theory and topology.",
    "source": "arxiv"
   }
  ]

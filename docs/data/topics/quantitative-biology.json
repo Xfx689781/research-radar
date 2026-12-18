@@ -1,7 +1,50 @@
 {
  "slug": "quantitative-biology",
- "updated": "2026-12-17",
+ "updated": "2026-12-18",
  "papers": [
+  {
+   "uid": "arxiv:2612.28643",
+   "title": "More molecules, less information?",
+   "url": "https://arxiv.org/abs/2612.28643",
+   "authors": [
+    "William Bialek",
+    "Thomas Gregor"
+   ],
+   "label": "arXiv:2612.28643v1",
+   "primary_category": "q-bio.MN",
+   "date": "2026-12-18",
+   "summary": {
+    "one_liner": "The paper argues, using a simple model, that adding more molecules at a biochemical network's input can reduce how much information the network transmits, when the input distribution is already matched to the network's behavior.",
+    "plain": "Cells pass signals along using very small numbers of molecules, which limits how much information gets through. The paper asks what happens when you increase the number of molecules at the input: intuitively the signal should get cleaner, but the authors suggest that under natural conditions it can actually carry less information. They support this with calculations in a simple model, which suggest the effect is small but could be observed.",
+    "why": "It challenges the intuition that less noise always means more information, which matters for how we understand signaling in cells. The text does not show experimental tests, so how far the result holds in real cells is unclear.",
+    "background": "- Information here means the amount a system's output tells you about its input (as in Shannon information theory).\n- Noise means random fluctuations; with few molecules, chance variation is large.\n- \"Matching\" means the network's response suits the typical range of inputs it receives.\n- The result rests on a simple model; the abstract gives no details of its assumptions.\n- Biochemical and genetic networks are the chemical circuits inside cells that sense and respond to signals.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Information flow through biochemical and genetic networks is limited by the small numbers of molecules involved. Extracting the maximum possible information from these few molecules requires ``matching'' between the distribution of inputs and the behavior of the network itself. If cells achieve the optimal match under natural conditions, artificially increasing the number of molecules at the input can decrease information transmission even though the system should be less noisy. Calculations in a simple model suggest that this counterintuitive effect is small but observable.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.27555",
+   "title": "Constant selection on haplotypes can maintain genetic diversity and lead to cycles and chaos",
+   "url": "https://arxiv.org/abs/2612.27555",
+   "authors": [
+    "Daniel B Weissman"
+   ],
+   "label": "arXiv:2612.27555v1",
+   "primary_category": "q-bio.PE",
+   "date": "2026-12-18",
+   "summary": {
+    "one_liner": "Shows, via examples with three to six loci, that constant frequency-independent selection on haplotypes can maintain polymorphism at stable equilibria and produce stable limit cycles and chaos, contrary to the long-held belief that such selection needs dominance or can't sustain diversity beyond two loci.",
+    "plain": "Genes sit on chromosomes, and populations carry many combinations of gene versions (haplotypes). The paper asks whether natural selection that favors fixed combinations, without depending on how common they are, can keep several versions alive in a population. The authors find that with three or more genetic positions it can, and that under some settings the population's gene frequencies settle into repeating cycles or even chaotic, unpredictable swings.",
+    "why": "It overturns a belief that had been proven for one locus, loci in linkage equilibrium, and two loci, and it bears on how genetic variation is maintained. The authors note the dynamics occur only in fairly small regions of parameter space, so how common they are in real populations is unclear.",
+    "background": "- Locus: a position on a chromosome; alleles are the versions of a gene found there.\n- Haplotype: a combination of alleles across linked loci inherited together.\n- Selection with constant fitnesses: each haplotype has a fixed survival/reproduction advantage that does not change with its frequency.\n- Dominance / heterozygote advantage: the usual mechanism that keeps variants in a population, where having two different versions helps.\n- Linkage equilibrium and tight vs loose linkage: how often nearby genes get separated by recombination during reproduction.\n- Stable equilibrium, limit cycle, chaos: a steady mix, a repeating loop of mixes, and unpredictable but bounded behavior over time.\n- Lyapunov function: a quantity that always moves in one direction, as if the system were optimizing something; its absence here means selection is not simply maximizing a single measure.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "It is generally believed that selection with constant, frequency-independent fitnesses can only maintain genetic variation if there is dominance, as in the classic example of heterozygote advantage. This belief that selection on haplotypes cannot maintain diversity has been proven for a single locus, for loci in linkage equilibrium, and for two loci. Here we show that the belief is false for three or more loci. We give examples of stable polymorphic equilibria with three to six loci. In addition to equilibria, we also find stable limit cycles and chaos. This is the first time that constant, frequency-independent selection has been shown to lead to chaos, with or without dominance. The three-locus examples share a common architecture, with one locus with a high-frequency polymorphism loosely linked to a pair of tightly linked loci carrying rare minor alleles, and the examples with more loci extend this architecture by adding additional loosely linked loci. The basins of attraction and the regions of parameter space leading to these dynamics are fairly small, so it is unclear how prevalent they should be in natural populations, but their existence shows that even in this simplest setting evolution does not in general have a Lyapunov function, i.e., it is not optimizing anything, and that we are only beginning to understand the range of possible dynamics.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.26651",
    "title": "A Stage-Structured Model for Studying the Polyendocrine Metabolic Ovarian Syndrome",
@@ -15,12 +58,12 @@
    "primary_category": "q-bio.QM",
    "date": "2026-12-17",
    "summary": {
-    "one_liner": "A coupled size-and-stage physiologically structured population model of ovarian follicle development is built and numerically solved, with weakened follicle competition proposed as a mechanism for polycystic-type anovulation (PMOS).",
-    "plain": "The paper is about how the small sacs in the ovary that contain eggs, called follicles, grow and compete, and why this process goes wrong in polyendocrine metabolic ovarian syndrome (PMOS), a condition linked to irregular ovulation. The authors build a mathematical model that tracks each follicle by its size and by its developmental stage, and they solve it on a computer. They report that when competition between follicles is weakened, the model produces PMOS-like behaviour, and they suggest this weakened competition is the cause.",
-    "why": "Ultrasound and hormone measurements of follicles are hard to interpret without a model that links size, stage, and competition, so a framework like this could help plan future comparisons with clinical data. The link between weakened competition and PMOS is a modelling suggestion from the text, not a clinically confirmed result, and the text itself notes that comparison with future histomorphological data is still pending.",
+    "ai": true,
     "background": "- Follicles are fluid-filled ovarian sacs; each can release an egg (ovulation) and produces hormones such as estradiol.\n- Physiologically structured population model: a way of tracking a population where each member has continuous traits (here, size and developmental stage) that change over time.\n- Stages mentioned: pre-antral, antral, recruited, dominant, ovulatory.\n- Competition: follicles compete so that only a few become dominant; this is the mechanism the paper says is weakened in PMOS.\n- PMOS: a hormonal condition in which follicles fail to ovulate normally; the paper uses bovine (cow) data as a prior basis.\n- Numerical solution: the model equations are solved by computer simulation rather than in closed form.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "A coupled size-and-stage physiologically structured population model of ovarian follicle development is built and numerically solved, with weakened follicle competition proposed as a mechanism for polycystic-type anovulation (PMOS).",
+    "plain": "The paper is about how the small sacs in the ovary that contain eggs, called follicles, grow and compete, and why this process goes wrong in polyendocrine metabolic ovarian syndrome (PMOS), a condition linked to irregular ovulation. The authors build a mathematical model that tracks each follicle by its size and by its developmental stage, and they solve it on a computer. They report that when competition between follicles is weakened, the model produces PMOS-like behaviour, and they suggest this weakened competition is the cause.",
+    "why": "Ultrasound and hormone measurements of follicles are hard to interpret without a model that links size, stage, and competition, so a framework like this could help plan future comparisons with clinical data. The link between weakened competition and PMOS is a modelling suggestion from the text, not a clinically confirmed result, and the text itself notes that comparison with future histomorphological data is still pending."
    },
    "abstract": "Physiologically-structured population models (PSPMs) provide a framework for describing ovarian follicle development by representing the continuous evolution of cellular maturity within each follicle. This allows follicular development to be characterized by two macroscopic quantities: size, which reflects the geometric dimensions observable via ultrasonography, and physiological stage, which encodes the follicle's developmental state (e.g., pre-antral, antral, recruited, dominant, or ovulatory) and is related to hormonal production. Building on this framework and extending a previous PSPM studying bovine follicle development, we develop constructive principles for coupled size-stage models that capture hormonal and competitive mechanisms, with explicit applicability to the human species and to pathological conditions such as polyendocrine metabolic ovarian syndrome (PMOS). Based on the fixed-point structure of the size and stage equations, we construct an explicit model and show how specific parameter values affect follicular development and in particular, if they turn down the competitive interaction between follicles, give rise to PMOS. The resulting population dynamics are solved numerically, providing a basis for comparison with future histomorphological data. Besides an improved description of follicle and estradiol data for cows, we show how the new model predicts the maximal size of anovulatory follicles in woman with PMOS. Our study suggests that PMOS is caused by a weakened competitive follicular interaction, which under healthy circumstances is responsible for selecting the right number of dominant follicles.",
    "source": "arxiv"
@@ -37,12 +80,12 @@
    "primary_category": "q-bio.GN",
    "date": "2026-12-17",
    "summary": {
-    "one_liner": "Skuld is an open-source prokaryotic gene caller that combines genome coding and start statistics with protein profile and protein language model evidence in one probabilistic model, with per-genome thresholds calibrated on simulated intergenic DNA, and is benchmarked against Prodigal and GeneMarkS-2 on 611 complete genomes.",
-    "plain": "Gene callers are programs that scan a bacterial or archaeal genome and mark where the protein-coding genes start and stop. This paper presents Skuld, a new tool that weighs several kinds of evidence together, including known protein families and a language model trained on protein sequences, instead of relying mainly on DNA statistics. On 611 complete genomes that were not used during development, the authors report it missed fewer conserved genes and made fewer false calls than two widely used tools, Prodigal and GeneMarkS-2.",
-    "why": "Accurate gene annotation is the first step in reading any microbial genome, so fewer missed or spurious genes can matter for downstream work. The results are reported by the authors on their own benchmark; independent evaluation on other genome sets would be needed to judge how general the gains are.",
+    "ai": true,
     "background": "- Prokaryotes are bacteria and archaea, whose genomes are mostly protein-coding DNA with few introns.\n- A gene caller finds gene boundaries; errors include missing real genes, calling fake ones, and picking the wrong start codon.\n- Prodigal and GeneMarkS-2 are established gene callers that rely largely on DNA sequence statistics.\n- Protein profiles are statistical models of protein families; a protein language model is a neural network trained on protein sequences to represent their patterns.\n- \"Conserved genes\" are genes shared widely across species, used as a reference set.\n- A per-genome threshold is a cutoff tuned separately for each genome, here using simulated non-coding DNA as a null reference.\n- Experimentally determined N-termini are protein start sites confirmed by lab measurement, used to check start-codon choices.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "Skuld is an open-source prokaryotic gene caller that combines genome coding and start statistics with protein profile and protein language model evidence in one probabilistic model, with per-genome thresholds calibrated on simulated intergenic DNA, and is benchmarked against Prodigal and GeneMarkS-2 on 611 complete genomes.",
+    "plain": "Gene callers are programs that scan a bacterial or archaeal genome and mark where the protein-coding genes start and stop. This paper presents Skuld, a new tool that weighs several kinds of evidence together, including known protein families and a language model trained on protein sequences, instead of relying mainly on DNA statistics. On 611 complete genomes that were not used during development, the authors report it missed fewer conserved genes and made fewer false calls than two widely used tools, Prodigal and GeneMarkS-2.",
+    "why": "Accurate gene annotation is the first step in reading any microbial genome, so fewer missed or spurious genes can matter for downstream work. The results are reported by the authors on their own benchmark; independent evaluation on other genome sets would be needed to judge how general the gains are."
    },
    "abstract": "We present Skuld, an open-source prokaryotic gene caller and extensible framework that combines evidence about genes in one probabilistic model. Skuld weighs the genome's coding and start statistics, with evidence from known proteins (protein profiles and a protein language model), against a threshold calibrated for each genome on simulated intergenic DNA. On 611 complete genomes of species not used in development, Skuld is better than Prodigal and GeneMarkS-2, the two most popular prokaryotic genome gene callers, on four main measures: (1) conserved genes missed, (2) short conserved genes missed, (3) long false calls on reversed DNA and (4) false calls in shuffled-intergenic islands. Skuld misses 792 of 1,322,717 conserved genes, against 2,339 for GeneMarkS-2 and 2,692 for Prodigal, and 1,880 of 57,565 short conserved genes, against 3,489 and 3,657. It makes 2.3 false calls per Mb of shuffled intergenic DNA, against 21.2 and 194.9, and misses 14 of 33,641 annotated ribosomal-protein genes, against 703 and 694. Among genes with experimentally determined N-termini, Skuld chooses 427 wrong starts and Prodigal 644 on the 9,995 both call; Skuld 423 and GeneMarkS-2 588 on the 9,864 both call. In 184 public complete Patescibacteriota genomes, Skuld calls ribosomal-protein genes that GeneMarkS-2 and Prodigal miss in most genomes.",
    "source": "arxiv"
@@ -897,53 +940,6 @@
     "why": ""
    },
    "abstract": "People differ in how they judge faces, artworks, photographs and jokes. Previous work measured the size of these differences; we ask what shape they take. We wrote three candidate shapes as nested generative models (same-sign reweighting of shared dimensions, a linear transform that allows reversal, and stimulus-specific offsets) and compared how well they predict people unseen in training, using ten public datasets (about 20,000 raters). The models recovered a person's judgment space from 10-20 judgments and predicted judgments of unseen stimuli. For faces, reweighting was sufficient, and weights opposing the population were not statistically detected. For artworks, weights spread continuously along the shared abstract-figurative direction, and 28 percent of raters fell on the opposite side from the population. This tail was much smaller when a different rater sample judged the same artworks. Individual differences thus differ in shape as well as size, and the shape depends on domain and raters.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.19257",
-   "title": "A unified cross-scale framework for the dynamic Waddington landscape",
-   "url": "https://arxiv.org/abs/2611.19257v1",
-   "authors": [
-    "Yuling Xue",
-    "Jinzhi Lei"
-   ],
-   "label": "arXiv:2611.19257v1",
-   "primary_category": "q-bio.CB",
-   "date": "2026-11-17",
-   "summary": {
-    "ai": true,
-    "background": "- Waddington landscape: a metaphor from developmental biology in which a cell is a ball rolling into valleys that correspond to cell types.\n- Gene-regulatory circuit: a set of genes that switch each other on or off; its dynamics can be modeled as a system of equations with random noise.\n- Probability density: a function giving how likely a system is to be in each state; here, how likely a cell is to be in each gene-expression state.\n- Partial differential equation (PDE) with an integral term: an equation describing how a quantity changes in space and time, with an extra term summing over the population (here, cell division and replacement).\n- Well-posedness and stationary solutions: whether the model has a unique, stable, well-behaved solution, and whether it settles into an unchanging pattern.\n- Attractor and barrier: stable cell states and the energy needed to move between them.",
-    "difficulty": "research-level",
-    "one_liner": "A PDE-integral model couples stochastic gene-regulatory dynamics with probability-conserving cell population renewal to define a time-dependent Waddington landscape, U = -log f, from the evolving epigenetic probability density, with well-posedness and stationary-solution results and simulations on canonical gene circuits.",
-    "plain": "The paper tries to connect two views of how cells choose their fate: the classic picture of cell states as valleys on a landscape, and the counts of cells that divide and replace one another in a tissue. The authors build a mathematical model that combines both, and define the landscape directly from how likely cells are to be in each state at each moment. Applied to standard small gene-regulatory circuits, they report that cell proliferation changes the shape of the landscape, including how stable states are and how hard they are to leave, and that under very high proliferation the landscape can oscillate over time.",
-    "why": "It addresses a gap between the Waddington landscape as a qualitative metaphor and quantitative models of cell populations, which may matter for understanding development and tissue maintenance. The text is a theoretical abstract, so its predictions remain to be checked against experimental data."
-   },
-   "abstract": "The Waddington epigenetic landscape is a foundational concept in developmental biology, yet its quantitative formulations remain largely disconnected from the population dynamics that originally motivated the metaphor. Existing approaches typically describe either intracellular gene-regulatory dynamics or population-level cell kinetics, but rarely both within a unified framework. Here, we develop a unified PDE-integral framework that couples stochastic gene-regulatory dynamics with probability-conserving population renewal, yielding a dynamic Waddington landscape $U(\\vec{x}, t) = -\\log f(\\vec{x}, t)$ defined directly from the evolving epigenetic probability density $f(\\vec{x}, t)$. Rigorous mathematical analysis of this framework establishes its well-posedness and provides conditions for the existence and uniqueness of stationary solutions. Application to canonical gene regulatory circuits shows that proliferation is not merely a determinant of population size, but an active regulator of landscape topology. Population renewal reshapes attractor stability and transition barriers in a circuit-dependent manner, generating transient plasticity in some regulatory architectures while stabilizing progenitor states in others. Under highly proliferative conditions, these interactions further produce oscillatory ``breathing'' landscapes. Together, these results establish population renewal as an integral component of cell-fate regulation and extend the Waddington landscape from a static description of intracellular dynamics to a predictive multiscale framework linking gene regulation, cell-state dynamics, and tissue homeostasis.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.19854",
-   "title": "Indication of demographic and epidemiological data on early-stage risks and long-term epidemic burden",
-   "url": "https://arxiv.org/abs/2611.19854v1",
-   "authors": [
-    "Sicong Zhang",
-    "Mingyuan Wu",
-    "Jian Yang",
-    "Jianpeng Xiao",
-    "Fan Bai"
-   ],
-   "label": "arXiv:2611.19854v1",
-   "primary_category": "q-bio.PE",
-   "date": "2026-11-17",
-   "summary": {
-    "ai": true,
-    "background": "- Attack rate: the fraction of a group that ends up infected over the whole outbreak.\n- Final size relation: a mathematical equation that predicts the eventual total infected from transmission parameters and contact patterns.\n- Contact matrix: a table of how often people in one age group mix with people in each other age group, estimated from surveys.\n- Continuous-time Markov chain: a random model of step-by-step changes (infections, recoveries) occurring at random times.\n- Branching process: a model of early growth where each case produces a random number of new cases; it is used to estimate the chance an outbreak takes off.\n- Major outbreak: an epidemic that grows to infect a large share of the population rather than fizzling out.\n- HFMD: hand, foot and mouth disease, a common childhood viral illness.",
-    "difficulty": "research-level",
-    "one_liner": "Compares age-specific final attack rates with the early-stage probability of a major outbreak in age-structured populations, using empirical contact matrices from Guangzhou, Foshan and Zhuhai (China) with COVID-19 and HFMD scenarios, via a final-size relation and a multi-type branching-process approximation of a continuous-time Markov chain model.",
-    "plain": "When an infection enters a community, two questions matter: how many people in each age group will eventually be infected, and how likely the infection is to take off into a large outbreak in the first place. This paper uses real survey data on who has contact with whom by age in three Chinese cities to study both questions for two diseases, COVID-19 and hand, foot and mouth disease. The authors report that the age groups with the largest eventual share infected are not always the ones most likely to set off a major outbreak, so the two measures give different information.",
-    "why": "Public health planners often look at only one of these measures, so the finding that they can disagree suggests that age-targeted control decisions may need both. The text does not show how directly the results would translate into policy, so this should be read as a modelling insight rather than a settled recommendation."
-   },
-   "abstract": "This study investigates the relationship between age-specific cumulative infection burden and the probability of triggering a major outbreak in heterogeneous populations. We develop two modeling frameworks that incorporate empirical age-stratified contact matrices: a deterministic framework for deriving the final size relation and a stochastic framework based on a Continuous-time Markov chain epidemic model, for which a multi-type branching-process approximation is used to characterize early-stage outbreak risk. The framework is illustrated using empirical social contact data from Guangzhou, Foshan, and Zhuhai, China, under two disease-motivated scenarios representing COVID-19 and hand, foot, and mouth disease (HFMD). The illustrative analyses indicate that the relationship between cumulative infection burden and early-stage outbreak risk depends on both epidemiological characteristics and population contact patterns. In particular, age groups with the highest final attack rates do not necessarily have the highest probability of triggering a major outbreak. These findings highlight the complementary nature of the two measures and the value of considering both when assessing age-specific epidemic risks in practice.",
    "source": "arxiv"
   }
  ]

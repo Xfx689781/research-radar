@@ -1,7 +1,51 @@
 {
  "slug": "logic",
- "updated": "2026-12-17",
+ "updated": "2026-12-18",
  "papers": [
+  {
+   "uid": "arxiv:2612.29340",
+   "title": "The large cardinal strength of co-well-poweredness in accessible categories",
+   "url": "https://arxiv.org/abs/2612.29340",
+   "authors": [
+    "Gabriel Fernandes",
+    "Matheus Duzi"
+   ],
+   "label": "arXiv:2612.29340v1",
+   "primary_category": "math.LO",
+   "date": "2026-12-18",
+   "summary": {
+    "one_liner": "The paper shows that every accessible category is co-well-powered exactly when there is a proper class of almost strongly compact cardinals, closing the converse direction of an equivalence whose forward implication was already known.",
+    "plain": "This is a set-theory and category-theory result about when a certain well-behaved class of mathematical structures can be guaranteed to have only a manageable number of ways to map into any given object. The authors show that this guarantee holds if and only if there are a proper class of very large cardinal numbers of a specific kind, called almost strongly compact cardinals. The forward direction came from earlier work; this paper proves the reverse direction.",
+    "why": "It pins down exactly how much set-theoretic strength (in the form of large-cardinal axioms) a basic structural property of accessible categories requires, which is the kind of precise equivalence that foundational work aims for. Beyond that, the text does not say what further consequences follow, so I cannot say more about its wider impact.",
+    "background": "- Category theory: objects and maps (morphisms) between them, with no need for the internal details of the objects.\n- Accessible category: a category built up from \"small\" pieces by filtered colimits, a common setting in model theory and homotopy theory.\n- Co-well-powered: for each object, the epimorphisms (maps that are right-cancellable) into it form only a set, not a proper class, up to equivalence.\n- Large cardinals: infinite cardinal numbers whose existence cannot be proved in standard set theory (ZFC); they are assumed as extra axioms and measure consistency strength.\n- Almost strongly compact cardinal: a specific large-cardinal property, related to compactness properties of infinitary logic.\n- Proper class: a collection too large to be a set, such as the class of all ordinals.\n- Stationary partitions: a combinatorial tool from set theory, used here in the construction; the text gives no details of how it is applied.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "We prove that every accessible category is co-well-powered if and only if there is a proper class of almost strongly compact cardinals. The implication from the large-cardinal hypothesis was established in earlier work. For the converse, when the almost strongly compact cardinals are bounded, we use stationary partitions to construct an accessible category with an initial object admitting epimorphisms to structures of arbitrarily large cardinality.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.28259",
+   "title": "A proof of Miller's conjecture",
+   "url": "https://arxiv.org/abs/2612.28259",
+   "authors": [
+    "Philipp Hieronymi",
+    "Erik Walsberg"
+   ],
+   "label": "arXiv:2612.28259v1",
+   "primary_category": "math.LO",
+   "date": "2026-12-18",
+   "summary": {
+    "one_liner": "The paper proves Miller's conjecture that expansions of the real field not defining the integers have an open core in which every definable set is an open set plus a nowhere dense set, and deduces that topological and Assouad dimensions agree on such sets.",
+    "plain": "The paper is about a conjecture by Chris Miller on how \"tame\" mathematical structures built on the real numbers behave. It shows that if a structure is not strong enough to define the integers, its open core (the part that respects the usual notion of openness) is very well behaved: every set it describes splits into an open piece plus a piece that is nowhere dense, meaning it has no room to fill any interval. The proof works through a cell decomposition, a way of cutting sets into simple pieces, adapted to this setting.",
+    "why": "The result settles a conjecture in model theory and answers a question of Hieronymi and Miller about two notions of dimension, topological and Assouad, showing they coincide on these sets. It extends the well-known tameness of o-minimal structures to a wider class, though the text itself does not discuss further applications.",
+    "background": "- Real field: the real numbers with addition and multiplication, viewed as a structure in logic.\n- Expansion: adding extra functions or relations to that structure.\n- Definable set: a set that can be described by a logical formula in the structure.\n- First-order logic: formulas using quantifiers over elements, not over sets.\n- o-minimality: a tameness condition where definable subsets of the line are finite unions of points and intervals.\n- Open core: the largest reduct whose definable sets are all open-or-nowhere-dense style in the sense used here; the paper's main object.\n- Nowhere dense set: a set whose closure has empty interior, so it cannot fill any open interval.\n- Cell decomposition: splitting a set into simpler pieces (cells) to study it.\n- Topological and Assouad dimension: two ways of measuring the size or dimension of a set, one qualitative and one based on scaling behaviour.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "We prove the Miller conjecture on first-order expansions of the real field. Let $\\mathcal{R}$ be an expansion of the real field that does not define $\\mathbb{Z}$ (equivalently: does not define every projective subset of every $\\mathbb{R}^n$). We show that the open core of $\\mathcal{R}$ satisfies the maximal generalization of o-minimality: every definable set is the union of an open set and a nowhere dense set. The proof goes through an infinitary cell decomposition for definable sets in the open core. It follows that topological and Assouad dimensions coincide on such sets, answering a question of Hieronymi and Miller.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.26418",
    "title": "Characterising large cardinals via compactness in ZF",
@@ -15,12 +59,12 @@
    "primary_category": "math.LO",
    "date": "2026-12-17",
    "summary": {
-    "one_liner": "The paper studies whether known characterisations of large cardinals via compactness of strong logics, established in ZFC, still hold in ZF without the axiom of choice, and what follows for Vopěnka's Principle.",
-    "plain": "Mathematicians describe certain very large infinities, called large cardinals, by saying that a logic with a particular \"compactness\" property exists for them. This paper asks whether those descriptions still work in a weaker background theory of sets (ZF, which drops the axiom of choice). Some descriptions of measurable and extendible cardinals carry over, while the paper shows that one link between Vopěnka's Principle and compactness cannot be proved in ZF, relative to the consistency of certain choiceless large cardinals; other cases are left open.",
-    "why": "It clarifies which set-theoretic facts depend on the axiom of choice, and it points to open problems about how natural properties are defined in these logics. The text does not indicate wider applications beyond foundations of set theory.",
+    "ai": true,
     "background": "- Large cardinals: very large infinite sizes whose existence cannot be proved in ordinary set theory; they are ranked by strength (measurable, strong, extendible).\n- ZF and ZFC: standard set theory without and with the axiom of choice; choice is a principle allowing selection from infinitely many sets.\n- Compactness of a logic: if every finite part of a set of sentences has a model, the whole set does; strong logics extend first-order logic to allow more expressive statements.\n- Vopěnka's Principle: a large-cardinal-strength statement about classes of structures.\n- Makowsky's theorem: a known ZFC result linking Vopěnka's Principle to a compactness property.\n- Relative consistency: showing a result follows from the assumption that some other theory is consistent.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The paper studies whether known characterisations of large cardinals via compactness of strong logics, established in ZFC, still hold in ZF without the axiom of choice, and what follows for Vopěnka's Principle.",
+    "plain": "Mathematicians describe certain very large infinities, called large cardinals, by saying that a logic with a particular \"compactness\" property exists for them. This paper asks whether those descriptions still work in a weaker background theory of sets (ZF, which drops the axiom of choice). Some descriptions of measurable and extendible cardinals carry over, while the paper shows that one link between Vopěnka's Principle and compactness cannot be proved in ZF, relative to the consistency of certain choiceless large cardinals; other cases are left open.",
+    "why": "It clarifies which set-theoretic facts depend on the axiom of choice, and it points to open problems about how natural properties are defined in these logics. The text does not indicate wider applications beyond foundations of set theory."
    },
    "abstract": "We study characterisations of large cardinals by compactness properties of strong logics in ZF without the axiom of choice. We consider known ZFC-characterisations of measurable, strong, and extendible cardinals, as well as of Vop\\v{e}nka's Principle and study whether they carry over to ZF. We show that some characterisations of measurable and extendible cardinals indeed transfer. Contrastingly, we use these results to derive that, relative to consistency of choiceless large cardinals, Makowsky's theorem connecting Vop\\v{e}nka's Principle to compactness is not provable in ZF. Moreover, for other ZFC-characterisations of measurable and extendible cardinals, as well as of strong cardinals, it stays open whether they transfer. We argue that this highlights interesting open problems about large cardinals and about definability of natural set-theoretic properties in the logics considered in the ZF setting.",
    "source": "arxiv"
@@ -38,12 +82,12 @@
    "primary_category": "math.CT",
    "date": "2026-12-17",
    "summary": {
-    "one_liner": "The paper sets up a 2-equivalence between categories with a weakly stable independence relation (from model theory) and dagger categories (via their isometries), using Galois types and co-relations to link the two frameworks.",
-    "plain": "This is a theoretical paper about the abstract notion of \"independence\", the idea behind linear independence of vectors or algebraic independence of numbers, and it comes from two separate research communities that have studied it in different languages. The authors build a two-way translation between the two frameworks and show that, under extra conditions, the translations undo each other, so the two viewpoints carry the same information. The text itself gives only the abstract, so the technical details are not visible here.</plain>\n<parameter name=\"why\">It aims to unify two independently developed approaches to independence, which may let results move between model theory and the study of dagger categories, a setting used in quantum foundations. The abstract does not show how far these links reach beyond the stated generalisation of a known equivalence, so the wider significance is uncertain.</plain>\n<parameter name=\"background\">- Independence: a general notion of \"things that don't constrain each other\", such as linear independence of vectors.\n- Category theory: a framework that studies mathematical structures through the maps between them rather than their elements.\n- 2-equivalence / 2-functor: a correspondence between categories that also respects the maps between the maps.\n- Model theory: the branch of logic that studies mathematical structures via the formulas they satisfy.\n- Galois types: a model-theoretic notion describing how elements relate over a base set.\n- Dagger category: a category with a way of reversing maps, used in quantum foundations; isometries are the maps that preserve the inner product.\n- Pullback: a standard categorical construction, a kind of universal square of maps.</background>\n<parameter name=\"difficulty\">research-level",
-    "why": "",
+    "ai": true,
     "background": "",
     "difficulty": "",
-    "ai": true
+    "one_liner": "The paper sets up a 2-equivalence between categories with a weakly stable independence relation (from model theory) and dagger categories (via their isometries), using Galois types and co-relations to link the two frameworks.",
+    "plain": "This is a theoretical paper about the abstract notion of \"independence\", the idea behind linear independence of vectors or algebraic independence of numbers, and it comes from two separate research communities that have studied it in different languages. The authors build a two-way translation between the two frameworks and show that, under extra conditions, the translations undo each other, so the two viewpoints carry the same information. The text itself gives only the abstract, so the technical details are not visible here.</plain>\n<parameter name=\"why\">It aims to unify two independently developed approaches to independence, which may let results move between model theory and the study of dagger categories, a setting used in quantum foundations. The abstract does not show how far these links reach beyond the stated generalisation of a known equivalence, so the wider significance is uncertain.</plain>\n<parameter name=\"background\">- Independence: a general notion of \"things that don't constrain each other\", such as linear independence of vectors.\n- Category theory: a framework that studies mathematical structures through the maps between them rather than their elements.\n- 2-equivalence / 2-functor: a correspondence between categories that also respects the maps between the maps.\n- Model theory: the branch of logic that studies mathematical structures via the formulas they satisfy.\n- Galois types: a model-theoretic notion describing how elements relate over a base set.\n- Dagger category: a category with a way of reversing maps, used in quantum foundations; isometries are the maps that preserve the inner product.\n- Pullback: a standard categorical construction, a kind of universal square of maps.</background>\n<parameter name=\"difficulty\">research-level",
+    "why": ""
    },
    "abstract": "Independence relations, such as linear independence in vector spaces, orthogonality in Hilbert spaces, and algebraic independence in fields, have recently been studied categorically from different perspectives: one coming from model theory and one using the language of dagger categories. We establish a correspondence between the two in terms of a 2-equivalence. Given a category with a weakly stable independence relation, we construct a dagger category of co-relations, which are encoded by Galois types. The key ingredients, Galois types and weak stability, come from model theory. Conversely, given a dagger category, its wide subcategory of isometries carries a natural independence relation, which we call dagger independence. These constructions are 2-functorial. We establish a relative 2-adjunction between these 2-functors, which restricts to a 2-adjoint 2-equivalence between categories with a weakly stable independence relation in which every independent square is a pullback and dagger categories with joint codilations. This generalises (after dualising) the known equivalence between epi-regular independence categories and dilatory dagger categories.",
    "source": "arxiv"
@@ -761,50 +805,6 @@
     "why": "It shows that a classical equivalence in computability theory depends on the kind of oracle used, which clarifies the boundaries of a basic principle. The text does not say what further applications it may have, so its wider connections are unclear from the given material."
    },
    "abstract": "Classically, a set is computable from an oracle if both the set and its complement are computably enumerable (c.e.) relative to that oracle. We construct a countable nonstandard model of true arithmetic with sets A and X such that both A and its complement are c.e. relative to X, yet A is not pointwise Turing reducible to X. The Turing functionals used here are single-valued at every oracle. For regular oracles, we prove that the classical equivalence holds over ISigma_1. Two further phenomena, each known from earlier work, are realized with the same oracle X that witnesses our main separation. Strong and pointwise Turing reducibility differ for this X, and some Delta_1^X set is not X-c.e.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.21390",
-   "title": "Exactly Proper Forcing",
-   "url": "https://arxiv.org/abs/2611.21390v1",
-   "authors": [
-    "Monroe Eskew",
-    "Curial Gallart"
-   ],
-   "label": "arXiv:2611.21390v1",
-   "primary_category": "math.LO",
-   "date": "2026-11-17",
-   "summary": {
-    "ai": true,
-    "background": "- Set theory: the foundation of mathematics built on sets, with the axioms of ZFC as the usual standard.\n- Forcing: a technique for extending a model of set theory by adding new sets, used to show that statements are independent of the axioms.\n- Properness: a property of forcing notions that ensures countable structures are preserved, allowing iterated constructions.\n- Uncountable models: models whose underlying collection is larger than the natural numbers, where properness alone may not suffice.\n- Forcing axioms: strong consistency principles (such as Martin's Axiom or Proper Forcing Axiom) asserting that certain forcing extensions already contain the needed objects.\n- Iteration theorem: a result saying that a sequence of such forcings, taken in stages, still has the desired property.",
-    "difficulty": "research-level",
-    "one_liner": "Introduces \"exact properness,\" a strengthened form of properness for forcing over uncountable models of set theory, proves iteration theorems, and shows consistency of forcing axioms for this class.",
-    "plain": "This paper is about a technical tool in set theory, the branch of mathematics that studies infinity and what can and cannot be proved about it. Set theorists build new mathematical universes by \"forcing,\" a method for adding objects to a model while controlling what changes. The author introduces a stricter version of a known safety condition, called exact properness, and shows that the approach works when applied repeatedly and that certain general principles, called forcing axioms, can be consistently assumed for this class.",
-    "why": "Forcing axioms are central tools for settling questions that the standard axioms of set theory leave open, so a new class of well-behaved forcings that supports them may matter to specialists. The text is short and gives only the abstract, so I cannot judge how far the results reach beyond what is stated."
-   },
-   "abstract": "We introduce the notion of exact properness, a strong form of properness for uncountable models, and prove iteration theorems and the consistency of forcing axioms for this class. We discuss examples of posets in the class and give some applications of the forcing axioms.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.20299",
-   "title": "On cover exacting cardinals",
-   "url": "https://arxiv.org/abs/2611.20299v1",
-   "authors": [
-    "Philipp Lücke",
-    "Alejandro Poveda"
-   ],
-   "label": "arXiv:2611.20299v1",
-   "primary_category": "math.LO",
-   "date": "2026-11-17",
-   "summary": {
-    "ai": true,
-    "background": "- Cardinals: infinite \"sizes\" of sets; large cardinals are very big ones whose existence cannot be proved from the standard axioms of set theory.\n- Strongly compact cardinal: a large cardinal with a strong covering property for families of sets; ω_1-strongly compact is a weaker, countably-complete version of this.\n- Cover exacting (γ-cover exacting): a property of a cardinal λ relative to a cardinal γ, defined in the literature the paper cites; the excerpt does not define it.\n- Open question of Goldberg: the paper responds to a question in Goldberg's earlier work, which the excerpt does not describe.\n- Background in forcing or inner-model theory is helpful but not needed for the headline claim.",
-    "difficulty": "research-level",
-    "one_liner": "The paper answers a question of Goldberg by showing that, if κ is ω_1-strongly compact, no cardinal λ > κ is γ-cover exacting for any cardinal γ.",
-    "plain": "This is a set-theory paper about very large infinite numbers called cardinals, which are used to measure how strong the basic axioms of mathematics can be. The author answers an open question posed by Goldberg about a particular large-cardinal property called \"cover exacting.\" The result shows that a certain kind of large cardinal (an ω_1-strongly compact one) rules out any larger cardinal having that property.",
-    "why": "It settles a specific open question raised by another researcher, which narrows down which large-cardinal properties can coexist. The text itself does not say how far the result reaches beyond this question, so its wider significance is unclear from the excerpt alone."
-   },
-   "abstract": "We answer a question of Goldberg about cover exacting cardinals. Concretely, we show that if $κ$ is $ω_1$-strongly compact, then no cardinal $λ>κ$ is $γ$-cover exacting for some cardinal $γ$.",
    "source": "arxiv"
   }
  ]

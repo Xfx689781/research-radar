@@ -1,7 +1,52 @@
 {
  "slug": "topology",
- "updated": "2026-12-17",
+ "updated": "2026-12-18",
  "papers": [
+  {
+   "uid": "arxiv:2612.27289",
+   "title": "Bounding the Topological Loss of Subsampled Scalar Fields",
+   "url": "https://arxiv.org/abs/2612.27289",
+   "authors": [
+    "Tao Hou",
+    "Yasong Liu"
+   ],
+   "label": "arXiv:2612.27289v1",
+   "primary_category": "cs.GR",
+   "date": "2026-12-18",
+   "summary": {
+    "one_liner": "A theoretical study bounding how subsampling a 2D scalar field changes its persistence barcodes and the creator/destroyer vertices of 1-dimensional persistent homology, with experiments supporting the analysis.",
+    "plain": "The paper asks what happens to the shape-based features of a large grid of numbers (such as a height map or simulation output) when you keep only every few points of it. The authors find that the loss of these features grows with how far apart the kept points are and with how quickly the data changes from point to point. They also show that the locations of features can shift a lot under small changes, but that under extra assumptions on the data the shift in location is bounded.",
+    "why": "Large scientific datasets are costly to store and analyze, so knowing when cheap reduction by subsampling keeps the important topological features matters for practical data pipelines. The text does not indicate applications beyond scalar field analysis, so wider impact is uncertain.",
+    "background": "- Scalar field: a value (like temperature or elevation) assigned to each point of a grid or domain.\n- Subsampling: keeping only a regular subset of the grid points (for example every second point), which is the data reduction studied.\n- Persistent homology: a method that tracks topological features such as peaks and loops across thresholds of the data, summarized in a persistence barcode (a set of intervals, one per feature, giving when it appears and disappears).\n- Creator and destroyer vertices: the points in the data where a feature is born and where it dies; they indicate where in the domain a feature sits.\n- Lipschitz constant: a measure of how fast a function can change between nearby points; a small value means a smooth field.\n- Stability: whether small input changes cause small output changes; the paper reports that creator/destroyer locations can be unstable in general.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Topological features play an important role in analyzing scalar field data, with persistent homology being one of the major tools for extracting such features. Due to the increasingly large size of scalar fields being produced, one naturally seeks data reduction techniques for lowering the cost of handling such data. Among all the data reduction techniques, subsampling remains a fundamental one due to its simplicity. This paper provides a theoretical study of the impact of subsampling on the topological features provided by persistent homology. We first find that the information loss on the persistence barcodes (the main topological descriptors provided by persistent homology) increases with the subsampling strides and the Lipschitz constant of the data. We then study the impact of the subsampling on the creator and destroyer vertices for persistent homology, which help locate the topological features in the original data domain. We find that the creator and destroyer vertices can exhibit arbitrarily large changes over slight perturbations caused by subsampling. This is consistent with the general observation that persistence homology locators are unstable under perturbations of the data. Despite this, by making additional assumptions on the data, we are able to prove a bound on the distances between the creator and destroyer vertices before and after the subsampling for 1-dimensional persistent homology on 2D scalar fields. We also conduct experiments on various datasets that empirically support our theoretical findings.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.27664",
+   "title": "Exotic representation spheres",
+   "url": "https://arxiv.org/abs/2612.27664",
+   "authors": [
+    "Nicholas J. Kuhn",
+    "J. D. Quigley",
+    "Oliver H. Wang"
+   ],
+   "label": "arXiv:2612.27664v1",
+   "primary_category": "math.AT",
+   "date": "2026-12-18",
+   "summary": {
+    "one_liner": "Relates smooth nontrivial C_p-actions (odd prime p) on exotic spheres to equivariant stable homotopy theory, recovering and extending classical results and proving existence for all exotic spheres below a explicit dimension bound for primes p ≥ 5.",
+    "plain": "The paper asks which \"exotic\" spheres, which are strange smooth versions of the ordinary round sphere, can be given a symmetry of order p (a rotation-like action that repeats after p turns). The authors connect this question to a tool from algebraic topology called equivariant stable homotopy theory. From that connection they report that all exotic spheres up to a certain dimension admit such a symmetry when p is at least 5, and that many infinite families and families tied to chromatic homotopy theory do too.",
+    "why": "The work sharpens a long-standing classical question about how symmetries interact with exotic spheres, and it links that question to modern stable homotopy tools. The text does not say how widely these results will be used beyond this area, so the wider significance is uncertain.",
+    "background": "- Smooth manifold: a shape that can be differentiated everywhere, like a sphere or torus.\n- Exotic sphere: a smooth manifold that is topologically a sphere but not smoothly equivalent to the standard one.\n- Group action: a way a group (here the cyclic group C_p of p symmetries) moves a space while respecting its structure.\n- Fixed points: the points that a symmetry leaves unchanged.\n- Stable homotopy theory: a framework for classifying continuous maps between spheres in a way that ignores dimension shifts in the stable range.\n- Chromatic homotopy theory: a branch of stable homotopy theory organized by \"chromatic\" layers, with Greek-letter families as examples.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Let $p$ be an odd prime. We relate smooth nontrivial $C_p$-actions on exotic spheres to equivariant stable homotopy theory, allowing us to recover, refine, and generalize many classical results about group actions on exotic spheres. We show that all exotic spheres of dimension less than $2p^3-2p^2+2p-5$ admit smooth nontrivial $C_p$-actions for primes $p \\geq 5$. We also show that many explicit infinite families of exotic spheres admit smooth nontrivial $C_p$-actions, and for other infinite families, we obtain restrictions on the possible dimensions of the fixed points of such actions if they exist. Finally, we show that almost all exotic spheres detected by any ``$v_n$-periodic family\" (for instance, exotic spheres detected by Greek letter families from chromatic homotopy theory) admit smooth nontrivial $C_p$-actions.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.27066",
    "title": "Almost flat manifolds bound",
@@ -16,12 +61,12 @@
    "primary_category": "math.DG",
    "date": "2026-12-17",
    "summary": {
-    "one_liner": "The paper proves the Farrell-Zdravkovska-Yau conjecture that every closed almost flat manifold of positive dimension bounds a compact smooth manifold.",
-    "plain": "Mathematicians study shapes called manifolds, which are spaces that look locally like ordinary flat space. This paper concerns a class of these shapes that are \"almost flat,\" meaning they are nearly flat in a precise sense. It proves a long-standing guess, the Farrell-Zdravkovska-Yau conjecture, that each such closed shape can be realized as the edge, or boundary, of a solid compact shape.",
-    "why": "The question asks which closed shapes can be the boundary of a solid one, a basic issue in topology. The text does not say what further consequences the result has, so its wider impact is unclear from the summary alone.",
+    "ai": true,
     "background": "- Manifold: a space that looks locally like ordinary Euclidean space, such as a circle or a sphere surface.\n- Closed manifold: a manifold with no edge and bounded in size.\n- Compact smooth manifold: a bounded shape with an edge, where the shape can be differentiated smoothly.\n- Bounding: a closed manifold \"bounds\" if it is exactly the edge of some compact manifold, as a circle bounds a disk.\n- Almost flat: a manifold that admits a metric with curvature close to zero in a precise sense, which the text does not define.\n- Conjecture: a statement believed to be true but not yet proven before this paper.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The paper proves the Farrell-Zdravkovska-Yau conjecture that every closed almost flat manifold of positive dimension bounds a compact smooth manifold.",
+    "plain": "Mathematicians study shapes called manifolds, which are spaces that look locally like ordinary flat space. This paper concerns a class of these shapes that are \"almost flat,\" meaning they are nearly flat in a precise sense. It proves a long-standing guess, the Farrell-Zdravkovska-Yau conjecture, that each such closed shape can be realized as the edge, or boundary, of a solid compact shape.",
+    "why": "The question asks which closed shapes can be the boundary of a solid one, a basic issue in topology. The text does not say what further consequences the result has, so its wider impact is unclear from the summary alone."
    },
    "abstract": "We prove the Farrell-Zdravkovska-Yau conjecture that every closed almost flat manifold of positive dimension bounds a compact smooth manifold.",
    "source": "arxiv"
@@ -38,12 +83,12 @@
    "primary_category": "cs.CG",
    "date": "2026-12-17",
    "summary": {
-    "one_liner": "The paper extends persistence matrix reduction from single filtrations to partial orders, so that many similar persistence barcodes over a continuous family of filtrations can share one preprocessed boundary-matrix computation, and reports experiments on the persistent homology transform in R^2 and on 1-parameter restrictions of multi-parameter persistence.",
-    "plain": "Topological data analysis summarizes the shape of data by tracking features as a scale or threshold changes. Many modern methods need to do this for a whole continuous family of such scales or viewpoints, which means computing many nearly identical summaries. This paper proposes doing a shared preprocessing step once, so the repeated work for each summary is cheaper, and reports experiments suggesting the upfront cost pays off even with only a few samples.",
-    "why": "Computing many persistence summaries is a practical bottleneck in topological data analysis, so a way to reuse work across them could matter for applied users. The text only reports experiments in two settings, so how broadly the speedup holds is not shown here.",
+    "ai": true,
     "background": "- Simplicial complex: a shape built from points, edges, triangles and higher analogues.\n- Filtration: a nested sequence of such shapes indexed by a parameter (e.g., a scale).\n- Persistent homology: records when holes or loops of each dimension appear and disappear along a filtration, summarized as a barcode.\n- Boundary matrix and matrix reduction: the standard linear-algebra routine (column reduction over a field) used to compute barcodes.\n- Partial order: a generalized notion of ordering where not every pair of elements is comparable; used here to index families of filtrations.\n- Persistent homology transform: a summary built from barcodes taken over many directions in the plane.\n- Multi-parameter persistence: filtrations indexed by more than one parameter at once.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The paper extends persistence matrix reduction from single filtrations to partial orders, so that many similar persistence barcodes over a continuous family of filtrations can share one preprocessed boundary-matrix computation, and reports experiments on the persistent homology transform in R^2 and on 1-parameter restrictions of multi-parameter persistence.",
+    "plain": "Topological data analysis summarizes the shape of data by tracking features as a scale or threshold changes. Many modern methods need to do this for a whole continuous family of such scales or viewpoints, which means computing many nearly identical summaries. This paper proposes doing a shared preprocessing step once, so the repeated work for each summary is cheaper, and reports experiments suggesting the upfront cost pays off even with only a few samples.",
+    "why": "Computing many persistence summaries is a practical bottleneck in topological data analysis, so a way to reuse work across them could matter for applied users. The text only reports experiments in two settings, so how broadly the speedup holds is not shown here."
    },
    "abstract": "Several modern concepts in topological data analysis consider continuous families of $1$-parameter filtrations. Approximating such structures usually requires the computation of many persistent barcodes which are combinatorially similar to each other. In such cases, it is beneficial to preprocess the boundary matrix to avoid repeating the same matrix operations per barcode. Our work provides the theoretical foundations for this idea, defining matrix reduction for partial orders. Applying our framework to computing the persistent homology transform in $\\mathbb{R}^2$ and $1$-parameter restrictions in multi-parameter persistence, we show experimentally that the cost of preprocessing the matrix is quickly amortized by the more efficient barcode computation, even for a small number of samples.",
    "source": "arxiv"
@@ -785,51 +830,6 @@
     "why": "The text claims a clean criterion: a manifold is the interior of a compact manifold exactly when this new invariant is representable. It also links the diffeomorphism groups (the symmetries of a space) to a fibre sequence involving a space of these ends, which may be of interest to researchers in geometric topology and homotopy theory. The abstract does not show how widely these tools will be applied beyond the results stated."
    },
    "abstract": "We refine the classical pro-homotopy type of the end of a manifold by recording the boundaries of a compact exhaustion together with the bordisms between them. We show that this assignment, the bordism-end, is functorial in embeddings, and independent of the choice of exhaustion. Its target is the free sequential colimit completion of the bordism $\\infty$-category. Along the way of defining the bordism-end, we show that the category of all smooth $d$-dimensional manifolds and embeddings is formally obtained from the analogous category of compact manifolds. Through the formalism of the bordism-end, it follows that a manifold is diffeomorphic to the interior of a compact manifold if and only if its bordism-end is representable. Moreover, this formalism yields a fibre sequence relating the classifying spaces of the compactly supported diffeomorphism group of a manifold and its full diffeomorphism group, and a space of bordism-ends. Finally, we set up the pro-end functorially in embeddings, with target the cospan $\\infty$-category of pro-spaces, and show that it factors through the bordism-end.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.20413",
-   "title": "An Implementation of the 3-Dimensional Extended Persistent Homology Transform",
-   "url": "https://arxiv.org/abs/2611.20413v1",
-   "authors": [
-    "Kiyoshi Takeuchi-Romo",
-    "Vanessa Robins"
-   ],
-   "label": "arXiv:2611.20413v1",
-   "primary_category": "math.AT",
-   "date": "2026-11-17",
-   "summary": {
-    "ai": true,
-    "background": "- Homology: a way of counting holes and voids of different dimensions in a shape (first homology here roughly means loops and tunnels).\n- Persistent homology: tracks when holes appear (birth) and disappear (death) as a shape is filtered by a height function, recorded as a diagram of birth-death pairs.\n- Extended persistence: a variant that also keeps track of features that are not paired in the usual way, using sign labels on critical points.\n- Persistent homology transform: the collection of such diagrams over many directions, giving a shape signature.\n- Triangulated boundary: the surface of a solid represented as a mesh of triangles.\n- Tree-cotree decomposition: a way to split a surface's graph structure into a spanning tree and a dual spanning tree, used to find a basis of loops.\n- Cocycle and F2: linear-algebra objects used to detect loops; F2 arithmetic means working with 0 and 1 where addition is mod 2.",
-    "difficulty": "research-level",
-    "one_liner": "The paper gives an algorithm for computing a finite directional sample of the three-dimensional Extended Persistent Homology Transform from a triangulated boundary mesh, using tree-cotree decomposition, evaluation-dual cocycles, and F2 linear algebra.",
-    "plain": "The paper describes a computer method for summarizing the shape of a solid object, such as one built from a 3D binary image, by looking at how its features appear as you sweep a height function across it from many directions. The method works from the object's surface mesh and combines graph constructions with arithmetic over the two-element field (0 and 1). Under stated assumptions about the surface, the result is a set of diagrams that describe the solid's extended persistence.",
-    "why": "Shape summaries that are stable and computable are useful for comparing and classifying 3D objects, such as biological structures or scanned materials. The text does not report experiments, timings, or comparisons, so its practical value is not shown here; it is best read as an algorithmic construction with stated hypotheses."
-   },
-   "abstract": "The Extended Persistent Homology Transform (XPHT) describes a shape through the extended persistence diagrams of its directional height functions. We present an algorithm for computing a finite directional sample of the three-dimensional XPHT from a triangulated boundary. Our main construction determines essential first-homology pairings by combining an ordered tree-cotree decomposition with evaluation-dual cocycles. The decomposition supplies a homology basis compatible with the height filtration, while the cocycles are used to determine the essential birth-death pairs. Degree-zero persistence and duality determine the remaining boundary diagrams. Under the boundary-reduction hypotheses and with critical-point sign labels, these diagrams yield the extended persistence of the solid. The resulting procedure uses graph constructions and linear algebra over F2 on boundary meshes extracted from three-dimensional binary images.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.20463",
-   "title": "Möbius Invertibility of Rank Invariants",
-   "url": "https://arxiv.org/abs/2611.20463v1",
-   "authors": [
-    "Nathaniel Clause",
-    "Woojin Kim",
-    "Facundo Mémoli"
-   ],
-   "label": "arXiv:2611.20463v1",
-   "primary_category": "math.AT",
-   "date": "2026-11-17",
-   "summary": {
-    "ai": true,
-    "background": "- Persistent homology: a method that tracks holes and connected pieces of data across a range of scales.\n- Multi-parameter persistence: the same idea when data is indexed by two or more scale parameters at once, which makes the mathematics much harder than the one-parameter case.\n- Rank invariant: a numerical summary counting how many features persist between pairs of parameter values.\n- Generalized rank invariant (GRI): an extension of the rank invariant defined over more general intervals.\n- Möbius inversion: a systematic way of recovering a compact description from a function on an ordered set, analogous to undoing a cumulative sum.\n- Finitely presentable module: a persistence module described by finitely many generators and relations, which can be stored on a finite grid.\n- Minimal free presentation: the most economical finite description of such a module.\n- Intervals: sub-regions of the parameter space over which the summary is evaluated.",
-    "difficulty": "research-level",
-    "one_liner": "This paper formalizes \"Möbius invertibility\" of the generalized rank invariant in multi-parameter persistent homology, proves it holds for finitely presentable modules when d ≤ 2, shows it can fail for d > 2 (correcting a prior error), and justifies restricting to intervals subordinate to a minimal free presentation's finite grid.",
-    "plain": "This is a mathematical paper about a tool used to summarize the shape of data that is measured along several settings at once, such as two or more scale parameters. The authors ask when a standard compact encoding of that summary, obtained by a reversal technique called Möbius inversion, still works when the usual finiteness assumptions do not hold. They find it always works in one or two parameters, can fail with three or more, and show that a practical restriction to a finite set of regions loses nothing whenever the full version works.",
-    "why": "The result matters for people who want to compute multi-parameter topological summaries in practice, since it gives a principled reason to compute only over a finite collection of intervals. It also corrects an error in the existing literature; the text does not indicate further applications beyond this theory."
-   },
-   "abstract": "One of the best known invariants of multi-parameter persistent homology is the rank invariant, which is subsumed by the generalized rank invariant (GRI), obtained by naturally extending its domain. Möbius inversion of the GRI not only provides a compact encoding of this invariant but is also useful for clarifying its relationship with other invariants of multi-parameter persistent homology. However, Möbius inversion of the GRI has been defined only under suitable finiteness conditions on its domain and support. This work studies the extent to which Möbius inversion can be extended beyond these finiteness conditions. Namely, we formalize the notion of Möbius invertibility, which captures when Möbius inversion exists beyond these finiteness conditions, and investigate when the GRI is Möbius invertible. A central result we establish is that Möbius invertibility of the GRI is guaranteed for finitely presentable $d$-parameter persistence modules when $d\\leq 2$, but may fail when $d>2$. Establishing this failure also corrects an error in the existing literature. In response to this higher-dimensional obstruction, we show that for finitely presentable $d$-parameter persistence modules, restricting the GRI to intervals subordinate to the finite grid supporting a minimal free presentation preserves its Möbius inversion whenever the latter exists over all intervals. Since computing the GRI over all intervals in $\\mathbb{R}^d$ is infeasible in practice, this result provides a principled justification for restricting the GRI to those intervals.",
    "source": "arxiv"
   }
  ]

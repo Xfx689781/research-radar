@@ -1,7 +1,50 @@
 {
  "slug": "algebraic-geometry",
- "updated": "2026-12-17",
+ "updated": "2026-12-18",
  "papers": [
+  {
+   "uid": "arxiv:2612.27618",
+   "title": "From Hermitian Line Bundle Connections to Elliptic Curves via Closed Curves",
+   "url": "https://arxiv.org/abs/2612.27618",
+   "authors": [
+    "Leonardo A. Cano G"
+   ],
+   "label": "arXiv:2612.27618v1",
+   "primary_category": "math.DG",
+   "date": "2026-12-18",
+   "summary": {
+    "one_liner": "The paper defines a map from U(1)-connections on principal circle bundles over compact surfaces to the moduli space of elliptic curves, indexed by a closed curve, and analyzes it in homologically trivial and nontrivial cases, with explicit genus-one computations.",
+    "plain": "The paper studies a way of turning a geometric object, a rule for how a circle is twisted as it moves over a surface, into a shape from a standard family of donut-like curves (elliptic curves). The authors compare two cases: when a chosen loop can be shrunk to nothing, and when it cannot. They report that the first case is very rigid, while the second case allows more freedom, and they work through the donut-shaped (genus-one) example.",
+    "why": "The text links connection data on bundles to complex structures and modular behavior, which are central topics in algebraic geometry and number theory. Its specific reach beyond the genus-one examples is not stated in the text, so the wider significance is unclear from the summary alone.",
+    "background": "- U(1)-connection: a rule for parallel transport of a circle-valued phase along paths, the circle analogue of a gauge field.\n- Principal circle bundle: a family of circles attached to each point of a surface, with a consistent twisting.\n- Curvature: a measure of how much parallel transport around a small loop fails to return to its start.\n- Holonomy: the total phase change picked up when transporting around a closed loop.\n- Homologically trivial: a loop that bounds a region, so it can be shrunk to nothing in the topological sense.\n- Elliptic curve / moduli space: a torus-like complex curve; the moduli space is the space parameterizing all such curves up to equivalence.\n- Genus: the number of holes in a surface; genus one means a torus.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "We study a geometrically inspired map $\\Psi_c$ from the space of $U(1)$-connections on principal circle bundles over compact surfaces to the moduli space of elliptic curves, parameterized by a closed curve $c$. By analyzing the interplay between the curvature of the connection and the topology of the curve, we establish a sharp dichotomy between the homologically trivial and non-trivial regimes. Specifically, we prove that while the holonomy exhibits strict rigidity when $c$ is null-homologous, non-trivial homology classes introduce topological degrees of freedom governed by flat holonomy cocycles, enabling a systematic exploration of the moduli space. Explicit computations in the genus-one case illustrate how connection data reconstructs complex structures and captures modular behavior.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.28902",
+   "title": "The rational cohomology of A_4 and A_5",
+   "url": "https://arxiv.org/abs/2612.28902",
+   "authors": [
+    "Caleb Ji",
+    "Sam Payne"
+   ],
+   "label": "arXiv:2612.28902v1",
+   "primary_category": "math.AG",
+   "date": "2026-12-18",
+   "summary": {
+    "one_liner": "Computes the rational cohomology, with mixed Hodge structure, of the moduli spaces A_4 and A_5 of principally polarized abelian varieties, using Franke's automorphic-forms approach together with Chenevier–Lannes classification and the Cai–Friedberg–Kaplan transfer theorem.",
+    "plain": "This paper studies the shape of a geometric space that parametrizes certain families of abelian varieties (higher-dimensional analogues of elliptic curves), specifically for dimensions 4 and 5. The authors work out its topological \"holes\" and how they are structured, including which odd-dimensional pieces exist. Their method pulls in tools from the theory of automorphic forms, which are highly symmetric functions on spaces with group actions.",
+    "why": "The text reports that the odd cohomology of A_4 vanishes, that H^15(A_5) is the only nonzero odd cohomology group of A_5, and that the zeta value zeta(5) appears as a period of a Tate twist of H^20(A_5). These are specific computed facts; the broader significance for number theory and the Langlands program is plausible but the text does not elaborate on it.",
+    "background": "- Moduli space A_g: the space of principally polarized abelian varieties of dimension g, a central object in algebraic geometry.\n- Rational cohomology: a standard invariant (counting independent \"holes\" in each dimension) computed with rational coefficients.\n- Mixed Hodge structure: extra data refining cohomology, tracking weights and types of the pieces.\n- Automorphic forms and representations: highly symmetric functions on groups, linked to number theory via the Langlands program.\n- Conductor 1 and motivic weight: technical constraints on automorphic representations used in the classification.\n- Periods and Tate twists: ways that special values such as zeta(5) arise from cohomology.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "We compute the rational cohomology of the moduli space A_g of principally polarized abelian varieties of dimension g, for g = 4 and g = 5, together with its mixed Hodge structure. In particular, we show that the odd cohomology of A_4 vanishes, H^{15}(A_5) is the only nonvanishing odd cohomology group of A_5, and zeta(5) is a period of a Tate twist of H^{20}(A_5). We use a theorem of Franke relating the cohomology of A_g to automorphic forms, a classification theorem of Chenevier and Lannes for cuspidal algebraic automorphic representations of conductor 1 and low motivic weight, and a transfer theorem of Cai, Friedberg, and Kaplan.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.25799",
    "title": "Functorial divisor rules and moduli of polarised varieties",
@@ -13,12 +56,12 @@
    "primary_category": "math.AG",
    "date": "2026-12-17",
    "summary": {
-    "one_liner": "The paper introduces functorial divisor rules, which canonically pick effective divisors compatibly with families of polarised varieties, and uses jet-evaluation methods to build moduli morphisms and projective compactifications of moduli spaces.",
-    "plain": "The paper is about classifying families of geometric shapes, such as surfaces and higher-dimensional varieties, by choosing a canonical set of marked subsets (divisors) from each shape in a way that stays consistent as the shape varies smoothly. The authors use this to map families onto well-behaved parameter spaces and to fill in their missing boundary points, giving projective compactifications. The abstract reports that this works for several families, including K3 and abelian surfaces, certain Enriques surfaces and lines on cubic fourfolds.",
-    "why": "Compactifying moduli spaces, that is, completing the space of all shapes of a given kind so that it is projective and includes degenerate cases, is a central problem in algebraic geometry. The approach of selecting divisors through jets (local higher-order data) offers a general mechanism, though the abstract does not say how widely it will extend beyond the examples listed.",
+    "ai": true,
     "background": "- Polarised variety: a geometric space (a variety) together with a chosen ample line bundle, which acts like a fixed notion of size or embedding.\n- Moduli space: a parameter space whose points correspond to isomorphism classes of such objects.\n- Divisor: a hypersurface-like subvariety inside a variety; \"effective\" means it is a genuine (nonnegative) subvariety.\n- Compactification: enlarging a space by adding limit points so it becomes complete (here, projective).\n- Reflexive sheaf and principal parts: algebraic objects encoding local functions and their derivatives, used to build divisors.\n- Klt singularities: a mild class of singularities that still allows good intersection and minimal model theory.\n- K3 and abelian surfaces, Enriques surfaces, Fano varieties, cubic fourfolds: standard named classes of geometric objects.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The paper introduces functorial divisor rules, which canonically pick effective divisors compatibly with families of polarised varieties, and uses jet-evaluation methods to build moduli morphisms and projective compactifications of moduli spaces.",
+    "plain": "The paper is about classifying families of geometric shapes, such as surfaces and higher-dimensional varieties, by choosing a canonical set of marked subsets (divisors) from each shape in a way that stays consistent as the shape varies smoothly. The authors use this to map families onto well-behaved parameter spaces and to fill in their missing boundary points, giving projective compactifications. The abstract reports that this works for several families, including K3 and abelian surfaces, certain Enriques surfaces and lines on cubic fourfolds.",
+    "why": "Compactifying moduli spaces, that is, completing the space of all shapes of a given kind so that it is projective and includes degenerate cases, is a central problem in algebraic geometry. The approach of selecting divisors through jets (local higher-order data) offers a general mechanism, though the abstract does not say how widely it will extend beyond the examples listed."
    },
    "abstract": "We study the problem of canonically choosing effective divisors from the geometry of a polarised variety, with the aim of constructing moduli morphisms and compactifications. We introduce functorial divisor rules, which assign effective divisors compatibly with families, allowing us to transform certain classes of polarised varieties into stable minimal models. Such rules induce morphisms to projective moduli spaces and, under suitable hypotheses, yield projective compactifications of the source moduli spaces. A general mechanism for producing these divisors is provided by cokernels of generically invertible morphisms of reflexive sheaves. We develop this approach using sheaves of principal parts and jet evaluation, including for varieties and pairs with klt singularities. We investigate the associated notion of jet stability and establish numerical, functoriality and reconstruction properties of jet divisors. The resulting moduli morphisms are quasi-finite whenever the source coarse moduli spaces are of finite type. We establish jet stability in a wide range of geometric settings, including infinite series of families of polarised K3 and abelian surfaces, general Fano-polarised Enriques surfaces, and Fano varieties of lines on general smooth cubic fourfolds, obtaining normal projective compactifications of the corresponding jet-stable moduli spaces. Further examples involving singular Calabi--Yau varieties, Fano varieties and toric varieties illustrate the scope of the construction.",
    "source": "arxiv"
@@ -34,12 +77,12 @@
    "primary_category": "math.AG",
    "date": "2026-12-17",
    "summary": {
-    "one_liner": "The paper determines exactly which stable-graph strata appear as strict supports in the decomposition theorem for the pushforward of the shifted constant Hodge module along forgetful maps between compactified moduli spaces of genus-1 curves with marked points.",
-    "plain": "The paper studies the spaces that parametrize all possible genus-1 curves (a torus-like shape with marked points), and the maps that forget some of those marked points. When one space is pushed forward onto another, its geometry splits into pieces, and the paper pins down exactly which types of boundary pieces (described by stable graphs) show up as the pieces in that splitting. The text given is only the abstract, so the specific criteria and proof details are not visible here.</plain>\n<parameter name=\"why\">This is a precise classification result about how the decomposition theorem behaves for a concrete family of moduli spaces, which can clarify the cohomology of these spaces. The abstract does not state its broader applications, so any wider connections are unclear from the text alone.</why>\n<parameter name=\"background\">- Moduli space of curves: a space whose points are curves of a given type (here genus 1, i.e. one hole, with marked points).\n- Overline M-bar (compactification): the space with degenerate, nodal curves added at its boundary.\n- Forgetful morphism: the map that erases some marked points.\n- Pushforward and constant Hodge module with shift: a bookkeeping device that records the cohomology of a map as a sum of simpler pieces.\n- Decomposition theorem: the result saying such a pushforward splits into a direct sum of simpler pieces.\n- Strict support: the subvariety on which one of those pieces is concentrated, here indexed by stable graphs (combinatorial encodings of nodal curve types).</background>\n<parameter name=\"difficulty\">research-level",
-    "why": "",
+    "ai": true,
     "background": "",
     "difficulty": "",
-    "ai": true
+    "one_liner": "The paper determines exactly which stable-graph strata appear as strict supports in the decomposition theorem for the pushforward of the shifted constant Hodge module along forgetful maps between compactified moduli spaces of genus-1 curves with marked points.",
+    "plain": "The paper studies the spaces that parametrize all possible genus-1 curves (a torus-like shape with marked points), and the maps that forget some of those marked points. When one space is pushed forward onto another, its geometry splits into pieces, and the paper pins down exactly which types of boundary pieces (described by stable graphs) show up as the pieces in that splitting. The text given is only the abstract, so the specific criteria and proof details are not visible here.</plain>\n<parameter name=\"why\">This is a precise classification result about how the decomposition theorem behaves for a concrete family of moduli spaces, which can clarify the cohomology of these spaces. The abstract does not state its broader applications, so any wider connections are unclear from the text alone.</why>\n<parameter name=\"background\">- Moduli space of curves: a space whose points are curves of a given type (here genus 1, i.e. one hole, with marked points).\n- Overline M-bar (compactification): the space with degenerate, nodal curves added at its boundary.\n- Forgetful morphism: the map that erases some marked points.\n- Pushforward and constant Hodge module with shift: a bookkeeping device that records the cohomology of a map as a sum of simpler pieces.\n- Decomposition theorem: the result saying such a pushforward splits into a direct sum of simpler pieces.\n- Strict support: the subvariety on which one of those pieces is concentrated, here indexed by stable graphs (combinatorial encodings of nodal curve types).</background>\n<parameter name=\"difficulty\">research-level",
+    "why": ""
    },
    "abstract": "Let $f_{m,n}: \\overline{\\mathcal M}_{1,m}\\rightarrow \\overline{\\mathcal M}_{1,n}$ be the morphism forgetting the last $m-n$ markings, where $n\\geq1$. We determine exactly which stable-graph strata occur as strict supports in the decomposition theorem for the pushforward of the shifted constant Hodge module $f_{m,n,+}\\mathbb{Q}_{\\overline{\\mathcal M}_{1,m}}[m]$.",
    "source": "arxiv"
@@ -779,52 +822,6 @@
     "why": "Green's conjecture is a long-standing question linking the geometry of a curve (how many ways it can be mapped onto a line) to the algebra of its defining relations, so settling cases of it is a meaningful step in that line of work. The text does not indicate wider applications, so its reach beyond this area is unclear."
    },
    "abstract": "We prove Green's conjecture for smooth curves $C$ on rational surfaces $X$ such that $-K_X|_C$ is effective on $C$. In addition, on birationally ruled surfaces $X$ of irregularity $q \\geq 1$ carrying an effective anticanonical divisor, we show that Green's conjecture holds for all smooth curves $C$ on $X$ covering the base curve with degree at least $2$, provided the latter has only finitely many gonal pencils or the gonality of $C$ is special with respect to the ruling.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.21990",
-   "title": "Hyperkähler Periods in Families of Parabolic Higgs Bundle Moduli Spaces",
-   "url": "https://arxiv.org/abs/2611.21990v2",
-   "authors": [
-    "Panagiotis Dimakis",
-    "Laura Fredrickson",
-    "Arya Yae"
-   ],
-   "label": "arXiv:2611.21990v2",
-   "primary_category": "math.DG",
-   "date": "2026-11-17",
-   "summary": {
-    "ai": true,
-    "background": "- Moduli space: a space whose points are classified objects (here, bundles on a curve with extra structure).\n- Higgs bundle: a vector bundle paired with a matrix-valued field; these spaces carry a hyperkähler (special kind of curved, symplectic) geometry.\n- Parabolic structure and weights: extra data at marked points on a curve that act like adjustable numerical settings.\n- Period map: assigns to each space the integrals of its geometric structure over chosen loops (homology classes); parallel transport tracks these as parameters move.\n- Duistermaat–Heckman theorem: a classical result that certain integrals over symplectic spaces vary piecewise polynomially; the paper generalizes it to this setting.\n- Curvature class and principal torus bundle: the topological data that sets the slope of the straight-line change.\n- Exceptional types E6, E7, E8: the three largest exceptional symmetry-type root systems from Lie theory.",
-    "difficulty": "research-level",
-    "one_liner": "The paper studies how periods (integrals over homology cycles) of hyperkähler structures vary across families of parabolic Higgs bundle moduli spaces indexed by parabolic weights and Higgs field eigenvalues, proving the period map is affine linear and computing explicit formulas for the four-dimensional E6, E7 and E8 cases.",
-    "plain": "This is about a family of geometric spaces, each built from a curve together with extra data such as weights and a \"Higgs field\" (a twisting object attached to the space). The authors let those control numbers vary, track how the spaces change as the numbers move, and ask how certain measurements of the spaces, called periods, change along the way. They prove that these periods change in a simple straight-line way as the control numbers change, and for four-dimensional spaces of three exceptional types they compute the exact formulas.",
-    "why": "Hyperkähler spaces of this kind arise in the study of symmetry and duality in mathematical physics, and periods are a standard way to encode their geometry, so a clean formula is useful for comparing them. The text does not say how far the results extend beyond the stated cases, so the wider significance is uncertain from this abstract alone."
-   },
-   "abstract": "We consider the period map on families of parabolic Higgs bundle moduli spaces with varying parabolic weights $α$ and Higgs field eigenvalues $σ$. We assemble the moduli spaces into a smooth family $π:\\mathscr M\\toΛ_0$ where $Λ_0$ encodes the admissible pairs $(α,σ)$, and define parallel transport for homology along paths in $Λ_0$. By generalizing a classical theorem of Duistermaat and Heckman, we prove that the period map is affine linear in $(α,σ)$, with slope governed by the curvature class of a principal torus bundle over $\\mathscr M$. For the four-dimensional moduli spaces of types $E_6,E_7,E_8$, we compute these classes to get explicit formulas for the period maps.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.18357",
-   "title": "The Moduli of Canonical Threefolds of Minimum Volume",
-   "url": "https://arxiv.org/abs/2611.18357v1",
-   "authors": [
-    "Pinxian Bie",
-    "Peien Du",
-    "Zhengjie Yu"
-   ],
-   "label": "arXiv:2611.18357v1",
-   "primary_category": "math.AG",
-   "date": "2026-11-17",
-   "summary": {
-    "ai": true,
-    "background": "- Algebraic geometry studies shapes defined by polynomial equations, here over complex numbers.\n- A threefold is a shape with three complex dimensions (six real dimensions).\n- \"Canonical\" refers to a mild class of singularities (pointed spots) allowed on the shape, which is standard in the minimal model program for classifying such shapes.\n- \"Volume\" here is an algebro-geometric invariant (the self-intersection of the canonical class), not an ordinary measured volume.\n- A moduli space is a parameter space whose points correspond to isomorphism classes of such shapes.\n- \"Rational\" means the component is parametrized by rational functions in a loose sense, i.e. it is geometrically simple; \"rigid\" means the shape admits no continuous deformations.",
-    "difficulty": "research-level",
-    "one_liner": "The paper classifies the moduli space (the family of all possible shapes) of complex projective canonical threefolds whose volume equals the minimal value 1/420, finding an irreducible rational component of dimension 33 plus two isolated rigid examples, Vega and Altair.",
-    "plain": "The paper studies a specific class of higher-dimensional geometric shapes, called canonical threefolds, that have the smallest possible \"volume\" of 1/420. It determines the full family of such shapes: one connected family that can be varied continuously, plus two special shapes that cannot be deformed at all. The two isolated shapes are named Vega and Altair and are constructed explicitly.",
-    "why": "Finding the smallest possible volume for these objects and listing every example that reaches it is a precise, concrete result in the classification of higher-dimensional shapes. The text does not say what wider applications it has, so any further connections are unclear from this summary alone."
-   },
-   "abstract": "We determine the moduli space of complex projective canonical threefolds of volume $1/420$. It consists of an irreducible rational component of dimension $33$ and two isolated points, represented by the explicitly constructed rigid threefolds Vega and Altair.",
    "source": "arxiv"
   }
  ]

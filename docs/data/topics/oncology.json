@@ -1,7 +1,74 @@
 {
  "slug": "oncology",
- "updated": "2026-12-17",
+ "updated": "2026-12-18",
  "papers": [
+  {
+   "uid": "medrxiv:10.64898/2026.12.16.26370497",
+   "title": "Longitudinal CyTOF Profiling Identifies Immunophenotypic and Phosphoproteomic Changes in Acute Myeloid Leukemia Following Venetoclax plus Azacitidine Therapy",
+   "url": "https://www.medrxiv.org/content/10.64898/2026.12.16.26370497v1",
+   "authors": [
+    "Vanttinen, I.",
+    "Gullaksen, S.-E.",
+    "Hellesoy, M.",
+    "Saad, J.",
+    "Grondal, S. M.",
+    "Qin, G.",
+    "Tercan, B.",
+    "Castells, O.",
+    "Kytola, S.",
+    "Ruokoranta, T.",
+    "Heckman, C.",
+    "Thorsson, V.",
+    "Kuusanmaki, H.",
+    "Gjertsen, B. T.",
+    "Kontro, M."
+   ],
+   "label": "medRxiv doi:10.64898/2026.12.16.26370497 v1",
+   "primary_category": "oncology",
+   "date": "2026-12-18",
+   "summary": {
+    "one_liner": "Longitudinal single-cell CyTOF profiling of 93 adults with AML treated with venetoclax plus azacitidine in the VenEx trial links pre-treatment pATR and immune-cell levels, and later NF-kB phosphorylation, to response and relapse.",
+    "plain": "Acute myeloid leukemia is a fast-growing blood cancer, and many older patients now receive a two-drug combination, venetoclax and azacitidine, but many still relapse. The researchers measured dozens of proteins inside and on the surface of individual blood cells, at several time points, in 93 patients in a clinical trial. They report that certain signaling markers and immune cell levels before treatment distinguished people who responded from those who did not.",
+    "why": "Knowing which markers predict response to this common regimen could eventually help choose or adjust treatment, but the text describes associations in a trial cohort and does not show that these markers would guide care. Its relevance to clinical decisions remains to be tested.",
+    "background": "- Acute myeloid leukemia (AML): a cancer of the blood-forming cells in the bone marrow, with leukemic \"blasts\" that crowd out normal cells.\n- Azacitidine and venetoclax: drugs given together to older AML patients; venetoclax blocks BCL-2, a protein that helps cancer cells survive.\n- Relapse: the cancer returning after a period of remission.\n- CyTOF (mass cytometry): a method that tags cells with heavy-metal labels and reads dozens of proteins per cell, including phosphorylated (switched-on) forms of signaling proteins.\n- pATR: a phosphorylated, activated form of ATR, a kinase that helps cells repair DNA damage and cope with replication stress.\n- NF-kB: a family of signaling proteins involved in immune and inflammatory responses and cell survival.\n- Longitudinal: samples taken repeatedly over time from the same patients.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "The combination treatment with BCL-2 inhibitor venetoclax and azacitidine (Ven+Aza) has improved response and survival outcomes for elderly patients with acute myeloid leukemia (AML), yet treatment resistance and relapse affect many patients. Here, we utilized single-cell Cytometry by time-of-flight (CyTOF) with 43 phenotypic and intracellular markers to longitudinally profile 93 adult patients with AML who underwent Ven+Aza treatment in the prospective VenEx trial (clinicaltrials.gov NCT04267081). Phosphorylation levels of Ataxia telangiectasia and Rad3-related (ATR) kinase, a key activator of the DNA damage response and replication stress pathway, discriminated non-responders from responders at pre-treatment. Phosphorylated ATR (pATR) remained consistently elevated in the leukemic blasts of non-responders during the first 15 days of Ven+Aza treatment. By contrast, responders exhibited higher levels of immune cells at pre-treatment, particularly CD4 T cells and CD3 double negative T cells, where an increase in NF-kB phosphorylation (pNF-kB) was associated with durable remission. At relapse, the initially responding patients showed reduced levels of B cells, and increased expression of surface proteins CD14, CD15, and CD56 on AML blasts. Collectively, this study highlights the utility of CyTOF for longitudinal profiling of AML patients in a clinical trial context, revealing insights into the dynamics of malignant and immune cells during Ven+Aza therapy.",
+   "source": "medrxiv"
+  },
+  {
+   "uid": "medrxiv:10.64898/2026.12.17.26370463",
+   "title": "Repeated Superselective Intraarterial Bevacizumab Following Blood Brain Barrier Disruption for Recurrent Unifocal High-Grade Glioma: A Phase I/II Trial",
+   "url": "https://www.medrxiv.org/content/10.64898/2026.12.17.26370463v1",
+   "authors": [
+    "Mejia, S. M.",
+    "Keister, E.",
+    "Wong, T.",
+    "Bokil, S.",
+    "Singh, F.",
+    "Alzate, J.",
+    "Massimo, S.",
+    "Volk, O.",
+    "Menaker, S.",
+    "Serulle, Y.",
+    "Langer, D.",
+    "Boockvar, J."
+   ],
+   "label": "medRxiv doi:10.64898/2026.12.17.26370463 v1",
+   "primary_category": "oncology",
+   "date": "2026-12-18",
+   "summary": {
+    "one_liner": "A phase I/II trial reporting safety and survival for repeated superselective intra-arterial infusions of bevacizumab, given after temporarily opening the blood-brain barrier, in 35 patients with recurrent unifocal high-grade glioma.",
+    "plain": "This study looks at a way of delivering a cancer drug directly into the blood supply of the brain tumor. Doctors first loosen the protective barrier around the brain's blood vessels, then infuse the drug bevacizumab through a catheter threaded into the artery feeding the tumor, and repeat this when the tumor grows back. In 35 patients with returning aggressive brain tumors, the authors report that the repeated treatments were feasible and mostly well tolerated, with median progression-free survival of 2.3 months and median overall survival of 9.7 months.",
+    "why": "Brain tumors are hard to reach with drugs because of the blood-brain barrier, so a method that delivers the drug more directly is of interest. The authors say the survival figures are comparable to those of existing bevacizumab-based approaches, but the study is a single uncontrolled cohort, so this does not show the method is better, and they themselves call for a prospective controlled trial.",
+    "background": "- Recurrent high-grade glioma: an aggressive brain tumor that has come back after earlier treatment.\n- Blood-brain barrier: a lining of tight cells around brain blood vessels that limits what drugs can enter brain tissue.\n- Bevacizumab: a drug that blocks vascular endothelial growth factor, a signal that tumors use to build new blood vessels.\n- Superselective intra-arterial infusion: delivering a drug through a thin catheter into a specific artery supplying the tumor, rather than through the whole body.\n- Progression-free survival: time until the tumor grows or the disease worsens. Overall survival: time until death from any cause.\n- Phase I/II trial: an early-stage study mainly checking safety and early signs of effect, without a comparison group.\n- Kaplan-Meier estimates: standard way of estimating survival percentages over time from patient follow-up data.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Background: Recurrent high-grade glioma (rHGG) remains difficult to treat because of limited drug delivery and persistent tumor-supporting vascular niches. We investigated the safety and potential efficacy of repeated superselective intra-arterial cerebral infusions (SIACI) of bevacizumab (BV) following blood-brain barrier disruption (BBBD) in patients with rHGG. Methods: The first SIACI BV treatment was designated day 0, with subsequent treatments administered after radiographic progression. Tumor response was assessed radiographically, and progression-free survival (PFS) and overall survival (OS) were estimated using Kaplan-Meier methods. Results: In the cohort of 35 patients, the median PFS was 2.3 months (95% CI, 2.0-3.0), with estimated 1-, 2-, 3-, 4-, 5-, and 6-month PFS rates of 91.4% (95% CI, 75.7-97.2), 68.6% (50.5-81.2), 34.3% (19.3-49.8), 14.3% (5.2-27.7), 11.4% (3.6-24.2), and 8.6% (2.2-20.6), respectively. Median OS was 9.7 months (95% CI, 8.0-11.5), with estimated 6-, 12-, 18-, and 24-month OS rates of 88.3% (95% CI, 71.8-95.4), 32.4% (17.6-48.1), 11.8% (3.7-24.9), and 5.9% (1.1-17.2), respectively. In total, 66 Grade 1, 41 Grade 2, 20 Grade 3, and 2 Grade 4 adverse events were reported. Of these, 9 Grade 1, 2 Grade 2, 8 Grade 3, and 1 Grade 4 events were considered possibly or probably related to the study treatment or procedure. Conclusions: Repeated SIACI BV following BBBD was feasible and generally well tolerated in patients with rHGG. Survival outcomes were comparable to those reported with existing BV-based approaches, supporting further prospective controlled evaluation of repeated SIACI BV delivery.",
+   "source": "medrxiv"
+  },
   {
    "uid": "medrxiv:10.64898/2026.12.15.26370512",
    "title": "Combined proton-photon treatment for prostate cancer with a horizontal fixed proton beamline",
@@ -19,12 +86,12 @@
    "primary_category": "oncology",
    "date": "2026-12-17",
    "summary": {
-    "one_liner": "A planning study of combined proton-photon treatment for prostate cancer (including elective pelvic lymph node irradiation) using a horizontal fixed proton beamline in a conventional photon room, with simulated results for three patients.",
-    "plain": "Proton therapy is a precise form of radiotherapy, but the machines that rotate protons around a patient (gantries) are very large and costly, so few hospitals have them. This paper studies a cheaper setup where protons come from a fixed beam direction and are combined with ordinary X-ray (photon) beams in the same treatment session. The authors planned treatments for three prostate cancer patients and compared them with photon-only and proton-only plans.",
-    "why": "It addresses a real access problem: if proton therapy can be delivered with cheaper fixed beams in standard photon rooms, more patients could benefit. The work is a computer planning study on three patients, so it shows feasibility in simulation, not clinical benefit.",
+    "ai": true,
     "background": "- Radiotherapy delivers radiation to kill tumour cells; photons (X-rays) are the common type, protons deposit dose at a set depth and spare tissue beyond the target.\n- A gantry is a rotating arm that lets beams hit the patient from many angles; a fixed beamline cannot rotate, so proton beams here are limited to one plane.\n- Intensity-modulated beams vary their strength across the field to shape the dose.\n- PTV margin: an extra safety zone around the target to allow for patient movement and setup error.\n- Proton range uncertainty: protons stop at slightly uncertain depths, so plans must be robust to this.\n- Integral dose: the total energy absorbed by healthy tissue; lower is generally better.\n- Elective nodal irradiation: treating lymph node regions that may contain spread but are not visibly involved.\n- Results are from planning calculations on three patients; the text reports no clinical outcomes.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "A planning study of combined proton-photon treatment for prostate cancer (including elective pelvic lymph node irradiation) using a horizontal fixed proton beamline in a conventional photon room, with simulated results for three patients.",
+    "plain": "Proton therapy is a precise form of radiotherapy, but the machines that rotate protons around a patient (gantries) are very large and costly, so few hospitals have them. This paper studies a cheaper setup where protons come from a fixed beam direction and are combined with ordinary X-ray (photon) beams in the same treatment session. The authors planned treatments for three prostate cancer patients and compared them with photon-only and proton-only plans.",
+    "why": "It addresses a real access problem: if proton therapy can be delivered with cheaper fixed beams in standard photon rooms, more patients could benefit. The work is a computer planning study on three patients, so it shows feasibility in simulation, not clinical benefit."
    },
    "abstract": "Background: Proton therapy is a limited resource, mainly due to the size and cost of the proton gantry. Treatment with a horizontal fixed proton beamline (FBL) may provide a route for more widespread installation of proton therapy facilities at reduced cost. Proton therapy in upright position represents one approach to make use of an FBL. Purpose: In this work, we investigate combined proton-photon treatment (CPPT) as an alternative approach that makes use of an FBL. We consider an FBL integrated into a conventional photon treatment room equipped with a LINAC and a robotic treatment couch. This allows protons and photons to be delivered in the same fraction, using standard immobilization devices for treatment in lying position. Although proton beam angles are restricted to a coronal plane, photon beams may compensate for the restrictions in proton beam angles. The concept is investigated for three prostate cancer patients including elective nodal irradiation. Methods: The optimal CPPT is determined through simultaneous optimization of intensity-modulated proton and photon beams based on their cumulative physical dose. A hybrid robust planning approach is used, applying a PTV margin for setup/motion uncertainty and a probabilistic approach for handling proton range uncertainties. Photon beams are selected evenly spaced in an axial plane, while protons are delivered using four beams in the coronal plane. The nodal clinical target volume includes the obturator, external, internal, and common iliac lymph node stations. Treatment planning aims at minimizing the dose to rectum, bladder and the integral dose to the normal tissue affected by the large elective volumes. Results: Protons and photons in CPPT contribute approximately the same amount of dose to the target volume. The proton component results in an integral dose reduction in the healthy tissue for CPPT compared to a photon-only treatment by approximately 28%. Photons are mainly delivered through anterior and posterior beams, which are not deliverable with a horizontal FBL in lying position. In particular, photon beams are used to improve the conformity and robustness of the dose distribution of CPPT against proton range uncertainties at the interface of target volume and rectum. This improves treatment plan quality compared to proton-only treatment with an FBL. Conclusion: CPPT with an FBL may make protons available to a larger patient population including prostate cancer patients. It may reduce normal tissue dose compared to photon-only treatment and may improve conformity and robustness compared to proton-only treatment with an FBL.",
    "source": "medrxiv"
@@ -56,12 +123,12 @@
    "primary_category": "oncology",
    "date": "2026-12-17",
    "summary": {
-    "one_liner": "Measures of circulating tumor DNA (ctDNA) in blood from ovarian and endometrial cancer patients, before and after surgery, using the MASQ multiplex assay, with a proposal that ctDNA partly reflects shedding of persisting cancer cells and a call for roughly ten-fold better sensitivity.",
-    "plain": "Doctors can look for tiny fragments of tumor DNA floating in a patient's blood, which could signal cancer. This study tested blood from 60 women with ovarian or endometrial cancer, mostly before surgery and some weeks after, and counted these fragments at about 30 genetic spots per patient. Most patients before surgery had detectable signal, but the signal did not clearly predict how they fared, and it dropped after surgery in only about half of cases.</plain>\n<parameter name=\"why\">The work points to a limit of current blood tests for gynecological cancers: the signal is often present but not clearly linked to outcome, and the authors say about ten times more sensitivity would be needed for clinical use. Whether their proposed explanation, that cancer cells persist and shed DNA even when the main tumor is removed, holds up is not something the summary can confirm.</plain>\n<parameter name=\"background\">- Circulating tumor DNA (ctDNA): small pieces of DNA released by tumor cells into the blood.\n- Variant loci: specific spots in the genome where a cancer carries a known genetic change, used as markers to detect it.\n- Sensitivity: how small an amount of tumor DNA a test can reliably detect.\n- Prognosis: the likely course or outcome of a disease.\n- Stochastic sampling: random chance in which DNA fragments happen to be captured in a small blood sample, which matters most when signal is very low.\n- Preoperative vs postoperative: before vs after surgery to remove the tumor.",
-    "why": "",
+    "ai": true,
     "background": "",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "Measures of circulating tumor DNA (ctDNA) in blood from ovarian and endometrial cancer patients, before and after surgery, using the MASQ multiplex assay, with a proposal that ctDNA partly reflects shedding of persisting cancer cells and a call for roughly ten-fold better sensitivity.",
+    "plain": "Doctors can look for tiny fragments of tumor DNA floating in a patient's blood, which could signal cancer. This study tested blood from 60 women with ovarian or endometrial cancer, mostly before surgery and some weeks after, and counted these fragments at about 30 genetic spots per patient. Most patients before surgery had detectable signal, but the signal did not clearly predict how they fared, and it dropped after surgery in only about half of cases.</plain>\n<parameter name=\"why\">The work points to a limit of current blood tests for gynecological cancers: the signal is often present but not clearly linked to outcome, and the authors say about ten times more sensitivity would be needed for clinical use. Whether their proposed explanation, that cancer cells persist and shed DNA even when the main tumor is removed, holds up is not something the summary can confirm.</plain>\n<parameter name=\"background\">- Circulating tumor DNA (ctDNA): small pieces of DNA released by tumor cells into the blood.\n- Variant loci: specific spots in the genome where a cancer carries a known genetic change, used as markers to detect it.\n- Sensitivity: how small an amount of tumor DNA a test can reliably detect.\n- Prognosis: the likely course or outcome of a disease.\n- Stochastic sampling: random chance in which DNA fragments happen to be captured in a small blood sample, which matters most when signal is very low.\n- Preoperative vs postoperative: before vs after surgery to remove the tumor.",
+    "why": ""
    },
    "abstract": "Accurate interpretation of low levels of circulating tumor DNA (ctDNA) requires separating true tumor signal from stochastic sampling and sequence context-dependent errors. We measured circulating cell-free tumor DNA (ctDNA) in patients with ovarian and endometrial cancers, sampling blood just before (46 patients) and several weeks after (14 patients) surgery using multiplex accurate sensitive quantitation (MASQ). Patients had up to a three-year clinical follow-up. Using ~30 variant loci per patient, genome counts spanned three orders of magnitude. Positive counts were detected in preoperative plasma samples from 36 patients, but did not show any clear prognostic significance. The remaining 10 patients had no detectable signal, and all had very favorable outcomes. ctDNA diminished following surgery in about half of cases but was largely still detectable, and even increased in one case. To explain these findings, we propose that ctDNA often arises from largely asymptomatic shedding of cancer cells which persist in the body, and this may account for some of the signal in blood even prior to removal of primary tumors. To achieve greater clinical utility, at least ten-fold higher sensitivity would be needed, and we provide a pathway to achieving that.",
    "source": "medrxiv"
@@ -1172,63 +1239,6 @@
     "why": "Meditation-based programs are already part of supportive cancer care in many countries, so knowing whether a different method is workable and acceptable adds to that evidence base. The study is too small and has no control group, so its outcome findings are only exploratory and should not be read as proof of benefit."
    },
    "abstract": "BackgroundPsychological care is an important component of cancer care, addressing psychological distress and supporting patients as they cope with illness. Meditation-based approaches, including mindfulness-based interventions (MBIs), have been incorporated into supportive cancer care internationally. Clinical Meditation (Rinsho Meiso-ho), a meditation method developed in Japan, integrates traditional Buddhist meditation with a contemporary medical care perspective. However, its feasibility and psychological outcomes in patients with cancer have not been sufficiently studied. ObjectiveThis study aimed to evaluate the feasibility of a Clinical Meditation intervention and to explore psychological outcomes and participants experiences among patients with cancer who were receiving or scheduled to receive pharmacotherapy at the time of recruitment. MethodsThis single-arm pilot study used a convergent mixed-methods design to evaluate an 8-week program consisting of a 4-week structured phase (1 face-to-face session and 3 brief online group sessions, with prescribed home practice) and a 4-week self-directed phase (1 individual online session, with voluntary home practice). Feasibility was assessed descriptively using retention, attendance, practice frequency, and poststudy feedback. Anxiety, depression, insomnia, fatigue, spiritual well-being (SWB), and posttraumatic growth (PTG) were assessed at baseline, 4 weeks, and 8 weeks. Changes were examined using Friedman tests and exact Wilcoxon signed-rank tests, with adjustment for multiple comparisons. Free-text responses were analyzed thematically and integrated with questionnaire findings at the participant level. ResultsEleven patients were enrolled; 9 (81.8%) completed the 4-week assessment and 8 (72.7%) completed the 8-week assessment. Median practice frequency declined from 5-6 days per week during the structured first month to 3-4 days per week during the self-directed second month (P=.031). Quantitative analyses included 9 participants, of whom 8 completed all 3 assessments; qualitative analyses included 8 participants. SWB and PTG showed significant overall changes (adjusted P=.02 and P=.04, respectively). SWB was higher than baseline at 4 weeks (adjusted P=.012), but the difference was not significant at 8 weeks. PTG was higher than baseline at both 4 and 8 weeks (both adjusted P=.047). No significant changes were observed in anxiety, depression, insomnia, or fatigue. Five themes were identified, encompassing experiences such as relaxation, greater distance from rumination, and meditation as a source of support. Participants accounts generally aligned with increases in SWB and PTG scores, although perceived benefits did not always correspond to changes in all questionnaire measures. ConclusionsThis mixed-methods pilot study suggests that Clinical Meditation may be feasible and acceptable for patients with cancer, although sustaining meditation practice remains challenging. Exploratory increases in SWB and PTG warrant further investigation. Larger controlled studies, comparisons with established MBIs, and deeper qualitative research are needed to evaluate outcomes and clarify the distinctive features of Clinical Meditation.",
-   "source": "medrxiv"
-  },
-  {
-   "uid": "medrxiv:10.64898/2026.11.13.26368045",
-   "title": "Updated outcome of patients with lung only osteosarcoma recurrence following surgical resection enrolled in phase 2 clinical trials: A report from the Children's Oncology Group",
-   "url": "https://www.medrxiv.org/content/10.64898/2026.11.13.26368045v1",
-   "authors": [
-    "Chou, A. J.",
-    "DelRocco, N.",
-    "Krailo, M.",
-    "Buxton, A.",
-    "Hingorani, P.",
-    "Weigel, B. J.",
-    "Fox, E.",
-    "Lagmay, J. P.",
-    "Gorlick, R.",
-    "Roberts, R.",
-    "Dubois, S. G.",
-    "Reed, D.",
-    "Janeway, K. A."
-   ],
-   "label": "medRxiv doi:10.64898/2026.11.13.26368045 v1",
-   "primary_category": "oncology",
-   "date": "2026-11-17",
-   "summary": {
-    "ai": true,
-    "background": "- Osteosarcoma: a rare cancer of bone, mostly affecting adolescents and young adults.\n- Recurrence: the cancer returning after initial treatment; here, returning only in the lungs and after surgical removal.\n- Phase 2 trial: an early-stage study testing whether a treatment works, often with a single group rather than a comparison group.\n- Single-arm trial: all patients get the same treatment, so results are compared with historical data rather than a concurrent control group.\n- Event-free survival (EFS): time until cancer returns, progresses, or the patient dies.\n- Overall survival (OS): time until death from any cause.\n- Median: the midpoint of the time-to-event data; 95% confidence interval (CI): the range within which the true value likely falls.\n- Randomization: assigning patients to treatment groups by chance, which allows fairer comparisons of effect size.",
-    "difficulty": "research-level",
-    "one_liner": "A pooled analysis of 99 patients from three Children's Oncology Group phase 2 single-arm trials updates survival benchmarks (event-free and overall survival) for osteosarcoma that returns only to the lungs after surgical removal, and examines which baseline factors affect outcome.",
-    "plain": "Osteosarcoma is a rare bone cancer that can come back in the lungs after surgery. This paper pools data from 99 patients in three clinical trials to set updated benchmarks for how long these patients live and how long they stay free of further events. The main finding is that outcomes vary widely, so the estimates remain about as uncertain as in earlier published work, and only the timing of the first recurrence (within two years of diagnosis) was clearly linked to a higher risk of an event.",
-    "why": "Lung-only recurrence after surgery is a group where new treatments might have the most impact, so reliable benchmarks matter for judging future trials. The authors argue that single-arm trials can only detect large effects in this setting and that smaller effects would need randomized comparisons; this is their reasoning from the data, not a settled consensus."
-   },
-   "abstract": "ObjectiveOsteosarcoma is a rare primary bone cancer of adolescents and young adults without significant improvement in treatments or outcomes in several decades. Resection is standard of care for recurrent disease. Patients with lung only osteosarcoma recurrence following surgical resection (LOOR-FSR) may present the most meaningful opportunity for impactful intervention but alternative trial endpoints to objective response are needed. Here we update benchmarks for LOOR-FSR with contemporary clinical trial data. Patients/MethodsThis study included patients with pathologically confirmed LOOR-FSR enrolled on three Childrens Oncology Group phase 2 single arm trials. Benchmark endpoints assessed in this patient population were event-free survival (EFS) and overall survival (OS). In addition, we evaluated the impact of demographics and baseline clinical factors on outcome. ResultsNinety-nine patients met criteria for inclusion in this analysis. Median EFS and OS were 4.8 (95% CI: 3.5, 6.3) and 26.2 (23.3, 56.8) months respectively. Twelve-month EFS was 22% (15-31%) and ranged from 14% to 29% across the 3 trials, a difference that did not achieve statistical significance. The risk of EFS event was higher for those whose first recurrence occurred within two years of diagnosis (p=0.009). Other demographic and clinical factors did not statistically impact risk of event though estimated EFS for males was lower than for females. ConclusionDespite almost doubling the number of patients in this historical control cohort, wide variance in outcomes led to confidence intervals unchanged from previously published work. Until the most significant factors contributing to variability of outcomes in this patient population are quantified, single arm trials of new approaches will only be able to identify large effect sizes. Smaller effect sizes will require randomization.",
-   "source": "medrxiv"
-  },
-  {
-   "uid": "medrxiv:10.64898/2026.11.12.26367994",
-   "title": "FlahyRecovery is an AI & gene expression based immune profiling biomarker for decision support in precision oncology",
-   "url": "https://www.medrxiv.org/content/10.64898/2026.11.12.26367994v1",
-   "authors": [
-    "Singh, P.",
-    "No Last Name, S.",
-    "Mason, C.",
-    "Singh, J."
-   ],
-   "label": "medRxiv doi:10.64898/2026.11.12.26367994 v1",
-   "primary_category": "oncology",
-   "date": "2026-11-17",
-   "summary": {
-    "ai": true,
-    "background": "- Tumor microenvironment: the mix of immune cells, blood vessels, and supporting tissue surrounding a tumor.\n- \"Hot\" vs \"cold\" tumors: informal labels for tumors with many versus few immune cells inside them. Cold tumors often resist immunotherapy.\n- Immunotherapy: treatments that boost the body's own immune system to attack cancer.\n- Gene expression: a measure of how actively each gene is being used in a tissue sample, usually obtained by sequencing.\n- Supervised machine learning: a model trained on examples with known labels, then used to label new cases.\n- Sensitivity and specificity: the share of true cases the model catches, and the share of non-cases it correctly rules out.\n- AUC (area under curve): a 0 to 1 score of how well a model separates classes; 0.5 is chance, 1 is perfect.\n- Validation cohort: a separate group of patients used to test the model after it was built.",
-    "difficulty": "research-level",
-    "one_liner": "A machine-learning classifier built on a 1,275-gene immune-signaling panel sorts tumor gene-expression profiles into Hot, Cold, or Intermediate immune subtypes, with reported links to survival and immunotherapy response in a multi-cancer validation cohort.",
-    "plain": "Tumors contain immune cells that can either attack cancer or be shut out of it, and doctors want to know which situation a patient's tumor is in before choosing treatment. This paper describes a computer model that reads the activity levels of about 1,275 immune-related genes in a tumor sample and sorts the tumor into one of three immune groups: \"hot\" (immune cells active), \"cold\" (immune cells kept out), or \"intermediate.\" In a validation set of 1,337 tumors, the authors report the model agreed with the labels reasonably well and that \"hot\" tumors tended to have longer survival and better response to immunotherapy.",
-    "why": "Sorting tumors by immune activity could help decide who might benefit from immunotherapy and who may need combination treatment, which is a practical clinical question. However, the text is a short abstract and gives little detail on how the labels were assigned, how the model was tested, or how it would perform on independent patient groups, so its clinical value is not yet established."
-   },
-   "abstract": "BackgroundAccurate characterization of the tumor microenvironment (TME) is crucial for inferring tumor biology, subsequent tumor behavior, and predicting therapeutic response. Current characterization methods are inadequate in capturing the complexity of immune signaling networks, hindering robust clinical decision making. To address this, we have developed FlahyRecovery - an artificial intelligence (AI) and gene expression based immune profiling biomarker, implemented via a supervised classification machine learning model, that integrates response prediction and prognostic insights to personalize treatment design, particularly immunotherapy. MethodsGene expression data of 7424 tumor specimens across 14 cancers was annotated specimen wise into three immune subtypes: Elevated Immunity (Hot) with high cytotoxic T-cell infiltration, Suppressed Immunity (Cold) marked by immune exclusion and stromal dominance, and Moderate Immunity (Intermediate) exhibiting mixed features. Following annotation validation, an AI model was trained and tested on the annotated data to classify new tumor specimens into the three immune subtypes - Elevated Immunity (Hot), Suppressed Immunity (Cold) and Moderate Immunity (Intermediate) based on the expression of a panel of 1275 genes involved in immune cell signaling and immune signal transduction. ResultsIn a multi-tumor validation cohort (N=1337), the subtyping model showed a sensitivity of 79%, a specificity of 89%, and a one-vs-rest AUC of 0.93. Elevated Immunity tumors correlated with prolonged survival and immunotherapy response, while Suppressed Immunity tumors correlated with treatment resistance and need for combination therapy. ConclusionArtificial intelligence can be effectively used to process tumor biology digitized via next-generation sequencing, to accurately mark the TME from an immunological perspective. Its clinical utility mechanisms andying patients who can benefit from immunotherapies, identifying treatment resistance mechanisms, and informing combination treatment regimes.",
    "source": "medrxiv"
   }
  ]

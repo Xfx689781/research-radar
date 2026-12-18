@@ -1,7 +1,66 @@
 {
  "slug": "stars-sun",
- "updated": "2026-12-17",
+ "updated": "2026-12-18",
  "papers": [
+  {
+   "uid": "arxiv:2612.28167",
+   "title": "Stellar Spin--Orbit Misalignments are More Common in Long-Period and High-Eccentricity Binaries: Results from Kepler Red Giant Asteroseismology and Gaia DR4",
+   "url": "https://arxiv.org/abs/2612.28167",
+   "authors": [
+    "Yaguang Li",
+    "Daniel Huber",
+    "Timothy R. Bedding",
+    "Michael C. Liu",
+    "Daniel Hey",
+    "Fei Dai",
+    "Jennifer van Saders",
+    "Ian Berry",
+    "Caleb K. Harada",
+    "Tanda Li"
+   ],
+   "label": "arXiv:2612.28167v1",
+   "primary_category": "astro-ph.SR",
+   "date": "2026-12-18",
+   "summary": {
+    "one_liner": "Using Kepler red giant asteroseismic core-spin inclinations combined with Gaia DR4 orbital inclinations for 231 binaries, the paper reports that spin-orbit misalignment is more common in long-period, high-eccentricity binaries than in close or circular ones.",
+    "plain": "This study looks at whether the spinning axis of a star is tilted relative to the orbit of its companion star. The authors compared the tilt of the core of red giant stars, measured from their vibrations, with the tilt of the orbits measured by the Gaia satellite, for 231 systems. They found that close pairs (orbits under about 300 days) are generally lined up, while wider pairs with more stretched-out orbits tend to be tilted.",
+    "why": "The result hints that different binary systems formed in different ways, which matters for how stellar pairs come to exist. The text also suggests that a red giant core's spin direction keeps its original orientation as the star evolves; whether this holds up is for further checks to establish.",
+    "background": "- Spin-orbit obliquity: the angle between a star's rotation axis and the orbit of its companion; zero means aligned.\n- Asteroseismology: inferring a star's interior rotation from its pulsation frequencies, here g-mode oscillations in red giant cores.\n- Red giant: an evolved star that has expanded after exhausting core hydrogen.\n- Inclination: the tilt of an axis or orbit relative to the line of sight from Earth; the paper notes that the difference between two inclinations gives only a lower limit on the true misalignment.\n- Eccentricity: how stretched an orbit is (0 = circular, values near 1 = very elongated).\n- Gaia DR4: a forthcoming data release from the Gaia space observatory that provides orbital measurements used here.\n- Formation mechanisms: fragmentation of a circumstellar disk versus fragmentation of a collapsing core, proposed as explanations for the two populations.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Stellar spin--orbit obliquity encodes information about the formation and evolution of the system. Previous studies have primarily focused on close-in substellar companions measured via the Rossiter--McLaughlin effect, or on statistical measurements of spin--orbit alignment in binary systems using rotational line broadening. Here, we combine stellar core spin inclinations inferred from Kepler red giant g-mode asteroseismology with orbital inclinations obtained from Gaia DR4 for a total of 231 individual systems. The difference between these two inclinations provides a lower limit on the true obliquity (because both inclinations are measured relative to the line of sight). We find that close binaries with orbital periods below 300~d are generally aligned, whereas longer-period binaries exhibit a clear dependence of spin--orbit alignment on orbital eccentricity: systems with low eccentricities ($e<0.4$) are mostly aligned, and those with higher eccentricities tend to be misaligned. These two populations are consistent with two distinct binary formation mechanisms: fragmentation of a common circumstellar disk produces preferentially aligned, low-eccentricity systems, while core fragmentation gives rise to misaligned, eccentric systems. Our findings further suggest that the spin orientations of red giant cores largely retain a memory of their primordial orientations, without being substantially altered during subsequent stellar evolution.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.28999",
+   "title": "Does Magnetism Play by the Same Rules in Classical Be Stars?",
+   "url": "https://arxiv.org/abs/2612.28999",
+   "authors": [
+    "Patrick Stanley",
+    "Tali Natan",
+    "V\\'eronique Petit",
+    "Coralie Neiner",
+    "Gregg Wade",
+    "Colin P. Folsom",
+    "Jonathan Labadie-Bartz",
+    "James MacDonald",
+    "Mary Oksala"
+   ],
+   "label": "arXiv:2612.28999v1",
+   "primary_category": "astro-ph.SR",
+   "date": "2026-12-18",
+   "summary": {
+    "one_liner": "Using Bayesian upper limits on magnetic field strength from MiMeS Classical Be star spectropolarimetry, with synthetic spectra used to mimic the missing emission lines, the paper asks whether Be stars follow the same magnetic patterns as other massive stars.",
+    "plain": "Some massive hot stars have strong, stable magnetic fields, but the fast-spinning \"Be\" stars, which are surrounded by disks of gas, have not yet shown clear magnetic fields. This paper asks whether that is because Be stars really lack magnetism or because their fields are simply harder to detect. The authors estimate the largest field strength their data could have missed and compare it with the fields seen in other stars.",
+    "why": "Whether Be stars are magnetic matters for understanding how their gas disks form and how these stars spin down, and for whether binary interaction can generate magnetism in massive stars. The text does not report a detection, so its conclusions depend on how well the upper limits constrain the possibilities.",
+    "background": "- Massive O- and B-type stars are hot, bright, and short-lived.\n- MiMeS (Magnetism in Massive Stars) is a survey that measured magnetic fields in these stars, finding about 10% are magnetic, with strong, stable, dipole (two-pole, bar-magnet-like) fields.\n- Classical Be stars rotate very fast and shed gas into a surrounding Keplerian (orbiting) disk that emits light in certain spectral lines.\n- Magnetic fields are detected through polarization: how starlight's orientation of vibration is altered by the field.\n- Emission lines from the disk can make polarization signals harder to read, which is why the authors used a synthetic spectrum to model their absence.\n- Bayesian analysis here means estimating the largest field strength consistent with the data, given prior assumptions.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "The Magnetism in Massive Stars (MiMeS) survey established that roughly 10% of O- and B- type stars are magnetic and that they have strong, stable, dipole magnetic fields. But Classical Be stars seemingly do not follow this set of rules as none have unambiguously detected magnetic fields. This lack of strong dipolar fields lines up with theoretical studies showing that magnetic fields will destroy Keplerian disks and cause stellar rotation to spin down on observable timescales. On the other hand, a proposed formation scenario for Be stars is through binary interaction, and binary interaction is a theorized mechanism for the generation of magnetic fields in massive stars. So while it is possible that Be stars truly do not follow the same rules, perhaps detecting magnetic fields on Be stars is simply much harder due to their physical properties. To answer whether the MiMeS sample of Be stars may be magnetic, we calculated detection upper limits for the magnetic field by performing a Bayesian statistical analysis on the MiMeS Classical Be star sample. We attempted to account for the added difficulty of detecting magnetic fields in Be stars by using a method that pairs a synthetic stellar spectrum with observed polarization data to simulate the absence of emission lines. From comparing our detection upper limits to that of the normal B-type star MiMeS sample and to the distribution of magnetic field strengths of known magnetic stars, we are able to determine how likely it is that the Be stars in the MiMeS survey play by the same magnetic rules.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.25416",
    "title": "When Do Star Clusters Become the Field?",
@@ -15,12 +74,12 @@
    "primary_category": "astro-ph.SR",
    "date": "2026-12-17",
    "summary": {
-    "one_liner": "Using empirical color-magnitude and rotation ages for 541,336 stars within 500 pc from the TESS All-Sky Rotation Survey, the paper measures, star by star, the fraction of stars still in bound open clusters or cataloged associations as a function of age, and finds that clusters dissolve quickly while associations persist longer but also decline.",
-    "plain": "Stars are born in groups, but those groups gradually break apart and their members drift into the general background population called the \"field.\" This paper asks how many stars are still in a recognizable group at each age, rather than counting the groups themselves. The authors estimate ages for each star from its brightness-colour position and its rotation speed, then report that about 20% of stars are in bound clusters at 5-10 million years, about 1% by 500-900 million years, and that by about 10 million years roughly four in five stars already lie outside a bound cluster.",
-    "why": "Clusters are the main source of precise stellar ages, so knowing how long stars stay identifiable with their birth group affects how those ages are used. The authors note that searches for young planets limited to group members would miss most stars older than a few tens of millions of years, which is a practical consequence for that field; the text does not test planet searches directly.",
+    "ai": true,
     "background": "- Open star cluster: a loose group of stars born together and held by mutual gravity, which slowly disperses.\n- Stellar association: a looser grouping of young stars that shares a common origin and motion, often more spread out than a cluster.\n- Field stars: stars not identified as members of any cluster or association.\n- Color-magnitude diagram: a plot of star brightness against colour; its shape shifts with age, giving an age estimate.\n- Rotation age: stars spin down as they age, so spin rate gives a rough age.\n- Parsec (pc) and megayear (Myr): about 3.26 light-years and one million years, respectively.\n- TESS: a NASA space telescope whose all-sky survey measured stellar rotation periods.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "Using empirical color-magnitude and rotation ages for 541,336 stars within 500 pc from the TESS All-Sky Rotation Survey, the paper measures, star by star, the fraction of stars still in bound open clusters or cataloged associations as a function of age, and finds that clusters dissolve quickly while associations persist longer but also decline.",
+    "plain": "Stars are born in groups, but those groups gradually break apart and their members drift into the general background population called the \"field.\" This paper asks how many stars are still in a recognizable group at each age, rather than counting the groups themselves. The authors estimate ages for each star from its brightness-colour position and its rotation speed, then report that about 20% of stars are in bound clusters at 5-10 million years, about 1% by 500-900 million years, and that by about 10 million years roughly four in five stars already lie outside a bound cluster.",
+    "why": "Clusters are the main source of precise stellar ages, so knowing how long stars stay identifiable with their birth group affects how those ages are used. The authors note that searches for young planets limited to group members would miss most stars older than a few tens of millions of years, which is a practical consequence for that field; the text does not test planet searches directly."
    },
    "abstract": "Star clusters and associations provide precise stellar ages, which anchor our understanding of how young stars and planets evolve. However, these groups disperse, and the fraction of stars that remain in clusters at a given age has not been measured directly. Existing estimates rely on counts of clusters, because a star-by-star measurement requires ages for stars with no known group, which membership cannot provide. Here, we measure the fraction of stars in bound clusters and known associations as a function of age, using empirical color-magnitude diagram and rotation ages for 541,336 stars within 500 pc from the TESS All-Sky Rotation Survey. We find that about 20% of stars lie inside bound open clusters at 5-10 Myr, 6% at 15-150 Myr, and about 1% by 500-900 Myr. Membership in cataloged associations lasts longer but also declines: nearly all stars belong to an association at 10 Myr, about half at 30 Myr, and 20-30% at 100 Myr. Stars outside bound clusters spread out quickly, and by about 100 Myr their positions and velocities are similar to those of field stars. The field is therefore built early, with four in five stars already outside a bound cluster at 10 Myr. Beyond a few tens of megayears, most stars cannot be connected to their birth association, so studies limited to spatiokinematic members, including searches for young planets, miss most stars of those ages. We release our empirical age code, our selection corrections, and ages for every star in the catalog.",
    "source": "arxiv"
@@ -41,12 +100,12 @@
    "primary_category": "astro-ph.SR",
    "date": "2026-12-17",
    "summary": {
-    "one_liner": "Spectropolarimetric observations of coronal Fe XIII 1074.7 and 1079.8 nm lines from the decay phase of an X-class flare (2025 March 28) with DKIST Cryo-NIRSP, reporting the first Stokes V circular-polarization measurements of flare loops in both lines and field strengths of 10 to 45 G under a BLOS ≈ B assumption.",
-    "plain": "The paper looks at a large solar flare, a sudden burst of energy from the Sun's outer atmosphere, about a day after its peak... more precisely, during its slow fading stage. Using a large solar telescope in Hawaii, the authors measured the magnetic field in the hot loops of gas above the flare, which is hard to do. They report field strengths of roughly 10 to 45 gauss and say these match a computer model of the field that includes a thin layer where the field direction changes sharply.",
-    "why": "Magnetism drives how flares evolve, yet very few methods exist for measuring coronal fields during flares, so a new technique that works is worth noting. The text does not say how far the method generalizes beyond this one event, so its broader impact is still uncertain.",
+    "ai": true,
     "background": "- Solar flare: a sudden release of magnetic energy from the Sun's atmosphere, producing bursts of light and fast particles.\n- Corona: the Sun's hot, thin outer atmosphere, where flare loops form.\n- Magnetic field strength is often given in gauss (G); here 10 to 45 G is weak compared with sunspots.\n- Polarization: the orientation of light's wave vibrations. Stokes V is the circularly polarized part, which in these lines is used to infer the field along the line of sight.\n- Zeeman effect: magnetic fields split and polarize spectral lines, which is how field strength is read from light.\n- Fe XIII: iron atoms that have lost 12 electrons, emitting infrared light at coronal temperatures of about a million degrees.\n- DKIST: the Daniel K. Inouye Solar Telescope, a large ground-based solar telescope; Cryo-NIRSP is its cryogenic infrared spectropolarimeter.\n- Current sheet: a thin layer where magnetic field direction reverses sharply, thought to be involved in flare energy release.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "Spectropolarimetric observations of coronal Fe XIII 1074.7 and 1079.8 nm lines from the decay phase of an X-class flare (2025 March 28) with DKIST Cryo-NIRSP, reporting the first Stokes V circular-polarization measurements of flare loops in both lines and field strengths of 10 to 45 G under a BLOS ≈ B assumption.",
+    "plain": "The paper looks at a large solar flare, a sudden burst of energy from the Sun's outer atmosphere, about a day after its peak... more precisely, during its slow fading stage. Using a large solar telescope in Hawaii, the authors measured the magnetic field in the hot loops of gas above the flare, which is hard to do. They report field strengths of roughly 10 to 45 gauss and say these match a computer model of the field that includes a thin layer where the field direction changes sharply.",
+    "why": "Magnetism drives how flares evolve, yet very few methods exist for measuring coronal fields during flares, so a new technique that works is worth noting. The text does not say how far the method generalizes beyond this one event, so its broader impact is still uncertain."
    },
    "abstract": "Solar flares are powered by the conversion of coronal magnetic energy into the acceleration of particles, heating of plasma, and emission across the electromagnetic spectrum. However, despite magnetism being the key driver of solar flare evolution, there are very few demonstrated techniques allowing the measurement of coronal magnetic fields in flares. In this work, we present observations of the decay phase of a long-duration X-class solar flare on 2025 March 28, using the U.S. National Science Foundation's Daniel K. Inouye Solar Telescope (DKIST) Cryogenic Near-Infrared Spectropolarimeter (Cryo-NIRSP). We capture spectropolarimetric measurements of the coronal infrared Fe XIII 1074.7 and 1079.8 nm lines, and report the first measurements of Fe XIII circular polarization Stokes V from flare loops in both Fe XIII lines. At many locations in the flare looptops, the magnetic geometry allows us to assume that BLOS ~ B, with magnetic field values of 10 to 45 G. We find our measurements and assumed magnetic field orientation to be consistent with a photospheric field extrapolation containing a current sheet.",
    "source": "arxiv"
@@ -1038,55 +1097,6 @@
     "why": "The idea is that the same radio signatures could one day help assess space weather around other stars, where we cannot directly measure particles or eruptions. This link to stellar flares is a proposal in the text rather than something tested here, so it should be read as a possibility."
    },
    "abstract": "Decameter-hectometric (DH) type-III bursts, produced by energetic electron beams escaping into interplanetary (IP) space, are often associated with strong soft X-ray (SXR) flares, coronal mass ejections (CMEs), and solar energetic particle events (SEPEs). With future DH missions being planned, these intense bursts could provide reliable exospace weather event diagnostics, given the lack of direct stellar IP particle and CME probes. We present a catalog of DH type-III bursts associated with 538 out of 734 $\\geq$C5-class flares observed by Wind and STEREO spacecraft during 2006-2025. Independent of the SXR flare strength, the occurrence and Sun-as-a-star emission properties of DH type-III bursts distinguish confined flares, CMEs with and without strong IP shocks, and SEPEs. We find that logistic-regression models combining SXR and type-III properties provide more accurate and well-calibrated CME/SEPE occurrence probabilities than a model based only on SXR parameters. Further, a space weather event probability-estimation model based on physically meaningful, scale-free parameters derived from SXR and type-III properties outperforms an SXR parameter-only model. This result presents a way to define solar-calibrated exospace weather prediction models extendable to stellar flares with a range of energy scales but similar underlying physics. We also present a catalog of 26 shock-associated type-III (S-type-III) bursts that appear to start from cotemporal DH type-II bursts and are generally associated with fast halo CMEs and major SEPEs. Our catalogs and the scale-free model form a benchmark for exospace weather studies.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.19026",
-   "title": "The Stability Frontier of Interacting Binary Stars",
-   "url": "https://arxiv.org/abs/2611.19026v1",
-   "authors": [
-    "Hisham Anwer"
-   ],
-   "label": "arXiv:2611.19026v1",
-   "primary_category": "astro-ph.SR",
-   "date": "2026-11-17",
-   "summary": {
-    "ai": true,
-    "background": "- Binary star: two stars orbiting a common centre of mass.\n- Roche overflow: when a star swells enough to spill gas onto its companion, through the gravitational boundary (Roche lobe) around each star.\n- Accretion: gas falling onto a star.\n- White dwarf: a small, dense stellar remnant about the size of Earth.\n- Angular momentum and spin: the rotational \"spin\" of an object and the orbital motion both carry angular momentum, which must be conserved overall.\n- Stability (dynamical): whether a small disturbance dies away (stable) or grows (unstable).\n- Fold and oscillatory thresholds: a fold is where a steady state stops existing or changes character; an oscillatory threshold is where small disturbances start to swing back and forth.\n- Gravitational waves: ripples in spacetime emitted by orbiting masses; the millihertz band is a range of wave frequencies targeted by planned space detectors.\n- Orbital period derivative: how fast the orbital period is lengthening or shortening, measured by timing observations.",
-    "difficulty": "research-level",
-    "one_liner": "The paper derives a conservation-based stability boundary for interacting binary stars, applies it to conservative white dwarf binaries with direct impact accretion, and examines equilibrium fold, oscillatory, and synchronization-induced thresholds.",
-    "plain": "The paper asks when a pair of stars orbiting each other, where one feeds gas onto the other, will settle into a steady exchange of mass or will drift away from that state. The authors work through this for pairs of white dwarfs, the dense leftover cores of small stars, using conservation of mass, angular momentum and energy. They report the conditions under which a steady state is stable and where the system can instead start to oscillate.",
-    "why": "Interacting white dwarf pairs are candidate sources of millihertz gravitational waves, so stability limits bear on how such systems evolve and what detectors might see. The abstract says the calculated orbital period changes are consistent with published timing measurements within stated uncertainties, but the text provides no further detail on that comparison, so its strength is hard to judge from this summary alone."
-   },
-   "abstract": "We derive a conservation based dynamical stability frontier for interacting binary stars that distinguishes stationary mass transfer from the restoration of a perturbed contact state. We apply the formalism to conservative white dwarf binaries with direct impact accretion, coupling Roche overflow, stream angular momentum, gravitational radiation, and both stellar spin reservoirs. From the contact equations, we obtain the required orbital return torque, and an exact Jacobian identity yields the restoring gradient and an oscillatory stability boundary in the computed white dwarf domain. A dimensionally normalized quadrupolar tide reveals separate equilibrium fold and oscillatory thresholds, including coexisting stable and unstable stationary branches. Finite donor synchronization introduces an additional oscillatory stability frontier. The model recovers the classical Roche and gravitational radiation limits, while the calculated orbital period derivatives are consistent with published binary timing measurements within their combined observational and model uncertainties. These results specify the torque amplitude, restoring stiffness, and synchronization rate needed for local stability, providing quantitative targets for stellar tidal calculations and the interpretation of interacting binaries in the millihertz gravitational wave band.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.20934",
-   "title": "XRISM/Xtend detection of solar wind charge exchange induced by multiple coronal mass ejections in 2024 August",
-   "url": "https://arxiv.org/abs/2611.20934v1",
-   "authors": [
-    "Daijiro Kanno",
-    "Daiki Ishi",
-    "Yuichiro Ezoe",
-    "Masaki Numazawa",
-    "Kumi Ishikawa",
-    "Shogo B Kobayashi",
-    "Satoru Katsuda",
-    "Liyi Gu"
-   ],
-   "label": "arXiv:2611.20934v1",
-   "primary_category": "astro-ph.SR",
-   "date": "2026-11-17",
-   "summary": {
-    "ai": true,
-    "background": "- Solar wind: a continuous stream of charged particles flowing outward from the Sun.\n- Coronal mass ejection (CME): a large burst of magnetised gas thrown from the Sun's outer atmosphere, sometimes after a solar flare.\n- Solar wind charge exchange (SWCX): when highly charged ions in the solar wind capture electrons from neutral gas, they emit X-rays; this is a known part of the faint X-ray background seen near Earth.\n- Emission lines: sharp bright X-ray wavelengths that act like fingerprints identifying specific elements and their ionization states.\n- Ionization temperature: an effective temperature describing how stripped of electrons the ions are, which hints at the conditions where the gas was heated.\n- Abundance and inverse-FIP pattern: how much of each element is present relative to others; the first ionization potential (FIP) effect is a known pattern in which low-FIP elements are enhanced in the corona, and an inverse pattern is the opposite.\n- XRISM: a Japanese-led X-ray space observatory; Xtend is its wide-field X-ray imaging instrument.\n- ACE: a NASA spacecraft at a point between Earth and the Sun that measures solar wind in situ.\n- AtomDB: a public atomic database used to model X-ray emission from plasmas.",
-    "difficulty": "research-level",
-    "one_liner": "Using the XRISM/Xtend X-ray imager, the authors analyse a solar wind charge exchange (SWCX) X-ray enhancement during multiple coronal mass ejections in August 2024, fitting emission lines from C, N, O, Ne, Mg, Si and Fe and modelling ionization temperatures and abundances with AtomDB.",
-    "plain": "The Sun regularly throws out clouds of charged gas, called coronal mass ejections, and when this gas collides with neutral atoms near Earth it glows in X-rays. This paper looks at one such glow observed over five days in August 2024, when several solar flares and clouds hit at once. By splitting the X-ray light into its characteristic colours (spectral lines), the authors identified the elements present and estimated how hot the gas was when it left the Sun.",
-    "why": "The Sun's charged gas is hard to measure directly with spacecraft for some heavy elements, so reading it from X-ray glow could give a complementary view of the Sun's corona and of how solar eruptions differ in strength. The text reports that the ionization temperatures rose with flare intensity and were lower than typical flare temperatures, but the link to coronal heating and the composition patterns are suggestive interpretations from a single event that would need further checks."
-   },
-   "abstract": "Solar wind charge exchange (SWCX) emission is often a major component of the soft X-ray background, but it also provides a remote diagnostic of the composition and ionization state of solar wind plasma. We present an analysis of a SWCX event observed with XRISM/Xtend during 2024 August 9-13. The event occurred during intense solar activity with multiple flares, including an X1.3-class solar flare, and associated coronal mass ejections (CMEs). We found a clear enhancement in the 0.3-3.0 keV count rate that occurred nearly simultaneously with an increase in the solar wind proton flux measured by ACE. We fitted the spectrum during the enhancement period with a set of Gaussian emission lines. In addition to the commonly detected C, N, and O lines, we detected Ne, Mg, Si, and Fe lines at $>15σ$ significance. We extracted two characteristic periods within the enhanced interval based on the CME arrival timeline. The O$_{\\rm VIII}$/Si$_{\\rm XIII}$ line ratio changed significantly between the two periods, suggesting contributions from multiple CME components. We then applied the AtomDB charge exchange model with a multi-temperature setup. The estimated ionization temperatures for Ne, Mg, Si, and Fe increased with the peak soft X-ray flux of the associated solar flares. This trend suggests that coronal heating becomes more efficient for more intense flares. Meanwhile, the ionization temperatures were lower than typical flare electron temperatures, implying that CME plasma may have been released into interplanetary space under non-equilibrium ionization conditions. We also found an indication of an inverse-FIP pattern, with reduced relative abundances of Si and S. These results demonstrate that XRISM/Xtend can diagnose the coronal plasma through SWCX emission, including heavy ions such as Ne, Mg, and Si, which are difficult to measure with current in-situ instruments (e.g., ACE satellite).",
    "source": "arxiv"
   }
  ]

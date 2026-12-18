@@ -1,7 +1,54 @@
 {
  "slug": "nuclear-physics",
- "updated": "2026-12-17",
+ "updated": "2026-12-18",
  "papers": [
+  {
+   "uid": "arxiv:2612.27411",
+   "title": "Simulation of $^6$Be, $^8$He and $^{18}$O in Noisy Digital Quantum Hardware",
+   "url": "https://arxiv.org/abs/2612.27411",
+   "authors": [
+    "Arnau Mor\\'on",
+    "Emanuele Costa",
+    "Joan Ainaud-Fondevila",
+    "Kerman Gallego-Lizarribar",
+    "Javier Men\\'endez",
+    "Arnau Rios"
+   ],
+   "label": "arXiv:2612.27411v1",
+   "primary_category": "nucl-th",
+   "date": "2026-12-18",
+   "summary": {
+    "one_liner": "The paper runs ADAPT variational quantum eigensolver shell-model calculations with a pair encoding on two trapped-ion and superconducting quantum processors for 6Be, 8He and 18O, and finds hardware noise rather than shot noise limits accuracy.",
+    "plain": "Physicists want to use quantum computers to work out the energy levels of atomic nuclei, but today's machines are noisy and error-prone. This paper tries that on three nuclei, using a compact way of encoding pairs of nucleons that halves the number of quantum bits needed. The reported ground-state energies are within 0.5% of the exact value for 6Be, and within 5.6% and 3.3% for 8He and 18O, with the main errors coming from hardware noise rather than from measurement randomness.",
+    "why": "It is a concrete hardware test of nuclear structure calculations on real devices, and it documents which error types dominate, which is useful for judging what near-term quantum computers can do. The text does not claim a practical advance beyond these small cases, and its wider significance is uncertain.",
+    "background": "- Atomic nucleus: a core of protons and neutrons; the \"valence space\" is the set of orbitals where the outermost nucleons move.\n- Ground-state energy: the lowest energy a nucleus can have; comparing it with the exact value measures accuracy.\n- Qubit: the basic unit of a quantum computer; a pair encoding stores a pair of nucleons using fewer qubits.\n- Variational quantum eigensolver: a hybrid method where a quantum circuit prepares a trial state and a classical optimizer tunes its settings to lower the measured energy.\n- ADAPT: a version that builds the circuit one operator at a time, choosing the most useful one at each step.\n- Noise and error mitigation: hardware errors corrupt results; readout-error and basis-averaging corrections reduce them without full error correction.\n- Shot noise: random statistical scatter from taking a finite number of measurements.\n- Trapped-ion and superconducting processors: two different physical technologies for building qubits.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Simulating nuclear structure on current quantum hardware requires shallow circuits and careful treatment of noise. We perform nuclear shell model simulations for nuclei with only protons or neutrons in the valence space using a pair encoding, which halves the number of qubits needed and greatly simplifies the representation of two-nucleon interactions. We use the ADAPT variational quantum eigensolver algorithm and run our simulations at the IonQ Forte trapped-ion and the Qmio superconducting processors. For the latter, we implement readout-error and basis averaging error mitigation techniques. We prepare the ground state with the greedy gradient-free approach, and measure the energy with a single computational-basis measurement plus a sign measurement in a rotated basis. In both platforms, our results for the ground-state energy of 6Be show a relative error of less than 0.5% with respect to the exact result. For 8He and 18O we reach relative errors of 5.6% and 3.3%, respectively. Overall, we find that hardware noise, rather than shot noise, limits the accuracy. The main errors we experience modify the orbitals occupied by the nucleon pairs, do not conserve nucleon number, and flip the sign of some energy contributions.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.28546",
+   "title": "Exact resistive electromagnetic fields on a Bjorken background: general solution, late-time attractor, and field-driven longitudinal acceleration in quark-gluon plasma",
+   "url": "https://arxiv.org/abs/2612.28546",
+   "authors": [
+    "M. Haddadi Moghaddam"
+   ],
+   "label": "arXiv:2612.28546v1",
+   "primary_category": "nucl-th",
+   "date": "2026-12-18",
+   "summary": {
+    "one_liner": "The paper gives an exact solution of resistive Maxwell equations for transverse electromagnetic fields on a fixed Bjorken-expanding background, its late-time attractor, and the field-driven longitudinal acceleration of a linearized quark-gluon plasma fluid, with implications for Λ hyperon polarization splitting at RHIC.",
+    "plain": "The paper concerns the very hot, short-lived droplet of matter (quark-gluon plasma) formed when heavy nuclei collide at high energy, and the electric and magnetic fields that exist inside it. The authors write down the full mathematical solution for how these fields evolve over time for arbitrary starting conditions, and show that they settle toward a fixed pattern at late times, a pattern that is reached only after the plasma would already have cooled away. They then estimate how the fields push the plasma along the beam direction and what this would do to the spin alignment of Λ particles measured by STAR.",
+    "why": "The paper offers a closed-form solution and a specific, testable prediction: the polarization splitting should grow by a factor of 3-5 between midrapidity and y=3 under the authors' profile, unlike a nearly flat profile from an earlier separable solution. The text reports the STAR comparison as compatible at some freeze-out times and 1.6-2.5σ high at 2.5 fm, so the match with data is only partial and depends on modelling choices.",
+    "background": "- Quark-gluon plasma: a hot, dense state of matter made of free quarks and gluons, created in heavy-ion collisions at RHIC and LHC.\n- Bjorken expansion: a simplified model in which the matter expands longitudinally along the beam axis, described by proper time τ and spacetime rapidity η.\n- Rapidity: a measure of speed along the beam direction; Y is the fluid's rapidity and η the spacetime rapidity.\n- Resistive Maxwell equations: the classical equations of electromagnetism including electrical conductivity σ of the plasma.\n- Attractor: a late-time solution that many different starting conditions converge to.\n- Kummer functions and Wronskians: special functions and a determinant identity used to build and normalize the solutions.\n- Λ-Λ̄ polarization splitting: a difference in spin alignment between Λ and anti-Λ hyperons, measured by STAR, used as a probe of electromagnetic fields.\n- Fermi/fm: 1 fm is 10^-15 m; the plasma lifetime is of order a few fm/c.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "We present the general exact solution of the resistive Maxwell equations for transverse electromagnetic fields on a fixed Bjorken background, for arbitrary initial rapidity profiles (the fluid response is treated to linear order). Each mode is a combination of Kummer functions of $\\sigma\\tau$, with coefficients from a closed-form Wronskian. At late times the solution approaches the attractor $b_y=c_\\infty(\\eta)/\\tau$, $e_x=-c_\\infty'(\\eta)/(\\sigma\\tau^2)$, with $c_\\infty(\\eta)$ given by Gamma-function ratios of the initial data, reached only for $\\tau\\gg1/\\sigma\\approx43$ fm, beyond the plasma lifetime. The solution extends and generalizes the separable accelerating-expansion solution of arXiv:2002.09752, whose Maxwell part is this attractor, and the integer-mode solutions of arXiv:1911.05455; it also extends to $\\sigma\\propto\\tau^{-a}$ ($a<1$). Coupling the exact fields to the linearized fluid, we isolate the field-driven longitudinal acceleration. For realistic initial fields at RHIC and LHC we find $|Y-\\eta|\\le2.3\\times10^{-5}$ and $\\lambda-1=(3.8$-$5.3)\\times10^{-6}$ at $\\tau=1$ fm, $\\eta=1$; a nonlinear Cauchy evolution shows that the large acceleration of the separable solution is carried by its initial longitudinal flow. At RHIC freeze-out the midrapidity $\\bar\\Lambda$-$\\Lambda$ polarization splitting is 0.01-0.03% for $\\tau_{fo}=5$-10 fm, compatible with STAR, and 0.12% at 2.5 fm, 1.6-2.5$\\sigma$ above the STAR value. The charge-odd directed-flow slope has the sign observed by STAR in peripheral collisions. For $\\tau_{fo}=5$-10 fm the splitting grows by a factor of 3-5 between $y=0$ and 3, whereas the separable profile gives a nearly flat splitting: a testable signature.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.26016",
    "title": "Symmetry Energy Effects on Dense Matter and Neutron Stars",
@@ -15,12 +62,12 @@
    "primary_category": "nucl-th",
    "date": "2026-12-17",
    "summary": {
-    "one_liner": "Using the NL3L family of relativistic mean-field models, the paper studies how the symmetry-energy slope parameter L changes neutron-star mass-radius relations, hadron-quark mixed-phase \"pasta\" structures, and temperature profiles of isentropic protoneutron stars.",
-    "plain": "Neutron stars are the extremely dense remnants of massive stars, and their size and internal structure depend on how nuclear matter resists being squeezed. This paper varies one property of that matter, a number called the symmetry-energy slope L, and checks how it changes the star's mass and radius, the layered mixed phase where quark and nuclear matter may coexist, and how hot young neutron stars cool. The authors report that a larger L makes the mixed phase heavier and wider over the range they tested, but that these mixed-phase results depend strongly on how \"finite-size effects\" (the cost of forming shapes inside the mixture) are handled. They also find the temperature response differs between neutrino-free matter and matter with a fixed lepton fraction of 0.4, where the two models they compare behave similarly.",
-    "why": "Neutron-star observations, such as mass and radius measurements, are used to constrain the nuclear equation of state, so links between L and observable star properties are of interest to astrophysicists. The text does not show how these results compare with observations, so their direct relevance to data is unclear from this abstract alone.",
+    "ai": true,
     "background": "- Neutron stars: collapsed stellar cores roughly 20 km across, containing about one to two Suns' worth of mass.\n- Equation of state: the rule relating pressure to density for dense matter; it determines a star's size and mass.\n- Symmetry energy: the extra energy cost when matter has unequal numbers of protons and neutrons; its slope L describes how that cost changes with density.\n- Relativistic mean-field (RMF) model: a simplified theoretical framework for nuclear matter using effective particle-interaction fields.\n- Hadron-quark mixed phase: a hypothetical region where ordinary nuclear matter and deconfined quark matter coexist; \"pasta\" refers to its possible rod- or sheet-like shapes.\n- Protoneutron star: a newly formed, very hot neutron star that still contains trapped neutrinos.\n- Lepton fraction: the share of electrons and neutrinos per particle, which affects cooling.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "Using the NL3L family of relativistic mean-field models, the paper studies how the symmetry-energy slope parameter L changes neutron-star mass-radius relations, hadron-quark mixed-phase \"pasta\" structures, and temperature profiles of isentropic protoneutron stars.",
+    "plain": "Neutron stars are the extremely dense remnants of massive stars, and their size and internal structure depend on how nuclear matter resists being squeezed. This paper varies one property of that matter, a number called the symmetry-energy slope L, and checks how it changes the star's mass and radius, the layered mixed phase where quark and nuclear matter may coexist, and how hot young neutron stars cool. The authors report that a larger L makes the mixed phase heavier and wider over the range they tested, but that these mixed-phase results depend strongly on how \"finite-size effects\" (the cost of forming shapes inside the mixture) are handled. They also find the temperature response differs between neutrino-free matter and matter with a fixed lepton fraction of 0.4, where the two models they compare behave similarly.",
+    "why": "Neutron-star observations, such as mass and radius measurements, are used to constrain the nuclear equation of state, so links between L and observable star properties are of interest to astrophysicists. The text does not show how these results compare with observations, so their direct relevance to data is unclear from this abstract alone."
    },
    "abstract": "We investigate the effects of the nuclear symmetry-energy slope parameter $L$ on neutron-star properties using the NL3L family of relativistic mean-field (RMF) models. We examine the mass-radius relations, hadron-quark pasta structures, and thermal profiles of isentropic protoneutron stars. The results show that the mass and radial extent of the hadron-quark mixed phase increase with $L$ over the range considered, while the predicted mixed-phase properties depend strongly on the treatment of finite-size effects. We further compare temperature profiles of isentropic matter under neutrino-free conditions and at a fixed lepton fraction $Y_L=0.4$. In neutrino-free matter, the NL3 model predicts lower temperatures than NL3L-50, whereas the two models yield similar temperature profiles at $Y_L=0.4$. These findings demonstrate that the effects of $L$ extend beyond global neutron-star properties to internal phase structures and thermal properties, with the thermal response depending on the lepton conditions.",
    "source": "arxiv"
@@ -38,12 +85,12 @@
    "primary_category": "hep-ph",
    "date": "2026-12-17",
    "summary": {
-    "one_liner": "Perturbative expansion around a homogeneous brick-shaped medium computes how finite transverse boundaries of an elliptic (almond-shaped) QCD medium alter the momentum broadening of an energetic parton, including the first non-zero third moment for oblique propagation.",
-    "plain": "When two heavy atomic nuclei collide off-center, the hot matter they form is shaped like an almond rather than a block. This paper asks how the edges of such a shaped region change the way a fast-moving particle gets kicked sideways as it travels through the matter. The authors compute this to first order in the difference between the two shapes, include repeated kicks, and check the result against a full numerical solution.",
-    "why": "Sideways kicks of fast particles are used as a probe (\"jet tomography\") of the hot matter made in heavy-ion collisions, so ignoring the shape of the region could bias such inferences. The abstract reports that boundaries alone make the broadening direction-dependent and skewed, with effects relevant to peripheral heavy-ion and light-ion collisions; how large these effects are in practice is not stated in the text provided.",
+    "ai": true,
     "background": "- Quark-gluon plasma: the hot, dense state of matter briefly created in heavy-ion collisions.\n- Parton / jet: a high-energy quark or gluon that loses energy and gets deflected while crossing the medium.\n- Transverse momentum broadening: the spread of sideways momentum a particle picks up from many small scatterings.\n- Jet quenching parameter: a number summarizing how strongly the medium broadens a jet's sideways momentum.\n- Moments of a distribution: the mean, spread, and skewness (third moment) describe its shape; a non-zero third moment means it is lopsided.\n- Elliptic cylinder: a tube with an elliptical cross-section, used as a model of the almond-shaped overlap zone.\n- Density matrix: a mathematical object encoding the probability state of the particle's momentum.\n- Screening mass: a scale set by the medium that limits the range of the interaction between the particle and the medium.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "Perturbative expansion around a homogeneous brick-shaped medium computes how finite transverse boundaries of an elliptic (almond-shaped) QCD medium alter the momentum broadening of an energetic parton, including the first non-zero third moment for oblique propagation.",
+    "plain": "When two heavy atomic nuclei collide off-center, the hot matter they form is shaped like an almond rather than a block. This paper asks how the edges of such a shaped region change the way a fast-moving particle gets kicked sideways as it travels through the matter. The authors compute this to first order in the difference between the two shapes, include repeated kicks, and check the result against a full numerical solution.",
+    "why": "Sideways kicks of fast particles are used as a probe (\"jet tomography\") of the hot matter made in heavy-ion collisions, so ignoring the shape of the region could bias such inferences. The abstract reports that boundaries alone make the broadening direction-dependent and skewed, with effects relevant to peripheral heavy-ion and light-ion collisions; how large these effects are in practice is not stated in the text provided."
    },
    "abstract": "We study the transverse momentum broadening of an energetic parton in a static QCD medium with finite transverse boundaries, modeled as an elliptic cylinder that mimics the almond-shaped overlap region of a non-central heavy-ion collision. Expanding around the exact solution for a homogeneous brick with the same path length, we compute the reduced density matrix of the parton to first order in the difference between the two geometries, with multiple scatterings resummed to all orders, and validate it against the full numerical solution. While the mean transverse momentum vanishes, the jet quenching parameters along the two transverse directions differ, reflecting the inequivalence of the bounded and unbounded directions, even for propagation along the principal axes. For oblique propagation, the boundaries also generate a non-vanishing third moment. At large energy, with a momentum-transfer cutoff $\\Lambda^2=E\\mu$, where $\\mu$ is the screening mass, the difference between the two jet quenching parameters approaches a finite, energy-independent value, while the third moment is suppressed as $\\log^2(E/\\mu)/E$. Finite medium boundaries thus provide a geometric source of anisotropy and skewness in momentum broadening, with implications for jet tomography, particularly in peripheral heavy-ion and light-ion collisions.",
    "source": "arxiv"
@@ -827,52 +874,6 @@
     "why": "Lepton pairs pass through the hot matter without being strongly disturbed, so they offer a comparatively clean window into its temperature and emission behaviour. The authors say the low-mass, high transverse-momentum region may reveal higher-order corrections to the emission rate, but the text does not establish how decisive this would be."
    },
    "abstract": "We perform a quantitative study of dilepton production and elliptic flow in In+In collisions at $\\sqrt{s_{\\rm NN}}=17.3$ GeV and isobar collisions at $\\sqrt{s_{\\rm NN}}=200$ GeV, concentrating on the low and intermediate invariant mass regions. The medium evolution is simulated event-by-event with the multistage iEBE-MUSIC framework, and the electromagnetic emission combines for the first time quark-gluon plasma (QGP) emission calculated at next-to-leading order (NLO) in the strong coupling with in-medium radiation calculated with hadronic many-body theory. Freeze-out and surviving primordial $ρ$ decays are also included. The calculations are compared with the high-precision dimuon spectra measured by the NA60 Collaboration, and with STAR preliminary measurements of dielectron spectra and elliptic flow. We obtain effective temperatures extracted from the transverse-mass spectra, and we calculate the elliptic flow of the different dilepton sources. Our results suggest that dilepton measurements in the low-mass and high $p_T$ region can provide insight into higher-order corrections to the QGP emission rate.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.18146",
-   "title": "Suprathermal bulk viscosity in binary neutron star mergers",
-   "url": "https://arxiv.org/abs/2611.18146v1",
-   "authors": [
-    "Pranjal Tambe",
-    "Debarati Chatterjee"
-   ],
-   "label": "arXiv:2611.18146v1",
-   "primary_category": "nucl-th",
-   "date": "2026-11-17",
-   "summary": {
-    "ai": true,
-    "background": "- Neutron stars: extremely dense remnants of collapsed stars, made mostly of neutrons.\n- Binary neutron star merger: two such stars spiralling together and colliding; a source of gravitational waves and multi-messenger (gravitational plus light and particle) signals.\n- Bulk viscosity: a measure of how much a fluid resists volume changes; it turns the energy of compression into heat, damping oscillations.\n- Urca processes: reactions where neutrons, protons, electrons and neutrinos convert into one another, pushing matter back toward chemical equilibrium.\n- Chemical equilibrium deviation (μΔ) versus temperature (T): the paper compares how far the matter is pushed from balance with its thermal energy scale.\n- Thermal blurring and collisional broadening: effects that smear out the sharp energy levels of nucleons due to heat and particle collisions.\n- Numerical relativity: computer simulations of strong-gravity events such as mergers.",
-    "difficulty": "research-level",
-    "one_liner": "The paper computes the full amplitude-dependent bulk viscosity of neutron star matter from Urca reactions, including thermal blurring and collisional broadening of nucleons, for large density oscillations relevant to binary neutron star mergers.",
-    "plain": "When two neutron stars collide and merge, the dense matter inside them is shaken by large, fast squeezes and stretches. This paper asks how strongly that matter resists being squeezed, a property called bulk viscosity, when the shaking is large rather than small. The authors find that the damping from particle reactions grows substantially once the squeezing reaches about 10 percent of the background density.",
-    "why": "Simulations of mergers and their gravitational-wave and light signals depend on how fast such oscillations are damped, so a much larger viscosity in the large-amplitude regime could change those predictions. The text reports the size of the effect but does not show its consequences for specific simulations or observations, so those links remain to be tested."
-   },
-   "abstract": "Numerical relativity simulations of binary neutron star mergers and core-collapse supernovae indicate that the neutron star matter can be driven far from equilibrium due to large amplitude density oscillations, with frequency in the kHz range. Urca processes in neutron star matter try to restore the system towards equilibrium providing strong bulk viscous damping of these density oscillations. Standard bulk viscosity calculations typically assume small amplitude density oscillations, such that the deviation from chemical equilibrium $μ_Δ$ is less than the temperature $T$. In this work we compute the complete amplitude dependent bulk viscosity, taking into account, for the first time, thermal blurring effects and collisional broadening of in-medium nucleons. Our results show that the non-linear effects in bulk viscosity start to become important when the oscillation amplitude is about $10$ percent of the background density. In this regime the bulk viscosity can increase by three to five orders of magnitude. These results have important consequences for simulations of binary neutron star mergers as well as their multi-messenger observations.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.21161",
-   "title": "Suppression, flow, and chemical components of heavy flavor hadrons in relativistic heavy-ion collisions within an improved Langevin framework",
-   "url": "https://arxiv.org/abs/2611.21161v1",
-   "authors": [
-    "Shu-Qing Li",
-    "Wen-Jing Xing",
-    "Shanshan Cao",
-    "Guang-You Qin"
-   ],
-   "label": "arXiv:2611.21161v1",
-   "primary_category": "hep-ph",
-   "date": "2026-11-17",
-   "summary": {
-    "ai": true,
-    "background": "- Quark-gluon plasma (QGP): a state of matter at extremely high temperature in which quarks and gluons are not bound into protons or neutrons.\n- Heavy-ion collisions (RHIC, LHC): experiments that smash heavy nuclei together to create QGP briefly.\n- Heavy quarks (charm): quarks much heavier than the light ones; they are produced early and carry information about the medium.\n- Langevin model: a simulation approach that tracks particles being randomly kicked and dragged, like a grain of pollen in water.\n- Transport coefficient: a number describing how strongly the medium slows and randomly kicks a particle.\n- Nuclear modification factor: ratio of particle yields in heavy-ion collisions to those in simple proton collisions; values below one mean suppression.\n- Elliptic flow: a measure of how particles are preferentially emitted in a particular direction, reflecting collective motion.\n- D mesons and charm baryons (Lambda_c, Xi_c, Omega_c): particles formed when charm quarks combine with lighter quarks (hadronization).\n- Yukawa interaction: a short-range force form; the string interaction is a long-range confining-type force.",
-    "difficulty": "research-level",
-    "one_liner": "An improved Langevin transport model adds both short-range (Yukawa) and long-range string interactions to heavy-quark scattering in quark-gluon plasma, and uses it to fit D-meson suppression and flow and to predict how charm-hadron species ratios depend on hadronization and the medium.",
-    "plain": "Heavy-ion collisions at RHIC and the LHC briefly create a very hot soup of free quarks and gluons, called quark-gluon plasma. Heavy charm quarks pass through this soup and get slowed and pushed around, and the paper refines a computer model of that motion. The authors report that the updated model better matches measured D-meson suppression and flow, and that ratios among different charm-containing particles are sensitive to both how charm quarks combine into particles and how the soup altered them.",
-    "why": "Charm quarks serve as probes of the properties of quark-gluon plasma, so a model that fits both suppression and flow data is useful for interpreting those measurements. The text only describes a model improvement and comparisons with data; it does not give the size of the improvement, so the strength of the claim is not clear from this summary alone."
-   },
-   "abstract": "We improve the Langevin model to incorporate both perturbative and non-perturbative interactions between heavy quarks and the quark-gluon plasma (QGP) in relativistic heavy-ion collisions. The transport coefficient of heavy quarks is evaluated by a potential scattering model in which both the short-range Yukawa interaction and the long-range string interaction are included. The updated model provides the correct thermal equilibrium limit of the heavy quark system with the medium background, and improves the accuracy in describing the nuclear modification factor and elliptic flow coefficient of $D$ mesons observed at RHIC and the LHC. Nuclear modification of different chemical components of charm hadrons, including $D^0$, $D_s^+$, $Λ_c^+$, $Ξ_c^0$, and $Ω_c^0$, is investigated. Their spectrum ratios are found sensitive to not only the hadronization mechanism of charm quarks but also the medium-modified charm quark spectrum in heavy-ion collisions, offering additional constraints on the heavy quark dynamics inside a color-deconfined nuclear medium.",
    "source": "arxiv"
   }
  ]

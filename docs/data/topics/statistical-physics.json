@@ -1,7 +1,54 @@
 {
  "slug": "statistical-physics",
- "updated": "2026-12-17",
+ "updated": "2026-12-18",
  "papers": [
+  {
+   "uid": "arxiv:2612.27377",
+   "title": "Landau theory of regularized neural networks: critical exponents and initialization",
+   "url": "https://arxiv.org/abs/2612.27377",
+   "authors": [
+    "Joydeep Chakravarty",
+    "Diksha Jain",
+    "Ioanna Kourkoulou",
+    "Alexander Maloney"
+   ],
+   "label": "arXiv:2612.27377v1",
+   "primary_category": "cs.LG",
+   "date": "2026-12-18",
+   "summary": {
+    "one_liner": "The paper applies Landau mean-field theory to the sparsifying phase transition of regularized neural network weights, classifying transition order by regularizer degree relative to depth, deriving critical exponents, and proposing a mean-field-based weight initialization.",
+    "plain": "The paper studies what happens inside a trained neural network when a penalty pushing its weights toward zero is made stronger. Past a certain strength, many weights snap to exactly zero, a sudden change that the authors describe as a phase transition. They use a standard tool from physics, Landau theory, to classify this change and to derive how it scales, and they report that the scaling is confirmed experimentally.",
+    "why": "Borrowing phase-transition ideas from physics gives a principled way to predict when a network will zero out weights, and the text suggests it may also guide how weights are initialized. The text does not give enough detail for me to judge how far the initialization gains generalize, so those claims should be read as the authors' own.",
+    "background": "- Neural network: a model whose weights are numbers tuned during training.\n- Regularization: an added penalty that discourages large or many weights; its strength is a tunable knob.\n- Phase transition: a sudden qualitative change in a system as a parameter crosses a threshold, like water freezing.\n- Landau theory: a physics framework that describes phase transitions via an energy-like function of an order parameter, here the weights.\n- Order of a transition: whether the change is smooth (continuous) or abrupt; the paper ties this to the regularizer's degree versus network depth.\n- Critical exponents: numbers describing how quantities scale near the threshold.\n- Mean-field theory: an approximation that averages out fluctuations to get tractable predictions.\n- Weight initialization: choosing starting values for weights before training.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "The weights of a trained neural network can go from non-zero values to zero as the strength of the regularization is varied beyond a critical threshold. This phase transition can be classified using Landau theory, with the order of the phase transition depending on the degree of the regularizer relative to the network depth. Continuous phase transitions occur when the degree of the regularizer equals depth, and related scaling exponents can be derived using mean-field theory and confirmed experimentally. This mean-field theory provides a novel approach to weight initialization, in some cases leading to faster and more effective training.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.27349",
+   "title": "Hysteretic dynamics of nonlinear learning in neural networks",
+   "url": "https://arxiv.org/abs/2612.27349",
+   "authors": [
+    "Omri Lesser",
+    "Asadullah Bhuiyan",
+    "Debanjan Chowdhury"
+   ],
+   "label": "arXiv:2612.27349v1",
+   "primary_category": "cond-mat.dis-nn",
+   "date": "2026-12-18",
+   "summary": {
+    "one_liner": "Numerical and theoretical study of neural network training when the activation function is only weakly nonlinear, showing a threshold in the nonlinearity strength and hysteresis when that strength is swept up and down.",
+    "plain": "This paper looks at what happens when a neural network's \"bending\" step is only slightly curved rather than strongly nonlinear. The authors tested several tasks and activation functions and found that the network learns the nonlinear parts much more slowly than the linear parts. When the bending is turned up and down gradually, the network can end up in different final states depending on the direction, a pattern called hysteresis.",
+    "why": "The work offers a controlled setting, near a solvable linear limit, where learning behaviour can be analysed in detail. The hysteresis result suggests that memory-like effects can arise in training even without multiple minima in the loss, though the text does not establish how far these findings extend beyond the settings studied.",
+    "background": "- A neural network is a stack of simple functions trained by adjusting numerical weights to reduce a loss (error) measure.\n- An activation function is the bending step applied at each unit; a purely linear one makes the network a linear map.\n- Here a small parameter p controls how nonlinear the activation is; p = 0 is the linear baseline.\n- A threshold phenomenon means behaviour changes sharply past a critical value p*, rather than smoothly.\n- Hysteresis means the outcome depends on the history of a parameter, e.g. sweeping it up versus down gives different end states.\n- A loss landscape with multiple minima is a set of different low-error solutions; the authors report that the hysteresis is not explained by this.\n- Fixed training time means results are compared after a set number of training steps.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Neural networks with nonlinear activation functions can approximate any continuous function to arbitrary accuracy if made wide enough. But what happens if the activation function is perturbatively close to being linear? Through numerical experiments and theoretical analysis, we investigate learning in such a setting, where the nonlinearity of the activation is controlled by a small parameter $p$. We find that nonlinear features are learned parametrically slower in $p$ than linear ones, leading to a threshold phenomenon: for a fixed training time, the loss remains close to its linear baseline until $p$ crosses a finite value $p_{*}$. We demonstrate this across different tasks and activation functions, and derive an effective description for the origin of the different rates in solvable limits. We also observe hysteresis during up and down sweeps of $p$; the networks end up in different states after the respective sweeps. We show that this coexistence is not controlled by multiple minima in the loss function. Our results provide a controlled handle on the theory of learning around a solvable limit, and pave the way for further analysis of learning and memory effects in neural networks.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.25896",
    "title": "Learning spatiotemporal features of absorbing-state phase transitions with a CNN--Transformer network",
@@ -15,12 +62,12 @@
    "primary_category": "cond-mat.stat-mech",
    "date": "2026-12-17",
    "summary": {
-    "one_liner": "A CNN-Transformer hybrid network learns spatial and temporal features from snapshots of three one-dimensional absorbing-state models (Manna, CTTP, conserved lattice gas) to estimate their critical densities via finite-size scaling.",
-    "plain": "The paper looks at systems that settle into a frozen, inactive state once activity dies out, and asks where the boundary between \"dies out\" and \"keeps going\" lies. The authors trained a neural network on sequences of raw snapshots of simple one-dimensional models, so it learns from the patterns in space and over time rather than from hand-picked measurements. They report estimated critical densities for two models (about 0.9496 for Manna and 0.9302 for CTTP) and values near the known exact value of 0.5 for the conserved lattice gas.",
-    "why": "Machine learning is increasingly used to locate critical points without prior knowledge of the order parameter, so a method that combines spatial and temporal learning could be useful for nonequilibrium systems. The text does not establish how general the approach is beyond these three models, so its wider significance is uncertain.",
+    "ai": true,
     "background": "- Phase transition: a sudden change in a system's overall behaviour at a threshold value of a control parameter (like water freezing).\n- Absorbing-state transition: a nonequilibrium transition where activity either dies out permanently into an inactive \"absorbing\" state or persists.\n- Critical density: the particle or energy density at which this transition occurs.\n- Finite-size scaling: a method that infers behaviour of an infinitely large system from simulations of finite sizes.\n- Convolutional neural network (CNN): a network that detects local spatial patterns, here within single snapshots.\n- Transformer: a network using self-attention to weigh relationships across a sequence, here across time steps.\n- Attention weights: numbers indicating which time stages the network focuses on when making its prediction.\n- Pseudocritical density: an estimate from finite simulations that approaches the true critical value as size grows.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "A CNN-Transformer hybrid network learns spatial and temporal features from snapshots of three one-dimensional absorbing-state models (Manna, CTTP, conserved lattice gas) to estimate their critical densities via finite-size scaling.",
+    "plain": "The paper looks at systems that settle into a frozen, inactive state once activity dies out, and asks where the boundary between \"dies out\" and \"keeps going\" lies. The authors trained a neural network on sequences of raw snapshots of simple one-dimensional models, so it learns from the patterns in space and over time rather than from hand-picked measurements. They report estimated critical densities for two models (about 0.9496 for Manna and 0.9302 for CTTP) and values near the known exact value of 0.5 for the conserved lattice gas.",
+    "why": "Machine learning is increasingly used to locate critical points without prior knowledge of the order parameter, so a method that combines spatial and temporal learning could be useful for nonequilibrium systems. The text does not establish how general the approach is beyond these three models, so its wider significance is uncertain."
    },
    "abstract": "Identifying critical points of nonequilibrium phase transitions from the spatiotemporal evolution of microscopic configurations is an important problem in statistical physics. In this work, we propose a hybrid neural network combining a one-dimensional convolutional neural network (CNN) with a Transformer to investigate absorbing-state phase transitions in the one-dimensional fixed-energy Manna model, the conserved threshold transfer process (CTTP), and the conserved lattice gas (CLG). The network takes sequences of raw configurations sampled at discrete time steps as input. A multiscale CNN extracts spatial features from individual configurations, while the Transformer captures temporal correlations among different stages of the dynamical evolution through a self-attention mechanism. By combining neural network predictions with finite-size scaling analysis, we obtain critical densities of $\\zeta_c=0.949564$ and $\\zeta_c=0.930219$ for the Manna and CTTP models, respectively. For the CLG model, the estimated pseudocritical densities remain close to the exact critical density of $\\zeta_c=0.5$. Furthermore, an analysis of the attention weights for the Manna model reveals that the network assigns greater attention to later stages of the evolution in the subcritical and near-critical regimes than in the supercritical regime. These results demonstrate the potential of jointly learning spatial structures and temporal correlations for identifying critical points of absorbing-state phase transitions.",
    "source": "arxiv"
@@ -37,12 +84,12 @@
    "primary_category": "cond-mat.stat-mech",
    "date": "2026-12-17",
    "summary": {
-    "one_liner": "A theoretical and simulation study showing that catalytic swimmers sharing a limited fuel supply form a Bose-Einstein-like condensate at the bottom of a potential, with closed-form phase boundaries in flat and randomly disordered landscapes.",
-    "plain": "The paper studies tiny self-propelled particles that all draw on one shared pool of fuel. When the fuel near a spot runs out, extra swimmers stop moving and pile up in the lowest-energy spot, a bit like particles crowding into one quantum state. The authors work out when this pile-up happens for a smooth landscape and for a bumpy, randomly disordered one, and check the predictions with computer simulations.",
-    "why": "The work offers an explicit, fuel-based mechanism for the kind of diffusivity edge that makes active matter condense, and it gives exact results for disordered landscapes. Its relevance beyond the simulated model is not established by the text, so any connection to real biological or synthetic systems should be treated as a hypothesis.",
+    "ai": true,
     "background": "- Active matter: systems of particles that consume energy to move themselves, such as catalytic micro-swimmers.\n- Diffusivity: how quickly particles spread out; here it drops to zero above a critical density.\n- Bose-Einstein condensation: a quantum effect where many particles occupy the same lowest state; here it is only an analogy.\n- External potential: an energy landscape that pulls particles toward a minimum; \"quenched disorder\" means a fixed, random bumpy landscape.\n- Effective temperature: a measure of how strongly random motion agitates the particles.\n- Condensate capacity: the maximum number of particles the spread-out gas can hold before the excess piles up.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "A theoretical and simulation study showing that catalytic swimmers sharing a limited fuel supply form a Bose-Einstein-like condensate at the bottom of a potential, with closed-form phase boundaries in flat and randomly disordered landscapes.",
+    "plain": "The paper studies tiny self-propelled particles that all draw on one shared pool of fuel. When the fuel near a spot runs out, extra swimmers stop moving and pile up in the lowest-energy spot, a bit like particles crowding into one quantum state. The authors work out when this pile-up happens for a smooth landscape and for a bumpy, randomly disordered one, and check the predictions with computer simulations.",
+    "why": "The work offers an explicit, fuel-based mechanism for the kind of diffusivity edge that makes active matter condense, and it gives exact results for disordered landscapes. Its relevance beyond the simulated model is not established by the text, so any connection to real biological or synthetic systems should be treated as a hypothesis."
    },
    "abstract": "Active matter with a collective diffusivity that vanishes above a critical density can undergo a condensation transition in an external potential, formally akin to Bose-Einstein condensation. However, the physical origin of such diffusivity edges and their consequences in disordered landscapes remain poorly understood. Here, we show that a diffusivity edge emerges naturally from fuel conservation in catalytic swimmers powered by a shared fuel source: the active flux saturates when the local fuel supply is exhausted, forcing excess swimmers to stall and accumulate in a condensate at the global potential minimum. For a flat landscape, we derive the condensation phase boundary in the plane of fuel concentration and effective temperature in closed form. In a landscape with quenched disorder, we obtain the gas capacity exactly, revealing a random condensation threshold with a distinct fuel-scaling law. We further show that condensates exchange swimmers at a fuel-limited rate independent of their masses. Explicit particle simulations incorporating a dynamical fuel field confirm all predictions without fit parameters.",
    "source": "arxiv"
@@ -839,53 +886,6 @@
     "why": "Intermittent, switching forcing appears in many physical and control settings, so a clean way to handle its memory could be useful there. The text does not show how widely the results apply beyond the model studied, so the broader significance is uncertain."
    },
    "abstract": "Many systems are controlled by intermittent control variables that take on a random value for a random time interval. In the presence of such noise at update steps, the main equation for the controlled variables has a memory kernel whose coefficients are the cumulants, also known as $G$-cumulants, of the noise, which are fully ordered in time. In the case of Poisson switching, these correspond to the Boolean cumulants of the jump distribution, and the kernel can be summed exactly. We derive an exact decomposition of these coefficients for any waiting-time distribution with independent amplitudes and durations, which separates the jump statistics from the renewal statistics. In the case of waiting times that follow a power-law distribution with a finite mean, it is highly probable that a long time interval will be covered by a single period, and we have shown that, as a result, the coefficients for long delays intersect in all orders, from Boolean cumulants to the usual moments of the jump law. The long-lag kernel thus becomes a superposition of frozen deterministic flux kernels, weighted by the expression $ξ^2p(ξ)$, and from this the corresponding main equation in closed form follows. For $2<μ<3$, where the noise correlation time is infinite, the second-order closure retains a finite error even in the presence of slow dynamics, whereas the main equation of the frozen flows in this limit yields an exact stationary mean value. The telegraphic process is the only case of noise with renewal steps for which second-order conclusions are exact. An exactly solvable model with additive and correlated multiplicative noise confirms these predictions.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.19328",
-   "title": "When the Boundary Changes the Bulk: Topological Edge Modes in Dynamical Quantum Phase Transitions",
-   "url": "https://arxiv.org/abs/2611.19328v1",
-   "authors": [
-    "N. Sedlmayr",
-    "J. Sirker"
-   ],
-   "label": "arXiv:2611.19328v1",
-   "primary_category": "cond-mat.stat-mech",
-   "date": "2026-11-17",
-   "summary": {
-    "ai": true,
-    "background": "- Quantum quench: suddenly changing a system's Hamiltonian (its energy rulebook) and watching it evolve.\n- Loschmidt amplitude: the overlap between the evolving state and its starting state; its decay rate measures how quickly the system \"forgets\" its start.\n- Dynamical quantum phase transition (DQPT): non-analytic kinks in the return rate at certain times, analogous to phase transitions but in time.\n- Open chain: a finite one-dimensional chain with ends, where edge modes can localize near the boundary.\n- Non-Hermitian matrix: a matrix not equal to its own conjugate transpose; it can have complex eigenvalues and is used here for the Loschmidt matrix.\n- Topological classes (A, BDI, AIII, D): the Altland-Zirnbauer tenfold classification of symmetry types; the Z and Z2 labels are integer and parity-type topological invariants.\n- Toeplitz operator and K-theory: mathematical tools for counting edge states and index invariants.\n- Winding number: a count of how many times a phase rotates around a loop, here in momentum and time.",
-    "difficulty": "research-level",
-    "one_liner": "The paper shows that edge modes of the non-Hermitian Loschmidt matrix in open-chain dynamical quantum phase transitions are protected by Z and Z2 topological indices (classes A, BDI, AIII, D), with K-splitting theorems giving the bulk-boundary correspondence.",
-    "plain": "When a quantum system is suddenly switched from one setup to another, its behavior over time can show sharp transitions. In open chains, edge effects at the ends can shift the overall rate at which the system's state \"returns\" to its starting point. The paper argues that the responsible edge modes are protected by the topology of the non-Hermitian Loschmidt matrix itself, not by the topology of the starting and ending Hamiltonians, and it says these modes can appear even when both Hamiltonians are topologically trivial.",
-    "why": "It revises the earlier explanation of why boundaries affect bulk behavior in these quench transitions, by moving the source of protection to a different mathematical object. The text does not establish links to applications beyond the theory, and the claims rest on the authors' analysis and numerical data for all four classes."
-   },
-   "abstract": "For dynamical quantum phase transitions (DQPTs) in open chains it has been noted that the boundary can change the bulk: in time windows bounded by DQPTs, exponentially localized edge modes of the Loschmidt matrix produce a finite change in the intensive return rate. These modes have been attributed to topological properties of the initial and final Hamiltonians. Here we show that it is not the topology of the Hamiltonians but rather that of the non-Hermitian Loschmidt matrix which protects these edge modes. In particular, we show that topological edge modes can exist in class A, where both Hamiltonians are topologically trivial. For classes A, BDI, and AIII we show that these modes are protected by $\\mathbb{Z}$ indices of a Toeplitz operator and that K-splitting theorems provide a precise bulk-boundary correspondence. In class D, they are protected instead by a $\\mathbb{Z}_2$ index that records whether the quench has flipped the fermion parity at the edge. The bulk invariant for class D can be formulated either as a ratio of the Loschmidt amplitudes for periodic and anti-periodic boundary conditions or as a winding number that counts phase vortices in momentum and time. We discuss examples and provide numerical data for all four topological classes.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.19848",
-   "title": "A phase diagram for training and inference in language models",
-   "url": "https://arxiv.org/abs/2611.19848v1",
-   "authors": [
-    "Zhuo-Yang Song",
-    "Zeyu Li",
-    "Qing-Hong Cao",
-    "Ming-xing Luo",
-    "Hua Xing Zhu"
-   ],
-   "label": "arXiv:2611.19848v1",
-   "primary_category": "cs.LG",
-   "date": "2026-11-17",
-   "summary": {
-    "ai": true,
-    "background": "- Language models are neural networks built from stacked layers (a \"Transformer\"); each layer produces an internal representation of the input text.\n- \"Representation geometry\" refers to the arrangement of these internal vectors in high-dimensional space, such as how spread out or distinguishable they are.\n- \"Initialization scale\" is the size of the random starting weights before training.\n- A \"phase diagram\" is a map showing which regimes a system falls into under different conditions, borrowed from physics.\n- A \"phase transition\" is a sudden qualitative change in a system's behavior, like water freezing.\n- A Langevin equation describes motion under a deterministic push plus random noise; \"saddle\" and \"stable node\" are types of fixed points describing how trajectories settle or pass by.\n- Pythia is a family of openly released language models of different sizes.",
-    "difficulty": "research-level",
-    "one_liner": "The paper maps how a language model's internal representation geometry evolves across layers, using two collective coordinates (document distinguishability and document dimension) on a phase diagram, and compares untrained and trained models via a discrete Langevin-style dynamical description.",
-    "plain": "The paper asks how the hidden internal geometry of a language model, the shape its representations take as text passes through successive layers, relates to how the model actually behaves. The authors summarize each document at each layer with two numbers and plot the path of each document through a \"phase diagram,\" which is a map of regions with different qualitative behavior. They report that untrained models mostly drift toward collapsed or noisy regions, while trained models stay in a central region.",
-    "why": "It offers a geometric, physics-style way to compare trained and untrained language models, which could help explain why training changes behavior. The text reports only a limited set of models (156 untrained runs, 8 trained models from 5 architecture families, and one case study on Pythia-1.4B), so how far the framing generalizes beyond these is unclear from the text alone."
-   },
-   "abstract": "A language model is a complex system whose behavior is determined jointly by the Transformer and the corpus, yet how the representation geometry in the Transformer relates to the actual behavior of language models remains open. We analyze how the representation geometry changes along the forward propagation of actual language models and characterize the representation geometry of a document at a given layer by two collective coordinates, document distinguishability and document dimension. On the phase diagram spanned by these collective coordinates, inference is represented as a flow along depth. We find that, for untrained models, depending on their initialization scale, most of the 156 inference flows move toward the collapse and noise regions of the phase diagram. By contrast, the inference flows of 8 trained models from 5 architecture families all enter and reside in the central region of the phase diagram. Describing the evolution of the flows with a discrete Langevin equation, we find that the difference between the inference flows of untrained runs and those of trained models reduces to whether the effective force on the flows in this region is of saddle or stable-node type. On Pythia-1.4B, we interpret the training process as a phase transition. These results give a unified gateway to the relation between representation geometry and language-model behavior.",
    "source": "arxiv"
   }
  ]

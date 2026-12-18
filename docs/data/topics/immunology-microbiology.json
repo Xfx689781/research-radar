@@ -1,7 +1,71 @@
 {
  "slug": "immunology-microbiology",
- "updated": "2026-12-17",
+ "updated": "2026-12-18",
  "papers": [
+  {
+   "uid": "biorxiv:10.64898/2026.12.16.774315",
+   "title": "mRNA vaccine-launched protein nanoparticles elicit superior B cell activation and protection from viral disease",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.16.774315v1",
+   "authors": [
+    "Walls, A. C.",
+    "Marquette, M.",
+    "Tarte, P.",
+    "Murphy, J. D.",
+    "Diao, H.",
+    "Hurbines, S.",
+    "Palowitch, G. M.",
+    "Dulberger, C. L.",
+    "Qiu, Y.",
+    "Ratner, A.",
+    "Mahimkar, G.",
+    "Wu, N.",
+    "Hoon-Hanks, L.",
+    "Galeev, A.",
+    "Malhi, H.",
+    "Mehravar, E.",
+    "Hefesha, H.",
+    "Davies, L. R.",
+    "Gaynor, R. B.",
+    "Poran, A.",
+    "Zuiani, A."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.12.16.774315 v1",
+   "primary_category": "immunology",
+   "date": "2026-12-18",
+   "summary": {
+    "one_liner": "In mice, mRNA vaccines encoding the monkeypox M1 antigen in different structural forms (monomer, trimer, membrane-anchored, or displayed on protein nanoparticles) were compared, finding nanoparticle display gave stronger germinal center B-cell and antibody responses and better protection, while membrane anchoring gave more consistent T-cell responses.",
+    "plain": "Vaccines work by teaching the immune system to recognize a piece of a virus. This study asked whether the shape of that piece matters when the vaccine is delivered as messenger RNA, which cells read to make the protein. Testing mice with monkeypox-derived M1 protein in several shapes, the authors found that shapes clustered onto tiny protein cages produced stronger antibody responses and better protection against orthopoxvirus challenge, while a version anchored to the cell surface produced more reliable T-cell responses.",
+    "why": "Most mRNA vaccines currently deliver a single surface-type protein, so showing that protein architecture changes which immune arm responds could guide future vaccine design. The text reports mouse results only; whether the pattern holds in humans or for other viruses is not shown here.",
+    "background": "- mRNA vaccine: a molecular instruction set that makes cells produce a viral protein, which then triggers immunity.\n- Antigen: the part of a pathogen the immune system learns to recognize.\n- Nanoparticle: a self-assembling cage of protein, here built so many copies of the antigen are displayed together.\n- Monomer vs. trimer vs. multimer: a single protein unit, three units joined, or many units arranged together; clustering usually strengthens immune signals.\n- Germinal centers: microscopic sites in lymph nodes where antibody-producing B cells mature.\n- B cells and T cells: B cells make antibodies; T cells kill infected cells or help coordinate the response.\n- Orthopoxvirus: a virus family that includes monkeypox and smallpox.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "For recombinant protein vaccines, assembly of antigens into large multimeric nanoparticles enhances immune responses compared with monomeric or small oligomeric forms of the same target. It is unknown if this hierarchy extends to mRNA vaccines, especially since mRNA can additionally generate integral membrane variants arrayed on the cell surface. We used M1 from monkeypox virus as a model antigen in mice to explore the optimal protein architectures for mRNA vaccines, comparing monomeric, trimeric, membrane and protein nanoparticle-displayed M1 delivered by mRNA immunization. mRNA encoding nanoparticle-displayed M1 elicited stronger and broader germinal center B-cell responses and superior antibody production, translating to enhanced protection from orthopoxvirus challenges. In contrast, membrane-anchored M1 induced more consistent T-cell responses, highlighting a potential trade-off between humoral and cellular immunogenicity. These findings show that optimal antigen design for mRNA vaccines depends on the desired immune profile and support integrating mRNA and protein nanoparticle technologies in next-generation vaccines.",
+   "source": "biorxiv"
+  },
+  {
+   "uid": "biorxiv:10.64898/2026.12.17.774874",
+   "title": "ANDROMEDA: A Non-Redundant Gene Catalog Integrates Functional and Taxonomic Investigation of the Human Oral Microbiome",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.17.774874v1",
+   "authors": [
+    "Chaudry, I.",
+    "France, M.",
+    "Ravel, J."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.12.17.774874 v1",
+   "primary_category": "microbiology",
+   "date": "2026-12-18",
+   "summary": {
+    "one_liner": "ANDROMEDA is a curated, non-redundant catalog of about 7 million oral-microbiome genes, derived from over 100,000 microbial genomes and metagenome-assembled genomes, with taxonomic and functional annotations to support analysis of shotgun metagenomic and metatranscriptomic data.",
+    "plain": "Researchers built a large reference list of the genes found in microbes that live in the human mouth. The list labels each gene with which microbe it likely comes from and what it might do, so that DNA and RNA sequencing data from mouth samples can be interpreted more easily. The authors present it as a tool to help link specific microbes to specific functions.",
+    "why": "The oral microbiome has been linked to health, but the mechanisms are poorly understood, which limits practical interventions. A shared gene catalog like this could help researchers move from asking which microbes are present to asking what they are doing, though the text does not report specific findings showing its effect on health outcomes.",
+    "background": "- Microbiome: the community of bacteria and other microbes living in a body site, here the mouth.\n- Shotgun metagenomics: sequencing all the DNA in a sample to see which microbes and genes are present.\n- Metatranscriptomics: sequencing the RNA in a sample to see which genes are actively being used.\n- Gene catalog: a reference list of known gene sequences that sequencing reads are matched against.\n- Non-redundant: duplicate or near-identical genes are merged so each appears once.\n- Metagenome-assembled genomes (MAGs): genome sequences reconstructed computationally from mixed community DNA.\n- Taxonomic vs. functional annotation: who the gene belongs to versus what it does.",
+    "difficulty": "intermediate",
+    "ai": true
+   },
+   "abstract": "Despite growing evidence supporting a role for the oral microbiome in human health, limited mechanistic and functional insight hinders the development of tractable clinical interventions that leverage the microbiome. State-of-the-art omics approaches that can provide such insight include shotgun metagenomics and metatranscriptomics, which assess microbial community composition and transcriptional activity, respectively. However, analyzing and interpreting these complex datasets remains challenging. To facilitate these efforts, we developed ANDROMEDA, a non-redundant gene catalog for the oral microbiome and a complementary analytical framework. Over a 100,000 microbial genomes and metagenome-assembled genomes were processed to generate the ~ 7 million non-redundant genes in ANDROMEDA. The genes are annotated with taxonomic and functional information, enabling the characterization of microbial composition, functional potential, and gene expression. This approach allows ANDROMEDA to attribute specific functions to individual taxa, thereby providing a detailed investigation of the oral microbiome. As we demonstrate, ANDROMEDA provides a foundational resource and analytical framework to advance mechanistic understanding of the oral microbiome, which will accelerate translational applications.",
+   "source": "biorxiv"
+  },
   {
    "uid": "biorxiv:10.64898/2026.12.15.774343",
    "title": "An antibacterial drug sustains antiviral immune responses through Tlr3 signaling",
@@ -18,12 +82,12 @@
    "primary_category": "immunology",
    "date": "2026-12-17",
    "summary": {
-    "one_liner": "A zebrafish reporter screen of the Prestwick Chemical Library identifies the antibacterial dequalinium chloride (DEQ) as a compound that sustains interferon-driven antiviral responses via TLR3-Trif-Tbk1 signaling and appears to involve mitochondrial double-stranded RNA release.",
-    "plain": "Researchers built zebrafish that glow green when their interferon alarm system switches on, then screened a library of approved drugs for compounds that trigger that glow. One antibacterial compound, dequalinium chloride, kept antiviral immune genes switched on for about three days and reduced levels of a fish picornavirus in larvae. The authors link this lasting effect to a receptor pathway (TLR3) and to material released from damaged mitochondria.",
-    "why": "Screening drugs inside a whole living animal, rather than only in cultured cells, may catch effects that cell-based screens miss, such as long-lasting immune activation and effects across tissues. The proposed link between an antibacterial drug and mitochondrial RNA signaling is intriguing, but the text alone does not show how general or clinically relevant this mechanism is.</why>\n<parameter name=\"background\">- Interferons are signaling proteins the body releases during viral infection; they switch on \"interferon-stimulated genes\" that help cells resist viruses.\n- The zebrafish reporter used a fluorescent green protein (GFP) as a visible readout of interferon signaling.\n- A high-throughput drug screen tests very large numbers of compounds quickly; the Prestwick Chemical Library is a collection of approved drugs.\n- Toll-like receptor 3 (TLR3) is a sensor that detects double-stranded RNA, a molecule often associated with viruses.\n- Trif, Tbk1 and JAK-STAT are downstream steps in the chain of signals that turn on antiviral genes.\n- Mitochondria are the energy-producing structures in cells and carry their own DNA and RNA; when released from damaged cells, these can be mistaken for viral signals.\n- A picornavirus is a family of small RNA viruses; zebrafish picornavirus 1 is the virus used here.</background>\n<parameter name=\"difficulty\">research-level",
+    "ai": true,
     "background": "",
     "difficulty": "",
-    "ai": true
+    "one_liner": "A zebrafish reporter screen of the Prestwick Chemical Library identifies the antibacterial dequalinium chloride (DEQ) as a compound that sustains interferon-driven antiviral responses via TLR3-Trif-Tbk1 signaling and appears to involve mitochondrial double-stranded RNA release.",
+    "plain": "Researchers built zebrafish that glow green when their interferon alarm system switches on, then screened a library of approved drugs for compounds that trigger that glow. One antibacterial compound, dequalinium chloride, kept antiviral immune genes switched on for about three days and reduced levels of a fish picornavirus in larvae. The authors link this lasting effect to a receptor pathway (TLR3) and to material released from damaged mitochondria.",
+    "why": "Screening drugs inside a whole living animal, rather than only in cultured cells, may catch effects that cell-based screens miss, such as long-lasting immune activation and effects across tissues. The proposed link between an antibacterial drug and mitochondrial RNA signaling is intriguing, but the text alone does not show how general or clinically relevant this mechanism is.</why>\n<parameter name=\"background\">- Interferons are signaling proteins the body releases during viral infection; they switch on \"interferon-stimulated genes\" that help cells resist viruses.\n- The zebrafish reporter used a fluorescent green protein (GFP) as a visible readout of interferon signaling.\n- A high-throughput drug screen tests very large numbers of compounds quickly; the Prestwick Chemical Library is a collection of approved drugs.\n- Toll-like receptor 3 (TLR3) is a sensor that detects double-stranded RNA, a molecule often associated with viruses.\n- Trif, Tbk1 and JAK-STAT are downstream steps in the chain of signals that turn on antiviral genes.\n- Mitochondria are the energy-producing structures in cells and carry their own DNA and RNA; when released from damaged cells, these can be mistaken for viral signals.\n- A picornavirus is a family of small RNA viruses; zebrafish picornavirus 1 is the virus used here.</background>\n<parameter name=\"difficulty\">research-level"
    },
    "abstract": "High throughput drug screens play a vital role for discovering immune modulatory compounds but are typically performed in cultured cells that lack the complexity of whole animals. To better capture the complexity of infection biology with mucosal barriers, diverse cell types, and immune effectors in high-throughput screens of small molecules, we engineered zebrafish to express GFP in response to interferon signaling. Our screen of the Prestwick Chemical Library identified the quaternary ammonium cation, dequalinium chloride (DEQ) as a potent activator of systemic immunity as judged by extensive GFP signal in various tissues. Larvae treated with DEQ sustained elevated levels of interferon stimulated gene expression for three days following treatment, in contrast to the stimulation of pattern recognition receptors with known agonists that induce transcriptional responses that resolve around 12 hours. Pre-treatment with DEQ reduces zebrafish picornavirus 1 levels in larval zebrafish through canonical Janus Kinase - Signal Transducers and Activation of Transcription (JAK-STAT) signaling. The interferon response induced by DEQ depends on toll-like receptor 3 (TLR3), TIR domain-containing adaptor-inducing interferon-{beta} (Trif), and Tank binding kinase (Tbk) 1. Muted immune responses in cells lacking mitochondrial nucleic acids suggest that DEQ induces release of mitochondrial double-stranded RNA from damaged cells following DEQ treatment. These results highlight the value of organism-based drug screens and suggest an intriguing link between antibacterial compounds and mitochondrial based immune responses for extended courses of antiviral immune stimulation.",
    "source": "biorxiv"
@@ -49,12 +113,12 @@
    "primary_category": "immunology",
    "date": "2026-12-17",
    "summary": {
-    "one_liner": "Preclinical study comparing an MVA (Modified Vaccinia Ankara) smallpox/mpox vaccine made in a continuous avian AGE1.CR.pIX cell line against the same vaccine made in chicken embryo fibroblasts and the licensed MVA-BN, in mice and non-human primates challenged with clade Ia monkeypox virus.",
-    "plain": "Mpox has returned as a public health concern, and smallpox preparedness still matters, so making vaccines in a cheaper, easier-to-scale way is useful. The researchers made a version of an existing poxvirus vaccine in a continuous cell line instead of chicken embryo cells. In mice and monkeys, the cell-line version produced immune responses and protection against monkeypox comparable to the conventional version and to the licensed MVA-BN vaccine, with a similar safety profile.",
-    "why": "A vaccine that can be grown in a continuous cell line rather than fresh chicken embryos could make supply easier to scale up for mpox and smallpox stockpiles. The text reports comparability with the existing vaccine in animal models, but it does not show human results, so the practical impact remains to be tested in clinical trials.",
+    "ai": true,
     "background": "- Mpox (monkeypox) is a viral disease related to smallpox; clade Ia is a more severe lineage of the virus.\n- Vaccinia virus is a related poxvirus used as the basis of many smallpox and mpox vaccines.\n- MVA is a weakened (attenuated) strain of vaccinia virus used as a vaccine platform; MVA-BN is a licensed example.\n- Manufacturing platform means the living cells used to grow the virus for vaccine production; conventional MVA uses chicken embryo fibroblasts, while this study uses a continuous (immortalized) avian cell line.\n- Neutralizing antibodies block a virus from infecting cells; T-cell responses are another arm of immunity.\n- Preclinical means studied in animals and lab systems, not yet in people.\n- Non-human primates (NHP) are used as a closer model to humans than mice.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "Preclinical study comparing an MVA (Modified Vaccinia Ankara) smallpox/mpox vaccine made in a continuous avian AGE1.CR.pIX cell line against the same vaccine made in chicken embryo fibroblasts and the licensed MVA-BN, in mice and non-human primates challenged with clade Ia monkeypox virus.",
+    "plain": "Mpox has returned as a public health concern, and smallpox preparedness still matters, so making vaccines in a cheaper, easier-to-scale way is useful. The researchers made a version of an existing poxvirus vaccine in a continuous cell line instead of chicken embryo cells. In mice and monkeys, the cell-line version produced immune responses and protection against monkeypox comparable to the conventional version and to the licensed MVA-BN vaccine, with a similar safety profile.",
+    "why": "A vaccine that can be grown in a continuous cell line rather than fresh chicken embryos could make supply easier to scale up for mpox and smallpox stockpiles. The text reports comparability with the existing vaccine in animal models, but it does not show human results, so the practical impact remains to be tested in clinical trials."
    },
    "abstract": "The resurgence of mpox as a recurring public health threat and the persistent biodefence needs related to smallpox highlight the importance of scalable and cost-effective manufacturing platforms for vaccines against orthopoxviruses. Here, we evaluated TG-MVA_CL, a Modified Vaccinia Ankara (MVA) vaccine produced using the continuous avian AGE1.CR.pIX cell line, and compared its immunogenicity, efficacy, and safety with a conventional chicken embryo fibroblast (CEF) -produced counterpart (TG-MVA_CEF) and the licensed MVA-BN vaccine in preclinical models. In BALB/c mice all three vaccines developed similar levels of vaccinia virus (VACV)-specific neutralizing antibodies (Nab) and T-cells response. The vaccines induced comparable protection against a highly pathogenic monkeypox virus (MPXV) clade Ia in lethal challenge models in CAST/Ei mice and non-human primates (NHP). In NHP, all vaccinated animals exhibited markedly attenuated systemic viral burden in blood, a reduced number of lesions and developed broad and comparable vaccine-induced neutralizing and binding antibody responses against VACV and MPXV antigens as well as cellular immune response. Safety assessments, including clinical observations, local reactogenicity, hematology, and serum biochemistry, demonstrated a favorable and comparable safety profile across the three MVA-based vaccines, regardless of the manufacturing platform. Collectively, these findings demonstrate that transition of TG-MVA manufacturing to the AGE1.CR.pIX cell line preserves the immunogenicity, protective efficacy, and safety profile of the vaccine while providing a scalable production platform to support future mpox and smallpox preparedness.",
    "source": "biorxiv"
@@ -1951,88 +2015,6 @@
     "why": "Granulomas are where the body fights TB, so knowing how immune cells are arranged there may help guide host-directed treatments and vaccines. The finding that predicted lymph-node-like structures rise with disease severity, inferred from routine tissue slides, could in principle be useful for clinical assessment, but the text does not show that this has been tested as a diagnostic."
    },
    "abstract": "The cellular composition and spatial organization of immune responses within tuberculosis (TB) granulomas have been increasingly characterized, yet how these spatially organized immune cell populations coordinate local adaptive immunity remains largely unknown. Here, we integrated single-cell multi-omics, spatial transcriptomics, and immune receptor profiling to construct a comprehensive spatial atlas of human TB granulomas. We identified two concentric adaptive immune niches surrounding the central necrotic core. The outer niche comprised granuloma-associated tertiary lymphoid structures (TLSs) that supported TFH-B cell interactions and exhibited functional germinal center-like features associated with antigen-driven B-cell maturation toward FCRL5 antibody-producing cells. The inner niche contained antigen-experienced and Mtb-reactive effector memory CD8 T cells (TEM), which were recruited from distal lung regions by LGALS9high chemokine-expressing macrophages and activated to undergo local clonal expansion. In lgals9l1 deficient zebrafish, macrophage depletion was accompanied by marked reductions in T- and B-cell enrichment within granulomas and increased bacterial loads, supporting a role for LGALS9high macrophages in coordinating local adaptive immunity against TB infection. Finally, AI-based prediction of spatial gene expression from clinical hematoxylin and eosin-stained specimens revealed that inferred TLS abundance increased with TB disease severity. These findings identify spatially interconnected adaptive immune niches that organize protective immune responses within human TB granulomas, therefore providing a foundation for understanding granuloma adaptive immunity and developing host-directed therapies and vaccines for TB (https://tbomics.smart-nbc.org.cn/).",
-   "source": "biorxiv"
-  },
-  {
-   "uid": "biorxiv:10.64898/2026.11.09.765257",
-   "title": "Multivalent mRNA tuberculosis vaccines protect against mycobacterial infection in zebrafish, mice and guinea pigs",
-   "url": "https://www.biorxiv.org/content/10.64898/2026.11.09.765257v1",
-   "authors": [
-    "Saralahti, A. K.",
-    "Isotalo, T. A.",
-    "Niskanen, M. T.",
-    "Kummola, L.",
-    "Mäkinen, L.",
-    "Nguyen, D.",
-    "Ackart, D. F.",
-    "Hunstad, L.",
-    "Miller, O. R.",
-    "Elkashif, A.",
-    "Easton, R. J.",
-    "Gonzalez-Rodriguez, M.",
-    "Junno, M.",
-    "Valanne, S.",
-    "Junttila, I. S.",
-    "Podell, B. K.",
-    "Saunders, B. M.",
-    "Rämet, M."
-   ],
-   "label": "bioRxiv doi:10.64898/2026.11.09.765257 v1",
-   "primary_category": "immunology",
-   "date": "2026-11-17",
-   "summary": {
-    "ai": true,
-    "background": "- Tuberculosis (TB) is caused by the bacterium Mycobacterium tuberculosis, which mainly infects the lungs.\n- BCG is the existing TB vaccine, in use for about 100 years, and its protection is limited.\n- mRNA vaccines deliver a genetic message that tells the body's cells to make a harmless piece of a pathogen, which trains the immune system.\n- Antigens are the pathogen pieces the immune system learns to recognize.\n- Multivalent means containing several antigens at once.\n- Preclinical means tested in laboratory animals, before human trials.\n- T cells are immune cells that kill infected cells and remember past threats; IFN-gamma is a signaling molecule they release.\n- Zebrafish are used here as a fast screening model for finding protective antigens.",
-    "difficulty": "research-level",
-    "one_liner": "Preclinical study showing that mRNA vaccines encoding four, six, or nine Mycobacterium tuberculosis antigens, selected by screening in zebrafish, reduced bacterial burden and lung pathology in mice and guinea pigs.",
-    "plain": "Tuberculosis is a serious infectious disease, and the only widely used vaccine, BCG, is about a century old and only partly effective. The researchers first looked for useful targets in zebrafish, then packaged several of those targets into mRNA vaccines, the same kind of technology used in some COVID-19 shots. In mice and guinea pigs, the vaccines were reported to lower the amount of bacteria and lung damage, in some cases comparably to BCG.",
-    "why": "Tuberculosis still causes a large share of deaths from infectious disease, so better vaccines matter. The work is preclinical (animal only), so it shows promise for the approach rather than proof that the vaccines will work in people; the abstract does not report human trial plans."
-   },
-   "abstract": "Despite a century of BCG use, tuberculosis remains a leading cause of death from infectious diseases and more effective vaccines are urgently needed. Here we combined antigen discovery in zebrafish with mRNA vaccine technology to generate multivalent vaccine candidates, TUmRNA4, TUmRNA6 and TUmRNA9, encoding four, six, or nine Mycobacterium tuberculosis antigens, respectively. The vaccines were well tolerated, and induced robust antigen-specific cellular immune responses, including IFN{gamma} production and expansion of memory T-cell populations. In mice, TUmRNA4 and TUmRNA6 reduced pulmonary M. tuberculosis burden and lung pathology to levels comparable to BCG vaccination and TUmRNA6 enhanced BCG-mediated protection when used as a booster vaccine. In guinea pigs, TUmRNA9 reduced bacterial burden in the lungs, spleen, and lymph nodes and decreased pulmonary lesions. These findings demonstrate that protective antigens identified in zebrafish can be translated into effective multivalent mRNA vaccines and establish a framework for tuberculosis vaccine development across multiple preclinical models.",
-   "source": "biorxiv"
-  },
-  {
-   "uid": "biorxiv:10.64898/2026.11.13.766400",
-   "title": "Synthetic diet feeding exacerbates central nervous system autoimmunity in mice independent of weight gain",
-   "url": "https://www.biorxiv.org/content/10.64898/2026.11.13.766400v1",
-   "authors": [
-    "Dernst, A.",
-    "Gansen, B. O.",
-    "Kantsjö, J. B.",
-    "Murgia, A.",
-    "Pasic, A.",
-    "Rozanova, S.",
-    "Heinrich, F. D.",
-    "Durek, P.",
-    "Schlüter, T.",
-    "Alvarez, Y.",
-    "Kaiser, R.",
-    "Cristodaro, M.",
-    "De Graaf, D. M.",
-    "Jacobi, L.",
-    "Franklin, B. S.",
-    "Rainio, D.",
-    "Mashreghi, M.-F.",
-    "Barkovits, K.",
-    "Marcus, K.",
-    "Sallusto, F.",
-    "Latz, E.",
-    "Ronchi, F.",
-    "Meissner, F.",
-    "Weiss, F. D."
-   ],
-   "label": "bioRxiv doi:10.64898/2026.11.13.766400 v1",
-   "primary_category": "immunology",
-   "date": "2026-11-17",
-   "summary": {
-    "ai": true,
-    "background": "- EAE (experimental autoimmune encephalomyelitis) is a mouse model of multiple sclerosis, in which the immune system attacks the brain and spinal cord.\n- Synthetic (purified) diets are precisely defined lab foods, compared here with standard laboratory chow.\n- Short-chain fatty acids (SCFAs) are small molecules made by gut microbes from fiber; butyrate is one of them and is known to influence immune cells.\n- T helper cells (Th17) can drive inflammation; regulatory T cells (Tregs) help calm it. Peripheral Tregs (pTregs) are Tregs made outside the thymus.\n- Weight gain and high saturated fat or sugar are separate factors that the study tried to isolate from diet composition.",
-    "difficulty": "research-level",
-    "one_liner": "In mice, a synthetic purified diet independent of weight gain worsened experimental autoimmune encephalomyelitis (EAE), reduced systemic short-chain fatty acids, and butyrate supplementation dampened pathogenic T cell expansion and shifted the balance of peripheral Tregs to Th17 cells.",
-    "plain": "This study asks whether the processed, purified diets often used in lab mice can change the immune system even when the mice do not gain extra weight. In a mouse model of multiple sclerosis-like inflammation of the brain and spinal cord, mice on the synthetic diet had more severe disease, and their blood contained less of certain gut-derived fatty acids. Adding butyrate, one of those fatty acids, reduced the production of harmful immune cells and eased the disease.",
-    "why": "Many immunology studies compare synthetic diets against standard chow, so if diet composition alone changes disease severity, that could confound results and matters for how diet is linked to autoimmune disease. The text does not establish whether these findings apply to humans, so the link to human disease remains an open question."
-   },
-   "abstract": "Consumption of a nutrient deficient diet high in saturated fats and sugar is associated with the increased incidence and exacerbation of inflammatory and autoimmune diseases. Efforts to resolve the molecular mechanisms underlying diet-dependent changes to immune responses rely on the use of synthetic diets in mice, often using a standard laboratory chow as control. Critically, it remains unknown whether synthetic diet specific alterations in nutrient and metabolite availability, independent of weight gain and exposure to dietary fats and sugar, can affect the immune response. We reveal that exposure to a synthetic diet, independent of weight gain, is sufficient to alter the immune response, driving increased severity in the experimental autoimmune encephalomyelitis (EAE) model of central nervous system (CNS) autoimmunity. Mechanistically, synthetic diet feeding leads to systemic reductions in short-chain fatty acid (SCFA) abundance, and supplementation of synthetic diet with butyrate mitigates the excessive production of pathogenic T cells, and ameliorates synthetic diet driven increases in EAE severity. Finally, we identify the presence of peripheral Tregs (pTregs) in the CNS of EAE mice, which can arise from shared clonal ancestors as T helper (Th) cells, and reveal that butyrate supplementation increases the proportion pTregs to Th17 cells during EAE.",
    "source": "biorxiv"
   }
  ]

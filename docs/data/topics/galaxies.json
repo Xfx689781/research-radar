@@ -1,7 +1,66 @@
 {
  "slug": "galaxies",
- "updated": "2026-12-17",
+ "updated": "2026-12-18",
  "papers": [
+  {
+   "uid": "arxiv:2612.27396",
+   "title": "A New Astrometric Reference Frame for Measuring Precession of Stellar Orbits Around the Supermassive Black Hole at the Galactic Center: Leveraging the Strengths of W. M. Keck Observatory Adaptive Optics, Hubble Space Telescope, and GAIA",
+   "url": "https://arxiv.org/abs/2612.27396",
+   "authors": [
+    "Shoko Sakai",
+    "Maxwell A. Kroft",
+    "Asad Ukani",
+    "Andrea Ghez",
+    "Matthew W. Hosek Jr.",
+    "Rebecca Lewis-Merrill",
+    "Tuan Do",
+    "Zhuo Chen",
+    "Abhimat Gautam",
+    "Zoe Haggard",
+    "Kelly Kosmo-O'Neil",
+    "Gregory Martinez",
+    "Jessica Lu",
+    "Eric Becklin",
+    "Mark R. Morris",
+    "Keith Matthews"
+   ],
+   "label": "arXiv:2612.27396v1",
+   "primary_category": "astro-ph.GA",
+   "date": "2026-12-18",
+   "summary": {
+    "one_liner": "The paper builds a new astrometric reference frame, anchored to the radio source Sgr A* and tied to GAIA stars, that is stable to about 0.013 and 0.016 mas/yr in X and Y proper motion, with uncertainties below the 0.2 mas/yr needed to detect S0-2's relativistic precession.",
+    "plain": "Stars orbit the supermassive black hole at the center of our Milky Way, and tracking their paths requires a fixed coordinate grid to measure positions against. The current grid relies on seven radio masers and carries a large systematic error. The authors combined updated radio motion measurements with improved methods for stitching together infrared images, using GAIA star positions as a guide, to build a more stable grid.",
+    "why": "Reducing the reference-frame error matters because it is a leading source of systematic uncertainty in measuring the black hole's mass and testing general relativity through the orbit of the star S0-2. The text says the new frame reaches the precision needed to detect S0-2's relativistic precession, but it does not report that such a detection has been made.",
+    "background": "- Sgr A* is the radio source marking the Milky Way's central supermassive black hole.\n- S0-2 is a star on a short, roughly 16-year orbit around it, used to measure the black hole's mass.\n- Precession means the orbit's oriented ellipse slowly rotates; general relativity predicts a specific amount for S0-2.\n- Astrometry is the precise measurement of star positions and their motions on the sky, measured in milliarcseconds (mas) and per year.\n- A reference frame is the set of fixed reference points against which all motions are measured.\n- Masers are natural radio amplifiers whose spots act as fixed landmarks near Sgr A*.\n- GAIA is the European space observatory that mapped positions and motions of over a billion stars.\n- NIRC2 is an infrared camera on the Keck Observatory's adaptive optics system; HST is the Hubble Space Telescope.\n- Jackknife is a resampling test that estimates bias and variance by repeatedly leaving out subsets of data.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Recent measurements of stellar orbits around the Milky Way's supermassive black hole at the Galactic Center have facilitated a broad range of new scientific investigations. In particular, observations of the short-period star S0-2 have enabled precise estimates of the central supermassive black hole's mass, and measurements of general relativistic effects induced by its gravitational field. However, a significant source of systematic uncertainty arises from the Sgr A*-rest reference frame, which relies on seven masers with positions and velocities derived from multi-epoch radio observations. Using updated maser radio proper motion measurements, as well as improved methods for measuring mosaicked NIR images using a GAIA-based starlist, we have constructed a new astrometric reference frame that is now stable to within 0.013 mas/year and 0.016 mas/year in proper motion in the X and Y directions, respectively. The proper motion uncertainties have fallen below 0.2 mas/year, the precision required to detect the relativistic precession of the orbit of S0-2. Furthermore, the values of biases and variances measured by the jackknife method do not vary much across the NIRC2 field of view, leading to a much more spatially uniform reference frame.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.29290",
+   "title": "The Evolution of the r-Process Fraction in the Milky Way Disk",
+   "url": "https://arxiv.org/abs/2612.29290",
+   "authors": [
+    "Erin Huntzinger",
+    "Erika M. Holmbeck",
+    "Stefano Valenti"
+   ],
+   "label": "arXiv:2612.29290v1",
+   "primary_category": "astro-ph.GA",
+   "date": "2026-12-18",
+   "summary": {
+    "one_liner": "A two-component fitting method is used on Solar-twin stars in the Milky Way disk to estimate how much of each heavy neutron-capture element comes from the r-process, and how that fraction and related production ratios change with time and metallicity.",
+    "plain": "Heavy elements such as europium and gold are forged in violent events where atomic nuclei capture many neutrons, and different cosmic sources make them in different proportions. This paper asks how much of the heavy-element content of ordinary Sun-like stars in the Milky Way's disk came from the rapid neutron-capture process (the r-process), and how that share has changed over cosmic time. The authors fit each star's heavy-element pattern as a mix of two contributions and report that the r-process share falls over both time and metallicity (the amount of iron relative to hydrogen, used as a proxy for age).",
+    "why": "The result suggests that non-r-process neutron-capture processes become relatively more important over time, which bears on which astrophysical sites produce heavy elements. The method is most reliable for elements like samarium, europium, gadolinium and dysprosium, which are mostly r-process made, so it is a tool more than a settled answer for the other elements.",
+    "background": "- Neutron-capture elements: heavy elements built when atomic nuclei absorb neutrons, either slowly (s-process) or rapidly (r-process).\n- r-process: rapid neutron capture, thought to occur in extreme events such as neutron-star mergers or certain supernovae; the exact sources are still debated.\n- Metallicity [Fe/H]: a logarithmic measure of a star's iron content relative to the Sun, used as a rough proxy for how chemically enriched, and generally how old, a star is.\n- Solar twins: stars nearly identical to the Sun in temperature and composition, so their measured abundances are easier to compare with one another.\n- Enrichment events: episodes in which stellar deaths or mergers return newly made elements to the gas from which later stars form.\n- X/Th ratio: the abundance of element X relative to thorium, a common reference for r-process production.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "The relative enrichment of elements formed by different neutron-capture processes is thought to evolve with time, and the observation of heavy elements in stellar atmospheres made by neutron capture provides insight into the evolution of the Milky Way's chemical composition. However, it is not clear how many enrichment events have occurred in order to produce the elements we observe today, particularly in the Galactic disk, where stars contain contributions to the abundances of neutron-capture elements from several generations of enrichment events and processes. In this work, we introduce a new method for isolating the fraction of observed stellar neutron-capture abundances that were produced by rapid neutron-capture nucleosynthesis (the r-process) in the Milky Way disk by fitting the neutron-capture abundance patterns of stars with a two-component model. We develop our method on a sample of Solar twins in the Milky Way disk and determine the temporal and [Fe/H] evolution rates of the r-process fraction, r-process abundances, and r-process production ratios (X/Th) for 12 neutron-capture elements. We find that the r-process contribution to neutron-capture elements decreases over both time and metallicity in the Milky Way disk, suggesting that other neutron-capture processes occur at a higher rate than the r-process. Our method is most robust for the heavier neutron-capture elements (Sm, Eu, Gd, Dy) whose production is dominated by the r-process, while neutron-capture elements primarily produced by other processes may require a more complex model. These results set a foundation for direct observational comparison of r-process enrichment across metallicities.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.25297",
    "title": "Tuning the Milky Way with bar resonances in Gaia DR4",
@@ -15,12 +74,12 @@
    "primary_category": "astro-ph.GA",
    "date": "2026-12-17",
    "summary": {
-    "one_liner": "Uses resonances of the Milky Way's rotating bar, traced in stellar halo and disc phase space, to constrain the Galactic potential and bar pattern speed with simulated and (planned) Gaia DR4 data.",
-    "plain": "The paper looks at the Milky Way's central bar, a elongated cluster of stars that rotates and gently pulls on stars around it. The authors use a new method to find patterns in how stars are spread out in their motion, which the bar creates, and use those patterns to estimate how fast the bar spins and how much mass the galaxy holds. On simulated data the method recovered the spin rate to within about 0.5 km/s per kpc.",
-    "why": "The bar's spin rate and the galaxy's mass are basic inputs for models of how the Milky Way formed and evolves. The authors report that their bar spin estimate is lower than most recent estimates, which matters for checking those models, though the text does not say how the discrepancy will be resolved.",
+    "ai": true,
     "background": "- The Milky Way has a rotating central bar of stars.\n- A \"resonance\" is a condition where a star's orbit repeats in step with the bar's rotation, causing stars to pile up in certain patterns.\n- \"Phase space\" means the combined map of where stars are and how they move.\n- \"Pattern speed\" is how fast the bar rotates; units are km/s per kpc.\n- The \"Galactic potential\" describes the gravitational pull of the galaxy's mass, here summarised as mass within 20 kpc.\n- Gaia is a European space telescope that measures star positions and motions; DR4 is a planned data release.\n- [M/H] is a measure of a star's metal content relative to the Sun.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "Uses resonances of the Milky Way's rotating bar, traced in stellar halo and disc phase space, to constrain the Galactic potential and bar pattern speed with simulated and (planned) Gaia DR4 data.",
+    "plain": "The paper looks at the Milky Way's central bar, a elongated cluster of stars that rotates and gently pulls on stars around it. The authors use a new method to find patterns in how stars are spread out in their motion, which the bar creates, and use those patterns to estimate how fast the bar spins and how much mass the galaxy holds. On simulated data the method recovered the spin rate to within about 0.5 km/s per kpc.",
+    "why": "The bar's spin rate and the galaxy's mass are basic inputs for models of how the Milky Way formed and evolves. The authors report that their bar spin estimate is lower than most recent estimates, which matters for checking those models, though the text does not say how the discrepancy will be resolved."
    },
    "abstract": "Resonances of the Milky Way's bar trap stars and create overdensities in the phase space of both the disc and the stellar halo. We use a novel method to locate these features in data from Gaia DR4, and use them to constrain the Galactic potential and pattern speed of the bar. This method works by locating the regions of frequency space where the bar has created non-uniform distributions in angle space. We apply the method to simulated mock data and find that it is able to recover the pattern speed to within $\\sim0.5\\,\\mathrm{km\\,s}^{-1} \\mathrm{kpc}^{-1}$. We fit our model to a series of resonances detected in the Milky Way halo, which are present across a wide range of metallicities (from [M/H] $<-2$ to [M/H] $>0$). We infer that the bar's pattern speed is $\\Omega_\\mathrm{b}=30.4_{-1.1}^{+1.2}\\,\\mathrm{km\\,s}^{-1} \\mathrm{kpc}^{-1}$, and the Milky Way's mass enclosed within a radius of 20 kpc is $M(<20\\,\\mathrm{kpc})=(2.06\\pm0.07)\\times10^{11}\\mathrm{M}_\\odot$. While the inferred potential is broadly consistent with accepted Milky Way models, the pattern speed is lower than a large majority of recent estimates.",
    "source": "arxiv"
@@ -36,12 +95,12 @@
    "primary_category": "astro-ph.GA",
    "date": "2026-12-17",
    "summary": {
-    "one_liner": "The paper tests the NE2025 Galactic electron-density model's plane-wave scattering predictions against VLBI core sizes of 1672 active galactic nuclei at 2.3 GHz, finding NE2025 over-predicts angular broadening near the Galactic plane, with the Perseus arm contributing most of the excess.",
-    "plain": "Radio waves from distant quasars and galaxies get slightly blurred as they pass through the ionised gas of our own Milky Way, making their apparent size look bigger. This paper uses measured sizes of about 1,700 such distant radio sources as a check on a map of how much ionised gas the Galaxy contains (NE2025). The authors find that this map predicts more blurring than the sources actually show, especially for sightlines close to the Galactic plane.",
-    "why": "The electron-density model is widely used to estimate distances to pulsars and to correct signals passing through the Galaxy, so a systematic overestimate of scattering could matter for those uses. The paper's main claim rests on a statistical comparison, and the text does not show how these results would affect any specific downstream application.",
+    "ai": true,
     "background": "- Galactic electron-density models (NE2001, YMW16, NE2025) are maps of ionised gas in the Milky Way, built mainly from pulsar measurements.\n- Interstellar scattering: irregularities in this gas bend and blur radio waves; the blurring is quantified by a 'scattering measure' (SM).\n- VLBI (very long baseline interferometry) measures the angular size of compact radio cores, such as those in active galactic nuclei (AGN), which are supermassive black holes with bright jets.\n- The Galactic plane (low galactic latitude |b|) is where the gas is densest and the line of sight passes through the most material.\n- Log-normal distribution: a spread that is symmetric in logarithms, so values are often quoted in 'dex' (factors of ten).\n- Sigma (σ) is a measure of statistical confidence; '2 sigma' means the discrepancy is unlikely to be chance alone.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The paper tests the NE2025 Galactic electron-density model's plane-wave scattering predictions against VLBI core sizes of 1672 active galactic nuclei at 2.3 GHz, finding NE2025 over-predicts angular broadening near the Galactic plane, with the Perseus arm contributing most of the excess.",
+    "plain": "Radio waves from distant quasars and galaxies get slightly blurred as they pass through the ionised gas of our own Milky Way, making their apparent size look bigger. This paper uses measured sizes of about 1,700 such distant radio sources as a check on a map of how much ionised gas the Galaxy contains (NE2025). The authors find that this map predicts more blurring than the sources actually show, especially for sightlines close to the Galactic plane.",
+    "why": "The electron-density model is widely used to estimate distances to pulsars and to correct signals passing through the Galaxy, so a systematic overestimate of scattering could matter for those uses. The paper's main claim rests on a statistical comparison, and the text does not show how these results would affect any specific downstream application."
    },
    "abstract": "The Galactic electron-density model NE2025 was calibrated on pulsar distances, dispersion and pulse broadening. Its angular-broadening predictions for extragalactic sources are untested. We test the plane-wave scattering predictions of NE2025, NE2001 and YMW16 against VLBI core sizes of active galactic nuclei (AGN). We use the 2.3-GHz core sizes of 1672 AGN measured by Koryukova et al. (2022) on Astrogeo data, a prior-free bound (Galactic broadening cannot exceed the observed size) and a forward model that simulates the observed sizes from high-latitude intrinsic sizes and a log-normal scattering measure (SM) distribution. NE2025 predicts more broadening than the observed size, by more than 2 sigma, for 75% of the sources at |b|<2 deg and 69% at 2-5 deg. YMW16 does so for 91% and 87%, NE2001 for only 31% and 29%, and at |b|>10 deg NE2025 fails for at most 11%. The result holds for the independent sizes of Pushkarev & Kovalev (2015), for our beam-aware fits of 99 random sources (65% over-predicted) and for the visibility amplitudes alone. The median SM of these sightlines is below 0.51 times the NE2025 value (one-sided 95%), and the forward model favours about one tenth of it; NE2025 can describe the mean SM only if the SM varies by 1.0-1.3 dex between sightlines, more than its calibration pulsars indicate. Most of the excess comes from the Perseus arm, whose SM rose about tenfold from NE2001, and from clumps towards Cygnus and Gum/Vela. Lowering the Perseus-arm fluctuation parameter three- to fivefold removes a third to a half of the outer-Galaxy violations, with almost no change in pulsar residuals. Near the Galactic plane, NE2025 over-predicts the median SM towards compact AGN by at least a factor of two, and probably about ten. NE2001, calibrated partly on extragalactic sizes, over-predicts much less. AGN core sizes are a constraint that NE2025 does not yet use.",
    "source": "arxiv"
@@ -1252,70 +1311,6 @@
     "why": "If the result holds, it suggests quasar winds can heat and push gas far beyond their host galaxies, which is one proposed reason large galaxies are rarer than simple models predict. The text itself frames this as supporting evidence for feedback theory rather than a settled proof, and the link to the galaxy luminosity function is an interpretation the authors offer."
    },
    "abstract": "Galaxy formation models necessitate that actively growing supermassive black holes, or quasars, strongly impact their environments. Theory suggests that quasar winds produce very hot gas bubbles that extend through the host galaxy and into the circumgalactic medium. Because this gas component is so hot and diffuse, the only way to measure its total energy is through the thermal Sunyaev-Zel'dovich (tSZ) effect. Here we report the discovery of a dual quasar system at z=2.37 which is embedded in a bubble of hot gas as detected (at 6 $σ$) by a tSZ flux decrement at millimeter wavelengths. The total thermal energy of the hot gas is 9.7 x 10$^{60}$ erg. This energy exceeds the amount expected from all of the hot gas in a 10$^{13}$ M$_\\odot$ dark matter halo by a factor of 3.6, and constitutes at least 0.6% of the quasar's lifetime energy output. We also find evidence for hot gas on larger (100-600 kpc) scales that may also originate in quasar outflows. This considerable excess energy is more than sufficient to shut off star formation and heat the intergalactic medium, implying a significant impact from quasar-driven winds on their surroundings. Such feedback plausibly explains the steep decline of the bright end of the luminosity function of galaxies across the observable Universe, and thus provides evidence to further support leading galaxy evolution theory.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.21736",
-   "title": "Active Galactic Nuclei as Beyond the Standard Model Laboratories: a White Paper",
-   "url": "https://arxiv.org/abs/2611.21736v1",
-   "authors": [
-    "Gonzalo Herrera",
-    "Filippo Sala",
-    "Piero Ullio",
-    "Misty C. Bentz",
-    "Carlos Blanco",
-    "Roberto Caiozzo",
-    "Marina Cermeño",
-    "Matteo Cerruti",
-    "James M. Cline",
-    "Andrea Giovanni De Marchi",
-    "Pierfrancesco Di Cintio",
-    "Alessandro Granelli",
-    "R. Andrew Gustafson",
-    "Bradley J. Kavanagh",
-    "Cristina Lagunas Gualda",
-    "Kohta Murase",
-    "Takuya Okawa",
-    "Xavier Rodrigues",
-    "Lorenzo Ubaldi",
-    "Gabrijela Zaharijas"
-   ],
-   "label": "arXiv:2611.21736v1",
-   "primary_category": "hep-ph",
-   "date": "2026-11-17",
-   "summary": {
-    "ai": true,
-    "background": "- AGN: a galaxy's central supermassive black hole actively pulling in matter, often outshining its host galaxy.\n- Beyond the Standard Model (BSM): physics not captured by the current best theory of particles and forces, for example dark matter or new particles.\n- Multi-messenger astronomy: combining different kinds of cosmic signals, such as light, neutrinos and gravitational waves.\n- IceCube: a neutrino detector buried in Antarctic ice, which reported associating some neutrinos with individual AGN.\n- Dark matter: unseen matter inferred from its gravitational effects, thought to surround galaxies and their black holes.\n- White paper: a position or overview document summarising the state of a field, rather than presenting new results.",
-    "difficulty": "research-level",
-    "one_liner": "A white paper reviewing how multi-messenger and multi-wavelength observations of active galactic nuclei (AGN) could probe physics beyond the Standard Model, through the AGN themselves, the dark matter around them, and their interface, and listing open questions.",
-    "plain": "This paper looks at supermassive black holes at the centres of galaxies that are feeding on gas, known as active galactic nuclei. The authors argue that watching these objects with several kinds of signals, such as light across wavelengths and particles like neutrinos, could reveal new physics that current theory does not cover. The text is a short review of the current state of research in this area, and it lists the main unanswered questions that need work before such discoveries become realistic.",
-    "why": "Interest has grown since IceCube linked neutrinos to individual AGN, which suggests these objects may act as natural particle-physics laboratories. The text does not report new measurements, so its value lies in organising a young, interdisciplinary field and its open questions."
-   },
-   "abstract": "Multi-messenger and multi-wavelength observations of Active Galactic Nuclei (AGN) can provide otherwise inaccessible knowledge about physics Beyond the Standard Model (BSM), and may even lead to its discovery. Realizing this potential hinges on two parallel efforts: advancing our understanding of AGN and of the dark matter around them, and identifying the BSM signatures that are at once promising and robust against the gaps in that understanding. These fields have attracted growing interest in recent years, also motivated by the IceCube association of neutrinos to individual AGN, yet we have only begun to explore their cross-fertilization. This white paper offers a new perspective on this interdisciplinary endeavor. It concisely reviews the state of the art in each field and at their interface, and identifies the key open questions that must be addressed to strengthen our prospects for learning about BSM physics with AGN.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.20416",
-   "title": "Repeated Gravitational-Wave Lensing from Binary Black Holes on Eccentric and Precessing Orbits around Spinning Supermassive Black Holes",
-   "url": "https://arxiv.org/abs/2611.20416v1",
-   "authors": [
-    "Jie Wu",
-    "Mengfei Sun",
-    "Jin Li",
-    "Zhoujian Cao"
-   ],
-   "label": "arXiv:2611.20416v1",
-   "primary_category": "gr-qc",
-   "date": "2026-11-17",
-   "summary": {
-    "ai": true,
-    "background": "- Gravitational waves: ripples in spacetime produced by accelerating massive objects, detected as tiny signals in instruments.\n- Black hole binary: two black holes orbiting each other; here a stellar-mass pair orbits a supermassive black hole, forming a hierarchical triple.\n- Gravitational lensing: a massive object bends and focuses waves passing near it, which can amplify the signal; here the big black hole acts as the lens.\n- LISA: a planned space-based gravitational-wave detector.\n- Eccentricity and inclination: how elongated an orbit is and how tilted its plane is.\n- Post-Newtonian dynamics: approximate corrections to Newtonian gravity used to model orbits near strong gravity.\n- Fisher matrix: a standard statistical estimate of how precisely model parameters can be measured from a signal, not an actual measurement.",
-    "difficulty": "research-level",
-    "one_liner": "A simulation study of how repeated gravitational lensing of gravitational waves from a stellar-mass binary black hole orbiting a spinning supermassive black hole, on an eccentric and precessing outer orbit, could be identified and used to constrain parameters for LISA.",
-    "plain": "The paper looks at gravitational waves from a pair of black holes that orbit a much larger black hole at the centre of a galaxy. As the pair travels behind the big black hole, its signal can be bent and brightened, and this can happen more than once as the outer orbit changes shape and direction. The authors model this for a one-year observation by the planned LISA space detector and report how the timing and strength of these repeated lensing events depend on the outer orbit.",
-    "why": "Repeated lensing could give extra information about the big black hole's spin and the tilt of the outer orbit, which would be hard to get otherwise. The text reports these effects within a modelling framework, not observed data, so their real-world size depends on assumptions the summary does not fully spell out."
-   },
-   "abstract": "Gravitational waves (GWs) from a stellar-mass binary black hole (BBH) orbiting a supermassive black hole (SMBH) can experience repeated gravitational lensing as the BBH passes behind the SMBH. Our previous studies of orbit-induced GW modulation motivate this investigation of repeated lensing in evolving hierarchical triple systems. We investigate how eccentricity, inclination, and relativistic precession of the outer orbit affect successive lensing events and parameter inference. The outer orbit follows post-Newtonian dynamics, and the inspiral waveform includes moving-source effects and de Sitter precession. An event-local point-mass lensing model tracks the changing source--lens alignment and GW frequency. For a one-year LISA observation, we examine lensing-event identification, Fisher-matrix estimates of parameter uncertainties, and waveform residuals when lensing is omitted. Our results show that outer-orbit evolution changes the timing and amplification of successive lensing events and can bring initially unfavorable configurations into the lensing region. A fixed circular, nonprecessing approximation misses all lensing events for a substantial fraction of the selected lensed systems. The median fractional reductions in uncertainty are largest for the outer-orbit inclination and SMBH spin. For some systems above the adopted detection threshold, lensing-induced waveform differences persist after local adjustments to the parameters of the unlensed model. Repeated lensing can thus provide complementary constraints on SMBH properties and outer-orbit geometry in LISA observations of hierarchical BBHs.",
    "source": "arxiv"
   }
  ]

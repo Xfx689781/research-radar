@@ -1,7 +1,52 @@
 {
  "slug": "ml-theory",
- "updated": "2026-12-17",
+ "updated": "2026-12-18",
  "papers": [
+  {
+   "uid": "arxiv:2612.27910",
+   "title": "Accelerated-JKO: Discretizing Wasserstein Accelerated-Information Gradient Flow",
+   "url": "https://arxiv.org/abs/2612.27910",
+   "authors": [
+    "Sujong Lee",
+    "Atsushi Nitanda"
+   ],
+   "label": "arXiv:2612.27910v1",
+   "primary_category": "cs.LG",
+   "date": "2026-12-18",
+   "summary": {
+    "one_liner": "Proposes Accelerated JKO (A-JKO), a momentum-augmented variant of the JKO proximal scheme that discretizes Wasserstein accelerated information gradient flow, proves convergence as the step size vanishes, and uses it to build a flow-based neural sampler trained with an off-policy matching loss.",
+    "plain": "The paper concerns a way of moving a cloud of probability mass step by step toward a target distribution, which is useful both for optimization and for generating samples from complicated distributions. The authors add a momentum term to an existing step-by-step method so that the movement can speed up, while keeping each step a well-defined problem to solve. They report that the resulting sampler beats its non-accelerated counterparts on a generative modeling task and on several standard sampling benchmarks, and is competitive with recent neural samplers.",
+    "why": "Faster convergence for sampling and generative modeling matters because these tasks are often computationally expensive. The work connects classical optimization ideas (momentum acceleration) with the geometry of probability distributions, though the practical significance beyond the reported benchmarks is not established by the text.",
+    "background": "- Probability distribution: a description of how likely different outcomes are; sampling means generating random examples from it.\n- Gradient flow: a continuous-time process that steadily lowers a cost (energy) function, like a ball rolling downhill.\n- Wasserstein distance: a way to measure how far apart two distributions are by the cost of moving mass from one to the other.\n- JKO scheme: a method that approximates a Wasserstein gradient flow by a sequence of small, well-posed optimization steps.\n- Momentum acceleration: borrowing \"velocity\" from physics so the process can speed up toward the minimum rather than just following the slope.\n- Neural sampler: a neural network that learns to transform simple random noise into samples from a target distribution.\n- Benchmarks DW-4, LJ-13, LJ-55: standard test systems (particle configurations with specific energy functions) used to compare samplers.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Wasserstein gradient flows (WGF), discretized by the Jordan-Kinderlehrer-Otto (JKO) scheme, are widely used in optimization, sampling, and generative modeling. For geodesically strongly convex energies, WGF admit an exponential convergence rate $O(e^{-\\beta t})$ for $\\beta$-convex energy function. Accelerated Information Gradient Flow (AIGF) augments the density with a momentum for improved convergence rate, but existing realizations integrate the accelerated particle ODE explicitly which does not fully leverage the well-posed benefit of the JKO proximal step. We introduce Accelerated JKO (A-JKO), momentum-augmented JKO scheme that discretize the AIGF momentum dynamics while keeping each step a well-posed variational problem, and prove its convergence to the Wasserstein AIGF as step size vanishes. Building on this scheme, we construct a neural sampler that transports a prior to the target through a flow-based velocity field, trained with an off-policy matching loss. On generative modeling task and synthetic sampling benchmarks (DW-4, LJ-13, LJ-55), A-JKO outperforms its JKO-based counterparts and is competitive with recent neural samplers.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.27253",
+   "title": "Channel-State-Aware Decoder Routing Using Conformal Prediction",
+   "url": "https://arxiv.org/abs/2612.27253",
+   "authors": [
+    "Omer Levi",
+    "Alon Amar",
+    "Nir Weinberger"
+   ],
+   "label": "arXiv:2612.27253v1",
+   "primary_category": "eess.SP",
+   "date": "2026-12-18",
+   "summary": {
+    "one_liner": "A lightweight classifier plus a conformal prediction layer routes each received signal to one of several LDPC decoders, letting a user pick a point on the performance-versus-resource tradeoff via one parameter, with a statistical guarantee on the chosen operating point.",
+    "plain": "Wireless signals get corrupted by changing conditions on the channel between sender and receiver, and the device that cleans up errors (a decoder) has to balance accuracy against how much computing power and time it uses. This paper proposes a small \"router\" that looks at the current channel conditions and sends each signal to an appropriate decoder, using one adjustable setting to choose where on that tradeoff to operate. The authors demonstrate it on a common error-correcting code family and report that it keeps the requested operating point across scenarios and changing channels.",
+    "why": "Future 6G networks need both high reliability and low resource use, and the channel changes over time, so a fixed decoder is wasteful. The idea of using conformal prediction (a method for attaching statistically valid guarantees to predictions) to control such a tradeoff could also apply to other stages of a communication link, though the text itself only tests the LDPC decoding case.",
+    "background": "- Channel state: the current quality of the wireless link (noise, fading), which changes over time.\n- LDPC codes: a widely used family of error-correcting codes; decoders recover the original message from noisy bits.\n- Decoder tradeoff: more decoding effort usually gives better accuracy but costs more computing and time.\n- Classifier/router: a model that predicts which decoder setting suits the current conditions.\n- Conformal prediction: a technique that wraps a model's outputs so that a chosen error rate holds with a statistical guarantee, under stated assumptions.\n- 6G: the proposed next generation of cellular wireless standards.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Wireless communication systems face a fundamental tradeoff between resources and performance at every stage of the communication link. The high data rate demands and stringent reliability requirements of 6G make this tradeoff hard to meet. Typically, the communication channel state varies over time, so a single fixed decoder, tied to a single operating point, is suboptimal in both resources and performance. Prior works target one end of this tradeoff, either high performance or low resource use, but do not adapt the performance or resources to the time-varying channel. In this paper, we propose a decoder routing method based on a lightweight classifier and a conformal prediction layer. The method selects an operating point on this tradeoff through a single, interpretable parameter, and is based on statistical guarantees. We exemplify its use for decoding of low-density parity-check codes, though it is generally applicable to other stages of the communication link that raise the same tradeoff. We show that our proposed router maintains the user-requested operating point across varied scenarios, and under time-varying channels. We also show that the guarantee is empirically preserved even when some of the channel assumptions are relaxed.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.27189",
    "title": "Conformal Prediction Under Calibration Data Leakage in Language Models",
@@ -14,12 +59,12 @@
    "primary_category": "cs.CL",
    "date": "2026-12-17",
    "summary": {
-    "one_liner": "Controlled experiments across 48 fine-tuned checkpoints show that using calibration examples a model was already fine-tuned on causes conformal prediction sets to undercover, with results varying by model, supervision, score, and seed.",
-    "plain": "Some tools attach a \"safety margin\" to a language model's answers, promising the right answer is inside the listed options a set fraction of the time. This paper checks what happens when the examples used to set that margin were already seen by the model during training. In controlled tests on multiple-choice questions, that overlap made the promised coverage drop sharply, from 90% to about 59% in one setting, while the answer lists became much shorter.",
-    "why": "It points to a practical risk: uncertainty guarantees can quietly fail if calibration data is not kept separate from fine-tuning data. The paper also says it does not establish how common this incidental exposure is in practice, so its real-world reach is still an open question.",
+    "ai": true,
     "background": "- Conformal prediction: a method that builds a set of plausible answers from a held-out calibration set so that the true answer is included at a target rate (e.g., 90%).\n- Coverage: the fraction of test questions where the true answer falls inside the prediction set.\n- Calibration data: a labeled set used to tune the threshold for the prediction sets; it should be unseen by the model.\n- Fine-tuning: extra training of a pretrained model on task-specific examples.\n- Nonconformity score: the rule used to rank how unusual a candidate answer is.\n- MMLU: a multiple-choice benchmark of exam-style questions across many subjects.\n- Checkpoint: a saved snapshot of a model at a point during training.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "Controlled experiments across 48 fine-tuned checkpoints show that using calibration examples a model was already fine-tuned on causes conformal prediction sets to undercover, with results varying by model, supervision, score, and seed.",
+    "plain": "Some tools attach a \"safety margin\" to a language model's answers, promising the right answer is inside the listed options a set fraction of the time. This paper checks what happens when the examples used to set that margin were already seen by the model during training. In controlled tests on multiple-choice questions, that overlap made the promised coverage drop sharply, from 90% to about 59% in one setting, while the answer lists became much shorter.",
+    "why": "It points to a practical risk: uncertainty guarantees can quietly fail if calibration data is not kept separate from fine-tuning data. The paper also says it does not establish how common this incidental exposure is in practice, so its real-world reach is still an open question."
    },
    "abstract": "Conformal prediction is increasingly used to quantify uncertainty in language models. Its reliability, however, can be compromised when examples used for calibration have already been encountered during fine-tuning. The extent to which such exposure affects prediction coverage remains poorly understood. We investigate this problem through controlled experiments across 48 fine-tuned checkpoints spanning eight model-benchmark settings. By varying the calibration pool while holding the trained model and test questions fixed, we isolate the effect of calibration exposure on empirical coverage. Across three MMLU splits with Qwen2.5-1.5B, two epochs of answer-letter supervision reduce coverage from 90.0% with reserved calibration examples to 59.1% with exposed examples at a nominal 90% target. Mean prediction set size decreases from 2.28 to 0.98 options, with 8.2% of prediction sets empty under exposed calibration. Even when only half of the calibration examples are exposed, coverage averages 81.1%. The magnitude of coverage degradation varies across models, supervision strategies, nonconformity scores, and random seeds. In a retrospective comparison, a cumulative score improves exposed coverage to 85.3% on the reference task while increasing mean prediction set size to 2.54. We further examine which examples lose coverage, why text-based membership scores can fail to detect these effects, and whether pre-exposure checkpoints can help estimate replacement calibration thresholds. An observational analysis of DBpedia-14 illustrates the difficulty of attributing undercoverage to historical training exposure. Our findings highlight the importance of calibration data provenance for reliable uncertainty quantification in language models, while leaving the prevalence and magnitude of incidental exposure unresolved.",
    "source": "arxiv"
@@ -35,12 +80,12 @@
    "primary_category": "cs.LG",
    "date": "2026-12-17",
    "summary": {
-    "one_liner": "The paper gives minimax rates, with matching lower bounds and adaptive confidence regions, for calibrating a Bernoulli–Gaussian dictionary as a function of the minimum pairwise separation of its rank-one factors.",
-    "plain": "The paper studies how well one can recover the building-block patterns (the \"dictionary\") behind many noisy mixtures of hidden sparse signals, when some of those patterns are nearly identical and hard to tell apart. The authors show that the best achievable error depends on how far apart the patterns are, and that an estimator and confidence region can adapt to this separation without knowing it in advance. The rates are derived from the text's upper and lower bounds; the text does not report experiments beyond a brief illustration at fixed recovery distance.",
-    "why": "Nearly coincident components are a known source of instability in blind source separation and sparse recovery, so a rate that explicitly tracks separation is a useful theoretical handle. Its practical relevance beyond this model class is not established by the text.",
+    "ai": true,
     "background": "- Blind source separation: recovering hidden sources and how they mix, without labels.\n- Dictionary: a set of basis patterns (atoms) used to express the observed data.\n- Bernoulli–Gaussian source: a signal that is either switched off or a Gaussian random value, controlled by one activation probability.\n- Minimax rate: the best worst-case error any estimator can guarantee; matching lower bounds show it cannot be beaten.\n- Rank-one factor d d^T: the outer product of an atom with itself; sign flips of d give the same factor, which is why recovery is only up to signs.\n- Frobenius distance: a standard size measure for matrix differences.\n- Confidence region with uniform finite-sample coverage: a region that contains the true parameter with at least the stated probability for every parameter value and sample size.\n- Cosine features and moment matching: technical tools used in the construction, not explained in the text.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The paper gives minimax rates, with matching lower bounds and adaptive confidence regions, for calibrating a Bernoulli–Gaussian dictionary as a function of the minimum pairwise separation of its rank-one factors.",
+    "plain": "The paper studies how well one can recover the building-block patterns (the \"dictionary\") behind many noisy mixtures of hidden sparse signals, when some of those patterns are nearly identical and hard to tell apart. The authors show that the best achievable error depends on how far apart the patterns are, and that an estimator and confidence region can adapt to this separation without knowing it in advance. The rates are derived from the text's upper and lower bounds; the text does not report experiments beyond a brief illustration at fixed recovery distance.",
+    "why": "Nearly coincident components are a known source of instability in blind source separation and sparse recovery, so a rate that explicitly tracks separation is a useful theoretical handle. Its practical relevance beyond this model class is not established by the text."
    },
    "abstract": "Recovering a generating dictionary from unlabeled noisy mixtures is a central problem in blind source separation and sparse recovery. However, nearly coincident atoms can make calibration severely ill-conditioned. We therefore study how the minimax recovery rate depends on atom separation and whether it can be attained without knowing the separation. We observe $N$ independent mixtures of a fixed, known number $m$ of Bernoulli--Gaussian sources. The shared activation probability and Gaussian noise covariance are unknown. On compact parameter classes with atom gains bounded above and away from zero, a fixed finite bank of cosine features yields a uniform inverse stability bound with exponent $1/m$. The bound controls recovery up to column signs and permutations, even for overcomplete or rank-deficient dictionaries with repeated atoms. Our estimator and confidence region adapt to the unknown factor separation, defined as the minimum pairwise Frobenius distance among the rank-one factors $d_jd_j^\\top$. The region provides uniform finite-sample coverage over the full parameter space. Suppose the admissible noise covariances include a positive definite matrix. For dictionaries with factor separation at least $\\Delta$, the minimax expected estimation error is of order $\\min\\{N^{-1/(2m)},\\,N^{-1/2}\\Delta^{-(m-1)}\\}$, uniformly for sufficiently small $\\Delta>0$. The minimax expected diameter of honest confidence regions is of the same order at any fixed confidence level above $1/2$. We prove the matching lower bounds using moment-matched angular dictionaries. The sample complexity for worst-case expected error at most $\\tau$ is of order $\\min\\{\\tau^{-2m},\\,\\tau^{-2}\\Delta^{-2(m-1)}\\}$ for sufficiently small $\\tau>0$. Numerical experiments at fixed recovery distance illustrate how greater separation improves distinguishability even under low-order moment matching.",
    "source": "arxiv"
@@ -811,51 +856,6 @@
     "why": "Conformal prediction is widely used to attach reliability guarantees to predictions, so knowing the exact price of a strict, cumulative guarantee is useful for deployment decisions. The result is theoretical, and the text does not say how it would translate to specific practical systems."
    },
    "abstract": "Conformal prediction provides distribution-free uncertainty quantification, but in sequential deployment, standard coverage guarantees can still allow substantial fluctuations in the number of miscoverages over time. We study an online setting in which prediction sets are produced one round at a time and the cumulative number of miscoverages must stay within a prescribed budget throughout deployment.Such a hard coverage guarantee can be enforced by enlarging prediction sets, but how much additional prediction-set size is fundamentally necessary remains unclear. We characterize this unavoidable efficiency cost over $T$ prediction rounds. Remarkably, the cost persists even with i.i.d.\\ data, a known score distribution, and perfect knowledge of the population-optimal prediction set. Under suitable regularity conditions relating coverage and prediction-set size, we determine the minimum cumulative excess prediction-set size required by any online method satisfying the hard coverage constraint. This minimum cost is $Θ(\\log T)$ for expected cost at a fixed time known in advance, $Θ(T^{1/3})$ for the largest expected cost over all fixed times up to $T$, and $Θ(\\sqrt{T})$ for the expected worst realized cost when the evaluation time is chosen in hindsight. We further show that these rates can be attained using past scores, without knowing the score distribution. Thus, even perfect statistical knowledge does not make sequential reliability free.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.19566",
-   "title": "Bellman Residual Bracketing: Resolving the Sample Complexity of Discounted and Average-Reward RL",
-   "url": "https://arxiv.org/abs/2611.19566v1",
-   "authors": [
-    "Matthew Zurek",
-    "Yudong Chen"
-   ],
-   "label": "arXiv:2611.19566v1",
-   "primary_category": "cs.LG",
-   "date": "2026-11-17",
-   "summary": {
-    "ai": true,
-    "background": "- Reinforcement learning (RL): an agent learns by acting in an environment and receiving rewards.\n- Generative model: a simulator the agent can query for any state and action to get a next state and reward.\n- Sample complexity: how many queries or data points are needed to reach a target accuracy.\n- Discount factor (gamma): how strongly future rewards are weighted against immediate ones; the effective horizon grows like 1/(1-gamma).\n- Average-reward setting: the goal is long-run reward per step, with no discounting.\n- Plug-in approach: estimate the transition and reward model from data, then solve that estimated model exactly.\n- Bellman residual: how much a value estimate violates the Bellman optimality equation.\n- Minimax rate: the best worst-case guarantee achievable by any method, matched by an upper and lower bound.\n- Span and diameter: measures of how spread out values or reachable states are in an average-reward problem.",
-    "difficulty": "research-level",
-    "one_liner": "The paper proves sample-complexity bounds for plug-in (empirical model-based) planning in discounted and average-reward reinforcement learning with a generative model, using a new Bellman residual bracketing technique, and claims these match lower bounds up to constant factors.",
-    "plain": "The paper studies how much experience a learning agent needs to find a nearly best strategy in a decision-making problem, assuming it can query a simulator for any state-action pair. The approach is \"plug-in\" planning: estimate the problem's rules from sampled data, then solve the estimated problem. The authors state upper bounds on how many samples this needs and say that, paired with earlier lower bounds, these settle the minimax sample complexity in the settings they cover.",
-    "why": "Sample complexity questions ask how much data is fundamentally required, so pinning down the exact rate is a useful theoretical milestone if the claims hold. The new analysis technique (bracketing the Bellman residual, a measure of how far a value estimate is from satisfying the optimality equation) is presented as a way to make earlier absorbing-MDP-based proofs more efficient. Whether this changes practice is unclear from the abstract alone."
-   },
-   "abstract": "We study the sample complexity of the empirical planning or plug-in approach for reinforcement learning (RL) with a generative model. We show the discounted plug-in approach finds an $\\varepsilon$-optimal policy with $O(SA (1-γ)^{-3} \\varepsilon^{-2} \\log(SA/δ))$ samples, where $S, A, γ, δ$ are the state and action sizes, discount factor, and failure probability, respectively. In the average-reward setting, we show that discounted plug-in and direct (undiscounted) plug-in achieve $O(SAH\\varepsilon^{-2}\\log(SA/δ))$ and $O(SAD\\varepsilon^{-2}\\log(SA/δ))$ complexities, respectively, where $H$ upper-bounds the optimal bias span and $D$ is the diameter. Combining with our lower bounds for nonadaptive generative models, these results resolve the minimax sample complexity of discounted RL and average-reward RL --- in both the span- and diameter-based classes --- up to constant factors. Our main technical contribution is a novel Bellman residual bracketing technique which improves the efficiency of prior absorbing-MDP-based concentration analyses.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.21542",
-   "title": "The cost of enforcing long-run coverage: a phase transition in online conformal prediction",
-   "url": "https://arxiv.org/abs/2611.21542v1",
-   "authors": [
-    "Yu Gui",
-    "Rina Foygel Barber",
-    "Cong Ma"
-   ],
-   "label": "arXiv:2611.21542v1",
-   "primary_category": "math.ST",
-   "date": "2026-11-17",
-   "summary": {
-    "ai": true,
-    "background": "- Prediction interval / prediction set: a range (or set of labels) that should contain the true outcome with a chosen probability, here 1 minus alpha.\n- Coverage: the fraction of times the true outcome actually falls inside the range.\n- Exchangeable / i.i.d. data: the order of observations does not matter statistically; i.i.d. means each is an independent draw from the same distribution.\n- Split conformal prediction: a standard method that builds valid prediction ranges from a held-out set of past residuals or scores.\n- Online and adversarial settings: data arrive one at a time and may be chosen by an opponent or shift over time, so no distributional assumption is made.\n- Long-run versus instantaneous coverage: average coverage over many steps versus coverage at each individual step conditional on the training data.\n- Phase transition: a sharp change in behavior when a parameter crosses a threshold; here, at beta = 1/2.\n- Big-O notation: O(T^-beta) means the deviation shrinks at roughly the rate T to the power minus beta as the horizon T grows.",
-    "difficulty": "research-level",
-    "one_liner": "The paper characterizes, via a phase transition at exponent β = 1/2, when online conformal prediction can keep long-run coverage within O(T^-β) of the target in adversarial settings while matching split conformal prediction's per-step coverage in the i.i.d. case.",
-    "plain": "The paper looks at a forecasting task where a model must give a range of likely outcomes for each new data point, one after another. The usual guarantee for such ranges holds when data behave like repeated fair draws, but real streams can drift or change abruptly. The authors study how tightly one can control the average coverage over time without making the ranges jump around when the data are in fact well behaved.",
-    "why": "The result is a sharp threshold: tight long-run control is achievable at no cost up to a certain strictness, and beyond it a trade-off appears. This is a theoretical statement, and the text does not show practical experiments, so its impact on deployed systems is unclear from this text alone."
-   },
-   "abstract": "Consider an online prediction setting, where at each time, we are given a new feature vector and asked to provide a prediction interval or prediction set that will likely contain the corresponding response. In this setting, if the data points are i.i.d. (or more generally, exchangeable), conformal prediction provides a mechanism for building valid prediction sets around the output of any trained model, offering coverage probability $\\geq 1-α$ at each time $t$. In practice, however, issues such as distribution drift, changepoints, or other challenges may cause violations of the i.i.d. assumption. In this adversarial setting, online conformal prediction methods can still offer guarantees on long-run empirical coverage. However, there is a trade-off between these two types of goals: enforcing tight constraints on long-run empirical coverage to protect against the adversarial setting can lead to unstable oscillations in the instantaneous training-conditional coverage in the i.i.d. setting. In this work, we seek best-of-both-worlds algorithms that aim to minimize cumulative error in instantaneous training-conditional coverage when in the i.i.d. setting, while also offering long-run empirical coverage guarantees in the adversarial setting. Specifically, consider a condition that requires long-run empirical coverage to deviate from the target level $1-α$ by at most $\\mathcal{O}(T^{-β})$, for some $β\\in[0,1]$. We prove that this family of conditions can be described with a phase transition. For $β\\in[0,\\frac{1}{2}]$, it is possible to construct algorithms satisfying such a constraint in the adversarial setting, while offering the same instantaneous coverage performance as split conformal prediction if the data is in fact i.i.d. On the other hand, for $β\\in(\\frac{1}{2},1]$, this type of condition comes at a cost, and does not achieve best-of-both-worlds behavior.",
    "source": "arxiv"
   }
  ]

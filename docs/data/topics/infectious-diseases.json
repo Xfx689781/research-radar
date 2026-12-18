@@ -1,7 +1,63 @@
 {
  "slug": "infectious-diseases",
- "updated": "2026-12-17",
+ "updated": "2026-12-18",
  "papers": [
+  {
+   "uid": "medrxiv:10.64898/2026.12.15.26370257",
+   "title": "Acquaintance Referral Can Reduce Time Required for Vaccine Efficacy Trials",
+   "url": "https://www.medrxiv.org/content/10.64898/2026.12.15.26370257v1",
+   "authors": [
+    "Nishi, A.",
+    "Ando, H.",
+    "Cassol-Pawson, N.",
+    "Brewer, T.",
+    "Meyers, L. A.",
+    "Christakis, N. A.",
+    "O'Malley, A. J.",
+    "Endo, A."
+   ],
+   "label": "medRxiv doi:10.64898/2026.12.15.26370257 v1",
+   "primary_category": "infectious diseases",
+   "date": "2026-12-18",
+   "summary": {
+    "one_liner": "A simulation study on Portland, Oregon mobility networks testing whether asking early trial volunteers to refer their acquaintances (random or highest-contact) can shorten the time needed to confirm vaccine efficacy in a COVID-19-like phase III trial.",
+    "plain": "Vaccine trials need enough infections among volunteers to prove a vaccine works, and this can take months. The paper asks whether recruiting people through their friends, using a known quirk of social networks (your friends tend to have more friends than you do), could help trials reach those infections faster. The authors tested this with computer simulations built on real movement data from Portland, Oregon, mimicking the US COVID-19 epidemic in 2020.",
+    "why": "Faster vaccine trials matter for the stated goal of having vaccines ready within 100 days of a new pathogen appearing. The reported gains are modest in the simulations (up to 5 days for random referrals and 17 days for best-contact referrals), so the value depends on whether they hold up in real trials; the text does not address that.",
+    "background": "- Vaccine efficacy (VE) trial: a study that compares infection rates between vaccinated and unvaccinated volunteers to see how well a vaccine protects.\n- Phase III trial: the large final-stage trial before approval; it needs enough infection cases to give a reliable answer.\n- Friendship paradox: on average, your friends have more friends than you do, because highly connected people show up in more friendship lists.\n- Network-based simulation: a computer model where people are nodes linked by contacts, used to test how recruitment or spread would play out.\n- Mobility-based network data: records of who physically meets whom, here derived from movement data.\n- CEPI's 100-day goal: a target to have vaccines available within 100 days of a new pandemic pathogen being identified.",
+    "difficulty": "intermediate",
+    "ai": true
+   },
+   "abstract": "The Coalition for Epidemic Preparedness Innovation (CEPI) aims to have new vaccines available within 100 days of the next pandemic pathogen. However, the Phase III trials for COVID-19 vaccines took 75 days or more. Therefore, novel methods are needed to reduce the time required for vaccine efficacy (VE) trials. Here, we propose trial participant recruitment methods that exploit the friendship paradox (the phenomenon that, on average, an individuals acquaintances have more acquaintances than the individual). We used mobility-based network data from Portland, Oregon for our network-based simulations, and mimicked the COVID-19 epidemic in the US and a phase III trial in 2020. The results show that the proposed approach, in which seed individuals who initially express interest in contributing to a VE trial are not enrolled but instead refer their random acquaintances or best acquaintances (those maintaining the highest physical contacts) for trial participation, can reduce the time required to confirm VE by up to 5 and 17 days, respectively.",
+   "source": "medrxiv"
+  },
+  {
+   "uid": "medrxiv:10.64898/2026.12.14.26370471",
+   "title": "Nonlinear effects of tropical cyclones on global dengue burden",
+   "url": "https://www.medrxiv.org/content/10.64898/2026.12.14.26370471v1",
+   "authors": [
+    "Krasovich Southworth, E.",
+    "Singleton, A. L.",
+    "Childs, M. L.",
+    "Jing, R.",
+    "Lyberger, K.",
+    "Bendavid, E.",
+    "Burke, M.",
+    "Mordecai, E. A."
+   ],
+   "label": "medRxiv doi:10.64898/2026.12.14.26370471 v1",
+   "primary_category": "infectious diseases",
+   "date": "2026-12-18",
+   "summary": {
+    "one_liner": "Using monthly dengue case counts and storm wind and rainfall data for 1981–2022, this study estimates how 1,204 tropical cyclones across 30 countries and territories affected dengue burden, finding nonlinear rainfall effects, a two-month lag, and strong-wind effects within 100 km of storm tracks.",
+    "plain": "Tropical storms can both spread and reduce dengue, a mosquito-borne viral illness, so their overall effect has been unclear. The researchers combined four decades of monthly dengue case records with wind and rain measurements from 1,204 storms in 30 countries and territories. They found that dengue rises with wind speed, that rain helps dengue at low amounts but hurts it at high amounts, and that the added cases peaked about two months after a storm, close to the storm's path.",
+    "why": "The text suggests that a storm's net effect on dengue hides large local differences, which could help health planners decide where and when to focus extra prevention after a storm. How well these patterns transfer to other regions or to future climates is not addressed in the given text.",
+    "background": "- Dengue is a viral disease spread by mosquitoes, mainly Aedes species, which breed in standing water.\n- A tropical cyclone (hurricane or typhoon) brings strong winds and heavy rain.\n- \"Nonlinear\" means the effect does not rise steadily with the input; for example, a little rain may help while a lot may harm.\n- A \"lag\" is the delay between an event and its effect; here, about two months.\n- \"Burden\" refers to the total number of cases and the health load they create.\n- Monthly case data and storm-track records are the main data sources; the text does not detail the statistical model used.",
+    "difficulty": "intermediate",
+    "ai": true
+   },
+   "abstract": "Tropical cyclones bring damaging winds and heavy rainfall that can shape dengue transmission, yet their net effect remains unclear, with plausible pathways differing in magnitude and sign. Combining monthly dengue case data with wind and rainfall data between 1981-2022, we estimate how dengue responds to 1,204 observed cyclones across 30 countries and territories. Dengue rises with wind speed, whereas rainfall increases dengue at low levels but decreases it at high levels, with the overall effect depending on background rain conditions when a storm hits. A storm's net effect masks heterogeneous local impacts, and we identify where and when to target storm response: dengue incidence peaked two months post-exposure and within 100 km of storm tracks, where strong winds, not rainfall, drove the added case burden.",
+   "source": "medrxiv"
+  },
   {
    "uid": "medrxiv:10.64898/2026.12.14.26369932",
    "title": "Monitoring Bundibugyo Ebolavirus disease and experimental therapy using whole-blood proteomics",
@@ -40,12 +96,12 @@
    "primary_category": "infectious diseases",
    "date": "2026-12-17",
    "summary": {
-    "one_liner": "A case report applying low-volume whole-blood untargeted proteomics to track Bundibugyo ebolavirus viral proteins, an investigational monoclonal antibody (MBP134), and host response in one patient and one exposed family contact over 21 days.",
-    "plain": "This paper follows one patient with Bundibugyo ebolavirus, a rare relative of the Ebola virus, and a relative who was highly exposed to it. The patient received an experimental antibody treatment and the relative received it to prevent infection. The researchers measured many proteins in small samples of blood over three weeks, which let them follow the virus, the drug, and the body's response at the same time.",
-    "why": "Standard tests usually need a separate reagent for each thing being measured, and this approach aims to track several of them from one blood sample without those reagents. It is a single case with two people, so it shows feasibility and patterns rather than proof that the method or the antibody works; its wider use is not established by this text.",
+    "ai": true,
     "background": "- Bundibugyo ebolavirus (BDBV) is a species of Ebola virus that causes severe viral hemorrhagic fever.\n- Monoclonal antibody: a lab-made antibody given as a drug; MBP134 is an investigational combination of these.\n- Post-exposure prophylaxis: a drug given after exposure to a pathogen to prevent infection.\n- Proteomics: measuring the many proteins present in a sample; untargeted means it surveys broadly rather than looking for specific named proteins.\n- GP-reactive IgG: antibodies (the body's own immunoglobulins) that bind the virus's glycoprotein, the surface protein used to enter cells.\n- Whole blood: blood sampled without separating its components first.\n- Coagulation: blood clotting; vascular perturbations refer to disturbances in blood vessels.",
     "difficulty": "intermediate",
-    "ai": true
+    "one_liner": "A case report applying low-volume whole-blood untargeted proteomics to track Bundibugyo ebolavirus viral proteins, an investigational monoclonal antibody (MBP134), and host response in one patient and one exposed family contact over 21 days.",
+    "plain": "This paper follows one patient with Bundibugyo ebolavirus, a rare relative of the Ebola virus, and a relative who was highly exposed to it. The patient received an experimental antibody treatment and the relative received it to prevent infection. The researchers measured many proteins in small samples of blood over three weeks, which let them follow the virus, the drug, and the body's response at the same time.",
+    "why": "Standard tests usually need a separate reagent for each thing being measured, and this approach aims to track several of them from one blood sample without those reagents. It is a single case with two people, so it shows feasibility and patterns rather than proof that the method or the antibody works; its wider use is not established by this text."
    },
    "abstract": "We report on a patient with Bundibugyo ebolavirus (BDBV) disease and a family member with high-risk exposure. The patient received an investigational monoclonal antibody combination, MBP134, while the family contact received MBP134 as post-exposure prophylaxis. To address the diagnostic gaps in the management of BDBV infection and MBP134 treatment, we conducted longitudinal disease monitoring from admission until discharge over 21 days using low-volume whole-blood untargeted proteomics. We report the simultaneous quantification of BDBV viral proteins, characterization of the systemic host response, and specific monitoring of the administered monoclonal antibodies, distinguished from endogenous immunoglobulins. BDBV proteins declined simultaneously with phenotypic recovery. MBP134 abundance and GP-reactive IgG followed closely matching trajectories in the contact, GP-reactive IgG continued to rise until day 3 in the patient, despite declining MBP134 levels, indicating an ongoing endogenous antibody response. Host proteome changes captured the resolution of systemic inflammation, coagulation abnormalities, and vascular perturbations during recovery. Whole blood proteomics thus bears the potential for simultaneously tracking pathogen burden, therapeutic antibody kinetics, and host response, without the need for analyte-specific reagents.",
    "source": "medrxiv"
@@ -94,12 +150,12 @@
    "primary_category": "infectious diseases",
    "date": "2026-12-17",
    "summary": {
-    "one_liner": "A cross-sectional serosurvey of leftover serum from a 2021 national COVID-19 study estimates hepatitis E virus (HEV) IgG seroprevalence across India and uses catalytic modelling to estimate force of infection and annual infection counts.",
-    "plain": "Hepatitis E is a liver infection spread mainly through contaminated water and food. This study used blood samples left over from a national COVID-19 antibody survey in 2021 to check how many people in India had antibodies showing past HEV exposure. The researchers found that about 1 in 6 people had been exposed, with rates rising with age, higher in cities than in rural areas, and varying widely between states.",
-    "why": "India carries a large share of global hepatitis E cases, and the text says nationwide estimates of infection levels were not previously available, so these figures fill a gap for planning. The modelled annual infection totals depend on modelling assumptions, so they are best read as estimates rather than counts.",
+    "ai": true,
     "background": "- Hepatitis E virus (HEV) causes liver inflammation (hepatitis); it spreads mainly through faecal contamination of water and food.\n- Seroprevalence: the share of people whose blood contains antibodies (here IgG) showing past infection.\n- IgG antibodies generally indicate a past exposure, not necessarily current illness.\n- Force of infection: the rate at which people become infected per year, estimated from how antibody levels change with age.\n- Catalytic (serocatalytic) models: statistical models that turn age-specific antibody prevalence into an infection rate.\n- Cross-sectional survey: a one-time snapshot of a population; random-intercept logistic regression adjusts for people grouped in the same village or ward.\n- Symptomatic vs. total infections: the study applies a proportion of infections that cause symptoms to its totals.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "A cross-sectional serosurvey of leftover serum from a 2021 national COVID-19 study estimates hepatitis E virus (HEV) IgG seroprevalence across India and uses catalytic modelling to estimate force of infection and annual infection counts.",
+    "plain": "Hepatitis E is a liver infection spread mainly through contaminated water and food. This study used blood samples left over from a national COVID-19 antibody survey in 2021 to check how many people in India had antibodies showing past HEV exposure. The researchers found that about 1 in 6 people had been exposed, with rates rising with age, higher in cities than in rural areas, and varying widely between states.",
+    "why": "India carries a large share of global hepatitis E cases, and the text says nationwide estimates of infection levels were not previously available, so these figures fill a gap for planning. The modelled annual infection totals depend on modelling assumptions, so they are best read as estimates rather than counts."
    },
    "abstract": "Background India accounts for about 25% of the estimated global hepatitis E virus (HEV) infections. Nationwide estimates of HEV seroprevalence and underlying force of infection are not available. Hence, we estimated the seroprevalence of HEV infection and estimated how the annual infection risk varies across the country. Methods We used leftover serum samples collected as part of a national COVID-19 serosurvey conducted between 14 June and 6 July 2021. The survey covered 70 randomly selected districts spread across 20 Indian states and one union territory. We tested serum samples from individuals aged six years and older for anti-HEV IgG antibodies. We estimated the overall seroprevalence and by age, gender, residence. Binary logistic regression models incorporating random intercepts at the village or ward level were fitted to account for clustering, with adjustment for design weights. We estimated the force of infection and the number of infections among non-pregnant and pregnant population using catalytic models. Findings Of the 28,741 serum samples tested for anti-HEV IgG antibodies, 5526 were seropositive. We estimated overall seroprevalence of 16.9% (95% CI: 15.7-18.0). Seroprevalence increased progressively with age, from 2.5% (95% CI: 2.1-3.1) among children aged 6-10 years to 16.2% (95% CI: 14.9-17.6) among adults aged 18-45 years, reaching 36.2% (95% CI: 33.9-38.5) among those aged 46 years and older. Seroprevalence was lower in rural areas (15.3%, 14.1-16.5) than in urban non-slums (20.1%, 17.5-23.0) and urban slums (26.2%, 21.2-31.9). Seropositivity by state ranged between 2.5% (1.7-3.6) in Kerala and 33.3% (27.2-40) in Madhya Pradesh. Using a serocatalytic model, we estimated an average force of infection of 0.007 (0.0068-0.0072) resulting in 8.84 million annual HEV infections (95% CI 8.64-9.04 million) in the non-pregnant population, of which 1.40 million (1.37-1.43 million) were symptomatic. In pregnant women, we estimated 115,252 annual infections (112,569-117,903), of which 22,411 (21,889-22,926) were symptomatic HEV infections. Interpretation The study found that one in six individuals has been exposed to HEV, with seroprevalence increasing with age and a higher prevalence observed in urban compared to rural areas. Substantial heterogeneity in seropositivity and number of infections was found across states with higher burden in the central and northern regions.",
    "source": "medrxiv"
@@ -1602,68 +1658,6 @@
     "why": "Rising antibiotic resistance is a worldwide concern, and local resistance patterns help show which drugs may still work. However, the sample is small, from a single hospital, and the authors themselves say the results are not yet reliable enough to guide local treatment policy."
    },
    "abstract": "Urinary tract infections are commonly caused by bacteria whose antibiotic susceptibility varies between clinical settings.1 We studied urinary isolates from 95 patients with suspected infection at Lahore General Hospital, Pakistan, between July and December 2023. Urine culture showed significant bacterial growth in 63 specimens (66.3%). Escherichia coli accounted for 30 isolates, followed by 18 Klebsiella isolates, comprising 16 Klebsiella pneumoniae and two Klebsiella oxytoca. Klebsiella was recovered from 12 female and six male patients, and the largest number of Klebsiella isolates occurred in patients aged 21-30 years. The aggregate susceptibility results, recorded for 18 isolates per antibiotic, showed the highest susceptibility to imipenem and meropenem (17/18 each), followed by nitrofurantoin (16/18). Resistance to several cephalosporins, fluoroquinolones and aminoglycosides was frequent. These findings describe the bacterial distribution and reported susceptibility patterns in a small hospital sample. Larger studies with verified species-specific susceptibility data are needed before these findings can guide local treatment policy.",
-   "source": "medrxiv"
-  },
-  {
-   "uid": "medrxiv:10.64898/2026.11.13.26367559",
-   "title": "Pseudomonas aeruginosa in bronchiectasis: unmasking population diversity and antimicrobial resistance in the Australian context",
-   "url": "https://www.medrxiv.org/content/10.64898/2026.11.13.26367559v1",
-   "authors": [
-    "Strickland, K. R.",
-    "Baird, T.",
-    "Burr, L. D.",
-    "Dunn, E. M.",
-    "Littlejohn, M. L.",
-    "Davies, J. L.",
-    "Bashford, J. J.",
-    "Burke, A.",
-    "Evans, I.",
-    "Christensen, J.",
-    "Brock, J.",
-    "McIntosh, L.",
-    "Price, E. P.",
-    "Sarovich, D. S."
-   ],
-   "label": "medRxiv doi:10.64898/2026.11.13.26367559 v1",
-   "primary_category": "infectious diseases",
-   "date": "2026-11-17",
-   "summary": {
-    "ai": true,
-    "background": "- Bronchiectasis: a long-term lung disease in which damaged airways become widened and clogged with mucus, making chronic infection likely.\n- Pseudomonas aeruginosa: a common, hard-to-kill bacterium that often colonises damaged lungs.\n- Antimicrobial resistance (AMR): when bacteria survive drugs meant to kill them; multidrug-resistant means resistant to several drug classes, and extremely drug-resistant means resistant to nearly all available options.\n- Whole-genome sequencing: reading the complete DNA of a bacterium to trace relationships between strains.\n- Sequence type (ST): a standard label for a bacterial lineage based on a few housekeeping genes; \"high-risk international clones\" are lineages widely linked to resistance and spread.\n- Within-host evolution and persistence: the bacterium changing and staying in one patient over years.\n- Mobile genetic elements: pieces of DNA that can move between bacteria and carry resistance genes; the authors found none of the high-risk type here.",
-    "difficulty": "research-level",
-    "one_liner": "Genomic and antimicrobial susceptibility study of 137 Pseudomonas aeruginosa isolates from 59 Australians with bronchiectasis, compared against 4,575 public bronchiectasis-derived genomes.",
-    "plain": "People with bronchiectasis, a chronic lung condition where the airways are widened and scarred, often carry a bacterium called Pseudomonas aeruginosa that is hard to treat. This study collected bacterial samples from 59 Australian patients over 2009 to 2025, tested how well they resisted common antibiotics, and read their full genetic code. The authors then compared these bacteria with thousands of publicly available genomes from other bronchiectasis patients.",
-    "why": "The reported resistance levels are high, with about three-quarters of isolates resistant to at least one drug, which matters for treatment choices in a group the authors describe as neglected. The findings are limited to one country's small clinical sample, so they describe Australian patients rather than establishing wider trends."
-   },
-   "abstract": "BackgroundPseudomonas aeruginosa infections in bronchiectasis airways result in poorer lung function, advanced lung lobe involvement, worsened life quality, and higher hospitalisation rates. Despite high prevalence, little is known about P. aeruginosa population genomics, antimicrobial resistance (AMR) rates, persistence, and transmission dynamics in Australians with bronchiectasis. MethodsP. aeruginosa (n=137) isolated between 2009 and 2025 from 59 Australians with bronchiectasis underwent antimicrobial susceptibility testing against 11 antipseudomonal drugs, whole-genome sequencing, comparative genomics, and in silico AMR determinant identification. Data were integrated with 4,575 publicly available bronchiectasis-derived P. aeruginosa genomes to determine global phylogenomic and AMR determinant patterns. ResultsHigh AMR rates were identified in the Australian isolates, with 75.9% resistant to at least one antimicrobial, 19.7% multidrug-resistant, and 9.5% extremely drug-resistant. AMR rates were highest (64.2%) for ciprofloxacin and cefepime (44.5%), and lowest for piperacillin/tazobactam (8.8%) and colistin (0.7%). Phylogenomics uncovered several instances of within-host evolution, hypermutation, persistence, and multi-lineage infections. Of the fifty-seven identified multilocus sequence types (STs), seven (12.3%) were novel, five were high-risk international clones (ST274 [6.6%], ST395 [0.7%], ST244 [0.7%], ST277 [0.7%], ST298 [0.7%]) and three were common global clones (ST253 [5.1%], ST155 [3.6%], ST260 [0.7%]). No high-risk AMR-conferring mobile genetic elements were seen, although numerous chromosomal AMR determinants were identified. AMR determinant prevalence was consistent with the global dataset, with no evidence of geographic clustering. ConclusionsOur study provides critical insights into P. aeruginosa diversity in Australians with bronchiectasis. High AMR rates and chronic colonisation highlight the need to improve diagnostics, antimicrobial stewardship measures, and infection control practices in this neglected clinical cohort.",
-   "source": "medrxiv"
-  },
-  {
-   "uid": "medrxiv:10.64898/2026.11.11.26367863",
-   "title": "Genomic diversity of respiratory pathogens in clinical versus community surveillance: a comparative analysis of SARS-CoV-2, RSV, and influenza viruses in Washington State",
-   "url": "https://www.medrxiv.org/content/10.64898/2026.11.11.26367863v1",
-   "authors": [
-    "Kirsch, J. M.",
-    "Elias-Warren, A.",
-    "Frisbie, L.",
-    "Lockwood, C.",
-    "Weil, A. A.",
-    "Black, A.",
-    "Chu, H. Y.",
-    "Roychoudhury, P."
-   ],
-   "label": "medRxiv doi:10.64898/2026.11.11.26367863 v1",
-   "primary_category": "infectious diseases",
-   "date": "2026-11-17",
-   "summary": {
-    "ai": true,
-    "background": "- Genomic surveillance: sequencing viral genomes from samples to see which lineages (clades) are circulating and how they change.\n- Clade: a group of closely related viral lineages, named by convention (e.g., 21J = Delta, 22B = Omicron BA.5).\n- Clinical vs community samples: clinical samples come from people seeking care; community samples come from people enrolled in studies regardless of symptoms.\n- Non-synonymous mutation: a genetic change that alters the protein built from it; spike-protein changes can affect antibody binding.\n- Monoclonal antibody: a lab-made antibody treatment; resistance means a variant evades it.\n- Ct value: PCR cycle threshold; lower values generally mean more virus in the sample.\n- RSV: respiratory syncytial virus, a common cause of winter respiratory illness, especially in young children and older adults.",
-    "difficulty": "intermediate",
-    "one_liner": "A retrospective comparison of whole-genome sequences of SARS-CoV-2, RSV and influenza from clinical (health-care-seeking) and community-based surveillance samples in Washington State, examining clade proportions, cluster diversity, spike mutations and viral load (Ct values).",
-    "plain": "Public health teams track how viruses change by sequencing their genetic code, but most of these samples come from people who went to a clinic. This study asks whether those clinic samples reflect what is actually spreading in the wider community, using data from Seattle-area community studies and Washington State clinical records. For RSV and influenza, the two sources looked similar; for COVID-19 during the pandemic, they differed in which variants were common and in the mutations seen.",
-    "why": "Genome sequencing guides decisions about vaccines, treatments and monoclonal antibodies, so knowing whether clinic-based samples miss important variants matters for surveillance budgets. The authors suggest that during pandemic-level spread, clinic-only sampling may miss variants, though the difference may partly reflect the much larger number of SARS-CoV-2 sequences and the effects of many co-circulating variants; the study is from one region and the authors call for testing elsewhere."
-   },
-   "abstract": "BackgroundGenomic surveillance of respiratory viruses typically relies on sequences from individuals seeking health care, and whether these sequences represent the viruses circulating in the community is not well-characterized. We aimed to compare the diversity, proportion, and dynamics of influenza, respiratory syncytial virus (RSV), and SARS-CoV-2 between clinical and community samples. MethodsIn this retrospective comparative genomic analysis, we used whole-genome sequences from community-based surveillance studies in the Seattle area, and clinical sequences from the Washington State Department of Health. We compared clade proportions and dynamics, sequence-cluster diversity, non-synonymous mutations, and Ct values between clinical and community samples. FindingsWe analyzed 538 RSV sequences collected between 2019 and 2021 (278 community, 260 clinical), 1506 influenza sequences (260 community, 1246 clinical) between 2019 and 2020, and 8660 SARS-CoV-2 sequences (5923 community, 2737 clinical) from 2020 to 2022. Clade proportions did not differ between clinical and community samples for RSV or influenza, but differed for SARS-CoV-2: clades 21J (Delta) and 21K (Omicron BA.1) were more frequent in community samples and clade 22B (Omicron BA.5) in clinical samples. SARS-CoV-2 clinical sequence clusters were more diverse than community clusters, whereas RSV and influenza showed no significant difference. Several spike mutations associated with monoclonal antibody resistance were more prevalent in community samples for SARS-CoV-2. Ct values were lower in clinical samples for multiple SARS-CoV-2, RSV, and influenza clades. InterpretationSeasonal respiratory viruses had similar dynamics and diversity in clinical and community samples, whereas pandemic SARS-CoV-2 differed between settings. Genomic surveillance programs should combine clinical and community sampling, particularly during pandemics in order to better capture viral diversity. FundingThis analysis was funded by the Washington State Department of Health Northwest Pathogen Genomics Center of Excellence (WA DOH contract number HED29377-1, federal grant number NU50CK000630 to University of Washington). The underlying studies were funded by Gates Ventures. RESEARCH IN CONTEXTO_ST_ABSEvidence before this studyC_ST_ABSGenomic surveillance of respiratory viruses expanded substantially during the COVID-19 pandemic and has since been extended to respiratory syncytial virus (RSV) and influenza, but most sequences come from people who sought medical care. We searched PubMed for studies published in English up to September 2026 using combinations of terms \"genomic surveillance\", \"community surveillance\", \"respiratory syncytial virus\", \"influenza\", \"SARS-CoV-2\", \"whole genome sequencing\", and included studies that sequenced respiratory viruses from defined clinical or community populations. Previous work has sampled hospitalized patients, sequenced random positive specimens, or sequenced wastewater, and has shown that such data can track variant emergence, clade replacement, and nosocomial transmission. However, few studies compared clinical and community sampling for the same virus in the same population and period, so it remains unclear whether clinically derived sequences represent the viruses circulating in the community. Added value of this studyTo our knowledge, this is the first study to compare viral diversity between clinical and community sampling for three respiratory viruses in the same region and overlapping time periods. Using more than 10,000 whole genomes from community-based surveillance studies and state clinical surveillance in Washington State, we found that clade proportions and dynamics were similar between sources for RSV and influenza, but differed for SARS-CoV-2. At finer genetic resolution, clinical SARS-CoV-2 sequences formed more diverse clusters than community sequences, and several spike mutations associated with monoclonal antibody resistance were more prevalent in community samples. Implications of all the available evidenceFor seasonal respiratory viruses, sampling people who seek care appears to capture much of the diversity circulating in the community, which may allow surveillance programs with limited resources to rely on clinical specimens. In contrast with seasonal circulation in a population with some pre-existing immunity, during pandemic-level transmission, when very large numbers of people in a largely susceptible population are infected over a short period, clinical and community samples are not interchangeable, and programs that sequence only clinical specimens risk missing variants circulating in the community, including mutations relevant to antiviral and monoclonal antibody resistance. These differences may partly reflect the much larger number of SARS-CoV-2 genomes available, as well as heterogeneous mixing and co-circulation of multiple variants during the pandemic. Surveillance programs should therefore combine clinical and community sampling, and future studies should test whether these patterns hold in other regions, seasons, and pathogens.",
    "source": "medrxiv"
   }
  ]

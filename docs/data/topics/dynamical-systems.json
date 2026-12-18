@@ -1,7 +1,50 @@
 {
  "slug": "dynamical-systems",
- "updated": "2026-12-17",
+ "updated": "2026-12-18",
  "papers": [
+  {
+   "uid": "arxiv:2612.27407",
+   "title": "Kernelized Koopman Representation Geometry Governs Transient Amplification in Neural Dynamical Systems",
+   "url": "https://arxiv.org/abs/2612.27407",
+   "authors": [
+    "Himanshu Singh"
+   ],
+   "label": "arXiv:2612.27407v1",
+   "primary_category": "math.DS",
+   "date": "2026-12-18",
+   "summary": {
+    "one_liner": "The paper shows that kernel choice sets the representation geometry of kernel Koopman operator surrogates for neural dynamical systems, producing finite-time transient amplification and pseudospectral differences that the eigenvalue spectrum alone does not reveal.",
+    "plain": "Scientists often build simplified stand-in models, called Koopman surrogates, that mimic how a complex system changes over time, including neural dynamical systems. This paper finds that the mathematical \"kernel\" used to build such a model affects how strongly short-term changes get amplified, even when the model is trained on the same underlying dynamics. The authors measure this with finite-time growth, pseudospectra, and the Kreiss constant on three neural systems.",
+    "why": "The text suggests that models that look similar in their long-run spectrum can behave very differently over short time windows, which matters before using such models for prediction or perturbation analysis. The text does not show how broadly the effect holds beyond the three systems studied, so its wider significance is unclear.",
+    "background": "- Dynamical system: a rule describing how a system's state evolves over time (for example, neural activity).\n- Koopman operator: a linear operator that tracks how measurements of a nonlinear system evolve, letting nonlinear dynamics be studied with linear tools.\n- Koopman surrogate: a data-fitted approximation of such an operator, used as a stand-in model.\n- Kernel and RKHS (reproducing kernel Hilbert space): a kernel is a similarity function that defines a space of features; the RKHS is the space in which the model's representation lives. Different kernels give different geometry.\n- Spectrum and eigenvalues: long-run modes of a linear system; they can miss short-term behavior.\n- Transient amplification: a temporary growth in size of a perturbation before it decays, even when the system is stable in the long run.\n- Pseudospectrum and Kreiss constant: tools that measure how sensitive and how strongly non-normal a matrix or operator is over finite times.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "We study how kernel representation geometry shapes finite-time behavior in the Koopman surrogates of neural dynamical systems. Although data-driven algorithms to reconstruct such transfer operators, in particular, Koopman operators, are common, their issue of producing correlation-based transient amplification remains largely unexplored. This phenomenon is due to the kernel-induced representation geometry on the Koopman operator from the corresponding reproducing kernel Hilbert space (RKHS) and is not apparent from the spectrum alone. We quantify this framework with the help of finite-time operator growth, pesudospectral analysis, and the Kreiss constant and apply them to three neural dynamical systems. Across these systems, different kernel representations produce markedly different finite-time amplification and pseudospectral behavior despite being trained on the same underlying dynamics. Our results demonstrate the existence of kernel hierarchy in four kernels for the Koopman operator representation inside respective RKHSs, and therefore those Koopman surrogates are not representation neutral. Our analysis can serve as a practical tool for assessing kernel Koopman models of neural dynamical systems before they are employed for prediction or perturbation-response analysis.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.27646",
+   "title": "Infinite sets with few differences",
+   "url": "https://arxiv.org/abs/2612.27646",
+   "authors": [
+    "Joel Moreira",
+    "Akshat Mudgal"
+   ],
+   "label": "arXiv:2612.27646v1",
+   "primary_category": "math.NT",
+   "date": "2026-12-18",
+   "summary": {
+    "one_liner": "The paper proves a structure theorem, described as qualitatively optimal, for infinite subsets of Z^s whose difference set has lower Banach density at most (2+δ) times the upper Banach density of the set itself, for small δ > 0.",
+    "plain": "The paper studies infinite collections of whole-number points, asking what they must look like if their pairwise differences are sparse in a precise density sense. The authors show that such sets must have a rigid, highly structured form, and they state that this description is optimal in a qualitative sense. The text is only an abstract, so the exact form of the structure is not given here.",
+    "why": "Results of this type link additive combinatorics (how sums and differences of sets behave) with density and ergodic theory, and they sharpen known statements about when a set must look like a union of structured pieces. The abstract does not say which specific applications or follow-on results it connects to, so its wider significance is unclear from this text alone.",
+    "background": "- Subset of Z^s: a set of points with s integer coordinates, such as a lattice grid in s dimensions.\n- Difference set A−A: all points a−b with a, b in A.\n- Banach density: a way to measure how \"full\" an infinite set is, looking at the largest or smallest proportion it fills in arbitrarily long blocks; lower and upper versions are d_* and d^*.\n- Structure theorem: a result saying a set with a given property must resemble a simpler, known form (for example, being close to a periodic or lattice-like set).\n- Ergodic theory: the study of long-run averages under repeated transformations, used here as a tool.\n- \"Qualitatively optimal\": the form of the conclusion cannot be improved in kind, though the constants may not be best possible.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "We prove a qualitatively optimal structure theorem for infinite sets $A \\subseteq \\mathbb{Z}^s$ satisfying $d_*(A-A) \\leq (2 + \\delta)d^*(A)$, where $d_*(A)$ and $d^*(A)$ denote the lower and upper Banach densities of $A$ respectively and where $\\delta>0$ is assumed to be sufficiently small and $s\\in\\mathbb{N}$ is arbitrary. We use a combination of ideas from analysis, additive combinatorics and ergodic theory.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.25586",
    "title": "Dissipative outer area billiards",
@@ -18,12 +61,12 @@
    "primary_category": "math.DS",
    "date": "2026-12-17",
    "summary": {
-    "one_liner": "The paper studies dissipative (energy-losing) versions of planar outer area billiards, proving boundary attraction and global-attractor results for strong dissipation, constructing convex tables with nontrivial periodic orbits, and treating periodically varying conformal factors, circular tables, and a higher-dimensional extension.",
-    "plain": "This is about a mathematical game where a point moves around the outside of a closed curve, jumping from one point to another in a rule that preserves area. The authors add a loss factor so the motion gradually loses \"area,\" and ask what long-run behaviour results. They show that for strong loss the motion settles onto the boundary curve and has no nontrivial repeating loops, while for weak loss and for some specially built curves repeating orbits do exist.",
-    "why": "Billiard-type maps are a standard testing ground for dynamical systems, and questions about when dissipation creates attractors versus periodic orbits connect to broader work on how conservative and dissipative systems differ. The text does not claim wider applications, so the reach beyond this model is uncertain.",
+    "ai": true,
     "background": "- A billiard: a point moving by straight-line or reflection rules inside or around a table (here a closed curve), with the next position determined by the current one.\n- Outer billiard: the point jumps across the curve, reflecting through a tangent line from outside, rather than bouncing inside the table.\n- Area-preserving (symplectic) map: a rule that keeps the area of regions of the plane fixed; the dissipative versions here shrink area by a constant factor a in (0,1).\n- Periodic orbit: a set of points the motion repeats after finitely many steps; an attracting one pulls nearby motion toward it.\n- Global attractor: the set that all motion eventually approaches.\n- Conformal factor: a scaling that changes area locally, here allowed to vary periodically.\n- Exact symplectic and variational formulation: a structure from Hamiltonian mechanics that gives the map a conservation-type framework.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The paper studies dissipative (energy-losing) versions of planar outer area billiards, proving boundary attraction and global-attractor results for strong dissipation, constructing convex tables with nontrivial periodic orbits, and treating periodically varying conformal factors, circular tables, and a higher-dimensional extension.",
+    "plain": "This is about a mathematical game where a point moves around the outside of a closed curve, jumping from one point to another in a rule that preserves area. The authors add a loss factor so the motion gradually loses \"area,\" and ask what long-run behaviour results. They show that for strong loss the motion settles onto the boundary curve and has no nontrivial repeating loops, while for weak loss and for some specially built curves repeating orbits do exist.",
+    "why": "Billiard-type maps are a standard testing ground for dynamical systems, and questions about when dissipation creates attractors versus periodic orbits connect to broader work on how conservative and dissipative systems differ. The text does not claim wider applications, so the reach beyond this model is uncertain."
    },
    "abstract": "We study several dissipative versions of planar outer area billiards. For a constant dissipation factor $a\\in(0,1)$, the resulting map is conformally exact symplectic. We prove that the boundary attracts a full neighborhood and, for sufficiently strong dissipation, coincides with the global attractor, so that no nontrivial periodic orbit exists. On the other hand, we construct smooth strongly convex tables possessing nontrivial periodic orbits, including attracting ones, and study their persistence under weak dissipation. We also consider periodically varying conformal factors: when their product is one, we prove the existence of circumscribed polygons with prescribed division ratios and obtain rigidity results for ellipses. For circular tables with a position-dependent conformal factor, we find an invariant area form and, under suitable assumptions, an exact symplectic variational formulation and invariant curves near infinity. Finally, we investigate a higher-dimensional dissipative version of outer symplectic billiards.",
    "source": "arxiv"
@@ -41,12 +84,12 @@
    "primary_category": "math.DS",
    "date": "2026-12-17",
    "summary": {
-    "one_liner": "The paper defines a Koopman superoperator for infinite-dimensional systems (such as PDEs), which evolves operators instead of observables, and estimates its finite-dimensional projection from functional data via a new method called functional EDMD.",
-    "plain": "The paper studies how to describe the evolution of systems governed by partial differential equations, such as heat flow or fluid-like patterns, in a way that turns nonlinear behaviour into a linear one. Standard tools for this work on systems with finitely many variables, so the authors extend the idea to systems with infinitely many degrees of freedom. They propose a data-driven method, called functional EDMD, that estimates the relevant operator from measured function-valued data.",
-    "why": "Infinite-dimensional systems like PDEs are common in physics and engineering, and transfer operators for them have received little attention, so this extends a well-developed toolkit into a less-explored area. The text reports illustrations on the heat equation, a Fokker–Planck mean-field model and the 2D Kuramoto–Sivashinsky equation, but the abstract alone does not show how accurate or broadly applicable the method is.",
+    "ai": true,
     "background": "- Dynamical system: a rule describing how a state changes over time.\n- Koopman operator: a linear operator that tracks how functions (observables) of a system evolve, even when the underlying system is nonlinear.\n- Perron–Frobenius operator: the matching tool that tracks how probability densities evolve.\n- Superoperator: an operator that acts on other operators rather than on functions or vectors.\n- Partial differential equation (PDE): an equation describing change over space and time, such as heat diffusion; its state is a whole function, hence infinite-dimensional.\n- Dynamic mode decomposition (DMD) and extended DMD (EDMD): data-driven methods that fit a linear model to observed trajectories to approximate such operators.\n- Eigenfunctions/eigenoperators: special functions or operators whose shape is preserved by the dynamics, useful for simplifying the system.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The paper defines a Koopman superoperator for infinite-dimensional systems (such as PDEs), which evolves operators instead of observables, and estimates its finite-dimensional projection from functional data via a new method called functional EDMD.",
+    "plain": "The paper studies how to describe the evolution of systems governed by partial differential equations, such as heat flow or fluid-like patterns, in a way that turns nonlinear behaviour into a linear one. Standard tools for this work on systems with finitely many variables, so the authors extend the idea to systems with infinitely many degrees of freedom. They propose a data-driven method, called functional EDMD, that estimates the relevant operator from measured function-valued data.",
+    "why": "Infinite-dimensional systems like PDEs are common in physics and engineering, and transfer operators for them have received little attention, so this extends a well-developed toolkit into a less-explored area. The text reports illustrations on the heat equation, a Fokker–Planck mean-field model and the 2D Kuramoto–Sivashinsky equation, but the abstract alone does not show how accurate or broadly applicable the method is."
    },
    "abstract": "Transfer operators such as the Koopman operator and the Perron--Frobenius operator provide a global view of the behavior of complex dynamical systems. These linear infinite-dimensional operators describe the evolution of observables or probability densities and capture the full nonlinear dynamics of the underlying system. While transfer operators associated with ordinary differential equations and stochastic differential equations are in general well understood, transfer operators for infinite-dimensional systems such as partial differential equations have received little attention so far. We define the Koopman superoperator for infinite-dimensional systems, which propagates operators rather than observables forward in time. We show that the Koopman superoperator, projected onto a finite-dimensional subspace of operators, can be estimated from functional data using a novel algorithm called functional extended dynamic mode decomposition (functional EDMD). This allows us to compute eigenoperators, which can be interpreted as coordinate transformation that linearize the dynamics, but also to perform system identification and to predict the evolution of the system. The results are illustrated with the aid of guiding examples and benchmark problems including the heat equation, the Fokker--Planck equation corresponding to a mean-field model, and the two-dimensional Kuramoto--Sivashinsky equation.",
    "source": "arxiv"
@@ -811,50 +854,6 @@
     "why": "The result gives a concrete regularity condition that high-entropy measures must satisfy, which matters for understanding the fine structure of these dynamical systems. The text does not say more about wider applications, so the broader significance is best treated as unclear from this abstract alone."
    },
    "abstract": "Let $F$ be a holomorphic endomorphism of $\\mathbb{P}^k(\\mathbb C)$ of algebraic degree $d\\ge2$, with $k\\ge1$. We prove that every ergodic $F$-invariant probability measure $μ$ of entropy strictly greater than $(k-1)\\log d$ admits compact sets of $μ$-measure arbitrarily close to one on which the restrictions of $μ$ have Hölder continuous super-potentials. Consequently, $μ$ gives zero mass to every Borel pluripolar set.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.24966",
-   "title": "Lattice-ordered Spectral Systems for Morse Representations",
-   "url": "https://arxiv.org/abs/2611.24966v1",
-   "authors": [
-    "Samuel Castelo-Mourelle",
-    "Robert Vandervorst"
-   ],
-   "label": "arXiv:2611.24966v1",
-   "primary_category": "math.DS",
-   "date": "2026-11-17",
-   "summary": {
-    "ai": true,
-    "background": "- Dynamical system / semi-flow: a rule describing how states evolve over time, possibly only forward in time.\n- Orbit: the path a state traces under the evolution rule; connecting orbits link one equilibrium-like set to another.\n- Conley index theory: a topological method for classifying the invariant sets of a dynamical system.\n- Morse representation: a way of organising a system's invariant pieces into an ordered sequence, used to build topological invariants.\n- Chain complex and differentials: algebraic objects made of linked groups, where a \"differential\" is a map relating consecutive pieces; higher differentials relate pieces further apart.\n- Poset / lattice: a set with a partial order (some items come before others), used here to index the pieces.\n- Ring and R-module: basic algebraic structures; an R-module generalises vector spaces to coefficients from a ring R.\n- Connection matrix: a matrix recording how pieces of a system are linked, due to Franzosa.",
-    "difficulty": "research-level",
-    "one_liner": "The paper recasts Morse representations in Conley index theory as algebraic spectral systems (after Matschke) over an arbitrary ring, relates them to Franzosa's connection matrices, and introduces spectral nets whose higher differentials are said to encode connecting orbits.",
-    "plain": "The paper studies how the long-term behaviour of a system that changes over time, such as a flow, can be broken into simpler pieces that are ordered like steps. It offers an algebraic bookkeeping tool, called a spectral system, as an alternative to an older matrix-based method. The authors also introduce a new structure, a spectral net, which they say records how orbits (paths the system can follow) connect different pieces.",
-    "why": "Connection matrices are the established way to capture how pieces of a dynamical system link together, so an algebraic alternative that yields invariants over any ring could be useful to people working in this area. The text does not show any computed results or applications beyond the stated framework, so its practical impact is uncertain."
-   },
-   "abstract": "We show that Morse representations can be algebraically described by spectral systems, a notion introduced by B. Matschke for poset-filtered chain complexes. This provides an algebraic alternative to connection matrices and yields algebraic invariants via R-modules over an arbitrary ring R. This approach applies in particular to Conley index theory for semi-flows. We discuss the theory of spectral systems and, as an application to dynamical systems, explain the relation to R. Franzosa's theory of connection matrices. In this context we introduce the concept of a spectral net. In contrast to traditional spectral sequences, spectral nets over a lattice display a rich network of (higher) differentials. In the application to dynamical systems these differentials provide information about connecting orbits.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.20486",
-   "title": "Inverse Problem for Super-linearization with Single Observable and Diagonalizable Principal Submatrix",
-   "url": "https://arxiv.org/abs/2611.20486v1",
-   "authors": [
-    "Haoyu Yin",
-    "Xudong Chen"
-   ],
-   "label": "arXiv:2611.20486v1",
-   "primary_category": "math.DS",
-   "date": "2026-11-17",
-   "summary": {
-    "ai": true,
-    "background": "- Dynamical system: a rule describing how a set of quantities changes over time.\n- Linear system x' = Mx: each rate of change is a weighted sum of the quantities, with weights given by a matrix M; these are well understood.\n- Nonlinear system: rates of change depend on the quantities in more complicated ways (e.g. products or powers).\n- Super-linearization: embedding an n-dimensional nonlinear system into a larger (n+m)-dimensional linear system, so the nonlinear one is a projection of a linear one.\n- Principal submatrix: the block of M formed by its top-left n rows and columns.\n- Diagonalizable: a matrix can be rewritten, after a change of coordinates, so that it only has numbers along its diagonal and zeros elsewhere.\n- Inverse problem: starting from the answer (the linear system) and asking which questions (nonlinear systems) produce it.",
-    "difficulty": "research-level",
-    "one_liner": "The paper studies the inverse problem for super-linearization: given a linear system x' = Mx, it characterizes which nonlinear n-dimensional systems can be embedded into it with one extra variable (m = 1), under the assumption that the leading n-by-n principal submatrix of M is diagonalizable.",
-    "plain": "The paper looks at a way of turning a nonlinear system of changing quantities into a linear one by adding extra quantities to track it. Here the question is reversed: starting from a simple linear system, which nonlinear systems could be hidden inside it? The authors work out a solution for the case where only one extra quantity is added and a key block of the linear system's matrix can be simplified into a diagonal form.",
-    "why": "Linearizing nonlinear dynamics is a long-standing goal, since linear systems are much easier to analyze and solve. The inverse framing tells us exactly which nonlinear systems can be handled this way, which may be useful for modeling and analysis, though the text itself does not show specific applications."
-   },
-   "abstract": "Super-linearization is, roughly speaking, embedding an $n$-dimensional nonlinear dynamical system into an $(n + m)$-dimensional linear system. We introduce and address, in this paper, the inverse problem: given a linear system $\\dot x= M x$, what type of dynamical systems can be super-linearized to it? We focus on the special case where the dimension reduction is one (i.e., $m = 1$) and the leading $n$-by-$n$ principal submatrix of $M$ is diagonalizable, and provide a solution to the problem.",
    "source": "arxiv"
   }
  ]

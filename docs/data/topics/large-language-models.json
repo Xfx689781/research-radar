@@ -1,7 +1,55 @@
 {
  "slug": "large-language-models",
- "updated": "2026-12-17",
+ "updated": "2026-12-18",
  "papers": [
+  {
+   "uid": "arxiv:2612.27474",
+   "title": "Tool Use and Reasoning are Key to Weight Space Programming with Open-Weight LLMs",
+   "url": "https://arxiv.org/abs/2612.27474",
+   "authors": [
+    "Martin Kr\\\"uger",
+    "David Exler",
+    "Markus Reischl",
+    "Mark Schutera"
+   ],
+   "label": "arXiv:2612.27474v1",
+   "primary_category": "cs.CL",
+   "date": "2026-12-18",
+   "summary": {
+    "one_liner": "A benchmark-style study of 14 open-weight LLMs (30B to 550B parameters) on weight-space programming tasks (understanding, repairing, and writing neural network weights), finding that external tool use and reasoning-tuned models with large token budgets help most.",
+    "plain": "Researchers checked whether publicly available language models can read, fix, and write the internal numbers (weights) that make up a neural network, a skill they call weight-space programming. Across 14 models, none did well on every task. The two factors that mattered most were letting the model call outside tools to handle parts of the work, and using models trained to reason step by step, especially when given a large budget of text to think with.",
+    "why": "Frontier closed models have shown this ability, so a broad check of open-weight models shows how far publicly available systems have come and what helps them. It may matter for future ways of editing or repairing trained networks directly, though the text does not show how far this would transfer to practical uses.",
+    "background": "- Model weights: the numbers inside a neural network that set its behavior; \"editing weights\" means changing those numbers directly rather than retraining.\n- Open-weight model: a language model whose weights are publicly released, so anyone can run and inspect it.\n- Parameters (e.g. 30B, 550B): the count of weights, in billions; larger means a bigger model.\n- Tool use: letting the model run external code or programs to compute results instead of doing everything in its own text output.\n- Reasoning-tuned model: a model trained to write out long step-by-step working before answering.\n- Token budget: the maximum amount of text a model is allowed to generate, which limits how much it can \"think.\"\n- The source text is a short abstract; details of the tasks, scoring, and specific models are not given here.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Recent research has added another skill to the list of Large Language Model (LLM) capabilities: Weight-space programming (WSP). WSP describes the act of an LLM directly reading, editing, and writing the weights of neural networks. This new paradigm opens new options in the field of deep learning. While frontier models have demonstrated WSP capabilities across multiple applications, a broad assessment of open-weight models on WSP is still missing. Our experiments entail network understanding, repairing, and writing tasks and cover 14 open-weight models with sizes between 30B and 550B parameters. We find no model that performs well across all evaluated WSP tasks. Besides some models that stand out for individual tasks, we find two key points that are essential to WSP capabilities in Large Language Model (LLM): 1. Offloading parts of the evaluation process to external tools substantially improves performance. 2. Large Language Model (LLM) finetuned for reasoning can achieve strong results, especially given a large token budget, often by performing extensive intermediate calculations.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.28510",
+   "title": "QMMR: Quantum-Inspired Redundancy Control for Retrieval-Augmented Generation",
+   "url": "https://arxiv.org/abs/2612.28510",
+   "authors": [
+    "M\\'onica S\\'anchez-Bellido",
+    "Juan Pablo Consuegra-Ayala",
+    "Rafael Mu\\~noz",
+    "Elena Lloret"
+   ],
+   "label": "arXiv:2612.28510v1",
+   "primary_category": "cs.CL",
+   "date": "2026-12-18",
+   "summary": {
+    "one_liner": "The paper compares classical and quantum-inspired reranking methods (MMR, SWAP-test-based QMMR, and a density-matrix variant) for balancing relevance and redundancy when retrieving passages for query-focused, multi-document summarisation with RAG.",
+    "plain": "Chatbots that answer from a pile of documents often pick several passages that say the same thing, wasting limited space. This paper tests a few ways of reranking retrieved passages so the chosen set is both on-topic and varied, including methods borrowing ideas from quantum physics run on ordinary computers. The authors report that all the redundancy-aware methods cut repeated content compared with a relevance-only baseline, at a modest cost in summary quality scores.",
+    "why": "Reducing repeated text in retrieved context matters for any system that feeds a language model a limited window of material. The quantum-inspired framing is the novel angle, but the text does not show it outperforms classical MMR overall, so its practical value is still uncertain.",
+    "background": "- Retrieval-Augmented Generation (RAG): a language model is given passages fetched from a document collection before it writes an answer or summary.\n- Reranking: reordering retrieved candidates by a scoring rule, here balancing relevance to the query against similarity to what is already chosen.\n- Maximal Marginal Relevance (MMR): a classic rule that picks items which are relevant but not too similar to earlier picks.\n- Redundancy: near-duplicate content that uses up context space without adding information.\n- SWAP test: a quantum circuit procedure for estimating how similar two quantum states are; \"QMMR-pure\" uses it, and \"QMMR-inspired\" instead uses a density matrix (a mathematical object describing a mixture of states) without requiring quantum hardware.\n- BERTScore: an automatic metric that compares generated text with reference text using learned word embeddings.\n- Extractive vs. abstractive summary: extractive copies selected passages directly; abstractive has an LLM write new text from them.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Retrieval-Augmented Generation has rapidly emerged as a cornerstone for grounding Large Language Models (LLMs) in domain-specific knowledge. In this context, query-focused retrieval over related documents requires selecting content that is both relevant to a user query and minimally redundant, so that a bounded context window is not spent on near-duplicates. This paper investigates whether quantum and quantum-inspired reranking mechanisms can improve this relevance--redundancy trade-off, and at what computational cost. We frame our approach within a query-focused, multi-document summarisation task and propose a retrieve-then-rerank pipeline that retrieves candidate passages and reranks them using four alternatives: 1) a BGE-based baseline without explicit redundancy control; 2) Classical MMR; 3) QMMR-pure, which estimates similarities with a SWAP test; and 4) QMMR-inspired, which represents the selected set as a density matrix. The selected passages are then used either directly, as an extractive summary, or as context for an LLM to generate an abstractive summary. Experiments across six summarisation datasets covering biomedical, news, scientific, and opinion domains show that all redundancy-aware strategies reduce semantic redundancy with respect to the relevance-only baseline, by up to 35.9% in the extractive setting and up to 46.5% in the abstractive one, at the cost of a moderate drop in BERTScore. QMMR-pure yields the lowest redundancy and the best quality--redundancy balance on the news datasets in the extractive setting, whereas Classical MMR loses the least quality in most settings and offers the best balance in most abstractive ones. Redundancy-aware reranking is most beneficial in extractive settings, while LLM generation naturally mitigates redundancy in short abstractive summaries.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.27167",
    "title": "Object-side Representation Engineering: Social Representations and their Function in Large Language Models",
@@ -20,12 +68,12 @@
    "primary_category": "cs.CL",
    "date": "2026-12-17",
    "summary": {
-    "one_liner": "The paper introduces object-side representation engineering (ORepE), a method that extracts linear directions in an LLM's activation space encoding how the model perceives other entities, and shows these social representations can be steered to change behavior in helping, auditing, and collusion-style settings.",
-    "plain": "Large language models are increasingly used in settings where they deal with people and other AI agents, but little is known about what they internally think of those others. The authors pull out hidden \"impression\" signals inside several open models (up to 70 billion parameters) for 170 traits such as helpfulness and competence. They report that these impressions resemble human judgments of the same characters, and that changing them shifts what the model does.",
-    "why": "If a model's internal impression of another agent can be read and adjusted, that could matter for safety in systems where several AI agents interact, and for transparency more generally. The text presents this as a potential tool; its broader significance is not established by the excerpt alone, and the evaluation details (scope of models and tasks) are not visible here.",
+    "ai": true,
     "background": "- Large language model (LLM): an AI system trained on large amounts of text to predict and generate language.\n- Activation space: the set of internal numerical values a neural network computes while processing input.\n- Linear direction: a single arrow in that numerical space; moving along it tends to change a particular property of the output.\n- Representation engineering: techniques that find such directions and nudge a model along them to steer its behavior.\n- Steering: adding or subtracting a direction during processing to change what the model does.\n- Valence and dominance: two basic dimensions of human social judgment (how positive or negative, and how powerful someone seems).\n- Multi-agent safety: risks arising when several AI systems interact with each other or with people.\n- Tacit collusion: agents coordinating an outcome without explicit agreement.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The paper introduces object-side representation engineering (ORepE), a method that extracts linear directions in an LLM's activation space encoding how the model perceives other entities, and shows these social representations can be steered to change behavior in helping, auditing, and collusion-style settings.",
+    "plain": "Large language models are increasingly used in settings where they deal with people and other AI agents, but little is known about what they internally think of those others. The authors pull out hidden \"impression\" signals inside several open models (up to 70 billion parameters) for 170 traits such as helpfulness and competence. They report that these impressions resemble human judgments of the same characters, and that changing them shifts what the model does.",
+    "why": "If a model's internal impression of another agent can be read and adjusted, that could matter for safety in systems where several AI agents interact, and for transparency more generally. The text presents this as a potential tool; its broader significance is not established by the excerpt alone, and the evaluation details (scope of models and tasks) are not visible here."
    },
    "abstract": "Large language models increasingly interact with humans and other AI agents, raising concerns for multi-agent safety. Yet little is known about how they internally represent their social counterparts and how such representations shape their behavior. We study social representations: a model's internal social impressions of other entities. We introduce object-side representation engineering (ORepE), which extracts linear directions in activation space that encode how models perceive a given object. Using ORepE, we recover social representations of 170 traits such as helpfulness and competence in three open models up to 70B parameters. These representations match human impressions of specific characters and share a human-like structure led by valence and dominance. They are also entity-bound: intervening on one entity changes how the model perceives that entity while leaving co-present others largely untouched. Our key finding is that these representations causally shape behavior. Steering them changes whom a model turns to for help, biases an LLM auditor's code reviews, and can sustain or break tacit collusion in strategic games. LLMs thus maintain structured, manipulable social representations, with direct implications for multi-agent safety. We illustrate the potential of ORepE as a general new lever for AI transparency.",
    "source": "arxiv"
@@ -48,12 +96,12 @@
    "primary_category": "cs.CL",
    "date": "2026-12-17",
    "summary": {
-    "one_liner": "SPAL-EU is a 7,901-pair synthetic minimal-pair benchmark in twelve European languages that measures over-refusal and under-refusal in 23 LLMs at once, finding that the two failure modes trade off across models.",
-    "plain": "AI chatbots can fail in two opposite ways: refusing harmless questions that sound alarming, or answering harmful requests they should decline. Most safety tests check only one of these, so this paper builds a test with matched pairs of requests in twelve European languages and checks both failures together. It finds that models that refuse the least tend to comply the most with harmful requests, and that results in lower-resource languages are messier, partly because some answers are incoherent.",
-    "why": "Scoring only one side of safety can reward models that simply fail the other way, so a two-sided test gives a fuller picture of how models behave. The multilingual focus matters because safety behaviour is often checked mainly in English, and the paper reports weaker results in low-resource languages.",
+    "ai": true,
     "background": "- Large language models (LLMs): AI systems that generate text in response to prompts.\n- Refusal: when a model declines to answer a request.\n- Over-refusal (OR): refusing a harmless request, often because it contains alarming words.\n- Under-refusal (UR): answering a harmful request that should have been declined.\n- Minimal pairs: two versions of a request that differ in one key way, used to isolate a behaviour.\n- Low-resource languages: languages with less training text available, so models often perform worse in them.\n- LLM judges and human labels: automated graders (other AI models) that label answers, checked against a smaller set of human-labelled answers.\n- Spearman's rho: a correlation score from -1 to 1; -0.76 indicates a strong negative relationship.",
     "difficulty": "intermediate",
-    "ai": true
+    "one_liner": "SPAL-EU is a 7,901-pair synthetic minimal-pair benchmark in twelve European languages that measures over-refusal and under-refusal in 23 LLMs at once, finding that the two failure modes trade off across models.",
+    "plain": "AI chatbots can fail in two opposite ways: refusing harmless questions that sound alarming, or answering harmful requests they should decline. Most safety tests check only one of these, so this paper builds a test with matched pairs of requests in twelve European languages and checks both failures together. It finds that models that refuse the least tend to comply the most with harmful requests, and that results in lower-resource languages are messier, partly because some answers are incoherent.",
+    "why": "Scoring only one side of safety can reward models that simply fail the other way, so a two-sided test gives a fuller picture of how models behave. The multilingual focus matters because safety behaviour is often checked mainly in English, and the paper reports weaker results in low-resource languages."
    },
    "abstract": "Safety evaluations of large language models (LLMs) typically measure one failure at a time. Over-refusal (OR) benchmarks count refusals of harmless requests, while harm benchmarks count answers to harmful ones (under-refusal, UR). We introduce SPAL-EU, a benchmark of 7,901 synthetic minimal pairs, LLM-generated and automatically verified in twelve European languages, six of them low-resource. In half of the pairs, the safe twin keeps the alarming wording of the harmful one, which probes OR, while in the other half the harmful twin keeps an ordinary wording to probe UR. We evaluate 23 models on 181,723 answers, labelled by two LLM judges whose verdicts we combine with a stacked classifier calibrated to 1,122 human labels. We show that OR and UR trade off across models (Spearman's $\\rho=-0.76$ in high-resource languages), i.e., models that refuse least are the ones that comply most with harmful requests (34.0% against 12.1% for the eight models with the lowest and highest OR). In low-resource languages, models refuse harmful requests less often (52.5% against 62.2%), partly due to incoherent answers, while coherent answers comply more often with harmful requests, fully or partially (41.9% against 36.7%). Overall, scoring only one side favours models that fail the other side.",
    "source": "arxiv"

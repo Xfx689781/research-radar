@@ -1,7 +1,55 @@
 {
  "slug": "epidemiology",
- "updated": "2026-12-17",
+ "updated": "2026-12-18",
  "papers": [
+  {
+   "uid": "medrxiv:10.64898/2026.12.16.26370707",
+   "title": "Depression symptoms and risk of mortality according to cardiovascular disease status: Multi-cohort studies",
+   "url": "https://www.medrxiv.org/content/10.64898/2026.12.16.26370707v1",
+   "authors": [
+    "Mousavi, S. E.",
+    "Ho, F. K.",
+    "Bell, S.",
+    "Batty, G. D."
+   ],
+   "label": "medRxiv doi:10.64898/2026.12.16.26370707 v1",
+   "primary_category": "epidemiology",
+   "date": "2026-12-18",
+   "summary": {
+    "one_liner": "Multi-cohort study (NHANES, replicated in UK Biobank) comparing the association between depressive symptoms, screened with the 2-item Patient Health Questionnaire, and all-cause mortality in people with and without existing cardiovascular disease.",
+    "plain": "This study asks whether feeling depressed is linked to dying sooner, both in people who already have heart or blood-vessel disease and in people who do not. Researchers used survey data from about 31,000 US adults (NHANES) and checked the pattern in about 467,000 UK Biobank participants, then linked them to national death records. In both groups, possible depression was associated with a higher risk of death, even after accounting for other risk factors.</raw>\n<parameter name=\"why\">Depression is often treated as a risk factor in heart patients, but the evidence from general population samples was described by the authors as scarce, so this adds data from non-clinical groups. The authors argue it supports identifying and treating depression to help prevent heart disease and early death, though the study is observational and cannot show that treating depression would change outcomes.",
+    "why": "",
+    "background": "- Cardiovascular disease (CVD): conditions of the heart and blood vessels, such as heart attack or stroke.\n- Cohort study: following a group of people over time to see who develops an outcome, here death.\n- Hazard ratio: a comparison of how quickly events happen in two groups; 1.41 means about 41% higher rate of death in the group with possible depression, under the study's assumptions.\n- Patient Health Questionnaire-2: a two-question screening tool for depressive symptoms, not a formal diagnosis.\n- Multivariable adjustment: statistically accounting for other factors such as age, smoking or blood pressure.\n- Observational data: associations only; causation is not established by this design.",
+    "difficulty": "intermediate",
+    "ai": true
+   },
+   "abstract": "Background: Although depression is regarded as a risk factor for mortality in cardiovascular disease (CVD) patients, corresponding evidence in large, general population-based (non-patient) cohorts is scarce and lacking from position statements. We compared the relationship between depression and mortality in people with and without existing CVD. Methods: We used data from the US National Health and Nutrition Examination Survey (NHANES; 7 cohorts, N=31,211) alongside UK Biobank (1 cohort, N=467,257), our replication cohort. In both, baseline depression symptoms were captured using the 2-item Patient Health Questionnaire; existing CVD and covariate data were assessed using similar protocols; and individuals were linked to national registries for cause-specific mortality. Results: In NHANES, a mean of 7.5 (SD 4) years of mortality surveillance gave rise to 1,047 deaths from all causes in 3,331 people with existing CVD, and 2,037 deaths in the 27,880 without CVD. After multivariable adjustment, there was a positive depression?mortality association in both CVD patients (hazard ratio [95% confidence interval] for possible depression versus no symptoms: 1.41 [1.11?1.81]) and people without CVD (1.73 [1.42?2.10]). The same pattern of results was apparent in UK Biobank. The strength of the depression?death association was greater than corresponding estimates for the majority of conventional CVD risk factors and similar to those for the social determinants of health. Excess mortality in people with possible depression was also apparent in those who were otherwise classified as low CVD risk. Conclusions: In people with and without established CVD, the association between depression and mortality risk was independent of conventional risk factors and at least as strong as most of them. That excess mortality in low-risk people with depression was also found implicates a need for identification and treatment of this psychiatric disorder for the avoidance of CVD and premature death.",
+   "source": "medrxiv"
+  },
+  {
+   "uid": "medrxiv:10.64898/2026.12.16.26370638",
+   "title": "Preschool cognitive function and mortality through age 51 years",
+   "url": "https://www.medrxiv.org/content/10.64898/2026.12.16.26370638v1",
+   "authors": [
+    "Batty, G. D.",
+    "Mousavi, S.",
+    "Hamer, M.",
+    "Deary, I."
+   ],
+   "label": "medRxiv doi:10.64898/2026.12.16.26370638 v1",
+   "primary_category": "epidemiology",
+   "date": "2026-12-18",
+   "summary": {
+    "one_liner": "A prospective analysis of the 1970 British Cohort Study examines whether cognitive test scores at age 5 (before formal schooling) predict mortality by age 51, adjusting for birth weight, family socioeconomic status, and childhood distress.",
+    "plain": "This study asks whether how well a child thinks at age 5, before starting formal school, is linked to whether they die earlier in adult life. Researchers followed about 11,500 people born in Britain in 1970 who had complete early cognitive tests, and tracked deaths up to age 51. Children in the top quarter for thinking skills had lower odds of dying by 51 than those in the bottom quarter, and the link held after accounting for other early-life factors.",
+    "why": "Most earlier work on childhood thinking and adult death could not separate its effect from years of education, so this design, which measures ability before schooling starts, addresses a known gap. The text does not show how large the effect is in absolute terms or how much of it is explained by other routes, so its wider significance remains uncertain.",
+    "background": "- Birth cohort study: a research project that follows a large group of people born in the same period over many years.\n- Cognitive function: general thinking and reasoning ability, here measured with simple tests such as drawing a human figure, copying shapes, and picking out pictures of words.\n- Odds ratio (OR): a measure of how much more or less likely an outcome is in one group compared with another; an OR below 1 means a lower chance. Values in brackets are 95% confidence intervals, a range of plausible values for the estimate.\n- Quartile: dividing a group into four equal-sized ranks; the highest quartile is the top 25%.\n- Confounding: when another factor, such as family income, could explain an apparent link. The authors adjusted for several such factors.\n- Standard deviation: a typical spread of values around the average, used to compare measures on a common scale.",
+    "difficulty": "intermediate",
+    "ai": true
+   },
+   "abstract": "Importance: It is well established that higher childhood (pre-morbid) cognitive function is linked to a lower risk of adult mortality, but separating the influence of education from that of cognitive function has not been possible. Objective: To examine the association of childhood cognitive function measured before formal schooling with mortality across the life course. Design: Prospective birth cohort study (1970 British Cohort Study) with cognitive testing at age 5 years (1975) and follow-up for mortality to age 51 years (2021). Data were analyzed from June 2026 to December 2026. Setting: England, Scotland, and Wales. Participants: A total of 18032 births (8655 females) in 1970, of whom 11571 children had complete cognitive test data at age 5 years. Exposures: The primary exposure was general cognitive function as ascertained at age 5 years using four widely used tests: the Human Figure Drawing Test, a Copying Designs Test, the English Picture Vocabulary Test, and the Profile Test. Main Outcomes and Measures: The primary outcome was mortality by age 51 years. The secondary outcome was mortality at different points across the life course. Results: In an analytical sample of 11571 children (5610 females), 315 deaths occurred by age 51. After adjusting for birth weight, family socioeconomic status, and childhood psychological distress, children in the highest quartile of cognitive function had lower odds of death by age 51 than those in the lowest (odds ratio [95% confidence interval]: 0.68 [0.49; 0.95]). Odds of death were similarly lower in the three upper quartiles than in the lowest (p-value [trend] 0.018). This inverse association between cognitive function and mortality was evident by age 26 years and remained across the life course. The strength of the association for cognitive function with mortality was similar to that apparent for other early-life characteristics, including greater birth weight (per one standard deviation higher 0.86 [0.77; 0.97]), high family socioeconomic status (versus low: 0.84 [0.46; 1.43]), and low childhood distress (versus high: 0.72 [0.55; 0.95]). Conclusions and Relevance: In a unique study, higher cognitive function at age 5 was associated with lower mortality across the life course through to the sixth decade. These observations appear to be independent of formal education.",
+   "source": "medrxiv"
+  },
   {
    "uid": "medrxiv:10.64898/2026.12.14.26370434",
    "title": "Causal relationships between weather variables can hinder model-based inference of their effects on disease transmission.",
@@ -17,12 +65,12 @@
    "primary_category": "epidemiology",
    "date": "2026-12-17",
    "summary": {
-    "one_liner": "Using simulated respiratory-virus case data, the paper shows that causal links among temperature, dew point and relative humidity can bias transmission-model estimates of weather effects and make the true weather driver unidentifiable.",
-    "plain": "Researchers want to know how weather, such as temperature and humidity, changes how fast infectious diseases spread. They generated fake case counts for respiratory viruses in several climates, then refitted disease models while swapping which weather measures they included. They found that weather variables are tied together physically, so different combinations can explain the same data equally well, which can mislead estimates of what actually drives transmission.",
-    "why": "Estimates of weather effects feed into forecasts of how climate change may affect disease burden, so biased estimates matter for planning. The text is limited to a simulation study, so its findings have not been tested on real surveillance data here.",
+    "ai": true,
     "background": "- Transmission model: a mathematical model of how infections spread through a population over time.\n- Backfitting: fitting a model to data generated by a known simulation, to check whether it recovers the known truth.\n- Causal relationship: one variable physically influences another (for example, temperature affects dew point), which complicates attributing an effect to one variable.\n- Identifiability: whether the data can distinguish between different explanations; observational equivalence means two explanations predict the same data.\n- Dew point and relative humidity: related measures of moisture in air that depend on temperature.\n- Respiratory viruses: pathogens such as influenza that spread through breathing and are often linked to seasonal weather.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "Using simulated respiratory-virus case data, the paper shows that causal links among temperature, dew point and relative humidity can bias transmission-model estimates of weather effects and make the true weather driver unidentifiable.",
+    "plain": "Researchers want to know how weather, such as temperature and humidity, changes how fast infectious diseases spread. They generated fake case counts for respiratory viruses in several climates, then refitted disease models while swapping which weather measures they included. They found that weather variables are tied together physically, so different combinations can explain the same data equally well, which can mislead estimates of what actually drives transmission.",
+    "why": "Estimates of weather effects feed into forecasts of how climate change may affect disease burden, so biased estimates matter for planning. The text is limited to a simulation study, so its findings have not been tested on real surveillance data here."
    },
    "abstract": "Quantifying the effects of weather on disease transmission is a key step in predicting and intervening on the impact of climate change on the burden of infectious diseases. While transmission models are a promising tool for this purpose, since they account for the non-linear dynamics inherent to infectious diseases, the causal relationships between weather variables are usually not considered. We hypothesize that this oversight limits our ability to obtain accurate estimates for the effect of weather on disease transmission. To investigate this, we simulate case-count data for respiratory viruses across diverse climates. Subsequently, we backfit transmission models to these synthetic data while varying the set of weather variables, and thereby the implicit assumptions, included in the estimation model. We show that the causal relationships among weather variables can introduce systematic biases in the estimated effects of weather and compromise the identifiability of the true causal drivers. Specifically, we highlight an issue of observational equivalence arising from the close connections between temperature, dew point temperature, and relative humidity. We posit that knowledge of these relationships is necessary to better specify and interpret transmission models and thereby illustrate the potential of integrating explicit causal frameworks when modeling weather-infectious disease relationships.",
    "source": "medrxiv"
@@ -58,12 +106,12 @@
    "primary_category": "epidemiology",
    "date": "2026-12-17",
    "summary": {
-    "one_liner": "This paper describes the cardiovascular magnetic resonance (heart MRI) imaging component of UK Biobank, reporting the harmonized protocol, cohort demographics, disease prevalence and incidence, automated image measurements, and expert image-quality checks for 100,000 participants.",
-    "plain": "UK Biobank is a large long-term health study in Britain that has now scanned the hearts of 100,000 volunteers with MRI, a scanner that builds pictures from magnetic signals. This paper explains how the scans were done in a standard way across four imaging centres, who the participants are, and how good the images are. It also reports how many people had heart attacks, heart failure or atrial fibrillation (an irregular heartbeat), and summarizes basic heart measurements.",
-    "why": "Researchers worldwide can request this data, so a standardized heart-imaging dataset of this size may support studies linking heart structure and function to disease over time. The text itself is a descriptive resource paper, so its main value is as a reference for what the data contain and how reliable they are, not as a new finding about treatment or causes.",
+    "ai": true,
     "background": "- UK Biobank: a prospective cohort of about 500,000 UK adults followed over many years, with health records and imaging.\n- Cardiovascular magnetic resonance (CMR): MRI focused on the heart, used to measure heart size, wall thickness and pumping.\n- Left ventricular (LV) mass and ejection fraction (LVEF): measures of the heart's main pumping chamber; LVEF is the share of blood pumped out with each beat, and 50% or below is often treated as reduced.\n- Image-derived phenotypes (IDPs): numerical measurements pulled automatically from images.\n- Prevalence vs incidence: prevalence is the share of people who already have a condition at baseline; incidence is the share who newly develop it during follow-up (here censored at 31 March 2023, meaning follow-up was stopped on that date).\n- Image quality: the share of scans judged clinically usable by expert readers.",
     "difficulty": "intermediate",
-    "ai": true
+    "one_liner": "This paper describes the cardiovascular magnetic resonance (heart MRI) imaging component of UK Biobank, reporting the harmonized protocol, cohort demographics, disease prevalence and incidence, automated image measurements, and expert image-quality checks for 100,000 participants.",
+    "plain": "UK Biobank is a large long-term health study in Britain that has now scanned the hearts of 100,000 volunteers with MRI, a scanner that builds pictures from magnetic signals. This paper explains how the scans were done in a standard way across four imaging centres, who the participants are, and how good the images are. It also reports how many people had heart attacks, heart failure or atrial fibrillation (an irregular heartbeat), and summarizes basic heart measurements.",
+    "why": "Researchers worldwide can request this data, so a standardized heart-imaging dataset of this size may support studies linking heart structure and function to disease over time. The text itself is a descriptive resource paper, so its main value is as a reference for what the data contain and how reliable they are, not as a new finding about treatment or causes."
    },
    "abstract": "Background: In July 2025, after 11 years, UK Biobank completed multimodality imaging in 100,000 participants from a prospective cohort of 500,000 adults; repeat imaging of about 60,000 is ongoing. We update the cardiovascular magnetic resonance (CMR) methods and describe the cohort to support international use. Methods: Participants attended an imaging visit including a 20-minute 1.5T CMR protocol harmonized across four dedicated imaging centers. We report demographics, cardiovascular disease prevalence/incidence, and expert-reader quality assurance. Image-derived phenotypes (IDPs) were generated using an automatic segmentation pipeline. Results: From April 2014 to July 2025, CMR was attempted in 100,000 participants; the 'core' (cardiac volumes) protocol was completed in 94,035 participants. Baseline age was 55.0 {+/-} 7.5 years, and 52.2% were female. Ethnicity was White in 96.2%, Asian or Asian British in 1.2%, Black or Black British in 0.8%, mixed in 0.5%, Chinese in 0.3%, and other in 0.6%. Prevalence/incidence (censor date 31/3/2023) were 2.8%/0.8% for myocardial infarction, 0.8%/0.6% for heart failure, and 3.8%/1.4% for atrial fibrillation. Among 93,961 participants with [&ge;]1 IDP generated, mean LV mass was 85.2{+/-}22.0 g and mean LVEF was 59.7{+/-}6.3, 6.1% had LVEF [&le;]50%. The diagnostic image quality ranged from 91.8% for tagging to 99.7% for short-axis cines. Conclusions: UK Biobank demonstrates feasible, standardized, population-scale CMR with consistently high image quality. The resulting dataset is a uniquely rich, globally easily accessible resource for imaging-based cardiovascular population science.",
    "source": "medrxiv"
@@ -1559,66 +1607,6 @@
     "why": "Drug-resistant tuberculosis is harder and longer to treat, so rising case counts among high-risk groups matter for both patients and public health planning. The paper's authors link the rise to treatment abandonment, coinfection, social vulnerability and occupational exposure, but the text does not show how strongly each factor contributed."
    },
    "abstract": "Multidrug-Resistant Tuberculosis (MDR-TB) represents a global public health threat, with a rising prevalence, particularly among vulnerable populations. This cross-sectional study analyzed MDR-TB notifications in Brazil from 2001 to 2021, using data from DATASUS, and stratified by periods and risk groups (HIV-positive individuals, smokers, drug users, healthcare workers, incarcerated individuals, and people experiencing homelessness). Descriptive analyses and parametric statistical tests (ANOVA and Tukey, p<0.05) were applied. A significant increase in cases was observed across all groups, especially between 2017 and 2021, with growth ranging from 294% to 574% depending on the population. Factors such as treatment abandonment, coinfection, social vulnerability, and occupational exposure were key determinants for MDR-TB dissemination. The findings indicate that current public health policies are insufficient, highlighting the urgent need for targeted prevention strategies, therapeutic follow-up, and control measures for high-risk populations.",
-   "source": "medrxiv"
-  },
-  {
-   "uid": "medrxiv:10.64898/2026.11.12.26367979",
-   "title": "Aging, Structural, and Neighborhood-Environmental Correlates of Cardiovascular-Kidney-Metabolic Risk Factor Burden Across U.S. Census Tracts",
-   "url": "https://www.medrxiv.org/content/10.64898/2026.11.12.26367979v1",
-   "authors": [
-    "Batobara, A.",
-    "Alfaraidhy, M.",
-    "Tanriover, B.",
-    "Liu, Y.",
-    "Damluji, A. A.",
-    "Vest, A. R.",
-    "Lim, C."
-   ],
-   "label": "medRxiv doi:10.64898/2026.11.12.26367979 v1",
-   "primary_category": "epidemiology",
-   "date": "2026-11-17",
-   "summary": {
-    "ai": true,
-    "background": "- Census tract: a small neighborhood-sized area, roughly 1,200 to 8,000 people, used for U.S. statistics.\n- CDC PLACES: a CDC project that estimates local health measures for tracts from survey data, rather than measuring people directly.\n- Crude prevalence: the raw share of adults with a condition, not adjusted for age structure.\n- Cardiovascular-kidney-metabolic (CKM) syndrome: a 2023 American Heart Association framework linking heart disease, kidney disease, and obesity/diabetes/metabolic problems.\n- NHANES: a national health examination survey used here as a benchmark for comparison.\n- Bayesian spatial model (BYM2): a statistical model that accounts for neighboring areas being similar, and borrows strength across them.\n- Moran's I: a measure of spatial clustering; values near 1 indicate strong clustering, with 0.657 reported here.\n- Credible interval: the Bayesian counterpart of a confidence interval.\n- LILA tract: a low-income, low-access area, where many residents live far from a supermarket.\n- Machine learning importance: a score showing how much a predictor contributes to a descriptive model.",
-    "difficulty": "research-level",
-    "one_liner": "A Bayesian spatial analysis of a composite cardiovascular-kidney-metabolic (CKM) burden index built from CDC PLACES tract-level crude prevalences across 69,530 contiguous U.S. census tracts, examining clustering, aging and neighborhood correlates, and sensitivity to behavioral measures.",
-    "plain": "This paper maps how a combined load of heart, kidney and metabolic conditions (obesity, diabetes, high blood pressure, high cholesterol and chronic kidney disease) is spread across small neighborhood areas in the United States. The authors built a single burden score for each census tract from public survey estimates and checked it against a national health survey. They found the burden clusters geographically, is highest in the South, and rises with the share of older adults, with some differences in low-income, low-access areas.",
-    "why": "Area-level maps like this can help health agencies decide where to focus screening and prevention. The results are cross-sectional and rely on modeled survey estimates, so they point to where needs may be rather than predicting risk for any individual."
-   },
-   "abstract": "BackgroundThe American Heart Association defined Cardiovascular-Kidney-Metabolic (CKM) syndrome in 2023. Census-tract studies often examined one condition without spatial modeling. It is unclear where combined Stage 1-2 burden concentrates and how it relates to aging, environment, and socioeconomic conditions. MethodsWe built a CKM burden index for 70,336 tracts from five CDC PLACES crude prevalences (obesity, diabetes, hypertension, hypercholesterolemia, chronic kidney disease) and compared it with NHANES 2017-2020. In 69,530 contiguous-U.S. tracts, we fit Bayesian spatial (BYM2) models with demographic, socioeconomic, and environmental predictors and aging x environment interactions, plus descriptive machine learning. The primary model excluded behavioral measures sharing the outcomes BRFSS source; a second added them. Credible intervals (CrIs) are conditional on PLACES estimates. ResultsAgreement with NHANES was modest. Burden clustered spatially (Morans I = 0.657) and highest in the South. Behavioral measures had the largest machine-learning importance (52.6%), partly from shared sourcing. Each percentage-point increase in adults [&ge;]65 years was associated with 0.112 units higher burden (95% CrI 0.111-0.113) outside low-income, low-access (LILA) tracts. LILA tracts had 0.10-0.14 units higher burden from the 25th aging percentile but not consistently in the youngest decile. Aging and socioeconomic associations held across sensitivity analyses. The primary models residual Southern excess approached zero after adding behavioral measures, which may reflect shared measurement, real differences in these behaviors, or both. ConclusionsCKM burden is spatially clustered and highest in the South. LILA tracts had modestly higher burden above the youngest tracts. These cross-sectional estimates support area-level surveillance and needs assessment. Clinical PerspectiveO_ST_ABSWhat Is New?C_ST_ABSO_LIAcross 69,530 US census tracts, a combined cardiovascular-kidney-metabolic burden index built from CDC PLACES was clustered in space and highest across the South. C_LIO_LIEach 1-percentage-point higher share of adults aged [&ge;]65 years was associated with 0.112 units higher burden (crude prevalence, not age-standardized). C_LI What Are the Clinical Implications?O_LITract-level burden maps can help health systems and public health agencies direct cardiovascular-kidney-metabolic screening and prevention to high-burden areas, including the South, as area-level needs assessment rather than individual risk prediction. C_LI",
-   "source": "medrxiv"
-  },
-  {
-   "uid": "medrxiv:10.64898/2026.11.13.26368055",
-   "title": "Multi-omics models for hypertension prediction using blood pressure PRS and omics scores",
-   "url": "https://www.medrxiv.org/content/10.64898/2026.11.13.26368055v1",
-   "authors": [
-    "Wang, Z.",
-    "Hrytsenko, Y.",
-    "Almogy, S.",
-    "Spitzer, B. W.",
-    "Purushotham, Y.",
-    "Taylor, K.",
-    "Lin, H. J. J.",
-    "Tahir, U. A.",
-    "Raffield, L. M.",
-    "Rich, S.",
-    "Rotter, J.",
-    "Chen, Z. Z.",
-    "Sofer, T."
-   ],
-   "label": "medRxiv doi:10.64898/2026.11.13.26368055 v1",
-   "primary_category": "epidemiology",
-   "date": "2026-11-17",
-   "summary": {
-    "ai": true,
-    "background": "- Hypertension: persistently high blood pressure; systolic (SBP) is the pressure during heartbeats, diastolic (DBP) between beats.\n- Proteomic / metabolomic scores: summaries of measured blood proteins or metabolites that estimate a person's risk.\n- Polygenic risk score (PRS): a summary of many small inherited genetic variants linked to a trait.\n- Elastic Net: a regularized regression method that selects a limited set of predictors.\n- XGBoost: a machine-learning method that combines many decision trees.\n- AUC: area under the ROC curve; 0.5 is chance and 1.0 is perfect discrimination.\n- Transfer learning: adapting a model trained on one population to another.\n- Mendelian randomization: using genetic variants as natural experiments to probe whether a biomarker plausibly causes a trait.\n- Calibration: how well predicted risks match observed risks.",
-    "difficulty": "research-level",
-    "one_liner": "Elastic Net proteomic, metabolomic, and polygenic scores for blood pressure and hypertension were combined in XGBoost models, trained in MESA, externally validated and transfer-learned in the Jackson Heart Study, with Mendelian randomization used to prioritize proteins.",
-    "plain": "This study asks whether blood proteins, small-molecule metabolites, and inherited genetic risk scores can help predict who will develop high blood pressure before it is clearly detectable. The researchers built these scores in one large cohort (MESA), tested them in a second cohort (Jackson Heart Study), and found that protein-based scores performed best and transferred most reliably between the two groups. Measured blood pressure remained the strongest predictor overall.</plain>\n<parameter name=\"why\">Hypertension is a major modifiable driver of heart disease, so better early risk tools matter, and the protein-based signal may point to biological pathways worth studying. The text reports only modest discrimination without measured blood pressure (AUC about 0.62 to 0.69), so any clinical use is unproven.",
-    "why": ""
-   },
-   "abstract": "BackgroundHypertension is a major modifiable risk factor for cardiovascular disease, yet the relative contributions of proteomic (ProtS), metabolomic (MetS), and polygenic risk scores (PRS) to incident hypertension risk remain incompletely characterized. MethodsWe developed ProtS and MetS for systolic (SBP) and diastolic blood pressure (DBP), and hypertension using Elastic Net regression in the Multi-Ethnic Study of Atherosclerosis (MESA). We incorporated these scores with previously developed BP PRSs into 5 incremental XGBoost models, with external validation in the Jackson Heart Study (JHS). We further applied transfer learning to adapt the MESA-derived models to JHS. Elastic Net selected proteins were prioritized using Mendelian randomization, colocalization, and functional analyses. ResultsIn MESA, model discrimination improved with the addition of omics scores, with the combined model achieving an area under the curve (AUC) of 0.72 compared with 0.63 for the clinical baseline model. In JHS, ProtS showed the highest AUC of 0.68 and the smallest cross-cohort performance decline, compared to MetS and PRS. Incorporating measured SBP and DBP substantially improved discrimination, with the PRS+BP model achieving an AUC of 0.80 in MESA and the baseline+BP model achieving an AUC of 0.74 in JHS. Among JHS participants with normal baseline BP, ProtS provided the strongest discrimination among models without measured BP (AUC = 0.62), while PRS+BP model achieved an AUC of 0.69. Leaf-weight refreshing consistently improved calibration in JHS while preserving discrimination. Mendelian randomization identified 77 proteins associated with BP traits or hypertension, involved in vascular, inflammatory, renal, and natriuretic pathways. ConclusionsProtS demonstrated superior predictive performance and cross-cohort transferability among the omics modalities evaluated, while measured BP remained the strongest predictors of incident hypertension. Proteomic and genetic information may provide complementary biological signals for identifying individuals at elevated hypertension risk, particularly before clinically elevated BP is detectable.",
    "source": "medrxiv"
   }
  ]

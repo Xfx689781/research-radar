@@ -1,7 +1,63 @@
 {
  "slug": "ecology-evolution",
- "updated": "2026-12-17",
+ "updated": "2026-12-18",
  "papers": [
+  {
+   "uid": "biorxiv:10.64898/2026.12.16.772532",
+   "title": "Even better? How community structure matters for ecosystem functioning",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.16.772532v1",
+   "authors": [
+    "Wan, J.",
+    "van Ruijven, J.",
+    "Hordijk, I."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.12.16.772532 v1",
+   "primary_category": "ecology",
+   "date": "2026-12-18",
+   "summary": {
+    "one_liner": "This perspective argues that species evenness (how equally abundance is spread across species) deserves a larger role in biodiversity-ecosystem functioning research, and proposes a three-part conceptual framework linking evenness to species interactions.",
+    "plain": "Ecologists have long asked whether having more kinds of species in a community boosts how much it grows or cycles nutrients. This paper focuses instead on evenness, meaning whether the species share the community roughly equally or whether a few dominate. The authors review published studies, report that the link between evenness and ecosystem functioning varies by study type and by organism, and offer a framework to explain why.",
+    "why": "Richness has dominated this field for decades, so a systematic argument that evenness matters could change how experiments are designed and interpreted. The framework is conceptual and is only illustrated with simulations and experimental data, so its general validity is not established by the text alone.",
+    "background": "- Biodiversity-ecosystem functioning research asks how the variety of living things affects processes like biomass production and nutrient cycling.\n- Richness is the number of species; evenness is how equally abundance is shared among them.\n- \"Functioning\" means the measurable ecosystem process being studied, such as productivity.\n- Competition: species that use resources more effectively can dominate and shift totals.\n- Coexistence theory (modern coexistence theory) separates niche differences (species limit themselves more than others) from fitness differences (some species are simply better competitors).\n- Mass-ratio and complementarity hypotheses are two older explanations for why diversity affects function: one credits dominant, productive species; the other credits differences among species in how they use resources.\n- Phytoplankton are microscopic algae; bacteria and animals are the other organisms the review compares.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "We argue that evenness, long neglected in favor of richness, can play an expanded role in biodiversity-ecosystem functioning research. Despite high variability in published results, evenness-functioning relationships differ systematically by study type: the strongest evidence for positive relationships comes from studies directly manipulating evenness. When evenness varies naturally or as a consequence of other manipulations, outcomes differ by organism: mixed evenness-functioning relationships in plants, negative ones in phytoplankton and animals, and positive ones in bacteria. We synthesize a conceptual framework explaining how these relationships arise from species interactions. First, greater variation in species abundance (i.e., unevenness) may reflect trait variation with no effect on competitive ability, thus having no effect on total functioning (our neutral variation hypothesis). Second, unevenness reflects whether competition allows productive species to dominate, increasing functioning (i.e., the fitness-function relationship, generalizing the literature's mass-ratio hypothesis). Finally, unevenness indicates the degree to which unbalanced competitive impacts drive some species to rarity (i.e., the balance between modern coexistence theory's niche and fitness differences), decreasing ecosystem functioning (i.e., differential competitive impacts, analogous to the complementarity hypothesis). As we illustrate using simulations and experimental data, untangling these components provides mechanistic insight into varying evenness-functioning relationships.",
+   "source": "biorxiv"
+  },
+  {
+   "uid": "biorxiv:10.64898/2026.12.16.774530",
+   "title": "Composition over richness: contrasting top-down and bottom-up effects on lake eukaryotic communities",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.16.774530v1",
+   "authors": [
+    "Guenat, J. M.",
+    "Lacroix, G.",
+    "Baur, M.",
+    "Stoffel, C.",
+    "Remollino, N.",
+    "Paolillo, S.",
+    "Agostini, S.",
+    "Decenciere, B.",
+    "Millot, A.",
+    "Puppo, C.",
+    "Fiorini, S.",
+    "Losapio, G.",
+    "Fumagalli, L."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.12.16.774530 v1",
+   "primary_category": "ecology",
+   "date": "2026-12-18",
+   "summary": {
+    "one_liner": "A factorial lake experiment crossing perch introduction with nutrient addition, using monthly eDNA surveys over 12 months, finds that top-predator absence mainly shifts eukaryotic genus composition while nutrients and their interaction have little effect.",
+    "plain": "Scientists asked how fish at the top of the food chain and the amount of nutrients in water together shape the many tiny and small organisms living in lakes. They set up lakes with and without perch, some fertilized and some not, and tracked the DNA these organisms leave in the water each month for a year. Removing the top predator changed which kinds of organisms were present, while added nutrients did little on their own or together with the predator.",
+    "why": "It suggests that losing a top predator may reshape lake life across many feeding levels, not just the fish, which matters for managing lakes under multiple pressures. The text does not establish how far these patterns generalize beyond these experimental lakes.",
+    "background": "- Top-down effects: predators limit the animals and microbes below them.\n- Bottom-up effects: nutrients and resources at the base of the food web drive growth upward.\n- Eukaryotes: organisms with complex cells, including algae, protists (single-celled eukaryotes such as ciliates and flagellates), and small animals.\n- eDNA (environmental DNA): genetic material shed into water, sampled and sequenced to identify which organisms are present without catching them.\n- Factorial experiment: every combination of treatments is tested, so each factor's effect and their interaction can be separated.\n- Genus composition: which groups of organisms are present, as opposed to a simple count of how many kinds there are (richness).",
+    "difficulty": "intermediate",
+    "ai": true
+   },
+   "abstract": "Top-down and bottom-up mechanisms shape biodiversity, yet their joint effects remain elusive due to limited multitrophic assessments in ecologically realistic experiments. We implemented a fully factorial experiment crossing top-predator introduction (perch Perca fluviatilis) with nutrient addition in lake ecosystems and monitored eukaryotic community richness and composition monthly using eDNA over 12 months. Top-predator absence tended to alter genus composition, whereas nutrient addition and their statistical interaction had little effect. Richness was more strongly associated with seasonal variation than with treatments. The genera most associated with each treatment combination spanned all trophic groups, from primary producers to secondary consumers and decomposers, such as the primary consumer Collodictyon with lakes with top-predators and without nutrient addition, the green alga Wislouchiella with lakes with top-predators and nutrient addition, the predatory flagellate Katablepharis with lakes without top-predators or nutrient addition, and the predatory ciliate Arcuospathidium with lakes without top-predators and with nutrient addition. Our results show that top-predator loss might restructure lake eukaryotic communities, mostly driven by shifts in protists and small metazoan diversity. Monitoring top-down and bottom-up effects across eukaryotic communities over time is needed for understanding how several facets of biodiversity respond to multiple stressors at once.",
+   "source": "biorxiv"
+  },
   {
    "uid": "biorxiv:10.64898/2026.12.16.774503",
    "title": "Unveiling the impact of sociality on the evolution of longevity",
@@ -15,12 +71,12 @@
    "primary_category": "evolutionary biology",
    "date": "2026-12-17",
    "summary": {
-    "one_liner": "A simulation study showing that in social groups with helper altruists, high extrinsic (age-independent) mortality among altruists can favour longer lifespans in reproductives through indirect fitness effects between relatives.",
-    "plain": "Animals that live in cooperative groups, such as naked mole rats and some insects, often live much longer than their solitary relatives, but the reason is not well understood. The authors built computer simulations of social groups in which helpers (\"altruists\") differ in whether they can ever have offspring of their own. They found that when helpers can reproduce, a higher chance of helpers dying from outside causes actually favours longer life for the breeders.",
-    "why": "It offers a candidate explanation for why sociality is linked to long lives, and the authors say their model matches life-history data from social species. Because the text presents only a model and its match to published patterns, the strength of that support is not clear from this summary alone.",
+    "ai": true,
     "background": "- Extrinsic mortality: deaths from causes outside the body's own aging, such as predation or accidents.\n- Lifespan evolution: how natural selection shapes how long organisms live, based on how well genes pass on to later generations.\n- Altruism here means helping others at a cost to oneself, such as workers that help raise another individual's young.\n- Totipotent, pluripotent and sterile helpers: helpers that can fully reproduce, partly reproduce, or never reproduce.\n- Indirect fitness: genetic success gained by helping relatives reproduce, not only by having one's own offspring.\n- Naked mole rats: long-lived, highly social burrowing rodents, often used as a model of extended lifespan.\n- Diploid social insects: social insects with two sets of chromosomes, such as many bees, wasps and ants.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "A simulation study showing that in social groups with helper altruists, high extrinsic (age-independent) mortality among altruists can favour longer lifespans in reproductives through indirect fitness effects between relatives.",
+    "plain": "Animals that live in cooperative groups, such as naked mole rats and some insects, often live much longer than their solitary relatives, but the reason is not well understood. The authors built computer simulations of social groups in which helpers (\"altruists\") differ in whether they can ever have offspring of their own. They found that when helpers can reproduce, a higher chance of helpers dying from outside causes actually favours longer life for the breeders.",
+    "why": "It offers a candidate explanation for why sociality is linked to long lives, and the authors say their model matches life-history data from social species. Because the text presents only a model and its match to published patterns, the strength of that support is not clear from this summary alone."
    },
    "abstract": "Sociality seems to extend lifespan. Why it does, is not well understood. We studied how the degree of sociality, in interaction with age-independent extrinsic mortality, affects lifespan evolution. We simulated three social scenarios emulating natural systems with differing degrees of helper altruisms. The altruists varied in their reproductive potential, being totipotent, pluripotent or sterile, reflecting full, partial or no chances of altruists to become reproductives. Both reproductive potential and extrinsic mortality of altruists impacted the evolution of extended lifespan in reproductives. When altruists were sterile, reproductives lived over 10 times longer than altruists, and extrinsic mortality had little impact. In contrast, when altruists were non-sterile (pluri- or totipotent) and can reproduce within the natal nest, high extrinsic mortality among altruists fostered the evolution of long lifespans of reproductives. This seemingly contradictory result that high extrinsic mortality favours long lifespan is caused by indirect fitness effects between related altruists and reproductives. Our model results align well with life history data from social species, including the long lifespan of naked mole rats and variation of longevity in diploid social insects, showing that indirect fitness effects together with extrinsic mortality must be considered to understand the evolution of longevity in social organisms.",
    "source": "biorxiv"
@@ -40,12 +96,12 @@
    "primary_category": "ecology",
    "date": "2026-12-17",
    "summary": {
-    "one_liner": "An eDNA metabarcoding survey of COI haplotypes in Arcellinida (testate amoebae) across 126 freshwater localities in the Guadiana and Segura catchments of southern Spain, using haplotype-network clustering and community analyses to separate dispersal limitation from environmental filtering.",
-    "plain": "This study looks at tiny single-celled organisms with shells, called Arcellinida, living in streams and ponds in southern Spain. The researchers collected 351 sediment samples from 126 sites and read their DNA to see which types live where. They found that the communities differ mainly because different species replace one another between sites, that genetic groups often spanned both river basins, and that environmental conditions such as forest cover and livestock had modest but significant effects.",
-    "why": "It tests whether river boundaries or local conditions better explain where microbes live, a question central to biogeography. The text does not show how broadly the findings generalise beyond these two Mediterranean catchments.",
+    "ai": true,
     "background": "- Arcellinida: a group of shelled, single-celled protists (amoeba-like organisms) found in freshwater sediments and soils.\n- Metabarcoding: sequencing a standard DNA region from an environmental sample to identify many organisms at once.\n- eDNA: DNA shed by organisms into their surroundings, such as water or sediment, rather than DNA from whole animals collected directly.\n- COI (mitochondrial cytochrome c oxidase I): a standard gene region used to tell species and genetic lineages apart.\n- Haplotype: a distinct DNA sequence variant; haplotype networks show how closely related these variants are.\n- Dispersal limitation: organisms failing to reach suitable places because of barriers, so their distribution reflects history as well as habitat.\n- Environmental filtering: local conditions (climate, land use, etc.) favouring some species over others.\n- Beta diversity (βSIM): a measure of how much species composition differs between sites; here, differences driven by species replacement rather than by losing species from a nested subset.\n- Catchment: the land area draining into a river system.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "An eDNA metabarcoding survey of COI haplotypes in Arcellinida (testate amoebae) across 126 freshwater localities in the Guadiana and Segura catchments of southern Spain, using haplotype-network clustering and community analyses to separate dispersal limitation from environmental filtering.",
+    "plain": "This study looks at tiny single-celled organisms with shells, called Arcellinida, living in streams and ponds in southern Spain. The researchers collected 351 sediment samples from 126 sites and read their DNA to see which types live where. They found that the communities differ mainly because different species replace one another between sites, that genetic groups often spanned both river basins, and that environmental conditions such as forest cover and livestock had modest but significant effects.",
+    "why": "It tests whether river boundaries or local conditions better explain where microbes live, a question central to biogeography. The text does not show how broadly the findings generalise beyond these two Mediterranean catchments."
    },
    "abstract": "Understanding the relative importance of dispersal limitation and environmental filtering in shaping microbial biodiversity remains a central question in biogeography. Here, we investigated diversity, community composition and spatial connectivity networks of Arcellinida across 351 sediment samples from 126 freshwater localities distributed throughout the Guadiana and Segura catchments (southern Spain). Diversity was characterized using an eDNA metabarcoding approach targeting the mitochondrial COI marker, and network-based analyses were used to translates haplotype relationships into locality-level measures of genetic connectivity. Community differentiation was overwhelmingly driven by species turnover rather than nestedness ({beta}SIM > 0.98), indicating that differences among localities arose primarily through species replacement. Although community composition differed significantly between catchments, catchment identity explained only a small proportion of variation. In contrast, haplotype network-based clustering revealed significant spatial genetic structure, with several clusters exhibiting spatial autocorrelation while extending across both catchments. Environmental variables, particularly growing season length, forest cover and livestock pressure, were significantly associated with community composition, although their effects were generally modest. Overall, our results indicate that Arcellinida biogeography is shaped by the joint action of environmental filtering, but also by dispersal limitation and historical contingency. Integrating network-based clustering and community analyses provides new insights into the processes underlying microbial biodiversity patterns in Mediterranean freshwater ecosystems.",
    "source": "biorxiv"
@@ -1487,56 +1543,6 @@
     "why": "It matters because plant family trees built from different genomes often disagree, and hybridization is one common explanation; this paper tests that explanation with much more data than the original study. The authors suggest the plastid mismatch may reflect old, early hybridization whose nuclear traces were later diluted, but the text does not establish this beyond their analyses."
    },
    "abstract": "One of the earliest described cases of putative homoploid hybrid speciation was 35 years ago for the Australian cotton species, Gossypium bickii. This inference was based on discordance between chloroplast- and nuclear-based phylogenetic reconstructions, a type of incongruence that has become a relatively common observation in plants. Here we reevaluate evidence bearing on the evolutionary history of G. bickii in the context of an expanded sampling of all but one of the 17 described Australian cotton species, using whole-genome resequencing data based on 18,784 single-copy nuclear genes and entire plastome sequences. Genome-wide phylogenomic analyses resolved three well-defined sections (Sturtia, Hibiscoidea and Grandicalyx) and recapitulate the previously reported discordance between nuclear and plastid phylogenies. Although plastome inferences mirror phylogenetic discordance inferred earlier for G. bickii and G. cunninghamii, genome-wide nuclear data did not reveal compelling signals of interspecific introgression, perhaps because of population genetic nuclear swamping by a quantitatively larger paternal population and by subsequent genomic divergence. All analyses, including genome-wide phylogenetics and dating estimation, support a narrative in which there was early and rapid diversification of the three Australian sections, accompanied by early intersectional reticulation of plastomes without residual evidence in the nuclear genome.",
-   "source": "biorxiv"
-  },
-  {
-   "uid": "biorxiv:10.64898/2026.11.12.766169",
-   "title": "Global indicators of climate-driven shifts in vertebrate assemblages",
-   "url": "https://www.biorxiv.org/content/10.64898/2026.11.12.766169v1",
-   "authors": [
-    "Foden, W. B.",
-    "Nagy-Watson, M. J.",
-    "Katariya, V.",
-    "Kerr, J. T.",
-    "Lee, A. T. K.",
-    "Beissinger, S. R."
-   ],
-   "label": "bioRxiv doi:10.64898/2026.11.12.766169 v1",
-   "primary_category": "ecology",
-   "date": "2026-11-17",
-   "summary": {
-    "ai": true,
-    "background": "- Species occurrence records: dated observations of where a species was seen or recorded; large databases pool tens of millions of these.\n- Thermal and aridity niche limits: the highest temperature and the driest (lowest aridity index) conditions a species is found in, used as a proxy for its climate tolerance.\n- Community climate index: a single score for a local group of species, reflecting the average climate preference of the species present.\n- Assemblage change: shifts in which species live in a place over time, including species disappearing (local losses) and new species arriving (colonisations).\n- \"Keeping pace\": whether communities shift as fast as the climate does; lagging means they are changing more slowly than the climate.",
-    "difficulty": "research-level",
-    "one_liner": "The paper builds global indices from species' upper temperature and minimum aridity limits to track how terrestrial vertebrate communities shift under climate change, using 33.6 million occurrence records for 26,163 species over the past fifty years.",
-    "plain": "Animals and plants are moving as the climate warms, but it is hard to see the overall pattern across the whole planet. The authors built a set of scores that summarise, for each place and time, whether the mix of land vertebrates there (mammals, birds, reptiles, amphibians) is shifting toward species suited to hotter, drier conditions. They applied these scores to tens of millions of species sightings from the past half-century.",
-    "why": "Tracking whether wildlife communities keep pace with climate change matters for conservation planning and for judging how fast ecosystems are being reshaped. The text reports that some regions and countries are lagging, but it does not show how far these indicators can be trusted as a complete measure, so the findings should be read as a large-scale summary rather than settled fact."
-   },
-   "abstract": "We develop global indicators for tracking how species assemblages respond to climate change by estimating community climate indices based on species maximum temperature and minimum aridity niche limits. We applied them to global databases using 33.6 million occurrence records from the past half-century to track assemblage changes for 26,163 species of terrestrial vertebrates. Changes in community climate indices tracked climate changes, weakening at higher elevations and strengthening at higher latitudes. Species that disappeared from sampled locations were intolerant of hot and dry conditions, while colonising species were characteristic of warmer and drier locales. Trends differed markedly within subcontinental regions, ecoregions and countries. Many vertebrate assemblages are responding to climate change yet lags in some regions and countries raise concerns that they are not keeping pace.",
-   "source": "biorxiv"
-  },
-  {
-   "uid": "biorxiv:10.64898/2026.11.06.764677",
-   "title": "Beyond tortoises and hares: Niche lability and a continuum of diversification dynamics underlie the megadiversity of a legume genus",
-   "url": "https://www.biorxiv.org/content/10.64898/2026.11.06.764677v1",
-   "authors": [
-    "Barduzzi, R. F.",
-    "Barros-Souza, Y.",
-    "Moen, D. S.",
-    "Borges, L. M."
-   ],
-   "label": "bioRxiv doi:10.64898/2026.11.06.764677 v1",
-   "primary_category": "evolutionary biology",
-   "date": "2026-11-17",
-   "summary": {
-    "ai": true,
-    "background": "- Macroevolution: evolution across long timescales, such as how fast lineages split into new species.\n- Adaptive radiation: a burst of rapid species formation, often after a group moves into new habitats or ways of living.\n- Diversification rate: how quickly new species arise relative to extinctions within a group.\n- Abiotic niche: the non-living conditions a species tolerates, such as altitude, soil chemistry, and climate.\n- Niche lability: how readily a lineage's habitat preferences change over evolutionary time.\n- Disparity: the range of physical form (morphology) within a group, as distinct from the number of species.\n- Mimosa: a large genus of legume plants, mostly in the Americas.",
-    "difficulty": "research-level",
-    "one_liner": "Using the megadiverse legume genus Mimosa, the authors show that clades span a continuum of diversification dynamics from radiation-like bursts to slow change, and that shifts in altitude and soil preferences are linked to diversification while several niche shifts are linked to morphological evolution.",
-    "plain": "This study asks how different speeds of evolutionary change add up to the huge variety of life, using the plant genus Mimosa, which has a very large number of species. The authors combined data on species counts, plant form, and where species grow (altitude, soil type, and climate) to see which groups diversified quickly and what might be behind it. They found that groups behaving like rapid radiations account for most of the species and range of forms, but not for the breadth of habitats they occupy, and that changes in altitude and soil preference go along with faster diversification.",
-    "why": ""
-   },
-   "abstract": "[bullet] Variation in macroevolutionary dynamics, from rapid radiations to slower evolutionary change, can shape multiple facets of biodiversity. However, whether the contributions of contrasting macroevolutionary dynamics to biodiversity differ across timescales, and whether shifts in abiotic niches drive recent radiations, remain open questions in evolutionary biology. [bullet] Using the megadiverse genus Mimosa, we investigate the contribution of contrasting macroevolutionary dynamics to biodiversity and what drives these dynamics at shallow timescales. We combined species-diversity, morphological, and abiotic niche data to estimate biodiversity metrics, infer macroevolutionary rates, and test the role of abiotic niche lability as a driver of radiation-like dynamics. [bullet] We found that Mimosa clades are distributed across a continuum of macroevolutionary dynamics, with those clades resembling radiations clearly contributing to most diversity and disparity, but not niche breadth. Moreover, rates of altitudinal and edaphic niche change were associated with diversification, whereas rates of change in these two niche dimensions, along with climatic niche change, were associated with morphological evolution. Finally, the contribution of radiations to biodiversity seemed to decrease toward the present. [bullet] Overall, our work highlights that both relatively rapid and slow lineage diversification underlie the multifaceted nature of biodiversity and reinforces the role of abiotic niche lability in plant diversification.",
    "source": "biorxiv"
   }
  ]

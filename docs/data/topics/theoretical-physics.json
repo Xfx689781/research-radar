@@ -1,7 +1,49 @@
 {
  "slug": "theoretical-physics",
- "updated": "2026-12-17",
+ "updated": "2026-12-18",
  "papers": [
+  {
+   "uid": "arxiv:2612.29315",
+   "title": "Structure constants in conformal field theories from entanglement bootstrap",
+   "url": "https://arxiv.org/abs/2612.29315",
+   "authors": [
+    "Joydeep Naskar"
+   ],
+   "label": "arXiv:2612.29315v1",
+   "primary_category": "hep-th",
+   "date": "2026-12-18",
+   "summary": {
+    "one_liner": "The paper estimates operator product expansion coefficients of a 3D conformal field theory from a single critical ground state by reconstructing the dilatation operator from entanglement-based modular Hamiltonians of spherical regions, and checks the results on fuzzy-sphere Ising, O(2) and O(3) models.",
+    "plain": "Physicists describe critical materials and some quantum systems with \"conformal field theories,\" which have numbers called structure constants that say how local building blocks combine. This paper shows how to estimate those numbers using only the quantum state of one system at its critical point, by looking at how entanglement is distributed across spherical regions. For three test models, the estimates match values computed from energy eigenstates of the same size to within about one percent.",
+    "why": "It offers a way to get conformal data from a single ground state without diagonalising a full Hamiltonian, which may matter for numerical studies of critical systems. The text reports agreement with reference computations at the percent level for three models, but does not claim wider applicability, so its reach beyond these cases is unclear.",
+    "background": "- Conformal field theory (CFT): a quantum field theory with scale invariance, describing systems at a critical point such as the Ising model of magnets.\n- Operator product expansion (OPE) coefficients: numbers that describe how two local operators fuse into others; they are the \"structure constants\" of the theory.\n- Ground state: the lowest-energy quantum state of a system.\n- Entanglement bootstrap: an approach that infers a theory's properties from how entanglement is structured among regions of space.\n- Modular Hamiltonian: an operator encoding the entanglement of a region with the rest of the system; for spherical caps it is tied to the local geometry.\n- Dilatation operator: the generator of scale transformations, whose eigenstates correspond to operators of definite scaling dimension.\n- Wilson–Fisher fixed points and the fuzzy sphere: a lattice-like numerical setup in which these critical theories are simulated.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "We show how to estimate operator product expansion (OPE) coefficients of a conformal field theory (CFT) from a single critical ground state. Using the entanglement bootstrap, we reconstruct the dilatation operator from the modular Hamiltonians of spherical caps and compute matrix elements of microscopic densities between its eigenstates. For the three-dimensional Ising, $O(2)$ and $O(3)$ Wilson--Fisher CFTs on the fuzzy sphere, the leading scalar and current estimates agree at the percent level with those obtained from Hamiltonian eigenstates at the same size.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.28868",
+   "title": "Introduction to renormalization group methods in quantum gravity",
+   "url": "https://arxiv.org/abs/2612.28868",
+   "authors": [
+    "Renata Ferrero"
+   ],
+   "label": "arXiv:2612.28868v1",
+   "primary_category": "hep-th",
+   "date": "2026-12-18",
+   "summary": {
+    "one_liner": "Lecture notes on the functional renormalization group applied to quantum gravity, focusing on the asymptotic safety scenario, its non-Gaussian fixed point, the Einstein-Hilbert truncation, and the physical content of that fixed point.",
+    "plain": "These lecture notes are a tutorial on how physicists try to make gravity consistent at extremely small distances, where the usual equations break down. The main idea is that gravity might become well-behaved at those scales through a special \"fixed point\" in how its strength changes with scale, rather than by switching off interactions. The notes walk through the method step by step and discuss what the fixed point would mean physically.",
+    "why": "Quantum gravity is one of the central unsolved problems in physics, and asymptotic safety is one of the serious candidate frameworks for it. The text does not report new results, so its value is as a structured introduction to the approach and its links to other programs in quantum gravity.",
+    "background": "- Quantum field theory: fields and particles treated as quantum objects whose interactions depend on energy or distance scale.\n- Renormalization group: a way of tracking how a theory's couplings (interaction strengths) change as you look at shorter or longer distances.\n- Fixed point: a scale at which couplings stop changing; a \"non-Gaussian\" one is a nontrivial version, not the trivial free theory.\n- Ultraviolet (UV) completion: a theory that remains well-defined at arbitrarily short distances.\n- Effective action and functional flow equation: a tool for tracking how an effective description of a theory changes as scale changes.\n- General relativity and the Einstein-Hilbert action: Einstein's theory of gravity written as a mathematical functional of the spacetime metric.\n- Truncation: approximating an infinite set of possible terms by keeping only a finite number.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "These lecture notes introduce renormalization group methods in quantum gravity, with emphasis on asymptotic safety. Since the free theory cannot serve as the ultraviolet completion of a quantum field theory of the metric, Wilson's framework suggests an alternative: a non-Gaussian fixed point with finitely many relevant directions. We introduce the functional renormalization group, from the exact flow equation to its application to gravity in the Einstein-Hilbert truncation. In these lectures, we focus on the physical content of the fixed point: essential couplings, relational observables and self-consistent running geometries. Throughout, we highlight the underlying ideas, current developments and the relation to other approaches to quantum gravity.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.25486",
    "title": "Unbounded superradiance in string-inspired black holes",
@@ -14,12 +56,12 @@
    "primary_category": "hep-th",
    "date": "2026-12-17",
    "summary": {
-    "one_liner": "Studies superradiant scattering of a charged, massive Klein-Gordon field off static, spherically symmetric black holes in Einstein-Gauss-Bonnet gravity with Born-Infeld electrodynamics, in the test-field approximation, across four and higher spacetime dimensions.",
-    "plain": "The paper asks when a black hole can give energy back to waves that scatter off it, a effect called superradiance. The authors look at a black hole model inspired by string theory, where the electric field follows Born-Infeld rules and extra gravity corrections are included. They find that how the wave absorption behaves at low frequency depends on whether space has four, five, or six-plus dimensions.",
-    "why": "The text reports that in four dimensions, the Born-Infeld correction opens a near-extremal range where unbounded superradiance can occur, which does not happen for ordinary charged (Reissner-Nordström) black holes. This is a theoretical result within a model; the text does not say whether such black holes exist or how it would be tested, so its connection to observation is uncertain.",
+    "ai": true,
     "background": "- Black hole: a region of spacetime whose gravity keeps light and matter from escaping.\n- Superradiance: a wave scattered off a rotating or charged black hole can come back stronger than it went in, taking energy from the hole.\n- Test-field approximation: the wave is treated as too weak to change the background black hole.\n- Klein-Gordon field: a standard equation describing a massive scalar (spin-zero) wave; \"charged\" means it carries electric charge.\n- Absorption cross section: a measure of how much of an incoming wave a black hole soaks up, as a function of wave frequency (momentum).\n- Gauss-Bonnet gravity: an extension of Einstein's gravity with extra curvature-squared terms, natural in string-inspired theories.\n- Born-Infeld electrodynamics: a nonlinear version of Maxwell's electromagnetism with a maximum field strength, also motivated by string theory.\n- Extremal charge: the largest charge a black hole can carry before it would have no horizon.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "Studies superradiant scattering of a charged, massive Klein-Gordon field off static, spherically symmetric black holes in Einstein-Gauss-Bonnet gravity with Born-Infeld electrodynamics, in the test-field approximation, across four and higher spacetime dimensions.",
+    "plain": "The paper asks when a black hole can give energy back to waves that scatter off it, a effect called superradiance. The authors look at a black hole model inspired by string theory, where the electric field follows Born-Infeld rules and extra gravity corrections are included. They find that how the wave absorption behaves at low frequency depends on whether space has four, five, or six-plus dimensions.",
+    "why": "The text reports that in four dimensions, the Born-Infeld correction opens a near-extremal range where unbounded superradiance can occur, which does not happen for ordinary charged (Reissner-Nordström) black holes. This is a theoretical result within a model; the text does not say whether such black holes exist or how it would be tested, so its connection to observation is uncertain."
    },
    "abstract": "We investigate superradiant scattering around static, spherically symmetric black holes in Einstein-Gauss-Bonnet gravity coupled to Born-Infeld electrodynamics in four and higher dimensions. We use black hole perturbation theory in the test-field approximation for a charged, massive Klein-Gordon field. The low-momentum behaviour of the absorption cross section is shown to depend qualitatively on spacetime dimension. In four dimensions, Born-Infeld electrodynamics modifies the horizon potential and extremal charge, opening a near-extremal region of unbounded superradiance that is absent for Reissner-Nordstr\\\"om black holes. In five dimensions, the inverse-square asymptotic potential produces parameter-dependent power laws, while Gauss-Bonnet and Born-Infeld corrections enlarge the region compatible with unbounded superradiance. In six and higher dimensions, the $\\ell=0$ contribution generically dominates and diverges as the inverse momentum.",
    "source": "arxiv"
@@ -48,12 +90,12 @@
    "primary_category": "gr-qc",
    "date": "2026-12-17",
    "summary": {
-    "one_liner": "The paper ports several gravitational waveform models in the ripple library to GPU-compatible, autodifferentiable JAX code, validates them against the LAL reference implementations, and reports large speedups for parameter estimation, including on GW170817.",
-    "plain": "Gravitational wave detectors pick up ripples in spacetime from events such as merging black holes and neutron stars, and scientists compare those signals against computed templates to learn what caused them. This paper rewrites several standard template formulas so they run on graphics processors (GPUs) instead of ordinary processors, which makes the analysis much faster. The authors report that the new versions match the original software almost exactly in most cases, and that analysing the 2017 neutron-star merger GW170817 took about 1.5 hours.",
-    "why": "As detectors find more events and models become more detailed, the computing cost of analysing the data is growing quickly, so faster tools may matter for future work. The text itself does not show how widely these tools will be adopted, so their long-term impact is uncertain.",
+    "ai": true,
     "background": "- Gravitational waves: tiny distortions of spacetime emitted when massive objects such as black holes or neutron stars spiral together and merge.\n- Waveform model (template): a formula that predicts the expected signal shape for given source properties; it is compared with detector data.\n- Parameter estimation: inferring source properties (masses, spins, distance) by comparing many templates with the data; it is computationally expensive.\n- GPU: a processor designed to run many simple calculations in parallel, common in graphics and AI computing.\n- JAX: a Python library for fast numerical computing on GPUs that can also compute derivatives automatically (\"autodifferentiable\").\n- LAL: the established C-based software library of reference gravitational wave code that the new versions are checked against.\n- Machine precision: the limit of numerical accuracy in a computer's arithmetic, roughly 15–16 significant digits for standard floating-point numbers.\n- Neutron star tidal effects: the stretching of one neutron star by its companion before merger, which changes the signal.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The paper ports several gravitational waveform models in the ripple library to GPU-compatible, autodifferentiable JAX code, validates them against the LAL reference implementations, and reports large speedups for parameter estimation, including on GW170817.",
+    "plain": "Gravitational wave detectors pick up ripples in spacetime from events such as merging black holes and neutron stars, and scientists compare those signals against computed templates to learn what caused them. This paper rewrites several standard template formulas so they run on graphics processors (GPUs) instead of ordinary processors, which makes the analysis much faster. The authors report that the new versions match the original software almost exactly in most cases, and that analysing the 2017 neutron-star merger GW170817 took about 1.5 hours.",
+    "why": "As detectors find more events and models become more detailed, the computing cost of analysing the data is growing quickly, so faster tools may matter for future work. The text itself does not show how widely these tools will be adopted, so their long-term impact is uncertain."
    },
    "abstract": "With the ever-increasing number of detections made by gravitational wave observatories, the improvement of detector sensitivity and the refinement of theoretical models, the computational cost of gravitational wave data analysis grows rapidly. To address this issue, we present the GPU-compatible JAX implementation of several state-of-the-art gravitational waveform models in the ripple library. This includes the first GPU-compatible and autodifferentiable implementation of IMRPhenomXPHM as well as the most recent phenomenological extension for matter effects, Phenom_NRTidalv3. We show that the waveform implementations in ripple are consistent with their original LAL versions to machine precision in most cases, with the outliers being explained by algorithmic instabilities or the use of autodifferentiation. We obtain an $\\mathcal{O}(10^2) - \\mathcal{O}(10^3)$ acceleration over single-core CPU-based models when generating $10^6$ waveforms and can analyse GW170817 in $\\sim 1.5$ hours with IMRPhenomXP_NRTidalv3 in conjunction with the Jim package, roughly $5\\times$ faster than bilby-dynesty on 32 CPU cores. The accurate GPU-compatible implementation of the latest phenomenological waveforms provides a reliable baseline for future gravitational wave data analysis where scalability will be paramount.",
    "source": "arxiv"
@@ -817,51 +859,6 @@
     "why": "Connecting entanglement to geometry is an active question in theoretical physics, and the ER=EPR idea is one of the proposals that tries to do this. The text does not state specific results, so its significance beyond the stated construction is unclear from this excerpt alone."
    },
    "abstract": "We analyze and refine the ER=EPR conjecture by studying IMP (Isenberg, Mazzeo and Pollack \\cite{Isenberg:2001qe}) wormholes in QFT and quantum gravity, in the AdS/CFT context. IMP wormholes are solutions to the Einstein equations constructed from another general solution of Einstein's equations by gluing a handle on a Cauchy slice with a constant mean curvature, so that the initial data on the slice does not change in the regions away from the handle. This is made possible by using what is called the conformal method. This same method also enables one to recover a well defined perturbation theory in quantum gravity, and particularly for asymptotically AdS spacetimes \\cite{Witten:2022xxp}. Thus we construct the perturbation theory on these backgrounds in addition to exploring ER=EPR when $G_{N}=0$, in the limit it is perturbatively small and beyond perturbation theory.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.20162",
-   "title": "On Thermodynamics of AdS Black Holes in Square-Root Nonlinear Electrodynamics",
-   "url": "https://arxiv.org/abs/2611.20162v1",
-   "authors": [
-    "A. Belhaj",
-    "S. E. Ennadifi",
-    "M. Jemri",
-    "M. Nach"
-   ],
-   "label": "arXiv:2611.20162v1",
-   "primary_category": "hep-th",
-   "date": "2026-11-17",
-   "summary": {
-    "ai": true,
-    "background": "- Black holes can be assigned a temperature, entropy and pressure, using analogies with ordinary thermodynamics.\n- Anti-de Sitter (AdS) space is a curved spacetime with negative cosmological constant, often used as a testing ground for these analogies.\n- Nonlinear electrodynamics is a modified version of Maxwell's theory of electric and magnetic fields in which the field energy does not simply add up linearly; here the modification has a square-root form.\n- P-v criticality: plotting pressure against specific volume, some black holes show a critical point like a liquid-gas transition, with a Van der Waals-type curve.\n- Stability and phase transitions describe whether the system stays put or switches between distinct states as conditions change.",
-    "difficulty": "research-level",
-    "one_liner": "The paper proposes a new charged black hole in anti-de Sitter space, sourced by a square-root nonlinear electrodynamics inspired by exponential Maxwell models, and studies its thermodynamic stability, P-v criticality and phase transitions.",
-    "plain": "This paper looks at a theoretical model of a black hole, the dense object whose gravity is so strong that light cannot escape. The authors change the rule for how the electric field behaves, using a square-root form inspired by a family of \"exponential\" versions of Maxwell's electromagnetism. They then treat the black hole like a thermal system with temperature and pressure and check whether it is stable and whether it undergoes phase changes.",
-    "why": "The authors report that this black hole shows Van der Waals-like behaviour, the same kind of liquid-gas pattern seen in ordinary real gases, without extra correction terms that such comparisons often need. This is a theoretical result, and the text does not say how it bears on observations or other systems, so its wider significance is unclear."
-   },
-   "abstract": "Inspired by exponential Maxwell models, we propose a new black hole solution in square root nonlinear electrodynamics. Using the analogy between black hole mechanics and thermodynamics, we investigate the corresponding stability, the P-v criticality and the phase transitions. As a result, we find that the obtained black hole exhibits Van der Waals behaviors without additional corrections which typically appear in universal ratio computations.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.20210",
-   "title": "A Gravitomagnetic Bootstrap: from Newtonian gravity to general relativity via localizing rotational and conformal symmetries",
-   "url": "https://arxiv.org/abs/2611.20210v1",
-   "authors": [
-    "David Wallace"
-   ],
-   "label": "arXiv:2611.20210v1",
-   "primary_category": "physics.hist-ph",
-   "date": "2026-11-17",
-   "summary": {
-    "ai": true,
-    "background": "- Galilean inertial structure: the rules of motion in Newtonian physics, where straight-line uniform motion defines \"inertial\" frames.\n- Equivalence Principle: the observation that gravity affects all bodies the same way, which lets gravity be treated as a feature of geometry or a local field.\n- Localization (gauging) of a symmetry: making a symmetry transformation depend on position and time, which forces a new field to appear to compensate.\n- Rotational and conformal (scale) symmetries: rotations of space and changes of length and time units; here they are made local.\n- Post-Newtonian approximation: a series of small corrections to Newton's gravity, valid for weak fields and slow speeds, used to test general relativity.\n- Special relativity: Einstein's theory of space and time without gravity, which the paper aims to avoid presupposing.",
-    "difficulty": "research-level",
-    "one_liner": "The paper argues that localizing rotational inertia and spatial and temporal scaling, on top of the Galilean structure underlying Newtonian gravity, yields a essentially unique theory that matches the first post-Newtonian approximation to general relativity for a suitable choice of a velocity constant and sign.",
-    "plain": "The paper asks what kind of gravity theory you get if you start from Newton's picture and additionally make rotations and changes of spatial and temporal scale \"local\", meaning they can vary from place to place, as Einstein did for straight-line motion. The author reports that, under weak assumptions, this construction gives one theory up to a single constant with units of speed and an overall sign. With the right choice of that constant, the theory agrees with the first post-Newtonian (small-correction) approximation to general relativity, offering a route from Newtonian gravity to Einstein's theory without assuming special relativity at the outset.",
-    "why": "It is a conceptual route to general relativity that does not start from special relativity, which may clarify why gravity has the structure it does. The text does not show how far the approach extends beyond the first post-Newtonian order, so its wider significance is uncertain."
-   },
-   "abstract": "Newtonian gravity, in the light of the Equivalence Principle, is best understood as a localization of Galilean inertial structure --- or at least, of the part of Galilean inertial structure that defines rectilinear acceleration. I consider what kind of theory can be constructed if we also localize rotational inertia and spatial and temporal scales. The resultant theory, given weak assumptions, is unique up to a constant with the dimensions of velocity and an overall sign. For an appropriate choice of these, it coincides with the first post-Newtonian approximation to general relativity, so that this construction gives a method to bootstrap from Newtonian gravity to general relativity without explicitly presupposing special relativity.",
    "source": "arxiv"
   }
  ]

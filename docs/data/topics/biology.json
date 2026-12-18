@@ -1,7 +1,56 @@
 {
  "slug": "biology",
- "updated": "2026-12-17",
+ "updated": "2026-12-18",
  "papers": [
+  {
+   "uid": "biorxiv:10.64898/2026.12.17.774853",
+   "title": "Bootstrapping methods for GRN inference",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.17.774853v1",
+   "authors": [
+    "Morgan, D. L. L.",
+    "Sonnhammer, E. L. L."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.12.17.774853 v1",
+   "primary_category": "bioinformatics",
+   "date": "2026-12-18",
+   "summary": {
+    "one_liner": "A book chapter reviewing how bootstrapping and stability selection (TIGRESS, NestBoot) can make gene regulatory network inference more reliable, with benchmarking examples using the pyGS package.",
+    "plain": "This chapter is about working out which genes control which other genes from measurement data, which is noisy and often unreliable. The authors describe a family of methods that repeatedly resample the data across conditions and perturbations, so that each predicted link gets a stability score and weak or spurious links can be filtered out. They also show how to benchmark these methods using a software package called pyGS.",
+    "why": "Gene regulatory networks are a basic map of how cells switch processes on and off, so more trustworthy maps matter for understanding biology and for judging drug targets. The text is a tutorial-style review rather than a report of new results, so its value lies in its explanation and practical examples rather than in any new finding.",
+    "background": "- Gene regulatory network: a map of which genes influence the activity of other genes.\n- Inference: estimating that map from measured data, such as gene activity levels in cells.\n- Bootstrapping: repeatedly resampling a dataset to see how stable a result is across variations.\n- Stability selection: keeping only links that appear consistently across many resampled runs.\n- False discovery rate: the share of reported links that are actually false positives.\n- Perturbation data: measurements taken after deliberately disturbing a gene or condition.\n- Benchmarking: testing a method against data where the correct answer is known.",
+    "difficulty": "intermediate",
+    "ai": true
+   },
+   "abstract": "Gene regulatory network (GRN) inference provides critical insights into the transcriptional mechanisms governing cellular processes. While numerous inference algorithms have been developed - ranging from simple linear regression models to pipeline frameworks - many methods suffer from high variability and sensitivity to noise, and do not provide confidence estimates. This chapter explores how bootstrapping and stability selection techniques enhance the reliability of GRN predictions. By repeatedly resampling data across conditions and perturbations, bootstrapping frameworks such as TIGRESS and NestBoot assess link stability, control the false discovery rate, and eliminate spurious regulatory interactions. We explain the theoretical foundations and demonstrate practical benchmarking of these methods using the pyGS package. The examples show how integrating bootstrapping into GRN inference protocols can yield reliable GRNs from noisy biological datasets.",
+   "source": "biorxiv"
+  },
+  {
+   "uid": "biorxiv:10.64898/2026.12.16.774671",
+   "title": "Cells are not sentences: rank-based tokenization in single-cell foundation models limits the capture of gene regulation",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.16.774671v1",
+   "authors": [
+    "Xue, Z.",
+    "Gao, Y.",
+    "Jia, Y.",
+    "Casale, F. P.",
+    "Theis, F. J.",
+    "Wang, W.",
+    "Kotlarz, D."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.12.16.774671 v1",
+   "primary_category": "bioinformatics",
+   "date": "2026-12-18",
+   "summary": {
+    "one_liner": "This paper tests whether rank-tokenized single-cell foundation models learn gene co-variation caused by regulation, or only gene co-occurrence in expression-ranked sequences, and finds that rank-based training mainly captures co-occurrence.",
+    "plain": "Single-cell foundation models are large AI models trained on gene activity measured in individual cells, and they are often judged by how well they sort cells into types. This paper asks whether these models also learn how genes control one another, by checking their learned gene relationships against simulated and real regulatory data. The authors report that models which order genes by expression rank mostly learn which genes tend to appear together in those rankings, and that this does not reliably translate into better regulatory or perturbation predictions than simpler methods.",
+    "why": "It challenges the assumption that adapting language-model designs to cells automatically yields mechanistic insight, and it suggests that encoding choices and training goals matter for regulatory prediction. The text reports results on specific simulated and T-cell datasets, so how far the conclusions generalise to other models or tasks is not established here.",
+    "background": "- Single-cell RNA sequencing measures how strongly each gene is expressed in each cell.\n- Foundation models are large neural networks pretrained on broad data and then reused for other tasks; transformers are the architecture behind language models.\n- Tokenization means converting input into discrete units; here each gene is a token, and cells are represented as sequences of genes sorted by expression rank.\n- Co-occurrence means two genes often appear near each other in these rank sequences; co-variation means their expression levels change together across cells or conditions.\n- Gene regulatory network (GRN) inference aims to recover which genes control which others.\n- ChIP-seq and CRISPRi are experimental methods for identifying physical gene binding and for knocking down genes to measure their effects.\n- PCA (principal component analysis) is a classic, simple dimensionality-reduction method used as a baseline.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Single-cell foundation models (scFMs) learn representations of gene expression by treating cells as sequences of gene tokens, often ordered by expression rank. These models perform competitively in benchmarks of cell-type classification, yet they often provide limited improvements over simpler methods for regulatory network inference and perturbation prediction. Here we investigate whether these limitations relate to the gene relationships learned during pretraining. Specifically, we distinguish co-occurrence, reflecting shared rank contexts across cells, from co-variation, reflecting coordinated changes in expression levels. Two genes can occupy distant positions in expression-ranked sequences yet co-vary as a result of regulatory interactions. We thus test which relationships rank-based models learn and whether these model representations provide regulatory information beyond these statistical associations. During training, rank-tokenized transformers aligned their gene geometry with rank co-occurrence rather than co-variation, whereas expression-based approaches aligned substantially better. In GRN inference evaluation, rank-tokenized models recovered the simulated GRN at near-chance levels, while expression-aware approaches achieved higher recovery. In real single-cell data, pretrained embeddings recovered ChIP-seq interactions comparably to atlas-scale PCA and co-occurrence. Across T-cell states, changes in model-derived gene similarities showed little correspondence with changes in CRISPRi effects. Their representations also did not improve over a simple mean baseline in perturbation-response prediction, compared to substantially larger gains from external gene knowledge. Thus, capturing ranking-derived associations did not translate into substantial additional performance for regulatory prediction. These findings show that rank-tokenized training can reinforce gene co-occurrence without capturing co-variation caused by gene regulation. We identify expression encoding and training objectives as joint priorities for improving scFMs for regulatory inference and perturbation prediction. Our study exposes a limitation of adapting language-model formulations to single-cell data. Progress towards mechanistic cell modeling should therefore be assessed by whether alternative encoding approaches capture state-dependent gene regulatory effects, beyond their performance in cell-level classification and transfer.",
+   "source": "biorxiv"
+  },
   {
    "uid": "biorxiv:10.64898/2026.12.11.773404",
    "title": "Interpretable determinants of protein thermostability in protein design and foundation models",
@@ -17,12 +66,12 @@
    "primary_category": "bioinformatics",
    "date": "2026-12-17",
    "summary": {
-    "one_liner": "Sparse autoencoders applied to latent representations of protein design and foundation models recover established thermostability determinants, and an assembled dictionary of these features competes with supervised models at flagging stabilizing residues.",
-    "plain": "Proteins that keep their shape at high temperatures are valuable for industry and medicine, but the machine-learning models that design or analyse proteins do not explain their reasoning. This work takes the internal numerical representations of such models and uses a tool called a sparse autoencoder to pull out separate, readable features. The authors report that some of these features match known reasons proteins stay stable when heated, and that a set of them can pick out stabilizing positions in protein structures and sequences about as well as supervised models do.",
-    "why": "It offers a way to check whether AI protein models have learned real physical and chemical rules of stability rather than only producing good-looking outputs. The text does not show how broadly the method transfers beyond the tasks tested, so its wider usefulness remains unclear.",
+    "ai": true,
     "background": "- Thermostability: how well a protein resists unfolding or losing function when hot.\n- Thermophilic adaptation: changes in protein sequence seen in organisms that live at high temperatures.\n- Latent representation: the hidden numerical description a neural network builds internally for an input.\n- Sparse autoencoder: a small network that re-expresses those hidden numbers as a few distinct, mostly-off features, making them easier to inspect.\n- Dictionary: the set of learned features used together as a lookup or scoring tool.\n- Supervised learning model: a model trained on labelled examples, used here as the benchmark.\n- Foundation model: a large model pre-trained on broad data, here applied to protein sequences or structures.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "Sparse autoencoders applied to latent representations of protein design and foundation models recover established thermostability determinants, and an assembled dictionary of these features competes with supervised models at flagging stabilizing residues.",
+    "plain": "Proteins that keep their shape at high temperatures are valuable for industry and medicine, but the machine-learning models that design or analyse proteins do not explain their reasoning. This work takes the internal numerical representations of such models and uses a tool called a sparse autoencoder to pull out separate, readable features. The authors report that some of these features match known reasons proteins stay stable when heated, and that a set of them can pick out stabilizing positions in protein structures and sequences about as well as supervised models do.",
+    "why": "It offers a way to check whether AI protein models have learned real physical and chemical rules of stability rather than only producing good-looking outputs. The text does not show how broadly the method transfers beyond the tasks tested, so its wider usefulness remains unclear."
    },
    "abstract": "Protein thermostability is determined by favourable and unfavourable structural and sequence interactions. Protein machine-learning models have demonstrably learned these thermostabilizing interactions, as they can generate stable proteins. Such interactions may be superimposed with other, unrelated protein concepts within the latent representations of these models and are hard to directly interpret. In this work, we show that protein design and foundation model latent representations are predictive of thermophilic adaptation. Sparse Autoencoders trained on these latent representations discover interpretable, established thermostability determinants. A dictionary assembled from these thermostability determinants is competitive with state-of-the-art supervised learning models at identifying stabilizing residues within protein structures and sequences. This represents a novel method for identifying known thermostability determinants within proteins.",
    "source": "biorxiv"
@@ -42,12 +91,12 @@
    "primary_category": "bioinformatics",
    "date": "2026-12-17",
    "summary": {
-    "one_liner": "PyGAGE is a pure-Python port of the R-based GAGE gene set enrichment method, offering pip installation, a command-line interface, importable modules, plotting, and multi-threading, and reported to match the original's outputs to machine precision.",
-    "plain": "Researchers often check whether a group of related genes (such as a biological pathway) is more active in one condition than another, such as healthy versus diseased samples. This paper describes PyGAGE, a Python version of a widely used tool, GAGE, which was originally written in R. The authors report that it gives the same results as the original on the datasets they tested, and that it is easy to install and fits into Python-based workflows.",
-    "why": "Python is now more common than R among many data scientists and bioinformaticians, so a Python version may make this established method easier to use in existing pipelines. The text itself only describes software features and agreement with the R version on benchmark data; it does not show that the port improves biological findings, and its wider impact is unclear from this text alone.",
+    "ai": true,
     "background": "- Gene set enrichment analysis (GSEA): a statistical test asking whether a predefined group of genes, such as a pathway, shows consistent changes between two groups of samples.\n- GAGE: a specific GSEA method originally implemented in R, a programming language popular in statistics.\n- Pathway and ontology databases: collections such as KEGG, Gene Ontology, and Reactome that list which genes belong together.\n- Inputs like DESeq2, edgeR, and limma: common R/Bioconductor tools that measure gene activity from sequencing counts; PyGAGE accepts their outputs.\n- \"Machine precision\": the smallest rounding-level difference a computer can represent; agreement to this level means the numbers are effectively identical.\n- Multi-threading and HPC: running calculations in parallel on shared computing clusters.",
     "difficulty": "intermediate",
-    "ai": true
+    "one_liner": "PyGAGE is a pure-Python port of the R-based GAGE gene set enrichment method, offering pip installation, a command-line interface, importable modules, plotting, and multi-threading, and reported to match the original's outputs to machine precision.",
+    "plain": "Researchers often check whether a group of related genes (such as a biological pathway) is more active in one condition than another, such as healthy versus diseased samples. This paper describes PyGAGE, a Python version of a widely used tool, GAGE, which was originally written in R. The authors report that it gives the same results as the original on the datasets they tested, and that it is easy to install and fits into Python-based workflows.",
+    "why": "Python is now more common than R among many data scientists and bioinformaticians, so a Python version may make this established method easier to use in existing pipelines. The text itself only describes software features and agreement with the R version on benchmark data; it does not show that the port improves biological findings, and its wider impact is unclear from this text alone."
    },
    "abstract": "Motivation Gene set enrichment analysis (GSEA) is a fundamental computational analysis across multiple disciplines (e.g., genomics and multi-omics). It statistically tests whether a set of genes, a pathway, or whether a gene ontology is significant between comparators (e.g., a disease). The original Generally Applicable Gene-set Enrichment (GAGE), an implementation in R, is one of the most cited and highly utilized tools for statistical gene-set comparisons. While R is still widely adopted, Python outnumbers global users for data science, bioinformatics, and computational biology. Thus, we present PyGAGE, a Python implementation of GAGE for GSEA, via a flexible access, easy install, via command-line interface (CLI), importable Python module, and graphical representations. Results PyGAGE provides a pure Python implementation of GAGE R that is flexible, easy to install, and reproduces to machine precision ([~]1 x 1015) across all output columns and returns identical gene-set rankings for benchmarked datasets. PyGAGE includes support for DESeq2, EdgeR, Limma, pre-ranked, AnnData, and raw matrix data inputs, and natively tables in a highly robust manner while retrieving gene sets from KEGG, Go, Reactome and MiSegDB for any organism. PyGAGE also provides in-house visualization tools and multi-threading for shared/HPC environments. The implementation of GAGE in Python will allow for a seamless integration of GAGE within Python workflows and pipelines. Availability and implementation PyGAGE is written in Python and is under a Creative Commons Attribution NonCommercial (CC-BY-NC-4.0) license. The source code for PyGAGE is freely available to academics at https://github.com/raw-lab/pygage. PyGAGE is compatible with Python3 on MacOSX and Linux operating systems. It installed easily with a single Python pip command: pip install pygage.",
    "source": "biorxiv"
@@ -1568,56 +1617,6 @@
     "why": "Accurate prediction of which variants in these genes are harmful matters for diagnosing neurological and cardiac disease, so the tools are of practical interest. The work is a early exploratory test of quantum machine learning on this task; its value lies mainly in showing the approach is workable, not in a demonstrated improvement over existing tools."
    },
    "abstract": "Missense variants in the KCNQ family of voltage-gated potassium channel genes are associated with a broad spectrum of neurological and cardiac disorders for which computational tools capable of differentiating benign and pathogenic variants are essential. Here, we present, to our knowledge, the first application of quantum machine learning (QML) to missense pathogenicity prediction. We employ a hybrid quantum framework combining data re-uploading quantum neural networks with quantum support vector machines and applied it to pathogenicity classification across the full KCNQ gene family. Systematic exploration of circuit architectures revealed that optimal hyperparameter choices enable the proposed quantum model to achieve predictive performance superior to or comparable to state-of-the-art classical machine learning approaches, reaching AUC-ROC values of approximately 0.94 across the full dataset. Although no clear quantum advantage is observed at present, these results demonstrate that quantum feature representations can effectively capture biologically relevant patterns in variant data and establish QML as a viable framework for future applications in computational genomics and precision medicine.",
-   "source": "biorxiv"
-  },
-  {
-   "uid": "biorxiv:10.64898/2026.11.13.766391",
-   "title": "ProtFlap: Structure-based Deep Learning Prediction of Protein Flexibility from Atomic Energy Networks",
-   "url": "https://www.biorxiv.org/content/10.64898/2026.11.13.766391v1",
-   "authors": [
-    "Lubna, H.",
-    "Choi, Y."
-   ],
-   "label": "bioRxiv doi:10.64898/2026.11.13.766391 v1",
-   "primary_category": "bioinformatics",
-   "date": "2026-11-17",
-   "summary": {
-    "ai": true,
-    "background": "- Proteins are chains of amino acids folding into 3D shapes; \"residues\" are the individual amino acids.\n- Flexibility means how much a residue moves or fluctuates over time.\n- Molecular dynamics (MD) simulation: computing how atoms move over time using physics equations; accurate but computationally expensive.\n- RMSF (root-mean-square fluctuation): a standard measure of how much each residue wiggles around its average position; here normalised so values are comparable.\n- Graph neural network: a machine learning model that operates on networks of connected items, here residues linked by spatial proximity.\n- Atomic energy / van der Waals terms: estimates of the forces between nearby atoms from a empirical energy function, applied to one minimised snapshot of the structure.\n- Feature attribution: a way to measure which inputs most influenced a model's output.",
-    "difficulty": "research-level",
-    "one_liner": "ProtFlap is a graph neural network that predicts residue-level flexibility from a single energy-minimised static protein structure, using atomic energy features and RMSF labels from short MD simulations, with van der Waals terms as the main contributors.",
-    "plain": "Proteins are not rigid; their parts wobble and shift, and that movement often matters for how they bind other molecules or act as catalysts. Computer simulations can capture this movement but are slow, so this paper describes a method that estimates which parts of a protein are likely to be more flexible using only one static 3D structure. The authors report that it predicts relative flexibility across diverse protein domains and that the interaction energies between atoms (especially a weak attractive-repulsive force called van der Waals) contribute most to its predictions.",
-    "why": "Fast estimates of flexibility could help researchers screen many proteins or add dynamic information to the static structures that AI prediction tools now produce at scale. The text does not report comparisons against other methods or how well it works on proteins unlike its training data, so its practical value is not yet established from this description alone."
-   },
-   "abstract": "Protein flexibility is a key determinant of molecular recognition, catalysis, and regulation, yet remains difficult to characterise at scale. Molecular dynamics (MD) simulations provide detailed descriptions of time-dependent dynamics but are computationally expensive. Although recent AI-based structure prediction methods have substantially improved access to high-quality static protein structures, they inherently lack information regarding the dynamic fluctuations essential for functional understanding. There is therefore a need for scalable, structure-based computational approaches that can infer intrinsic protein flexibility without explicit dynamical sampling. We present ProtFlap, a graph neural network framework for predicting relative residue-level flexibility directly from static protein structures. ProtFlap represents proteins as residue interaction graphs and integrates empirical atomic energy features extracted from a single energy-minimised snapshot with structural and sequence-derived descriptors. Central to our approach is the hypothesis that the local atomic energy network encoded in a frozen protein structure contains sufficient information to estimate structural flexibility. Trained using atomic mobility labels, quantified via normalised root-mean-square fluctuation (RMSF) derived from short MD simulations, ProtFlap achieves robust and accurate flexibility prediction across diverse protein domains. Feature attribution analysis reveals that van der Waals-related energy terms are the dominant contributors to the prediction.",
-   "source": "biorxiv"
-  },
-  {
-   "uid": "biorxiv:10.64898/2026.11.13.766144",
-   "title": "MeXalign - A Segmentation Mask-Based Registration Pipeline for Multimodal Single-Cell Analysis",
-   "url": "https://www.biorxiv.org/content/10.64898/2026.11.13.766144v1",
-   "authors": [
-    "Molitor, C.",
-    "Hendriks, L.",
-    "Sinner, M.",
-    "Loibnegger, D.",
-    "Schaier, M.",
-    "Hafner, A.",
-    "Berger, W.",
-    "Koellensperger, G."
-   ],
-   "label": "bioRxiv doi:10.64898/2026.11.13.766144 v1",
-   "primary_category": "bioinformatics",
-   "date": "2026-11-17",
-   "summary": {
-    "ai": true,
-    "background": "- Image coregistration: computationally aligning two images of the same sample so that features line up.\n- Segmentation mask: a map that outlines each individual cell in an image, here used as a shared, modality-independent description of cell shape and layout.\n- Single-cell resolution: analysis at the level of individual cells rather than averaged tissue regions.\n- LA-ICP-TOFMS: laser ablation mass spectrometry imaging that maps metal labels and elements in a sample.\n- Immunofluorescence (IF) microscopy: imaging that uses fluorescent antibody tags to show specific molecules.\n- Consecutive tissue sections: thin slices cut one after another from a sample, which contain similar but not identical cells.\n- Cytospin: a prepared slide of cells deposited by centrifugation, used as a simple test sample.",
-    "difficulty": "research-level",
-    "one_liner": "MeXalign is a segmentation-mask-based pipeline that coregisters sequentially acquired LA-ICP-TOFMS and immunofluorescence single-cell images from the same specimen, validated on cytospins, murine tumor and human skin samples.",
-    "plain": "Scientists often image the same tissue or cell sample with different machines, but consecutive slices never hold exactly the same cells, so lining the images up cell by cell is hard. This paper presents MeXalign, a method that uses outlines of individual cells (segmentation masks) as a common shape to align the two images. The authors tested it on two imaging platforms and report that it improves segmentation and keeps nanoparticle distributions at a subcellular level in a cancer-cell example.",
-    "why": "Matching the same cells across different imaging methods lets researchers combine what each method reveals about a single cell, which matters for studying drug uptake and cell types. The text reports validation on several sample types, but its broader impact beyond these tests is not established here."
-   },
-   "abstract": "Leveraging the power of multimodal imaging relies on accurate coregistration of yet fundamentally different modalities. Reliable cell-to-cell correspondence is especially challenging as consecutive tissue sections do not necessarily contain identical cells or cellular structures. Here we present MeXalign, a segmentation-mask-based coregistration pipeline designed to integrate multimodal images acquired sequentially from the same specimen at single-cell resolution. Single-cell segmentation masks provide a modality-independent representation of cellular morphology and spatial organization. MeXalign was tested based on the two platforms, laser ablation inductively coupled plasma time-of-flight mass spectrometry (LA-ICP-TOFMS) and immunofluorescence (IF) microscopy. As a prerequisite, each modality integrates membrane and/or nucleus labels for accurate segmentation. The added value of MeXalign was highlighted for imaging of cell models deposited on glass slides and tissue sections. The performance of coregistration was validated on cytospins, murine tumor and human skin samples. A dedicated scoring system was introduced allowing to assess the quality of image coregistration. The robustness towards under-segmentation and downstream image analysis was evaluated on LA-ICP-TOFMS with and without coregistration, investigating metal drug uptake, barcoding and cellular phenotyping. A showcase study on cancer cells exposed to nanoparticles proved the accuracy, as the nanoparticle distribution was preserved at a subcellular level when using MeXalign. While all examples show the overall improved quality of segmentation, other benefits of complementary labelings can be anticipated, especially for cellular features unique to one modality.",
    "source": "biorxiv"
   }
  ]

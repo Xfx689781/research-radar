@@ -1,7 +1,51 @@
 {
  "slug": "algebra",
- "updated": "2026-12-17",
+ "updated": "2026-12-18",
  "papers": [
+  {
+   "uid": "arxiv:2612.29031",
+   "title": "Finite $p$-groups with two nonlinear irreducible codegrees",
+   "url": "https://arxiv.org/abs/2612.29031",
+   "authors": [
+    "Jiwei Zheng",
+    "Heng Lv"
+   ],
+   "label": "arXiv:2612.29031v1",
+   "primary_category": "math.GR",
+   "date": "2026-12-18",
+   "summary": {
+    "one_liner": "The paper proves that finite p-groups whose nonlinear irreducible characters take exactly two codegree values have nilpotency class at most 4.",
+    "plain": "This is about finite groups of prime-power size, which are studied by looking at their \"characters,\" simple numerical summaries of how the group acts on spaces. For each character, a \"codegree\" is a size-based number derived from the group and that character. The paper shows that if the nonlinear characters of such a group produce exactly two codegree values, the group's structure is restricted: it must be \"nilpotency class at most 4,\" meaning its layered commutator structure is fairly shallow.",
+    "why": "It gives a concrete structural limit obtained from a simple numerical condition on representations, which is the kind of link between counting invariants and group structure that algebraists study. The text itself does not say what broader applications it has, so its wider significance is unclear from this excerpt alone.",
+    "background": "- Finite group: a group with finitely many elements, here one whose size is a power of a prime p.\n- Character: a function summarizing how a group acts through matrices; irreducible characters are its basic building blocks.\n- Linear vs. nonlinear character: linear characters are one-dimensional; nonlinear ones have larger dimension.\n- Kernel: the set of group elements that act trivially under a character.\n- Codegree: group size divided by the kernel size, then divided by the character's dimension; an integer-valued invariant.\n- Nilpotency class: how many layers of nested commutators are needed before the group becomes trivial; class 1 means abelian.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "For an irreducible character $\\chi$ of a finite group $G$, its codegree is defined by $cod(\\chi)=|G:\\ker\\chi|/\\chi(1)$. We proved that finite $p$-groups in which all nonlinear irreducible characters have exactly two codegrees have nilpotency class at most $4$.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.27447",
+   "title": "The solvability problem for flat pseudo-Riemannian Lie groups",
+   "url": "https://arxiv.org/abs/2612.27447",
+   "authors": [
+    "Sofiane Bouarroudj",
+    "Hamza El Ouali"
+   ],
+   "label": "arXiv:2612.27447v1",
+   "primary_category": "math.DG",
+   "date": "2026-12-18",
+   "summary": {
+    "one_liner": "The paper proves that every flat pseudo-Riemannian Lie algebra of index at most two is solvable, and gives non-solvable examples in higher index and signature to show the bound is sharp, answering a question of Baues.",
+    "plain": "The paper studies a geometric question about groups of symmetries (Lie groups) that carry a special kind of distorted \"ruler\" measuring distances, where the space is flat in a sense that generalises ordinary flat space to spaces with mixed positive and negative directions. The authors show that when the number of negative directions (or positive ones) is at most two, such groups must be solvable, meaning they can be built up in steps from abelian pieces. They also give explicit counterexamples in larger cases, showing the condition cannot be relaxed much further.",
+    "why": "It settles a question posed by Baues and completes the picture begun by Milnor's theorem for definite metrics and Duncan and Ihrig's work for index one. The sharp boundary (index at most two versus three or more, and dimension at least seven) makes the result a clean classification-type statement, though its wider consequences beyond this area are not discussed in the text.",
+    "background": "- Lie group / Lie algebra: a continuous group of transformations, and its linearised version, a vector space with a bracket operation.\n- Pseudo-Riemannian metric: a way of measuring lengths and angles where some directions may count as negative, so the signature (p, n-p) records how many positive and negative directions there are.\n- Flat metric: the curvature vanishes, so the space looks locally like ordinary flat space.\n- Levi-Civita product: the rule for differentiating vector fields compatible with the metric.\n- Solvable: the algebra can be built up through a chain of abelian (commuting) layers.\n- Index: the number of negative directions in the metric; the paper uses index at most two.\n- Semisimple ideal and Levi subalgebra: standard structural pieces of a Lie algebra, used as tools in the proof.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "We settle the solvability problem for connected Lie groups carrying a flat left-invariant pseudo-Riemannian metric: such a Lie group, of signature $(p,n-p)$, is necessarily solvable if and only if $\\min(p,n-p)\\le 2$ or $n\\le 6$. At the level of Lie algebras, a flat pseudo-Riemannian Lie algebra is a real Lie algebra with a nondegenerate symmetric bilinear form whose Levi-Civita product is flat. These were known to be solvable in index $0$ by a theorem of Milnor and in index $1$ by the work of Duncan and Ihrig, whereas a non-solvable example of signature $(4,4)$ was known. We prove that every flat pseudo-Riemannian Lie algebra of index at most two is solvable; no assumption of unimodularity, completeness or nilpotency is made. We also show that this is sharp: the seven-dimensional Lie algebra $\\mathfrak{gl}_2(\\mathbb{R})\\ltimes\\mathfrak{h}_3$ carries a flat metric of signature $(3,4)$ without being solvable, and direct sums with flat abelian Lie algebras yield non-solvable examples in every signature $(p,n-p)$ with $\\min(p,n-p)\\ge3$ and $n\\ge7$. This answers both parts of a question of Baues. The solvability theorem is deduced from three statements which hold in every signature and which concern semisimple ideals and the action of a Levi subalgebra on invariant totally isotropic subspaces. Finally, we show that a non-solvable flat pseudo-Riemannian Lie algebra has dimension at least seven, so that the example has minimal dimension.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.25472",
    "title": "On Lie algebras without outer derivations",
@@ -13,12 +57,12 @@
    "primary_category": "math.RA",
    "date": "2026-12-17",
    "summary": {
-    "one_liner": "The paper studies which finite-dimensional complex Lie algebras admit outer derivations, proving existence results for solvable algebras with large nilradicals, describing outer derivations of semidirect products of nilpotent algebras with tori, and reducing the general Levi-decomposition case to S-invariant derivations of the radical.",
-    "plain": "Lie algebras are algebraic structures that describe continuous symmetries. A derivation is a way of differentiating the algebra's operations; \"inner\" derivations are the trivial ones that come from the algebra's own elements, and \"outer\" ones are the genuinely new ones. The paper asks which such algebras have genuinely new (outer) derivations, and gives conditions under which they do.",
-    "why": "Classical results say semisimple algebras have only inner derivations while nonzero nilpotent ones always have outer ones, so this paper fills in the middle ground for solvable and general algebras. The text presents these as proved statements within the field; it does not claim wider applications.",
+    "ai": true,
     "background": "- A Lie algebra: a vector space with a bracket operation satisfying certain rules, used to describe symmetries.\n- Derivation: a linear map that obeys the product rule with respect to the bracket.\n- Inner derivation: one given by bracketing with a fixed element; outer means not inner.\n- Solvable, nilpotent, semisimple: successively simpler classes of Lie algebras (semisimple is the opposite extreme of solvable/nilpotent).\n- Nilradical and radical: the largest nilpotent ideal and the largest solvable ideal, respectively.\n- Rank and torus: the rank is the dimension of a maximal commuting set of diagonalizable elements; a torus is an abelian subalgebra of such elements.\n- Levi decomposition: writing an algebra as a semisimple part plus a solvable radical.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The paper studies which finite-dimensional complex Lie algebras admit outer derivations, proving existence results for solvable algebras with large nilradicals, describing outer derivations of semidirect products of nilpotent algebras with tori, and reducing the general Levi-decomposition case to S-invariant derivations of the radical.",
+    "plain": "Lie algebras are algebraic structures that describe continuous symmetries. A derivation is a way of differentiating the algebra's operations; \"inner\" derivations are the trivial ones that come from the algebra's own elements, and \"outer\" ones are the genuinely new ones. The paper asks which such algebras have genuinely new (outer) derivations, and gives conditions under which they do.",
+    "why": "Classical results say semisimple algebras have only inner derivations while nonzero nilpotent ones always have outer ones, so this paper fills in the middle ground for solvable and general algebras. The text presents these as proved statements within the field; it does not claim wider applications."
    },
    "abstract": "Classical theorems assert that every derivation of a semisimple Lie algebra is inner, while every nonzero nilpotent Lie algebra admits an outer derivation. In this paper, we study the question of which finite-dimensional complex Lie algebras admit outer derivations. First, we revisit solvable Lie algebras whose nilradical has maximal rank, and give a complete proof of the fact that such an algebra admits an outer derivation as soon as the dimension of the complementary space to the nilradical is less than the rank. Moreover, we show that maximal rank is not needed: a solvable Lie algebra $R$ with nilradical $N$ admits an outer derivation whenever $\\dim R/N<\\mbox{rank} N$. Second, we describe the space of outer derivations of the semidirect product of a nilpotent Lie algebra $N$ with an arbitrary torus of $\\mbox{Der} N$. As a consequence, we obtain a criterion for solvable Lie algebras: all derivations of $R$ are inner if and only if $R$ is the semidirect product of $N$ with a maximal torus $T$ of $\\mbox{Der} N$ satisfying two explicit conditions on the centre of $N$ and on the derivations of $N$ commuting with $T$. Third, for an arbitrary Lie algebra with Levi decomposition $L=S\\ltimes R$ we show that the space of outer derivations of $L$ is isomorphic to the space of $S$-invariant derivations of the radical modulo the inner derivations by elements of $C_R(S)$.",
    "source": "arxiv"
@@ -35,12 +79,12 @@
    "primary_category": "math.RA",
    "date": "2026-12-17",
    "summary": {
-    "one_liner": "The paper disproves the 1993 Grunewald–O'Halloran conjecture for complex nilpotent Lie algebras in every dimension n ≥ 10, using an explicit two-parameter family and a purely algebraic characterization of when an orbit is not a degeneration of another.",
-    "plain": "The paper concerns a question about classifying a family of algebraic structures called Lie algebras, which describe continuous symmetries. A 1993 conjecture said that every such structure of a certain kind can be obtained by \"degenerating\" (smoothly deforming to the limit) a different structure. The authors show this fails in every dimension 10 or higher by constructing explicit counterexamples.",
-    "why": "The result settles a named open conjecture in the classification of Lie algebras, which is a central topic in algebra and geometry. The text itself does not discuss applications beyond this area, so any wider connections are unclear from the text alone.",
+    "ai": true,
     "background": "- Lie algebra: a vector space with a bracket operation, encoding infinitesimal symmetries.\n- Nilpotent: repeated brackets eventually vanish; a restricted, \"tame\" kind of structure.\n- Change-of-basis action of GL_n(C): relabeling coordinates; structures related by relabeling form an orbit.\n- Degeneration: one structure is a limit of relabelings of another, so its orbit lies in the Zariski closure (a limit set defined by polynomial equations) of the other's orbit.\n- Filtered deformation and truncated Witt algebra w_n: specific families of Lie algebras used as the paper's main objects.\n- Derivation: a symmetry-like map of an algebra; \"nilpotent derivation\" is a restricted type of such map.\n- Nilpotency index: how many steps of brackets it takes to vanish.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The paper disproves the 1993 Grunewald–O'Halloran conjecture for complex nilpotent Lie algebras in every dimension n ≥ 10, using an explicit two-parameter family and a purely algebraic characterization of when an orbit is not a degeneration of another.",
+    "plain": "The paper concerns a question about classifying a family of algebraic structures called Lie algebras, which describe continuous symmetries. A 1993 conjecture said that every such structure of a certain kind can be obtained by \"degenerating\" (smoothly deforming to the limit) a different structure. The authors show this fails in every dimension 10 or higher by constructing explicit counterexamples.",
+    "why": "The result settles a named open conjecture in the classification of Lie algebras, which is a central topic in algebra and geometry. The text itself does not discuss applications beyond this area, so any wider connections are unclear from the text alone."
    },
    "abstract": "In 1993, Grunewald and O'Halloran conjectured that every complex nilpotent Lie algebra of dimension $n>1$ is a degeneration of a nonisomorphic Lie algebra, meaning that its orbit under the change-of-basis action of $\\textrm{GL}_n(\\mathbb{C})$ is contained in the Zariski closure of a distinct orbit. We disprove this conjecture in every dimension $n\\geq10$ by constructing an explicit two-parameter family of nilpotent Lie algebras of maximal nilpotency index. Our counterexamples arise from a more general structural result that characterizes a geometric property of orbits in purely algebraic terms. Specifically, for $n\\geq 10$, a positive filtered deformation $\\mathfrak g$ of the truncated Witt algebra $\\mathfrak w_n$ is not a degeneration of any nonisomorphic Lie algebra if and only if $\\mathfrak g$ and each of its codimension-one ideals admit only nilpotent derivations. We further classify all negative filtered deformations of $\\mathfrak w_n$ and prove that every non-nilpotent Lie algebra degenerating to $\\mathfrak w_n$ is isomorphic to one of these deformations.",
    "source": "arxiv"

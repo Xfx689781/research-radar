@@ -1,7 +1,51 @@
 {
  "slug": "information-theory",
- "updated": "2026-12-17",
+ "updated": "2026-12-18",
  "papers": [
+  {
+   "uid": "arxiv:2612.27314",
+   "title": "Scott-Type Bounds for Approximate k-Uniform States",
+   "url": "https://arxiv.org/abs/2612.27314",
+   "authors": [
+    "Yu Ning"
+   ],
+   "label": "arXiv:2612.27314v1",
+   "primary_category": "quant-ph",
+   "date": "2026-12-18",
+   "summary": {
+    "one_liner": "The paper extends Scott-type nonexistence bounds, previously known for exact k-uniform quantum states, to approximate k-uniform states whose k-party reduced density matrices are only close to maximally mixed.",
+    "plain": "The paper looks at quantum states shared among several parties where every small group of parties, viewed alone, looks completely random. Such perfectly balanced states are hard to create and sometimes cannot exist at all. The authors study a looser version, where the small-group views only need to be close to random, and show that known limits on when even these looser states can exist still apply.",
+    "why": "Knowing which combinations of system sizes make such states impossible tells researchers where to stop searching for them. The text does not say what practical applications this would have, so its wider significance is uncertain beyond the mathematics of quantum information.",
+    "background": "- Pure quantum state: a complete description of a quantum system with no randomness in it, such as a shared entangled state of several particles.\n- Reduced density matrix: the description of a subgroup of parties after ignoring the rest; it captures what that group can see on its own.\n- Maximally mixed state: the state of complete randomness, where every outcome is equally likely.\n- k-uniform state: a pure state in which every group of k parties looks maximally random.\n- Approximate k-uniform state: a relaxed version where those group views only need to be close to random.\n- Scott-type bound: a mathematical limit showing that certain k-uniform states cannot exist for given numbers of parties and dimensions.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "A k-uniform state is a pure state whose k-party reduced density matrices are all equal to the maximally mixed state. k-uniform states are important objects in quantum information theory and have been thoroughly studied in the literature. However, k-uniform states may neither exist for certain parameters, nor be exactly realized in physical experiments even when they exist. These limitations motivated a relaxation of kuniform states, namely approximate k-uniform states, whose k-party reduced density matrices are all sufficiently close to the maximally mixed state. Yet, approximate k-uniform states may still not exist for certain parameters, even if they satisfy a relaxed condition. In this paper, we study the non-existence of approximate k-uniform states by extending the Scott-type bound for k-uniform states to approximate k-uniform states.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.29259",
+   "title": "Feedback Capacity and Coding for Channels with Norm-Limited Deterministic Noise",
+   "url": "https://arxiv.org/abs/2612.29259",
+   "authors": [
+    "Ariel Houri",
+    "Neri Merhav",
+    "Oron Sabag"
+   ],
+   "label": "arXiv:2612.29259v1",
+   "primary_category": "cs.IT",
+   "date": "2026-12-18",
+   "summary": {
+    "one_liner": "The paper finds the feedback capacity of a real-valued additive channel with norm-limited deterministic noise, and proposes a nonlinear \"Signed-SK\" modification of the Schalkwijk-Kailath feedback scheme that attains it, while showing linear feedback schemes with sublinear embedding dimension cannot.",
+    "plain": "The paper studies how fast a message can be sent reliably over a noisy communication line where the sender can see what was received so far (feedback). The noise is not random but is a fixed signal chosen by an adversary, limited in total power to V. The authors show the best achievable rate is one half times the logarithm of (1 + P/V), where P is the sender's power budget, and they give a simple coding scheme that reaches this rate.",
+    "why": "It settles the exact feedback capacity for this deterministic-noise model and shows that a linear-type scheme family, including the classic SK scheme, cannot reach it, so a nonlinear change is needed. The text does not say what practical systems or other fields this might connect to, so any wider relevance is uncertain.",
+    "background": "- Channel capacity: the maximum rate at which information can be sent with vanishing error.\n- Additive channel: the received signal is the sent signal plus a noise term.\n- Noiseless feedback: the sender observes the receiver's outputs exactly and can adapt future transmissions.\n- Deterministic (adversarial-style) noise: the noise is a fixed sequence with bounded power, not a random draw.\n- Schalkwijk-Kailath (SK) scheme: a classic linear feedback coding method for Gaussian channels.\n- Hadamard matrix: a structured grid of +1 and -1 entries, used here to assign sign patterns.\n- Logarithm in the rate formula: the rate is measured in bits per channel use when the log is base 2.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "We study a real additive channel with noiseless feedback and deterministic noise subject to a power constraint $V$. We show that its feedback capacity is $\\frac{1}{2}\\log(1+P/V)$, where $P$ is the input power constraint averaged over messages and maximized over admissible noise sequences. Thus, feedback increases the zero non-feedback capacity when $P < V$ and leaves it unchanged when $P \\geq V$. We further show that a class of linear feedback coding schemes with sublinear embedding dimension, which includes the Schalkwijk-Kailath (SK) scheme, cannot achieve rates exceeding $\\frac{1}{2}\\log(\\max \\{1, P/V\\})$ and thus cannot achieve the feedback capacity. Our main result is a simple capacity-achieving feedback coding scheme, termed Signed-SK. The messages are partitioned into bins and each bin is assigned a time-dependent sign sequence based on the Hadamard matrix. The channel input is the SK coding rule multiplied by the sign assigned to the transmitted message's bin at each time. Thus, a simple nonlinear modification of the SK scheme achieves the full feedback capacity, overcoming the rate limitation of linear schemes.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.26452",
    "title": "When does an integrated system have a feedforward twin? Noise, size and the location of integration in integrated information theory",
@@ -14,12 +58,12 @@
    "primary_category": "q-bio.NC",
    "date": "2026-12-17",
    "summary": {
-    "one_liner": "The paper asks when a noisy integrated system in integrated information theory can be matched step-by-step by a feedforward binary \"twin\" of comparable size, and shows that the answer depends on the cycle structure of the noiseless dynamics and on the noise level.",
-    "plain": "Integrated information theory is a framework that tries to say when a physical system is conscious, partly by how tightly its parts are linked. A critique says two systems that behave identically from outside can differ in consciousness, yet a simpler feedforward system can copy the behaviour of the integrated one. This paper asks when such a copy exists for systems with noise, and how big it must be; it finds that adding units can suffice, but at a cost that grows as noise gets small.",
-    "why": "The result bears directly on whether a theory of consciousness can be tested by what a system computes alone, which is a contested question in the field. The text states that the key results are machine-checked, but I have not assessed how far the conclusions extend beyond the specific setting described.",
+    "ai": true,
     "background": "- Integrated information theory: a proposal that consciousness corresponds to integrated, irreducible causal structure, not just to computation.\n- Feedforward system: information flows one way with no loops; a recurrent system has feedback loops.\n- Twin: a second system that reproduces the first's state transitions exactly, step by step.\n- Noise: random state changes; a noisy system is probabilistic rather than deterministic.\n- Binary units and XOR gates: units with two states, and a simple logic gate that outputs 1 when its inputs differ.\n- Cycle length and powers of 2: how many steps the noiseless dynamics takes to repeat; the paper distinguishes cycles whose length is a power of 2.\n- Machine-checked: the proofs were verified by a computer proof assistant.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The paper asks when a noisy integrated system in integrated information theory can be matched step-by-step by a feedforward binary \"twin\" of comparable size, and shows that the answer depends on the cycle structure of the noiseless dynamics and on the noise level.",
+    "plain": "Integrated information theory is a framework that tries to say when a physical system is conscious, partly by how tightly its parts are linked. A critique says two systems that behave identically from outside can differ in consciousness, yet a simpler feedforward system can copy the behaviour of the integrated one. This paper asks when such a copy exists for systems with noise, and how big it must be; it finds that adding units can suffice, but at a cost that grows as noise gets small.",
+    "why": "The result bears directly on whether a theory of consciousness can be tested by what a system computes alone, which is a contested question in the field. The text states that the key results are machine-checked, but I have not assessed how far the conclusions extend beyond the specific setting described."
    },
    "abstract": "Integrated information theory holds that what a system computes does not settle whether it is conscious: a recurrent, integrated system and a feedforward system with the same behaviour can differ in consciousness. The unfolding argument turns this into an objection. Both rely on functionally equivalent feedforward \"twins\". In the current version of the theory only noisy systems can be integrated, so the published twins, all deterministic, no longer separate integrated from non-integrated systems. We ask when a noisy integrated system has a twin of binary units, each possibly keeping its state, that follows it exactly, step by step, and how large it must be. Renaming the states is not enough: a reversible recurrent system whose units are all noisy has no twin of its own size. Adding units can be enough: a noisy network of exclusive-or gates whose noiseless dynamics repeats after a power-of-2 number of steps has a twin without any complex, with one extra unit per noisy unit, at every noise level. There can be a price: if the noiseless dynamics has a cycle whose length is not a power of 2, every twin has at least $\\log_2(1/\\varepsilon)+1$ units, where $\\varepsilon$ is the probability of leaving it. This price is large only for nearly deterministic systems. Read through a fixed map, a twin makes the same transitions and differs in how states are divided among units; whether that division belongs to the computation decides whether the theory asks for more than computation. The numbered results are machine-checked.",
    "source": "arxiv"
@@ -37,12 +81,12 @@
    "primary_category": "cs.IT",
    "date": "2026-12-17",
    "summary": {
-    "one_liner": "The paper characterizes the optimal reconstruction distribution in the rate-distortion problem under a logarithmic \"Cauchy\" fidelity measure, showing when it is continuous, when it must be discrete with finitely many mass points, and when the Shannon Lower Bound is tight.",
-    "plain": "This paper studies the best possible way to compress information when the quality of a reconstruction is judged by a specific logarithmic error measure, the \"Cauchy\" fidelity. The question is how to choose the set of possible reconstructed values so that compression loses as little accuracy as possible. The authors prove that the best choice is continuous only when the source contains a certain Cauchy-shaped component of the smallest scale; otherwise the best choice is a discrete set of points, and that set is finite when the source has finite moments.",
-    "why": "The exact rate-distortion function is usually intractable, so a lower bound such as the Shannon Lower Bound is often the main tool for stating performance limits. Knowing exactly when that bound is achieved for a concrete fidelity measure clarifies when the bound is a tight answer and when it is not. The text does not say how these results extend to other fidelity measures or to practical coding schemes.",
+    "ai": true,
     "background": "- Rate-distortion theory: the minimum number of bits needed to describe a source while keeping reconstruction error below a set level.\n- Shannon Lower Bound (SLB): a general lower bound on the rate-distortion function, often exact only for special sources and error measures.\n- Fidelity (distortion) measure: a rule that scores how far a reconstruction is from the original; here a logarithmic one.\n- Cauchy distribution: a bell-like probability distribution with heavy tails; a \"Cauchy component\" is a part of a source mixture with this shape.\n- Reconstruction distribution: the probabilities placed on the allowed output values; \"continuous\" means spread over a range, \"discrete\" means concentrated on specific points (mass points).\n- Finite moments: the source's average powers (mean, variance and so on) are finite, which rules out extremely heavy tails.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The paper characterizes the optimal reconstruction distribution in the rate-distortion problem under a logarithmic \"Cauchy\" fidelity measure, showing when it is continuous, when it must be discrete with finitely many mass points, and when the Shannon Lower Bound is tight.",
+    "plain": "This paper studies the best possible way to compress information when the quality of a reconstruction is judged by a specific logarithmic error measure, the \"Cauchy\" fidelity. The question is how to choose the set of possible reconstructed values so that compression loses as little accuracy as possible. The authors prove that the best choice is continuous only when the source contains a certain Cauchy-shaped component of the smallest scale; otherwise the best choice is a discrete set of points, and that set is finite when the source has finite moments.",
+    "why": "The exact rate-distortion function is usually intractable, so a lower bound such as the Shannon Lower Bound is often the main tool for stating performance limits. Knowing exactly when that bound is achieved for a concrete fidelity measure clarifies when the bound is a tight answer and when it is not. The text does not say how these results extend to other fidelity measures or to practical coding schemes."
    },
    "abstract": "Determining the exact rate-distortion function is intractable for most source distributions, making the Shannon Lower Bound (SLB) fundamental in establishing performance limits. Under a logarithmic-type of fidelity measure named the ``Cauchy\" fidelity, we prove that the optimal reconstruction distribution is continuous only if the source contains a Cauchy component of minimal scale, in which case the SLB is met with equality. For sources without such a component, the reconstruction alphabet is necessarily discrete. Moreover, its number of mass points is finite for sources with finite moments.",
    "source": "arxiv"
@@ -830,53 +874,6 @@
     "why": "Future wireless networks are expected to sense their surroundings as well as carry data, so channel models that capture real electromagnetic effects could matter for that work. The text also mentions possible extensions to extended targets and to 3GPP standard channel modeling, but how far this would carry into practical standards is not shown here."
    },
    "abstract": "We propose an electromagnetic wireless channel model for accurate target localization in radar-like sensing scenarios. The model employs a self-consistent method grounded in wave scattering theory and imposing boundary conditions, providing the (impedance) channel transfer matrix for a propagation channel with a single target modeled as a cylindrical scatterer. The model is: 1) physics-based, as it includes electromagnetic interactions between objects; 2) unified, as it is valid in both near- and far-field regions. Within the canonical two-dimensional and 2.5-dimensional configurations with line-source and dipole-source excitations, respectively, the model supports dielectric cylinders with frequency-dependent permittivity. Localization accuracy is assessed via the Cramer-Rao lower bound for a dielectric cylinder with variable position, radius, and dielectric constant. Provisions for future extensions to extended targets are discussed in the context of 3GPP channel modeling.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.21395",
-   "title": "The Sample Complexity of Channel Coding",
-   "url": "https://arxiv.org/abs/2611.21395v1",
-   "authors": [
-    "Terence Viaud",
-    "Ioannis Kontoyiannis"
-   ],
-   "label": "arXiv:2611.21395v1",
-   "primary_category": "cs.IT",
-   "date": "2026-11-17",
-   "summary": {
-    "ai": true,
-    "background": "- Channel coding: encoding messages with redundancy so they can be recovered after noise corrupts them.\n- Blocklength: the number of symbols in one coded message.\n- Error probability: the chance the receiver decodes the wrong message.\n- Channel capacity: the highest rate achievable with vanishing error for very long blocks (the asymptotic limit).\n- Rényi-type capacities of order α: generalized information measures, parameterized by α; order 1/2 is the case discussed here.\n- Cutoff rate: an older coding-theory benchmark for practical decoding effort.\n- Hypothesis testing: deciding between two possible distributions from data; used here as a tool for proving limits.\n- AWGN channel: a channel adding Gaussian noise, with a limit on transmit power.",
-    "difficulty": "research-level",
-    "one_liner": "Introduces a nonasymptotic \"sample complexity\" framework for channel coding, showing that for discrete memoryless channels the minimal blocklength is governed by the Augustin–Csiszár (equivalently cutoff rate and Sibson) capacity of order 1/2 rather than ordinary capacity, with a one-shot hypothesis-testing converse and explicit AWGN results.",
-    "plain": "This paper asks how long a message must be, in terms of the number of symbols sent, before a noisy communication channel can carry information reliably at a target rate and error level. Instead of the usual question of the best rate for very long messages, it studies the smallest workable block length directly, with explicit constants. The authors find that this length is set by a different quantity than the familiar channel capacity, namely a related measure of order 1/2 (the cutoff rate).",
-    "why": "The result shifts attention from asymptotic capacity to concrete finite-length behavior, which matters for practical codes with limited delay. The link to the cutoff rate, an older quantity from coding theory, is the notable connection, though the text alone does not show how practical this is for specific systems."
-   },
-   "abstract": "We introduce a new framework for the study and evaluation of the fundamental limits of channel coding, emphasizing genuinely nonasymptotic results. The {\\em channel coding sample complexity} $n^*({\\cal W},ε)$ of a channel ${\\cal W}$ is defined as the smallest blocklength at which it is possible to transmit information through that channel with error probability below $ε$ and at a rate at least as high as that given by an appropriate constraint also in terms of $ε$. This formulation follows analogous developments in statistics, computer science and, more recently, in lossless source coding. For any discrete memoryless channel we derive nonasymptotic bounds on the sample complexity, with explicit constants. These bounds show that the sample complexity is characterized not by the usual channel capacity, but by the channel's Augustin--Csiszár capacity of order $1/2$, which coincides with the cutoff rate as well as with the channel's Sibson capacity of order $1/2$. The proof is partly based on a new channel-coding one-shot converse in terms of hypothesis testing. We also examine extensions of the sample complexity framework to general target rates. Moreover, we derive corresponding results for the sample complexity of the additive white Gaussian noise channel with a quadratic power constraint. Their proof relies on new, explicit upper bounds on the best achievable error probability, which may be of independent interest.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.18239",
-   "title": "Neural Classifiers as Error-Correcting Codes",
-   "url": "https://arxiv.org/abs/2611.18239v2",
-   "authors": [
-    "Sergey Salishev",
-    "Anton Makarov",
-    "Oleg Granichin",
-    "Renata Avros",
-    "Zeev Volkovich"
-   ],
-   "label": "arXiv:2611.18239v2",
-   "primary_category": "cs.LG",
-   "date": "2026-11-17",
-   "summary": {
-    "ai": true,
-    "background": "- Error-correcting codes: a way to add structured redundancy to a message so a receiver can recover it despite noise.\n- Codeword: the fixed pattern assigned to each message or class.\n- Hamming distance: the number of positions in which two patterns differ.\n- Maximum-likelihood decoding: picking the codeword most likely to have produced what was received.\n- Softmax and cross-entropy: the standard output scoring and training loss for classifiers.\n- Neural Collapse: a late-training phenomenon where class representations form a symmetric, evenly spaced arrangement.\n- Knowledge distillation: training a smaller network to copy a larger one's outputs.\n- Self-supervised learning: training representations without labels.",
-    "difficulty": "research-level",
-    "one_liner": "The paper proposes viewing supervised deep classifiers as Shannon-style error-correcting code decoders, claiming cross-entropy training aligns softmax outputs with maximum-likelihood decoding over class codewords, and extends this to Neural Collapse, LeJEPA and self-supervised encoders.",
-    "plain": "Neural networks that sort inputs into categories, such as recognizing images, are trained with a standard scoring rule. This paper argues that the same job can be seen as the problem of decoding a message sent through a noisy channel, where each category has a fixed codeword. From that view, the authors say the standard training rule, the shape of the learned representations, and some practical tools such as compression and distillation can be explained together.",
-    "why": "If the analogy holds, it could link deep learning training and representation geometry to a well-established body of coding theory, which may suggest new criteria for compression and regularization. The text itself gives only a high-level abstract, so how far the claims are supported by proofs or experiments cannot be judged from it; the authors' stated results should be checked in the full paper."
-   },
-   "abstract": "A unified framework is proposed that characterizes supervised deep classification as the decoding of error-correcting codes in the Shannon sense. Cross-entropy optimization is shown to align softmax classifiers with maximum-likelihood decoding, where logits map to Hamming distances to class-specific codewords. This correspondence explains the emergence of standard divergence objectives (e.g., Kullback-Leibler, Jeffreys, Bregman) and provides a geometric basis for the stability of decision boundaries. Furthermore, the geometries of Neural Collapse and LeJEPA are identified as optimal constellations for decoding under isotropic noise. Unlike classical Error-Correcting Output Codes, deep networks are shown to learn effective codebooks in the feature space implicitly. This insight is leveraged to derive novel criteria for lossless quantization, improved knowledge distillation, and architectural regularization based on code redundancy. Finally, this perspective is extended to self-supervised encoders, offering a cohesive explanation for the geometry of latent representations in modern neural models.",
    "source": "arxiv"
   }
  ]

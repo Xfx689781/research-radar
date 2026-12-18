@@ -1,7 +1,52 @@
 {
  "slug": "biological-physics",
- "updated": "2026-12-17",
+ "updated": "2026-12-18",
  "papers": [
+  {
+   "uid": "arxiv:2612.27614",
+   "title": "Tuning crista membrane spontaneous curvature through cardiolipin protonation",
+   "url": "https://arxiv.org/abs/2612.27614",
+   "authors": [
+    "Yorgos Chatziantoniou",
+    "Matej Kandu\\v{c}",
+    "H\\'el\\`ene Berthoumieux"
+   ],
+   "label": "arXiv:2612.27614v1",
+   "primary_category": "cond-mat.soft",
+   "date": "2026-12-18",
+   "summary": {
+    "one_liner": "All-atom molecular dynamics simulations measure the spontaneous curvature of model cristae membranes built from asymmetric, S-shaped periodic bilayers, and show how cardiolipin content and its protonation state shift that curvature.",
+    "plain": "Mitochondria, the energy-producing parts of cells, have folded inner membranes called cristae, and their shape depends on how the membrane wants to bend. This paper uses computer simulations of model membranes to measure that natural bending tendency, using a lipid called cardiolipin. The authors find that a singly deprotonated form of cardiolipin pushes the membrane to bend in one direction more strongly as its amount rises, while a doubly deprotonated form does not.",
+    "why": "Membrane bending tendency is a physical driver of how cristae take shape, so a protonation-dependent switch could be a way cells regulate that shape. The text itself only describes simulations of model membranes, so any link to living mitochondria is a suggestion the authors frame as potential rather than demonstrated.",
+    "background": "- Mitochondria: cell compartments that make most of a cell's usable energy; their inner membrane folds into cristae.\n- Spontaneous curvature: the bend a membrane prefers when it is relaxed, measured here per nanometre; a value of -0.055 per nm corresponds to a radius of about 18 nm.\n- Cardiolipin: a lipid (fat molecule) found mainly in the inner mitochondrial membrane.\n- Protonation: gaining or losing hydrogen ions (protons), which changes a molecule's electric charge; here, how many protons cardiolipin has lost.\n- All-atom molecular dynamics: computer simulation that tracks every atom's movement over time.\n- Periodic boundary conditions: a simulation setup where the box repeats, so the membrane has no edges.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "The mechanical properties of cristae membranes play an important role in mitochondrial function. Using all-atom molecular dynamics simulations, we measured the spontaneous curvature of model cristae membranes, focusing on cardiolipin (CL), a key mitochondrial lipid. We designed asymmetric membranes in which two halves with opposite lipid asymmetry are joined into an S-shaped periodic membrane, allowing spontaneous curvature to develop under periodic boundary conditions and to be determined directly from the membrane shape, without relying on pressure-tensor-based methods. Measuring the curvature of these S-shaped membranes as a function of CL concentration and protonation state, we find that mono-deprotonated CL (HCL$^-$) induces a negative spontaneous curvature whose magnitude grows with CL content (up to \\qty{-0.055}{\\per\\nano\\metre}, i.e.\\ a radius of $\\approx$ \\qty{18}{\\nano\\metre}), whereas doubly deprotonated CL (CL$^{2-}$) yields near-zero or slightly positive curvature. Cardiolipin protonation thus provides a potential mechanism for regulating cristae membrane shape, with implications for cristae morphogenesis.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.28595",
+   "title": "Active particles in a flat channel with soft obstacles manifest a finite current and anomalous diffusion",
+   "url": "https://arxiv.org/abs/2612.28595",
+   "authors": [
+    "Ankit Gupta Rahul Sinha",
+    "P. S. Burada"
+   ],
+   "label": "arXiv:2612.28595v1",
+   "primary_category": "cond-mat.soft",
+   "date": "2026-12-18",
+   "summary": {
+    "one_liner": "Simulations of non-interacting active Brownian particles in a 2D channel with randomly placed soft obstacles show a non-monotonic dependence of mean velocity on obstacle stiffness, and a crossover from diffusion to trapping with anomalous diffusion at intermediate stiffness, controlled mainly by translational diffusion.",
+    "plain": "The paper studies how self-propelled particles, such as swimming microbes or synthetic microswimmers, move through a narrow channel filled with randomly placed squishy obstacles. The authors found that the average speed of the particles peaks when the obstacles have an intermediate stiffness, not when they are very soft or very rigid. Between free diffusion and getting trapped, the motion becomes \"anomalous,\" meaning it spreads out at a rate that differs from ordinary random walks.",
+    "why": "Transport of swimmers through porous or disordered environments matters for ecology, biomedicine and microfluidic engineering, so the stiffness-dependent speed peak is a useful design-relevant observation. The text does not compare these results with experiments, so how far they carry to real microorganisms is unclear.",
+    "background": "- Active Brownian particles: self-propelled particles that swim in a fixed direction while being randomly jostled by thermal noise.\n- Translational diffusion (D_t): random drifting of a particle's position; rotational diffusion (D_r): random turning of its heading.\n- Disordered obstacles: randomly placed barriers that can trap or slow particles, as in porous media.\n- Soft obstacles: obstacles that deform on contact, with stiffness k setting how easily they yield.\n- Anomalous diffusion: spreading whose mean-squared displacement grows with time at a rate other than the normal linear law; trapping often produces it.\n- Non-interacting: particles are simulated without hitting or influencing one another.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "The transport of self-propelled microorganisms and synthetic microswimmers through porous media plays a vital role in environmental, biological, and engineering processes. In this work, we investigate the diffusive nature of non-interacting active Brownian particles (ABPs) in a two-dimensional (2D) flat channel containing randomly distributed soft obstacles. Interestingly, the mean particle velocity exhibits a robust non-monotonic dependence on obstacle stiffness $k$, with a maximum at an intermediate value of $k$ across different realizations of the disordered obstacle landscape. Furthermore, we show that $k$ governs the transition from diffusive motion to trapping through a competition between obstacle-induced confinement and noise-assisted escape, leading to anomalous diffusion at intermediate $k$. Here, the onset of localization is governed primarily by the translational diffusion $D_t$, which controls noise-assisted escape from obstacle-induced traps, whereas rotational diffusion $D_r$ mainly modifies the orientational persistence and the intermediate anomalous-diffusion regime. Our results help elucidate fundamental diffusive transport in disordered environments such as porous media and biological systems.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.25588",
    "title": "A growth number controls topological defect states in dense assemblies of semiflexible polymers",
@@ -15,12 +60,12 @@
    "primary_category": "cond-mat.soft",
    "date": "2026-12-17",
    "summary": {
-    "one_liner": "Simulations of growing semiflexible filaments show that a single dimensionless growth number, comparing bending relaxation time to growth time, sets which topological defect state (defect-poor, half-integer, or integer) a dense nematic assembly adopts, with half-integer defect counts scaling with a measured exponent near the predicted 1/3.",
-    "plain": "Cells build internal scaffolds from long, stiff protein fibers called filaments, which can line up in a common direction. This paper uses computer simulations of growing actin filaments (the fibers that make up much of a cell's skeleton) to ask how their growth alone shapes the patterns they form. The authors report that faster growth pushes filaments into buckling, which traps certain swirl-like patterns (spirals, targets, and paired swirls) that would otherwise relax away, and that the boundaries between pattern types fall at fixed values of one combined growth ratio.</plain>\n<parameter name=\"why\">It suggests that polymerization alone, without molecular motors, can organize filament alignment and defects, which may matter for how cells shape their internal structure. The text is from a single simulation study, and its link to real cells is not tested here, so the broader significance is uncertain.</plain>\n<parameter name=\"background\">- Semiflexible polymer: a long chain stiff enough to resist bending over some length (the persistence length), like an actin filament.\n- Nematic phase: a state where rod-like objects point roughly the same way on average, without a fixed head-to-tail order.\n- Topological defect: a point where the alignment pattern cannot be smoothly continued; described by a \"charge\" such as +1/2 or +1 (half-turn or full-turn of rotation around the point).\n- Langevin dynamics: a simulation method that moves particles under forces plus random thermal kicks.\n- Bending relaxation time: how long a filament takes to straighten out after being bent; growth time: how long it takes to lengthen.\n- Dimensionless number: a ratio of two times, so it has no units and can be compared across systems.\n- Actin: a protein that forms the filaments of the cell's cytoskeleton; molecular motors are proteins that pull on filaments.</plain>\n<parameter name=\"difficulty\">research-level",
-    "why": "",
+    "ai": true,
     "background": "",
     "difficulty": "",
-    "ai": true
+    "one_liner": "Simulations of growing semiflexible filaments show that a single dimensionless growth number, comparing bending relaxation time to growth time, sets which topological defect state (defect-poor, half-integer, or integer) a dense nematic assembly adopts, with half-integer defect counts scaling with a measured exponent near the predicted 1/3.",
+    "plain": "Cells build internal scaffolds from long, stiff protein fibers called filaments, which can line up in a common direction. This paper uses computer simulations of growing actin filaments (the fibers that make up much of a cell's skeleton) to ask how their growth alone shapes the patterns they form. The authors report that faster growth pushes filaments into buckling, which traps certain swirl-like patterns (spirals, targets, and paired swirls) that would otherwise relax away, and that the boundaries between pattern types fall at fixed values of one combined growth ratio.</plain>\n<parameter name=\"why\">It suggests that polymerization alone, without molecular motors, can organize filament alignment and defects, which may matter for how cells shape their internal structure. The text is from a single simulation study, and its link to real cells is not tested here, so the broader significance is uncertain.</plain>\n<parameter name=\"background\">- Semiflexible polymer: a long chain stiff enough to resist bending over some length (the persistence length), like an actin filament.\n- Nematic phase: a state where rod-like objects point roughly the same way on average, without a fixed head-to-tail order.\n- Topological defect: a point where the alignment pattern cannot be smoothly continued; described by a \"charge\" such as +1/2 or +1 (half-turn or full-turn of rotation around the point).\n- Langevin dynamics: a simulation method that moves particles under forces plus random thermal kicks.\n- Bending relaxation time: how long a filament takes to straighten out after being bent; growth time: how long it takes to lengthen.\n- Dimensionless number: a ratio of two times, so it has no units and can be compared across systems.\n- Actin: a protein that forms the filaments of the cell's cytoskeleton; molecular motors are proteins that pull on filaments.</plain>\n<parameter name=\"difficulty\">research-level",
+    "why": ""
    },
    "abstract": "We show that a single dimensionless growth number controls the topological defect states of dense assemblies of growing semiflexible polymers. The growth number compares the bending relaxation time of a polymer with its growth time. Using Langevin dynamics simulations of growing actin filaments without molecular motors, we find that polymerization forces alone sort polar filaments into a nematic phase. Growing ends accumulate at the cores of half-integer defects. Faster growth generates an expansile pressure that buckles filaments. This pressure kinetically traps integer ($+1$) defects, such as spirals and targets, and bound pairs of +1/2 defects. The boundaries between defect-poor, half-integer, and integer defect states are lines of constant growth number. Across growth rates and persistence lengths, the number of half-integer defects collapses onto a single curve, with a measured exponent close to the theoretical prediction of 1/3. Molecular motors lower the barrier for defect nucleation, amplifying the effect of growth.",
    "source": "arxiv"
@@ -51,12 +96,12 @@
    "primary_category": "quant-ph",
    "date": "2026-12-17",
    "summary": {
-    "one_liner": "The paper reports coherent control of electron spins in a radical pair hosted by the engineered fluorescent protein MagLOV2 at room temperature, using a \"quantum spin-to-chemical amplification\" readout that converts spin dynamics into fluorescence, including Rabi oscillations in purified protein and in human cells.",
-    "plain": "Researchers worked with a glowing protein that carries a pair of linked electron spins, which are tiny magnetic states. They showed that these spins can be steered with microwave pulses at ordinary room temperature, both in purified protein and in human cells. The spin state is read out by how brightly the protein fluoresces, which the authors say gives high-contrast signals.</plain>\n<parameter name=\"why\">If this kind of spin control works inside living cells, it could allow genetically targeted magnetic sensors that report on molecular structure at the nanoscale. The text does not show practical sensing performance in living systems yet, so that application remains a goal rather than a demonstrated result.</plain>\n<parameter name=\"background\">- Fluorescent proteins are proteins that emit light; this one has been engineered to bind a flavin (a light-sensitive helper molecule).\n- A radical pair is two molecules each carrying an unpaired electron; their spins can be influenced by magnetic fields and by each other.\n- Coherent spin control means driving spins with microwaves so their states oscillate predictably; a Rabi nutation is such an oscillation, used as a basic test of control.\n- Room temperature matters because most spin-based quantum methods need extreme cooling, which living cells cannot tolerate.\n- Spin-spin interactions reveal how close and how oriented the two electron spins are, giving structural information.",
-    "why": "",
+    "ai": true,
     "background": "",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The paper reports coherent control of electron spins in a radical pair hosted by the engineered fluorescent protein MagLOV2 at room temperature, using a \"quantum spin-to-chemical amplification\" readout that converts spin dynamics into fluorescence, including Rabi oscillations in purified protein and in human cells.",
+    "plain": "Researchers worked with a glowing protein that carries a pair of linked electron spins, which are tiny magnetic states. They showed that these spins can be steered with microwave pulses at ordinary room temperature, both in purified protein and in human cells. The spin state is read out by how brightly the protein fluoresces, which the authors say gives high-contrast signals.</plain>\n<parameter name=\"why\">If this kind of spin control works inside living cells, it could allow genetically targeted magnetic sensors that report on molecular structure at the nanoscale. The text does not show practical sensing performance in living systems yet, so that application remains a goal rather than a demonstrated result.</plain>\n<parameter name=\"background\">- Fluorescent proteins are proteins that emit light; this one has been engineered to bind a flavin (a light-sensitive helper molecule).\n- A radical pair is two molecules each carrying an unpaired electron; their spins can be influenced by magnetic fields and by each other.\n- Coherent spin control means driving spins with microwaves so their states oscillate predictably; a Rabi nutation is such an oscillation, used as a basic test of control.\n- Room temperature matters because most spin-based quantum methods need extreme cooling, which living cells cannot tolerate.\n- Spin-spin interactions reveal how close and how oriented the two electron spins are, giving structural information.",
+    "why": ""
    },
    "abstract": "Engineered fluorescent proteins have recently been shown to host optically addressable electron spins, raising the prospect of embedding quantum sensors at the heart of biological processes. However, coherent control of these spins at room temperature, a key step towards using them as quantum sensors in living cells, has remained elusive. Here, we introduce quantum spin-to-chemical amplification, a technique that maps coherent spin dynamics in protein-hosted radical pairs onto the population of a long-lived chemical intermediate, enabling high-contrast fluorescence readout. We demonstrate the technique in MagLOV2, an engineered fluorescent protein in which a radical pair forms between a bound flavin cofactor and a nearby amino acid residue. At room temperature, we observe Rabi nutations in purified MagLOV2 and in human cells expressing the protein. Using coherent spin spectroscopy, we detect signatures of intramolecular spin-spin interactions in individual cells, providing a magnetic fingerprint of the radical pair's local molecular structure. Our results open a route to genetically targeted nanoscale magnetic resonance and, more broadly, lay the groundwork for room-temperature quantum science in living cells.",
    "source": "arxiv"
@@ -766,50 +811,6 @@
     "why": "Crowding is known to affect biochemical reactions and transport inside cells, so a cheaper way to include it in large stochastic simulations could be useful for modeling cell biology. The text does not show how broadly the method performs beyond the cases it tests, so its wider usefulness remains to be seen."
    },
    "abstract": "Molecular size alters spatial distributions, reaction equilibria, and transport in crowded mixtures, but resolving individual particle encounters can make large stochastic simulations computationally costly. We developed a lattice-based framework for simulating reaction-drift-diffusion systems with volume exclusion captured as a free energy functional in each voxel. Changes in this free energy, together with external one-body potentials, modify diffusion and reaction propensities. Our framework accommodates mixtures of particle sizes without resolving each particle's position within a voxel. We implemented our framework in an operator splitting scheme and compared our predictions with off-lattice interacting-particle simulations. Inclusion of the local free energy functional improved spatial occupancies and shifts in reaction equilibria relative to point-particle simulations. With separate approximations for larger spheres and polymers, we simulated crowding-induced slowing and spatial segregation. We then modeled motor proteins' traffic jams on a structured track representing a microtubule. Our results demonstrate how local composition can inform stochastic reaction and transport rates without resolving individual encounters.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.18808",
-   "title": "Interaction between fluids and Helfrich membranes",
-   "url": "https://arxiv.org/abs/2611.18808v1",
-   "authors": [
-    "Dennis Wörthmüller",
-    "Pierre Sens",
-    "Michele Castellana"
-   ],
-   "label": "arXiv:2611.18808v1",
-   "primary_category": "cond-mat.soft",
-   "date": "2026-11-17",
-   "summary": {
-    "ai": true,
-    "background": "- Fluid-structure interaction: computing how a moving fluid and a deforming solid affect each other.\n- Finite-element method: splitting a shape into small pieces (a mesh) and solving equations on them numerically.\n- Helfrich free energy: a standard model of the bending energy of thin membranes, originally developed for lipid bilayers.\n- Partitioned approach: solving the fluid and the solid in separate alternating steps rather than all at once.\n- Added-mass instability: a numerical problem where the simulation becomes unstable when the fluid's inertia is strongly tied to a light structure.\n- Perturbative methods: approximations that assume deformations are small.",
-    "difficulty": "research-level",
-    "one_liner": "A partitioned finite-element scheme couples a fluid to a Helfrich-elastic membrane, validated on air-driven bulging of an elastomer sheet and analyzed for added-mass instability.",
-    "plain": "This paper studies what happens when a fluid pushes on a thin flexible sheet, such as air blown against a stretchy membrane that bulges outward. The authors built a computer method that tracks the fluid, the membrane, and the shape of the mesh used for calculation, solving each in turn. They tested it on a large-scale elastomer membrane inflated by injected air and used it to explain why the bulge forms.",
-    "why": "The method handles large membrane deformations that simpler small-deformation (perturbative) approaches cannot, and the authors also report a stability limit of their scheme, which matters for anyone building similar simulations. The text does not establish links to specific biological systems, so any connection to cell or tissue mechanics would be speculative."
-   },
-   "abstract": "We propose a finite-element method to determine the dynamics of a fluid interacting with a membrane---a fluid layer equipped with a Helfrich elastic free energy [W. Helfrich, Z. Naturforschung C, 28, 693, (1973)]. Our analysis is based on a partitioned approach, where the state of the fluid, of the membrane, and of the mesh, are solved for at staggered steps. We show the predicting capabilities of the method by considering a macroscopic example of an elastomer membrane, which bulges as it interacts with air injected through a channel. We demonstrate that our method allows for describing large membrane deformations which are not accessible by perturbative methods. We discuss the limitations of our method, by characterizing its added-mass instability. Finally, we show how our analysis allows for understanding the physical mechanism of bulge formation, which is due to a combination of elastic stresses and membrane boundary conditions.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.18062",
-   "title": "Exact stochastic theory of post-transcriptional gene autoregulation mediated by RNA-binding proteins",
-   "url": "https://arxiv.org/abs/2611.18062v1",
-   "authors": [
-    "Chen Jia"
-   ],
-   "label": "arXiv:2611.18062v1",
-   "primary_category": "q-bio.MN",
-   "date": "2026-11-17",
-   "summary": {
-    "ai": true,
-    "background": "",
-    "difficulty": "",
-    "one_liner": "The paper derives an exact stochastic solution for a gene whose protein product autoregulates itself post-transcriptionally by reversibly binding its own mRNA, affecting both translation and mRNA stability, and compares this with transcriptional feedback.",
-    "plain": "Cells control how much protein they make, and the amount fluctuates randomly from moment to moment. This paper studies a control loop in which a protein sticks to its own messenger RNA, the molecule that carries the blueprint for making it, and thereby changes both how fast the protein is made and how long the messenger survives. The authors work out the exact mathematical description of these random fluctuations rather than relying on approximations.</plain>\n<parameter name=\"why\">Post-transcriptional feedback has been much harder to analyse exactly than transcriptional feedback, so an exact result is a useful reference point. The reported contrast, that negative feedback suits post-transcriptional control for suppressing noise while positive feedback suits transcriptional control, could inform how cells balance steady expression against fast responses; the text does not show how directly this applies to specific biological systems.</plain>\n<parameter name=\"background\">Gene expression: DNA is transcribed into messenger RNA (mRNA), which is translated into protein. Transcriptional regulation acts on mRNA production; post-transcriptional regulation acts after that, on translation or mRNA decay. Feedback: a protein that influences its own production, either negatively (dampening it) or positively (boosting it). Stochastic noise: random fluctuations in molecule counts, which are significant when numbers are small. Poissonian vs sub-Poissonian: a Poisson distribution has variance equal to its mean; sub-Poissonian means less variable than that baseline, i.e. more regular. Burst size: the number of proteins produced from one mRNA molecule before it degrades. Confluent Heun functions: a family of special mathematical functions used here to write the exact solution.</background>\n<parameter name=\"difficulty\">research-level",
-    "why": ""
-   },
-   "abstract": "While analytical theories of transcriptional feedback loops have been well established, exact stochastic analyses of post-transcriptional feedback loops remain relatively scarce and are notoriously challenging. Here, we develop an exact theory of post-transcriptional gene autoregulation, in which reversible protein-mRNA binding modulates both translation and mRNA stability. We derive the state-dependent protein burst-size distribution, the steady-state protein number distribution in terms of confluent Heun functions, and an exact criterion for sub-Poissonian fluctuations. By comparing transcriptional and post-transcriptional networks, we reveal a reversal in their relative advantages in noise suppression and rhythm transmission: negative feedback favors post-transcriptional regulation, whereas positive feedback favors transcriptional regulation. Our results reveal how the regulatory pattern fundamentally shapes gene expression fluctuations and dynamic responses.",
    "source": "arxiv"
   }
  ]

@@ -1,7 +1,83 @@
 {
  "slug": "cancer-biology",
- "updated": "2026-12-17",
+ "updated": "2026-12-18",
  "papers": [
+  {
+   "uid": "biorxiv:10.64898/2026.12.16.774512",
+   "title": "Miro1 Links Mitochondrial Distribution to mTORC1-MYC Signaling to Regulate Melanoma Metastasis",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.16.774512v1",
+   "authors": [
+    "Oliveira, G. L.",
+    "Novak, J.",
+    "Smigova, J.",
+    "Volpini, L.",
+    "Botsios, P.",
+    "Radikovska, A.",
+    "Yarmohammadi, A. B.",
+    "Hrysiuk, M.",
+    "Brisudova, P.",
+    "Kratky, M.",
+    "Tolde, O.",
+    "Cockova, Z.",
+    "Endaya, B. B.",
+    "Tothova, I.",
+    "Prochazka, J.",
+    "Berridge, M. V.",
+    "Brabek, J.",
+    "Oliveira, P.",
+    "Nahacka, Z.",
+    "Neuzil, J."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.12.16.774512 v1",
+   "primary_category": "cancer biology",
+   "date": "2026-12-18",
+   "summary": {
+    "one_liner": "In a mouse melanoma model, deleting the mitochondrial trafficking adaptor Miro1 reduced cell migration, invasion, lung colonization, focal adhesion maturation and c-MYC-driven metabolic signaling, linking mitochondrial positioning to metastasis.",
+    "plain": "Cancer cells spread by moving, and the power plants inside them (mitochondria) have to be positioned in the right places to fuel that movement. This study looked at a protein called Miro1, which helps move mitochondria around, in a mouse model of melanoma spread. When Miro1 was removed, the cancer cells moved and invaded less, formed fewer colonies in the lungs, and showed changes in their energy and growth-signaling pathways.",
+    "why": "It suggests a possible link between where mitochondria sit inside a cell and the metabolic signals that drive metastasis, which could point to new targets for slowing spread. The text reports these findings in one mouse model only, so how far they apply to human cancer is not shown here.",
+    "background": "- Metastasis: cancer spreading from the original tumor to new organs.\n- Mitochondria: structures in cells that produce most of the cell's energy (ATP).\n- Miro1: a protein that attaches mitochondria to the cell's transport machinery, so they can be moved.\n- Focal adhesions: anchor points where a moving cell grips the surface beneath it.\n- mTORC1, AMPK, sestrin2: cell-internal sensors and switches that track nutrients and energy and control growth.\n- c-MYC: a master regulator gene that drives cell growth and metabolism; its loss of stability here reduced its target genes.\n- p21 and G1/S transition: p21 is a brake on cell division; G1/S is the checkpoint where a cell commits to copying its DNA.\n- Wound healing and 3D spheroid invasion: lab tests of how well cells migrate and spread.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Mitochondrial distribution regulates cancer cell motility; however, its contribution to tumor metastasis and metabolism remains unclear. Here, we investigated the role of mitochondrial trafficking adaptor protein Miro1 in mouse model of melanoma metastasis. Miro1 deletion impaired wound healing, invasion from 3D spheroids and reduced lung colonization in C57BL/6J mice. Miro1 loss was associated with smaller focal adhesions (FAs), impaired FA maturation, disrupted actin cytoskeleton organization, and impaired actin-FA coupling. Although mitochondrial abundance, membrane potential, and basal respiration remained unchanged, Miro1 loss altered mitochondrial morphology, reduced glycolytic ATP production, and decreased the peripheral ATP:ADP index. Furthermore, Miro1 loss increased sestrin2/AMPK activation, decreased mTORC1 signaling, reduced c-MYC-target gene and protein expression, including HK2 and LDHA, and accelerated c-MYC turnover. These changes were associated with increased p21 expression and delayed G1/S transition. Our work provides novel insights into the role of Miro1-dependent mitochondrial positioning in the metabolic regulation of metastatic progression.",
+   "source": "biorxiv"
+  },
+  {
+   "uid": "biorxiv:10.64898/2026.12.18.774787",
+   "title": "Clonal evolution at single-cell resolution uncovers adaptive responses and off-target treatment resistance in ALK-positive lung cancer",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.18.774787v1",
+   "authors": [
+    "Petzold, A.",
+    "Darbalaei, M.",
+    "Tüns, A. I.",
+    "Zhao, F.",
+    "Kwapik, S.",
+    "Sichward, L. H.",
+    "Kugler, J.",
+    "Dujardin, P.",
+    "Baginska, A. K.",
+    "Wiesweg, M.",
+    "Hegedüs, B.",
+    "Schuler, M.",
+    "vonNeuhoff, N.",
+    "Paschen, A.",
+    "Grüner, B. M.",
+    "Schramm, A."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.12.18.774787 v1",
+   "primary_category": "cancer biology",
+   "date": "2026-12-18",
+   "summary": {
+    "one_liner": "Single-cell barcoding of patient-derived EML4-ALK lung cancer models treated with the ALK inhibitor brigatinib shows how resistant clones emerge in vitro and in vivo, and links CEACAM6 gain and expression to both drug resistance and reduced killing by T cells.",
+    "plain": "Some lung cancers are driven by a fusion gene called EML4-ALK, and targeted drugs can control them for years, but tumors eventually become resistant. This study followed many individual cancer cells, each tagged with a unique DNA barcode, as they were treated with the drug brigatinib in lab dishes and in mice. The authors found that certain cell groups carrying extra copies of a region containing the CEACAM6 gene were favored under treatment and were less affected by the drug.",
+    "why": "Resistance that does not come from the cancer cell's own drug target, but from a factor that also weakens immune attack, could matter for choosing later treatments or combinations. The text reports these links in models only, so how far they apply to patients is not established here.",
+    "background": "- EML4-ALK is a fusion gene: two pieces of DNA joined into one, producing an overactive ALK protein that drives tumor growth.\n- ALK inhibitors such as brigatinib are drugs that block this protein; \"on-target\" resistance means changes at the drug's target, \"off-target\" means changes elsewhere.\n- Clonal evolution: a tumor is a mix of genetically distinct cell lineages (clones), and treatment can select for some of them.\n- Single-cell barcoding: each cell is tagged with a unique DNA sequence so its descendants can be tracked over time.\n- Copy number variation: a change in how many copies of a DNA segment a cell carries; here, extra copies near CEACAM6.\n- CEACAM6 is a cell-surface protein; the paper proposes it helps tumor cells resist T cell attack.\n- Patient-derived models and mouse xenografts are lab systems built from patient tumor cells; the mice are immunocompromised, so immune effects are tested only in separate in vitro T cell experiments.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Although lung cancer remains the leading causes of cancer related mortality overall, subgroups have been identified that show long-term benefit from molecularly targeted therapy. Particularly, recent studies in patients with lung cancer driven by EML4 ALK fusion oncogenes showcase this precision oncology paradigm with more than 50% of patients without progression at 7 years. Nevertheless, emerging on-target and off-target resistance mechanisms ultimately limit treatment efficacy. Here, we used patient derived EML4 ALK positive lung cancer models in vitro and in vivo and high-complexity single-cell barcoding to recapitulate clonal evolution and selection processes under ALK inhibitor brigatinib treatment. Drug-tolerant persisters and drug-tolerant expanding persisters in vitro exhibited genomic heterogeneity and clonal selection. By contrast, tumor-initiating capacity rather than drug-induced selection drove the clonal composition of transplanted tumor cells in vivo in immunocompromised mice. Importantly, we identified treatment-enriched clones characterized by copy number variations that included gains the CEACAM6 locus concomitant with enhanced CEACAM6 expression. CEACAM6-high clones displayed increased resistance to ALK inhibition. Additionally, CEACAM6 levels associated with resistance of ALK-positive lung cancer cells to T cell-mediated killing in vitro. These findings suggest a novel role of CEACAM6 in resistance beyond cell-intrinsic mechanisms. In conclusion, ALK inhibitor therapy selects clonal evolution of resistance with CEACAM6 being a novel mediator of off-target resistance in ALK-positive lung cancer.",
+   "source": "biorxiv"
+  },
   {
    "uid": "biorxiv:10.64898/2026.12.14.773800",
    "title": "Metastatic-state dependence on the NONO RNA-binding protein regulon drives metastatic angiogenesis in breast cancer",
@@ -27,12 +103,12 @@
    "primary_category": "cancer biology",
    "date": "2026-12-17",
    "summary": {
-    "one_liner": "In a breast cancer progression model, in vivo pooled CRISPR screens of RNA-binding proteins plus patient-data analysis point to NONO as a protein that highly metastatic cells depend on to drive IGFBP2 and VEGFA expression, metastatic angiogenesis, and outgrowth of disseminated cells.",
-    "plain": "This paper looks at why some breast cancer cells that have already spread are especially dangerous, and whether they rely on specific helper proteins that control which genes get read out. The authors screened many RNA-binding proteins in mice, linked some of them to worse patient survival, and singled out NONO. Knocking NONO down reduced spread more in the highly metastatic cells than in their less aggressive relatives, and NONO helped switch on genes that promote new blood vessel growth and tumor growth at distant sites.",
-    "why": "Metastasis causes most breast cancer deaths, so a dependency that appears only in the most aggressive cells could suggest a more targeted treatment idea. The text is a summary abstract only, so it does not show how strong or general the effect is, and any therapeutic value remains untested here.",
+    "ai": true,
     "background": "- Metastasis: cancer spreading from the original tumor to distant organs, the main cause of cancer death.\n- RNA-binding proteins (RBPs): cell proteins that control how messenger RNA copies of genes are processed, moved, and translated, so they shape which proteins a cell makes.\n- CRISPR screen: a way to switch off many genes one by one in a population and see which losses hurt cell survival or spread; a pooled in vivo screen runs this inside living animals.\n- Isogenic cells: genetically matched cell lines that differ mainly in one trait, here their metastatic ability.\n- Angiogenesis: growth of new blood vessels; VEGFA is a signal that drives it, and IGFBP2 is a related growth-factor-binding protein.\n- Regulon: a set of genes controlled together by one regulator.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "In a breast cancer progression model, in vivo pooled CRISPR screens of RNA-binding proteins plus patient-data analysis point to NONO as a protein that highly metastatic cells depend on to drive IGFBP2 and VEGFA expression, metastatic angiogenesis, and outgrowth of disseminated cells.",
+    "plain": "This paper looks at why some breast cancer cells that have already spread are especially dangerous, and whether they rely on specific helper proteins that control which genes get read out. The authors screened many RNA-binding proteins in mice, linked some of them to worse patient survival, and singled out NONO. Knocking NONO down reduced spread more in the highly metastatic cells than in their less aggressive relatives, and NONO helped switch on genes that promote new blood vessel growth and tumor growth at distant sites.",
+    "why": "Metastasis causes most breast cancer deaths, so a dependency that appears only in the most aggressive cells could suggest a more targeted treatment idea. The text is a summary abstract only, so it does not show how strong or general the effect is, and any therapeutic value remains untested here."
    },
    "abstract": "During cancer progression, rare cancer subpopulations acquire extreme transcriptional states enabling successive stages of metastasis. We hypothesized that as cancer cells traverse distinct microenvironmental niches, they become selectively dependent on post-transcriptional regulators for establishing expression programs that overcome stage-specific pressures. We identified gene modules regulated by specific RNA-binding proteins (RBPs) whose presence in tumor data associated with reduced breast cancer patient survival and performed in vivo pooled CRISPR screens targeting human RBPs in a breast cancer progression model. Integrating experimental and computational findings identified NONO as an RBP on which highly metastatic cells develop a state-dependent reliance. NONO depletion suppressed metastasis more effectively in highly metastatic cells than in isogenic poorly metastatic counterparts. NONO drove IGFBP2 and VEGFA expression, enhanced metastatic angiogenesis, and promoted metastatic outgrowth of disseminated cells. Such metastasis-specific regulons create emergent vulnerabilities in advanced disease, offering therapeutic precision against the most lethal phase of cancer.",
    "source": "biorxiv"
@@ -53,12 +129,12 @@
    "primary_category": "cancer biology",
    "date": "2026-12-17",
    "summary": {
-    "one_liner": "A guided multi-omics factor analysis of genomic and transcriptomic profiles from 3,353 lung adenocarcinoma, squamous cell, and small cell lung cancer patients identifies molecular programs that cut across histological types, with a neuroendocrine-high program linked to worse survival and a tertiary-lymphoid-structure-like immune program linked to better survival, reproduced in 1,226 independent patients.",
-    "plain": "Lung cancers are currently sorted mainly by how they look under the microscope, but tumors of the same look can behave differently at the molecular level. This study combined gene activity and genetic data from thousands of patients to find shared molecular patterns that run across these traditional categories. Two patterns stood out: one tied to fast-growing tumors with few immune cells and shorter survival, and another tied to immune structures resembling lymph tissue and longer survival.",
-    "why": "It suggests that molecular grouping could complement the microscope-based categories used to guide lung cancer care, and the two programs held up after accounting for clinical factors and treatment and were reproduced in a separate group. Whether these patterns would change treatment decisions is not shown in the text and would need further study.",
+    "ai": true,
     "background": "- Lung cancer is commonly split into histological types (adenocarcinoma, squamous cell carcinoma, small cell) based on microscopic appearance.\n- \"Multi-omics\" means measuring several layers of biology at once, here genomic (DNA) and transcriptomic (gene activity/RNA) data.\n- \"Factor analysis\" is a statistical method that finds underlying patterns shared across many measurements; \"gene-set-guided\" means it was steered toward known groups of related genes.\n- \"Neuroendocrine\" refers to cells with nerve-like hormone-producing features; small cell lung cancer is strongly neuroendocrine.\n- \"Immune-cold\" means few immune cells infiltrate the tumor; tertiary lymphoid structures are organized clusters of immune cells that resemble lymph tissue.\n- \"Prognostic\" means the pattern is associated with outcome (survival), not necessarily a cause of it.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "A guided multi-omics factor analysis of genomic and transcriptomic profiles from 3,353 lung adenocarcinoma, squamous cell, and small cell lung cancer patients identifies molecular programs that cut across histological types, with a neuroendocrine-high program linked to worse survival and a tertiary-lymphoid-structure-like immune program linked to better survival, reproduced in 1,226 independent patients.",
+    "plain": "Lung cancers are currently sorted mainly by how they look under the microscope, but tumors of the same look can behave differently at the molecular level. This study combined gene activity and genetic data from thousands of patients to find shared molecular patterns that run across these traditional categories. Two patterns stood out: one tied to fast-growing tumors with few immune cells and shorter survival, and another tied to immune structures resembling lymph tissue and longer survival.",
+    "why": "It suggests that molecular grouping could complement the microscope-based categories used to guide lung cancer care, and the two programs held up after accounting for clinical factors and treatment and were reproduced in a separate group. Whether these patterns would change treatment decisions is not shown in the text and would need further study."
    },
    "abstract": "Histological classification guides lung cancer diagnosis and treatment but does not fully capture molecular heterogeneity within and across histologies. We analyzed genomic and transcriptomic tumor profiles alongside real-world clinical, treatment, and survival data from 3,353 patients with lung adenocarcinoma, squamous cell carcinoma, or small cell lung cancer, with independent evaluation in 1,226 additional patients. Gene-set-guided multi-omics factor analysis identified biological programs shared across histologies while resolving heterogeneity within them. A neuroendocrine-high program, marked by high proliferation and an immune-cold microenvironment, encompassed nearly all small cell tumors but extended into subsets of the other histologies, and was associated with shorter survival. Conversely, a tertiary-lymphoid-structure-like immune program was associated with longer survival across all three histologies. Both remained prognostic after adjustment for clinical characteristics, immune composition, and treatment, and both were reproduced in the independent cohort. These findings identify clinically relevant molecular programs that cross histological boundaries and support molecular stratification as a complement to histology.",
    "source": "biorxiv"
@@ -1874,79 +1950,6 @@
     "why": "Brain metastases are hard to treat, and the tissue around a tumor can help it grow. If the astrocyte programs described here hold up, they could point to new targets that act on the tumor's surroundings rather than the cancer cells alone. The text reports perturbation experiments and a link to clinical outcome, but the strength of these links cannot be judged from the abstract alone."
    },
    "abstract": "Reactive astrocytes have emerged as important components of the brain metastasis niche, yet a state-resolved framework for metastasis-associated astrocyte biology is still lacking. Here, we integrate single-cell and spatial transcriptomics across syngeneic breast, lung and melanoma models of brain metastases to define a state-resolved astrocyte landscape. We identify recurrent tumor-associated astrocyte states shared across tumor origins, map their spatial distribution, and find that a subset, which we term AST-BrM, becomes selectively reprogrammed at the tumor-microenvironment interface, supporting niche-coupled organization rather than a diffuse brain-wide reactive response. AST-BrM defines distinct metastasis-associated astrocyte states at the peritumoral interface, distinguishes them from homeostatic-like astrocytes beyond generic inflammatory activation, and resolves into two therapeutically actionable programs: an AP-1-high axis and a STAT3+/HOPX+-associated axis. Genetic and pharmacologicall perturbations establish functional relevance, and an AP-1/c-FOS-driven signature is associated with clinical outcome. Together, these findings define conserved, spatially organized and actionable astrocyte programs that drive brain metastasis progression.",
-   "source": "biorxiv"
-  },
-  {
-   "uid": "biorxiv:10.64898/2026.11.11.762754",
-   "title": "mRNA-LNP vaccination induces microenvironment remodeling and generation of tissue-resident memory T cells in glioblastoma",
-   "url": "https://www.biorxiv.org/content/10.64898/2026.11.11.762754v1",
-   "authors": [
-    "Snelling, S. M.",
-    "Manoharan, V. T.",
-    "Pyczek, J.",
-    "Lun, X.",
-    "Wang, J.",
-    "Liu, J.",
-    "Gold, M. J.",
-    "Nechanitzky, R.",
-    "Ellestad, K.",
-    "Patel, A.",
-    "Olsen, K.",
-    "Wu, Y.",
-    "Karpov, Y.",
-    "Menon, H.",
-    "Tan, Y.",
-    "Krishnan, R.",
-    "Mahoney, D. J.",
-    "Morrissy, S.",
-    "Martin-Orozco, N.",
-    "Chan, J. A."
-   ],
-   "label": "bioRxiv doi:10.64898/2026.11.11.762754 v1",
-   "primary_category": "cancer biology",
-   "date": "2026-11-17",
-   "summary": {
-    "ai": true,
-    "background": "- Glioblastoma: a fast-growing, usually fatal brain tumour that is hard to treat.\n- Immunotherapy: treatments that use the body's own immune system to attack cancer.\n- mRNA vaccine: a vaccine that delivers genetic instructions (messenger RNA) so cells make a target protein, here a tumour-specific mutant protein (EGFRvIII).\n- Lipid nanoparticle (LNP): a fatty bubble that carries the mRNA into cells.\n- T cells (CD4, CD8): immune cells that help coordinate or directly kill diseased cells.\n- Tumour microenvironment: the mix of immune, support and blood-vessel cells surrounding a tumour.\n- Spatial transcriptomics: measuring gene activity while keeping track of where each cell sits in the tissue.\n- Tissue-resident memory T cells: long-lived immune cells that stay in an organ, here the brain, to guard against return of disease.\n- Syngeneic model: mice whose immune system is intact and matched to the tumour cells, allowing immune responses to be studied.",
-    "difficulty": "research-level",
-    "one_liner": "In a mouse model of glioblastoma (EGFRvIII-driven, syngeneic), antigen-specific mRNA-LNP vaccination remodelled the tumour microenvironment and generated brain-resident memory CD8 T cells that provided long-term protection, with CXCL16-CXCR6 signalling highlighted as a possible driver.",
-    "plain": "Glioblastoma is an aggressive brain cancer that rarely responds to immune-based treatments. This study tested whether a vaccine made from messenger RNA, packaged in fatty nanoparticles, could train the immune system to fight a tumour in mice. The authors report that the vaccine cleared tumours, protected mice against new tumour challenges in the brain, and reshaped the immune environment around the tumour.",
-    "why": "The brain is hard to treat with immunotherapy, so a vaccine that leaves lasting immune memory inside the brain is of interest. The work is in mice only, and the text does not show whether these results would carry over to human patients; the proposed CXCL16-CXCR6 link is a correlation-based pathway analysis that would need direct testing."
-   },
-   "abstract": "Glioblastoma remains highly refractory to immunotherapy, in part because of a profoundly immunosuppressive tumour microenvironment that limits effective T-cell responses. Although mRNA vaccines can induce anti-tumour immunity, how they reshape the glioblastoma immune ecosystem to support durable tumour control is not well understood. Here we use an immunocompetent EGFRvIII-driven syngeneic glioblastoma model and antigen-specific mRNA lipid nanoparticle (mRNA-LNP) vaccination to define the cellular and spatial mechanisms underlying therapeutic response. In our model, vaccination induced durable EGFRvIII-specific humoral and cellular immunity, resulting in complete tumour eradication and long-term protection against intracranial rechallenge. Integrative analyses incorporating flow cytometry, tumour interstitial fluid profiling, multiplex immunostaining, spatial transcriptomics and ligand-receptor modelling demonstrated extensive remodelling of the tumour microenvironment following vaccination. Early tumour control was associated with expansion of pro-inflammatory and antigen-presenting myeloid populations, increased cytotoxic CD8 T-cell infiltration and activation, enhanced interferon-responsive signalling, and the formation of immune-supportive spatial niches enriched for antigen presentation and chemokine-mediated cellular communication. Vaccination promoted inflammatory chemokine relay networks centred on the CXCL16-CXCR6 axis, a pathway linked to tissue residency programming in the central nervous system. Functional depletion studies identified CD4 and CD8 T cells as essential mediators of therapeutic efficacy, while durable protection was maintained by tumour-specific brain-resident memory CD8 T cells that persisted despite peripheral lymphocyte depletion. Together, these findings identify T-cell-driven microenvironmental remodelling as a critical mechanism linking mRNA vaccination to the establishment of long-term brain-resident anti-tumour immunity in glioblastoma.",
-   "source": "biorxiv"
-  },
-  {
-   "uid": "biorxiv:10.64898/2026.11.10.762907",
-   "title": "An expanded, phenotypically distinct tumor cell subset with low HPV mRNA increases recurrence risk",
-   "url": "https://www.biorxiv.org/content/10.64898/2026.11.10.762907v1",
-   "authors": [
-    "Raghav, L.",
-    "Patterson, M. R.",
-    "Sannigrahi, M. K.",
-    "Rajagopalan, P.",
-    "Brody, R. M.",
-    "Morgan, I. M.",
-    "Gimotty, P. A.",
-    "Jalaly, J. B.",
-    "Diab, A.",
-    "Schaffer, S. M.",
-    "Auslander, N.",
-    "Gallant, J.-N.",
-    "Basu, D."
-   ],
-   "label": "bioRxiv doi:10.64898/2026.11.10.762907 v1",
-   "primary_category": "cancer biology",
-   "date": "2026-11-17",
-   "summary": {
-    "ai": true,
-    "background": "",
-    "difficulty": "research-level",
-    "one_liner": "Single-cell RNA sequencing of HPV-positive oropharyngeal tumors and patient-derived xenografts identifies a phenotypically distinct HPV-low tumor cell subset whose pre-treatment size is associated with recurrence risk.",
-    "plain": "Some tumors caused by human papillomavirus (HPV) in the throat come back after treatment, even though the virus is usually a sign of better response to therapy. This study looked at individual cancer cells and found a group of them that make little viral messenger RNA, the molecular copy used to make viral proteins. These cells appear more aggressive, and the share of them in a tumor before treatment was linked to a higher chance of recurrence.</plain>\n<parameter name=\"why\">The authors report that the size of the pre-treatment HPV-low fraction had a strong, independent association with recurrence, which suggests possible use as a clinical biomarker, though this is still an association and would need validation in other patients. It may also point to cell states that help tumors resist treatment, but the text does not show that these cells cause resistance.</why>\n<parameter name=\"background\">- HPV-positive oropharyngeal cancer (throat cancer, mostly in the tongue base and tonsils) usually responds better to treatment than HPV-negative disease, but some cases recur.\n- Patient-derived xenografts (PDXs) are human tumors grown in mice, used to test how tumors respond to drugs such as cisplatin.\n- Single-cell mRNA sequencing measures which genes are active in each individual cell, revealing cell subgroups hidden in bulk tissue.\n- mRNA is a short-lived copy of a gene used as a template for protein; \"low HPV mRNA\" means these cells express less of the viral genes.\n- Senescence is a state where cells stop dividing; EMT (epithelial-to-mesenchymal transition) is a change that makes cells more mobile and invasive.\n- Cell-cell interaction loss and \"epithelial identity\" refer to how cells stick together and retain their tissue-lining character.",
-    "why": ""
-   },
-   "abstract": "Human papillomavirus-related (HPV+) cancers harbor a subset of tumor cells expressing certain senescence-related transcripts and reduced levels of HPV mRNAs. We aimed to define this HPV-low population's biologic traits and clinical significance via integrated analysis of recurrence-prone human HPV+ oropharyngeal cancers (OPCs) and patient-derived xenografts (PDXs) of variable therapy sensitivity. Single-cell mRNA sequencing of PDXs and human tumors detected gene expression profiles in HPV-low cells indicating lack of senescence or terminal differentiation and intact tumorigenic capacity. HPV-low cells in cisplatin-refractory PDXs and particular human OPCs differentially upregulated multiple pathways linked to aggressive tumor biology, including RAS signaling, IL-6 signaling, and EMT. Predicted loss of cell-cell interactions among HPV-low cells reflected reduced epithelial identity, further supporting their more aggressive biology. Accordingly, the size of the pre-treatment HPV-low fraction had strong, independent association with recurrence risk. Genetic subclones within OPCs varied widely in content of HPV-low cells, which were enriched in particular lineages. Our findings uncover novel pro-tumor functions of HPV-low cells and support a central role for them in therapy resistance as well as potential utility as a clinical biomarker. Further elucidating mechanisms of cooperativity and plasticity between HPV-low and high states holds promise to reveal targets in treatment-refractory HPV+ malignancies.",
    "source": "biorxiv"
   }
  ]

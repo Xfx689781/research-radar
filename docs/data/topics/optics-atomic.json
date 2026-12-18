@@ -1,7 +1,49 @@
 {
  "slug": "optics-atomic",
- "updated": "2026-12-17",
+ "updated": "2026-12-18",
  "papers": [
+  {
+   "uid": "arxiv:2612.28721",
+   "title": "From disorder endured to disorder harnessed: the transmission matrix for imaging, quantum optics and computing in complex media",
+   "url": "https://arxiv.org/abs/2612.28721",
+   "authors": [
+    "Sylvain Gigan"
+   ],
+   "label": "arXiv:2612.28721v1",
+   "primary_category": "physics.optics",
+   "date": "2026-12-18",
+   "summary": {
+    "one_liner": "A review of the transmission matrix, a matrix that maps how light entering a scattering medium emerges on the other side, revisiting its 2010 measurement and its use across imaging, quantum optics, optical computing and biophysics.",
+    "plain": "Light passing through something cloudy or scattering, such as frosted glass or biological tissue, gets scrambled, so it is hard to see or control. This review looks back at a method, first reported in 2010, that measures how such a material transforms incoming light, and then shows how that single measured description can be used in several different ways. The authors also discuss where the approach falls short and what remains to be solved.",
+    "why": "Scattering blurs images and limits light-based tools in medicine and communications, so a practical way to undo or exploit that scrambling could matter across several fields. The text itself only describes the scope of applications in general terms and does not give specific results, so its practical impact is not established from this excerpt alone.",
+    "background": "- Scattering: when light bounces off many small irregularities, as in fog, paint, or tissue, its path gets randomized.\n- Transmission matrix: a table of numbers that records how each input light pattern turns into each output pattern through a scattering material.\n- Mesoscopic physics: the study of systems that are between the tiny (atomic) and the large (everyday) scale, where wave interference effects remain visible.\n- Wavefront shaping: adjusting the shape of an incoming light wave so that, after scattering, it focuses or forms a desired pattern.\n- Quantum optics: the study of light whose behaviour requires quantum physics, such as single photons or entangled pairs.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "The propagation of waves in complex media, and of optical waves in particular, is a very active field of research. In this article, we revisit the measurement of the transmission matrix of light through a scattering medium, introduced in 2010, which laid the foundation for our group's work. Starting from its roots in mesoscopic physics, we show how a single object, the transmission matrix, can be read in three complementary ways, and we review the applications it has found across a range of fields, from biological imaging to quantum optics, and from optical computing to biophysics. We conclude with some reflections on the limitations of the approach and the challenges ahead.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.27915",
+   "title": "Methods in Theoretical Quantum Optics",
+   "url": "https://arxiv.org/abs/2612.27915",
+   "authors": [
+    "Andrea Aiello"
+   ],
+   "label": "arXiv:2612.27915v1",
+   "primary_category": "quant-ph",
+   "date": "2026-12-18",
+   "summary": {
+    "one_liner": "Graduate lecture notes on the operator-algebra and phase-space methods of theoretical quantum optics, covering disentangling of operator exponentials, Wigner and P quasi-probability functions, and POVMs with Naimark's theorem, with 116 worked exercises.",
+    "plain": "These are teaching notes that collect the mathematical toolkit physicists use to describe light at the quantum level. They walk through the rules for rearranging quantum operators and explain how quantum measurements can be compared with ordinary random variables. The notes solve one key rearrangement problem three different ways and include many exercises with full answers.",
+    "why": "The text is a textbook-style collection of methods rather than a new result, so its value is as a reference for students and researchers in quantum optics. The text does not claim new findings, and it does not indicate connections beyond quantum optics.",
+    "background": "- Quantum harmonic oscillator and its creation and annihilation operators\n- Operators that do not commute, and why their order matters\n- Basic linear algebra: vector spaces, matrices, Dirac (bra-ket) notation\n- Probability distributions and expectation values\n- Familiarity with the electromagnetic field as a set of oscillators is helpful\n- Groups SU(2) and SU(1,1) are mentioned; no prior group theory is strictly needed to read the overview",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "These lecture notes, based on a graduate course given at the University of Erlangen-Nuremberg, present the mathematical methods that theoretical quantum optics uses every day, with complete derivations. After the quantum harmonic oscillator and the quantization of the electromagnetic field, the notes develop the algebra of bosonic operators: functions of operators, normal and antinormal ordering, and the disentangling of operator exponentials. The disentangling problem is solved by three independent methods, compared side by side: differential equations for the coefficients, faithful two-dimensional representations of SU(2) and SU(1,1), and the technique of integration within an ordered product (IWOP) introduced by Fan Hong-yi, which is rarely covered in standard textbooks. A theorem on the normal ordering of products of exponentials gives the normally ordered vacuum projector, which yields an independent derivation of the position eigenstates. Quantum observables are compared with classical random variables through the spectral theorem in Dirac notation, which leads to quasi-probability distributions for incompatible observables. The phase-space part treats the Wigner function as a Liouville representation built on the Weyl operators, coherent states and their Bargmann representation, the reconstruction of an operator from its diagonal coherent-state matrix elements, and the Glauber-Sudarshan P function. The notes close with functional derivatives, the quantum beam splitter, and positive operator-valued measures with Naimark's theorem. Three appendices summarize linear spaces, probability and commutator identities. Every lecture and appendix ends with exercises with complete solutions, 116 in all.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.25531",
    "title": "Deep coherent anti-Stokes Raman scattering imaging via wavefront shaping",
@@ -15,12 +57,12 @@
    "primary_category": "physics.optics",
    "date": "2026-12-17",
    "summary": {
-    "one_liner": "The paper uses the non-resonant background of coherent anti-Stokes Raman scattering (CARS) as a label-free feedback signal for a single spatial light modulator that jointly focuses pump and Stokes beams through scattering media, extending imaging beyond the optical memory-effect range.",
-    "plain": "Light gets scrambled when it passes through cloudy materials such as biological tissue, which blurs microscope images. This work uses a chemical-imaging method (CARS) that needs no dyes to guide a correction that re-shapes the light so it focuses again. The authors report recovering images of polymer beads and chemical spectra through scattering layers, and imaging at a nominal depth of about 700 micrometers in tissue.",
-    "why": "Most earlier wavefront-shaping methods depended on fluorescent labels that fade and are sparse, which limits how large an area can be imaged. Using a label-free signal that is present everywhere could make deep, large-area chemical imaging more practical, though the text alone does not show how far this scales beyond the demonstrations reported.",
+    "ai": true,
     "background": "- Scattering: tissue bends and redirects light, so focused beams blur with depth.\n- Wavefront shaping: a programmable device (spatial light modulator) pre-distorts the light so it refocuses after scattering.\n- Guidestar: a reference signal, here from fluorescence or CARS, that tells the system how well it is focusing.\n- Memory effect: a limited angular range over which scattered light stays similar, which bounds the usable field of view.\n- CARS: a nonlinear laser technique that identifies molecules by their vibrations without labels; its non-resonant background is normally treated as noise.\n- Pump and Stokes: two laser beams whose frequency difference drives the vibrational signal.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The paper uses the non-resonant background of coherent anti-Stokes Raman scattering (CARS) as a label-free feedback signal for a single spatial light modulator that jointly focuses pump and Stokes beams through scattering media, extending imaging beyond the optical memory-effect range.",
+    "plain": "Light gets scrambled when it passes through cloudy materials such as biological tissue, which blurs microscope images. This work uses a chemical-imaging method (CARS) that needs no dyes to guide a correction that re-shapes the light so it focuses again. The authors report recovering images of polymer beads and chemical spectra through scattering layers, and imaging at a nominal depth of about 700 micrometers in tissue.",
+    "why": "Most earlier wavefront-shaping methods depended on fluorescent labels that fade and are sparse, which limits how large an area can be imaged. Using a label-free signal that is present everywhere could make deep, large-area chemical imaging more practical, though the text alone does not show how far this scales beyond the demonstrations reported."
    },
    "abstract": "Light scattering limits high-resolution optical imaging deep inside biological tissues. Wavefront shaping has emerged as a powerful approach to increase the penetration depth of optical microscopy, typically relying on fluorescence guidestars. However, fluorescence-based wavefront shaping suffers from two major limitations: photobleaching and sparse labeling, the latter limiting the accessible field of view due to the finite optical memory-effect range. Here, we demonstrate wavefront shaping guided by coherent anti-Stokes Raman scattering (CARS), a label-free nonlinear optical signal that is intrinsically immune to photobleaching and provides dense and ubiquitous feedback through its non-resonant response. We develop a single-spatial-light-modulator approach that jointly focuses the pump and Stokes fields in scattering media through alternating wavefront optimization. By exploiting the nonresonant background, conventionally considered undesirable in vibrational spectroscopy, as a ubiquitous label-free guidestar for successive wavefront optimizations, we extend imaging beyond the optical memory-effect range. We demonstrate the recovery of polymer bead images and chemically specific Raman spectra through scattering layers, as well as imaging at a nominal depth of approximately 700~$\\mu$m in biological tissues. These results establish CARS as a feedback mechanism for label-free wavefront shaping and provide a scalable route toward large-field-of-view chemical imaging through scattering media.",
    "source": "arxiv"
@@ -42,12 +84,12 @@
    "primary_category": "physics.optics",
    "date": "2026-12-17",
    "summary": {
-    "one_liner": "Two evanescently coupled electrically pumped quantum-dot lasers are reported to form dark soliton crystals near an exceptional point, with the comb spacing set dynamically by a parametric-gain maximum rather than a fixed cavity feature.",
-    "plain": "The paper looks at whether a pair of tiny semiconductor lasers, placed close enough to share light, can produce a regular train of short light pulses on its own. The authors report that coupling two such lasers creates the conditions for these pulses, which they call dark solitons and soliton crystals, without needing an extra optical component. They say the spacing between the light lines in the resulting comb can be changed electrically, and they demonstrate spacings from 24 to 428 GHz and a use as a multi-wavelength source for communication at 32 Gbps per channel.",
-    "why": "Producing ordered pulse trains from a simple electrically driven semiconductor chip, if it holds up, could simplify multi-wavelength light sources for optical communication. The text does not compare these results against existing comb sources, so how much it improves on them is unclear from the summary alone.",
+    "ai": true,
     "background": "- Optical soliton: a self-sustaining light pulse that keeps its shape as it travels.\n- Soliton crystal: a regular, repeating arrangement of such pulses in a laser cavity.\n- Frequency comb: a light source whose output is many evenly spaced colors (lines).\n- Semiconductor laser: a small chip-based laser pumped by electric current.\n- Quantum dot: a tiny semiconductor particle whose size sets its emission color; used as the gain medium here.\n- Evanescent coupling: two waveguides share light through their nearby fields, without touching.\n- Mode hybridization: the mixing of the two lasers' resonant modes when they are coupled.\n- Exceptional point: a special condition in coupled systems where two modes merge and become very sensitive to small changes.\n- Parametric gain: amplification of light pairs whose frequencies are symmetric around a central frequency; it drives the instability described.\n- Dispersion (anomalous): a property where different colors travel at different speeds in a way that allows pulses to form.\n- Mode-locking: forcing many cavity modes to lock in phase, producing pulses.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "Two evanescently coupled electrically pumped quantum-dot lasers are reported to form dark soliton crystals near an exceptional point, with the comb spacing set dynamically by a parametric-gain maximum rather than a fixed cavity feature.",
+    "plain": "The paper looks at whether a pair of tiny semiconductor lasers, placed close enough to share light, can produce a regular train of short light pulses on its own. The authors report that coupling two such lasers creates the conditions for these pulses, which they call dark solitons and soliton crystals, without needing an extra optical component. They say the spacing between the light lines in the resulting comb can be changed electrically, and they demonstrate spacings from 24 to 428 GHz and a use as a multi-wavelength source for communication at 32 Gbps per channel.",
+    "why": "Producing ordered pulse trains from a simple electrically driven semiconductor chip, if it holds up, could simplify multi-wavelength light sources for optical communication. The text does not compare these results against existing comb sources, so how much it improves on them is unclear from the summary alone."
    },
    "abstract": "Bright optical solitons generally require anomalous dispersion, while soliton crystals additionally require a mechanism that selects their pulse spacing. A semiconductor laser provides neither by itself. Here, we show that evanescently coupling two electrically pumped quantum-dot lasers supplies both from the laser dynamics alone. Mode hybridization creates anomalous dispersion windows, enabling soliton generation via mode-locking without a saturable absorber. The same coupling creates an exceptional point (EP). Near it, a parametric-gain instability of the single-mode state drives self-organization into a soliton crystal. The pulse spacing is selected dynamically by the parametric-gain maximum at a finite mode number, rather than by a fixed spectral feature or cavity geometry. Across coupled Fabry-P\\'erot and ring lasers, we observe dark fundamental solitons and soliton crystals up to sixth order with comb spacings of 24-428 GHz. The comb repetition rate and central wavelength are electrically reconfigurable, and the combs serve as a multi-wavelength source for optical communication at 32 Gbps per channel.",
    "source": "arxiv"
@@ -954,80 +996,6 @@
     "why": "The work tests a theoretical prediction about a newer class of topological states, in which waves are confined to edges (hinges) rather than surfaces. It is worth attention as an experimental check of higher-order topology in three dimensions, though the text does not indicate specific applications."
    },
    "abstract": "Higher-order topological states are studied in a woodpile photonic crystal (PhC) having a large complete photonic bandgap. According to theoretical predictions, we fabricate a three-dimensional all-dielectric PhC with a millimeter-scale lattice period. The structure consists of two distinct lattice types that coincide through a structural displacement, where their interface intersection gives rise to hinge states. Microwave transmission measurements reveal transmission peaks and spatial localization at the intersection, demonstrating the hinge states. Furthermore, we confirm the absence of hinge states at a specific intersection. As theoretically predicted, hinge states emerge at intersections where the localized boundary polarizations are topologically different, whereas they are absent at intersections where the boundary polarizations are equivalent.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.21997",
-   "title": "Fundamental physics with quantum sensors in space",
-   "url": "https://arxiv.org/abs/2611.21997v1",
-   "authors": [
-    "Jason Arakawa",
-    "Daniel J. Blumenthal",
-    "Oliver Buchmueller",
-    "Dmitry Budker",
-    "Luigi Cacciapuoti",
-    "Emily D. Caldwell",
-    "Andrei Derevianko",
-    "Benjamin P. Dix-Matthews",
-    "Michael A. Fedderke",
-    "Naceur Gaaloul",
-    "Susan Gardner",
-    "Jonah Glick",
-    "Paul Hamilton",
-    "Elena Jordan",
-    "Hidetoshi Katori",
-    "Peter Kurczynski",
-    "David R. Leibrandt",
-    "Anna L. Marchant",
-    "Indra Periwal",
-    "Igor Pikovski",
-    "Marianna S. Safronova",
-    "Christian Sanner",
-    "Sascha W. Schediwy",
-    "Volodymyr Takhistov",
-    "Yu-Cheng Tien",
-    "Yu-Dai Tsai",
-    "Jason R. Williams"
-   ],
-   "label": "arXiv:2611.21997v1",
-   "primary_category": "quant-ph",
-   "date": "2026-11-17",
-   "summary": {
-    "ai": true,
-    "background": "- Quantum sensors: devices that use the behavior of individual atoms to measure time, acceleration, or magnetic fields very precisely.\n- Atomic clock: a timekeeper based on the fixed oscillation frequency of atoms; extremely sensitive to tiny changes in gravity.\n- Atom interferometer: splits a cloud of atoms along two paths and recombines them to measure gravity or acceleration from the pattern they form.\n- Standard Model: the current best theory of particles and forces; dark matter and gravitational waves in some bands lie partly outside what it fully explains or what can be seen directly.\n- General relativity: Einstein's theory of gravity as curved spacetime.\n- Gravitational waves: ripples in spacetime from massive accelerating objects; low-frequency ones are hard to detect from Earth because of ground noise.\n- Microgravity: the near-weightlessness found in orbit, which lets atoms be observed for longer.\n- Proceedings: a collection of written papers from a scientific meeting.",
-    "difficulty": "research-level",
-    "one_liner": "Workshop proceedings surveying the scientific case, current capabilities, and mission concepts for using space-based quantum sensors (atomic clocks, atom interferometers, atomic magnetometers) to search for dark matter, test general relativity, and detect gravitational waves in bands hard to reach from the ground.",
-    "plain": "This is a set of proceedings from a 2026 physics workshop on using ultra-precise atomic instruments in space. The authors argue that space offers a quieter, weightless environment with long distances and varying gravity, which could help detect faint signals from unknown physics. The text is a summary of the case for these experiments and the mission ideas, not a report of new measurements.",
-    "why": "It maps out where space-based quantum sensing might probe dark matter, general relativity, and gravitational waves that ground experiments cannot reach. Whether these mission concepts become real depends on future funding and technical progress, which the summary does not assess."
-   },
-   "abstract": "Quantum sensors such as atomic clocks, atom interferometers, and atomic magnetometers can be used as sensitive probes of physics beyond the Standard Model. Space offers microgravity, long baselines, low environmental noise, access to varying gravitational potentials, and unique opportunities involving the Sun, Moon, planets, and asteroids. These proceedings of the Aspen Center for Physics workshop on \"Fundamental physics in space with quantum sensors,\" held February 22-27, 2026, summarize the scientific case, current capabilities, and space mission concepts for investigating dark matter, testing general relativity, and detecting gravitational waves in frequency bands inaccessible from the ground.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.21024",
-   "title": "Laser Processing for Energy Applications",
-   "url": "https://arxiv.org/abs/2611.21024v1",
-   "authors": [
-    "Marcos Soldera",
-    "Robert Baumann",
-    "Bogdan Voisiat",
-    "Wilhelm Pfleging",
-    "Penghui Zhu",
-    "Jörn Bonse",
-    "Andrés Fabián Lasagni"
-   ],
-   "label": "arXiv:2611.21024v1",
-   "primary_category": "physics.optics",
-   "date": "2026-11-17",
-   "summary": {
-    "ai": true,
-    "background": "- Laser: a beam of concentrated light; power and pulse length determine what it can do to a material.\n- Inertial confinement fusion: fusion reactions triggered by squeezing a tiny fuel pellet with intense laser pulses so it heats and compresses for a very brief moment.\n- Photovoltaic (solar) cell: a device that converts sunlight into electricity; laser processing can shape its surfaces or contacts.\n- Concentrated solar power: uses mirrors to focus sunlight to produce heat, often for generating electricity.\n- Surface texturing: deliberately creating tiny patterns or roughness on a material's surface to change how it interacts with liquids, light or electric charge.\n- Lithium-ion battery: a rechargeable battery whose electrodes store and release lithium ions; manufacturing steps such as cutting or joining electrodes can use lasers.\n- Electrochemical performance: how well a material stores or transfers charge in a battery or similar device.",
-    "difficulty": "intermediate",
-    "one_liner": "A book chapter surveying laser applications across energy topics: laser-driven inertial confinement fusion, laser roles in solar cells and concentrated solar power, laser-based surface texturing for electrochemical performance, and laser techniques in lithium-ion battery materials and manufacturing.",
-    "plain": "This is an overview chapter, not a report of a single experiment. It describes how lasers are used in several energy areas: creating fusion energy by compressing fuel with intense light, improving and recycling solar panels, roughening or patterning surfaces to help electrodes work better, and making and improving lithium-ion batteries. The text summarizes these topics and ends with a look at future possibilities.",
-    "why": "Laser processing is a common tool in manufacturing, and energy technologies such as fusion, solar power and batteries all depend on it to varying degrees, so a survey can help readers see how these areas connect. The provided text is only the abstract-level summary, so it does not show specific new results or how strong the evidence is for each claim."
-   },
-   "abstract": "Laser processing has emerged as a transformative technology in the energy sector, enabling precise, efficient, and scalable solutions for energy generation, storage, and sustainability. This chapter explores the diverse applications of laser technology in energy applications. It begins with an overview of laser-driven inertial confinement fusion for energy production, highlighting key experimental facilities and crucial laser parameters. The role of lasers in solar energy harvesting is examined, including photovoltaic cell optimization, concentrated solar power, and laser-assisted recycling of solar modules. The chapter further reviews recent developments into laser-based techniques for enhancing electrochemical performance through surface texturing at various scales. Advancements in lithium-ion battery technology are also discussed, focusing on next-generation materials, battery manufacturing processes, and the impact of laser techniques on performance, safety, and scalability. The chapter concludes with insights into future prospects for laser applications in sustainable energy solutions.",
    "source": "arxiv"
   }
  ]

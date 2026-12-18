@@ -1,7 +1,53 @@
 {
  "slug": "control-systems",
- "updated": "2026-12-17",
+ "updated": "2026-12-18",
  "papers": [
+  {
+   "uid": "arxiv:2612.28358",
+   "title": "Differential-Inclusion-Robust Control Barrier Functions for Safe Control with On-the-Fly Learning",
+   "url": "https://arxiv.org/abs/2612.28358",
+   "authors": [
+    "Ali Mesbah",
+    "Christos K. Verginis"
+   ],
+   "label": "arXiv:2612.28358v1",
+   "primary_category": "eess.SY",
+   "date": "2026-12-18",
+   "summary": {
+    "one_liner": "The paper proposes differential-inclusion-robust control barrier functions (DIR-CBFs) that enforce safety for nonlinear control-affine systems whose vector fields are known only through interval bounds on their Lipschitz constants, learned on the fly from trajectory data using difference quotients rather than state derivative measurements.",
+    "plain": "Engineers want a robot or vehicle to stay inside a safe region even when they do not fully know how it moves. This paper describes a way to keep a system safe while it learns its own behavior from the data it collects as it runs. The method only needs rough limits on how quickly the unknown behavior can change, and the authors report that it still works when the control inputs jump suddenly.",
+    "why": "Safety filters that must run while the model is still being learned are a practical problem for autonomous systems, and this work gives a formal guarantee for that setting. The text reports simulations of a planar vehicle and a unicycle in an unknown flow field; it does not show results on physical hardware, so real-world reach is unclear.",
+    "background": "- Control barrier function (CBF): a function whose sign marks whether a system is inside its safe region; a safety filter adjusts a nominal controller's commands to keep it there.\n- Quadratic program (QP): an optimization problem solved at each time step to pick the safest close-to-nominal control input.\n- Control-affine system: dynamics that are a drift term plus input terms multiplied by the control.\n- Lipschitz constant: a bound on how fast a function can change; used here as the only assumed knowledge of the unknown dynamics.\n- Differential inclusion: describing unknown dynamics by an interval or set of possible values rather than one exact function.\n- Forward invariance: once inside the safe set, the system stays inside it.\n- Interval arithmetic: a way of tracking guaranteed lower and upper bounds on quantities.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Operating a system safely requires knowing its dynamics, yet learning its dynamics requires operating it. We consider the safety of nonlinear control-affine systems whose drift and input vector fields are unknown except for local bounds on their Lipschitz constants, with information gathered only along the current trajectory, i.e., on the fly. We introduce differential-inclusion-robust control barrier functions (DIR-CBFs), which impose the barrier condition for every vector field in an interval-valued differential inclusion. As a safety filter for a nominal controller, a DIR-CBF yields a quadratic program that relies on each input only while the inclusion fixes the sign of its effect on the barrier, and that admits an explicit solution when the inputs are weighted independently. The inclusion is learned by an existing interval-arithmetic algorithm and is guaranteed to contain the true dynamics. Since the inclusion can only shrink as data accumulate, a DIR-CBF remains a DIR-CBF for every later inclusion, and controllers recomputed on the fly render the safe set forward invariant. In contrast to related works, which use this algorithm with state derivative measurements, we instead use difference quotients whose error is bounded by the assumed Lipschitz constants alone, so that the guarantees hold under discontinuous inputs. Simulations of a planar vehicle with misaligned actuation and of a unicycle in an unknown flow field show certification from the outset when side information on the input vector fields is available, and along the trajectory otherwise.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.28453",
+   "title": "Probabilistic Estimation of Vehicle Speed for Autonomous Vehicles using Deep Kernel Learning",
+   "url": "https://arxiv.org/abs/2612.28453",
+   "authors": [
+    "Esa Apriaskar",
+    "Xingyu Liu",
+    "Amornyos Horprasert",
+    "Lyudmila Mihaylova"
+   ],
+   "label": "arXiv:2612.28453v1",
+   "primary_category": "cs.LG",
+   "date": "2026-12-18",
+   "summary": {
+    "one_liner": "The paper applies Deep Kernel Learning, a hybrid of Gaussian process regression and deep neural networks, to estimate the speed of vehicles in a simulated ring-road traffic setting with one autonomous vehicle among human-driven ones.",
+    "plain": "Self-driving cars need to know how fast nearby vehicles are moving, but sensors cannot always measure this accurately. This paper estimates vehicle speed from other data available in a traffic simulation, using a statistical method combined with a neural network. The authors report that their method reduced the speed-estimation error (RMSE) by 64.58% with 525 training samples and by 50% with 3000, and that it beat standard Gaussian process regression on large datasets.",
+    "why": "Estimating speed under uncertainty is a practical part of autonomous vehicle perception, so better estimates could matter for safety-related decisions. The evidence here comes only from a single simulated ring-road experiment, so how well it transfers to real roads is not shown in the text.",
+    "background": "- Autonomous vehicle (AV) perception: the software that interprets sensor data about surrounding traffic.\n- Human-driven vehicles (HDVs): ordinary cars driven by people, mixed with the AV in the study.\n- Gaussian process regression: a statistical method that predicts values and also gives a measure of confidence in each prediction.\n- Neural network: a learning model made of layered mathematical units, trained on data to find patterns.\n- Deep Kernel Learning (DKL): a method that uses a neural network to transform inputs before the Gaussian process makes its prediction.\n- RMSE (root mean square error): a standard measure of prediction error; lower is better.\n- Simulation: a computer model of traffic, here a closed ring-shaped road, used for testing.",
+    "difficulty": "intermediate",
+    "ai": true
+   },
+   "abstract": "Perception systems of autonomous vehicles (AVs) play a crucial role in achieving different levels of autonomy and interpreting information from complex traffic environments. The inherent uncertainties are a persistent factor. While some environmental features can be directly measured by certain sensors, measuring accurately the velocity of moving vehicles presents a substantial challenge. To this end, this paper demonstrates the utilisation of a powerful non-parametric method, Gaussian process regression, in combination with a method that leverages deep neural networks, known as Deep Kernel Learning (DKL), to estimate the vehicle speed using other existing data in the simulation that are considered feasible in real-world scenarios. The methodology is experimentally evaluated in a single ring-shaped traffic simulation where an autonomous vehicle (AV) drives together with human-driven vehicles (HDVs). The study reveals that the approach significantly enhances the accuracy and confidence of speed estimation with 64.58% and 50% improvements in the root mean square error (RMSE) for 525 and 3000 training data, respectively. It outperforms the conventional Gaussian processes, which suffer from a large dataset.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.25172",
    "title": "Extending geometric integrators to control systems -- an example study",
@@ -15,12 +61,12 @@
    "primary_category": "math.OC",
    "date": "2026-12-17",
    "summary": {
-    "one_liner": "The paper applies geometric (structure-preserving) numerical integrators, designed for free systems, to a controlled system and compares them with classical integrators on a simple low-dimensional example with an unstable trajectory.",
-    "plain": "Computers often simulate how a moving system changes over time by taking small steps, and some step methods are designed to respect the underlying physical rules of the system. This paper asks whether those rule-respecting methods still work well when a control input, such as a steering or stabilizing action, is added. On one simple, low-dimensional example whose trajectory is unstable, the authors report that the geometric methods, adapted from the uncontrolled case, also outperform the classical methods once control is added.",
-    "why": "The question of how to simulate controlled systems accurately over long times matters for engineering and physics simulations. The text is a short example study on a single simple case, so it is unclear how far the result extends to larger or more realistic systems.",
+    "ai": true,
     "background": "- Numerical integrator: a method that approximates a system's future state by computing it in small time steps.\n- Classical vs. geometric integrators: classical methods aim for accuracy at each step; geometric ones are built to preserve the system's underlying structure (such as energy or symplectic form) over long runs.\n- Free system vs. controlled system: a free system evolves on its own; a controlled system has an input that an operator or controller can change.\n- Unstable trajectory: a path that drifts away from nearby paths, so small numerical errors can grow quickly.",
     "difficulty": "intermediate",
-    "ai": true
+    "one_liner": "The paper applies geometric (structure-preserving) numerical integrators, designed for free systems, to a controlled system and compares them with classical integrators on a simple low-dimensional example with an unstable trajectory.",
+    "plain": "Computers often simulate how a moving system changes over time by taking small steps, and some step methods are designed to respect the underlying physical rules of the system. This paper asks whether those rule-respecting methods still work well when a control input, such as a steering or stabilizing action, is added. On one simple, low-dimensional example whose trajectory is unstable, the authors report that the geometric methods, adapted from the uncontrolled case, also outperform the classical methods once control is added.",
+    "why": "The question of how to simulate controlled systems accurately over long times matters for engineering and physics simulations. The text is a short example study on a single simple case, so it is unclear how far the result extends to larger or more realistic systems."
    },
    "abstract": "In this paper, we study control systems in the context of geometric integrators. On a simple low dimensional example admitting an unstable trajectory, we observe that geometric numerical methods --- adapted for a free system --- also perform better than the classical ones after adding a control.",
    "source": "arxiv"
@@ -37,12 +83,12 @@
    "primary_category": "eess.SY",
    "date": "2026-12-17",
    "summary": {
-    "one_liner": "The paper proposes a control method using reciprocal barrier functions to keep the currents and voltage of a DC-DC power converter inside safe limits under constant power loads or supplies, without assuming the current and voltage dynamics are separated in time scale.",
-    "plain": "Power converters are the electronic circuits that change one DC voltage into another, as in chargers or power supplies for electric vehicles and solar systems. When the load or source draws or delivers a fixed amount of power, it can make the circuit unstable, and the paper addresses how to keep the internal currents and output voltage within safe bounds. The authors design a controller using a mathematical \"barrier\" that prevents the states from leaving the allowed region, and they test it in two simulations with sinusoidal and step changes in demand.",
-    "why": "Keeping converters from overcurrent and large voltage swings matters for the safety and reliability of electrified power systems. The text reports simulation results only, with no hardware experiments mentioned, so its practical reach is not yet shown.",
+    "ai": true,
     "background": "- DC-DC converter: an electronic circuit that converts one direct-current voltage level to another.\n- Constant power load (CPL): a load that draws a fixed power, so its current rises as voltage falls, which can destabilize the circuit.\n- State constraints: limits that certain internal quantities (such as current and voltage) must stay within.\n- Barrier function: a mathematical device that grows without bound near a boundary, so a controller using it keeps the system away from that boundary.\n- Reciprocal barrier function: a specific barrier form (one over the distance to the limit) used here to enforce the bounds.\n- Time-scale separation: the common simplifying assumption that one fast dynamic settles much quicker than another; the paper explicitly avoids it.\n- Stability and boundedness: the system stays put or within limits rather than drifting away.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The paper proposes a control method using reciprocal barrier functions to keep the currents and voltage of a DC-DC power converter inside safe limits under constant power loads or supplies, without assuming the current and voltage dynamics are separated in time scale.",
+    "plain": "Power converters are the electronic circuits that change one DC voltage into another, as in chargers or power supplies for electric vehicles and solar systems. When the load or source draws or delivers a fixed amount of power, it can make the circuit unstable, and the paper addresses how to keep the internal currents and output voltage within safe bounds. The authors design a controller using a mathematical \"barrier\" that prevents the states from leaving the allowed region, and they test it in two simulations with sinusoidal and step changes in demand.",
+    "why": "Keeping converters from overcurrent and large voltage swings matters for the safety and reliability of electrified power systems. The text reports simulation results only, with no hardware experiments mentioned, so its practical reach is not yet shown."
    },
    "abstract": "This paper considers the regulation problem of DC-DC power converters subject to state constraints and under the destabilizing effect of fluctuating constant power load/supply. We propose a novel control methodology that employs a reciprocal barrier function transformation to enforce boundedness of the state trajectories within the desired operating region. Contrary to quasi-steady-state approaches, we do not assume time scale separation between the current and voltage subsystems; instead, we rigorously prove boundedness and stability with the states operating with similar time constants. This allows the formulation of sufficient boundary conditions on the tuning parameters that guarantee both overcurrent protection and bounded voltage deviations from the rated value. The efficiency of the proposed control approach is illustrated in two simulation scenarios, adopting both sinusoidal and step variations of the output demand/supply.",
    "source": "arxiv"
@@ -889,51 +935,6 @@
     "why": "Data-driven predictive control is an active area for systems where writing an accurate model is hard, and this work shows one way to combine a physical model with recorded data under worst-case uncertainty. The text reports only simulations on one small arm, so its wider value for real robots is unclear."
    },
    "abstract": "Data-driven predictive control (DDPC) predicts system responses from recorded trajectories, but nonlinear dynamics can limit the accuracy of fixed linear predictors. This paper studies geometric robust DDPC for trajectory tracking of a fully actuated manipulator using model-based feedback linearisation. A mechanical model maps virtual acceleration commands into joint torques, while recorded data capture residual dynamics arising from imperfect model parameters. The controller minimises worst-case prediction error over an open Grassmannian ball centred at the fitted trajectory subspace. Simulations on a planar 2R manipulator under gravity compare the proposed method with double-integrator model predictive control (MPC) and direct regularised data-enabled predictive control (DeePC). Results show improved tracking over double-integrator MPC despite increased torque effort, while performance relative to DeePC depends on the reference trajectory.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.20708",
-   "title": "Koopman Temporal Logic and Model Predictive Control of Nonlinear Systems: A Demonstration in AC-DC Power Conversion",
-   "url": "https://arxiv.org/abs/2611.20708v1",
-   "authors": [
-    "Shun Hirose",
-    "Shiu Mochiyama",
-    "Yoshihiko Susuki"
-   ],
-   "label": "arXiv:2611.20708v1",
-   "primary_category": "eess.SY",
-   "date": "2026-11-17",
-   "summary": {
-    "ai": true,
-    "background": "- Nonlinear system: a system whose output is not simply proportional to its input, so its behavior can be hard to predict or control.\n- Temporal logic: a formal language for writing rules about how signals behave over time, such as \"the voltage must stay within limits for the next 10 milliseconds.\"\n- Signal temporal logic: an existing version of this language designed for continuous signals; the paper reviews it before extending it.\n- Koopman operator: a mathematical tool that represents nonlinear dynamics through linear operations on measured quantities, making analysis more tractable.\n- Model predictive control (MPC): a control method that repeatedly plans future actions by optimizing a model of the system over a short horizon and applying only the first step.\n- AC-DC power conversion: converting alternating current from the grid into direct current used by electronics and batteries.",
-    "difficulty": "research-level",
-    "one_liner": "The paper introduces Koopman Temporal Logic (KTL), a formal specification language built on Koopman operator theory for nonlinear systems, and uses it to formulate model predictive control, demonstrated on AC-DC power conversion.",
-    "plain": "The paper is about giving engineers a precise way to state what a nonlinear machine or circuit should do, and then to check and control it against that statement. The authors build on an existing kind of temporal logic for describing signals over time, and they extend it with ideas from Koopman operator theory, which rewrites nonlinear behavior in a form that is easier to handle mathematically. They then use the approach to control an AC-DC power converter, the kind of circuit that turns mains alternating current into direct current, and report that it is effective and computationally efficient.",
-    "why": "Formal specifications that can be checked and enforced on nonlinear systems are useful for safety-critical hardware such as power electronics. The text does not say how the method compares with existing approaches beyond the single demonstration, so its broader value is still to be tested."
-   },
-   "abstract": "This paper proposes a novel temporal logic, which we call Koopman Temporal Logic (KTL), towards a formal method in which Koopman operator theory provides a mathematical way to verify and control systems with nonlinear dynamics. We first review signal temporal logic and then introduce KTL, including its syntax, Boolean semantics, and quantitative semantics. Next, we propose a formulation of Model Predictive Control (MPC) from a control specification described by KTL. Effectiveness and computational efficiency of the proposed MPC formulation are evaluated by applying it to a reliable design of AC-DC power conversion.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.21987",
-   "title": "Safe Reinforcement Learning with Hard Constraints: Policy Gradient Methods with Intersample Guarantees",
-   "url": "https://arxiv.org/abs/2611.21987v1",
-   "authors": [
-    "Vipul K. Sharma",
-    "S. Sivaranjani"
-   ],
-   "label": "arXiv:2611.21987v1",
-   "primary_category": "eess.SY",
-   "date": "2026-11-17",
-   "summary": {
-    "ai": true,
-    "background": "- Reinforcement learning: an agent improves its actions by trial and reward; policy gradient methods adjust a parameterized action rule along the direction that raises expected reward.\n- Sampled-data system: a continuous physical system controlled by a computer that acts only at fixed time intervals (the sampling period).\n- Control barrier function (CBF): a mathematical function whose sign certifies that the system stays inside a safe region; a CBF-based constraint limits actions so the safe region is preserved.\n- Inter-sample safety: safety maintained during the time between two control updates, not just at the update instants.\n- Stochastic policy with truncated support: actions are randomly drawn, but only from the set of actions already judged safe.\n- Finite-time convergence and sample complexity: how quickly, and with how much data, the learning algorithm reaches a good policy; gradient dominance is a condition that makes local improvement imply global optimality.",
-    "difficulty": "research-level",
-    "one_liner": "A policy-gradient reinforcement learning method for nonlinear sampled-data systems that uses hard, between-sample control barrier function safety constraints, with sampling-period conditions guaranteeing safety throughout each sampling interval and finite-time convergence and sample complexity results.",
-    "plain": "This paper is about teaching a controller to learn by trial and error while never breaking safety rules, such as keeping a drone away from obstacles. The controller picks actions only from a set that is known to be safe at the moments it acts, and the authors give conditions on how often it acts so that it also stays safe in the gaps between those moments. The method is tested on a simulated quadrotor (drone) navigation task.",
-    "why": "Many learning-based controllers are only checked for safety at discrete decision times, so safety between those times is an open concern for real hardware. The paper's sampling-period conditions and convergence guarantees speak directly to that gap, though the text only reports a single simulated quadrotor example, so practical reach is unclear."
-   },
-   "abstract": "We develop a policy-gradient (PG) reinforcement learning (RL) framework with hard inter-sample control barrier function (CBF)-based safety constraints for nonlinear sampled-data systems. We first design a class of stochastic policies with support truncated to sampling-period-dependent safe control sets, that guarantee safety-by-construction at sampling instants. We then propose a model-free PG algorithm that searches over the class of safe-by-design policies and establish sufficient conditions on sampling-period such that any action sampled from safe control sets remains safe throughout the sampling interval, providing inter-sample guarantees. We further establish finite-time convergence and sample complexity guarantees for the proposed PG algorithm and characterize its global optimality under gradient dominance. Finally, we illustrate inter-sample safety guarantees on a safe quadrotor navigation environment.",
    "source": "arxiv"
   }
  ]

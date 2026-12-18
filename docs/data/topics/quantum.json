@@ -1,7 +1,59 @@
 {
  "slug": "quantum",
- "updated": "2026-12-17",
+ "updated": "2026-12-18",
  "papers": [
+  {
+   "uid": "arxiv:2612.27779",
+   "title": "Interactive Quantum Machine Learning with Recurrence-Regulated Entanglement",
+   "url": "https://arxiv.org/abs/2612.27779",
+   "authors": [
+    "Tailong Xiao",
+    "Xiaoyang Deng",
+    "Jingkun Liu",
+    "Yiwei Sun",
+    "Yi Yang",
+    "5Hao Xiong",
+    "Jianping Fan",
+    "Guihua Zeng"
+   ],
+   "label": "arXiv:2612.27779v1",
+   "primary_category": "quant-ph",
+   "date": "2026-12-18",
+   "summary": {
+    "one_liner": "The paper proposes coupling recurrent neural networks with parameterized quantum circuits, so that a classical recurrent network generates the circuit parameters layer by layer, and reports two diagnostics (adjacent-layer parameter correlation and half-chain entanglement entropy) as evidence of regulated entanglement growth.",
+    "plain": "Quantum machine learning uses quantum circuits as trainable models, but these circuits can be hard to train and their entanglement (a strong quantum link between parts of a system) can grow in uncontrolled ways. This paper uses a classical recurrent neural network, a type of model that remembers earlier inputs, to set the adjustable settings of successive quantum circuit layers. The authors say this controlled growth of entanglement helps the circuit stay trainable, and they report applying the approach to forecasting, sequence translation, and estimating a quantum system's ground state.",
+    "why": "Trainability problems such as barren plateaus are a central obstacle to scaling quantum machine learning, so a control scheme that addresses them is relevant to that field. The text does not give benchmark comparisons or quantitative results, so its practical value relative to existing methods cannot be judged from this summary alone.",
+    "background": "- Quantum circuit: a sequence of adjustable quantum operations whose settings (parameters) can be tuned by training, like weights in a neural network.\n- Barren plateau: a flat training landscape where gradients vanish, making optimization very slow as circuits grow.\n- Entanglement: a quantum correlation between parts of a system; entanglement entropy is a number measuring how much two halves of a system are entangled.\n- Recurrent neural network: a classical model that processes sequences step by step while carrying a memory of earlier steps.\n- Ground-state estimation: finding the lowest-energy state of a physical system, a standard task in quantum physics.\n- Forecasting and sequence-to-sequence translation: predicting future values of a time series and mapping one sequence to another.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Quantum machine learning offers a route to learning models that exploit quantum superposition and entanglement, but its practical scalability is hindered by barren plateaus, limited coherence times, and the high training cost of parameterized quantum circuits. Here we introduce an interactive quantum machine learning framework that couples recurrent neural networks with parameterized quantum circuits through data encoding, circuit control, and objective design. Multimodal classical inputs are serialized and processed by recurrent networks to generate latent control variables, which are then mapped to the parameters of consecutive quantum layers. This recurrent control transfers temporal memory correlations into the quantum circuit and regulates entanglement growth without imposing a predefined control rule. We quantify this mechanism using two physical diagnostics: the adjacent-layer parameter correlation approaches unity under recurrent control, while the half-chain entanglement entropy grows in a regulated rather than saturated manner. The framework supports both classical data and quantum-state inputs, and we demonstrate its applicability to nonlinear forecasting, sequence-to-sequence translation, and quantum groundstate estimation. These results establish recurrent quantum control as a trainability-aware route to programmable quantum feature maps for hybrid learning.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.29116",
+   "title": "Photonic cluster states across time and frequency",
+   "url": "https://arxiv.org/abs/2612.29116",
+   "authors": [
+    "\\'Emilie Gillet",
+    "Bastien Oriot",
+    "Ra\\'ul Leonardo Rinc\\'on Celis",
+    "Valentina Parigi"
+   ],
+   "label": "arXiv:2612.29116v1",
+   "primary_category": "quant-ph",
+   "date": "2026-12-18",
+   "summary": {
+    "one_liner": "The paper reports the first experimental generation of a time-frequency multiplexed continuous-variable photonic cluster state, using successive pulses from a spectrally multimode squeezed-light source at 100 MHz, with squeezed nullifiers observed in six spectral supermodes and tomography across 30 time-frequency modes.",
+    "plain": "Researchers built a special kind of linked quantum state out of laser light, where information is spread across both the timing of light pulses and the different colours (frequencies) within them. Such linked states are a raw resource for quantum computers that work by measuring qubits in sequence. The team measured the state across 30 time-frequency slots and also showed, in computer simulations, how the built-in memory of the light could help forecast time series.",
+    "why": "It shows that combining time and frequency multiplexing can produce a large linked quantum state in a practical optical setup, which may help scale photonic quantum computing. The link to quantum machine learning (quantum reservoir computing for forecasting) is only supported by numerical simulations in the text, not by a hardware demonstration.",
+    "background": "- Photonic quantum computing encodes information in light; continuous-variable means information is carried in quantities like light's amplitude and phase rather than single photons.\n- Multiplexing means packing many independent quantum modes into one system, here by using different pulse times (time bins) and different colours (spectral supermodes).\n- A cluster state is a large entangled network of modes; measurement-based quantum computing performs computation by measuring its modes in order.\n- Squeezed light has reduced noise in one measured quantity at the cost of increased noise in another; \"squeezed nullifiers\" are the combinations used to certify the entanglement.\n- Quantum state tomography reconstructs the full quantum state from measurements; the expectation-maximization algorithm is a statistical fitting method used for this.\n- Quantum reservoir computing uses a physical system's dynamics as a memory-rich processor for time series prediction.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Multiplexing across the degrees of freedom of light provides a powerful route towards scalable photonic quantum technologies. Beyond increasing the number of accessible quantum modes, combining different degrees of freedom can provide complementary functionalities for quantum computing and quantum machine learning. While experimental implementations have so far predominantly relied on either temporal or spectral multiplexing, their combination enables the generation of large-scale cluster states for measurement-based quantum computing and naturally accommodates the multidimensional input encoding and temporal memory required by quantum reservoir computing. Here, we report the first experimental generation of a time-frequency multiplexed continuous-variable cluster state by entangling successive pulses from a spectrally multimode squeezed-light source at telecommunication wavelengths operating at a repetition rate of 100 MHz. We observe squeezed nullifiers in six independently addressable spectral supermodes and perform quantum state tomography jointly across 30 time-frequency modes using a physically constrained expectation-maximization algorithm. We derive a protocol for quantum state teleportation across frequency modes and time bins, and demonstrate through numerical simulations based on the experimentally characterized resource how intrinsic optical memory can be exploited for nonlinear time series forecasting without electronic feedback. Our results establish time-frequency multiplexing as a versatile architecture for photonic quantum computing and quantum machine learning.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.26230",
    "title": "Measurement-Free Quantum Error Correction of Erasure Errors",
@@ -16,12 +68,12 @@
    "primary_category": "quant-ph",
    "date": "2026-12-17",
    "summary": {
-    "one_liner": "The paper builds a measurement-free, fault-tolerant scheme for quantum error correction of erasure errors (qubits known to be lost), based on the [[4,1,2]] code with detection and transformation units, and characterizes its logical noise via Kraus channels and simulated break-even points.",
-    "plain": "Quantum computers store information in fragile qubits that can sometimes be lost entirely, not just flipped. This paper proposes a way to fix such lost qubits without measuring them mid-computation, and checks through computer simulations that the approach holds up against faults. The authors report break-even points, meaning error rates at which the protected qubit does better than an unprotected one, that fall within the range of error rates considered realistic for experiments.",
-    "why": "Erasure errors are a known failure mode for some hardware platforms, and avoiding mid-circuit measurements can simplify control and reduce overhead. The text does not show how these results compare with other erasure-handling schemes, so the practical significance is uncertain until further work confirms it.",
+    "ai": true,
     "background": "- Qubit: the basic unit of quantum information; it can be in superpositions of 0 and 1.\n- Quantum error correction: spreading one logical qubit across several physical qubits so errors can be detected and undone.\n- Erasure error: a qubit is known to be lost or leaked, and its location is flagged, unlike an unknown bit flip.\n- Pauli error: the basic kinds of quantum bit and phase flips that correction schemes usually handle.\n- [[4,1,2]] code: a small error-correcting code using 4 physical qubits to encode 1 logical qubit, detecting distance-2 errors.\n- Measurement-free: the scheme avoids reading out qubits during computation, which is often slow or error-prone.\n- Fault tolerance: the protection still works even when the correction circuit itself is faulty.\n- Kraus channel: a mathematical description of how noise changes a quantum state.\n- Concatenated architecture: stacking correction layers, each protecting the one below.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The paper builds a measurement-free, fault-tolerant scheme for quantum error correction of erasure errors (qubits known to be lost), based on the [[4,1,2]] code with detection and transformation units, and characterizes its logical noise via Kraus channels and simulated break-even points.",
+    "plain": "Quantum computers store information in fragile qubits that can sometimes be lost entirely, not just flipped. This paper proposes a way to fix such lost qubits without measuring them mid-computation, and checks through computer simulations that the approach holds up against faults. The authors report break-even points, meaning error rates at which the protected qubit does better than an unprotected one, that fall within the range of error rates considered realistic for experiments.",
+    "why": "Erasure errors are a known failure mode for some hardware platforms, and avoiding mid-circuit measurements can simplify control and reduce overhead. The text does not show how these results compare with other erasure-handling schemes, so the practical significance is uncertain until further work confirms it."
    },
    "abstract": "In this work, we derive a fault-tolerant and measurement-free framework for quantum error correction of erasure errors. It is based on the [[4, 1, 2]] code, combined with detection units flagging erasures and transformation units converting them into Pauli errors. We construct an explicit quantum error correction circuit, an encoding circuit preparing an arbitrary logical state, and a universal gate set and verify their fault tolerance. Using numerical simulations, we characterize their logical noise model via Kraus channels, and find break-even points within the range of experimentally relevant error rates. The erasure-free logical qubits can serve as the lowest level of a concatenated architecture, with a standard error correction scheme correcting remaining Pauli errors on higher levels.",
    "source": "arxiv"
@@ -40,12 +92,12 @@
    "primary_category": "quant-ph",
    "date": "2026-12-17",
    "summary": {
-    "one_liner": "The paper gives a provably efficient classical simulation method, based on Fourier-style linear combinations of unitaries plus importance sampling, for quantum kernels built from the product-form parametrized IQP embeddings, and checks it empirically on up to 300 qubits.",
-    "plain": "Quantum computers are expected to outperform ordinary computers on some tasks, and a family of quantum circuits called IQP circuits is often used as a building block in that effort and in quantum machine learning. This paper shows that the specific structured versions of these circuits used to encode data for machine learning can be simulated efficiently on ordinary computers. The authors test this on kernel functions (a way of measuring similarity between data points) with up to 300 qubits.",
-    "why": "It suggests that some widely used quantum machine learning encodings may not offer the advantage they are assumed to have, which matters for how those methods are judged. The paper also states that general IQP circuits remain hard to simulate, so the result is limited in scope rather than a general blow to quantum computing.",
+    "ai": true,
     "background": "- Qubit: the basic unit of quantum information, a quantum analogue of a bit.\n- Quantum circuit: a sequence of quantum operations applied to qubits.\n- IQP circuit (Instantaneous Quantum Polynomial): a restricted class of quantum circuits believed to be hard for classical computers to simulate.\n- Quantum embedding: a way of encoding classical data into quantum states.\n- Quantum kernel method: a machine learning approach that uses quantum states to compute similarity scores between data points.\n- Classical simulation: reproducing a quantum computation's output using ordinary computers.\n- Linear combination of unitaries: writing a quantum operation as a weighted sum of simpler quantum operations, which a classical algorithm can then handle.\n- Importance sampling: a statistical technique that focuses random sampling on the most significant terms to reduce computational cost.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The paper gives a provably efficient classical simulation method, based on Fourier-style linear combinations of unitaries plus importance sampling, for quantum kernels built from the product-form parametrized IQP embeddings, and checks it empirically on up to 300 qubits.",
+    "plain": "Quantum computers are expected to outperform ordinary computers on some tasks, and a family of quantum circuits called IQP circuits is often used as a building block in that effort and in quantum machine learning. This paper shows that the specific structured versions of these circuits used to encode data for machine learning can be simulated efficiently on ordinary computers. The authors test this on kernel functions (a way of measuring similarity between data points) with up to 300 qubits.",
+    "why": "It suggests that some widely used quantum machine learning encodings may not offer the advantage they are assumed to have, which matters for how those methods are judged. The paper also states that general IQP circuits remain hard to simulate, so the result is limited in scope rather than a general blow to quantum computing."
    },
    "abstract": "Instantaneous Quantum Polynomial (IQP) circuits are a prominent family of quantum circuits which are conjectured to be hard to simulate classically. As such, they form essential building blocks in the quest for quantum advantage. In quantum machine learning, IQP embeddings are widely used to encode classical data into $n$-qubit circuits and quantum states. In this work, we exploit the specific product form present in parametrized IQP embeddings, which makes them more structured than general IQP circuits. For quantum kernel methods based on these embeddings, we derive a provably efficient classical simulation protocol via Fourier-based Linear Combination of Unitaries. We subsequently use importance sampling to further improve resource requirements and complement these theoretical results with empirical evaluations of IQP kernel functions for up to 300 qubits. While our findings do put into question the widespread use of structured IQP embeddings (in their current form) in quantum machine learning, they do not threaten the classical hardness of general IQP circuits.",
    "source": "arxiv"
@@ -873,56 +925,6 @@
     "why": "Faster exact sampling of error-correction circuits would make it cheaper to estimate rare logical failure rates when designing fault-tolerant protocols. The text reports benchmark speedups only; it does not say how these gains carry over to hardware or to larger code sizes."
    },
    "abstract": "Classical sampling of quantum error correction (QEC) circuits supports fault-tolerant protocol evaluation, but estimating rare logical failures requires many independent shots. Frame-active-state simulators isolate non-stabilizer information in a dense active-state vector, yet dense-state processing remains exponential in the active width. This paper presents MASQ, an exact measurement-adaptive sampler for near-Clifford QEC circuits based on selective materialization of non-Clifford rotations. At each measurement boundary, MASQ materializes only rotations in a measurement-relevant closure capturing direct and indirect non-commuting dependencies, deferring the rest to limit active-state expansion. Stabilizer-assisted elimination further removes rotations certified to be invisible to all future measurements. A circuit-dependent schedule is computed once and shared across shots, while adaptive caching of conditional Born probabilities and batched execution reduce repeated sampling work while preserving the measurement-record distribution. Across 19 QEC benchmarks, MASQ reduces peak active width by up to 40 active virtual qubits and achieves up to 8,098-fold CPU throughput speedup over Clifft on multi-round circuits.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.21560",
-   "title": "Optimal Quantum Sensing Algorithms for Discrete-Frequency Spectroscopy",
-   "url": "https://arxiv.org/abs/2611.21560v2",
-   "authors": [
-    "Yu-Jie Liu",
-    "Richard R. Allen",
-    "Ruohan Shen",
-    "Bingtian Ye",
-    "Timothy T. Chang",
-    "Joonhee Choi",
-    "Soonwon Choi"
-   ],
-   "label": "arXiv:2611.21560v2",
-   "primary_category": "quant-ph",
-   "date": "2026-11-17",
-   "summary": {
-    "ai": true,
-    "background": "- Spectroscopy: identifying materials or signals by their characteristic frequencies.\n- Quantum sensor: a tiny quantum system (here a single qubit, a basic quantum bit) whose state changes when it interacts with an external signal.\n- Nitrogen-vacancy (NV) center: a defect in diamond that is used as a quantum sensor.\n- π-pulse control: a timed sequence of microwave pulses that flips the sensor's state to steer its response.\n- Speedup of √N: the number of measurements needed grows with the square root of the number of candidate frequencies, rather than linearly as in scanning.\n- Discrete-frequency spectroscopy: the setting where the signal's frequencies are restricted to a known list.",
-    "difficulty": "research-level",
-    "one_liner": "The paper designs task-specific quantum sensing algorithms for detecting, searching, and learning time-varying signals whose frequencies come from a known set of N candidates, claiming a √N speedup over frequency scanning.",
-    "plain": "The paper looks at spectroscopy, the practice of identifying substances or signals by the frequencies they contain. It assumes the possible frequencies are already known from a list of N candidates, and asks how quantum sensors can answer three kinds of questions faster: is a signal present, which frequency is it, and what is its full structure. The authors report algorithms that they say achieve a speedup of about the square root of N over checking frequencies one at a time.",
-    "why": "Spectroscopy is used across science and industry, so a faster way to sense frequencies could matter if the gains hold in practice. The text reports simulations with experimental imperfections and a feasibility analysis for nitrogen-vacancy diamond sensors, but these are the authors' own predictions and have not been tested in a lab here."
-   },
-   "abstract": "Spectroscopy is a versatile tool that drives scientific discovery and underpins modern technologies. Quantum sensing offers promising opportunities to advance spectroscopy through enhanced sensitivity and spectral and spatial resolution. However, existing approaches largely focus on improving general measurement capabilities, often overlooking the structure of specific sensing tasks and leaving potential performance gains untapped. Here, we develop an algorithmic approach to quantum sensing tailored to various spectroscopic tasks, providing new avenues for improvement. Specifically, we consider general time-varying signals supported on a known set of $N$ candidate frequencies, a setting we call discrete-frequency spectroscopy. We formulate three types of practically motivated sensing tasks---Detection, Search, and Learning---that require progressively more spectral information. For all tasks, we design optimal quantum sensing algorithms achieving a $\\sqrt{N}$ speedup over conventional frequency-scanning approaches. Optimal Detection and Search need only a single-qubit sensor under $π$-pulse control, whereas optimal Learning provably requires coherent processing with a quantum computer. End-to-end numerical simulations incorporating various experimental imperfections predict up to two-orders-of-magnitude speedup in Detection. As an example, we analyze the feasibility of our Detection and Search algorithms for real-world molecular screening based on state-of-the-art nitrogen-vacancy centers. We also show how quantum-computing-enhanced Learning enables wireless communication in a weak-signal regime where conventional methods fail. Our results establish a practical route toward realizing quantum advantages via designing task-specific sensing algorithms.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.18082",
-   "title": "Hybrid Krotov gradient descent Optimization for Quantum Machine Learning",
-   "url": "https://arxiv.org/abs/2611.18082v1",
-   "authors": [
-    "Maximilian Fröhlich",
-    "Martin Eigel",
-    "Michael Hintermüller"
-   ],
-   "label": "arXiv:2611.18082v1",
-   "primary_category": "quant-ph",
-   "date": "2026-11-17",
-   "summary": {
-    "ai": true,
-    "background": "- Parameterized quantum circuit: a sequence of quantum gates whose angles are tunable parameters, used like a neural network in quantum machine learning.\n- Gradient descent: repeatedly adjusting parameters in the direction that lowers a loss (error) measure.\n- Optimal control and Krotov's method: a technique from physics and engineering for steering a system over time, using forward and backward (adjoint) passes to compute updates.\n- Adjoint/costate: a backward-running auxiliary quantity that gives the sensitivity of the final loss to earlier steps.\n- Batch vs. online updates: batch uses the whole training set per update; online uses examples one at a time; a hybrid switches between them.\n- Baselines: L-BFGS-B is a quasi-Newton optimizer that uses more curvature information than first-order methods; PennyLane is a software library whose built-in optimizers were tuned here.\n- Convergence and smoothness: mathematical conditions under which an iterative method is guaranteed to settle toward a minimum.",
-    "difficulty": "research-level",
-    "one_liner": "The paper adapts the Krotov optimal-control update, with a discrete adjoint (backward-propagated sensitivity) and an online-to-batch schedule, to train parameterized quantum circuits, and reports convergence results and benchmarks on two small classifiers.",
-    "plain": "Training a quantum circuit means tuning its adjustable dials so it gives correct answers, and this is usually done with standard gradient-based methods. This paper borrows a technique from control engineering, Krotov's method, which updates settings by sweeping forward and backward through the circuit, and adapts it to step through the circuit's gates rather than through time. The authors report that, for a broad class of circuits and losses, their batch version gives the exact gradient of the training loss, and they compare it against other optimizers on two small test problems.",
-    "why": "Faster or more reliable training of small quantum circuits is a practical bottleneck for quantum machine learning, so a method that needs only first-order cost per iteration could matter if the claims hold. The text itself reports only two small benchmarks with three seeds per configuration, so its broader significance is unclear from this summary alone."
-   },
-   "abstract": "We introduce and study a Krotov-inspired discrete adjoint optimization scheme for quantum machine learning and focus on a hybrid online-to-batch schedule. The method transfers the forward/costate/local-update logic of continuous-time optimal control to parameterized quantum circuits by replacing time locality with gate-index locality. For a broad class of fixed-generator variational gates and terminal-state losses, we show that the batch Krotov direction coincides with the exact gradient of the empirical loss. Under standard smoothness assumptions, this yields monotonic descent and convergence of the batch method, and convergence of the tail of the hybrid method after a finite switch to the batch phase. Empirically, we benchmark hybrid Krotov against the tuned PennyLane optimizer suite and L-BFGS-B on a four-bit parity classifier and on the Pérez-Salinas data re-uploading classifier for the crown problem. Across matched hyperparameter sweeps with three seeds per configuration, hybrid Krotov dominates every tuned first-order baseline and matches the strongest structured PennyLane methods on parity, while approaching the accuracy of L-BFGS-B on Pérez-Salinas at first-order per-iteration cost.",
    "source": "arxiv"
   }
  ]

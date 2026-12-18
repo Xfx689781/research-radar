@@ -1,7 +1,57 @@
 {
  "slug": "ml-for-molecules",
- "updated": "2026-12-17",
+ "updated": "2026-12-18",
  "papers": [
+  {
+   "uid": "arxiv:2612.28723",
+   "title": "Towards more accurate transferable machine-learned interatomic potentials: chemistry-dependent errors in organic liquid thermodynamics",
+   "url": "https://arxiv.org/abs/2612.28723",
+   "authors": [
+    "Imogen Daisy Smith",
+    "Marcello Sega"
+   ],
+   "label": "arXiv:2612.28723v1",
+   "primary_category": "physics.chem-ph",
+   "date": "2026-12-18",
+   "summary": {
+    "one_liner": "This paper benchmarks the transferable machine-learned force field MACE-OFF24(M) on bulk and interfacial properties of 146 neat organic liquids, identifying chemistry-dependent errors and pointing to targeted training-data sampling as a remedy.",
+    "plain": "Computer simulations of liquids depend on rules describing how molecules push and pull on each other. This study tests a machine-learned version of those rules on 146 pure organic liquids, checking quantities such as density, compressibility, heat needed to evaporate, and surface tension. The authors found the errors depend strongly on the type of chemistry: halogenated compounds and flexible aliphatic molecules were predicted poorly, while liquids with several hydrogen-bonding groups were described considerably better.",
+    "why": "The work points to specific weak spots in machine-learned molecular models that could matter for anyone using them to design solvents or materials. The text does not show how far these findings generalise beyond the liquids tested, so their wider impact is uncertain.",
+    "background": "- Interatomic potential: a formula that gives the energy of a set of atoms from their positions, so a simulation can move them without running expensive quantum calculations.\n- Machine-learned potential (MLIP): such a formula fitted to quantum-chemistry reference data using machine learning; it aims for near-quantum accuracy at much lower cost.\n- Transferable force field: one trained to work across many molecules, not only the ones it was built for.\n- Thermodynamic response functions: quantities such as compressibility and expansion coefficient that show how a liquid's volume or density changes under pressure or temperature.\n- Enthalpy of vaporisation and surface tension: the energy needed to turn liquid into gas, and the energy cost of creating its surface.\n- Virtual Chemistry database and empirical force field: a set of computed molecular data and a classical, hand-parameterised model used here as a comparison.\n- Training dataset bias: if the reference data under-sample certain chemistries or interfaces, the fitted model can be systematically wrong there.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Machine-learned interatomic potentials (MLIPs) offer a route to simulations with ab initio accuracy at orders of magnitude lower computational cost, but their development for condensed-phase applications requires identifying systematic deficiencies in their description of intermolecular interactions. Here, we use MACE-OFF24(M), a short-range transferable force field for organic molecules, to evaluate density, isothermal compressibility, volumetric expansion coefficient, enthalpy of vaporisation and surface tension, starting from a benchmark of 146 neat organic solvents from the Virtual Chemistry database. Comparison with experimental data and an empirical force field through molecular clustering reveals a pronounced dependence of prediction errors on molecular chemistry, with particularly large overestimations of thermodynamic response functions and underestimations of surface tension for halogenated compounds and flexible aliphatics, contrasting with the considerably better description of response functions in polyfunctional hydrogen-bonding liquids. These findings, together with an analysis of the training dataset, motivate chemically targeted sampling of bulk and interfacial configurations, alongside an assessment of the choice of reference electronic structure method and interaction range.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.26436",
+   "title": "FieldForge: A Pretraining and Post-Training Framework for Flow-Based Crystal Generation",
+   "url": "https://arxiv.org/abs/2612.26436",
+   "authors": [
+    "Jiahao Pi",
+    "Yijun Li",
+    "Shiqian Tan",
+    "Caiyuan Ye",
+    "Canhui Li",
+    "Hanyu Gao",
+    "Quansheng Wu",
+    "Chenlin Chai"
+   ],
+   "label": "arXiv:2612.26436v1",
+   "primary_category": "cond-mat.mtrl-sci",
+   "date": "2026-12-18",
+   "summary": {
+    "one_liner": "FieldForge is a flow-matching crystal generator trained in three stages (pretraining, supervised fine-tuning, and critic-free RL with GRPO-style updates) to produce stable, unique, and novel crystal structures, evaluated on the LeMat-GenBench MP-20 and Alex-MP-20 tracks.",
+    "plain": "This paper is about using AI to design new crystal materials, the solid substances whose atoms are arranged in a repeating pattern, such as those used in batteries or electronics. The authors built a generator that learns to produce crystal structures and then tunes it to favor ones that are physically stable, different from known materials, and varied. They report that their pretrained model scores best on two standard benchmark measures, and that adding fine-tuning and reinforcement learning improves results further.",
+    "why": "Finding new crystals that are both stable and genuinely new is a central bottleneck in materials discovery, so better generators could speed up searches for useful materials. The text reports benchmark gains and a few candidates with promising properties, but these are model-side results that would still need experimental confirmation, and the summary alone does not show how large the gains are over prior methods.",
+    "background": "- Crystal structure: atoms arranged in a repeating 3D pattern; the unit cell is the smallest repeating block.\n- Generative models: AI systems that produce new examples resembling training data.\n- Flow matching: a training method that learns to move random noise smoothly into realistic structures.\n- Transformer: a neural network architecture widely used for language and sequence data.\n- Interatomic potential: a fast approximate model of how atoms push and pull on each other, used here to estimate stability without expensive quantum calculations.\n- Stable / metastable: stable means energetically favorable; metastable means stable enough to persist, though not the lowest-energy form.\n- Novelty and uniqueness: whether a generated crystal differs from known entries in a database (here, Materials Project) and from other generated samples.\n- SUN / MSUN: fraction of generated crystals that are stable (or metastable), unique, and novel.\n- Reinforcement learning (RL) and GRPO: training by rewarding good outputs; GRPO is a group-based variant that avoids a separate value-estimating critic network.\n- Benchmark tracks: standard test sets (MP-20, Alex-MP-20) for comparing generators.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Generating thermodynamically competitive crystals while retaining novelty remains a central challenge in materials discovery. To address this challenge, we present FieldForge, a flow-based training framework that unifies pretraining (PT), supervised fine-tuning (SFT), and reinforcement learning (RL) within a single crystal generator. Pretraining combines a Transformer supporting variable atom counts with flow matching, while respecting crystal geometry throughout the generative process. SFT then adapts the pretrained generative distribution through controlled data selection, preparing the generator for RL without introducing additional training structures. RL uses a GRPO-inspired critic-free policy update to refine the same velocity field using stability, novelty, and diversity rewards, with stability estimates provided by an interatomic potential. On the MP-20 track of LeMat-GenBench, the pretrained FieldForge model achieves state-of-the-art stable-unique-novel (SUN) and metastable-unique-novel (MSUN) rates, combining thermodynamic quality with uniqueness and novelty. SFT followed by RL further improves generation performance on both MP-20 and Alex-MP-20, demonstrating the effectiveness of the complete training framework. Generated crystals match 55 ICSD-linked Materials Project entries absent from MP-20. Property calculations identify three candidates with promising mechanical, dielectric, or electronic transport properties.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.25754",
    "title": "Molecule-to-film discovery of hosts for n-type charge-generation layers in tandem OLEDs",
@@ -17,12 +67,12 @@
    "primary_category": "cond-mat.mtrl-sci",
    "date": "2026-12-17",
    "summary": {
-    "one_liner": "The paper combines machine-learning-guided exploration of about 1.7 million phenanthroline-derived molecules with atomistic simulations of amorphous, lithium-doped films to find host materials for n-type charge-generation layers in tandem OLEDs.",
-    "plain": "Tandem OLEDs are screens or lights that stack several light-emitting layers, linked by thin junctions that pass electrons and holes along. This paper looks for better host materials for the electron-supplying junction layer. The authors used machine learning to search a large set of molecules built from one starting compound, then simulated how the best candidates pack and bind lithium inside a disordered solid film.",
-    "why": "Stability and efficiency of stacked OLEDs depend on this junction, so a method that models real amorphous films rather than single molecules may help choose better materials. The text reports simulation results only; it does not show a built or tested device, so practical impact is still uncertain.",
+    "ai": true,
     "background": "- OLED: an organic light-emitting diode, a thin carbon-based layer that emits light when current passes through it.\n- Tandem OLED: several light-emitting units stacked in series, giving more brightness for the same current.\n- Charge-generation layer: the junction between units that supplies electrons to one side and holes to the other.\n- Host material: the bulk organic material that carries charges in a layer; here, the electron-carrying host is doped with lithium.\n- Amorphous film: a disordered solid without a regular crystal pattern; how molecules pack in it controls how charges hop between them.\n- Electron mobility: how easily electrons move through the material.\n- Machine learning (active learning): a model that predicts molecular properties and chooses which new molecules to compute next.\n- Machine-learning interatomic potential: a fast learned model of the forces between atoms, used to run large simulations.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The paper combines machine-learning-guided exploration of about 1.7 million phenanthroline-derived molecules with atomistic simulations of amorphous, lithium-doped films to find host materials for n-type charge-generation layers in tandem OLEDs.",
+    "plain": "Tandem OLEDs are screens or lights that stack several light-emitting layers, linked by thin junctions that pass electrons and holes along. This paper looks for better host materials for the electron-supplying junction layer. The authors used machine learning to search a large set of molecules built from one starting compound, then simulated how the best candidates pack and bind lithium inside a disordered solid film.",
+    "why": "Stability and efficiency of stacked OLEDs depend on this junction, so a method that models real amorphous films rather than single molecules may help choose better materials. The text reports simulation results only; it does not show a built or tested device, so practical impact is still uncertain."
    },
    "abstract": "Tandem organic light-emitting diodes (OLEDs) achieve higher luminance at a given current density by stacking emitting units in series and linking them via charge generation junctions. The n-type charge-generation layer (n-CGL) injects electrons into one unit, and the p-type charge-generation layer (p-CGL) injects holes into the other. Molecular screening can guide the search for n-CGL hosts, but electron transport and lithium doping are governed by how the molecules pack and how lithium coordinates within the amorphous solid film. Here we develop a molecule-to-film framework that integrates active exploration of molecular space guided by machine learning (ML) with atomistic film modeling. Starting from 1,10-phenanthroline, we construct a chemical space of 1.2 million molecules. Our active exploration strategy expands the chemical space to 1.7 million by combining uncertainty-guided active learning (AL) with an active augmentation (AA) algorithm that generates new promising candidate molecules. By simulating pristine films of 40 candidates, we show that electron mobility tracks hopping-path connectivity, not molecular reorganization energy, and identify several that surpass established hosts in both molecular score and mobility. Using SevenNet-Nano, a universal machine-learning interatomic potential (uMLIP), we then generate lithium-doped amorphous films of host candidates. We find that the variety of host-lithium complexes broadens the distribution of gap states and that lithium binds more strongly when nitrogen atoms from neighboring hosts participate in its coordination, which can help prevent lithium migration and improve OLED stability. Our framework provides a more realistic basis for n-CGL host discovery by accounting for the amorphous film environment of tandem OLEDs.",
    "source": "arxiv"
@@ -47,12 +97,12 @@
    "primary_category": "physics.chem-ph",
    "date": "2026-12-17",
    "summary": {
-    "one_liner": "A generative molecular design framework that uses weighted preferences within direct preference optimization to balance several competing molecular properties, with autonomously updated weights, tested on drug-like, CO2-binding, and energetic molecules.",
-    "plain": "This paper is about using AI to invent new molecules that must satisfy several goals at once, such as being useful as a drug while also having other required traits. The authors let a generative model learn from pairs of molecules labeled as better or worse, and they adjust how much each goal counts in that comparison. They report that these weights steer the properties of generated molecules while keeping the set of generated molecules varied, and that the weights can also be adjusted automatically toward target property values during training.",
-    "why": "Real design problems rarely have one goal, and pushing hard on one property often makes the others or the variety of outputs worse, so a way to balance trade-offs is practically useful. The text covers three application areas (drug-like molecules, carbon dioxide-binding compounds, energetic materials), but the abstract gives no size of gains or comparisons to rival methods, so how much it improves on existing approaches is unclear from this text alone.",
+    "ai": true,
     "background": "- Generative molecular design: AI models that propose new molecular structures, rather than only scoring existing ones.\n- Inverse design: starting from desired properties and searching for molecules that have them.\n- Multi-objective optimization: balancing several goals that can conflict, so improving one may hurt another.\n- Direct preference optimization: a training method that teaches a model to prefer outputs judged better in pairwise comparisons, without a separate reward model.\n- Molecular uniqueness: the share of generated molecules that are distinct from one another; a model that chases one target too narrowly tends to produce repeats.\n- Energetic materials: compounds that store and release large amounts of chemical energy, such as explosives or propellants.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "A generative molecular design framework that uses weighted preferences within direct preference optimization to balance several competing molecular properties, with autonomously updated weights, tested on drug-like, CO2-binding, and energetic molecules.",
+    "plain": "This paper is about using AI to invent new molecules that must satisfy several goals at once, such as being useful as a drug while also having other required traits. The authors let a generative model learn from pairs of molecules labeled as better or worse, and they adjust how much each goal counts in that comparison. They report that these weights steer the properties of generated molecules while keeping the set of generated molecules varied, and that the weights can also be adjusted automatically toward target property values during training.",
+    "why": "Real design problems rarely have one goal, and pushing hard on one property often makes the others or the variety of outputs worse, so a way to balance trade-offs is practically useful. The text covers three application areas (drug-like molecules, carbon dioxide-binding compounds, energetic materials), but the abstract gives no size of gains or comparisons to rival methods, so how much it improves on existing approaches is unclear from this text alone."
    },
    "abstract": "We introduce a framework for generative molecular inverse design that uses weighted preferences to balance competing properties. The weights control how molecular comparisons are combined for direct preference optimization, translating design priorities into a training signal. This allows the model to pursue several desired properties while limiting losses in one as another improves. We demonstrate that weighted preferences steer generated property distributions while mitigating the loss of molecular uniqueness associated with more restrictive objectives across drug-like molecules, carbon dioxide-binding compounds, and energetic materials systems. We further show that preference weights can be updated autonomously in response to specified property targets, allowing the balance between objectives to change during training. These results establish structured preference optimization as a powerful approach for translating multiobjective molecular design requirements into generative models and directing them to favor molecules with preferred combinations of properties.",
    "source": "arxiv"
@@ -996,63 +1046,6 @@
     "why": "It is an early test of whether AI-generated molecules can reach real antiviral activity in living animals, which matters for faster drug discovery. The text reports only a small number of compounds and mouse experiments, so it is too early to judge whether these compounds would work as medicines."
    },
    "abstract": "In this research, we employed a deep reinforcement learning (RL)-based molecule design platform to generate a diverse set of compounds targeting the neuraminidase (NA) of influenza A and B viruses. A total of 60291 compounds were generated, of which 86.5% displayed superior physicochemical properties compared to oseltamivir. After narrowing down the selection through computational filters, nine compounds with non-sialic acid-like structures were selected for in vitro experiments. We identified two compounds, DS-22-inf-009 and DS-22-inf-021 that effectively inhibited the NAs of both influenza A and B viruses (IAV and IBV), including H275Y mutant strains at low micromolar concentrations. Molecular dynamics simulations revealed a similar pattern of interaction with amino acid residues as oseltamivir. In cell-based assays, DS-22-inf-009 and DS-22-inf-021 inhibited IAV and IBV in a dose-dependent manner with EC50 values ranging from 0.29 uM to 2.31 uM. Furthermore, animal experiments showed that both DS-22-inf-009 and DS-22-inf-021 exerted antiviral activity in mice, conferring 65% and 85% protection from IAV (H1N1 pdm09), and 65% and 100% protection from IBV (Yamagata lineage), respectively. Thus, these findings demonstrate the potential of RL to generate compounds with promising antiviral properties.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.19072",
-   "title": "Nahual: A Sequence Model for Language and Atoms",
-   "url": "https://arxiv.org/abs/2611.19072v1",
-   "authors": [
-    "Austin H. Cheng",
-    "Marcel Müller",
-    "Andreas Burger",
-    "Yeonghun Kang",
-    "Tsz Wai Ko",
-    "Marta Skreta",
-    "Luka Mucko",
-    "Ella Miray Rajaonson",
-    "Cher Tian Ser",
-    "Jérôme F. Gonthier",
-    "Alex Zook",
-    "Varinia Bernales",
-    "Alán Aspuru-Guzik"
-   ],
-   "label": "arXiv:2611.19072v1",
-   "primary_category": "cs.LG",
-   "date": "2026-11-17",
-   "summary": {
-    "ai": true,
-    "background": "- Generative model: a model that produces new examples (text, images, molecules) after learning from data.\n- Autoregressive: generating output one piece at a time, each piece conditioned on the earlier ones, as large language models do.\n- Diffusion model: a model that creates data by starting from noise and gradually removing it; here it is applied to each token.\n- Decoder-only transformer: the architecture behind most chatbots, which predicts the next item in a sequence.\n- Token: a unit of input, such as a word or here a text piece or an atom's 3D position.\n- Crystal structure prediction: working out how atoms arrange themselves in a solid crystal.\n- Conformer search: finding plausible 3D shapes a flexible molecule can adopt.\n- Microsolvation and adsorption on metal surfaces: small numbers of solvent molecules clustering around a solute, and molecules sticking to a metal surface.",
-    "difficulty": "research-level",
-    "one_liner": "Nahual is a decoder-only autoregressive diffusion model that jointly handles text and 3D molecular coordinates, using a next-token diffusion scheme to generate continuous atomic positions, and is trained on twelve chemistry tasks.",
-    "plain": "Chemists design and simulate molecules in 3D, and language models are good at taking flexible text instructions but handle lists of 3D atom positions poorly. This paper proposes Nahual, a single model that reads and writes both text and 3D molecular structures in one sequence. The authors train it on twelve chemistry tasks and report that one set of weights performs all of them.",
-    "why": "The paper claims one trained model can match or beat specialist models on crystal structure prediction and property-conditioned molecule generation, which would be useful if it holds up under independent testing. It is also a test of whether general-purpose sequence models can extend to scientific data beyond text. The abstract gives only summary claims, so the size of the gains and the robustness of the comparisons cannot be judged from this text alone."
-   },
-   "abstract": "Generative models play a rapidly growing role in the design and simulation of molecules. The most widely used applications of generative models are in large language models (LLMs), owing to the natural flexibility of language for specifying and answering queries. However, generalist LLMs do not effectively handle large sets of 3D coordinates, whereas specialist generative models of 3D molecules cannot reach the controllability afforded by language. To bridge these capabilities, we propose Nahual, a decoder-only autoregressive diffusion model for any sequence of text and 3D molecules. To enable expressive autoregression on continuous coordinates, we propose next-token diffusion, whereby a causal transformer denoises each token while attending to the clean tokens before it, without increasing context size. We train Nahual on a curated set of twelve 3D chemistry tasks ranging from microsolvation to molecular conformer search to adsorption on metal surfaces, with associated evaluation metrics and baselines. The result is a single set of end-to-end-trained weights that simultaneously performs all tasks and surpasses state-of-the-art models specialized for crystal structure prediction and property-conditional molecule generation. Our results demonstrate the viability of scaling generalist decoder-only models for native multimodal understanding and generation across language and chemistry. Code is available at https://github.com/the-matter-lab/nahual.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.17679",
-   "title": "Electric Fields Turn Vacancy-trapping Grain Boundaries into Li-Ion Pathways in Li2O",
-   "url": "https://arxiv.org/abs/2611.17679v1",
-   "authors": [
-    "Youjeong Choi",
-    "Po-yen Chem",
-    "Tasuku Sugiura",
-    "Teruyasu Mizoguchi"
-   ],
-   "label": "arXiv:2611.17679v1",
-   "primary_category": "cond-mat.mtrl-sci",
-   "date": "2026-11-17",
-   "summary": {
-    "ai": true,
-    "background": "- Ion diffusion: random hopping of ions through a solid, usually studied with no electric field.\n- Electric-field molecular dynamics: computer simulation of atoms moving under an applied field.\n- Machine learning interatomic potential: a fast, learned stand-in for quantum calculations of the forces between atoms.\n- Bader charge: a way of assigning partial electrical charge to atoms from electron density.\n- Vacancy: a missing ion in a crystal lattice; these gaps carry ion transport.\n- Grain boundary: the interface where two differently oriented crystal grains meet; often acts as a trap for defects.\n- Li2O: lithium oxide, a simple lithium compound relevant to battery interphases.",
-    "difficulty": "research-level",
-    "one_liner": "Using machine-learning-potential molecular dynamics with a Bader charge model, the paper shows that an applied electric field makes Li diffusion in cubic Li2O orientation-dependent and changes how Li vacancies move through grain boundaries, depending on the angle between the field and the grains' diffusion pathways.",
-    "plain": "Batteries work because electric fields push ions through solid materials, but most models of how ions move in solids assume no field. This paper asks whether ions moving under a field behave the same way as in a field-free solid, using simulations of lithium oxide (Li2O), a material found in battery interfaces. The authors found that a field makes lithium movement depend on direction, and at grain boundaries (the seams between crystal grains) a boundary that holds onto lithium gaps can release them under a field, while a less responsive boundary keeps them.",
-    "why": "It suggests that grain-boundary behavior in battery materials may depend on the field direction relative to the crystal grains, not only on static energetics, which could matter for how such materials are designed. The text is limited to simulations of one material, so how far these results carry to real batteries is unclear."
-   },
-   "abstract": "Ion transport in solids has conventionally been understood from equilibrium diffusion, yet ions in batteries are driven by electric fields. Does field-driven ion transport follow equilibrium behavior? We examined this question in bulk Li2O and at its grain boundaries (GBs) using electric-field molecular dynamics combining a machine learning interatomic potential with a Bader charge prediction model. Although Li diffusion in cubic Li2O is isotropic at zero field, an electric field renders it orientation dependent because Li hops along a limited set of crystallographic pathways that the field biases unequally. At GBs, this anisotropy becomes a qualitative difference: a GB that strongly traps Li vacancies but exhibits a strong field response releases them under a field, whereas a weakly responsive GB retains them despite weaker vacancy trapping. These results show that field-driven GB transport is governed not by static thermodynamics alone but by the angle between the electric field and the diffusion pathways of the constituent grains.",
    "source": "arxiv"
   }
  ]

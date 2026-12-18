@@ -1,7 +1,58 @@
 {
  "slug": "chemistry",
- "updated": "2026-12-17",
+ "updated": "2026-12-18",
  "papers": [
+  {
+   "uid": "arxiv:2612.28632",
+   "title": "High-resolution rovibrational structure of 3-ring polycyclic aromatic hydrocarbons in the long-wave mid-infrared: Acenaphthene, acenaphthylene, and fluorene",
+   "url": "https://arxiv.org/abs/2612.28632",
+   "authors": [
+    "Negar Baradaran",
+    "Meijun Zou",
+    "Tanay Nambiar",
+    "Alan Chang",
+    "Dominik Charczun",
+    "Kevin F. Lee",
+    "Martin E. Fermann",
+    "Marissa L. Weichman"
+   ],
+   "label": "arXiv:2612.28632v1",
+   "primary_category": "physics.chem-ph",
+   "date": "2026-12-18",
+   "summary": {
+    "one_liner": "High-resolution cavity-enhanced frequency comb spectra of three 3-ring PAHs (acenaphthene, acenaphthylene, fluorene) near 7 µm, recorded with cryogenic buffer gas cooling and assigned using anharmonic DFT calculations, with comparison to JWST observations of the Orion Bar.</one_liner>\n<parameter name=\"plain\">Polycyclic aromatic hydrocarbons are carbon-ring molecules thought to be common in space, where they emit the infrared glow that telescopes see. This paper measures the detailed infrared \"fingerprint\" of three small members of this family in the lab, cooling them so their spectral lines are less crowded. The authors then compare these lab fingerprints with infrared data from the James Webb Space Telescope taken of the Orion Bar, a glowing region of gas and dust.",
+    "plain": "",
+    "why": "Matching lab spectra to space observations is how astronomers work out which molecules produce the aromatic infrared bands seen in star-forming regions. The text says the Orion Bar bands likely come from a mixture of PAHs, so these reference spectra are a building block for that identification, though the text does not claim a definitive match.",
+    "background": "- PAHs: flat molecules made of fused carbon rings; widespread in space and linked to the infrared emission bands seen by telescopes.\n- Infrared absorption spectrum: the pattern of light wavelengths a molecule absorbs, which reflects how its bonds vibrate.\n- Rovibrational structure: fine detail in the spectrum from combined vibration and rotation of the molecule.\n- Frequency comb spectroscopy: a laser source that records many wavelengths at once with high precision; cavity enhancement makes weak absorption easier to detect.\n- Cryogenic buffer gas cooling: chilling molecules to very low temperature in a helium-type gas so their spectral lines sharpen.\n- Anharmonic DFT: a computer quantum-chemistry method that predicts vibrational frequencies, including the non-ideal behavior of real bonds, used here to assign observed bands.\n- Band center and rotational constants: numbers describing vibration energy and how fast the molecule rotates in an excited state.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "We report long-wave mid-infrared absorption spectra of the 3-ring polycyclic aromatic hydrocarbons (PAHs) acenaphthene, acenaphthylene, and fluorene. We utilize the high resolution, high sensitivity, and broad spectral bandwidth of cavity-enhanced frequency comb spectroscopy (CE-FCS) to resolve the rovibrational structure of these molecules near 7 {\\mu}m. We combine CE-FCS with cryogenic buffer gas cooling to alleviate the spectral congestion that can plague large molecules at room temperature. Comparison of experimental spectra with anharmonic density functional theory calculations permits assignment of all observed vibrational bands, and rovibrational simulations permit extraction of vibrational band centers and excited-state rotational constants. We close by comparing our experimental spectra with observations of aromatic infrared bands in the photodissociation region of the Orion Bar taken by the James Webb Space Telescope, which likely arise from a complex mixture of PAHs.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.27670",
+   "title": "Efficient Fluctuation-Rescaled Acceptance Criterion for Replica-Exchange Path-Integral Molecular Dynamics",
+   "url": "https://arxiv.org/abs/2612.27670",
+   "authors": [
+    "Jan-Niklas Mohr",
+    "Shubham Sharma",
+    "Mariana Rossi"
+   ],
+   "label": "arXiv:2612.27670v1",
+   "primary_category": "physics.chem-ph",
+   "date": "2026-12-18",
+   "summary": {
+    "one_liner": "A modified replica-exchange acceptance rule for path-integral molecular dynamics that rescales ring-polymer fluctuations with temperature so that exchange acceptance depends only on potential-energy differences and the temperature spacing no longer scales with the number of beads.",
+    "plain": "Computer simulations that track quantum effects in atomic nuclei need many copies of a system running at different temperatures, and swaps between these copies become rarer at low temperatures. This paper proposes a new swap rule that corrects for the extra \"spring\" energy of the quantum bead chains, so the swaps depend only on the ordinary potential energy. The authors tested it on a few model potentials, a single water molecule, and a 972-atom TaS2 monolayer.",
+    "why": "Simulations of quantum nuclear effects at low temperature are expensive, and better swap efficiency could reduce the number of replicas needed, which matters for free-energy and phase-transition studies. The text reports improved acceptance and mixing in the tested systems, but the broader impact beyond these cases is not established here.",
+    "background": "- Replica exchange: running several copies of a simulation at different temperatures and occasionally swapping their configurations, so that trapped copies can escape.\n- Acceptance probability: the chance a proposed swap is accepted; low acceptance means many replicas are needed.\n- Path-integral molecular dynamics: represents each quantum nucleus as a ring of classical \"beads\" joined by springs; the number of beads P sets how well quantum effects are captured.\n- Ring-polymer modes and centroid: the internal spring-like motions of the bead ring, and the average position of the ring.\n- Detailed balance: a condition ensuring the simulation samples the correct equilibrium distribution.\n- Nuclear quantum effects: quantum behaviour of atomic nuclei (e.g. zero-point motion) that matters most at low temperature, especially for light atoms.\n- Round-trip time: how long a replica takes to travel from the hottest to the coldest temperature and back, a measure of mixing.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Replica-exchange path-integral molecular dynamics (REPIMD) combines enhanced sampling with nuclear quantum effects, but its exchange efficiency decreases at the low temperatures where these effects matter most. The reason stems from the internal ring-polymer modes, whose spring energy enters the acceptance probability. Since the number of ring-polymer beads $P$ needed for convergence of quantum observables grows as the temperature decreases, the temperature spacing must shrink and many more replicas are needed, dramatically increasing the cost of such simulations. We propose an acceptance criterion that obeys detailed balance and, through a temperature-dependent rescaling of the ring-polymer fluctuations around the centroid, makes the spring energy invariant under exchange. The acceptance then depends only on potential-energy differences, and the required temperature spacing becomes independent of $P$. Implemented in a one-dimensional reference code and the i-PI code, the method was tested on systems of increasing complexity. For a 1D asymmetric double-well potential and a rugged multi-well potential, we observe increased acceptance rates and decreased round-trip times at fixed numbers of temperature replicas. We then apply the method to a water molecule and a 972-atom TaS$_2$ monolayer. The proposed rescaling restores efficient exchange for the water molecule and substantially improves mixing along the temperature ladder for TaS$_2$. Our acceptance criterion thus provides an efficient tool for sampling free energies and studying phase transitions which are impacted by nuclear quantum effects.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.26559",
    "title": "Interpretive Approach to Transfer Learning Molecular Potential Energy Surfaces",
@@ -16,12 +67,12 @@
    "primary_category": "physics.chem-ph",
    "date": "2026-12-17",
    "summary": {
-    "one_liner": "The paper analyzes how transfer learning from Hartree-Fock to CCSD(T) theory reshapes the learned atomic and molecular feature representations of a machine-learned potential energy surface for malonaldehyde, and links those representations to energies, atomic forces, and local chemical environments.",
-    "plain": "Scientists build fast computer models that predict how the energy of a molecule changes with its atomic arrangement, and training the most accurate versions is expensive. This paper studies transfer learning, where a model first trained on cheaper calculations is refined with more accurate ones, and asks what the model actually learns inside. For malonaldehyde, the authors report that the model first learns the energy barrier for a hydrogen atom hopping between positions, then corrects the overall energy and finer details.",
-    "why": "Being able to see what a machine-learning model encodes about chemistry is useful for judging whether it can be trusted away from its training data. The text suggests the framework is general, but its broader impact beyond this one molecule is not shown here.",
+    "ai": true,
     "background": "- Potential energy surface (PES): a map of a molecule's energy as its atoms move; forces are its slopes.\n- Transfer learning: reusing a model trained on cheap data and fine-tuning it on fewer expensive data points.\n- Hartree-Fock (HF) and CCSD(T): quantum chemistry methods; HF is cheaper and less accurate, CCSD(T) is a high-accuracy standard.\n- Malonaldehyde: a small molecule where a hydrogen atom can move between two oxygen atoms, creating an energy barrier.\n- Feature vector / learned representation: the numerical summary a neural network builds for each atom or molecule.\n- Scalar product: a single number from two vectors measuring how similar they are.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The paper analyzes how transfer learning from Hartree-Fock to CCSD(T) theory reshapes the learned atomic and molecular feature representations of a machine-learned potential energy surface for malonaldehyde, and links those representations to energies, atomic forces, and local chemical environments.",
+    "plain": "Scientists build fast computer models that predict how the energy of a molecule changes with its atomic arrangement, and training the most accurate versions is expensive. This paper studies transfer learning, where a model first trained on cheaper calculations is refined with more accurate ones, and asks what the model actually learns inside. For malonaldehyde, the authors report that the model first learns the energy barrier for a hydrogen atom hopping between positions, then corrects the overall energy and finer details.",
+    "why": "Being able to see what a machine-learning model encodes about chemistry is useful for judging whether it can be trusted away from its training data. The text suggests the framework is general, but its broader impact beyond this one molecule is not shown here."
    },
    "abstract": "Transfer learning (TL) enables efficient construction of high-level machine learning- based potential energy surfaces, but how it modifies learned molecular representations remains unclear. TL from HF to CCSD(T) for malonaldehyde proceeds through two distinct stages: first the barrier height for the H-transfer is learned, followed by cor- recting the total energy and adjusting finer details. Analysis of the learned representa- tions reveals physically and chemically meaningful structure: molecular feature vector norms track changes in total molecular energy, whereas atomic feature vectors are linked to atomic energy contributions. More prominently, gradients of atomic feature vector scalar products correlate with atomic forces, connecting latent representations to chemical bonding. Scalar products between representations of different structures further quantify changes in local chemical environments, and individual feature com- ponents responsible for these changes can be identified. The approach is general and provides a systematic framework for assessing how machine learning representations encode chemical information and for evaluating model robustness and trustworthiness.",
    "source": "arxiv"
@@ -41,12 +92,12 @@
    "primary_category": "cond-mat.mtrl-sci",
    "date": "2026-12-17",
    "summary": {
-    "one_liner": "Quasi-classical molecular dynamics simulations with electronic friction examine how H atoms lose energy when scattering off hydrogen-covered W(110) and W(100) surfaces, varying incident energy, angles, and hydrogen coverage.",
-    "plain": "This study looks at what happens when single hydrogen atoms bounce off a tungsten metal surface that is already partly coated with hydrogen. Using computer simulations, the authors track how much energy the atoms lose and where they end up, across different speeds, angles, and coverages. They report that the surface's atomic arrangement matters a lot, and that on one surface type a new kind of bounce appears under certain conditions.",
-    "why": "Hydrogen interacting with tungsten matters for fusion reactor walls and plasma-facing materials, so understanding how hydrogen scatters off these surfaces is relevant there. The text itself is a simulation study, and it explicitly calls for experiments to check the interatomic potentials used, so its predictions remain unverified in the text.",
+    "ai": true,
     "background": "- Scattering: observing how particles bounce off a surface and how much energy they keep or lose.\n- Quasi-classical molecular dynamics: simulating atom motion with classical mechanics, with quantum effects treated only approximately.\n- Electronic friction: a term modeling energy drained from moving atoms into the metal's electrons.\n- Surface coverage: the fraction of surface sites occupied by adsorbed hydrogen.\n- Crystal faces W(110) and W(100): the two tungsten surface orientations studied; W(100) is more open, with more space between atoms.\n- Interatomic potential: the mathematical rule describing forces between atoms, which the paper says needs experimental checks.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "Quasi-classical molecular dynamics simulations with electronic friction examine how H atoms lose energy when scattering off hydrogen-covered W(110) and W(100) surfaces, varying incident energy, angles, and hydrogen coverage.",
+    "plain": "This study looks at what happens when single hydrogen atoms bounce off a tungsten metal surface that is already partly coated with hydrogen. Using computer simulations, the authors track how much energy the atoms lose and where they end up, across different speeds, angles, and coverages. They report that the surface's atomic arrangement matters a lot, and that on one surface type a new kind of bounce appears under certain conditions.",
+    "why": "Hydrogen interacting with tungsten matters for fusion reactor walls and plasma-facing materials, so understanding how hydrogen scatters off these surfaces is relevant there. The text itself is a simulation study, and it explicitly calls for experiments to check the interatomic potentials used, so its predictions remain unverified in the text."
    },
    "abstract": "We investigate energy transfer during the scattering of H atoms from hydrogen-covered W(110) and W(100) surfaces using quasi-classical molecular dynamics simulations including electronic friction. The effects of incident energy, polar and azimuthal incidence angles, and hydrogen coverage are systematically explored. While increasing coverage suppresses deep scattering on W(110), the more open W(100) surface exhibits broader energy-loss distributions and a non-monotonic coverage dependence. At grazing incidence, low incident energies, and high coverage, a previously unreported reflection channel emerges on W(100), associated with a repulsive potential above the hollow sites and characterized by reduced energy transfer and enhanced reflection probability. The azimuthal incidence angle has only a minor effect on the scattering dynamics while increasing the incident energy helps to discern low-energy contributions in the energy loss spectra. These findings highlight the sensitivity of hydrogen scattering to surface geometry and adsorbate arrangement, underscoring the need for new experiments to validate high-dimensional interatomic potentials.",
    "source": "arxiv"
@@ -863,52 +914,6 @@
     "why": "Solvent-driven spectral shifts matter for understanding dyes, photochemistry and light-driven reactions in liquids, so a method that reproduces these trends could be useful. The text reports good agreement with experimental trends for three solvents, but only in the abstract; how general the method is beyond this two-level dye model is not shown here."
    },
    "abstract": "We provide a unified modeling framework for thermalization and non-equilibrium spectroscopy in overdamped polar environments. This framework extends dynamical density functional theory to describe the coupled quantum-classical evolution of a molecular electronic subsystem and an overdamped polar solvent represented by a reaction-field coordinate. The nonadiabatic dynamics is formulated in terms of an operator-valued distribution obeying a quantum-classical Ehrenfest--Smoluchowski equation which exhibits nonlinear classical diffusion and non-increasing free energy, thereby retaining detailed balance. In contrast, a quantum-classical Liouville--Smoluchowski model with quantum-classical linear diffusion develops unstable long-time behavior and fails to reach a stationary thermal state. The method is applied to a two-level model of a polar dye in three different solvents: chloroform, dichloromethane, and dimethyl sulfoxide, each differing in polarity and dielectric relaxation time. Absorption and time-resolved emission spectra are obtained from dipole-dipole correlation functions, capturing the solvent-induced spectral broadening, the dynamic Stokes shift, and the time evolution of the emission bandwidth. The calculated solvent spectral response agrees well with the experimental relaxation trends of the three solvents.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.19645",
-   "title": "Formulation of Brownian chain molecular dynamics and the path-resolved quasi-density operator",
-   "url": "https://arxiv.org/abs/2611.19645v1",
-   "authors": [
-    "Motoyuki Shiga"
-   ],
-   "label": "arXiv:2611.19645v1",
-   "primary_category": "physics.chem-ph",
-   "date": "2026-11-17",
-   "summary": {
-    "ai": true,
-    "background": "- Path-integral methods: they represent a quantum particle as a closed chain of beads in imaginary time, capturing zero-point motion and quantum spreading.\n- Centroid variables: the average position of the chain; the rest of the chain describes its spread.\n- Kubo-transformed correlation function: a standard quantum-statistical quantity from which spectra are computed.\n- Infrared spectrum: the pattern of light frequencies a molecule absorbs, reflecting its vibrations.\n- Brownian (overdamped) dynamics: random, friction-dominated motion, as in pollen grains jittering in water.\n- Markov approximation: assumes the next step depends only on the current state, not on history.\n- Multiple-time-step algorithm: uses small internal steps for fast motion and a longer interval for the random updates, to control numerical error.",
-    "difficulty": "research-level",
-    "one_liner": "This paper formulates Brownian chain molecular dynamics (BCMD), a path-integral-based approximation for quantum vibrational dynamics, via a new path-resolved quasi-density-operator representation, and validates a multiple-time-step integration scheme with tests on 1D models and infrared spectra of ice and water.",
-    "plain": "Quantum effects such as nuclei being \"smeared out\" matter for how molecules vibrate, but exact quantum calculations are very expensive. This paper refines a practical simulation method (BCMD) that mixes ordinary Newton-style motion for the average position of each atom's quantum \"smear\" with random, Brownian-style jiggling of the rest. The authors give a new mathematical framework for it, test it on simple one-dimensional models, and compute infrared spectra for ice and water.",
-    "why": "The work tries to make a quantum-aware simulation of vibrations in liquids and solids cheaper and more controllable, which matters for predicting infrared spectra. The text does not show how far the approach extends beyond the tested models and water/ice systems, so its wider impact is uncertain."
-   },
-   "abstract": "Brownian chain molecular dynamics (BCMD) [M. Shiga, J. Comput. Chem. 43, 1864 (2022)] was introduced as a practical path-integral-based approach to approximate quantum vibrational dynamics in molecular and condensed-phase systems. Its equations of motion combine Newtonian dynamics of the centroid variables with overdamped Brownian dynamics of the non-centroid path variables. Here, we introduce a path-resolved quasi-density-operator (path-QDO) representation by extending the QDO construction underlying centroid molecular dynamics to the full discretized imaginary-time path. For two position-diagonal observables, this representation gives an exact expression for the Kubo-transformed correlation function in the fine-discretization limit, without requiring either observable to be linear. BCMD can be viewed as a phenomenological, time-homogeneous Markov approximation to the exact reduced propagation in these path variables, although its generator is not derived from the path-QDO formulation. We also formulate and validate a multiple-time-step algorithm that allows pseudo-Hamiltonian errors in the deterministic propagation to be controlled by separating the Brownian refresh interval from the inner integration time step. We test the path-QDO representation on one-dimensional models and present BCMD infrared spectra of q-TIP4P/F ice, ambient water, and hot water, comparing them with published results from other approximate quantum-dynamics methods.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.20723",
-   "title": "Oxirane Ring-Opening Dynamics Mediated By The First Singlet Excitation Using Time-Dependent \\textit{GW} Molecular Dynamics",
-   "url": "https://arxiv.org/abs/2611.20723v1",
-   "authors": [
-    "Aaditya Manjanath",
-    "Ryoji Sahara",
-    "Thi Nu Pham",
-    "Yoshiyuki Kawazoe",
-    "Kaoru Ohno"
-   ],
-   "label": "arXiv:2611.20723v1",
-   "primary_category": "physics.chem-ph",
-   "date": "2026-11-17",
-   "summary": {
-    "ai": true,
-    "background": "- Oxirane (ethylene oxide) is a small ring molecule made of two carbons, one oxygen and four hydrogens.\n- \"Photolysis\" means breaking molecules apart with light; \"ring opening\" means the ring of atoms splits into a chain.\n- Electronic excited states are higher-energy arrangements of a molecule's electrons, reached when it absorbs light. S1 is the lowest singlet excited state, and HOMO→LUMO is the main electron jump that produces it.\n- Singlet and triplet refer to electron spin arrangements; they can lead to different reaction paths.\n- Potential energy surface: a map of how a molecule's energy changes with its atom positions; reactions follow paths across it.\n- Density functional theory (DFT) and GW are approximate quantum-chemistry methods; GW is a many-body approach designed to treat electron interactions more explicitly.\n- Molecular dynamics: simulating how atoms move over time, here with trajectories that branch after a \"surface hop\" between energy maps.",
-    "difficulty": "research-level",
-    "one_liner": "A many-body time-dependent GW molecular dynamics study that finds direct excitation to the first singlet state of oxirane can trigger ring opening, with singlet and triplet follow-up trajectories giving different products.",
-    "plain": "Light can break chemical bonds, and this paper looks at a small three-atom ring molecule, oxirane, which opens up when struck by ultraviolet light. Earlier computer studies disagreed on whether the lowest-energy light-absorbing state could open the ring, so the authors used a newer many-body simulation method to re-examine it. They report that direct excitation to that lowest state does start the ring opening, and that the molecule then splits into different products depending on its spin state.",
-    "why": "The disagreement between earlier methods makes the question of which excited state drives the bond breaking worth settling, and the reported products match earlier photolysis experiments. The work is mainly a test of whether this simulation approach can handle photochemistry, so its broader significance depends on further tests on other molecules."
-   },
-   "abstract": "Oxirane (ethylene oxide, \\ce{C2H4O}) is a prototypical system for investigating photoinduced bond cleavage and ring-opening dynamics. Previous time-dependent density functional theory studies identified the initial HOMO $\\rightarrow$ LUMO (\\ce{S1}) excitation as nonreactive and attributed ring opening to higher-energy excitations. Subsequent constrained density functional theory simulations, however, reported ring opening following an \\ce{S2} $\\rightarrow$ \\ce{S1} transition. Here, we investigate photochemistry of oxirane using time-dependent $GW$ molecular dynamics (TD$GW$-MD), a many-body approach based on extended quasiparticle theory [\\textit{J. Chem. Phys.} \\textbf{160}, 184102 (2024)]. Our simulations reveal ring opening initiated by asymmetric \\ce{C-O} bond cleavage following direct HOMO $\\rightarrow$ LUMO (\\ce{S1}) excitation. Following the selected surface hop, separate conditional trajectories on the broken-symmetry open-shell singlet and triplet potential energy surfaces lead to distinct products. The singlet trajectory yields acetaldehyde via intramolecular hydrogen transfer, while the triplet trajectory produces formaldehyde and methylene via \\ce{C-C} bond fragmentation. These products are consistent with those identified in previous photolysis experiments. Our results demonstrate that direct excitation to the lowest singlet excited state can initiate ring opening within the present TD$GW$-MD framework. They further reveal distinct subsequent reaction pathways under the selected spin conditions. This study highlights the potential of TD$GW$-MD for elucidating photoinduced reaction mechanisms from a many-body perspective.",
    "source": "arxiv"
   }
  ]

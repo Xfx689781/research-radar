@@ -1,7 +1,66 @@
 {
  "slug": "mental-health",
- "updated": "2026-12-17",
+ "updated": "2026-12-18",
  "papers": [
+  {
+   "uid": "medrxiv:10.64898/2026.12.12.26370320",
+   "title": "Attenuated gait-phase-related spectral dynamics in early Parkinson's disease",
+   "url": "https://www.medrxiv.org/content/10.64898/2026.12.12.26370320v1",
+   "authors": [
+    "Peskar, M.",
+    "Miladinovic, A.",
+    "Omejc, N.",
+    "Wunderlich, A.",
+    "Manganotti, P.",
+    "Wollesen, B.",
+    "Gramann, K.",
+    "Marusic, U."
+   ],
+   "label": "medRxiv doi:10.64898/2026.12.12.26370320 v1",
+   "primary_category": "neurology",
+   "date": "2026-12-18",
+   "summary": {
+    "one_liner": "A small cross-sectional EEG study comparing gait-phase-related beta and low-gamma cortical modulation in early Parkinson's disease versus healthy controls during single- and dual-task walking on wide and narrow lanes.",
+    "plain": "People with Parkinson's disease often walk worse when they must also think about something else or when space is tight. This study recorded brain activity with a 128-channel EEG cap while 11 people with early Parkinson's and 13 healthy older adults walked, with and without a mental side task and on wide and narrow lanes. The authors found that the Parkinson's group walked more slowly, spent longer with both feet on the ground, and showed weaker brain-rhythm changes during the swing phase of each step.",
+    "why": "It links a measurable cortical signal to the walking problems seen in early Parkinson's, which could eventually help track disease or treatment effects. The sample is very small (11 and 13 people) and the authors themselves say more challenging tasks and further work are needed before cortical gait markers could be used clinically.",
+    "background": "- Parkinson's disease: a progressive brain disorder affecting movement, including walking.\n- Dual-tasking: doing two things at once, such as walking while counting; it typically makes gait worse.\n- EEG (electroencephalography): recording electrical activity of the brain through sensors on the scalp; 128 channels means 128 sensors.\n- Gait phases: a step has a stance phase (foot on the ground) and a swing phase (foot in the air); double-support is when both feet touch the ground.\n- Beta and low-gamma bands: frequency ranges of brain rhythms; \"desynchronization\" means a drop in their power, here linked to movement.\n- Cluster-based permutation statistics: a statistical method for finding patterns across many EEG sensors and time points while controlling for false positives.\n- Afferent feedback: sensory signals from the body (such as touch and position) sent back to the brain.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Gait impairments in Parkinsons disease (PD) become more pronounced when walking is combined with a cognitive task (dual-tasking) or constrained by the environment. However, it is not well understood how the disease, cognitive load, and environmental constraints interact during walking, and how this interaction is reflected in cortical activity. In this cross-sectional study, 11 individuals with PD (61.7 {+/-} 6.5 years; 4 women) and 13 healthy controls (HC; 63.0 {+/-} 6.8 years; 5 women) completed a walking task, manipulating task condition (single-vs. cognitive-motor dual-task) and lane width (wide vs. narrow). A 128-channel mobile electroencephalography (EEG) synchronized with motion capture recorded neural activity, and gait-phase-related spectral modulations were analysed using cluster-based permutation statistics. During dual-task walking, all participants walked more slowly and showed increased stride time, double-support time, and swing-phase variability. Compared to HC, participants with PD walked more slowly, showed longer double-support times, and exhibited reduced gait-phase-related beta and low-gamma desynchronization during the swing phase at central and frontal midline electrodes. Participants subjectively prioritized the cognitive task, consistent with preserved cognitive performance despite gait deterioration. Both PD and dual-tasking promoted a cautious gait pattern. Attenuated cortical modulation in early-stage PD may reflect disrupted timing linked to altered afferent feedback. Future studies should assess more challenging tasks to clarify compensatory strategies and the potential translational value of cortical gait markers.",
+   "source": "medrxiv"
+  },
+  {
+   "uid": "medrxiv:10.64898/2026.12.16.26370569",
+   "title": "Motivation, stigma and post-acute psychological outcomes after psychedelics use: insights from the Italian Global Psychedelic Survey 2025",
+   "url": "https://www.medrxiv.org/content/10.64898/2026.12.16.26370569v1",
+   "authors": [
+    "Lo Jacono, A.",
+    "Dal Bianco, B.",
+    "Jelmoni, A.",
+    "Cicchi, L.",
+    "Fesce, F.",
+    "Anastasi, A.",
+    "Kruger, D.",
+    "Aday, J. S.",
+    "Lake, S.",
+    "Lucas, P.",
+    "Buonarroti, M."
+   ],
+   "label": "medRxiv doi:10.64898/2026.12.16.26370569 v1",
+   "primary_category": "psychiatry and clinical psychology",
+   "date": "2026-12-18",
+   "summary": {
+    "one_liner": "A cross-sectional survey of 532 Italian psychedelic users examines how reasons for use, the number of reasons, self-rated experience, and perceived stigma relate to self-reported post-acute anxiety and depression, both as yes/no presence and as a composite burden score.",
+    "plain": "Psychedelic drugs such as psilocybin and LSD are being studied as possible treatments, but most evidence comes from clinical trials, not from everyday use. This paper looks at a survey of people in Italy who had used these substances, asking why they took them and whether they felt stigma, and then checks how those factors relate to anxiety and depression that lasted after the drug's acute effects wore off. The authors report that some motivations, such as wanting enhancement, were linked to lower depression, while broader motivations and stigma were linked to more problems.",
+    "why": "Real-world reports of lingering psychological difficulties after psychedelic use are relevant to harm reduction and to how risk is assessed outside trials. The findings are associations from a self-selected survey, so they cannot show that motives or stigma cause these outcomes.",
+    "background": "- Psychedelics: substances like psilocybin and LSD that alter perception and mood; they are being tested as treatments for depression and anxiety.\n- Controlled trials vs. naturalistic data: trials use supervised, screened participants; surveys capture everyday use with less control.\n- Post-acute: the period after the drug's acute effects have ended.\n- Binary outcome vs. burden index: whether a symptom is present (yes/no) versus a combined score of its severity, duration, and interference with daily life.\n- Regression models: statistical methods that estimate associations while adjusting for other factors such as age, sex, and experience.\n- Cross-sectional survey: data collected at one point in time from self-reports, so it cannot establish cause and effect.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Rationale: Psychedelic substances show therapeutic promise, but evidence largely comes from controlled trials. Real-world post-acute difficulties, particularly anxiety and depression, remain underexamined in relation to motivations for use and socio-cultural factors such as stigma. Objectives: To examine whether motivations for psychedelic use, motivational breadth, self-rated experience, and perceived stigma are associated with post-acute anxiety and depressive outcomes, assessed both as binary symptom presence and as continuous burden using a composite Total Burden index. Methods: Data came from the Italian subsample of the Global Psychedelic Survey 2025 (N = 532). Post-acute anxiety and depression were assessed as binary outcomes and through a Total Burden index integrating symptom presence, duration, severity, and functional interference. Motivations were modeled compositionally, with recreational use as reference. Regression models adjusted for age, sex, self-rated psychedelic experience, and perceived stigma. Results: Post-acute anxiety was reported by 18.5% of respondents and depression by 37.4%. Enhancement-oriented motivations were associated with lower likelihood and burden of depressive outcomes and lower anxiety burden. Greater motivational breadth was associated with higher likelihood of anxiety and depression presence and increased burden across outcomes. Perceived stigma was positively associated with anxiety and depression presence and with depression burden. Younger age and female sex were associated with depression outcomes but not anxiety. Findings were robust across alternative model specifications. Conclusions: Motivational structure and perceived stigma were associated with post-acute psychological outcomes in this naturalistic Italian sample, supporting intention- and stigma-sensitive approaches to psychedelic risk assessment, harm reduction, and public health policy.",
+   "source": "medrxiv"
+  },
   {
    "uid": "medrxiv:10.64898/2026.12.15.26370151",
    "title": "Distinct profiles of ghrelin dysregulation in a cross-sectional study of Parkinson's disease, Lewy body dementias, and Alzheimer's disease",
@@ -24,12 +83,12 @@
    "primary_category": "neurology",
    "date": "2026-12-17",
    "summary": {
-    "one_liner": "A multi-site clinical trial (78 analysed participants across PD, PDD, DLB, AD and controls) reports that the acylated-to-unacylated ghrelin ratio, measured after fasting and after meals, differs between Parkinson's disease with and without dementia and separates PDD from DLB and AD, with a partial external validation.",
-    "plain": "Researchers asked whether two forms of a gut hormone called ghrelin, measured in a blood sample before and after a meal, could tell apart people with Parkinson's disease from those whose Parkinson's has progressed to dementia, and also set them apart from other dementias. They found that the ratio between the two forms was lower in the dementia group and was linked to cognitive decline, and a simple model using the two forms correctly separated Parkinson's dementia from dementia with Lewy bodies 76% of the time. The authors describe this as preliminary, with small group sizes.",
-    "why": "A cheap, blood-based marker that tracks cognitive decline could help identify who is at risk and sort patients for clinical trials, which is a real unmet need. The authors also suggest the ghrelin system could be a target for treatments, but the text does not test any treatment, so that idea remains speculative.",
+    "ai": true,
     "background": "- Parkinson's disease (PD): a brain disorder mainly affecting movement; Parkinson's disease dementia (PDD) is when thinking decline develops in people with PD.\n- Dementia with Lewy bodies (DLB) and Alzheimer's disease (AD) are other dementias; DLB shares features with PDD, making them hard to tell apart.\n- Lewy bodies: clumps of a protein (alpha-synuclein) in brain cells, found in PD, PDD and DLB.\n- Ghrelin: a hormone made mainly in the stomach that affects hunger and metabolism. It exists in an acylated form (AG) and an unacylated form (UAG); the ratio between them is the measure studied.\n- Biomarker: a measurable sign in blood or tissue that reflects a disease state.\n- Cross-sectional study: data collected at one point in time, so it shows associations, not cause and effect.\n- Small sample: 78 analysed participants, with 10 in the PDD group, so the results need replication.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "A multi-site clinical trial (78 analysed participants across PD, PDD, DLB, AD and controls) reports that the acylated-to-unacylated ghrelin ratio, measured after fasting and after meals, differs between Parkinson's disease with and without dementia and separates PDD from DLB and AD, with a partial external validation.",
+    "plain": "Researchers asked whether two forms of a gut hormone called ghrelin, measured in a blood sample before and after a meal, could tell apart people with Parkinson's disease from those whose Parkinson's has progressed to dementia, and also set them apart from other dementias. They found that the ratio between the two forms was lower in the dementia group and was linked to cognitive decline, and a simple model using the two forms correctly separated Parkinson's dementia from dementia with Lewy bodies 76% of the time. The authors describe this as preliminary, with small group sizes.",
+    "why": "A cheap, blood-based marker that tracks cognitive decline could help identify who is at risk and sort patients for clinical trials, which is a real unmet need. The authors also suggest the ghrelin system could be a target for treatments, but the text does not test any treatment, so that idea remains speculative."
    },
    "abstract": "The development of blood-based biomarkers of age-related neurodegenerative diseases has the potential to rapidly enhance our understanding of disease mechanisms and the development of new therapies where there is significant unmet need. However, readily accessible circulating biomarkers that distinguish neurodegenerative disease states are currently lacking. In this study, we conducted a multi-site clinical trial to determine whether circulating profiles of both the acylated and unacylated isoforms of the stomach hormone, ghrelin, across a baseline fasting timepoint and three post-prandial timepoints (5, 60 and 180 minute) could distinguish Parkinson[prime]s disease (PD) from Parkinson[prime]s disease dementia (PDD) (primary aim), and whether it distinguishes between similar but distinct dementias, including dementia with Lewy bodies (DLB) and Alzheimer[prime]s disease (AD) (secondary aim) (ClinicalTrials.gov ID: NCT05381090). 84 participants completed the trial and following quality control, 78 were analysed (17 in PD, 10 in PDD, 17 in DLB, 14 in AD, and 20 in control groups). We report that the acylated to unacylated ghrelin (AG:UAG) ratio was reduced in PDD compared to PD and was linked to cognitive decline. This finding was validated via pooled analysis with an independent cohort (36 in PD, 18 in PDD). Notably, AG:UAG distinguished PDD from DLB and AD; a classification model trained on AG and UAG was 76% accurate in separating PDD from DLB. In summary, circulating ghrelin profiles could help identify individuals at-risk of cognitive decline and stratify PD, PDD and DLB for clinical trials. Excitingly, we suggest the possibility of disease modifying therapies targeting the ghrelin system to slow or prevent cognitive decline in Lewy body disease.",
    "source": "medrxiv"
@@ -55,12 +114,12 @@
    "primary_category": "neurology",
    "date": "2026-12-17",
    "summary": {
-    "one_liner": "An exploratory study of preoperative MRI in 176 glioblastoma patients that uses a consensus of three feature-selection methods to look for imaging and clinical features linked to epilepsy, finding only two weak, unstable candidates.",
-    "plain": "Many people with a brain tumor called glioblastoma have seizures, but doctors do not know which features of the tumor or patient go with them. The authors scanned the brains of 176 patients before surgery, measured the tumors in many ways, and checked which measures lined up with seizures. Only two measures passed all three of their tests: a smaller amount of tumor that lights up on the scan, and a particular texture pattern in that same tissue. Both links were weak, and they held up mainly for seizures that began at diagnosis.",
-    "why": "Seizures strongly affect quality of life in glioblastoma, so knowing who is at risk could matter for care. The authors themselves say the two candidate features are only hypotheses that need testing over time and in other patient groups, and that they do not form a reliable marker set.",
+    "ai": true,
     "background": "- Glioblastoma: the most aggressive common type of primary brain tumor.\n- Epilepsy: a tendency to have repeated seizures; here, seizures before or after the cancer diagnosis.\n- Preoperative MRI: brain scans taken before surgery.\n- Segmentation: outlining the tumor regions on a scan, here by combining four published algorithms.\n- Radiomics: computer-extracted numerical descriptions of image texture and shape.\n- Feature selection: choosing which of many measurements are most related to an outcome.\n- Correlation and logistic regression: standard statistical tests of association.\n- XGBoost with SHAP: a machine-learning model and a tool that explains which inputs drove its predictions.\n- False discovery rate correction: an adjustment that reduces false positives when many tests are run.\n- Subsampling: repeating the analysis on random 80% portions of the data to check stability.\n- Correlation strength |r| ≤ 0.29 is weak.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "An exploratory study of preoperative MRI in 176 glioblastoma patients that uses a consensus of three feature-selection methods to look for imaging and clinical features linked to epilepsy, finding only two weak, unstable candidates.",
+    "plain": "Many people with a brain tumor called glioblastoma have seizures, but doctors do not know which features of the tumor or patient go with them. The authors scanned the brains of 176 patients before surgery, measured the tumors in many ways, and checked which measures lined up with seizures. Only two measures passed all three of their tests: a smaller amount of tumor that lights up on the scan, and a particular texture pattern in that same tissue. Both links were weak, and they held up mainly for seizures that began at diagnosis.",
+    "why": "Seizures strongly affect quality of life in glioblastoma, so knowing who is at risk could matter for care. The authors themselves say the two candidate features are only hypotheses that need testing over time and in other patient groups, and that they do not form a reliable marker set."
    },
    "abstract": "Epileptic seizures are a frequent symptom of glioblastoma, yet it remains unclear which features are associated with epilepsy, as clinical, volumetric, spatial, and radiomic descriptors are usually examined separately. We analyzed preoperative MRI of 176 patients with glioblastoma (107 with epilepsy, which manifested at presentation in 64 and after diagnosis in 43). We segmented the tumors by fusing the outputs of four BraTS challenge algorithms and extracted 952 features from six complementary families, ranging from morphology and anatomical localization to radiomics and clinical variables. Features were selected by a consensus of univariate correlation, univariate logistic regression, and XGBoost with SHAP. Two features were selected by all three methods: a smaller enhancing tissue volume and a lower large area emphasis of the gray-level size zone matrix of the enhancing tissue were associated with epilepsy; both associations were weak (|r| [&le;] 0.29). This intersection required a relaxed, post hoc threshold for logistic regression and was unstable: in the correlation analysis, no feature passed false discovery rate correction in 57% of 1,000 random 80% subsamples. Both features were associated mainly with epilepsy at presentation. For epilepsy that manifested after diagnosis, no feature passed false discovery rate correction. These features are hypotheses for validation in time-resolved analyses and independent cohorts and do not form a reproducible marker set.",
    "source": "medrxiv"
@@ -1852,61 +1911,6 @@
     "why": "Keeping both eyes aligned is a simple, measurable window into how the basal ganglia and cerebellum shape movement, which may help guide more targeted stimulation in Parkinson's. The links to specific pathways are based on modeling and correlations in a modest sample, so they are suggestive rather than settled."
    },
    "abstract": "ObjectiveClear vision across viewing distances requires the eyes to achieve binocular alignment and hold it steady. Alignment can be established through smooth dysconjugate eye movement, vergence, alone or in conjunction with rapid saccades. The circuits governing movement strategy and subsequent gaze holding remain less understood. MethodsWe used subthalamic nucleus (STN) deep brain stimulation (DBS) to probe these components in 23 participants with Parkinsons disease (PD), comparing binocular eye movements with stimulation on and off and relating behavioral changes to modeled stimulation anatomy. ResultsCombined saccade-vergence responses predominated in both stimulation states, but individual strategy changes were associated with stimulation location. Greater field of Forel coverage was associated with reduced saccade-assisted divergence, and stimulation anatomy helped predict individual changes in this movement strategy. Greater right associative STN coverage correlated with shorter convergence latency. The clearest group effect emerged after movement ended; DBS reduced gaze-holding variance by 37.0% after convergence and 29.4% after divergence, an overall reduction of 33.3% (95% confidence interval, 13.7-49.3%; p{approx}0.008). Participants with improved gaze holding had numerically greater modeled exposure to Forel and cerebellothalamic pathways. ConclusionsThese findings suggest distinct contributions of associative STN to initiation, consistent with go/no-go control, and Forel pathways to movement strategy. Improved gaze holding raises the novel possibility that stimulation engaging Forel and cerebellar outflow pathways enhances vergence neural integration. SignificanceBinocular eye movements reveal how basal ganglia and cerebellar pathways establish movement strategy and sustain alignment, guiding targeted stimulation studies in PD.",
-   "source": "medrxiv"
-  },
-  {
-   "uid": "medrxiv:10.64898/2026.11.13.26368025",
-   "title": "Privilege Is Not Enough: Evaluating Generalized Distillation for Normative Brain Age Modeling in Depression, Anxiety and Alcohol Use Disorder",
-   "url": "https://www.medrxiv.org/content/10.64898/2026.11.13.26368025v1",
-   "authors": [
-    "Nitsche, J.",
-    "Wiegert, J.",
-    "Rezaei, S.",
-    "Volkmer, S.",
-    "Marty-Lombardi, S.",
-    "Gradinger, T.",
-    "Streit, F. .",
-    "Schwarz, E."
-   ],
-   "label": "medRxiv doi:10.64898/2026.11.13.26368025 v1",
-   "primary_category": "psychiatry and clinical psychology",
-   "date": "2026-11-17",
-   "summary": {
-    "ai": true,
-    "background": "- Generalized distillation: training a simple \"student\" model to imitate a stronger \"teacher\" that was trained on extra information (privileged data) the student will not have at use time.\n- Brain-age gap: estimated brain age minus actual age; larger positive gaps are often read as signs of accelerated brain aging, though interpretation is debated.\n- Normative modeling: building a reference of typical values (here, typical brain age for a given age) and measuring how far an individual deviates.\n- Structural MRI (brain anatomy) and functional MRI (brain activity patterns) are the imaging inputs; biosocial data means non-imaging factors such as health and lifestyle measures.\n- UK Biobank: a large UK research database of volunteers with health, imaging and lifestyle data.\n- Gap-severity association: how strongly brain-age gaps track symptom severity or disorder severity.",
-    "difficulty": "research-level",
-    "one_liner": "Evaluates whether generalized distillation, where a student model trained on deployable features learns from a teacher trained on richer privileged data, yields brain-age gaps that match the teacher's clinically meaningful associations in depression, anxiety and alcohol use disorder using UK Biobank data.",
-    "plain": "Some medical prediction tools are trained on detailed scans and test results that are not available in everyday clinics. This paper asks whether a simpler model, using only what a clinic can actually collect, can learn from a model trained on the richer data and still reflect the same clinically useful patterns. It reports simulations and UK Biobank analyses in which these simpler \"student\" models usually produced brain-age gaps closer to their \"teacher\" models than comparable baselines did.",
-    "why": "Brain-age gaps, the difference between a scan-based age estimate and a person's real age, are studied as a marker of brain health in psychiatry, so a way to get such markers from cheaper inputs could matter in practice. The text reports success in 10 of 12 comparisons and notes that gains were largest where the teacher most beat the baseline, but it does not show that these markers improve diagnosis or treatment, so its clinical value remains to be tested."
-   },
-   "abstract": "Models trained on rich multimodal data may depend on modalities unavailable at deployment. In generalized distillation, a teacher trained on such privileged data guides a student using only deployable features. We ask whether students inherit clinically meaningful properties beyond predictions in brain-age modeling, where brain-age gaps index deviations from normative aging and brain health. In simulations, distillation recovered a gap-severity association which an age-trained baseline missed. In UK Biobank analyses of depression, anxiety, and alcohol use disorder, students using structural MRI, functional MRI or biosocial data produced gaps closer to their teachers than matched baselines in 10 of 12 comparisons. Where teachers most exceeded baselines (anxiety in biosocial, alcohol use in functional MRI students), gap-severity associations rose toward their teachers. Our findings characterize conditions for successful distillation, i.e. clinical signal the teacher holds, the baseline misses and deployable features contain, and demonstrate their relevance in a real-life psychiatry application.",
-   "source": "medrxiv"
-  },
-  {
-   "uid": "medrxiv:10.64898/2026.11.13.26367865",
-   "title": "PSEN1 loss-of-function variants do not cause early-onset Alzheimer's disease",
-   "url": "https://www.medrxiv.org/content/10.64898/2026.11.13.26367865v1",
-   "authors": [
-    "Farinas, A.",
-    "Pena-Tauber, A.",
-    "Hohman, T. J.",
-    "Contreras, A. G.",
-    "Jensen, T. D.",
-    "Le Guen, Y.",
-    "Greicius, M. D."
-   ],
-   "label": "medRxiv doi:10.64898/2026.11.13.26367865 v1",
-   "primary_category": "neurology",
-   "date": "2026-11-17",
-   "summary": {
-    "ai": true,
-    "background": "- Alzheimer's disease: a brain disease causing progressive memory loss; \"early-onset\" means starting before about age 65.\n- PSEN1: a gene that makes presenilin-1, a protein involved in cutting other proteins in brain cells; variants in it are the most common known cause of early-onset familial Alzheimer's.\n- Loss-of-function vs gain-of-function: a loss-of-function variant reduces or removes a gene's activity; a gain-of-function variant makes the protein act abnormally or more strongly.\n- Stop-gain (nonsense) variant: a DNA change that inserts an early \"stop\" signal, producing a truncated protein.\n- Nonsense-mediated decay: a cell quality-control process that destroys messages carrying early stop signals, so little protein is made.\n- Splicing: the process that cuts out non-coding parts of a gene's message and joins the rest; a faulty splice site can remove pieces of the protein.\n- In-frame deletion: removal of a whole number of amino acid building blocks, keeping the rest of the reading frame intact.",
-    "difficulty": "research-level",
-    "one_liner": "Genetic carriers of predicted loss-of-function PSEN1 variants (nonsense-mediated decay) showed no early-onset dementia, and re-analysis of the p.K109* variant suggests it instead disrupts splicing to create an in-frame deletion.",
-    "plain": "Some inherited mutations in a gene called PSEN1 strongly raise the risk of developing Alzheimer's disease before age 65, but scientists have debated whether they work by breaking the gene's protein or by making it do something harmful. The authors looked at 45 people across three large databases who carry mutations that should switch the gene off entirely, and found none had early-onset dementia. They also found that a previously reported mutation likely changes how the gene's message is cut and pieced together, rather than simply stopping it.",
-    "why": "The result bears on whether drugs that reduce PSEN1 activity could be safe, since it suggests that fully switching off the gene does not cause early-onset Alzheimer's. It is a focused genetic study, so its conclusions depend on how accurately the databases record diagnoses and on the small number of carriers."
-   },
-   "abstract": "PSEN1 variants are the most common cause of familial early-onset Alzheimers disease (EOAD), but it is debated whether they act through a loss- or gain-of-function. Following a recent report of a duo with EOAD carrying a predicted loss-of-function (LoF) stop-gain variant (p.K109*) in PSEN1, we sought to determine whether PSEN1 LoF variants, as a class, cause EOAD. We identified 45 carriers of PSEN1 LoF variants predicted to trigger nonsense-mediated decay in the Alzheimers Disease Sequencing Project, UK Biobank, and BioVU databases. None of these carriers had a recorded diagnosis of early-onset dementia, and 17 were older than 65 years at last follow-up with no dementia or AD reported. Re-analysis of the reported AD-associated variant p.K109* revealed a cryptic splice site predicted to produce an in-frame deletion of 5 amino acids (p.K109_L113del). These results suggest that PSEN1 variants must produce an altered PSEN1 protein product to cause EOAD, while true null LoF PSEN1 alleles do not cause EOAD.",
    "source": "medrxiv"
   }
  ]

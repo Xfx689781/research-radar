@@ -1,7 +1,56 @@
 {
  "slug": "embodied-ai",
- "updated": "2026-12-17",
+ "updated": "2026-12-18",
  "papers": [
+  {
+   "uid": "arxiv:2612.28344",
+   "title": "GrimoDex: How Far Can Robot-Use Agents Reach in Cross-Embodiment Dexterous Manipulation?",
+   "url": "https://arxiv.org/abs/2612.28344",
+   "authors": [
+    "Wenhui Huang",
+    "Tianyu Li",
+    "Yuman Gao",
+    "Daoyuan Zhu",
+    "Jianfei Yang"
+   ],
+   "label": "arXiv:2612.28344v1",
+   "primary_category": "cs.RO",
+   "date": "2026-12-18",
+   "summary": {
+    "one_liner": "GrimoDex is a code-as-policy framework in which robot-use agents explore and refine programs for multi-fingered bimanual manipulation across different arm-hand configurations, using tactile feedback and reusable skills, and reports 80.3% success on the 26-task Bench2Dex benchmark.",
+    "plain": "Robots with human-like hands find it hard to grasp and handle objects reliably, partly because each hand is built differently and touch matters more than sight for knowing whether a grip is holding. This paper presents GrimoDex, a system where an AI agent writes and revises small programs to control robot hands, using touch sensor feedback to improve them. The authors report an 80.3% success rate across 26 contact-rich two-hand tasks and 12 arm-and-hand setups, and they also analyze which factors help or limit such agents.",
+    "why": "It matters because dexterous manipulation across different robot bodies is a hard, unsolved problem, and the paper tries to explain why its method works rather than only reporting a score. The reported result is on the authors' own benchmark, so how it compares to other approaches in the field is worth checking against independent evaluations; the text does not show how well it transfers to real-world settings beyond that benchmark.",
+    "background": "- Robot-use agent (RUA): an AI system that learns robot control by trying things out and improving itself over time.\n- Code-as-policy (CaP): the robot's behavior is written as a computer program rather than a neural network's raw outputs; the program runs on its own at test time.\n- Dexterous manipulation: using multi-fingered robot hands to grasp and move objects, as opposed to simple two-jaw grippers.\n- Cross-embodiment: the same method working across robots with different bodies, arms, or hands.\n- Tactile feedback: touch-sensor signals that reveal contact, which cameras often cannot show clearly.\n- Vision-language-action (VLA) models: large AI models that map camera images and language instructions to robot actions.\n- Bench2Dex: the benchmark of tasks and robot configurations used for evaluation in this paper.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Recent work has shown that robot-use agents (RUA) can develop policies for gripper-based manipulation through online exploration and recursive self-improvement (RSI). Yet it remains unclear how far RUA can reach in dexterous manipulation across embodiments. A central challenge is that coordinating multiple fingers for stable manipulation requires physical knowledge of each dexterous hand, which varies across embodiments, and inference of contact states that vision alone cannot reliably reveal. To bridge this gap, we present GrimoDex, a physically grounded RUA framework for cross-embodiment dexterous manipulation that follows the code-as-policy (CaP) paradigm. Our key idea is to guide exploration across embodiments with physical knowledge while leveraging tactile feedback to refine policies. GrimoDex combines this knowledge with object-agnostic gestures and robot-agnostic primitives to discover object-centric grasps and accumulate reusable skills across tasks. At test time, the resulting policies run as standalone programs without demonstrations or language model calls. Across all 26 contact-rich bimanual tasks and 12 arm--hand configurations in Bench2Dex, GrimoDex achieves the state-of-the-art success rate of 80.3%, outperforming all the existing vision-language-action models, world action models, and RUA on the leaderboard. Our primary aim, however, is to understand what determines this performance. By tracing policy revisions across trials and conducting targeted ablations, we derive four insights into what enables and limits RUA in dexterous manipulation. At this early stage of RUA research, we hope our findings guide efforts to scale dexterous manipulation for agentic robots with fewer human demonstrations and that our programs can in turn generate demonstrations for cross-embodiment policy learning.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.28923",
+   "title": "MOTIF: A Language-Annotated Motion Capture Dataset with Integrated Fingers",
+   "url": "https://arxiv.org/abs/2612.28923",
+   "authors": [
+    "Jooyoung Bae",
+    "Kyung-Rok Rho",
+    "Chaeyoung Lee",
+    "Seong-Woo Kim"
+   ],
+   "label": "arXiv:2612.28923v1",
+   "primary_category": "cs.RO",
+   "date": "2026-12-18",
+   "summary": {
+    "one_liner": "MOTIF is a motion capture dataset of 7,620 clips (65.7 hours) that includes finger motion, released in BVH, SMPL-X, and Unitree G1 formats with three language captions per clip, plus two format-conversion fixes (rotation repair and T-pose continuation).",
+    "plain": "Researchers recorded people moving, including their finger movements, and labeled each recording with short written descriptions. They also converted the data into formats usable both for computer animation and for teaching a humanoid robot to copy human movement. The paper reports that a robot controller trained only on this data completed 98.2 percent of test runs on unseen clips from another dataset.",
+    "why": "Most existing human motion datasets cover whole-body movement but not fingers, so this adds a missing piece for animation and for robots that need dexterous, human-like motion. It may matter for future robot learning from human demonstrations, though the text does not show how widely it will be adopted.",
+    "background": "- Motion capture: recording a person's movements with sensors or cameras to get digital motion data.\n- Retargeting: mapping human motion onto a robot's different body, which has different joints and proportions.\n- Humanoid robot motion tracking: training a control policy so a robot reproduces a reference motion without falling.\n- File formats: BVH and SMPL-X are standard ways of storing human skeleton or body-model motion; Unitree G1 is a specific humanoid robot model.\n- Rotation errors: joint angles can jump or flip when converting between formats; \"rotation repair\" fixes these.\n- T-pose: a neutral arms-outstretched standing pose used as a reference when aligning skeletons.\n- Language captions: short text descriptions of each motion, useful for linking words to movements.",
+    "difficulty": "intermediate",
+    "ai": true
+   },
+   "abstract": "Human motion capture datasets, long used in computer graphics and animation, are now essential resources for humanoid robot learning. By retargeting human motions to robots and training them to track these motions, humanoid robots can perform diverse, natural human-like movements, including locomotion, sports, and object interaction. Motion capture datasets have recently also been released to support humanoid robot learning. However, existing human motion datasets primarily focus on whole-body motion and cover only a limited range of motion categories. We present MOTIF, a language-annotated motion capture dataset with integrated finger motion. MOTIF contains 7,620 motion clips (65.7 hours), including finger data. To support both computer animation and humanoid robot learning, we release the motions in BVH, SMPL-X, and Unitree G1 formats. We describe challenges in converting between these formats and present two solutions: rotation repair for BVH-to-SMPL-X conversion and T-pose continuation for robot retargeting. Each motion is annotated with three language captions designed for different use cases. MOTIF achieves motion quality comparable to state-of-the-art baselines for both whole-body and finger motion. Rotation repair reduces incorrect joint jumps from 7.65 to 2.71 per 100,000 steps, while T-pose continuation reduces mean wrist orientation error from 8.6 degrees to 1.7 degrees compared with the baseline. Finally, we demonstrate the dataset's utility for computer animation and humanoid motion tracking. A motion tracker trained only on MOTIF completes 98.2 percent of rollouts on unseen BONES-SEED clips.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.26754",
    "title": "Sampling-Based Motion Replanning for End-to-End Autonomous Driving",
@@ -18,12 +67,12 @@
    "primary_category": "cs.RO",
    "date": "2026-12-17",
    "summary": {
-    "one_liner": "A training-free, sampling-based MPPI replanner refines end-to-end driving planners' predicted trajectories in continuous acceleration and steering space, improving all twelve tested planners on NAVSIM-v1 navtest without retraining.",
-    "plain": "Self-driving systems often predict a planned path for the car in one quick pass through a neural network. This paper adds a post-processing step that nudges that predicted path by trying many small variations of how the car would accelerate and steer, then keeps the variations a learned scorer rates best. Across all 12,146 test scenes in the NAVSIM-v1 benchmark, this improved every one of the twelve planners it was tested on, raising one planner's score from 94.65 to 95.27.",
-    "why": "The method needs no retraining and is presented as a lightweight add-on that could run in real time, which makes it practical to bolt onto existing planners. The reported gains are small in absolute terms, and the text does not say how the approach performs on real vehicles or in harder scenarios beyond this benchmark.",
+    "ai": true,
     "background": "- End-to-end driving planner: a neural network that maps raw sensor input directly to a future trajectory for the car.\n- Trajectory: the sequence of positions and speeds the car intends to follow.\n- Model Predictive Path Integral (MPPI): a sampling-based optimisation method that generates many random control sequences, simulates them, and averages the good ones with weights.\n- Warm start: using an existing good guess as the starting point for an optimiser.\n- Kinematic bicycle model: a simple geometric model of a car treating it as a two-wheeled vehicle with steering.\n- Longitudinal acceleration and front steering angle: the forward push/brake and the steering wheel angle, the two controls being varied.\n- NAVSIM-v1 navtest and PDMS: a public offline driving benchmark and its composite score for planning quality.\n- Frozen neural scorer: a trained evaluation network whose weights are not updated during this step.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "A training-free, sampling-based MPPI replanner refines end-to-end driving planners' predicted trajectories in continuous acceleration and steering space, improving all twelve tested planners on NAVSIM-v1 navtest without retraining.",
+    "plain": "Self-driving systems often predict a planned path for the car in one quick pass through a neural network. This paper adds a post-processing step that nudges that predicted path by trying many small variations of how the car would accelerate and steer, then keeps the variations a learned scorer rates best. Across all 12,146 test scenes in the NAVSIM-v1 benchmark, this improved every one of the twelve planners it was tested on, raising one planner's score from 94.65 to 95.27.",
+    "why": "The method needs no retraining and is presented as a lightweight add-on that could run in real time, which makes it practical to bolt onto existing planners. The reported gains are small in absolute terms, and the text does not say how the approach performs on real vehicles or in harder scenarios beyond this benchmark."
    },
    "abstract": "End-to-end autonomous driving planners predict future ego trajectories directly from onboard sensor inputs, either by regressing a single trajectory or selecting from a finite set of candidates in a single forward pass. However, the resulting trajectories may still benefit from local refinement in continuous motion space before execution. This paper introduces a training-free, sampling-based motion replanning framework that treats the predicted trajectory as a warm start for iterative Model Predictive Path Integral (MPPI) optimization in continuous vehicle control space. The replanner draws temporally correlated, symmetric perturbations in longitudinal acceleration and front steering angle, propagates them in parallel through a kinematic bicycle model, and evaluates candidates in batches using a frozen neural scorer with cached scene features. The trajectories generated by successive MPPI updates are retained and jointly evaluated alongside the initial trajectory for final selection. Evaluated on all 12,146 NAVSIM-v1 navtest scenes, the proposed replanner consistently improves all twelve tested planners without retraining, raising DrivoR PDMS from 94.65 to 95.27. These results demonstrate its potential as a lightweight post-processing module for real-time autonomous driving.",
    "source": "arxiv"
@@ -43,12 +92,12 @@
    "primary_category": "cs.RO",
    "date": "2026-12-17",
    "summary": {
-    "one_liner": "EffectVLA adds an auxiliary training objective to vision-language-action robot policies, having the action expert predict how an action changes the latent visual scene, and extends this to bimanual dexterous manipulation.",
-    "plain": "Robot models that take camera images and language instructions and output motor actions often learn only vaguely how their actions affect the scene. This paper proposes EffectVLA, which trains the model to predict how the visual scene changes as a result of a given action, rather than predicting future camera frames directly. The authors also extend the approach to two-handed, high-dimensional dexterous manipulation and report competitive results on LIBERO, LIBERO-Plus, and DexJoCo benchmarks.",
-    "why": "Tying actions explicitly to their visible consequences is a plausible route to more robust robot control, and the auxiliary loss adds no cost at inference time. The text reports competitive benchmark results and gains on generalization and dexterous tasks, but gives no detail on size of gains or how it compares with the strongest baselines, so its practical weight is hard to judge from this summary alone.",
+    "ai": true,
     "background": "- Vision-language-action (VLA) model: a neural network that takes camera images and a text instruction and outputs robot motor commands.\n- Action expert: the part of the network that generates actions, separate from the perception and language components.\n- Latent visual space: a compressed numerical representation of images, not raw pixels.\n- Auxiliary objective: an extra training goal used to shape the model's internal representations; it is not needed once the robot is running.\n- Bimanual / dexterous manipulation: controlling two arms or multi-fingered hands for fine object handling.\n- Benchmarks: LIBERO and LIBERO-Plus (simulated robot manipulation tests, the latter with added perturbations to test generalization) and DexJoCo (a dexterous manipulation test).",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "EffectVLA adds an auxiliary training objective to vision-language-action robot policies, having the action expert predict how an action changes the latent visual scene, and extends this to bimanual dexterous manipulation.",
+    "plain": "Robot models that take camera images and language instructions and output motor actions often learn only vaguely how their actions affect the scene. This paper proposes EffectVLA, which trains the model to predict how the visual scene changes as a result of a given action, rather than predicting future camera frames directly. The authors also extend the approach to two-handed, high-dimensional dexterous manipulation and report competitive results on LIBERO, LIBERO-Plus, and DexJoCo benchmarks.",
+    "why": "Tying actions explicitly to their visible consequences is a plausible route to more robust robot control, and the auxiliary loss adds no cost at inference time. The text reports competitive benchmark results and gains on generalization and dexterous tasks, but gives no detail on size of gains or how it compares with the strongest baselines, so its practical weight is hard to judge from this summary alone."
    },
    "abstract": "Recent vision-language-action (VLA) models leverage future prediction to enhance robotic manipulation. However, many existing approaches predict future observations from vision-language representations, leaving the relationship between actions and the resulting environmental changes largely implicit. We introduce EffectVLA, a framework that grounds action representations through action-conditioned effect prediction. Rather than directly predicting future observations, EffectVLA predicts action-induced changes in latent visual space from the internal representations of the action expert, explicitly connecting action generation with its observable consequences. This auxiliary objective requires no additional computation during inference. We further extend EffectVLA to high-dimensional dexterous manipulation through structured bimanual action representations and paired action refinement. Experiments on LIBERO, LIBERO-Plus, and DexJoCo demonstrate competitive performance, with improvements across multiple generalization and dexterous manipulation settings.",
    "source": "arxiv"
@@ -1021,56 +1070,6 @@
     "why": "Few reports describe a complete autonomous humanoid system operating in an actual competition, so this is a useful real-world record of what currently limits robot running, especially heat in the motors. It is a single deployment on one robot model, so the findings may not generalize widely beyond that setting."
    },
    "abstract": "Learning-based methods now let humanoids run robustly, and they have begun to compete in athletic events. Yet few reports describe a complete autonomous humanoid running system in an actual race, where the robot must follow a lane at a new venue, pace itself within hardware limits, and finish without intervention. We report such a system deployed on the Unitree G1, a commercially available general-purpose humanoid, in the 100 m, 400 m, and 1500 m events of the World Humanoid Robot Games 2026. The system integrates vision-based lane perception, path tracking, and a running policy trained by reinforcement learning with a human motion prior. To address the challenges of humanoid running, we stabilize head-camera images against body motion and use IMU-assisted leg odometry to bridge flight phases. To manage motor heating, we penalize hip-pitch torque during training, add heat-dissipation plates, and apply temperature-based speed limiting with event-specific pacing. The robot placed 13th of 74 in the 100 m, 10th of 44 in the 400 m first round before falling in the semifinal, and seventh of 35 in the 1500 m. In this deployment, thermal margin set the pace in every event, and the semifinal fall followed a lane-detection error.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.19775",
-   "title": "Recovery-Guided Model-Based Diffusion for Safety-Critical Legged Locomotion",
-   "url": "https://arxiv.org/abs/2611.19775v1",
-   "authors": [
-    "Lei Zheng",
-    "Shivam Sood",
-    "Mithun Vanniasinghe",
-    "Guillaume Sartoretti",
-    "Armin Lederer"
-   ],
-   "label": "arXiv:2611.19775v1",
-   "primary_category": "cs.RO",
-   "date": "2026-11-17",
-   "summary": {
-    "ai": true,
-    "background": "- Legged locomotion: robots that walk or run on legs, here a Unitree Go2 quadruped.\n- Trajectory optimization: computing a planned path of movements that satisfies goals and constraints.\n- Model-based diffusion (MBD): a sampling method that refines many candidate trajectories step by step, borrowing the idea behind image-generating diffusion models.\n- Prediction horizon: how many steps ahead the planner simulates; longer horizons see more danger but cost more computation.\n- Recovery policy and critic: a fallback controller, and a learned model that estimates how safe the robot is after following it.\n- Clearance margin: the distance between the robot and obstacles; strict clearance means keeping a required minimum gap.",
-    "difficulty": "research-level",
-    "one_liner": "A recovery-guided model-based diffusion planner adds a learned terminal recovery critic and feasibility-guided refinement to short-horizon trajectory optimization for safety-critical high-speed legged locomotion on a Unitree Go2.",
-    "plain": "The paper looks at how a four-legged robot can move quickly while avoiding obstacles without crashing. Planning far into the future is expensive to compute, but planning only a short way ahead can miss dangers. The authors add a learned estimate of how safe the robot will be at the end of a short plan, assuming it then switches to a fallback recovery behavior.",
-    "why": "Robots that move fast near obstacles need safety checks that are both reliable and quick enough to run in real time. The text reports zero collisions and 98% strict-clearance success over 50 paired randomized Go2 trials, with less computation than long-horizon baselines, but these are results from the authors' own experiments and the text does not show how well they transfer to other robots or settings."
-   },
-   "abstract": "Safety-critical high-speed legged locomotion requires motion planners to balance safety foresight with online computational efficiency. Although short prediction horizons reduce rollout costs, they provide limited safety foresight, and strict safety constraints severely restrict the feasible trajectory space. We propose a recovery-guided model-based diffusion (MBD) framework for safety-critical legged locomotion. It incorporates a learned terminal recovery critic into short-horizon trajectory optimization. Specifically, the critic approximates the worst-case future clearance margin along rollouts of a designated recovery policy. We introduce a feasibility-guided refinement strategy that combines within-horizon constraints and terminal recoverability at each sampling stage, while retaining feasible elites to mitigate sampling-support loss. Across 50 paired randomized Unitree Go2 obstacle-avoidance trials, our approach achieves zero collisions and 98% strict-clearance success, while requiring substantially less computation than long-horizon MBD baselines. A project page is available at https://zack4417.github.io/rg-mbd/.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.18305",
-   "title": "PROOF: Perceptive Robustness via Out-of-Distribution Fallback for Legged Locomotion",
-   "url": "https://arxiv.org/abs/2611.18305v1",
-   "authors": [
-    "Siyuan Wang",
-    "Dongjie Zhu",
-    "Jinxuan Lu",
-    "Wenjun Xu",
-    "Jiankun Wang"
-   ],
-   "label": "arXiv:2611.18305v1",
-   "primary_category": "cs.RO",
-   "date": "2026-11-17",
-   "summary": {
-    "ai": true,
-    "background": "- Perceptive locomotion: a robot uses sensors such as depth cameras to see terrain and plan foot placement.\n- Proprioception: sensing one's own body state (joint angles, motion, contact), without looking outside.\n- Teacher-student learning: a stronger \"teacher\" policy, often trained with privileged simulation information, is used to train a simpler \"student\" that runs on real sensors.\n- Out-of-distribution input: data unlike anything seen in training, which a system may handle poorly.\n- Uncertainty estimation: the model outputs how confident it is, so it can down-weight unreliable inputs.\n- Sim-to-real: training in simulation and deploying on physical hardware.",
-    "difficulty": "research-level",
-    "one_liner": "PROOF is a two-stage teacher-student framework that lets a vision-based quadruped locomotion policy estimate the reliability of its camera-derived terrain features and fall back to proprioceptive (body-sensing) control when those features are out-of-distribution.",
-    "plain": "Legged robots that use cameras or depth sensors to plan their steps can fall badly when the view is blocked, reflective, or badly lit. This paper describes a method that teaches a four-legged robot to notice when its vision is unreliable and to rely more on its sense of its own body instead. The authors report that a Unitree Go2 robot with a depth camera did high-energy parkour moves such as crossing gaps and balance beams under normal vision, and kept moving stably under heavy occlusion and strong lighting changes.",
-    "why": "Robots that work only when their sensors are perfect are hard to trust outside the lab, so a controller that knows when to discount its vision addresses a real failure mode. The text is a short abstract, so the size of the improvement over existing methods and the range of test conditions are not known from it."
-   },
-   "abstract": "Vision-based perceptive locomotion has enabled legged robots to achieve agile and terrain-aware locomotion across complex environments. However, the reliability of such systems heavily depends on visual observations, which are inherently susceptible to occlusion, reflective surfaces, and illumination variations, often resulting in catastrophic locomotion failures under degraded perception conditions. In this paper, we present PROOF (Perceptive Robustness via Out-of-Distribution Fallback for Legged Locomotion), a perceptive locomotion framework that enables robust locomotion under severe visual disturbances. Our method adopts a two-stage teacher-student learning paradigm that explicitly models perception reliability: the teacher learns both perception-driven and proprioceptive fallback behaviors, while the student predicts exteroceptive features with uncertainty and suppresses them under out-of-distribution inputs. We evaluate our method on a Unitree Go2 quadruped equipped with a RealSense D435 depth camera in real-world settings. Under normal visual conditions, our method enables the robot to successfully perform high-dynamic parkour maneuvers, including traversing large gaps, elevated platforms, and narrow beam terrains. Under severe visual degradation, such as heavy occlusion and strong illumination changes, the robot continues to maintain stable and robust locomotion performance.",
    "source": "arxiv"
   }
  ]

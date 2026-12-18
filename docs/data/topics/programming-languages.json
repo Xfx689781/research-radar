@@ -1,7 +1,52 @@
 {
  "slug": "programming-languages",
- "updated": "2026-12-17",
+ "updated": "2026-12-18",
  "papers": [
+  {
+   "uid": "arxiv:2612.28403",
+   "title": "ContextForge: On-Demand Context Acquisition via Iterative Tool Generation for Multi-Agent Vulnerability Detectio",
+   "url": "https://arxiv.org/abs/2612.28403",
+   "authors": [
+    "Ziliang Wang"
+   ],
+   "label": "arXiv:2612.28403v1",
+   "primary_category": "cs.SE",
+   "date": "2026-12-18",
+   "summary": {
+    "one_liner": "ContextForge is a multi-agent LLM framework that detects vulnerabilities by generating custom retrieval tools on demand to gather program context, evaluated against baselines on 168 function versions from 30 open-source projects.",
+    "plain": "Software bugs that are security holes often can't be judged from a single line of code; you need to look at the surrounding project. This paper proposes an AI system that, instead of using a fixed set of search tools, writes its own small search programs as it goes, fetching whatever evidence the current question needs. It reports that this approach gave the highest accuracy and F1 score (a combined measure of precision and recall) among the methods it was compared with on a set of 168 function versions.",
+    "why": "Automated vulnerability detection is a practical problem, and the idea of letting a model tailor its evidence-gathering to each case rather than following fixed rules is a reasonable direction. The text reports only one small benchmark, so how well the result generalizes to other codebases or vulnerability types is not shown here.",
+    "background": "- Vulnerability detection: finding code flaws that attackers could exploit.\n- Static analysis: examining code without running it, usually using fixed rules.\n- Large language model (LLM): an AI text model that can also write code.\n- Multi-agent system: several AI components with different roles that pass results between them.\n- Retrieval tool: a program that searches or extracts information from a codebase.\n- Accuracy and F1 score: standard measures of how often a classifier is right and how well it balances false alarms and misses.",
+    "difficulty": "intermediate",
+    "ai": true
+   },
+   "abstract": "Accurate vulnerability detection often requires a detailed understanding of program context. Many existing approaches gather context using predefined static analysis rules or a fixed set of retrieval tools. Yet the evidence needed to assess a potential vulnerability varies from case to case and can change as the analysis progresses. This mismatch can leave models without crucial evidence while distracting them with irrelevant information. We argue that context should be assembled on demand rather than fixed in advance. We present ContextForge, a multi-agent framework for vulnerability detection that acquires context on demand through iterative tool generation. Rather than restricting large language models to a fixed set of tools, ContextForge uses their code generation capabilities to create retrieval tools tailored to the information needed at each stage. The agents start from a vulnerability hypothesis and identify the evidence needed to assess it. They then explore two complementary sources of context: project-level documentation and configuration, and the source code itself. The agents generate and execute retrieval tools, using feedback from each round to guide the next. A tiered adjudication process uses the collected evidence to reach a final verdict. We compared ContextForge with existing baselines using a dataset of 168 function versions from 30 open-source projects. ContextForge achieved the highest accuracy and F1 score among the methods evaluated, demonstrating the potential of on-demand context acquisition for multi-agent vulnerability detection.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.29338",
+   "title": "The BESSER method: a Low-Code Workflow for Reliable Agentic Development",
+   "url": "https://arxiv.org/abs/2612.29338",
+   "authors": [
+    "Iv\\'an Alfonso",
+    "Jordi Cabot",
+    "Renaud Pawlak",
+    "Armen Sulejmani"
+   ],
+   "label": "arXiv:2612.29338v1",
+   "primary_category": "cs.SE",
+   "date": "2026-12-18",
+   "summary": {
+    "one_liner": "A hybrid low-code workflow in which an LLM agent turns requirements into models, a gap analysis matches them against a library of generators, deterministic generators produce the baseline application, and the agent writes the remaining functionality, implemented in the BESSER platform.",
+    "plain": "Building software with AI coding assistants is flexible but can be unpredictable and expensive in computing tokens, while traditional low-code tools produce reliable code from models but cannot express every requirement. This paper proposes a middle path: the parts of an app that the models can describe are generated automatically and reliably, and only the leftover parts are handed to an AI agent. In ten example applications, the authors report that 68% of the code came from automatic generation, rising to 94% when the screens were also modeled.",
+    "why": "It addresses a real trade-off between predictability and flexibility in AI-assisted software development, and the measured coverage figures give a concrete sense of how much work can be automated. The text reports only ten applications, so how well the numbers generalize beyond these cases is not established.",
+    "background": "- Low-code platform: a tool that builds software from visual or formal models instead of hand-written code.\n- Metamodel: a model that describes the structure of other models, here used to describe generation requests.\n- Code generator: a program that turns a model into source code in a deterministic way (same input, same output).\n- LLM coding agent: an AI system that writes code from natural-language instructions; it is less predictable and consumes more tokens (units of text processed by the AI).\n- Gap analysis: checking which requested features are not covered by existing generators.\n- Traceability: linking each requirement to the code that implements it.",
+    "difficulty": "intermediate",
+    "ai": true
+   },
+   "abstract": "Low-code platforms generate reliable code from models, but their modeling languages cannot express every requirement and require some technical expertise, whereas LLM-based coding agents can implement any requirement from natural language inputs at the cost of predictability and tokens. We present a workflow for hybrid agentic low-code development that generates deterministically everything the application models can express, and delegates only the remainder to a coding agent. An agent turns the user's requirements in natural language into reviewable models and a generation request, gap analysis matches this request against the capabilities of a library of generators, deterministic generation produces the baseline of the application, and the agent complements it with the functionality that the generators do not cover. To support gap analysis, we define a metamodel for generation requests that describes the requested components, capabilities and technology constraints in the same terms as the capabilities of the generators. We explore workflow extensions to accommodate change requests, with an incremental regeneration that preserves the code written by the agent, and with a loop that turns recurring agentic solutions into new generators. We implement the workflow in the open-source BESSER low-code platform, with traceability from the requirements to the code. In ten applications built with it, 68% of the application code was produced by deterministic generation, and up to 94% when the screens were also modeled.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.26414",
    "title": "Graph-Based Representation and Similarity Matching of C Programs with ACSL Specifications",
@@ -13,12 +58,12 @@
    "primary_category": "cs.SE",
    "date": "2026-12-17",
    "summary": {
-    "one_liner": "The paper presents a pipeline that turns C programs annotated with ACSL specifications into typed, attributed graphs, combining syntax-tree parsing with SentenceTransformer semantic embeddings, as a foundation for later similarity matching of verification artifacts.",
-    "plain": "Software teams that prove programs correct often write detailed notes (specifications) describing what the code should do, and these proofs are costly to redo. This paper describes a way to convert C code and its notes into a graph, a map of connected nodes, so that a computer can compare them and possibly reuse earlier work. The authors report that consistent graph representations can be built across different languages and annotation styles.",
-    "why": "Reusing existing verification work could save effort in formal software verification, which is expensive today. The text presents graph construction as an early step only; the later steps of semantic enrichment and approximate graph matching are described as future work, so the practical payoff is not yet shown.",
+    "ai": true,
     "background": "- C: a widely used low-level programming language.\n- ACSL (ANSI/ISO C Specification Language): a notation for writing formal annotations in C code that state what functions must guarantee.\n- Formal verification: mathematically proving that code meets its specification.\n- Abstract syntax tree (AST): a tree showing the grammatical structure of code.\n- Attributed graph: a graph whose nodes and edges carry labels or properties.\n- Semantic embedding: a numeric vector representing the meaning of a piece of text, here produced by a SentenceTransformer language model.\n- Graph similarity matching: finding how alike two graphs are, often approximately.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The paper presents a pipeline that turns C programs annotated with ACSL specifications into typed, attributed graphs, combining syntax-tree parsing with SentenceTransformer semantic embeddings, as a foundation for later similarity matching of verification artifacts.",
+    "plain": "Software teams that prove programs correct often write detailed notes (specifications) describing what the code should do, and these proofs are costly to redo. This paper describes a way to convert C code and its notes into a graph, a map of connected nodes, so that a computer can compare them and possibly reuse earlier work. The authors report that consistent graph representations can be built across different languages and annotation styles.",
+    "why": "Reusing existing verification work could save effort in formal software verification, which is expensive today. The text presents graph construction as an early step only; the later steps of semantic enrichment and approximate graph matching are described as future work, so the practical payoff is not yet shown."
    },
    "abstract": "Reusing verification artifacts requires identifying structural and semantic similarities across programs and their specifications. In this paper, we focus on graph construction as a foundational step toward this goal. We present a pipeline that converts imperative programs and their annotations into typed, attributed graphs. Our experiments cover dataset including C with ACSL annotations. The pipeline integrates abstract syntax tree parsing with semantic embeddings derived from SentenceTransformer model. This enables the generation of graph representations that capture both structural relationships and semantic context. Our results show that consistent graph representations can be constructed across different languages and annotation styles. This work provides a practical basis for future steps in semantic enrichment and approximate graph matching for scalable verification artifact reuse.",
    "source": "arxiv"
@@ -35,12 +80,12 @@
    "primary_category": "cs.SE",
    "date": "2026-12-17",
    "summary": {
-    "one_liner": "This paper proposes Software Engineering 3.0, a conceptual framework for AI-agent-driven software development that centers on specifications, agent execution control, and verifiable evidence, and outlines a planned empirical protocol to test it.",
-    "plain": "As AI coding agents take on more of the work of building software, passing a task is not enough to show the agent understood the system, followed the rules, or left code that people can maintain. This paper proposes a new way to organize that work: start from written specifications, let agents carry out delegated steps, keep humans responsible for decisions, and require checkable evidence for quality. It is a framework and plan, not a set of measured results.",
-    "why": "Coding agents are being adopted quickly, so how their output is specified, controlled, and checked matters for trust. The paper's value is in its structure and its proposed testable questions, but the text presents no experimental findings, so its effectiveness is unestablished.",
+    "ai": true,
     "background": "- LLM-based agents: AI systems that plan and use tools (such as running code or editing files) over many steps.\n- Repository-level tasks: changes or fixes that span a whole software project, not a single function.\n- Specification-driven development: writing precise descriptions of intended behavior that guide or check the code.\n- Agent harness: the surrounding software that sets up, limits, and monitors what an agent is allowed to do.\n- Software supply-chain provenance: records of where software artifacts came from and how they were produced.\n- Factorial ablation: an experiment that removes or toggles components in combinations to see which ones matter.\n- Fault injection: deliberately introducing errors to test whether checks catch them.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "This paper proposes Software Engineering 3.0, a conceptual framework for AI-agent-driven software development that centers on specifications, agent execution control, and verifiable evidence, and outlines a planned empirical protocol to test it.",
+    "plain": "As AI coding agents take on more of the work of building software, passing a task is not enough to show the agent understood the system, followed the rules, or left code that people can maintain. This paper proposes a new way to organize that work: start from written specifications, let agents carry out delegated steps, keep humans responsible for decisions, and require checkable evidence for quality. It is a framework and plan, not a set of measured results.",
+    "why": "Coding agents are being adopted quickly, so how their output is specified, controlled, and checked matters for trust. The paper's value is in its structure and its proposed testable questions, but the text presents no experimental findings, so its effectiveness is unestablished."
    },
    "abstract": "Large language models (LLMs) and tool-using agents are changing software development from human-directed code production toward delegated, multi-step engineering execution. Yet repository-level task success does not by itself establish that an agent has understood the intended system, respected engineering constraints, produced maintainable artifacts, or generated trustworthy evidence. This paper proposes Software Engineering 3.0 (SE 3.0), a specification-driven agentic engineering paradigm that integrates the quality of engineering inputs, the control of agent execution, and the assurance of engineering outputs. Its central principle is: specifications provide the engineering basis; agents perform delegated execution; humans retain decision authority and accountability; and verifiable evidence supports quality decisions. We introduce three complementary engineering disciplines: Spec Engineering, Harness Engineering, and Quality Engineering, supported by a shared Engineering Cognition System (ECS). We define a minimal engineering meta-model that connects intent, specifications, constraints, tasks, agents, execution episodes, artifacts, verification obligations, evidence, risks, and decisions. We distinguish this architecture from prior work on repository-level agents, multi-agent software development, specification-driven development, agent harnesses, software supply-chain provenance, and AI risk governance. We further specify an end-to-end lifecycle, quality-gate semantics, human-led organizational arrangements, and testable research propositions. Finally, we present a pre-registerable empirical research protocol using embedded-software repositories, with controlled comparisons, factorial ablations, fault injection, and artifact-level evaluation. SE 3.0 is proposed as an integrative conceptual framework; its effectiveness remains an empirical question rather than an established result.",
    "source": "arxiv"
@@ -859,52 +904,6 @@
     "why": "As software is increasingly produced by autonomous agents, checking only the final code and test results may miss important reasoning errors, so this idea addresses a practical gap in quality assurance. The paper is candid that trajectories are not proof of correctness, and it invites input from several fields, though its usefulness remains to be demonstrated."
    },
    "abstract": "Autonomous software agents increasingly plan, implement, and test software with limited human oversight. Their decisions may introduce implicit assumptions that final code and passing tests do not adequately expose. We propose analyzing observable agent trajectories alongside software and agent specifications and AI generated artifacts as evidence for targeted quality assurance. The aim is to prioritize consequential decisions for scrutiny, investigate their possible contribution to software problems, and inform improvements to specifications and development practices. Industrial experience motivates the idea; available execution records and preliminary analysis methods make it plausible. However, trajectories alone do not establish that decisions are justified, outcomes acceptable, or corrective changes effective. We ask how this evidence can support review, diagnosis, and continuous quality improvement, and when simpler QA approaches suffice. Perspectives from requirements engineering, verification and validation, agent systems, causal inference, empirical software engineering, and human factors could help develop and evaluate the idea.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.21375",
-   "title": "Proceedings Eighth International Workshop on Formal Methods for Autonomous Systems",
-   "url": "https://arxiv.org/abs/2611.21375v1",
-   "authors": [
-    "Matt Luckcuck",
-    "Maike Schwammberger",
-    "Akhila Bairy"
-   ],
-   "label": "arXiv:2611.21375v1",
-   "primary_category": "cs.LO",
-   "date": "2026-11-17",
-   "summary": {
-    "ai": true,
-    "background": "- Formal methods: using precise mathematical models and logic to check that a system meets its specification, rather than relying only on testing.\n- Autonomous systems: machines that make decisions and act without constant human control, such as robots, drones, or self-driving cars.\n- EPTCS: Electronic Proceedings in Theoretical Computer Science, an open series that publishes workshop papers collected into volumes.\n- Workshop proceedings: a bundle of papers presented at a small specialist meeting, usually published after it.\n- Co-location: holding two conferences at the same place and time so attendees can attend both.",
-    "difficulty": "research-level",
-    "one_liner": "This EPTCS proceedings volume collects the papers from the Eighth International Workshop on Formal Methods for Autonomous Systems (FMAS 2026), held in Southampton in November 2026 alongside ICFEM.",
-    "plain": "This is the front matter for a published collection of papers from a specialist workshop on using mathematically rigorous checking methods to verify self-operating systems such as robots and autonomous vehicles. The text only gives the event details: the dates, the co-located conference, and the venue. It does not describe the individual papers or any findings.",
-    "why": "It signals an ongoing research community working on proving that autonomous systems behave safely, which matters as such systems spread. The text itself gives no specific results, so its direct importance is hard to judge from this excerpt alone."
-   },
-   "abstract": "This EPTCS volume contains the papers from the Eighth International Workshop on Formal Methods for Autonomous Systems (FMAS 2026), which was held on the 17th and 18th of November 2026. FMAS 2026 was co-located with the 27th International Conference on Formal Engineering Methods (ICFEM), and hosted at the Leonardo Royal Grand Harbour Hotel in Southampton.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.21826",
-   "title": "Logical Relations on Display",
-   "url": "https://arxiv.org/abs/2611.21826v1",
-   "authors": [
-    "Steven Schaefer",
-    "Johnson He",
-    "Max S. New"
-   ],
-   "label": "arXiv:2611.21826v1",
-   "primary_category": "cs.PL",
-   "date": "2026-11-17",
-   "summary": {
-    "ai": true,
-    "background": "- Programming language semantics: the mathematical meaning of programs and types.\n- Logical relations: a proof technique that relates programs across types to establish properties such as canonicity (closed terms of base type reduce to values) and parametricity (polymorphic functions behave uniformly).\n- Category theory: structures of objects and arrows; universal properties describe constructions like products and function types by a unique-mediating-map condition.\n- Displayed categories and fibrations: a way to layer extra structure (such as relations) over a base category.\n- Proof assistants and Cubical Agda: software where proofs are checked by computer; Cubical Agda supports equality ideas from homotopy type theory.\n- Monoidal category coherence: the guarantee that different ways of rebracketing tensor products give equivalent results.",
-    "difficulty": "research-level",
-    "one_liner": "A library of formalized category theory in Cubical Agda, built on universal properties, free categorical structures, and displayed categories, used to derive denotational semantics and logical relations for simply typed calculi and to recover canonicity, parametricity, conservativity, and monoidal coherence.",
-    "plain": "Researchers who design programming languages often redo the same proofs for each new language, and proof-assistant code is frequently copied or rewritten. This paper builds a reusable library, inside a computer proof assistant called Cubical Agda, that expresses the basic ideas of programming language meaning using category theory, a general mathematical language of structures and mappings. From these shared parts the authors rebuild several known results, such as canonicity, parametricity, and conservativity, and also prove a coherence result for monoidal categories.",
-    "why": "Reusing proofs across languages and proof assistants could save a lot of duplicated effort, which is the motivation the text gives. The text does not measure how much reuse it achieves in practice, so its practical impact is still to be seen."
-   },
-   "abstract": "The metatheory of programming languages suffers from a lack of reuse. Researchers develop individual calculi and prove standard properties, but very few results are truly reused across papers. The problem is worse in proof assistants, where developments routinely duplicate code from prior work or rebuild it from scratch. Category theory provides the most promising path toward reusable programming language semantics. Universal properties capture the type connectives---products, functions, sums---together with their $β$/$η$ laws. Free categorical structures identify syntactic calculi. \\emph{Displayed} categories provide a uniform language for specifying logical relations, and general theorems about fibrations allow their structure to be assembled compositionally. In this work we develop a library of formalized category theory in the Cubical Agda proof assistant directly applicable to programming language metatheory. We develop theories of universal properties and free categorical structures, apply them to define denotational semantics and logical relations for simply typed calculi, and identify encodings of the categorical constructions that make typechecking them tractable. From the same categorical components, we construct several familiar results via a logical relations construction---canonicity,parametricity,conservativity---and provide a proof of coherence for monoidal categories.",
    "source": "arxiv"
   }
  ]

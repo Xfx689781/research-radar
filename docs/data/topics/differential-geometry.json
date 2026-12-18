@@ -1,7 +1,51 @@
 {
  "slug": "differential-geometry",
- "updated": "2026-12-17",
+ "updated": "2026-12-18",
  "papers": [
+  {
+   "uid": "arxiv:2612.28094",
+   "title": "Bi-Lipschitz heat coordinates and $L^1$-curvature estimates for Ricci flows",
+   "url": "https://arxiv.org/abs/2612.28094",
+   "authors": [
+    "Yu Li"
+   ],
+   "label": "arXiv:2612.28094v1",
+   "primary_category": "math.DG",
+   "date": "2026-12-18",
+   "summary": {
+    "one_liner": "The paper constructs local bi-Lipschitz heat coordinates with arbitrarily small distortion on generalized cylindrical singular strata of noncollapsed Ricci flow limit spaces, and uses them to prove a uniform L^1 curvature bound on time slices of closed Ricci flows.",
+    "plain": "The paper studies smooth evolving shapes (Ricci flows) and the limit spaces they can degenerate into. It builds special coordinate systems, based on how heat spreads over the shape, that distort distances only slightly, even near the singular parts. The authors use these coordinates to show that the average amount of curvature stays under control across each time slice of a closed flow.",
+    "why": "Bounds on curvature are central to understanding how geometric flows behave and how their limits look, so an L^1 bound that holds uniformly in time is a useful tool. The text does not say how far the result extends beyond the setting described, so its wider impact is uncertain from the abstract alone.",
+    "background": "- Ricci flow: a process that evolves a curved space over time, smoothing out its curvature, similar in spirit to heat spreading over a surface.\n- Limit space: the shape a sequence of spaces converges to; \"noncollapsed\" means volume does not shrink to zero in the limit.\n- Singular strata: the lower-dimensional sets where the limit space fails to look like a smooth manifold.\n- Bi-Lipschitz map: a coordinate change that stretches or squeezes distances by at most a bounded factor in both directions; \"arbitrarily small distortion\" means that factor can be made close to 1.\n- Heat coordinates: coordinates built from solutions of the heat equation on the space.\n- L^1 curvature bound: a control on the total (integrated) size of curvature, rather than its maximum.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "We construct local bi-Lipschitz heat coordinates with arbitrarily small distortion on generalized cylindrical singular strata of noncollapsed Ricci flow limit spaces. As an application, we prove a uniform $L^1$-curvature bound on the time slices for closed Ricci flows.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.28997",
+   "title": "Exceptional Lie groups and the double soul conjecture",
+   "url": "https://arxiv.org/abs/2612.28997",
+   "authors": [
+    "Jian Ge",
+    "Chao Qian",
+    "Zizhou Tang"
+   ],
+   "label": "arXiv:2612.28997v1",
+   "primary_category": "math.GT",
+   "date": "2026-12-18",
+   "summary": {
+    "one_liner": "The paper shows that the exceptional Lie groups E7 and E8 do not admit a double disk bundle decomposition, which disproves Grove's double soul conjecture.",
+    "plain": "The paper concerns a geometry question about whether certain very symmetric shapes, the exceptional Lie groups E7 and E8, can be cut into two pieces that each look like a disk-shaped bundle glued along a common middle. The authors show that these two groups cannot be split this way, which rules out a conjecture by Karsten Grove that such a splitting would always be possible.",
+    "why": "A proposed general rule about how symmetric spaces with positive curvature are built is now shown to fail for two specific cases. Beyond that, the text does not say how wide the consequences are for the rest of the field.",
+    "background": "- Lie group: a smooth space that is also a group, such as rotations of space; exceptional ones (E6, E7, E8, F4, G2) are the rare ones outside the classical families.\n- Positive sectional curvature: a condition on how a curved space bends, studied in differential geometry.\n- Disk bundle: a space locally looking like a disk sitting over a base, like a thickened surface.\n- Soul / double soul: a central lower-dimensional piece around which a manifold is built; the conjecture asks whether a space splits into two such pieces glued along a common boundary.\n- Conjecture: an unproven claim believed to be true; disproving it means finding a counterexample.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "We disprove Grove's double soul conjecture by showing that $E_7$ and $E_8$ admit no double disk bundle decomposition.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.26535",
    "title": "Complete Riemannian manifolds admitting no complete Ricci flow",
@@ -13,12 +57,12 @@
    "primary_category": "math.DG",
    "date": "2026-12-17",
    "summary": {
-    "one_liner": "Constructs, for each dimension n at least 3, a complete metric on R×S^{n-1} with curvature operator bounded below by -εI and uniformly positive scalar curvature from which no complete Ricci flow can start, making rigorous an example proposed by Topping.",
-    "plain": "The paper is about whether a curved space can be made to evolve smoothly under Ricci flow, a process that smooths out a shape's curvature over time, much like heat spreading out. The authors build a specific smooth, endlessly extending curved space for which no such smooth evolution can get started. They prove this using a recent result by Huang and Peng together with a local estimate about thin necks in the shape.",
-    "why": "Ricci flow is a central tool in geometry, notably in the proof of the Poincaré conjecture, so knowing when it cannot start limits where that tool applies. The text does not say what broader consequences follow, so its wider significance beyond this example is unclear from the abstract alone.",
+    "ai": true,
     "background": "- Riemannian manifold: a smooth space with a way to measure lengths and angles, so it can have curvature.\n- Complete: the space has no edge or missing points; geodesics can be extended indefinitely.\n- Ricci flow: a process that evolves a metric over time to smooth out its curvature, roughly like heat diffusion.\n- Scalar curvature and curvature operator: numerical and matrix-valued summaries of how a space bends; \"bounded below\" means the bending cannot become too negative.\n- Pseudolocality: a result saying that if a region is nearly flat at small scales, the flow behaves well locally despite distant irregularities.\n- Neck: a thin, tube-like region of a shape.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "Constructs, for each dimension n at least 3, a complete metric on R×S^{n-1} with curvature operator bounded below by -εI and uniformly positive scalar curvature from which no complete Ricci flow can start, making rigorous an example proposed by Topping.",
+    "plain": "The paper is about whether a curved space can be made to evolve smoothly under Ricci flow, a process that smooths out a shape's curvature over time, much like heat spreading out. The authors build a specific smooth, endlessly extending curved space for which no such smooth evolution can get started. They prove this using a recent result by Huang and Peng together with a local estimate about thin necks in the shape.",
+    "why": "Ricci flow is a central tool in geometry, notably in the proof of the Poincaré conjecture, so knowing when it cannot start limits where that tool applies. The text does not say what broader consequences follow, so its wider significance beyond this example is unclear from the abstract alone."
    },
    "abstract": "For every $n \\geq 3$ and $\\varepsilon>0$, we construct a smooth complete Riemannian metric on $\\mathbb{R}\\times S^{n-1}$ with curvature operator bounded below by $-\\varepsilon I$ and uniformly positive scalar curvature, from which no complete Ricci flow can emanate. The proof combines the recent pseudolocality theorem of Huang and Peng with a local neck estimate, making rigorous a non-existence example proposed by Topping.",
    "source": "arxiv"
@@ -35,12 +79,12 @@
    "primary_category": "math.DG",
    "date": "2026-12-17",
    "summary": {
-    "one_liner": "For a compact connected semisimple Lie group G with a bi-invariant metric, the paper shows that a spin manifold of the same dimension admitting a degree-nonzero, area-nonincreasing map to G with at least G's scalar curvature must have that map be a local isometry, via a twisted Dirac operator on M times a torus and a sharp Casimir estimate.</one_liner>\n<parameter name=\"plain\">The paper studies when one shape can be squeezed onto another without stretching distances or areas. Here the target is a symmetric, curved space built from a compact Lie group (a family of continuous symmetries such as rotations). The authors show that if a suitable manifold maps onto this group without increasing areas, and its curvature is at least as large, then the map must preserve local distances exactly.",
-    "plain": "",
-    "why": "This is a rigidity result: it says that a curvature inequality forces an exact geometric conclusion, which is the kind of statement that fits into the scalar curvature literature. The text does not indicate wider applications, so its broader significance beyond this geometric setting is unclear from the text alone.",
+    "ai": true,
     "background": "- Manifold: a smooth curved space that locally looks like ordinary Euclidean space.\n- Scalar curvature: a single number at each point summarizing how the space bends.\n- Lie group: a smooth space that is also a group of symmetries, such as rotations; compact and semisimple describe particular well-behaved types.\n- Bi-invariant metric: a way of measuring distances that is unchanged by left and right group translations.\n- Area-nonincreasing map: a smooth map that never stretches areas.\n- Local isometry: a map that preserves distances in small neighborhoods.\n- Spin manifold: a space admitting a consistent notion of spinors, needed for Dirac operators.\n- Dirac operator: a differential operator from geometry and physics; its invertibility is linked to curvature conditions.\n- K-theory: an algebraic tool for classifying vector bundles, used here to produce the twisted operator.\n- Casimir estimate: a bound involving the Casimir operator, a standard quantity from representation theory of Lie groups.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "For a compact connected semisimple Lie group G with a bi-invariant metric, the paper shows that a spin manifold of the same dimension admitting a degree-nonzero, area-nonincreasing map to G with at least G's scalar curvature must have that map be a local isometry, via a twisted Dirac operator on M times a torus and a sharp Casimir estimate.</one_liner>\n<parameter name=\"plain\">The paper studies when one shape can be squeezed onto another without stretching distances or areas. Here the target is a symmetric, curved space built from a compact Lie group (a family of continuous symmetries such as rotations). The authors show that if a suitable manifold maps onto this group without increasing areas, and its curvature is at least as large, then the map must preserve local distances exactly.",
+    "plain": "",
+    "why": "This is a rigidity result: it says that a curvature inequality forces an exact geometric conclusion, which is the kind of statement that fits into the scalar curvature literature. The text does not indicate wider applications, so its broader significance beyond this geometric setting is unclear from the text alone."
    },
    "abstract": "Let $G$ be a compact connected semisimple Lie group with a bi-invariant metric, and let $M$ be a closed connected spin manifold of the same dimension as $G$. We prove that any smooth area-nonincreasing map $f\\colon M\\to G$ of nonzero degree is a local isometry if the scalar curvature of $M$ is at least that of $G$. Suspending the fundamental-representation classes in odd $K$-theory gives a twisted Dirac operator of nonzero chiral index on the product of $M$ with a torus. A sharp Casimir estimate forces this operator to be invertible for a sufficiently large torus unless $f$ is a local isometry.",
    "source": "arxiv"

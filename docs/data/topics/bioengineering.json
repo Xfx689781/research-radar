@@ -1,7 +1,69 @@
 {
  "slug": "bioengineering",
- "updated": "2026-12-17",
+ "updated": "2026-12-18",
  "papers": [
+  {
+   "uid": "biorxiv:10.64898/2026.12.16.774481",
+   "title": "Structural and functional insight into how the RNA aptamer Nap1 activates transcription of NagR-controlled gene expression",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.16.774481v1",
+   "authors": [
+    "Maurer, L.",
+    "Makarova, M. O.",
+    "Wang, T.",
+    "Muller, Y.",
+    "Suess, B.",
+    "Schweden, J.",
+    "Weiler, S.",
+    "Egerer-Sieber, C.",
+    "Duchardt-Ferner, E.",
+    "Wohnert, J.",
+    "Rief, M.",
+    "Walbrun, A.",
+    "Urbanek, A.",
+    "Massola, M.",
+    "Hamm, A.",
+    "Reichardt, L.",
+    "Vockenhuber, M.-P."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.12.16.774481 v1",
+   "primary_category": "synthetic biology",
+   "date": "2026-12-18",
+   "summary": {
+    "one_liner": "The paper reports how a selected RNA aptamer (Nap1) binds the DNA-binding domain of the bacterial repressor NagR, with a 1.6 Å crystal structure, NMR and single-molecule force data, and shows it switches on NagR-controlled gene expression.",
+    "plain": "Bacteria switch genes on and off using repressor proteins that sit on DNA and block transcription. This study found a short piece of engineered RNA, called an aptamer, that latches onto one such repressor, NagR, from the soil bacterium Bacillus subtilis, and stops it from gripping DNA, so the genes it controls turn on. The authors used crystal structure and other measurements to show how the RNA folds and binds.",
+    "why": "The work offers a way to control gene switches using RNA rather than only proteins, which may be useful for synthetic biology tools that need to regulate genes independently of the host's own systems. The text presents Nap1 as a precise, orthogonal tool, but its practical uses are described only in general terms and have not been tested in the text shown.",
+    "background": "- Gene regulation: a repressor protein binds a DNA site (operator) and blocks a gene from being read.\n- Aptamer: a short RNA (or DNA) molecule selected in the lab for its ability to bind a specific target.\n- GntR/HutC family: a large family of bacterial repressor proteins; NagR is one member.\n- Crystal structure: a 3D atomic map of a molecule, obtained from X-ray diffraction of crystals; 1.6 Å is a very fine resolution.\n- Non-canonical base pairs: RNA bases pairing in unusual ways, not the standard A-U and G-C pairs.\n- NMR spectroscopy and single-molecule force spectroscopy: methods for studying molecular shape and flexibility in solution and by pulling on single molecules.\n- Orthogonal: working independently of a cell's native gene-control machinery.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "RNA aptamers targeting bacterial repressor proteins are promising tools in synthetic biology by adding a new layer to established protein-based gene regulation. In the present study, we selected an RNA aptamer binding the transcriptional repressor and GntR/HutC family member NagR from Bacillus subtilis by a combination of in vitro selection and in vivo screening. A detailed structural and functional characterization revealed that the aptamer Nap1 prevents operator binding, thereby activating NagR-controlled gene expression. We determined the crystal structure of Nap1 in complex with the DNA-binding domain of NagR at 1.6 A resolution. The aptamer folds into a helix that presents a 19-nucleotide-binding region characterised by numerous non-canonical base pairs. Nuclear magnetic resonance spectroscopy and single-molecule force spectroscopy reveal that the binding region of the free RNA is largely unstructured and adopts its tertiary fold only in the presence of the protein. A comparison with a recently described RNA aptamer that binds to the related repressor DasR reveals no structural similarities, even though both aptamers bind to identical sites of the corresponding proteins. Overall, this work establishes Nap1 as a precise molecular tool for orthogonal gene regulation and opens a wide range of applications.",
+   "source": "biorxiv"
+  },
+  {
+   "uid": "biorxiv:10.64898/2026.12.15.774374",
+   "title": "EasyGuide 4: A Multimodal CRISPR System for Saccharomyces cerevisiae via In Vivo gRNA and Donor Assembly",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.15.774374v1",
+   "authors": [
+    "Barreto, J. A.",
+    "de Bem, L. S.",
+    "de Souza, S. F. D.",
+    "Jacobus, A. P.",
+    "Gross, J."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.12.15.774374 v1",
+   "primary_category": "synthetic biology",
+   "date": "2026-12-18",
+   "summary": {
+    "one_liner": "EasyGuide 4 is a yeast (S. cerevisiae) CRISPR vector platform that assembles guide RNA and DNA donor cassettes inside the yeast cell from PCR products, enabling gene knockouts, CRISPRi/CRISPRa, and base editing, plus a pooled barcoded screen under industrial stresses.</one_liner>\n<parameter name=\"plain\">Researchers describe a set of genetic tools for editing the genome of baker's yeast, a common workhorse for making fuels and chemicals. Usually the editing pieces must first be assembled in the bacterium E. coli, which takes time; here the authors build them directly inside the yeast cell from short DNA fragments made by PCR, claiming the whole process can be done in about a day. They report high deletion efficiencies (up to 100% for single genes, 63-80% for double, and over 80% for triple deletions) and use 31 edited strains in a pooled test under industrial stresses.",
+    "plain": "",
+    "why": "Faster, cheaper yeast genome editing could speed up the development of yeast strains used in industrial bioproduction, such as converting plant material into chemicals. The text reports the efficiencies and workflow claims but does not show how it compares with existing methods in detail, so the practical advantage is best judged by the full paper.</why>\n<parameter name=\"background\">- CRISPR/Cas9: a molecular tool that cuts DNA at a location set by a short guide RNA, so specific genes can be disrupted or edited.\n- CRISPRi / CRISPRa: versions that switch genes down or up without cutting DNA.\n- Base editing: changing a single DNA letter without a full cut.\n- Plasmid (episome): a small circular DNA molecule separate from the chromosome, used to carry the editing tools.\n- PCR amplicon: a DNA fragment copied in a lab reaction, used here as the building block.\n- Gene knockout: deleting or disabling a gene to see its effect.\n- Pooled screen with barcodes: many strains are mixed and grown together; the guide sequence serves as a tag to track each strain's abundance.\n- Saccharomyces cerevisiae: baker's/brewer's yeast, a standard model and industrial organism.</background>\n<parameter name=\"difficulty\">research-level",
+    "background": "",
+    "difficulty": "",
+    "ai": true
+   },
+   "abstract": "CRISPR/Cas9 technologies have transformed synthetic biology in Saccharomyces cerevisiae, yet many genome-editing workflows remain constrained by the need to pre-clone functional components in Escherichia coli. Here, we present EasyGuide 4, a next-generation vector platform that unifies diverse CRISPR applications via in vivo assembly of gRNA and DNA donor cassettes from PCR amplicons in yeast. The streamlined pEasyG4 series offers a range of selectable markers (nat, hph, zeo, kan, URA3) and replication origins (2micron and CEN/ARS), enabling standardized PCR amplification and modular multi-gRNA assembly, with the potential to express up to six gRNAs across independently selectable episomes. Combined with the EasyOligo strategy, it condenses donor generation, gRNA vector assembly, and strain transformation into a single-day workflow without in vitro ligation or bacterial propagation. For genomic deletions, pEasyG4 vectors achieved efficiencies of up to 100% for single-gene knockouts, 63-80% for double knockouts, and over 80% for simultaneous triple-gene deletion driven by a tripartite donor. We further demonstrate that pEasyG4 enables straightforward in vivo assembly of multi-gRNA vectors for CRISPRi, CRISPRa, and cytidine base editing. Complementary to gRNA cloning, EasyAssembler and EasyFusion facilitate the construction of multipart DNA donors and expression cassettes. To demonstrate its applicability to pooled phenotypic screening, we competed 31 CRISPR-modified strains alongside four controls under industrial stresses (acetic acid, furfural, and lignocellulosic hydrolysate), tracking strain dynamics by sequencing 20-nt gRNA spacers as intrinsic barcodes. Altogether, EasyGuide 4 provides a robust, flexible, and cost-effective platform for streamlining genome engineering and accelerating yeast cell factory development.",
+   "source": "biorxiv"
+  },
   {
    "uid": "biorxiv:10.64898/2026.12.15.774319",
    "title": "A split enzyme reporter for fast-acting, sensitive biosensors",
@@ -15,12 +77,12 @@
    "primary_category": "synthetic biology",
    "date": "2026-12-17",
    "summary": {
-    "one_liner": "The paper re-engineers the E. coli beta-galactosidase (LacZ) colorimetric reporter by finding new split sites that lower background activity and speed up response in synthetic-biology biosensors.",
-    "plain": "Biosensors built from engineered cells often signal their results with a reporter enzyme that changes colour, but the standard version is slow, not very sensitive, and can give false signals when no target is present. The authors split the enzyme LacZ into pieces at new positions, screened the options, and report that the improved version performs much better when placed in biosensors.",
-    "why": "Simple, equipment-free readouts matter for point-of-care tests, where a cheap cell-based sensor needs to give a fast, reliable colour signal. The text claims the improved reporter can be plugged into a range of biosensors, but it does not report how well this works outside the systems tested, so broader value is not yet shown.",
+    "ai": true,
     "background": "- Biosensor: a system (here, engineered bacteria) that produces a measurable signal when it detects a substance.\n- Reporter: the part of the system that makes the signal visible, here an enzyme that produces colour.\n- Beta-galactosidase (LacZ): a well-known E. coli enzyme that breaks down a substrate to make a coloured product.\n- Split enzyme: an enzyme cut into two inactive fragments that rejoin to become active, often when a target brings them together. Where the cut is made strongly affects background and speed.\n- Sensitivity and response time: how small an amount can be detected and how quickly the signal appears.\n- Point-of-care: testing done at the site of need, such as a clinic or field setting, rather than in a lab.",
     "difficulty": "intermediate",
-    "ai": true
+    "one_liner": "The paper re-engineers the E. coli beta-galactosidase (LacZ) colorimetric reporter by finding new split sites that lower background activity and speed up response in synthetic-biology biosensors.",
+    "plain": "Biosensors built from engineered cells often signal their results with a reporter enzyme that changes colour, but the standard version is slow, not very sensitive, and can give false signals when no target is present. The authors split the enzyme LacZ into pieces at new positions, screened the options, and report that the improved version performs much better when placed in biosensors.",
+    "why": "Simple, equipment-free readouts matter for point-of-care tests, where a cheap cell-based sensor needs to give a fast, reliable colour signal. The text claims the improved reporter can be plugged into a range of biosensors, but it does not report how well this works outside the systems tested, so broader value is not yet shown."
    },
    "abstract": "Commonly used reporters for synthetic biology-based biosensors are poorly suited for point-of-care translation due to limited sensitivity, reliance on specialized equipment, or the need for expensive substrates. To overcome these critical limitations, we characterized and re-engineered the most commonly used colorimetric reporter, the E. coli {beta}-galactosidase enzyme (LacZ). We first showed that the widely-used split LacZ system places severe constraints on the biosensors in which it is used due to high background activity, poor sensitivity, and slow response time. To mitigate these issues, we rationally designed and screened novel split sites in LacZ that, when used in biosensors, dramatically improve sensor performance. The improved split enzyme can be modularly deployed across a wide variety of biosensors to reduce response time, increase sensitivity, and enable semi-quantification, bringing these systems closer to point-of-care translation.",
    "source": "biorxiv"
@@ -40,12 +102,12 @@
    "primary_category": "bioengineering",
    "date": "2026-12-17",
    "summary": {
-    "one_liner": "Incorporating thermoresponsive elastin-like recombinamer condensates into a covalent RGD-bearing ELR hydrogel raises its shear loss modulus at 5 Hz (up to 16-fold) while leaving storage modulus broadly similar, and shifts human fibroblast spreading toward rounder morphologies.",
-    "plain": "Cells respond to how squishy and how stress-absorbing the material around them is, and this work asks whether that property can be tuned by adding protein droplets to a gel. The researchers mixed a temperature-sensitive protein that forms droplets at body temperature into a cell-friendly gel. More droplets made the gel lose more energy under vibration while still springing back similarly, and cells on it spread out less and looked rounder.",
-    "why": "It offers a new design route for controlling the viscoelastic behaviour of cell culture materials, which matters for studies of how cells sense their surroundings in tissue engineering and regenerative medicine. The text reports only in vitro gel measurements and one cell type, so its broader relevance is still to be tested.",
+    "ai": true,
     "background": "- Viscoelastic: a material that behaves partly like a solid (storage modulus, elastic spring-back) and partly like a liquid (loss modulus, energy dissipated as heat or internal friction).\n- Shear modulus at a given frequency (here 5 Hz): how the material resists a back-and-forth twisting motion at that rate of vibration.\n- Stress retention: how much internal stress a material keeps when held at a fixed deformation over time.\n- Protein condensates: droplet-like, liquid-like protein clusters that form in solution, somewhat like oil separating in water.\n- Elastin-like recombinamers (ELRs): engineered, elastin-inspired protein polymers; thermoresponsive means their behaviour changes with temperature.\n- RGD: a short peptide sequence that helps cells attach to a material.\n- Hydrogel: a water-swollen polymer network, widely used as a synthetic extracellular matrix.\n- Fibroblasts: common connective-tissue cells used as a standard test model.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "Incorporating thermoresponsive elastin-like recombinamer condensates into a covalent RGD-bearing ELR hydrogel raises its shear loss modulus at 5 Hz (up to 16-fold) while leaving storage modulus broadly similar, and shifts human fibroblast spreading toward rounder morphologies.",
+    "plain": "Cells respond to how squishy and how stress-absorbing the material around them is, and this work asks whether that property can be tuned by adding protein droplets to a gel. The researchers mixed a temperature-sensitive protein that forms droplets at body temperature into a cell-friendly gel. More droplets made the gel lose more energy under vibration while still springing back similarly, and cells on it spread out less and looked rounder.",
+    "why": "It offers a new design route for controlling the viscoelastic behaviour of cell culture materials, which matters for studies of how cells sense their surroundings in tissue engineering and regenerative medicine. The text reports only in vitro gel measurements and one cell type, so its broader relevance is still to be tested."
    },
    "abstract": "Cells sense and respond to changes in the viscoelastic properties of their extracellular matrix, thus influencing complex processes such as tumor cell invasion or stem cell differentiation. Investigating these responses requires biomaterial platforms with precisely tunable viscoelastic properties. Here, protein condensates are introduced as a means of regulating matrix viscoelasticity. A thermoresponsive elastin-like recombinamer (ELR) that forms condensates in aqueous solution at physiological temperature is incorporated into an RGD-bearing covalent ELR hydrogel. At physiological temperature, increasing its loading raises the shear loss modulus at 5 Hz by up to 16-fold, while the storage modulus remains broadly comparable. Condensate incorporation also increases stress retention under sustained deformation. These changes in matrix viscoelasticity are accompanied by changes in cell morphology. Human fibroblasts cultured on the hydrogel surface tend to show reduced spreading and more rounded morphologies at higher condensate loadings. This strategy establishes protein condensation as a design principle for engineering multiphase matrices with tailored viscoelastic responses, expanding the material design space for mechanobiology, tissue engineering, and regenerative medicine.",
    "source": "biorxiv"
@@ -1644,61 +1706,6 @@
     "why": "Most synthetic biology tools control gene switching at the DNA level, so a set of parts that controls protein stability after translation, tied to a natural cell-cycle signal, could offer a second, faster layer of control. The text does not show how well these tags would work outside yeast or in more complex systems, so their broader usefulness remains to be tested."
    },
    "abstract": "Cyclin-dependent kinase (CDK) activity underpins cell cycle progression through dynamic and temporally ordered phosphorylation events. While transcriptional regulation has been extensively exploited in synthetic biology, the rational engineering of post-translational signaling circuits remains underdeveloped. Here, we introduce modular CDK-responsive phospho-degron tags derived from the Far1 regulatory region and demonstrate their ability to confer tunable, cell cycle-dependent control over protein stability in budding yeast. By systematically modifying cyclin docking motifs and Cks1 priming sites, we generate degron variants with distinct degradation kinetics and phosphorylation thresholds. These modules enable predictable modulation of transcription factor abundance and downstream gene expression. We further combine CDK-responsive degrons with phosphorylation-controlled localization modules for multi-layered regulation of sequential nuclear import and degradation. We encode multiple kinase activity thresholds within a single protein, demonstrating how complex phosphorylation logic can be compactly implemented. Finally, we show that degron performance is strongly influenced by culture conditions, particularly cell density and associated changes in CDK activity. Together, our results establish CDK-driven phospho-degrons as versatile building blocks for engineering dynamic protein regulation and provide a foundation for constructing synthetic post-translational signaling circuits.",
-   "source": "biorxiv"
-  },
-  {
-   "uid": "biorxiv:10.64898/2026.11.12.766110",
-   "title": "CUSTOM-Muscle: Customisable, Shape-Tuneable, Oriented Modular PDMS Scaffolds for Disease-Relevant 3D Skeletal Muscle Engineering",
-   "url": "https://www.biorxiv.org/content/10.64898/2026.11.12.766110v1",
-   "authors": [
-    "Carraro, E.",
-    "Moore, D.",
-    "Choi, S.",
-    "Nebuloni, F.",
-    "Minckley, T.",
-    "Joshi, S.",
-    "Imbert, A.",
-    "Tedesco, F. S.",
-    "Serio, A."
-   ],
-   "label": "bioRxiv doi:10.64898/2026.11.12.766110 v1",
-   "primary_category": "bioengineering",
-   "date": "2026-11-17",
-   "summary": {
-    "ai": true,
-    "background": "- Skeletal muscle: the voluntary muscle that moves the body; its cells fuse into long fibres.\n- 3D tissue engineering: growing cells in a three-dimensional scaffold rather than a flat dish, to better mimic real tissue.\n- PDMS: a soft, silicone-like polymer used to make the scaffold's frame and supports.\n- CAD, stereolithography (SLA) and fused deposition modelling (FDM): computer design followed by two 3D-printing methods used to make moulds or parts.\n- Twitch and tetanic force: the force from a single muscle contraction and from sustained, fused contraction, used to judge muscle function.\n- Motor neurons: nerve cells that signal muscles to contract; the junction between them is the neuromuscular contact site.\n- Laminopathy: a group of diseases caused by faults in nuclear envelope proteins (lamins), often giving misshapen cell nuclei.\n- Open-source: designs and code are freely shared so others can reproduce and modify them.",
-    "difficulty": "research-level",
-    "one_liner": "An open-source pipeline (CAD, stereolithography and fused deposition modelling) produces customisable PDMS scaffolds for 3D human skeletal muscle and neuromuscular tissue culture, with twitch/tetanic force readouts, motor neuron co-culture, a laminopathy-like nuclear phenotype, and an integrated mechanical elongation device.",
-    "plain": "Scientists often grow muscle tissue in a dish to study muscle function and diseases, but these models are hard to shape, lack support structures, and often do not behave like real muscle. This paper describes a small, customisable 3D culture platform that anyone can build from open-source designs, which holds muscle cells in a shape that can be tuned. The authors report that it supports muscle cell development, can be combined with nerve (motor neuron) cells, and shows the abnormally elongated cell nuclei seen in a muscle disease called laminopathy. They also built a device that stretches the tissue mechanically.",
-    "why": ""
-   },
-   "abstract": "Modelling skeletal muscle in vitro offers a powerful approach for studying muscle physiology and disease. Despite their potential, current models offer limited scope to combine customisable three-dimensional architecture and mechanical support with complementary functional readouts. Many also lack key features of native muscle, including cellular maturation, neuromuscular organisation and a physiological mechanical environment, limiting their ability to recapitulate muscle structure and function. Here, we establish a three-dimensional (3D) miniaturised, customisable and multifunctional platform for human neuromuscular tissue engineering. We developed an entirely open-source pipeline combining computer-aided design (CAD), stereolithography (SLA) and fused deposition modelling (FDM) to generate culture platforms with tuneable 3D geometries and mechanical properties, supporting short- and long-term culture. Across the configurations tested, all platforms supported skeletal muscle differentiation and functional assessment of twitch and tetanic forces. Integration with motor neuron cultures enabled the generation of neuromuscular constructs suitable for live imaging, metabolic analyses and identification of putative neuromuscular contact sites. Furthermore, the platform recapitulated aberrant nuclear elongation associated with muscle laminopathies, enabling quantitative assessment of disease-associated nuclear morphology. Finally, to address the critical role of mechanical stimulation in muscle physiology, we designed and fabricated an integrated platform for controlled mechanical elongation of 3D skeletal muscle constructs. By combining architectural and mechanical customisation with complementary functional readouts, this framework enables experiments tailored to how tissue organisation, intercellular interactions and external mechanical cues shape muscle function and disease. Its open-source foundation provides a route to wider adoption and adaptation across tissue engineering and the biosciences.",
-   "source": "biorxiv"
-  },
-  {
-   "uid": "biorxiv:10.64898/2026.11.06.764888",
-   "title": "A Three-Dimensional Bioprinted Skin Melanoma Model for High-Throughput Drug Screening",
-   "url": "https://www.biorxiv.org/content/10.64898/2026.11.06.764888v1",
-   "authors": [
-    "Derr, P. J.",
-    "Derr-Mierzwa, K.",
-    "Frebert, S.",
-    "Shen, M.",
-    "Voss, T.",
-    "Ferrer, M."
-   ],
-   "label": "bioRxiv doi:10.64898/2026.11.06.764888 v1",
-   "primary_category": "bioengineering",
-   "date": "2026-11-17",
-   "summary": {
-    "ai": true,
-    "background": "- Melanoma: a cancer of the pigment-producing cells in the skin; advanced cases often develop resistance to drugs.\n- Preclinical model: a lab system (cells, tissue, or animals) used to test drugs before human trials.\n- Tumor microenvironment (TME): the surrounding cells and tissue that support a tumor, such as connective-tissue fibroblasts.\n- Bioprinting: building tissue layer by layer with a printer that deposits cells and gel material.\n- Air-liquid interface: culturing skin with its top surface exposed to air, which lets the outer layer mature as real skin does.\n- High-throughput screening: testing many compounds at once, here in a 96-well plate format.\n- Fluorescent proteins: genetic tags that make cells glow red or green under a microscope, so each cell type can be counted separately.\n- Counterscreen: a control test that identifies compounds acting nonspecifically, such as general poisons.",
-    "difficulty": "intermediate",
-    "one_liner": "A 3D bioprinted, full-thickness human skin melanoma model with fluorescently labeled tumor and stromal cells is presented as a 96-well platform for high-throughput drug screening that uses dual readouts to flag melanoma-selective compounds.",
-    "plain": "Melanoma is a dangerous skin cancer that often stops responding to treatment, and standard lab tests in flat cell cultures may not predict how drugs behave in real tissue. The authors built a printed, layered piece of human-like skin with a tumor region, supporting connective tissue cells, and an outer skin layer, so that it can be tested in many wells at once. Using color-tagged cells and automated microscope imaging, they measured tumor growth and the survival of surrounding cells together, and report finding compounds that reduced melanoma cell viability while sparing the surrounding cells.",
-    "why": "Drug screens that include the tumor's surrounding tissue, and that check whether a compound hurts healthy cells too, could make early drug discovery more realistic for melanoma. The text describes the approach as a promising workflow, but it does not report how well its hits translate to patients, so the clinical value remains to be shown."
-   },
-   "abstract": "Melanoma is the deadliest form of skin cancer, and despite major advances in immunotherapy and targeted therapies, most patients with advanced disease eventually develop treatment resistance. The lack of physiologically relevant, scalable preclinical models that recapitulate the tumor microenvironment (TME) remains a major barrier to identifying more effective therapies. Here, we present a novel high-throughput screening platform based on a bioprinted, full-thickness human melanoma skin model that combines the biological complexity of native skin with the scalability required for drug discovery. The 3D tissue construct comprises a dermal region containing primary human dermal fibroblasts, melanoma tumor-like cell clusters localized at the dermal-epidermal interface, and an overlying differentiated epidermis composed of primary human keratinocytes cultured at the air-liquid interface, thereby recapitulating key structural and cellular features of the melanoma TME. To enable multiplexed, high-content analysis, melanoma cells and fibroblasts were engineered to express red and green fluorescent proteins, respectively, allowing automated confocal imaging to simultaneously quantify tumor growth and stromal viability. This dual-readout strategy provides an intrinsic counterscreen to distinguish melanoma-selective compounds from nonspecific cytotoxic agents. The assay was implemented in a 96-well bioprinted format compatible with high-throughput screening of compound libraries across multiple concentrations. Using this platform, we identified compounds that selectively reduced melanoma cell viability while sparing surrounding stromal cells, demonstrating the value of incorporating the TME into primary drug screens. By integrating bioprinting, human tissue engineering, and automated high-content imaging into a scalable workflow, this platform provides a robust and clinically relevant approach for melanoma therapeutic discovery and has the potential to improve the translation of preclinical findings into effective treatments for advanced melanoma.",
    "source": "biorxiv"
   }
  ]

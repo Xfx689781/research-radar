@@ -1,7 +1,52 @@
 {
  "slug": "financial-markets",
- "updated": "2026-12-17",
+ "updated": "2026-12-18",
  "papers": [
+  {
+   "uid": "arxiv:2612.27852",
+   "title": "Beyond Numerical Accuracy: Assessing the Temporal Resolution of LLM Recall in Government Bond Yields",
+   "url": "https://arxiv.org/abs/2612.27852",
+   "authors": [
+    "Yuki Oda",
+    "Kiyoshi Izumi"
+   ],
+   "label": "arXiv:2612.27852v1",
+   "primary_category": "cs.CL",
+   "date": "2026-12-18",
+   "summary": {
+    "one_liner": "The paper proposes the Resolution-Calibrated Recall Test (RCRT), which checks whether an LLM's recalled daily government bond yields track real day-to-day movements beyond what weekly, monthly, or annual reconstructions explain, rather than relying on numerical error alone.",
+    "plain": "Large language models are often used to test trading or forecasting strategies on past market data, but the model may have already seen the outcomes during training, which biases the results. This paper asks whether a model's recall of past bond yields is genuinely day-to-day or just a smooth guess that fits between weekly values. For ten-year yields from four countries and eight models, one model had the same small average error on U.S. and Japanese yields but tracked short-term U.S. movements much more closely than Japanese ones.",
+    "why": "The result suggests that a low error score can hide whether a model really knows fine-grained market history, which matters for anyone backtesting daily strategies with AI tools. The text reports replication on disjoint dates for two closed models only, so the wider reach of the finding is not established.",
+    "background": "- Look-ahead bias: using information in a test that would not have been available at the time, which inflates backtest results.\n- Recall probe: asking a model for past values and comparing its answers to real data.\n- Basis point (bp): one hundredth of a percentage point, used for bond yields.\n- Block bootstrap: a resampling method that handles data where nearby observations are correlated, used here to get confidence intervals.\n- Regression slope: how strongly the model's answer changes move with the true changes; a slope near 1 means close tracking, near 0 means no tracking.\n- Closed vs. open-weight models: closed models are proprietary and accessed through an interface; open-weight models have publicly released parameters.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Large language models (LLMs) used for forecasting and backtesting on historical financial data may already contain the outcomes, creating look-ahead bias. Recall probes assess this risk by querying a model for past values and scoring numerical error. For slowly moving series, however, a small error does not show that the answers track short-term movements, because interpolation between weekly values is already accurate. We propose the Resolution-Calibrated Recall Test (RCRT). From a single set of daily answers, RCRT removes the variation explained by specified annual, monthly, or weekly reconstructions from both the answers and the reference series, then estimates the regression slope of the answer residuals on the reference residuals with a block-bootstrap interval. We apply RCRT to ten-year government bond yields from four countries across eight models. Claude Opus 4.5 achieves the same median absolute error on U.S. and Japanese yields (1.0 bp), yet its residual slope beyond weekly reconstructions is 0.65 [0.46, 0.80] for the United States versus -0.03 [-0.11, 0.05] for Japan. For each of the three closed models, this slope is largest for U.S. yields, even relative to German and French yields with comparable variation beyond weekly reconstructions. The five open-weight models reach only coarser tiers or show no detection, and the U.S.-Japan contrast replicates on disjoint dates for the two closed models tested. Numerical accuracy alone can therefore conceal how finely a model's answers track a series; backtests relying on daily movements should test recall at that scale separately for each series and model.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2502.15742",
+   "title": "Currency Arbitrage Optimization using Quantum Annealing, QAOA and Constraint Mapping",
+   "url": "https://arxiv.org/abs/2502.15742",
+   "authors": [
+    "Sangram Deshpande",
+    "Elin Ranjan Das",
+    "Frank Mueller"
+   ],
+   "label": "arXiv:2502.15742v1",
+   "primary_category": "q-fin.CP",
+   "date": "2026-12-18",
+   "summary": {
+    "one_liner": "The paper applies quantum annealing (D-Wave, via an NchooseK formulation in Ocean) and gate-based QAOA (Qiskit 1.2, simulated on AerSimulator) to the currency arbitrage problem of finding profitable exchange-rate cycles in a directed graph.",
+    "plain": "Currency arbitrage means trading through a chain of currency exchanges to end up with more money than you started with, when exchange rates briefly disagree. This paper frames finding such profitable chains as a search problem and tries to solve it with two kinds of quantum computing methods. The text describes simulations and a comparison of the quantum approaches, but it does not report specific results in the summary provided.",
+    "why": "It is a concrete test of whether near-term quantum methods can handle a real financial search problem, and the abstract openly mentions both benefits and current limitations. Its practical significance is uncertain from the text alone, since the abstract gives no quantitative findings.",
+    "background": "- Arbitrage: profiting from price differences for the same thing in different markets, with little risk.\n- Directed graph: a map of nodes (currencies) joined by one-way arrows (exchanges), with weights as rates.\n- Combinatorial optimization: choosing the best option from a huge number of discrete combinations.\n- Quantum annealing: a quantum method that searches for the lowest-cost solution of a problem, run on specialized hardware (D-Wave).\n- Gate-based quantum computing: the general-purpose quantum model; QAOA is a hybrid algorithm for it that tunes parameters over repeated runs.\n- Simulation: running the quantum circuit on a classical computer rather than real quantum hardware.\n- NchooseK: a constraint-based way of writing problems so they can be mapped to annealers.",
+    "difficulty": "intermediate",
+    "ai": true
+   },
+   "abstract": "Currency arbitrage capitalizes on price discrepancies in currency exchange rates between markets to produce profits with minimal risk. By employing a combinatorial optimization problem, one can ascertain optimal paths within directed graphs, thereby facilitating the efficient identification of profitable trading routes. This research investigates the methodologies of quantum annealing and gate-based quantum computing in relation to the currency arbitrage problem. In this study, we implement the Quantum Approximate Optimization Algorithm (QAOA) utilizing Qiskit version 1.2. In order to optimize the parameters of QAOA, we perform simulations utilizing the AerSimulator and carry out experiments in simulation. Furthermore, we present an NchooseK-based methodology utilizing D-Wave's Ocean suite. This methodology enables a comparison of the effectiveness of quantum techniques in identifying optimal arbitrage paths. The results of our study enhance the existing literature on the application of quantum computing in financial optimization challenges, emphasizing both the prospective benefits and the present limitations of these developing technologies in real-world scenarios.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.25661",
    "title": "Oligopolistic Kyle Models: Discrete-Time Limits and Continuous-Time Admissibility",
@@ -15,12 +60,12 @@
    "primary_category": "q-fin.TR",
    "date": "2026-12-17",
    "summary": {
-    "one_liner": "Studies Kyle-type insider-trading models with several competing market makers, proving existence and uniqueness of linear equilibria in discrete time, deriving convergence rates, and recasting continuous-time equilibria via a belief process to handle ill-posed prices.",
-    "plain": "This paper looks at how prices get set in a market where one trader knows more than the others and several market makers compete to set prices. The authors work out the model step by step in discrete trading rounds, then take the limit as the rounds become infinitely fine to get a continuous-time version. They report that this continuous-time version can be justified as the limit of the discrete one, and that under competition prices temporarily react to trades and then partly reverse.",
-    "why": "Kyle-type models are a standard framework for how information gets into prices, so clarifying when continuous-time versions are valid matters for theory built on them. The text does not show how these results would be used outside this modelling setting, so broader significance is unclear.",
+    "ai": true,
     "background": "- Kyle model: a stylized market with an informed trader, random \"noise\" trades from uninformed traders, and market makers who set prices from order flow.\n- Linear equilibrium: a solution in which prices and trading rules are linear functions of the observed quantities.\n- Market makers and imperfect competition: several dealers set prices, so each has some influence on price (price impact) rather than none.\n- Discrete vs continuous time: trading in fixed rounds versus a limit where rounds shrink to zero length.\n- Martingale and finite variation: a martingale is a process with no predictable drift; finite variation means the path is not too jagged, which rules out some erratic strategies.\n- Negative autocorrelation: a price move tends to be partly reversed later.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "Studies Kyle-type insider-trading models with several competing market makers, proving existence and uniqueness of linear equilibria in discrete time, deriving convergence rates, and recasting continuous-time equilibria via a belief process to handle ill-posed prices.",
+    "plain": "This paper looks at how prices get set in a market where one trader knows more than the others and several market makers compete to set prices. The authors work out the model step by step in discrete trading rounds, then take the limit as the rounds become infinitely fine to get a continuous-time version. They report that this continuous-time version can be justified as the limit of the discrete one, and that under competition prices temporarily react to trades and then partly reverse.",
+    "why": "Kyle-type models are a standard framework for how information gets into prices, so clarifying when continuous-time versions are valid matters for theory built on them. The text does not show how these results would be used outside this modelling setting, so broader significance is unclear."
    },
    "abstract": "We study Kyle-type models with imperfect competition among market makers. In discrete time we prove existence and uniqueness of linear equilibria both when the informed trader observes noise trades and when noise is not observable, and we derive explicit convergence rates as the number of trading periods increases. To resolve the ill-posedness of prices in continuous time, we formulate equilibria in terms of a belief process, obtaining two versions depending on admissibility, namely the finite-variation restriction on the informed trader's strategy class and the unrestricted case with a martingale component. We show that the continuous-time equilibria arise as precise limits of their discrete-time counterparts, thereby giving the finite-variation restriction an informational foundation based on noise observability. Under imperfect competition, temporary price impact and negative autocorrelation arise, and admissibility shifts profits from the informed trader to market makers.",
    "source": "arxiv"
@@ -38,12 +83,12 @@
    "primary_category": "q-fin.PM",
    "date": "2026-12-17",
    "summary": {
-    "one_liner": "The paper places several robust signal-driven portfolio allocations (Mean-Variance, Eigenrisk Parity, Geometric-Mean, Principal Portfolios, and a new Isotropic-Mean) in one geometric framework using whitened coordinates, and studies a family trading expected return against diversification.",
-    "plain": "Investment portfolios built from predictive signals tend to be fragile: small errors in the signals get magnified and concentrate risk in a few directions. This paper takes several existing fixes, each derived in its own way and written in its own notation, and shows they can be compared as points in one common geometric picture. It then proposes an allocation, the Isotropic-Mean, that it argues is best aligned with expected return while spreading risk more evenly, and a family of allocations that trade return against diversification.",
-    "why": "It offers a common language for several allocation rules that were previously hard to compare, which may help practitioners and researchers see what each one trades off. The results are theoretical, stated in a population setting under Gaussian and known-parameter assumptions, and the text explicitly makes no claim about out-of-sample performance, so practical value is not yet shown.",
+    "ai": true,
     "background": "- Portfolio allocation: deciding how much money to put in each asset.\n- Predictive signals: forecasts (for example, of which assets will do well) used to choose weights.\n- Mean-Variance optimisation: choosing weights to balance expected return against risk (variance), using the covariance matrix of asset returns.\n- Covariance matrix: a table of how assets move together; its inverse amplifies errors in correlated directions.\n- Whitening: rescaling and rotating coordinates so the risk structure becomes uniform, making directions comparable.\n- Diversification measures: such as anisotropy or an \"effective number of bets\", which describe how evenly risk is spread across independent directions.\n- Eigenvectors and eigenvalues: the principal directions and their strengths of a matrix; \"isotropic\" means equal in all directions.\n- Gaussian assumption: returns are modelled as normally distributed; \"population\" results assume the true parameters are known.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The paper places several robust signal-driven portfolio allocations (Mean-Variance, Eigenrisk Parity, Geometric-Mean, Principal Portfolios, and a new Isotropic-Mean) in one geometric framework using whitened coordinates, and studies a family trading expected return against diversification.",
+    "plain": "Investment portfolios built from predictive signals tend to be fragile: small errors in the signals get magnified and concentrate risk in a few directions. This paper takes several existing fixes, each derived in its own way and written in its own notation, and shows they can be compared as points in one common geometric picture. It then proposes an allocation, the Isotropic-Mean, that it argues is best aligned with expected return while spreading risk more evenly, and a family of allocations that trade return against diversification.",
+    "why": "It offers a common language for several allocation rules that were previously hard to compare, which may help practitioners and researchers see what each one trades off. The results are theoretical, stated in a population setting under Gaussian and known-parameter assumptions, and the text explicitly makes no claim about out-of-sample performance, so practical value is not yet shown."
    },
    "abstract": "Mean-Variance portfolios constructed from predictive signals are notoriously fragile: correlated signal errors are amplified by inverse covariances, concentrating risk on the modes most exposed to mis-specification. Several allocations have been proposed to make signal-driven portfolios more robust, each derived from its own argument and written in its own coordinates, which makes them hard to compare. We show that they can be interpreted as points of one geometry. In whitened coordinates a strategy linear in the signals is a single matrix, whose norm is its risk and whose alignment with the normalized predictability matrix is its expected return, and diversification, measured by the anisotropy or by an effective number of bets, no longer depends on the asset basis. In this setting, Mean-Variance, Eigenrisk Parity (ERP), the Geometric-Mean allocation and Principal Portfolios differ by their frame and by the weights they place in it, relative to the canonical directions and correlations of the predictability matrix. The isotropic allocations are the partial isometries. The best-aligned one, the Isotropic-Mean, extends ERP to more signals than assets, removes its dependence on the asset basis, and coincides with Principal Portfolios when the bounding ball is drawn in whitened coordinates. Between Mean-Variance and the Isotropic-Mean, a family of allocations trades expected return against diversification; each member reduces to $n$ scalar equations, cubics for Isotropy-Regularized Mean-Variance (IRMV). The results are stated in population, under Gaussian assumptions and with the covariances and the predictability taken as known. They are illustrated on a worked example and make no claim on out-of-sample performance.",
    "source": "arxiv"
@@ -808,59 +853,6 @@
     "why": "It bears on a long-standing puzzle in finance: why prices move so much more than fundamentals seem to justify. Using text explanations as a new source of data may be useful to researchers, though the summary only gives the abstract, so the robustness of the method is not yet clear."
    },
    "abstract": "Can we explain asset price movements even with hindsight? Reinterpreting Roll's (1988) AFA Presidential Address, \"$R^2$,\" as a modern empirical exercise, we show that conventional macroeconomic, cash-flow, expectations, and flow variables explain less than 10% (often with negative $R^2$) of monthly U.S. equity return variation out of sample and lack daily observations. We use generative AI to extract reasons stated in Wall Street Journal market summaries while filtering out price-related language. These reasons explain around 30-40% of daily and monthly return variation out of sample. Their content spans interpretable themes, including corporate news, macroeconomic conditions, monetary policy, sentiment, and geopolitics.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.19937",
-   "title": "AllocFlow: End-to-End Portfolio Trading Action Generation from Raw Market Data",
-   "url": "https://arxiv.org/abs/2611.19937v1",
-   "authors": [
-    "Annan Wang",
-    "Yuchen Xie",
-    "Yu Cen",
-    "Leon Liangyu Chen",
-    "Qianyu Julie Zhu",
-    "Xin Li",
-    "Tianyi Wei",
-    "Weisi Lin"
-   ],
-   "label": "arXiv:2611.19937v1",
-   "primary_category": "cs.LG",
-   "date": "2026-11-17",
-   "summary": {
-    "ai": true,
-    "background": "- Portfolio allocation: deciding how much capital to hold in each asset; negative weights mean short positions (betting on a price fall).\n- Calmar ratio: annual return divided by maximum drawdown (the largest peak-to-trough loss); higher is better.\n- Perpetual futures: crypto derivatives with no expiry date, traded on margin.\n- Flow matching: a generative modeling technique that learns to transform random noise into structured outputs, here candidate portfolios.\n- Imitation learning: training a model to copy an existing strategy's decisions.\n- Reinforcement learning (RL): training by trial and reward; here the reward is portfolio profit-based.\n- Transformer: a neural network architecture that models relationships among many inputs, here across assets.\n- Backtest and out-of-sample test: evaluating a strategy on past data, and on later data it was not tuned on.",
-    "difficulty": "research-level",
-    "one_liner": "AllocFlow is an end-to-end flow-matching model that generates joint, signed portfolio weights across multiple assets directly from raw market histories, trained by imitation of a teacher strategy followed by group-relative reinforcement learning on portfolio-level financial rewards.",
-    "plain": "The paper looks at how to turn messy price histories for several assets into a set of buy and sell positions that work together under a shared budget, rather than forecasting each asset separately and then combining them. The authors train a model in two steps: first it copies a reference trading strategy, then a reinforcement learning stage adjusts its decisions to improve portfolio-level returns. On hourly crypto perpetual futures, the reported net annualized return rises from 27.79% to 51.38% after this refinement, and the model keeps a similar risk-adjusted score on six months of 2026 data it was not retrained on.",
-    "why": "It argues that training the allocation step directly against financial outcomes can avoid mismatches that arise when forecasting and portfolio construction are built as separate stages. The results come from one market (hourly crypto perpetual futures) and a single backtest, so they show what the method did in that setting, not that it will work in live trading or other markets."
-   },
-   "abstract": "Real-world portfolio management requires converting noisy market observations into coordinated, simultaneous allocations across multiple assets under shared capital constraints. Advances in forecasting models and alpha discovery help identify opportunities. However, traditional pipelines often decouple signal forecasting from portfolio construction, potentially misaligning learning with allocation and execution objectives. We present AllocFlow, an end-to-end flow-matching framework that directly generates joint portfolio allocations from raw multi-asset market histories. To capture dependencies among portfolio positions, AllocFlow employs a cross-asset flow Transformer conditioned on temporal market representations to generate continuous, signed position weights across all instruments jointly. To address the sample inefficiency and instability of learning continuous allocation policies from scratch, we establish a two-stage training scheme: strategy-supervised imitation shapes a structured distribution of candidate portfolios, followed by group-relative reinforcement learning (RL) that refines joint decisions using portfolio-level financial rewards and a frozen policy reference. On hourly cryptocurrency perpetual futures, RL refinement raises the annualized net return of the imitation policy from $27.79\\%$ to $51.38\\%$ and its Calmar ratio from $0.955$ to $4.043$, surpassing the teacher strategy on every metric, and AllocFlow reaches a Calmar ratio of $4.90$ on six further months of unseen 2026 data without retraining.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.18150",
-   "title": "Who Should Be on the Panel? Task-Conditioned Persona Selection for LLM Trading Agents",
-   "url": "https://arxiv.org/abs/2611.18150v1",
-   "authors": [
-    "Boming Yang",
-    "Yuquan Wang",
-    "Jiaxian Guo",
-    "Yusuke Iwasawa",
-    "Yutaka Matsuo"
-   ],
-   "label": "arXiv:2611.18150v1",
-   "primary_category": "q-fin.TR",
-   "date": "2026-11-17",
-   "summary": {
-    "ai": true,
-    "background": "- LLM (large language model): an AI system trained on text that can reason and write, here used to role-play traders.\n- Multi-agent system: several AI components with different roles that each give input before a final decision.\n- Persona: a named trading style (for example, a particular approach to risk) assigned to one agent.\n- Buy-and-hold: a passive benchmark where you buy a stock and keep it; drawdown is the drop from a peak to a later low, a measure of risk.\n- Backtest on an out-of-sample year: testing on a period after the data used to design or train the system, so the system has not seen those results.\n- Reinforcement learning and predictive baselines: standard automated trading methods used for comparison.",
-    "difficulty": "intermediate",
-    "one_liner": "The paper proposes choosing which LLM trader personas form a multi-agent panel based on each stock's trading characteristics (task-conditioned persona selection), implemented as the FinPanel system and evaluated on eight US stocks in 2025.",
-    "plain": "The paper looks at how to set up a group of AI \"traders\" that work together to make stock trading decisions. Instead of always using the same fixed group of trader styles, the authors pick the group for each stock based on a statistical summary of how that stock tends to move. On eight US stocks over 2025, the selected panels did better than a fixed panel of the same size and than several earlier AI trading systems, and kept their results even when they had no past trading history to learn from.",
-    "why": "It suggests that deciding who is on an AI team may matter more than how the team is coordinated, which is relevant to anyone designing multi-agent LLM systems. The text reports results on only eight stocks over one year, so how far the finding generalizes is unclear."
-   },
-   "abstract": "Multi-agent LLM systems are built by fixing a cast of roles and then designing how the cast coordinates. Which agents should make up the group for a given task is left to the designer, and the same cast is reused for every task. Financial trading makes the cost of that choice visible: stocks trade differently, and the trading styles suited to one need not suit another. We study task-conditioned persona selection, composing the group from the characteristics of the task it will face, and instantiate it with FinPanel, an LLM multi-agent trading system in which a recruiter selects a panel of named trader personas for each stock from a direction-blind statistical sketch of how the stock trades, each persona gives an independent daily call in its own style, and a manager commits the trade after reading the panel's arguments and their desk-kept, hierarchical track records. Because nothing is returned to the traders, the panel stays the panel that was selected, and it can trade a new stock from an empty record. On eight US stocks over the out-of-knowledge year 2025, against three prior LLM trading agents re-implemented in the same framework and against rule-based, predictive and reinforcement-learning baselines, the selected panel is ahead of a fixed panel of the same size and of the prior agents run as their papers prescribe, with a shallower drawdown than buy-and-hold on every stock; it keeps its performance with no warm-up and with no record at all, whereas the memory-augmented agents' returns swing with their warm-up; and neither more seats nor the manager's reading of the arguments substitutes for selecting the right ones. Who is in the group is a design decision to be made per task, before how the group coordinates.",
    "source": "arxiv"
   }
  ]

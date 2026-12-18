@@ -1,7 +1,49 @@
 {
  "slug": "interpretability",
- "updated": "2026-12-17",
+ "updated": "2026-12-18",
  "papers": [
+  {
+   "uid": "arxiv:2612.27328",
+   "title": "Concept Erasure Is a Finite-Sample Problem: The In-Sample Illusion, and Sparse Autoencoders as a Label-Efficient Prior",
+   "url": "https://arxiv.org/abs/2612.27328",
+   "authors": [
+    "Arsalan Kaleem"
+   ],
+   "label": "arXiv:2612.27328v1",
+   "primary_category": "cs.LG",
+   "date": "2026-12-18",
+   "summary": {
+    "one_liner": "The paper shows that linear concept-erasure leakage numbers depend on how many labelled examples the eraser is fitted on and on whether the probe is evaluated in-sample, and proposes sparse autoencoder dictionary atoms as a label-efficient prior for erasure.",
+    "plain": "Researchers test whether a language model has truly forgotten a sensitive attribute, such as gender, after it is removed from its internal representations. They find that the score used to judge this is misleading if the removal method is fitted and tested on the same data, and that the amount of labelled data matters a great deal. Using a dictionary of learned internal features as a starting point reduces how many labelled examples are needed.",
+    "why": "Concept erasure is used to reduce bias in models, so a measure that looks better than it is could give false reassurance about debiasing. The paper also reports that a nonlinear probe can still recover an attribute after linear erasure, which suggests linear checks may not be enough; the text does not establish how widely these findings hold beyond the models and datasets it tests.",
+    "background": "- Language models store information as long lists of numbers (vectors) inside their layers.\n- \"Concept erasure\" means modifying these numbers so a named attribute, such as gender, can no longer be read out.\n- \"Leakage\" is how well a fresh classifier (a probe) can still recover the attribute after erasure; chance level is the baseline for guessing.\n- LEACE and mean-difference projection are two linear erasure methods mentioned in the text.\n- A sparse autoencoder is a model trained to split internal activations into a larger set of more interpretable features (dictionary atoms).\n- \"In-sample\" means the eraser and the test probe use the same data; \"out-of-sample\" means separate data.\n- An MLP probe is a small nonlinear neural network used to test whether information remains hidden in the representation.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Concept erasure is judged by leakage: how accurately a fresh probe recovers the erased attribute. We show that how this number is computed decides what it says. Fitting the eraser on the pool that the leakage probe is trained and tested on gives leakage below chance (0.37 to 0.40 for LEACE and mean-difference projection on Pythia-70M and Qwen2.5-0.5B). Fitted on separate data, linear erasure becomes a sample-size curve: leakage after LEACE falls from 0.94 at 50 examples to 0.63 at 1508 on Bias in Bios, and a plug-in formula from pool statistics predicts the curve without training a probe. The debiasing benefit arrives earlier than erasure: accuracy on balanced out-of-distribution data plateaus by about 1000 examples while leakage is still 0.66 to 0.71. Sparse autoencoder trimming, applied per token, does not improve with more labels and beats linear erasure only below 100 to 250 examples. Used as a prior instead, the dictionary cuts the labels erasure needs: projecting out the span of decoder atoms ranked with 50 labels matches LEACE fitted on about 740 on Pythia, holds at equal cost to the retained task, and adding LEACE on top beats LEACE alone at every sample size. On Bias in Bios an unlabelled ranking gets most of the way, because gender is salient in the dictionary. Linear guardedness can coexist with near-perfect nonlinear recovery: on the synthetic corpus an MLP probe reads the attribute at 0.97 after LEACE. Code and results: https://github.com/ArsalanKaleem/debiasability-curve.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.29416",
+   "title": "Executable annotations of SAE features",
+   "url": "https://arxiv.org/abs/2612.29416",
+   "authors": [
+    "Aditya N. Singh"
+   ],
+   "label": "arXiv:2612.29416v1",
+   "primary_category": "cs.LG",
+   "date": "2026-12-18",
+   "summary": {
+    "one_liner": "The paper annotates every feature of three GemmaScope sparse autoencoder dictionaries by learning a monotone linear threshold function over (offset, token) literals, evaluates these as per-token detectors at natural firing prevalence, and applies the same method to a protein language model, all without an LLM in the loop.",
+    "plain": "Researchers study the internal \"features\" that sparse autoencoders find inside large AI language models, and these features are usually labeled with text descriptions written by another language model. The paper argues those labels look good only when scored on balanced test sets, and that at the rate these features actually fire in ordinary text, the descriptions do poorly. Instead, the authors learn a simple rule for each feature that says which nearby words trigger it, check the rule directly on held-out text, and report that these rules score higher at realistic rates, with 147k features annotated in about 7 hours.",
+    "why": "It points to a measurement problem: how feature labels are scored can hide how often they are wrong in practice, which matters for anyone relying on interpretability labels. The method is also reported to transfer to a protein language model and recover known sequence motifs, which would be a useful cross-check if the results hold up.",
+    "background": "- Language models store information in internal activation vectors; sparse autoencoders (SAEs) decompose these into many sparse \"features\" that each fire on some pattern.\n- A feature's \"description\" is a short natural-language label of when it fires; these are commonly produced by an LLM and scored against examples.\n- Balanced accuracy vs. natural prevalence: a feature firing in about 1 in 10,000 tokens behaves very differently from one scored on a test set where it is common; F1 score measures precision and recall on the positive class.\n- Boolean function / linear threshold function: a rule that outputs yes or no by weighting input conditions and comparing a sum to a cutoff; \"monotone\" means the weights are non-negative.\n- One-hot encoding: representing a word as a vector with a single 1 at its vocabulary position; \"offset\" refers to position relative to the current token.\n- GemmaScope: a published set of SAE dictionaries trained on Google's Gemma models.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Sparse autoencoder (SAE) features are used in practice through their descriptions. While features fire at a prevalence of $10^{-4}$, LLM descriptions are evaluated on balanced accuracy. Rescored at natural prevalence, descriptions collapse to 0.01-0.05 $F_1$ and describe concepts that are 40-200$\\times$ more prevalent than the feature. In this work, we show that annotating a feature is equivalent to learning a Boolean function over the one-hot encoding of a token and its context. We annotate every feature of three GemmaScope dictionaries by learning this function using a monotone linear threshold function (LTF) over (offset, token) literals, and evaluate it directly as a per-token detector on held-out text. These annotations outscore LLM descriptions on the field's own benchmarks, and score $\\sim$5-24$\\times$ higher at natural prevalence. Scored at this scale, the dictionary resolves into strata that balanced evaluation cannot distinguish, and the LTF weights expose multilingual concepts, boilerplate templates, and superposition directly. Applied without modification to a protein language model, the same method recovers established structural motifs such as zinc-finger spacing, Kelch repeats, and P-loop motifs from sequence-only representations. 147k features across the three Gemma dictionaries are annotated and evaluated in 7 hours on one quad-GH200 node, with no LLM in the pipeline. Code and annotations available at: https://github.com/ansingh1214/feature-dissection.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.26960",
    "title": "Generative Artificial Intelligence",
@@ -14,12 +56,12 @@
    "primary_category": "cs.CL",
    "date": "2026-12-17",
    "summary": {
-    "one_liner": "A philosophical evaluation of language models and their variants that weighs claims about meaning, world models, reasoning, agency, and consciousness against evidence from how the models are built, their behavior on tasks, and mechanistic interpretability (internal causal structure).",
-    "plain": "This is a philosophy text, not an experiment, about modern AI systems that generate language, such as chatbots. It asks how far we should trust claims about what these systems understand, know, or do, and it proposes checking those claims against three kinds of evidence: how the systems are built and trained, what they actually do on tasks, and what is happening inside them. The summary given here does not report specific experimental findings.",
-    "why": "The questions it raises (whether these systems have meaning, world models, or reasoning) are widely debated in AI research and public discussion, and the framing of behavioral versus mechanistic evidence bears on how those debates get settled. How well its conclusions hold up cannot be judged from the abstract alone.",
+    "ai": true,
     "background": "- Language model: a system trained to predict the next word in text; modern ones are built on neural networks.\n- Deep learning: training large layered networks of adjustable numbers on data, rather than writing rules by hand.\n- Transformer: the specific network design behind most current language models.\n- Memorization vs. generalization: repeating training examples versus applying patterns to new cases.\n- Behavioral evaluation: judging a system by its outputs on tests.\n- Mechanistic interpretability: studying the internal components of a network to find which parts cause which outputs.\n- Causal abstraction and levels of analysis: philosophical tools for deciding when a simplified description of a system's internals is a faithful account of what it does.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "A philosophical evaluation of language models and their variants that weighs claims about meaning, world models, reasoning, agency, and consciousness against evidence from how the models are built, their behavior on tasks, and mechanistic interpretability (internal causal structure).",
+    "plain": "This is a philosophy text, not an experiment, about modern AI systems that generate language, such as chatbots. It asks how far we should trust claims about what these systems understand, know, or do, and it proposes checking those claims against three kinds of evidence: how the systems are built and trained, what they actually do on tasks, and what is happening inside them. The summary given here does not report specific experimental findings.",
+    "why": "The questions it raises (whether these systems have meaning, world models, or reasoning) are widely debated in AI research and public discussion, and the framing of behavioral versus mechanistic evidence bears on how those debates get settled. How well its conclusions hold up cannot be judged from the abstract alone."
    },
    "abstract": "This Element offers a philosophical analysis of generative artificial intelligence, with a focus on language models and their variants. Rather than meeting these systems with uncritical enthusiasm or blanket dismissal, we evaluate them against explicit criteria, drawing on three sources of evidence: facts about how generative models are built and trained, behavioral evidence about what they can and cannot do across tasks, and mechanistic evidence about the internal causal structures that produce their outputs. After introducing the technical foundations of deep learning and the transformer architecture, we distinguish rote memorization from local and broad generalization and examine the limits of purely behavioral evaluation. We then turn to mechanistic interpretability, drawing on philosophical work on levels of analysis, representation, and causal abstraction, and ask what this evidence implies for meaning and reference, world models and grounding, reasoning, agency, and consciousness.",
    "source": "arxiv"
@@ -35,12 +77,12 @@
    "primary_category": "cs.LG",
    "date": "2026-12-17",
    "summary": {
-    "one_liner": "A comparative benchmark of six models (CNN, LSTM, EEGNet, hybrid CNN-LSTM, Random Forest, SVM) for classifying motor-imagery EEG signals in brain-computer interfaces, with calibration, error analysis, interpretability checks, and a FastAPI deployment test.",
-    "plain": "This paper compares six computer models that try to work out which movement a person is imagining, using brainwave recordings from a scalp cap (EEG). The authors report that a hybrid model combining a convolutional network and an LSTM network scored best on all the metrics they used. They also check where the models make mistakes and whether their confidence scores are trustworthy, and they test whether the models give the same results when run through a web-service wrapper.",
-    "why": "Brain-computer interfaces could help people with motor disabilities and support rehabilitation, so reliable classifiers matter. The text does not give dataset details or effect sizes, so how far the hybrid model's lead generalizes beyond the study's data is unclear.",
+    "ai": true,
     "background": "- EEG: recording of electrical activity from the scalp, noisy and varying between people.\n- Motor imagery: a person mentally rehearses a movement (e.g., a hand) without moving.\n- Brain-computer interface (BCI): a system that turns brain signals into commands.\n- Classifier: a model that assigns each signal to a category (which imagined movement).\n- CNN / LSTM / EEGNet: neural network types; CNNs find local patterns, LSTMs track sequences over time, EEGNet is a compact network designed for EEG.\n- Random Forest / SVM: traditional machine learning methods that do not use deep neural networks.\n- Calibration curve: checks whether a model's stated confidence matches how often it is actually right.\n- FastAPI: a tool for wrapping a model as a web service; the paper uses it to test reproducibility.",
     "difficulty": "intermediate",
-    "ai": true
+    "one_liner": "A comparative benchmark of six models (CNN, LSTM, EEGNet, hybrid CNN-LSTM, Random Forest, SVM) for classifying motor-imagery EEG signals in brain-computer interfaces, with calibration, error analysis, interpretability checks, and a FastAPI deployment test.",
+    "plain": "This paper compares six computer models that try to work out which movement a person is imagining, using brainwave recordings from a scalp cap (EEG). The authors report that a hybrid model combining a convolutional network and an LSTM network scored best on all the metrics they used. They also check where the models make mistakes and whether their confidence scores are trustworthy, and they test whether the models give the same results when run through a web-service wrapper.",
+    "why": "Brain-computer interfaces could help people with motor disabilities and support rehabilitation, so reliable classifiers matter. The text does not give dataset details or effect sizes, so how far the hybrid model's lead generalizes beyond the study's data is unclear."
    },
    "abstract": "This paper focuses on the classification of motor imagery for EEG-based brain-computer interface (BCI) applications using machine learning. This technology will assist patients with motor disabilities, support rehabilitation and diagnosis, and open the path to future human-computer interactions. This paper presents a comprehensive comparative analysis of six different models with the combination of deep learning and traditional machine learning models within a unified processing framework, covering CNN, LSTM, EEGNet, hybrid CNN-LSTM, Random Forest, and SVM models. Extensive experiments on motor-imagery EEG data demonstrate that the hybrid CNN-LSTM achieves superior performance, outperforming all other models in terms of all evaluation metrics. A detailed quantitative and qualitative analysis is performed based on confusion matrices, class-wise error rates, misclassification trends, calibration curves, feature-importance analysis, and model interpretability, providing a robust understanding of model behavior and reliability. This paper also demonstrates a rigorous evaluation pipeline and interpretability-driven insights. Finally, we deploy a FastAPI pipeline to observe reproducibility and compare the testing results of the API with those obtained without the API for all six models used.",
    "source": "arxiv"
@@ -856,54 +898,6 @@
     "why": "Explanations that show which features drive each label could help people check whether a multi-label system is reasoning sensibly before trusting it. The abstract's claims rest on its own evaluations, which I could not check, so the strength of the results is unverified."
    },
    "abstract": "When a multi-label classifier assigns the right labels, it may do so for the wrong reasons. Diffuse feature combinations may vary across classifier families and lack a dominant feature. This paper proposes FLEX (Fisher LDA Explainer), a global surrogate that fits a single direct multi-label Fisher LDA over the full binary label matrix, producing signed feature attribution lists for each label in a single coherent coordinate system. Across the evaluated benchmarks and classifier families, FLEX reproduces the black box's predictions with consistently high fidelity. Pooling covariance across labels outperforms a per-label alternative on most datasets, with the advantage growing largest where labels are numerous and positive examples are scarce. FLEX's fidelity-complexity Pareto curve is monotonically increasing, giving practitioners a predictable path to higher-fidelity explanations as more features are used, and its in-sample fidelity matches or leads Binary Relevance alternatives once a modest feature budget is allowed. The magnitude of each discriminant weight vector bounds its label's separability, flagging labels that may be predicted correctly for the wrong reasons. The evaluated classifiers largely agree on which predictions to make, but reach those decisions through different feature subsets when no single feature dominates.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.18514",
-   "title": "Can Mechanistic Interpretability Help Explain LLM Agent Failures? A Case Study on Web Element Hallucination",
-   "url": "https://arxiv.org/abs/2611.18514v1",
-   "authors": [
-    "Mohamed Aghzal",
-    "Mor Geva",
-    "Gregory J. Stein",
-    "Ziyu Yao"
-   ],
-   "label": "arXiv:2611.18514v1",
-   "primary_category": "cs.AI",
-   "date": "2026-11-17",
-   "summary": {
-    "ai": true,
-    "background": "",
-    "difficulty": "",
-    "one_liner": "A case study applying mechanistic interpretability tools (linear probes, activation steering, circuit analysis) to Qwen2.5-7B-Instruct web agents that hallucinate actions unavailable on live websites, and reporting where these tools succeed and where they fall short.",
-    "plain": "Web agents are AI systems that click and type on websites, and sometimes they try to use a button or option that isn't actually on the page. The authors looked inside a 7-billion-parameter language model while it browsed live sites to see whether this mistake could be spotted and corrected from its internal signals. A simple probe could flag likely hallucinations before the model writes its action (AUC 0.80), and nudging the model along that direction fixed 85% of them, though it also broke 7% of actions that were already correct.",
-    "why": "The paper is a candid test of whether interpretability methods that work on language models in general can explain real agent failures; its mixed results point to where current methods need to change. It is a single model and a single failure type, so the findings are best read as a case study rather than a general answer.</await>\n<parameter name=\"background\">- Large language model (LLM): a neural network trained on text that generates responses token by token.\n- Mechanistic interpretability: studying the internal numerical signals of a model to work out which parts compute what.\n- Linear probe: a simple classifier trained on a model's internal activations to predict some property, here whether a hallucination is coming.\n- AUC (area under the ROC curve): a 0 to 1 score of how well a classifier separates two outcomes; 0.5 is chance, 1.0 is perfect.\n- Activation steering: adding a learned direction to internal activations to push the model's behavior one way.\n- Circuit: a subset of model components and positions that jointly carry out a computation.\n- Hallucination (in agents): choosing an action that does not exist in the current environment.</background>\n<parameter name=\"difficulty\">research-level"
-   },
-   "abstract": "Mechanistic Interpretability (MI) has made significant progress in explaining the internal computations of Large Language Models (LLMs); however, these advances have yet to demonstrate comparable success in explaining the decision-making processes of LLM-based agents. This paper examines the challenges MI tools face when applied to realistic agentic failures. We focus on one such failure: web agents hallucinating actions that are not available on a website. We apply a series of mechanistic analyzes to Qwen2.5-7B-Instruct as it interacts with live websites. We find that a linear probe trained on the last prompt token can predict hallucinations before generation begins (0.80 AUC) and steering along a probe direction corrects 85\\% of hallucinations, but disrupts 7\\% of valid actions. However, these results only provide a partial explanation of why the agent hallucinates. The probe direction is sensitive to prompt formatting, losing much of its steering effect after a minor change to how actions are represented. Additionally, circuit identification can be difficult as the computation is distributed across multiple components and positions, and the information the agent relies on varies across examples. We discuss how these observations challenge the assumptions underlying standard MI methods for circuit discovery and feature identification, and outline future directions for making these methods better suited to explain failures in LLM-based agents.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.17856",
-   "title": "DECODE: Diagnosing Interpretability Failures in Automated Interpretation Process",
-   "url": "https://arxiv.org/abs/2611.17856v1",
-   "authors": [
-    "Dohyun Kim",
-    "Jaeung Lee",
-    "Donghee Hong",
-    "Jaemin Jo"
-   ],
-   "label": "arXiv:2611.17856v1",
-   "primary_category": "cs.AI",
-   "date": "2026-11-17",
-   "summary": {
-    "ai": true,
-    "background": "- Large Language Models (LLMs): AI systems trained on large amounts of text.\n- Interpretability: the effort to understand what happens inside an AI model, such as which internal signals stand for which concepts.\n- Sparse Autoencoder (SAE) features: a method that splits a model's internal activity into many separate, roughly meaningful signals, each of which can be described in words.\n- Automated interpretation: using an LLM to write a plain-language description of each signal and to score how well that description fits.\n- Ground truth: a known correct answer to check against; here it is missing, which makes validation hard.\n- Inter-coder consensus: in qualitative research, agreement between independent human coders used as a sign of reliability; this paper borrows the idea by comparing independently generated explanations.\n- Visual analytics: software that uses interactive charts and views so people can explore data and judge results.",
-    "difficulty": "research-level",
-    "one_liner": "DECODE is a visual analytics system that adds human review to an LLM-driven pipeline for interpreting Sparse Autoencoder features, using inter-explanation consensus as a reliability proxy and an active seeding protocol to pick instances for manual inspection.",
-    "plain": "Researchers often use AI language models both to explain the internal workings of other AI models and to grade those explanations, with little human checking. This paper presents a tool called DECODE that brings people back into that loop, helping them tell whether a bad explanation comes from the extracted internal features or from the language model doing the explaining. The authors report a case study on 16,384 features, and say the approach can find and attribute failures at scale.",
-    "why": "Automated explanations of AI internals are increasingly used without ground truth to check them, so a method for locating where errors come from may matter for trusting such tools. The text does not show how well the approach works beyond its single case study, so its broader value is unclear."
-   },
-   "abstract": "Tools for interpreting the internal representations of Large Language Models (LLMs) increasingly rely on LLMs themselves to both generate and evaluate explanations, creating a self-referential automated interpretation process with minimal human oversight. This automation raises significant reliability concerns, which are exacerbated by the absence of ground truth. In practice, it is difficult to validate explanations or to attribute interpretability failures to their source -- whether they originate from the tool's extracted representations or from the LLM used in the process. To address these challenges, we present DECODE, a visual analytics system that reintroduces human oversight into the automated interpretation process. Our approach decomposes the diagnostic workflow into three progressive stages, isolating failure sources ranging from structural defects to explanation-level misalignments. Drawing inspiration from inter-coder consensus in qualitative analysis, we utilize consensus among independently generated explanations and their evaluation metrics as a proxy for reliability. To further scale human inspection, we employ a three-phase active seeding protocol that strategically recommends high-priority instances for manual review. Finally, we demonstrate the effectiveness of our approach through a case study on 16,384 Sparse Autoencoder features, showing that it can efficiently identify and attribute interpretability failures at scale.",
    "source": "arxiv"
   }
  ]

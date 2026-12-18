@@ -1,7 +1,58 @@
 {
  "slug": "audio-speech",
- "updated": "2026-12-17",
+ "updated": "2026-12-18",
  "papers": [
+  {
+   "uid": "arxiv:2612.28142",
+   "title": "Audio-NSP: Data-Centric Semi-Autoregressive Generation for Large Audio-Language Models",
+   "url": "https://arxiv.org/abs/2612.28142",
+   "authors": [
+    "Liang Cao",
+    "Xize Cheng",
+    "Dongjie Fu",
+    "Weihao Wu",
+    "Fuming You",
+    "Zhiyong Wu",
+    "Haifeng Hu"
+   ],
+   "label": "arXiv:2612.28142v1",
+   "primary_category": "cs.SD",
+   "date": "2026-12-18",
+   "summary": {
+    "one_liner": "Audio-NSP fine-tunes a pre-trained large audio-language model with restructured training sequences and blockwise attention so it predicts several audio/text tokens per step, plus a modality-aware dynamic truncation rule that uses different acceptance thresholds for text and audio.",
+    "plain": "Large audio-language models that listen to speech or sound and produce output are slow, because they generate their answer one small piece at a time. This paper tries to make them produce several pieces at once, by changing only the training data and fine-tuning rather than the model's design. The authors report that audio is harder than text to speed up in this way, so they use looser acceptance rules for audio pieces and stricter ones for text, and report speedups of up to 3.42x with better output quality than a multi-token prediction baseline.",
+    "why": "Decoding latency is a practical limit for voice assistants and real-time audio tools, so a way to speed it up without changing the architecture could matter. The text gives only the abstract-level claims, so the size of the gain and how it holds across tasks are not yet clear.",
+    "background": "- Autoregressive decoding: the model generates output one token (a small unit of text or audio code) at a time, each depending on the previous ones.\n- Multi-token prediction: training a model to guess several upcoming tokens at once, so decoding can go faster.\n- Semi-autoregressive generation: a middle ground that emits blocks of tokens in parallel while still ordering blocks.\n- Blockwise attention: a masking pattern that controls which tokens can see which others, letting a block be predicted together.\n- Supervised fine-tuning: further training a pre-trained model on labeled examples.\n- Entropy gap: audio tokens are far less predictable than text tokens, so guessing several at once is less reliable.\n- Dynamic truncation: stopping a parallel block early when confidence falls below a threshold.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Large Audio-Language Models (LALMs) suffer from high latency due to the autoregressive decoding of long audio sequences. We propose Audio-NSP (Next Sequence Prediction), a framework that activates semi-autoregressive parallel generation in pre-trained LALMs solely through data-centric Supervised Fine-Tuning. By restructuring training sequences with blockwise attention, Audio-NSP enables simultaneous multi-token prediction without architectural modifications. Crucially, applying this to audio reveals a decoding dilemma caused by the entropy gap between deterministic text and highly variable audio tokens. To resolve this, we introduce a modality-aware dynamic truncation strategy. It applies strict thresholds for text and lenient thresholds for audio, preventing degeneration into single-step decoding while preserving fidelity. Experiments show Audio-NSP achieves speedups of up to 3.42x while significantly outperforming Multi-Token Prediction baselines in quality preservation.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.28111",
+   "title": "Improving Model Expressivity and Speaker Matching in Low-Latency Voice Conversion",
+   "url": "https://arxiv.org/abs/2612.28111",
+   "authors": [
+    "Anders R. Bargum",
+    "Simon Lajboschitz",
+    "Stefania Serafin",
+    "Cumhur Erkut"
+   ],
+   "label": "arXiv:2612.28111v1",
+   "primary_category": "cs.SD",
+   "date": "2026-12-18",
+   "summary": {
+    "one_liner": "A low-latency, causal real-time voice conversion framework that adds prosody via an excitation signal, fuses supplementary information into global speaker embeddings, and uses encoder-specific information perturbation to improve zero-shot speaker similarity.",
+    "plain": "This paper is about making a voice-changing system sound more like a target speaker while it runs in real time, so there is only a very short delay. The authors say existing fast systems often fail to match the target voice closely, especially for speakers the system has never been trained on. They add extra pitch-related information to the model, combine additional speaker details with the usual speaker summary, and deliberately scramble some inputs during training so the parts of the model separate speaker identity from speech content more cleanly. The text reports improved speaker-matching scores over current real-time baselines.",
+    "why": "Real-time voice conversion matters for live calls, accessibility, and entertainment, where delay and speaker resemblance both count. The text does not give the size of the gains or the comparison details, so the practical significance is unclear from this abstract alone.",
+    "background": "- Voice conversion: changing a recording so it sounds like a different speaker while keeping the words and intonation.\n- Zero-shot: the system must handle a new target speaker it was not trained on, using only a short sample of their voice.\n- Latency and causal inference: the system can use only past and current audio, not future audio, so output arrives with minimal delay.\n- Speaker embedding: a compact numerical summary of a voice's identity.\n- Prosody: the rhythm, stress and pitch of speech; an excitation signal is the sound source waveform (for example, the pitch pulses from the vocal folds) that a model can feed in explicitly.\n- Disentanglement: separating speaker identity from linguistic content so each can be controlled independently.\n- Information perturbation: deliberately degrading an input during training so the model cannot rely on leaked information.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Real-time voice conversion systems struggle to achieve high speaker similarity in zero-shot scenarios, especially under lightweight computational constraints. This challenge stems from a lack of model expressivity and the difficulty of capturing comprehensive speaker-relevant information within the strict la- tency requirements. We propose a real-time voice conversion framework that addresses this limitation by adding lost prosody explicitly through an excitation signal and by fusing comple- mentary information into the conventional global speaker em- beddings. To ensure robust feature disentanglement, we fur- thermore employ an encoder-specific information perturbation strategy during training. Our approach maintains causal infer- ence requirements and preserves prosodic and linguistic con- tent while operating under low-latency constraints. Experimen- tal evaluations demonstrate improvements in speaker-matching metrics over state-of-the-art real-time baselines.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.26262",
    "title": "AcousticCompass: Matched Representations Reveal Gain Direction in Audio Language Models",
@@ -15,12 +66,12 @@
    "primary_category": "cs.SD",
    "date": "2026-12-17",
    "summary": {
-    "one_liner": "AcousticCompass probes frozen audio language models for the direction of loudness gain by comparing matched recording pairs, using either independent state differences or order-sensitive paired representations, rather than a single hidden state.",
-    "plain": "The paper asks whether AI models that listen to sound internally keep track of whether a recording got louder or quieter compared with an original. The authors compare matched pairs of recordings instead of looking at one internal snapshot, and find that this makes the direction of loudness change much easier to read out. Yet the models' own direct answers to \"which of these two is louder?\" stay close to chance.",
-    "why": "It suggests that a model's internal representations can hold information that its explicit outputs do not show, which matters for how we test and trust audio models. The text does not say how far these findings extend beyond the two models and two speech corpora studied.",
+    "ai": true,
     "background": "- Audio language model: an AI system that takes sound (often speech) as input and processes it with a neural network, sometimes answering questions about it in text.\n- Frozen model: a model whose internal weights are not changed during the study; only outside measurements are made.\n- Hidden state: the list of numbers a network holds internally at a given layer, a kind of internal snapshot.\n- Probe: a simple classifier trained on hidden states to test whether some property (here, gain direction) is readable from them.\n- Gain: the level of loudness applied to a recording; gain direction means whether it was turned up or down relative to the source.\n- Within-class variance ratio: a measure of how spread out the values are inside one category compared with another; here it is scale-corrected and reported as a small percentage.\n- A/B judgment: a forced choice between two items, such as which clip is louder.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "AcousticCompass probes frozen audio language models for the direction of loudness gain by comparing matched recording pairs, using either independent state differences or order-sensitive paired representations, rather than a single hidden state.",
+    "plain": "The paper asks whether AI models that listen to sound internally keep track of whether a recording got louder or quieter compared with an original. The authors compare matched pairs of recordings instead of looking at one internal snapshot, and find that this makes the direction of loudness change much easier to read out. Yet the models' own direct answers to \"which of these two is louder?\" stay close to chance.",
+    "why": "It suggests that a model's internal representations can hold information that its explicit outputs do not show, which matters for how we test and trust audio models. The text does not say how far these findings extend beyond the two models and two speech corpora studied."
    },
    "abstract": "Gain direction is defined relative to a source recording, yet acoustic probes often use a single hidden state. We introduce AcousticCompass, which compares matched recordings through independent state differences or order-sensitive paired representations. Across two frozen Audio Language Models and two speech corpora, matched probes achieve 82.79--97.71% accuracy versus 53.36--64.05% for single-state probes. The order-sensitive component has a scale-corrected within-class variance ratio of 0.80--1.07%. Despite high probe accuracy, the models' native A/B loudness judgments remain near chance.",
    "source": "arxiv"
@@ -39,12 +90,12 @@
    "primary_category": "cs.SD",
    "date": "2026-12-17",
    "summary": {
-    "one_liner": "A survey of German-language deepfake speech benchmarks that trains a WavLM-Large-based detector on ML-DF and CVoiceFake and tests how training data sources and synthesis methods affect generalization to other German datasets and EER-based threshold choice.",
-    "plain": "This paper looks at tools that try to tell whether a voice recording is real or artificially generated (a \"deepfake\"), focusing on German speech. The authors trained a detector on two German datasets, then tested it on several other German collections to see what made it work well on unfamiliar audio. They report that training data should cover a range of fake-generating methods and real-speech sources, and that the cutoff used to decide \"real\" or \"fake\" should be chosen after checking results across datasets.",
-    "why": "Detectors that work on one dataset often fail on new recordings, which matters for fraud and misinformation checks. The paper's practical advice about training diversity and threshold selection may be useful for anyone building or evaluating such detectors, though the text alone does not show how well these findings hold beyond German.",
+    "ai": true,
     "background": "- Deepfake speech: audio generated or altered by software to sound like a real person.\n- Bona fide speech: genuine, human-recorded speech used as the \"real\" class.\n- Benchmark/dataset: a shared collection of audio used to compare systems fairly.\n- WavLM: a large pretrained neural network that turns audio into learned features.\n- Equal error rate (EER): a score where false alarms and missed fakes occur at the same rate; lower is better.\n- Decision threshold: the score cutoff that splits audio into \"real\" or \"fake.\"\n- Generalization: how well a detector works on data it was not trained on.</background>\n<parameter name=\"difficulty\">research-level",
     "difficulty": "",
-    "ai": true
+    "one_liner": "A survey of German-language deepfake speech benchmarks that trains a WavLM-Large-based detector on ML-DF and CVoiceFake and tests how training data sources and synthesis methods affect generalization to other German datasets and EER-based threshold choice.",
+    "plain": "This paper looks at tools that try to tell whether a voice recording is real or artificially generated (a \"deepfake\"), focusing on German speech. The authors trained a detector on two German datasets, then tested it on several other German collections to see what made it work well on unfamiliar audio. They report that training data should cover a range of fake-generating methods and real-speech sources, and that the cutoff used to decide \"real\" or \"fake\" should be chosen after checking results across datasets.",
+    "why": "Detectors that work on one dataset often fail on new recordings, which matters for fraud and misinformation checks. The paper's practical advice about training diversity and threshold selection may be useful for anyone building or evaluating such detectors, though the text alone does not show how well these findings hold beyond German."
    },
    "abstract": "German-language benchmarks for deepfake speech detection differ in their sources of bona fide speech and in the methods used to generate spoofed utterances. We therefore survey publicly available benchmarks that include German speech and investigate how these differences affect detector performance across speech sources, synthesis methods, datasets, and languages. To this end, we first train a WavLM-Large-based detector with attentive statistics pooling, cross entropy loss, and center contrastive loss on the German subsets of ML-DF and CVoiceFake, both separately and jointly. We then evaluate the proposed models on diverse datasets and corpus of SCDF, HQ-MPSD, XMAD-Bench, TUDA-De corpus, and RVG1 corpus. Through extensive experiments, we identify two key factors in training a generalizable model for deepfake speech detection. First, the training dataset should encompass a diverse range of generator types and bona fide speech sources. Second, the decision threshold for inference should be selected after evaluating the model on different datasets and thoroughly analyzing the equal error rates (EERs) and their corresponding thresholds.",
    "source": "arxiv"
@@ -924,56 +975,6 @@
     "why": "Transcribing overlapping speakers with reliable labels is a hard problem for meeting transcription and similar tools, and the reported gains come from a specific training recipe. The text reports results on two test sets (Libri3Mix and a dynamic 2+3 speaker mix) but gives no comparison to other published systems, so how much it advances the field is unclear."
    },
    "abstract": "Joint multi-talker ASR with speaker attribution and timestamps is particularly challenging when the speaker count is unknown and the output must follow a strict structure. We observe that Supervised Fine-Tuning (SFT)-only alignment of SpeechLLMs is brittle under dense overlaps, often leading to burst hallucinations and malformed speaker/timestamp tags. We propose a unified two-stage generative framework: (i) CoT-augmented SFT that infers the global speaker count before transcription, and (ii) GRPO-based constrained exploration guided by a Multi-dimensional Constraint-Aware Reward (MCAR) that directly optimizes permutation-invariant accuracy while enforcing counting, temporal, and structural constraints. On Libri3Mix and a Dynamic-Mix (2+3) set (speaker count unknown at test time), our model achieves 14.52%/9.24% cpWER and 1.95%/1.12% WDER, respectively, with GRPO yielding a 35%/54% relative cpWER reduction over SFT+CoT.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.19844",
-   "title": "A Speech-LLM Framework for Enrollment-Free Wake-Word-Guided Target-Speaker Recognition in Complex Noisy Scenarios for Seamless Human-Machine Interaction",
-   "url": "https://arxiv.org/abs/2611.19844v1",
-   "authors": [
-    "Yuxiang Mei",
-    "Dongxing Xu",
-    "Yanhua Long"
-   ],
-   "label": "arXiv:2611.19844v1",
-   "primary_category": "cs.SD",
-   "date": "2026-11-17",
-   "summary": {
-    "ai": true,
-    "background": "- Target-speaker ASR: transcribing only one chosen person's speech when others talk too.\n- Speaker enrollment: recording a sample of a person's voice in advance so a system can recognize them.\n- Wake word: a trigger phrase (e.g., a device's name) that starts a voice assistant listening.\n- Speech-LLM: a large language model that receives audio features and outputs text, generating words one at a time.\n- Cross-attention: a mechanism that lets one stream of information (here, the wake-word text) guide how another (the audio encoder) weighs its inputs.\n- Character error rate: the share of characters transcribed incorrectly; lower is better.\n- Synthetic data pipeline: generating training audio by mixing and simulating speech and noise, since large labeled real datasets are costly.",
-    "difficulty": "research-level",
-    "one_liner": "An enrollment-free Speech-LLM that uses the wake-word text as a lexical cue to transcribe commands from the target speaker while rejecting non-target speakers, trained with a large synthetic noisy-speech pipeline and a four-stage curriculum.",
-    "plain": "Voice assistants often struggle when several people talk at once or when there is background noise, and they usually need a recorded sample of the owner's voice to know whom to listen to. This paper proposes a system that instead uses the wake word itself (such as a spoken trigger phrase) as a clue to pick out the speaker who said it, then transcribes that person's following command while ignoring others. The authors report a command character error rate of 16.15%, a rejection rate of 91.56% for non-target speakers, and a combined score of 87.70%, compared with 71.70% for the best enrollment-free baseline they tested.",
-    "why": "Removing the need for a voice enrollment step could make speech interfaces simpler to use in noisy homes, cars, or workplaces. The reported gains are over the authors' own baselines in the text, so how well they hold on other data or real devices is not shown here."
-   },
-   "abstract": "Target-speaker automatic speech recognition (TS-ASR) is essential for reliable human-machine interaction in complex acoustic environments, where overlapping speech and background noise make it difficult to identify and recognize the intended speaker. Existing approaches typically rely on speaker enrollment or cascaded processing pipelines, limiting their flexibility in practical applications. To address these limitations, we propose an enrollment-free Speech-LLM framework that leverages wake-word text as a lexical cue to guide target-speaker recognition. Specifically, a text-cue encoder extracts lexical representations from the wake word, which are integrated into a pretrained speech encoder through cross-attention to establish an implicit association between the wake-word occurrence and the target speaker. This enables the model to selectively recognize subsequent commands from the target speaker without requiring enrollment speech or explicit wake-word boundaries. Furthermore, a large language model (LLM) unifies command transcription and non-target speaker rejection within a single autoregressive framework. To improve robustness against complex acoustic interference, we develop a large-scale speech synthesis and simulation pipeline with a progressive four-stage training strategy. Experimental results demonstrate that the proposed framework achieves a command character error rate of 16.15% and a non-target speaker rejection rate of 91.56%, yielding a unified score of 87.70%, compared with 71.70% for the strongest enrollment-free baseline. These results demonstrate the effectiveness of wake-word-guided speaker selection and highlight the potential of integrating target-speaker recognition and rejection within a unified Speech-LLM framework for robust human-machine interaction.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.20436",
-   "title": "Learning from Distribution: Rethinking One-Hot Supervision for ASR and QA in Speech Language Models",
-   "url": "https://arxiv.org/abs/2611.20436v1",
-   "authors": [
-    "Yujie Guo",
-    "Hongjie Chen",
-    "Jiaming Zhou",
-    "Jian Kang",
-    "Jie Li",
-    "Yongxiang Li",
-    "Yong Qin"
-   ],
-   "label": "arXiv:2611.20436v1",
-   "primary_category": "cs.SD",
-   "date": "2026-11-17",
-   "summary": {
-    "ai": true,
-    "background": "- Speech language model (SLM): a large AI model that takes audio as input and produces text, often built on a text LLM.\n- ASR (automatic speech recognition): converting spoken audio into written text.\n- Spoken QA: answering questions about what was said in an audio clip.\n- One-hot supervision: training labels that mark a single correct answer with certainty, as opposed to a spread of acceptable answers.\n- Output distribution: the probabilities a model assigns to all possible next words, not just the top choice.\n- Fine-tuning: further training a pretrained model on a specific task.\n- Chain-of-thought (CoT): having a model write out intermediate reasoning steps before its final answer.",
-    "difficulty": "research-level",
-    "one_liner": "The paper proposes Learning from Distribution (LFD), which trains a speech language model's ASR outputs to match a pretrained text LLM's full output distribution rather than a single one-hot transcript, to reduce the spoken QA degradation caused by ASR-only training.",
-    "plain": "Speech language models can transcribe speech and also answer questions about it, but training them only to transcribe tends to make them worse at answering questions. The authors argue this happens because transcription has one fixed correct answer, which pushes the model toward rigid, transcript-only behavior. They propose a training method that instead nudges the model's predictions toward the spread of plausible outputs a text language model would give, and report that this improves both transcription and question answering.",
-    "why": "Many speech systems are tuned for one narrow task, and this work points to a training-signal issue that may affect how general-purpose voice assistants balance skills. The text gives only the abstract-level claims, so the size of the gains and how well they generalize are not clear from this summary alone."
-   },
-   "abstract": "Speech language models (SLMs) exhibit strong capabilities in automatic speech recognition (ASR) and general-purpose speech understanding, yet ASR-specific training often degrades spoken question answering (QA) performance. We revisit this conflict from the perspective of task-specific input--output mappings and one-hot supervision. Our findings reveal pronounced task-asymmetric effects: ASR-only training severely limits QA capability, whereas QA-only training retains reasonable ASR performance. We hypothesize that the relatively deterministic mapping of ASR, combined with single-reference supervision, biases models toward transcription-specific behavior. Motivated by this perspective, we advocate broadening ASR learning objectives while preserving recognition accuracy. We propose Learning from Distribution (LFD), which aligns speech-conditioned predictions with the conditional output distributions of a pretrained text LLM. Extensive experiments demonstrate that LFD improves both ASR and QA performance, exhibits superior data efficiency, and remains effective under full-parameter fine-tuning. CoT-ASR further supports the broader applicability of our proposed supervision principle.",
    "source": "arxiv"
   }
  ]

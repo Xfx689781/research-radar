@@ -1,7 +1,74 @@
 {
  "slug": "plant-biology",
- "updated": "2026-12-17",
+ "updated": "2026-12-18",
  "papers": [
+  {
+   "uid": "biorxiv:10.64898/2026.12.16.774351",
+   "title": "Characterization of the RopGEF gene family in Triticum aestivum, bread wheat",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.16.774351v1",
+   "authors": [
+    "Hamiditabar, Z.",
+    "Gulick, P. J."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.12.16.774351 v1",
+   "primary_category": "plant biology",
+   "date": "2026-12-18",
+   "summary": {
+    "one_liner": "A genome-wide survey of the RopGEF gene family in hexaploid bread wheat, identifying 33 loci (11 paralogous genes across the A, B and D subgenomes), correcting coding sequences against transcript data, and profiling tissue-specific expression and responses to abscisic acid and drought.",
+    "plain": "Wheat has three related copies of its genome, which makes its genes hard to map accurately. This paper catalogs a family of regulatory genes (RopGEFs) that switch on signaling proteins inside plant cells, and finds 33 copies of them. The authors also found that some gene structures in existing reference genome annotations were wrong and fixed them using transcript data.",
+    "why": "Accurate gene annotation is a basic resource for crop research, so the corrections and the family catalog may help future work on how wheat grows and responds to stress. The text reports little about direct agricultural payoff, so any practical link to wheat yield or drought tolerance remains unclear.",
+    "background": "- Genes are DNA segments that encode proteins; annotation means identifying where genes and their exons (coding pieces) lie in a genome.\n- Bread wheat is hexaploid: it carries three similar subgenomes (A, B, D), so one gene often has three homeologous copies.\n- ROP/RAC proteins are molecular switches in plant cells that relay signals; RopGEFs activate them.\n- The PRONE domain is a conserved protein region found in these regulators.\n- Abscisic acid is a plant stress hormone; drought stress is water shortage.\n- Paralogous genes are related genes that arose by duplication within a genome.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Rho type guanine nucleotide exchange factors (RopGEFs) regulate ROP/RAC GTPase signaling and play important roles in plant development and hormone responses. This study presents a comprehensive characterization of the RopGEF gene family in hexaploid bread wheat (Triticum aestivum). Thirty three RopGEF loci were identified, corresponding to 11 paralogous genes with homeologous copies across the A, B, and D subgenomes. The coding sequences were verified and corrected by comparison to transcript databases. Several genes had incorrect exon/ structures in existing reference assemblies, highlighting ongoing challenges in annotating complex polyploid genomes. All wheat RopGEF proteins contain a highly conserved plant specific PRONE domain, while their N and C terminal regions show substantial divergence, suggesting functional diversification. RopGEF genes displayed strong tissue specific expression, particularly in reproductive organs, but showed limited transcriptional responsiveness to abscisic acid and drought stress. These findings refine the wheat genome annotation and provide a foundation for future studies of ROP mediated signaling in crops.",
+   "source": "biorxiv"
+  },
+  {
+   "uid": "biorxiv:10.64898/2026.12.09.772550",
+   "title": "Expanding the RHT1 allelic series provides tailored dwarfing variation for wheat improvement",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.09.772550v1",
+   "authors": [
+    "Thomas, S. G.",
+    "Rafter, M.",
+    "Alarcon-Reverte, R.",
+    "Alabdullah, A. K.",
+    "Martignago, D.",
+    "Campbell, M. J.",
+    "Freeman, J.",
+    "Patil, A.",
+    "Huttly, A. K.",
+    "Phillips, A. L.",
+    "Collier, S.",
+    "Leverington-Waite, M.",
+    "Awal, R.",
+    "Sparks, C.",
+    "Steele, D.",
+    "Castle, M.",
+    "Riche, A.",
+    "Hawkesford, M. J.",
+    "Bansod, A.",
+    "Bhosale, R.",
+    "North, T.-L.",
+    "Mead, A.",
+    "Griffiths, S.",
+    "Hedden, P.",
+    "Pearce, S."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.12.09.772550 v1",
+   "primary_category": "plant biology",
+   "date": "2026-12-18",
+   "summary": {
+    "one_liner": "The paper expands the RHT1 (DELLA) allelic series in wheat by identifying natural and chemically induced variants, creating base-edited variants, and introgressing ten alternative Rht-D1 alleles into four elite backgrounds to assess plant height and agronomic performance.",
+    "plain": "Modern wheat is kept short so it does not fall over under heavy grain, using a few well-known gene versions discovered during the Green Revolution. This study looks for more versions of the same wheat growth-control gene family, some found in existing plant collections, some created with chemicals, and some made by precise gene editing. The researchers then bred ten of these alternative versions into four commercial-style wheat varieties and compared how tall the plants were and how they performed.</plain>\n<parameter name=\"why\">Wheat height is a key breeding trait, and the existing dwarfing genes have side effects and offer limited control over height. The text suggests these new variants could give breeders more options, but it reports plant-height and field-style results only for the lines tested, so the practical value is still to be confirmed.",
+    "why": "",
+    "background": "- Wheat \"dwarfing\" genes shorten plants; the Green Revolution versions Rht-B1b and Rht-D1b are widely used.\n- RHT1 genes encode DELLA proteins, which act as brakes on plant growth; the DELLA and GRAS domains are parts of these proteins that carry out that role.\n- Wheat is hexaploid, with three similar copies (homoeologues) of each gene, labelled A, B and D.\n- Allelic series: a set of different versions (alleles) of one gene, each with a different effect.\n- Chemical mutagenesis causes random DNA changes; base editing changes single DNA letters at a chosen site; premature stop codons end a protein early.\n- Introgression means moving a gene from one line into another through repeated crossing.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "The Green Revolution semi-dwarfing alleles Rht-B1b and Rht-D1b are widely deployed in modern wheat breeding, but their pleiotropic effects and limited flexibility in controlling plant height highlight the value of alternative dwarfing variants. In the current study, we expanded the RHT1 allelic series through the identification, development and characterisation of natural, chemically induced and genome-edited variants. We identified previously unexploited amino acid substitutions and premature stop codons affecting the N-terminal DELLA domain and distinct regions of the C-terminal GRAS domain across all three RHT1 homoeologues, producing a broad range of plant height phenotypes. We demonstrated the feasibility of using targeted base editing to complement chemical mutagenesis and further expand functional variation at the RHT1 loci. To evaluate their breeding potential, we introgressed ten alternative Rht-D1 alleles into four elite wheat backgrounds, revealing variation in plant height and agronomic performance between alleles and genetic backgrounds, providing a basis for selecting alternative dwarfing variants. Together, these materials provide a diverse, genetically defined resource for investigating DELLA-mediated growth regulation and expanding the range of dwarfing alleles available for wheat improvement.",
+   "source": "biorxiv"
+  },
   {
    "uid": "biorxiv:10.64898/2026.12.17.774774",
    "title": "An effective protocol for shoot regeneration from suspension-derived cells of five different apple cultivars",
@@ -17,12 +84,12 @@
    "primary_category": "plant biology",
    "date": "2026-12-17",
    "summary": {
-    "one_liner": "A single-cell regeneration protocol for apple, using alginate embedding and nursing cultures, tested in five cultivars, with meristem induction efficiency ranging from 0.7% to 33.3% and chimerism below 10% of calli.",
-    "plain": "Apple trees are normally grown by cloning, so a gene-edited change in one cell has to be turned into a whole plant without mixing edited and unedited tissue. The authors built a method that grows single apple cells, embedded in a gel-like bead, into calli (small clumps of cells) and then into shoots. They tested it on five apple varieties and found that success rates differed a lot between them.",
-    "why": "Plants made from a single cell avoid patchy, mixed-tissue (\"chimeric\") plants, which is useful if gene editing is to produce uniform apple trees. The text suggests this could support transgene-free editing when combined with DNA-free editing methods, but it does not show that such edited apples have been produced.",
+    "ai": true,
     "background": "- Genome editing: changing a specific gene in a cell's DNA, often with molecular tools.\n- Clonal propagation: apple varieties are reproduced by cuttings or grafting, so each variety's traits must be kept intact.\n- Suspension cultures: cells grown loose in liquid nutrient medium.\n- Single-cell embedding in alginate: alginate is a gel from seaweed; cells held in it can be grown separately and divide into clumps.\n- Calli: undifferentiated lumps of plant cells.\n- Meristem: a growing tip of a plant that can develop into shoots; \"meristem induction efficiency\" is the share of calli that form these.\n- Nursing cultures: helper cell populations that support the growth of sparse single cells.\n- Chimera: an organism made of genetically different cell types.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "A single-cell regeneration protocol for apple, using alginate embedding and nursing cultures, tested in five cultivars, with meristem induction efficiency ranging from 0.7% to 33.3% and chimerism below 10% of calli.",
+    "plain": "Apple trees are normally grown by cloning, so a gene-edited change in one cell has to be turned into a whole plant without mixing edited and unedited tissue. The authors built a method that grows single apple cells, embedded in a gel-like bead, into calli (small clumps of cells) and then into shoots. They tested it on five apple varieties and found that success rates differed a lot between them.",
+    "why": "Plants made from a single cell avoid patchy, mixed-tissue (\"chimeric\") plants, which is useful if gene editing is to produce uniform apple trees. The text suggests this could support transgene-free editing when combined with DNA-free editing methods, but it does not show that such edited apples have been produced."
    },
    "abstract": "Cultivar improvement by genome editing in clonally propagated crops such as apple (Malus x domestica Borkh.) requires the generation of uniform, non-chimeric plants from single edited cells while preserving cultivar-specific traits. Here, a regeneration protocol from single apple cells derived from suspension cultures of five apple cultivars ('Bonita', 'Gala Galaxy', 'Golden Delicious', 'Ladina' and 'Mariella') was established. Single cells were embedded in an alginate matrix, cultured, and the newly formed calli were eventually released and transferred to semi-solid media for meristem formation by organogenesis. Across five experimental repetitions, the mean meristem induction efficiency (MIE) varied significantly among cultivars from 0.7% to 33.3%. Also the division rate of single cells differed significantly between cultivars. The use of nursing cultures significantly improved proliferation of embedded single cells for all tested cultivars, resulting in plating efficiencies of up to 44%. Genotyping of tissue derived from mixtures of single cells from multiple cultivars revealed that less than 10% of the calli were chimeric, and no chimeric meristems and shoots were observed. Combined with efficient transient genome editing methods, e.g. DNA-free approaches, this protocol can contribute to the advancement of transgene-free genome editing in this important fruit crop.",
    "source": "biorxiv"
@@ -43,12 +110,12 @@
    "primary_category": "plant biology",
    "date": "2026-12-17",
    "summary": {
-    "one_liner": "The paper converts previously identified genome-wide association signals for southern anthracnose resistance, clover rot resistance and freezing tolerance in red clover into KASP genetic markers and tests how well they predict plant phenotypes at the individual-plant level.",
-    "plain": "Red clover is a forage plant grown for livestock feed, and disease and cold damage reduce its yield. The researchers turned earlier genetic findings into simple DNA tests (KASP markers) that could help breeders pick plants with useful traits. Of 20 working tests, the ones for southern anthracnose resistance worked best, while those for clover rot and freezing tolerance were weak predictors at the single-plant level.",
-    "why": "Breeders of perennial forage crops need reliable ways to select for disease resistance and winter hardiness without growing and testing every plant. The paper is useful mainly as a realistic account of why marker associations found at the group level often fail to predict individual plants, especially in outcrossing, highly heterozygous species.",
+    "ai": true,
     "background": "- Red clover (Trifolium pratense) is a legume forage grown in temperate pastures.\n- Genome-wide association study (GWAS): a method that links genetic variants across many plants to observed traits.\n- SNP (single nucleotide polymorphism): a single-letter difference in DNA at one position, used as a genetic marker.\n- KASP marker: a cheap, fluorescence-based DNA test that reads one SNP to indicate a likely trait.\n- Marker-assisted selection: choosing plants for breeding based on their DNA markers rather than only on appearance or field tests.\n- Outcrossing and heterozygous: the plant mates with others and carries two different versions of many genes, which complicates marker prediction.\n- Accession-level vs. individual-plant testing: averages across a line versus results from single plants.",
     "difficulty": "intermediate",
-    "ai": true
+    "one_liner": "The paper converts previously identified genome-wide association signals for southern anthracnose resistance, clover rot resistance and freezing tolerance in red clover into KASP genetic markers and tests how well they predict plant phenotypes at the individual-plant level.",
+    "plain": "Red clover is a forage plant grown for livestock feed, and disease and cold damage reduce its yield. The researchers turned earlier genetic findings into simple DNA tests (KASP markers) that could help breeders pick plants with useful traits. Of 20 working tests, the ones for southern anthracnose resistance worked best, while those for clover rot and freezing tolerance were weak predictors at the single-plant level.",
+    "why": "Breeders of perennial forage crops need reliable ways to select for disease resistance and winter hardiness without growing and testing every plant. The paper is useful mainly as a realistic account of why marker associations found at the group level often fail to predict individual plants, especially in outcrossing, highly heterozygous species."
    },
    "abstract": "Red clover (Trifolium pratense L.) is an important forage legume in temperate grassland systems, but its productivity is constrained by southern anthracnose (SA), clover rot (CR) and insufficient freezing tolerance (FT). Previous genome-wide association studies (GWAS) identified genomic regions associated with these traits, providing opportunities for the development of molecular markers. The objectives of this study were to develop Kompetitive Allele-Specific PCR (KASP) markers targeting genomic regions associated with SA resistance, CR resistance and FT, and to evaluate their potential for marker-assisted selection. Candidate single nucleotide polymorphisms (SNPs) were selected from published GWAS studies conducted at the accession level (i.e., using phenotypic averages and allele frequencies as input data) conducted on the EUCLEG diversity panel and bulked segregant analyses on independent genetic material. Twenty-four candidate SNPs were selected for KASP assay development, of which 20 were successfully converted into functional markers. Marker performance was subsequently evaluated at the individual plant level using 16 red clover accessions representing contrasting phenotypes and marker genotypes. Most markers revealed the expected association, with favourable alleles occurring at higher frequencies in resistant or tolerant plants than in susceptible or sensitive plants. The strongest associations were observed for SA resistance, where markers SA_07 and SA_10 emerged as promising candidates for marker-assisted selection. In contrast, markers targeting CR resistance and FT displayed limited predictive ability at the individual plant level. These results demonstrate that the successful conversion of GWAS signals into breeder-ready KASP markers is trait-dependent in red clover. More broadly, the study highlights the difficulties of translating marker-trait associations into practical breeding tools in an outcrossing, highly heterozygous species. Future marker development will likely benefit from higher-density SNP datasets, fine-mapping of promising genomic regions and haplotype-based approaches. The results further demonstrate that rigorous validation at the individual plant level is essential, as accession-level associations do not necessarily translate into predictive markers for practical breeding applications.",
    "source": "biorxiv"
@@ -1576,57 +1643,6 @@
     "why": "It gives genetic evidence, rather than only indirect evidence, that maize uses two carbon-concentrating routes instead of one, which matters for understanding how a major crop photosynthesizes. The yield result is interesting for low-fertilizer farming, but the text does not show how large or consistent the gain is, or whether it would transfer to other crops."
    },
    "abstract": "Efficient photosynthesis is crucial to agricultural productivity and can be constrained by the plant carbon-nitrogen balance, offering an opportunity for genetic improvement. Furthermore, soil N availability limits grain yields, and crops require substantial N fertilizer to be productive. In C4 plants, carbon-concentrating mechanisms respond to decreased soil nitrogen and share molecular intermediates with N metabolism. Maize, one of the most widely grown crops globally, uses a combination of two C4 photosynthetic pathways. Most carbon fixation occurs through the NADP-malic enzyme (NADP-ME) pathway, yet some fixation is also thought to occur via phosphoenolpyruvate carboxykinase (PEPCK). However, genetic evidence for the contribution of PEPCK is lacking. Here, we used a transposon-based mutagenesis approach to study the function of the C4 isoform of PEPCK1 in maize. The C4 pathway intermediate aspartate accumulated to high concentrations in the leaves of the pepck1-2::Ds knock-down mutant, providing genetic support for the PEPCK secondary pathway as a complement to the dominant NADP-ME shuttle in maize. Field experiments over multiple seasons in either N-limiting or N-sufficient soils demonstrated the pepck1::Ds mutants produced higher vegetative and grain biomass without changes in leaf photosynthetic rates or parameters. This study confirms that PEPCK1 catalyzes the decarboxylation of carbon shuttled as aspartate, as an alternative route to decarboxylation by NADP-ME in a nominally NADP-ME subtype C4 species maize, providing clear genetic support for two-pathway operation. Further, the greater resilience and N-responsiveness of mutant plants are valuable traits for sustainable and subsistence farming in the future.",
-   "source": "biorxiv"
-  },
-  {
-   "uid": "biorxiv:10.64898/2026.11.12.766148",
-   "title": "Thermopriming prewires orchestrated regulatory programs to enhance heat stress adaptability",
-   "url": "https://www.biorxiv.org/content/10.64898/2026.11.12.766148v1",
-   "authors": [
-    "Nair, A. U.",
-    "Vishwakarma, S.",
-    "Kadumuri, R. V.",
-    "Fritschi, F. B.",
-    "Chavali, S.",
-    "Allu, A. D."
-   ],
-   "label": "bioRxiv doi:10.64898/2026.11.12.766148 v1",
-   "primary_category": "plant biology",
-   "date": "2026-11-17",
-   "summary": {
-    "ai": true,
-    "background": "- Priming: an earlier mild stress that makes a plant better prepared for a later, harsher one.\n- Transcriptome: the set of gene copies (transcripts) a cell is actively making at a given time; measuring it shows which genes are switched on.\n- Transcription factors: proteins that switch groups of genes on or off; a \"regulon\" is the set of genes one such factor controls.\n- Entropy (here): a measure of how spread out or disordered a response is; a \"lower-entropy\" response is more focused and orderly.\n- Epigenome and H3K27me3: chemical marks on the packaging of DNA that can keep genes repressed; the study tracked whether these marks were kept or lost.\n- Chaperone proteins: helpers that keep other proteins folded correctly, especially under heat stress.\n- Post-translational regulation: controlling protein activity or levels after the protein is made.",
-    "difficulty": "research-level",
-    "one_liner": "In five-day-old rice seedlings, a brief mild heat pre-exposure (\"thermopriming\") yields a more restrained, more regulated transcriptional response to later severe heat, associated with retained H3K27me3 repressive marks and accumulation of memory chaperone transcripts that speed protein increases.",
-    "plain": "Plants can \"remember\" an earlier stress and handle a stronger one better later. This study looked at rice seedlings that were first given a mild heat exposure and then a severe heat stress, comparing them with seedlings that got only the severe stress. The primed seedlings reacted in a calmer, more orderly way, with fewer controlling switches involved, and they kept a chemical tag on their DNA that helps keep genes quiet.",
-    "why": "Heat extremes are becoming more common with climate change, and understanding how crops store a stress memory could inform efforts to breed or engineer more heat-resilient crops. The text itself frames these as implications; it does not show that the findings translate to field crops."
-   },
-   "abstract": "- Plants can remember earlier stress exposures (priming), which improves tolerance to later, more severe stress. How this stress memory is organised in crops remains largely unresolved. - We studied five-day-old rice seedlings subjected to severe heat stress with or without thermopriming, combining phenotyping, time-resolved transcriptomic and epigenomic profiling with systems biology approaches and targeted molecular experiments. - Compared with unprimed seedlings, primed seedlings showed a restrained, lower-entropy transcriptional response spanning diverse biological processes. This response was driven by fewer transcription factors that modulate regulons for both stress response and growth, together contributing to better adaptability to severe stress. - Primed seedlings maintained global H3K27me3 levels, which declined in unprimed seedlings, linking retention rather than removal of this mark to the restrained response. - Priming led to the accumulation of memory chaperone transcripts, enabling a rapid rise in protein abundance under severe stress. This supports better post-translational regulation, alongside the coordinated transcriptional response. Overall, thermopriming establishes pre-wired programmes that enhance adaptability through regulatory order and speed, not amplitude, and repressive-mark retention, not removal, during early development. These findings have implications for (i) understanding heat stress memory in addressing climate change driven heat extremes, and (ii) engineering climate-resilient crops.",
-   "source": "biorxiv"
-  },
-  {
-   "uid": "biorxiv:10.64898/2026.11.12.766257",
-   "title": "Cabbage1 and Cabbage2 encode CYP90A orthologs that function redundantly to regulate plant development in maize",
-   "url": "https://www.biorxiv.org/content/10.64898/2026.11.12.766257v1",
-   "authors": [
-    "Zebosi, B.",
-    "Vollbrecht, E.",
-    "Unger-Wallace, E.",
-    "Ssengo, J.",
-    "Best, N. B."
-   ],
-   "label": "bioRxiv doi:10.64898/2026.11.12.766257 v1",
-   "primary_category": "plant biology",
-   "date": "2026-11-17",
-   "summary": {
-    "ai": true,
-    "background": "- Brassinosteroids (BRs) are plant hormones that influence growth, height, and leaf angle.\n- CYP90A (CPD in Arabidopsis) is an enzyme in the pathway that makes BRs.\n- Orthologs are genes in different species that descend from a common ancestral gene and often share function.\n- Redundant genes: two genes that can each cover for the other, so losing one has no obvious effect but losing both does.\n- Mutant alleles: versions of a gene with a disrupting change; here they came from UniformMu transposon stocks.\n- Mesocotyl: the early stem segment between seed and soil surface in seedlings, whose elongation depends on BRs.\n- Propiconazole (PCZ) is a chemical that inhibits BR biosynthesis; brassinolide (BL) is an active BR.\n- Tassel and ear are the male and female flower structures of maize.",
-    "difficulty": "intermediate",
-    "one_liner": "Maize Cabbage1 and Cabbage2 genes, orthologs of Arabidopsis CYP90A1/CPD brassinosteroid biosynthesis enzymes, act redundantly in shoot development, and cbg1;cbg2 double mutants show dwarfing, erect leaves, and a cabbage-like shoot head with reduced fertility.",
-    "plain": "This study looks at two related maize genes that help build a plant's hormone signals controlling height and leaf shape. Each gene alone made no visible difference, but plants missing both became very short, with small upright leaves bunched into a tight head that blocked the tassel and ear from emerging, which reduced fertility. Adding a chemical that blocks this hormone's production in normal seedlings produced a similar look, and adding the finished hormone alone did not fully rescue the mutants' early stem growth.",
-    "why": "Plant architecture affects how many plants can be grown per area and how much light the leaves capture, so hormone pathways that shape it are of interest for crop yield. The text supports the link to brassinosteroid biosynthesis for these mutants, but it does not show direct yield effects in field conditions."
-   },
-   "abstract": "Ideal plant architecture improves grain yield per unit area in maize fields by promoting upright leaves which support high planting densities, improving light interception and enhancing photosynthetic efficiency. Shoot architecture is defined by plant height, leaf morphology, and branching pattern, which are regulated by a complex network of plant hormones and environmental factors. Brassinosteroids (BRs) are among the classic plant hormones that regulate plant architecture. Here, we investigated the functions of Cabbage (Cbg) genes in maize which are orthologs of Arabidopsis CYP90A1/CPD and encode CYP90A, a key BR biosynthetic enzyme. Using reverse genetics, we identified and characterized cbg1 and cbg2 mutant alleles recovered from UniformMu transposon stocks. Our genetic mutant analysis indicated that Cabbage genes function collectively; each single mutant (cbg1 and cbg2) was indistinguishable from its wild-type siblings. In contrast, cbg1;cbg2 double mutants exhibited severe developmental defects including dwarf stature, fewer tassel branches, and smaller, erect leaves. These defects lead to shoots with tightly wrapped leaves forming a cabbage-like head that restricts inflorescence (tassel and ear) emergence and results in loss of fertility. Consistent with impaired BR biosynthesis, cbg1;cbg2 double mutants had significantly reduced levels of downstream BR metabolites. Treatment of wild-type and single mutant germinating seedlings with the BR biosynthetic inhibitor, Propiconazole (PCZ), phenocopied untreated cbg1;cbg2 double mutants, particularly in mesocotyl elongation. Supplementation with exogenous brassinolide (BL) alone was not adequate to restore mesocotyl elongation in the double mutants. These mutant phenotypes are consistent with impaired BR biosynthesis and demonstrate that Cabbage genes (Cbg1 and Cbg2) function redundantly to regulate plant development. Overall, these findings on Cabbage genes highlight the potential of BRs for crop improvement.",
    "source": "biorxiv"
   }
  ]

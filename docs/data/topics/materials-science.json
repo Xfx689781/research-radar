@@ -1,7 +1,61 @@
 {
  "slug": "materials-science",
- "updated": "2026-12-17",
+ "updated": "2026-12-18",
  "papers": [
+  {
+   "uid": "arxiv:2612.27353",
+   "title": "Disorder-induced altermagnetism in quantum paramagnets",
+   "url": "https://arxiv.org/abs/2612.27353",
+   "authors": [
+    "Urban F. P. Seifert",
+    "Matthias Vojta"
+   ],
+   "label": "arXiv:2612.27353v1",
+   "primary_category": "cond-mat.str-el",
+   "date": "2026-12-18",
+   "summary": {
+    "one_liner": "Theoretical study showing that non-magnetic defects in a bilayer checkerboard dimer model of spin-1/2 quantum paramagnet can induce altermagnetic order, analyzed with field-theoretic and inhomogeneous bond-operator methods.",
+    "plain": "This paper looks at a kind of magnet whose tiny magnetic moments cancel out overall, called an altermagnet, and asks whether one can be created from a material that normally has no magnetic order. The authors use a model of paired magnetic spins on a layered grid and show that adding a small number of missing-spin sites (defects) can make the material order magnetically. They report that defects at around the one-percent level are predicted to be enough to show clear bulk effects.",
+    "why": "It suggests a route to produce altermagnetic behavior by adding defects to a material that is otherwise nonmagnetic, which could matter for spintronics that rely on spin-split electronic bands. The text is theoretical and does not describe experiments, so the practical relevance is still an open question.",
+    "background": "- Magnetism: spins are tiny magnetic moments; in ordinary magnets they align, while altermagnets have alternating spin arrangements whose net moment is zero.\n- Quantum paramagnet: a material whose spins are paired into singlets by quantum effects, so it has no magnetic order at low temperature.\n- Spin-1/2 dimers: pairs of coupled spins, the basic building blocks of the model.\n- Heisenberg coupling: the interaction that links neighboring spins, with its strength set by the lattice symmetry.\n- Magnons: quantized spin waves; chirality-split magnons mean they behave differently depending on their direction of travel.\n- Defects/vacancies: missing or non-magnetic sites in the lattice that disturb the ordered state.\n- Field-theoretic and bond-operator methods: mathematical approximations for quantum spin systems.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Altermagnets are collinearly ordered magnets with vanishing total moment which feature chirality-split magnons as well as spin-split electronic bands, thanks to their low symmetry. Here we demonstrate that altermagnetism can be induced in certain quantum paramagnets by the presence of non-magnetic defects. We consider a model of coupled dimers of spins 1/2 on a bilayer checkerboard lattice, with Heisenberg couplings obeying altermagnetic symmetries. This model has a gapped quantum paramagnetic phase, and we show that introducing magnetic vacancies renders this phase altermagnetic. We use field-theoretic techniques to determine the magnetic texture induced by a single vacancy, and we utilize an inhomogeneous bond-operator approach to study the induced order and its excitations as function of the defect concentration. We predict that percent-level defects are sufficient to produce bulk signatures of altermagnetism.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.28527",
+   "title": "Mode-Selective Raman Polarization Switching in the Layered Mott Insulator VOCl",
+   "url": "https://arxiv.org/abs/2612.28527",
+   "authors": [
+    "Chinmay K. Mohanty",
+    "Igor Antoniazzi",
+    "Tomasz Wo\\.zniak",
+    "Katarzyna Olkowska-Pucko",
+    "Jakub Iwa\\'nski",
+    "Iva Plutnarov\\'a",
+    "Amit S. Pawbake",
+    "Zdenek Sofer",
+    "Andrzej Wysmo{\\l}ek",
+    "Adam Babi\\'nski",
+    "Cl\\'ement Faugeras",
+    "Maciej R. Molas"
+   ],
+   "label": "arXiv:2612.28527v1",
+   "primary_category": "cond-mat.mtrl-sci",
+   "date": "2026-12-18",
+   "summary": {
+    "one_liner": "Raman scattering in the layered Mott insulator VOCl shows that tuning the excitation laser energy flips the dominant polarization of specific phonons (A_g^1 and A_g^3) by nearly 90°, while A_g^2 keeps its orientation, with the effect present in both antiferromagnetic and paramagnetic phases and in exfoliated flakes.",
+    "plain": "Researchers shone polarized laser light on a layered crystal called VOCl and measured the light that bounced back with shifted energy, which reveals the crystal's vibrations (phonons). By changing the laser's color, they found that certain vibrations switch which direction of light polarization they respond to most strongly, turning by nearly a right angle within narrow color ranges. The switching still happened above the temperature where the material loses its magnetic order, and it was also seen in thin flakes peeled from the crystal.",
+    "why": "The work suggests a way to choose which vibrations respond to polarized light simply by tuning the excitation energy, which could be useful for probing anisotropic materials. The text does not show any device or application, so the practical reach is unclear.",
+    "background": "- Raman scattering: inelastic scattering of laser light by a material's vibrations (phonons); the shift in energy identifies the vibration.\n- Polarization: the orientation of the light's electric field; polarized Raman measurements reveal how a vibration couples to light along different crystal directions.\n- Raman tensor: a mathematical object describing how a given vibration couples to incident and scattered light polarization; \"complex\" means it includes phase information tied to absorption.\n- Mott insulator: a material that should conduct electricity based on band theory but is an insulator because electron-electron repulsion localizes electrons.\n- Layered/anisotropic materials: crystals with strong bonding within sheets and weak bonding between them, so properties differ by direction.\n- Antiferromagnetic vs. paramagnetic: magnetic moments ordered in alternating directions below a transition temperature versus disordered above it.\n- Exfoliated flakes: thin pieces mechanically peeled from a bulk crystal.\n- Optical absorption: how strongly a material absorbs light at each energy, used here to locate electronic resonances.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Optical resonances offer a route to tailoring polarization-dependent light-matter interactions in anisotropic layered materials. Here, we demonstrate mode-selective Raman polarization switching in the layered Mott insulator VOCl. Tuning the excitation energy switches the dominant polarization direction of the $\\mathrm{A_g^1}$ phonon by nearly $90^\\circ$ between 1.96 and 2.21 eV and that of the $\\mathrm{A_g^3}$ phonon between 2.21 and 2.41 eV, whereas the $\\mathrm{A_g^2}$ mode retains its preferred orientation. Optical absorption measurements and complex Raman-tensor analysis indicate that these distinct switching intervals are consistent with mode-dependent coupling to anisotropic electronic resonances. Remarkably, the switching persists in both the antiferromagnetic and paramagnetic phases, demonstrating that magnetic ordering is not essential for this effect. Furthermore, the switching is also observed in exfoliated VOCl flakes. These findings reveal an excitation-energy-selective route to tailoring phonon-specific polarized Raman responses in layered magnetic materials.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.25929",
    "title": "Multidimensional and Anharmonic Effects on Carrier Capture Rates at Point Defects",
@@ -16,12 +70,12 @@
    "primary_category": "cond-mat.mtrl-sci",
    "date": "2026-12-17",
    "summary": {
-    "one_liner": "The paper extends first-principles calculations of nonradiative carrier capture at point defects beyond the usual single harmonic coordinate, deriving high- and low-temperature forms and all-temperature interpolants and applying them to hole capture at the cadmium-vacancy defect in CdTe.",
-    "plain": "Semiconductors often contain tiny flaws, such as a missing atom, that can trap electric charge carriers and waste energy. This paper looks at how fast those flaws capture carriers without releasing light or heat-free energy transfer, and why simple calculations often miss the measured rates by large factors. The authors keep more of the atomic motion in the model, including non-simple (anharmonic) vibrations, and report that for a cadmium-vacancy flaw in CdTe this raises the calculated hole-capture rate by about 10^7 compared with the one-coordinate approximation.",
-    "why": "Capture rates at defects control how well semiconductor devices such as solar cells and detectors perform, and the text notes that simpler one-coordinate calculations can be off by orders of magnitude from experiment. Whether the multidimensional approach closes that gap against measurements is not shown in the provided text, so its practical impact is uncertain.",
+    "ai": true,
     "background": "- Point defect: a single atom missing, out of place, or swapped in a crystal lattice.\n- Carrier capture: a defect grabbing an electron or a hole (a missing electron, acting as a positive charge carrier).\n- Nonradiative: the capture releases energy as vibrations (heat) rather than emitting light.\n- Configuration coordinate picture: energy plotted against a measure of atomic displacement; the two curves for the initial and final charge states cross, and the crossing height sets the barrier.\n- Harmonic vs. anharmonic: harmonic means vibrations behave like ideal springs; anharmonic includes departures from that ideal.\n- Arrhenius form: rate depends exponentially on temperature via an energy barrier.\n- CdTe: cadmium telluride, a semiconductor used in thin-film solar cells.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The paper extends first-principles calculations of nonradiative carrier capture at point defects beyond the usual single harmonic coordinate, deriving high- and low-temperature forms and all-temperature interpolants and applying them to hole capture at the cadmium-vacancy defect in CdTe.",
+    "plain": "Semiconductors often contain tiny flaws, such as a missing atom, that can trap electric charge carriers and waste energy. This paper looks at how fast those flaws capture carriers without releasing light or heat-free energy transfer, and why simple calculations often miss the measured rates by large factors. The authors keep more of the atomic motion in the model, including non-simple (anharmonic) vibrations, and report that for a cadmium-vacancy flaw in CdTe this raises the calculated hole-capture rate by about 10^7 compared with the one-coordinate approximation.",
+    "why": "Capture rates at defects control how well semiconductor devices such as solar cells and detectors perform, and the text notes that simpler one-coordinate calculations can be off by orders of magnitude from experiment. Whether the multidimensional approach closes that gap against measurements is not shown in the provided text, so its practical impact is uncertain."
    },
    "abstract": "First-principles treatments of nonradiative capture at point defects that reduce the vibrational problem to a single harmonic coordinate often deviate from experiment by orders of magnitude. Here, we retain multidimensional, anharmonic structure, deriving high- and low-temperature forms and all-temperature interpolants in a small set of defect parameters. In high-temperature regimes, capture follows an Arrhenius form, with energy barrier set by the minimum crossing point of energy surfaces; applied to CdTe:$V_{\\rm Cd}$, our methods raise hole-capture rates by $10^7$ over one-coordinate values.",
    "source": "arxiv"
@@ -43,12 +97,12 @@
    "primary_category": "cond-mat.mtrl-sci",
    "date": "2026-12-17",
    "summary": {
-    "one_liner": "Uses aberration-corrected STEM and multislice electron ptychography to recover depth-resolved atomic structure, defects, strain, and interfacial distortions of SiC nanoparticles embedded in silicon-on-insulator, where conventional imaging is obscured by Moiré patterns.",
-    "plain": "Tiny crystals of silicon carbide are buried inside a thin layer of silicon, and these particles may be useful for quantum technologies. Ordinary electron microscope images of them are muddled by overlapping patterns that hide the true atomic arrangement. The authors use a computational imaging method that reconstructs the structure layer by layer through the sample, and report several kinds of defects, strain, and distortions around the particles.",
-    "why": "Knowing the exact atomic defects and strain around these particles matters for predicting how the quantum emitters and spin qubits inside them will behave and for guiding how they are made. The text describes the approach as a way to inform later simulation and engineering work, but it does not show that device performance has been improved.",
+    "ai": true,
     "background": "- Electron microscopy (STEM) images a thin sample by scanning a focused electron beam and detecting what passes through.\n- Ptychography reconstructs a sharper image by combining many overlapping scan positions with computation.\n- Multislice ptychography separates the signal by depth, so structure at different layers of a thick sample can be distinguished.\n- Moiré pattern: the interference-like pattern that appears when two lattices with slightly different spacing overlap.\n- Silicon-on-insulator (SOI): a thin silicon layer on an insulating base, common in electronics.\n- Silicon carbide (SiC) nanoparticles can host single-photon emitters and spin qubits, which are light sources and quantum bits used in quantum technology.\n- Defects such as point defects and stacking faults are imperfections in the crystal arrangement; strain is mechanical stretching or squeezing of the lattice.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "Uses aberration-corrected STEM and multislice electron ptychography to recover depth-resolved atomic structure, defects, strain, and interfacial distortions of SiC nanoparticles embedded in silicon-on-insulator, where conventional imaging is obscured by Moiré patterns.",
+    "plain": "Tiny crystals of silicon carbide are buried inside a thin layer of silicon, and these particles may be useful for quantum technologies. Ordinary electron microscope images of them are muddled by overlapping patterns that hide the true atomic arrangement. The authors use a computational imaging method that reconstructs the structure layer by layer through the sample, and report several kinds of defects, strain, and distortions around the particles.",
+    "why": "Knowing the exact atomic defects and strain around these particles matters for predicting how the quantum emitters and spin qubits inside them will behave and for guiding how they are made. The text describes the approach as a way to inform later simulation and engineering work, but it does not show that device performance has been improved."
    },
    "abstract": "Embedding nanoparticles in crystalline films offers the opportunity to engineer new material properties into well-established platforms. However, understanding the defects within and around these particles is required to predict behavior and guide fabrication. A particularly compelling material platform is silicon-on-insulator (SOI) with embedded silicon carbide (SiC) nanoparticles, where the latter hosts single-photon emitters and optically addressable spin qubits relevant for quantum technologies. Such a material platform can serve as a model system in which the atomic structure of particles, interfaces, and defects shape the quantum landscape. Here, we investigate the SiC-SOI composite via aberration-corrected scanning transmission electron microscopy (STEM) and multislice electron ptychography (MEP). In conventional transmission electron microscopy, Moir\\'e patterns arise from overlapping, mismatched SiC and silicon structures, obscuring the underlying crystal structure, defects, and distortions. To overcome this, we use MEP to quantify the depth-resolved structure of the particles and surrounding matrix. We identify several defect types within the particles, ranging from point defects to stacking faults that are otherwise hidden in the Moir\\'e pattern of conventional imaging. We also measure the strain and interfacial distortions accompanying the nanoparticles. Observations across multiple nanoparticles highlight the rich diversity of structural features present in this system, which can guide further simulation and engineering efforts.",
    "source": "arxiv"
@@ -967,50 +1021,6 @@
     "why": "Early-stage materials searches are expensive and data-poor, so a useful zero-label starting model could cut wasted experiments. The paper reports gains mainly in the first few tens of labels and only for targets that simple rules or sub-system extrapolation do not already capture, so its value is narrower than the headline numbers alone suggest."
    },
    "abstract": "A materials discovery campaign often begins with almost no measurements of the property it is searching for, and the models that rank candidates or screen the output of a generator then have to be built from those first few labels. Following recent work on weight-space programming, in which a language model writes the weights of a small network directly as text, we show that a general-purpose model, given the task in words, the names of the inputs and a network of 16 hidden units with every weight set to zero, can provide this starting point by filling in all of the weights from what it has learned about materials. With no labels, the networks of the strongest model rank experimental alloys at Spearman co-efficient = 0.64 to 0.79, where the best of five simple descriptors reaches 0.47 to 0.62. They rank the bulk modulus of crystals added during generative discovery loops at 0.95, where the inverse volume per atom reaches 0.89, and 35 phase-equilibrium targets computed with Thermo-Calc at a mean of 0.67, close to the 0.70 of an extrapolation from calculated binary and ternary data. As the prior mean of a Gaussian process they raise the ranking at five labels from 0.35 to 0.69 on alloys and from 0.15 to 0.95 on crystals, and they lower the regret of Bayesian optimization significantly on 4 of 5 experimental tasks and on 13 to 16 of 33 computed targets, depending on how multiple tests are corrected, without raising it significantly on any. The same networks also serve as the mean of a Bayesian neural network and as a screen for the samples of two crystal generators, where they do as well as standard models trained on 400 labeled structures. The gain is confined to the first tens of labels and to targets that no rule or sub-system extrapolation already ranks.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.17670",
-   "title": "Crystal Structure Prediction from Search to Learning: A 30-Year Expedition",
-   "url": "https://arxiv.org/abs/2611.17670v1",
-   "authors": [
-    "Jianjun Hu",
-    "Ying Feng"
-   ],
-   "label": "arXiv:2611.17670v1",
-   "primary_category": "cond-mat.mtrl-sci",
-   "date": "2026-11-17",
-   "summary": {
-    "ai": true,
-    "background": "- Crystal: a solid whose atoms repeat in a regular 3D pattern.\n- Crystal structure prediction: computing the likely repeating pattern from chemical composition alone.\n- Energy landscape: the map of how stable each possible arrangement is; the most stable one is usually the one seen in nature.\n- First-principles calculation: physics-based quantum calculations, with no fitting to experimental data.\n- Deep generative model: a machine-learning model (such as diffusion or flow models) that proposes new candidate structures.\n- Benchmark / leaderboard: a shared set of test targets used to compare methods, here reported as top-1 recovery (whether the correct structure is ranked first).\n- Diffraction or microscopy: experimental techniques used to confirm a crystal's atomic arrangement.",
-    "difficulty": "research-level",
-    "one_liner": "A survey of 30 years of crystal structure prediction (CSP) methods, software, and benchmarks, classifying search and learning approaches and auditing predictions against experimentally confirmed materials.",
-    "plain": "This paper reviews three decades of work on predicting how atoms or molecules will arrange themselves into a crystal, given only the chemical recipe and conditions like pressure. The authors sort the many computer methods into families, such as trial-and-error searches, evolutionary searches, and newer machine-learning generators. They report that no single approach clearly wins on benchmarks, and that most of the 68 audited materials with predicted structures were predicted before experiments, mostly by first-principles search rather than deep generative models.",
-    "why": "Predicting crystal structures before synthesis could help guide the search for new materials for batteries, electronics, or pharmaceuticals, so the field's track record matters to those who fund and use it. The text's most specific finding is that, within the reviewed evidence, no confirmed discovery was made by a deep generative model ahead of experiment, which tempers claims about AI-driven materials discovery."
-   },
-   "abstract": "Crystal structure prediction (CSP) determines periodic atomic or molecular arrangements from chemical composition and physical conditions. Over three decades, CSP has evolved from chemical construction and global energy optimization to hybrid approaches combining symmetry, learned potentials, adaptive search, and deep generative models. This survey reviews method, software, review, and benchmark records from 1996 to October 2026, covering inorganic and molecular crystals, including formula-conditioned diffusion, flow, and autoregressive models that preserve composition. We classify methods by candidate construction and exploration: template and discrete construction, random search, evolutionary search, swarm and differential evolution, energy-landscape exploration, adaptive machine-learning-guided search, and learned generation. We distinguish representation, relaxation, ranking, and physical qualification. Benchmarks reveal no universally dominant approach. In a 46-target leaderboard snapshot, the best-performing template method achieves higher top-1 recovery than leading generative models, but paired tests show no statistically significant differences from several generative competitors. We also audit predictions for 68 experimentally examined materials, including 52 with structures confirmed by diffraction or microscopy. Predictions for 23 of the 68 preceded experiment, mostly through first-principles global search. Within the reviewed evidence, we find no independently confirmed discovery in which a deep generative model predicted the structure before experiment. We conclude with the principal limitations of current CSP algorithms and priorities for future research.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.18041",
-   "title": "A Machine-learning-aided Workflow for Sampling Small Polaron Dynamics in Energy Materials",
-   "url": "https://arxiv.org/abs/2611.18041v1",
-   "authors": [
-    "Tavinder Singh",
-    "Harald Oberhofer"
-   ],
-   "label": "arXiv:2611.18041v1",
-   "primary_category": "cond-mat.mtrl-sci",
-   "date": "2026-11-17",
-   "summary": {
-    "ai": true,
-    "background": "- Conductivity: how easily electric charge moves through a material, measured in siemens per cm (S/cm).\n- Small polaron: an electron or hole that is trapped by distorting the atoms around it, so it moves by hopping between sites.\n- Density functional theory (DFT): a quantum-mechanical computational method for estimating material energies and structures; hybrid and self-interaction corrected variants are more accurate for trapped charges.\n- Energy barrier: the energy needed for a polaron to hop from one site to the next; it sets how fast hopping happens.\n- Machine-learning surrogate: a fast statistical model trained on expensive calculations to predict their results for new cases.\n- Kinetic model: equations that combine hopping rates into an overall transport property.\n- Li4Ti5O12 (LTO): a lithium-ion battery anode material.",
-    "difficulty": "research-level",
-    "one_liner": "The paper uses machine-learning surrogate models trained on density functional theory (DFT) calculations to sample small-polaron hopping barriers in the battery anode material Li4Ti5O12 (LTO), feeding them into a kinetic model to estimate room-temperature conductivity.",
-    "plain": "Many battery and solar materials conduct electricity because electrons or holes get trapped in a local distortion of the surrounding atoms, forming a \"small polaron\" that hops from site to site. Simulating every possible trapped state and hop is too expensive, so the authors trained a machine-learning model on a smaller set of quantum calculations to predict the rest. They used the results in a kinetic model to estimate how well lithium titanate (LTO), a battery anode material, conducts at room temperature.",
-    "why": "Estimating charge transport in realistic, defective materials from first principles is hard, and this work reports a predicted conductivity that the authors say falls within the experimental range, using 154 explicit calculations out of 3649 inequivalent barriers. The approach may be useful for other energy materials, but the text does not show how well it generalises beyond LTO."
-   },
-   "abstract": "One of the defining characteristics of most energy materials, used as e.g.~battery electrodes, photovoltaics, or photocatalysts, is their ability conduct charges such as electrons and holes. The exact mechanism of this conductivity depends on the material, but is often dominated by the existence of mobile small polarons, i.e.~electrons or holes strongly localised through the polarisation of their environment. Computationally, small polarons can be treated with reasonably accuracy through the use of self-interaction corrected or hybrid density functional theory (DFT) together with local geometry optimisation. Similar approaches can be employed to determine the energy barriers to movement of the polarons through hopping. Unfortunately, realistic energy materials tend have very large numbers of symmetry inequivalent polaronic configurations and correspondingly large numbers of hopping barriers, making them hard to tackle explicitly. In this work we therefore extend the computational reach of DFT calculations with machine-learned (ML) surrogate models, which then feed into a kinetic model to quantitatively estimate the conductivity of a battery anode material (Li$_4$Ti$_5$O$_12$ or LTO) at realistic, defected conditions. We calculate the conductivity at room temperature to be 6.7 $\\times$ 10$^{-3}$ S/cm which lies well in the experimental range. To this end, we only needed a total of 154 polaron barrier calculations, out of 3649 symmetry inequivalent ones, achieving an over 20-fold increase of computational efficiency. Overall, our work demonstrates how DFT-trained ML surrogates can be used to quantitatively and efficiently sample the dynamics of small polarons in energy materials.",
    "source": "arxiv"
   }
  ]

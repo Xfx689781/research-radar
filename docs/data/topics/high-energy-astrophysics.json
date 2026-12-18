@@ -1,7 +1,56 @@
 {
  "slug": "high-energy-astrophysics",
- "updated": "2026-12-17",
+ "updated": "2026-12-18",
  "papers": [
+  {
+   "uid": "arxiv:2612.27819",
+   "title": "A Model Comparison of Power-law Forms for the Differential Energy Distribution of the Hyperactive Repeating FRB 20240114A",
+   "url": "https://arxiv.org/abs/2612.27819",
+   "authors": [
+    "Wen-Long Zhang",
+    "Sheng-Lun Xie",
+    "Jun-Jie Wei",
+    "Di Xiao",
+    "Shuang-Xi Yi",
+    "Xue-Feng Wu"
+   ],
+   "label": "arXiv:2612.27819v1",
+   "primary_category": "astro-ph.HE",
+   "date": "2026-12-18",
+   "summary": {
+    "one_liner": "The paper compares eight power-law model forms, with optional threshold shift and exponential low- and high-energy cutoffs, for the differential energy distribution of 11,553 bursts from the repeating FRB 20240114A detected by FAST.",
+    "plain": "Fast radio bursts are very brief, very bright flashes of radio waves from distant space, and some of them repeat. This paper looks at how often bursts of different energies occur for one very active repeating source, using a large set of more than 11,000 bursts recorded by the FAST radio telescope. The authors tested eight simple mathematical shapes for this pattern and found that models with a cutoff at high energy fit the data best.",
+    "why": "Knowing how burst energies are spread out is one of the measurable clues about what produces these flashes, and the paper offers a simple, reusable fitting framework for future samples. The text does not say which physical source models these fits would support, so any link to specific origins remains open.",
+    "background": "- Fast radio burst (FRB): a flash of radio waves lasting a few milliseconds, origin still debated.\n- Repeating FRB: a source that emits many bursts over time; FRB 20240114A is an unusually active one.\n- FAST: a large radio telescope in China that detected the bursts.\n- Energy distribution: how many bursts occur at each energy level; often described by a power law, where the count falls off steadily as energy rises.\n- Power-law index: the exponent that sets how steeply the count drops with energy.\n- Cutoff: a point above or below which the pattern bends, modeled here with exponential factors.\n- BIC (Bayesian Information Criterion) and reduced chi-squared: standard statistics for choosing among models and judging goodness of fit; a reduced chi-squared near 1 indicates a good fit.",
+    "difficulty": "intermediate",
+    "ai": true
+   },
+   "abstract": "Fast Radio Bursts (FRBs) are intense, millisecond-duration radio transients whose physical origin remains unclear. We present a simple framework of power-law functions for the differential energy distribution of repeating FRBs. Starting from $E^{-\\alpha}$, we allow three optional modifications: a threshold shift $E\\to E+E_0$ in the power-law factor, a low-energy factor $\\exp(-E_b/E)$, and a high-energy factor $\\exp(-E/E_c)$. Their combinations give eight models. We apply them to a sample of $11{,}553$ bursts of the hyperactive repeater FRB 20240114A detected by FAST. Forms without a high-energy cutoff are disfavoured, whereas the three BIC-competitive cutoff models (TCPL, Lb-CPL and Lb-TCPL) describe the full sample well ($\\chi^2_\\nu=0.86$--$1.14$). The time-resolved fits show that the index steepens from the burst-rich to the later, less active phase of the campaign. The cutoff energy shows no monotonic trend. The aim of this work is therefore to provide a simple framework that describes the energy distribution of the FAST repeater sample and that can be applied to larger samples.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.27360",
+   "title": "Superradiant Reverberation Mapping",
+   "url": "https://arxiv.org/abs/2612.27360",
+   "authors": [
+    "Cyril Creque-Sarbinowski",
+    "David Cyncynates",
+    "Amelia Drew"
+   ],
+   "label": "arXiv:2612.27360v1",
+   "primary_category": "astro-ph.HE",
+   "date": "2026-12-18",
+   "summary": {
+    "one_liner": "The paper proposes that ultralight boson clouds around spinning black holes, interacting with an accretion disc, would make atomic X-ray lines oscillate in energy, and that a matched-template search of archival X-ray binary data (e.g., Fe Kα) could detect this.",
+    "plain": "Black holes that feed on gas from a companion star are surrounded by a hot, glowing disc that emits X-rays at specific energies, such as the iron line. This paper argues that a hypothetical cloud of very light particles, built up around a spinning black hole, could make those X-ray line energies wobble periodically. The authors propose searching existing X-ray observations for this repeating pattern.",
+    "why": "If the signal exists, it would offer a way to look for ultralight bosons, a class of hypothetical particles beyond the Standard Model, using black holes as detectors. The text says the required exposures already exist in archival data, but it does not report any actual search results, so the idea remains untested here.",
+    "background": "- Accretion disc: gas spiralling into a black hole, heated until it glows in X-rays.\n- Fe Kα line: a sharp X-ray emission line from iron atoms in the inner disc; its shape is used to probe the region near the black hole.\n- Black hole superradiance: a process in which a spinning black hole can amplify waves, which can pile up a dense cloud of light bosons (ultralight particles) around it.\n- Ultralight bosons: hypothetical particles with extremely small mass, extensions beyond the Standard Model of particle physics.\n- Matched-template search: comparing noisy data against a predicted signal shape to pick out a weak signal.\n- Reverberation mapping: using time-varying signals to infer structure near a black hole; the title alludes to this idea.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "X-ray fluorescence lines from the inner regions of accretion discs are a powerful probe of the extreme environments around black holes. In certain extensions of the Standard Model, these environments may host dense clouds of ultralight bosons grown through black hole superradiance. In this Letter, we show that interactions between these bosons and the accretion disc drive coherent oscillations in the rest-frame energy of atomic transitions, imprinting a characteristic periodic distortion on the observed X-ray spectrum. We propose a matched-template search for this signature in black hole X-ray binaries. For representative model parameters, we find that discovery sensitivity via the Fe K$\\alpha$ line is attainable with $600\\,{\\rm ks}$ (one week) of exposure with existing X-ray telescopes. Such exposures are available in archival data, presenting an immediate opportunity to search for ultralight bosons.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.26082",
    "title": "A Fast Radio Burst Associated to a 29th Magnitude Host Galaxy by JWST: Implications for FRB Progenitors",
@@ -31,12 +80,12 @@
    "primary_category": "astro-ph.HE",
    "date": "2026-12-17",
    "summary": {
-    "one_liner": "JWST NIRCam imaging finds a 29th-magnitude galaxy at the precise position of the repeating-unrelated FRB 20210912A, which is confidently taken as its host, but NIRSpec spectroscopy yields no significant lines so its redshift stays unconfirmed (inferred z=1.41 with wide errors).",
-    "plain": "Fast radio bursts are millisecond flashes of radio waves from distant space, and finding the galaxy they come from is key to understanding their sources. This paper reports that the Webb Space Telescope spotted a very faint galaxy exactly where the burst FRB 20210912A came from, after ground telescopes had failed to see anything there. The team could not measure the galaxy's distance from its light, so they estimate it from the burst's properties and conclude the galaxy would have to be an unusually faint, low-luminosity dwarf.",
-    "why": "Most fast radio bursts that have been localized have bright, easily found host galaxies, so a host this faint suggests the population of FRB hosts may be broader than previously thought. The result matters for judging which kinds of galaxies produce these bursts, though the redshift is not confirmed, so the conclusions rest on an inferred distance.",
+    "ai": true,
     "background": "- Fast radio burst (FRB): an extremely brief, bright radio flash from outside our galaxy; \"non-repeating\" means no repeat bursts were seen.\n- Dispersion measure: how much the burst's radio signal is smeared by free electrons along its path; it gives a rough upper limit on distance, here z ≲ 1.8.\n- Redshift (z): a measure of how far away a galaxy is, inferred from how much its light is stretched to longer wavelengths.\n- Host galaxy: the galaxy in which a burst occurs; identifying it lets astronomers measure distance and properties.\n- JWST (James Webb Space Telescope): infrared space telescope; NIRCam is its imaging camera and NIRSpec its spectrograph, which splits light to look for spectral features.\n- Magnitude: a brightness scale where larger numbers mean fainter objects; 29th magnitude is far too faint for typical ground surveys.\n- Dwarf galaxy: a small, faint galaxy with few stars.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "JWST NIRCam imaging finds a 29th-magnitude galaxy at the precise position of the repeating-unrelated FRB 20210912A, which is confidently taken as its host, but NIRSpec spectroscopy yields no significant lines so its redshift stays unconfirmed (inferred z=1.41 with wide errors).",
+    "plain": "Fast radio bursts are millisecond flashes of radio waves from distant space, and finding the galaxy they come from is key to understanding their sources. This paper reports that the Webb Space Telescope spotted a very faint galaxy exactly where the burst FRB 20210912A came from, after ground telescopes had failed to see anything there. The team could not measure the galaxy's distance from its light, so they estimate it from the burst's properties and conclude the galaxy would have to be an unusually faint, low-luminosity dwarf.",
+    "why": "Most fast radio bursts that have been localized have bright, easily found host galaxies, so a host this faint suggests the population of FRB hosts may be broader than previously thought. The result matters for judging which kinds of galaxies produce these bursts, though the redshift is not confirmed, so the conclusions rest on an inferred distance."
    },
    "abstract": "Detected by the Australian Square Kilometre Array Pathfinder in 2021, FRB 20210912A is a fast radio burst whose dispersion measure of 1234 pc cm$^{-3}$ places its host galaxy at a redshift of $z \\lesssim 1.8$. Its temporal-polarimetric features are both strikingly similar to those of an otherwise unrelated source (FRB 20181112A) and compatible with widely applied models for neutron star emission, which gave rise to a prediction (based on the known redshift of FRB 20181112A) that FRB~20210912A should have originated at a redshift of $z\\sim1.33$, well within the plausible range allowed by the burst dispersion measure. However, despite a precise localization and very deep optical/near-infrared follow-up (R$>$26.7 mag, K$>$24.9 mag), no host could be identified from ground-based imaging. In this paper, we present JWST/NIRCam imaging that reveals an extremely faint (29th magnitude) galaxy coincident with its location, which is confidently associated as the FRB host. In deep JWST/NIRSpec spectroscopy of this host galaxy, no significant ($>$3$\\sigma$) features are visible, and the host's spectroscopic redshift remains unconfirmed. Within the plausible redshift range given the properties of the FRB and host ($z=1.41_{-0.25}^{+0.21}$), however, it must be an extremely low luminosity dwarf galaxy (lower than any other known host of a non-repeating FRB), and we discuss implications for the FRB host population.",
    "source": "arxiv"
@@ -55,12 +104,12 @@
    "primary_category": "astro-ph.SR",
    "date": "2026-12-17",
    "summary": {
-    "one_liner": "Joint analysis of Gaia DR4 non-single-star orbit solutions, astrometry, radial velocities, LAMOST spectra and photometry identifies a dark companion of about 2.2 solar masses in a compact, eccentric 192-day binary, proposed as a massive neutron star candidate.",
-    "plain": "The paper looks at a pair of stars, Gaia DR4 870745967190617344 (called G8707), where one star is visible and orbits a hidden object. The authors combine several kinds of measurements to estimate the hidden object's weight at about 2.2 times the Sun's mass, which is heavy enough that it could be a neutron star. They report that the stars orbit each other roughly every 192 days on a stretched, oval path, and they note that the result is still a candidate rather than a confirmed identification.",
-    "why": "Neutron stars with well-measured masses help test how dense matter behaves and how heavy these stellar remnants can be at birth. The text says the system is unusual among Gaia neutron-star candidates for combining a high companion mass with a compact, eccentric orbit, and that its low-mass companion may bear on how such companions survive their partner's collapse; whether it is a neutron star is not yet established.",
+    "ai": true,
     "background": "- Gaia is a European space telescope that measures precise star positions and motions; \"DR4\" is its fourth data release.\n- Astrometry means tracking a star's position over time; a wobble in that track reveals an unseen companion.\n- Radial velocity is how fast a star moves toward or away from us, measured from its spectrum's Doppler shift.\n- LAMOST is a Chinese spectroscopic survey that provides star spectra used to estimate the visible star's properties.\n- Eccentricity measures how stretched an orbit is (0 is a circle).\n- A solar mass is the Sun's mass, used as the unit for stellar weights.\n- A neutron star is the ultra-dense core left after a massive star explodes; a white dwarf is the dense remnant of a Sun-like star. Telling them apart by mass alone is hard, which is why the paper calls this a candidate.\n- The \"dark companion\" is an object too faint to see directly, inferred only from its gravitational pull.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "Joint analysis of Gaia DR4 non-single-star orbit solutions, astrometry, radial velocities, LAMOST spectra and photometry identifies a dark companion of about 2.2 solar masses in a compact, eccentric 192-day binary, proposed as a massive neutron star candidate.",
+    "plain": "The paper looks at a pair of stars, Gaia DR4 870745967190617344 (called G8707), where one star is visible and orbits a hidden object. The authors combine several kinds of measurements to estimate the hidden object's weight at about 2.2 times the Sun's mass, which is heavy enough that it could be a neutron star. They report that the stars orbit each other roughly every 192 days on a stretched, oval path, and they note that the result is still a candidate rather than a confirmed identification.",
+    "why": "Neutron stars with well-measured masses help test how dense matter behaves and how heavy these stellar remnants can be at birth. The text says the system is unusual among Gaia neutron-star candidates for combining a high companion mass with a compact, eccentric orbit, and that its low-mass companion may bear on how such companions survive their partner's collapse; whether it is a neutron star is not yet established."
    },
    "abstract": "Mass measurements of massive neutron stars constrain the dense-matter equation of state and inform their formation and evolution. Using Gaia DR4 non-single-star orbital solutions, we identify a massive neutron star candidate in the compact, eccentric binary Gaia DR4 870745967190617344 (G8707). Joint analysis of Gaia epoch astrometry, radial velocities, LAMOST spectroscopy, and broadband photometry reveals a star of mass $0.918^{+0.034}_{-0.022}\\,M_\\odot$ near the main-sequence turnoff. Assuming negligible companion light, we infer a dynamical companion mass of $2.217^{+0.189}_{-0.155}\\,M_\\odot$, an orbital period of $192.13^{+0.36}_{-0.35}$ days, and an eccentricity of $0.562^{+0.063}_{-0.064}$. Model comparisons strongly favor a dark companion, while the short outer orbital period poses evolutionary challenges for a close double-white-dwarf interpretation. G8707 stands out among reported Gaia neutron star candidates for its combination of high companion mass and a compact, eccentric orbit. If confirmed to host a neutron star, G8707 would offer a valuable opportunity to investigate massive neutron star birth masses and the survival of low-mass stellar companions through progenitor evolution and core collapse.",
    "source": "arxiv"
@@ -887,71 +936,6 @@
     "why": "Observed flicker frequencies offer an indirect way to test whether black holes follow general relativity or a modified theory, so this is a concrete test of a specific alternative model. The text does not show how strongly the result favours this model over the standard black hole, so its significance should be treated as modest and specialist-facing."
    },
    "abstract": "In this work, we investigate a rotating regular black hole described by the Fan-Wang solution, which arises from nonlinear electrodynamics coupled to gravity. We examine the motion of neutral test particles along circular equatorial orbits and derive the corresponding orbital parameters, including the angular velocity, specific angular momentum, and specific energy. By perturbing these orbits in the radial and vertical directions, we calculate the associated fundamental epicyclic frequencies. We then employ the relativistic precession model to interpret the observed quasiperiodic oscillations (QPOs) in terms of these frequencies. We numerically determine the radii of the innermost stable circular orbits and perform Markov chain Monte Carlo simulations to constrain the spacetime parameters. Using observational and theoretical estimates of the black hole mass and spin parameter from the literature, together with theoretically motivated priors on the Fan-Wang parameter, we obtain the best-fit parameter values. The inferred black hole mass, spin parameter, and QPO emission radii are consistent with the corresponding estimates reported in the literature. Furthermore, the dimensionless Fan-Wang parameter satisfies $l/M < 8/27 \\approx 0.296$, in agreement with its theoretical upper bound.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.21317",
-   "title": "Non-thermal emission from molecular clouds illuminated by continuous cosmic-ray accelerators: application to the stellar cluster W43",
-   "url": "https://arxiv.org/abs/2611.21317v1",
-   "authors": [
-    "Alexandre Inventar",
-    "Enrico Peretti",
-    "Naomi Tsuji",
-    "Stefano Gabici"
-   ],
-   "label": "arXiv:2611.21317v1",
-   "primary_category": "astro-ph.HE",
-   "date": "2026-11-17",
-   "summary": {
-    "ai": true,
-    "background": "- Cosmic rays: fast charged particles, mostly protons, moving through the galaxy.\n- Gamma rays: the highest-energy form of light; here produced when cosmic rays hit gas.\n- Molecular clouds: cold, dense gas clouds where stars form; they act as targets.\n- Diffusion: the random, scattering-driven spreading of charged particles through magnetic fields; the \"Galactic value\" is the typical rate across the galaxy.\n- Anisotropic diffusion: spreading that is faster in some directions than others.\n- Impulsive vs. continuous injection: a single burst of particles versus a steady release over time.\n- Stellar cluster W43: a dense region of young massive stars in the Milky Way that emits gamma rays.",
-    "difficulty": "research-level",
-    "one_liner": "Analytical estimates of how continuously injected cosmic rays from star clusters build up around their sources and produce gamma rays in nearby molecular clouds, applied to the W43 region.",
-    "plain": "High-energy particles called cosmic rays are thought to leak out of their sources and crash into nearby clouds of gas, which then glow in gamma rays. This paper looks at the case where a group of young stars keeps releasing such particles over a long time, rather than in one burst, and asks when the resulting glow would be bright enough to detect. The authors apply this to the W43 star-forming region and use its gamma-ray emission to estimate how cosmic rays move through the surrounding medium.",
-    "why": "Star clusters may supply a non-negligible share of Galactic cosmic rays, so a way to test them through gamma rays from gas clouds is of interest. The text reports that detectable emission generally needs either suppressed diffusion or anisotropic diffusion, which constrains transport models; the broader significance beyond W43 is not established in the text."
-   },
-   "abstract": "Context: Cosmic rays escaping from their accelerators produce gamma-ray emission through interactions with ambient gas. While the scenario of an impulsive injection of cosmic rays has been extensively studied, that of a continuous injection in time has received comparatively less attention. The latter scenario is particularly relevant for stellar clusters, which may contribute to a non-negligible fraction of Galactic cosmic rays. Aims: We intend to characterize the excesses of cosmic rays around their accelerators and to assess the detectability of the gamma-ray emission resulting from the interactions of cosmic rays in nearby molecular clouds. We focus in particular on star clusters and seek to apply these considerations to the case of W43. Methods: We derive analytical estimates for the cosmic ray excess around sources as a function of source properties and transport parameters. We also evaluate under which conditions the predicted gamma-ray emission from illuminated molecular clouds can be detected by current and future instruments. We then apply these results to explain the gamma-ray emission from the the W43 region. Results: We find that producing detectable gamma-ray emission from molecular clouds illuminated by cosmic rays escaping from star clusters generally requires either suppressed diffusion relative to the Galactic value or anisotropic diffusion, with the latter scenario requiring a smaller global energetic. We applied this approach to the case of W43 and by fitting its gamma-ray emission we were able to constrain the underlying CR transport parameters.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.21861",
-   "title": "A search for optical bursts from the repeating fast radio burst in the M81 globular cluster, FRB 20200120E",
-   "url": "https://arxiv.org/abs/2611.21861v1",
-   "authors": [
-    "V. S. Dhillon",
-    "L. G. Spitler",
-    "K. Lackeos",
-    "A. N. Mbole",
-    "W. J. Page",
-    "A. J. Brown",
-    "N. Castro Segura",
-    "M. J. Dyer",
-    "J. A. Garbutt",
-    "M. J. Green",
-    "D. Jarvis",
-    "M. R. Kennedy",
-    "P. Kerry",
-    "S. P. Littlefair",
-    "J. McCormac",
-    "J. Munday",
-    "S. G. Parsons",
-    "I. Pelisoli",
-    "E. Pike",
-    "D. I. Sahman",
-    "A. Yates"
-   ],
-   "label": "arXiv:2611.21861v1",
-   "primary_category": "astro-ph.HE",
-   "date": "2026-11-17",
-   "summary": {
-    "ai": true,
-    "background": "- Fast radio burst (FRB): a very brief, very bright radio pulse from outside our galaxy, lasting milliseconds; the source is thought to be a highly magnetised neutron star (magnetar).\n- Repeating FRB: one that has emitted more than one burst.\n- Globular cluster: a dense, old ball of stars orbiting a galaxy.\n- M81: a large spiral galaxy about 12 million light-years away.\n- Fluence: the total energy received per unit area from a burst; here given in Jy ms (a radio flux unit times time).\n- Optical burst and upper limit: a flash of visible light; an upper limit means the instrument would have seen anything brighter, and nothing was seen.\n- Inverse-Compton scattering: a process where fast electrons boost low-energy light to higher energy; proposed as a way to make optical flashes.\n- Interstellar extinction: dimming of light by dust between us and the source, corrected for here.",
-    "difficulty": "research-level",
-    "one_liner": "A simultaneous radio and high-speed optical monitoring campaign of the repeating FRB 20200120E in an M81 globular cluster finds no optical counterpart burst, yielding upper limits that constrain inverse-Compton emission models for magnetar-powered bursts.",
-    "plain": "Fast radio bursts are millisecond flashes of radio waves from distant space, and this one repeats and sits in a star cluster in the nearby galaxy M81. The team watched it at the same time with a radio telescope in Germany and a very fast optical camera on a large Spanish telescope, looking for a matching flash of visible light. They saw one radio burst but no matching optical flash, so they could only set upper limits on how bright any optical flash could have been.",
-    "why": "Finding out whether these bursts also flash in visible light would help show what produces them, and this source is the closest known extragalactic FRB, so it is a useful test case. The text reports only limits, not a detection, and it does not say how strongly these limits rule out particular models beyond the comparison it describes."
-   },
-   "abstract": "We present a search for optical bursts from the repeating fast radio burst FRB 20200120E, which is located in a globular cluster of M81 and is the closest known extragalactic FRB. We observed FRB 20200120E simultaneously with the high-speed, quintuple-beam optical camera HiPERCAM on the 10.4-m Gran Telescopio Canarias and the Effelsberg 100-m Radio Telescope. We detected one radio burst of fluence $\\mathcal{F}_{\\rm R} = 0.14\\pm0.01$ Jy ms during our observations, but found no evidence for corresponding optical bursts in the 11.98 ms frames. We find 5$σ$ upper limits on the optical burst fluence of $\\mathcal{F}_{\\rm O} < 1.8\\times10^{-3}$ Jy ms (combined $u_s g_s r_s i_s z_s$-bands) and the optical burst energy of $E_{\\rm O} < 5.4\\times10^{36}$ erg ($r_s$-band), corrected for interstellar extinction. We compare our upper limit on the optical-to-radio fluence ratio $\\mathcal{F}_{\\rm O}/\\mathcal{F}_{\\rm R} < 0.013$ to various emission models involving inverse-Compton scattering in the magnetosphere or nebula of a highly-magnetised neutron~star.",
    "source": "arxiv"
   }
  ]

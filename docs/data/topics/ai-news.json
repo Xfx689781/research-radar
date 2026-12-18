@@ -1,7 +1,104 @@
 {
  "slug": "ai-news",
- "updated": "2026-12-17",
+ "updated": "2026-12-18",
  "papers": [
+  {
+   "uid": "news:1fd9096066a5613b",
+   "title": "Thinking Machines launches its real-time AI model in limited preview",
+   "url": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
+   "authors": [
+    "Connie Loizos"
+   ],
+   "label": "AI News & Artificial Intelligence | TechCrunch",
+   "primary_category": "techcrunch.com",
+   "date": "2026-12-18",
+   "summary": {
+    "one_liner": "Thinking Machines, the AI lab led by Mira Murati, has launched a real-time AI model in limited preview, according to a brief news piece that is thin on technical detail.",
+    "plain": "An AI company run by former OpenAI executive Mira Murati has released its promised real-time AI model, but only to a small group of testers so far. The article describes this as a modest success after a difficult year for the company. It gives no details on how the model works or how well it performs.",
+    "why": "It is a product milestone for a closely watched AI lab that had a rough year, so it may signal whether the company can deliver. The text is too short to say how significant the model itself is.",
+    "background": "- Thinking Machines is an AI company founded by Mira Murati, a former OpenAI executive.\n- \"Real-time\" AI models generally respond to input as it arrives, such as live speech or video, rather than waiting for a full request. The article does not say which kind this is.\n- \"Limited preview\" means the product is available only to a select group of users before a wider release.\n- The article is a short news item with no benchmarks, technical specifications, or independent evaluation.",
+    "difficulty": "introductory",
+    "ai": true
+   },
+   "abstract": "After a bumpy year, Murati's Thinking Machines delivered a small but real win — the real-time AI model it said was coming.",
+   "source": "rss"
+  },
+  {
+   "uid": "news:6276ecf02783ca15",
+   "title": "AI use is accelerating. So is the gap between companies.",
+   "url": "https://openai.com/index/enterprise-ai-in-2027",
+   "authors": [],
+   "label": "OpenAI News",
+   "primary_category": "openai.com",
+   "date": "2026-12-18",
+   "summary": {
+    "one_liner": "A short industry piece claiming enterprise AI use more than doubled in 2026, with AI agents spreading across sectors, and describing how \"frontier\" firms work with AI and how to prepare for \"agentic enterprises\" in 2027.",
+    "plain": "This article is about how businesses are using artificial intelligence. It says that companies' use of AI more than doubled during 2026 and that \"agents\" (AI programs that carry out multi-step tasks on their own) are spreading across many industries. It promises to describe how the most advanced firms work with AI and how companies can get ready for 2027. The text is only a short summary, so it does not show the data or methods behind these claims.",
+    "why": "It points to a widening gap between companies that adopt AI quickly and those that do not, which could matter for competition and jobs. However, the text gives no figures, sources, or examples, so its claims are hard to check and should be treated as the publisher's view.",
+    "background": "- \"Enterprise AI\" means AI tools used by businesses, as opposed to consumers.\n- \"AI agents\" are programs that can plan and complete tasks with limited human input, such as handling emails or running workflows.\n- \"Frontier firms\" is an industry term for the leading, most advanced companies in a field.\n- \"Agentic enterprise\" is a loose term for a company run largely through AI agents; it is not a formal standard.\n- The article is a brief teaser with no detailed data, so read its forecasts for 2027 as opinion, not established fact.",
+    "difficulty": "introductory",
+    "ai": true
+   },
+   "abstract": "Enterprise AI use more than doubled in 2026, and agents spread across industries. See how frontier firms work with AI and how to prepare for agentic enterprises in 2027.",
+   "source": "rss"
+  },
+  {
+   "uid": "news:e86c773126ef292a",
+   "title": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
+   "url": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
+   "authors": [],
+   "label": "Hugging Face - Blog",
+   "primary_category": "huggingface.co",
+   "date": "2026-12-18",
+   "summary": {
+    "one_liner": "A news item, titled as a study of Arabic automatic speech recognition with NVIDIA's Nemotron 3.5 Transcribe model, examining whether the language specified in the prompt affects transcription, but no body text was available to confirm its findings.",
+    "plain": "This item is about software that turns spoken Arabic into written text, and whether telling the system which language to expect changes how well it works. The title suggests the prompt language matters, but the article text is missing, so I cannot say what was tested or what was found.",
+    "why": "Speech-to-text accuracy for Arabic, which has many spoken dialects and a different script, can be harder for these systems than for English, so the topic is relevant to anyone building or using such tools. I am unsure of the specifics, since the text is empty and only the title is available.",
+    "background": "- Automatic speech recognition (ASR): software that converts audio speech into text.\n- Transcription model: an AI system trained to do this conversion; here, a specific NVIDIA model.\n- Prompt: the instruction or setup given to an AI model before it processes input; here it seems to include a language setting.\n- Arabic varieties: Modern Standard Arabic is used in formal settings, while spoken dialects vary widely by region, which can make recognition harder.\n- Word error rate: a common measure of how many words an ASR system gets wrong, usually compared against a human reference transcript.",
+    "difficulty": "intermediate",
+    "ai": true
+   },
+   "abstract": "",
+   "source": "rss"
+  },
+  {
+   "uid": "news:73dd2a7b8870ab58",
+   "title": "Market beyond your means",
+   "url": "https://openai.com/index/market-beyond-your-means",
+   "authors": [],
+   "label": "OpenAI News",
+   "primary_category": "openai.com",
+   "date": "2026-12-18",
+   "summary": {
+    "one_liner": "A short promotional item announcing a Marketing plugin for ChatGPT that is said to help turn customer research into campaign briefs, emails, ads, and videos.",
+    "plain": "This is a short announcement about a new add-on, called a plugin, for ChatGPT, the AI chat tool. The text says it can help marketing teams go from customer research to drafts of campaign plans, branded emails, ads, and videos. The text gives no details on how it works, how well it performs, or who it is for beyond marketers.",
+    "why": "It shows one way AI chat tools are being packaged for everyday business tasks such as marketing content. The text is too thin to judge its real value, and it reads as a product pitch rather than an independent report.",
+    "background": "- ChatGPT: an AI chatbot that generates text and other content in response to written requests.\n- Plugin: an add-on that lets a general tool carry out specific tasks, often by connecting to other software.\n- Campaign brief: a short document setting out the goal, audience, and message for a marketing push.\n- On-brand: consistent with a company's established look, tone, and style.\n- Customer research: information gathered about what customers want, such as surveys or feedback.",
+    "difficulty": "introductory",
+    "ai": true
+   },
+   "abstract": "Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin.",
+   "source": "rss"
+  },
+  {
+   "uid": "news:bab42aca1526c7eb",
+   "title": "How Deutsche Telekom turns conversation into connection",
+   "url": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
+   "authors": [],
+   "label": "OpenAI News",
+   "primary_category": "openai.com",
+   "date": "2026-12-18",
+   "summary": {
+    "one_liner": "A short promotional-style news item describing how Deutsche Telekom reportedly uses OpenAI models and Codex to add real-time AI translation to phone calls.",
+    "plain": "Deutsche Telekom, a large European telecom company, is said to be building a feature that translates phone conversations as they happen, so people speaking different languages can talk to each other. The text says the work uses OpenAI's AI models and its Codex coding tool to speed up development. The article is brief and gives no technical details, results, or measured outcomes.",
+    "why": "Real-time speech translation on everyday phone calls would be a practical use of AI in communications, which is why it draws interest. However, the text is a short overview with no figures or independent evidence, so the actual reach and quality of the feature cannot be judged from it.",
+    "background": "- Real-time translation: converting speech from one language to another while the person is still talking, rather than after a recording is finished.\n- OpenAI models: large AI systems that process and generate language and other data, offered by the company OpenAI.\n- Codex: an OpenAI tool that uses AI to help write and edit computer code.\n- Telecom company: a provider of phone and internet services, such as Deutsche Telekom in Germany.\n- Promotional content: company-sourced or company-friendly articles often describe plans and partnerships without independent verification.",
+    "difficulty": "introductory",
+    "ai": true
+   },
+   "abstract": "Discover how Deutsche Telekom uses OpenAI models and Codex to build real-time AI translation into phone calls, breaking language barriers and accelerating innovation.",
+   "source": "rss"
+  },
   {
    "uid": "news:76c0668f7fa6f655",
    "title": "Mistral takes aim at China’s open AI dominance with two new models",
@@ -13,12 +110,12 @@
    "primary_category": "techcrunch.com",
    "date": "2026-12-17",
    "summary": {
-    "one_liner": "French AI startup Mistral has released two smaller open-weight models that its announcement frames as rivaling Chinese open models on performance and efficiency, as part of a push toward the AI frontier.",
-    "plain": "Mistral, a French AI company, has put out two new AI models that are smaller than many leading systems but, according to the article, perform about as well as competing models from China. The article says the models are \"open-weight,\" meaning the trained model files are released for others to download and use. The text is short and gives no detailed test results, so it is hard to judge the size of the gains.",
-    "why": "Open models from outside the US and China are a small but watched part of the AI race, and the article suggests competition over which countries lead in open AI. The text gives no benchmark numbers or independent checks, so the claims of matching Chinese rivals should be treated as the company's framing until verified.",
+    "ai": true,
     "background": "- Open-weight model: an AI system whose trained parameters are publicly downloadable, unlike closed services accessed only through a website or API.\n- Efficiency: how much computing power and memory a model needs to produce answers; smaller models are cheaper to run.\n- Frontier: the most capable AI systems currently available.\n- Mistral: a French AI startup that releases open models and also sells commercial products.\n- Context: Chinese labs have released many strong open models, so Mistral's comparison is aimed at that group.\n- The article is a brief news item with no technical details, so it cannot confirm how the models were built or tested.",
     "difficulty": "introductory",
-    "ai": true
+    "one_liner": "French AI startup Mistral has released two smaller open-weight models that its announcement frames as rivaling Chinese open models on performance and efficiency, as part of a push toward the AI frontier.",
+    "plain": "Mistral, a French AI company, has put out two new AI models that are smaller than many leading systems but, according to the article, perform about as well as competing models from China. The article says the models are \"open-weight,\" meaning the trained model files are released for others to download and use. The text is short and gives no detailed test results, so it is hard to judge the size of the gains.",
+    "why": "Open models from outside the US and China are a small but watched part of the AI race, and the article suggests competition over which countries lead in open AI. The text gives no benchmark numbers or independent checks, so the claims of matching Chinese rivals should be treated as the company's framing until verified."
    },
    "abstract": "French AI startup Mistral has released two smaller, highly capable open-weight models that rival Chinese competitors on performance and efficiency, as it sets its sights on leading the AI frontier.",
    "source": "rss"
@@ -34,12 +131,12 @@
    "primary_category": "techcrunch.com",
    "date": "2026-12-17",
    "summary": {
-    "one_liner": "Lawmakers are pressing Nvidia's board to testify publicly next year about the company's role in alleged smuggling of AI chips to China.",
-    "plain": "Lawmakers are frustrated that they have not yet received clear answers about how Nvidia, the maker of AI chips, may be connected to chips allegedly sent illegally to China. The article reports that they want the company's board of directors to appear in a public hearing next year. The text is a short headline and summary, so it does not say what evidence has been found or how the company has responded.",
-    "why": "Export controls on advanced chips are a major policy issue between the US and China, and a public hearing could bring out details about how those rules are enforced. The article alone does not show the scope of the alleged smuggling or any outcome, so its importance beyond this report is uncertain.",
+    "ai": true,
     "background": "- Nvidia designs graphics processors (GPUs) that are widely used to train and run AI systems.\n- The US restricts exports of the most advanced AI chips to China for national security reasons.\n- \"Smuggling\" here means allegedly moving chips to China in violation of those restrictions, often through third countries.\n- A company's board of directors oversees its leadership and is responsible for major risks; a board member testifying would be unusual and would put oversight directly under legislative scrutiny.\n- Congressional testimony is a public hearing where lawmakers question witnesses under oath.\n- The article is brief, so details such as who alleged the smuggling and what Nvidia has said are not available here.",
     "difficulty": "introductory",
-    "ai": true
+    "one_liner": "Lawmakers are pressing Nvidia's board to testify publicly next year about the company's role in alleged smuggling of AI chips to China.",
+    "plain": "Lawmakers are frustrated that they have not yet received clear answers about how Nvidia, the maker of AI chips, may be connected to chips allegedly sent illegally to China. The article reports that they want the company's board of directors to appear in a public hearing next year. The text is a short headline and summary, so it does not say what evidence has been found or how the company has responded.",
+    "why": "Export controls on advanced chips are a major policy issue between the US and China, and a public hearing could bring out details about how those rules are enforced. The article alone does not show the scope of the alleged smuggling or any outcome, so its importance beyond this report is uncertain."
    },
    "abstract": "Exasperated lawmakers want more answers about Nvidia's role in alleged AI chip smuggling to China.",
    "source": "rss"
@@ -55,12 +152,12 @@
    "primary_category": "techcrunch.com",
    "date": "2026-12-17",
    "summary": {
-    "one_liner": "AI safety researchers say they cannot yet judge whether chatbots are safe for users' mental health without greater access to models from frontier AI labs.",
-    "plain": "Independent safety researchers want to check whether AI chatbots could harm people's mental health. The article reports that they say the companies building the most advanced models are not giving them enough access to do this properly. The text is a short summary, so it does not list specific tests or findings.",
-    "why": "Chatbots are used by many people for emotional support, so whether outside experts can check their safety matters to users and regulators. The article does not say what access was requested or refused, so the scope of the problem is unclear from this text alone.",
+    "ai": true,
     "background": "- \"Frontier labs\" means the leading AI companies that build the largest, most capable models.\n- \"Safety testing\" means outside researchers probing a system for harmful behavior, such as giving bad advice during emotional distress.\n- Access can range from using a public app to having deeper tools, such as the model itself or its logs, which allow more thorough study.\n- Mental health risks from chatbots are an active area of concern, but this article gives no specific evidence.\n- The article is brief; it is a news summary, not a research paper, and gives no details on methods or numbers.",
     "difficulty": "introductory",
-    "ai": true
+    "one_liner": "AI safety researchers say they cannot yet judge whether chatbots are safe for users' mental health without greater access to models from frontier AI labs.",
+    "plain": "Independent safety researchers want to check whether AI chatbots could harm people's mental health. The article reports that they say the companies building the most advanced models are not giving them enough access to do this properly. The text is a short summary, so it does not list specific tests or findings.",
+    "why": "Chatbots are used by many people for emotional support, so whether outside experts can check their safety matters to users and regulators. The article does not say what access was requested or refused, so the scope of the problem is unclear from this text alone."
    },
    "abstract": "AI safety researchers say they can't determine if chatbots are safe for users' mental health without more access from frontier labs.",
    "source": "rss"
@@ -76,12 +173,12 @@
    "primary_category": "techcrunch.com",
    "date": "2026-12-17",
    "summary": {
-    "one_liner": "Commerce Secretary Howard Lutnick reportedly plans to require chip makers to add software to export-controlled AI chips that would disable them if they are diverted to banned locations.",
-    "plain": "The U.S. government is considering a rule to stop advanced computer chips from being used if they are smuggled into countries they are not allowed to go to, such as China. The idea, as described, is that chip makers would build in software that makes a chip unusable, or \"bricks\" it, when it ends up somewhere banned. The article is short and only states the plan; it does not say how the software would work or when a rule would take effect.",
-    "why": "Export controls on AI chips are a major part of U.S.-China technology policy, and a remote-disable requirement would be a new kind of enforcement tool. The article gives no details on feasibility, scope, or industry response, so its practical impact is uncertain.",
+    "ai": true,
     "background": "- GPUs (graphics processing units) are the specialized chips used to train and run modern AI systems.\n- Export controls are government rules that limit selling certain advanced technology to specific countries, here largely China.\n- Smuggling means shipping restricted goods through third countries or intermediaries to get around those rules.\n- \"Brick\" is informal slang for making a device permanently or effectively non-functional.\n- Commerce Secretary Howard Lutnick is the U.S. official who oversees the agency that administers these export rules.\n- The article is a brief summary; the full policy details are not in the text provided.",
     "difficulty": "introductory",
-    "ai": true
+    "one_liner": "Commerce Secretary Howard Lutnick reportedly plans to require chip makers to add software to export-controlled AI chips that would disable them if they are diverted to banned locations.",
+    "plain": "The U.S. government is considering a rule to stop advanced computer chips from being used if they are smuggled into countries they are not allowed to go to, such as China. The idea, as described, is that chip makers would build in software that makes a chip unusable, or \"bricks\" it, when it ends up somewhere banned. The article is short and only states the plan; it does not say how the software would work or when a rule would take effect.",
+    "why": "Export controls on AI chips are a major part of U.S.-China technology policy, and a remote-disable requirement would be a new kind of enforcement tool. The article gives no details on feasibility, scope, or industry response, so its practical impact is uncertain."
    },
    "abstract": "Lutnick wants to require chip makers to add software to export-controlled chips that would make the chips unusable if they wound up in banned locations.",
    "source": "rss"
@@ -95,12 +192,12 @@
    "primary_category": "research.google",
    "date": "2026-12-17",
    "summary": {
-    "one_liner": "A Google Research 2026 overview piece, titled \"Asking bold questions, accelerating breakthroughs,\" whose only visible text is a section label, \"Algorithms & Theory,\" so its specific content cannot be assessed.",
-    "plain": "This is a short news piece from Google Research, a division of the company that does work on computing methods. The text provided contains only the title and the heading \"Algorithms & Theory,\" with no body describing particular projects, results, or findings. Because of this, it is not possible to say what problems were tackled or what was discovered.",
-    "why": "The text is too thin to judge its importance. The title signals a yearly review of research directions, and the \"Algorithms & Theory\" label suggests work on the mathematical foundations of computing, but the full article would be needed to see what it connects to.",
+    "ai": true,
     "background": "- Google Research is the research arm of Google, which publishes yearly summaries of its work.\n- \"Algorithms\" are step-by-step procedures a computer follows to solve a problem.\n- \"Theory\" in computing refers to mathematical work on what computers can do efficiently and why.\n- A yearly review usually lists many separate projects, so the title alone does not say which ones are covered.",
     "difficulty": "intermediate",
-    "ai": true
+    "one_liner": "A Google Research 2026 overview piece, titled \"Asking bold questions, accelerating breakthroughs,\" whose only visible text is a section label, \"Algorithms & Theory,\" so its specific content cannot be assessed.",
+    "plain": "This is a short news piece from Google Research, a division of the company that does work on computing methods. The text provided contains only the title and the heading \"Algorithms & Theory,\" with no body describing particular projects, results, or findings. Because of this, it is not possible to say what problems were tackled or what was discovered.",
+    "why": "The text is too thin to judge its importance. The title signals a yearly review of research directions, and the \"Algorithms & Theory\" label suggests work on the mathematical foundations of computing, but the full article would be needed to see what it connects to."
    },
    "abstract": "Algorithms & Theory",
    "source": "rss"
@@ -2770,103 +2867,6 @@
     "why": "This is a company-government agreement, so it may show how AI firms are seeking public-sector partnerships in individual countries. The announcement alone does not say what the effects will be, and it is unclear how much funding or what concrete programs are involved."
    },
    "abstract": "OpenAI and the Government of Chile are partnering to support responsible AI adoption, build public-sector skills and help local startups develop AI applications.",
-   "source": "rss"
-  },
-  {
-   "uid": "news:853b24ff0d6ecd3f",
-   "title": "Hugging Face and OpenRouter join forces to make open-weight models easy to run",
-   "url": "https://huggingface.co/blog/openrouter",
-   "authors": [],
-   "label": "Hugging Face - Blog",
-   "primary_category": "huggingface.co",
-   "date": "2026-11-17",
-   "summary": {
-    "ai": true,
-    "background": "- Open-weight model: an AI model whose trained parameters (\"weights\") are publicly released, so others can download and run it, unlike closed models accessed only through a company's service.\n- Hugging Face: a large online platform where AI models and datasets are shared and hosted.\n- OpenRouter: a service that gives one interface for reaching many different AI models, typically from a single access point.\n- Running a model: requires computing hardware and software setup, which is the difficulty the partnership reportedly targets.",
-    "difficulty": "introductory",
-    "one_liner": "A news item titled \"Hugging Face and OpenRouter join forces to make open-weight models easy to run,\" but the article body is empty, so no details of the partnership can be confirmed.",
-    "plain": "The title says two AI companies, Hugging Face and OpenRouter, have teamed up to make \"open-weight\" AI models easier to use. The text of the article is not available, so I cannot say what the arrangement involves, what it costs, or how it works. Treat the headline as the only confirmed information.",
-    "why": "If accurate, it suggests a step toward making freely downloadable AI models simpler for ordinary developers to run without setting up their own servers. The actual significance is unclear because the article text is missing."
-   },
-   "abstract": "",
-   "source": "rss"
-  },
-  {
-   "uid": "news:e3915f7e4cf071c4",
-   "title": "The King’s Trust and OpenAI launch £1m partnership",
-   "url": "https://openai.com/index/the-kings-trust-and-openai",
-   "authors": [],
-   "label": "OpenAI News",
-   "primary_category": "openai.com",
-   "date": "2026-11-17",
-   "summary": {
-    "ai": true,
-    "background": "- The King's Trust: a UK charity that supports young people who are out of work or education, often through training and employability programmes.\n- OpenAI: an AI company known for ChatGPT, a chatbot that generates text.\n- \"Practical AI skills\": everyday ability to use AI tools in work tasks, rather than building AI systems.\n- £1m: one million pounds, the stated funding figure for the partnership.\n- The text is a brief press-style announcement; no independent evaluation is included.",
-    "difficulty": "introductory",
-    "one_liner": "A £1m partnership between The King's Trust and OpenAI aims to give up to 25,000 young people in the UK practical AI skills for work.",
-    "plain": "The King's Trust, a UK youth charity, and OpenAI, the company behind ChatGPT, have announced a £1 million joint programme. It is meant to teach up to 25,000 young people across the UK useful artificial intelligence skills for jobs. The text is a short announcement and does not give details of the course content, schedule, or outcomes.",
-    "why": "It is a sign of AI companies and charities working together on training young people for the job market. Whether it changes employment outcomes is not shown in the text, so its impact is still unknown."
-   },
-   "abstract": "The King’s Trust and OpenAI launch a £1m partnership to help up to 25,000 young people across the UK build practical AI skills for work.",
-   "source": "rss"
-  },
-  {
-   "uid": "news:91e58e2ea930c2fa",
-   "title": "LVMH’s Media Division announces strategic partnership with OpenAI",
-   "url": "https://openai.com/index/lvmh-media-division-partnership",
-   "authors": [],
-   "label": "OpenAI News",
-   "primary_category": "openai.com",
-   "date": "2026-11-17",
-   "summary": {
-    "ai": true,
-    "background": "- LVMH is a French luxury goods conglomerate (brands such as Louis Vuitton and Dior) that also runs a media division with publications.\n- OpenAI makes ChatGPT, a chatbot that answers questions in conversation form.\n- Publishers and AI firms increasingly make deals so that news content can be shown or linked in AI tools.\n- The announcement is brief; it gives no financial, technical, or contractual details.",
-    "difficulty": "introductory",
-    "one_liner": "LVMH's Media Division and OpenAI announce a partnership to use AI in journalism and make LVMH's publications more accessible through ChatGPT.",
-    "plain": "Luxury group LVMH's media arm has agreed a partnership with OpenAI, the company behind ChatGPT. The stated aim is to support journalism using AI and to make the group's publications easier to reach through the chatbot.",
-    "why": "It is a sign of media companies working directly with AI firms to get their content into chatbot answers. The text does not give terms, money, or details of how the publications will appear in ChatGPT, so its wider impact is unclear."
-   },
-   "abstract": "LVMH’s Media Division and OpenAI announce a partnership to support journalism with AI and make its publications more accessible through ChatGPT.",
-   "source": "rss"
-  },
-  {
-   "uid": "news:4b0fc5b701ffd77d",
-   "title": "Our new blog for science",
-   "url": "https://openai.com/index/our-new-blog-for-science",
-   "authors": [],
-   "label": "OpenAI News",
-   "primary_category": "openai.com",
-   "date": "2026-11-17",
-   "summary": {
-    "ai": true,
-    "background": "- OpenAI is a US AI company known for ChatGPT and its language models.\n- A \"blog\" here is a regularly updated website where authors post articles, often for a general or semi-technical audience.\n- \"AI for science\" generally means using machine learning to help with tasks like analyzing data, generating hypotheses, or speeding up experiments.\n- This announcement is a brief promotional statement; it reports no measured findings, so it should be read as a statement of intent.",
-    "difficulty": "introductory",
-    "one_liner": "OpenAI announces a new blog dedicated to publishing findings, practical methods, and firsthand researcher accounts of using AI for scientific discovery.",
-    "plain": "OpenAI, the company that makes ChatGPT, has launched a blog about science. It says the blog will share new results, hands-on methods, and first-person stories from scientists who use AI tools in their own research. The text is a short announcement and does not describe any specific experiment or result.",
-    "why": "It signals that a major AI company is putting a dedicated channel behind its push into scientific research, which is worth watching as a sign of where AI firms are focusing. The text gives no examples or evidence of results, so how much real scientific value it delivers is unknown until posts appear."
-   },
-   "abstract": "The OpenAI science blog shares new findings, practical methods, and firsthand accounts from researchers using AI to advance scientific discovery.",
-   "source": "rss"
-  },
-  {
-   "uid": "news:e6b37f5da94e2fd1",
-   "title": "Building AI that can work across the enterprise",
-   "url": "https://www.technologyreview.com/2026/11/16/1146070/building-ai-that-can-work-across-the-enterprise/",
-   "authors": [
-    "MIT Technology Review Insights"
-   ],
-   "label": "Artificial intelligence – MIT Technology Review",
-   "primary_category": "technologyreview.com",
-   "date": "2026-11-17",
-   "summary": {
-    "ai": true,
-    "background": "- \"AI pilot\": a small, limited trial of a technology before wider rollout.\n- \"AI agent\": software that can plan and take actions toward a goal, not just answer a single question.\n- \"Autonomous workflow\": a sequence of business tasks that runs with little or no human step-by-step control.\n- \"Governance\": the rules, responsibilities, and checks that decide how a system is allowed to act and who is accountable.\n- \"Enterprise data\": the information a company stores across its systems, which AI tools need to be organized and accessible to use well.",
-    "difficulty": "introductory",
-    "one_liner": "A news piece arguing that enterprises are moving from isolated AI pilot projects toward AI agents and autonomous workflows, which requires rethinking data, business processes, and governance.",
-    "plain": "Large organizations have often tried AI in small, separate test projects. The article says that as AI \"agents\" (programs that can carry out multi-step tasks on their own) start to take part in the everyday work a company runs on, that piecemeal approach looks inadequate. The excerpt says the shift forces companies to rethink how their data, work processes, and oversight rules fit together.",
-    "why": "Businesses deciding how to deploy AI at scale face this problem directly, so it matters to managers, IT teams, and anyone affected by automated decisions at work. The excerpt is only an opening paragraph, so it does not show specific results, examples, or recommendations; the full article would be needed to judge its substance."
-   },
-   "abstract": "For years, enterprises have approached AI as a series of discrete experiments. Now, as AI agents begin to move into the workflows that run the business, that model is starting to look inadequate. Organizations moving from isolated pilots toward AI agents and autonomous workflows are confronting a deeper challenge: rethinking how data, business processes, governance,…",
    "source": "rss"
   }
  ]

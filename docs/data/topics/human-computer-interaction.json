@@ -1,7 +1,53 @@
 {
  "slug": "human-computer-interaction",
- "updated": "2026-12-17",
+ "updated": "2026-12-18",
  "papers": [
+  {
+   "uid": "arxiv:2612.28477",
+   "title": "How is AI Relevant to My Future Career? Students' Perceptions of AI Capabilities, Limitations, Ethics, and Human-AI Collaboration Across Career Fields",
+   "url": "https://arxiv.org/abs/2612.28477",
+   "authors": [
+    "Kexin Bella Yang",
+    "Chun Ki Chuang",
+    "Carolyn P. Rose",
+    "Shiyan Jiang"
+   ],
+   "label": "arXiv:2612.28477v1",
+   "primary_category": "cs.HC",
+   "date": "2026-12-18",
+   "summary": {
+    "one_liner": "A survey study of 399 students in grades 7-12 at five U.S. schools, before and after a two-hour AI lesson, examines how students rate AI's relevance to seven career fields and how their explanations vary by field.",
+    "plain": "Researchers asked middle and high school students how they thought artificial intelligence would fit into different kinds of jobs, both before and after a two-hour lesson about AI. Students rated AI's link to seven career fields and wrote about its role in the fields they cared about. Overall the ratings barely moved, with the largest drop in science, technology, engineering, and math.</plain>\n<parameter name=\"why\">It offers a look at how young people think about AI and their own careers, which matters for designing AI literacy lessons. The text does not show how well these views hold up over time or whether they lead to later career choices, so those links remain open.",
+    "why": "",
+    "background": "- AI literacy: understanding what AI can and cannot do, and its limits and ethics.\n- Survey with pre- and post-lesson measurements: students answered questions before and after a lesson, so changes can be compared.\n- Career fields: the study groups jobs into broad areas such as Business, STEM, Healthcare, Arts, Trades, and public-facing work.\n- Students' main finding: those interested in Business and STEM tended to see AI playing broad roles with few limits, while those interested in healthcare, arts, trades, and public-facing fields drew firmer lines around patient care, creative authorship, hands-on work, and decisions affecting people.\n- The text gives no detail on the survey questions, rating scale, or how explanations were coded.",
+    "difficulty": "intermediate",
+    "ai": true
+   },
+   "abstract": "How do young people see artificial intelligence (AI) fitting into their future careers? We examined surveys from 399 students in grades 7-12 at five U.S. schools before and after a two-hour lesson about AI. Students rated AI's connection to seven career fields and explained its role in fields that interested them. Ratings changed little overall, with the largest decrease in science, technology, engineering, and mathematics. Students' explanations showed different views of AI's appropriate role across career fields. Students considering Business and STEM careers generally saw broad roles and few limitations for AI, while those considering Healthcare, Arts, Trades, and public-facing fields drew clearer boundaries around patient care, creative authorship, hands-on work, and decisions affecting people. Across fields, students considered both what AI could contribute and what work should remain human. These findings suggest that AI literacy education should support students in critically evaluating AI's relevance to their intended future careers.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.27451",
+   "title": "Who Paid for It? Evaluating Reasoning Cost in AI-Mediated Visual Analytics",
+   "url": "https://arxiv.org/abs/2612.27451",
+   "authors": [
+    "Aritra Dasgupta",
+    "Naga Datha Saikiran Battula"
+   ],
+   "label": "arXiv:2612.27451v1",
+   "primary_category": "cs.HC",
+   "date": "2026-12-18",
+   "summary": {
+    "one_liner": "The paper proposes evaluating AI-mediated visual analytics by tracking who bears the cost of reasoning at each encode-decode handoff, using four states (transmitted, offloaded, misattributed, evaporated) rather than judging the polish of the final artifact.",
+    "plain": "Data charts, captions, and interaction logs can look carefully reasoned even when the person did little of the thinking and mainly approved what an AI produced. This paper argues that the finished output hides that difference, so evaluators should ask who actually paid the cost of reasoning at each step where intent becomes a chart, the chart becomes a claim, and the claim becomes someone's interpretation. The text is a conceptual argument; it does not report experiments or measured results.",
+    "why": "As AI tools increasingly produce analytical charts and summaries in high-stakes settings, the risk that a polished output conceals little human reasoning matters for how such systems are judged and designed. The text does not show empirical validation of the four-state framework, so its practical usefulness is still an open question.",
+    "background": "- Visual analytics: using interactive charts and visual displays to help people reason about data.\n- Human-AI collaboration: people and AI models sharing steps in an analysis.\n- Encode-decode handoffs: points where a person's intent is turned into a visual artifact, and that artifact is then read and interpreted by someone.\n- The four states: \"transmitted\" (human did the reasoning and the trace shows it), \"offloaded\" (the model did it openly), \"misattributed\" (the model did it but the trace credits the human), and \"evaporated\" (no one did it, yet the artifact implies it was done).\n- Why self-report is limited: the people best placed to report on a handoff are usually the ones who took part in it.",
+    "difficulty": "intermediate",
+    "ai": true
+   },
+   "abstract": "Visual analytics began with a cognitive ambition rather than a graphical one: it was defined as the science of analytical reasoning carried out through a principled combination of interactivity and visual representations of data. That ambition needs to be reoriented in the modern AI era. The goal of this paper is to recalibrate what analytical reasoning looks like in human-AI collaboration, because that recalibration is what tells us how to evaluate and design these systems: a chart, a caption, or an interaction log can look thoroughly reasoned while a person did little more than approve what a model produced, and the visible trace gives no sign of the difference. What it cannot show is who actually paid the cost of the reasoning. Instead of judging critical thinking by the coherence of the final artifact, we judge it by how the cost of reasoning is borne, passed on, or lost at each handoff. The handoffs are not chosen ad hoc; they are the encode-decode transitions, where intent becomes encoding, encoding becomes artifact, and artifact becomes interpretation. As it crosses a handoff, a reasoning element can sit in one of four states: transmitted, when the human bore the cost and the trace says so; offloaded, when the model bore it in the open; misattributed, when the model bore it, but the trace credits the human; and evaporated, when no one bore it, yet the artifact carries it anyway. Three of these four states can leave behind the same visible trace, so an evaluator who reads only the finished output cannot tell the reasoning an analyst genuinely did from the convincing appearance of reasoning that no one did. Asking the analyst does not rescue the judgment either: whoever is best placed to report on a handoff usually took part in it. In high-consequence settings, tracking who paid at each handoff is what turns a trace into a diagnosis of collaboration gone wrong.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.25249",
    "title": "TimeFolder: An Adaptive Compression Framework for Time-Oriented Data Visualization",
@@ -18,12 +64,12 @@
    "primary_category": "cs.HC",
    "date": "2026-12-17",
    "summary": {
-    "one_liner": "TimeFolder is a compression framework based on the Minimum Description Length principle that shrinks very long time-series data in a way tuned to what the viewer needs to see in the chart, evaluated on airport scheduling and temperature trend case studies against PAA and RNNA.",
-    "plain": "Charts of very long time records, such as a year of flight schedules or decades of temperatures, become cluttered and hide the patterns people want to see. This paper proposes TimeFolder, a way to shrink such data before plotting that treats the shrinking as a visual communication task, so that less of what matters on screen is lost. The authors test it on two real-world examples, airport scheduling and temperature trends, and report that it keeps the essential visual patterns better than standard shrinking methods while remaining efficient.",
-    "why": "Plotting very long time data is a common problem in many fields, and the idea of tailoring compression to the visual goal is a reasonable direction for visualization research. The text does not give the size of the gains or detail on how the comparisons were run, so the practical strength of the claims is hard to judge from this summary alone.",
+    "ai": true,
     "background": "- Time-oriented data: measurements or events recorded over time, such as temperatures or flight times.\n- Overplotting: when so many points are drawn that they blur into an unreadable mass.\n- Compression here means reducing the number of data points or the amount of information kept, not file-size compression.\n- Minimum Description Length (MDL): a principle from information theory that favors the shortest description of data that still captures its real structure.\n- PAA (Piecewise Aggregate Approximation) and RNNA: standard simplification methods used as baselines for comparison.\n- Visual Information (VI) functions: the paper's own measures of how much visual content is lost for a given chart goal.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "TimeFolder is a compression framework based on the Minimum Description Length principle that shrinks very long time-series data in a way tuned to what the viewer needs to see in the chart, evaluated on airport scheduling and temperature trend case studies against PAA and RNNA.",
+    "plain": "Charts of very long time records, such as a year of flight schedules or decades of temperatures, become cluttered and hide the patterns people want to see. This paper proposes TimeFolder, a way to shrink such data before plotting that treats the shrinking as a visual communication task, so that less of what matters on screen is lost. The authors test it on two real-world examples, airport scheduling and temperature trends, and report that it keeps the essential visual patterns better than standard shrinking methods while remaining efficient.",
+    "why": "Plotting very long time data is a common problem in many fields, and the idea of tailoring compression to the visual goal is a reasonable direction for visualization research. The text does not give the size of the gains or detail on how the comparisons were run, so the practical strength of the claims is hard to judge from this summary alone."
    },
    "abstract": "Visualizing ultra-long time-oriented data presents challenges such as overplotting and obscured patterns, while traditional compression techniques often fail to preserve critical visual details. To address these challenges, we introduce TimeFolder, a general-purpose data compression framework grounded in the Minimum Description Length (MDL) principle. TimeFolder treats compression as a visual communication task, minimizing visual information loss while adapting to different visualization contexts. To demonstrate its general applicability, we define four Visual Information (VI) functions, each tailored to a specific visualization goal, showing how TimeFolder customizes compression based on analytical needs. We evaluate the framework through two real-world case studies, airport scheduling and temperature trend analysis, comparing its performance against standard techniques such as PAA and RNNA. Quantitative and qualitative results demonstrate that TimeFolder consistently preserves essential visual patterns while improving interpretability and maintaining compression efficiency. This work advances visualization-aware compression as an approach to making complex temporal data more accessible and meaningful across diverse domains.",
    "source": "arxiv"
@@ -41,12 +87,12 @@
    "primary_category": "cs.CY",
    "date": "2026-12-17",
    "summary": {
-    "one_liner": "A study of how Finnish software engineering degree programmes use inclusive marketing, beyond official university recruitment, to attract women and other underrepresented groups.",
-    "plain": "The paper looks at how university programmes that teach software engineering in Finland try to recruit a wider range of students, especially women and other groups that are underrepresented in the field. The text reports that participants emphasised equality, accessibility, and flexible study paths that fit students' different backgrounds. It also describes how programme staff and faculty promote their courses through social media and more personal outreach, alongside the official university recruitment.",
-    "why": "Software companies have a persistent gap in who works in them, and recruitment into the education pipeline is one place that gap may be shaped. The text does not show outcomes such as enrolment changes, so its value is in describing the marketing approaches themselves.",
+    "ai": true,
     "background": "- Software engineering (SE): the discipline of designing and building software systems, taught in university degree programmes.\n- Underrepresented groups: people, such as women, who are much less common in a field than in the general population.\n- Student recruitment marketing: the outreach universities do (open days, social media, information events) to attract applicants.\n- Inclusive marketing: promoting a programme in ways meant to reach and welcome diverse audiences, not just the usual applicants.\n- Official branding vs. staff-led outreach: the university's central messaging versus informal promotion by the people who teach the courses.",
     "difficulty": "introductory",
-    "ai": true
+    "one_liner": "A study of how Finnish software engineering degree programmes use inclusive marketing, beyond official university recruitment, to attract women and other underrepresented groups.",
+    "plain": "The paper looks at how university programmes that teach software engineering in Finland try to recruit a wider range of students, especially women and other groups that are underrepresented in the field. The text reports that participants emphasised equality, accessibility, and flexible study paths that fit students' different backgrounds. It also describes how programme staff and faculty promote their courses through social media and more personal outreach, alongside the official university recruitment.",
+    "why": "Software companies have a persistent gap in who works in them, and recruitment into the education pipeline is one place that gap may be shaped. The text does not show outcomes such as enrolment changes, so its value is in describing the marketing approaches themselves."
    },
    "abstract": "To increase the representation of women and other underrepresented groups in the software industry, attention should be paid to how these groups are recruited into relevant higher education programmes. Modern student recruitment marketing aims to create a multifaceted yet realistic picture of the field and to reach more diverse target groups. We seek to understand how SE study programmes in Finland utilise different inclusive marketing strategies alongside the official university branding and student recruitment. With regard to diversity, the results particularly emphasised equality, accessibility, and flexible study pathways that take into account students' different backgrounds. Participants viewed the development and promotion of diversity marketing as important for increasing the field's appeal and accessibility. The results show how marketing run by software engineering programme staff and faculty members complements official student recruitment through multiple channels, including social media and more personal marketing activities.",
    "source": "arxiv"
@@ -892,51 +938,6 @@
     "why": "Charts and dashboards routinely ask people to read both group summaries and single values, so knowing when context distorts individual readings matters for design. The authors also extend the idea from precision alone to how attention-directing choices set which bias a viewer is subject to; the text does not show how far this generalizes beyond the tested displays."
    },
    "abstract": "Data visualizations often require viewers to extract both ensemble statistics and individual values from collections of graphical marks. Yet individual items embedded within an ensemble can be systematically biased by that context. Prior studies have reported both repulsion away from and attraction toward ensemble statistics, but these effects have been observed across different conditions. We test whether task or attentional certainty explains these opposing forms of ensemble-induced bias. In Study 1, observers briefly viewed ensembles of differently sized circles and then judged the size of an individual circle embedded within the ensemble. Using a common stimulus generation framework, we tested both identification and discrimination when the target was specified before or after the ensemble, and an additional no-cue identification condition without a specified target. Under the shared cued conditions, effects were predominantly repulsive or near zero in both identification and discrimination. In contrast, eliminating target-specific information reversed ensemble-induced bias from repulsion to attraction. Identification precision also decreased systematically from pre-cue to post-cue to no-cue conditions. Study 2 replicated this cue-dependent pattern in graphical displays of startup valuations and precinct vote contributions. Our findings isolate attentional certainty as a key determinant of whether ensemble context repels or attracts individual-item representations, extending the design question beyond precision to how attention directing choices determine which bias the viewer will be operating under.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.21073",
-   "title": "Semantic Validity vs. Graphical Arrangement in Visualization Grammars",
-   "url": "https://arxiv.org/abs/2611.21073v1",
-   "authors": [
-    "Cynthia A. Huang",
-    "Matthew Kay"
-   ],
-   "label": "arXiv:2611.21073v1",
-   "primary_category": "cs.HC",
-   "date": "2026-11-17",
-   "summary": {
-    "ai": true,
-    "background": "- Grammar of Graphics: Leland Wilkinson's idea that a chart can be built from separate parts (data, transformations, marks, coordinates), much like a sentence is built from grammar rules.\n- Visualization grammar: a software system that lets users specify charts declaratively, by describing what they want rather than drawing each element.\n- Statistical graphics vs. information visualization (InfoVis): two research communities; the first emphasizes statistical correctness, the second often emphasizes expressive design.\n- Semantic validity: whether a chart's transformations and encodings are correct for the data's meaning and the statistics involved.\n- Expressivity vs. validity: the more freely a user can arrange graphics, the more easily a meaningless chart can be produced.",
-    "difficulty": "intermediate",
-    "one_liner": "The paper proposes three contribution types (Semantic Validity Theories, Semantic Visualization Systems, and Graphical Arrangement Systems) to clarify the trade-off between enforcing statistical or data correctness and allowing graphical flexibility in Grammar of Graphics-inspired visualization tools.",
-    "plain": "Software tools for making charts often describe a picture in layers and parts, following a framework called the Grammar of Graphics. This paper argues that these tools differ a lot: some strictly check that a chart makes statistical sense, while others give the user free rein over how things look. The authors propose three categories to label such work so that researchers from data-visualization and statistics communities can compare and combine their efforts more easily.",
-    "why": "Charting software is used widely in science and business, and the choice between strict checking and creative freedom affects what users can do and how mistakes are caught. The text is a conceptual framing; it does not report measured outcomes, so its practical impact is uncertain and would depend on how the categories are adopted by the field."
-   },
-   "abstract": "Systems for modular, declarative and compositional specification for data visualizations, otherwise known as visualization grammars, often claim Wilkinson's Grammar of Graphics as motivation, inspiration or foundation. However, despite the shared intellectual lineage, visualization grammars can vary greatly in design scope and focus. In particular, systems that strongly adhere to domain-specific notions of correctness must trade-off expressivity for validity. This trade-off between semantics and graphical flexibility is currently under-articulated, leading to difficulty integrating various GoG-inspired visualization contributions, especially between InfoVis and Statistical Graphics. We propose three new types of visualization contributions to support such integration: Semantic Validity Theories, Semantic Visualization Systems and Graphical Arrangement Systems. The first two prioritize the adherence of data visualizations to correctness conditions, such as statistical or mathematical transformations and data semantics, whilst the third largely leave validity concerns to the user. We illustrate these new contribution types using examples from two recent grammar of graphics inspired papers, and show how they supported more nuanced notions of expressivity and usability in evaluation and design of visualization systems.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.20190",
-   "title": "A Line is Not Just a Line: Visualizing Harmonious Complex Line Sets",
-   "url": "https://arxiv.org/abs/2611.20190v1",
-   "authors": [
-    "Francesca Samsel",
-    "Daniel F. Keefe",
-    "Gregory Abram"
-   ],
-   "label": "arXiv:2611.20190v1",
-   "primary_category": "cs.HC",
-   "date": "2026-11-17",
-   "summary": {
-    "ai": true,
-    "background": "- Visualization: turning data into images so patterns can be seen.\n- 3D computer graphics: software that renders objects and scenes in three dimensions.\n- Line quality: variations in a line's thickness, texture, edge, or style, which artists use to suggest form and mood.\n- Portfolio paper: a collection of design examples with reflections, rather than a controlled experiment.\n- Human-computer interaction: the field that studies how people design and use computer systems and images.",
-    "difficulty": "introductory",
-    "one_liner": "A portfolio of visual design studies that explores how varying the character of lines (quality, weight, and style) in 3D scientific visualizations, especially climate data, can improve clarity and add a handcrafted feel.",
-    "plain": "Computer pictures of science, such as 3D charts of climate data, often draw every line the same plain way, so the lines carry little meaning beyond showing a path or edge. This portfolio presents a set of design experiments and lessons learned showing how varying the look of lines, much as artists do by hand, can make such images clearer and more human. The text describes the designs and lessons but does not report measured results from user testing.",
-    "why": "Scientific visualizations are used to communicate issues like climate change, so clearer and more engaging pictures could matter for public understanding. The text does not show whether these designs actually improve comprehension, so its practical impact remains to be tested."
-   },
-   "abstract": "Line is a foundational building block in visual design for traditional media and computer graphics. Controlled variation in line quality can be used to define form, create abstractions, distinguish categories, control affect, and more. Yet, when it comes to computer graphics visualizations of science, particularly those built upon 3D computer graphics, too often a line is just a line. This portfolio presents a series of visual design studies and lessons learned that explore the diverse character of line that might be useful for 3D visualizations. The imagery begins to show how more sophisticated use of this powerful visual building block could increase the clarity of data visualizations while also bringing a human, handcrafted aesthetic that reinforces the people and impacts behind scientific climate data.",
    "source": "arxiv"
   }
  ]

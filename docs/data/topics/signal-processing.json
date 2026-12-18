@@ -1,7 +1,60 @@
 {
  "slug": "signal-processing",
- "updated": "2026-12-17",
+ "updated": "2026-12-18",
  "papers": [
+  {
+   "uid": "arxiv:2612.27267",
+   "title": "From Maxwell to Digital Twins: A Physics-Based Framework for Future AI-Native Wireless Communications",
+   "url": "https://arxiv.org/abs/2612.27267",
+   "authors": [
+    "Qi Qu",
+    "Qiang Liu",
+    "Kengmin Lin",
+    "Yuru Zhang",
+    "Richard Newcombe",
+    "Ahmed Alkhateeb"
+   ],
+   "label": "arXiv:2612.27267v1",
+   "primary_category": "eess.SP",
+   "date": "2026-12-18",
+   "summary": {
+    "one_liner": "The paper proposes a neural approach to building wireless digital twins by learning scene geometry, material properties, and propagation behavior, with the learning guided by the PDE structure of Maxwell's equations.",
+    "plain": "Wireless digital twins are computer replicas of a real place that predict how radio signals will travel through it. This paper argues that a good replica must capture the physical makeup of a scene (its shapes, materials, and how waves bounce or pass through), and it describes a neural network method that learns this physics from measured data. The text reports high-quality reconstruction and reasonable performance in changed environments, but it gives few specifics in the excerpt provided.",
+    "why": "Better radio digital twins could help future wireless networks plan coverage and adapt to surroundings without costly field surveys. The main claim is that embedding physical laws in a learning model can keep it data-driven while improving how it generalizes; the excerpt does not show the size of the gains or how it compares with existing methods, so the strength of this claim is hard to judge from this text alone.",
+    "background": "- Maxwell's equations: the classical laws describing electromagnetic waves, including radio.\n- PDE (partial differential equation): an equation relating how a quantity changes across space and time; Maxwell's equations are of this type.\n- Digital twin: a virtual model that mirrors a real system and is kept consistent with it.\n- Propagation: how a signal travels, reflects, scatters, or is blocked by objects.\n- Physics-informed learning: training a neural network so that its outputs respect known physical laws, not just fit data.\n- Generalization: a model's ability to perform well on conditions it did not see during training.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Wireless digital twins are emerging as a critical technology for next-generation communications. Constructing these twins is challenging because it requires modeling not only environmental geometry, but also complex electromagnetic (EM) properties and interactions. Rooted in classical EM theory, our study shows that accurate wireless digital twin construction depends on properly representing and learning essential intrinsic scene parameters - geometry, material properties, and propagation mechanisms - embedded in the PDE structure of Maxwell's equations. We propose a neural methodology that leverages deep learning to learn the underlying physics directly from data, achieving high-quality reconstruction and robust generalization across changing environments. Most importantly, we demonstrate that neural models can be guided by physical laws while remaining data-driven, revealing a strong and actionable connection between physics and AI for future AI-native wireless communications that more faithfully sense, understand, and interact with the physical world.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.28641",
+   "title": "Spatially Generalizable 3D Human Pose Estimation Using Distributed Streamlined mmWave Radars",
+   "url": "https://arxiv.org/abs/2612.28641",
+   "authors": [
+    "Qian Li",
+    "Lihao Wang",
+    "Bo Liang",
+    "Haobo Wang",
+    "Yixin Yang",
+    "Chenren Xu",
+    "Renjie Zhao"
+   ],
+   "label": "arXiv:2612.28641v1",
+   "primary_category": "cs.CV",
+   "date": "2026-12-18",
+   "summary": {
+    "one_liner": "A synchronized multi-radar and multi-camera rig (mmSpaceRig), a 619K-frame benchmark (mmSpace), and a geometry-aware multi-view fusion method (mmGeoFuse) for 3D human pose estimation from low-cost 1T3R mmWave radar point clouds, evaluated on unseen positions, orientations, and radar layouts.",
+    "plain": "This paper looks at tracking the 3D body pose of a person using millimeter-wave radar, a kind of radio sensing that works in the dark and does not capture images of faces. The authors built a setup with several cheap radars and cameras, recorded a large set of synchronized data, and designed a method that combines the radars' views using their known physical positions. They report that six cheap radars beat a single more expensive radar baseline on people standing in positions and orientations not seen during training.",
+    "why": "Radar pose sensing that works across different room layouts and person placements, using cheap hardware, could matter for privacy-friendly monitoring such as elder care or smart buildings. The text reports only its own benchmark results, so how well these gains carry over to other settings is not yet shown.",
+    "background": "- mmWave radar: short-wavelength radio sensor that detects objects and motion; output is a sparse set of 3D points (a point cloud).\n- 3D human pose estimation: predicting the positions of body joints (such as pelvis, knees, elbows) in 3D space.\n- MPJPE (mean per-joint position error): the average distance between predicted and true joint positions, in millimeters; lower is better.\n- 1T3R / 3T4R: radar antenna counts (transmit × receive); more antennas usually give finer angular detail and cost more.\n- Multi-view fusion: combining measurements from sensors placed at different angles, using their known geometry to merge them.\n- Spatial generalization: how well a system works on positions, orientations, or setups it was not trained on.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Millimeter-wave (mmWave) radar offers privacy advantages and robustness to lighting variations for 3D human pose estimation. However, limited spatial generalization and the cost of high-resolution radar hardware hinder its widespread application. To address these challenges, we introduce mmSpaceRig, a synchronized capture system comprising six low-cost 1T3R radars, one 3T4R radar, and five cameras. Using this system, we construct mmSpace, a benchmark containing 619K temporally aligned frames across six human positions, six orientations, and four radar layouts. We further propose mmGeoFuse, a geometry-aware multi-view framework for 3D human pose estimation from 1T3R radar point clouds. Specifically, mmGeoFuse estimates pelvis locations and body poses in each radar's local coordinate system, aligns per-view predictions using known sensor geometry, and refines bone orientations using complementary views and temporal information. Compared with the best-performing 3T4R radar baseline, our six-1T3R configuration reduces absolute MPJPE by 87.6% on unseen positions and 47.7% on unseen orientations. Ablation studies identify explicit geometric fusion as a key contributor to generalization across unseen radar layouts. Moreover, a configuration using only four 1T3R radars matches or outperforms the 3T4R baseline on the evaluated position and orientation tests.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.25174",
    "title": "K-Radar+: 4D Radar Raw ADC Dataset and Array-Informed Network for Autonomous Driving",
@@ -16,12 +69,12 @@
    "primary_category": "eess.SP",
    "date": "2026-12-17",
    "summary": {
-    "one_liner": "The paper releases K-Radar+, a 4D radar dataset with raw ADC samples plus antenna-array geometry and phase calibration, and proposes 4DRAIN, an end-to-end radar detector whose beamforming takes explicit array coordinates as input.",
-    "plain": "Self-driving cars use radar, which still works in fog, rain and snow when cameras and laser sensors struggle. Most public radar datasets only share processed summaries of the signal, which throws away phase information and details about the antenna layout. This paper releases a dataset that keeps the raw signal and the antenna geometry, and builds a neural network that uses that geometry directly to detect objects.",
-    "why": "It matters because keeping the raw radar signal and antenna layout could let learning systems use more of what the sensor measures, and the text reports detection accuracy close to LiDAR- and camera-based detectors. The text does not show how well this carries over to other radar hardware or real-world deployment, so those remain open questions.",
+    "ai": true,
     "background": "- Radar sends radio waves and measures echoes; it is robust to weather but gives sparser, noisier data than cameras or LiDAR.\n- \"4D\" radar adds elevation to range, azimuth and velocity, giving a 3D position plus speed per reflection.\n- ADC (analog-to-digital converter) samples are the raw digitized received signal, before any processing into point clouds.\n- Phase is the timing offset of the wave, which encodes direction; discarding it loses directional information.\n- An antenna array is a set of receivers whose spacing and positions let the system estimate direction; beamforming combines their signals to focus on a direction.\n- mAP_3D (mean average precision in 3D) is a standard score for how accurately objects are detected and localized.\n- LiDAR is laser-based ranging; it is the usual comparison sensor for self-driving perception.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The paper releases K-Radar+, a 4D radar dataset with raw ADC samples plus antenna-array geometry and phase calibration, and proposes 4DRAIN, an end-to-end radar detector whose beamforming takes explicit array coordinates as input.",
+    "plain": "Self-driving cars use radar, which still works in fog, rain and snow when cameras and laser sensors struggle. Most public radar datasets only share processed summaries of the signal, which throws away phase information and details about the antenna layout. This paper releases a dataset that keeps the raw signal and the antenna geometry, and builds a neural network that uses that geometry directly to detect objects.",
+    "why": "It matters because keeping the raw radar signal and antenna layout could let learning systems use more of what the sensor measures, and the text reports detection accuracy close to LiDAR- and camera-based detectors. The text does not show how well this carries over to other radar hardware or real-world deployment, so those remain open questions."
    },
    "abstract": "Four-dimensional (4D) radar remains robust under adverse weather that degrades cameras and LiDAR, yet most public datasets are tapped far downstream of the signal-processing chain---point clouds or power-only tensors---irreversibly discarding phase and any use of the antenna array. This paper presents two contributions built on one principle: expose the array physics to learning. (1) We release K-Radar+, a multimodal 4D radar dataset spanning four weather conditions and, to our knowledge, the first to provide raw analog-to-digital-converter (ADC) samples with explicit array information (antenna-array coordinates and phase calibration)---a $39.5 \\times 43.5\\,\\lambda$ aperture delivering truly 4D imaging. (2) We propose the 4D Radar Array-Informed Network (4DRAIN), to our knowledge the first fully end-to-end 4D radar detector whose beamforming is driven by explicit antenna-array coordinates: Array-Informed Neural Beamforming (AINB) injects the released array information through parameter-free operations, and learns only a zero-initialized Residual Steering (RS) on the physical steering basis. 4DRAIN improves ${\\rm mAP}_{3D}$ by $7.0\\%$ over prior radar networks and performs comparably to LiDAR- and camera-based detectors. Because the array is an explicit input, a single trained 4DRAIN serves both the standard and a $180^\\circ$-rolled mounting by switching only the antenna-array coordinates. K-Radar+ and all code will be publicly available.",
    "source": "arxiv"
@@ -42,12 +95,12 @@
    "primary_category": "eess.SP",
    "date": "2026-12-17",
    "summary": {
-    "one_liner": "WFPV-GA extends the Wiener filter and phase vocoder method for wrist PPG heart rate with a gait-cancelling module, an HMM tracker, and a per-second confidence score, evaluated against ECG on four datasets without training data.",
-    "plain": "Smartwatches estimate heart rate from light reflected off the wrist, but this method breaks down when the wearer is walking or running, because arm and foot movement create signals that look like the heartbeat. The authors built a method that detects walking from the accelerometer, removes the movement-linked signal, and tracks heart rate over time. It also gives a confidence score every second and only reports a value when that confidence is reasonably high.",
-    "why": "Reliable heart rate during exercise matters for fitness and health monitoring, and knowing when a reading is likely wrong is a practical gap the abstract highlights. The reported gains over the Samsung Galaxy Watch and Empatica E4 come from the authors' own comparisons on small participant groups, so they should be checked by independent tests.",
+    "ai": true,
     "background": "- Photoplethysmography (PPG): an optical sensor that shines light into the skin and measures how much returns, which changes with blood flow.\n- Electrocardiography (ECG): the electrical heartbeat measurement used here as the reference truth.\n- Accelerometer: a motion sensor that records movement, used here to detect walking.\n- Wiener filter and phase vocoder: signal-processing tools for separating and tracking a frequency component over time.\n- Hidden Markov model (HMM): a statistical model that tracks a hidden state (here, heart rate) from noisy observations; its prior lets heart rate rise faster than it falls.\n- Mean absolute error (BPM): the average size of the gap between the estimate and the reference, in beats per minute.\n- Rejection gate and confidence threshold: rules that withhold a reading when the signal looks unreliable.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "WFPV-GA extends the Wiener filter and phase vocoder method for wrist PPG heart rate with a gait-cancelling module, an HMM tracker, and a per-second confidence score, evaluated against ECG on four datasets without training data.",
+    "plain": "Smartwatches estimate heart rate from light reflected off the wrist, but this method breaks down when the wearer is walking or running, because arm and foot movement create signals that look like the heartbeat. The authors built a method that detects walking from the accelerometer, removes the movement-linked signal, and tracks heart rate over time. It also gives a confidence score every second and only reports a value when that confidence is reasonably high.",
+    "why": "Reliable heart rate during exercise matters for fitness and health monitoring, and knowing when a reading is likely wrong is a practical gap the abstract highlights. The reported gains over the Samsung Galaxy Watch and Empatica E4 come from the authors' own comparisons on small participant groups, so they should be checked by independent tests."
    },
    "abstract": "Wrist photoplethysmography (PPG) gives a reliable heart rate (HR) at rest, but it often fails during walking and running, when arm swing and foot strikes produce optical components close to the cardiac frequency. Most estimators also never indicate when a value is likely to be wrong. We present WFPV-GA, which needs no training data and extends the Wiener filter and phase vocoder (WFPV) method with a gait module that detects walking from the accelerometer, cancels the PPG components locked to the gait phase, and tracks HR with a hidden Markov model whose prior lets HR rise faster than it falls. The posterior of this model gives a confidence every second, and WFPV-GA reports a value only when it passes the WFPV rejection gate and its confidence is at least 0.5. One parameter setting, designed on 11 GalaxyPPG participants, was tested against ECG on 12 unseen GalaxyPPG participants, the IEEE Signal Processing Cup 2015 training and test sets, and PPG-DaLiA, giving mean absolute errors of 2.19, 2.05, 2.47 and 5.06 BPM with 81%, 94%, 63% and 67% of windows reported. On seconds where both reported, WFPV-GA was more accurate than the Samsung Galaxy Watch's own HR for all 12 test participants (1.68 vs. 3.22 BPM), and on the treadmill it gave a value within 10 BPM of the ECG in 66% of seconds against 26% for the watch. On PPG-DaLiA it was more accurate than the Empatica E4's own HR on the same windows for 14 of 15 participants (5.06 vs. 9.14 BPM), and 88% of its values were within 10 BPM of the ECG, against 69% for the E4.",
    "source": "arxiv"
@@ -920,50 +973,6 @@
     "why": "Sensor networks and edge devices often face tight bandwidth and energy limits, so deciding how to compress before central inference matters in practice. The paper ties together information-theoretic limits and practical quantization-based estimators, though the text only describes simulations, so how well the gains hold in real deployments is not established here."
    },
    "abstract": "Blind source separation (BSS) is increasingly needed in sensing architectures where mixtures are acquired by multiple remote devices but the inference itself is carried out centrally. In such systems, the sensors often cannot transmit their raw observations since the communication links are rate-limited, energy-limited, or both. The fusion center therefore must recover the latent sources from compressed versions of the mixtures. This setting raises questions that classical BSS models do not address directly: whether source identifiability survives compression, how separation accuracy changes under a specified compression model, and how the separation procedure should be modified to account for the statistical model induced by the compression stage. In this work, we develop a framework for distributed BSS from compressed mixtures that addresses these issues at three levels. First, we formalize identifiability under compression and establish a data-processing viewpoint showing that compression cannot introduce distinguishability that is absent before compression. Second, for mixtures of Gaussian sources with general covariance structures, we derive an idealized Gaussian rate-distortion-based Cramér-Rao lower bound benchmark for the interference-to-source ratio. Third, we develop practical compression-aware separation schemes based on subtractively dithered quantization together with debiasing at the fusion center for both fourth-order-cumulant-based and second-order-statistics-based methods. Simulation experiments demonstrate the resulting tradeoffs between communication rate and separation performance and the gains obtained by compression-aware separation in representative distributed sensing scenarios.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.18013",
-   "title": "Constant-Weight Sparse Vector Coded Augmented-AFDM",
-   "url": "https://arxiv.org/abs/2611.18013v1",
-   "authors": [
-    "Zhou Lu",
-    "Mohammed El-Hajjar",
-    "Lie-liang Yang"
-   ],
-   "label": "arXiv:2611.18013v1",
-   "primary_category": "eess.SP",
-   "date": "2026-11-17",
-   "summary": {
-    "ai": true,
-    "background": "- Ultra-reliable low-latency communication (URLLC): wireless links for short messages that must rarely fail and arrive quickly.\n- Sparse vector coding: information is carried by which few positions of a vector are nonzero, not by the values alone.\n- Hamming weight: the number of nonzero positions in a vector; Hamming distance: how many positions differ between two vectors.\n- Constant-weight codes: codewords that all have the same number of nonzero positions, which keeps the candidate set small.\n- OFDM: a common multi-carrier waveform; it suffers when the channel changes quickly (Doppler spread), causing interference between carriers.\n- AFDM: a newer chirp-based multi-carrier waveform designed for doubly selective channels, but it still has high peak-to-average power ratio, as OFDM does.\n- Channel codes (Hamming, BCH, Reed-Solomon, polar): standard error-correcting codes used to protect the data.\n- QAM: a modulation scheme that encodes bits in signal amplitude and phase.",
-    "difficulty": "research-level",
-    "one_liner": "The paper proposes a constant-weight sparse-vector-coded augmented AFDM scheme with a joint support-and-symbol detector, aimed at short-packet URLLC over doubly selective channels, and compares it against SVC/ESVC baselines and several channel codes (Hamming, BCH, RS, polar) for QAM protection.",
-    "plain": "Wireless systems that must send short messages very reliably struggle when the data rate goes up, because the usual sparse-vector encoding needs many more vectors and so more processing. This paper encodes information using a fixed-weight set of sparse vectors, which keeps the candidate set small, and pairs it with a newer waveform (AFDM) that handles fast-changing radio channels better than OFDM. According to the text, the scheme gives up to 14 dB better reliability than conventional SVC and ESVC schemes in simulations.",
-    "why": "Ultra-reliable low-latency links matter for applications such as control signals and vehicle or industrial communication, where both speed and dependability count. The work is based on simulation results only, so its practical value depends on hardware and real-channel tests that the summary does not mention."
-   },
-   "abstract": "Sparse vector coding (SVC) and its variants convey information through sparse vectors (SVs), or sparse support patterns and detecting information by solving sparse recovery problems, making them attractive for short-packet ultra-reliable low-latency communications (URLLC). However, as the required information rate increases, conventional SVC schemes or the enhanced SVC (ESVC) schemes require a rapidly growing number of SVs, resulting in significant increase of complexity and receiver processing latency. On the other hand, when communicating in doubly selective channels, orthogonal frequency division multiplexing (OFDM) suffers from the Doppler spread induced inter-carrier interference, while affine frequency division multiplexing (AFDM) experiences the same peak-to-average power ratio (PAPR) problem as OFDM, although it allows diversity gain from channel's double selectivity. To address these issues, this paper proposes a constant-weight sparse vector coded augmented AFDM (CW-SVC/A$^2$FDM ) scheme, along with a corresponding joint support and symbol detection algorithm. In this scheme, SVs are represented by constant-weight codewords that feature a fixed Hamming weight and a large Hamming distance, resulting in relatively small SV sets. Simulation results compare various SVC/ESVC schemes and diverse coding schemes employed by the CW-SVC/A$^2$FDM, including Hamming, BCH, RS, and polar codes, for QAM symbol protection. The results demonstrate that the proposed scheme provides a distinct reliability advantage over conventional SVC/ESVC schemes, achieving a gain of up to 14 dB. Furthermore, the study indicates that the CWC's weight and minimum Hamming distance must be carefully selected to balance detection reliability, QAM modulation order, and sparse recovery feasibility, thereby maximizing the overall system's performance.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.18039",
-   "title": "Recursive Semi-Blind Receivers for Wideband Array Processing",
-   "url": "https://arxiv.org/abs/2611.18039v1",
-   "authors": [
-    "Eleftherios Kofidis"
-   ],
-   "label": "arXiv:2611.18039v1",
-   "primary_category": "eess.SP",
-   "date": "2026-11-17",
-   "summary": {
-    "ai": true,
-    "background": "- Sensor array: a grid of antennas whose combined outputs are processed together.\n- Multipath: a radio signal reaching the receiver by several routes with different delays.\n- Narrowband vs wideband: whether signal delays across paths are small enough to ignore; wideband signals need them modeled.\n- Tensor decomposition: a way of factoring multi-dimensional data arrays into simpler parts; block-term decomposition is one such model.\n- Semi-blind joint channel estimation and data detection: estimating the channel and recovering transmitted symbols together, using a short known training sequence plus the unknown data.\n- Recursive vs batch algorithms: recursive ones update estimates sample by sample as data arrives; batch ones process a whole block at once.\n- Constellation size: the number of possible symbol values a transmitter can send (e.g., QPSK vs 16-QAM).",
-    "difficulty": "research-level",
-    "one_liner": "The paper extends block-term tensor decomposition based semi-blind joint channel estimation and data detection for uniform rectangular arrays from narrowband to wideband sources, using recursive (on-the-fly) algorithms evaluated by simulation in time-varying channels.",
-    "plain": "Antenna arrays receive radio signals that bounce along several paths and arrive at slightly different times, which makes it hard to separate the channel from the transmitted symbols. This paper develops methods that keep updating their estimates as data arrives, so they can follow a changing channel and decode symbols after only a short initial training period. The authors compare these recursive methods with batch versions and with a training-only approach in simulations.",
-    "why": "Wireless receivers that need less pilot training and can track a moving channel could save bandwidth and improve reliability in large or wideband arrays. The text reports only simulation results, so its practical benefit in real hardware is not shown here."
-   },
-   "abstract": "Using the commonly employed uniform rectangular array (URA) as an illustrative example, we have recently shown that the block-term tensor decomposition (BTD) model provides a natural representation for the output signal of a multi-dimensional separable sensor array structure in the presence of channel multipath. A palette of effective and efficient semi-blind joint channel estimation/data detection (JCD) algorithms for URA processing, which wed BTD modeling with existing JCD schemes, has thus been developed, and recently extended so as to be applicable in large-scale arrays and/or time-varying environments. However, both the model and the algorithms were based on the assumption of narrowband signals, arriving through paths of effectively the same delay. In this paper, recursive JCD algorithms for wideband sources are developed and evaluated through simulations in a time-varying setting and across different constellation sizes, in comparison with their batch counterparts and the training-only-based solution. They are seen to enjoy the ability to track channel variations and detect the transmitted symbols `on the fly', with the aid of only a short initial training stage.",
    "source": "arxiv"
   }
  ]

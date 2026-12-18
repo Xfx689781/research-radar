@@ -1,7 +1,55 @@
 {
  "slug": "statistical-methods",
- "updated": "2026-12-17",
+ "updated": "2026-12-18",
  "papers": [
+  {
+   "uid": "arxiv:2612.27417",
+   "title": "Variational approximations for the normalised power prior",
+   "url": "https://arxiv.org/abs/2612.27417",
+   "authors": [
+    "Yure Oliveira",
+    "Ezequiel Braga",
+    "Xinxin Chen",
+    "Diego Mesquita",
+    "Joseph G. Ibrahim",
+    "Luiz Max Carvalho"
+   ],
+   "label": "arXiv:2612.27417v1",
+   "primary_category": "stat.ME",
+   "date": "2026-12-18",
+   "summary": {
+    "one_liner": "The paper proves asymptotic results (including a Bernstein–von Mises theorem) for the normalised power prior and proposes variational approximations to its intractable normalising constant, with concentration guarantees when historical and current data agree.",
+    "plain": "Clinical studies often want to reuse results from earlier trials when analysing a new one, but the standard way to do this (the normalised power prior) involves a hard-to-compute constant that makes it impractical for large models or data. This paper proves theoretical large-sample properties of this prior and introduces a faster approximation method, called the variational normalised power prior. The authors report that it performs well on two real examples: choosing a logistic regression model for HIV treatment protocols and survival analysis in melanoma trials.",
+    "why": "Borrowing information from past studies is a common need in medical trials, and this offers a way to do it that scales better than existing approximations. The theoretical guarantees hold when old and new data are compatible, so its reach beyond that case is not established by the text.",
+    "background": "- Bayesian inference: combining a prior belief with data to get an updated belief (the posterior).\n- Prior distribution: the starting belief before seeing the current data; here built from historical data.\n- Power prior: historical data's likelihood raised to a power between 0 and 1, which downweights it.\n- Discounting factor: that power; near 0 ignores history, near 1 treats it fully.\n- Normalising constant: the number that makes a distribution sum or integrate to one; hard to compute here, causing \"double intractability.\"\n- Bernstein–von Mises theorem: result saying that, with lots of data, Bayesian posteriors look approximately normal and centred on the true value.\n- Variational approximation: replacing an exact hard calculation with a simpler, optimised stand-in distribution.\n- Concentration guarantee: a result that the approximation gets close to the truth with high probability as data grow.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Borrowing information from previous studies in a principled manner is a fundamental problem in the Bayesian analysis of randomised clinical trials (RCTs) and statistical analyses more broadly. The normalised power prior (NPP) has emerged as an important method for eliciting informative prior distributions by raising the likelihood of the historical data to a discounting factor between zero and one -- it is thus a variation of the larger class of Gibbs posteriors, here employed as a prior. Despite its popularity, adoption of the NPP is hampered by double intractability induced by the need to compute the prior normalisation constant. Moreover, current approximate methods do not scale well with model dimension or data size because they depend on approximating high-dimensional integrals with respect to the power prior for many values of the discounting factor. In this paper we first establish a number of important asymptotic results about the power prior (PP) and its normalised version, including a Bernstein--von Mises theorem. This then motivates the development of variational approximations, for which we give concentration guarantees when the historical and current data are compatible. We finish by providing empirical evidence that the variational normalised power prior (VNPP) works well in real-world settings including model selection in logistic regression to evaluate HIV treatment protocols and survival analysis in melanoma trials.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.29000",
+   "title": "Shifted block bootstrap for Granger causality testing",
+   "url": "https://arxiv.org/abs/2612.29000",
+   "authors": [
+    "Jules C. Street",
+    "Adam M. Sykulski"
+   ],
+   "label": "arXiv:2612.29000v1",
+   "primary_category": "stat.ME",
+   "date": "2026-12-18",
+   "summary": {
+    "one_liner": "A moving block bootstrap test for Granger causality in bivariate stationary time series, which shifts the hypothesized effect series in time to destroy causal links while keeping within-block dependence, with claimed consistency under mild mixing assumptions and asymptotic size control for Gaussian VAR processes.",
+    "plain": "This paper studies how to check whether one time series helps predict another, a question called Granger causality. Existing checks can give misleading results when data have extreme spikes or uneven variability, or when they depend on a specific model being right. The authors propose a resampling test that shifts one series in time to break any predictive link while keeping short stretches of its internal pattern intact, and they report that it holds up on simulated and real data.",
+    "why": "Testing whether one measured signal predicts another is common in economics, neuroscience and climate work, so a test that is less fragile to heavy tails and changing variance could matter in those settings. The summary gives only the abstract, so how much better it performs than existing tests is not established here.",
+    "background": "Granger causality: X \"Granger-causes\" Y if past values of X improve prediction of Y beyond Y's own past. Stationary time series: statistical properties that do not drift over time. Bootstrap: a method that builds a test's reference distribution by resampling the observed data. Block bootstrap: resampling contiguous chunks of data so short-range dependence is preserved. Heavy tails: occasional extreme values. Heteroscedasticity: variability that changes over time. VAR (vector autoregression): a model where each variable is predicted by lagged values of all variables. Consistency: the test eventually detects a real effect as data grow. Asymptotic size: the false-alarm rate approaches the nominal level in large samples.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Existing tests for Granger causality are often sensitive to heavy tails and heteroscedasticity, or are reliant on a correctly specified parametric null model for non-causality, motivating the use of bootstrap and resampling methods. We introduce a novel moving block bootstrap test for Granger causality in bivariate stationary time series, where a temporal shift is applied to the hypothesized effect variable to break any Granger causal links, while leaving within-block dependencies intact to enforce a null of Granger non-causality. We prove the test is consistent under mild mixing assumptions, and asymptotically correctly sized for Gaussian vector autoregressive processes. Empirical studies demonstrate robustness on a range of synthetic and real-world data.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.26917",
    "title": "Sample size calculation for Bayesian clinical trials borrowing historical controls",
@@ -14,12 +62,12 @@
    "primary_category": "stat.ME",
    "date": "2026-12-17",
    "summary": {
-    "one_liner": "Derives closed-form average type I error and average power for Bayesian trials that borrow historical control data via normal or power priors, giving explicit sample size formulas, with numerical integration for robust meta-analytic-predictive priors.",
-    "plain": "When a new clinical trial uses data from earlier trials as a head start for its control group, the chance of a false positive and the chance of detecting a real effect both depend on how the true control result turns out, which is unknown. This paper works out exact formulas for these chances, averaged over a range of plausible control results, so that the number of patients needed can be calculated directly instead of estimated by repeated computer simulation. The authors apply the approach to a phase II trial in Crohn's disease, and also check what happens when the assumptions used for planning differ from those used in the analysis.",
-    "why": "Borrowing historical controls can let a trial enroll fewer patients in the control arm, which matters when patients are scarce or placebo arms are hard to justify. Exact formulas instead of simulation make it clearer how design choices drive sample size, though the text does not report how widely these methods are adopted in practice.",
+    "ai": true,
     "background": "- Type I error: the chance a trial declares a benefit when there is none.\n- Power: the chance a trial detects a real effect when one exists.\n- Bayesian prior: a probability distribution encoding beliefs or past data before the new trial's data are seen; an informative prior can carry historical control information.\n- Normal prior and power prior: two common ways of weighting historical data; the effective prior sample size is roughly how many patients the historical data are worth.\n- Design prior vs. analysis prior: the design prior describes what is assumed when planning the trial; the analysis prior is what is used to analyse the results.\n- Meta-analytic-predictive (MAP) prior: a prior built from several historical studies that allows for between-study variation; \"robust\" versions add a safeguard against conflicting history.\n- Monte Carlo error: noise in results from random simulation.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "Derives closed-form average type I error and average power for Bayesian trials that borrow historical control data via normal or power priors, giving explicit sample size formulas, with numerical integration for robust meta-analytic-predictive priors.",
+    "plain": "When a new clinical trial uses data from earlier trials as a head start for its control group, the chance of a false positive and the chance of detecting a real effect both depend on how the true control result turns out, which is unknown. This paper works out exact formulas for these chances, averaged over a range of plausible control results, so that the number of patients needed can be calculated directly instead of estimated by repeated computer simulation. The authors apply the approach to a phase II trial in Crohn's disease, and also check what happens when the assumptions used for planning differ from those used in the analysis.",
+    "why": "Borrowing historical controls can let a trial enroll fewer patients in the control arm, which matters when patients are scarce or placebo arms are hard to justify. Exact formulas instead of simulation make it clearer how design choices drive sample size, though the text does not report how widely these methods are adopted in practice."
    },
    "abstract": "Bayesian clinical trials can borrow historical control data through an informative prior in order to randomize fewer patients to the control group. When such a trial is planned, its type I error rate and power depend on the unknown true control mean, and integrating them over a design prior results in an average type I error rate and an average power. A target average power can then be used to calculate the sample size. To our knowledge, this has been done only by simulation, which carries Monte Carlo error and hides how the design choices influence the sample size. Here we obtain closed forms of the average type I error rate and average power for normal and power priors, and from them explicit sample size formulas. We consider a single criterion, a high posterior probability of a benefit, and a dual criterion, which also requires a clinically relevant effect. For normal priors, we show that the effective prior sample size can be directly used to reduce the concurrent control arm. For robust meta-analytic-predictive priors we integrate numerically and provide R functions for the best allocation of a given total of patients and the smallest trial that reaches a target average power. We illustrate the methods in a phase II trial of a treatment for Crohn's disease and additionally study how the planned trials behave when the design prior differs from the analysis prior.",
    "source": "arxiv"
@@ -37,12 +85,12 @@
    "primary_category": "stat.CO",
    "date": "2026-12-17",
    "summary": {
-    "one_liner": "The paper shows how a single feasible configuration (a \"witness\") can certify that thermodynamic integration underestimates a marginal likelihood when several MCMC runs silently miss the same posterior region, and proposes a regional split-and-combine correction tested on variable-selection and protein contact-network alignment problems.",
-    "plain": "Computer sampling methods that estimate how well a statistical model fits data can all agree with each other and still miss a large, hard-to-reach part of the possibilities. This paper describes a check that uses one valid example configuration to prove that such a miss has happened, and a way to estimate the missed part by splitting the search space in two. On the test problems reported, the check flagged underestimation in 23 of 24 variable-selection problems and in 12 of 22 protein pairs for both random seeds.",
-    "why": "Silent failures of this kind can make model comparisons look more certain than they are, which matters for any field that relies on sampling-based model evidence. The correction is only partly reliable, though: on held-out synthetic problems it cut the share of wrong estimates from 60% to 33%, well short of the authors' own 10% target, so it is a diagnostic step rather than a full fix.",
+    "ai": true,
     "background": "- MCMC (Markov chain Monte Carlo): a method that explores a space of possibilities by taking a random walk weighted toward likely ones; several independent runs are often compared to check convergence.\n- Posterior distribution: the probability distribution over model settings after seeing data.\n- Marginal likelihood (model evidence): a single number measuring how well a model explains the data overall, used to compare models; it is a sum over all configurations.\n- Thermodynamic integration (TI): a technique that estimates the marginal likelihood by integrating over a sequence of intermediate distributions.\n- Variable selection: choosing which predictors belong in a statistical model.\n- Protein contact network alignment: matching the pattern of contacts between amino acids across two protein structures.\n- Mixing: how well a sampler moves between different regions of the space; poor mixing can hide whole regions.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The paper shows how a single feasible configuration (a \"witness\") can certify that thermodynamic integration underestimates a marginal likelihood when several MCMC runs silently miss the same posterior region, and proposes a regional split-and-combine correction tested on variable-selection and protein contact-network alignment problems.",
+    "plain": "Computer sampling methods that estimate how well a statistical model fits data can all agree with each other and still miss a large, hard-to-reach part of the possibilities. This paper describes a check that uses one valid example configuration to prove that such a miss has happened, and a way to estimate the missed part by splitting the search space in two. On the test problems reported, the check flagged underestimation in 23 of 24 variable-selection problems and in 12 of 22 protein pairs for both random seeds.",
+    "why": "Silent failures of this kind can make model comparisons look more certain than they are, which matters for any field that relies on sampling-based model evidence. The correction is only partly reliable, though: on held-out synthetic problems it cut the share of wrong estimates from 60% to 33%, well short of the authors' own 10% target, so it is a diagnostic step rather than a full fix."
    },
    "abstract": "Several Markov chain Monte Carlo (MCMC) runs can agree because they have all missed the same region of a discrete posterior. If that region carries substantial mass, thermodynamic integration (TI) can underestimate the marginal likelihood even when convergence diagnostics raise no alarm. A single feasible configuration can expose the error because its contribution to the marginal likelihood already gives a lower bound on the whole sum. We call this configuration a witness. The same argument gives a test for an individual chain that permits arbitrary dependence among its draws. To estimate the missing mass, we use the witness to divide the state space into two regions, run TI within each, and combine their contributions. The lower bound certifies underestimation on 23 of 24 strong-signal variable-selection problems and, for both random seeds, on 12 of 22 protein contact-network pairs. The regional estimates depend on mixing within each region. Passing the proposed screen does not guarantee their accuracy: on held-out synthetic problems it reduced the share of wrong returned estimates from 60% to 33%, short of our pre-registered target of 10%.",
    "source": "arxiv"
@@ -828,50 +876,6 @@
     "why": "Many real data streams have dozens or hundreds of variables and dependence that changes over time, which breaks many standard change detection tools. The paper's main claims are theoretical guarantees under these conditions, plus a Gaussian approximation result for high-dimensional sparse time series that the authors say is of independent interest. The text alone does not show how it compares with existing methods in practice, so its practical reach is uncertain.</research-level>\n<parameter name=\"background\">- Change point: a time at which the statistical behavior of a data sequence changes.\n- Distribution: the full pattern of how likely each value is, which is broader than just the average.\n- Characteristic function: a mathematical fingerprint of a distribution, used here to compare distributions via a set of numbers.\n- High-dimensional: many variables measured at once, so the number of variables may be large relative to the sample.\n- Random projection: multiplying data by random weights to compress many variables into fewer summaries.\n- Nonstationary dependence: the way observations relate to their neighbors in time changes over time.\n- Gaussian multiplier bootstrap: a resampling technique that uses random normal weights to approximate the distribution of a test statistic, giving thresholds for false alarms.\n- Asymptotic: describes behavior as the amount of data grows large."
    },
    "abstract": "We study general distributional change point analysis for high-dimensional time series under nonstationary temporal dependence and limited computational resources. To mitigate noise accumulation from irrelevant coordinates and reduce the computational cost, we propose a sparse random projection procedure based on characteristic functions. We quantify the computational complexity of the random projections and show that the required number of projections grows polynomially with the ambient dimension. To accommodate nonstationary temporal dependence, a Gaussian multiplier bootstrap based on contrasts of local empirical characteristic functions is developed. We establish asymptotic false detection control and simultaneous guarantees for estimating the number and locations of multiple change points, with a near-parametric uniform localization rate up to logarithmic factors. A key technical innovation is a Gaussian approximation for high-dimensional multi-scale sparse time series, which is of independent interest. Simulation studies demonstrate the effectiveness of the proposed procedure in detecting and localizing distributional changes under various temporal dependence structures. An application to neural recordings further illustrates the practical utility of the proposed method in detecting diverse distributional changes in neural activity.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.21327",
-   "title": "tsspiral: An R Package to Create Circular Versions of Time Series Plots",
-   "url": "https://arxiv.org/abs/2611.21327v1",
-   "authors": [
-    "Thiyanga S. Talagala"
-   ],
-   "label": "arXiv:2611.21327v1",
-   "primary_category": "stat.CO",
-   "date": "2026-11-17",
-   "summary": {
-    "ai": true,
-    "background": "- A time series is a sequence of values recorded at regular times, such as daily or monthly readings.\n- Seasonality means a pattern that repeats on a fixed cycle, such as every year.\n- Polar coordinates locate points by distance from a centre and an angle, instead of by x and y positions.\n- R is a programming language widely used for statistics; ggplot2 is a plotting package for R built on a \"grammar of graphics\", a system for building charts from layered parts.\n- A spiral plot here means a circular plot in which successive years stack outward as concentric rings.",
-    "difficulty": "intermediate",
-    "one_liner": "tsspiral is an open-source R package that adds polar-coordinate \"spiral\" plots for time series to the ggplot2 grammar of graphics, with each year drawn as a ring and day of year as angle.",
-    "plain": "Time series are measurements taken over time, such as daily temperatures or sales. This paper presents a software tool that draws these measurements around circles, so each year becomes a ring and the position within the year becomes the angle, like the face of a clock. The authors say this makes repeating yearly or seasonal patterns easier to spot, especially in long records.",
-    "why": "Long records with repeating cycles are common in many fields, and a plot that shows those cycles clearly can help analysts and communicators. The text presents this as a practical tool rather than a new finding, and it does not report any tests showing it works better than standard plots."
-   },
-   "abstract": "`tsspiral` is an open-source R package that introduces a circular approach to time series visualisation using polar coordinates. We refer to this circular representation of time series data as a spiral. `tsspiral` provides a collection of `ggplot2` geometries for creating a spiral representation of time series data. In our approach, we arrange observations around a circle. Each year is represented by a circle, with the angular position corresponding to the day of the year, and successive years appear as concentric rings. This arrangement facilitates the exploration of periodicity, seasonality, and recurring temporal patterns, particularly in long time series. The package also supports temporal hierarchical visualisations to compare patterns across time scales. By bringing polar-coordinate-based visualisation into routine time series analysis, `tsspiral` offers a practical tool for exploring temporal patterns and communicating complex time-dependent structures. Rather than treating spiral plots as standalone graphics, our approach brings them into the grammar of graphics framework, enabling users to explore temporal patterns through a broader range of visual encodings.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.21939",
-   "title": "A δ-adjusted Method for Tipping Point Sensitivity Analysis for a Binary Outcome with Missing Values",
-   "url": "https://arxiv.org/abs/2611.21939v1",
-   "authors": [
-    "Mallikarjuna Rettiganti",
-    "Yipeng Wang",
-    "Yongming Qu"
-   ],
-   "label": "arXiv:2611.21939v1",
-   "primary_category": "stat.ME",
-   "date": "2026-11-17",
-   "summary": {
-    "ai": true,
-    "background": "- Missing data: outcomes not observed for some trial participants, for example after they drop out.\n- Sensitivity analysis: re-running the analysis under alternative assumptions about the missing values to see whether conclusions hold.\n- Delta-adjustment: adding a fixed sensitivity value to the imputed (filled-in) outcomes for one or both treatment groups, representing how much worse or better missing participants might have fared.\n- Tipping point: the smallest such adjustment at which a statistically significant result stops being significant.\n- Binary outcome: a result with only two possible values, such as success or failure.\n- Logit: a mathematical transformation that maps probabilities (between 0 and 1) onto an unbounded scale, where the sensitivity shift is applied.\n- Composite endpoint: a single outcome that counts several different events together as one.",
-    "difficulty": "research-level",
-    "one_liner": "The paper proposes a delta-adjusted tipping point sensitivity analysis for binary outcomes with missing data, by adding a shift on the logit scale to the estimated response probability, and applies it to a tirzepatide clinical trial with a composite binary endpoint.",
-    "plain": "Clinical trials often lose some participants' results partway through, and statisticians need to check whether the conclusion would change if the missing results were different from what was assumed. This paper offers such a check for yes/no outcomes (such as whether a patient met a combined health goal), where earlier versions of the check existed only for measured numbers. The authors apply the method to a trial comparing two doses of tirzepatide, a diabetes and weight-loss drug.",
-    "why": "Missing data can change trial conclusions, so a standard way to test how fragile a result is matters for regulatory and clinical decisions. The text suggests the method is meant for broad use in trials with binary endpoints, but its practical value beyond this example is not shown in the text provided."
-   },
-   "abstract": "Missing data remain a persistent challenge in clinical trials despite preventive efforts. Handling missing data in clinical trials requires not only a primary analysis but also sensitivity analyses, as the underlying missingness assumptions are difficult to verify. The δ-adjusted analysis, which assesses the robustness of primary results by adding a sensitivity parameter δ for one or both treatment groups, has been widely used for continuous outcomes. Then, a set of tipping points which flip the significance of the primary analysis can be identified. However, there is no corresponding δ-adjusted method for binary variables. In this article, we propose a δ-adjusted method for binary variables that addresses this gap. This method assesses robustness by adding a sensitivity parameter to the logit function of the estimated response probability under the primary imputation approach and shares the same property as the δ-adjusted method for continuous variables. We applied this method to a clinical trial evaluating the treatment effect of tirzepatide 15 mg versus 5 mg on a composite binary endpoint. This method provides a principled sensitivity analysis framework for binary endpoints with broad applicability in clinical trials.",
    "source": "arxiv"
   }
  ]

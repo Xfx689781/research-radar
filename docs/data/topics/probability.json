@@ -1,7 +1,54 @@
 {
  "slug": "probability",
- "updated": "2026-12-17",
+ "updated": "2026-12-18",
  "papers": [
+  {
+   "uid": "arxiv:2612.27428",
+   "title": "Mixing-Agnostic Estimation of Markov Chains",
+   "url": "https://arxiv.org/abs/2612.27428",
+   "authors": [
+    "Elia Bensimon",
+    "Aryeh Kontorovich",
+    "Geoffrey Wolfer"
+   ],
+   "label": "arXiv:2612.27428v1",
+   "primary_category": "math.ST",
+   "date": "2026-12-18",
+   "summary": {
+    "one_liner": "The paper shows that estimating a finite-state Markov chain from one trajectory under the order-1/2 Rényi divergence rate needs a trajectory length that scales linearly in the number of transition parameters (up to log factors), and gives an efficient estimator that does not need mixing-time, hitting-time, or spectral-gap assumptions.",
+    "plain": "The paper studies how much recorded history you need to learn the rules of a random process that moves between a finite set of states, such as a weather or web-browsing model, when you only get to observe one long sequence of steps. It finds that the required length grows roughly in proportion to how many unknown transition probabilities there are. The authors also give a practical estimation method that works without knowing how quickly the process settles down or how it mixes.",
+    "why": "Most results on learning from a single trajectory need assumptions about how fast the chain mixes, which are hard to check in practice; removing that requirement is the main point of interest. The text does not say how this compares with prior bounds or what practical settings it would affect, so its wider significance is unclear from the abstract alone.",
+    "background": "- Markov chain: a process where the next state depends only on the current state, governed by transition probabilities.\n- Single trajectory: learning from one long run of the process rather than many independent runs.\n- Minimax rate: the best worst-case sample size any method can achieve for a given accuracy and confidence.\n- Rényi divergence: a measure of how different two probability distributions are; order 1/2 is a specific variant.\n- Mixing time, hitting times, spectral gap: standard measures of how quickly a chain forgets its starting point and explores its states; the paper avoids needing bounds on these.\n- Logarithmic factors: slowly growing terms ignored in the scaling statement.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "We study the estimation of a finite-state Markov chain from a single trajectory under the R\\'enyi divergence rate of order $1/2$. We discover that at fixed accuracy and confidence, the minimax trajectory length scales linearly in the number of transition parameters, up to logarithmic factors. In particular, we construct an efficiently computable estimator that achieves the upper bound without requiring any control of the unknown chain's mixing time, hitting times, or spectral gap.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.28397",
+   "title": "Replica approach to top-eigenvalue large deviations: localization transition in diluted Gaussian Wigner matrices",
+   "url": "https://arxiv.org/abs/2612.28397",
+   "authors": [
+    "Davide Venturelli",
+    "Pierre Le Doussal",
+    "Gr\\'egory Schehr",
+    "Pierpaolo Vivo"
+   ],
+   "label": "arXiv:2612.28397v1",
+   "primary_category": "cond-mat.stat-mech",
+   "date": "2026-12-18",
+   "summary": {
+    "one_liner": "Using a replica-method calculation, the paper gives an explicit parametric rate function for the upper large deviations of the top eigenvalue of diluted Gaussian Wigner matrices, showing a localization transition at a threshold x_c(p) and matching stationarity conditions of a recent rigorous variational formula for sub-Gaussian matrices.</one_liner>\n<parameter name=\"plain\">The paper studies how unlikely it is for the largest eigenvalue of a large random symmetric matrix to be pushed unusually high. The matrices are \"diluted\": each entry is kept with some probability p and otherwise set to zero, with p = 1 giving the standard GOE case. The authors find that below a critical value the rate function matches the GOE one, while above it a different branch appears in which the top eigenvector concentrates on a single component.",
+    "plain": "",
+    "why": "It identifies a sharp transition in how a large random system behaves in a rare event, where the eigenvector goes from spread out to concentrated, and the abstract reports that the replica equations agree with a recent rigorous variational formula. The text does not say how far the results extend beyond this model, so the wider significance is uncertain.",
+    "background": "- Wigner matrix: a large random symmetric matrix whose entries are independent random numbers.\n- Eigenvalue and eigenvector: an eigenvalue is a characteristic \"stretch factor\" of the matrix; its eigenvector is the direction it acts on.\n- Large deviation and rate function: the probability of a rare outcome decays like exp(-N I(x)) for matrix size N; I(x) is the rate function, measuring how costly the outcome is.\n- GOE (Gaussian Orthogonal Ensemble): the standard random symmetric matrix model with Gaussian entries, used as the baseline.\n- Dilution parameter p: the fraction of entries kept; p = 1 means no dilution.\n- Replica method: a non-rigorous statistical-physics technique for computing averages over random systems.\n- Localization: the eigenvector puts a finite share of its norm on one coordinate, rather than spreading it out.\n- Convexity and phase transition: a non-convex rate function with a slope jump signals a sharp change in behavior.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "We study the right large deviations of the largest eigenvalue $\\lambda_{\\max}$ of $N \\times N$ Wigner matrices with diluted Gaussian entries, with a fixed dilution parameter $0<p\\leq 1$. The case $p=1$ corresponds to the classical Gaussian Orthogonal Ensemble (GOE). Using a functional version of the replica method, we obtain an explicit (parametric) expression for the rate function $I(x)$, defined by $\\mathrm{Prob}(\\lambda_{\\max}\\simeq x)\\asymp \\mathrm{e}^{-NI(x)}$. For any $0<p<1$, we find that $I(x)$ coincides with the GOE rate function for $x<x_c(p)$, while a different branch emerges for $x>x_c(p)$. In the former regime, the eigenvector associated with $\\lambda_{\\max}$ is delocalized, while in the latter a single component carries a finite fraction of its norm. This fraction jumps discontinuously from zero to a finite value at $x=x_c(p)$, where the rate function exhibits a discontinuity in its slope and becomes non-convex. We compute the transition point as well as the jump of the localized weight as a function of $p$. We also study in detail the limits $p\\to 0$ and $p\\to 1$, where we obtain nontrivial scaling functions. Finally, we show that, for this model, our replica-symmetric saddle-point equations coincide with the stationarity conditions of the rigorous variational formula recently obtained by Cook, Ducatez and Guionnet for sub-Gaussian random matrices, which we thus solve explicitly.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.26465",
    "title": "Periodic invariant measures and ergodicity of a class of regime-switching stochastic differential equations with time-periodic coefficients",
@@ -14,12 +61,12 @@
    "primary_category": "math.PR",
    "date": "2026-12-17",
    "summary": {
-    "one_liner": "The paper studies long-time behaviour of regime-switching SDEs with time-periodic coefficients, proving regularity (bounded Lipschitz preservation, strong Feller under a Hörmander-type condition), existence of time-periodic invariant measures under dissipativity-on-average, and uniqueness and geometric ergodicity under the Hörmander-type condition.",
-    "plain": "The paper studies random systems that move continuously with noise while also jumping between a few discrete modes, where the rules for the drift, noise and switching all repeat on a regular cycle in time. The authors show that the system's probability distribution behaves smoothly enough over time, and that under certain conditions it settles into a repeating pattern that is unique and forgets its starting point at a steady rate. They claim this holds even for drifts that grow faster than linearly, such as cubic terms, as long as they are one-sided Lipschitz and dissipative, and without requiring the drift to be globally Lipschitz.",
-    "why": "Hybrid models of this kind appear in molecular dynamics, climate science, wireless communication and neural networks, so conditions that are easy to check for such models may be useful there. The text does not show how the results perform in any of these applications, so their practical reach is unclear from the abstract alone.",
+    "ai": true,
     "background": "- Stochastic differential equation (SDE): a differential equation with a random noise term, describing a state evolving under chance.\n- Regime-switching: the system also jumps between discrete modes, with jump rates that may depend on the continuous state.\n- Time-periodic coefficients: the rules repeat on a fixed cycle, so the long-run behaviour is described by a repeating pattern rather than a fixed equilibrium.\n- Invariant measure: a probability distribution that is preserved by the system's evolution.\n- Ergodicity: over long times, the system's behaviour averages out and forgets its starting point.\n- Strong Feller property: a smoothing property saying that the evolution maps ordinary bounded functions to continuous ones.\n- Hörmander-type condition: a condition on the noise directions that ensures randomness spreads across all state directions.\n- One-sided Lipschitz and dissipativity: conditions that keep the drift from pushing trajectories apart or to infinity, even when it is nonlinear.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The paper studies long-time behaviour of regime-switching SDEs with time-periodic coefficients, proving regularity (bounded Lipschitz preservation, strong Feller under a Hörmander-type condition), existence of time-periodic invariant measures under dissipativity-on-average, and uniqueness and geometric ergodicity under the Hörmander-type condition.",
+    "plain": "The paper studies random systems that move continuously with noise while also jumping between a few discrete modes, where the rules for the drift, noise and switching all repeat on a regular cycle in time. The authors show that the system's probability distribution behaves smoothly enough over time, and that under certain conditions it settles into a repeating pattern that is unique and forgets its starting point at a steady rate. They claim this holds even for drifts that grow faster than linearly, such as cubic terms, as long as they are one-sided Lipschitz and dissipative, and without requiring the drift to be globally Lipschitz.",
+    "why": "Hybrid models of this kind appear in molecular dynamics, climate science, wireless communication and neural networks, so conditions that are easy to check for such models may be useful there. The text does not show how the results perform in any of these applications, so their practical reach is unclear from the abstract alone."
    },
    "abstract": "We investigate the long-time behaviour of regime-switching stochastic differential equations (SDEs) with time-periodic coefficients, in which a diffusion component is coupled to a discrete switching process whose jump rates depend on the state of the diffusion. Such hybrid dynamics arise, for example, in molecular dynamics, climate science, wireless communication, and biological and artificial neural networks. We obtain two types of results. First, we establish regularity of the associated Markov evolution. It preserves bounded Lipschitz functions under one-sided Lipschitz and dissipativity conditions alone, and, under a Hormander-type condition on the diffusion fields, it is strong Feller, even for degenerate and state-dependent switching. Second, we prove existence of time-periodic measures under a dissipativity-on-average condition, without any hypoellipticity assumption, and, under the Hormander-type condition, their uniqueness and geometric ergodicity, together with ergodicity of the associated invariant measure on the extended state space. No global Lipschitz condition is imposed on the drift: all results apply to drifts of superlinear growth, such as cubic nonlinearities, provided they are one-sided Lipschitz and dissipative. The conditions are formulated in terms of the coefficients of the SDE and the switching rates, and allow the dynamics in some regimes to be non-dissipative, making our results easy to verify in realistic stochastic modelling scenarios.",
    "source": "arxiv"
@@ -37,12 +84,12 @@
    "primary_category": "math.PR",
    "date": "2026-12-17",
    "summary": {
-    "one_liner": "The paper constructs a smooth one-dimensional autonomous SDE whose solution cannot be approximated at rate faster than any prescribed sequence, even by adaptive algorithms that choose how many Brownian motion evaluations to use, and extends the lower bound to all dimensions d≥2.",
-    "plain": "The paper studies how hard it is to compute the value at time 1 of a randomly driven system, where the system is described by a rule that does not depend explicitly on time. The authors build a specific one-dimensional example in which no computing method, even one that adaptively decides how much random information to look at, can get accurate faster than a chosen slow speed. Their key idea is to use the solution's own position, rather than an extra clock variable, to switch between different behaviours.",
-    "why": "It answers an open question from a 2024 survey by Müller-Gronbach and Yaroslavtseva for fixed evaluation times, and it strengthens known lower bounds for adaptive methods, which previously needed dimension four or more. This matters for the theory of how efficiently random differential equations can be simulated, though the text does not say how it bears on practical computation.",
+    "ai": true,
     "background": "- A stochastic differential equation (SDE) is an equation describing a quantity that evolves under both a deterministic drift and random noise, modelled by Brownian motion (the mathematical idea of a continuous random jitter).\n- Strong approximation means producing an output whose error, measured in expectation, is small compared with the true random solution at a fixed time.\n- Autonomous means the coefficients do not depend explicitly on time.\n- Adaptive algorithms choose which pieces of the random path to query based on what they have already seen, and the cost is the number of evaluations.\n- Lower bounds show that no algorithm can beat a given error rate; here the rate can be made arbitrarily slow.\n- The coupling argument compares two Brownian paths that differ only slightly, to show the outcome depends sensitively on noise the algorithm cannot observe.\n- Drift is the deterministic push on the solution; diffusion is the size of the random noise.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The paper constructs a smooth one-dimensional autonomous SDE whose solution cannot be approximated at rate faster than any prescribed sequence, even by adaptive algorithms that choose how many Brownian motion evaluations to use, and extends the lower bound to all dimensions d≥2.",
+    "plain": "The paper studies how hard it is to compute the value at time 1 of a randomly driven system, where the system is described by a rule that does not depend explicitly on time. The authors build a specific one-dimensional example in which no computing method, even one that adaptively decides how much random information to look at, can get accurate faster than a chosen slow speed. Their key idea is to use the solution's own position, rather than an extra clock variable, to switch between different behaviours.",
+    "why": "It answers an open question from a 2024 survey by Müller-Gronbach and Yaroslavtseva for fixed evaluation times, and it strengthens known lower bounds for adaptive methods, which previously needed dimension four or more. This matters for the theory of how efficiently random differential equations can be simulated, though the text does not say how it bears on practical computation."
    },
    "abstract": "Given any positive sequence \\(\\varepsilon_n\\to0\\), we construct a one-dimensional autonomous stochastic differential equation with a bounded \\(C^\\infty\\) drift coefficient and a strictly positive \\(C^\\infty\\) diffusion coefficient bounded together with all its derivatives, such that the solution \\(X\\) satisfies $\\inf_{\\mathbb{E}N\\le n}\\mathbb{E}|X_1-U|\\ge\\varepsilon_n,\\qquad n\\ge1,$ where the infimum is taken over all adaptive algorithms (possibly randomized) with output \\(U\\) and number \\(N\\) of evaluations of the driving Brownian motion. In particular, this work gives a positive answer to the question posed for fixed evaluation times by M\\\"uller-Gronbach and Yaroslavtseva (2024)~\\cite{survey}. For the corresponding problem in dimensions \\(d\\ge2\\), the constructions of Jentzen et al.~(2016)~\\cite{jentzen2016}, Gerencs\\'er et al.~(2017)~\\cite{gerencser2017} and Yaroslavtseva (2017)~\\cite{yaradaptive} use a state component as a clock to control the dynamics. In the scalar autonomous setting, neither additional state components nor explicit time dependence in the coefficients are available. We instead use the spatial position of the solution itself to govern the transitions between different phases of the dynamics. Specifically, we introduce infinitely many narrow wells into the drift coefficient, with asymptotically exponential exit times. Small unobserved fluctuations of the Brownian path can determine whether the solution remains confined or escapes and moves away; using a coupling of Brownian motions, we turn this sensitivity to unobserved noise into the desired lower bound. Adding components with zero coefficients yields the same lower bound in every dimension $d\\ge2$; for adaptive algorithms, such lower bounds were previously available only in dimensions $d\\ge4$.",
    "source": "arxiv"
@@ -802,52 +849,6 @@
     "why": "Extending optimal transport from space to spacetime is a conceptual step that may matter for quantum measurements where the order of events matters. The text does not show concrete applications or numerical results, so its practical reach is unclear from this abstract alone."
    },
    "abstract": "Monge-Kantorovich optimal transport is a mathematical framework that determines the most efficient way to transform one probability distribution into another while minimizing a given cost function. Its central constructions include the Wasserstein distances, which quantify the space of probability distributions, and dual formulations that link to convex analysis. Its standard quantum generalization replaces probability distributions with density operators and cost function with positive semidefinite cost operator, which should be regarded as spatial quantum optimal transport. In this work, we propose the quantum optimal transport problem in spacetime through the spatiotemporal phase-space Kirkwood-Dirac quasiprobability distribution and spatiotemporal states and through spatiotemporal state. We show that the two formalisms are equivalent and related via spatiotemporal operator frames. In the Kirkwood-Dirac phase-space formalism, the spatiotemporal distribution and the cost function are complex-valued, and the spatiotemporal couplings are Kirkwood-Dirac quasiprobability distributions that yield the correct marginals for the local states. In the spatiotemporal state formalism, the cost operators are generally non-Hermitian, and the spatiotemporal couplings are generally non-Hermitian and yield the correct reduced local states. The Margenau-Hill phase-space distribution gives rise to a real-valued optimal transport in spatiotemporal phase space; in the spatiotemporal state formalism, this corresponds to a Hermitian spatiotemporal coupling state. We give a rigorous definitions and a careful discussion of its duality. We also introduce a spatiotemporal quantum Wasserstein metric based on a metric in spatiotemporal phase spaces and show that it satisfies the metric axioms.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.17911",
-   "title": "The speed of convergence for propagation of chaos in the mean-field Ising model",
-   "url": "https://arxiv.org/abs/2611.17911v1",
-   "authors": [
-    "Jonas Jalowy",
-    "Matthias Löwe",
-    "Sara Terveer"
-   ],
-   "label": "arXiv:2611.17911v1",
-   "primary_category": "math.PR",
-   "date": "2026-11-17",
-   "summary": {
-    "ai": true,
-    "background": "- Curie–Weiss model: a simple model of magnetism where N spins all interact equally with the average spin.\n- Inverse temperature β: a parameter controlling interaction strength; larger β means spins align more strongly. β=1 is the critical point where a phase change begins.\n- Propagation of chaos: the statement that k particles in a large interacting system behave nearly independently as the system grows.\n- Marginal: the joint distribution of just k of the N spins, ignoring the rest.\n- Relative entropy (KL divergence) and chi-square divergence: measures of how different one probability distribution is from another.\n- Likelihood ratio: the ratio of the true joint density to the product of independent densities; its correction term carries the dependence.\n- Asymptotics / o(·) notation: exact leading-order behaviour as N grows, with the error term small relative to it.\n- Quartic law: the limiting distribution of the rescaled magnetization at β=1, and α_c is its second moment.",
-    "difficulty": "research-level",
-    "one_liner": "Sharp asymptotics for the relative entropy and chi-square divergence of k-spin marginals in the Curie–Weiss model, showing how fast propagation of chaos occurs for subsystems below, at, and near the critical inverse temperature β=1.",
-    "plain": "The paper studies a model of many interacting magnets (spins) that each feel the average of all the others. It asks how close a small group of k spins, taken from a large system of N spins, looks to being fully independent of each other, measured by relative entropy (a standard way of scoring how far one probability distribution is from another). The authors give precise formulas for how this distance shrinks as N grows, with separate answers for high, critical, and in-between interaction strengths.",
-    "why": "The result pins down the exact rate at which the independence of a few particles emerges in a mean-field system, including a change of rate at the critical temperature. The text says the proof works through pair correlations controlling the leading correction to the likelihood ratio, which may be useful for other mean-field or particle-system questions, though the text does not spell out wider applications."
-   },
-   "abstract": "We derive sharp relative-entropy asymptotics for increasing propagation of chaos in the Curie--Weiss model at zero external field. For every fixed inverse temperature $0<β<1$, the relative entropy of a $k$-spin marginal with respect to the symmetric product measure is $$ \\frac{β^2}{4(1-β)^2}\\frac{k(k-1)}{N^2}+o\\left(\\frac{k^2}{N^2}\\right),\\qquad k=o(N). $$ At the critical inverse temperature $β=1$, the rate changes to $α_{\\mathrm c}^2 k(k-1)/(4N)+o(k^2/N)$ in the regime $k=o(\\sqrt N)$, where $α_{\\mathrm c}$ is the second moment of the limiting quartic law of the rescaled magnetization. We also obtain asymptotics for sequences $β_N\\uparrow1$ that interpolate between these two regimes. Crucially, the proof reveals that the pair correlations determine the leading correction to the likelihood ratio, providing precise control of both the chi-square divergence and relative entropy.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.20233",
-   "title": "Local Limit Theorems and Edgeworth Expansions for some classes of inhomogeneous Markov chains",
-   "url": "https://arxiv.org/abs/2611.20233v1",
-   "authors": [
-    "Yeor Hafouta",
-    "Lubashan Pathirana",
-    "Brendan Williams"
-   ],
-   "label": "arXiv:2611.20233v1",
-   "primary_category": "math.PR",
-   "date": "2026-11-17",
-   "summary": {
-    "ai": true,
-    "background": "- Markov chain: a random process where the next state depends only on the current state.\n- Inhomogeneous: the transition rules change with time (or with a random environment).\n- Central limit theorem: sums of random quantities look approximately normal (bell-shaped) when scaled.\n- Local limit theorem: a finer version giving approximate probabilities for individual values, not just ranges.\n- Edgeworth expansion: correction terms added to the normal approximation to improve accuracy.\n- Ellipticity / Doeblin / mixing conditions: technical assumptions saying the chain forgets its past and does not get stuck in restricted moves.\n- Diophantine condition: a number-theoretic condition on how well quantities can be approximated by fractions, used to control periodic behavior.",
-    "difficulty": "research-level",
-    "one_liner": "The paper proves local limit theorems and Edgeworth expansions for sums of inhomogeneous Markov chains under a one-step lower ellipticity condition, including random-environment and quantum-trajectory settings.",
-    "plain": "The paper studies sums of values taken along a chain of random steps, where the rules for each step can change over time. Classical limit results say such sums settle into a bell-shaped pattern; this work gives finer statements about how likely each exact value is, and corrections to the bell shape. The authors state that their conditions hold in several settings, including chains driven by random environments and a model of quantum trajectories.",
-    "why": "The text claims weaker conditions than several earlier results (no two-sided ellipticity, no lower psi-mixing in places), which matters for applying these tools to more models. The connection to quantum trajectories is stated only briefly, so its practical relevance is not clear from the text alone."
-   },
-   "abstract": "In this note, we prove local central limit theorems and expansions in the central limit theorem for inhomogeneous Markov chains satisfying a one-step lower ellipticity condition. As for the local limit theorem, in the general inhomogeneous case, compared with \\cite{DS}, we are able to prove results without two-sided ellipticity, although only in the one-step case. Compared with \\cite{PeligradLLT1,PeligradLLT2}, we are able to prove local limit theorems without a lower $ψ$-mixing condition. Concerning Edgeworth expansions, compared with \\cite{DHPTRF1}, we are able to get results without two-sided ellipticity (under some sequential Diophantine conditions). Our conditions are then verified for Markov chains in a random dynamical environment with a one-sided Doeblin condition under very mild assumptions. For Markov chains in a random environment, we also consider the more general case of $φ$-mixing chains and then, under some mild periodicity assumptions on the environment, we prove local central limit theorems and first-order Edgeworth expansions (without any ellipticity assumptions), matching the results for deterministic homogeneous chains. When the chain is driven by a topologically mixing subshift of finite type, we obtain high-order expansions for $φ$-mixing chains under some Diophantine conditions of a deterministic system generated by a periodic point. We then apply our results to bounded additive functionals of posterior states in disordered quantum trajectories and establish local central limit theorems and first-order Edgeworth expansions.",
    "source": "arxiv"
   }
  ]

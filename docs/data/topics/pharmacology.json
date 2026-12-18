@@ -1,6 +1,6 @@
 {
  "slug": "pharmacology",
- "updated": "2026-12-17",
+ "updated": "2026-12-18",
  "papers": [
   {
    "uid": "biorxiv:10.64898/2026.12.12.773561",
@@ -753,55 +753,6 @@
     "why": "Automated, auditable curation of drug data could make pharmacological models easier to reuse, compare and reproduce across research, simulation and teaching. The evaluation is described only as preliminary, so the reliability of the extracted parameters at scale is not yet established by the text."
    },
    "abstract": "Published pharmacological knowledge is distributed across heterogeneous scientific literature, databases, and computational models, making systematic reuse, comparison, and reproducibility difficult. We present Pharmacolibrary v26.11, a source-traceable resource that connects pharmacokinetic (PK), pharmacodynamic (PD), and pharmacogenomic (PGx) knowledge with executable models, simulations, and interactive visualizations. A multi-agent workflow combines LLM-assisted literature retrieval and extraction with deterministic validation, ontology mapping, provenance tracking, automated model generation, and rule-based review. The system transforms published evidence and extracted parameters into executable models across Modelica, FMI, SBML, MATLAB, and CellML and provides browser-based simulations for research and education. Preliminary evaluation indicates that decomposing literature extraction into multiple stages improves parameter recovery compared with single-pass extraction and that locally deployed open-weight models can provide performance that is at least comparable with frontier commercial LLMs. Pharmacolibrary provides a foundation for scalable, auditable curation of pharmacological knowledge and for connecting published evidence to reusable computational models across research, simulation, and education.",
-   "source": "biorxiv"
-  },
-  {
-   "uid": "biorxiv:10.64898/2026.11.12.766260",
-   "title": "Nose-to-Brain Delivery of Cocaine in Mice: A Physiologically Based Pharmacokinetic Model Incorporating Olfactory Epithelial Transport, Mucociliary Clearance, and Blood-Brain Barrier Permeability",
-   "url": "https://www.biorxiv.org/content/10.64898/2026.11.12.766260v1",
-   "authors": [
-    "Ramirez, M. F.",
-    "Gour, A.",
-    "Watson, E. K.",
-    "Sharma, A.",
-    "Wesson, D. W."
-   ],
-   "label": "bioRxiv doi:10.64898/2026.11.12.766260 v1",
-   "primary_category": "pharmacology and toxicology",
-   "date": "2026-11-17",
-   "summary": {
-    "ai": true,
-    "background": "- Intranasal (IN) dosing means drug is absorbed through the nose; intravenous (IV) means injected into a vein.\n- Pharmacokinetics describes how a drug is absorbed, distributed, and cleared by the body over time.\n- PBPK models are equations representing real body compartments (blood flow, tissue volumes, barriers) so that parameters have physical meaning.\n- The olfactory epithelium is the smell-sensing lining high in the nose, which has nerve connections to the brain and a route around the bloodstream.\n- The blood-brain barrier is a layer of cells that limits which substances pass from blood into brain tissue.\n- Mucociliary clearance is the nose's natural sweeping of mucus, which removes material from the nasal lining.\n- Plasma protein binding refers to drug molecules attached to blood proteins, which reduces the free drug available to move into tissues.\n- Tandem mass spectrometry is a lab method for measuring small amounts of a specific molecule in tissue or blood.",
-    "difficulty": "research-level",
-    "one_liner": "A physiologically based pharmacokinetic (PBPK) model, fitted to mouse brain and plasma cocaine data after intranasal versus intravenous dosing, estimates how much cocaine reaches the brain via the olfactory epithelium rather than the bloodstream.",
-    "plain": "Snorted cocaine produces fast effects on the brain even though it leaves less cocaine in the blood than an injected dose. This paper asks how much of the brain's cocaine arrives directly through the nose, along the smell-sensing tissue, rather than through the blood. The authors measured cocaine levels in the brain and blood of awake mice given either route, then built a detailed mathematical model of the nose, blood, and brain to fit those measurements.",
-    "why": "The authors report that the olfactory route accounts for about half of the cocaine reaching the brain after intranasal dosing, which they suggest may explain how quickly nasal cocaine acts. This is a single animal study described only through its abstract, so the estimate depends on the model's assumptions, and its relevance to human drug use is not established by the text."
-   },
-   "abstract": "Intranasal (IN) cocaine produces rapid central nervous system (CNS) effects despite generating substantially lower plasma concentrations than equivalent intravenous (IV) doses, suggesting a direct nose-to-brain pathway. The olfactory epithelium provides anatomical continuity for cocaine to pass between the nasal cavity and the brain. Quantifying the relative contribution of this pathway to total brain cocaine exposure requires a physiologically-based pharmacokinetic (PBPK) model that explicitly accounts for nasal mucosal architecture, epithelial transport barriers, and blood-brain barrier (BBB) permeability. Here we used tandem mass spectrometry to collect cocaine concentration-time data from the brain and plasma of awake mice administered IV or IN cocaine and leveraged that data to generate such a framework. Our results provide evidence that following IN cocaine, the olfactory pathway accounts for approximately half of the cocaine that reaches the brain. The mechanistic PBPK framework developed here, incorporating anatomically grounded nasal compartment separation, blood-flow-scaled mucosal absorption, tissue diffusion resistance, mucociliary clearance, plasma protein binding, and BBB permeability-surface area transport, substantially improves upon empirical one-compartment absorption models and produces parameter estimates with physiological interpretability. The proportionate efficiency of the olfactory route relative to systemic absorption may provide a pharmacokinetic basis for the rapid onset of IN cocaines CNS effects and has direct implications for understanding the psychoactive effects of cocaine.",
-   "source": "biorxiv"
-  },
-  {
-   "uid": "biorxiv:10.64898/2026.11.12.766215",
-   "title": "The activation-deactivation cycle of human PIEZO1",
-   "url": "https://www.biorxiv.org/content/10.64898/2026.11.12.766215v1",
-   "authors": [
-    "Massa, J.",
-    "Frieg, B.",
-    "Tyrchan, C.",
-    "Koch, O."
-   ],
-   "label": "bioRxiv doi:10.64898/2026.11.12.766215 v1",
-   "primary_category": "pharmacology and toxicology",
-   "date": "2026-11-17",
-   "summary": {
-    "ai": true,
-    "background": "- PIEZO1 is a mechanically gated ion channel: physical force on the cell membrane opens it, letting positively charged ions flow.\n- Conductance (in picosiemens, pS) measures how easily current flows through an open channel.\n- Membrane tension and curvature are physical stresses on the cell membrane that influence channel opening.\n- Coarse-grained simulations use simplified particles for speed; atomistic simulations model every atom and are more detailed.\n- A salt bridge is an attraction between oppositely charged amino acid side chains that can hold parts of a protein together.\n- Yoda1 is a small molecule that activates PIEZO1; its binding site is the focus of the pharmacology claims.",
-    "difficulty": "research-level",
-    "one_liner": "Coarse-grained and atomistic simulations of human PIEZO1 in a curved, tension-controlled membrane reconstruct its gating cycle, linking a pore-lipid salt bridge, disease variants and the yoda1 binding pocket.",
-    "plain": "PIEZO1 is a protein channel in cell membranes that opens when the membrane is stretched or bent, letting ions pass. This paper uses computer simulations to replay the opening and closing of the channel at atomic detail, under controlled membrane tension and a physiological voltage. The authors report that the channel flattens as it activates, that the ion flow in their model matches the measured conductance of 36 pS, and that a single salt bridge helps explain two disease-linked variants.",
-    "why": "PIEZO1 is involved in inflammation and red blood cell volume control, so a structural account of how it switches on and off may matter for drug design. The text suggests the work offers a framework for structure-based design of modulators, but this is a simulation study and its predictions would need experimental testing."
-   },
-   "abstract": "PIEZO1 is a cation channel that is primarily activated through mechanical force, and activation has been shown to be influenced by membrane curvature. PIEZO1 is ubiquitously expressed and plays critical roles in various patho-/physiological processes such as inflammatory diseases or red blood cell volume regulation. Here we combine coarse-grained and atomistic simulations in which human PIEZO1 is embedded in a curved membrane and subjected to simulations under controlled membrane tension and a physiological transmembrane potential, allowing the gating cycle to be reconstructed at atomic resolution. Systematic pressure adaptation identifies an activation regime in which the channel flattens progressively, and ion permeation quantitatively reproduces the experimental conductance of 36 pS. Furthermore, the R2456-E2117 salt bridge couples pore lipid retention to the anchor domain and disrupting it reproduces the phenotypes of the disease-associated R2456H and R2456C variants. PIEZO activation is transmitted through an interconnected network of contact rearrangements that ultimately reshapes the yoda1 binding pocket at the THU8/THU9 interface. This state-dependent remodelling rationalises the pharmacology of yoda1 and offers a framework for the structure-based design of PIEZO1 modulators.",
    "source": "biorxiv"
   }
  ]

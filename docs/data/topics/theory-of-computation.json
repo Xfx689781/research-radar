@@ -1,7 +1,53 @@
 {
  "slug": "theory-of-computation",
- "updated": "2026-12-17",
+ "updated": "2026-12-18",
  "papers": [
+  {
+   "uid": "arxiv:2612.27990",
+   "title": "Superconstant Recourse Lower Bounds for Dynamic Edge Orientation",
+   "url": "https://arxiv.org/abs/2612.27990",
+   "authors": [
+    "Laxman Dhulipala",
+    "Kishen N Gowda"
+   ],
+   "label": "arXiv:2612.27990v1",
+   "primary_category": "cs.DS",
+   "date": "2026-12-18",
+   "summary": {
+    "one_liner": "The paper proves that keeping every vertex of a fully dynamic forest at outdegree at most b requires Ω_b(2^{log* n}) amortized edge flips per update, even offline, answering a 1999 question of Brodal and Fagerberg about superconstant lower bounds for dynamic edge orientation.",
+    "plain": "The paper studies a problem about keeping a changing network organized: each link between two points must be assigned a direction so that no point has too many outgoing links. As links are added and removed, the directions sometimes have to be flipped. The authors show that, for forests (networks with no loops), flips must happen at a rate that grows, though extremely slowly, with the size of the network, even if the whole sequence of changes is known in advance.",
+    "why": "A 1999 question asked whether a constant number of flips per update is always achievable; this paper gives the first superconstant lower bound for this outdegree setting, per the abstract. The bound extends to several variants (fractional and randomized algorithms, bounded arboricity), which suggests it is robust, though the abstract does not discuss practical applications.",
+    "background": "- A graph is a set of vertices joined by edges; a forest is a graph with no cycles.\n- Arboricity measures how densely a graph can be split into forests; bounded arboricity means the graph is sparse in this sense.\n- Orienting an edge means choosing which endpoint it points away from; outdegree is the number of edges pointing out of a vertex.\n- \"Fully dynamic\" means edges can be both inserted and deleted; a \"flip\" reverses an edge's direction.\n- Amortized cost is the average cost per update over a long sequence of updates.\n- The iterated logarithm log* n grows extremely slowly, so 2^{log* n} is a very slow-growing but unbounded function.\n- \"Offline\" means the algorithm knows the full sequence of updates in advance.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "In 1999, Brodal and Fagerberg introduced the problem of maintaining an orientation of a fully dynamic $n$-vertex graph of arboricity at most $\\alpha$ in which every vertex has $O(\\alpha)$ outgoing edges. They asked whether $O(1)$ amortized edge flips per update could be achieved, and no superconstant lower bound was known for $O(\\alpha)$ outdegree. In this paper, we give an elementary combinatorial proof that for every fixed integer $b\\ge1$, maintaining maximum outdegree at most $b$ on a fully dynamic $n$-vertex forest requires $\\Omega_b(2^{\\log^* n})$ amortized flips per update, even offline. The lower bound extends to fractional orientations, randomized algorithms with expected outdegree bounds, growing outdegree bounds, and graphs of bounded arboricity.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.27841",
+   "title": "An Improved Steiner Tree Approximation Algorithm",
+   "url": "https://arxiv.org/abs/2612.27841",
+   "authors": [
+    "Aaron Li",
+    "Jason Zeng",
+    "Ian Zhang",
+    "Shaohuan Zhang"
+   ],
+   "label": "arXiv:2612.27841v1",
+   "primary_category": "cs.DS",
+   "date": "2026-12-18",
+   "summary": {
+    "one_liner": "The paper gives a deterministic polynomial-time 1.288-approximation for Steiner tree, via reduction to instances with bounded terminal-MST edge-cost ratio and an LP-based randomized rounding using a set partitioning LP, and also bounds the LP's integrality gap by 1.288.",
+    "plain": "The Steiner tree problem asks for the cheapest network of connections that links a given set of required points in a graph, where each connection has a cost. The paper presents a fast, always-terminating method that finds a network guaranteed to cost at most about 1.288 times the best possible, improving on an earlier guarantee of about 1.386. The authors also show that a standard mathematical relaxation of the problem is never off by more than that same factor.",
+    "why": "Steiner tree is a classic problem in combinatorial optimization, and better approximation ratios are a measured step forward on a long-studied question rather than a shift in practice. The text does not discuss applications beyond network design, and I am not certain how far the techniques extend to related problems.",
+    "background": "- Graph: points (vertices) joined by weighted edges.\n- Steiner tree: a connected subnetwork touching required terminals, with minimum total edge cost.\n- Approximation algorithm: a fast method guaranteed to return a solution within a fixed factor of optimal.\n- Approximation ratio: the worst-case factor between the algorithm's cost and the true optimum (here 1.288).\n- Linear programming (LP) relaxation: a continuous version of the problem whose optimum lower-bounds the true cost; the integrality gap is the worst-case ratio between the true optimum and this bound.\n- Randomized rounding: converting a fractional LP solution into a valid integer solution using random choices.\n- Minimum spanning tree (MST): the cheapest tree connecting all vertices of a graph.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "In the Steiner tree problem we seek a minimum-cost tree spanning a prescribed set of terminals in an undirected graph with positive edge costs. We give a deterministic polynomial-time $1.288$-approximation algorithm, improving on the $\\ln 4 + \\varepsilon \\approx 1.386$ guarantee of Byrka, Grandoni, Rothvo{\\ss}, and Sanit\\`a. Our proof first shows that it suffices to solve Steiner tree on instances where the ratio between the maximum cost edge and the minimum cost edge in the terminal MST is bounded by a constant. On such instances, we design an LP-based randomized rounding algorithm using a set partitioning LP for Steiner tree. We remark that our analysis compares against the LP optimum, so we also show that the integrality gap of our LP relaxation for Steiner tree is at most $1.288$.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.25558",
    "title": "Kernelization lower bounds under $\\mathrm{NP}\\ne\\mathrm{coNP}$",
@@ -14,12 +60,12 @@
    "primary_category": "cs.CC",
    "date": "2026-12-17",
    "summary": {
-    "one_liner": "The paper shows that the standard \"no polynomial kernel\" lower bounds from cross-composition hold under the weaker assumption NP ≠ coNP when the composition is deterministic, and extends the bounds to degree and lossy kernels.",
-    "plain": "The paper is about how far a hard computational problem can be shrunk by a preprocessing step before solving it. Earlier results showed that certain problems cannot be shrunk to a small size unless a very unlikely collapse happens in complexity theory. This work shows that the same kind of conclusion follows from a somewhat weaker and more widely accepted assumption, provided the reduction used is deterministic.",
-    "why": "It strengthens a widely used tool for ruling out efficient preprocessing, relying on an assumption that many researchers consider more plausible than the earlier one. The authors also say the proofs are simpler than previous ones, though the text does not give a detailed comparison.",
+    "ai": true,
     "background": "- Parameterized complexity: problems where an input has a small \"parameter\" k, and one studies running times in terms of k.\n- Kernelization: a polynomial-time preprocessing step that shrinks an input to a size depending only on k, without changing the answer.\n- Compression: a related shrinking step, where the output may be encoded in a different problem.\n- Cross-composition: a reduction that combines many instances of an NP-hard problem into one instance of a parameterized problem, used to prove that shrinking is impossible.\n- NP vs coNP: complexity classes; NP ≠ coNP is a standard conjecture, weaker than the NP ⊄ coNP/poly assumption used before.\n- Advice/coNP/poly: a model where a machine gets extra help that depends only on input length.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The paper shows that the standard \"no polynomial kernel\" lower bounds from cross-composition hold under the weaker assumption NP ≠ coNP when the composition is deterministic, and extends the bounds to degree and lossy kernels.",
+    "plain": "The paper is about how far a hard computational problem can be shrunk by a preprocessing step before solving it. Earlier results showed that certain problems cannot be shrunk to a small size unless a very unlikely collapse happens in complexity theory. This work shows that the same kind of conclusion follows from a somewhat weaker and more widely accepted assumption, provided the reduction used is deterministic.",
+    "why": "It strengthens a widely used tool for ruling out efficient preprocessing, relying on an assumption that many researchers consider more plausible than the earlier one. The authors also say the proofs are simpler than previous ones, though the text does not give a detailed comparison."
    },
    "abstract": "The classical framework for proving kernelization lower bounds, developed by Bodlaender, Downey, Fellows, and Hermelin and based on the results of Fortnow and Santhanam and of Drucker, rules out polynomial kernels under the assumption that NP$\\not\\subseteq$ coNP/poly. We show that, for deterministic OR- and AND-cross-compositions, the same lower bounds hold under the weaker assumption NP$\\ne$ coNP. More precisely, if an NP-hard language admits a deterministic OR- or AND-cross-composition into a parameterized problem $Q$, then the existence of a deterministic polynomial compression for $Q$ implies NP=coNP. We also obtain quantitative lower bounds on the degree of polynomial kernels and extend our approach to lossy kernels. Our proofs are considerably simpler than the previous proofs of compression lower bounds.",
    "source": "arxiv"
@@ -36,12 +82,12 @@
    "primary_category": "cs.CC",
    "date": "2026-12-17",
    "summary": {
-    "one_liner": "The paper studies the computational complexity of counting orbits of finite group actions, giving upper and lower bounds, with applications to conjugacy classes, double cosets, group homomorphisms, representations over finite fields, and Nielsen classes.",
-    "plain": "This paper asks how hard it is for a computer to count distinct objects when some symmetry makes many of them equivalent. Think of counting necklaces or arrangements where rotations and flips count as the same. The authors give both upper and lower bounds on how hard this counting is, and they apply the results to several related counting problems in algebra.",
-    "why": "Counting up to symmetry is a basic task in combinatorics and computer science, so bounds on its difficulty are of general interest. The text does not say more about its wider impact, and this is the first part of a series, so the full picture may depend on later work.",
+    "ai": true,
     "background": "- A group is a set of symmetry operations (like rotations of a square) that can be combined.\n- A group action describes how a group rearranges a set of objects.\n- An orbit is the set of objects that one symmetry operation can turn into each other; counting orbits means counting objects up to symmetry.\n- Computational complexity classifies how much time or resources a problem needs as its input grows, and \"upper bound\" and \"lower bound\" mean an algorithm's guaranteed cost and a proven minimum cost, respectively.\n- Conjugacy classes, double cosets, and Nielsen classes are standard algebraic ways of grouping elements or maps into equivalence classes.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The paper studies the computational complexity of counting orbits of finite group actions, giving upper and lower bounds, with applications to conjugacy classes, double cosets, group homomorphisms, representations over finite fields, and Nielsen classes.",
+    "plain": "This paper asks how hard it is for a computer to count distinct objects when some symmetry makes many of them equivalent. Think of counting necklaces or arrangements where rotations and flips count as the same. The authors give both upper and lower bounds on how hard this counting is, and they apply the results to several related counting problems in algebra.",
+    "why": "Counting up to symmetry is a basic task in combinatorics and computer science, so bounds on its difficulty are of general interest. The text does not say more about its wider impact, and this is the first part of a series, so the full picture may depend on later work."
    },
    "abstract": "Motivated by questions about combinatorial interpretations, we study the complexity of counting objects in the presence of symmetry. Our main results concern counting orbits of finite group actions, for which we give both upper and lower complexity bounds. Further applications include conjugacy classes, double cosets, group homomorphisms, representations over finite fields, and Nielsen classes.",
    "source": "arxiv"
@@ -809,48 +855,6 @@
     "why": "Proving that some problems are hard to compute is a central aim of algebraic complexity theory, and restricting the model (here, by symmetry) is a standard route toward such results. The depth hierarchies and the permanent's completeness for a new class place this work within a recent line of research on symmetric circuits; the text does not say how far these results reach beyond that setting."
    },
    "abstract": "Algebraic complexity studies the cost of computing families of polynomials by algebraic circuits, with the central goal of proving super-polynomial circuit lower bounds and separations between different models of algebraic computation. Since such lower bounds remain elusive for general circuits, a common strategy is to focus on restricted models. A recent line of work (ICALP 2020, ITCS & STOC 2026) introduces and studies symmetry as a syntactic circuit restriction, showing exponential symmetric lower bounds for the permanent, as well as separations between symmetric analogues of algebraic formulas ($\\mathsf{VF}$), skew circuits ($\\mathsf{VS}$), and circuits ($\\mathsf{VP}$). We investigate the role of depth as a complexity parameter in symmetric circuits. For every fixed $Δ\\geq 1$, we exhibit a family of polynomials computable by symmetric circuits of polynomial size and depth $2Δ+3$, but requiring size $n^{Ω(\\log n)}$ at depth $Δ$. We also define symmetric versions of the bounded-depth algebraic complexity classes $\\mathsf{VAC}^k$, for all $k \\in \\mathbb{N}$, that we call $\\mathsf{symVAC}^k$, and establish two strict hierarchies: Firstly, a hierarchy within $\\mathsf{symVAC}^0$, and secondly, a hierarchy of the form $\\mathsf{symVAC}^k \\subsetneq \\mathsf{symVAC}^{k+1}$ for all $k$. The latter shows that symmetric circuits of depth $(\\log n)^{k+1}$ are strictly more powerful than depth-$(\\log n)^k$ circuits. Moreover, we place the bounded-depth classes within the landscape of symmetric algebraic complexity developed by Dwivedi, Pago and Seppelt (STOC 2026). We complement this picture by introducing $\\mathsf{symVNP}$, a symmetric analogue of $\\mathsf{VNP}$, and establishing $\\mathsf{symVNP}$-completeness of the permanent under symmetric projections.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.21453",
-   "title": "Reducing Asymmetric Path TSP to Asymmetric TSP",
-   "url": "https://arxiv.org/abs/2611.21453v1",
-   "authors": [
-    "Hong Li"
-   ],
-   "label": "arXiv:2611.21453v1",
-   "primary_category": "cs.DS",
-   "date": "2026-11-17",
-   "summary": {
-    "ai": true,
-    "background": "- Traveling Salesman Problem (TSP): find the cheapest round trip visiting every point once.\n- Asymmetric: travel cost depends on direction (A to B may differ from B to A).\n- Path version: start and end points are fixed instead of returning to the start.\n- Approximation algorithm: a fast method guaranteed to return a solution within a known factor α of the best possible cost.\n- Approximation factor α (for example 2 means at most twice the optimal cost); ε is an arbitrarily small extra slack.\n- Triangle inequality: going directly between two points is never more expensive than going through a third.\n- Reduction: a method for converting a solver for one problem into a solver for another, with a known loss in quality.",
-    "difficulty": "research-level",
-    "one_liner": "The paper shows that any α-approximation for Asymmetric TSP gives an (α+ε)-approximation for Asymmetric Path TSP, improving the earlier Feige–Singh reduction factor of α(2+ε) and answering an open question of Traub and Vygen.",
-    "plain": "This paper is about a route-planning puzzle: find the shortest tour that visits every stop, where the cost of going from A to B can differ from going back from B to A. The \"path\" version fixes a start and an end point. The authors show that a good approximate solver for the tour version can be turned into an almost equally good solver for the path version, losing only a tiny extra amount.",
-    "why": "Mainly of interest to specialists in approximation algorithms, since it settles an open question posed by Traub and Vygen and tightens a known loss factor from about 2α to about α. The text does not claim wider practical consequences; its stated implication is that every constant-factor guarantee for the tour problem carries over to the path problem."
-   },
-   "abstract": "In the Asymmetric Traveling Salesman Problem (Asymmetric TSP), we are given distances between $n$ vertices that satisfy the triangle inequality but need not be symmetric, and we seek a shortest tour through all vertices. In its path version, Asymmetric Path TSP, two vertices $s$ and $t$ are prescribed, and we seek a shortest path from $s$ to $t$ through all vertices. Both problems are equivalent to their versions with arbitrary nonnegative edge costs on a directed graph, in which vertices may be visited more than once. We show that for all constants $α\\ge1$ and $\\varepsilon>0$, any $α$-approximation algorithm for Asymmetric TSP yields an $(α+\\varepsilon)$-approximation algorithm for Asymmetric Path TSP. The best previous reduction of this kind, due to Feige and Singh, yields an $α(2+\\varepsilon)$-approximation algorithm. Our result answers an open question of Traub and Vygen. Consequently, every constant-factor approximation guarantee for Asymmetric TSP carries over to Asymmetric Path TSP up to an arbitrarily small additive error.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.21994",
-   "title": "An alternate proof of the QMA lower bound for set-size estimation",
-   "url": "https://arxiv.org/abs/2611.21994v1",
-   "authors": [
-    "Chinmay Nirkhe"
-   ],
-   "label": "arXiv:2611.21994v1",
-   "primary_category": "quant-ph",
-   "date": "2026-11-17",
-   "summary": {
-    "ai": true,
-    "background": "- Query complexity: the cost of a problem measured by how many input bits an algorithm must read.\n- Hamming weight: the number of 1s in a bit string.\n- Approximate counting: distinguishing a count of at least 2A from at most A (the case B = 2A).\n- QMA: the quantum analogue of NP, where a yes-answer can be certified by a quantum witness.\n- Polynomial method: proving limits on query algorithms by showing their acceptance behaviour must be approximated by low-degree polynomials, which cannot do certain things.\n- Laurent polynomials: polynomials that allow negative powers; the original proof used them.",
-    "difficulty": "research-level",
-    "one_liner": "This paper gives a new proof, via the polynomial method, of a known quantum-with-witness (QMA) query lower bound for set-size estimation, an alternative to the Laurent-polynomial proof of Aaronson, Kothari, Kretschmer and Thaler.",
-    "plain": "The paper concerns a puzzle about counting: given a long string of bits, decide whether more than a threshold B of them are ones, or at most A of them are. The question is how many times an algorithm must peek at the bits when it is also given a quantum \"witness\" (a hint carried in quantum states). The paper re-proves a known lower bound on how many peeks are needed, using a different mathematical route than the original.",
-    "why": "The result itself was already established, so the contribution is a second, different proof of the same bound rather than a new answer. It may be of interest to researchers who want to understand the limits of quantum algorithms with hints, and because the new route uses the more widely used polynomial method, it could be easier to adapt to related problems; the text does not say whether it does."
-   },
-   "abstract": "In the set-size estimation query task, a query algorithm decides whether an $N$-bit input has Hamming weight $\\ge B$ or $\\le A$ (with $\\ge B$ as the yes instances and $\\le A$ as the no instances). When $B = 2A$, this is sometimes called approximate counting. The query complexity for this problem with a quantum witness (i.e., $\\mathsf{QMA}$ query bounds) was resolved by Aaronson, Kothari, Kretschmer, and Thaler (CCC 2020) and proved using Laurent polynomials. Here we give a morally similar but distinct proof of the lower bound using the polynomial method.",
    "source": "arxiv"
   }
  ]

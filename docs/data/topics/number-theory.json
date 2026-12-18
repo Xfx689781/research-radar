@@ -1,7 +1,52 @@
 {
  "slug": "number-theory",
- "updated": "2026-12-17",
+ "updated": "2026-12-18",
  "papers": [
+  {
+   "uid": "arxiv:2612.29223",
+   "title": "Existence of an integral basis for Drinfeld modular forms of level $\\Gamma_0(\\mathfrak{n})$",
+   "url": "https://arxiv.org/abs/2612.29223",
+   "authors": [
+    "Tarun Dalal"
+   ],
+   "label": "arXiv:2612.29223v1",
+   "primary_category": "math.NT",
+   "date": "2026-12-18",
+   "summary": {
+    "one_liner": "The paper proves that spaces of Drinfeld modular forms of weight k and type l for the congruence subgroup Γ0(n) have a basis whose q-expansions at the cusp ∞ have coefficients in A = F_q[T].",
+    "plain": "This is about a family of special functions, called Drinfeld modular forms, that live in a number system built from polynomials over a finite field instead of ordinary numbers. The paper shows that the functions of a given type can be chosen as a set of building blocks whose written-out form uses only coefficients from the polynomial ring F_q[T]. Only the abstract is provided, so the details of the argument are not visible here.",
+    "why": "Having a basis with \"integral\" coefficients is a standard kind of structural result that makes these forms easier to compute with and to compare across settings. The text does not say what further applications it has, so its wider importance is unclear from this abstract alone.",
+    "background": "- Modular forms: functions with a symmetry law under a group of transformations, expanded as power series in a variable q.\n- Drinfeld modular forms: the analogue of classical modular forms where the role of the integers is played by polynomials over a finite field (here A = F_q[T]) and the complex upper half-plane is replaced by a similar object over a field of Laurent series.\n- Congruence subgroup Γ0(n): a subgroup of matrices with a constraint modulo an ideal n of A, which sets the \"level\" of the forms.\n- Weight and type: integers labelling how a form scales under the group action.\n- Cusp ∞ and expansion there: the point at which the form is expanded as a series; \"coefficients in A\" means the series terms are polynomials over F_q.\n- Basis: a set of forms from which every form in the space can be built by combining them.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "In this article we prove that the space of Drinfeld modular forms of weight $k$, type $l$ for $\\Gamma_0(\\mathfrak{n})$ has a basis consisting of Drinfeld modular forms whose expansion at the cusp $\\infty$ has coefficients in $A:=\\mathbb{F}_q[T]$.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.27556",
+   "title": "Classes in $K_2$ of universal elliptic curves",
+   "url": "https://arxiv.org/abs/2612.27556",
+   "authors": [
+    "Andrew Graham",
+    "Aleksander Horawa",
+    "Pedro Lack",
+    "Zhiyi Luo"
+   ],
+   "label": "arXiv:2612.27556v1",
+   "primary_category": "math.NT",
+   "date": "2026-12-18",
+   "summary": {
+    "one_liner": "The paper constructs classes in K_2 of the universal elliptic curve over Y(N), expresses their regulators as Eichler-style integrals of weight-3 Eisenstein series, and uses cusp constant terms to decide integrality for rational fibers, with applications to CM points and the families over Y(3) and Y_1(4).",
+    "plain": "The paper studies a family of algebraic objects attached to elliptic curves, the shapes that describe solutions to cubic equations, and a related algebraic invariant called K_2. It builds specific elements of K_2 for the universal family of these curves and measures them with a kind of integral of special modular functions (Eisenstein series). It then links those integrals to special values of L-functions, with explicit identities that the authors check both by theory and by numerical computation.</plain>\n<parameter name=\"why\">The work connects algebraic K-theory, modular forms and L-function values, which is a central theme of modern number theory in the spirit of Beilinson's conjectures. The text does not say how far these identities go beyond the specific families treated, so its wider significance is unclear from the abstract alone.</why>\n<parameter name=\"background\">- Elliptic curve: a smooth cubic curve with a group law; its rational points form an algebraic object.\n- Universal elliptic curve over Y(N): a family of elliptic curves parametrised by modular curves with level-N structure.\n- K_2: an algebraic invariant of a field or ring built from pairs of invertible elements; its elements can be detected by a \"regulator\".\n- Regulator: a real number obtained by integrating a suitable differential form over a cycle, used to measure K-theory classes.\n- Eisenstein series of weight 3: a standard type of modular form, with \"constant terms\" at cusps (boundary points of the modular curve) that carry arithmetic information.\n- Eichler-style integral: an integral of a modular form that produces a function with modular-type transformation properties.\n- L(E, 2): the value at s = 2 of the L-function of an elliptic curve, a central arithmetic quantity.\n- CM point: a special point where the elliptic curve has complex multiplication, giving extra symmetry.</background>\n<parameter name=\"difficulty\">research-level",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": true
+   },
+   "abstract": "We construct classes in $K_2$ of the universal elliptic curve over $Y(N)$ and express their regulators as Eichler-style integrals of Eisenstein series of weight 3. We show that the constant terms of these Eisenstein series at cusps determine the integrality of the classes in $K_2(E)$ for rational fibers $E$ of the universal elliptic curve. We apply this criterion and the formulae for the regulators to CM points and to the universal families over $Y(3)$ and $Y_1(4)$, obtaining explicit identities (theoretical and numerical) relating the Eisenstein integrals to special values $L(E, 2)$.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.27129",
    "title": "Mirrors of $q$-Painlev\\'e surfaces and mock modularity",
@@ -13,12 +58,12 @@
    "primary_category": "math.AG",
    "date": "2026-12-17",
    "summary": {
-    "one_liner": "The paper proves absolute convergence of genus-0 log Gromov–Witten series and theta-basis structure constants for the mirror algebra of a q-Painlevé surface, and shows that normalized completions are weak mixed mock Jacobi forms satisfying holomorphic anomaly equations.",
-    "plain": "The paper studies a special kind of smooth algebraic surface, a \"q-Painlevé surface,\" which comes from the theory of discrete-time versions of Painlevé equations. Its mirror partner is a dual algebraic object built from counts of curves on the surface. The authors show that the counts and the algebra's coefficients converge for a stated range of parameters, and that after normalization they behave like the modular-type functions known as mock Jacobi forms.",
-    "why": "It links enumerative geometry (counting curves on surfaces), mirror symmetry, and the modular-form world of mock Jacobi forms, which is where number-theoretic structure appears. The text does not say how far these connections extend beyond this setting, so the broader significance is uncertain from the abstract alone.",
+    "ai": true,
     "background": "- Rational surface: a surface that can be parametrized by rational functions, roughly \"simple\" in birational terms.\n- Anticanonical nodal cycle: a loop of curves with self-intersection zero, with singular crossing points, that sits in the surface's canonical class.\n- Gromov–Witten invariants: counts of curves of given genus mapped into a space, packaged as generating series.\n- Mirror symmetry / mirror algebra: a dual algebra whose structure constants encode the enumerative counts.\n- Theta basis: a distinguished basis of the mirror algebra.\n- Characters of Pic(Y): group homomorphisms from the Picard group (divisor classes) to nonzero complex numbers, used as parameters.\n- Mock Jacobi forms: generalizations of modular forms with a non-holomorphic correction; \"holomorphic anomaly equations\" describe how these completions depend on parameters.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The paper proves absolute convergence of genus-0 log Gromov–Witten series and theta-basis structure constants for the mirror algebra of a q-Painlevé surface, and shows that normalized completions are weak mixed mock Jacobi forms satisfying holomorphic anomaly equations.",
+    "plain": "The paper studies a special kind of smooth algebraic surface, a \"q-Painlevé surface,\" which comes from the theory of discrete-time versions of Painlevé equations. Its mirror partner is a dual algebraic object built from counts of curves on the surface. The authors show that the counts and the algebra's coefficients converge for a stated range of parameters, and that after normalization they behave like the modular-type functions known as mock Jacobi forms.",
+    "why": "It links enumerative geometry (counting curves on surfaces), mirror symmetry, and the modular-form world of mock Jacobi forms, which is where number-theoretic structure appears. The text does not say how far these connections extend beyond this setting, so the broader significance is uncertain from the abstract alone."
    },
    "abstract": "We consider a $q$-Painlev\\'e surface (a rational surface $Y$ with a nef anticanonical nodal cycle $D$ satisfying $D^2=0$). We show that the genus-$0$ log Gromov--Witten generating series and the structure constants of the theta basis of the mirror algebra converge absolutely for every character $\\chi:\\operatorname{Pic}(Y)\\to\\mathbb{C}^\\times$ satisfying $0<|\\chi(D)|<1$. From this mirror algebra we construct a flat projective family with a smooth elliptic curve as boundary. After a suitable normalization, these series admit completions satisfying holomorphic anomaly equations and Jacobi transformation laws, and are weak mixed mock Jacobi forms.",
    "source": "arxiv"
@@ -35,12 +80,12 @@
    "primary_category": "math.NT",
    "date": "2026-12-17",
    "summary": {
-    "one_liner": "The paper proves an unconditional bound of exponent 5/12 (improving Kohnen's 13/36) on the size of Fourier coefficients of degree-two Siegel cusp forms, via Petersson norm estimates of Fourier-Jacobi coefficients obtained by averaging over neighborhoods of torsion points on elliptic curves.",
-    "plain": "The paper studies a special kind of symmetric function of several complex variables, called a Siegel cusp form, which is encoded by numbers (its Fourier coefficients). It proves a new upper limit on how large those numbers can be, in terms of the matrix that indexes them. The bound is sharper than the one Kohnen gave in 1992, improving an exponent from 13/36 to 5/12.",
-    "why": "Bounds on these coefficients matter for understanding the growth of automorphic objects in number theory, and a better exponent is a measured, incremental gain rather than a resolution of a major question. The text does not say what further consequences the improvement would have.",
+    "ai": true,
     "background": "- Siegel modular forms: complex-analytic functions on a higher-dimensional analogue of the upper half-plane, invariant under a group of integer matrices; a \"cusp form\" vanishes at the boundary.\n- Fourier coefficients: the numbers that describe such a function as a series, indexed by half-integral matrices T.\n- Binary quadratic form and its minimum mu(T): a small-integer-valued quantity attached to the 2x2 matrix T; det T is its determinant.\n- Kohnen's bound: a previously known uniform estimate of the same type, with exponent 13/36.\n- Petersson norm: a standard size measure (an integral of |f|^2) for modular forms.\n- Fourier-Jacobi coefficients: pieces of the form obtained by expanding in one variable.\n- Torsion points on elliptic curves: points whose order under the curve's group law is finite; the method averages over them.\n- Hecke operators: symmetry operators on modular forms used to control sums over these points.\n- Divisor function sigma_0(m): the number of divisors of m, appearing only as a mild logarithmic-type factor.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The paper proves an unconditional bound of exponent 5/12 (improving Kohnen's 13/36) on the size of Fourier coefficients of degree-two Siegel cusp forms, via Petersson norm estimates of Fourier-Jacobi coefficients obtained by averaging over neighborhoods of torsion points on elliptic curves.",
+    "plain": "The paper studies a special kind of symmetric function of several complex variables, called a Siegel cusp form, which is encoded by numbers (its Fourier coefficients). It proves a new upper limit on how large those numbers can be, in terms of the matrix that indexes them. The bound is sharper than the one Kohnen gave in 1992, improving an exponent from 13/36 to 5/12.",
+    "why": "Bounds on these coefficients matter for understanding the growth of automorphic objects in number theory, and a better exponent is a measured, incremental gain rather than a resolution of a major question. The text does not say what further consequences the improvement would have."
    },
    "abstract": "Let $F$ be a Siegel cusp form of integral weight $k$ for $\\mathrm{Sp}_4(\\mathbb{Z})$. For every positive definite half-integral matrix $T$ of order two, we prove that $a_F(T) \\ll_{F,\\varepsilon} \\mu(T)^{1/6} (\\det T)^{(k-1)/2+\\varepsilon}$, where $\\mu(T)$ is the minimum of the associated binary quadratic form. This improves Kohnen's 1992 uniform determinant saving from $13/36$ to $5/12$ for arbitrary content and discriminant. To obtain this saving, we establish the estimate $\\lVert \\phi_m \\rVert^2 \\ll_F m^{k-2/3} \\sigma_0(m)^3$ for the Petersson norm of the $m$th Fourier-Jacobi coefficient, where $\\sigma_0(m)$ is the number of divisors of $m$. Our approach is to average over neighborhoods of torsion points on elliptic curves and to use Hecke operators to bound the total contribution of the points of each order.",
    "source": "arxiv"
@@ -786,50 +831,6 @@
     "why": "The text supports only a narrow claim: the results are sharp-type estimates within discrete harmonic analysis and analytic number theory. Its wider significance, such as links to other problems on curves or additive equations, is not stated in the text, so I cannot say more about it."
    },
    "abstract": "We prove the $\\ell^p$-improving estimates in the full range for discrete fractional integral operators on the moment curve (except at the endpoint) and discrete averages on the moment curve (with $N^ε$-losses). This follows via essentially sharp Diophantine solution counting estimates for inhomogeneous Vinogradov systems with an odd number of variables.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.21447",
-   "title": "On elliptic curves with prescribed analytic rank at least $2$",
-   "url": "https://arxiv.org/abs/2611.21447v1",
-   "authors": [
-    "Francesco Naccarato"
-   ],
-   "label": "arXiv:2611.21447v1",
-   "primary_category": "math.NT",
-   "date": "2026-11-17",
-   "summary": {
-    "ai": true,
-    "background": "- Elliptic curve: a smooth cubic curve; its rational points form a group with a finite-rank part.\n- Rank: the number of independent rational points of infinite order.\n- Analytic rank: the order of vanishing at a central point of an L-function, a function encoding arithmetic data of the curve; it is conjecturally equal to the rank.\n- Quadratic twist: a related curve obtained by a standard rescaling using a square-free integer.\n- Congruent number curve: a curve whose rank determines whether a given integer is a congruent number (area of a right triangle with rational sides).\n- GRH (Generalized Riemann Hypothesis): an unproven conjecture about the locations of zeros of L-functions; results assuming it are conditional.\n- Zywina's result: unconditional proof that infinitely many elliptic curves over Q have rank 2.",
-    "difficulty": "research-level",
-    "one_liner": "Under the Generalized Riemann Hypothesis, the paper shows every elliptic curve over Q has infinitely many quadratic twists with analytic rank 2 or 4, and infinitely many congruent number curves with odd analytic rank from 3 to 17, extending Zywina's recent result on rank 2 curves to the analytic setting.",
-    "plain": "The paper concerns elliptic curves, which are smooth curves defined by cubic equations and studied for their rational solutions. Each curve has a number, its rank, counting how many independent rational solutions it has, and an \"analytic rank\" that is a related quantity computed from a special function attached to the curve. The authors show, assuming a widely believed but unproven conjecture (GRH), that infinitely many curves in a standard family have analytic rank 2 or 4, and that infinitely many congruent number curves have odd analytic rank between 3 and 17.",
-    "why": "Whether elliptic curves of a given rank exist in infinite supply is a classical question in number theory, and the analytic version is easier to test with computable quantities. The result is conditional on GRH, so it is a partial step rather than a settled answer; its wider connections are to the Birch and Swinnerton-Dyer conjecture, which links analytic rank to the rank itself."
-   },
-   "abstract": "Zywina recently showed that infinitely many elliptic curves over $\\mathbb{Q}$ have rank $2$, settling a long-standing open question. We explore the analytic version of this problem, showing that every elliptic curve over $\\mathbb{Q}$ has infinitely many quadratic twists with analytic rank either $2$ or $4$, subject to GRH. We also obtain, under the same assumption, infinitely many congruent number curves with odd analytic rank between $3$ and $17$.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.20783",
-   "title": "On Erdős' last equation",
-   "url": "https://arxiv.org/abs/2611.20783v1",
-   "authors": [
-    "Florian Luca",
-    "István Pink",
-    "Csaba Sándor"
-   ],
-   "label": "arXiv:2611.20783v1",
-   "primary_category": "math.NT",
-   "date": "2026-11-17",
-   "summary": {
-    "ai": true,
-    "background": "- Diophantine equation: a polynomial equation whose solutions are required to be whole numbers.\n- Positive integer: a whole number 1, 2, 3, and so on.\n- Liminf (limit inferior): the smallest value a quantity approaches infinitely often as n grows; here it says the ratio is close to 0 for infinitely many n.\n- Logarithm: a function that turns multiplicative growth into additive growth; log f(n)/log n compares the size of f(n) on a log scale.\n- Erdős problems: a collection of open questions posed by the mathematician Paul Erdős.",
-    "difficulty": "research-level",
-    "one_liner": "The paper studies f(n), the number of solutions of the Diophantine equation n(x_1+...+x_n) = x_1...x_n, and shows that liminf of log f(n)/log n equals 0.",
-    "plain": "The paper looks at a equation about whole numbers: multiply n by the sum of n unknown whole numbers, and set that equal to their product. For each n, it counts how many solutions exist, and asks how that count grows as n gets large. The author shows that along some sequence of n, the count grows so slowly that its logarithm is negligible compared with log n.",
-    "why": "This is a question about the Erdős problem on the equation, and the result is a precise statement about how solution counts behave for large n. The text does not say how it connects to wider work, and the abstract alone does not show whether the methods are new."
-   },
-   "abstract": "For a positive integer $n\\ge 2$, we look at the number of solutions of the Diophantine equation $$ n(x_1+\\cdots+x_n)=x_1\\cdots x_n. $$ Denoting by $f(n)$ this number we show that $\\liminf_{n\\to\\infty} \\log f(n)/\\log n=0$.",
    "source": "arxiv"
   }
  ]

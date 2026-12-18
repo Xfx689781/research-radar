@@ -1,7 +1,52 @@
 {
  "slug": "pde",
- "updated": "2026-12-17",
+ "updated": "2026-12-18",
  "papers": [
+  {
+   "uid": "arxiv:2612.28401",
+   "title": "Regularity and classification for a two-phase quasilinear Bernoulli free boundary problem",
+   "url": "https://arxiv.org/abs/2612.28401",
+   "authors": [
+    "Bo Chen",
+    "Ruicen He",
+    "Yongfu Wang"
+   ],
+   "label": "arXiv:2612.28401v1",
+   "primary_category": "math.AP",
+   "date": "2026-12-18",
+   "summary": {
+    "one_liner": "The paper proves C^{1,η} regularity of the free boundary for minimizers of a two-phase quasilinear Bernoulli problem, including a global classification of Lipschitz minimizers as two-plane solutions, extending Alt–Caffarelli–Friedman's two-phase theory to the quasilinear setting.",
+    "plain": "This is about a mathematical model in which a region is split into two phases separated by a boundary that must be found as part of the solution. The paper shows that, under the stated conditions, these boundaries are smooth enough to be locally graphs with a continuous tangent direction. The authors also show that the simplest possible global solutions are flat two-plane shapes.",
+    "why": "Regularity results like these tell us that the unknown interface behaves predictably rather than being arbitrarily rough, which matters for the analysis of free boundary models. The text does not indicate specific applications, so any wider connection is uncertain from this summary alone.",
+    "background": "- Partial differential equations: equations relating a function to its rates of change in space; solutions describe physical quantities like temperature or potential.\n- Free boundary problem: a problem where the domain itself is unknown and must be determined together with the solution.\n- Two-phase problem: two regions (phases) meet along a common interface, here where the solution is zero versus nonzero.\n- Bernoulli condition: a relation between the size of the solution's gradient on each side of the interface and fixed constants.\n- Quasilinear: the highest-order terms depend on the solution and its gradient in a nonlinear but structured way.\n- Regularity and C^{1,η}: how smooth the boundary is; C^{1,η} means it has a continuous tangent that varies in a Hölder-continuous way.\n- Lipschitz: the function's slope is bounded.\n- Flatness and improvement of flatness: measuring how close a boundary is to a straight line at small scales, and proving it becomes flatter at smaller scales.\n- Alt–Caffarelli–Friedman: foundational earlier work on two-phase free boundary problems.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "This paper investigates the regularity of the two-phase quasilinear Bernoulli elliptic free boundary problem. We first prove a partial boundary Harnack inequality at two-phase free boundary points. It gives a uniform decay of the flatness at such points, and hence the $C^{1,\\eta}$ regularity of the flat part of the free boundary. A dichotomy argument then yields the local Lipschitz regularity of minimizers, without any monotonicity formula. Using a quadratic improvement of flatness, we prove a global classification theorem: a globally Lipschitz minimizer in $\\mathbb R^d$ with the origin as a two-phase point and a zero set of measure zero is a two-plane solution, with slopes bounded below by the corresponding Bernoulli constants and satisfying the same Bernoulli relation. Consequently, each phase boundary is a $C^{1,\\eta}$ graph near any two-phase point where the zero phase has vanishing lower density. In particular, the interior two-phase free boundary is locally a $C^{1,\\eta}$ hypersurface. This interior regularity result extends the work of Alt, Caffarelli and Friedman [Trans. Amer. Math. Soc., 282, 1984; Ann. Scuola Norm. Sup. Pisa Cl. Sci. (4), 11, 1984] to the two-phase quasilinear setting. The proofs combine linear and quadratic improvement of flatness, which give uniform flat decay at two-phase points, with a linear dichotomy and a nonlinear dichotomy.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.29255",
+   "title": "A Sesquiharmonic Map Flow from Three-Dimensional Compact Manifolds",
+   "url": "https://arxiv.org/abs/2612.29255",
+   "authors": [
+    "Amirreza Harandi",
+    "Roger Moser"
+   ],
+   "label": "arXiv:2612.29255v1",
+   "primary_category": "math.DG",
+   "date": "2026-12-18",
+   "summary": {
+    "one_liner": "The paper studies the gradient flow of a sesquiharmonic energy (the geometric mean of the Dirichlet energy and the squared L2-norm of the covariant Hessian) for maps from closed three-dimensional Riemannian manifolds into closed Riemannian manifolds, covering smoothness, continuation, and convergence in nondegenerate and degenerate regimes.",
+    "plain": "This is a mathematical study of how a map between two curved spaces, one of them three-dimensional, can be smoothly reshaped over time so that a chosen energy decreases. The energy mixes two measures of how much the map stretches and bends the space, and the way the flow changes depends on how those measures behave. The paper shows the flow stays smooth under certain conditions and, in the harder case, settles into a simple limiting shape, such as a constant map or a totally geodesic map (one whose curves are straight-line-like paths in the target).",
+    "why": "Flows of this kind are a way of finding special, simplest-possible maps between geometric spaces, and the results indicate when such a flow can be controlled and when it might fail to remain smooth. The text does not describe applications beyond pure geometric analysis, so its wider relevance is uncertain.",
+    "background": "- Riemannian manifold: a smooth curved space with a way to measure lengths and angles.\n- Map between manifolds: an assignment of each point of one curved space to a point of another.\n- Dirichlet energy: a measure of how much a map stretches or distorts space, based on its first derivatives.\n- Hessian (covariant): a measure of how a map bends, based on second derivatives, adjusted for curvature.\n- Gradient flow: a process that moves a map step by step in the direction that lowers an energy, like a ball rolling downhill over time.\n- Euler–Lagrange equation: the equation a map must satisfy to be a critical point of the energy.\n- Smooth solution and blow-up: a flow is smooth if it has no sharp creases; concentration means energy piles up at a point and the flow may break down.\n- Totally geodesic map: a map that carries straight-line-like paths to straight-line-like paths.\n- Convergence in C^2 or L^2: senses in which the flowing map gets close to its limit, in terms of derivatives or average size.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "We study the gradient flow associated with a sesquiharmonic energy functional defined as the geometric mean of the Dirichlet energy and the squared $L^2$-norm of the covariant Hessian. We derive the corresponding Euler--Lagrange equation and investigate the smoothness and limiting behaviour of the associated gradient flow from closed three-dimensional Riemannian manifolds into closed Riemannian manifolds. Since the coefficients of the evolution equation depend on the evolving map through its energies, we distinguish between nondegenerate and degenerate regimes. In the nondegenerate regime, we establish smoothness of the solution and show that smooth solutions can be continued as long as both energies remain bounded above and below by positive constants. In the degenerate regime, under a suitable topological assumption on the initial map, we prove that if the squared $L^2$-norm of the covariant Hessian has zero lower limit at a finite time, then concentration of the critical $L^3$-energy of the differential cannot occur. Consequently, the flow converges in $C^2$ to a smooth totally geodesic map. We also investigate the regime in which the Dirichlet energy has zero lower limit at a finite time, proving convergence in $L^2$ to a constant map. Finally, we establish topological conditions that prevent the Dirichlet energy from vanishing.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.26745",
    "title": "On the Scattering Operator of the Kadomtsev-Petviashvili Equation",
@@ -13,12 +58,12 @@
    "primary_category": "math.AP",
    "date": "2026-12-17",
    "summary": {
-    "one_liner": "The paper gives a general description of the scattering operator for Hamiltonian dispersive equations and shows that, for the KP-2 equation, this operator is the identity.",
-    "plain": "This paper studies a mathematical equation that describes waves spreading out over time, such as waves on water. The authors look at how a wave's far-past shape relates to its far-future shape, which is captured by an object called the scattering operator. They report that for one specific version of the equation (KP-2), this mapping leaves waves unchanged.",
-    "why": "The result is a precise, checkable statement about a well-known wave equation, so it is of interest to specialists in dispersive wave theory. The provided text is only a short abstract, so the broader significance and the methods used cannot be judged from it.",
+    "ai": true,
     "background": "- Partial differential equations: equations relating a function to its rates of change in several variables, used to model physical systems.\n- Dispersive equations: equations in which waves of different wavelengths travel at different speeds, so waves spread out and change shape.\n- Hamiltonian systems: systems described by energy, conserved in a specific mathematical structure.\n- Scattering operator: a map sending a wave's incoming profile (long before an interaction) to its outgoing profile (long after), analogous to how a physicist studies particles colliding.\n- KP equation (Kadomtsev-Petviashvili): a two-dimensional wave equation for weakly nonlinear waves; \"KP-2\" names one of its two standard versions.\n- The identity: the map that changes nothing, so the output equals the input.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The paper gives a general description of the scattering operator for Hamiltonian dispersive equations and shows that, for the KP-2 equation, this operator is the identity.",
+    "plain": "This paper studies a mathematical equation that describes waves spreading out over time, such as waves on water. The authors look at how a wave's far-past shape relates to its far-future shape, which is captured by an object called the scattering operator. They report that for one specific version of the equation (KP-2), this mapping leaves waves unchanged.",
+    "why": "The result is a precise, checkable statement about a well-known wave equation, so it is of interest to specialists in dispersive wave theory. The provided text is only a short abstract, so the broader significance and the methods used cannot be judged from it."
    },
    "abstract": "We give a description of the scattering operator for Hamiltonian dispersive equations and we show that for the KP-2 equation it is the identity.",
    "source": "arxiv"
@@ -35,12 +80,12 @@
    "primary_category": "math.AP",
    "date": "2026-12-17",
    "summary": {
-    "one_liner": "The paper gives explicit Kolmogorov ε-entropy estimates for the set of solutions at time one to Hamilton-Jacobi equations with smooth, strictly convex Hamiltonians, starting from Lipschitz initial data, extending earlier results for uniformly convex Hamiltonians.",
-    "plain": "This is about how Hamilton-Jacobi equations, which describe how a shape or height function evolves over time, behave when you consider many possible starting conditions at once. The authors ask how \"compact\" the collection of resulting solutions is, meaning how many small balls are needed to cover it, and they measure this with the Kolmogorov entropy. The text reports explicit estimates for a class of starting functions with bounded slope, under a weaker convexity assumption than before.",
-    "why": "The result relaxes a convexity condition used in earlier work, so it covers a broader family of equations. The text does not say what applications it may connect to, so the wider significance is unclear from this excerpt alone.",
+    "ai": true,
     "background": "- Hamilton-Jacobi equation: a first-order PDE u_t + H(∇u) = 0 describing evolution of a function, often seen as front propagation or optimal control.\n- Strictly convex Hamiltonian: H is curved so that it bulges outward everywhere; a weaker condition than uniform convexity.\n- Lipschitz function: a function whose slope is bounded; Lip(u_0) ≤ M means slopes are capped by M.\n- Kolmogorov ε-entropy: the logarithm of the minimal number of ε-sized balls needed to cover a set; it measures how \"compact\" or small a set of functions is.\n- Monotone multivalued maps and the Cayley transform: technical tools used in the proofs.\n- Optimal rays: characteristic curves along which solutions are built by optimal control.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The paper gives explicit Kolmogorov ε-entropy estimates for the set of solutions at time one to Hamilton-Jacobi equations with smooth, strictly convex Hamiltonians, starting from Lipschitz initial data, extending earlier results for uniformly convex Hamiltonians.",
+    "plain": "This is about how Hamilton-Jacobi equations, which describe how a shape or height function evolves over time, behave when you consider many possible starting conditions at once. The authors ask how \"compact\" the collection of resulting solutions is, meaning how many small balls are needed to cover it, and they measure this with the Kolmogorov entropy. The text reports explicit estimates for a class of starting functions with bounded slope, under a weaker convexity assumption than before.",
+    "why": "The result relaxes a convexity condition used in earlier work, so it covers a broader family of equations. The text does not say what applications it may connect to, so the wider significance is unclear from this excerpt alone."
    },
    "abstract": "We study the quantitative compactness of solutions to Hamilton-Jacobi equations with smooth, strictly convex Hamiltonians \\begin{equation*} u_t(t,x) + H(\\nabla u(t,x)) = 0, \\quad u(0,x) = u_0. \\end{equation*} For a class of Lipschitz initial data $u_0$ with $\\mathrm{Lip}(u_0)\\leq M$, we establish explicit estimates on the Kolmogorov $\\varepsilon$-entropy of the set of solutions at time $t=1$. Our results extend previous estimates for uniformly convex Hamiltonians, where the gradients of solutions are known to have bounded variation. Key ingredients in our analysis include the Lipschitz regularity of generalized monotone multivalued maps, established via the Cayley transform, and the regularity estimates of optimal rays.",
    "source": "arxiv"
@@ -790,51 +835,6 @@
     "why": "The result covers a broad class of how the fluid resists compression (bulk viscosity), so it applies to many power-law and near-linear cases rather than one special form. The text also notes that the density-gradient blow-up at vacuum points is a limit on the result; how it connects to applications beyond the model is not stated in the text."
    },
    "abstract": "The global existence and uniqueness of strong solutions to the two-dimensional repulsive Navier--Stokes--Poisson system with general density-dependent bulk viscosity is established for arbitrarily large initial data allowing vacuum. The periodic problem and the Cauchy problem with a positive constant background are treated under a common growth condition on the viscosity primitive. The coefficient class includes every superlinear power law and near-linear laws with logarithmic gains. A density upper bound and low-order estimates, uniform in time and independent of a positive density lower bound, are obtained without an initial acceleration compatibility condition. Exponential relaxation is proved on the torus, and qualitative convergence to equilibrium is established in the whole space under a finite electric energy condition and without spatial moment assumptions. If the initial density vanishes at a point, the vacuum persists and density gradients become unbounded as time tends to infinity.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.19817",
-   "title": "Optimal first order global regularity for fractional harmonic maps into spheres",
-   "url": "https://arxiv.org/abs/2611.19817v1",
-   "authors": [
-    "Yu He",
-    "Chang-Lin Xiang",
-    "Gao-Feng Zheng"
-   ],
-   "label": "arXiv:2611.19817v1",
-   "primary_category": "math.AP",
-   "date": "2026-11-17",
-   "summary": {
-    "ai": true,
-    "background": "- Harmonic map: a map between spaces that minimises a Dirichlet-type energy, a geometric analogue of a smooth, stretch-minimising deformation.\n- Fractional harmonic map: the same idea with a nonlocal energy, so each point's behaviour depends on distant points too.\n- Sphere-valued: the map's outputs always lie on a sphere, a common constraint in geometry and physics.\n- Regularity: whether solutions are smooth or only smooth away from a small singular set.\n- Quantitative stratification: sorting singular points by how much the map looks like a lower-dimensional symmetric object at each scale.\n- Rectifiable set: a set that is, up to small error, made of pieces of smooth surfaces, so it has a well-defined size and shape.\n- First-order regularity: control of the map's first derivatives (its rate of change).",
-    "difficulty": "research-level",
-    "one_liner": "The paper extends quantitative stratification (a Naber-Valtorta technique) to sphere-valued fractional harmonic maps, yielding optimal first-order global regularity and rectifiable structure of the singular sets.",
-    "plain": "The paper studies \"maps\" that assign a point on a sphere to each point of a space, chosen to minimise a fractional energy, a version of the usual smoothness-favouring energy with a long-range twist. Such maps can develop singularities, meaning places where they stop being smooth. The authors adapt a powerful technique for classifying how singular a map can be, and use it to show how regular these maps are globally and how the singular set is structured.",
-    "why": "Regularity results say when solutions of these equations stay smooth, which is the core question for this kind of geometric variational problem. The text presents this as a continuation of the authors' earlier work and does not claim wider consequences, so its reach beyond this model setting is unclear from the text alone."
-   },
-   "abstract": "This paper is a continuation of our previous work on global regularity theory for the sphere-valued fractional harmonic maps which was initialized by several authors such as Millot-Pegon-Schikorra and Millot-Sire. By adapting the powerful quantitative stratification approach developed by Naber-Valtorta on harmonic mappings, we establish a corresponding stratification theory for fractional harmonic maps, from which an optimal first order global regularity theory and the rectifiable structure of singular sets follow.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.20870",
-   "title": "On Hamilton-Jacobi equations and perceptron models",
-   "url": "https://arxiv.org/abs/2611.20870v1",
-   "authors": [
-    "Hong-Bin Chen",
-    "Jean-Christophe Mourrat"
-   ],
-   "label": "arXiv:2611.20870v1",
-   "primary_category": "math.PR",
-   "date": "2026-11-17",
-   "summary": {
-    "ai": true,
-    "background": "- Hamilton-Jacobi equation: a first-order PDE whose solution can often be found by optimizing over paths (a variational formula).\n- Classical cases: Hopf-Lax formula (convex or concave nonlinearity) and Hopf formula (convex or concave initial condition).\n- Lipschitz function: a function whose steepness is bounded.\n- Perceptron: a simple one-layer neural network model; \"free energy\" here is a statistical-physics quantity describing its typical behaviour in the large-size limit.\n- Spin glass: a disordered magnetic system with random interactions, used as a model for complex systems.\n- Ising spin: a variable taking values ±1; soft spin: a continuous variable in a bounded range.",
-    "difficulty": "research-level",
-    "one_liner": "The paper identifies a third class of finite-dimensional Hamilton-Jacobi equations (split variables, scalar-product nonlinearity, convex-plus-Lipschitz initial data) that admits a variational representation, and applies it to limit free energies of perceptron and bipartite spin-glass models.",
-    "plain": "The paper studies a type of equation that describes how a quantity changes over time or space, and asks when its solution can be written as an optimization (\"best choice\") formula. It finds a new family of cases where this works, beyond the two classical ones. The authors show the family matches the equations that give the limiting free energy of certain neural-network-like \"perceptron\" models.",
-    "why": "Perceptron models are simple versions of neural networks studied in statistical physics and learning theory, so a closed-form variational solution for their limiting behaviour is useful for theory. The text does not claim wider impact, and its extensions to other models are described only as possibilities."
-   },
-   "abstract": "The solution to a finite-dimensional Hamilton-Jacobi equation is classically known to admit a variational representation in two situations: when the nonlinearity is convex or concave, by the Hopf-Lax formula; and when the initial condition is convex or concave, by the Hopf formula. We identify a third situation: the space variable is split into two groups of coordinates, the nonlinearity is the scalar product of the two corresponding partial gradients, and the initial condition is the sum of a convex function of the first group of coordinates and of an arbitrary Lipschitz function of the second group. This structure is precisely that of the Hamilton-Jacobi equations describing the limit free energy of perceptron models. We illustrate this point by identifying the limit free energy of a class of perceptron models that can be rewritten as bipartite spin glasses, with Ising spins in one layer and bounded soft spins in the other. We also discuss how to extend the approach to several other classes of models, including general Ising and spherical perceptrons, possibly with labelled patterns.",
    "source": "arxiv"
   }
  ]

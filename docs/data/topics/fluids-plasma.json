@@ -1,7 +1,54 @@
 {
  "slug": "fluids-plasma",
- "updated": "2026-12-17",
+ "updated": "2026-12-18",
  "papers": [
+  {
+   "uid": "arxiv:2612.28228",
+   "title": "Gyrokinetics in an inhomogeneous solar wind",
+   "url": "https://arxiv.org/abs/2612.28228",
+   "authors": [
+    "Vincent David",
+    "Toby Adkins",
+    "Jonathan Squire",
+    "Evan L. Yerger",
+    "Muni Zhou"
+   ],
+   "label": "arXiv:2612.28228v1",
+   "primary_category": "physics.plasm-ph",
+   "date": "2026-12-18",
+   "summary": {
+    "one_liner": "The paper generalizes low-frequency gyrokinetic theory to arbitrary magnetic geometry by splitting plasma dynamics into a driven stationary equilibrium and turbulent fluctuations on top of it, with an expanding-flux-tube reduced model extending inhomogeneous turbulence to the ion Larmor scale.",
+    "plain": "Hot, nearly collisionless plasma, such as the solar wind streaming from the Sun, is full of turbulent swirls, and an open question is how that turbulence splits its energy between ions and electrons, and between motion across and along the magnetic field. Most theories assume an idealized, uniform setup that can leave out the effect of large-scale gradients on the turbulence. This paper builds a version of the theory that works for any magnetic geometry, treating a steady background flow as separate from the turbulence riding on it.",
+    "why": "Solar wind heating is a long-standing puzzle in space physics, and the paper's equations show explicitly how background gradients and field geometry can change the turbulence. The text says the equations recover known slab and rotating-tokamak limits, but it does not report numerical results, so the practical impact on heating predictions is not yet shown here.",
+    "background": "- Plasma: a gas of charged particles (ions and electrons) that is electrically conductive and responds strongly to magnetic fields.\n- Solar wind: the stream of charged particles flowing outward from the Sun, a natural laboratory for plasma turbulence.\n- Turbulence heating: how energy cascading through chaotic fluctuations ends up as heat in ions versus electrons, and in directions across versus along the magnetic field.\n- Weakly collisional: particles rarely collide, so the plasma does not behave like an ordinary fluid.\n- Gyrokinetics: a simplified theory that averages out the fast spiraling of particles around field lines, valid for slow, low-frequency turbulence.\n- Slab geometry: an idealized setup with a uniform magnetic field; a tokamak is a donut-shaped fusion device with a twisted field.\n- Ion Larmor scale: the characteristic size of an ion's circular gyration around a field line.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "How turbulent heating is partitioned in weakly collisional plasmas remains an open question. Despite extensive efforts to predict the ion-to-electron and perpendicular-to-parallel heating ratios in the solar wind and other astrophysical plasmas, most studies assume slab or other idealized geometries that can omit the effects of large-scale gradients on the turbulence itself. In this work, we focus on low-frequency turbulence and generalize existing gyrokinetic theory to arbitrary magnetic geometry. We separate plasma dynamics into a prescribed, stationary equilibrium sustained by a source term, and turbulent fluctuations evolving within that equilibrium. While our primary motivation is the solar wind, this model applies more generally to low-frequency plasma turbulence. The resulting equations make explicit how equilibrium gradients and magnetic geometry enter the turbulent dynamics, and hence how they can affect the partition of turbulent heating. In appropriate limits, they recover known slab and rotating-tokamak gyrokinetics and, for an expanding flux tube, yield a reduced model that extends inhomogeneous turbulence to the ion Larmor scale.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.27583",
+   "title": "Velocity Condensation in Periodic Sub-Alfv\\'enic Turbulence",
+   "url": "https://arxiv.org/abs/2612.27583",
+   "authors": [
+    "A. Lazarian",
+    "Jungyeon Cho"
+   ],
+   "label": "arXiv:2612.27583v1",
+   "primary_category": "astro-ph.HE",
+   "date": "2026-12-18",
+   "summary": {
+    "one_liner": "A physical model for the \"velocity condensate\" seen in periodic simulations of sub-Alfvénic MHD turbulence, arguing that it forms via inverse transfer of quasi-2D motions at the box scale, is self-limited by a natural angular dispersion of field directions, and is a finite-box effect that yields the reported magnetic-to-kinetic energy scaling.",
+    "plain": "This paper looks at a computer-simulated plasma (an electrically conducting gas stirred by magnetic fields) in a box with repeating edges. In such boxes, the motion piles up into a large, slow, mostly sideways flow at the size of the box itself. The authors propose a model for how this pile-up forms, stops growing, and why it makes the kinetic energy (energy of motion) look larger than the magnetic energy in these simulations.",
+    "why": "The authors argue the effect comes from the finite size of the simulation box, so it should not be used to change the Davis–Chandrasekhar–Fermi method for estimating magnetic field strength in astrophysical gas clouds. That claim matters for how astronomers read those estimates, but whether it holds depends on the model's assumptions, which the summary text alone does not let me check.",
+    "background": "- Alfvén Mach number (M_A): ratio of the turbulent speed to the Alfvén wave speed; \"sub-Alfvénic\" means the motions are slower than the magnetic field's wave speed, so the field strongly guides them.\n- Magnetohydrodynamics (MHD): the physics of electrically conducting fluids coupled to magnetic fields.\n- Turbulent cascade: energy moving from large to small scales; \"inverse\" transfer means energy moving to larger scales instead.\n- Quasi-two-dimensional (Q2D) motion: flow that is nearly flat in one direction, as in a thin layer.\n- Periodic box: a simulation domain whose opposite edges are joined, so its size limits the largest possible motions.\n- Davis–Chandrasekhar–Fermi (DCF) estimate: a common method that infers magnetic field strength in space gas from how much gas motion bends field lines.\n- Condensate: energy piled up at the largest scale of the box.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Considering a periodic numerical domain, we develop a physical model for the velocity condensate found in companion simulations of velocity-driven sub-Alfv\\'enic turbulence. A condensate forms when the box interrupts the weak MHD cascade, allowing locally quasi-two-dimensional motions to undergo inverse perpendicular transfer and accumulate at the box scale. The condensate therefore takes place for sub-Alfv\\'enic turbulence. Its growth is self-limiting. Scale-dependent magnetic-field wandering establishes a self-sustained distribution of relative directions between the injection- and box-scale coarse-grained fields, with rms width $\\sigma_{\\theta,0}\\sim M_A^2$, where $M_A$ is the Alfv\\'en Mach number. This natural angular dispersion is part of the stationary turbulent state and permits locally quasi-two-dimentional (Q2D) motions at different scales to remain dynamically connected. Condensate shear changes this pre-existing inter-scale angle distribution. Feeding is progressively reduced as the shear-induced displacement approaches its natural rms width and becomes ineffective once the displacement lies outside the range normally sampled by the turbulence. Because both the natural angular dispersion and the shear-induced displacement inherit the same sub-Alfv\\'enic geometry, the arrested condensate velocity is nearly independent of Alfv\\'enic Mach number in fixed box geometry. A predominantly kinetic condensate added to an approximately Alfv\\'enic three-dimensional kinetic component consequently produces kinetic energy excess and the magnetic-to-kinetic energy scaling previously reported in periodic sub-Alfv\\'enic simulations. We argue that this scaling reflects a finite-box effect and therefore does not by itself provide a basis for modifying Davis--Chandrasekhar--Fermi magnetic-field estimates in astrophysical systems.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.26003",
    "title": "A new class of degenerate solutions to the Dirac equation with potential applications in plasma physics",
@@ -16,12 +63,12 @@
    "primary_category": "quant-ph",
    "date": "2026-12-17",
    "summary": {
-    "one_liner": "The paper derives a new family of degenerate (special-form) solutions to the Dirac equation for particles with spacetime-dependent mass, shows they can form self-trapped soliton-like states, and reports that these spinors stay unchanged under a range of analytically computed electromagnetic potentials and fields.",
-    "plain": "The paper studies a mathematical description of electrons-like particles whose effective mass can change from place to place, a situation that comes up in plasma physics. The authors find a special class of exact solutions in which a localized bundle of such particles can hold itself together, trapped by its own electromagnetic field. They also report that these solutions keep their shape under many external electromagnetic influences.",
-    "why": "If the stated results hold, they describe localized, self-sustaining states in plasmas that are robust to perturbations, which could be relevant to plasma and laser-plasma theory. The text itself does not give comparisons to experiment or quantify how robust the states are, so the practical significance is unclear from this abstract alone.",
+    "ai": true,
     "background": "- Dirac equation: the relativistic wave equation describing spin-1/2 particles such as electrons; its solutions are called spinors.\n- Plasma: a hot, ionized gas in which charged particles interact through electromagnetic fields.\n- Soliton: a localized wave packet that keeps its shape while it moves or persists.\n- Electromagnetic four-potential: a compact mathematical object encoding electric and magnetic fields.\n- Degenerate solution: a special solution with extra symmetry or simplifying structure, here one that is unchanged by many field configurations.\n- Variable mass: the particle's effective mass depends on position or time, rather than being a fixed constant.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The paper derives a new family of degenerate (special-form) solutions to the Dirac equation for particles with spacetime-dependent mass, shows they can form self-trapped soliton-like states, and reports that these spinors stay unchanged under a range of analytically computed electromagnetic potentials and fields.",
+    "plain": "The paper studies a mathematical description of electrons-like particles whose effective mass can change from place to place, a situation that comes up in plasma physics. The authors find a special class of exact solutions in which a localized bundle of such particles can hold itself together, trapped by its own electromagnetic field. They also report that these solutions keep their shape under many external electromagnetic influences.",
+    "why": "If the stated results hold, they describe localized, self-sustaining states in plasmas that are robust to perturbations, which could be relevant to plasma and laser-plasma theory. The text itself does not give comparisons to experiment or quantify how robust the states are, so the practical significance is unclear from this abstract alone."
    },
    "abstract": "In this work we present a new class of degenerate solutions to the Dirac equation, corresponding to particles with variable mass, which usually occurs in the framework of plasma physics. An interesting property of these solutions is that, under certain conditions, they can describe self-consistent soliton-like states, where the particles are trapped by their own electromagnetic fields. In addition, the degenerate spinors have the property to remain unaltered under a wide variety of electromagnetic four-potentials and fields, which are calculated analytically. Thus, the localized self-consistent states described by the degenerate solutions are immune to a wide variety of electromagnetic perturbations of arbitrary amplitude. Furthermore, under certain conditions, the electromagnetic perturbations take particularly simple forms, e.g. a spatially constant electric field or a plane electromagnetic wave, facilitating the experimental verification of the theoretical results presented in this study.",
    "source": "arxiv"
@@ -40,12 +87,12 @@
    "primary_category": "physics.plasm-ph",
    "date": "2026-12-17",
    "summary": {
-    "one_liner": "Raytrax is an open-source JAX-based Python package for ECRH ray tracing in the geometric optics limit, with a cold-plasma Hamiltonian, fully relativistic dielectric tensor absorption, automatic differentiation of power deposition, and statistical validation against Travis for W7-X.",
-    "plain": "This paper presents a software tool that simulates how microwave beams heat the plasma inside fusion devices, the hot gas that magnetic fields confine in reactors. The tool traces the paths of the beam's rays and estimates how much energy the plasma absorbs and where. The authors compared its results with an established code, Travis, for the Wendelstein 7-X stellarator across 2000 randomly chosen scenarios.",
-    "why": "Because the whole calculation is built to be differentiable, a designer could in principle compute how the heating location changes when the beam's aim or launch point is adjusted, and use that to optimise designs automatically. The text does not show any actual optimisation run, so that use remains a possibility rather than a demonstrated result.",
+    "ai": true,
     "background": "- Magnetic confinement fusion: devices like tokamaks and stellarators use magnetic fields to hold hot plasma.\n- ECRH (electron cyclotron resonance heating): injecting microwaves tuned to the frequency at which electrons spiral in the magnetic field, so they absorb energy.\n- Ray tracing / geometric optics: treating the microwave beam as thin rays that follow paths through the plasma, a good approximation when wavelengths are short compared with the plasma.\n- Cold plasma model: a simplified description that ignores the thermal motion of particles in the wave equations.\n- O and X mode: the two polarisations of the microwave in a magnetised plasma; harmonics refer to multiples of the resonance frequency.\n- Automatic differentiation and JAX: software techniques that compute exact derivatives of a program, letting it be tuned by gradient-based methods.\n- Stellarator and W7-X: a twisted-coil fusion design; Wendelstein 7-X is a large German experiment.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "Raytrax is an open-source JAX-based Python package for ECRH ray tracing in the geometric optics limit, with a cold-plasma Hamiltonian, fully relativistic dielectric tensor absorption, automatic differentiation of power deposition, and statistical validation against Travis for W7-X.",
+    "plain": "This paper presents a software tool that simulates how microwave beams heat the plasma inside fusion devices, the hot gas that magnetic fields confine in reactors. The tool traces the paths of the beam's rays and estimates how much energy the plasma absorbs and where. The authors compared its results with an established code, Travis, for the Wendelstein 7-X stellarator across 2000 randomly chosen scenarios.",
+    "why": "Because the whole calculation is built to be differentiable, a designer could in principle compute how the heating location changes when the beam's aim or launch point is adjusted, and use that to optimise designs automatically. The text does not show any actual optimisation run, so that use remains a possibility rather than a demonstrated result."
    },
    "abstract": "Raytrax is an open-source Python package for simulating electron cyclotron resonance heating (ECRH) of magnetic confinement fusion plasmas in the geometric optics approximation. It solves the ray tracing equations for a cold plasma Hamiltonian that follows a specified launch mode from vacuum through a cutoff or a fold of the dispersion surface, and computes the absorption coefficient along the ray using the fully relativistic dielectric tensor. Raytrax is based on JAX, so the entire calculation, from the interpolation of the magnetic equilibrium to the radial power deposition profile, can be JIT-compiled and differentiated automatically. This makes it possible to compute gradients of the deposition with respect to beam parameters, e.g. for gradient-based optimization of launch positions and angles in stellarator or tokamak design studies. Magnetic configurations can be loaded from VMEC equilibria. We describe the approach and the interface of the code and present a statistical validation against the established ray tracing code Travis for the Wendelstein 7-X (W7-X) stellarator, based on 2000 randomly sampled scenarios, covering ray trajectories as well as absorption at the fundamental and second harmonic in O and X mode.",
    "source": "arxiv"
@@ -905,62 +952,6 @@
     "why": "Finding riblet shapes by a systematic optimization rather than exhaustive trial-and-error could make the design search more efficient. The text does not report specific results or performance gains, so its practical impact is unclear from this description alone."
    },
    "abstract": "The drag-reducing properties of streamwise-elongated surface corrugations, commonly referred to as riblets, have been extensively studied through experiments, simulations, and reduced-order modeling. Notably, the linearized Navier-Stokes framework introduced by Ran, Zare, and Jovanovic (J. Fluid Mech., vol. 906, 2021) employs volume penalization to model riblet-induced boundary conditions and predict drag reduction. These approaches typically quantify drag reduction as a function of a single geometric parameter, such as spanwise spacing or groove cross-sectional area, evaluated over fixed riblet shapes. As a result, identifying optimal riblet geometries across a broader design space often necessitates exhaustive parametric studies. To address this problem, we propose an optimization framework for the systematic design of optimal riblet shapes. Accordingly, we reformulate the volume penalization term in the linearized dynamics as a structured state-feedback operator. Targeting maximal suppression of turbulence, we pose a composite optimization problem that minimizes the steady-state variance of velocity fluctuations and riblet-induced dynamical augmentations while maintaining a constant bulk-flux. For a fixed spanwise wavelength (riblet spacing), this framework yields optimal wall-normal profiles that achieve maximal turbulence attenuation.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.19685",
-   "title": "A Five-Dimensional Geometric Formulation of Geophysical Fluid Dynamics",
-   "url": "https://arxiv.org/abs/2611.19685v1",
-   "authors": [
-    "Stéphane Gaudreault",
-    "Seth Taylor",
-    "Arad Nasiri",
-    "Sanjeev S. Seahra",
-    "Raymond J. Spiteri"
-   ],
-   "label": "arXiv:2611.19685v1",
-   "primary_category": "physics.flu-dyn",
-   "date": "2026-11-17",
-   "summary": {
-    "ai": true,
-    "background": "- Geophysical flow: motion of air or water on a rotating, gravitating planet.\n- Inviscid and compressible: ignores friction and allows the fluid's density to change with pressure.\n- Metric tensor: a mathematical rule for measuring distances and angles in a chosen coordinate system; here it carries gravity and rotation.\n- Coriolis terms: apparent forces from the Earth's rotation that deflect moving air.\n- Covariant divergence: a coordinate-independent way of taking the net outflow of a quantity.\n- Thin-shell and geopotential approximations: simplifications that treat the atmosphere as a thin layer with constant effective gravity.\n- Equation of state: relation linking pressure, density and temperature.",
-    "difficulty": "research-level",
-    "one_liner": "The paper rewrites the equations of inviscid compressible geophysical flow in a five-dimensional geometric framework, with gravity and rotating or moving coordinates built into the metric, and shows how the thin-shell and spherical-geopotential approximations simplify it while keeping vertical gravity and Coriolis terms.",
-    "plain": "This paper is about how to write down the equations that describe air and water movement on a rotating planet, such as the flow of the atmosphere. The author uses an added, artificial fifth coordinate so that mass, momentum, internal energy and pressure work can be packed into one mathematical object. The text reports that the familiar equations of atmospheric dynamics come out of this construction, and it illustrates the approach in rotating spherical and terrain-following coordinates.",
-    "why": "The main value is in the structure: it shows how standard atmospheric equations are linked by a single geometric framework, which may help in organizing or checking model equations. The text does not report new numerical results or forecasts, so its practical impact is not shown here."
-   },
-   "abstract": "We apply a geometric formulation of Newtonian dynamics to inviscid compressible geophysical flow, with gravity and the effects of rotating or moving coordinates incorporated in the metric tensor. This construction relies on the introduction of an auxiliary fifth coordinate, which allows mass and momentum transport, internal energy, and pressure work to be combined into a single mass--momentum tensor. The covariant divergence of this tensor leads to the continuity equation for mass density, the three momentum equations, and the thermodynamic equation, with the system closed by an equation of state. A time-independent metric also yields conservation of total energy. We recover familiar forms of the equations and illustrate the construction in rotating spherical and terrain-following coordinates. The thin-shell and spherical-geopotential approximations, with constant effective gravity, simplify the metric while retaining vertical gravity and the traditional Coriolis terms. Emphasis is placed on the connection between the geometric structure of the formulation and the equations commonly used in atmospheric dynamics.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.21899",
-   "title": "Collisionality scaling of the tokamak density limit",
-   "url": "https://arxiv.org/abs/2611.21899v1",
-   "authors": [
-    "A. D. Maris",
-    "C. Rea",
-    "A. Pau",
-    "R. Granetz",
-    "E. Marmar",
-    "for the Alcator C-Mod Team",
-    "the ASDEX Upgrade Team",
-    "the DIII-D Team",
-    "JET Contributors",
-    "the TCV Team",
-    "the EUROfusion Tokamak Exploitation Team"
-   ],
-   "label": "arXiv:2611.21899v1",
-   "primary_category": "physics.plasm-ph",
-   "date": "2026-11-17",
-   "summary": {
-    "ai": true,
-    "background": "- Tokamak: a donut-shaped magnetic device that confines fusion-grade plasma.\n- Plasma density limit: the maximum density before instabilities cause the plasma to lose heat and confinement.\n- Greenwald limit: an existing, widely used empirical density ceiling based mainly on average density and plasma current.\n- Collisionality: how often charged particles bump into each other; at the plasma edge it is an effective measure of how 'sticky' the plasma is to flow and turbulence.\n- Beta: the ratio of plasma pressure to magnetic pressure; higher beta means more pressure relative to the field.\n- Resistive ballooning modes: a type of turbulent instability at the plasma edge that drives heat and particles outward.\n- False positive rate: the fraction of cases the rule flags as unstable that are actually stable.\n- Machine learning here is used to guide the analysis of the database, not as a black box replacing physics.",
-    "difficulty": "research-level",
-    "one_liner": "An empirical, machine-learning-assisted study across several tokamak devices finds that the onset of density-limiting instabilities tracks an edge effective collisionality threshold that falls with plasma beta, and that this threshold yields fewer false positives than the Greenwald limit.",
-    "plain": "Tokamaks are donut-shaped reactors that hold very hot plasma in magnetic fields, and there is a ceiling on how dense that plasma can be before it becomes unstable and loses confinement. This paper looks for a common rule for where that ceiling sits, using a large database from many experiments. The authors report a threshold based on how often particles collide at the plasma edge, and say it works better than the familiar Greenwald limit at sorting stable from unstable cases.",
-    "why": "Plasma density limits set how much fusion power a reactor can make, so a more accurate rule could matter for planning devices such as ITER and ARC. The text suggests these devices might reach higher densities than expected, but this is a claim from the authors and has not been independently tested here."
-   },
-   "abstract": "The threshold at which density-limiting plasma instabilities occur in tokamak fusion reactors is not well understood. Here, we present the first large-scale empirical evidence of a common collisionality threshold present across multiple devices and confinement regimes. Machine-learning-guided analysis of a diverse experimental database identifies a scaling in edge effective collisionality ($ν_*$) that bears resemblance to the widely utilized Greenwald limit but yields a substantially lower false positive rate. This threshold decreases with dimensionless pressure ($β$), consistent with theoretical expectations for enhanced transport from electromagnetic effects on resistive ballooning mode turbulence. These results suggest that future burning plasma devices such as ITER and ARC could potentially achieve higher density, and thus fusion power, than previously expected.",
    "source": "arxiv"
   }
  ]

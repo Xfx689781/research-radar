@@ -1,7 +1,54 @@
 {
  "slug": "particle-physics",
- "updated": "2026-12-17",
+ "updated": "2026-12-18",
  "papers": [
+  {
+   "uid": "arxiv:2612.27388",
+   "title": "Neutrino masses from inelastic dark matter in light of LZ",
+   "url": "https://arxiv.org/abs/2612.27388",
+   "authors": [
+    "David McKeen",
+    "John N. Ng",
+    "Douglas Tuckler",
+    "Martha Ulloa"
+   ],
+   "label": "arXiv:2612.27388v1",
+   "primary_category": "hep-ph",
+   "date": "2026-12-18",
+   "summary": {
+    "one_liner": "A proposed inelastic dark matter model, with a spontaneously broken U(1)_D gauge symmetry, softly broken lepton number, and kinetic mixing with the photon, links a dark matter mass splitting to the light neutrino mass scale at loop level and is tested against a recent LZ high-energy event.",
+    "plain": "The paper responds to a high-energy event reported by the LZ experiment, a large underground detector that searches for dark matter particles. The authors build a theoretical model in which dark matter scatters by changing into a slightly heavier state, and in which the small mass difference between these states is tied to the tiny masses of neutrinos. They report that explaining both the event rate and the neutrino masses favours dark matter below about 500 GeV and a force carrier (dark photon) above about 10 GeV.",
+    "why": "It tries to connect two open puzzles, the origin of neutrino masses and the nature of dark matter, within one model that can be checked against experiments. Whether it is right depends on the LZ event being confirmed and on the model's predictions surviving other searches; the abstract says a two-Higgs version is needed to fit terrestrial dark photon searches and solar neutrino limits.",
+    "background": "- Dark matter: unseen matter that makes up most of the mass of galaxies; detectors look for rare collisions with ordinary atoms.\n- Inelastic dark matter: a model where a dark matter particle scatters into a slightly heavier partner state, which changes which collisions are possible.\n- Neutrinos: nearly massless particles whose small masses are not explained by the Standard Model; a leading idea is that they arise through quantum loop effects.\n- Gauge symmetry U(1)_D: a hidden force with its own carrier particle (dark photon); \"spontaneously broken\" means its symmetry is hidden at low energy, giving the carrier mass.\n- Kinetic mixing: a weak coupling between the dark photon and the ordinary photon, which lets dark matter interact with normal matter.\n- Lepton number: a conserved quantity counting electrons, muons, tau and neutrinos; \"softly broken\" means a small controlled violation.\n- Two-Higgs model: an extension with two Higgs-type scalar fields.\n- Loop level: the effect arises from quantum virtual particles, so it is suppressed and naturally small.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "We build an inelastic dark matter model that can explain the recent high-energy event seen at the LZ experiment where the dark matter mass splitting is connected at the loop level to the light neutrino mass scale. This involves a spontaneously broken gauged U(1)$_D$ and softly broken global lepton number. Inelastic dark matter scattering is realized through kinetic mixing of the U(1)$_D$ gauge boson with the photon. Explaining the observed scale of neutrino masses and the LZ scattering rate favours dark matter masses below about $500~{\\rm GeV}$ and dark photon masses above about $10~{\\rm GeV}$ with a kinetic mixing angle above $10^{-3}$. A two-Higgs U(1)$_D$ model allows this to be compatible with terrestrial dark photon searches and strong constraints on neutrinos from dark matter annihilation in the sun.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.27342",
+   "title": "Dark Matter from a Second-Order Phase Transition",
+   "url": "https://arxiv.org/abs/2612.27342",
+   "authors": [
+    "Edward W. Kolb",
+    "Gio Leone",
+    "Sarunas Verner"
+   ],
+   "label": "arXiv:2612.27342v1",
+   "primary_category": "hep-ph",
+   "date": "2026-12-18",
+   "summary": {
+    "one_liner": "A dark matter scalar gains its mass from a coupling to a second scalar that undergoes a second-order thermal phase transition, producing dark matter via non-adiabatic mass generation whose modes obey the Airy equation.",
+    "plain": "The paper proposes a way that dark matter particles could be created in the early universe, when a background field changed smoothly from one state to another as it cooled. A dark matter particle gets its mass from this field, so the mass switches on quickly at the transition and particles are produced. The authors report that, by evolving the field numerically from a small starting displacement that survives reheating, they reproduce the observed dark matter abundance, with nearly 90% made during the field's first roll.",
+    "why": "It offers a production mechanism for dark matter that does not rely on the usual thermal freeze-out or on slow changes of mass, which may be of interest to model builders studying heavy dark matter tied to early-universe phase transitions. The text does not discuss experimental tests or detailed constraints, so its wider significance is unclear from this excerpt alone.",
+    "background": "- Dark matter: unseen matter making up most of the universe's mass, whose abundance is measured from cosmology.\n- Scalar field: a field with a single value at each point in space, which can carry energy and give masses to particles.\n- Second-order (continuous) phase transition: a change of state, like water freezing smoothly, where the order parameter grows gradually from zero below the critical temperature T_c.\n- Thermal equilibrium minimum: the field value the background settles into at a given temperature.\n- Non-adiabatic mass generation: the mass changes faster than the particle's modes can adjust, so particles are created.\n- Airy equation: a standard second-order differential equation whose solutions describe the particle modes here.\n- Hubble rate H: the expansion rate of the universe, which sets the time scale of the process.\n- Reheating: the period after inflation when the universe is refilled with hot particles.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "A stable dark matter scalar $\\chi$ can obtain a mass from its coupling to a scalar field $\\phi$ that undergoes a second-order thermal phase transition. If $\\phi$ tracks its equilibrium minimum through the transition, the condensate contribution to the squared mass of $\\chi$ switches on linearly at the critical temperature $T_c$, creating $\\chi$ particles through non-adiabatic mass generation. The $\\chi$ modes obey the Airy equation, and the yield is set by the momentum scale $k_*^3 = 2m_\\chi^2H_c$, with $H_c$ the Hubble rate at $T_c$. For example, if $T_c\\sim10^{12}\\,\\mathrm{GeV}$, this would account for dark matter with $m_\\chi \\sim 10^{8}\\,\\mathrm{GeV}$. Evolving $\\phi$ numerically from a small displacement that survives reheating, we reproduce the observed dark matter abundance, with nearly $90\\%$ produced in the first roll of $\\phi$.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.25300",
    "title": "Dark Matter and Leptogenesis in a Dynamical Scotogenic Linear and Inverse Seesaw Model",
@@ -17,12 +64,12 @@
    "primary_category": "hep-ph",
    "date": "2026-12-17",
    "summary": {
-    "one_liner": "A two-loop \"dynamical scotogenic\" extension of the Standard Model, with a new U(1)' gauge symmetry and Z3×Z4 discrete symmetries, that generates neutrino masses from a combined linear and inverse seesaw, studied for multi-component dark matter and TeV-scale leptogenesis using MultiNest parameter scans.",
-    "plain": "This paper proposes an extended version of the Standard Model of particle physics that tries to explain three things at once: why neutrinos have tiny masses, what dark matter is made of, and why the universe contains more matter than antimatter. The authors use a statistical search tool to find combinations of model settings that match the observed dark matter amount while also passing checks from neutrino data, rare particle decays, direct dark matter searches and collider limits. They report that, in some of these settings, the heavy neutrinos can produce the matter-antimatter imbalance at the TeV energy scale.",
-    "why": "Explaining neutrino masses, dark matter and matter-antimatter asymmetry within one framework is a long-standing goal, and a model that links them with testable TeV-scale particles may be checked by future collider and rare-decay experiments. The abstract alone does not show how strong the constraints are or how robust the viable regions are, so its real significance is uncertain.",
+    "ai": true,
     "background": "- Standard Model: the current theory of known particles and three of the four fundamental forces; it predicts neutrinos are massless, which experiments contradict.\n- Neutrino mass and seesaw mechanisms: adding heavy partner particles can make the light neutrino masses very small; the \"linear\" and \"inverse\" versions differ in how the heavy states are arranged.\n- Scotogenic models: neutrino masses arise only through loop diagrams (quantum processes involving unseen particles), often making a dark matter candidate stable.\n- Dark matter relic abundance: the amount of dark matter left over from the early universe, which the model must reproduce.\n- Multi-component dark matter: more than one stable dark particle species contributes.\n- Leptogenesis: a process where heavy particle decays in the early universe create a lepton imbalance that later becomes the matter-antimatter imbalance.\n- Pseudo-Dirac neutrinos: heavy neutrino pairs with almost identical masses.\n- MultiNest: a statistical algorithm for scanning many parameter values efficiently.\n- Gauge symmetry U(1)': an extra force-like symmetry beyond those in the Standard Model.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "A two-loop \"dynamical scotogenic\" extension of the Standard Model, with a new U(1)' gauge symmetry and Z3×Z4 discrete symmetries, that generates neutrino masses from a combined linear and inverse seesaw, studied for multi-component dark matter and TeV-scale leptogenesis using MultiNest parameter scans.",
+    "plain": "This paper proposes an extended version of the Standard Model of particle physics that tries to explain three things at once: why neutrinos have tiny masses, what dark matter is made of, and why the universe contains more matter than antimatter. The authors use a statistical search tool to find combinations of model settings that match the observed dark matter amount while also passing checks from neutrino data, rare particle decays, direct dark matter searches and collider limits. They report that, in some of these settings, the heavy neutrinos can produce the matter-antimatter imbalance at the TeV energy scale.",
+    "why": "Explaining neutrino masses, dark matter and matter-antimatter asymmetry within one framework is a long-standing goal, and a model that links them with testable TeV-scale particles may be checked by future collider and rare-decay experiments. The abstract alone does not show how strong the constraints are or how robust the viable regions are, so its real significance is uncertain."
    },
    "abstract": "We investigate the dark matter and leptogenesis phenomenology of a dynamical scotogenic model in which active neutrino masses arise from the interplay of the linear and inverse seesaw mechanisms at the two-loop level. The model extends the Standard Model symmetry by a local $U(1)'$ and discrete $\\mathbb{Z}_3 \\otimes \\mathbb{Z}_4$ symmetries. The residual discrete symmetries ensure the radiative nature of the dynamical seesaw mechanism as well as the stability of two independent dark sectors, allowing for multi-component dark matter involving scalar and fermionic candidates. Using the MultiNest algorithm, we identify regions of parameter space reproducing the observed dark matter relic abundance while satisfying neutrino oscillation, charged lepton flavor violation, direct detection and collider constraints. Furthermore, we show that the pseudo-Dirac heavy neutrinos can accommodate successful leptogenesis at the TeV scale in regions of parameter space consistent with the observed dark matter relic abundance.",
    "source": "arxiv"
@@ -41,12 +88,12 @@
    "primary_category": "hep-ph",
    "date": "2026-12-17",
    "summary": {
-    "one_liner": "A theoretical proposal to search for scalar and axion-like ultralight dark matter by looking for dark-matter-induced modulations in the gamma-ray emission of Mössbauer nuclei, read out with phase-resolving interferometry at synchrotron sources.",
-    "plain": "Dark matter may be made of extremely light particles whose field slowly oscillates and could nudge the energy levels of atomic nuclei. This paper proposes that such nudges would show up in the light emitted when special excited nuclei (Mössbauer nuclei) decay, both as a wobble in the decay timing and as a shift in the phase of the emitted light. The authors calculate these effects and suggest an interferometry measurement that could detect them.",
-    "why": "It offers a new kind of laboratory search for ultralight dark matter, a hypothetical component of the universe that conventional detectors struggle to see, and it proposes using synchrotron X-ray facilities. The text gives projected sensitivity ranges but does not report any experimental data, so the claimed reach is a theoretical estimate that remains to be tested.",
+    "ai": true,
     "background": "- Dark matter: unseen matter inferred from its gravitational effects; here it is hypothesized to be an ultralight field that oscillates over time.\n- Scalar and axion-like fields: hypothetical particles/fields whose coupling strength to ordinary matter is what the search tries to constrain.\n- Mössbauer nuclei: atomic nuclei that emit gamma rays with very sharp, well-defined energies, making tiny energy shifts detectable.\n- Quantum beats: oscillations in the decay rate over time caused by interference between two nearby energy states.\n- Phase-resolving interferometry: a measurement that compares the phase (timing of wave crests) of light waves to detect tiny shifts.\n- Synchrotron: a large facility that produces intense X-ray beams.\n- GeV^-1 units: the coupling strength is expressed as the inverse of an energy scale; smaller values mean weaker couplings.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "A theoretical proposal to search for scalar and axion-like ultralight dark matter by looking for dark-matter-induced modulations in the gamma-ray emission of Mössbauer nuclei, read out with phase-resolving interferometry at synchrotron sources.",
+    "plain": "Dark matter may be made of extremely light particles whose field slowly oscillates and could nudge the energy levels of atomic nuclei. This paper proposes that such nudges would show up in the light emitted when special excited nuclei (Mössbauer nuclei) decay, both as a wobble in the decay timing and as a shift in the phase of the emitted light. The authors calculate these effects and suggest an interferometry measurement that could detect them.",
+    "why": "It offers a new kind of laboratory search for ultralight dark matter, a hypothetical component of the universe that conventional detectors struggle to see, and it proposes using synchrotron X-ray facilities. The text gives projected sensitivity ranges but does not report any experimental data, so the claimed reach is a theoretical estimate that remains to be tested."
    },
    "abstract": "We investigate new detection schemes for scalar and axion-like ultralight dark matter (ULDM) modulated decay of excited M\\\"ossbauer nuclei. The oscillating dark matter field shifts nuclear energy levels and thereby modulates the emitted photons. We perform a semi-quantum calculation of the modulated decay process, and the dark matter signal in the emitted photons comes in two-fold: When the photon emission depends on the photon energy, the decay rate exhibits quantum beats in the time domain that is suppressed by the dark matter mass. In addition, the phase modulation of the emitted photons can be revealed as the periodic motion of interference fringes with interferometry measurements. We propose a phase-resolving interferometry scheme, and demonstrate that the sensitivity to the scalar ULDM coupling to photon, gluon, and quark can reach $10^{-40}\\text{--}10^{-20}\\,\\text{GeV}^{-1}$ for ULDM masses below $10^{-11}\\,\\text{eV}$, respectively; while the sensitivity to the axion-like ULDM coupling to nucleons can reach $10^{-12}\\text{--}10^{-9}\\,\\text{GeV}^{-1}$ for masses below $10^{-17}\\,\\text{eV}$. This study open a new avenue of phase-resolving measurement for ULDM search at high energy synchrotron photon source facilities.",
    "source": "arxiv"
@@ -1014,53 +1061,6 @@
     "why": "Searches for axion dark matter usually look for signals at energies set by the axion mass, so a channel that emits at a fixed atomic wavelength is a different approach and could cover parameter ranges that are poorly constrained now. The abstract also links the limits to explanations of JWST observations of early supermassive black holes, though the strength of that connection is not something the abstract itself establishes."
    },
    "abstract": "We introduce interstellar optical line emission as a new probe of axion dark matter. Axion decays to photons or electrons can excite or ionize neutral hydrogen, producing H$α$ emission at a fixed atomic wavelength rather than at an energy set by the axion mass. Developing the formalism and applying it to the Leo T galaxy with Very Large Telescope data, we derive strong constraints for eV--GeV scale axions, covering new regions of parameter space for both axion-photon and axion-electron couplings. These results establish optical line measurements as a new discovery channel for axion dark matter, probe poorly constrained parameter space below hydrogen's ionization threshold, and constrain axion explanations of JWST's high-redshift supermassive-black-hole observations.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.17922",
-   "title": "Improved Bounds on the Dark Matter-Neutrino Cross Section using LSBGs",
-   "url": "https://arxiv.org/abs/2611.17922v1",
-   "authors": [
-    "Akari Suezaki",
-    "Shunsaku Horiuchi"
-   ],
-   "label": "arXiv:2611.17922v1",
-   "primary_category": "hep-ph",
-   "date": "2026-11-17",
-   "summary": {
-    "ai": true,
-    "background": "- Dark matter: unseen matter inferred from its gravity on stars and gas; its particle nature is unknown.\n- Neutrinos: nearly massless, weakly interacting particles produced in huge numbers in supernovae.\n- Elastic scattering: a collision where particles bounce off each other without changing identity; the cross section measures how likely such collisions are.\n- Cusp vs. core: dark matter density in simulations often peaks sharply at the centre (cusp); observations sometimes show a flatter centre (core).\n- Low surface brightness galaxies (LSBGs): large, dim, diffuse galaxies with low star density, where dark matter is dominant and cores are measured.\n- Fornax dSph: the Fornax dwarf spheroidal galaxy, a previously used test system.\n- DMDSNB: the dark matter diffuse supernova neutrino background, another way to constrain the same interaction.\n- Units: cm² is an area; 10⁻²⁵ cm² is a very small effective target size, and GeV/MeV are energy units.",
-    "difficulty": "research-level",
-    "one_liner": "The paper sets new upper limits on the elastic scattering cross section between dark matter and neutrinos, using supernova neutrinos heating the cores of low surface brightness galaxies and correcting a double-counting flaw in earlier versions of the method.",
-    "plain": "Dark matter is an invisible substance that makes up most of the matter in galaxies, and it is not yet known how strongly it interacts with neutrinos, tiny nearly massless particles. The authors look at neutrinos from exploding stars (supernovae) that could push energy into a galaxy's dark matter and smooth out its dense central peak into a flatter core. Using faint, spread-out galaxies whose dark matter cores are measured, they find that the interaction must be weaker than a stated bound.",
-    "why": "Limits on how often dark matter and neutrinos collide narrow down what dark matter can be, and this work claims to tighten existing bounds. The main claimed gain is that each dark matter particle is counted only once, which the authors say weakens earlier Fornax-based limits by about a factor of 50; the result is a model-dependent bound at one mass and one neutrino energy, so its robustness depends on the assumptions behind it."
-   },
-   "abstract": "We derive new constraints on the interaction cross section between dark matter and neutrinos ($σ_{νχ}$) that improve upon existing limits. We adopt a mechanism where neutrinos emitted from core-collapse supernovae transfer their energy to the dark matter halo via elastic scattering, transitioning a centrally cusped profile to a flat-cored profile. We apply this mechanism to Low Surface Brightness Galaxies (LSBGs), which are characterized by their relatively large sizes, low stellar densities, and measurements of dark matter cores. We improve upon previous methods so that each dark matter particle is counted at most once, which weakens existing limits, e.g., from the Fornax dSph by a factor of $\\sim 50$. Applying our new method to LSBGs, we derive an upper limit of $σ_{νχ}< 8.5 \\times 10^{-25}\\,\\rm cm^2$ for a dark matter mass of $m_χ=1\\,\\rm GeV$ at a typical supernova neutrino energy of $E_ν=15\\,\\rm MeV$. This constraint is approximately three orders of magnitude stronger than the Fornax limit derived with the same method and slightly stronger than the bound from the dark matter diffused supernova neutrino background (DMDSNB).",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.21052",
-   "title": "Hunting dark matter: the present and future of direct particle detection",
-   "url": "https://arxiv.org/abs/2611.21052v1",
-   "authors": [
-    "Felix Kahlhoefer",
-    "Belina von Krosigk",
-    "Teresa Marrodán Undagoitia",
-    "Valentina Novati",
-    "María Luisa Sarsa"
-   ],
-   "label": "arXiv:2611.21052v1",
-   "primary_category": "hep-ex",
-   "date": "2026-11-17",
-   "summary": {
-    "ai": true,
-    "background": "- Dark matter: invisible matter inferred from its gravitational effects on galaxies and the wider universe; its particle identity is unknown.\n- Direct detection: looking for rare collisions of dark matter particles with atoms in a sensitive detector deep underground, where cosmic rays are shielded.\n- Nuclear recoil: a dark matter particle knocks an atomic nucleus; electron recoil: it knocks an electron.\n- Energy threshold: the smallest energy deposit a detector can register; lower thresholds let it search for lighter dark matter.\n- Annual modulation: the expected yearly rise and fall in event rate as Earth's motion through the halo changes with the seasons.\n- Directional detection: trying to measure the direction of recoils to pick out the wind of dark matter from the galaxy.\n- Background: other signals (radioactivity, cosmic rays, neutrinos) that can mimic a dark matter event.\n- Noble liquid: liquids such as xenon or argon used as detection media.",
-    "difficulty": "research-level",
-    "one_liner": "A review of direct dark matter detection covering the theory of halo-particle scattering (nuclear, electron, collective excitations, absorption, time and direction signatures), detector technologies, results since 2020, and planned low-threshold and noble-liquid experiments.",
-    "plain": "Dark matter is thought to make up much of the universe's mass, but no one has yet detected it directly in a lab. This review surveys the experiments that try to catch dark matter particles from our galaxy's halo bumping into ordinary matter in detectors. It summarises the theory behind these searches, the detector technologies used, recent results since 2020, and the next generation of experiments.",
-    "why": "The text notes that, despite much better sensitivity, no conclusive detection has been made, so a clear map of the current status and remaining challenges is useful for planning. It also flags neutrino-induced background as a growing problem for future searches; the text does not say how far these efforts will go."
-   },
-   "abstract": "The nature of dark matter remains one of the major open questions in particle physics and cosmology. Direct detection experiments aim to identify dark matter particles through their interactions with ordinary matter, but despite substantial improvements in experimental sensitivity, no conclusive detection has been achieved. In this review, we provide a comprehensive overview of the present status and future prospects of direct particle detection, focusing on searches for dark matter particles from the Galactic halo. We introduce the theoretical framework for interpreting experimental results, including nuclear and electron scattering, collective excitations, particle absorption, and time- and direction-dependent signatures. We review the detection technologies employed in these searches, highlighting their operating principles, advantages, and limitations, as well as the calibration techniques and background mitigation strategies required to achieve high sensitivity. Particular emphasis is placed on experimental results reported since 2020, covering nuclear and electron recoil searches, annual modulation measurements, and directional detection. We also discuss experiments under construction and proposed future detectors, ranging from large-scale noble-liquid experiments to low-threshold technologies targeting sub-GeV dark matter. Finally, we examine the challenges that will shape the next generation of experiments, including the need for increasingly low energy thresholds, improved background understanding and discrimination, and the growing importance of neutrino-induced backgrounds. The diversity and complementarity of detector technologies will remain essential for exploring the dark matter parameter space and establishing the nature of any potential signal.",
    "source": "arxiv"
   }
  ]

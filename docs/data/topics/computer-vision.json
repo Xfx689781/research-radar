@@ -1,7 +1,66 @@
 {
  "slug": "computer-vision",
- "updated": "2026-12-17",
+ "updated": "2026-12-18",
  "papers": [
+  {
+   "uid": "arxiv:2612.29408",
+   "title": "AutoCV-Bench: Can Frontier Models Autonomously Solve Computer Vision Problems?",
+   "url": "https://arxiv.org/abs/2612.29408",
+   "authors": [
+    "Hanoona Rasheed",
+    "Mohammed Irfan Kurpath",
+    "Mohamed Atef Abouelhadid",
+    "Ankan Deria",
+    "Diaa Addeen Abuhani",
+    "Mazen Hany",
+    "Jaseel Muhammad",
+    "Fadillah Adamsyah Maani",
+    "Md Haider Zama",
+    "Bin Ren",
+    "Mubarak Shah",
+    "Ming-Hsuan Yang",
+    "Hisham Cholakkal",
+    "Fahad Shahbaz Khan",
+    "Salman Khan"
+   ],
+   "label": "arXiv:2612.29408v1",
+   "primary_category": "cs.CV",
+   "date": "2026-12-18",
+   "summary": {
+    "one_liner": "AutoCV-Bench is a 46-problem benchmark that tests whether frontier AI models can autonomously build deployable computer vision systems, either end-to-end or by guiding a fixed coding agent, compared against human expert references.",
+    "plain": "The paper asks whether today's most capable AI models can act like computer vision engineers: given a practical image-analysis problem, can they design, build, and tune a working vision system instead of just looking at an image and guessing the answer. The authors built a set of 46 such problems across six domains, each with a human expert reference and a compute budget. Across the set, the models reached human-reference level on average, but which model ranked best depended on whether it worked alone or advised a coding agent.",
+    "why": "It shifts the question from using AI models as direct image predictors, which the authors say is unreliable and costly at scale, to using them to build dedicated vision models. The text reports that failures concentrate on problem setup, visual representation, and handling shifts, noisy labels, and multi-model pipelines, which are useful pointers for where such agents still fall short. The reported gains are small (68.9 to 69.5) and the text gives no detail on how the benchmark scores were computed, so the practical weight of the result is uncertain.",
+    "background": "- Computer vision: teaching computers to interpret images or video, such as detecting objects or measuring defects.\n- Frontier models: the largest, most capable general AI models from leading labs.\n- Coding agent: an AI system that writes and runs software with limited human direction.\n- Benchmark: a fixed set of test tasks used to compare systems.\n- Specialist vision model: a model built for one visual task, as opposed to a general chatbot looking at a picture.\n- Distribution shift: when test images differ from training images, often hurting accuracy.\n- Noisy labels: training annotations that contain mistakes.\n- Token cost: the amount of text processed by the model, which drives usage cost.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Frontier models show strong semantic understanding, yet direct visual inference remains unreliable on precision-demanding tasks and costly at scale. Instead of using them as predictors, we study autonomous computer vision engineering, where frontier models build deployable vision systems. We introduce AutoCV-Bench , 46 application-level computer vision problems across six domains, diverse visual inputs, and practical challenges, each with a human expert reference and compute budget. We evaluate four frontier models as an Independent CV Agent handling end-to-end development and as a CV Expert guiding a fixed coding agent. Across the benchmark, frontier models surpass the coding-agent baseline and reach human references on average, yet rankings depend on the setting: Claude Fable 5.2 leads Independent CV Agent, whereas Gemini 4 Neon performs best in CV Expert, with delegation lifting scores from 68.9 to 69.5 at 59% lower token cost. Although 75% of lower-performing runs select a suitable specialist family, quality hinges on problem formulation, visual representations, spatial decomposition, and adaptation, leaving hidden shifts, noisy labels, and trained multi-model pipelines hard. Models also use direct vision to inspect data, masks, and error overlays to refine pipelines, showing a new role: not replacing dedicated vision models, but autonomously building better ones.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.28588",
+   "title": "Every Token Counts: A Self-Similarity based Framework for Counting in Video-LLMs",
+   "url": "https://arxiv.org/abs/2612.28588",
+   "authors": [
+    "Ayush Gupta",
+    "Yan Li",
+    "Srinivas Parthasarathy",
+    "Jim Thomas"
+   ],
+   "label": "arXiv:2612.28588v1",
+   "primary_category": "cs.CV",
+   "date": "2026-12-18",
+   "summary": {
+    "one_liner": "ETCounts proposes using frame-to-frame self-similarity plus a dynamic residual correction to improve counting in Video-LLMs without losing general video reasoning, evaluated on a new multi-action counting dataset (Q-Count) and on Video-MME and MVBench.",
+    "plain": "Video AI models that answer questions about clips are often poor at counting things, such as how many times someone repeats an action. A common fix, training them further on counting examples, helps counting but makes them worse at other video tasks. This paper proposes a method that picks up fine-grained local detail about repetition and feeds it into the model in a way meant to keep its general skills intact. The authors report that counting error drops by up to 60% on their own counting test set, while performance on two general video benchmarks is maintained.",
+    "why": "Counting is a clear weakness of current video AI, and the paper tries to improve it without the usual trade-off with general ability. The text does not say how the method works in detail, so its reach beyond the authors' benchmarks is uncertain.",
+    "background": "- Video-LLM: a large language model that takes video frames as input and answers questions about them.\n- Fine-tuning: further training a pretrained model on a narrower dataset.\n- Self-similarity: measuring how much parts of a signal (here, video frames or tokens) resemble each other; repeated actions create recurring similar patterns.\n- Residual correction: adding a small adjustment on top of a model's existing output, rather than rewriting the model.\n- Benchmarks: standard test sets (Video-MME, MVBench for general video understanding; Q-Count for counting, introduced by the authors).\n- The text is a short abstract, so architectural details, training setup, and exact numbers beyond the headline figure are not available.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Video-LLMs have emerged as powerful tools for video understanding, but they still struggle with fine-grained tasks like counting. Simple fine-tuning on counting data improves this, however it comes at a cost of general video understanding performance. To address this, we propose ETCounts, a method which leverages self-similarity to capture local fine-grained counting information. We inject this into the model using a dynamic residual correction framework to preserve general video reasoning performance. We evaluate this approach on our curated counting dataset Q-Count, featuring longer videos and multiple actions per video as opposed to current single-action repetitive counting datasets. Experiments on Q-Count, Video-MME and MVBench show that our approach reduces counting error by up to 60% while maintaining effectiveness on other tasks.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.25971",
    "title": "Watch Continuously, Answer Selectively: Gating VLMs for Proactive Streaming Video Understanding",
@@ -21,12 +80,12 @@
    "primary_category": "cs.CV",
    "date": "2026-12-17",
    "summary": {
-    "one_liner": "StreamingWAS is a training-free framework that pairs a frozen vision-language model with a hierarchical memory and a lightweight gate that decides when to answer standing queries on streaming video, evaluated with a new Proactive Answering Score (PAS) that scores both answer correctness and timing.",
-    "plain": "This work is about video that keeps arriving over time, where an AI system must watch and then decide the right moment to answer a question it was asked earlier. The authors built a system that keeps a compact memory of what it has seen, chooses which details to keep, and uses a simple gate to decide when there is enough evidence to respond. They report that it answers better than existing streaming baselines on several benchmarks while processing less visual input and making fewer redundant answer attempts.",
-    "why": "Knowing when to speak, not just what to say, matters for assistants that monitor cameras or live feeds, where answering too early is wrong and answering too late is useless. The text does not say how the approach would transfer beyond the benchmarks tested, so its wider impact is unclear.",
+    "ai": true,
     "background": "- Streaming video: video that arrives frame by frame, so the system cannot see the whole clip at once.\n- Vision-language model (VLM): an AI model that takes images or video plus text and produces text answers.\n- Frozen model: a pretrained model whose internal weights are not changed; \"training-free\" means no new training was done.\n- Hierarchical memory: storing visual information at multiple levels of detail or time scales, keeping only what seems useful.\n- Gating: a simple rule or small check that decides whether to trigger the model's answer now or wait.\n- Proactive answering: the system decides on its own when to respond, rather than being asked after the fact.",
     "difficulty": "intermediate",
-    "ai": true
+    "one_liner": "StreamingWAS is a training-free framework that pairs a frozen vision-language model with a hierarchical memory and a lightweight gate that decides when to answer standing queries on streaming video, evaluated with a new Proactive Answering Score (PAS) that scores both answer correctness and timing.",
+    "plain": "This work is about video that keeps arriving over time, where an AI system must watch and then decide the right moment to answer a question it was asked earlier. The authors built a system that keeps a compact memory of what it has seen, chooses which details to keep, and uses a simple gate to decide when there is enough evidence to respond. They report that it answers better than existing streaming baselines on several benchmarks while processing less visual input and making fewer redundant answer attempts.",
+    "why": "Knowing when to speak, not just what to say, matters for assistants that monitor cameras or live feeds, where answering too early is wrong and answering too late is useless. The text does not say how the approach would transfer beyond the benchmarks tested, so its wider impact is unclear."
    },
    "abstract": "Proactive streaming video understanding requires not only recognizing what is happening, but also deciding when the accumulated visual context is sufficient to answer a standing query. This is challenging because responding too early leads to unsupported predictions, responding too late loses proactivity, and repetitive answering when nothing has changed wastes computation under a bounded streaming context. To ameliorate this, we introduce $\\textbf{StreamingWAS}$, a training-free framework that leverages frozen vision-language models with a hierarchical memory system to accumulate visual context by explicitly selecting what information to retain over time, combined with a lightweight gating mechanism that determines the optimal moment to answer queries. We further propose the $\\textbf{Proactive Answering Score (PAS)}$, which jointly evaluates answer correctness and response timing. Across multiple proactive streaming benchmarks and frozen VLM backbones, StreamingWAS can improve proactive answering quality over existing streaming baselines while reducing the amount of visual input processed and redundant decoder invocations by the model. These results show that explicit response control provides a simple and generic way to improve both the correctness and timeliness of proactive video understanding without additional training. Our project is available at https://pwang322.github.io/StreamingWAS/.",
    "source": "arxiv"
@@ -48,12 +107,12 @@
    "primary_category": "cs.CV",
    "date": "2026-12-17",
    "summary": {
-    "one_liner": "The paper shows that open-source vision-language models confuse a video's playback position (screen time) with the real order and pace of depicted events (world time) in edited clips, and proposes a chain-of-thought training method (DTR) with an event table that places each event on both clocks.",
-    "plain": "Edited videos often replay moments, play them in slow motion, or open with a teaser scene, so the position on the progress bar no longer matches when things actually happened. The authors found that nine recent open-source AI video models usually answer questions about these clips using the progress-bar position, and score at most 57.9% on questions that need the real timeline. Their proposed fix trains the model to write a table listing each event on both timelines before answering.",
-    "why": "It points to a specific, testable weakness in how video AI reads time, which matters for any use that depends on event order or timing in edited footage. Whether the fix generalizes beyond the paper's benchmark and training set is not shown by the text alone.",
+    "ai": true,
     "background": "- Vision-language model: an AI system that answers questions about images or video using text.\n- Screen time vs. world time: the paper's two notions of time, the playback-bar position of a frame versus the real order and pace of the events shown.\n- Replay, slow motion, cold open: common editing tricks that pull these two clocks apart.\n- Chain-of-thought training: teaching a model to write intermediate reasoning steps before its final answer.\n- Benchmark: a standard test set used to compare models; here TwoclockBench has 17,724 questions on 2,867 videos.\n- Desynchronized vs. synchronized clips: edited clips where the clocks differ versus ordinary clips where they agree, used as a control.",
     "difficulty": "intermediate",
-    "ai": true
+    "one_liner": "The paper shows that open-source vision-language models confuse a video's playback position (screen time) with the real order and pace of depicted events (world time) in edited clips, and proposes a chain-of-thought training method (DTR) with an event table that places each event on both clocks.",
+    "plain": "Edited videos often replay moments, play them in slow motion, or open with a teaser scene, so the position on the progress bar no longer matches when things actually happened. The authors found that nine recent open-source AI video models usually answer questions about these clips using the progress-bar position, and score at most 57.9% on questions that need the real timeline. Their proposed fix trains the model to write a table listing each event on both timelines before answering.",
+    "why": "It points to a specific, testable weakness in how video AI reads time, which matters for any use that depends on event order or timing in edited footage. Whether the fix generalizes beyond the paper's benchmark and training set is not shown by the text alone."
    },
    "abstract": "We expose a blind spot of open-source vision-language models in video understanding: mistaking screen time for world time. A video carries two clocks: screen time, the position of a frame on the playback bar, and world time, the actual order and pace in which the depicted events unfold. Editing techniques such as replays, slow motion and cold opens routinely pull them apart, yet open-source models answer as if the two clocks always agreed. We formalize this problem as temporally desynchronized video understanding with a screen-to-world clock map, centered on clock-sensitive questions that only the world clock answers correctly. Counting, ordering or timing events in edited video requires the world clock. Since current benchmarks do not isolate this ability, we build TwoclockBench, with 17,724 questions on 2,867 videos from five common domains. We find that nine recent open-source models score at most 57.9\\% on clock-sensitive questions and mostly give the screen-time answer. The same questions on synchronized clips show that desynchronization causes the failure. To address this problem, we propose Dual-Time Representation (DTR), a chain-of-thought training method that makes the model reason about time at inference. Before answering, the model writes an event table that places every event occurrence on both clocks. We also build TwoclockMix, a training set that pairs each clip with its clock map to supervise this table. DTR improves the benchmark accuracy from 50.7-57.2\\% to 90.9-92.7\\% in three models. Across three general video QA benchmarks, answer-only training, which fine-tunes on the answer alone, loses 8.2-18.9 points, while DTR gains 0.3-6.6 points. DTR learns the world clock without eroding general video understanding ability and writes an event table that can be checked against the video.",
    "source": "arxiv"

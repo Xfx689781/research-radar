@@ -1,7 +1,63 @@
 {
  "slug": "biochemistry",
- "updated": "2026-12-17",
+ "updated": "2026-12-18",
  "papers": [
+  {
+   "uid": "biorxiv:10.64898/2026.12.16.774679",
+   "title": "Structure and reconstitution of MARCH5 define a RING-CTE interface required for membrane protein ubiquitylation",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.16.774679v1",
+   "authors": [
+    "Acquaviva, B.",
+    "Granados-Villanueva, D.",
+    "Rossow, A.",
+    "Kayll, A. J.",
+    "Gaur, D.",
+    "Sankaran, B.",
+    "Vasudevan, D.",
+    "Kim, K. H.",
+    "Wohlever, M. L."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.12.16.774679 v1",
+   "primary_category": "biochemistry",
+   "date": "2026-12-18",
+   "summary": {
+    "one_liner": "Cryo-EM and crystal structures of full-length human MARCH5 show a homodimer in which the C-terminal extension of one copy docks onto the RING domain of the other, and mutations at that interface impair ubiquitylation of the membrane protein Fis1 in a reconstituted system.",
+    "plain": "Cells use small tags called ubiquitin to mark damaged or unneeded membrane proteins for disposal, and a family of enzymes called MARCH ligases does much of this tagging. This paper looks at MARCH5, the family member that sits on mitochondria, the cell's energy-producing compartments. The authors determined its three-dimensional shape at near-atomic detail and found that two copies pair up, with one copy's tail fitting onto the other's active \"RING\" region.",
+    "why": "Disrupting this pairing weakened the enzyme's ability to tag Fis1, a membrane protein it normally acts on, so the interface looks functionally important. The authors also suggest that a similar arrangement may exist in yeast and other MARCH enzymes, and that the structure could guide the design of MARCH5 inhibitors; MARCH5 is linked to cancer in the text, but the paper does not test inhibitors, so the practical payoff remains unproven.",
+    "background": "- Ubiquitylation: attaching the small protein ubiquitin to another protein as a tag, often signaling its breakdown.\n- E3 ubiquitin ligase: the enzyme that picks the target and helps attach the tag; MARCH proteins are one such family.\n- RING domain: a compact structural module in many E3 ligases that carries out the tagging step.\n- Membrane protein: a protein embedded in a cell membrane; Fis1 is one such protein on mitochondria.\n- Homodimer: two identical copies of a protein bound together.\n- Cryo-EM and crystal structures: methods for determining a molecule's 3D atomic arrangement; 4.1 Å and 2.4 Å refer to resolution, where smaller numbers mean finer detail.\n- Knockout cells and complementation: cells with the gene removed, then restored with a version of the gene to test which features matter.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "The MARCH family of membrane-anchored RING-CH E3 ubiquitin ligases play key roles in membrane protein quality control across cellular compartments, yet structural information on metazoan family members has been limited. MARCH5, the only mitochondrial member of the family, regulates mitochondrial dynamics and apoptosis and has emerged as a cancer vulnerability. How MARCH5 is organized and regulated has remained unclear. Here, we report a 4.1 angstrom cryo-EM structure of full-length human MARCH5 that reveals a homodimer in which the C-terminal extension (CTE) of one protomer docks onto the RING domain of the other, and a 2.4 angstrom crystal structure that resolves this RING-CTE interface in detail. Using a reconstituted system that exhibits physiological substrate selectivity, we show that disrupting the RING-CTE interface compromises dimer integrity and impairs ubiquitylation of Fis1, a full-length membrane protein substrate. A similar requirement for the CTE in yeast Doa10, the ortholog of MARCH6, suggests that this interface may be shared across MARCH ligases. Structure-guided mutagenesis further implicates a conserved amphipathic helix and auto-ubiquitylation in MARCH5 function, and complementation of MARCH5 knockout cells largely corroborates these findings. Together, our results identify the RING-CTE interface as important for supporting MARCH5 dimer integrity and ligase activity and provide a structural basis for developing MARCH5 inhibitors.",
+   "source": "biorxiv"
+  },
+  {
+   "uid": "biorxiv:10.64898/2026.12.11.773234",
+   "title": "Characterization of a glycoside hydrolase that cleaves the rareGalNAcβ1->2(4,6-O-pyruvyl)Gal motif within a bacterial exopolysaccharide",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.11.773234v1",
+   "authors": [
+    "Kietzmann, V. D.",
+    "Mrozek, P.",
+    "Boehlich, G. J.",
+    "Hallgren, H. K.",
+    "Rohr, A. K.",
+    "Westereng, B.",
+    "Vaaje-Kolstad, G."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.12.11.773234 v1",
+   "primary_category": "biochemistry",
+   "date": "2026-12-18",
+   "summary": {
+    "one_liner": "Two GH123 glycoside hydrolases from the bacterium Luteolibacter sp. VK1 are characterized, with one (Lvk1GH123B) shown to cleave a GalNAcβ1→2(4,6-O-pyruvyl)Gal linkage in a bacterial exopolysaccharide and mutagenesis pointing to Asp589 and Glu590 as catalytic residues.",
+    "plain": "Bacteria make long sugar chains, called exopolysaccharides, that coat them and help them live in groups. This paper studies two enzymes from a soil-and-water bacterium that cut up one such chain produced by a lactic acid bacterium. The authors found that one enzyme, Lvk1GH123B, chops the long chain into shorter pieces by breaking a specific sugar link that had not been reported as a target before.",
+    "why": "It adds a previously unreported bond-cutting activity to the GH123 enzyme family, which is useful for understanding how bacteria break down complex sugars. The text does not say what practical uses this might have, so any wider application remains unclear.",
+    "background": "- Exopolysaccharides (EPS): long sugar polymers that bacteria release outside their cells.\n- Glycoside hydrolases (GH): enzymes that cut sugar chains at specific bonds; grouped into families such as GH123.\n- Endo-type cleavage: cutting inside the chain rather than nibbling off ends.\n- GalNAc and Gal: two sugar building blocks (N-acetylgalactosamine and galactose); a pyruvyl group is a small chemical attachment on the galactose.\n- Catalytic residues: specific amino acids (here an aspartate and a glutamate) that take part directly in the bond-cutting reaction.\n- Substrate-assisted mechanism: the sugar substrate itself helps the reaction proceed.\n- Methods named: size-exclusion chromatography (sorting molecules by size), NMR and mass spectrometry (identifying molecular structure and mass).",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Bacterial exopolysaccharides (EPS) are a diverse group of glycans that can serve a variety of functions in bacterial communities. Their utilization requires carbohydrate-active enzymes capable of depolymerizing the polymer by acting on its backbone to generate smaller products. Here, we report the characterization of two glycoside hydrolases from the Gram-negative bacterium Luteolibacter sp. VK1 that degrade a high-molecular-mass EPS from Lactiplantibacillus pentosus KW1 (EPSLp) by an endo-type mechanism. The two enzymes, designated Lvk1GH123A and Lvk1GH123B, were assigned to the GH123 family based on sequence and structural analyses, with the latter identified as a distant homolog due to its low sequence similarity to known family members. While Lvk1GH123A showed only limited activity, size-exclusion chromatography revealed that Lvk1GH123B rapidly depolymerized EPSLp into smaller oligosaccharides. Nuclear magnetic resonance spectroscopy and mass spectrometry further demonstrated that Lvk1GH123B, cleaved the internal GalNAc{beta}1[-&gt;]2(4,6-O-pyruvyl)Gal linkage in EPSLp, a reaction that has not previously been reported. Substitution of putative active site residues Asp589 and Glu590 markedly reduced activity, supporting their respective roles as the auxiliary aspartate and catalytic glutamate, consistent with the proposed substrate-assisted catalytic mechanism of GH123 enzymes. Together, these findings expand the known catalytic repertoire of GH123 and highlight a previously unreported activity involved in bacterial EPS utilization.",
+   "source": "biorxiv"
+  },
   {
    "uid": "biorxiv:10.64898/2026.12.17.774724",
    "title": "Encoding collective computational functions in protein sequences",
@@ -15,12 +71,12 @@
    "primary_category": "biochemistry",
    "date": "2026-12-17",
    "summary": {
-    "one_liner": "In silico study showing that molecular commutation can encode programmable nonlinear computations (Boolean logic and continuous decision boundaries) into amino acid sequences of short interacting coiled-coil peptides.",
-    "plain": "This paper asks whether the sequence of amino acids in proteins can be chosen so that a network of interacting proteins performs a specific computation, such as a logic operation or sorting input concentrations into regions. The work is computer simulation only, using short coiled-coil peptides as a test case. The authors report that small networks of up to eight peptides could implement all 16 two-input logic functions, including XOR and XNOR, and could approximate chosen decision boundaries, including a three-region banana-shaped dataset at 83.9% test accuracy.",
-    "why": "It suggests that protein sequences might carry collective information-processing functions, not just individual molecular properties, which could matter for synthetic biology and molecular computing. Whether these ideas translate to real peptides is untested in the text, so the practical reach is uncertain.",
+    "ai": true,
     "background": "- Amino acids are the building blocks of proteins; a sequence determines how a protein folds and binds partners.\n- Coiled coils are paired helical protein segments that bind each other in predictable ways.\n- Molecular commutation (prior work cited) is a mechanism where reversible, all-to-all molecular binding among many species can perform complex computations; it was shown experimentally with DNA and RNA.\n- Boolean functions take two on/off inputs and return an on/off output; XOR is \"one or the other but not both,\" which a single simple threshold cannot produce.\n- A decision boundary is the dividing line in input-concentration space between regions where the network gives different outputs.\n- In silico means carried out by computer simulation rather than in a lab.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "In silico study showing that molecular commutation can encode programmable nonlinear computations (Boolean logic and continuous decision boundaries) into amino acid sequences of short interacting coiled-coil peptides.",
+    "plain": "This paper asks whether the sequence of amino acids in proteins can be chosen so that a network of interacting proteins performs a specific computation, such as a logic operation or sorting input concentrations into regions. The work is computer simulation only, using short coiled-coil peptides as a test case. The authors report that small networks of up to eight peptides could implement all 16 two-input logic functions, including XOR and XNOR, and could approximate chosen decision boundaries, including a three-region banana-shaped dataset at 83.9% test accuracy.",
+    "why": "It suggests that protein sequences might carry collective information-processing functions, not just individual molecular properties, which could matter for synthetic biology and molecular computing. Whether these ideas translate to real peptides is untested in the text, so the practical reach is uncertain."
    },
    "abstract": "Amino acid sequences encode the molecular properties of individual proteins, while many biological functions, including information processing, emerge collectively from protein interaction networks. The discovery of molecular commutation1-3 revealed a general mechanism by which complex computations can emerge from reversible all-to-all molecular interactions, as demonstrated experimentally using DNA and RNA. Although this mechanism is not restricted to nucleic acids, whether and how prescribed computational functions of protein networks can be encoded in specific amino acid sequences has remained unclear. Here, we show in silico that molecular commutation enables complex, programmable nonlinear computations to be encoded in the amino acid sequences of interacting proteins. Using short coiled-coil peptides as a model system, we demonstrate that even such structurally simple proteins can implement the entire repertoire of 16 two-input Boolean functions, including the linearly inseparable XOR and XNOR functions, while retaining the same input and output peptide sequences. Moving beyond Boolean logic to the continuously varying signals characteristic of biological systems, we find peptide networks that can respond selectively to combinations of input concentrations, with nonlinear decision boundaries that closely match nearly any prescribed geometry (e.g., circular and parabolic). We further extend this approach to a considerably more intricate geometry of two nested decision boundaries separating three regions, achieving 83.9% test accuracy on the Banana benchmark dataset, close to the 85.7% reached by the target decision geometry itself. Remarkably, each of these networks comprises no more than eight peptides of 24-35 residues. These findings suggest that protein sequences may encode not only the molecular properties of individual proteins but also complex information-processing functions that emerge collectively from their interactions.",
    "source": "biorxiv"
@@ -37,12 +93,12 @@
    "primary_category": "biochemistry",
    "date": "2026-12-17",
    "summary": {
-    "one_liner": "Crystal-structure and biochemical study showing how talin-2's head domain recognizes the cytoplasmic tails of integrin β2, β3 and β7 in two distinct modes, with an isoform-specific serine (S392) shaping β2/β7 binding and contributing to NK-cell killing.",
-    "plain": "Cells stick to each other and to surfaces using proteins called integrins, which must be switched \"on\" by a partner protein called talin. There are several talin versions (isoforms), and this paper asks how each one picks out the right integrin. The authors determined structures of talin-2's head bound to three integrin tails and found that one residue unique to talin-2 helps grip two of them; in immune cells, that residue contributed to the cells' ability to kill target cells.",
-    "why": "Explains at the atomic level why closely related talin proteins do different jobs, which could matter for understanding immune cell function and integrin-related disease. The text does not establish clinical implications, so the wider relevance remains unclear.",
+    "ai": true,
     "background": "- Integrins: cell-surface receptors made of α and β subunits; their β tails inside the cell control whether they bind outside molecules.\n- Talin: a large cell-internal protein whose \"head\" domain binds integrin β tails and switches integrins to an active state.\n- Isoforms: versions of the same protein made from related genes, here talin-1 and talin-2.\n- Crystal structure: a 3D atomic map of a protein complex, obtained from X-ray diffraction.\n- NK cells: immune cells that kill infected or abnormal cells; cytotoxicity assays measure this killing.\n- NPxY and juxtamembrane regions: short sequence motifs in the integrin tail that talin contacts.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "Crystal-structure and biochemical study showing how talin-2's head domain recognizes the cytoplasmic tails of integrin β2, β3 and β7 in two distinct modes, with an isoform-specific serine (S392) shaping β2/β7 binding and contributing to NK-cell killing.",
+    "plain": "Cells stick to each other and to surfaces using proteins called integrins, which must be switched \"on\" by a partner protein called talin. There are several talin versions (isoforms), and this paper asks how each one picks out the right integrin. The authors determined structures of talin-2's head bound to three integrin tails and found that one residue unique to talin-2 helps grip two of them; in immune cells, that residue contributed to the cells' ability to kill target cells.",
+    "why": "Explains at the atomic level why closely related talin proteins do different jobs, which could matter for understanding immune cell function and integrin-related disease. The text does not establish clinical implications, so the wider relevance remains unclear."
    },
    "abstract": "Talin binding to integrin {beta} cytoplasmic tails is central to integrin activation, but the structural basis for selective recognition by talin isoforms remains unclear. Here, we report the first structure of an intact talin head bound to a complete integrin talin-binding segment containing both the juxtamembrane and NPxY regions. Structures of the talin-2 head domain (T2HD) bound to {beta}2, {beta}3, and {beta}7 reveal two distinct recognition modes. {beta}2 and {beta}7 share a Mode B conformation with closely positioned F2 and F3 domains, whereas {beta}3 adopts a distinct Mode A conformation. {beta}2 and {beta}7 form a conserved interaction with talin-2 S392, an isoform-specific residue at the integrin-binding interface. Biochemical analyses reveal distinct integrin-binding preferences of talin isoforms. NK-cell cytotoxicity assays demonstrate that talin-2 S392 contributes to {beta}2-dependent immune-cell function. Together, these findings establish a structural basis for talin isoform-specific integrin recognition and its functional significance. Integrin activation is essential for cell adhesion, migration, and immune function, yet how distinct talin isoforms selectively recognize integrin {beta} subunits remains poorly understood.",
    "source": "biorxiv"
@@ -1532,55 +1588,6 @@
     "why": "Fixed pipelines can only discard candidates and may find nothing for targets far from what the AI models were trained on, so a way to redirect effort at runtime addresses a real limitation. The claims rest on in silico metrics only, and the authors themselves expect the benefit to matter most for distant targets, which they have not shown experimentally."
    },
    "abstract": "Protein design campaigns are often run as multi-stage pipelines with a generative backbone model, an inverse-folding model, and a structure predictor chained together in that order. The stages differ by one to two orders of magnitude in cost per candidate, and the allocation of sampling effort across them is fixed before a campaign begins. Such a filter cascade can only discard candidates. It cannot redirect sampling toward the regions of design space a model stack can reach, and for targets whose constraints are far from the generative model's training distribution it may return no solution at any practical sample count. We present IMPRESS (Integrated Machine-learning for PRotein Structures at Scale), a framework in which design pipelines are stateful objects that halt, continue, resample, or branch at runtime from their own accumulated results. Adaptive decisions are evaluated asynchronously with respect to execution, so a campaign refines itself without global synchronization. We apply IMPRESS to three problems: backbone generation on discontinuous enzyme active-site motifs, de novo small molecule binder design, and PDZ binder redesign. Adaptive parameterization solves active-site motifs carried on three or more discontinuous residue islands that a fixed cascade does not solve, shifts the realized task mix toward inexpensive sequence exploration, and produces sequence ensembles that explore broadly but stay near their inputs. All comparisons reported here are between in silico metrics. We expect that adaptive parameterization will matter most for targets furthest from the training distributions of the underlying models, and that the same primitives will accommodate experimental measurement as a steering signal.",
-   "source": "biorxiv"
-  },
-  {
-   "uid": "biorxiv:10.64898/2026.11.11.765950",
-   "title": "Actin Assembly on Biomimetic Lipid-coated and Functionalized Bead Surfaces",
-   "url": "https://www.biorxiv.org/content/10.64898/2026.11.11.765950v1",
-   "authors": [
-    "Mooren, O. L.",
-    "McConnell, p.",
-    "Jaysingh, A.",
-    "Cooper, J."
-   ],
-   "label": "bioRxiv doi:10.64898/2026.11.11.765950 v1",
-   "primary_category": "biochemistry",
-   "date": "2026-11-17",
-   "summary": {
-    "ai": true,
-    "background": "- Actin: a protein that forms long filaments, the main scaffolding that pushes cell edges forward.\n- Arp2/3 complex: a protein assembly that starts new actin branches from existing filaments.\n- Capping protein (CP): a protein that caps the ends of filaments and stops them growing; regulators can switch it off.\n- WASP/WAVE and CARMIL proteins: membrane-bound regulators that activate Arp2/3 and capping protein at the right place and time.\n- Reconstitution: rebuilding a biological process from purified parts outside the cell to see what each part does.\n- Biomimetic: designed to imitate a natural structure, here a cell membrane, using simple materials.\n- Functionalized beads: beads with chemical groups attached so that proteins can be anchored to them.",
-    "difficulty": "research-level",
-    "one_liner": "This methods paper describes a bead-based biomimetic system, with lipid- or glutathione-coated surfaces, for reconstituting Arp2/3-driven actin nucleation and capping protein regulation, along with protocols for imaging and quantifying the resulting actin networks.",
-    "plain": "Cells move partly by building networks of protein fibers (actin) at their outer membrane, and this work describes a way to rebuild that process in a test tube. The researchers coat small beads with fat-like lipids or a chemical tag, attach the proteins that switch actin growth on and off, and then watch and measure the fiber networks that form under a microscope. The text presents this as a set of step-by-step protocols rather than reporting new findings.",
-    "why": "A controlled, purified version of the cell's membrane machinery lets researchers test how specific regulators change actin assembly, without the full complexity of a living cell. The text does not report specific results, so its usefulness depends on how well the protocols work for other labs, which it does not show."
-   },
-   "abstract": "Dynamic assembly of actin filaments drives cell protrusion and other aspects of cell motility. Reconstitution of actin assembly from purified components is a powerful approach for understanding the molecular mechanisms that underlie these processes. Purified preparations of actin, actin-binding proteins, and regulators of actin-binding proteins enable a broad spectrum of reconstitution experiments. Much of this actin filament assembly occurs at the plasma membrane, with exquisite temporal and spatial regulation. We developed a biomimetic reconstitution system using purified lipids or glutathione on the surface of functionalized beads as models for actin assembly at the plasma membrane. The system incorporates two critical pathways for regulation of actin assembly: nucleation of actin polymerization by Arp2/3 complex and activation of heterodimeric actin capping protein (CP). Arp2/3 complex and CP are both essentially inactive in the basal resting state of the cytoplasm. The system incorporates membrane-bound activators for Arp2/3 complex, such as WASP and WAVE family proteins, and for CP, such as CARMILs and other CPI-motif proteins. Membrane-bound components are coupled to beads either through lipids, which allow lateral mobility, or through glutathione groups attached to the bead surface via flexible linkers. Fluorescence microscopy of labeled components, combined with quantitative image analysis, is used to assess the combined effects of the regulators and thereby test molecular mechanisms for regulation of actin assembly. Here, we describe protocols for preparing functionalized beads, coupling regulators to the bead surface, performing actin assembly reactions, and imaging and quantifying the resulting actin networks.",
-   "source": "biorxiv"
-  },
-  {
-   "uid": "biorxiv:10.64898/2026.11.11.766026",
-   "title": "Structural basis of SBDS dysfunction in Shwachman-Diamond Syndrome",
-   "url": "https://www.biorxiv.org/content/10.64898/2026.11.11.766026v1",
-   "authors": [
-    "Kashyap, R.",
-    "Ahmed, S.",
-    "Roshan, P.",
-    "Antony, E.",
-    "Origanti, S. S."
-   ],
-   "label": "bioRxiv doi:10.64898/2026.11.11.766026 v1",
-   "primary_category": "biochemistry",
-   "date": "2026-11-17",
-   "summary": {
-    "ai": true,
-    "background": "- Ribosomes build proteins; the large subunit (60S in humans) is assembled and checked in stages.\n- SBDS is a protein that helps remove the factor eIF6 from the 60S subunit so that the small subunit (40S) can join and translation can start.\n- Shwachman-Diamond syndrome is an inherited disorder linked to ribosome assembly defects, caused by mutations in both copies of the SBDS gene.\n- Cryo-EM (cryogenic electron microscopy) freezes molecules and images them to reconstruct their three-dimensional shape at near-atomic detail.\n- \"Allostery\" means a change at one site altering the shape or activity at a distant site.\n- Key sites named: P-site, peptidyl transferase center, exit tunnel, GTPase-associated center, and the protein uL16 (RPL10).",
-    "difficulty": "research-level",
-    "one_liner": "Cryo-EM structures of human SBDS, and disease-linked SBDS variants, bound to the human 60S ribosomal subunit, showing how Shwachman-Diamond syndrome mutations disturb 60S surveillance and maturation.",
-    "plain": "This paper looks at a rare inherited disease, Shwachman-Diamond syndrome, which is caused by faults in a protein called SBDS. SBDS helps cells check and finish the large parts of the ribosome, the cell's protein-making machinery, before they start building proteins. The authors used high-resolution imaging to see how normal and mutated versions of SBDS sit on the ribosome, and found that the mutations disrupt contacts at several key sites and can change distant parts of the ribosome.",
-    "why": "It gives a structural, atom-level explanation for how specific SBDS mutations could impair ribosome quality control, which is a plausible route to the disease's bone marrow problems. The text itself does not test disease outcomes, so the link to patients is a hypothesis the structures support rather than prove."
-   },
-   "abstract": "Surveillance of functional centers in the mature 60S ribosomal subunit by SBDS licenses its translational debut. Timely release of eIF6 from 60S by SBDS is essential to permit 40S joining. Biallelic mutations in SBDS associated with Shwachman-Diamond syndrome (SDS), an inherited ribosomopathy, impair dissociation of eIF6 from 60S. How SBDS variants that bind to 60S structurally perturb the maturation and surveillance of 60S is yet to be deciphered. Here, we report high-resolution cryogenic electron microscopy (cryo-EM) structures of human SBDS and pathogenic variants in complex with human 60S. The structures reveal that disease mutations disrupt key interactions of SBDS with the functional centers of the 60S subunit destabilizing critical bases and protein interactions across the P-site, peptidyl transferase center, polypeptide exit tunnel and GTPase-associated center. These mutations remodel the N-terminal contacts with 60S, altering critical interactions with uL16 (RPL10) distant from the mutation site. Mutations in domains II and III trigger conformational changes that propagate across the entirety of SBDS and remodel distant ribosomal regions, revealing an elegant mechanism of pathogenic allostery. The profound effects of SBDS mutations on both the surveillance and mature conformation of the 60S subunit provide a structural framework for understanding the molecular pathology of SDS.",
    "source": "biorxiv"
   }
  ]

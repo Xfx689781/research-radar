@@ -1,7 +1,54 @@
 {
  "slug": "complex-analysis",
- "updated": "2026-12-17",
+ "updated": "2026-12-18",
  "papers": [
+  {
+   "uid": "arxiv:2612.28084",
+   "title": "The Riesz conjugate function problem for quasiconformal mappings",
+   "url": "https://arxiv.org/abs/2612.28084",
+   "authors": [
+    "Jiaolong Chen",
+    "Shaolin Chen",
+    "Manzi Huang",
+    "Qianyun Li",
+    "Xiantao Wang"
+   ],
+   "label": "arXiv:2612.28084v1",
+   "primary_category": "math.CV",
+   "date": "2026-12-18",
+   "summary": {
+    "one_liner": "The paper answers affirmatively Astala and Koskela's question of whether a quasiconformal analogue of the Riesz theorem on conjugate functions holds, and determines the sharp lower bound for the relevant exponents.",
+    "plain": "This paper is about a question in complex analysis, the study of functions of complex numbers, concerning \"quasiconformal\" maps, which are mappings that stretch shapes by at most a bounded amount. Astala and Koskela asked whether a known classical result, the Riesz theorem on conjugate functions, has a counterpart for these maps. The author shows that it does, and identifies the best possible limit on the exponents involved.",
+    "why": "The result settles an open problem posed in building a Hardy-space theory for quasiconformal mappings, which extends a classical framework to a more flexible class of maps. The text does not describe applications beyond this theory, so its wider significance is uncertain from the abstract alone.",
+    "background": "- Quasiconformal mapping: a smooth-ish, invertible map of the plane whose distortion of small circles is bounded by a fixed constant.\n- Hardy spaces: spaces of analytic functions with controlled growth, used to study boundary behaviour.\n- Conjugate function: for a function on a circle, the companion function obtained by a specific transform (the Hilbert transform); the classical Riesz theorem says it is controlled in the same integrability classes as the original.\n- Exponents and sharp bounds: a \"sharp\" bound is one that cannot be improved; the paper shows the lower limit on certain exponents is best possible.\n- Familiarity with harmonic analysis and real-variable estimates is assumed.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "In their work on constructing the theory of Hardy spaces for quasiconformal mappings, Astala and Koskela raised the following fundamental problem: does there exist a quasiconformal analogue of the Riesz theorem on conjugate functions ([Pure and Applied Mathematics Quarterly, 2011])? The main purpose of this paper is to give an affirmative answer to this problem, and also, the sharp lower bound for the exponents is obtained.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.29151",
+   "title": "Bounded realizations and local nonconvexity of totally geodesic submanifolds in Teichm\\\"uller spaces",
+   "url": "https://arxiv.org/abs/2612.29151",
+   "authors": [
+    "Jinsong Liu",
+    "Xingsi Pu"
+   ],
+   "label": "arXiv:2612.29151v1",
+   "primary_category": "math.CV",
+   "date": "2026-12-18",
+   "summary": {
+    "one_liner": "The paper shows that every complete totally geodesic complex submanifold of a Teichmüller space is biholomorphic to a bounded domain, rules out locally convex boundary points in complex dimension at least two, and classifies the complex-dimension-two cases up to biholomorphism as five specific submanifolds.",
+    "plain": "The paper studies special smooth sub-shapes sitting inside Teichmüller spaces, which are the spaces that parametrize all ways of giving a surface a shape (complex structure). It proves that each such sub-shape can be reshaped, by a complex-analytic change of coordinates, into a bounded region, meaning one that fits inside a finite box. In the two-dimensional case, it identifies exactly five such sub-shapes up to this kind of equivalence.",
+    "why": "The result gives a fairly complete picture of these special sub-shapes: boundedness is established in general, and a classification is given in dimension two. Its connection to wider areas is not stated in the text, so I cannot say more about its significance beyond the specialist setting.",
+    "background": "- Teichmüller space: the space of all complex structures (shapes) on a fixed surface, up to a natural equivalence.\n- Complex submanifold: a smooth subset that is locally described by complex-number equations, with a complex dimension.\n- Totally geodesic: a subset that contains every shortest path (geodesic) in the space that starts and ends inside it.\n- Biholomorphic: equivalent under a one-to-one, complex-differentiable change of coordinates, preserving complex structure.\n- Bounded domain: an open region that fits inside some finite ball in complex space.\n- Locally convex boundary point: a point on the edge of a region where the region looks convex (bulging outward) in a neighborhood.\n- Punctured sphere, dihedral surfaces, Desboves locus: specific examples of surfaces or subspaces named in the paper; the text does not define them.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "In this paper, we prove that every connected complete totally geodesic complex submanifold of a Teichm\\\"uller space is biholomorphic to a bounded domain. Moreover, if the complex dimension of the submanifold is at least two, then no such domain has a locally convex boundary point. In complex dimension two, we show that up to biholomorphism there are exactly five such submanifolds, namely the Teichm\\\"uller space of the five-punctured sphere and the lifts of the three dihedral surfaces and the Desboves locus.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.27108",
    "title": "Semigroups of holomorphic functions; curvature, initial speed, and quasi-geodesic properties of the orbits",
@@ -14,12 +61,12 @@
    "primary_category": "math.CV",
    "date": "2026-12-17",
    "summary": {
-    "one_liner": "The paper studies hyperbolic curvature and initial speed of orbits of continuous semigroups of holomorphic self-maps of the unit disk, showing backward orbits have bounded hyperbolic curvature, non-tangential orbits are hyperbolic quasi-geodesics, and giving an explicit bound on |φ_t(z) − z| for z in the disk or its boundary.</one_liner>\n<parameter name=\"plain\">The paper looks at how paths traced by a smooth family of maps of the unit disk bend and how fast they move from their starting points. Think of a continuous flow that carries each point along a trajectory inside a round region. The authors show that the bending of these trajectories, measured in the disk's own non-Euclidean geometry, stays under control when followed backward in time. They also give an explicit upper limit on how far a point can move after time t, including points on the edge of the disk.</plain>\n<parameter name=\"why\">The results give concrete geometric control over flows in the disk, which matters for understanding how such flows behave near the boundary. The text does not say what wider applications it has, so its wider significance is unclear from this summary alone.</why>\n<parameter name=\"background\">- Unit disk: the set of complex numbers with modulus less than 1.\n- Holomorphic function: a complex-differentiable function; here, maps from the disk into itself.\n- Continuous semigroup of holomorphic functions: a family φ_t indexed by time t ≥ 0 that composes like time steps (φ_{s+t} = φ_s ∘ φ_t) and varies continuously.\n- Orbit: the path a point z traces under φ_t as t grows.\n- Hyperbolic geometry (Poincaré metric): the natural non-Euclidean distance on the disk, in which the disk looks infinite and boundary points are infinitely far away.\n- Hyperbolic curvature: how much a curve bends relative to hyperbolic geodesics (the shortest paths in this geometry).\n- Quasi-geodesic: a curve that stays within a bounded factor of geodesic behavior, roughly, it may wiggle but not wander far from being straight.\n- Non-tangential approach: approaching a boundary point within a cone rather than tangentially along the edge.</background>\n<parameter name=\"difficulty\">research-level",
-    "plain": "",
-    "why": "",
+    "ai": true,
     "background": "",
     "difficulty": "",
-    "ai": true
+    "one_liner": "The paper studies hyperbolic curvature and initial speed of orbits of continuous semigroups of holomorphic self-maps of the unit disk, showing backward orbits have bounded hyperbolic curvature, non-tangential orbits are hyperbolic quasi-geodesics, and giving an explicit bound on |φ_t(z) − z| for z in the disk or its boundary.</one_liner>\n<parameter name=\"plain\">The paper looks at how paths traced by a smooth family of maps of the unit disk bend and how fast they move from their starting points. Think of a continuous flow that carries each point along a trajectory inside a round region. The authors show that the bending of these trajectories, measured in the disk's own non-Euclidean geometry, stays under control when followed backward in time. They also give an explicit upper limit on how far a point can move after time t, including points on the edge of the disk.</plain>\n<parameter name=\"why\">The results give concrete geometric control over flows in the disk, which matters for understanding how such flows behave near the boundary. The text does not say what wider applications it has, so its wider significance is unclear from this summary alone.</why>\n<parameter name=\"background\">- Unit disk: the set of complex numbers with modulus less than 1.\n- Holomorphic function: a complex-differentiable function; here, maps from the disk into itself.\n- Continuous semigroup of holomorphic functions: a family φ_t indexed by time t ≥ 0 that composes like time steps (φ_{s+t} = φ_s ∘ φ_t) and varies continuously.\n- Orbit: the path a point z traces under φ_t as t grows.\n- Hyperbolic geometry (Poincaré metric): the natural non-Euclidean distance on the disk, in which the disk looks infinite and boundary points are infinitely far away.\n- Hyperbolic curvature: how much a curve bends relative to hyperbolic geodesics (the shortest paths in this geometry).\n- Quasi-geodesic: a curve that stays within a bounded factor of geodesic behavior, roughly, it may wiggle but not wander far from being straight.\n- Non-tangential approach: approaching a boundary point within a cone rather than tangentially along the edge.</background>\n<parameter name=\"difficulty\">research-level",
+    "plain": "",
+    "why": ""
    },
    "abstract": "We study the hyperbolic curvature of the orbits of a continuous semigroup $(\\phi_t)$ of holomorphic functions in the unit disk $\\mathbb{D}$. It is shown that the hyperbolic curvature of any of its backward orbits is bounded. This result turns out to imply that the non-tangential orbits are hyperbolic quasi-geodesics. We finally study the initial speed of the orbits including those starting from a boundary point. We provide an explicit upper bound for $|\\phi_t(z)-z|$, $z\\in\\mathbb{D}\\cup\\partial\\mathbb{D}$.",
    "source": "arxiv"
@@ -37,12 +84,12 @@
    "primary_category": "math.DS",
    "date": "2026-12-17",
    "summary": {
-    "one_liner": "The paper extends the classical analytic-variation theorem for Julia sets to non-autonomous polynomial iteration, showing the upper semicontinuous regularization of the varying Julia set is an analytic multifunction, with boundary exceptions of logarithmic capacity zero, and proves this via potential theory rather than repelling periodic points.",
-    "plain": "The paper studies how the \"Julia set\" (the boundary between points whose repeated polynomial iterates stay bounded and those that escape to infinity) changes when the polynomial itself changes smoothly with a parameter, and the iteration is non-autonomous, meaning the rule can change from step to step. The authors show that, under natural uniformity assumptions, a regularized version of this changing set varies in an analytic way, and that it matches the true Julia set on a large, dense family of parameters. They also give examples showing that a small exceptional set of parameters can be needed and that their assumptions cannot simply be dropped.",
-    "why": "It generalizes a known result from the standard (fixed-rule) setting to the more flexible non-autonomous setting, which is where many real dynamical systems live. The key methodological point is that it avoids the usual route through repelling periodic points and instead uses potential theory, which may be useful in other settings; the text does not say more about wider applications.",
+    "ai": true,
     "background": "- Iterating a polynomial: repeatedly applying a formula to its own output, as in a feedback loop.\n- Julia set: the chaotic boundary separating bounded from escaping orbits.\n- Holomorphic family: a collection of such maps depending smoothly (complex-analytically) on a parameter.\n- Non-autonomous iteration: the rule may change at each step, unlike repeating one fixed map.\n- Semicontinuity: a way of saying a set-valued quantity can jump in controlled directions as parameters move.\n- Analytic multifunction: a set-valued function that varies in a complex-analytic way.\n- Logarithmic capacity zero: a notion of a \"very small\" set in the complex plane, used in potential theory.\n- Dense G-delta set: a large set (a countable intersection of open dense sets) that is topologically substantial.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The paper extends the classical analytic-variation theorem for Julia sets to non-autonomous polynomial iteration, showing the upper semicontinuous regularization of the varying Julia set is an analytic multifunction, with boundary exceptions of logarithmic capacity zero, and proves this via potential theory rather than repelling periodic points.",
+    "plain": "The paper studies how the \"Julia set\" (the boundary between points whose repeated polynomial iterates stay bounded and those that escape to infinity) changes when the polynomial itself changes smoothly with a parameter, and the iteration is non-autonomous, meaning the rule can change from step to step. The authors show that, under natural uniformity assumptions, a regularized version of this changing set varies in an analytic way, and that it matches the true Julia set on a large, dense family of parameters. They also give examples showing that a small exceptional set of parameters can be needed and that their assumptions cannot simply be dropped.",
+    "why": "It generalizes a known result from the standard (fixed-rule) setting to the more flexible non-autonomous setting, which is where many real dynamical systems live. The key methodological point is that it avoids the usual route through repelling periodic points and instead uses potential theory, which may be useful in other settings; the text does not say more about wider applications."
    },
    "abstract": "We extend a classical theorem on the analytic variation of Julia sets to non-autonomous polynomial iteration. For a holomorphic family satisfying natural uniformity assumptions, the Julia set varies lower semicontinuously and its upper semicontinuous regularization is an analytic multifunction. This regularization agrees with the Julia set on a dense $G_\\delta$-subset of the parameter domain, and its boundary is contained in the Julia set except for a parameter set of logarithmic capacity zero. We give examples to show that this exceptional set may be non-empty, and that the hypotheses of our theorems are sharp. Our proofs replace the characterization of Julia sets in terms of repelling periodic points by tools from potential theory.",
    "source": "arxiv"
@@ -796,49 +843,6 @@
     "why": "This is a sharpened version of a classical rigidity result (the Burns-Krantz theorem), and the non-smooth-boundary result is said in the text to prove a conjecture of Zimmer. The text does not say what wider applications it has, so its broader importance is unclear from this text alone."
    },
    "abstract": "We prove two boundary rigidity theorems for holomorphic self-maps of bounded convex domains. Let $Ω\\subset\\C^n$, $n\\geq1$, and suppose that $\\partialΩ$ is $C^{1,α}$ near $p\\in\\partialΩ$ for some $0<α\\leq1$. If a holomorphic self-map $f$ satisfies $f(z)=z+o(|z-p|^3)$ as $z\\to p$ in one fixed non-tangential approach region at $p$, then $f=\\id_Ω$. We also prove a rigidity theorem for bounded convex domains $Ω$ without assuming boundary smoothness. If a holomorphic self-map $f$ of $Ω$ satisfies $f(z)-z=O(|z-p|^m)$ as $z\\to p\\in\\partialΩ$ for some $m>1+2π/θ_p$, where $θ_p$ is the supremum of sector angles in the open tangent cone at $p$, taken over complex lines through its vertex, then $f=\\id_Ω$, which proves a conjecture of Zimmer.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.21505",
-   "title": "Singular sets of conformal curves are discrete",
-   "url": "https://arxiv.org/abs/2611.21505v1",
-   "authors": [
-    "Toni Ikonen"
-   ],
-   "label": "arXiv:2611.21505v1",
-   "primary_category": "math.DG",
-   "date": "2026-11-17",
-   "summary": {
-    "ai": true,
-    "background": "- Conformal map: a map that preserves angles locally (here, in the sense defined in the source paper, between Euclidean spaces).\n- Differential / full rank: the best linear approximation of the map at a point; full rank means it does not collapse any direction.\n- Singular set: the points where the differential fails to have full rank.\n- Discrete set: a set whose points are isolated from one another, with no clustering.\n- Real-analytic: locally expressible by convergent power series; very smooth.\n- Fibers: the sets of inputs that map to the same output.\n- Associative, coassociative and Special Lagrangian: special classes of submanifolds from geometric analysis, which the examples concern.",
-    "difficulty": "research-level",
-    "one_liner": "The paper shows that the differential of a non-constant conformal curve between Euclidean spaces has full rank outside a discrete set, with consequences for real-analyticity, fibers, and examples of associative, coassociative and Special Lagrangian conformal curves.",
-    "plain": "The paper studies \"conformal curves,\" maps between spaces of any dimension that preserve angles in a particular sense. It asks where such a map stops being well behaved (where it squashes space down instead of locally stretching it without collapse). The authors find that these bad points are isolated, forming a discrete set, rather than spread over large regions.",
-    "why": "Knowing that the troublesome points are isolated tells us conformal curves are, outside those points, as smooth and regular as the analysis allows. The text does not say how far the results reach beyond the examples it lists, so broader significance is uncertain."
-   },
-   "abstract": "We prove that the differential of a non-constant conformal curve between Euclidean spaces has full rank outside a discrete set. In particular, conformal curves are real-analytic outside a discrete set. We provide examples of entire associative and coassociative conformal curves with a non-empty singular set. We show that every non-constant Special Lagrangian conformal curve is a real-analytic conformal immersion. We also prove that a non-constant conformal curve has discrete fibers.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.19268",
-   "title": "Multidimensional mixed Bohr radii for Banach space valued holomorphic functions",
-   "url": "https://arxiv.org/abs/2611.19268v1",
-   "authors": [
-    "Vasudevarao Allu",
-    "Raju Biswas"
-   ],
-   "label": "arXiv:2611.19268v1",
-   "primary_category": "math.FA",
-   "date": "2026-11-17",
-   "summary": {
-    "ai": true,
-    "background": "- Holomorphic function: a complex-differentiable function, which can be written as a power series.\n- Bohr radius: the largest radius r such that a bounded holomorphic function's power series, evaluated inside that radius, stays bounded by the same bound; the classical result is about one-variable functions on the unit disc.\n- Banach space: a complete normed vector space; functions here take values in such spaces, not just in numbers.\n- Unit ball and Minkowski sequence space: the set of points of size at most one in a finite-dimensional space with a specified norm; the sequence space is the setting for the multidimensional version.\n- Bounded linear operator and norm: a structure-preserving map between spaces and a measure of its maximum stretching.\n- Cotype: a geometric measure of how \"spread out\" a Banach space is; finite cotype is a restriction on the space's geometry.\n- Banach lattice, concave Banach lattice, summing operator: ordered Banach spaces and a class of operators with good summation properties, used to state the lower bounds.\n- Asymptotic behavior: how a quantity behaves as the dimension grows large.",
-    "difficulty": "research-level",
-    "one_liner": "The paper defines multidimensional mixed Bohr radii for holomorphic functions on the unit ball of a finite-dimensional Minkowski sequence space with Banach-space values, and studies their positivity, asymptotics under cotype assumptions, and lower bounds for concave Banach lattices and summing operators.",
-    "plain": "The paper studies a generalized version of the Bohr radius, a classical quantity that measures how far a complex-valued function's power series can be bounded in size while its coefficients stay controlled. Here the functions take values in more general spaces of vectors or operators, and the domain is a higher-dimensional ball. The text reports results on when this radius is positive, how it behaves for large dimensions in spaces of finite cotype (a geometric property of the space), and some lower bounds for concave Banach lattices and summing operators.",
-    "why": "Bohr radii link complex analysis to coefficient estimates and to the geometry of the underlying space, so the paper's results on how the radius depends on dimension and space geometry may be of interest to specialists in the area. The abstract says the results are consistent with the classical Bohr radius and with sharp Defant–Frerick asymptotics, but I have not checked how these compare with other work in the field."
-   },
-   "abstract": "In this paper, we introduce and study a generalized notion of multidimensional mixed Bohr radii for holomorphic functions defined on the unit ball of the finite-dimensional Minkowski sequence space with values in complex Banach spaces. We first prove that the multidimensional mixed Bohr radius is positive for every non-null bounded linear operator whose norm is sufficiently small relative to the scaling parameter. We then determine the exact asymptotic behavior of the multidimensional mixed Bohr radius for infinite-dimensional Banach spaces of finite cotype and we obtain analogous bounds for spaces without finite cotype. Finally, for concave Banach lattices and summing operators, we prove lower bounds that involve a logarithmic factor. These results connect classical scalar Bohr phenomena with operator-valued and Banach space valued settings, and highlight how the geometry of the spaces and the mapping properties of the operator influence coefficient estimates and their dependence on dimension. Several examples illustrate the consistency of our results with the classical Bohr radius and the sharp Defant--Frerick asymptotics.",
    "source": "arxiv"
   }
  ]

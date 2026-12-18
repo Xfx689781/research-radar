@@ -1,7 +1,51 @@
 {
  "slug": "math-physics",
- "updated": "2026-12-17",
+ "updated": "2026-12-18",
  "papers": [
+  {
+   "uid": "arxiv:2612.27352",
+   "title": "MQTools: A Python module for 3d $\\mathcal{N}=4$ Superconformal Field Theories",
+   "url": "https://arxiv.org/abs/2612.27352",
+   "authors": [
+    "Alessandro Mininno"
+   ],
+   "label": "arXiv:2612.27352v1",
+   "primary_category": "hep-th",
+   "date": "2026-12-18",
+   "summary": {
+    "one_liner": "MQTools is an open-source Python package for defining 3d N=4 quiver gauge theories (framed and unframed, with classical and exceptional gauge groups), classifying them, computing their Higgs and Coulomb branch Hilbert series, and identifying flavor symmetries via Lie algebra and character-decomposition tools.",
+    "plain": "This paper presents a software package for physicists who study a family of idealized three-dimensional quantum field theories built from \"quivers,\" which are diagrams describing how groups of particles are linked. The package lets a user set up these theories, sort them into classes, and compute counting functions (Hilbert series) that encode the structure of their Higgs and Coulomb branches, which are geometric spaces of possible vacuum states. It also includes tools for the symmetries of these theories.",
+    "why": "The text presents this as a software tool and describes its features; it does not report new physical results. It is useful for researchers who need to run these calculations systematically, and it may help connect quiver gauge theories to the geometry of moduli spaces, though the text does not give examples of such connections.",
+    "background": "- 3d N=4 theory: a supersymmetric quantum field theory in three spacetime dimensions with a particular amount of symmetry.\n- Quiver gauge theory: a theory encoded by a directed graph (nodes are gauge groups, arrows are matter fields).\n- Gauge group: the group of internal symmetry transformations that the theory is \"gauged\" by; classical groups (like unitary or orthogonal) and exceptional groups are both supported.\n- Higgs and Coulomb branches: two geometric spaces of vacuum states of the theory.\n- Hilbert series: a generating function that counts invariant functions on these spaces by degree, acting as a compact fingerprint.\n- Flavor symmetry: symmetries acting on the matter fields that do not belong to the gauge group.\n- Character decomposition: splitting a representation of a symmetry group into irreducible pieces.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "MQTools is a Python package for the study of three-dimensional $\\mathcal{N}=4$ quiver gauge theories. It contains tools to define framed and unframed quivers admitting classical and exceptional gauge groups. In the current version of MQTools, the user is able to define quivers, classify them, and compute their Higgs and Coulomb branch Hilbert series. Moreover, it includes a self-contained module for Lie algebras and compact Lie groups that, together with character-decomposition routines, makes it possible to identify the flavor symmetries of a gauge theory. Further functions are described in the main text, as well as in the online documentation at https://www.amininno.com/mqtools/. The package is open-source and in continuous development, available on GitHub at https://github.com/alexmininno/mqtools.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.27347",
+   "title": "Quantum Deformation of Feynman Integrals: The One-Dimensional Case",
+   "url": "https://arxiv.org/abs/2612.27347",
+   "authors": [
+    "Gwena\\\"el Ferrando",
+    "Florian Loebbert",
+    "Yubing Wang"
+   ],
+   "label": "arXiv:2612.27347v1",
+   "primary_category": "hep-th",
+   "date": "2026-12-18",
+   "summary": {
+    "one_liner": "The paper introduces q-deformed Feynman integrals in one dimension, defined through quantum affine (XXZ-type) deformations of the Yangian symmetries that classical Feynman integrals obey, and bootstraps one-, two- and three-loop examples from these symmetries.",
+    "plain": "Feynman integrals are mathematical expressions that physicists use to calculate particle interactions, and this paper asks whether they can be given a \"quantum deformed\" version with an extra parameter q. The authors take the one-dimensional case, where the symmetry structure is easier to handle, and build such deformed versions for several example graphs. They also report a new quantum version of the star-triangle relation and deformed versions of some known elliptic and K3 ladder integrals.",
+    "why": "The authors say the symmetry tools they use exist for classical Feynman integrals in any spacetime dimension, so the approach may extend beyond one dimension, but the text does not show this. The connection to Calabi-Yau periods and fishnet graphs is presented as a starting point, and its wider significance is not established from this text alone.",
+    "background": "- Feynman integral: a formula that sums contributions of particle interaction diagrams (graphs), used to predict quantum field theory calculations.\n- Loop order: how many internal closed loops a diagram has; one-, two- and three-loop are increasingly complex.\n- Yangian symmetry: a hidden, non-local symmetry of certain integrals and spin chains, used here to pin down the answer.\n- XXX / XXZ spin chains: chains of interacting magnetic spins; the XXZ version is the quantum deformed (parameter q) generalisation of the XXX version.\n- Quantum affine symmetry: the algebraic structure behind q-deformations.\n- Star-triangle relation: an identity that lets one rewrite a star-shaped set of integrations as a triangle.\n- Calabi-Yau periods: special integrals from complex geometry that appear in string theory and number theory.\n- Bootstrapping: determining an answer from symmetry and consistency constraints rather than direct calculation.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Starting from the observation that ordinary Feynman integrals can be defined via their Yangian-type symmetries, we introduce a notion of quantum deformed Feynman integrals. In the language of integrable systems, this represents the Feynman-graph analogue of generalising the Yangian-symmetric XXX Heisenberg spin chain to its XXZ counterpart with quantum affine symmetry. In order to define q-deformed Feynman integration, we focus on the setup of Feynman integrals in one dimension. Examples at one-, two- and three-loop order are bootstrapped using their quantum deformed symmetries. We distinguish conformal and non-conformal integrals and derive a new quantum variant of the star-triangle relation. As geometric examples, we obtain quantum deformations of a dilogarithmic integral as well as the elliptic box and the K3 two-loop ladder integrals, which represent the first in a sequence of fishnet graphs evaluating to q-deformed Calabi-Yau periods. We emphasise that the resulting quantum deformation of Feynman integrals applies to generic position space graphs. Since the employed nonlocal symmetries are present for classical Feynman integrals in any spacetime dimension, this provides a natural starting point for extensions to higher dimensions.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.25292",
    "title": "Gauge Theory in The Space of Theories",
@@ -15,12 +59,12 @@
    "primary_category": "hep-th",
    "date": "2026-12-17",
    "summary": {
-    "one_liner": "The paper proposes a functorial framework in which gauge theories with prescribed global symmetries are constructed from a parameter space and a target category of QFTs, using homotopy theory, and illustrates it with examples predicting non-invertible symmetries.",
-    "plain": "Physicists often build new physical theories by \"gauging,\" which means promoting a global symmetry to a local one. This paper offers a general recipe for doing this systematically, treating it as a mathematical map that takes a space of parameters and a collection of theories and returns gauge theories. The authors test the recipe on several examples and report that it recovers gauge theories with the required symmetries and predicts some unusual symmetries that are hard to find by other means.",
-    "why": "A systematic construction for gauge theories and their symmetries could organize a large body of work on quantum field theories, and the non-invertible symmetries it predicts are an active research topic. The text does not establish how far the framework extends beyond the examples shown, so its general reach is still an open question.",
+    "ai": true,
     "background": "- Quantum field theory (QFT): the mathematical framework describing particles and forces, here treated abstractly.\n- Global vs. local (gauge) symmetry: a global symmetry acts the same everywhere; a gauge symmetry can vary from point to point and requires an extra field to keep the theory consistent.\n- Gauging: the procedure of turning a global symmetry into a gauge symmetry.\n- Non-invertible symmetry: a generalized symmetry whose operations cannot be undone by an inverse operation, a recent topic in theoretical physics.\n- Functor: a structure-preserving map between mathematical categories; category theory is the language for organizing theories and their relationships.\n- Homotopy theory: a branch of topology studying shapes up to continuous deformation, used here to describe the structure of the space of theories.\n- Topological quantum field theory: a simplified class of QFTs whose correlations depend only on topology, which inspires the construction.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The paper proposes a functorial framework in which gauge theories with prescribed global symmetries are constructed from a parameter space and a target category of QFTs, using homotopy theory, and illustrates it with examples predicting non-invertible symmetries.",
+    "plain": "Physicists often build new physical theories by \"gauging,\" which means promoting a global symmetry to a local one. This paper offers a general recipe for doing this systematically, treating it as a mathematical map that takes a space of parameters and a collection of theories and returns gauge theories. The authors test the recipe on several examples and report that it recovers gauge theories with the required symmetries and predicts some unusual symmetries that are hard to find by other means.",
+    "why": "A systematic construction for gauge theories and their symmetries could organize a large body of work on quantum field theories, and the non-invertible symmetries it predicts are an active research topic. The text does not establish how far the framework extends beyond the examples shown, so its general reach is still an open question."
    },
    "abstract": "We present a functorial approach for realizing gauge theories with prescribed global symmetries. Inspired by the construction of topological quantum field theories, we formulate a general gauging proposal via a gauging functor depending on only two inputs: a parameter space and a target category of theories. This perspective identifies gauge theories as a distinguished class of quantum field theories whose underlying structure is intrinsically homotopical, thereby establishing homotopy theory as a natural framework for their construction and for the systematic study of their symmetries. At the same time, the proposal sheds light on some of the structure that the space of QFTs should possess. To illustrate the gauging proposal, we present several nontrivial examples demonstrating that it both constructs gauge theories with prescribed symmetries and naturally predicts the emergence of non-invertible symmetries that are difficult to realize by other methods.",
    "source": "arxiv"
@@ -38,12 +82,12 @@
    "primary_category": "hep-th",
    "date": "2026-12-17",
    "summary": {
-    "one_liner": "The paper studies resurgence (the large-order structure of divergent perturbative series) of topological string free energies for seven 4d and 5d gauge theories, testing whether Borel singularities and Stokes constants match BPS central charges and Donaldson–Thomas invariants.",
-    "plain": "Physicists often write the answer to a hard problem as an infinite series, and these series usually diverge, so they need a careful way to recover the true answer from them. This paper looks at such series for seven specific quantum gauge theories and their associated topological string model. The authors check numerically and analytically whether the pattern of their divergence is governed by a known list of particle-like states (BPS states).",
-    "why": "It links the mathematics of divergent series to the spectrum of BPS states and to Painlevé equations, two areas where a precise match would be a useful structural check. The text only states a conjecture, and it says the 4d case should have the Nekrasov partition function equal to a Borel re-summation, which is not yet proven here, so the connection is promising but unconfirmed.",
+    "ai": true,
     "background": "- Perturbative series: an expansion in a small parameter that often diverges, with coefficients that grow factorially.\n- Resurgence: the theory describing how the large-order growth of such coefficients encodes other nonperturbative contributions.\n- Borel summation: a standard method for assigning a finite value to a divergent series.\n- Stokes constants: numbers attached to the jumps in a Borel-resummed function across singular directions.\n- BPS states: special particle-like states in supersymmetric theories whose counts are protected.\n- Donaldson–Thomas invariants: integer counts of BPS states; spectral networks and wall crossing are tools for computing them.\n- Painlevé equations: nonlinear differential equations whose solutions (tau-functions) appear here as partition functions.\n- Gauge theories: 4d N=2 SU(2) with Nf=1,2,3 flavors, Argyres–Douglas theories H0, H1, H2, and 5d pure SU(2) on local F0.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The paper studies resurgence (the large-order structure of divergent perturbative series) of topological string free energies for seven 4d and 5d gauge theories, testing whether Borel singularities and Stokes constants match BPS central charges and Donaldson–Thomas invariants.",
+    "plain": "Physicists often write the answer to a hard problem as an infinite series, and these series usually diverge, so they need a careful way to recover the true answer from them. This paper looks at such series for seven specific quantum gauge theories and their associated topological string model. The authors check numerically and analytically whether the pattern of their divergence is governed by a known list of particle-like states (BPS states).",
+    "why": "It links the mathematics of divergent series to the spectrum of BPS states and to Painlevé equations, two areas where a precise match would be a useful structural check. The text only states a conjecture, and it says the 4d case should have the Nekrasov partition function equal to a Borel re-summation, which is not yet proven here, so the connection is promising but unconfirmed."
    },
    "abstract": "We study the resurgence of the topological string free energy on seven gauge theories: the 4d $\\mathcal{N}=2$ $SU(2)$ supersymmetric gauge theories with $N_f=1,2,3$ fundamental hypermultiplets, the $\\mathcal{H}_0,\\mathcal{H}_1,\\mathcal{H}_2$ Argyres-Douglas theories, and the 5d $\\mathcal{N}=1$ $SU(2)$ pure SYM corresponding to local $\\mathbb{F}_0$. The dual topological partition functions of those theories are $\\tau$-functions of ordinary Painlev\\'e or $q$-Painlev\\'e equations. We use analytical and numerical tools to test the conjecture that the resurgence structure of topological string is controlled by the spectrum of BPS states. We compare Borel singularities with normalized central charges and Stokes constants with Donaldson--Thomas invariants computed using spectral networks and wall crossing. We discuss how this resurgence structure naturally arises in the context of isomonodromic system and the Painlev\\'e/Gauge theory correspondence. In addition, we compare the Nekrasov partition function with a certain Borel re-summation of the perturbative free energy, and in the 4d case we conjecture that the two should be equal.",
    "source": "arxiv"
@@ -803,51 +847,6 @@
     "why": "Systems of this kind, related to the Toda lattice, appear in integrable systems theory, and classifying which cases are fully solvable is a central question there. The text does not indicate specific applications beyond a few special cases it mentions, so its wider significance is unclear from this summary alone."
    },
    "abstract": "A system of ordinary differential equations (ODE) $\\ddot{y}_k=\\sum_{l=1}^n M_{kl}\\exp y_l,~k=1,...,n$, where $M$ is an $n\\times n$ nonsingular symmetric matrix, is discussed in detail. A two-parameter family of exact solutions is found and proved to be unstable for general $n$. A result of Adler and Moerbeke is shown to apply to our systems; it states that the only completely integrable cases of this system are equivalent to the Toda lattice with included non-nearest neighbour interactions. A few interesting applications are shown for some special $n$'s.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.19246",
-   "title": "On the Power-Law Duality in Wigner-Yang Quantum Mechanics",
-   "url": "https://arxiv.org/abs/2611.19246v1",
-   "authors": [
-    "Georg Junker",
-    "Hassan Hassanabadi"
-   ],
-   "label": "arXiv:2611.19246v1",
-   "primary_category": "math-ph",
-   "date": "2026-11-17",
-   "summary": {
-    "ai": true,
-    "background": "- Potential: an energy landscape that sets the force on a particle; a power-law potential scales as distance raised to some power (harmonic is the square, Coulomb-like is an inverse distance).\n- Eigenvalue problem: finding the allowed energy levels and states of a quantum system, which is the core task of quantum mechanics.\n- Hooke-Newton duality: a known correspondence that swaps the roles of the power in the potential and the energy, linking different systems.\n- Heisenberg-Schrödinger quantum mechanics: the standard formulation of quantum mechanics that the paper modifies.\n- Wigner-Yang quantum mechanics: a deformed version on the real line, related to Dunkl's operators, which add a reflection (sign-flip) term to ordinary derivatives.\n- Langer modification: a standard adjustment to angular momentum terms in radial equations, which the paper compares with its deformed case.",
-    "difficulty": "research-level",
-    "one_liner": "The paper extends the Hooke-Newton power-law duality, which maps eigenvalue problems between power-law potentials in classical and standard quantum mechanics, to the deformed Wigner-Yang quantum mechanics built on Dunkl's differential-difference operators, including harmonic and Coulomb-like potentials.",
-    "plain": "The paper studies a mathematical correspondence between two families of physical systems, each governed by a force law that follows a power of distance. It revisits a known trick that maps the solution of one such system onto another with a different power, then applies that trick to a modified version of quantum mechanics called Wigner-Yang quantum mechanics. The authors report that the trick still works there, so one hard problem can be solved by converting it into an easier one.",
-    "why": "The duality lets known solutions for one potential be reused for another, which is useful for solving quantum eigenvalue problems. The text does not say how far the approach reaches beyond the cases studied, so its broader significance is uncertain from this abstract alone."
-   },
-   "abstract": "In this work we first revisit the Hooke-Newton duality and its generalisation to arbitrary power laws in classical and quantum mechanics. We then consider Wigner-Yang quantum mechanics on the real line, which is a deformation of standard Heisenberg-Schrödinger quantum mechanics closely related to Dunkl's differential-difference operator formalism. We consider the corresponding eigenvalue problem for the harmonic potential and a Coulomb-like potential. We observe that the Hooke-Newton duality is also applicable to these deformed quantum systems allowing us to solve the eigenvalue problem of one by mapping it onto the other system. This approach is then generalised to arbitrary power-law potentials in Wigner-Yang quantum mechanics. Whereas in standard quantum mechanics the classical re-scaling of angular momenta has to be applied to Langer-modified quantum angular momenta, Wigner-Yang quantum mechanics requires a rescaling of deformation parameters similar to the Langer-type modification but involving the reflection operator. The energy coupling-constant exchange, however, remains the same in all three cases, classical mechanics, quantum mechanics and Wigner-Yang quantum mechanics.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.18237",
-   "title": "Link invariants in nilpotent group gauge theories",
-   "url": "https://arxiv.org/abs/2611.18237v1",
-   "authors": [
-    "Thomas Nicosanti",
-    "Pavel Putrov",
-    "Johann Quenta-Raygada"
-   ],
-   "label": "arXiv:2611.18237v1",
-   "primary_category": "hep-th",
-   "date": "2026-11-17",
-   "summary": {
-    "ai": true,
-    "background": "- Topological quantum field theory: physical models whose predictions depend only on global shape (such as how loops are linked), not on distances or local geometry.\n- Link: a collection of closed loops tangled in 3D space; a Brunnian link is one where removing any single loop frees the rest.\n- Gauge group: the symmetry group that labels how a field is twisted as it moves along a loop; a finite gauge group gives a Dijkgraaf-Witten theory, a continuous (Lie) group gives Chern-Simons theory.\n- Abelian vs nilpotent groups: abelian groups have fully commuting elements; nilpotent groups are a controlled step beyond this, measured by the number of steps n.\n- Milnor invariants: numerical measures of how link components wind around each other.\n- Lazard correspondence: a dictionary between certain finite nilpotent groups and certain nilpotent Lie algebras, used to compare the two theories.\n- Line operator expectation value: the average value a physical model assigns to a loop-shaped observable.",
-    "difficulty": "research-level",
-    "one_liner": "The paper shows that 3D untwisted Dijkgraaf-Witten theories with a finite gauge group G detect Brunnian links up to a given number of components exactly when G is n-step nilpotent, relates their link expectation values to Milnor invariants, and conjectures (via the Lazard correspondence) a link between line-operator expectation values in finite and continuous nilpotent Chern-Simons theories.",
-    "plain": "The paper studies a family of idealised 3D physics models whose quantities depend only on how curves (loops) are tangled together, not on their exact shape. It asks which tangled loop arrangements, called links, these models can tell apart, depending on how \"nilpotent\" the underlying symmetry group is, where nilpotent roughly means it is built from layers that commute in a limited, step-by-step way. The authors state that the answer is an exact match: the models detect Brunnian links (links that fall apart if any one loop is removed) with up to n+1 components precisely when the group has n steps, and the values they produce are determined by Milnor invariants, classical numerical tangle measures.",
-    "why": "It connects group theory, knot and link invariants, and quantum field theory in a precise way, and it gives a conjectured bridge between finite-group and continuous-group versions of the same theory. The text does not show how far the conjecture has been tested beyond the examples mentioned, so its wider significance is uncertain."
-   },
-   "abstract": "We consider 3-dimensional topological gauge theories with nilpotent gauge groups, both finite, that is Dijkgraaf-Witten theories, and continuous, that is Chern-Simons theories. Abelian topological quantum field theories are exactly those which do not detect the Borromean rings, and nilpotent gauge groups provide the natural next steps beyond the abelian case. We show that the untwisted Dijkgraaf-Witten theory with gauge group $G$ detects Brunnian links with up to $n+1$ components, but no Brunnian links with more components, if and only if $G$ is $n$-step nilpotent. Moreover, the expectation values of such links are determined by their Milnor invariants. We also study the properties of Chern-Simons theories with nilpotent Lie groups and draw parallels with those of the Dijkgraaf-Witten theories. Finally, we conjecture, using the Lazard correspondence, a relation between expectation values of line operators in the two types of theories, and test it in examples.",
    "source": "arxiv"
   }
  ]

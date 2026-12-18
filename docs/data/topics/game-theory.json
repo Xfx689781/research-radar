@@ -1,7 +1,55 @@
 {
  "slug": "game-theory",
- "updated": "2026-12-17",
+ "updated": "2026-12-18",
  "papers": [
+  {
+   "uid": "arxiv:2612.29275",
+   "title": "Balanced Fair Division",
+   "url": "https://arxiv.org/abs/2612.29275",
+   "authors": [
+    "Benjamin Cookson",
+    "Jakob de Raaij",
+    "Max Dupr\\'e la Tour",
+    "Nisarg Shah"
+   ],
+   "label": "arXiv:2612.29275v1",
+   "primary_category": "cs.GT",
+   "date": "2026-12-18",
+   "summary": {
+    "one_liner": "The paper studies balanced fair division of indivisible items under arbitrary combinatorial valuations, proving existence of balanced EF[1,1] allocations for identical valuations and for prime-power numbers of agents, and analyzing balanced swap-envy-freeness with sharp thresholds by bundle size.",
+    "plain": "The paper looks at how to split a set of indivisible objects among several people so that everyone gets nearly the same number of items and nobody feels envious after a small adjustment. The authors prove that such a split always exists when everyone values bundles identically, and when the number of people is a prime power, for arbitrary different tastes. For cases where items divide evenly among people, they show a stronger fairness version can fail, and they identify exact thresholds for when it is guaranteed.",
+    "why": "The general question of whether a balanced EF[1,1] allocation always exists for arbitrary heterogeneous valuations is described in the text as a major open problem, so partial results matter for it. The text does not indicate applications beyond fair division itself, so I cannot say more about wider connections.",
+    "background": "- Fair division: allocating goods or chores (tasks) among agents with their own preferences.\n- Indivisible items: objects that cannot be cut, so exact equal splits are often impossible.\n- Valuation over bundles: each agent scores every possible set of items, not just single items, so the scores can interact (combinatorial).\n- Envy-freeness: no agent prefers another's bundle to their own.\n- EF1 / EF[1,1]: envy can be removed by dropping at most one item (EF[1,1] allows one item removed from the envied bundle and one from the envious bundle, to handle mixed goods and chores).\n- Balanced: any two agents' item counts differ by at most one.\n- Swap-envy-free: envy can be removed by swapping one item between two bundles.\n- Prime-power: a number of the form p^k for a prime p (e.g., 2, 3, 4, 5, 7, 8, 9).",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "We study balanced allocations of indivisible items among agents with arbitrary valuations over bundles. An allocation is balanced if the numbers of items received by any two agents differ by at most one. It is envy-free up to one good and one chore (EF[1,1]) if envy between any two agents can be eliminated by removing at most one item from the envied agent's bundle and at most one from the envious agent's bundle. For monotone valuations (pure goods or pure chores), this is the usual envy-freeness up to one item (EF1) as only one bundle needs to be modified. A major open question in fair division is whether a balanced EF[1,1] allocation always exists for any number of agents with arbitrary heterogeneous combinatorial valuations. We prove that it always exists for any number of agents with arbitrary identical valuations and for a prime-power number of agents with arbitrary heterogeneous valuations. For the case when the number of items is a multiple of the number of agents, another compelling fairness notion is swap-envy-freeness: envy between any two agents can be eliminated by exchanging one item between their bundles. We show that balanced swap-envy-free allocations need not exist for arbitrary valuations. For each common bundle size, we determine the sharp swap threshold that guarantees existence for every number of agents.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.28287",
+   "title": "Beyond Maximum Entropy in Stationary Online Matching",
+   "url": "https://arxiv.org/abs/2612.28287",
+   "authors": [
+    "Hao Ru",
+    "Haofan Cao",
+    "Dikai Zhang",
+    "Qiancheng Zhao"
+   ],
+   "label": "arXiv:2612.28287v1",
+   "primary_category": "cs.GT",
+   "date": "2026-12-18",
+   "summary": {
+    "one_liner": "The paper gives a stationary online matching algorithm for general graphs with a 0.3718 acceptance guarantee, proves a conjectured 0.3660 bound for the maximum-entropy method on general graphs, and shows that no stationary algorithm can beat 0.3742 even on simple graphs.",
+    "plain": "The paper studies how to pair up items that arrive over time, where each possible pair is only sometimes available and the pairing rule must not depend on the order in which items show up. The authors build a randomized rule that accepts each available pair with probability at least about 0.37 of the time, and they prove a conjectured guarantee for a simpler method. They also show a ceiling: no rule of this kind can guarantee more than about 0.3742 on simple graphs.</plain>\n<parameter name=\"why\">Online matching under random arrivals underlies problems such as assigning riders, ads, or donors to resources as they appear, so guarantees of this kind bear on real allocation systems. The text does not discuss applications, so the practical reach is unclear from it alone.</why>\n<parameter name=\"background\">- Graph and matching: vertices are nodes, edges are possible pairings, and a matching is a set of edges that share no vertex.\n- Online matching: edges appear one at a time, and each must be accepted or rejected on arrival.\n- Stationary algorithm: its random choice of matching has the same distribution regardless of arrival order.\n- Activation probability: the chance an edge is available at all; these sum to at most one at each vertex.\n- Approximation ratio: the guaranteed fraction of the best achievable outcome (here, the chance an active edge is accepted).\n- Maximum entropy: choosing the most spread-out probability distribution consistent with given constraints.\n- Bipartite vs. general graph: bipartite graphs split vertices into two sides with edges only across; general graphs have no such split and are harder.</background>\n<parameter name=\"difficulty\">research-level",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": true
+   },
+   "abstract": "A stationary online matching algorithm produces the same distribution over matchings in every arrival order. Edges are active independently, with activation probabilities summing to at most one at each vertex. We give the first known stationary algorithm for general graphs that accepts each edge with probability at least 0.3718 given that it is active. On bipartite graphs, maximizing entropy with edge marginals proportional to activation probabilities is optimal. We prove the conjecture of Aminian, Niazadeh, and Nuti that this method guarantees $(\\sqrt{3}-1)/2\\approx0.3660$ on general graphs. The key is a sharp lower bound on the probability that two vertices are both free. Each matching has probability proportional to the product of its edge weights. A four-cycle with rarely active diagonals shows that no reweighting can do better. Our algorithm randomly chooses between two such distributions before the first arrival. On the four-cycle, one favors the sides and the other the diagonals. In general, the first targets a higher acceptance rate on every edge. We show that competition for common neighbors limits the shortfalls, so the second can cover them all. The algorithm runs in expected polynomial time for rational inputs. Even on simple graphs, no stationary algorithm can guarantee 0.3742.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.26547",
    "title": "Online Fair Division with Unreliable Predictions",
@@ -13,12 +61,12 @@
    "primary_category": "cs.GT",
    "date": "2026-12-17",
    "summary": {
-    "one_liner": "Deterministic online fair division of indivisible goods with unreliable (multiplicatively erroneous) predictions, giving tight smoothness, robustness and consistency trade-offs for PROP1, MMS and EFX.",
-    "plain": "The paper studies how to split items among several people when the items arrive one at a time and must be given out immediately and permanently, without knowing the future. The algorithm is given forecasts of how much each person will value the items, but these forecasts may be off by a multiplicative factor of up to some unknown amount E. The authors work out how well an algorithm can do under different levels of trust in those forecasts.",
-    "why": "Fairness guarantees for allocating items online are often weak in the worst case, so using predictions to do better when they are accurate, while staying safe when they are not, is a natural question. The text reports tight rates for several fairness notions, but the exact practical impact is not stated in the text. It may connect to learning-augmented algorithms more broadly.",
+    "ai": true,
     "background": "- Fair division: allocating indivisible goods among agents with additive valuations (each agent's value for a bundle is the sum of her values for its items).\n- Fairness notions: PROP1 (proportional up to one good), MMS (maximin share, what an agent could guarantee by splitting the goods herself), EFX (envy-free up to any good).\n- Online setting: items arrive in arbitrary order and each must be assigned irrevocably on arrival.\n- Learning-augmented algorithms: performance is measured by consistency (how well it does when predictions are perfect), robustness (worst case when predictions are bad), and smoothness (how performance degrades as prediction error grows).\n- Multiplicative error E: each predicted value is within a factor of E above or below the true value.\n- Big-Theta notation: rates matching up to constant factors.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "Deterministic online fair division of indivisible goods with unreliable (multiplicatively erroneous) predictions, giving tight smoothness, robustness and consistency trade-offs for PROP1, MMS and EFX.",
+    "plain": "The paper studies how to split items among several people when the items arrive one at a time and must be given out immediately and permanently, without knowing the future. The algorithm is given forecasts of how much each person will value the items, but these forecasts may be off by a multiplicative factor of up to some unknown amount E. The authors work out how well an algorithm can do under different levels of trust in those forecasts.",
+    "why": "Fairness guarantees for allocating items online are often weak in the worst case, so using predictions to do better when they are accurate, while staying safe when they are not, is a natural question. The text reports tight rates for several fairness notions, but the exact practical impact is not stated in the text. It may connect to learning-augmented algorithms more broadly."
    },
    "abstract": "We study deterministic online fair division among $n \\ge 2$ agents with nonnegative additive valuations, where $m$ indivisible goods arrive in arbitrary order and are assigned irrevocably as their values are revealed. The algorithm receives predictions of each agent's total value or her value for each good, with two-sided multiplicative error at most $E$ for some unknown $E \\ge 1$. For proportionality up to one good (PROP1) with predicted totals and fixed $n$, we simultaneously achieve optimal smoothness $\\Theta(1/\\ln\\ln E)$ and robustness $\\Theta(1/\\ln m)$ at any fixed consistency level $0 < c < 1$, but exact consistency rules out both rates. With item-value predictions, we design a $1/3$-consistent algorithm for the maximin share (MMS) that achieves optimal smoothness $\\Theta(1/E)$ for fixed $n$. For envy-freeness up to any good (EFX), the optimal smoothness is $\\Theta(1/E^2)$.",
    "source": "arxiv"
@@ -35,12 +83,12 @@
    "primary_category": "cs.GT",
    "date": "2026-12-17",
    "summary": {
-    "one_liner": "The paper studies EF1 fair division of indivisible goods under soft pairwise conflict graphs, giving a deterministic linear-time algorithm with at most |E|/n + o(|E|) violations for n ≥ 3 agents with general additive valuations, and an exact |E|/n bound for identical valuations or two agents.",
-    "plain": "Imagine splitting a set of items among several people, where some pairs of items should ideally go to different people, but a conflict is allowed if needed. The paper gives a fast, deterministic procedure that splits the items so that nobody envies another by more than one item (a notion called EF1), while keeping the number of \"bad\" pairs given to the same person small. The authors say this count matches the worst-case bound, and that their leading term is |E|/n.",
-    "why": "It refines fair division by treating conflicts as a soft constraint rather than a hard ban, which fits many real allocation settings such as scheduling or assigning tasks. The text does not describe applications or external impact, so its wider significance is uncertain.",
+    "ai": true,
     "background": "- Fair division of indivisible goods: items cannot be split, so exact fairness is often impossible.\n- EF1 (envy-free up to one good): no agent would prefer another's bundle after removing at most one item from it.\n- Additive valuations: each agent's value for a bundle is the sum of values of its items.\n- Conflict graph: vertices are goods and edges mark pairs that are undesirable to share; a \"violation\" is an edge whose two endpoints land with the same agent.\n- Biswas and Barman (2018): earlier framework for fair division with conflicts that this work extends.\n- Worst-case bound |E|/n: the number of violations cannot be pushed below roughly this amount in general.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The paper studies EF1 fair division of indivisible goods under soft pairwise conflict graphs, giving a deterministic linear-time algorithm with at most |E|/n + o(|E|) violations for n ≥ 3 agents with general additive valuations, and an exact |E|/n bound for identical valuations or two agents.",
+    "plain": "Imagine splitting a set of items among several people, where some pairs of items should ideally go to different people, but a conflict is allowed if needed. The paper gives a fast, deterministic procedure that splits the items so that nobody envies another by more than one item (a notion called EF1), while keeping the number of \"bad\" pairs given to the same person small. The authors say this count matches the worst-case bound, and that their leading term is |E|/n.",
+    "why": "It refines fair division by treating conflicts as a soft constraint rather than a hard ban, which fits many real allocation settings such as scheduling or assigning tasks. The text does not describe applications or external impact, so its wider significance is uncertain."
    },
    "abstract": "We study fair division of indivisible goods with conflicts between pairs of goods, represented by a graph $G = (V, E)$. We consider \"soft\" conflicts: assigning two adjacent goods to the same agent is allowed, but we seek allocations that are envy-free up to one good (EF1) while keeping the number of such conflict violations small. We propose a deterministic linear-time algorithm for general additive valuations that finds an EF1 allocation with at most $|E|/n + o(|E|)$ violations, for any constant number of agents $n \\geq 3$. The leading term $|E|/n$ matches the worst-case bound on the number of violations. To solve this, we substantially extend the framework of Biswas and Barman (2018) and propose a novel framework, geometric balancer, that controls the number of violations by a geometric \"closest points\" argument. For identical additive valuations and general additive valuations with two agents, we propose a simple algorithm that finds an EF1 allocation with at most $|E|/n$ violations.",
    "source": "arxiv"
@@ -857,48 +905,6 @@
     "why": "Better rating design affects which products, hotels or videos users see first, so the question matters for platforms and their users. The text is purely theoretical and gives no empirical tests on real platforms, so its practical impact is uncertain."
    },
    "abstract": "Online platforms often struggle with inflated, uninformative user ratings. This issue can be mitigated by better design of the data collection mechanism, for example through changing the phrasing of user questions. Previous work optimizes a single rating scale to best distinguish the inherent qualities of items under binary feedback. In this paper, we demonstrate the power of utilizing different rating scales for different users. First, we show that a designer can always split a single rating scale into two to improve item rankings. Next, we formally characterize the optimal design of multiple scales as a series of 0-1 step functions whose threshold values are evenly spaced. Finally, we consider an adaptive model where subsequent rating scales can depend on the responses from previous users and items are ranked by their full sequence of responses, and show that adaptivity leads to exponentially greater distinguishing power. All in all, our theoretical results show that using multiple rating scales significantly improves item rankings on platforms.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.21803",
-   "title": "Mechanism Design and Active Systems Theory: 60 Years of Parallel Development",
-   "url": "https://arxiv.org/abs/2611.21803v1",
-   "authors": [
-    "Dmitry A. Novikov"
-   ],
-   "label": "arXiv:2611.21803v1",
-   "primary_category": "eess.SY",
-   "date": "2026-11-17",
-   "summary": {
-    "ai": true,
-    "background": "- Mechanism design: building rules (auctions, contracts, voting, planning procedures) so that people who pursue their own interests still produce a desired outcome.\n- Revelation principle: a standard result saying that one can restrict attention to rules where participants simply report their private information honestly.\n- Incentive compatibility: a rule is designed so that telling the truth is in each participant's own interest.\n- Contract theory: how a principal pays an agent when effort or information is hidden or hard to observe.\n- Implementation theory: whether a designer can get a desired outcome as the equilibrium of some game.\n- Active systems theory: a framework, developed from work by V.N. Burkov, that studies control of organizations where participants have their own goals and information.\n- Robust and dynamic design: rules that still work when assumptions are wrong or when interaction unfolds over time.",
-    "difficulty": "research-level",
-    "one_liner": "A survey that compares mechanism design, contract theory and implementation theory with the Russian-origin theory of active systems and its successor, the theory of control in organizations, covering results from 2006 to 2026 and mapping where the two traditions agree and diverge.",
-    "plain": "This is a review paper about how to design the rules of a game or organization so that self-interested people act in a way that serves the designer's goals. It sets two research traditions side by side: the widely known Western mechanism design field and a separate Russian-led line of work called active systems theory. The authors say they match up classic results from both and point out topics that only the second tradition covers, such as staff, organizational structure and participants' beliefs.",
-    "why": "It is useful as a map for researchers who know only one of these two bodies of work, and it may help link ideas on incentives, contracts and AI agents across the two. The text itself gives no outside evidence of impact, so its practical importance is unclear from the abstract alone."
-   },
-   "abstract": "The survey compares two research traditions within the mathematical theory of designing the rules of interaction (mechanisms) for purposeful participants: mechanism design, together with contract theory and implementation theory, and the theory of active systems created by V.N. Burkov and developed into the theory of control in organizations (TCO) by D.A. Novikov's school; the main results of Yu.B. Germeier's school and of the domestic schools adjacent to active systems theory (AST) are covered as well. The problem statements and principal results of 2006-2026 are presented: for mechanism design (MD) - robust and dynamic mechanism design, multidimensional screening, information design, simplicity of mechanisms and credibility of the designer, market design, algorithmic and learning-based design, mechanisms for AI agents, and robust, relational, dynamic and algorithmic contracts; for AST and TCO - a general typology of control, strategy-proof and incentive-compatible planning mechanisms, decomposition of the agents' game, systems with distributed control and coalitional interaction, reflexive games and informational control, control of staff and structure, dynamic active systems, and project management. A correspondence between the classical results is established (the fair play principle and the revelation principle, the serial resource allocation mechanism and the uniform rule, active expertise mechanisms and generalized median schemes, quasi-compensatory incentive schemes and contracts under observable actions), and priorities are delineated by uniform rules; the areas where the two traditions diverge are identified, as are the dimensions of the problem (staff, structure, institutions, awareness, agents' beliefs) covered only by TCO.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.21387",
-   "title": "A Polynomial-Time Algorithm for Constant-Factor EFX Allocations of Chores",
-   "url": "https://arxiv.org/abs/2611.21387v1",
-   "authors": [
-    "Aniket Murhekar"
-   ],
-   "label": "arXiv:2611.21387v1",
-   "primary_category": "cs.GT",
-   "date": "2026-11-17",
-   "summary": {
-    "ai": true,
-    "background": "- Fair division: splitting items among agents so each feels their share is fair; \"chores\" are items people want to avoid, so agents have disutility (cost) rather than value.\n- Additive disutilities: each agent's total cost is the sum of the costs of the chores they receive.\n- EFX (envy-freeness up to any item): no agent prefers another's bundle after removing any single chore from it. A multiplicative approximation relaxes this by a constant factor.\n- Polynomial time: the running time grows at most like a fixed power of the input size, which is the usual meaning of \"efficient\" in algorithms.\n- FPTAS: a method that gets arbitrarily close to an optimal answer with running time polynomial in both input size and 1/ε.\n- Equilibrium with earning limits: a market-style balance where agents earn payouts for chores and money flows are constrained; the paper uses such equilibria as a starting point.\n- Mirror ascent: an iterative optimization method for maximizing a function over a constrained set.\n- Local maximum of a nonconvex program: a point better than all nearby points, which may not be the global best; the paper proves such points are exact equilibria.",
-    "difficulty": "research-level",
-    "one_liner": "The paper gives the first polynomial-time algorithm that computes a (3+ε)-approximate EFX allocation of indivisible chores to agents with additive disutilities, via an FPTAS for earning-restricted equilibria and a new conversion procedure feeding into the Garg–Murhekar chore-swap framework.",
-    "plain": "The paper studies how to divide a set of indivisible tasks (\"chores\") among several people so that nobody feels treated unfairly. Earlier work showed that roughly fair divisions always exist, but no efficient method was known to find one. The authors give a procedure that finds a division that is fair up to a factor of 3 plus a small tunable slack, in running time that grows polynomially with the problem size and with how small the slack is.",
-    "why": "Fair division of chores is a core question in algorithmic economics, and turning an existence result into an efficient algorithm is a standard and meaningful step. The authors also suggest their techniques may carry over to goods and other fairness notions, though the text does not show that."
-   },
-   "abstract": "We study the fair division of indivisible chores among agents with additive disutilities, focusing on the central fairness notion of envy-freeness up to any chore (EFX), and its multiplicative approximations. Although the existence of constant-factor approximations to EFX are known, computing such an allocation in polynomial time remained open. We resolve this question by giving an algorithm that, for every $\\varepsilon\\in(0,1)$, computes a $(3+\\varepsilon)$-EFX allocation in time polynomial in the input length and $1/\\varepsilon$. Our result relies on two algorithmic contributions. First, we give a fully polynomial-time approximation scheme (FPTAS) for earning-restricted (ER) equilibria with equal earning requirements and arbitrary feasible chore earning limits. We develop a new nonconvex program with chore payouts and money-flow variables, and prove that every local maximum yields an exact ER equilibrium. We then give a mirror-ascent algorithm for this program and prove that it converges to an approximate ER equilibrium in polynomial time. Second, we give a new procedure that converts the approximate equilibrium into a $(3+\\varepsilon)$-EFX-friendly allocation, a suitable starting point for the chore-swap framework of Garg and Murhekar (2026). The procedure uses a flexible price threshold to choose swap chores and their recipients together, overcoming a factor-four bottleneck in the earlier approaches while accommodating approximate earnings. We expect these ideas to be useful more broadly in fair division, including for goods and other fairness notions.",
    "source": "arxiv"
   }
  ]

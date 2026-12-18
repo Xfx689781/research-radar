@@ -1,7 +1,49 @@
 {
  "slug": "representation-theory",
- "updated": "2026-12-17",
+ "updated": "2026-12-18",
  "papers": [
+  {
+   "uid": "arxiv:2612.28636",
+   "title": "Elliptic GKLO homomorphism: unshifted case",
+   "url": "https://arxiv.org/abs/2612.28636",
+   "authors": [
+    "Artem Kalmykov"
+   ],
+   "label": "arXiv:2612.28636v1",
+   "primary_category": "math.QA",
+   "date": "2026-12-18",
+   "summary": {
+    "one_liner": "The paper constructs an elliptic analogue of the GKLO map, sending the elliptic quantum group of a simple Lie algebra into an algebra of difference operators, and relates its classical limit to the Poisson structure on Feigin-Odesskii moduli spaces of Borel structures on elliptic-curve bundles.",
+    "plain": "This paper is about a mathematical dictionary between two algebraic objects that come from symmetry theory: an \"elliptic quantum group\" and a family of operators that shift functions by fixed steps. The authors build a map from the first to the second, generalizing an earlier construction (the GKLO map) that worked in non-elliptic settings. They also show that when the quantum structure is taken to its classical limit, the result matches a known geometric structure on moduli spaces of vector bundles over elliptic curves.",
+    "why": "The work extends a established construction into the elliptic setting, linking quantum algebra, difference equations and Poisson geometry on moduli spaces. The text does not say more about its wider impact, so its significance beyond this specialist connection is unclear from the abstract alone.",
+    "background": "- Lie algebra: a mathematical structure describing continuous symmetries (e.g. rotations).\n- Quantum group / Yangian: a deformed version of a symmetry algebra, used in integrable systems.\n- Elliptic curve: a torus-like curve with two independent periods; \"elliptic\" versions replace trigonometric functions with elliptic ones.\n- Difference operators: operators that shift a function's argument by a fixed amount.\n- GKLO map: a known construction (Gerasimov, Kharchev, Lebedev, Oblezin) relating Yangians to difference operators.\n- Poisson structure: a classical-geometry bracket that is the shadow of a quantum commutator in the classical limit.\n- Moduli space: a space parametrizing geometric objects, here bundles with extra structure on elliptic curves.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "In this paper, we introduce a homomorphism from the elliptic quantum group of a simple Lie algebra to the algebra of difference operators, an elliptic version of the Gerasimov-Kharchev-Lebedev-Oblezin map for Yangians and quantum affine algebras. We relate its classical limit to the Poisson structure on Feigin-Odesskii moduli spaces of Borel structures on bundles on elliptic curves.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.28890",
+   "title": "Involutions on Felder's filtration of the Kashiwara-Vergne Lie algebra",
+   "url": "https://arxiv.org/abs/2612.28890",
+   "authors": [
+    "Kota Baba"
+   ],
+   "label": "arXiv:2612.28890v1",
+   "primary_category": "math.QA",
+   "date": "2026-12-18",
+   "summary": {
+    "one_liner": "The paper shows that a known involution (a symmetry of order two) of the Kashiwara–Vergne Lie algebra also preserves the subalgebras in Felder's filtration, by lifting it to a chain involution on the graph complex that respects the internal loop number filtration.",
+    "plain": "This is a pure mathematics paper about a family of algebraic structures built from symmetries of free groups-like objects (free Lie algebras). The authors check that a particular \"flip\" symmetry, which swaps two labels, leaves a nested sequence of smaller pieces of the structure unchanged. They prove this by transferring the flip onto a combinatorial model built from graphs.",
+    "why": "The result confirms a structural compatibility between a symmetry and a filtration, which helps in understanding the Kashiwara–Vergne Lie algebra's internal organization. The text does not say what further applications it has, so its wider significance is unclear from this text alone.",
+    "background": "- Lie algebra: an algebra of operations with a bracket, used to describe symmetries.\n- Free Lie algebra on n generators: the most general Lie algebra built from n symbols with no extra relations.\n- Special derivations: certain structure-preserving maps on the free Lie algebra.\n- Kashiwara–Vergne Lie algebra: a specific Lie subalgebra of special derivations, studied in deformation and knot-related contexts.\n- Involution: a symmetry that, applied twice, returns everything to where it started.\n- Descending filtration: a nested chain of subspaces, each contained in the previous one.\n- Graph complex: a chain complex whose basis elements are graphs, used to model these algebras combinatorially.\n- Internal loop number: a count of loops inside a graph, used to define the filtration on graphs.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "We study involutions on descending filtrations constructed by M. Felder associated with the Kashiwara--Vergne Lie algebras. For each integer $n\\ge2$, the Kashiwara--Vergne Lie algebra is realized as a Lie subalgebra of the special derivations of the free Lie algebra on $n$ generators. It admits an involution corresponding to the transposition exchanging $1$ and $n+1$. We prove that this involution also preserves the Lie subalgebras in Felder's filtration associated with the Kashiwara--Vergne Lie algebra. The proof lifts this involution to a chain involution on the graph complex that preserves the filtration by internal loop number.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.26996",
    "title": "Shifted affine quantum groups and crystals",
@@ -14,12 +56,12 @@
    "primary_category": "math.RT",
    "date": "2026-12-17",
    "summary": {
-    "one_liner": "The paper embeds the crystal of simple objects in a Coulomb truncation of category O for a shifted affine quantum group of finite type into a monomial crystal of unfolded symmetric type, characterizes the image recursively via lowering crystal operators, and introduces a change-of-truncation functor.",
-    "plain": "This is a research paper in pure algebra about the symmetries that organize certain families of mathematical objects built from Lie algebras, which are structures describing continuous symmetry. The authors place a combinatorial \"crystal\" (a graph-like skeleton that tracks how objects change under simple steps) inside a larger, known crystal, and give a recursive rule for which pieces lie in the image. They also show how the underlying Grothendieck group, a bookkeeping device that counts objects, becomes a finite-dimensional representation of an unfolded Lie algebra.",
-    "why": "The text gives no broader claims about impact, so its significance is unclear from the abstract alone. It appears to extend a line of work connecting category O, quiver Hecke algebras and crystal bases, which are active areas in representation theory.",
+    "ai": true,
     "background": "- Lie algebra: an algebraic model of continuous symmetry; \"finite type\" refers to a standard classification of these.\n- Quantum group: a deformed version of a Lie algebra, used to study symmetry in a more flexible way.\n- Category O: a standard category of representations (ways the algebra acts on vector spaces) studied in representation theory.\n- Crystal: a combinatorial graph that encodes the structure of a representation, with arrows for simple changes; crystal operators move along these arrows.\n- Grothendieck group: a way of turning a category of objects into an abelian group by counting them with relations.\n- Quiver Hecke algebra: an algebra built from a directed graph (quiver) used to categorify quantum group representations.\n- Monomial crystal: a concrete model of a crystal built from monomials in variables.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The paper embeds the crystal of simple objects in a Coulomb truncation of category O for a shifted affine quantum group of finite type into a monomial crystal of unfolded symmetric type, characterizes the image recursively via lowering crystal operators, and introduces a change-of-truncation functor.",
+    "plain": "This is a research paper in pure algebra about the symmetries that organize certain families of mathematical objects built from Lie algebras, which are structures describing continuous symmetry. The authors place a combinatorial \"crystal\" (a graph-like skeleton that tracks how objects change under simple steps) inside a larger, known crystal, and give a recursive rule for which pieces lie in the image. They also show how the underlying Grothendieck group, a bookkeeping device that counts objects, becomes a finite-dimensional representation of an unfolded Lie algebra.",
+    "why": "The text gives no broader claims about impact, so its significance is unclear from the abstract alone. It appears to extend a line of work connecting category O, quiver Hecke algebras and crystal bases, which are active areas in representation theory."
    },
    "abstract": "We construct an explicit embedding of the crystal of simple objects in the Coulomb truncation $\\scrO^\\rho$ of category $\\scrO$ of a shifted affine quantum group of finite type into a monomial crystal of unfolded symmetric type. We characterize its image recursively using lowering crystal operators. The proof uses the Kashiwara-Saito crystal and our previous work where we provided an equivalence of $\\scrO^\\rho$ with a module category over some quiver Hecke algebras. At the decategorified level, it identifies the Grothendieck group of $\\scrO^\\rho$ with a finite dimensional module over the unfolded simple Lie algebra. We also define a change of truncation functor on $\\scrO^\\rho$.",
    "source": "arxiv"
@@ -37,12 +79,12 @@
    "primary_category": "math.RT",
    "date": "2026-12-17",
    "summary": {
-    "one_liner": "The paper develops Deligne's pre-Tannakian interpolation category of finite symmetric groups in positive characteristic, parametrized by a p-adic integer, proves its universal property, classifies abelianizations of its Young module category, and introduces an interpolation category of polynomial functors tied to representation stability.",
-    "plain": "Mathematicians have a way to treat the family of all symmetric groups (the groups of ways to shuffle n objects) as if the number of objects were a continuous parameter t. This paper builds that version for the setting where arithmetic is done modulo a prime p, with t allowed to be a p-adic integer. It proves a universal property for this construction and classifies certain simplified versions of its Young modules, which are the basic building blocks of its representations. It also builds a matching construction for polynomial functors.",
-    "why": "The text suggests the work matters for representation stability, the phenomenon where the structure of representations stabilizes as the size n grows, and the paper says this connection is a central theme. The text does not say how far the results reach beyond this setting, so the wider significance is unclear from the abstract alone.",
+    "ai": true,
     "background": "- Symmetric group: the group of all rearrangements of n objects.\n- Representation: a way of making a group act as matrices or linear maps on a vector space.\n- Characteristic p: arithmetic where p = 0, so counting is done modulo a prime p; this changes representation theory significantly.\n- Tensor category: a collection of objects (like representations) that can be combined by a product that behaves like tensor products of vector spaces.\n- Pre-Tannakian: a tensor category close to, but not quite, the representations of a group; the abstract does not explain this further.\n- p-adic integer: a number system extending the integers using the prime p, roughly a way of making sense of limits modulo higher and higher powers of p.\n- Young modules: a family of basic representations of symmetric groups in characteristic p.\n- Abelianization: a standard simplification of a structure that discards non-commutative behaviour.\n- Polynomial functor: a functor between vector spaces given by polynomial formulas.\n- Representation stability: the study of how representations behave as n grows.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The paper develops Deligne's pre-Tannakian interpolation category of finite symmetric groups in positive characteristic, parametrized by a p-adic integer, proves its universal property, classifies abelianizations of its Young module category, and introduces an interpolation category of polynomial functors tied to representation stability.",
+    "plain": "Mathematicians have a way to treat the family of all symmetric groups (the groups of ways to shuffle n objects) as if the number of objects were a continuous parameter t. This paper builds that version for the setting where arithmetic is done modulo a prime p, with t allowed to be a p-adic integer. It proves a universal property for this construction and classifies certain simplified versions of its Young modules, which are the basic building blocks of its representations. It also builds a matching construction for polynomial functors.",
+    "why": "The text suggests the work matters for representation stability, the phenomenon where the structure of representations stabilizes as the size n grows, and the paper says this connection is a central theme. The text does not say how far the results reach beyond this setting, so the wider significance is unclear from the abstract alone."
    },
    "abstract": "Deligne introduced a pre-Tannakian tensor category $\\underline{\\mathrm{Rep}}(\\mathfrak{S}_t)$ depending on a complex parameter $t$ that \"interpolates\" the complex representation theory of finite symmetric groups. In characteristic $p$, there is an analogous pre-Tannakian category depending on a $p$-adic integer $t$. We develop the theory of this category in detail. As a consequence, we establish its universal property and classify the abelianizations of its category of Young modules. We also introduce an interpolation category $\\underline{\\mathrm{Pol}}_t$ of polynomial functors. An important theme of this work is the connection between interpolation categories and representation stability.",
    "source": "arxiv"
@@ -791,51 +833,6 @@
     "why": "It links quantization of W-algebras, which are central objects in representation theory and conformal field theory, to a concrete three-dimensional physical model. The text does not show wider consequences beyond these constructions, so the broader significance is uncertain from the abstract alone."
    },
    "abstract": "We construct explicit deformation quantizations of classical principal affine $W$-algebras for every simple Lie algebra $\\mathfrak g$ using the holomorphic-topological Poisson sigma model of A. Khan and K. Zeng. A linear differential-graded presentation identifies the universal bulk with Chern--Simons theory near a principal nilpotent background, where holomorphic gauge gives a finite, 1-loop exact quantization. The quantum oper boundary observables form the principal affine $W$-algebra at level $k-h^\\vee\\hbar$; we also obtain this level shift directly for affine current algebras. For $\\mathfrak{sl}_2$, we prove a perturbative quantum equivalence between Chern--Simons theory and three-dimensional chiral gravity, including their oper and Dirichlet boundary conditions, and determine the quantum relation between their parameters.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.20184",
-   "title": "Two categorifications of the Kekulé relations",
-   "url": "https://arxiv.org/abs/2611.20184v1",
-   "authors": [
-    "Jernej Grlj",
-    "Ziyi Lei",
-    "Emmanuel Wagner"
-   ],
-   "label": "arXiv:2611.20184v1",
-   "primary_category": "math.QA",
-   "date": "2026-11-17",
-   "summary": {
-    "ai": true,
-    "background": "- Representation theory and algebra: relations are equations that a structure must satisfy.\n- Categorification: replacing a number-level identity with a richer structure (such as a category) whose \"shadow\" recovers the original identity.\n- Foam evaluation: a way of assigning values to decorated surfaces (\"foams\") used in knot homology, with a kernel of relations that evaluate to zero.\n- Kekulé relations: algebraic relations introduced by Morrison; the abstract gives no further detail on them.\n- The abstract is brief, so full definitions and proofs are not visible here.",
-    "difficulty": "research-level",
-    "one_liner": "The paper finds new relations in the kernel of the foam evaluation and uses them to categorify all the Kekulé relations introduced by Morrison, plus an equivalent family of relations that also receives categorifications.",
-    "plain": "This is a research-level paper in algebra about a family of algebraic rules (called Kekulé relations) that were proposed by Morrison. The authors show how to lift these rules from simple numerical identities to richer structures built from geometric \"foams,\" which is the sense of \"categorification.\" They also find an equivalent set of rules and give categorifications for those as well.",
-    "why": "Categorification tends to link algebraic invariants to deeper structures, and foam evaluations are part of that framework, so the work is of interest to specialists in knot and link homology. The short abstract does not show what the categorifications are used for beyond this, so any wider connection is unclear from the text alone."
-   },
-   "abstract": "We give new relations in the kernel of the foam evaluation. As a consequence we obtain categorifications of all the Kelulé relations introduced by Morrison. Along the way, we discover an equivalent set of relations for which we provide categorifications as well.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.20659",
-   "title": "Polynomial twisted periods and affine vertex algebras",
-   "url": "https://arxiv.org/abs/2611.20659v1",
-   "authors": [
-    "Tomoyuki Arakawa",
-    "Wenbin Yan"
-   ],
-   "label": "arXiv:2611.20659v1",
-   "primary_category": "math.RT",
-   "date": "2026-11-17",
-   "summary": {
-    "ai": true,
-    "background": "- Affine vertex algebra: an infinite-dimensional algebraic structure from conformal field theory, built from a Lie algebra and a level (a number parameter).\n- Admissible level: a special, non-generic value of that parameter where the representation theory is well-behaved.\n- Zhu's C_2-algebra: a commutative, finite-dimensional quotient of a vertex algebra that captures its leading structure.\n- Jacobian ring: the quotient of polynomials by the partial derivatives of a potential function; it measures how degenerate the function's critical points are.\n- Chevalley isomorphism: a standard identification between invariant polynomials on a Lie algebra and on its Cartan subalgebra (a maximal commutative subalgebra).\n- Drinfeld-Sokolov reduction and Slodowy slices: a procedure that reduces a symmetry algebra to a smaller one, and a transverse slice to a nilpotent orbit used to model that reduction.\n- Simply-laced vs non-simply-laced: whether a Lie algebra's root system has all roots of equal length; Dunkl equations are a generalization of ordinary differential equations suited to unequal root lengths.",
-    "difficulty": "research-level",
-    "one_liner": "The paper proves a conjecture of Kang, Lawrie and Song that the C_2-algebra (Zhu's finite-dimensional quotient) of simply-laced boundary admissible affine vertex algebras is a Jacobian ring of an invariant potential built from a polynomial twisted period, and extends the description to non-simply-laced principal cases.",
-    "plain": "This paper is about a precise algebraic dictionary between two kinds of mathematical objects that arise in the study of symmetries of quantum field theories. The authors show that a certain finite-dimensional algebra attached to a family of such symmetry structures matches exactly the algebra of a polynomial \"potential\" function, which was conjectured earlier by Kang, Lawrie and Song. They also check that the same matching holds for related reduction constructions, and they extend the result to a class of cases where the underlying root structure is not simply-laced.",
-    "why": "Matching a conjectured identity to a proof is useful for specialists because it ties vertex algebra theory to singularity theory via Jacobian rings and Slodowy slices. The text does not discuss wider applications, so any further connections should be treated as speculative."
-   },
-   "abstract": "We prove the conjecture of Kang, Lawrie, and Song that Zhu's $C_2$-algebra of a simply-laced boundary admissible affine vertex algebra is isomorphic to the Jacobian ring of an invariant potential obtained by lifting a polynomial twisted period from a Cartan subalgebra via the Chevalley isomorphism. We further identify the $C_2$-algebras of the corresponding Drinfeld-Sokolov reductions with the Jacobian rings of the restrictions of this potential to Slodowy slices. We also extend the Jacobian presentation to non-simply-laced principal boundary admissible affine vertex algebras, where the restriction of the potential to the Cartan subalgebra satisfies a Dunkl-singularity equation with root-length-dependent multiplicities.",
    "source": "arxiv"
   }
  ]

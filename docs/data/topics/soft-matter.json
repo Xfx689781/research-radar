@@ -1,7 +1,54 @@
 {
  "slug": "soft-matter",
- "updated": "2026-12-17",
+ "updated": "2026-12-18",
  "papers": [
+  {
+   "uid": "arxiv:2612.28110",
+   "title": "Quantitative and Parameter-Free Prediction of Virus Diffusion in a Crowded Polymer Solution",
+   "url": "https://arxiv.org/abs/2612.28110",
+   "authors": [
+    "Amit Varakhedkar",
+    "Silpa Mariya",
+    "P. Sunthar",
+    "J. Ravi Prakash"
+   ],
+   "label": "arXiv:2612.28110v1",
+   "primary_category": "cond-mat.soft",
+   "date": "2026-12-18",
+   "summary": {
+    "one_liner": "Brownian dynamics simulations with fluctuating hydrodynamics, refined toward the continuous-chain limit, predict how semiflexible viruses (PVM and M13) diffuse through semidilute polymer solutions and attribute the universal concentration scaling to a concentration-independent smallest pore size.",
+    "plain": "The paper studies how rod-shaped viruses move through a solution of long polymer chains, a bit like a thread wiggling through a tangled mesh. The authors built computer simulations that make the polymer model finer and finer, and their predictions for two viruses match earlier lab measurements without any fitted adjustable settings. They also found that the narrowest gaps in the polymer mesh settle to a fixed size once the solution is concentrated enough, which may explain why very different viruses and polymers follow the same pattern.",
+    "why": "It offers a quantitative, parameter-free route to predicting transport in crowded polymer environments, which matters for fields such as drug or gene delivery and biological gels. The link between a limiting pore size and universal scaling is a plausible microscopic explanation, but the text alone does not show how far it generalizes beyond the two viruses studied.",
+    "background": "- Semidilute polymer solution: polymers are dense enough that their chains overlap and form a mesh, but not so dense that they form a melt.\n- Overlap concentration: the threshold concentration at which polymer coils start to touch; the paper scales concentration by this value.\n- Semiflexible filament: a rod-like object (here viruses) that bends slightly on long scales.\n- Brownian dynamics: simulation of particles jostled randomly by solvent molecules, tracking their diffusion over time.\n- Hydrodynamic interactions: the way moving parts drag the surrounding fluid and thus affect each other.\n- Coarse-graining and fine-graining: representing a chain with fewer (coarse) or more (fine) simulated beads; discretization error arises when the chain is represented with too few beads.\n- Diffusivity: a measure of how quickly a particle spreads out through a medium.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Filamentous particles exhibit a remarkable universality in their diffusion through semidilute polymer solutions, with their normalized diffusivities collapsing onto a common curve when polymer concentration is scaled by the overlap concentration. However, the microscopic origin of this behavior, despite substantial differences in filament geometry and polymer chemistry, remains unclear. Moreover, quantitatively predicting this transport is challenging because coarse-grained representations of the background polymer introduce systematic discretization effects. Here, we investigate the diffusion of two semiflexible viruses, PVM and M13, in polymer solutions using Brownian dynamics simulations incorporating fluctuating hydrodynamic interactions. By employing successive fine-graining to approach the continuous-chain limit, we obtain parameter-free predictions of filament dynamics that quantitatively reproduce experimental measurements. We show that finite-chain discretization systematically overestimates filament mobility by underrepresenting the dimensions of the narrow passages in the polymer mesh. Analysis of the local accessible volume surrounding the filaments reveals that the smallest accessible pore approaches a well-defined, concentration-independent length scale in the semidilute regime. This limiting local geometry provides a microscopic explanation for the universal concentration dependence of filament diffusion observed across different viruses and polymer solutions.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.29094",
+   "title": "Micromorphic Theory for Wave Propagation in One-Dimensional Chiral Beams Incorporating Higher-Order Inertial Terms",
+   "url": "https://arxiv.org/abs/2612.29094",
+   "authors": [
+    "Mohsen Farsiani",
+    "Anil Misra",
+    "Payam Poorsolhjouy"
+   ],
+   "label": "arXiv:2612.29094v1",
+   "primary_category": "cond-mat.soft",
+   "date": "2026-12-18",
+   "summary": {
+    "one_liner": "A higher-order micromorphic (generalized continuum) model derived from granular micromechanics describes dispersive elastic wave propagation in one-dimensional chiral beams, including micro-inertia effects on band gaps and high-wavenumber behavior.",
+    "plain": "The paper studies how waves travel through a beam-like material whose tiny internal grains twist and slide in a chiral (handed) pattern. The authors build a continuum theory that links what happens between individual grains to the behavior of the whole beam. They report that the grain-level motion produces sideways movements even when the beam is only stretched, and that this affects which wave frequencies can pass through.",
+    "why": "Controlling elastic waves with architected, chiral structures is a goal for designing waveguides and metamaterials, so a theory that connects microscale grain interactions to macroscopic wave behavior may be useful for that design work. The text does not show experimental validation or direct application results, so its practical value is unclear from this summary alone.",
+    "background": "- Chiral material: a structure that has a left- or right-handed pattern, so stretching it can cause twisting or sideways motion.\n- Elastic wave: a vibration that travels through a solid, like a ripple through a stretched rubber band.\n- Granular micromechanics: modeling a material as many small grains that push, slide, and rotate against each other, then deriving the overall behavior from those contacts.\n- Micromorphic / generalized continuum: an extended continuum theory where each point also carries extra internal degrees of freedom, such as local rotations, beyond simple displacement.\n- Dispersion: the fact that wave speed depends on frequency or wavelength, so different waves travel differently.\n- Band gap: a range of frequencies that cannot propagate through the material.\n- Micro-inertia: the inertia (resistance to acceleration) of the internal microstructural motions, not just the bulk mass.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Chiral mechanical systems offer opportunities to control elastic waves in architected materials, yet the mechanisms linking microscale interactions to macroscopic chirality and dynamics remain insufficiently understood. Here, a higher-order micromorphic continuum framework is developed for wave propagation in one-dimensional chiral beams with granular microstructure. A granular micromechanics approach (GMA) connects grain-scale interactions to macroscopic responses. The granular motif intrinsically couples axial stretch, shear deformation, and micro-rotations, generating non-classical transverse motions under purely extensional loading. Homogenization yields a one-dimensional micromorphic medium of degree one, introducing microstructural degrees of freedom beyond classical kinematics while retaining the essential mechanisms of mechanical chirality. The theory incorporates higher-order grain interactions to describe dispersive wave propagation. Notably, micro-inertial terms derived directly from granular kinematics reveal how micro-inertia governs acoustic band gaps and high-wavenumber horizontal asymptotes. Constitutive relations follow systematically from the micromechanical structure, establishing explicit micro-macro connections. The governing equations of motion and variationally consistent boundary conditions are obtained within a unified formulation. Wave dispersion analysis shows that the interplay between chiral coupling and wavelength selectively controls the propagation of different wave modes. By bridging granular micromechanics and generalized continuum theory, this framework explains how microscale chiral interactions generate macroscopic dynamic responses, informing the design of chiral elastic waveguides and metamaterials with tailored dispersive properties.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.25840",
    "title": "Line Tension of a Liquid Lens: The Mechanical Route Is Consistent, the Angle Route Is Not",
@@ -17,12 +64,12 @@
    "primary_category": "cond-mat.soft",
    "date": "2026-12-17",
    "summary": {
-    "one_liner": "A molecular dynamics study that measures the line tension of a liquid lens on a free-standing liquid film using the mechanical (stress-based) route, showing it is independent of dividing-surface choice while contact-angle estimates are not, and finding negative line tensions for three liquid pairs.",
-    "plain": "This paper looks at a tiny drop of one liquid sitting on a very thin film of another liquid, where the edge where the three phases meet carries its own small \"edge tension.\" The authors measured that edge tension in computer simulations by reading the pressure or stress in the material near a straight edge, rather than by measuring the angle at which the drop meets the film. They report that the stress-based method gives consistent results, while the angle-based method gives answers that shift a lot depending on how the boundary is defined.",
-    "why": "Measured values of this edge tension have disagreed even in sign, and it matters for whether nanoscale lenses are stable and what shape they take. The text reports a method that avoids the contact angle, but it does not say how far the result extends beyond the simulated systems.",
+    "ai": true,
     "background": "- Line tension: an energy per unit length along the edge where three phases meet, analogous to surface tension but for a line.\n- Liquid lens: a droplet floating on another liquid or film, with three interfaces meeting at a contact line.\n- Contact angle: the angle a liquid edge makes with a surface, often used to infer line tension.\n- Neumann triangle and Kelvin relation: force-balance and pressure relations for such a lens, linking surface tensions and the line tension.\n- Molecular dynamics: computer simulation of how individual atoms or molecules move under interaction forces.\n- Reduced (Lennard-Jones) units: simulation units scaled to a model liquid; the text also converts to pN for argon.\n- Dividing surface: an imaginary mathematical surface used to define where an interface sits in a model.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "A molecular dynamics study that measures the line tension of a liquid lens on a free-standing liquid film using the mechanical (stress-based) route, showing it is independent of dividing-surface choice while contact-angle estimates are not, and finding negative line tensions for three liquid pairs.",
+    "plain": "This paper looks at a tiny drop of one liquid sitting on a very thin film of another liquid, where the edge where the three phases meet carries its own small \"edge tension.\" The authors measured that edge tension in computer simulations by reading the pressure or stress in the material near a straight edge, rather than by measuring the angle at which the drop meets the film. They report that the stress-based method gives consistent results, while the angle-based method gives answers that shift a lot depending on how the boundary is defined.",
+    "why": "Measured values of this edge tension have disagreed even in sign, and it matters for whether nanoscale lenses are stable and what shape they take. The text reports a method that avoids the contact angle, but it does not say how far the result extends beyond the simulated systems."
    },
    "abstract": "The line tension of a droplet resting on another liquid controls the stability and shape of nanoscale lenses, yet measured values disagree in sign and magnitude, and contact-angle routes can give spurious results. Here we measure the line tension of a liquid lens on a free-standing liquid film by molecular dynamics, using the mechanical route. A band with straight contact lines gives it from the stress along and across the band, with no contact angle and no reference film, once the independently measured planar tensions of the lens are subtracted. The estimator is independent of the dividing surfaces within 0.04 reduced units, whereas angle-based tensions change it by 1. For three liquid pairs with contact angles from 40 to 93 degrees, the line tension is negative, -0.3 to -0.5 in Lennard-Jones units (about -2 pN in argon units). The Neumann triangle and the Kelvin relation hold with independently measured tensions.",
    "source": "arxiv"
@@ -40,12 +87,12 @@
    "primary_category": "cond-mat.soft",
    "date": "2026-12-17",
    "summary": {
-    "one_liner": "A structure-based correction to a thermodynamic density relation for jammed binary hard-sphere mixtures, with the coefficient fitted using radical Voronoi geometry around large spheres and validated on 1,613 simulated packings.",
-    "plain": "The paper asks how densely a random pile of hard balls of two different sizes will pack, given only the sizes. An existing formula predicts this but tends to underestimate the density when the size difference is moderate. The authors adjust one coefficient in that formula using the local arrangement of small balls around each large ball, and find that this brings simulated packings much closer to the formula's trend.",
-    "why": "Predicting how tightly particles pack from their size distribution matters for granular materials and disordered solids, and the text links a local geometric picture to a macroscopic density. Its wider relevance beyond these simulations is not established by the text alone.",
+    "ai": true,
     "background": "- Jamming: the point where a disordered collection of particles becomes rigid, reached at a characteristic packing fraction (the fraction of volume the particles fill).\n- Hard spheres: idealised balls that cannot overlap; they serve as a simple model for granular materials and glasses.\n- Binary mixture: a packing containing two particle sizes; the size ratio is the large diameter divided by the small one.\n- Size distribution moments: averages of powers of particle size; the existing relation combines three of them.\n- Radical Voronoi tessellation: a way of partitioning space into cells around particles, accounting for their different sizes, used here to describe each large sphere's neighbourhood.\n- Dilute-inclusion limit: the regime where large spheres are rare and far apart, so each is surrounded by a shell of small spheres.\n- Root-mean-square deviation: a typical size of the error between predicted and simulated values, here 0.29% of the mean packing fraction.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "A structure-based correction to a thermodynamic density relation for jammed binary hard-sphere mixtures, with the coefficient fitted using radical Voronoi geometry around large spheres and validated on 1,613 simulated packings.",
+    "plain": "The paper asks how densely a random pile of hard balls of two different sizes will pack, given only the sizes. An existing formula predicts this but tends to underestimate the density when the size difference is moderate. The authors adjust one coefficient in that formula using the local arrangement of small balls around each large ball, and find that this brings simulated packings much closer to the formula's trend.",
+    "why": "Predicting how tightly particles pack from their size distribution matters for granular materials and disordered solids, and the text links a local geometric picture to a macroscopic density. Its wider relevance beyond these simulations is not established by the text alone."
    },
    "abstract": "Predicting the density of disordered hard-sphere packings from particle sizes remains a central challenge in the physics of granular and amorphous materials. A thermodynamically motivated relation addresses this by mapping the packing fraction onto a ratio of three moments of the size distribution, scaled by a coefficient that is exact only as the size ratio diverges, but at finite ratios it underestimates the packing fraction. Here we correct that coefficient using the local geometry around a large sphere, measured by radical Voronoi tessellation. In the dilute-inclusion limit, the correction is associated predominantly with the excess volume in the surrounding layer of small particles; its interfacial geometry provides a scaling explanation for a leading inverse-size-ratio dependence. Nearly all of 1,613 simulated packings lie above the uncorrected trend. The corrected coefficient brings them onto it with reduced scatter, to a root-mean-square deviation of 0.29% of the mean packing fraction. These results link local structure to a macroscopic density and offer a geometrical route to predicting packing in size-disparate mixtures.",
    "source": "arxiv"
@@ -859,62 +906,6 @@
     "why": "Most polymer adsorption theory assumes perfectly flat or strongly rough surfaces, while nearly flat stepped surfaces are common in practice. The text suggests the results could point to ways of making polymer nanowires and controlling chain shape by attaching and detaching chains at steps, but this is a proposal from the abstract and has not been tested in the text provided."
    },
    "abstract": "While polymer adsorption is theoretically well established on flat surfaces --- and somewhat understood on rough surfaces --- the common and practically relevant case of nearly flat stepped surfaces remains poorly studied. Here, we address this gap via extensive simulations of flexible polymer chains grafted at the step edge of vicinal surfaces. For wide terraces, the polymer-step interaction yields a stable step-attached (SA) phase, alongside the desorbed and terrace-adsorbed (TA) phases, all of them separated by continuous transition lines that meet at a multicritical point previously unanticipated in polymer thermodynamics. This scenario is observed for terrace widths $\\mathcal{W} \\gtrsim 3 R_g^{(2D)}$, being $R_g^{(2D)}$ the radius of gyration of TA polymers. Simpler phase diagrams, absent this multicriticality, are found for $\\mathcal{W} \\lesssim 3 R_g^{(2D)}$, where a simple crossover exists between the SA and TA phases. The presence of kinks at the steps does not alter these behaviors. Besides their theoretical relevance, these findings unveil an interesting route to produce polymer nanowires and control polymer conformation via step attachment-detachment on designed stepped surfaces.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.19806",
-   "title": "Field-Driven Active Matter Physics and Material Applications",
-   "url": "https://arxiv.org/abs/2611.19806v1",
-   "authors": [
-    "Jing Wang",
-    "Shengkai Li",
-    "Trung V. Phan",
-    "Gao Wang",
-    "Huaicheng Chen",
-    "Xiaorui Chen",
-    "Robert H. Austin",
-    "Liyu Liu"
-   ],
-   "label": "arXiv:2611.19806v1",
-   "primary_category": "cond-mat.soft",
-   "date": "2026-11-17",
-   "summary": {
-    "ai": true,
-    "background": "- Active matter: many units that consume energy to move, so the group behaves differently from a system at rest.\n- Nonequilibrium physics: the study of systems that are continuously driven by energy input, rather than settled into equilibrium.\n- Colloids: tiny particles suspended in a fluid, often used as model systems.\n- Hyperuniform order: a structured arrangement that is uniform at large scales while looking irregular at small scales.\n- Solid-fluid switching: a group that can change between jammed, solid-like and flowing, liquid-like behavior.\n- Field-driven control: using external magnetic, electric, acoustic, optical or fluid forces to power and steer many units at once.",
-    "difficulty": "intermediate",
-    "one_liner": "A review-style perspective arguing that field-driven robotic active matter, where external magnetic, electric, acoustic, optical or fluidic fields power and couple many agents, can serve as a testbed for nonequilibrium physics and a route to functional adaptive materials, organized around a field-to-information-to-physics-to-function framework.",
-    "plain": "This paper looks at groups of small machines that move on their own, where much of the steering and power comes from outside fields such as magnetic or sound waves instead of from each machine's own battery and processor. The authors propose that this setup lets researchers study how many moving parts organize themselves, and could lead to materials that sense, adapt and carry out tasks. The text is a framing and overview; it does not report a specific new experiment or measured result.",
-    "why": "Moving control from each agent to shared external fields is a proposed way to make large groups of machines easier to scale, and the physics of such groups may be easier to control than in tiny molecular or colloidal systems. The excerpt gives only the framing, so its practical impact is not demonstrated here."
-   },
-   "abstract": "Active matter consists of energy-consuming units that generate motion, making it a powerful platform for exploring nonequilibrium physics and engineering adaptive materials. Robotic active matter brings this physics into programmable, macroscopic agents with controllable actuation, sensing, and response, but its scalability is limited by onboard power, communication, and control complexity. Field-driven active matter addresses these limitations by shifting part of the control burden from individual agents to external or environmental fields, such as magnetic, electric, acoustic, optical, and fluidic fields, which can power, guide, and couple many agents simultaneously. Beyond applications in targeted navigation, adaptive collaboration, and flexible transport, field-driven robotic active matter offers a controllable testbed for nonequilibrium phenomena that are difficult to isolate in molecular or colloidal active matter, including tunable interactions, programmable phase transitions, solid-fluid switching, hyperuniform order, and reconfigurable collective motion. Here, we present field-driven active matter as a bridge between active matter physics and functional material engineering, organized through a unified field-to-information-to-physics-to-function framework that links field-mediated interactions, information processing, and memory to collective transport, reconfiguration, and mechanical performance. By distributing control between agents and fields, field-driven active matter offers a pathway toward intelligent materials capable of sensing, adaptation, computation, reconfiguration, and performing complex tasks, while expanding both the scientific scope of nonequilibrium physics and the practical capabilities of engineered matter.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.18021",
-   "title": "A Cantilever-Based Method for Probing Adhesion Force and Kinetic Detachment Energy in Cohesive Granular Materials",
-   "url": "https://arxiv.org/abs/2611.18021v1",
-   "authors": [
-    "Maxime Lajeunesse",
-    "Francisco M. Rocha",
-    "Denis Dumont",
-    "Vincent Bertin",
-    "Yoanh Moratille",
-    "Nathalie Sintes-Zydowicz",
-    "Eric Drockenmuller",
-    "Olivier Pouliquen"
-   ],
-   "label": "arXiv:2611.18021v1",
-   "primary_category": "cond-mat.soft",
-   "date": "2026-11-17",
-   "summary": {
-    "ai": true,
-    "background": "- Cohesive granular material: a powder or grain pile whose particles stick together, such as damp sand or fine powders.\n- Adhesion force: the pull needed to separate two touching particles.\n- Detachment energy: the work needed to pull them apart, which can differ from the peak force if the process is dynamic (kinetic) rather than slow (quasi-static).\n- Cantilever: a thin beam fixed at one end; its bending reveals how much force is applied.\n- Polymer-coated particles, wet granular media (grains with a liquid film between them), and cross-linked polymer microparticles (networks of linked polymer chains) are the three test systems.",
-    "difficulty": "research-level",
-    "one_liner": "A cantilever-based technique measures both the quasi-static pull-off force and the kinetic detachment energy between adhesive particles in cohesive granular materials, applied to polymer-coated silica, wet granular media, and cross-linked PEHA microparticles.",
-    "plain": "This paper is about how strongly tiny grains stick to each other, which controls how powder-like materials flow or clump. The authors built a measuring setup using a thin glass beam that bends as particles are pulled off, and a \"catapult\" mode that captures the energy released during detachment. They tested it on three sticky materials and report that force and energy can differ from one another, so both matter for describing the grains.",
-    "why": "Interparticle adhesion is hard to measure at the scale of single particles, yet it governs how cohesive powders flow, so a method that captures both force and energy may give a fuller picture. The text does not indicate specific applications, and the abstract gives no quantitative results, so the practical reach is unclear from this text alone."
-   },
-   "abstract": "Interparticle adhesion plays a critical role in the flow behavior of cohesive granular materials, yet quantitative characterization at the particle scale remains challenging. Here, we present a cantilever-based method that combines a glass-beam cantilever for force measurements with a novel catapult mode for energy measurements, enabling the determination of both quasi-static detachment force and kinetic detachment energy. Applied to three different cohesive materials: polymer-coated silica particles, wet granular media, and cross-linked poly(2-ethylhexyl acrylate) (PEHA) microparticles, this method reveals a fundamental decoupling between force and energy, suggesting that both quantities are equally critical for characterizing grain properties.",
    "source": "arxiv"
   }
  ]

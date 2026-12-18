@@ -1,7 +1,58 @@
 {
  "slug": "reinforcement-learning",
- "updated": "2026-12-17",
+ "updated": "2026-12-18",
  "papers": [
+  {
+   "uid": "arxiv:2612.29267",
+   "title": "MA-BPTT: Scaling Multi-Agent Reinforcement Learning with Differentiable World Models",
+   "url": "https://arxiv.org/abs/2612.29267",
+   "authors": [
+    "Chuye Hong",
+    "Qiayuan Liao",
+    "Koushil Sreenath"
+   ],
+   "label": "arXiv:2612.29267v1",
+   "primary_category": "cs.RO",
+   "date": "2026-12-18",
+   "summary": {
+    "one_liner": "MA-BPTT trains teams of humanoid agents by backpropagating the team reward through a learned differentiable world model's imagined rollouts, rather than estimating policy gradients from simulator rollouts as MAPPO does.",
+    "plain": "Teams of simulated robots are slow and noisy to train with ordinary trial-and-error methods, because running many bodies in contact is costly and each robot's share of the team's score is hard to pin down. This paper learns a fast stand-in model of one robot, copies it to form a model of the whole team, and trains the team's control policies by tracing the team score back through that model. On three humanoid tasks (spelling text with 2,000 agents, two groups of 30 passing through a narrow opening, and 13 football defenders), the authors report it beat the MAPPO baseline under the same team reward and with less training time.",
+    "why": "It offers a different route to cooperation in multi-agent learning, where each agent is credited through a gradient rather than through noisy sampled returns, and the reported gaps on these tasks are large. Whether it generalizes beyond these simulated humanoid tasks is not shown in the text.",
+    "background": "- Reinforcement learning: an agent learns a policy (a rule for choosing actions) by trying actions and receiving rewards.\n- Multi-agent RL (MARL): several agents learn at once, often sharing one team reward.\n- Policy gradient: a estimate of how changing a policy would change expected reward; noisy when many agents act at once.\n- MAPPO: a common model-free MARL baseline that learns from simulator rollouts.\n- World model: a learned predictor of how the environment responds to actions, here used to \"imagine\" rollouts instead of running the real simulator.\n- Backpropagation through time (BPTT): computing gradients by tracing a reward back through a sequence of predicted steps, the same idea used to train recurrent neural networks.\n- Differentiable: the model's outputs can be smoothly differentiated with respect to inputs, which is what makes this gradient tracing possible.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Model-free multi-agent reinforcement learning (MARL) methods, such as multi-agent proximal policy optimization (MAPPO), learn from simulator rollouts and estimate each agent's policy gradient from sampled returns. Multi-agent teams make both simulation and gradient estimation costly. Simulation slows down with more agents and with contact between them. Moreover, under team reward, each agent's gradient estimate drowns in its teammates' exploration noise. We present MA-BPTT, which learns a differentiable world model of one agent and composes copies of it into a model of the team. MA-BPTT then trains the team's policies by backpropagation through time (BPTT) through the model's autoregressive rollouts instead of through simulation. Imagination supplies data faster than simulation, and differentiation assigns credit: each agent receives the gradient of the team return with respect to its own action, free of its teammates' exploration noise at any team size. We apply MA-BPTT to three tasks for teams of humanoid robots: in Formation, 2,000 agents spell text from local views; in Counterflow, two groups of 30 agents pass each other in opposite directions through one narrow opening, in full-body contact; in Football, 13 defenders with separate policies divide the work by position without being told any roles. With the same team reward and less training time, MA-BPTT outperforms MAPPO on all three tasks: 93% vs. 1% of the text covered in Formation, 73% vs. 0% of test worlds with all 60 through within 45 s in Counterflow, and 2.68 vs. 8.19 m conceded per play in Football. In all three tasks, cooperation emerges from the team reward alone, suggesting that differentiable world models offer a new route to emergent cooperation in MARL.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.28033",
+   "title": "The Matched-Outcome Paradox: Minimax Topologies for Credit Assignment in Verifiable RL",
+   "url": "https://arxiv.org/abs/2612.28033",
+   "authors": [
+    "Guhan Chen",
+    "Zixiong Yu",
+    "Bohan Li",
+    "Hejin Wang",
+    "Songtao Tian",
+    "Yexin Xie",
+    "Peng Yuan",
+    "Xiaojun Meng"
+   ],
+   "label": "arXiv:2612.28033v1",
+   "primary_category": "cs.LG",
+   "date": "2026-12-18",
+   "summary": {
+    "one_liner": "In a toy model of reinforcement learning with verifiable rewards, the paper shows that standard outcome statistics of a training task pool do not predict learning speed, and that the number of still-unknown primitives per task (the \"reward-leap order\") governs the optimal training time, with matching finite-batch REINFORCE simulations.",
+    "plain": "The paper studies how an AI model learns from tasks that can be automatically checked as right or wrong. It argues that the usual measures of a task pool, such as how often the model succeeds, how much the rewards vary, and how many groups of attempts have mixed results, do not tell you how fast learning will go. Instead, what matters is how many sub-steps of a task the model still has to figure out when it trains on that task, and the authors work this out in a simplified model with proofs and simulations.",
+    "why": "It challenges a common practice of picking training data by outcome statistics, which is relevant to how AI systems are trained on math and code problems. The text is limited to a toy selector model, a one-layer Transformer, and simulations, so whether the conclusions carry over to large real training runs is not shown here.",
+    "background": "- Reinforcement learning: a model improves by trying things and receiving rewards.\n- Verifiable rewards: correctness can be checked automatically, e.g. a math answer matches.\n- Policy gradient / REINFORCE: a standard method that nudges the model toward actions that earned higher reward.\n- Gradient flow: the idealized, continuous-time version of gradient descent, used to measure how long learning takes.\n- Minimax / optimal rate: the best achievable worst-case speed over all possible training strategies.\n- Task structure here: a task has several sequential choices, each among d options; the model must find the right option for each one.\n- Big-Theta notation: learning time scales like d raised to a power, up to constant factors.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "In reinforcement learning with verifiable rewards, a pool of training tasks is often judged by the statistics of its correctness outcomes. We show that the success rate, the reward variance, and the fraction of sampled groups with mixed outcomes do not determine how fast policy gradient learns. In a selector model, a task of order $h$ consists of $h$ primitives, each requiring a choice among $d$ candidates; it succeeds with certainty when all choices are correct and otherwise succeeds by chance with a fixed probability. At uniform initialization, for every fixed task order $h$, the three outcome statistics converge to limits independent of $h$, while the population gradient flow takes time $\\Theta(d^h)$. What matters is how many primitives of a task are still unknown when it is trained. For a family of equality tasks, we define the reward-leap order $k$, the largest number of new primitives introduced at any stage under the best ordering, and prove that $d^k$ is the optimal rate over all adaptive allocations of a unit training budget, attained up to constant factors by a predetermined schedule. For pairwise tasks on a graph $G$ without isolated vertices, with $r$ primitives in $c(G)$ connected components, the optimal time is $\\Theta(c(G)d^2+(r-2c(G))d)$. Finite-batch REINFORCE simulations match these predictions without fitted parameters; this agreement also holds for general verifiers and under a group-relative baseline. A one-layer Transformer trained from scratch shows the same effects.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.25228",
    "title": "Energy-Constrained 3D UAV Trajectory Optimization over Multi-Access Channels via Penalty Barrier Hybrid Action Deep RL",
@@ -15,12 +66,12 @@
    "primary_category": "eess.SY",
    "date": "2026-12-17",
    "summary": {
-    "one_liner": "A deep reinforcement learning method (PBHPO, a penalty-barrier hybrid-action policy optimization with k-means sensor grouping) plans 3D drone trajectories that minimize data staleness (age of information) under energy constraints while collecting from sensor groups over a multiple access channel.",
-    "plain": "A drone has to fly out, collect data from clusters of sensors spread over an area, and return to base. The paper asks how to choose the order of visits and the flight positions so the data arrives fresh while the drone stays within its battery budget. The authors model this as a constrained decision problem and train a learning-based planner to make those choices.",
-    "why": "Keeping sensor data timely matters for IoT monitoring, and battery limits are a real constraint for drones. The text does not report concrete results, comparisons, or figures, so its claimed efficiency gains cannot be judged from this description alone.",
+    "ai": true,
     "background": "- Age of information (AoI): how old the most recent received data is; lower is fresher.\n- UAV: an unmanned aerial vehicle, i.e., a drone.\n- Multiple access channel (MAC): many transmitters sharing one receiving link.\n- Markov decision process (MDP): a model of sequential decisions where each step depends on the current state and action; a constrained MDP adds limits, here on energy use.\n- Reinforcement learning (RL): training a policy by trial and reward; deep RL uses neural networks for this.\n- Hybrid action space: decisions that mix discrete choices (which sensor group next) and continuous ones (flight coordinates).\n- Penalty/barrier methods: ways to fold constraint violations into the optimization objective.\n- k-means: a standard clustering method used here to group sensors.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "A deep reinforcement learning method (PBHPO, a penalty-barrier hybrid-action policy optimization with k-means sensor grouping) plans 3D drone trajectories that minimize data staleness (age of information) under energy constraints while collecting from sensor groups over a multiple access channel.",
+    "plain": "A drone has to fly out, collect data from clusters of sensors spread over an area, and return to base. The paper asks how to choose the order of visits and the flight positions so the data arrives fresh while the drone stays within its battery budget. The authors model this as a constrained decision problem and train a learning-based planner to make those choices.",
+    "why": "Keeping sensor data timely matters for IoT monitoring, and battery limits are a real constraint for drones. The text does not report concrete results, comparisons, or figures, so its claimed efficiency gains cannot be judged from this description alone."
    },
    "abstract": "This paper aims to optimize the trajectory of a UAV for timely data collection from sensor groups randomly scattered across a designated area. The UAV collects data from each sensor group over a multiple access channel (MAC). It starts from and returns to the data center, navigating in three-dimensional (3D) space. The goal is to minimize the age of information (AoI) while accounting for the UAV's energy consumption. To achieve this, the UAV interacts with its environment to efficiently prioritize sensor groups, selecting the optimal sequence of visits and its subsequent locations. The problem is formulated as a constrained Markov decision process (CMDP) that incorporates states, hybrid actions (both discrete and continuous), transition probabilities, and rewards reflecting both utility and energy costs. Given the complexity of the problem and the uncertainty in transition probabilities, the framework employs a deep reinforcement learning (DRL) approach utilizing a penalty-based policy gradient optimization. Specifically, we propose a novel penalty barrier-based hybrid action policy optimization (PBHPO) policy with hybrid action spaces and a penalty-based optimization strategy. This scheme is also enhanced by $k$-means sensor grouping. This work significantly improves the efficiency of UAV-assisted data collection systems by integrating multi-access communication techniques with cutting-edge DRL algorithms, ensuring timely delivery of critical information in IoT applications.",
    "source": "arxiv"
@@ -38,12 +89,12 @@
    "primary_category": "cs.LG",
    "date": "2026-12-17",
    "summary": {
-    "one_liner": "A statistical analysis of spectral distributional reinforcement learning, covering contraction of the Bellman operator under weighted distances between characteristic functions, finite-mixture approximation of return distributions, finite-sample bounds for offline estimation, and O(T^-1/2) stochastic error for online spectral TD learning.",
-    "plain": "This paper studies a way for a learning agent to predict not just the average future reward but the full range of possible outcomes. Instead of tracking that range directly, the method encodes it through a mathematical fingerprint (a characteristic function) evaluated at a set of frequencies. The authors prove how the learning update behaves, how accurate the approximation is, and how quickly errors shrink with more data, and they support these results with numerical experiments.",
-    "why": "Learning the whole distribution of returns, rather than only their average, is an active topic in reinforcement learning, and this paper provides theoretical guarantees for a particular spectral version of it. The text does not say how it compares with existing distributional methods in practice, so its practical importance beyond these theoretical results is uncertain.",
+    "ai": true,
     "background": "- Reinforcement learning: an agent learns by trial and error to maximize cumulative reward.\n- Return: the total discounted reward collected from a state onward; it is random, so it has a distribution.\n- Bellman equation: a recursive relation linking the value of a state to the values of later states; the distributional version applies this to whole distributions.\n- Contraction: an update operator that brings estimates closer together each step, guaranteeing convergence.\n- Characteristic function: a mathematical transform that uniquely describes a probability distribution through complex-valued waves at different frequencies.\n- Finite mixture: a weighted combination of simpler reference distributions used to approximate a more complex one.\n- Finite-sample bounds and stochastic error: guarantees on how far estimates are from the truth given a finite amount of data, and how random fluctuations shrink with sample size T.\n- Temporal-difference (TD) learning: an online method that updates value estimates from successive observations.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "A statistical analysis of spectral distributional reinforcement learning, covering contraction of the Bellman operator under weighted distances between characteristic functions, finite-mixture approximation of return distributions, finite-sample bounds for offline estimation, and O(T^-1/2) stochastic error for online spectral TD learning.",
+    "plain": "This paper studies a way for a learning agent to predict not just the average future reward but the full range of possible outcomes. Instead of tracking that range directly, the method encodes it through a mathematical fingerprint (a characteristic function) evaluated at a set of frequencies. The authors prove how the learning update behaves, how accurate the approximation is, and how quickly errors shrink with more data, and they support these results with numerical experiments.",
+    "why": "Learning the whole distribution of returns, rather than only their average, is an active topic in reinforcement learning, and this paper provides theoretical guarantees for a particular spectral version of it. The text does not say how it compares with existing distributional methods in practice, so its practical importance beyond these theoretical results is uncertain."
    },
    "abstract": "Spectral distributional reinforcement learning represents the distribution of discounted cumulative rewards (i.e., returns) at each state through its characteristic function. This representation simplifies the distributional Bellman equation. Despite its advantages, the statistical properties of spectral distributional reinforcement learning remain largely unexplored. This paper provides one of the first comprehensive statistical analyses of spectral distributional reinforcement learning. We establish the contraction properties of the Bellman operator under a class of weighted distances between characteristic functions. By representing return distributions as finite mixtures of reference distributions, we study how the choice of mixture components affects the approximation accuracy. For offline estimation, we derive finite-sample bounds that account for the errors due to distribution approximation, estimation of the underlying Markov decision process, and the use of a finite set of frequencies in place of integration over the entire frequency domain. For online estimation, we analyze spectral temporal-difference learning and show that the stochastic error decreases at a rate of $O(T^{-1/2})$ under both independent and trajectory sampling. Numerical experiments illustrate our theoretical findings and demonstrate the benefits of learning return distributions in the spectral domain.",
    "source": "arxiv"
@@ -864,51 +915,6 @@
     "why": "The core idea is that the best level of caution depends on the new task, so deferring that choice to online fine-tuning may avoid costly tuning. The text reports the strongest aggregate performance across same and novel online tasks, but gives no further detail here, so the size and generality of the gain should be checked in the full paper. It may be of interest to people working on sample-efficient adaptation of learned controllers."
    },
    "abstract": "Model-based offline-to-online reinforcement learning (RL) enables sample-efficient adaptation by leveraging offline pre-training for online fine-tuning. However, the distribution shifts between offline and online stages often hinder fine-tuning performance. Many existing methods encode the optimism-pessimism trade-off through a single-objective formulation. Selecting its trade-off coefficient through online fine-tuning can require costly bi-level optimization. We identify the balance established during offline training as a key challenge: in our motivating experiments, optimistic policies adapt better to novel tasks, whereas pessimistic policies perform better on the same online tasks. To address this challenge, we propose a bi-objective formulation that captures this trade-off, yielding a Pareto policy pool during offline training. This policy pool enables adaptive selection during online fine-tuning across diverse online tasks. To generate the pool, we introduce Multi-Objective Soft Actor-critIC (MOSAIC), which solves bi-objective problems and constructs diverse Pareto policies. After offline training, a contextual bandit algorithm hierarchically selects the most suitable policy for fine-tuning at each online interaction step. Empirically, our pipeline, Hierarchical Pareto Policy Pool (HiP3), achieves the strongest aggregate performance across both same and novel online tasks and maintains its advantage under stronger distribution shifts. Comprehensive ablations further clarify the roles of the policy pool, MOSAIC-based pool construction, and the online selection mechanism.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.20635",
-   "title": "Contrastive Activation-Guided Zeroth-Order Preference Optimisation for Memory-Efficient LLM Alignment",
-   "url": "https://arxiv.org/abs/2611.20635v1",
-   "authors": [
-    "Weiyun Huang",
-    "Alessio Galatolo"
-   ],
-   "label": "arXiv:2611.20635v1",
-   "primary_category": "cs.LG",
-   "date": "2026-11-17",
-   "summary": {
-    "ai": true,
-    "background": "- Reinforcement learning from human feedback (RLHF): training a model to prefer answers people rate highly.\n- Direct Preference Optimisation (DPO): a simpler RLHF variant that learns directly from pairs of chosen and rejected responses.\n- Backpropagation: the standard method for computing how to adjust each weight; it requires storing activations, which uses a lot of memory.\n- Zeroth-order optimisation: estimating improvement by trying random small changes to the model and measuring the effect, with no gradient calculation.\n- Isotropic perturbation: random nudges spread equally in all directions; the paper argues these are noisy for preference objectives.\n- Low-rank subspace: a small set of directions that captures most of the useful variation, used here to focus the nudges.\n- Activations: the intermediate values inside a neural network for a given input.\n- Peak GPU memory and sequence length: how much graphics-card memory training needs at its maximum, and how long each input text is in tokens.",
-    "difficulty": "research-level",
-    "one_liner": "CA-ZODPO is a zeroth-order (backpropagation-free) preference-optimisation method for aligning LLMs that builds a low-rank search subspace from the activation difference between chosen and rejected responses, with momentum kept in that subspace.",
-    "plain": "Training large language models to match human preferences usually needs a lot of computer memory, because the standard training method stores intermediate results for every layer. This paper proposes a way to train with much less memory by estimating improvements from guessed nudges to the model rather than computing exact gradients, and by aiming those nudges at the directions where good and bad answers differ. On a 1.5-billion-parameter Qwen2.5 model and the Anthropic HH-RLHF dataset, the authors report it beats common zeroth-order baselines, stays competitive with standard first-order DPO in pairwise preference tests, and cuts peak GPU memory by about 59% at sequence length 2048.",
-    "why": "Reducing the memory cost of preference alignment could make fine-tuning feasible on smaller hardware, which matters for wider access to aligned models. The text reports results on a single model and dataset only, so how well the gains hold at other scales or tasks is not shown here."
-   },
-   "abstract": "Direct Preference Optimisation (DPO) simplifies reinforcement learning from human feedback, but still relies on traditional backpropagation and its associated activation-memory cost. Zeroth-order (ZO) optimisation avoids backpropagation, yet isotropic perturbations can produce noisy updates for preference objectives defined by differences between chosen and rejected responses. We introduce Contrastive Activation-guided Zeroth-Order Direct Preference Optimisation (CA-ZODPO), which constructs a low-rank search subspace from the activation discrepancy between the chosen and rejected responses in each preference pair. Perturbations are restricted to this subspace, while momentum is maintained in low-rank coordinates to preserve the memory advantages of ZO training. On Qwen2.5-1.5B with Anthropic HH-RLHF, CA-ZODPO outperforms common ZO baselines and remains competitive with first-order DPO in pairwise preference evaluation. It also reduces peak GPU memory by about 59\\% at a sequence length of 2048 while retaining the sequence-length scaling behaviour of zeroth-order training.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.19681",
-   "title": "RIFT: Reward Improvement Field Transfer for Cross-Domain Offline RL",
-   "url": "https://arxiv.org/abs/2611.19681v1",
-   "authors": [
-    "Jinhee Won",
-    "Mardavij Roozbehani",
-    "Munther Dahleh"
-   ],
-   "label": "arXiv:2611.19681v1",
-   "primary_category": "cs.LG",
-   "date": "2026-11-17",
-   "summary": {
-    "ai": true,
-    "background": "- Offline reinforcement learning: learning a control policy from a fixed log of past experience, with no new interaction.\n- Transition: one step of experience (state, action, next state, reward).\n- Dynamics shift: the same actions lead to different outcomes in a different environment (e.g., different gravity or friction).\n- Optimal transport: a way of matching points between two sets with minimal total movement; here it pairs low- and high-reward transitions.\n- Affine field: a simple linear map (scaling plus shifting) fitted to the displacements between paired points.\n- Latent space: a compressed representation in which source and target data are encoded together.\n- Data augmentation: creating extra synthetic training examples to enlarge a dataset.",
-    "difficulty": "research-level",
-    "one_liner": "RIFT transfers learned low-to-high reward improvement directions from abundant source-domain transitions to augment scarce target-domain offline RL data, using optimal-transport pairing and an affine displacement field in a shared latent space.",
-    "plain": "Robots and simulated agents often have little data from the environment they actually need to control, but plenty from a related environment with different physics. This paper proposes a way to borrow from that other environment: instead of copying its experiences directly, it learns how moving from poor outcomes to good outcomes looks in the source data, then applies that same kind of shift to poor examples in the target data to create new training examples. The authors report improved overall performance over existing baselines on locomotion tasks where gravity, body shape, or friction changes.",
-    "why": "Reusing data across differing environments is a practical bottleneck for offline learning, where an agent must learn from a fixed dataset without trying new actions. The paper's theoretical claims (an error bound, conditions for when target anchoring beats direct transplanting, and a link to downstream return) are the parts most worth checking, though the text gives only a summary of these results and does not show their details."
-   },
-   "abstract": "Learning from limited target data is a central challenge in cross-domain offline reinforcement learning. Abundant source data can help, but dynamics differences can make direct transition reuse unreliable. We propose Reward Improvement Field Transfer (RIFT), which instead learns how low- and high-reward source transitions differ. RIFT encodes source and target transitions in a shared latent space, pairs low- and high-reward source transitions using optimal transport, and fits an affine field to their displacements. It applies this field to low-reward target anchors and decodes the results to augment the target dataset. The approach builds on the hypothesis that related domains can share useful low-to-high reward structure despite different dynamics. We bound synthesis error under shared class geometry, identify conditions favoring target anchoring over source-high transplant, and derive a conditional connection to downstream return. Experiments on dense-reward locomotion tasks under gravity, morphology, and friction shifts show improved aggregate performance over existing baselines.",
    "source": "arxiv"
   }
  ]
