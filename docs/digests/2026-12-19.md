@@ -7,9 +7,9 @@ New papers posted from about 2026-12-18 to 2026-12-19 (UTC).
 
 ## Highlights
 
-- **[Robust assembly of plant plastomes in yeast for synthetic biology](https://www.biorxiv.org/content/10.64898/2026.12.16.774653v1)** (Bioengineering and synthetic biology): Chloroplasts are the small green structures in plant cells that carry their own small genome, called the plastome. This paper is about building whole, custom versions of that genome outside the plant, using baker's yeast as a tool to stitch DNA pieces together. The authors tried three methods on potato and tobacco; two failed in those species, while a pre-cloned method worked well.
-- **[EAlign: Evolution-Informed Protein Structure Alignment via Local-to-Global Transformation Search](https://www.biorxiv.org/content/10.64898/2026.12.17.774830v1)** (Computational and systems biology): Proteins are chains of building blocks, and comparing their 3D shapes tells scientists which parts of two proteins line up with each other. Shape alone can suggest several plausible matches, especially for distant relatives, so this paper adds evidence about how amino acids and 3D local environments tend to be swapped over evolution to pick the better match. The authors report that the method was more accurate on several benchmark sets and ran 2.7 to 6.7 times faster than DeepAlign on pairwise alignments.
-- **[A Population-Threshold Mechanism for Probabilistic Action Initiation](https://www.biorxiv.org/content/10.64898/2026.12.11.773288v1)** (Neuroscience): Animals often perform actions at random-looking moments, and this study asks how brain activity turns into the chance that an action actually starts. The authors studied a group of fruit fly neurons that quickly triggers several aggressive behaviors. They found that the neurons work together rather than as specialized units, and that an action only begins when enough of them are activated at once within a short window.
+- **[Robust assembly of plant plastomes in yeast for synthetic biology](https://www.biorxiv.org/content/10.64898/2026.12.16.774653v1)** (Bioengineering and synthetic biology): Chloroplasts are the green, energy-capturing compartments inside plant cells, and each carries its own small set of genes in a circular DNA molecule called the plastome. This paper asks whether researchers can build whole, custom versions of these plastomes outside the plant, using yeast cells to stitch the DNA pieces together. Of three methods tried, two failed in the species tested, while a pre-cloned approach, adapted from a method first developed for a marine diatom, worked well for both potato and tobacco.
+- **[EAlign: Evolution-Informed Protein Structure Alignment via Local-to-Global Transformation Search](https://www.biorxiv.org/content/10.64898/2026.12.17.774830v1)** (Computational and systems biology): Proteins are chains of building blocks, and scientists often need to line up two proteins to see which parts correspond to each other in shape and in evolutionary history. This paper presents a computer method, EAlign, that uses both how amino acids tend to replace one another over evolution and how the 3D shape around each position looks, rather than shape alone. The authors report that it was more accurate on several curated test sets for some measures and faster than DeepAlign, a comparable tool, on pairwise alignments.
+- **[A Population-Threshold Mechanism for Probabilistic Action Initiation](https://www.biorxiv.org/content/10.64898/2026.12.11.773288v1)** (Neuroscience): The paper asks how a brain turns nerve activity into a chance that an action happens at all, since many behaviors occur unpredictably rather than every time a cue appears. The authors study a group of fruit fly neurons that quickly trigger several aggressive moves, and they artificially activate subsets of these cells at random. They report that the behavior only reliably starts when enough neurons in one half of the brain are pushed past a firing threshold together within a short window.
 
 ## Probability
 
@@ -90,16 +90,16 @@ Nothing notable this time.
 ## AI industry news
 
 ### [How Deutsche Telekom turns conversation into connection](https://openai.com/business/customer-stories/deutsche-telekom-iaw)
-** · `openai.com` · OpenAI News · relevance 0.09
+** · `openai.com` · OpenAI News · relevance 0.08
 
-- **In one sentence**: A short promotional-style news item says Deutsche Telekom is using OpenAI models and Codex to add real-time AI translation to phone calls, with no technical details given.
-- **In plain words**: Deutsche Telekom, the German telecom company, is reported to be building a feature that translates phone conversations as they happen, so people speaking different languages can talk to each other. The text says the company used OpenAI's AI models and a coding tool called Codex to build it. The article gives no further details on how it works, how well it performs, or when it will be available.
-- **Why it matters**: Live translation on phone calls is a practical application of language AI that could matter for customer service and cross-border communication. The text is thin, though, and reads like a vendor or customer showcase, so its claims are best treated as unverified until independent details appear.
-- **Background needed**: - Deutsche Telekom: a large European telecom operator, best known in Germany.
-- OpenAI models: large AI language models that can understand and generate text and speech.
-- Codex: an OpenAI tool that helps write software code from plain-language instructions.
-- Real-time translation: converting speech from one language to another while the conversation is still going, rather than afterward.
-- Promotional tone: the piece is framed as a success story from the companies involved, so it is not an independent evaluation. · level: introductory
+- **In one sentence**: A short promotional-style news item describing how Deutsche Telekom reportedly uses OpenAI models and Codex to add real-time AI translation to phone calls.
+- **In plain words**: Deutsche Telekom, the German telecom company, is said to be using AI tools from OpenAI to translate phone conversations as they happen, so people speaking different languages can talk to each other. The text also says this speeds up the company's product development. It gives no details on how the system works, how accurate it is, or how many people use it.
+- **Why it matters**: Real-time speech translation on phone networks would matter to businesses and travelers, and it shows how large telecom firms are putting language AI into everyday services. The text is a brief vendor-style announcement, so its claims are unverified and it does not show the result is a major advance.
+- **Background needed**: - Real-time translation: converting speech to another language while a conversation is still going, not after.
+- OpenAI models: large AI models from the company OpenAI that handle language and speech tasks.
+- Codex: an OpenAI tool that generates and helps write computer code, which the text says was used in development.
+- Telecom operator: a company that provides phone and mobile network services.
+- The text is a short promotional summary; it gives no technical design, accuracy figures, or independent evaluation. · level: introductory
 
 <details><summary>Original abstract</summary>
 
@@ -111,13 +111,13 @@ Discover how Deutsche Telekom uses OpenAI models and Codex to build real-time AI
 ** · `openai.com` · OpenAI News · relevance 0.08
 
 - **In one sentence**: A short promotional item announcing a Marketing plugin for ChatGPT that is said to help turn customer research into campaign briefs, emails, ads, and videos.
-- **In plain words**: This is a brief product announcement for a new add-on, called a plugin, for ChatGPT, the AI chat tool from OpenAI. The text says it can help marketing teams use customer research to draft campaign plans, branded emails, advertisements, and videos. The text gives no details on how it works, how well it performs, or who it is for beyond marketers.
-- **Why it matters**: It shows AI chat tools being packaged for specific jobs such as marketing content production. The text does not include evidence of results, so its practical value is unclear from this piece alone.
-- **Background needed**: - ChatGPT is a chatbot that generates text and other content in response to written prompts.
-- A plugin is an add-on that lets a chatbot connect to outside tools or data.
-- A campaign brief is a short document setting out a marketing goal, audience, and message.
-- "On-brand" means content that matches a company's established look, tone, and style.
-- The text is promotional and makes no independent claims that have been tested. · level: introductory
+- **In plain words**: The text is a brief product announcement for a new add-on, called a "plugin," for ChatGPT, the AI chat tool. It says the add-on can help marketing teams go from customer research to finished materials such as campaign plans, emails, ads, and videos. The text gives no details on how it works, how well it performs, or who it is for beyond marketers.
+- **Why it matters**: It shows one way AI chat tools are being packaged for specific jobs like marketing, which may matter to businesses deciding how to produce content. The text itself offers no evidence of results, so its practical value is unclear.
+- **Background needed**: - ChatGPT is an AI chatbot from OpenAI that generates text and other content in response to prompts.
+- A "plugin" is an add-on that extends the chatbot with extra tools or specialized abilities for a task.
+- A "campaign brief" is a document laying out the goals, audience, and message for a marketing push.
+- "On-brand" means content that matches a company's established voice and visual style.
+- The text is a short promotional blurb, so it reports claims, not tested findings. · level: introductory
 
 <details><summary>Original abstract</summary>
 
@@ -128,13 +128,14 @@ Use ChatGPT for Marketing to turn customer research into campaign briefs, on-bra
 ### [EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension](https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/)
 *Sarah Perez* · `techcrunch.com` · AI News & Artificial Intelligence | TechCrunch · relevance 0.08
 
-- **In one sentence**: The Electronic Frontier Foundation (EFF), a digital rights group, is asking Google to give users an option to disable AI features in Search and has released a free browser extension that hides AI-generated summaries on Google and Bing.
-- **In plain words**: A digital rights group says people should be able to switch off the AI-written summaries that appear at the top of Google search results. To show what it wants, the group released a free add-on for web browsers that removes these AI summaries from Google and Bing results. The text is brief and does not describe Google's response or how the add-on works in detail.
-- **Why it matters**: It touches on a wider debate about whether users should control when AI is inserted into everyday products like search engines. The text does not say how many people this affects or what Google has said, so its broader significance is unclear.
-- **Background needed**: - EFF (Electronic Frontier Foundation): a non-profit that campaigns for digital privacy and user control over technology.
-- AI-generated summaries: short answers written by an AI model that sometimes appear above regular search links.
-- Browser extension: a small add-on program for web browsers such as Chrome or Firefox that changes how web pages look or behave.
-- The article is short, so details such as the extension's name, its mechanism, and Google's reply are not available from this text. · level: introductory
+- **In one sentence**: The Electronic Frontier Foundation (EFF) is asking Google to give users an option to disable AI features in Search and has released a free browser extension that hides AI-generated summaries on Google and Bing.
+- **In plain words**: A digital rights group, the Electronic Frontier Foundation, wants Google to let people switch off the AI-written summaries that appear at the top of search results. To help people now, it has also released a free add-on for web browsers that hides those summaries on Google and Bing. The text is a short news item, so it does not give details on how the extension works or how Google has responded.
+- **Why it matters**: Search engines are a main way people find information, so how AI summaries are shown and whether users can opt out affects many readers. The text does not say what Google has said in reply, so the wider impact is unclear.
+- **Background needed**: - AI summaries: short answers generated by artificial intelligence that appear above regular search links.
+- Electronic Frontier Foundation (EFF): a US nonprofit that campaigns for digital privacy and user control over technology.
+- Browser extension: a small add-on program that changes how a web browser displays pages.
+- Opt-out: a setting that lets users turn a feature off rather than having it always on.
+- The source is a brief news item; it gives only the headline-level facts. · level: introductory
 
 <details><summary>Original abstract</summary>
 
@@ -145,14 +146,14 @@ The digital rights group also introduced a free browser extension that removes A
 ### [These 10 charts show what changed in AI in 2026](https://www.technologyreview.com/2026/12/17/1153367/charts-ai-2026/)
 *Michelle Kim* · `technologyreview.com` · Artificial intelligence – MIT Technology Review · relevance 0.08
 
-- **In one sentence**: A news piece summarizing ten charts on how AI changed in 2026, covering cyberattacks, math problem-solving, self-improvement, and concentration of power among countries and companies.
-- **In plain words**: This is a year-end news article that uses charts to look back at AI in 2026. It says AI was used in large cyberattacks, helped solve some hard math problems, and was involved in improving itself. It also says power in the AI industry is concentrated among a few countries and companies, with China catching up quickly. The text provided is only a short excerpt, so the specific figures behind the charts are not shown.
-- **Why it matters**: It offers a broad snapshot of where AI capabilities and industry power stood at the end of 2026, which matters for policy and security discussions. The excerpt is too short to judge how much the charts actually show, so treat its claims as summary rather than verified detail.
-- **Background needed**: - Charts summarizing trends: the article uses graphs to compare changes over the year, but the excerpt does not include them.
-- Cyberattacks: attempts to break into or disrupt computer systems.
-- "Improve itself": AI systems contributing to the design or improvement of AI, a claim the excerpt mentions without detail.
-- Concentration of power: a small number of firms and countries controlling most AI resources, such as chips, data centers, and models.
-- The excerpt is truncated, so the full article is needed for specifics. · level: introductory
+- **In one sentence**: A news piece summarizing ten charts on 2026 AI developments, covering reported cyberattacks, math problem-solving, AI self-improvement, and the concentration of AI power among a few countries and companies, with China described as catching up.
+- **In plain words**: This is a news article built around ten charts that look back at how artificial intelligence changed over 2026. The excerpt we have says AI was used in large cyberattacks, helped solve some hard math problems, and was said to help improve itself. It also says that AI development remains concentrated in a few countries and companies, with China catching up. The text we have is only the opening paragraph, so the specific chart data are not visible here.
+- **Why it matters**: It gives a broad, year-in-review snapshot of AI trends in security, science, and industry competition, which may matter to policy and business readers. Because we only see the introduction, we cannot judge how well the charts support these claims.
+- **Background needed**: - "Charts" here means graphs of data collected over time, such as counts, shares, or benchmark scores.
+- A "cyberattack" is an attempt to break into or disrupt computer systems; the article says AI was used in large ones, but the excerpt gives no details.
+- "Concentrate power" means that a small number of firms or countries control most of the key resources, such as advanced chips, models, or computing capacity.
+- "AI improving itself" refers to AI helping build or refine AI systems; the excerpt does not say how far this goes.
+- Treat the article as a summary of reported trends, not as a measured study; the underlying data sources are not shown in the excerpt. · level: introductory
 
 <details><summary>Original abstract</summary>
 
@@ -163,14 +164,14 @@ It’s been a crazy year for AI. The technology is being used to launch massive 
 ### [Beyond the bottleneck: Rapid AI prototyping with Model Specializer](https://research.google/blog/beyond-the-bottleneck-rapid-ai-prototyping-with-model-specializer/)
 ** · `research.google` · The latest research from Google · relevance 0.07
 
-- **In one sentence**: A news piece, filed under health and bioscience, that introduces "Model Specializer" as a tool for rapidly prototyping AI models, though the text supplied is only a title and section label.
-- **In plain words**: The article appears to be about a tool called Model Specializer, which is meant to help teams quickly build early working versions of AI systems, and it is listed under health and bioscience. The text provided is only a title and a section label, so it does not say what the tool does in detail, what was built, or how well it worked.
-- **Why it matters**: It may matter to readers interested in how AI is being adapted for health research, since faster prototyping could shorten development time. However, the supplied text is too thin to confirm any results or claims, so the importance cannot be judged from it.
-- **Background needed**: - AI "models" are programs trained on data to make predictions or generate outputs.
-- "Prototyping" means building an early, rough working version to test an idea before full development.
-- "Specializing" a model usually means adapting a general-purpose AI to a narrower task or field, such as medical data.
-- The title's "bottleneck" suggests a slow step in development that the tool aims to ease; the article itself would need to be read to confirm this.
-- Health and bioscience is the section label, suggesting a focus on biomedical applications. · level: intermediate
+- **In one sentence**: A short piece, filed under Health & Bioscience, introducing "Model Specializer" as a tool for quickly building AI prototypes, though the text provided is only a title and section label.
+- **In plain words**: The article is about a tool called Model Specializer, which its title suggests is meant to help people build early versions (prototypes) of AI systems more quickly, and it is filed under health and bioscience. The text I was given contains only the title and the section label, so I cannot tell what the tool does in detail, what problem it addresses beyond the title's "bottleneck," or what was tested.
+- **Why it matters**: Speeding up how quickly AI models can be adapted for specific jobs could matter for health research, where custom models are often needed. Beyond that inference, I can't say how significant it is, since the article's content is not included.
+- **Background needed**: - A "prototype" is an early, working version used to test an idea before full development.
+- A "model" in AI is a program trained on data to perform tasks such as classifying images or answering questions.
+- "Specializing" a model usually means adapting a general-purpose AI to a narrower task or field.
+- A "bottleneck" is the step that slows a whole process down.
+- The health and bioscience label suggests the intended applications, but the article text itself is not available to confirm this. · level: intermediate
 
 <details><summary>Original abstract</summary>
 
@@ -319,15 +320,15 @@ Nothing notable this time.
 ### [Characterization of a glycoside hydrolase that cleaves the rareGalNAcβ1->2(4,6-O-pyruvyl)Gal motif within a bacterial exopolysaccharide](https://www.biorxiv.org/content/10.64898/2026.12.11.773234v1)
 *Kietzmann, V. D.; Mrozek, P.; Boehlich, G. J. et al.* · `biochemistry` · bioRxiv doi:10.64898/2026.12.11.773234 v1 · relevance 0.06
 
-- **In one sentence**: Two GH123 glycoside hydrolases from the bacterium Luteolibacter sp. VK1 degrade a Lactiplantibacillus pentosus exopolysaccharide, with one enzyme (Lvk1GH123B) cleaving an unreported GalNAc-to-pyruvylated-Gal linkage and mutagenesis of Asp589/Glu590 supporting a substrate-assisted mechanism.
-- **In plain words**: Bacteria make large sugar chains that form a protective slime outside their cells. This paper looks at a bacterial enzyme that cuts one such sugar chain, from a lactic acid bacterium, into smaller pieces. The authors found that one of the two candidate enzymes does most of the cutting, and that it breaks a specific sugar link that had not been reported before for this kind of enzyme.
-- **Why it matters**: It adds a new cutting activity to the GH123 enzyme family, which is useful for understanding how bacteria break down complex sugars. The text does not say whether this has practical uses, so any wider application is unclear.
-- **Background needed**: - Exopolysaccharide (EPS): a long sugar polymer that bacteria release outside their cells.
-- Glycoside hydrolase (GH): an enzyme that cuts sugar chains at specific bonds; families (such as GH123) group enzymes by shared sequence and structure.
-- Endo-type cleavage: cutting inside the chain rather than peeling sugars off the end.
-- GalNAc and Gal: two sugar building blocks (N-acetylgalactosamine and galactose); pyruvyl is a small chemical group attached to the galactose.
-- Size-exclusion chromatography, NMR and mass spectrometry: lab methods for sorting molecules by size and identifying their structure.
-- Catalytic residues: amino acids (here aspartate and glutamate) that carry out the chemical cut; mutating them and measuring lost activity tests their role. · level: research-level
+- **In one sentence**: Two GH123 glycoside hydrolases from the bacterium Luteolibacter sp. VK1 degrade a Lactiplantibacillus pentosus exopolysaccharide, with one (Lvk1GH123B) cleaving an unreported GalNAc-to-pyruvylated-Gal linkage and mutagenesis implicating Asp589/Glu590 in a substrate-assisted mechanism.
+- **In plain words**: Bacteria make large sugar chains called exopolysaccharides that coat them and help them survive in their surroundings. This study looks at two enzymes from a soil-associated bacterium that chop up one such chain from a lactic acid bacterium. The authors found that one enzyme breaks the chain into smaller pieces by cutting a specific sugar-to-sugar link that had not been reported before for this kind of enzyme.
+- **Why it matters**: It widens what is known about how this enzyme family works and how bacteria break down complex sugars, which matters for understanding microbial communities. The text does not indicate any practical application, and its scope is a single enzyme and polymer, so its wider significance is uncertain.
+- **Background needed**: - Exopolysaccharides (EPS): long sugar polymers secreted by bacteria, often forming a protective or structural layer.
+- Glycoside hydrolases (GH): enzymes that cut sugar chains at specific bonds; grouped into families such as GH123 based on sequence and structure.
+- Endo-type mechanism: the enzyme cuts inside the chain rather than trimming sugars from one end.
+- Sugars named here: GalNAc (N-acetylgalactosamine) and Gal (galactose); "pyruvyl" is a small acid group attached to the galactose.
+- Substrate-assisted catalysis: the sugar's own chemical group helps the cut, with an aspartate and glutamate acting as the helpers.
+- Techniques: size-exclusion chromatography (separating pieces by size), NMR and mass spectrometry (identifying the resulting molecules), and site-directed mutagenesis (changing single amino acids to test their roles). · level: research-level
 
 <details><summary>Original abstract</summary>
 
@@ -338,16 +339,16 @@ Bacterial exopolysaccharides (EPS) are a diverse group of glycans that can serve
 ### [When Molecular Handedness Rewrites Enzyme Selectivity](https://www.biorxiv.org/content/10.64898/2026.12.17.774941v1)
 *Goonetilleke, C. I.; Shikha, S.; Shrivastava, Y. S. et al.* · `biochemistry` · bioRxiv doi:10.64898/2026.12.17.774941 v1 · relevance 0.06
 
-- **In one sentence**: Mirror-image forms of phenylalanine reverse their inhibitory effect on alkaline phosphatase depending on whether the substrate is a phosphomonoester or a phosphodiester, with molecular dynamics pointing to differential stabilization of catalytic intermediates.
-- **In plain words**: Enzymes are biological catalysts that speed up chemical reactions, and many of them can act on several different targets. This paper looks at alkaline phosphatase, an enzyme that cuts phosphate groups off molecules, and asks whether small "mirror-image" versions of the amino acid phenylalanine can steer it. The authors report that the left-handed form blocks the enzyme's action on one type of phosphate-containing substrate, while the right-handed form blocks it much more strongly on another type, by as much as 50-fold.
-- **Why it matters**: The work suggests that molecular handedness (chirality) could be used to direct a multifunctional enzyme toward one reaction rather than another, which may matter for understanding biological selectivity and for designing enzyme regulators. The text does not show applications beyond this enzyme, so the broader significance is still unclear.
-- **Background needed**: - Chirality: molecules that are mirror images of each other, like left and right hands, can behave differently in living systems.
-- Enantiomers: the two mirror-image forms of a molecule (here L- and D-phenylalanine).
-- Enzyme inhibition: a molecule that slows or blocks an enzyme's activity.
-- Phosphomonoester vs. phosphodiester: two classes of phosphate-containing molecules that enzymes break apart in different ways.
-- Oligonucleotide: a short strand of DNA or RNA; the study tests cutting of purine-rich sequences.
-- Kinetic and thermodynamic analyses: measurements of reaction speed and energy changes used to characterize binding and reactions.
-- Molecular dynamics simulation: a computer model that tracks how atoms move, used here to propose how intermediates are stabilized. · level: research-level
+- **In one sentence**: Reports that the two mirror-image forms of phenylalanine invert their inhibition of alkaline phosphatase depending on whether the substrate is a phosphomonoester or a phosphodiester, with molecular dynamics suggesting enantiomer-specific stabilization of different catalytic intermediates.
+- **In plain words**: Many molecules come in left-handed and right-handed forms that are mirror images of each other, and enzymes often treat them differently. This paper looks at how two forms of the amino acid phenylalanine affect an enzyme called alkaline phosphatase, which cuts phosphate groups off other molecules. The authors found that the left-handed form blocks the enzyme more when it works on one type of phosphate-containing target, while the right-handed form blocks it much more strongly for another type, and the same pattern appears with DNA-like strands.
+- **Why it matters**: It suggests that a molecule's handedness could be used to steer an enzyme toward one chemical reaction over another, which is relevant to how enzymes are controlled and possibly to designing selective tools. The text does not show any practical application, and the findings rest on the reported kinetic data and simulations, so their generality is not established from this description alone.
+- **Background needed**: - Chirality: molecules that are mirror images of each other, like left and right hands; they are called enantiomers.
+- Enantiomers of phenylalanine: L-Phe (the form common in proteins) and D-Phe (its mirror image).
+- Alkaline phosphatase (ALP): an enzyme that removes phosphate groups from molecules.
+- Phosphomonoester vs. phosphodiester: two chemical linkage types around a phosphate; phosphodiesters are the backbone linkages in DNA and RNA.
+- Inhibition: a molecule slowing or blocking an enzyme's activity.
+- Kinetic and thermodynamic analyses: measurements of reaction speed and energy balance used to characterize binding.
+- Molecular dynamics simulations: computer models that track how atoms move over time, used here to infer which intermediate states are stabilized. · level: research-level
 
 <details><summary>Original abstract</summary>
 
@@ -360,16 +361,17 @@ Molecular chirality is fundamental to biological recognition, yet how chiral add
 ### [AI-agent-assisted discovery of first-in-class covalent inhibitors of Menin-MLL interaction with GPU-accelerated SCARdock](https://www.biorxiv.org/content/10.64898/2026.12.11.772815v1)
 *Ai, Y.; Huang, X.; Li, H. et al.* · `pharmacology and toxicology` · bioRxiv doi:10.64898/2026.12.11.772815 v1 · relevance 0.04
 
-- **In one sentence**: A computational covalent-docking platform (SCARdock 2.0) with an AI-agent interface was used to find new covalent inhibitors that block the Menin-MLL protein interaction by binding Cys241 on Menin, with biochemical and cell-based follow-up.
-- **In plain words**: The paper is about drug candidates that try to block two proteins, Menin and MLL, from sticking together. Menin-MLL interaction drives certain leukemias, so blocking it is a clinical goal. The authors used a computer docking tool, sped up with graphics processors and steered by a natural-language AI agent, to screen commercial compound libraries, and found three ligands that bind Menin, two of them by forming a permanent chemical bond to a cysteine residue (Cys241).
-- **Why it matters**: It offers a new cysteine site on Menin (Cys241) as a possible target for covalent drugs, and the text argues that the short-peptide test used in many Menin-MLL screens can miss true inhibitors, a point that may matter for how such drugs are screened. The text is limited to a single paper with a small set of compounds, so its broader impact on drug development is not yet established.
-- **Background needed**: - Protein-protein interaction (PPI): two proteins binding together; inhibitors block that contact.
-- Menin and MLL (KMT2A) proteins: their interaction is linked to KMT2A-rearranged and NPM1-mutant leukemias; Menin-MLL inhibitors are already in clinical trials.
-- Covalent inhibitor: a drug that forms a stable chemical bond with a specific amino acid on its target, here cysteine (a sulfur-containing amino acid).
-- Covalent docking: computer simulation predicting how a molecule fits into a protein and can bond to it.
-- Fluorescence polarization (FP): a lab assay that measures how fast a fluorescent peptide tumbles, used to detect binding.
-- Mass shift: a change in a protein's measured molecular weight, used as evidence that a covalent bond formed.
-- MYC: a growth-promoting gene; cell lines with high MYC were more sensitive to the compounds. · level: research-level
+- **In one sentence**: A computational covalent-docking screen (SCARdock 2.0, with an AI-agent interface) identified Cys241-binding compounds, LHX-2 and LHX-12, that disrupt the Menin-MLL protein interaction, and documents a false-negative artifact of a short-peptide fluorescence assay.
+- **In plain words**: Menin and MLL are two proteins that bind together, and this interaction drives certain leukemias. The researchers used a computer screen to look for small molecules that attach permanently to a different spot on Menin (a cysteine amino acid at position 241) and break that pairing. Three candidate compounds came out of lab testing, and two of them attached to the new site and weakened the Menin-MLL pairing.
+- **Why it matters**: Most existing covalent Menin inhibitors bind one site (Cys329) and are large, which limits how drug-like they are; this paper reports a different, smaller-scale starting point at Cys241. It is a early-stage discovery report, so its relevance to treatment is still unclear, and the cell results are limited to two cell lines.
+- **Background needed**: - Protein-protein interaction (PPI): two proteins sticking together; blocking it can switch off a disease process.
+- Menin-MLL: a pairing that drives KMT2A-rearranged and NPM1-mutant leukemia; clinical Menin-MLL drugs already exist.
+- Covalent inhibitor: a drug that forms a permanent chemical bond with a specific amino acid (here, cysteine) on its target.
+- Covalent docking: computer simulation predicting how such molecules fit and react with a target.
+- Fluorescence polarization (FP): a lab assay that measures how fast a glowing labeled peptide tumbles; binding changes the signal.
+- Mass shift: a change in measured molecular weight showing a compound has bonded to a protein.
+- Dalton (Da): a unit of molecular weight; smaller molecules are generally easier to develop as drugs.
+- MYC: a cancer-driving gene; MDA-MB-231 is a MYC-high and T47D a MYC-low breast cancer cell line. · level: research-level
 
 <details><summary>Original abstract</summary>
 
@@ -382,16 +384,15 @@ Menin-MLL protein-protein interaction (PPI) inhibitors are clinical-stage therap
 ### [EAlign: Evolution-Informed Protein Structure Alignment via Local-to-Global Transformation Search](https://www.biorxiv.org/content/10.64898/2026.12.17.774830v1)
 *Wang, Z.; Chen, Z.; Luo, Q.* · `bioinformatics` · bioRxiv doi:10.64898/2026.12.17.774830 v1 · relevance 0.09
 
-- **In one sentence**: EAlign is a protein structure alignment method that combines amino-acid and 3Di substitution evidence with geometric consistency, using a local-to-global search to speed up pairwise alignment and improve residue correspondence on benchmark datasets.
-- **In plain words**: Proteins are chains of building blocks, and comparing their 3D shapes tells scientists which parts of two proteins line up with each other. Shape alone can suggest several plausible matches, especially for distant relatives, so this paper adds evidence about how amino acids and 3D local environments tend to be swapped over evolution to pick the better match. The authors report that the method was more accurate on several benchmark sets and ran 2.7 to 6.7 times faster than DeepAlign on pairwise alignments.
-- **Why it matters**: Better alignments help researchers infer shared ancestry and likely function of proteins with unknown roles, and they can screen out false matches in structure databases. The text reports benchmark gains and speed-ups, but does not show downstream biological applications, so its practical impact is not established here.
-- **Background needed**: - Protein structure alignment: finding which residues (amino acids) in one protein correspond to which in another, plus the rigid 3D rotation that superimposes them.
-- Homologs: proteins descended from a common ancestor; remote homologs are distantly related and hard to match.
-- Substitution evidence: knowledge of which amino acids tend to replace one another during evolution.
-- 3Di: a structural alphabet that encodes each residue's local tertiary environment as a letter, used by the Foldseek tool.
-- DeepAlign and Foldseek: existing alignment tools that EAlign is compared against.
-- Dynamic programming: a standard algorithm for finding the best order-preserving match between two sequences.
-- Macro F1, AUROC, mAP: standard accuracy and ranking scores; higher is better. · level: research-level
+- **In one sentence**: EAlign is a protein structure alignment method that combines amino-acid and 3Di structural-alphabet substitution evidence with geometric consistency, using a local-to-global search to speed up pairwise alignment and improve residue correspondence on benchmark sets.
+- **In plain words**: Proteins are chains of building blocks, and scientists often need to line up two proteins to see which parts correspond to each other in shape and in evolutionary history. This paper presents a computer method, EAlign, that uses both how amino acids tend to replace one another over evolution and how the 3D shape around each position looks, rather than shape alone. The authors report that it was more accurate on several curated test sets for some measures and faster than DeepAlign, a comparable tool, on pairwise alignments.
+- **Why it matters**: Getting the correct position-by-position match between two proteins matters for judging whether they are related and for guessing their function, especially for distant relatives where shape alone can be misleading. The text reports benchmark gains and speed-ups but does not show real-world downstream impact, so its practical value beyond these test sets is not established here.
+- **Background needed**: - Protein structure alignment: finding which residues (amino-acid positions) in two proteins correspond, plus the rotation and translation that superimposes them.
+- Homologs: proteins that share an evolutionary ancestor; "remote" homologs are very distantly related and hard to detect.
+- 3Di: a structural alphabet that encodes the 3D environment of each residue as one of a small set of letters, used by the tool Foldseek.
+- Substitution evidence: how likely one amino acid is to be replaced by another over evolution (similar to BLOSUM-style scoring in sequence alignment).
+- Dynamic programming: a standard algorithm for finding best order-preserving matches; it is costly, so the method applies it only to a few candidates.
+- Benchmarks and metrics: F1 score, AUROC, and mAP measure how well alignments match reference alignments or separate true relatives from false ones; SABmark, HOMSTRAD, MALISAM, and MALIDUP are curated reference sets. · level: research-level
 
 <details><summary>Original abstract</summary>
 
@@ -402,16 +403,15 @@ Motivation: Protein structure alignment, which identifies residue correspondence
 ### [From Structural Information to Conformational Ensembles: Modeling Protocols with CABS-flex](https://www.biorxiv.org/content/10.64898/2026.12.17.774829v1)
 *Kmiecik, S.; Nithin, C.* · `bioinformatics` · bioRxiv doi:10.64898/2026.12.17.774829 v1 · relevance 0.07
 
-- **In one sentence**: This paper is a protocol-style guide to CABS-flex standalone 3, an open-source command-line tool for simulating protein flexibility, modeling peptides, and docking flexible peptides, with an emphasis on guiding sampling through distance restraints.
-- **In plain words**: Proteins are not rigid; they move and change shape, and a single static structure misses that. This paper describes a software package, CABS-flex standalone 3, and shows step by step how researchers can use it to generate many plausible shapes of a protein or peptide, nudged by known or predicted distance information. It covers flexibility simulations, building linear and cyclic peptides, docking peptides onto proteins, and analyzing the resulting set of shapes.
-- **Why it matters**: The work matters to structural biologists who need to model molecular motion and not just a single snapshot, and it is freely available. The text itself is a usage guide, so it does not report new benchmark results; its value is practical, and its mention of future links to machine-learned potentials is only a stated possibility.
-- **Background needed**: - Protein structure: chains of amino acids fold into 3D shapes that can wiggle and shift.
-- Conformational ensemble: a collection of many shapes a molecule adopts, rather than one fixed shape.
-- Coarse-grained model: a simplified representation where each amino acid is reduced to a few points, making long simulations feasible.
-- Distance restraint: a rule that keeps two parts of a molecule within a chosen distance, often taken from experiments or predictions.
-- Peptide docking: predicting how a short chain of amino acids binds to a protein.
-- Disulfide bond: a covalent link between two cysteine residues that constrains a peptide's shape.
-- Command-line tool: software run by typing text commands rather than through a graphical interface. · level: intermediate
+- **In one sentence**: This paper is a protocol guide for CABS-flex standalone 3, an open-source command-line tool that models protein flexibility, de novo peptide structure, and flexible protein-peptide docking using distance restraints.
+- **In plain words**: Proteins are not rigid; they wiggle and change shape, and those shifting shapes matter for how they work and bind other molecules. This paper is a practical manual showing how a free software package can simulate these shape changes, including for short chains of amino acids called peptides, by steering the simulation with known or predicted distance constraints between parts of the molecule. The authors describe several example workflows and how the resulting sets of shapes can be analyzed and used in small-molecule docking.
+- **Why it matters**: Tools that generate realistic ensembles of protein shapes rather than a single static structure can help researchers interpret experiments and design drugs or peptide binders. The text presents this as a set of worked examples rather than a new scientific discovery, and it does not report benchmark accuracy numbers, so its practical value beyond the software's existing users is not established here.
+- **Background needed**: - Protein structure: proteins are chains of amino acids folding into 3D shapes.
+- Conformational ensemble: a collection of plausible shapes a molecule adopts, rather than one fixed structure.
+- Peptide: a short chain of amino acids; cyclic peptides form a loop, and disulfide bonds are sulfur-sulfur links that lock parts of a chain together.
+- Distance restraint: a constraint telling the simulation that two points should sit within a certain distance, often taken from experiments or predictions.
+- Coarse-grained modeling: representing each amino acid by a few simplified points to make simulations fast.
+- Docking: computationally predicting how one molecule fits onto another. · level: intermediate
 
 <details><summary>Original abstract</summary>
 
@@ -424,16 +424,16 @@ Protein conformational ensembles provide insights into molecular flexibility and
 ### [A Population-Threshold Mechanism for Probabilistic Action Initiation](https://www.biorxiv.org/content/10.64898/2026.12.11.773288v1)
 *Tao, L.; Bhandawat, V.* · `neuroscience` · bioRxiv doi:10.64898/2026.12.11.773288 v1 · relevance 0.08
 
-- **In one sentence**: In Drosophila, a small identified neural population that triggers aggressive actions is shown to act as a distributed, quorum-like population threshold, with a downstream decoder detecting coordinated, time-windowed threshold crossings that explain the probability, variability, and latency of action initiation.
-- **In plain words**: Animals often perform actions at random-looking moments, and this study asks how brain activity turns into the chance that an action actually starts. The authors studied a group of fruit fly neurons that quickly triggers several aggressive behaviors. They found that the neurons work together rather than as specialized units, and that an action only begins when enough of them are activated at once within a short window.
-- **Why it matters**: It offers a concrete, testable model of how a group of neurons can make a decision probabilistic, which may matter for understanding action selection more broadly. The abstract does not show how far the findings extend beyond this one fly circuit, so the wider relevance is uncertain.
-- **Background needed**: - Drosophila (fruit fly) is a common model organism for studying neural circuits and behavior.
-- A neuron "spikes" when its electrical activity crosses a threshold; spikes are the brain's signaling events.
-- "Stochastic activation" means stimulating neurons in a random or variable way to see how behavior responds.
-- A "population threshold" means the group must be active together enough before anything happens, similar to a quorum needed to pass a vote.
-- A "decoder" is a downstream circuit that reads the pattern of activity and decides whether to act.
-- "Latency" is the delay between stimulus or activation and the behavior starting.
-- "Hemisphere" refers to one side of the brain. · level: research-level
+- **In one sentence**: In Drosophila, a small identified neural population that triggers aggressive actions is shown to act as a collective, quorum-like population threshold, with a downstream decoder detecting coordinated, time-windowed threshold crossings that set the probability, variability, and latency of action initiation.
+- **In plain words**: The paper asks how a brain turns nerve activity into a chance that an action happens at all, since many behaviors occur unpredictably rather than every time a cue appears. The authors study a group of fruit fly neurons that quickly trigger several aggressive moves, and they artificially activate subsets of these cells at random. They report that the behavior only reliably starts when enough neurons in one half of the brain are pushed past a firing threshold together within a short window.
+- **Why it matters**: It offers a concrete, testable account of how probabilistic behavior could arise from many cells each crossing a threshold, a principle that may matter for understanding decision-making more broadly. The text alone does not show how far the mechanism generalizes beyond this fly circuit, so that link remains an open question.
+- **Background needed**: - Neurons communicate through electrical spikes; a "spike threshold" is the level of input needed to fire one.
+- "Probabilistic" here means an action happens on some trials but not others, even with similar input.
+- A "quorum" is a minimum number of members needed before a group acts together.
+- Drosophila is the fruit fly, a common model organism for studying neural circuits.
+- "Stochastic activation" means stimulating neurons randomly or with variable strength to see how behavior changes.
+- A "decoder" is a downstream group of cells that reads out the pattern of activity from the population.
+- The "latency" is the delay between a stimulus or activation and the start of the action. · level: research-level
 
 <details><summary>Original abstract</summary>
 
@@ -444,15 +444,16 @@ Many natural behaviors are composed of discrete actions whose occurrence and tim
 ### [Developing Diffusion-Weighted Imaging Metrics as Biomarkers for Tau Pathology in Older Adults](https://www.biorxiv.org/content/10.64898/2026.12.10.772903v1)
 *Kimbler, A.; Loritsch, J. M.; Stark, C. E. L.* · `neuroscience` · bioRxiv doi:10.64898/2026.12.10.772903 v1 · relevance 0.07
 
-- **In one sentence**: Multi-shell diffusion MRI metrics (DTI, NODDI, MAP-MRI) combined with cortical thickness and machine learning are evaluated as a non-PET proxy for tau positivity across 212 older adults from two datasets.
-- **In plain words**: Tau is a protein that builds up in the brain in Alzheimer's disease, and the usual way to detect it is an expensive PET scan that uses radioactive tracers. This paper asks whether a standard MRI scan, analysed with a diffusion-based method that tracks how water moves through brain tissue, can flag which people have tau. The authors report that diffusion measures alone gave moderate accuracy, and that adding cortical thickness (how thick the brain's outer layer is) raised accuracy to roughly 0.84–0.85.
-- **Why it matters**: A cheaper, radiation-free screen for tau could help decide who needs a PET scan or closer follow-up, which matters for early Alzheimer's detection. The text presents this as a proof-of-concept in one study of 212 people; it does not show it works in routine clinical use, and external validation would be needed.
-- **Background needed**: - Tau pathology: abnormal clumps of the tau protein inside brain cells, a hallmark of Alzheimer's disease, spreading in a predictable order (Braak staging).
-- PET imaging: scans using radioactive tracers to detect tau or other molecules; the current gold standard but costly and limited in availability.
-- Diffusion-weighted MRI: measures how water molecules move through tissue; models such as DTI, NODDI and MAP-MRI interpret this movement in different ways to infer tissue microstructure.
-- Cortical thickness: how thick the grey-matter outer layer of the brain is, measured from structural MRI.
-- AUC: area under the ROC curve; 0.5 is chance and 1.0 is perfect discrimination between tau-positive and tau-negative people.
-- Machine learning terms: logistic regression, random forest, gradient boosting and support vector machines are standard classifiers trained to predict a label from features. · level: research-level
+- **In one sentence**: Multi-shell diffusion MRI metrics (DTI, NODDI, MAP-MRI) combined with cortical thickness and machine learning are tested as a non-invasive proxy for tau PET positivity in 212 older adults from two datasets.
+- **In plain words**: Tau is a protein that clumps in the brain in Alzheimer's disease, and the usual way to spot it is an expensive PET scan that uses a radioactive tracer. This paper asks whether a standard MRI scan, analysed with special diffusion measurements of the brain's grey matter, can predict whether a person's tau is abnormal. The authors report that diffusion measures alone gave moderate accuracy, and that adding cortical thickness (how thick the outer brain layer is) raised accuracy to about 0.84 to 0.85.
+- **Why it matters**: A cheaper, less invasive screen for tau could help decide who needs a PET scan or who might join a trial, which is why the question matters. The text reports promising numbers from only one study of 212 people across two datasets, so it is a proof of concept that would need independent validation before any clinical use.
+- **Background needed**: - Tau: a protein that builds up abnormally in Alzheimer's disease and spreads through the brain in a fairly predictable pattern (Braak staging).
+- PET scan: an imaging method using a radioactive tracer; the gold standard for detecting tau but costly and not widely available.
+- Diffusion-weighted MRI: measures how water molecules move in brain tissue, revealing tissue microstructure.
+- DTI, NODDI, MAP-MRI: different mathematical models that summarise this water movement.
+- Cortical thickness: the measured thickness of the brain's outer grey matter layer, usually from standard MRI.
+- AUC: a 0 to 1 score of how well a test separates two groups; 0.5 is chance, 1.0 is perfect.
+- Machine learning (random forest, gradient boosting, support vector machines): algorithms that learn patterns from data to make predictions. · level: research-level
 
 <details><summary>Original abstract</summary>
 
@@ -465,16 +466,15 @@ Tau pathology, a key hallmark of Alzheimer's disease, spreads along a stereotype
 ### [Human germline mutation hotspots span multiple genomic scales and highlight a prominent role of maternal mutagenesis](https://www.biorxiv.org/content/10.64898/2026.12.16.774678v1)
 *Cramer, N.; Gao, Z.; Moorjani, P. G.* · `genomics` · bioRxiv doi:10.64898/2026.12.16.774678 v1 · relevance 0.09
 
-- **In one sentence**: The paper introduces HOTSPOTS, a wavelet-based method for finding regions of elevated germline mutation density at multiple genomic scales, and applies it to putatively neutral variants from 54,773 European and African-ancestry genomes in gnomAD.
-- **In plain words**: The DNA a person inherits from their parents is not copied evenly across the genome: some stretches accumulate new mutations more often than others. This paper describes a new statistical tool that scans genomes at several zoom levels to flag these "hotspots" of unusually dense mutations. The authors report that hotspots for most mutation types carry more mutations inherited from mothers than from fathers, which points to the egg-producing side of reproduction as a major source of this uneven pattern.
-- **Why it matters**: Knowing where and why mutation rates differ across the genome matters for understanding human genetic variation and disease-linked mutations. The maternal bias is a specific, testable claim about biology, though the text alone does not show how strong or robust it is beyond the reported simulations and dataset.
-- **Background needed**: - Germline mutations are changes in DNA passed from parent to child, in sperm or egg cells.
-- Mutation rate varies across the genome, so some regions have more changes than others.
-- "Wavelet-based" means the method analyses patterns at multiple sizes at once, like looking at a map at several zoom levels.
-- Hotspots here are regions of unusually high mutation density, covering roughly 1 to 14 percent of the genome depending on mutation type, at scales of about 100 kilobases to 10 megabases.
-- "Putatively neutral" variants are changes assumed not to affect survival or reproduction, so they mostly reflect mutation rather than selection.
-- gnomAD is a large public database of human genome sequences.
-- "Maternal vs paternal" refers to whether a de novo mutation was inherited from the mother or the father. · level: research-level
+- **In one sentence**: The paper introduces HOTSPOTS, a wavelet-based method for finding regions of elevated mutation density across multiple genomic scales, and applies it to putatively neutral variants from 54,773 genomes to map germline mutation hotspots and their maternal-paternal biases.
+- **In plain words**: Mutations in human DNA do not occur evenly along the genome; some stretches collect more of them than others. This paper presents a new statistical tool that scans genomes at several zoom levels to flag these crowded regions, and uses it on tens of thousands of human genomes. The authors report that the hotspots are shared between populations and that most mutation types show more hotspot enrichment for mutations inherited from mothers than from fathers.
+- **Why it matters**: Knowing where and why mutation rates vary matters for understanding inherited disease, human evolution, and how genetic variation is estimated. The maternal bias suggests that the female germline contributes substantially to regional differences, though the text does not establish the underlying biological mechanisms.
+- **Background needed**: - Germline mutations are changes in DNA passed from parent to child through egg or sperm cells.
+- A mutation "hotspot" here means a region with more mutations than expected by chance.
+- "Wavelet-based" refers to a signal-processing technique that detects features at different sizes, here used to find clusters at scales from about 100 kilobases to 10 megabases.
+- The Genome Aggregation Database (gnomAD) is a large public collection of human genome sequences.
+- "Putatively neutral" variants are genetic changes assumed to have little effect on survival or reproduction, so their frequency mainly reflects mutation.
+- De novo mutations are new changes not present in either parent; maternal versus paternal origin is traced in families. · level: research-level
 
 <details><summary>Original abstract</summary>
 
@@ -485,16 +485,16 @@ Mutation rates vary across the human genome, yet their spatial organization and 
 ### [Haplotype-resolved genome assembly of the Australian mulloway (Argyrosomus japonicus)](https://www.biorxiv.org/content/10.64898/2026.12.17.775036v1)
 *Subramanian, S.; Freeman, M.; Hughes, J. et al.* · `genomics` · bioRxiv doi:10.64898/2026.12.17.775036 v1 · relevance 0.08
 
-- **In one sentence**: A chromosome-level, haplotype-resolved reference genome (696 Mb, scaffold N50 30.46 Mb) for the Australian mulloway (Argyrosomus japonicus), assembled from Hi-C and HiFi long-read data and benchmarked with BUSCO and Compleasm.
-- **In plain words**: Mulloway is a large saltwater fish found around Australia that is fished recreationally, commercially and culturally. This study built a high-quality, near-complete reference copy of its genetic code, which did not previously exist for Australian mulloway. The authors say it will serve as a base for later comparisons across fish from different locations.
-- **Why it matters**: A reference genome is a basic tool: it lets researchers compare fish from different places to see how populations differ, which matters for decisions such as stocking and avoiding harm from mixing genes between populations. The text reports quality scores and about 23,295 predicted protein-coding genes, but does not itself test any fisheries outcome, so its management value is a stated expectation rather than a demonstrated result.
-- **Background needed**: - Genome: the complete set of an organism's DNA, here split into chromosomes.
-- Haplotype-resolved: the two inherited copies of each chromosome are assembled separately instead of blended together.
-- Hi-C and HiFi: sequencing methods; HiFi gives long, accurate DNA reads and Hi-C shows which pieces sit on the same chromosome.
-- De novo assembly: building a genome from scratch from short and long reads, without a pre-existing reference.
-- N50: a measure of how contiguous an assembly is; larger means fewer, longer pieces.
-- BUSCO and Compleasm: tools that check what fraction of expected single-copy genes are present and complete (scores near 100% are good).
-- Resequencing and stocking: sequencing many individuals to study population structure; stocking means releasing hatchery fish, which can mix genes between populations. · level: intermediate
+- **In one sentence**: A chromosome-level, haplotype-resolved reference genome (696 Mb, scaffold N50 30.46 Mb) for the Australian mulloway (Argyrosomus japonicus), built from Hi-C and HiFi long-read sequencing, with BUSCO and Compleasm completeness scores of 99.6–99.9%.
+- **In plain words**: The mulloway is a saltwater fish that anglers, commercial fishers and Indigenous cultural users rely on along Australia's coasts and estuaries. This paper reports building a near-complete, high-quality reference copy of its genome, which did not previously exist for Australian fish. The authors assembled the DNA from sequencing reads and checked how complete the result is.
+- **Why it matters**: A reference genome is a baseline that later studies can compare against, so it can support work on how mulloway populations differ and how stocking or fish movements might mix genes. The text describes this as a foundation for future resequencing and management; it does not report any population-level findings itself.
+- **Background needed**: - Genome: the full set of an organism's DNA; a "reference genome" is a standard sequence others compare their samples to.
+- De novo assembly: rebuilding a genome from short or long DNA reads without an existing template.
+- Chromosome-level and haplotype-resolved: the sequence is ordered into chromosomes and the two parental copies of each chromosome are kept separate.
+- Hi-C and HiFi: two sequencing methods; HiFi gives accurate long reads, and Hi-C captures which pieces sit near each other in the cell to help order them into chromosomes.
+- N50: a measure of contiguity; half the genome lies in pieces at least this long.
+- BUSCO and Compleasm: tools that check what fraction of expected single-copy conserved genes are present, as a completeness score.
+- Outbreeding depression: loss of fitness when genetically distant populations interbreed, a risk in stocking. · level: intermediate
 
 <details><summary>Original abstract</summary>
 
@@ -505,18 +505,18 @@ Mulloway (Argyrosomus japonicus) is a saltwater fish species found in Australia 
 ## Cell and molecular biology
 
 ### [Mitochondrial protein synthesis drives the metabolic maturation for early cortical neuronal development.](https://www.biorxiv.org/content/10.64898/2026.12.16.774598v1)
-*Koludarova, L.; Owusu, R.; Hlushchuk, I. et al.* · `cell biology` · bioRxiv doi:10.64898/2026.12.16.774598 v1 · relevance 0.11
+*Koludarova, L.; Owusu, R.; Hlushchuk, I. et al.* · `cell biology` · bioRxiv doi:10.64898/2026.12.16.774598 v1 · relevance 0.12
 
 - **In one sentence**: In developing human and mouse cortical neurons, mitochondrial protein synthesis drives inner-membrane cristae remodelling and early metabolic maturation independently of respiration, while mature neurons tolerate its inhibition.
-- **In plain words**: Brain cells called cortical neurons need their power plants, the mitochondria, to mature in a particular order. This study asks whether the mitochondria's own internal protein-making machinery helps drive that change. The authors report that this machinery reshapes the folds of the mitochondrial inner membrane and sets the cell's metabolism and protein makeup early on, even without the usual energy-producing respiration. Once the neurons were mature, blocking this machinery had surprisingly little effect.
-- **Why it matters**: It links how mitochondria are built internally to how developing neurons change their metabolism, which matters for understanding brain development. The text is a short summary only, so we cannot judge how broad or robust the findings are, or what they mean for disease.
-- **Background needed**: - Mitochondria: small compartments inside cells that produce most of the cell's energy.
-- Mitochondrial ribosomes: the mitochondria's own protein factories, separate from those in the rest of the cell.
-- Cristae: folds of the mitochondrial inner membrane where energy-making chemistry happens; their shape affects function.
-- Cellular respiration: the process of burning fuel to make energy, which depends on the inner membrane.
-- Metabolic maturation: the shift in how a cell fuels itself as it develops.
-- Cortical neurons: nerve cells in the outer layer of the brain, the cerebral cortex.
-- The abstract gives no methods or numerical results, so details of the experiments are unknown here. · level: research-level
+- **In plain words**: Brain cells called cortical neurons need their energy-producing compartments, mitochondria, to mature at the right pace during early development. This study asks whether the mitochondria's own small protein factories, which build proteins inside the organelle, help drive that maturation. The authors report that making these proteins shapes the folded inner membrane of mitochondria and sets the cell's metabolic profile and protein makeup early on, though not through energy output (respiration) alone.
+- **Why it matters**: It links the internal structure of mitochondria to how neurons develop, which may matter for understanding brain development and disorders that involve mitochondria. The text is only an abstract, so the strength of the evidence and any link to disease cannot be judged from it.
+- **Background needed**: - Mitochondria: organelles in cells that produce most cellular energy; they have their own DNA and their own ribosomes.
+- Mitochondrial ribosomes: small machines that build proteins inside mitochondria, separate from the ribosomes in the rest of the cell.
+- Cristae: folds of the mitochondria's inner membrane, where energy-producing chemistry takes place.
+- Cellular respiration: the process by which mitochondria use oxygen to make energy.
+- Metabolic maturation: the change in how a cell fuels itself as it matures.
+- Cortical neurons: nerve cells in the outer layer of the brain.
+- Research context: the text is a short summary, so methods and detailed results are not available here. · level: research-level
 
 <details><summary>Original abstract</summary>
 
@@ -527,15 +527,16 @@ Mitochondrial metabolism sets the pace of cortical neuron development in humans 
 ### [Levels of BMP Within the Early Foregut Determine Subsequent Organ Domain Competence](https://www.biorxiv.org/content/10.64898/2026.12.16.773031v1)
 *Le Suer, J. A.; Rankin, S. A.; Bawa, P. S. et al.* · `developmental biology` · bioRxiv doi:10.64898/2026.12.16.773031 v1 · relevance 0.11
 
-- **In one sentence**: Using human iPSC-derived endoderm and a statistical design-of-experiments approach, the authors report that discrete low levels of BMP signaling in the early foregut set up later lung competence, while stronger BMP inhibition shifts patterning toward anterior pharyngeal pouch domains at the expense of lung.
-- **In plain words**: The paper studies how the earliest part of the gut tube, the foregut, decides which organs it will later form, such as the lungs. The researchers grew human stem cells in lab dishes and varied the amounts of two signaling molecules, BMP and TGF-beta, using a structured statistical experiment design. They found that small, specific amounts of BMP signaling early on are needed for the foregut to later be able to make lung tissue, and that blocking BMP more strongly pushes it toward front-of-throat structures instead.
-- **Why it matters**: It suggests that the dose of a single signal, not just its presence, determines organ identity, which matters for making lung and airway cells from stem cells in the lab. The text also says the dose-dependent pattern was seen in frog, mouse, and human models, though the text alone does not show how far these findings extend beyond these systems.
-- **Background needed**: - The gut begins as a flat sheet of endoderm that folds into a tube; different regions later become organs such as the throat pouches, lungs, and stomach.
-- Signaling molecules (BMP, Wnt, FGF, retinoic acid, TGF-beta) are chemical messages that tell cells what to become, and their timing and concentration matter.
-- BMP is a growth factor; "BMP inhibition" means blocking its activity, and lower BMP activity generally pushes cells toward more anterior (front) fates here.
-- Pluripotent stem cells (including induced pluripotent stem cells, iPSCs, made from adult cells) can be guided in a dish to form cell types, which serves as a model of development.
-- Design of experiments (DOE) is a statistical method for testing several factors at once across planned combinations of levels.
-- "Competence" means a tissue's ability to respond to later signals and form a particular organ. · level: research-level
+- **In one sentence**: Using human iPSC-derived foregut cultures and a statistical design-of-experiments approach, this paper reports that discrete low levels of BMP signaling early in foregut patterning set later lung competence, while stronger BMP inhibition shifts fate toward anterior pharyngeal pouch domains.
+- **In plain words**: The gut tube of an embryo is divided into regions that will later become organs such as the lung. This study used stem cells grown in a dish, and tested combinations of signaling molecules (BMP and TGF-beta) in a structured way, to see how they shape which region of the early foregut forms. The authors report that a small, specific amount of BMP signaling early on is needed for the cells to later become lung, and that blocking BMP more strongly pushes them toward front-of-gut structures instead.
+- **Why it matters**: Lung and other organs made from stem cells in the lab often fail to take on the right identity, so knowing the exact signal dose that matters could help make those cultures more realistic. The text also says the dose effect was seen in frog, mouse, and human models, which supports the idea, though the full scope of that comparison is not described in the abstract alone.
+- **Background needed**: - Foregut: the front part of the embryonic gut, which gives rise to organs such as the lung, esophagus, and thyroid.
+- Signaling pathways (BMP, TGF-beta, Wnt, FGF, RA): chemical messages that cells use to decide their fate; BMP is a family of such messages.
+- Competence: the ability of a tissue to respond to a later cue and form a given organ.
+- Pluripotent stem cells (iPSCs): adult cells reprogrammed to an embryonic-like state that can be coaxed into many cell types in culture.
+- Design of experiment (DOE): a statistical method that tests several factors at once across planned combinations to find how they interact.
+- Dose-dependent effect: the outcome depends on how much of a signal is present, not just whether it is present.
+- Xenopus: African clawed frog, a common model for early embryo development. · level: research-level
 
 <details><summary>Original abstract</summary>
 
@@ -548,16 +549,18 @@ Growth factor-mediated tissue interactions and gradients pattern the endoderm to
 ### [Immunogenicity and Protective Efficacy of Three Antigen Doses of an Inactivated Avian H9N2 Influenza Vaccine in Chickens](https://www.biorxiv.org/content/10.64898/2026.12.17.775000v1)
 *Rauf, A.; Seo, H.; Seo, S. H.* · `microbiology` · bioRxiv doi:10.64898/2026.12.17.775000 v1 · relevance 0.11
 
-- **In one sentence**: A challenge study testing a formalin-inactivated, oil-adjuvanted H9N2 avian influenza vaccine made from a 2024 Korean chicken isolate at three antigen doses (100, 200, 400 HA units) in SPF chickens, measuring HAI antibody responses and homologous challenge protection.
-- **In plain words**: Bird flu viruses of the H9N2 type circulate widely in chickens and sometimes pass genes to more dangerous flu strains. This study made a vaccine from a recent Korean chicken virus, inactivated it so it cannot replicate, and tested three different amounts of it in young chickens. All amounts produced antibodies, and vaccinated birds showed no detectable virus after being infected with the same strain, while unvaccinated controls shed virus and had lung lesions.
-- **Why it matters**: H9N2 is endemic in poultry and has re-emerged in Korea despite vaccination, so a candidate seed strain for updated vaccines matters for animal health and, indirectly, for public health. The finding that a lower dose still worked could matter for cheaper large-scale production, though the text only supports this for the conditions tested.
-- **Background needed**: - H9N2 is a low-pathogenic avian influenza subtype (the "H" and "N" are surface proteins; "9" and "2" identify the type).
-- Inactivated vaccine: virus killed with formalin so it cannot multiply, but still triggers immunity.
-- Oil-emulsion adjuvant (Montanide ISA 70 VG): an ingredient that boosts the immune response to the vaccine.
-- HA units: a measure of how much viral surface protein is in a dose.
-- HAI titer: a lab test of antibodies that block the virus from binding red blood cells; GMT is the average titer across birds on a log-based scale.
-- SPF chickens: specific-pathogen-free birds raised without known infections, used for controlled experiments.
-- Challenge study: vaccinated and unvaccinated birds are later exposed to the virus to test protection. · level: intermediate
+- **In one sentence**: A formalin-inactivated, oil-adjuvanted H9N2 avian influenza vaccine made from a 2024 Korean chicken isolate was tested at three antigen doses in SPF chickens for serum HAI antibody response and homologous challenge protection.
+- **In plain words**: Bird flu strains of the H9N2 type circulate widely in poultry and occasionally pass genes to more dangerous flu viruses, and they re-emerged in Korean poultry in 2020 even with vaccination. The researchers made a killed-virus vaccine from a 2024 Korean chicken isolate and gave three different amounts to young lab-raised chickens. All amounts produced antibodies, and after a virus challenge, no virus was found in vaccinated birds while unvaccinated challenge controls shed virus and had lung lesions.</plain>
+<parameter name="why">The text suggests the isolate could serve as a seed strain for updated Korean H9N2 vaccines, and that a lower dose might help scale up production. These are the authors' conclusions from a single controlled chicken study, so they would need confirmation under field conditions and against other virus strains.</plain>
+<parameter name="background">- Avian influenza (bird flu) H9N2 is a low-pathogenic strain that is endemic in poultry worldwide and can donate internal genes to other flu viruses, such as H5 and H7N9.
+- A "seed strain" is the virus lineage chosen as the template for producing a vaccine.
+- Formalin inactivation kills the virus chemically so it cannot replicate, while keeping its surface proteins that trigger immunity.
+- HA units measure how much of the virus's surface protein (hemagglutinin) is in a dose.
+- HAI (hemagglutination inhibition) titers measure antibodies that block the virus from binding to red blood cells; a GMT is the average titer across a group, taken on a logarithmic scale.
+- Oil-emulsion adjuvants (such as Montanide ISA 70 VG) boost the immune response to the vaccine.
+- SPF chickens are specific-pathogen-free birds, raised free of known infections so results are easier to interpret.
+- "Homologous" challenge means the challenge virus matches the vaccine strain.</background>
+<parameter name="difficulty">intermediate
 
 <details><summary>Original abstract</summary>
 
@@ -568,15 +571,15 @@ H9N2 low-pathogenic avian influenza virus (AIV) is endemic in global poultry, zo
 ### [Viral mimicry licenses mRNA cancer vaccine efficacy](https://www.biorxiv.org/content/10.64898/2026.12.14.773037v1)
 *Chih, Y.-C.; Reid Cahn, A.; Rosenberg, L. et al.* · `immunology` · bioRxiv doi:10.64898/2026.12.14.773037 v1 · relevance 0.11
 
-- **In one sentence**: In mouse tumors, the DNA methyltransferase inhibitor azacitidine triggers a viral-mimicry state (transposable-element RNA/DNA sensed via MAVS and STING, driving type I interferon and antigen presentation) that enhances the expansion of vaccine-specific T cells and improves tumor control when combined with therapeutic mRNA vaccination.
-- **In plain words**: Cancer mRNA vaccines teach the immune system to recognize tumors, but often the tumor itself is too quiet to draw immune cells in. This paper tests whether a drug that switches on dormant "viral-looking" genetic material inside cancer cells can make the tumor look like an infection and so help the vaccine work. In mice, the drug combined with the vaccine produced more vaccine-specific T cells in the tumor, better tumor control, and longer survival.
-- **Why it matters**: It offers a mechanistic reason why cancer vaccines underperform and a combination strategy that could make them work better. The text reports mouse experiments only, so whether this carries over to patients is not shown here.
-- **Background needed**: - mRNA vaccines deliver instructions for a protein (here a tumor antigen) so immune cells learn to attack cells displaying it.
-- T cells are immune cells that kill targeted cells; they must be recruited into and expand within a tumor to be effective.
-- Transposable elements are repetitive DNA sequences ("jumping genes") that make up a large part of the genome and are normally silenced.
-- Viral mimicry: when these sequences are reactivated, cells make nucleic acid structures that look like viral material, triggering innate sensors (MAVS, STING) and type I interferon, an alarm signal that boosts immune activity.
-- DNA methyltransferase inhibitors such as azacitidine remove chemical silencing marks from DNA, which can reactivate these sequences.
-- Results here come from mouse tumor models; no human trial data is described in the text. · level: research-level
+- **In one sentence**: In mouse tumors, the DNA methyltransferase inhibitor azacitidine triggers a viral-mimicry state (transposable element expression driving type I interferon and antigen presentation via MAVS and STING), which, combined with therapeutic mRNA vaccination, improves vaccine-specific T cell expansion, tumor control and survival.
+- **In plain words**: Cancer mRNA vaccines often work poorly because tumors do not signal strongly enough to the immune system, so few killer immune cells reach them. This paper reports that a drug called azacitidine can make mouse tumors look like they are being infected by a virus, by switching on "jumping" DNA sequences that the cell's sensors read as viral. Combining that drug with a therapeutic vaccine improved tumor control and survival in the mice.
+- **Why it matters**: It offers a mechanistic reason why a drug-plus-vaccine combination might work better, linking epigenetic therapy to immune priming. The text is only an abstract, so the strength of the evidence, the mouse-to-human translation, and the size of the effects cannot be judged from it.
+- **Background needed**: - mRNA vaccines deliver instructions that make cells display a target (antigen) so T cells can recognize and attack it.
+- T cells are immune cells that kill cancer cells; "infiltration" means they enter the tumor.
+- Epigenetics refers to chemical tags on DNA that control which genes are switched on; DNA methyltransferase inhibitors remove a silencing tag.
+- Transposable elements are DNA segments that can copy themselves; when reactivated, their RNA or DNA can look like viral genetic material.
+- Innate sensing: cells use sensors such as MAVS and STING to detect viral-like nucleic acids and trigger type I interferon, an alarm signal that boosts antigen presentation.
+- "Viral mimicry" means a tumor behaving as if it were virus-infected, making it more visible to the immune system. · level: research-level
 
 <details><summary>Original abstract</summary>
 
@@ -589,18 +592,15 @@ Despite recent advances in mRNA-based vaccines for cancer treatment, clinical re
 ### [Fusobacterium is associated with favourable survival in head and neck cancer and mediates tumour cytotoxicity through butyrate production.](https://www.biorxiv.org/content/10.64898/2026.12.10.772826v1)
 *Chander, A.; Lim, H.; Licata, A. G. et al.* · `cancer biology` · bioRxiv doi:10.64898/2026.12.10.772826 v1 · relevance 0.05
 
-- **In one sentence**: In head and neck cancer cohorts, higher Fusobacterium abundance tracked with better survival, and in cell and organoid models Fusobacterium secretions killed tumour cells largely via butyrate, acting through cell cycle arrest and intrinsic apoptosis.
-- **In plain words**: Head and neck cancers often have poor survival, and this study asked whether a bacterium called Fusobacterium, which lives in the mouth and gut, relates to how patients do. Across two patient groups, people with more Fusobacterium in their tumours or saliva tended to survive longer, while no similar link appeared in colorectal cancer. In laboratory cells and tumour samples grown from patients, the bacterium's secretions killed cancer cells, with a fatty acid called butyrate as the main active ingredient.
-- **Why it matters**: It links a microbe found in the mouth to a possible protective effect in a hard-to-treat cancer, which runs against Fusobacterium's usual reputation as harmful in colorectal cancer. The mechanism is still only shown in lab models and correlations in patient data, so it is not yet clear whether it could guide treatment.
-- **Background needed**: - Fusobacterium: a bacterium common in the mouth and gut; it has mostly been linked to worse outcomes in colorectal cancer.
-- Microbiome: the community of microbes living in and on the body.
-- Butyrate: a short-chain fatty acid made by some bacteria by breaking down food; it can slow growth and trigger cell death in cancer cells in lab studies.
-- Secretome: the mix of substances a cell or microbe releases into its surroundings.
-- Apoptosis: programmed self-destruction of a cell; intrinsic apoptosis is the version triggered from inside the cell.
-- Cell cycle arrest: stopping a cell from dividing.
-- Organoids: small 3D clusters of cells grown from a patient's tissue, used as a lab model.
-- Survival analysis and cohorts: statistical comparison of how long groups of patients live; the study used two independent patient groups (N=157 and N=176).
-- The text is an abstract-style summary; methods, effect sizes and statistics are not shown here. · level: research-level
+- **In one sentence**: Retrospective patient-cohort and laboratory study linking Fusobacterium nucleatum (Fn) abundance to better survival in head and neck cancer, with butyrate from Fn proposed as the mediator of tumour cell death.
+- **In plain words**: Head and neck cancers are often deadly, and this study asks whether a common oral bacterium, Fusobacterium, is linked to how long patients survive. Using two patient datasets (about 157 and 176 people) and laboratory experiments on cancer cells and patient-derived organoids (small 3D tissue models grown from tumours), the authors found that more Fusobacterium was tied to better survival. They traced much of the effect to butyrate, a fatty acid the bacteria make, which triggered cancer-cell cell-cycle arrest and self-destruction (apoptosis).
+- **Why it matters**: It suggests a possible microbial factor that could help predict prognosis or guide treatment, which matters for a cancer with poor survival. The text does not show whether these findings would translate to treatment, and the patient evidence is observational, so any causal or clinical role remains unproven.
+- **Background needed**: - Fusobacterium nucleatum is a bacterium normally found in the mouth; it has mostly been studied in colorectal cancer, where it is often linked to worse outcomes, making this result notable by contrast.
+- Butyrate is a short-chain fatty acid produced by microbes during fermentation; in lab studies it can slow cell division and push cells toward programmed death.
+- Apoptosis is programmed cell self-destruction; cell-cycle arrest means cells stop dividing.
+- Organoids are small lab-grown tissue models derived from patient tumours.
+- Survival associations in patient cohorts show correlation, not proof that the bacterium causes the benefit.
+- The Cancer Microbiome Atlas (TCMA) is a public database of microbial data from tumour samples. · level: research-level
 
 <details><summary>Original abstract</summary>
 
@@ -611,17 +611,17 @@ Background: Head and neck cancers (HNCs) are aggressive, with poor survival. We 
 ### [Galectin-9Δ5 links breast cancer radioresistance to immunosuppressive microenvironment](https://www.biorxiv.org/content/10.64898/2026.12.09.772237v1)
 *Kotaich, N.; De Boni, M.; Cartier, L. et al.* · `cancer biology` · bioRxiv doi:10.64898/2026.12.09.772237 v1 · relevance 0.05
 
-- **In one sentence**: In breast cancer, radiotherapy raises levels of a splice variant of galectin-9 (Gal-9Δ5), which appears to help radioresistant tumor cells protect neighboring cells and reshape the surrounding tissue toward an immune-suppressive, mesenchymal state.
-- **In plain words**: Radiation is a standard breast cancer treatment, but some tumors adapt and survive it. This paper looks at one altered version of a protein, galectin-9, made when a piece of its gene is skipped during copying, and asks whether it helps tumors resist radiation and evade the immune system. The authors report that radiation increases this version in breast cancer cells, that cells producing it can protect nearby cancer cells, and that material from these cells changes patient-derived tumor spheres in ways linked to immune suppression.
-- **Why it matters**: It offers a possible molecular link between radiation stress, resistance to treatment, and immune evasion in breast cancer, which could matter for future combination therapies. The text is only an abstract, though, so the strength of the evidence, the models used, and any clinical relevance are not visible here and should be checked in the full paper.
-- **Background needed**: - Galectin-9 is a protein that binds sugar molecules on cell surfaces and can influence immune cell behavior.
-- A splice isoform is a variant version of a protein produced when a cell skips some segments of a gene's RNA copy (here, exon 5).
-- Radioresistance means cancer cells survive radiation better than expected.
-- Immunosuppressive microenvironment refers to the tissue around a tumor that dampens immune attacks.
-- Paracrine signaling means cells affect neighbors by releasing molecules into the surrounding fluid; conditioned media is that fluid taken from cultured cells.
-- MCF-7 is a common breast cancer cell line; tumorospheres are clusters of tumor cells grown in lab culture.
-- miR-194-3p is a small RNA molecule that can reduce the levels of specific genes.
-- The findings come from cell culture, public datasets, and patient-derived samples; the abstract does not describe animal or clinical trial results. · level: research-level
+- **In one sentence**: In breast cancer, radiation induces a splice variant of galectin-9 (Gal-9Δ5, via exon 5 skipping), which is linked to radioresistance and to remodeling of the tumor microenvironment toward immune suppression in vitro and in patient-derived tumorospheres.
+- **In plain words**: Radiotherapy is a standard breast cancer treatment, but tumors can adapt to it and shape their surroundings to resist both radiation and the immune system. This paper looks at one protein, a shortened version of galectin-9 made by skipping one of its internal segments, and reports that radiation increases this version in breast cancer cells. Cells producing it appeared to help nearby cancer cells survive and to shift patient-derived tumor clusters toward immune-suppressing and more mesenchymal (invasive-like) gene activity.
+- **Why it matters**: Radiation resistance and immune evasion are major reasons treatments fail, so a molecule that links the two could be a candidate for future study or therapy targeting. The text supports these links only at the level of public-data analyses, cell lines and patient-derived tumorospheres; whether it matters in patients or as a drug target is not shown here.
+- **Background needed**: - Galectin-9 (Gal-9) is a secreted sugar-binding protein that can affect immune cells.
+- Splice isoform: a cell can cut and join a gene's message differently to make related protein versions; here exon 5 is skipped to make Gal-9Δ5.
+- Radioresistance: cancer cells surviving radiation that would normally kill them.
+- Tumor microenvironment: the surrounding cells, signals and immune cells around a tumor.
+- Paracrine signaling: cells affecting neighbors by releasing molecules into the surrounding fluid (conditioned media used to test this).
+- MCF-7: a common breast cancer cell line that starts out radiosensitive.
+- Tumorospheres: small 3D clusters grown from patient tumor cells, used as a lab model.
+- miR-194-3p: a small RNA that can reduce gene expression; here it dampened the radiation-induced increase. · level: research-level
 
 <details><summary>Original abstract</summary>
 
@@ -634,16 +634,16 @@ Radiotherapy is a cornerstone of breast cancer treatment, yet the mechanisms by 
 ### [A Bayesian inference framework for trait-dependent punctuated evolution reveals geographic variation in Indo-European lexical change](https://www.biorxiv.org/content/10.64898/2026.12.16.774356v1)
 *Ciuffi, E.; Bickel, B.; Vaughan, T. G. et al.* · `evolutionary biology` · bioRxiv doi:10.64898/2026.12.16.774356 v1 · relevance 0.08
 
-- **In one sentence**: The paper extends a Bayesian phylogenetic model of punctuated (burst-like) evolution so that burst sizes and diversification rates depend on a discrete lineage trait, implements it in BEAST 2, and applies it to basic vocabulary of 161 Indo-European languages to test whether terrain ruggedness is linked to larger lexical bursts at language splits.
-- **In plain words**: Languages often change most sharply at the moment a community splits into two, rather than changing steadily over time. This paper builds a statistical tool that lets that split-linked change depend on a feature of the lineage, and uses it on basic words from 161 Indo-European languages. The authors report that languages spoken in rugged terrain, where contact between groups may be harder, show substantially larger bursts of vocabulary change at splits, while evidence about overall splitting and extinction rates is less clear.
-- **Why it matters**: It offers a way to test whether geography shapes how language change happens, using a method now available in a widely used software platform. The link to terrain is an association from one dataset, so it suggests a mechanism (reduced contact speeding divergence) rather than establishing it.
-- **Background needed**: - Phylogenetics: methods that reconstruct family trees (here, of languages) from data and estimate how traits change along branches.
-- Punctuated vs gradual evolution: change concentrated at branching events ("bursts") versus steady change over time.
-- Bayesian inference: a statistical approach that estimates parameters with uncertainty, using prior assumptions and data.
-- BEAST 2: an open-source software platform for Bayesian evolutionary analysis.
-- Basic vocabulary: common everyday words used in comparative linguistics as a proxy for language change.
-- Terrain ruggedness: a measure of how rough or hilly the land is, used here as a proxy for limited contact between communities.
-- Sensitivity analyses: checks that the result holds when key assumptions are varied. · level: research-level
+- **In one sentence**: The paper extends a Bayesian phylogenetic model of punctuated (burst-at-splitting) evolution so that burst sizes and diversification rates depend on a discrete lineage trait, implements it in BEAST 2, and applies it to basic vocabulary of 161 Indo-European languages to test whether terrain ruggedness is linked to larger lexical bursts at language splits.
+- **In plain words**: Languages often seem to change most sharply at the moment a community splits off and becomes a new language, rather than changing steadily over time. This paper builds a statistical tool that lets that kind of burst-at-split change depend on a feature of each language's setting, and applies it to basic word lists from 161 Indo-European languages. The authors report that languages spoken in rugged terrain, where contact between groups may be harder, show substantially larger bursts of vocabulary change at splits, though the evidence on differences in overall diversification and turnover is less conclusive.
+- **Why it matters**: It offers a way to test whether geography shapes how fast cultures and languages diverge, a question relevant to historical linguistics and to cultural evolution more broadly. The result is a correlation from one language family and one model, so it supports the proposed explanation (reduced contact speeds divergence) but does not establish it on its own.
+- **Background needed**: - Phylogenetics: methods that reconstruct family trees (here, of languages) from data such as word lists.
+- Punctuated vs gradual evolution: change concentrated at branching events versus spread evenly over time.
+- Burst size: how much change happens at a single split.
+- Diversification and turnover rates: how often lineages split and how often they die out.
+- Bayesian inference: a statistical method that estimates parameters and their uncertainty; BEAST 2 is a widely used software platform for it.
+- Basic vocabulary: core words (such as body parts or numbers) assumed to change slowly, used to measure language relatedness.
+- Terrain ruggedness: a geographic measure of how rough or hilly the land is, used here as a proxy for barriers to contact. · level: research-level
 
 <details><summary>Original abstract</summary>
 
@@ -654,16 +654,15 @@ Evolutionary change can be concentrated at lineage splits, a pattern known as pu
 ### [Estimation of Eastern Migratory Cape Churchill caribou reproductive success using a minimally invasive camera trap method in Wapusk National Park](https://www.biorxiv.org/content/10.64898/2026.12.15.774385v1)
 *Lebel, K.; Colpitts, J.; Turner, R. et al.* · `ecology` · bioRxiv doi:10.64898/2026.12.15.774385 v1 · relevance 0.08
 
-- **In one sentence**: A two-year camera-trap study estimating weekly calf-to-adult ratios and calves per 100 cows for the Eastern Migratory Cape Churchill caribou herd in Wapusk National Park, from calving through weaning (May 15 to Aug 20, 2022–2023).
-- **In plain words**: Migratory caribou herds in Canada have been declining, and wildlife managers need reliable counts of how many calves survive to the point of weaning. This study used unattended cameras placed in Wapusk National Park in Manitoba to record calves and adults over the spring and summer of 2022 and 2023, which avoids disturbing the animals. The researchers used these images to estimate how the calf-to-adult ratio changed week by week, and then converted that into calves per 100 cows so the results can be compared with other studies.
-- **Why it matters**: Calf survival is a key factor in whether a caribou herd can grow or shrink, so a low-disturbance way to measure it could help conservation planning. The text reports that calves per 100 cows peaked in late July (median 42.1, 95% CI 36.4 to 50.2) and the authors expect that a longer, wider study would give more precise results; beyond this text, I cannot say how the method compares with aerial or ground surveys.
-- **Background needed**: - Caribou (reindeer) are migratory deer; they give birth in late spring (calving) and calves are weaned in late summer.
-- "Recruitment" means how many young animals survive to join the population.
-- "Calves per 100 cows" is a standard way to express reproductive success: the number of calves for every 100 breeding females.
-- A "95% confidence interval" is the range within which the true value is likely to fall, given the data.
-- Camera traps are motion- or timer-triggered cameras left in the field to record wildlife without people present.
-- The study period was May 15 to Aug 20, covering calving through weaning.
-- The text is only an abstract-level summary; details on camera placement, image processing and the statistical model are not included here. · level: intermediate
+- **In one sentence**: A two-year camera-trap study estimating weekly calf-to-adult ratios and calves per 100 cows for the Eastern Migratory Cape Churchill caribou in Wapusk National Park, Manitoba, from calving through weaning (May 15 to Aug 20, 2022–2023).
+- **In plain words**: Caribou herds in Canada have been declining, and wildlife managers need to know how many calves survive to weaning. This paper describes using remote cameras, rather than capturing or collaring animals, to count calves relative to adults in a northern Manitoba park over two summers. The authors estimated that calves per 100 cows peaked in late July, at a median of about 42, before declining.
+- **Why it matters**: Calf survival is a key driver of whether a herd grows or shrinks, so a low-disturbance way to measure it could help conservation planning. The text does not say how these estimates compare with other herds, and the authors themselves call for a longer, broader multi-year study before drawing firm conclusions.
+- **Background needed**: - Migratory caribou: herds that travel long distances seasonally; several Canadian populations are declining.
+- Calving and weaning: cows give birth in late spring (parturition), and calves are weaned later in summer; the study window runs May 15 to Aug 20.
+- Calf:adult ratio: the number of calves seen per adult; reported as calves per 100 cows, a standard measure of reproductive success and recruitment (calves surviving into the population).
+- Camera trap: a fixed, automatic camera that photographs animals passing by, used here as a non-invasive way to collect data.
+- Confidence interval: a range that likely contains the true value; here the 95% CI for the late-July peak is 36.4 to 50.2.
+- The authors predicted a June peak, but the reported peak was late July; the text gives no explanation beyond the stated predictions. · level: intermediate
 
 <details><summary>Original abstract</summary>
 
@@ -676,15 +675,15 @@ Migratory caribou (Rangifer tarandus (L., 1758)) populations across Canada are e
 ### [Evidence of early senescence in Quebec native plants treated with high doses of lithium](https://www.biorxiv.org/content/10.64898/2026.12.11.772714v1)
 *Limoges, A.; Jaramillo-Correa, J. P.; Moingt, M. et al.* · `plant biology` · bioRxiv doi:10.64898/2026.12.11.772714 v1 · relevance 0.05
 
-- **In one sentence**: A controlled mesocosm study of 21 Quebec native plant species exposed to a high lithium dose (200 mg/L, about 1 g Li total) reports mixed responses, with several deciduous trees showing early leaf senescence and reduced photosynthesis.
-- **In plain words**: Lithium mining for batteries could leak lithium into soil around mine sites, and little was known about how wild plants respond. Researchers grew 21 native Quebec plant species in containers with lithium added at a high concentration. Several trees, including sugar maple, yellow birch and trembling aspen, lost their leaves early and photosynthesis dropped, while responses across species were mixed.
-- **Why it matters**: It suggests that lithium contamination from mining could harm wild plant communities, not just crops, which matters for environmental risk assessment of battery-metal extraction. The text does not show how realistic the dose is compared with field soils, so the findings are best read as a controlled-experiment signal rather than a field-level conclusion.
-- **Background needed**: - Lithium (Li) is a metal used in rechargeable batteries; its mining can release it into soil.
-- Mesocosm: a controlled, enclosed outdoor or greenhouse setup that sits between a lab test and a real field.
-- Senescence: the natural aging and shutdown of leaves, usually in autumn; here it came early.
-- Photosynthesis: the process by which plants turn light into sugars; a drop indicates stress.
-- Phylogenetic signal: whether related species respond similarly; the authors found no clear pattern of this.
-- Mg/L (mg/L) is a concentration: milligrams per litre of soil or water solution as reported. · level: intermediate
+- **In one sentence**: A controlled mesocosm study of 21 Quebec native plant species exposed to high-dose lithium in soil, reporting mixed responses without a clear phylogenetic pattern and early leaf senescence in several deciduous trees.
+- **In plain words**: Lithium is mined for the batteries used in phones and electric cars, and mining can leak it into nearby soil. This study grew 21 wild plant species from Quebec in containers of soil with a high lithium dose, and compared them with plants not exposed to it. Several trees, including sugar maple, yellow birch and trembling aspen, lost their leaves early and showed yellowing and drying, and photosynthesis dropped in the deciduous trees.
+- **Why it matters**: Most earlier lithium-toxicity work has looked at crops, so data on wild native species is limited, and this suggests possible ecological risks around mining sites. The text does not show how these container results would translate to field conditions, so the real-world scale of the risk remains unclear.
+- **Background needed**: - Lithium: a light metal used in rechargeable batteries; its mining is growing.
+- Mesocosm: a controlled, enclosed outdoor or indoor experimental setup that imitates a natural environment on a small scale.
+- Senescence: the natural aging and shutdown of leaves, normally a late-season process; here it happened early.
+- Photosynthesis: how plants turn light into chemical energy; a drop signals stress.
+- Phylogenetic signal: whether closely related species respond in similar ways. The authors found no clear one.
+- Deciduous: trees that shed their leaves each autumn, such as maples and birches. · level: intermediate
 
 <details><summary>Original abstract</summary>
 
@@ -695,14 +694,15 @@ Lithium (Li) exploitation has increased substantially with the emergence of tech
 ### [TropicalfruitLLM 1.0: An evidence-grounded large language model for tropical fruit biology and breeding](https://www.biorxiv.org/content/10.64898/2026.12.13.773629v1)
 *Bai, Y.; Li, C.; Zhang, W. et al.* · `plant biology` · bioRxiv doi:10.64898/2026.12.13.773629 v1 · relevance 0.04
 
-- **In one sentence**: The paper describes TropicalfruitLLM 1.0, a domain-tuned large language model (Qwen3.5 27B base) with a linked provenance-aware knowledge database, covering 13 tropical fruit crops and built from about 32,000 publications and 356 books.
-- **In plain words**: Knowledge about tropical fruits such as mango or banana is scattered across thousands of journal papers, books, and farming guides, which is hard to search and compare. The authors built an AI chatbot-style model trained on this material, plus a database that records where each piece of information came from. They say it is meant to answer questions, support farming decisions, and let researchers compare across fruit species.
-- **Why it matters**: It applies the current wave of language-model tools to a practical gap in agricultural science, with an emphasis on tracing answers back to sources. The text does not report any test results for accuracy or usefulness, so the actual value of the tool is not yet shown.
-- **Background needed**: - Large language model (LLM): an AI system trained on large amounts of text to answer questions in natural language.
-- Continual pre-training and supervised fine-tuning: extra training steps on specialist text and on example question-answer pairs, to adapt a general model to one field.
-- Provenance: the record of which source a piece of information came from, so claims can be checked.
-- Semantic vectors: numerical encodings of text meaning, used to search by concept rather than exact keywords.
-- Tropical fruit crops: plants such as mango, banana, and papaya, studied for genetics, breeding, disease, and storage after harvest. · level: introductory
+- **In one sentence**: The paper presents TropicalfruitLLM 1.0, a domain-specific large language model (Qwen3.5 27B base) with continual pretraining and fine-tuning on about 31,989 publications, 356 books and roughly 200,000 question-answer pairs, paired with a provenance-aware tropical fruit knowledge database covering 13 crops.
+- **In plain words**: Information about tropical fruits such as mango or banana is scattered across journal articles, books, technical standards and farming guides, which is hard to search and compare across species. The authors built an AI chatbot-style model trained on this material, plus a linked database that records where each piece of information came from. The text describes the goal of answering questions and tracing answers back to sources, but it does not report measured accuracy or test results in the summary given.
+- **Why it matters**: Tying a language model to traceable sources addresses a real concern about AI giving unverifiable answers in science and farming. Its usefulness for researchers and growers is still unproven from this text alone, since no evaluation scores are shown here.
+- **Background needed**: - Large language model (LLM): an AI system trained on large amounts of text to answer questions and write.
+- Continual pretraining and fine-tuning: extra training of an existing model on domain text, then on question-answer examples, to specialize it.
+- Provenance: the record of where a piece of information came from.
+- Vector (semantic) search: finding text by meaning rather than exact keywords, using numerical representations of text.
+- Tropical fruit breeding: developing new crop varieties with better traits such as yield, disease resistance or fruit quality.
+- The paper's three-level question set tests basic recall, synthesis, and advanced reasoning; the results of those tests are not given in the text provided. · level: intermediate
 
 <details><summary>Original abstract</summary>
 
@@ -715,16 +715,15 @@ Research on tropical fruit crops spans systematics, genetics and breeding, culti
 ### [Robust assembly of plant plastomes in yeast for synthetic biology](https://www.biorxiv.org/content/10.64898/2026.12.16.774653v1)
 *Meaney, J. S.; Walker, E. J. L.; Lefevre-Morand, R. Y. L. et al.* · `synthetic biology` · bioRxiv doi:10.64898/2026.12.16.774653 v1 · relevance 0.11
 
-- **In one sentence**: The paper compares three yeast-based strategies for assembling complete chloroplast genomes (plastomes) of potato and tobacco, and reports that a pre-cloned assembly approach reached at least 90% efficiency for an engineered potato and a redesigned tobacco plastome.
-- **In plain words**: Chloroplasts are the small green structures in plant cells that carry their own small genome, called the plastome. This paper is about building whole, custom versions of that genome outside the plant, using baker's yeast as a tool to stitch DNA pieces together. The authors tried three methods on potato and tobacco; two failed in those species, while a pre-cloned method worked well.
-- **Why it matters**: Being able to build and edit a plant's chloroplast genome reliably is a practical prerequisite for engineering chloroplasts, which could matter for crops and bioproduction. The text presents this as an early step rather than a finished capability, and it does not show any field-level or agricultural outcome.
-- **Background needed**: - Chloroplasts are organelles in plant cells that do photosynthesis and carry their own DNA (the plastome).
-- Synthetic biology means designing and building genetic parts or whole genetic systems on purpose.
-- Yeast homologous recombination: yeast cells can join overlapping DNA fragments together by matching their matching ends, which is used to assemble large DNA constructs.
-- TAR cloning, PCR-based assembly and pre-cloned assembly are three ways of building such constructs; the pre-cloned route starts from pieces already cloned into bacteria or yeast.
-- Potato and tobacco both belong to the nightshade family (Solanaceae).
-- The method was adapted from an earlier workflow used for diatom (Phaeodactylum tricornutum) chloroplast genomes.
-- The text reports assembly efficiency and maintenance in bacteria but gives no detail on the exact numbers, controls or how the plants themselves were tested. · level: research-level
+- **In one sentence**: The paper compares three yeast-based strategies for assembling complete chloroplast genomes (plastomes) of potato and tobacco, and reports that a pre-cloned assembly approach reached at least 90% efficiency for an engineered potato plastome and a redesigned tobacco plastome.
+- **In plain words**: Chloroplasts are the green, energy-capturing compartments inside plant cells, and each carries its own small set of genes in a circular DNA molecule called the plastome. This paper asks whether researchers can build whole, custom versions of these plastomes outside the plant, using yeast cells to stitch the DNA pieces together. Of three methods tried, two failed in the species tested, while a pre-cloned approach, adapted from a method first developed for a marine diatom, worked well for both potato and tobacco.
+- **Why it matters**: Being able to build and edit whole plastomes in the lab is a practical step toward engineering chloroplasts, which the authors suggest could support biotechnology, agriculture and sustainability work. The text describes this as a first step and does not show any plant grown with a synthetic plastome, so the practical payoff remains uncertain.
+- **Background needed**: - Plastome: the circular genome inside chloroplasts, separate from the cell's main nuclear DNA.
+- Chloroplast: the organelle in plant cells that carries out photosynthesis.
+- Homologous recombination: a cell's natural process for swapping or joining DNA pieces that share matching ends; yeast is good at it, so it is used to assemble large DNA constructs.
+- TAR cloning, PCR-based assembly, pre-cloned assembly: three ways of building large DNA in yeast. The paper's main finding is that the pre-cloned route worked where the others did not.
+- Microbial chassis: a host organism (here yeast and bacteria) used to build and maintain DNA before it goes back into a plant.
+- Solanaceae: the nightshade plant family, including potato and tobacco. · level: research-level
 
 <details><summary>Original abstract</summary>
 
@@ -735,16 +734,16 @@ Synthetic plastomes represent an emerging frontier in plant engineering, offerin
 ### [SaltEnPep: Sandwich Strategy-based Expression and Systems Biology-guided Evaluation of Saltiness-Enhancing Peptides](https://www.biorxiv.org/content/10.64898/2026.12.17.774123v1)
 *Ravindran, R.; Andrew, M.; Mohan, V. D. et al.* · `synthetic biology` · bioRxiv doi:10.64898/2026.12.17.774123 v1 · relevance 0.06
 
-- **In one sentence**: A dual-intein "sandwich" expression system in E. coli is used to produce two saltiness-enhancing peptides and a tandem fusion, with chitin-alginate affinity purification, UHPLC purity checks, and electronic-tongue sensory readouts.
-- **In plain words**: Cutting salt in foods is hard because salt also affects preservation and texture, so researchers look for peptides that make food taste saltier at lower sodium levels. This paper describes a way to make such peptides using engineered E. coli bacteria instead of extracting them from protein digests, which needs several purification steps. The authors built the genetic constructs, checked them by DNA sequencing, tuned the purification conditions, and used an electronic tongue to show that all three peptides shifted the instrument's salt-associated response upward compared with salt alone.
-- **Why it matters**: Reducing dietary sodium is a public-health goal linked to hypertension and heart and kidney disease, so cheaper ways to make salt-boosting ingredients could matter for food reformulation. The text reports electronic-tongue results only, not human taste tests, and does not show that the peptides work in real foods, so its practical impact is still unproven.
-- **Background needed**: - Saltiness-enhancing peptides: short chains of amino acids that can make salty taste stronger, potentially allowing less sodium.
-- Recombinant expression: having bacteria manufacture a protein or peptide from an inserted gene.
-- Intein: a self-cutting protein segment; here two inteins flank the peptide so it can be released without extra tags.
-- Chitin-binding domain: a tag that sticks to chitin beads, enabling affinity purification.
-- Hill-function model: a standard mathematical curve describing how gene expression responds to inducer (IPTG) concentration.
-- SDS-PAGE, immunoblotting, UHPLC: lab methods for checking protein size, identity, and purity.
-- Electronic tongue: a sensor array that gives numerical taste profiles; it is an instrument proxy, not a human taste panel. · level: research-level
+- **In one sentence**: A dual-intein "sandwich" expression system in E. coli is used to produce two reported saltiness-enhancing peptides and a fused version, with chitin-based affinity purification, UHPLC purity checks, and electronic-tongue sensory readouts.
+- **In plain words**: The paper looks at how to make small food peptides that make salty taste stronger, so that less sodium might be needed in foods. The authors engineered E. coli bacteria to produce three such peptides, attached to protein tags that help purify them and then release them without leftover tags. Lab tests confirmed the DNA constructs and showed the peptides could be recovered, and an electronic tongue reported that all three peptide-salt mixtures scored higher on salt-associated responses than salt alone.
+- **Why it matters**: Excess dietary sodium is linked to hypertension and heart and kidney disease, so cheaper ways to keep salty taste at lower sodium could matter for food reformulation. The text is a platform and proof-of-concept report; it does not test food products or people, so its practical value is still unproven.
+- **Background needed**: - Saltiness-enhancing peptides: short chains of amino acids that can intensify the perception of salt.
+- Recombinant expression: having bacteria manufacture a protein or peptide from an inserted DNA plasmid.
+- Intein: a self-splicing protein segment that can be cut out of a larger protein, here used to release the peptide without a leftover tag.
+- Chitin-binding domain: a tag that sticks to chitin beads, allowing affinity purification.
+- UHPLC: a chromatography method that separates molecules to measure how pure a sample is.
+- Electronic tongue: a sensor array that gives numerical taste-profile readouts; it is an instrument, not a human panel.
+- Hill-function model: a mathematical curve describing how a gene's output responds to an inducer concentration. · level: intermediate
 
 <details><summary>Original abstract</summary>
 
@@ -761,16 +760,16 @@ Nothing notable this time.
 ### [Risk Trajectories of Internalizing and Externalizing Disorders Among Children and Adolescents Following Sibling Mental Disorders](https://www.medrxiv.org/content/10.64898/2026.12.17.26370727v1)
 *Yang, W.; Komulainen, K.; Gutvilig, M. et al.* · `epidemiology` · medRxiv doi:10.64898/2026.12.17.26370727 v1 · relevance 0.08
 
-- **In one sentence**: A Finnish register-based cohort study (children born 2006–2017, followed to 2023) estimating how hazard ratios and cumulative incidences of internalizing and externalizing disorders change over time after a sibling's first such diagnosis, using flexible parametric survival models and multistate competing-risk analysis.
-- **In plain words**: This study looks at whether having a brother or sister diagnosed with a mental health condition raises a child's own chance of developing one, and whether that extra risk changes as time passes after the sibling's diagnosis. Using national Finnish health and population records for about 364,000 children, the researchers tracked each child from age 1 until a diagnosis, death, emigration, or the end of 2023. They found that children with an affected sibling had higher rates of both internalizing problems (such as anxiety or depression) and externalizing problems (such as behavioral or conduct difficulties), and that these elevated risks lasted for years.
-- **Why it matters**: Mental disorders are known to cluster in families, and this paper adds information on timing, showing the sibling effect is not just a short-lived spike. The text does not establish why the link exists (shared genes, shared environment, or care-related factors are not tested here), so its implications for clinical surveillance and family support are suggestions by the authors rather than proven benefits.
-- **Background needed**: - Internalizing disorders: conditions centered on inner distress, such as anxiety and depression.
-- Externalizing disorders: conditions marked by outward behavior problems, such as ADHD or conduct problems.
-- Register-based cohort study: following a whole population over time using national administrative records rather than recruiting volunteers.
-- Hazard ratio: how much more often an event happens in one group than another at a given moment; values above 1 mean higher risk.
-- Cumulative incidence: the share of people who have had the outcome by a given age.
-- Competing risks and multistate models: methods that account for other events (like death or emigration) that stop follow-up, and for moving between states such as having a sibling diagnosis.
-- Flexible parametric survival models: statistical models that let risk change in complex, non-constant ways over time. · level: research-level
+- **In one sentence**: A Finnish register-based cohort study of children born 2006–2017 that estimates how the risk of internalizing and externalizing disorders changes over time after a sibling's first such diagnosis, using flexible survival and multistate competing-risk models.
+- **In plain words**: This study asks whether a child's chance of developing an emotional disorder (such as anxiety or depression) or a behavioral disorder (such as ADHD or conduct problems) depends on how long ago a brother or sister was first diagnosed with a mental disorder. Using national health registers in Finland covering about 364,000 children and adolescents, the researchers followed each child from early childhood until diagnosis, death, emigration, or the end of 2023. Children whose sibling had a diagnosis had higher risks than those without an affected sibling, and the pattern over time differed by the sibling's type of disorder.
+- **Why it matters**: The results suggest that the sibling effect can last for years rather than fading quickly, which may matter for long-term monitoring and family-centered support. The text does not establish why siblings are linked (shared genes, home environment, or other factors), so the findings describe association rather than cause.
+- **Background needed**: - Internalizing disorders: mental health problems directed inward, such as anxiety and depression.
+- Externalizing disorders: problems expressed outward, such as ADHD, conduct disorder, and aggression.
+- Register-based cohort study: following a whole population over time using national administrative health records rather than recruiting participants.
+- Hazard ratio: a comparison of how quickly an event happens in one group versus another at a given moment; values above 1 mean higher risk.
+- Cumulative incidence: the share of people who have developed a condition by a certain age.
+- Competing risks: when other events (such as death or emigration) can stop follow-up before the outcome occurs, which must be accounted for in the calculations.
+- Flexible parametric survival models: statistical models that allow risk to change in complex, non-constant ways over time. · level: research-level
 
 <details><summary>Original abstract</summary>
 
@@ -781,16 +780,17 @@ Importance: Although mental disorders cluster among siblings, it remains unclear
 ### [Self-rated health perception bias reveals biological and disease risk heterogeneity](https://www.medrxiv.org/content/10.64898/2026.12.16.26369929v1)
 *Shao, M.; Lin, X.-M.; Kong, Y.-Z.* · `epidemiology` · medRxiv doi:10.64898/2026.12.16.26369929 v1 · relevance 0.06
 
-- **In one sentence**: In 309,462 UK Biobank participants, a health perception gap (HPG) measuring how much people overrate their health relative to objective measures predicted mortality, disease risk, biological ageing signatures, brain structure and genetic loci beyond self-rated health alone.
-- **In plain words**: People often rate their own health, and that rating predicts how long they will live, but it does not always match what medical tests show. This study measured how much each person's self-rating ran ahead of their objective health data, and then tracked those people over time. The authors report that people who overrated their health, even among those who rated it "excellent," had higher later risks of death and many diseases.
-- **Why it matters**: If a simple self-rating hides real differences in risk, it could help doctors and public health teams decide who needs earlier checks. The text links the score to kidney, pancreas and brain ageing markers, immune proteins and brain regions involved in sensing the body, but these are associations, and the text does not show that the score causes harm or that it would improve care when used in practice.
-- **Background needed**: - Self-rated health (SRH): a person's own answer to a question like "how is your health in general?", known to predict mortality.
-- UK Biobank: a large UK research database following hundreds of thousands of adults over many years, with health records, blood samples and genetic data.
-- Health perception gap (HPG): this paper's measure of the mismatch between a person's self-rating and their objective health indicators; higher means more overestimation.
-- Proteomic organ ageing: estimating how "old" an organ looks from the levels of proteins in the blood.
-- Interoception: the brain's sense of the body's internal state, involving regions such as the insula and anterior cingulate cortex.
-- Genome-wide analysis: scanning the full genetic code to find variants linked to a trait; "loci" are the places in the genome where such variants sit.
-- Observational design: the links shown are correlations in a cohort, not proof of cause. · level: research-level
+- **In one sentence**: In 309,462 UK Biobank participants, a health perception gap (HPG) measuring how much people overrate their health relative to objective measures predicted mortality and 32 of 44 diseases within identical self-rated health categories, with associated proteomic, brain-imaging and genetic correlates.
+- **In plain words**: People's own rating of how healthy they are does not always match their body's measured state. This study measured how far people's self-ratings ran ahead of objective health data, and tracked what that gap was linked to. Among people who rated their health as excellent, those who overrated their health more had higher later risks of death and many diseases.
+- **Why it matters**: The findings suggest that a self-rating of "excellent" can hide real differences in risk, which matters for deciding who needs prevention. The text reports associations and a genetic analysis, but it does not show that acting on the gap changes outcomes, so the practical value is still to be tested.
+- **Background needed**: - Self-rated health (SRH): a person's answer to a question like "How is your health in general?"; it predicts mortality beyond medical diagnoses.
+- UK Biobank: a large UK research cohort with health records, physical measurements, blood protein data, brain scans and genetic data.
+- Health perception gap (HPG): this paper's measure of how much a person's self-rating exceeds what their objective measurements suggest; higher means more overestimation.
+- Proteomic organ ageing: estimating how "old" an organ is from the proteins found in blood.
+- Interoception: the brain's sense of the body's internal state; the insula and anterior cingulate cortex are involved in it.
+- Genome-wide analysis: scanning the whole genome for variants linked to a trait; "loci" are the genomic regions found.
+- COPD: chronic obstructive pulmonary disease, a long-term lung disease.
+- Cohort association studies show correlation over time, not proof that the gap causes disease. · level: research-level
 
 <details><summary>Original abstract</summary>
 
@@ -803,16 +803,15 @@ Human health decisions rely on how accurately people perceive their bodily state
 ### [Shigellosis caused by Shigella flexneri differs by phylogroup and is associated with pINV instability](https://www.medrxiv.org/content/10.64898/2026.12.17.26370741v1)
 *Chong, C. E.; Bengtsson, R. J.; De Silva, P. M. et al.* · `infectious diseases` · medRxiv doi:10.64898/2026.12.17.26370741 v1 · relevance 0.11
 
-- **In one sentence**: A bacterial genome-wide association study of 629 Shigella flexneri isolates from South Asia and sub-Saharan Africa links specific genotypes, and 339 genetic variants (9-fold enriched on the virulence plasmid), to disease status, with plasmid instability in Phylogroup 1 proposed to drive enrichment among asymptomatic carriers.
-- **In plain words**: Shigella is a gut bacterium that is a leading cause of serious diarrhoea in young children in poorer countries. The researchers compared the genomes of many Shigella flexneri samples from people with and without disease, and with different levels of illness severity, to look for genetic differences linked to causing illness. They found that many differences sit on a plasmid (a small extra loop of DNA that carries virulence genes), and their experiments suggest that this plasmid being unstable in one bacterial group helps explain why those bacteria are more often found in people without symptoms.
-- **Why it matters**: Shigella is a WHO priority for antimicrobial resistance and has no widely available licensed vaccine, so knowing which bacterial genetic features affect disease could guide biomarkers and new treatments. The text itself suggests these variants are candidates rather than confirmed targets, so their practical value remains to be tested.
-- **Background needed**: - Shigella: a bacterium that causes dysentery (bloody diarrhoea), mainly in children in lower- and middle-income countries.
-- S. flexneri: one of the main Shigella species; its strains are grouped into phylogroups (related lineages) and serotypes (surface-based subtypes, e.g. 1b).
-- Genome-wide association study (GWAS): a method that scans genomes for DNA differences statistically linked to a trait, here adapted to bacteria (bGWAS).
-- Virulence plasmid (pINV): a circular piece of DNA carrying genes needed to invade gut cells and cause disease.
-- Plasmid instability: when a plasmid is not reliably kept in every daughter cell as bacteria divide, so it can be lost.
-- Asymptomatic vs symptomatic: carrying the bacteria without illness versus having diarrhoea.
-- Antimicrobial resistance (AMR): bacteria surviving antibiotics. · level: research-level
+- **In one sentence**: A bacterial genome-wide association study of 629 Shigella flexneri isolates from South Asia and sub-Saharan Africa links specific genotypes, and 339 variants enriched on the virulence plasmid, to disease status and severity, with plasmid instability in phylogroup 1 proposed as a driver of asymptomatic carriage.
+- **In plain words**: Shigella is a gut bacterium that causes serious diarrhoea in young children, mainly in poorer countries. The researchers compared the genomes of 629 Shigella flexneri samples from people with and without disease, and with different severity levels, to look for genetic differences linked to illness. They found that some bacterial lineages were more tied to disease, and that many of the linked differences sat on a plasmid, a small extra ring of DNA that carries virulence genes.
+- **Why it matters**: Shigella is a WHO priority for antimicrobial resistance and has no widely available licensed vaccine, so knowing which bacterial traits drive disease could guide diagnostics and new treatments. The text suggests the candidate variants may serve as disease biomarkers or drug targets, but these are only candidates and the text does not show that they work as such.
+- **Background needed**: - Shigella: a bacterium that causes dysentery-type diarrhoea, a leading bacterial cause of severe diarrhoea in children in low- and middle-income countries.
+- S. flexneri: one of the main Shigella species; its isolates can be grouped into lineages called phylogroups and serotypes (e.g. 1b).
+- Genome-wide association study (GWAS): a method that scans many genetic variants across many samples to see which ones are statistically linked to a trait; the bacterial version (bGWAS) does this for bacteria.
+- Case-control: comparing people with disease (cases) against people without (controls), here including asymptomatic carriers.
+- Virulence plasmid (pINV): a small circular piece of DNA in Shigella carrying genes needed to invade gut cells; "instability" means it is lost or unevenly kept during bacterial growth.
+- Enrichment (9-fold): the plasmid contained about nine times more of the associated variants than expected by chance, per the text. · level: research-level
 
 <details><summary>Original abstract</summary>
 
@@ -823,16 +822,16 @@ Shigella spp. are the leading bacterial cause of moderate-to-severe childhood di
 ### [Case-ascertained household study of SARS-CoV-2 transmission across the pre-vaccine to vaccine era in Southeast Michigan, 2020-2022](https://www.medrxiv.org/content/10.64898/2026.12.16.26370708v1)
 *Uelmen, J. A.; Svenson, E. L.; Gibes, S. et al.* · `infectious diseases` · medRxiv doi:10.64898/2026.12.16.26370708 v1 · relevance 0.08
 
-- **In one sentence**: A case-ascertained household cohort in Southeast Michigan (MHome, Nov 2020 to Mar 2022) compares SARS-CoV-2 household transmission across the pre-vaccine, Alpha, Delta and early Omicron periods, including the effect of index-case vaccination.
-- **In plain words**: This study followed households in Southeast Michigan during the COVID-19 pandemic, starting before vaccines were available and continuing into 2022. Each household began with a person who had a confirmed infection, and the researchers tracked whether the other members caught the virus, using regular nasal swabs and daily symptom diaries. The team found that household members of fully vaccinated index cases were less likely to be infected than those of unvaccinated index cases, though infections after vaccination still happened often.
-- **Why it matters**: Household studies that use the same methods across several virus variants and changing vaccination rates are useful for comparing how transmission changed over time, which bears on vaccination policy and preparation for future respiratory outbreaks. The text reports the findings within one study, so comparisons across different studies should be made with care.
-- **Background needed**: - Household transmission studies follow people who live with an infected person to see who else gets infected.
-- Secondary attack rate (SAR): the share of household contacts who become infected; here 52.7% overall.
-- Serial interval: the average time between one person's infection and the infection of the person they passed it to (here 4.3 days).
-- PCR test: a lab test that detects viral genetic material; "laboratory-confirmed" means a positive PCR.
-- Whole-genome sequencing: reading the full virus genome to identify its variant (e.g., Alpha, Delta, Omicron).
-- Adjusted odds ratio: a measure of how much a factor (here, index-case vaccination) changes the odds of infection after accounting for other factors; 0.40 means lower odds.
-- Variants succeeded each other over the study period, and vaccines were rolled out in stages, so period effects and vaccination effects are intertwined. · level: intermediate
+- **In one sentence**: A case-ascertained household cohort in Southeast Michigan (Nov 2020 to Mar 2022) compares SARS-CoV-2 household transmission across the pre-vaccine, Alpha, Delta, and early Omicron periods, including the effect of index-case vaccination on secondary attack rate.
+- **In plain words**: This study follows households where one person had a confirmed COVID-19 infection, tracking whether other household members caught it too. It covers the period from before COVID vaccines were available through the arrival of the Omicron variant. Among 222 household contacts, 117 became infected (about 53%), and those whose index case was fully vaccinated were less likely to be infected than those whose index case was unvaccinated (40.6% vs 58.2%).
+- **Why it matters**: Household studies that use the same methods across several virus variants and changing vaccination rates allow fairer comparisons than separate studies run at different times. The findings may inform vaccination strategy and planning for future respiratory outbreaks, though the text does not spell out specific policy recommendations.
+- **Background needed**: - Household transmission: spread of an infection between people who live together, often measured by the "secondary attack rate" (share of contacts who become infected).
+- Index case: the first person in a household found to be infected; household contacts are everyone else living there.
+- PCR test: a lab test that detects viral genetic material; "laboratory-confirmed" means a positive test.
+- Whole-genome sequencing: reading the full genetic code of a virus sample to identify its variant (e.g., Alpha, Delta, Omicron).
+- Serial interval: the average time between one person's symptom onset and the onset in the person they infected.
+- Odds ratio: a measure of how much an factor (here, vaccination of the index case) changes the odds of an outcome; an adjusted value of 0.40 means lower odds after accounting for other factors.
+- Vaccination coverage rose over the study, and children under 12 were not yet eligible for vaccines for most of it. · level: intermediate
 
 <details><summary>Original abstract</summary>
 
@@ -845,16 +844,16 @@ Although challenging to conduct, case-ascertained household studies offer a cons
 ### [Return On Investment for Immunization Against 17 Antigens in 117 Low- And Middle-Income Countries, 2021 -2030](https://www.medrxiv.org/content/10.64898/2026.12.18.26370675v1)
 *Sriudomporn, S.; Patenaude, B. N.; Zhang, H.* · `health economics` · medRxiv doi:10.64898/2026.12.18.26370675 v1 · relevance 0.12
 
-- **In one sentence**: A modelling study estimating costs, economic benefits and return-on-investment of routine and supplemental immunization against 17 antigens in 117 low- and middle-income countries over 2021–2030, using cost-of-illness and value-of-statistical-life approaches.
-- **In plain words**: This paper asks whether vaccination programs in 117 poorer countries are worth their cost over the decade 2021 to 2030. The authors estimate that programs would cost about $62.7 billion, and that the benefits, counted two ways, would be about $2.0 trillion (by medical and lost-productivity costs) or about $7.3 trillion (by putting a monetary value on lives saved). Measles contributes the most to these benefits.
-- **Why it matters**: It gives donors and health planners a large, updated set of cost-benefit figures to support funding decisions for immunization. The results depend on modelling assumptions, and the text does not show how sensitive they are, so the headline ratios should be read as estimates rather than settled facts.
-- **Background needed**: - Return on investment (ROI): benefits divided by costs; here, each dollar spent is projected to return about $30.78 (cost-of-illness) or $115.67 (value of statistical life).
-- Antigen: the part of a pathogen a vaccine targets; "17 antigens" means 17 vaccine-targeted diseases or components.
-- Routine vs. supplemental immunization (SIA): regular scheduled vaccination versus extra campaigns, often run to catch missed children or control outbreaks.
-- Cost-of-illness (COI): values averted cases by medical costs and lost productivity, without valuing life itself.
-- Value of statistical life (VSL): a standard economic method that assigns a monetary value to reducing the risk of death, based on how much people pay to lower risk.
-- Predecessor: the DOVE-ROI framework, which covered 94 countries and 10 antigens.
-- Low- and middle-income countries: nations with lower national incomes, the focus of global aid for vaccines. · level: intermediate
+- **In one sentence**: A modelling study estimating costs, economic benefits, and return on investment of routine and supplemental immunization against 17 antigens in 117 low- and middle-income countries over 2021–2030, using cost-of-illness and value-of-statistical-life approaches.
+- **In plain words**: This paper asks whether vaccination programs in 117 poorer countries are worth their cost over the 2021 to 2030 decade. The authors estimate that programs would cost about $62.7 billion and, measured by avoided illness costs, return about $30.78 for every dollar spent. Measles contributes the most to the benefits.
+- **Why it matters**: The estimates are meant to inform donors and governments about financing and planning for immunization. The results depend on modelling assumptions that the summary does not detail, so the exact figures should be read as projections rather than measured outcomes.
+- **Background needed**: - Return on investment (ROI): benefits divided by costs; here, dollars returned per dollar spent.
+- Antigen: the part of a pathogen that triggers immunity; a vaccine targeting one antigen protects against one disease.
+- Routine vs. supplemental immunization: regular scheduled vaccinations versus one-off catch-up or campaign doses (SIA).
+- Cost-of-illness (COI): values averted treatment and lost productivity costs.
+- Value of statistical life (VSL): a standard economic estimate of what society pays to reduce small risks of death; it gives much larger benefit totals than COI.
+- Low- and middle-income countries: nations with lower national incomes, where many vaccine programs rely on external funding.
+- The original DOVE-ROI framework covered 94 countries and 10 antigens; this study extends it. · level: intermediate
 
 <details><summary>Original abstract</summary>
 
@@ -865,17 +864,15 @@ Building on the 94 countries and 10 antigens covered under the original Decade o
 ### [Physical access to health care and children's vulnerability to prenatal hydroclimatic exposure: a multicountry geospatial analysis of undernutrition in sub-Saharan Africa](https://www.medrxiv.org/content/10.64898/2026.12.17.26370743v1)
 *Strupat, C.; Mink, J.; von Haaren, P. et al.* · `public and global health` · medRxiv doi:10.64898/2026.12.17.26370743 v1 · relevance 0.06
 
-- **In one sentence**: A geospatial study of 28 sub-Saharan African countries linking Demographic and Health Survey child data to a drought-wetness index (SPEI) and travel time to health facilities, finding that prenatal dry shocks were associated with higher child wasting and stunting, more strongly for children living farther from care.
-- **In plain words**: This paper asks whether living close to a health facility protects children from harm caused by unusually dry or wet weather while their mothers were pregnant. The authors combined household survey records from rural children with weather data and estimates of how long it takes to reach the nearest clinic. They found that dry conditions before birth were linked to more wasting (too thin for height) and stunting (too short for age), and that these links were larger where travel to care took longer.
-- **Why it matters**: Climate change is expected to worsen child undernutrition in rural Africa, so knowing whether accessible health services can soften the effect of droughts is relevant to climate adaptation planning. The design is observational, so the results show associations that fit the idea that access buffers risk, not proof that clinics cause the difference. The estimates also come with wide confidence intervals, and the text does not describe every alternative explanation.
-- **Background needed**: - Wasting: low weight for height, a sign of recent severe undernutrition. Stunting: low height for age, a sign of longer-term undernutrition.
-- Prenatal exposure: conditions during pregnancy, here the nine months ending in the birth month.
-- SPEI (Standardized Precipitation-Evapotranspiration Index): a drought index; negative values mean drier than normal, positive values wetter than normal.
-- Demographic and Health Surveys (DHS): nationally representative household surveys that record location (GPS cluster coordinates) and child health.
-- Travel time: estimated minutes to the nearest health facility, from gridded maps.
-- Linear probability model: a regression that estimates changes in the chance (in percentage points) of an outcome.
-- Fixed effects: controls that compare children within the same location and time period, reducing the influence of fixed local traits and national shocks.
-- Quintiles: groups of equal size ranked from driest (first) to wettest (fifth); the middle group is the reference. · level: research-level
+- **In one sentence**: A geospatial study of 28 sub-Saharan African countries linking Demographic and Health Survey child data, a drought-wetness index (SPEI) during pregnancy, and travel time to health facilities, finding that children farther from care showed larger undernutrition associations with dry prenatal conditions.
+- **In plain words**: This study asks whether living close to a health facility protects children from the effects of bad weather before birth, such as drought or unusually heavy rain. Researchers matched survey records for about 190,000 rural children with rainfall-and-evaporation data for the nine months before each birth and with estimates of how long it takes to reach a clinic. They found that dry conditions in pregnancy were linked to more wasting (very thin for height) and stunting (too short for age), and that these links were larger where travel to care took longer.
+- **Why it matters**: Climate change is expected to worsen child malnutrition in rural Africa, and this paper suggests that accessible primary health care may be one way to reduce that harm. The findings are observational, so they show association rather than proof that better access causes better outcomes; the text does not establish that the health-access link is causal.
+- **Background needed**: - Undernutrition in children is measured here as wasting (low weight for height) and stunting (low height for age), using WHO growth standards, with values below -2 z-scores counted as undernourished.
+- SPEI (Standardized Precipitation-Evapotranspiration Index) is a drought measure that compares rainfall minus evaporation against local historical norms; the driest and wettest fifths of cases are compared with the middle fifth.
+- Demographic and Health Surveys (DHS) are nationally representative household surveys that record GPS locations of survey clusters.
+- Travel time is a gridded estimate of minutes needed to reach the nearest health facility.
+- Linear probability models estimate changes in the percentage-point chance of an outcome; fixed effects compare children born in the same cluster and country-month, which controls for many stable local differences.
+- The study is retrospective and observational, so it reports associations rather than direct causes. · level: research-level
 
 <details><summary>Original abstract</summary>
 
@@ -888,16 +885,16 @@ Building on the 94 countries and 10 antigens covered under the original Decade o
 ### [Clinical Genetic Testing in Parkinson's Disease: Update from 34,575 PD GENEration Participants](https://www.medrxiv.org/content/10.64898/2026.12.14.26370271v1)
 *Dilliott, A. A.; Ghosh Galvelis, K.; Caboy, L. et al.* · `neurology` · medRxiv doi:10.64898/2026.12.14.26370271 v1 · relevance 0.11
 
-- **In one sentence**: A report of clinical genetic testing and results return in 34,575 people with Parkinson's disease enrolled in the international PD GENEration study, focused on variants in seven PD-related genes, with GBA1 and LRRK2 as the most frequent findings.
-- **In plain words**: Researchers looked at genetic test results from over 34,000 people with Parkinson's disease who joined a free international testing and counseling program. About 12% carried a gene variant that is disease-causing or relevant to Parkinson's risk, with the most common ones in the GBA1 and LRRK2 genes. The team also found that limiting LRRK2 testing to only certain ancestry groups would have missed more than half of the carriers.
-- **Why it matters**: Genetic results can shape which patients qualify for precision-medicine trials, so knowing how often each gene variant appears across diverse populations matters for who gets access. The finding that narrow population-based screening would miss about half of LRRK2 carriers suggests broader testing may be needed, though the text does not show how these results translate to patient outcomes.
-- **Background needed**: - Parkinson's disease (PD) is a progressive brain disorder affecting movement; most cases are not clearly inherited, but some involve single-gene variants.
-- A gene variant is a change in DNA; "pathogenic" or "likely pathogenic" means it is judged likely to cause disease, while "risk factor" variants raise the chance without guaranteeing disease.
-- Exome sequencing reads the protein-coding part of the genome; whole genome sequencing reads nearly all of it.
-- Zygosity means whether a person carries one copy or two copies of a variant, which affects whether it matters for a given gene's inheritance pattern.
-- LRRK2, GBA1, PRKN, SNCA, PINK1, PARK7 and VPS35 are the seven genes examined.
-- Ashkenazi Jewish and Basque populations are groups in which certain LRRK2 variants are known to be more common.
-- "Positivity rate" means the share of tested people who carry a relevant variant. · level: intermediate
+- **In one sentence**: A report from the international PD GENEration study of 34,575 people with Parkinson's disease who received clinical exome or genome sequencing across seven PD-related genes, finding 12.2% with a disease-relevant variant, mostly in GBA1 and LRRK2.
+- **In plain words**: Researchers looked at genetic test results from more than 34,000 people living with Parkinson's disease who joined a free testing and counseling program. About 1 in 8 carried a gene variant that is disease-causing or relevant to Parkinson's, and the most common ones were in the GBA1 and LRRK2 genes. The authors also found that limiting genetic screening to certain ancestry groups would have missed over half of the LRRK2 carriers.
+- **Why it matters**: Genetic results help decide who may be eligible for precision-medicine trials, which target specific genetic causes of disease. The finding that testing only selected populations would miss many carriers bears on how fairly such testing is offered, though the text does not show the downstream effect on trial outcomes.
+- **Background needed**: - Parkinson's disease (PD) is a progressive brain disorder affecting movement; most cases are not clearly inherited, but some involve specific genes.
+- Genes named here: GBA1, LRRK2, PRKN, SNCA, PINK1, PARK7, VPS35. Variants are spelling changes in DNA; "pathogenic" means known to cause disease, "likely pathogenic" means probably does, and "risk factor" means it raises the chance of disease.
+- Zygosity means whether a person carries one or two copies of a variant, which matters for how a gene is inherited.
+- Exome sequencing reads the protein-coding part of DNA; whole genome sequencing reads nearly all of it.
+- "Positivity rate" is the share of tested people carrying a relevant variant.
+- Precision medicine means tailoring treatment to a person's genetic profile.
+- This is a descriptive update of a large cohort; the abstract does not report statistical details or comparisons beyond those summarized. · level: intermediate
 
 <details><summary>Original abstract</summary>
 
@@ -908,16 +905,16 @@ ObjectivesDespite significant advances, the genetics of Parkinsons disease (PD) 
 ### [Psychometric Properties of the French Short Form of the Cognitive Emotion Regulation Questionnaire - CERQ-SF](https://www.medrxiv.org/content/10.64898/2026.12.14.26370496v1)
 *Grados, C.; Orosz, G.; Gignon, M. et al.* · `psychiatry and clinical psychology` · medRxiv doi:10.64898/2026.12.14.26370496 v1 · relevance 0.11
 
-- **In one sentence**: Validation study of a French 18-item short form of the Cognitive Emotion Regulation Questionnaire in 465 university students, testing its nine-factor structure, internal consistency, convergent validity, cross-major measurement invariance, and links to depression and anxiety.
-- **In plain words**: This paper checks whether a short French questionnaire measures how students mentally cope with emotionally upsetting events, such as blaming themselves or dwelling on negative thoughts. The authors gave it to 465 French-speaking university students, mostly women and mostly from medical or psychology programs, and tested whether its structure and scores held up. They found the nine-part structure fit the data well and that two strategies, catastrophizing and self-blame, were the strongest links to depression and anxiety scores.
-- **Why it matters**: A brief, validated French tool could make it easier to study emotion regulation and mood in French-speaking students through quick surveys. The text reports only one sample of students, and reliability for several subscales was borderline or modest, so it is a measurement step rather than evidence about treatment.
-- **Background needed**: - Emotion regulation: the mental strategies people use to manage feelings, such as accepting, refocusing, or blaming oneself.
-- Questionnaire validation: checking that a survey measures what it claims, consistently and in the intended structure.
-- Exploratory and confirmatory factor analysis: statistical methods that find groups of related questions, then test whether those groups hold in new data.
-- Internal consistency (Cronbach's alpha, Spearman-Brown rho): how strongly items within one subscale hang together; values near 0.7 are often called acceptable.
-- Convergent validity: whether scores correlate with related measures as expected (here, r = .84 to .93 with a related measure).
-- Measurement invariance: whether the questionnaire works the same way across groups, here academic majors.
-- R-squared: the share of variation in an outcome that the predictors explain (here, 33% for depression and 25% for anxiety). · level: research-level
+- **In one sentence**: Validation study of a French 18-item short form of the Cognitive Emotion Regulation Questionnaire (CERQ-SF) in 465 French-speaking university students, testing its factor structure, reliability, convergent validity, invariance across academic majors, and links to depression and anxiety.
+- **In plain words**: Researchers wanted a quick French questionnaire that measures how people mentally cope with emotional stress, such as blaming themselves or picturing the worst. They gave it to 465 university students, mostly women, from medical/health and psychology programs. The questionnaire's structure held up across the two groups, and two strategies, catastrophizing and self-blame, were the strongest links to depression and anxiety scores.
+- **Why it matters**: A brief, validated French tool could make it easier to study emotion regulation and mental health in French-speaking students. The text reports only one sample of students, so its usefulness beyond this group is not shown here.
+- **Background needed**: - Emotion regulation: the mental strategies people use to manage feelings, such as self-blame, rumination, or reframing a situation positively.
+- Questionnaire validation: checking that a survey measures what it claims, consistently and in the expected pattern with related measures.
+- Factor analysis: a statistical method that checks whether survey items group into the intended underlying categories (here, nine strategies).
+- Internal consistency (Cronbach's alpha, Spearman-Brown rho): how well items within a subscale hang together; values around .70 are usually considered acceptable.
+- Convergent validity: how strongly the scores match other measures of the same or related concepts.
+- Measurement invariance: whether the questionnaire means the same thing across groups, here academic majors.
+- R-squared: the share of variation in depression or anxiety scores explained by the strategies. · level: intermediate
 
 <details><summary>Original abstract</summary>
 
@@ -930,19 +927,18 @@ Cognitive emotion regulation strategies are associated with symptoms of depressi
 ### [The Effects of Pembrolizumab Schedule on Combination of Anti-CD3 x Anti-HER2 Armed Activated T Cells and Pembrolizumab in phase II Clinical Trial for Metastatic Breast Cancer: Induction of Cytotoxic T cells and Modulation of Cytokines/Chemokines and Biomarkers.](https://www.medrxiv.org/content/10.64898/2026.12.15.26366014v1)
 *Thakur, A.; Lum, L. G.; Dillon, P. et al.* · `oncology` · medRxiv doi:10.64898/2026.12.15.26366014 v1 · relevance 0.03
 
-- **In one sentence**: A phase II trial testing whether adding the checkpoint inhibitor pembrolizumab to infusions of HER2-bispecific-armed activated T cells is safe and boosts anti-tumor T-cell activity in metastatic breast cancer, comparing three dosing schedules of pembrolizumab.
-- **In plain words**: Researchers tested whether giving a immune-boosting drug, pembrolizumab, alongside infusions of a patient's own immune cells that were engineered to target the HER2 protein could help women with advanced breast cancer. Seventeen patients were treated on three different timing schedules for pembrolizumab. The team reports that the combination was safe, that one schedule increased immune cells able to attack breast cancer and leukemia cell lines in lab tests, and that cytokine (immune signaling molecule) levels shifted in measured ways.</plain>
-<parameter name="why">Metastatic breast cancer that has run out of standard options has few good choices, so combining cell therapy with checkpoint inhibition is a question of real interest. The text reports only a small, single-trial group with no comparison arm, so the findings are preliminary and mainly support further, larger studies rather than showing a clinical benefit.</plain>
-<parameter name="background">- Metastatic breast cancer: breast cancer that has spread to other parts of the body.
-- HER2: a protein on some breast cancer cells; "HER2-positive" means it is present in high amounts.
-- Bispecific antibody: a engineered molecule that binds two targets at once, here linking T cells (immune killer cells) to HER2 on tumor cells.
-- Activated T cells (ATCs/BATs): a patient's own immune T cells, collected, stimulated and armed with the bispecific antibody before being infused back.
-- Pembrolizumab: a checkpoint inhibitor that releases the brakes on the immune system; it is an approved cancer drug.
-- Phase II trial: a study in a moderate number of patients to look at safety and early effectiveness.
-- Cytokines/chemokines: signaling proteins that immune cells use to communicate; IFN-gamma and TNF are often linked to immune attack.
-- Overall survival (OS) and progression-free survival (PFS): time patients live, and time before disease worsens.
-- Dose-limiting toxicity: a side effect serious enough to stop escalating the dose.
-- **Background needed**:  · level: research-level
+- **In one sentence**: A phase II trial testing whether adding the checkpoint inhibitor pembrolizumab to infusions of HER2-bispecific-armed activated T cells is safe and boosts anti-tumor T-cell activity in metastatic breast cancer, comparing three pembrolizumab dosing schedules.
+- **In plain words**: Researchers tested whether giving patients with advanced breast cancer a immune-boosting drug, pembrolizumab, alongside infusions of immune cells engineered to target the HER2 protein is safe and can strengthen the immune attack on tumors. They compared three timing patterns for the pembrolizumab doses. The team reports the combination was tolerated, with 17 evaluable patients, and that one schedule increased cancer-killing T-cell activity in lab tests.
+- **Why it matters**: Combining cell therapy with checkpoint inhibitors is an active question in cancer treatment, and this trial reports both safety and immune readouts across schedules. The survival figures come from a small group without a control arm, so they are hypothesis-generating rather than proof of benefit; the authors themselves frame the results as a rationale for further studies.
+- **Background needed**: - Metastatic breast cancer: breast cancer that has spread to other parts of the body.
+- HER2: a protein on some breast cancer cells; HER2-positive tumors overexpress it.
+- Activated T cells: immune cells (a type of white blood cell) taken from the patient, activated, and used to fight disease.
+- Bispecific antibody: a lab-made molecule that binds two targets at once here, CD3 on T cells and HER2 on tumor cells, to direct the T cells to the tumor.
+- Pembrolizumab: a checkpoint inhibitor that releases the brakes on the immune system so it can attack cancer.
+- Phase II trial: a study testing whether a treatment works and is safe in a moderate number of patients, typically without a control group.
+- Cytokines/chemokines: signaling proteins immune cells release; IFN-gamma and TNF are linked to anti-tumor activity.
+- ELISpot: a lab assay that counts cells releasing a given signaling molecule, used here to measure T-cell response.
+- Overall survival (OS) and progression-free survival (PFS): time until death from any cause and time until the disease worsens, respectively. · level: research-level
 
 <details><summary>Original abstract</summary>
 
@@ -955,16 +951,17 @@ BackgroundEarlier phase I/II trials suggested that anti-CD3 x anti-HER2 bispecif
 ### [Structured address data infrastructure for auditable address linkage and geocoding in biomedical informatics](https://www.medrxiv.org/content/10.64898/2026.12.16.26370650v1)
 *Hartlage, C. S.; Manning, E. R.; Brokamp, C.* · `health informatics` · medRxiv doi:10.64898/2026.12.16.26370650 v1 · relevance 0.11
 
-- **In one sentence**: The paper introduces addr, an inspectable address-parsing and geocoding toolkit for U.S. numbered thoroughfare addresses, and benchmarks its completion, spatial agreement, coordinate separation, and speed against the open geocoder DeGAUSS on Regrid parcel and Cincinnati Children's EHR addresses.
-- **In plain words**: Health studies often need to turn a patient's home address into a map location so they can estimate things like pollution or neighborhood exposure. This paper describes a tool called addr that splits addresses into labeled parts, matches them in stages, and records the decisions it makes so they can be checked and repeated. The authors tested it on two sets of addresses and report that it matched a comparable tool on some measures, was somewhat more precise on others, and ran faster on their tests.
-- **Why it matters**: Where an address lands on a map can change which neighborhood, and so which exposure data, a person is assigned, so the method matters for the reliability of health findings. The reported gains are modest and come from the authors' own benchmarks, so the value of the approach depends on how it performs on other datasets and address types.
+- **In one sentence**: The paper presents addr, an open address-processing toolkit that represents U.S. numbered street addresses as typed components and evaluates its geocoding completion, tract and block-group agreement, coordinate separation, and runtime against the open DeGAUSS geocoder using Regrid parcel and Cincinnati Children's EHR addresses.
+- **In plain words**: Health researchers often need to turn home addresses into map locations so they can estimate people's exposure to things like pollution or neighborhood conditions. This paper describes a tool, called addr, that breaks each address into labeled parts and matches it in visible, step-by-step stages so the decisions can be inspected and repeated. On a set of about 439,000 parcel addresses, addr and the comparison tool DeGAUSS each placed roughly 94% to 96% of addresses at a street-range precision level, and addr agreed more often with the reference on census tract and block group. It also ran faster on the tested samples, taking about 15 minutes versus 33 for DeGAUSS on 100,000 records using 16 processor cores.
+- **Why it matters**: Address geocoding is a routine but often opaque step in environmental and clinical health studies, and small differences in matching can change which neighborhood a patient is assigned to. A local, auditable tool that keeps records on-site may matter for privacy-sensitive research, though the text reports benchmarks on U.S. numbered thoroughfare addresses only and does not show how it performs elsewhere.
 - **Background needed**: - Geocoding: converting a text address into latitude and longitude coordinates.
-- Census geography: tracts and block groups are neighborhood-sized census areas; "agreement" means two methods put an address in the same one.
-- TIGER: the U.S. Census street-network dataset, used here for street-range geocoding (estimating a position along a street from house-number ranges).
-- Parcel data: county records of land lots and their addresses, used here as a reference.
-- EHR: electronic health record, the hospital's patient database.
-- Precision levels: how exactly an address was matched (for example, to a street range versus a rooftop point).
-- Privacy: local processing avoids sending patient addresses to outside services. · level: intermediate
+- Exposure assessment: estimating how much a person was exposed to an environmental factor, often based on where they live.
+- Census tract and block group: small census-defined areas used to summarize neighborhood data.
+- TIGER street ranges: U.S. Census street-segment data giving address number ranges along each street, used for approximate location.
+- Parcel addresses: addresses tied to individual land parcels from property records (here, from Regrid).
+- Electronic health record (EHR): a patient's digital medical chart; the EHR addresses here come from Cincinnati Children's.
+- DeGAUSS: an existing open-source street-range geocoder used as the comparison tool.
+- Precision levels: how exactly an address was located (for example, to a street range versus to a specific rooftop point). · level: intermediate
 
 <details><summary>Original abstract</summary>
 
@@ -975,15 +972,16 @@ Background: Geocoding residential addresses underpins exposure assessment in hea
 ### [Common Gaps in Large Language Model Responses to Simulated Japanese Medical Queries: Physician Evaluation and Automated Scoring](https://www.medrxiv.org/content/10.64898/2026.12.13.26370278v1)
 *Nishimura, K.; Ito, H.; Shirakawa, H.* · `health informatics` · medRxiv doi:10.64898/2026.12.13.26370278 v1 · relevance 0.10
 
-- **In one sentence**: A physician-scored evaluation of four LLMs' answers to 20 simulated Japanese lay medical queries (mostly neurological) finds frequent omissions of care-seeking information, and shows that an automated LLM grader missed many of those omissions.
-- **In plain words**: Large language models are increasingly used by people who want to understand a symptom before seeing a doctor, and their answers may shape whether and when someone seeks care. This study had two neurosurgeons check 80 primary answers (from four AI systems, to 20 made-up Japanese questions) against 349 case-specific checklist items, and then tested whether an AI grader agreed with them. The answers most often fell short on the information needed to decide whether or when to seek care, more than on where to go for care.
-- **Why it matters**: It points to a specific gap: AI answers can look helpful while leaving out the details that would change a person's care decision, and an automated grader may not catch those gaps. The results come from simulated queries in one language and a small set of cases, so they show a pattern in this setup rather than real-world safety rates.
-- **Background needed**: - Large language model (LLM): an AI system that generates text answers to questions.
-- Clinical benchmark: a set of predefined checklist criteria that define what a good medical answer should contain.
-- Required content (R), inappropriate statements (N), critical safety errors (CF): three kinds of criteria in the checklist.
-- Reference judgment: the agreed expert verdict used as the standard for comparison.
-- LLM evaluator: an AI model used to automatically grade other AI answers.
-- Sensitivity of agreement: the study reports how often the automated grader matched physicians, and how often it wrongly marked missing content as present. · level: intermediate
+- **In one sentence**: In 20 simulated Japanese lay medical queries (mostly neurological), two neurosurgeons scored 80 primary-analysis LLM responses from four models against 349 case-specific criteria, and an LLM evaluator's judgments were compared with the physician reference judgments.
+- **In plain words**: Many people now ask AI chatbots about symptoms before seeing a doctor, and the answers can shape whether they seek care. This study checked answers from four AI models to 20 made-up Japanese questions, mostly about nerve-related symptoms, against detailed checklists written by clinicians. The main finding is that the answers often said where to seek care but often left out the information that would decide whether or when care was needed, and an automated AI grader missed some of these gaps.
+- **Why it matters**: It points to a specific weakness in how chatbot medical answers are judged: a response can sound useful while omitting the facts that would change the advice, and automated graders may not catch this. The text reports only one specialty, one language, simulated queries, and a small set of cases, so its wider applicability is uncertain.
+- **Background needed**: - Large language models (LLMs): AI systems that generate text answers to questions.
+- Phrona Clinical Benchmark (PCB): an evaluation framework that uses clinician-written criteria for what a good answer must contain.
+- Required content (R), clinically inappropriate statements (N), and critical safety errors (CF): the three kinds of criteria used for scoring.
+- Reference judgments: the agreed scores after two physicians' disagreements were reviewed.
+- LLM evaluator: an AI model used to automatically score other AI answers, here compared against physician scores.
+- Simulated queries: invented questions written to resemble how lay users would ask.
+- Primary analysis: the first response per model-question pair, scored in full; additional responses were checked only for flagged safety issues. · level: intermediate
 
 <details><summary>Original abstract</summary>
 
@@ -1046,7 +1044,7 @@ Nothing notable this time.
 | Optimization and control | 0 | 0 | 0 |
 | Statistics theory | 0 | 0 | 0 |
 | Statistical methods and applications | 0 | 0 | 0 |
-| AI industry news | 54 | 44 | 5 |
+| AI industry news | 50 | 41 | 5 |
 | Model architectures and training | 0 | 0 | 0 |
 | Machine learning theory | 0 | 0 | 0 |
 | Large language models | 0 | 0 | 0 |
@@ -1083,11 +1081,11 @@ Nothing notable this time.
 | AI for chemistry and materials | 0 | 0 | 0 |
 | Biochemistry | 45 | 40 | 2 |
 | Pharmacology and drug discovery | 9 | 7 | 1 |
-| Computational and systems biology | 176 | 173 | 2 |
+| Computational and systems biology | 178 | 175 | 2 |
 | Neuroscience | 185 | 180 | 2 |
 | Genetics and genomics | 46 | 40 | 2 |
-| Cell and molecular biology | 126 | 121 | 2 |
-| Immunology and microbiology | 144 | 138 | 2 |
+| Cell and molecular biology | 130 | 125 | 2 |
+| Immunology and microbiology | 145 | 139 | 2 |
 | Cancer biology | 52 | 45 | 2 |
 | Ecology and evolution | 78 | 73 | 2 |
 | Plant biology | 21 | 15 | 2 |
