@@ -1,6 +1,6 @@
 {
  "slug": "game-theory",
- "updated": "2026-12-18",
+ "updated": "2026-12-19",
  "papers": [
   {
    "uid": "arxiv:2612.29275",
@@ -16,12 +16,12 @@
    "primary_category": "cs.GT",
    "date": "2026-12-18",
    "summary": {
-    "one_liner": "The paper studies balanced fair division of indivisible items under arbitrary valuations, proving existence of balanced EF[1,1] allocations for identical valuations and for prime-power numbers of agents, and showing balanced swap-envy-free allocations can fail while identifying sharp swap thresholds per bundle size.",
-    "plain": "The paper looks at how to split a set of indivisible items among several people so that each gets almost the same number of items and no one envies another by more than a small, fixable amount. The authors prove that such splits always exist in some important cases, such as when everyone values items the same way or when the number of people is a prime power. They also show that a stronger version of the fairness rule, where one swap of items between two people removes envy, can fail in general.",
-    "why": "The question of whether balanced EF[1,1] allocations always exist for arbitrary heterogeneous valuations is described in the text as a major open problem in fair division, so partial results matter for that line of work. The text does not say what practical applications it may connect to, so beyond the theory itself the relevance is unclear.",
+    "ai": true,
     "background": "- Fair division: splitting goods or tasks among agents so that each is treated fairly.\n- Indivisible items: items that cannot be cut, so exact equal shares are often impossible.\n- Valuation: how much an agent values each bundle of items; \"arbitrary\" means no restrictions on these preferences.\n- Envy-freeness (EF): no agent prefers another agent's bundle to their own.\n- EF1 / EF[1,1]: envy can be removed by discarding one item from the envied bundle (and, in EF[1,1], one chore from the envious bundle).\n- Goods vs. chores: goods are desirable items, chores are undesirable ones; the paper's setting allows both.\n- Balanced: any two agents' bundle sizes differ by at most one.\n- Swap-envy-freeness: envy can be removed by exchanging a single item between two bundles.\n- Prime-power: a number of the form p^k for a prime p (e.g., 2, 3, 4, 5, 7, 8, 9).",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The paper studies balanced fair division of indivisible items under arbitrary valuations, proving existence of balanced EF[1,1] allocations for identical valuations and for prime-power numbers of agents, and showing balanced swap-envy-free allocations can fail while identifying sharp swap thresholds per bundle size.",
+    "plain": "The paper looks at how to split a set of indivisible items among several people so that each gets almost the same number of items and no one envies another by more than a small, fixable amount. The authors prove that such splits always exist in some important cases, such as when everyone values items the same way or when the number of people is a prime power. They also show that a stronger version of the fairness rule, where one swap of items between two people removes envy, can fail in general.",
+    "why": "The question of whether balanced EF[1,1] allocations always exist for arbitrary heterogeneous valuations is described in the text as a major open problem in fair division, so partial results matter for that line of work. The text does not say what practical applications it may connect to, so beyond the theory itself the relevance is unclear."
    },
    "abstract": "We study balanced allocations of indivisible items among agents with arbitrary valuations over bundles. An allocation is balanced if the numbers of items received by any two agents differ by at most one. It is envy-free up to one good and one chore (EF[1,1]) if envy between any two agents can be eliminated by removing at most one item from the envied agent's bundle and at most one from the envious agent's bundle. For monotone valuations (pure goods or pure chores), this is the usual envy-freeness up to one item (EF1) as only one bundle needs to be modified. A major open question in fair division is whether a balanced EF[1,1] allocation always exists for any number of agents with arbitrary heterogeneous combinatorial valuations. We prove that it always exists for any number of agents with arbitrary identical valuations and for a prime-power number of agents with arbitrary heterogeneous valuations. For the case when the number of items is a multiple of the number of agents, another compelling fairness notion is swap-envy-freeness: envy between any two agents can be eliminated by exchanging one item between their bundles. We show that balanced swap-envy-free allocations need not exist for arbitrary valuations. For each common bundle size, we determine the sharp swap threshold that guarantees existence for every number of agents.",
    "source": "arxiv"
@@ -40,12 +40,12 @@
    "primary_category": "cs.GT",
    "date": "2026-12-18",
    "summary": {
-    "one_liner": "The paper designs stationary online matching algorithms, which use one fixed random distribution over matchings regardless of arrival order, achieving a 0.3718 acceptance guarantee on general graphs and proving a conjectured 0.3660 bound for the maximum-entropy method, with a matching upper bound of 0.3742 for simple graphs.",
-    "plain": "The paper studies how to pick pairings (matchings) between items that show up one at a time, when the choice must follow a fixed random rule that does not depend on the order things arrive. Each possible pairing is a link that is \"active\" with some known chance, and the algorithm must accept each active link with at least a certain probability. The authors report an algorithm that guarantees at least 0.3718 acceptance on general graphs, prove a previously conjectured 0.3660 guarantee for a maximum-entropy method, and show that no such fixed-rule method can guarantee more than 0.3742 even on simple graphs.",
-    "why": "Online matching under uncertainty underlies practical problems such as assigning ads, donors, or jobs as they arrive, where a stable rule is valuable. The text shows the specific bounds and their tightness, but I cannot judge from the summary how these numbers would transfer to real applications.",
+    "ai": true,
     "background": "- Matching: a set of edges (links between pairs of vertices) where no vertex is used twice.\n- Online arrival: vertices arrive one at a time and must be matched or rejected immediately.\n- Stationary algorithm: the random choice of matching follows one fixed distribution, so arrival order does not change it.\n- Activation probability: the chance an edge is available, with probabilities at each vertex summing to at most one.\n- Approximation ratio: the guaranteed fraction of the best possible outcome; here, the chance an active edge is accepted.\n- Maximum entropy: choosing the most spread-out (least biased) distribution consistent with given constraints.\n- General vs. bipartite graphs: bipartite graphs split vertices into two sides with edges only across; general graphs have no such split.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The paper designs stationary online matching algorithms, which use one fixed random distribution over matchings regardless of arrival order, achieving a 0.3718 acceptance guarantee on general graphs and proving a conjectured 0.3660 bound for the maximum-entropy method, with a matching upper bound of 0.3742 for simple graphs.",
+    "plain": "The paper studies how to pick pairings (matchings) between items that show up one at a time, when the choice must follow a fixed random rule that does not depend on the order things arrive. Each possible pairing is a link that is \"active\" with some known chance, and the algorithm must accept each active link with at least a certain probability. The authors report an algorithm that guarantees at least 0.3718 acceptance on general graphs, prove a previously conjectured 0.3660 guarantee for a maximum-entropy method, and show that no such fixed-rule method can guarantee more than 0.3742 even on simple graphs.",
+    "why": "Online matching under uncertainty underlies practical problems such as assigning ads, donors, or jobs as they arrive, where a stable rule is valuable. The text shows the specific bounds and their tightness, but I cannot judge from the summary how these numbers would transfer to real applications."
    },
    "abstract": "A stationary online matching algorithm produces the same distribution over matchings in every arrival order. Edges are active independently, with activation probabilities summing to at most one at each vertex. We give the first known stationary algorithm for general graphs that accepts each edge with probability at least 0.3718 given that it is active. On bipartite graphs, maximizing entropy with edge marginals proportional to activation probabilities is optimal. We prove the conjecture of Aminian, Niazadeh, and Nuti that this method guarantees $(\\sqrt{3}-1)/2\\approx0.3660$ on general graphs. The key is a sharp lower bound on the probability that two vertices are both free. Each matching has probability proportional to the product of its edge weights. A four-cycle with rarely active diagonals shows that no reweighting can do better. Our algorithm randomly chooses between two such distributions before the first arrival. On the four-cycle, one favors the sides and the other the diagonals. In general, the first targets a higher acceptance rate on every edge. We show that competition for common neighbors limits the shortfalls, so the second can cover them all. The algorithm runs in expected polynomial time for rational inputs. Even on simple graphs, no stationary algorithm can guarantee 0.3742.",
    "source": "arxiv"
@@ -858,53 +858,6 @@
     "why": "It sharpens a known limit in online auction design by showing the best achievable guarantee is below one half for this setting, which matters for anyone hoping for a simple benchmark. The text does not say how this relates to wider applications, so its broader significance is uncertain from the abstract alone."
    },
    "abstract": "We construct a four-buyer online combinatorial auction with independent subadditive valuations and a fixed, known arrival order in which every online rule earns strictly less than $1/2$ of the expected offline optimum. A common partition, revealed at the third arrival, gives the first three buyers one unit of welfare per item. If the rule uses three distinct partitions, either an item allocated early contributes zero or the fourth buyer's expected value for the remaining bundle is one less than its size. We compute the optimal online and offline welfare exactly and show that a $1/2$ guarantee always holds with at most three buyers.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.22762",
-   "title": "Exploiting Aggregate Feedback for Decentralized Equilibrium Learning in Markov Games: A Smart Grid Application",
-   "url": "https://arxiv.org/abs/2611.22762v1",
-   "authors": [
-    "Siying Huang",
-    "Yifen Mu",
-    "Ge Chen",
-    "Qingshan Jia"
-   ],
-   "label": "arXiv:2611.22762v1",
-   "primary_category": "cs.GT",
-   "date": "2026-11-18",
-   "summary": {
-    "ai": true,
-    "background": "- Markov game: a repeated multi-player game where the situation (state) changes over time based on everyone's actions.\n- Equilibrium (CCE / CE): a set of strategies where no player gains by unilaterally deviating; a coarse correlated equilibrium (CCE) and correlated equilibrium (CE) are two standard versions, with CE being the stronger notion.\n- Regret: how much worse an agent does than the best fixed strategy in hindsight; low regret bounds mean learning converges efficiently.\n- Bandit feedback: the learner only sees the reward of the action it chose, not of the alternatives.\n- Aggregate feedback: observing a summary (like a total or average) of all players' actions.\n- Exp3-IX: a known algorithm for learning under bandit feedback with an added bias-reduction step.\n- Smart grid / prosumer: households that both consume and produce energy, often with storage and demand-response programs.\n- Epsilon (ε): the small allowed gap from perfect equilibrium; the sample cost scales as 1/ε².",
-    "difficulty": "research-level",
-    "one_liner": "A decentralized V-learning method for Markov games with aggregative rewards, using hybrid bandit and aggregate-predictive feedback (Exp3-IX), with a regret bound, CCE/CE learning guarantees, and a smart-grid microgrid evaluation.",
-    "plain": "The paper studies how several self-interested decision-makers, such as households with solar panels sharing a battery, can each learn a stable way to act when their payoff depends mostly on the combined behaviour of everyone else. Standard learning methods usually only see the reward of the action they actually took. The authors design a method that also uses the group-level totals it can observe, which they report makes learning more informative, and they test it in a simulated microgrid.",
-    "why": "Many real systems, such as energy markets, traffic, and pricing, have payoffs that depend on aggregates, so using aggregate signals could matter there. The text reports theoretical guarantees and simulation comparisons against three baselines, but the evidence is limited to a single simulated microgrid setting, so its practical impact is not yet established."
-   },
-   "abstract": "In many multi-agent systems, an agent's payoff depends on its own action and an aggregate of other agents' actions, rather than their individual decisions. This paper investigates decentralized equilibrium learning in Markov games (MGs) with such aggregative reward structures. However, existing decentralized learning algorithms for general MGs typically rely on bandit feedback, without exploiting the additional information available from aggregate observations. To exploit this information, we develop an aggregation-predictive stage-based V-learning algorithm with hybrid-feedback Exp3-IX. Using known local reward functions and observed aggregate quantities, each agent evaluates the immediate rewards of all candidate actions and predicts their immediate losses from historical aggregate feedback, while continuation values are learned from selected-action state transitions. The algorithm requires neither opponents' individual information nor knowledge of the transition kernel. We establish a high-probability regret bound that explicitly depends on aggregate prediction errors and retains the standard worst-case order. Under a regularity condition on adaptive stage lengths, the algorithm learns an $ε$-approximate coarse correlated equilibrium (CCE) within $\\widetilde O(SA_{\\max}T^5/ε^2)$ episodes and extends to correlated equilibrium (CE) learning. We further apply the algorithm to a renewable-rich microgrid with strategic prosumers and shared energy storage. Numerical results show smaller deviation gaps and lower gap-AUC than three learning baselines. Compared with representative demand-response rules, the learned policies exhibit weaker incentives for unilateral deviations while maintaining favorable user rewards, high renewable utilization, and relatively stable electricity prices.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.23626",
-   "title": "Two is better than one: optimizing binary rating scales for online platforms",
-   "url": "https://arxiv.org/abs/2611.23626v1",
-   "authors": [
-    "Liren Shan",
-    "Alec Sun",
-    "Jingyan Wang"
-   ],
-   "label": "arXiv:2611.23626v1",
-   "primary_category": "cs.MA",
-   "date": "2026-11-18",
-   "summary": {
-    "ai": true,
-    "background": "- Binary feedback: each user answers a yes/no style question (a rating scale reduced to two outcomes).\n- Rating scale as a threshold: a question can be modeled as a step function that says \"yes\" when an item's underlying quality exceeds a cutoff.\n- Ranking items: the goal is to order items by their true quality based on the aggregated responses.\n- Multiple scales: different users see different cutoffs, so the pooled answers carry more information.\n- Adaptive design: later users' questions can depend on how earlier users responded.\n- Exponential gain: the improvement in distinguishing power grows exponentially, not just linearly, with the number of rounds or scales (as stated in the text).",
-    "difficulty": "research-level",
-    "one_liner": "The paper studies how platforms should design multiple binary rating scales (with thresholds spread evenly) for different users, showing that splitting one scale into two improves item rankings and that adaptively chosen scales can give exponentially better distinguishing power.",
-    "plain": "Online platforms like review sites often get ratings that are inflated and tell them little, partly because of how the question is worded. This paper asks whether giving different users different rating questions, each with a yes-or-no style answer, can help separate good items from mediocre ones. The authors prove that splitting one rating scale into two can always help rankings, and that using several scales, chosen adaptively based on earlier responses, can be far more informative.",
-    "why": "Better rating design affects which products, hotels or videos users see first, so the question matters for platforms and their users. The text is purely theoretical and gives no empirical tests on real platforms, so its practical impact is uncertain."
-   },
-   "abstract": "Online platforms often struggle with inflated, uninformative user ratings. This issue can be mitigated by better design of the data collection mechanism, for example through changing the phrasing of user questions. Previous work optimizes a single rating scale to best distinguish the inherent qualities of items under binary feedback. In this paper, we demonstrate the power of utilizing different rating scales for different users. First, we show that a designer can always split a single rating scale into two to improve item rankings. Next, we formally characterize the optimal design of multiple scales as a series of 0-1 step functions whose threshold values are evenly spaced. Finally, we consider an adaptive model where subsequent rating scales can depend on the responses from previous users and items are ranked by their full sequence of responses, and show that adaptivity leads to exponentially greater distinguishing power. All in all, our theoretical results show that using multiple rating scales significantly improves item rankings on platforms.",
    "source": "arxiv"
   }
  ]

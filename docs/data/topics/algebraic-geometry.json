@@ -1,6 +1,6 @@
 {
  "slug": "algebraic-geometry",
- "updated": "2026-12-18",
+ "updated": "2026-12-19",
  "papers": [
   {
    "uid": "arxiv:2612.27618",
@@ -13,12 +13,12 @@
    "primary_category": "math.DG",
    "date": "2026-12-18",
    "summary": {
-    "one_liner": "The paper defines a map from U(1)-connections on principal circle bundles over compact surfaces to the moduli space of elliptic curves, parameterized by a closed curve, and analyzes how the curve's homology class controls the holonomy and the resulting complex structures.",
-    "plain": "The paper studies a way of turning geometric data about circles twisting over a surface (a \"connection\") into a shape-type object called an elliptic curve. The authors look at how the curve drawn on the surface affects this process. They report that curves that are topologically trivial give rigid results, while curves with non-trivial topology allow more variety, which is explored with a genus-one example.",
-    "why": "The text claims a sharp split between the trivial and non-trivial homology cases and gives explicit genus-one computations, which is the main evidence offered. It is unclear from the abstract how far these results extend beyond genus one or what concrete applications they have; the connection to modular behavior is stated but not developed in the text provided.",
+    "ai": true,
     "background": "- Principal circle bundle: a space where a circle is attached at every point of a surface, like a twisted family of circles.\n- U(1)-connection: a rule for moving around that bundle; it measures how the twisting accumulates, via curvature.\n- Holonomy: the total twist picked up when going around a closed loop.\n- Homology class: a way of classifying closed curves by whether they can be deformed into one another or shrunk to nothing; \"null-homologous\" means it is effectively trivial.\n- Elliptic curve: a torus-shaped complex curve, classified by a parameter; the moduli space is the space of all such shapes.\n- Genus: the number of holes in a surface; genus one is a torus.\n- Complex structure: a way of defining angles and shapes on a surface, which determines its conformal geometry.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The paper defines a map from U(1)-connections on principal circle bundles over compact surfaces to the moduli space of elliptic curves, parameterized by a closed curve, and analyzes how the curve's homology class controls the holonomy and the resulting complex structures.",
+    "plain": "The paper studies a way of turning geometric data about circles twisting over a surface (a \"connection\") into a shape-type object called an elliptic curve. The authors look at how the curve drawn on the surface affects this process. They report that curves that are topologically trivial give rigid results, while curves with non-trivial topology allow more variety, which is explored with a genus-one example.",
+    "why": "The text claims a sharp split between the trivial and non-trivial homology cases and gives explicit genus-one computations, which is the main evidence offered. It is unclear from the abstract how far these results extend beyond genus one or what concrete applications they have; the connection to modular behavior is stated but not developed in the text provided."
    },
    "abstract": "We study a geometrically inspired map $\\Psi_c$ from the space of $U(1)$-connections on principal circle bundles over compact surfaces to the moduli space of elliptic curves, parameterized by a closed curve $c$. By analyzing the interplay between the curvature of the connection and the topology of the curve, we establish a sharp dichotomy between the homologically trivial and non-trivial regimes. Specifically, we prove that while the holonomy exhibits strict rigidity when $c$ is null-homologous, non-trivial homology classes introduce topological degrees of freedom governed by flat holonomy cocycles, enabling a systematic exploration of the moduli space. Explicit computations in the genus-one case illustrate how connection data reconstructs complex structures and captures modular behavior.",
    "source": "arxiv"
@@ -35,12 +35,12 @@
    "primary_category": "math.AG",
    "date": "2026-12-18",
    "summary": {
-    "one_liner": "Computes the rational cohomology, with mixed Hodge structure, of the moduli spaces A_4 and A_5 of principally polarized abelian varieties of dimensions 4 and 5, using Franke's automorphic-forms approach together with Chenevier–Lannes classification and the Cai–Friedberg–Kaplan transfer theorem.</one_liner>\n<parameter name=\"plain\">The paper studies the topology of the space that parametrizes certain families of higher-dimensional \"abelian varieties,\" which are geometric shapes that behave like higher-dimensional tori. The authors work out the algebraic \"holes\" of these spaces for dimensions 4 and 5. They report that the odd-degree part of A_4 vanishes, that a single odd-degree group in A_5 is the only one of its kind there, and that the value zeta(5) appears as a period tied to one cohomology group of A_5.",
-    "plain": "",
-    "why": "Cohomology of these moduli spaces is a central object in algebraic geometry and number theory, and the answers link it to automorphic forms, which is the stated reason for interest. The text does not say more about wider consequences, so the broader significance is not clear from this abstract alone.",
+    "ai": true,
     "background": "- Moduli space A_g: the space whose points are principally polarized abelian varieties of dimension g (higher-dimensional analogues of elliptic curves).\n- Rational cohomology: a standard invariant that counts independent \"holes\" of a space in each dimension, computed with rational numbers.\n- Mixed Hodge structure: extra data on cohomology that records arithmetic and complex-geometric information together.\n- Automorphic forms and representations: highly symmetric functions and their associated objects, central to modern number theory; \"conductor 1\" and \"motivic weight\" are restrictions on these objects.\n- Zeta(5): the Riemann zeta function evaluated at 5, a number whose arithmetic nature is a classical question; \"period\" means it arises as an integral of algebraic data.\n- Tate twist: a standard shift in the weight of a Hodge structure.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "Computes the rational cohomology, with mixed Hodge structure, of the moduli spaces A_4 and A_5 of principally polarized abelian varieties of dimensions 4 and 5, using Franke's automorphic-forms approach together with Chenevier–Lannes classification and the Cai–Friedberg–Kaplan transfer theorem.</one_liner>\n<parameter name=\"plain\">The paper studies the topology of the space that parametrizes certain families of higher-dimensional \"abelian varieties,\" which are geometric shapes that behave like higher-dimensional tori. The authors work out the algebraic \"holes\" of these spaces for dimensions 4 and 5. They report that the odd-degree part of A_4 vanishes, that a single odd-degree group in A_5 is the only one of its kind there, and that the value zeta(5) appears as a period tied to one cohomology group of A_5.",
+    "plain": "",
+    "why": "Cohomology of these moduli spaces is a central object in algebraic geometry and number theory, and the answers link it to automorphic forms, which is the stated reason for interest. The text does not say more about wider consequences, so the broader significance is not clear from this abstract alone."
    },
    "abstract": "We compute the rational cohomology of the moduli space A_g of principally polarized abelian varieties of dimension g, for g = 4 and g = 5, together with its mixed Hodge structure. In particular, we show that the odd cohomology of A_4 vanishes, H^{15}(A_5) is the only nonvanishing odd cohomology group of A_5, and zeta(5) is a period of a Tate twist of H^{20}(A_5). We use a theorem of Franke relating the cohomology of A_g to automorphic forms, a classification theorem of Chenevier and Lannes for cuspidal algebraic automorphic representations of conductor 1 and low motivic weight, and a transfer theorem of Cai, Friedberg, and Kaplan.",
    "source": "arxiv"
@@ -779,49 +779,6 @@
     "why": "Rationality of surfaces is a classical question, and Orlov's conjecture links it to a purely algebraic description via exceptional collections, so partial results and an exact reformulation are useful to specialists. The text does not indicate wider consequences beyond this area, and I have not checked the proofs or how the new results compare with prior work."
    },
    "abstract": "An exceptional collection in the derived category of a smooth projective variety may fail to generate the whole category, and this failure cannot be detected by K-theory or by Hochschild homology. Kuznetsov's height detects it through Hochschild cohomology, that is, through natural transformations from the identity functor to its shifts. We replace the identity functor by an arbitrary endofunctor $F$ and define the height of a collection with coefficient $F$. It controls, in a range of degrees, the restriction of natural transformations $\\mathrm{id}\\to F$ to the orthogonal complement of the collection, and it is computed from the collection by a finite complex. For collections of line bundles on surfaces whose Hom divisors have nonnegative canonical degree, the tensor product with a skyscraper sheaf has height exactly two, and the projections of skyscraper sheaves form a two-dimensional family of point-like objects in the orthogonal complement. We apply these tools to Orlov's rationality conjecture. A smooth projective complex surface is rational if its derived category has a full exceptional collection in which all members except possibly one are line bundles, or one that consists of at most three completely orthogonal blocks of arbitrary objects; we also obtain rationality in several cases with four blocks or with a hereditary component. If $S\\times\\mathbb P^1$ has a full exceptional collection of the form $(M_i\\boxtimes\\mathcal O(a_i))$, then the $M_i$ with relative degrees of a fixed parity form a full exceptional collection on $S$; consequently $S$ is rational whenever $S\\times\\mathbb P^1$ has a full exceptional collection of line bundles. Finally, we show that the general case of the conjecture for surfaces is equivalent to the surjectivity and injectivity of two maps in Hochschild cohomology.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.22992",
-   "title": "Generators of derived category and toric Frobenius morphism",
-   "url": "https://arxiv.org/abs/2611.22992v2",
-   "authors": [
-    "Rinat Dosaev"
-   ],
-   "label": "arXiv:2611.22992v2",
-   "primary_category": "math.AG",
-   "date": "2026-11-18",
-   "summary": {
-    "ai": true,
-    "background": "- Toric variety: a geometric space described by combinatorial data (a fan of cones in a lattice), where a torus acts on it.\n- Derived category: a large algebraic category whose objects are complexes of sheaves; \"generator\" means every object can be built from it using sums, shifts and cones.\n- Frobenius pushforward: an operation from characteristic-p algebraic geometry that pushes an object forward along the p-th power map.\n- Line bundle: a simple geometric object locally like a trivial bundle, the basic building block for sheaves here.\n- Equivariant object: an object compatible with the torus action.\n- Smooth: no singular points; the conjecture is proven in this case.",
-    "difficulty": "research-level",
-    "one_liner": "The paper studies how the toric Frobenius pushforward acts on the derived category of a toric variety, characterizing which objects become generators after high enough Frobenius pushforward, and proves an extended version of a Hanlon–Hicks–Lazarev conjecture for smooth toric varieties.",
-    "plain": "This paper is about geometric objects called toric varieties, which are shapes built from simple pieces tied to lattice points and cones. The authors look at a repeated \"Frobenius\" operation that pushes these objects forward and ask which objects end up generating everything once it is applied enough times. They extend a earlier guess about which simple building blocks (line bundles) have this property to a wider class of objects, and they prove the extended guess for smooth toric varieties.",
-    "why": "A result of this kind says when a complicated structure can be rebuilt from a few pieces, which matters for the derived category's organization. The text does not say more about applications, so the wider significance is unclear from this abstract alone."
-   },
-   "abstract": "We investigate the action of the toric Frobenius pushforward functor on the derived category of a toric variety. Our main goal is to characterize objects of the derived category which become generators after applying a sufficiently high Frobenius pushforward. In particular, we extend a conjecture of A. Hanlon, J. Hicks, and O. Lazarev, which describes line bundles with this property, to arbitrary equivariant objects, and prove the extended conjecture for all smooth toric varieties.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.22997",
-   "title": "On Green's Conjecture for Curves on Anticanonical Surfaces",
-   "url": "https://arxiv.org/abs/2611.22997v2",
-   "authors": [
-    "Samir Geiger",
-    "Andreas Kretschmer"
-   ],
-   "label": "arXiv:2611.22997v2",
-   "primary_category": "math.AG",
-   "date": "2026-11-18",
-   "summary": {
-    "ai": true,
-    "background": "- Curve: a smooth one-dimensional algebraic variety, here studied as a set of solutions to polynomial equations.\n- Surface: a two-dimensional algebraic variety; rational surfaces are those birational to the plane, and ruled surfaces are fibred over a curve by lines.\n- Anticanonical divisor: a natural curve class on a surface, built from its geometry; \"effective\" means it is represented by an actual curve.\n- Gonality: the smallest degree of a map from the curve to the projective line; it measures how simply the curve maps to a line.\n- Syzygies / Green's conjecture: the conjecture relates the gonality of a canonical curve to the lowest level at which its syzygies (relations among relations) are nontrivial.\n- Irregularity: a surface invariant counting independent holomorphic one-forms; q ≥ 1 means it is positive.\n- Gonal pencil: a degree-minimal map from the curve to a line, viewed as a family of divisors.",
-    "difficulty": "research-level",
-    "one_liner": "Proves Green's conjecture on syzygies of canonical curves for smooth curves lying on rational surfaces where the anticanonical bundle restricted to the curve is effective, and gives partial results for birationally ruled surfaces of positive irregularity carrying an effective anticanonical divisor.",
-    "plain": "This paper is about a well-known open question in algebraic geometry, which studies curves (smooth one-dimensional shapes defined by polynomial equations) and the pattern of relations among the equations that define them. The authors prove the conjecture for curves sitting on a certain class of surfaces, namely rational surfaces where a particular natural line bundle is effective on the curve. They also prove partial cases for a wider class of ruled surfaces, under extra conditions.",
-    "why": "Green's conjecture is a long-standing question linking the geometry of a curve (how many ways it can be mapped onto a line) to the algebra of its defining relations, so settling cases of it is a meaningful step in that line of work. The text does not indicate wider applications, so its reach beyond this area is unclear."
-   },
-   "abstract": "We prove Green's conjecture for smooth curves $C$ on rational surfaces $X$ such that $-K_X|_C$ is effective on $C$. In addition, on birationally ruled surfaces $X$ of irregularity $q \\geq 1$ carrying an effective anticanonical divisor, we show that Green's conjecture holds for all smooth curves $C$ on $X$ covering the base curve with degree at least $2$, provided the latter has only finitely many gonal pencils or the gonality of $C$ is special with respect to the ruling.",
    "source": "arxiv"
   }
  ]

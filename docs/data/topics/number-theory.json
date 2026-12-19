@@ -1,6 +1,6 @@
 {
  "slug": "number-theory",
- "updated": "2026-12-18",
+ "updated": "2026-12-19",
  "papers": [
   {
    "uid": "arxiv:2612.29223",
@@ -13,12 +13,12 @@
    "primary_category": "math.NT",
    "date": "2026-12-18",
    "summary": {
-    "one_liner": "The paper proves that Drinfeld modular forms of given weight and type for the congruence subgroup Γ0(n) over F_q[T] admit a basis whose Fourier-type expansions at the cusp ∞ have coefficients in A = F_q[T].",
-    "plain": "This is about a special class of functions studied in number theory over a function field, where the role of the integers is played by polynomials over a finite field. The paper shows that the space of these functions, with a fixed weight and type and a fixed level condition, can be built from a set of basic functions whose expansions at one special point (the cusp at infinity) use only coefficients taken from the polynomial ring. The text given is only the abstract, so the methods and details of the proof are not shown here.",
-    "why": "Integral bases are useful because they keep arithmetic information in a controlled form, which matters when studying how these forms behave under reduction or when building families of forms. The text does not say what applications it leads to, so its wider significance is unclear from this summary alone.",
+    "ai": true,
     "background": "- Drinfeld modular forms: analogues of classical modular forms, where the upper half-plane is replaced by a setting over a function field.\n- Function field F_q[T]: polynomials in T with coefficients in a finite field F_q; this plays the role of the integers A.\n- Level Γ0(n): a congruence condition on the group of transformations, with n a polynomial in A that controls the level.\n- Weight and type: two integer indices that label the transformation behaviour of a form.\n- Cusp at infinity and expansion: the way a form is written as a series in a local variable near ∞, whose coefficients are the \"integral\" data.\n- Basis: a set of forms from which every form in the space can be built by combining them.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The paper proves that Drinfeld modular forms of given weight and type for the congruence subgroup Γ0(n) over F_q[T] admit a basis whose Fourier-type expansions at the cusp ∞ have coefficients in A = F_q[T].",
+    "plain": "This is about a special class of functions studied in number theory over a function field, where the role of the integers is played by polynomials over a finite field. The paper shows that the space of these functions, with a fixed weight and type and a fixed level condition, can be built from a set of basic functions whose expansions at one special point (the cusp at infinity) use only coefficients taken from the polynomial ring. The text given is only the abstract, so the methods and details of the proof are not shown here.",
+    "why": "Integral bases are useful because they keep arithmetic information in a controlled form, which matters when studying how these forms behave under reduction or when building families of forms. The text does not say what applications it leads to, so its wider significance is unclear from this summary alone."
    },
    "abstract": "In this article we prove that the space of Drinfeld modular forms of weight $k$, type $l$ for $\\Gamma_0(\\mathfrak{n})$ has a basis consisting of Drinfeld modular forms whose expansion at the cusp $\\infty$ has coefficients in $A:=\\mathbb{F}_q[T]$.",
    "source": "arxiv"
@@ -37,12 +37,12 @@
    "primary_category": "math.NT",
    "date": "2026-12-18",
    "summary": {
-    "one_liner": "The paper constructs classes in K_2 of the universal elliptic curve over Y(N), expresses their regulators as Eichler-style integrals of weight-3 Eisenstein series, and uses constant terms at cusps to decide integrality for rational fibers, with applications to CM points and the families over Y(3) and Y_1(4).",
-    "plain": "The paper studies a family of algebraic objects attached to elliptic curves (smooth curves with a group structure, used throughout number theory). The authors build specific elements of a group called K_2 for these curves and measure them with a quantity called a regulator, which they express as an integral of a special function known as an Eisenstein series. They then use the values of these functions at special boundary points (cusps) to decide whether the elements are \"integral,\" and check the resulting identities for particular families and special curves, including some identities verified numerically.",
-    "why": "The work links K-theory invariants of elliptic curves to special values of L-functions, a central theme in modern number theory (in the spirit of Beilinson's conjectures). The text does not state how far the identities extend beyond the cases treated, so its wider significance is uncertain from the abstract alone.",
+    "ai": true,
     "background": "- Elliptic curve: a smooth cubic curve with a group law, parametrized by modular data; the \"universal\" elliptic curve is a single family over a modular curve Y(N) that contains every elliptic curve with level-N structure.\n- K_2 group: an algebraic invariant of a field or curve built from products of units; its elements can be measured by a regulator, a real number obtained from an integral.\n- Eisenstein series of weight 3: a standard special function on the upper half-plane, with \"constant terms\" at cusps giving its values at boundary points.\n- Eichler integral: an integral of a modular form that behaves like an antiderivative, used to compute regulators.\n- L(E, 2): the value at s=2 of the L-function of an elliptic curve, a central object in arithmetic.\n- CM point: an elliptic curve with complex multiplication, a special, highly symmetric case.\n- Integrality: whether a class comes from an integral (not just rational) structure on the curve.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The paper constructs classes in K_2 of the universal elliptic curve over Y(N), expresses their regulators as Eichler-style integrals of weight-3 Eisenstein series, and uses constant terms at cusps to decide integrality for rational fibers, with applications to CM points and the families over Y(3) and Y_1(4).",
+    "plain": "The paper studies a family of algebraic objects attached to elliptic curves (smooth curves with a group structure, used throughout number theory). The authors build specific elements of a group called K_2 for these curves and measure them with a quantity called a regulator, which they express as an integral of a special function known as an Eisenstein series. They then use the values of these functions at special boundary points (cusps) to decide whether the elements are \"integral,\" and check the resulting identities for particular families and special curves, including some identities verified numerically.",
+    "why": "The work links K-theory invariants of elliptic curves to special values of L-functions, a central theme in modern number theory (in the spirit of Beilinson's conjectures). The text does not state how far the identities extend beyond the cases treated, so its wider significance is uncertain from the abstract alone."
    },
    "abstract": "We construct classes in $K_2$ of the universal elliptic curve over $Y(N)$ and express their regulators as Eichler-style integrals of Eisenstein series of weight 3. We show that the constant terms of these Eisenstein series at cusps determine the integrality of the classes in $K_2(E)$ for rational fibers $E$ of the universal elliptic curve. We apply this criterion and the formulae for the regulators to CM points and to the universal families over $Y(3)$ and $Y_1(4)$, obtaining explicit identities (theoretical and numerical) relating the Eisenstein integrals to special values $L(E, 2)$.",
    "source": "arxiv"
@@ -788,49 +788,6 @@
     "why": "The results give exact counts for the graph of connections that isogeny-based cryptography relies on, and the paper reports that this graph of rational Richelot isogenies is far from connected in the range computed, which bears on whether that graph can be used for cryptography. The text does not state any direct cryptographic consequence beyond this observation, so the practical impact is a matter for specialists to judge."
    },
    "abstract": "Superspecial curves of genus two over a prime field $\\mathbb{F}_p$, and the rational $(2,2)$-isogenies between their Jacobians, are the vertices and edges of the graph on which genus-two isogeny-based cryptography is built. Let $C$ be such a curve, with Jacobian $J$ and Frobenius endomorphism $π$. We show that $π^2 = p\\,α_*$ for a unique automorphism $α$ of $C$ over $\\mathbb{F}_p$ whose action on the Weierstrass points is the square of that of Frobenius. For $p \\ge 7$ this gives the list of Frobenius types of the Weierstrass points: eight types, each with its Weil polynomial, a congruence condition on $p$, and its number 15, 3, 3, 7, 1, 1, 3 or 1 of $\\mathbb{F}_p$-rational $(2,2)$-kernels; when all Weierstrass points are rational, the 2-Tate pairing on $J[2]$ is determined by $p \\bmod 8$. We then prove closed formulas, in terms of class numbers of imaginary quadratic orders and of $ζ_{\\mathbb{Q}(\\sqrt p)}(-1)$, for the mass of the curves of each type and for the mass of the rational kernels whose quotient is a product of elliptic curves. For $π^2 = \\pm p$ the total masses are due to Ibukiyama and to Xue and Yu; our proofs use the 2-adic Tate modules, the symmetry of the Richelot correspondence and Eichler's mass formula, and, for the other curves, modules over orders of a quartic CM field. The kernels are counted through gluings of supersingular elliptic curves. As a consequence, the proportion of rational kernels with decomposed quotient is of order $p^{-1/2}(1+L(1,χ))$, where $χ$ is the quadratic character of $\\mathbb{Q}(\\sqrt{-p})$. All formulas agree with an exact enumeration for the 37 primes $7 \\le p \\le 173$. Finally we describe the graph of $\\mathbb{F}_p$-rational Richelot isogenies, which is far from connected in the range computed, and discuss what these results say about its use in isogeny-based cryptography.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.22226",
-   "title": "$L^p$-norms of holomorphic cusp forms",
-   "url": "https://arxiv.org/abs/2611.22226v1",
-   "authors": [
-    "Xiaolong Han",
-    "Bingrong Huang"
-   ],
-   "label": "arXiv:2611.22226v1",
-   "primary_category": "math.NT",
-   "date": "2026-11-18",
-   "summary": {
-    "ai": true,
-    "background": "- Modular surface: the quotient of the hyperbolic plane by the modular group, a standard curved space in number theory.\n- Holomorphic cusp form of weight k: a complex-analytic function on that surface with special symmetry; \"large weight\" means k is big.\n- L^p-norm: a generalized average size of a function; larger p emphasizes peaks. The sup norm (p = infinity) is the largest value.\n- L^2-normalized: scaled so the total squared size equals one.\n- Peak form: a form whose mass concentrates near one point.\n- Poincaré series: a standard way to build a cusp form from a simple seed, indexed by an integer m.\n- Asymptotic formula: an expression that matches the true size as the parameter grows, here with an explicit constant.",
-    "difficulty": "research-level",
-    "one_liner": "The paper determines the optimal orders of local and global L^p-norms of L^2-normalized holomorphic cusp forms of large weight on the modular surface for fixed 2<p≤∞, shows peak forms attain both orders, and gives an explicit-constant asymptotic for normalized Poincaré series over a range of index m.",
-    "plain": "This paper studies how \"spread out\" certain special smooth functions on a curved surface can be. These functions, called holomorphic cusp forms, are measured with a family of size yardsticks (L^p-norms). The authors find the best possible sizes of these measurements for large-weight forms, and show that functions concentrated at a single peak reach those extremes.",
-    "why": "Sizes of these functions govern how their energy is distributed over the surface, which matters for the study of quantum chaos and for bounds on the largest values (sup norms) such forms can take. The text gives only the abstract, so the wider connections are not established here."
-   },
-   "abstract": "We determine the optimal orders of local and global $L^p$-norms of $L^2$-normalized holomorphic cusp forms of large weight on the modular surface, for fixed $2<p\\leq\\infty$. Both orders are attained by peak forms. For normalized Poincaré series of weight $k$ and index $m$, we obtain an asymptotic formula with an explicit constant, uniformly for $1\\leq m\\leq c_0k$ with any fixed $c_0<(4π)^{-1}$. We also give sup norm bounds in a wider range of indices.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.23137",
-   "title": "$\\ell^p$-Improving for Discrete Fractional Integrals and Averages on the Moment Curve",
-   "url": "https://arxiv.org/abs/2611.23137v1",
-   "authors": [
-    "Jacob Glidewell"
-   ],
-   "label": "arXiv:2611.23137v1",
-   "primary_category": "math.NT",
-   "date": "2026-11-18",
-   "summary": {
-    "ai": true,
-    "background": "- Discrete setting: functions live on integers rather than continuous space, so sums replace integrals.\n- ℓ^p spaces: families of sequences whose p-th powers are summable; ℓ^p-improving means an operator maps a smaller ℓ^p space into a larger ℓ^q space.\n- Fractional integral / average: a weighted sum (or mean) of values over nearby or structured points, with a smoothing effect.\n- Moment curve: the curve (t, t^2, ..., t^d) in space, a standard object in additive combinatorics.\n- Vinogradov system: a system of polynomial equations whose integer solutions are counted; \"inhomogeneous\" means the right-hand sides are shifted by constants.\n- Diophantine counting: estimating how many integer solutions an equation system has, with N^ε meaning losses of size at most a power of N that is arbitrarily small.",
-    "difficulty": "research-level",
-    "one_liner": "The paper proves full-range ℓ^p-improving estimates for discrete fractional integral operators and (with N^ε losses) discrete averages along the moment curve, via essentially sharp Diophantine solution-counting bounds for inhomogeneous Vinogradov systems with an odd number of variables.",
-    "plain": "The paper studies how certain averaging and smoothing operations on whole numbers behave when they act on sets of points lying along a curved path, the \"moment curve.\" It shows that these operations map small-exponent spaces into larger ones across essentially the full range of exponents, with one endpoint excluded and a small N^ε loss for the averages. The proofs rest on counting integer solutions to systems of equations, which the authors bound sharply.",
-    "why": "The text supports only a narrow claim: the results are sharp-type estimates within discrete harmonic analysis and analytic number theory. Its wider significance, such as links to other problems on curves or additive equations, is not stated in the text, so I cannot say more about it."
-   },
-   "abstract": "We prove the $\\ell^p$-improving estimates in the full range for discrete fractional integral operators on the moment curve (except at the endpoint) and discrete averages on the moment curve (with $N^ε$-losses). This follows via essentially sharp Diophantine solution counting estimates for inhomogeneous Vinogradov systems with an odd number of variables.",
    "source": "arxiv"
   }
  ]

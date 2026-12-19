@@ -1,6 +1,6 @@
 {
  "slug": "control-systems",
- "updated": "2026-12-18",
+ "updated": "2026-12-19",
  "papers": [
   {
    "uid": "arxiv:2612.28358",
@@ -14,12 +14,12 @@
    "primary_category": "eess.SY",
    "date": "2026-12-18",
    "summary": {
-    "one_liner": "The paper proposes differential-inclusion-robust control barrier functions (DIR-CBFs) that certify safety of control-affine systems with unknown but Lipschitz-bounded drift and input vector fields, learning the dynamics on the fly from difference quotients rather than state-derivative measurements.",
-    "plain": "The paper studies how to keep a machine, such as a vehicle, inside a safe region when its exact behavior is not fully known and must be learned while it runs. The authors build a safety rule that must hold for every behavior consistent with the bounds learned so far, and that rule is turned into a filter that corrects a nominal controller's commands. In simulations of a planar vehicle and a unicycle in an unknown flow field, the filter gave safety from the start when side information was available, and otherwise learned safety along the trajectory.",
-    "why": "Safety guarantees for systems that learn as they operate are a practical concern for robotics and autonomous vehicles, where you cannot pre-collect data for every situation. The main claimed advance is using difference quotients, whose error is bounded by assumed Lipschitz constants alone, so guarantees still hold when inputs are discontinuous; how far this extends beyond the simulated examples is not shown in the text.",
+    "ai": true,
     "background": "- Control-affine system: dynamics are a drift term plus inputs multiplied by fixed directions, with the control signal scaling each input.\n- Control barrier function (CBF): a function whose sign marks the boundary of a safe set; a condition on its rate of change keeps the system inside.\n- Safety filter: a layer that minimally modifies a nominal controller's command, typically by solving a quadratic program (a small optimization problem) at each time step.\n- Differential inclusion: describing unknown dynamics by an interval of possible values instead of one known function.\n- Lipschitz constant: a bound on how fast a function can change; used here as the only assumed knowledge of the unknown dynamics.\n- Forward invariance: once inside the safe set, the system stays there.\n- Difference quotient: an estimate of a derivative from two nearby measured states over time, used in place of direct derivative measurements.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The paper proposes differential-inclusion-robust control barrier functions (DIR-CBFs) that certify safety of control-affine systems with unknown but Lipschitz-bounded drift and input vector fields, learning the dynamics on the fly from difference quotients rather than state-derivative measurements.",
+    "plain": "The paper studies how to keep a machine, such as a vehicle, inside a safe region when its exact behavior is not fully known and must be learned while it runs. The authors build a safety rule that must hold for every behavior consistent with the bounds learned so far, and that rule is turned into a filter that corrects a nominal controller's commands. In simulations of a planar vehicle and a unicycle in an unknown flow field, the filter gave safety from the start when side information was available, and otherwise learned safety along the trajectory.",
+    "why": "Safety guarantees for systems that learn as they operate are a practical concern for robotics and autonomous vehicles, where you cannot pre-collect data for every situation. The main claimed advance is using difference quotients, whose error is bounded by assumed Lipschitz constants alone, so guarantees still hold when inputs are discontinuous; how far this extends beyond the simulated examples is not shown in the text."
    },
    "abstract": "Operating a system safely requires knowing its dynamics, yet learning its dynamics requires operating it. We consider the safety of nonlinear control-affine systems whose drift and input vector fields are unknown except for local bounds on their Lipschitz constants, with information gathered only along the current trajectory, i.e., on the fly. We introduce differential-inclusion-robust control barrier functions (DIR-CBFs), which impose the barrier condition for every vector field in an interval-valued differential inclusion. As a safety filter for a nominal controller, a DIR-CBF yields a quadratic program that relies on each input only while the inclusion fixes the sign of its effect on the barrier, and that admits an explicit solution when the inputs are weighted independently. The inclusion is learned by an existing interval-arithmetic algorithm and is guaranteed to contain the true dynamics. Since the inclusion can only shrink as data accumulate, a DIR-CBF remains a DIR-CBF for every later inclusion, and controllers recomputed on the fly render the safe set forward invariant. In contrast to related works, which use this algorithm with state derivative measurements, we instead use difference quotients whose error is bounded by the assumed Lipschitz constants alone, so that the guarantees hold under discontinuous inputs. Simulations of a planar vehicle with misaligned actuation and of a unicycle in an unknown flow field show certification from the outset when side information on the input vector fields is available, and along the trajectory otherwise.",
    "source": "arxiv"
@@ -38,12 +38,12 @@
    "primary_category": "cs.LG",
    "date": "2026-12-18",
    "summary": {
-    "one_liner": "The paper applies Deep Kernel Learning, a Gaussian process model whose input features are first transformed by a deep neural network, to estimate the speed of vehicles in a simulated ring-road traffic scenario with one autonomous vehicle among human-driven cars.",
-    "plain": "Self-driving cars need to know how fast nearby vehicles are moving, but sensors cannot always measure this directly and accurately. This paper tries to estimate those speeds from other data available in a traffic simulation that could also be obtained on real roads. The authors tested the method in a simulated circular road with one autonomous car and several human-driven cars.",
-    "why": "Better estimates of other vehicles' speeds can make autonomous driving safer and more reliable, since the car must act on uncertain information. The reported gains in error (64.58% and 50% lower RMSE for 525 and 3000 training samples) come from a simulation study, so how they carry over to real roads is not shown in the text.",
+    "ai": true,
     "background": "- Autonomous vehicles (AVs): cars that sense and drive with little or no human input.\n- Human-driven vehicles (HDVs): ordinary cars in the same traffic.\n- Perception and uncertainty: a car's sensing system estimates the world, and those estimates are never perfectly certain.\n- Gaussian process regression: a statistical method that predicts a value and also gives a measure of confidence in that prediction, without assuming a fixed formula.\n- Deep neural network: a layered machine-learning model that learns useful patterns from data.\n- Deep Kernel Learning: combines the two above, using a neural network to reshape the input before the Gaussian process makes its prediction.\n- RMSE (root mean square error): a standard measure of average prediction error; lower is better.\n- Ring-shaped traffic simulation: a common virtual test setup where cars drive in a loop, used to study traffic behaviour.",
     "difficulty": "intermediate",
-    "ai": true
+    "one_liner": "The paper applies Deep Kernel Learning, a Gaussian process model whose input features are first transformed by a deep neural network, to estimate the speed of vehicles in a simulated ring-road traffic scenario with one autonomous vehicle among human-driven cars.",
+    "plain": "Self-driving cars need to know how fast nearby vehicles are moving, but sensors cannot always measure this directly and accurately. This paper tries to estimate those speeds from other data available in a traffic simulation that could also be obtained on real roads. The authors tested the method in a simulated circular road with one autonomous car and several human-driven cars.",
+    "why": "Better estimates of other vehicles' speeds can make autonomous driving safer and more reliable, since the car must act on uncertain information. The reported gains in error (64.58% and 50% lower RMSE for 525 and 3000 training samples) come from a simulation study, so how they carry over to real roads is not shown in the text."
    },
    "abstract": "Perception systems of autonomous vehicles (AVs) play a crucial role in achieving different levels of autonomy and interpreting information from complex traffic environments. The inherent uncertainties are a persistent factor. While some environmental features can be directly measured by certain sensors, measuring accurately the velocity of moving vehicles presents a substantial challenge. To this end, this paper demonstrates the utilisation of a powerful non-parametric method, Gaussian process regression, in combination with a method that leverages deep neural networks, known as Deep Kernel Learning (DKL), to estimate the vehicle speed using other existing data in the simulation that are considered feasible in real-world scenarios. The methodology is experimentally evaluated in a single ring-shaped traffic simulation where an autonomous vehicle (AV) drives together with human-driven vehicles (HDVs). The study reveals that the approach significantly enhances the accuracy and confidence of speed estimation with 64.58% and 50% improvements in the root mean square error (RMSE) for 525 and 3000 training data, respectively. It outperforms the conventional Gaussian processes, which suffer from a large dataset.",
    "source": "arxiv"
@@ -887,54 +887,6 @@
     "why": "Collision avoidance for autonomous robots and vehicles depends on how safety constraints are set up, and this work targets a specific trade-off between safety and deviation from the intended path. It may matter for real-time planning where solver latency is a concern, but the text only covers simulations of planar polygon scenarios, so transfer to real or 3D systems is unknown."
    },
    "abstract": "Separating hyperplanes are widely used in Control Barrier Function (CBF)-based collision avoidance, yet their orientations strongly govern control intervention-the deviation of the applied control from the robot's nominal command. Existing methods typically select hyperplane orientations from geometry alone. Jointly optimizing orientations and control yields a continuous, non-convex problem in which local nonlinear solvers suffer from initialization sensitivity, local minima, and unpredictable latency, while discretized orientation grids scale exponentially with obstacle count. For planar navigation of a polygonal robot among polygonal obstacles, we present a solver-free, control-aware separating hyperplane selection method that directly computes a global optimum of this joint problem at each step whenever it is feasible. Exploiting the geometry of Minkowski difference polygons, we reduce this continuous non-convex optimization to evaluating a polynomial-size set of candidate control interventions via closed-form algebraic checks, selecting the feasible candidate of minimum norm. Across 250 simulated navigation scenarios, our method reduces cumulative intervention cost by 3.6% at the median and 27.3% at the 90th percentile compared to a local nonlinear solver, and completion time by 0.6% and 5.6%, respectively. In scalability benchmarks, it achieves a 6.1x per-step speedup at 16 simultaneous obstacles.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.22954",
-   "title": "Sim2CBF: From Forward Simulations to Implicit Control Barrier Function Safety Filtering without Model Derivatives",
-   "url": "https://arxiv.org/abs/2611.22954v1",
-   "authors": [
-    "Luzia Knoedler",
-    "Yihan Liu",
-    "Shaohang Han",
-    "Yifei Dong",
-    "Jana Tumova"
-   ],
-   "label": "arXiv:2611.22954v1",
-   "primary_category": "cs.RO",
-   "date": "2026-11-18",
-   "summary": {
-    "ai": true,
-    "background": "- Control barrier function (CBF): a function whose sign marks safe versus unsafe states; keeping it nonnegative keeps the system safe.\n- Safety filter: a layer that minimally modifies a nominal controller's command so it satisfies the safety condition.\n- Backup policy: a fallback controller whose rollouts (predicted future trajectories) are used to define safety implicitly.\n- Forward model: a simulator or predictor that maps current state and action to future states; no derivatives are needed.\n- Finite differences: estimating how a quantity changes by evaluating it at nearby inputs.\n- Sampling-based control: choosing among many candidate control inputs and checking each one.",
-    "difficulty": "research-level",
-    "one_liner": "Sim2CBF builds a control barrier function safety filter from backup-policy rollouts and solves its constraint using only forward evaluations of a predictive model, via finite differences and local linear interpolation over sampled controls.",
-    "plain": "Robots that interact with messy surroundings, such as pushing objects or tipping boxes, need a way to avoid failure even when their models of physics are imperfect. This paper proposes a safety layer that only needs to ask a simulator or learned world model \"what happens if I do this?\", without needing the model's mathematical derivatives. The authors report that it works in simulation, on a hardware box-toppling task, and in vision-based control, and that it needs fewer control samples than purely sampling-based filters and is less conservative than simply blending the nominal and backup controls.",
-    "why": "Safety filters are a common way to keep learned or hand-designed robot controllers from failing, and many of the most expressive models (physics simulators, learned world models) do not provide usable gradients. The approach may matter for robotics teams that want to add safety guarantees on top of such models, though the text alone does not show how it compares with other safety methods across wider settings."
-   },
-   "abstract": "Failure avoidance in complex robot-environment interactions is challenging because the underlying dynamics are difficult to model accurately, and available predictive models may not provide reliable derivatives. We present Sim2CBF, a failure-avoidance framework that solves the Control Barrier Function (CBF)-Safety Filter (SF) optimization problem using only forward-model evaluations, thereby avoiding differentiation of the predictive model. Specifically, we approximate the CBF constraint using finite differences and local linear interpolation over sampled control inputs while preserving failure-avoidance guarantees. The underlying CBF is implicit and constructed from backup-policy rollouts, enabling the use of expressive predictive models such as physics-based simulators and learned world models. Compared with purely sampling-based SFs, our formulation requires fewer control samples and yields less conservative behavior than direct nominal-backup blending. We evaluate Sim2CBF in simulation, hardware box-toppling, and vision-based control tasks, demonstrating its applicability to contact-rich and learned dynamics, as well as its adaptability to changes in the predictive model.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.23215",
-   "title": "Feedback-Linearised Trajectory Tracking via Model-Informed Robust Geometric DDPC",
-   "url": "https://arxiv.org/abs/2611.23215v1",
-   "authors": [
-    "Pranav Gupta",
-    "Deepan Muthirayan",
-    "Ravi Banavar"
-   ],
-   "label": "arXiv:2611.23215v1",
-   "primary_category": "cs.RO",
-   "date": "2026-11-18",
-   "summary": {
-    "ai": true,
-    "background": "- Model predictive control (MPC): choosing control inputs by repeatedly predicting future behaviour and optimising over a short horizon.\n- Data-driven predictive control: making predictions directly from recorded input-output trajectories instead of a written system model.\n- Feedback linearisation: using a nonlinear model to cancel out nonlinear terms so the system behaves approximately like a simple linear one.\n- Fully actuated manipulator: a robot arm where each joint has its own motor, so every motion direction can be controlled.\n- Robust control: designing for the worst case within a stated range of uncertainty.\n- Grassmannian ball: a set of possible subspaces (here, ways the data's trajectory space can be tilted) lying within a set distance of a fitted one; used to describe the uncertainty.\n- Double-integrator model: the simplest mechanical model, where acceleration is the input and position is its double integral.\n- DeePC: a known data-driven predictive control method that uses regularisation to handle noise.",
-    "difficulty": "research-level",
-    "one_liner": "A geometric robust data-driven predictive controller, built on a feedback-linearised manipulator model, is tested in simulation against double-integrator MPC and regularised DeePC on a planar 2R arm under gravity.",
-    "plain": "This paper is about steering a robot arm so it follows a planned path, using past recordings of the arm's motion to predict how it will respond. A simple physics model first cancels most of the arm's nonlinear behaviour, and the recorded data are used to handle what the model misses. The authors test the method in computer simulation on a two-joint arm with gravity and report better tracking than a simpler prediction-based controller, though it uses more motor effort and does not clearly beat the other data-driven method in every case.",
-    "why": "Data-driven predictive control is an active area for systems where writing an accurate model is hard, and this work shows one way to combine a physical model with recorded data under worst-case uncertainty. The text reports only simulations on one small arm, so its wider value for real robots is unclear."
-   },
-   "abstract": "Data-driven predictive control (DDPC) predicts system responses from recorded trajectories, but nonlinear dynamics can limit the accuracy of fixed linear predictors. This paper studies geometric robust DDPC for trajectory tracking of a fully actuated manipulator using model-based feedback linearisation. A mechanical model maps virtual acceleration commands into joint torques, while recorded data capture residual dynamics arising from imperfect model parameters. The controller minimises worst-case prediction error over an open Grassmannian ball centred at the fitted trajectory subspace. Simulations on a planar 2R manipulator under gravity compare the proposed method with double-integrator model predictive control (MPC) and direct regularised data-enabled predictive control (DeePC). Results show improved tracking over double-integrator MPC despite increased torque effort, while performance relative to DeePC depends on the reference trajectory.",
    "source": "arxiv"
   }
  ]

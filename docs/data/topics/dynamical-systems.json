@@ -1,6 +1,6 @@
 {
  "slug": "dynamical-systems",
- "updated": "2026-12-18",
+ "updated": "2026-12-19",
  "papers": [
   {
    "uid": "arxiv:2612.27407",
@@ -13,12 +13,12 @@
    "primary_category": "math.DS",
    "date": "2026-12-18",
    "summary": {
-    "one_liner": "The paper argues that the kernel-induced geometry of the Koopman operator in an RKHS, not just its spectrum, controls finite-time transient amplification and pseudospectral behavior in kernel Koopman surrogates of neural dynamical systems, and proposes these diagnostics for assessing such models.",
-    "plain": "The paper looks at computer models that try to mimic how neural systems change over time, built with a data-driven method called Koopman analysis. It finds that the choice of kernel (the mathematical rule used to measure similarity between data points) can make the same underlying dynamics look very different over short time spans, even when the long-run behavior matches. The authors use a few measurements of short-term growth to compare four kernels across three neural systems.",
-    "why": "Models of neural activity are often used for prediction or for simulating perturbations, so a model that briefly amplifies errors or signals in misleading ways could give wrong conclusions. The text suggests these checks could be used before a model is relied on, but the text does not show how well they work in practice or how they compare with other validation methods.",
+    "ai": true,
     "background": "- Dynamical system: a rule describing how a state (e.g., neural activity) evolves over time.\n- Koopman operator: a linear operator that tracks how measurements of a nonlinear system evolve; data-driven methods estimate it from recordings or simulations.\n- Kernel and RKHS (reproducing kernel Hilbert space): a kernel scores similarity between data points; the associated space defines the geometry used to represent the operator.\n- Spectrum and eigenvalues: long-run modes of growth or decay. Transient amplification means short-term growth that the spectrum alone does not predict.\n- Pseudospectrum and Kreiss constant: tools that measure how sensitive and how strongly a matrix or operator can amplify states over finite times.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The paper argues that the kernel-induced geometry of the Koopman operator in an RKHS, not just its spectrum, controls finite-time transient amplification and pseudospectral behavior in kernel Koopman surrogates of neural dynamical systems, and proposes these diagnostics for assessing such models.",
+    "plain": "The paper looks at computer models that try to mimic how neural systems change over time, built with a data-driven method called Koopman analysis. It finds that the choice of kernel (the mathematical rule used to measure similarity between data points) can make the same underlying dynamics look very different over short time spans, even when the long-run behavior matches. The authors use a few measurements of short-term growth to compare four kernels across three neural systems.",
+    "why": "Models of neural activity are often used for prediction or for simulating perturbations, so a model that briefly amplifies errors or signals in misleading ways could give wrong conclusions. The text suggests these checks could be used before a model is relied on, but the text does not show how well they work in practice or how they compare with other validation methods."
    },
    "abstract": "We study how kernel representation geometry shapes finite-time behavior in the Koopman surrogates of neural dynamical systems. Although data-driven algorithms to reconstruct such transfer operators, in particular, Koopman operators, are common, their issue of producing correlation-based transient amplification remains largely unexplored. This phenomenon is due to the kernel-induced representation geometry on the Koopman operator from the corresponding reproducing kernel Hilbert space (RKHS) and is not apparent from the spectrum alone. We quantify this framework with the help of finite-time operator growth, pesudospectral analysis, and the Kreiss constant and apply them to three neural dynamical systems. Across these systems, different kernel representations produce markedly different finite-time amplification and pseudospectral behavior despite being trained on the same underlying dynamics. Our results demonstrate the existence of kernel hierarchy in four kernels for the Koopman operator representation inside respective RKHSs, and therefore those Koopman surrogates are not representation neutral. Our analysis can serve as a practical tool for assessing kernel Koopman models of neural dynamical systems before they are employed for prediction or perturbation-response analysis.",
    "source": "arxiv"
@@ -35,12 +35,12 @@
    "primary_category": "math.NT",
    "date": "2026-12-18",
    "summary": {
-    "one_liner": "The paper proves a qualitatively optimal structure theorem for infinite subsets of Z^s whose difference set has lower Banach density at most (2+δ) times the upper Banach density of the set, for small δ > 0.",
-    "plain": "The paper studies infinite collections of whole-number points, such as sets of integer lattice points, that are \"spread out\" in a specific density sense. It asks what such a set must look like if the set of all pairwise differences is not much denser than the set itself. The authors show that, under this condition, the set must have a strongly constrained structure, and they prove this using a mix of analysis, additive combinatorics, and ergodic theory.",
-    "why": "Structure theorems of this kind tell us when a set with small \"doubling\" of differences must look like a simple geometric object, which links to classical results in additive combinatorics such as Freiman-type theorems. The text does not state further applications, so beyond this connection the wider significance is unclear from the abstract alone.",
+    "ai": true,
     "background": "- Integers and lattice points Z^s: points with whole-number coordinates in s-dimensional space.\n- Difference set A-A: all numbers of the form a - b for a, b in A.\n- Banach density: a way to measure how densely a set of integers fills long stretches, using the worst-case (lower) and best-case (upper) density over long intervals or boxes.\n- Structure theorem: a result saying that sets with a given property must resemble a specific model, such as a subset of a generalized arithmetic progression or a periodic set.\n- Additive combinatorics: the study of how addition and subtraction constrain the structure of sets of numbers.\n- Ergodic theory: the study of long-run averages under repeated transformations, used here as a tool.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The paper proves a qualitatively optimal structure theorem for infinite subsets of Z^s whose difference set has lower Banach density at most (2+δ) times the upper Banach density of the set, for small δ > 0.",
+    "plain": "The paper studies infinite collections of whole-number points, such as sets of integer lattice points, that are \"spread out\" in a specific density sense. It asks what such a set must look like if the set of all pairwise differences is not much denser than the set itself. The authors show that, under this condition, the set must have a strongly constrained structure, and they prove this using a mix of analysis, additive combinatorics, and ergodic theory.",
+    "why": "Structure theorems of this kind tell us when a set with small \"doubling\" of differences must look like a simple geometric object, which links to classical results in additive combinatorics such as Freiman-type theorems. The text does not state further applications, so beyond this connection the wider significance is unclear from the abstract alone."
    },
    "abstract": "We prove a qualitatively optimal structure theorem for infinite sets $A \\subseteq \\mathbb{Z}^s$ satisfying $d_*(A-A) \\leq (2 + \\delta)d^*(A)$, where $d_*(A)$ and $d^*(A)$ denote the lower and upper Banach densities of $A$ respectively and where $\\delta>0$ is assumed to be sufficiently small and $s\\in\\mathbb{N}$ is arbitrary. We use a combination of ideas from analysis, additive combinatorics and ergodic theory.",
    "source": "arxiv"
@@ -808,52 +808,6 @@
     "why": "Extending Koopman-based stability methods from deterministic to random systems could give a linear-algebra style route to analysing noisy dynamics. The text does not say how broadly the approach applies beyond the two examples, so its practical reach is unclear."
    },
    "abstract": "This paper investigates the stability of stochastic systems through the lens of the Koopman operator framework. In particular, we establish the connection between the convergence properties of the Koopman semigroup and specific stability properties of the underlying stochastic system. Moreover, we demonstrate that specific Koopman eigenfunctions capture stochastic attractivity properties and we illustrate these results with two numerical examples. This work mirrors existing Koopman operator-based stability results for deterministic systems and extends them to the stochastic framework.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.22390",
-   "title": "Waist inequality and a Hurewicz-type theorem for mean dimension",
-   "url": "https://arxiv.org/abs/2611.22390v1",
-   "authors": [
-    "Qiang Huo",
-    "Kangbo Ouyang",
-    "Ruxi Shi",
-    "Masaki Tsukamoto"
-   ],
-   "label": "arXiv:2611.22390v1",
-   "primary_category": "math.DS",
-   "date": "2026-11-18",
-   "summary": {
-    "ai": true,
-    "background": "- Dynamical system: a space together with a map that describes how points move in discrete time steps.\n- Equivariant map: a map between two such systems that commutes with the motion, so it respects the dynamics.\n- Mean dimension: a measure of how many independent \"degrees of freedom\" a moving system needs per unit of time, averaged over long runs; it can be infinite or fractional.\n- Metric mean dimension and conditional entropy: finer ways of measuring complexity or information loss in a map, tied to how small scales are resolved.\n- Hurewicz-type theorem: a classical kind of result relating the dimension of a space to the dimension of its images under maps.\n- Waist inequality (Gromov): a geometric result saying any map from a high-dimensional sphere onto a lower-dimensional one must have some fiber that is large in a measurable sense.\n- Finite simplicial complex: a space built by gluing triangles, edges and vertices together, used as a discrete model of shapes.",
-    "difficulty": "research-level",
-    "one_liner": "The paper proves a Hurewicz-type inequality bounding the mean dimension of a domain by the mean dimension of a target plus the conditional metric mean dimension of an equivariant map, using a new waist inequality for finite simplicial complexes of arbitrary topology.",
-    "plain": "This paper studies how \"complexity\" of a moving system, measured by mean dimension, behaves when one system is mapped onto another in a way that respects the motion. It shows that the complexity of the starting system is at most the complexity of the target plus a measure of how much the map can squeeze things. A key geometric tool, a new \"waist inequality,\" is proved and is said to apply to shapes of almost any topology, not only to the standard spheres in Gromov's original result.",
-    "why": "The text gives a concrete consequence: any such map that lowers mean dimension must have infinite topological conditional entropy. The authors also say the waist inequality is of interest in its own right, but the text does not say what further applications it has."
-   },
-   "abstract": "We establish a Hurewicz-type inequality relating mean dimension and conditional metric mean dimension. For every equivariant continuous map between dynamical systems, the mean dimension of the domain is bounded above by the sum of the mean dimension of the target and the conditional metric mean dimension of the map. In particular, any equivariant continuous map that decreases mean dimension must have infinite topological conditional entropy. The key ingredient is a new waist inequality, which we believe is of independent geometric interest beyond its application to dynamical systems. Compared with Gromov's original waist inequality, a distinctive feature of this inequality is that it applies to finite simplicial complexes of arbitrary topology, subject only to dimensional restrictions.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.23490",
-   "title": "Large entropy implies Hölder regularity on large sets",
-   "url": "https://arxiv.org/abs/2611.23490v1",
-   "authors": [
-    "Fabrizio Bianchi",
-    "Yan Mary He"
-   ],
-   "label": "arXiv:2611.23490v1",
-   "primary_category": "math.DS",
-   "date": "2026-11-18",
-   "summary": {
-    "ai": true,
-    "background": "- Holomorphic endomorphism of complex projective space P^k(C): a map given by complex-polynomial-type formulas on a space of dimension k, applied repeatedly.\n- Algebraic degree d: roughly how many times the map stretches things; d at least 2 makes the dynamics nontrivial.\n- Invariant probability measure: a way of assigning weights to sets that the map leaves unchanged; ergodic means it cannot be split into smaller invariant pieces.\n- Entropy of a measure: a number measuring how quickly orbits become unpredictable under the map.\n- Super-potential: a smooth-ish auxiliary function built from the measure, used to describe its regularity.\n- Hölder continuity: a quantitative smoothness condition, a step below differentiability.\n- Pluripolar set: a very thin set in complex analysis, akin to a measure-zero set of special type.",
-    "difficulty": "research-level",
-    "one_liner": "For holomorphic endomorphisms of complex projective space of degree at least two, ergodic invariant measures with entropy above (k-1) log d are shown to have compact sets of nearly full measure on which their super-potentials are Hölder continuous, implying the measure charges no pluripolar Borel set.",
-    "plain": "This paper studies how a repeated complex-number map acts on a space and how its long-run \"averaged\" behaviour, a probability measure, is distributed. The authors show that when the measure is sufficiently \"spread out\" (its entropy, a measure of how unpredictably the map mixes points, exceeds a threshold), the measure is concentrated on compact pieces where a certain smoothness property holds. As a consequence, the measure assigns zero weight to a special class of very small \"pluripolar\" sets.",
-    "why": "The result gives a concrete regularity condition that high-entropy measures must satisfy, which matters for understanding the fine structure of these dynamical systems. The text does not say more about wider applications, so the broader significance is best treated as unclear from this abstract alone."
-   },
-   "abstract": "Let $F$ be a holomorphic endomorphism of $\\mathbb{P}^k(\\mathbb C)$ of algebraic degree $d\\ge2$, with $k\\ge1$. We prove that every ergodic $F$-invariant probability measure $μ$ of entropy strictly greater than $(k-1)\\log d$ admits compact sets of $μ$-measure arbitrarily close to one on which the restrictions of $μ$ have Hölder continuous super-potentials. Consequently, $μ$ gives zero mass to every Borel pluripolar set.",
    "source": "arxiv"
   }
  ]

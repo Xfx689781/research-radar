@@ -1,7 +1,68 @@
 {
  "slug": "plant-biology",
- "updated": "2026-12-18",
+ "updated": "2026-12-19",
  "papers": [
+  {
+   "uid": "biorxiv:10.64898/2026.12.11.772714",
+   "title": "Evidence of early senescence in Quebec native plants treated with high doses of lithium",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.11.772714v1",
+   "authors": [
+    "Limoges, A.",
+    "Jaramillo-Correa, J. P.",
+    "Moingt, M.",
+    "Rosabal, M.",
+    "Roy-Sincennes, H.",
+    "Pitre, F. E."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.12.11.772714 v1",
+   "primary_category": "plant biology",
+   "date": "2026-12-19",
+   "summary": {
+    "one_liner": "A controlled mesocosm study of 21 Quebec native plant species exposed to a high lithium dose (200 mg/L, about 1 g Li total) reports mixed responses, with several deciduous trees showing early leaf senescence and reduced photosynthesis.",
+    "plain": "Lithium mining for batteries could leak lithium into soil around mine sites, and little was known about how wild plants respond. Researchers grew 21 native Quebec plant species in containers with lithium added at a high concentration. Several trees, including sugar maple, yellow birch and trembling aspen, lost their leaves early and photosynthesis dropped, while responses across species were mixed.",
+    "why": "It suggests that lithium contamination from mining could harm wild plant communities, not just crops, which matters for environmental risk assessment of battery-metal extraction. The text does not show how realistic the dose is compared with field soils, so the findings are best read as a controlled-experiment signal rather than a field-level conclusion.",
+    "background": "- Lithium (Li) is a metal used in rechargeable batteries; its mining can release it into soil.\n- Mesocosm: a controlled, enclosed outdoor or greenhouse setup that sits between a lab test and a real field.\n- Senescence: the natural aging and shutdown of leaves, usually in autumn; here it came early.\n- Photosynthesis: the process by which plants turn light into sugars; a drop indicates stress.\n- Phylogenetic signal: whether related species respond similarly; the authors found no clear pattern of this.\n- Mg/L (mg/L) is a concentration: milligrams per litre of soil or water solution as reported.",
+    "difficulty": "intermediate",
+    "ai": true
+   },
+   "abstract": "Lithium (Li) exploitation has increased substantially with the emergence of technologies requiring Li-based batteries. However, the impact of soil contamination on terrestrial plants after mining activities remains uncertain. Recent studies have mostly focused on species relevant to the food industry, while little is known for native and wild plants. This study aims to expand knowledge of the impact of Li contamination in soil on plant communities surrounding mining sites. We selected 21 plant species with a broad phylogenetic representation and a wide distribution across Quebec (Canada). Plants were exposed to Li concentrations of 200 mg/L (1 g Li total) in a controlled mesocosm experiment. We observed both positive and negative responses to the treatment but did not find a clear phylogenetic signal in these patterns. Li-exposed plants, notably Acer saccharum, Betula alleghaniensis, and Populus tremuloides, showed early leaf senescence and strong signs of ageing, such as yellowing and drying, on older leaves in September. All deciduous trees in the Li-contaminated substrate showed early senescence in mid-October, accompanied by a decrease in photosynthesis. Our results indicate that Li exposure strongly affects multiple native plant species, highlighting the potential environmental risks associated with the mining and extraction of this critical metal.",
+   "source": "biorxiv"
+  },
+  {
+   "uid": "biorxiv:10.64898/2026.12.13.773629",
+   "title": "TropicalfruitLLM 1.0: An evidence-grounded large language model for tropical fruit biology and breeding",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.13.773629v1",
+   "authors": [
+    "Bai, Y.",
+    "Li, C.",
+    "Zhang, W.",
+    "Liu, Z.",
+    "Su, X.",
+    "Li, M.",
+    "Zhang, X.",
+    "Ban, G.",
+    "Dang, Z.",
+    "He, J.",
+    "Song, S.",
+    "Zhou, Y.",
+    "Chen, Y.",
+    "Tian, X.",
+    "Huang, J."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.12.13.773629 v1",
+   "primary_category": "plant biology",
+   "date": "2026-12-19",
+   "summary": {
+    "one_liner": "The paper describes TropicalfruitLLM 1.0, a domain-tuned large language model (Qwen3.5 27B base) with a linked provenance-aware knowledge database, covering 13 tropical fruit crops and built from about 32,000 publications and 356 books.",
+    "plain": "Knowledge about tropical fruits such as mango or banana is scattered across thousands of journal papers, books, and farming guides, which is hard to search and compare. The authors built an AI chatbot-style model trained on this material, plus a database that records where each piece of information came from. They say it is meant to answer questions, support farming decisions, and let researchers compare across fruit species.",
+    "why": "It applies the current wave of language-model tools to a practical gap in agricultural science, with an emphasis on tracing answers back to sources. The text does not report any test results for accuracy or usefulness, so the actual value of the tool is not yet shown.",
+    "background": "- Large language model (LLM): an AI system trained on large amounts of text to answer questions in natural language.\n- Continual pre-training and supervised fine-tuning: extra training steps on specialist text and on example question-answer pairs, to adapt a general model to one field.\n- Provenance: the record of which source a piece of information came from, so claims can be checked.\n- Semantic vectors: numerical encodings of text meaning, used to search by concept rather than exact keywords.\n- Tropical fruit crops: plants such as mango, banana, and papaya, studied for genetics, breeding, disease, and storage after harvest.",
+    "difficulty": "introductory",
+    "ai": true
+   },
+   "abstract": "Research on tropical fruit crops spans systematics, genetics and breeding, cultivation, disease management, stress physiology, fruit quality, and postharvest biology. However, relevant evidence is widely dispersed across journal articles, books, technical standards, and agronomic resources, making it difficult to retrieve, integrate, and compare knowledge across species using conventional keyword based approaches. Domain specific large language models, combined with structured knowledge databases, offer a promising means of transforming these fragmented resources into accessible and traceable knowledge. Here, we developed TropicalfruitLLM, a domain-specific large language model covering 13 tropical fruit crops. Its training corpus comprises 31,989 publications and 356 books, supplemented with technical standards and agronomic resources, processed through a unified quality control and data mixing pipeline. Based on Qwen3.5 27B, the model underwent continual pre training and supervised fine tuning with approximately 200,000 high quality question answer pairs. A three level question system was established to evaluate basic knowledge, comprehensive synthesis, and advanced reasoning across key research topics. In parallel, we constructed a tropical fruit knowledge database integrating bibliographic, taxonomic, genetic, phenotypic, environmental, cultivation, and evidence provenance information with semantic vectors. This study aims to establish an integrated artificial intelligence framework for organizing, retrieving, and synthesizing tropical fruit knowledge. By combining domain adapted language modeling with structured, provenance aware knowledge management, the proposed framework converts dispersed resources into a searchable, traceable, and continuously updateable knowledge infrastructure. TropicalfruitLLM is expected to support scientific question answering, evidence based production decisions, and cross species knowledge transfer, thereby accelerating research and technological innovation in tropical fruit science.",
+   "source": "biorxiv"
+  },
   {
    "uid": "biorxiv:10.64898/2026.12.16.774351",
    "title": "Characterization of the RopGEF gene family in Triticum aestivum, bread wheat",
@@ -14,12 +75,12 @@
    "primary_category": "plant biology",
    "date": "2026-12-18",
    "summary": {
-    "one_liner": "A genome-wide survey of the RopGEF gene family in hexaploid bread wheat, identifying 33 loci (11 paralogous genes across the A, B and D subgenomes), correcting coding sequences against transcript data, and profiling tissue-specific expression and responses to abscisic acid and drought.",
-    "plain": "Wheat has three related sets of chromosomes, so each gene usually exists in three copies, and the reference genome annotation (the map of where genes and their parts sit) has errors for some of them. This paper catalogues a family of regulatory genes called RopGEFs in bread wheat, fixes gene structures using transcript data, and checks where and when these genes are active. The authors report that the genes are most strongly active in reproductive organs and respond only weakly to the plant hormone abscisic acid and to drought.",
-    "why": "The main value is a corrected gene annotation and a base for later work on ROP signaling, a pathway that helps control plant growth and hormone responses. The text does not show any direct link to yield or stress tolerance, so its practical impact for crops is uncertain.",
+    "ai": true,
     "background": "- Hexaploid bread wheat has three subgenomes (A, B, D); homeologous copies are the matching versions of one gene on each subgenome.\n- Genome annotation means identifying genes and their exons (coding pieces) and introns in a genome sequence; errors here can mislead later studies.\n- RopGEFs are proteins that activate ROP/RAC GTPases, which are molecular switches that relay signals inside plant cells.\n- The PRONE domain is a conserved protein region found in these exchange factors in plants.\n- Abscisic acid is a plant hormone involved in stress responses, including drought.\n- Paralogous genes are genes that arose by duplication within the same genome.",
     "difficulty": "intermediate",
-    "ai": true
+    "one_liner": "A genome-wide survey of the RopGEF gene family in hexaploid bread wheat, identifying 33 loci (11 paralogous genes across the A, B and D subgenomes), correcting coding sequences against transcript data, and profiling tissue-specific expression and responses to abscisic acid and drought.",
+    "plain": "Wheat has three related sets of chromosomes, so each gene usually exists in three copies, and the reference genome annotation (the map of where genes and their parts sit) has errors for some of them. This paper catalogues a family of regulatory genes called RopGEFs in bread wheat, fixes gene structures using transcript data, and checks where and when these genes are active. The authors report that the genes are most strongly active in reproductive organs and respond only weakly to the plant hormone abscisic acid and to drought.",
+    "why": "The main value is a corrected gene annotation and a base for later work on ROP signaling, a pathway that helps control plant growth and hormone responses. The text does not show any direct link to yield or stress tolerance, so its practical impact for crops is uncertain."
    },
    "abstract": "Rho type guanine nucleotide exchange factors (RopGEFs) regulate ROP/RAC GTPase signaling and play important roles in plant development and hormone responses. This study presents a comprehensive characterization of the RopGEF gene family in hexaploid bread wheat (Triticum aestivum). Thirty three RopGEF loci were identified, corresponding to 11 paralogous genes with homeologous copies across the A, B, and D subgenomes. The coding sequences were verified and corrected by comparison to transcript databases. Several genes had incorrect exon/ structures in existing reference assemblies, highlighting ongoing challenges in annotating complex polyploid genomes. All wheat RopGEF proteins contain a highly conserved plant specific PRONE domain, while their N and C terminal regions show substantial divergence, suggesting functional diversification. RopGEF genes displayed strong tissue specific expression, particularly in reproductive organs, but showed limited transcriptional responsiveness to abscisic acid and drought stress. These findings refine the wheat genome annotation and provide a foundation for future studies of ROP mediated signaling in crops.",
    "source": "biorxiv"
@@ -59,12 +120,12 @@
    "primary_category": "plant biology",
    "date": "2026-12-18",
    "summary": {
-    "one_liner": "The paper expands the RHT1 (DELLA) gene allelic series in wheat, using natural, chemically induced and base-edited variants, and tests ten Rht-D1 alleles in four elite backgrounds for plant height and agronomic performance.",
-    "plain": "Wheat height is controlled by a small set of genes, and the short-stature versions used in the Green Revolution are now standard in breeding but come with side effects and offer limited control over height. This study looked for and created many new versions of the RHT1 height genes, including naturally occurring ones, chemically mutated ones and ones made with precise gene editing. The authors then bred ten of the new Rht-D1 versions into four elite wheat lines to see how height and yield-related traits changed.",
-    "why": "Wheat breeders need a wider range of dwarfing options than the two widely used semi-dwarfing alleles, which have pleiotropic (multiple, side) effects. The paper provides a genetically defined set of variants that may help breeders tune plant height, though the text does not establish that any allele is better for yield in the field.",
+    "ai": true,
     "background": "- Wheat is a major food crop; height affects lodging (falling over) and harvest.\n- The Green Revolution introduced semi-dwarf wheat in the 1960s–70s; the Rht-B1b and Rht-D1b alleles are the common ones.\n- RHT1 genes encode DELLA proteins, which restrain plant growth; mutations that weaken them make plants shorter.\n- Alleles are different versions of the same gene; homoeologues are copies of a gene on the three related wheat genomes (A, B, D).\n- Chemical mutagenesis randomly induces mutations; base editing is a gene-editing method that changes single DNA letters at a chosen site.\n- Introgression means moving a gene into another variety by repeated crossing.\n- The DELLA and GRAS domains are protein regions that determine how DELLA proteins work.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The paper expands the RHT1 (DELLA) gene allelic series in wheat, using natural, chemically induced and base-edited variants, and tests ten Rht-D1 alleles in four elite backgrounds for plant height and agronomic performance.",
+    "plain": "Wheat height is controlled by a small set of genes, and the short-stature versions used in the Green Revolution are now standard in breeding but come with side effects and offer limited control over height. This study looked for and created many new versions of the RHT1 height genes, including naturally occurring ones, chemically mutated ones and ones made with precise gene editing. The authors then bred ten of the new Rht-D1 versions into four elite wheat lines to see how height and yield-related traits changed.",
+    "why": "Wheat breeders need a wider range of dwarfing options than the two widely used semi-dwarfing alleles, which have pleiotropic (multiple, side) effects. The paper provides a genetically defined set of variants that may help breeders tune plant height, though the text does not establish that any allele is better for yield in the field."
    },
    "abstract": "The Green Revolution semi-dwarfing alleles Rht-B1b and Rht-D1b are widely deployed in modern wheat breeding, but their pleiotropic effects and limited flexibility in controlling plant height highlight the value of alternative dwarfing variants. In the current study, we expanded the RHT1 allelic series through the identification, development and characterisation of natural, chemically induced and genome-edited variants. We identified previously unexploited amino acid substitutions and premature stop codons affecting the N-terminal DELLA domain and distinct regions of the C-terminal GRAS domain across all three RHT1 homoeologues, producing a broad range of plant height phenotypes. We demonstrated the feasibility of using targeted base editing to complement chemical mutagenesis and further expand functional variation at the RHT1 loci. To evaluate their breeding potential, we introgressed ten alternative Rht-D1 alleles into four elite wheat backgrounds, revealing variation in plant height and agronomic performance between alleles and genetic backgrounds, providing a basis for selecting alternative dwarfing variants. Together, these materials provide a diverse, genetically defined resource for investigating DELLA-mediated growth regulation and expanding the range of dwarfing alleles available for wheat improvement.",
    "source": "biorxiv"
@@ -1575,74 +1636,6 @@
     "why": ""
    },
    "abstract": "L-phenylalanine (Phe), an aromatic amino acid known to induce plant pathogen resistance at concentrations >4 mM, also functions as a broad-spectrum plant growth biostimulator in the total absence of biotic stress. To evaluate its biostimulatory potential, drench and foliar spray applications of Phe (1-16 mM) were tested on dicotyledonous (cucumber, tomato, lettuce) and monocotyledonous (wheat) crops grown under commercial-like net-house conditions with full NPK fertigation (150 mg/ L N). Weekly applications significantly enhanced vegetative growth across all species, increasing plant height by [&ge;]22-26%, node numbers by [&ge;]23-40%, and leaf/leaflet area by [&ge;]36-48% in cucumber and tomato, as well as expanding leaf area in lettuce. In reproductive stages, Phe treatments increased flower initiation, set fruits ([&ge;]23-27%), total fruit number ([&ge;]31%), and fruit yield per plant ([&ge;]30-36%) in cucumber and tomato. In wheat, Phe increased tiller formation, total spike counts by [&ge;]36%, and fresh/dry plant biomass. Growth enhancement required a strict concentration threshold of [&ge;]4 mM; lower concentrations (1-2 mM) were inconsistent, and applying 2 mM twice weekly failed to replicate the significant gains of a single 4 mM weekly treatment. Because background fertigation provided a continuous and ample nitrogen supply, periodic trace applications of Phe contributed negligible amounts of nutritional N or C. This supports the conclusion that Phe acts through concentration-dependent physiological and metabolic biostimulation rather than nutrient supplementation.",
-   "source": "biorxiv"
-  },
-  {
-   "uid": "biorxiv:10.64898/2026.11.16.766386",
-   "title": "Integrated multi-omics reveals organ-specific jasmonate signaling in Arabidopsis under combined heat and phosphate starvation",
-   "url": "https://www.biorxiv.org/content/10.64898/2026.11.16.766386v1",
-   "authors": [
-    "Baca-Gonzalez, V.",
-    "Blasio, F.",
-    "Lanza, M.",
-    "Lozano-Enguita, A.",
-    "Torregrosa Gomez-Meana, I.",
-    "Sabater, A.",
-    "Navarro-Neila, S.",
-    "Garcia-Mina, J. M.",
-    "Zamarreno, A. M.",
-    "Garnica-Ochoa, M.",
-    "CARO, E.",
-    "del Pozo, J. C."
-   ],
-   "label": "bioRxiv doi:10.64898/2026.11.16.766386 v1",
-   "primary_category": "plant biology",
-   "date": "2026-11-18",
-   "summary": {
-    "ai": true,
-    "background": "- Phosphate (Pi) is an essential nutrient plants take up from soil; shortage limits growth.\n- Heat stress means temperatures above what a plant normally tolerates, which can damage growth and cooling.\n- Root-zone temperature gradient: an experimental setup in which roots and shoots are kept at different temperatures, mimicking soil buffering air temperature.\n- Phytohormones are signaling chemicals (here jasmonates) that coordinate growth and stress responses.\n- JA and JA-Ile are two forms of jasmonate; jar1-1 and jazQ are Arabidopsis mutants with reduced or constitutive jasmonate signaling.\n- Multi-omics means measuring many molecule types at once (ions, hormones, transcripts).\n- Transcriptomics: measuring which genes are switched on or off.",
-    "difficulty": "research-level",
-    "one_liner": "In Arabidopsis, combined phosphate starvation and heat applied through a root-zone temperature gradient produced a distinct response, with jasmonate hormone levels shifting in opposite directions in roots and shoots and jasmonate-signaling mutants showing altered transcription, growth and leaf temperature.",
-    "plain": "Plants often face low phosphate in the soil while the weather is hot, and the two stresses hit different parts of the plant: the heat reaches the leaves, while the soil keeps the roots cooler. This study grew the plant model Arabidopsis with its roots and shoots at different temperatures and measured minerals, plant hormones and gene activity in each organ. The authors report that the combined stress caused a response that was not just the sum of the two stresses alone, and that the plant hormone jasmonate changed in opposite directions in roots and shoots.",
-    "why": "Crops in a warming climate may face low soil phosphate and heat together, so understanding how organs coordinate these signals could inform future breeding or management. The text only shows effects in one model plant under controlled conditions, so how far it carries over to field crops is not established here."
-   },
-   "abstract": "Phosphate (Pi) limitation is a major constraint on plant productivity and is aggravated by heat stress. In nature, soil buffers air temperature, creating a vertical thermal gradient that shields roots from extreme heat; thus, heat and Pi starvation, although often co-occurring, are perceived mainly by different organs, shoots and roots respectively. How plants integrate these organ-specific stresses into a coordinated response remains poorly understood. Here, we investigated how Arabidopsis responds to combined Pi deficiency and elevated temperature, using a root-zone temperature gradient and an integrated analysis of ion accumulation, phytohormone levels and transcriptomic profiles in roots and shoots. The combined stress elicited a distinct response that cannot be explained by the addition of individual stress effects. Jasmonate levels changed in an organ-specific manner, with JA-Ile accumulating in roots and JA declining in shoots, and mutants with reduced (jar1-1) or constitutive (jazQ) JA signaling showed altered transcriptional, growth and leaf-temperature responses. These results identify jasmonic acid (JA) as a modulator of the balance between acclimation and growth under combined nutritional and thermal limitation, advancing our understanding of how plants cope with the multi-stress scenarios driven by climate change.",
-   "source": "biorxiv"
-  },
-  {
-   "uid": "biorxiv:10.64898/2026.11.15.766785",
-   "title": "Plant growth, biomass, and nitrogen utilization are impacted by mutations in C4 PEPCK1 in maize",
-   "url": "https://www.biorxiv.org/content/10.64898/2026.11.15.766785v1",
-   "authors": [
-    "Arp, J. J.",
-    "Lingwan, M.",
-    "Murphy, K. M.",
-    "Zhou, J.",
-    "Ellsworth, P.",
-    "Studer, A.",
-    "Kambhampati, S.",
-    "Chu, K. L.",
-    "Moore, L.",
-    "Weissmann, S.",
-    "Kumar, I.",
-    "Brutnell, T. P.",
-    "Cousins, A. B.",
-    "Mockler, T. C.",
-    "Moose, S. P.",
-    "Allen, D. K."
-   ],
-   "label": "bioRxiv doi:10.64898/2026.11.15.766785 v1",
-   "primary_category": "plant biology",
-   "date": "2026-11-18",
-   "summary": {
-    "ai": true,
-    "background": "- Photosynthesis: plants fix carbon dioxide into sugars; many crops, including maize, use the \"C4\" pathway, which first concentrates CO2 in special cells to boost efficiency.\n- Maize mainly uses the NADP-malic enzyme (NADP-ME) route to release the concentrated CO2; PEPCK is a second enzyme thought to play a smaller role.\n- Aspartate is an amino acid-like intermediate that can carry carbon between cell compartments in this pathway.\n- Transposon mutagenesis: using mobile DNA elements to disrupt a gene so its function can be studied; \"knock-down\" means the gene's activity is reduced, not removed entirely.\n- Nitrogen (N) is a key nutrient that often limits crop yield; the study compares plants grown with limited and sufficient soil nitrogen.",
-    "difficulty": "research-level",
-    "one_liner": "Transposon knockout mutants of the C4 isoform PEPCK1 in maize show that aspartate-shuttled carbon can be decarboxylated via PEPCK as a secondary route alongside NADP-ME, with field-grown mutants producing more biomass and grain under varying nitrogen levels.",
-    "plain": "Maize is one of the world's most important food crops, and it captures carbon from the air using a multi-step chemical route. This paper asks whether a second, minor route, run by an enzyme called PEPCK, really helps, by knocking out the gene for one version of that enzyme. The mutant plants built up a related chemical (aspartate) in their leaves, and in field trials over several seasons they grew more leaf and grain material, whether the soil was short of nitrogen or not.",
-    "why": "It gives genetic evidence, rather than only indirect evidence, that maize uses two carbon-concentrating routes instead of one, which matters for understanding how a major crop photosynthesizes. The yield result is interesting for low-fertilizer farming, but the text does not show how large or consistent the gain is, or whether it would transfer to other crops."
-   },
-   "abstract": "Efficient photosynthesis is crucial to agricultural productivity and can be constrained by the plant carbon-nitrogen balance, offering an opportunity for genetic improvement. Furthermore, soil N availability limits grain yields, and crops require substantial N fertilizer to be productive. In C4 plants, carbon-concentrating mechanisms respond to decreased soil nitrogen and share molecular intermediates with N metabolism. Maize, one of the most widely grown crops globally, uses a combination of two C4 photosynthetic pathways. Most carbon fixation occurs through the NADP-malic enzyme (NADP-ME) pathway, yet some fixation is also thought to occur via phosphoenolpyruvate carboxykinase (PEPCK). However, genetic evidence for the contribution of PEPCK is lacking. Here, we used a transposon-based mutagenesis approach to study the function of the C4 isoform of PEPCK1 in maize. The C4 pathway intermediate aspartate accumulated to high concentrations in the leaves of the pepck1-2::Ds knock-down mutant, providing genetic support for the PEPCK secondary pathway as a complement to the dominant NADP-ME shuttle in maize. Field experiments over multiple seasons in either N-limiting or N-sufficient soils demonstrated the pepck1::Ds mutants produced higher vegetative and grain biomass without changes in leaf photosynthetic rates or parameters. This study confirms that PEPCK1 catalyzes the decarboxylation of carbon shuttled as aspartate, as an alternative route to decarboxylation by NADP-ME in a nominally NADP-ME subtype C4 species maize, providing clear genetic support for two-pathway operation. Further, the greater resilience and N-responsiveness of mutant plants are valuable traits for sustainable and subsistence farming in the future.",
    "source": "biorxiv"
   }
  ]

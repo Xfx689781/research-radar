@@ -1,6 +1,6 @@
 {
  "slug": "quantitative-biology",
- "updated": "2026-12-18",
+ "updated": "2026-12-19",
  "papers": [
   {
    "uid": "arxiv:2612.28643",
@@ -14,12 +14,12 @@
    "primary_category": "q-bio.MN",
    "date": "2026-12-18",
    "summary": {
-    "one_liner": "The paper argues, using a simple model, that adding more molecules at the input of a biochemical network can reduce the information it transmits when the network is already matched to its typical inputs, and that this effect is small but measurable.",
-    "plain": "Cells pass signals along through networks of molecules, and when only a few molecules are involved, the signal is noisy and information is lost. The paper asks whether giving such a network more input molecules, which should reduce noise, always helps. Its calculations in a simple model suggest that, if the cell is already well tuned to its usual inputs, more molecules can actually carry less information.",
-    "why": "It challenges the intuition that less noise always means better signalling, which matters for how cells and engineered genetic circuits are understood. The text is short and gives only the abstract-level claim, so how broadly it applies to real cells is not shown here.",
+    "ai": true,
     "background": "- Information (in the Shannon sense): a measure of how much a signal's output tells you about its input, reduced by noise.\n- Noise from small numbers: when only a handful of molecules carry a signal, random fluctuations are large.\n- Input distribution: how often different input levels occur; a network can be tuned (\"matched\") to suit a typical distribution.\n- Biochemical and genetic networks: sets of molecular reactions and gene interactions that cells use to sense and respond.\n- Mutual information and optimal matching: the best achievable transmission depends on fitting the network's response to the input statistics.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The paper argues, using a simple model, that adding more molecules at the input of a biochemical network can reduce the information it transmits when the network is already matched to its typical inputs, and that this effect is small but measurable.",
+    "plain": "Cells pass signals along through networks of molecules, and when only a few molecules are involved, the signal is noisy and information is lost. The paper asks whether giving such a network more input molecules, which should reduce noise, always helps. Its calculations in a simple model suggest that, if the cell is already well tuned to its usual inputs, more molecules can actually carry less information.",
+    "why": "It challenges the intuition that less noise always means better signalling, which matters for how cells and engineered genetic circuits are understood. The text is short and gives only the abstract-level claim, so how broadly it applies to real cells is not shown here."
    },
    "abstract": "Information flow through biochemical and genetic networks is limited by the small numbers of molecules involved. Extracting the maximum possible information from these few molecules requires ``matching'' between the distribution of inputs and the behavior of the network itself. If cells achieve the optimal match under natural conditions, artificially increasing the number of molecules at the input can decrease information transmission even though the system should be less noisy. Calculations in a simple model suggest that this counterintuitive effect is small but observable.",
    "source": "arxiv"
@@ -35,12 +35,12 @@
    "primary_category": "q-bio.PE",
    "date": "2026-12-18",
    "summary": {
-    "one_liner": "Shows, via examples with three to six loci, that constant frequency-independent selection on haplotypes can maintain polymorphism at stable equilibria and produce stable limit cycles and chaos, contrary to the long-held belief that it cannot do so without dominance or beyond two loci.",
-    "plain": "This paper asks whether natural selection that favors fixed combinations of genes, without depending on how common those combinations are, can keep several versions of a gene pool alive in a population. The authors had long-standing results showing this is impossible for one or two loci, but they build examples with three or more loci where it does happen. In some of these examples the population settles into a stable balance, and in others it keeps cycling or behaves chaotically.",
-    "why": "It challenges a widely held belief in population genetics about how selection maintains diversity, and it shows that evolution need not be optimizing any fixed quantity. The text says the dynamics occur only in fairly small regions of parameter space and that their prevalence in real populations is unclear, so their practical importance is not established.",
+    "ai": true,
     "background": "- Haplotype: a set of alleles (gene variants) inherited together on one chromosome.\n- Locus: a position on a chromosome; loci can be tightly or loosely linked, meaning they are inherited together more or less often.\n- Allele frequency: how common a gene variant is in the population.\n- Fitness: the average reproductive success associated with a genotype; \"constant, frequency-independent\" means it does not change as the population composition changes.\n- Dominance and heterozygote advantage: classic routes by which selection maintains variation at one locus.\n- Stable equilibrium: a balance the population returns to after small disturbances.\n- Limit cycle and chaos: persistent oscillation and unpredictable long-term behavior in a deterministic system.\n- Lyapunov function: a quantity that always increases or decreases along the evolutionary path, so the system can be seen as optimizing it.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "Shows, via examples with three to six loci, that constant frequency-independent selection on haplotypes can maintain polymorphism at stable equilibria and produce stable limit cycles and chaos, contrary to the long-held belief that it cannot do so without dominance or beyond two loci.",
+    "plain": "This paper asks whether natural selection that favors fixed combinations of genes, without depending on how common those combinations are, can keep several versions of a gene pool alive in a population. The authors had long-standing results showing this is impossible for one or two loci, but they build examples with three or more loci where it does happen. In some of these examples the population settles into a stable balance, and in others it keeps cycling or behaves chaotically.",
+    "why": "It challenges a widely held belief in population genetics about how selection maintains diversity, and it shows that evolution need not be optimizing any fixed quantity. The text says the dynamics occur only in fairly small regions of parameter space and that their prevalence in real populations is unclear, so their practical importance is not established."
    },
    "abstract": "It is generally believed that selection with constant, frequency-independent fitnesses can only maintain genetic variation if there is dominance, as in the classic example of heterozygote advantage. This belief that selection on haplotypes cannot maintain diversity has been proven for a single locus, for loci in linkage equilibrium, and for two loci. Here we show that the belief is false for three or more loci. We give examples of stable polymorphic equilibria with three to six loci. In addition to equilibria, we also find stable limit cycles and chaos. This is the first time that constant, frequency-independent selection has been shown to lead to chaos, with or without dominance. The three-locus examples share a common architecture, with one locus with a high-frequency polymorphism loosely linked to a pair of tightly linked loci carrying rare minor alleles, and the examples with more loci extend this architecture by adding additional loosely linked loci. The basins of attraction and the regions of parameter space leading to these dynamics are fairly small, so it is unclear how prevalent they should be in natural populations, but their existence shows that even in this simplest setting evolution does not in general have a Lyapunov function, i.e., it is not optimizing anything, and that we are only beginning to understand the range of possible dynamics.",
    "source": "arxiv"
@@ -896,50 +896,6 @@
     "why": "Animal disease outbreaks often spread through insect vectors and animal movements, and this paper shows one way to combine both with routine milk testing to reconstruct spread and inform future vaccination planning. The text reports that the fit was only partial, with notable discrepancies and wide uncertainty, so it is best read as a methods demonstration rather than a settled account of the outbreak."
    },
    "abstract": "Epizootic haemorrhagic disease virus serotype 8 (EHDV-8) emerged in France in September 2023 but its transmission dynamics remain poorly characterised. We adapted a stochastic, spatially explicit compartmental model developed for bluetongue to reconstruct the 2023-24 EHDV-8 epidemic in cattle in mainland France. The model represented transmission across cantons, incorporating cattle demography, pasture cover, relative Culicoides abundance and temperature-dependent vector processes. Three networks represented between-canton spread through short-range vector dispersal (pasture network), non-commercial cattle movements between pastures of the same farm (farm network), and cattle trade (trade network). Using approximate Bayesian computation with sequential Monte Carlo (ABC-SMC), we calibrated the model to canton-week seroprevalence estimates derived from bulk-tank milk measurements. Calibration narrowed the plausible range of the baseline vector-mediated transmission parameter and favoured higher movement intensities through the farm network, although movement intensity remained uncertain. Simulation-based parameter recovery showed that calibration generally identified parameter regions capable of reproducing epidemic patterns comparable to the pseudo-observed data, although predictive performance varied among datasets and was typically lower than that obtained with the generating parameters. When applied to observed data, the calibrated model captured several features of the observed weekly median seroprevalence across sampled cantons, although discrepancies remained at some sampling times and predictive uncertainty was substantial. These results demonstrate how bulk-tank milk surveillance can inform the reconstruction of EHDV-8 epidemic patterns within a national-scale transmission framework. This framework provides a basis for future evaluation and optimisation of vaccination strategies.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.22554",
-   "title": "Molecular memory reduces timing noise in stochastic gene expression",
-   "url": "https://arxiv.org/abs/2611.22554v1",
-   "authors": [
-    "Kuheli Biswas",
-    "Supravat Dey",
-    "Abhyudai Singh"
-   ],
-   "label": "arXiv:2611.22554v1",
-   "primary_category": "q-bio.MN",
-   "date": "2026-11-18",
-   "summary": {
-    "ai": true,
-    "background": "- Gene expression: a gene is copied into mRNA, which is then translated into protein.\n- Bursty expression: mRNA is often produced in short clusters (\"bursts\") rather than steadily.\n- First-passage time (FPT): the waiting time until a quantity first reaches a set threshold.\n- Noise: the relative spread or variability of a quantity; here, the variability of the crossing time.\n- Birth-death model: a simple model where molecules are created and destroyed in single random steps, so waiting times are exponential and have no memory of the past.\n- Multistep (hypoexponential) waiting times: a sum of several sequential exponential steps, which gives the process a kind of memory.\n- Small-noise limit: an approximation valid when fluctuations are small relative to the mean.",
-    "difficulty": "research-level",
-    "one_liner": "Analytical small-noise first-passage-time statistics for bursty gene expression with multistep (hypoexponential) mRNA production and degradation, showing how this molecular memory changes timing noise relative to memoryless birth-death models.",
-    "plain": "The paper asks how reliably a cell can time an event, such as a protein reaching a level that switches something on, when the molecules involved are made and destroyed in several steps rather than one. Using mathematical calculations in the small-noise limit and computer simulations, the authors find that these multistep processes reduce timing noise, but for two different reasons. One reason is that multistep production of mRNA bursts smooths out fluctuations in how many mRNA copies exist; the other is that multistep degradation changes how the molecule level builds up over time.",
-    "why": "Cell-level timing precision matters for processes that depend on a threshold being crossed, so showing that \"memory\" in molecular steps can make timing more precise is a useful conceptual point. The text does not indicate specific biological systems or experimental tests, so its connection to real measurements is something the reader would need to check in the full paper."
-   },
-   "abstract": "Fluctuations in gene expression affect the timing precision of downstream events triggered when a gene product reaches a critical threshold. The first-passage time (FPT) to this threshold characterizes the timing of such events. In conventional single-step birth--death models, reaction waiting times are exponentially distributed and hence memoryless. In this setting, FPT noise exhibits a U-shaped dependence on the threshold, attaining its minimum near one-half of the steady-state mean. However, mRNA production and degradation often involve multiple sequential steps, leading to hypoexponential distributions of mRNA production times and mRNA lifetimes. Here, we investigate how molecular memory arising from multistep mRNA production and degradation affects FPT statistics in bursty gene expression. We calculate FPT statistics in the small-noise limit. Both multistep mechanisms reduce FPT noise, but through distinct mechanisms. Multistep burst arrival reduces mRNA copy-number fluctuations, thereby suppressing timing noise. Multistep degradation instead reshapes transient accumulation dynamics, reducing relative timing noise even when steady-state mRNA noise increases. The threshold that minimizes FPT noise remains close to one-half of the steady-state mean, except for multistep burst arrival with constant burst sizes, for which it shifts to lower values. Stochastic simulations support the analytical predictions within their regimes of validity and show that these qualitative conclusions persist beyond the small-noise approximation.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.22440",
-   "title": "The shape of individual differences in judgment: shared axes, personal weights, and when their spread crosses the consensus",
-   "url": "https://arxiv.org/abs/2611.22440v1",
-   "authors": [
-    "Hiroshi Higashi"
-   ],
-   "label": "arXiv:2611.22440v1",
-   "primary_category": "q-bio.NC",
-   "date": "2026-11-18",
-   "summary": {
-    "ai": true,
-    "background": "- Generative model: a mathematical story of how data are produced, here how each person's ratings are generated from shared dimensions.\n- Judgment space: a low-dimensional map in which each stimulus (face, artwork) sits at a position along shared axes, such as abstract versus figurative.\n- Reweighting: each person gives the shared axes different importance, which can be negative, meaning they point opposite to the group.\n- Nested models: simpler models are special cases of more flexible ones, so they can be compared directly.\n- Held-out prediction: testing how well a model predicts people or items it was not trained on, which guards against overfitting.\n- Rater sample: the group of people who made the judgments; results can depend on who they are.",
-    "difficulty": "research-level",
-    "one_liner": "The paper compares three nested generative models of how individuals' judgments deviate from a shared judgment space (same-sign reweighting, reversible linear transforms, and stimulus-specific offsets) and evaluates them by predicting unseen raters across ten public datasets of about 20,000 raters.",
-    "plain": "People often disagree about whether a face, painting, photo, or joke is attractive or good. This paper asks not how big those disagreements are, but what form they take, and tests three candidate descriptions against public rating datasets. For faces, a simple reweighting of shared judgment dimensions was enough, while for artworks about 28 percent of raters leaned opposite to the group on the main abstract-versus-figurative direction, though that opposing group was much smaller when a different set of raters judged the same artworks.</plain>\n<parameter name=\"why\">Most work on individual differences in taste or judgment measures how large they are, so describing their shape is a different question that could inform how consensus and disagreement are modeled. The text does not show how far these findings generalize beyond the datasets studied, and the claim about shape depending on domain and raters rests on the paper's own comparisons.",
-    "why": ""
-   },
-   "abstract": "People differ in how they judge faces, artworks, photographs and jokes. Previous work measured the size of these differences; we ask what shape they take. We wrote three candidate shapes as nested generative models (same-sign reweighting of shared dimensions, a linear transform that allows reversal, and stimulus-specific offsets) and compared how well they predict people unseen in training, using ten public datasets (about 20,000 raters). The models recovered a person's judgment space from 10-20 judgments and predicted judgments of unseen stimuli. For faces, reweighting was sufficient, and weights opposing the population were not statistically detected. For artworks, weights spread continuously along the shared abstract-figurative direction, and 28 percent of raters fell on the opposite side from the population. This tail was much smaller when a different rater sample judged the same artworks. Individual differences thus differ in shape as well as size, and the shape depends on domain and raters.",
    "source": "arxiv"
   }
  ]

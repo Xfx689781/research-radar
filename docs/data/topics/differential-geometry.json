@@ -1,6 +1,6 @@
 {
  "slug": "differential-geometry",
- "updated": "2026-12-18",
+ "updated": "2026-12-19",
  "papers": [
   {
    "uid": "arxiv:2612.28094",
@@ -13,12 +13,12 @@
    "primary_category": "math.DG",
    "date": "2026-12-18",
    "summary": {
-    "one_liner": "The paper constructs local bi-Lipschitz heat coordinates with arbitrarily small distortion on generalized cylindrical singular strata of noncollapsed Ricci flow limit spaces, and uses them to prove a uniform L^1 curvature bound on time slices of closed Ricci flows.",
-    "plain": "The paper studies smooth shapes that evolve over time under Ricci flow, a process that smooths out a curved space much like heat spreading through metal. The authors build special local coordinate systems, defined using heat flow, that distort distances only very slightly, even near the messy singular parts where the shape is not smooth. They use these coordinates to show that the total amount of curvature stays under a uniform bound on each time slice of a closed flow.",
-    "why": "Curvature bounds that hold uniformly in time and without smoothness assumptions are central to understanding how limit spaces of geometric flows behave. The text itself gives only the abstract, so its wider connections are not stated here and I am not sure how far the result reaches beyond the setting described.",
+    "ai": true,
     "background": "- Ricci flow: a process that deforms a metric (a rule for measuring distance) on a space over time, smoothing its curvature.\n- Closed manifold: a compact space with no boundary, such as a sphere or torus.\n- Noncollapsed limit space: a limit of smooth spaces where volume does not shrink to zero, which can have singular points.\n- Bi-Lipschitz map: a coordinate change that stretches or shrinks distances by at most a bounded factor in both directions.\n- Heat coordinates: coordinates built by solving the heat equation on the space.\n- L^1 curvature bound: a bound on the total size of curvature, averaged over the space, rather than a pointwise bound.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The paper constructs local bi-Lipschitz heat coordinates with arbitrarily small distortion on generalized cylindrical singular strata of noncollapsed Ricci flow limit spaces, and uses them to prove a uniform L^1 curvature bound on time slices of closed Ricci flows.",
+    "plain": "The paper studies smooth shapes that evolve over time under Ricci flow, a process that smooths out a curved space much like heat spreading through metal. The authors build special local coordinate systems, defined using heat flow, that distort distances only very slightly, even near the messy singular parts where the shape is not smooth. They use these coordinates to show that the total amount of curvature stays under a uniform bound on each time slice of a closed flow.",
+    "why": "Curvature bounds that hold uniformly in time and without smoothness assumptions are central to understanding how limit spaces of geometric flows behave. The text itself gives only the abstract, so its wider connections are not stated here and I am not sure how far the result reaches beyond the setting described."
    },
    "abstract": "We construct local bi-Lipschitz heat coordinates with arbitrarily small distortion on generalized cylindrical singular strata of noncollapsed Ricci flow limit spaces. As an application, we prove a uniform $L^1$-curvature bound on the time slices for closed Ricci flows.",
    "source": "arxiv"
@@ -36,12 +36,12 @@
    "primary_category": "math.GT",
    "date": "2026-12-18",
    "summary": {
-    "one_liner": "The paper shows that the exceptional Lie groups E7 and E8 do not admit a double disk bundle decomposition, which disproves Grove's double soul conjecture.",
-    "plain": "The paper concerns a conjecture about how certain curved, symmetric shapes can be split into two pieces of a specific type. The authors show that two of the largest exceptional symmetric structures, E7 and E8, cannot be split this way, so the conjecture is false. The text is a short abstract, so the details of the proof are not given here.",
-    "why": "Disproving a named conjecture in differential geometry is a concrete result that settles an open question about a family of spaces. The abstract does not say how it connects to other areas, so wider significance is unclear from this text alone.",
+    "ai": true,
     "background": "- Lie group: a smooth, continuously parametrized group of symmetries, such as rotations.\n- Exceptional Lie groups: five special Lie groups (G2, F4, E6, E7, E8) that do not belong to the infinite families of classical symmetry groups.\n- Disk bundle: a family of small disks (balls) attached smoothly over every point of a base space, like a thickened copy of the space.\n- Double disk bundle decomposition: splitting a closed curved manifold into two such disk bundle pieces glued along their common boundary.\n- Grove's double soul conjecture: a proposed claim, from Karsten Grove's work on curved spaces, that such decompositions should exist for a broad class of spaces with symmetry.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The paper shows that the exceptional Lie groups E7 and E8 do not admit a double disk bundle decomposition, which disproves Grove's double soul conjecture.",
+    "plain": "The paper concerns a conjecture about how certain curved, symmetric shapes can be split into two pieces of a specific type. The authors show that two of the largest exceptional symmetric structures, E7 and E8, cannot be split this way, so the conjecture is false. The text is a short abstract, so the details of the proof are not given here.",
+    "why": "Disproving a named conjecture in differential geometry is a concrete result that settles an open question about a family of spaces. The abstract does not say how it connects to other areas, so wider significance is unclear from this text alone."
    },
    "abstract": "We disprove Grove's double soul conjecture by showing that $E_7$ and $E_8$ admit no double disk bundle decomposition.",
    "source": "arxiv"

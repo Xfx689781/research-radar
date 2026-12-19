@@ -1,6 +1,6 @@
 {
  "slug": "theory-of-computation",
- "updated": "2026-12-18",
+ "updated": "2026-12-19",
  "papers": [
   {
    "uid": "arxiv:2612.27990",
@@ -14,12 +14,12 @@
    "primary_category": "cs.DS",
    "date": "2026-12-18",
    "summary": {
-    "one_liner": "The paper proves that keeping every vertex of a fully dynamic forest with at most b outgoing edges requires Ω_b(2^{log* n}) amortized edge flips per update, even offline, giving the first superconstant lower bound for this Brodal–Fagerberg orientation problem.",
-    "plain": "The paper studies a problem about keeping track of arrows on the links of a network that changes over time. Edges are added and removed, and each link must point one way or the other so that no point has too many outgoing arrows. The authors show that, for tree-like networks, the number of arrow reversals needed per change must grow very slowly with the network size, rather than staying constant as some had hoped. The proof is a combinatorial argument rather than a computer experiment.",
-    "why": "Brodal and Fagerberg asked in 1999 whether a constant number of flips per update is achievable, and this text says no superconstant lower bound was previously known, so the result answers a long-open question in that direction. The text does not say what practical systems would be affected, so its wider significance is best judged by specialists.",
+    "ai": true,
     "background": "- A graph is a set of vertices joined by edges; a forest is a graph with no cycles (a collection of trees).\n- Arboricity measures how densely a graph can be covered by forests; sparse graphs have low arboricity.\n- Orienting an edge means choosing a direction for it; outdegree counts a vertex's outgoing edges.\n- \"Fully dynamic\" means edges can be both inserted and deleted; \"flips\" are reversals of an edge's direction.\n- \"Amortized\" means averaged over a long sequence of updates; \"offline\" means the algorithm knows the whole sequence in advance.\n- log* n is the iterated logarithm, a function that grows extremely slowly (it is at most 5 for any practical n).\n- Big-O/Ω notation describes growth rates up to constant factors.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The paper proves that keeping every vertex of a fully dynamic forest with at most b outgoing edges requires Ω_b(2^{log* n}) amortized edge flips per update, even offline, giving the first superconstant lower bound for this Brodal–Fagerberg orientation problem.",
+    "plain": "The paper studies a problem about keeping track of arrows on the links of a network that changes over time. Edges are added and removed, and each link must point one way or the other so that no point has too many outgoing arrows. The authors show that, for tree-like networks, the number of arrow reversals needed per change must grow very slowly with the network size, rather than staying constant as some had hoped. The proof is a combinatorial argument rather than a computer experiment.",
+    "why": "Brodal and Fagerberg asked in 1999 whether a constant number of flips per update is achievable, and this text says no superconstant lower bound was previously known, so the result answers a long-open question in that direction. The text does not say what practical systems would be affected, so its wider significance is best judged by specialists."
    },
    "abstract": "In 1999, Brodal and Fagerberg introduced the problem of maintaining an orientation of a fully dynamic $n$-vertex graph of arboricity at most $\\alpha$ in which every vertex has $O(\\alpha)$ outgoing edges. They asked whether $O(1)$ amortized edge flips per update could be achieved, and no superconstant lower bound was known for $O(\\alpha)$ outdegree. In this paper, we give an elementary combinatorial proof that for every fixed integer $b\\ge1$, maintaining maximum outdegree at most $b$ on a fully dynamic $n$-vertex forest requires $\\Omega_b(2^{\\log^* n})$ amortized flips per update, even offline. The lower bound extends to fractional orientations, randomized algorithms with expected outdegree bounds, growing outdegree bounds, and graphs of bounded arboricity.",
    "source": "arxiv"
@@ -38,12 +38,12 @@
    "primary_category": "cs.DS",
    "date": "2026-12-18",
    "summary": {
-    "one_liner": "The paper gives a deterministic polynomial-time 1.288-approximation for Steiner tree, via an LP-based randomized rounding of a set partitioning LP, and bounds the LP's integrality gap by 1.288 as well.",
-    "plain": "The Steiner tree problem asks for the cheapest network of connections that links a given set of required points (terminals) in a graph where each link has a cost. The paper presents a method that always finds a network whose cost is at most about 1.288 times the best possible, improving on an earlier guarantee of about 1.386.",
-    "why": "Steiner tree is a classic problem in network design, and lowering the best-known approximation factor is a measured, incremental advance on a long-studied question. The text does not discuss practical applications or wider implications, so its reach beyond theoretical computer science is unclear.",
+    "ai": true,
     "background": "- Graph: points (vertices) joined by links (edges), each with a cost.\n- Steiner tree: a cheapest connected subnetwork that contains all required terminals.\n- Approximation algorithm: a fast procedure guaranteed to return a solution within a fixed factor of the optimum.\n- Linear programming (LP) relaxation: a continuous version of the problem used to get a lower bound and guide rounding to a valid solution.\n- Randomized rounding: converting fractional LP values into a yes/no solution using random choices.\n- Integrality gap: the worst-case ratio between the true optimum and the LP optimum.\n- Minimum spanning tree (MST): the cheapest tree connecting all vertices; the paper uses the MST on terminals.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The paper gives a deterministic polynomial-time 1.288-approximation for Steiner tree, via an LP-based randomized rounding of a set partitioning LP, and bounds the LP's integrality gap by 1.288 as well.",
+    "plain": "The Steiner tree problem asks for the cheapest network of connections that links a given set of required points (terminals) in a graph where each link has a cost. The paper presents a method that always finds a network whose cost is at most about 1.288 times the best possible, improving on an earlier guarantee of about 1.386.",
+    "why": "Steiner tree is a classic problem in network design, and lowering the best-known approximation factor is a measured, incremental advance on a long-studied question. The text does not discuss practical applications or wider implications, so its reach beyond theoretical computer science is unclear."
    },
    "abstract": "In the Steiner tree problem we seek a minimum-cost tree spanning a prescribed set of terminals in an undirected graph with positive edge costs. We give a deterministic polynomial-time $1.288$-approximation algorithm, improving on the $\\ln 4 + \\varepsilon \\approx 1.386$ guarantee of Byrka, Grandoni, Rothvo{\\ss}, and Sanit\\`a. Our proof first shows that it suffices to solve Steiner tree on instances where the ratio between the maximum cost edge and the minimum cost edge in the terminal MST is bounded by a constant. On such instances, we design an LP-based randomized rounding algorithm using a set partitioning LP for Steiner tree. We remark that our analysis compares against the LP optimum, so we also show that the integrality gap of our LP relaxation for Steiner tree is at most $1.288$.",
    "source": "arxiv"
@@ -808,53 +808,6 @@
     "why": "It narrows a gap between known upper and lower bounds for a well-defined optimization problem, and the hardness result is said to be tight up to an arbitrarily small constant. The text does not say how it affects practical applications, and the TSP result is only a consequence of the spanning tree guarantee."
    },
    "abstract": "Minimum spanning tree interdiction asks for edge deletions within a budget that maximize the weight of a remaining minimum spanning tree. We give two deterministic $(2+ε)$-approximation algorithms for every fixed $ε>0$, improving the previous best factor of $4$. Both algorithms respect the original budget and run in $N^{O(1/ε)}$ time for $0<ε\\le1$, where $N$ is the binary input size. The first algorithm uses two weight thresholds to choose initial deletions that force every remaining spanning tree to contain edges at or above these thresholds. It then uses the remaining budget to further increase the MST weight through Lagrangian rounding. The second algorithm achieves the same guarantee through a different decomposition: it enumerates vertex partitions and heavy trees connecting their parts, then approximates a bounded-weight interdiction problem within the parts. An objective-preserving reduction from Maximum Components shows that, assuming the Small Set Expansion Hypothesis and $\\mathsf P\\ne\\mathsf{NP}$, no deterministic polynomial-time $(2-δ)$-approximation exists for any fixed $0<δ<1$, even on simple graphs with weights in $\\{0,1\\}$. Thus, our approximation guarantee is conditionally tight up to an arbitrarily small additive constant. Finally, the MST guarantee yields a $(4+ε)$-approximation for metric-TSP interdiction.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.22621",
-   "title": "Entanglement Lower Bounds for Symmetric Quantum Circuits",
-   "url": "https://arxiv.org/abs/2611.22621v1",
-   "authors": [
-    "Davi Castro-Silva",
-    "Ryan Dancy",
-    "Sergii Strelchuk"
-   ],
-   "label": "arXiv:2611.22621v1",
-   "primary_category": "quant-ph",
-   "date": "2026-11-18",
-   "summary": {
-    "ai": true,
-    "background": "- Quantum circuit: a sequence of gates acting on quantum bits (qubits).\n- Entanglement: a quantum correlation between qubits; \"entanglement width b\" means the state splits into pieces of at most b qubits after each layer.\n- Symmetric circuit: a circuit whose structure is unchanged by any relabeling (permutation) of the input graph's vertices.\n- Descriptive complexity: characterizing computational problems by the logic needed to express them.\n- Pebble game: a combinatorial game used to prove that certain algorithms cannot distinguish certain structures.\n- BQP: problems solvable efficiently by quantum computers; fixed-point logic with counting is a logic for polynomial-time graph properties.\n- Partial trace: an operation that discards some qubits from a quantum state.",
-    "difficulty": "research-level",
-    "one_liner": "The paper proves that polynomial-size symmetric quantum circuits on n-vertex graphs with entanglement width o(n/log n) cannot compute a certain classical-polynomial-time graph property, via a new quantum pebble game based on the partial trace.",
-    "plain": "The paper studies quantum circuits that must respect every symmetry of their input graph, and asks what they can compute when the amount of entanglement (quantum linkage between qubits) is limited. It finds a graph property that a classical polynomial-time algorithm can decide but that such restricted symmetric quantum circuits cannot compute at polynomial size. It also shows that without the entanglement limit, every graph property in BQP can be computed, and that with no entanglement at all, circuits can compute every property definable in fixed-point logic with counting.",
-    "why": "It gives unconditional lower bounds for a restricted quantum model, a kind of result that is rare in quantum computing, and it links quantum circuit size to entanglement. The text does not say how far the results reach beyond this model, so their wider significance is uncertain."
-   },
-   "abstract": "Symmetric circuits require every symmetry of the input to extend to an automorphism of the circuit. In the classical setting, their connection to descriptive complexity yields strong unconditional lower bounds. We extend this approach to the quantum model of symmetric computation defined by Castro-Silva, Gur, and Strelchuk (ITCS 2026), proving a tradeoff between circuit size and entanglement width (the smallest $b$ such that, on every computational-basis input, the state after each layer factors into states on at most $b$ qubits each). Our main result identifies a graph property decidable in classical polynomial time that no polynomial-size family of symmetric quantum circuits on $n$-vertex graphs with entanglement width $o(n/\\log n)$ can compute. The bound holds for circuits with arbitrary one-qubit and two-qubit gates and unrestricted depth, and remains valid under the weaker notion of symmetry with respect to even permutations of vertices. Our proof is based on a new quantum pebble game based on the partial trace. The resulting indistinguishability theorem transfers classical pebble-game lower bounds to quantum circuits with restricted entanglement. By contrast, without entanglement restrictions, we show that every graph property in BQP can be computed by a uniform family of polynomial-size symmetric quantum circuits. Restricting to circuits with no entanglement at all, we show that polynomial-size symmetric quantum circuits with entanglement width 1 can compute every graph property definable in fixed-point logic with counting. Finally, we give an efficient symmetric implementation of QAOA for MAX 3XOR, providing a starting point for studying entanglement lower bounds in quantum optimization algorithms.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.23541",
-   "title": "Depth Hierarchies for Symmetric Algebraic Circuits",
-   "url": "https://arxiv.org/abs/2611.23541v1",
-   "authors": [
-    "Anuj Dawar",
-    "Prateek Dwivedi",
-    "Benedikt Pago",
-    "Tim Seppelt"
-   ],
-   "label": "arXiv:2611.23541v1",
-   "primary_category": "cs.CC",
-   "date": "2026-11-18",
-   "summary": {
-    "ai": true,
-    "background": "- Algebraic circuit: a network of addition and multiplication gates that computes a polynomial; size counts gates, depth counts layers.\n- Polynomial vs. super-polynomial size: polynomial size grows at a manageable rate in the input; n^{Omega(log n)} grows faster than any fixed power.\n- Permanent: a polynomial, like the determinant but without signs, believed hard to compute.\n- Symmetric circuit: a restricted circuit whose structure is required to respect symmetry under permuting variables.\n- Complexity classes VP, VNP, VF, VS, VAC^k: families of polynomials grouped by the circuit resources needed; VNP is the class of polynomials whose coefficients can be checked efficiently, and VAC^k are bounded-depth classes.\n- Hierarchy: a chain of classes where each is strictly contained in the next, showing more depth gives more power.\n- Completeness under projections: a problem is hardest for its class under a simple reduction.",
-    "difficulty": "research-level",
-    "one_liner": "The paper studies depth as a complexity parameter for symmetric algebraic circuits, proving a depth-based size separation for a polynomial family, strict hierarchies for symmetric bounded-depth classes symVAC^k, and permanent completeness for a new symmetric class symVNP.",
-    "plain": "The paper is about how hard it is to compute certain polynomial formulas (sums and products of variables) when the computation is required to respect a built-in symmetry, and how the number of layers of computation, called depth, affects that cost. The authors show that for each fixed depth there are formulas that need a very large, super-polynomial size at that depth but can be built at polynomial size with a few more layers. They also show that allowing more depth, in a measured way, gives strictly more power.",
-    "why": "Proving that some problems are hard to compute is a central aim of algebraic complexity theory, and restricting the model (here, by symmetry) is a standard route toward such results. The depth hierarchies and the permanent's completeness for a new class place this work within a recent line of research on symmetric circuits; the text does not say how far these results reach beyond that setting."
-   },
-   "abstract": "Algebraic complexity studies the cost of computing families of polynomials by algebraic circuits, with the central goal of proving super-polynomial circuit lower bounds and separations between different models of algebraic computation. Since such lower bounds remain elusive for general circuits, a common strategy is to focus on restricted models. A recent line of work (ICALP 2020, ITCS & STOC 2026) introduces and studies symmetry as a syntactic circuit restriction, showing exponential symmetric lower bounds for the permanent, as well as separations between symmetric analogues of algebraic formulas ($\\mathsf{VF}$), skew circuits ($\\mathsf{VS}$), and circuits ($\\mathsf{VP}$). We investigate the role of depth as a complexity parameter in symmetric circuits. For every fixed $Δ\\geq 1$, we exhibit a family of polynomials computable by symmetric circuits of polynomial size and depth $2Δ+3$, but requiring size $n^{Ω(\\log n)}$ at depth $Δ$. We also define symmetric versions of the bounded-depth algebraic complexity classes $\\mathsf{VAC}^k$, for all $k \\in \\mathbb{N}$, that we call $\\mathsf{symVAC}^k$, and establish two strict hierarchies: Firstly, a hierarchy within $\\mathsf{symVAC}^0$, and secondly, a hierarchy of the form $\\mathsf{symVAC}^k \\subsetneq \\mathsf{symVAC}^{k+1}$ for all $k$. The latter shows that symmetric circuits of depth $(\\log n)^{k+1}$ are strictly more powerful than depth-$(\\log n)^k$ circuits. Moreover, we place the bounded-depth classes within the landscape of symmetric algebraic complexity developed by Dwivedi, Pago and Seppelt (STOC 2026). We complement this picture by introducing $\\mathsf{symVNP}$, a symmetric analogue of $\\mathsf{VNP}$, and establishing $\\mathsf{symVNP}$-completeness of the permanent under symmetric projections.",
    "source": "arxiv"
   }
  ]

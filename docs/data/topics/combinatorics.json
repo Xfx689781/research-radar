@@ -1,6 +1,6 @@
 {
  "slug": "combinatorics",
- "updated": "2026-12-18",
+ "updated": "2026-12-19",
  "papers": [
   {
    "uid": "arxiv:2612.27872",
@@ -15,12 +15,12 @@
    "primary_category": "math.CO",
    "date": "2026-12-18",
    "summary": {
-    "one_liner": "The paper determines, up to constant factors, the correspondence chromatic number of dense Erdős–Rényi random graphs G(n,p) as Θ(n/log n) with high probability, confirming a conjecture of Dvořák and Yepremyan that had been known only up to an upper bound of O(n/√log n).",
-    "plain": "The paper studies how many colours are needed to colour a network of points and connections when each point is only allowed to choose from its own list, and the rule for clashing choices is a flexible matching rather than a fixed \"different colours\" rule. It looks at random networks where every pair of points is joined with a fixed chance p, and shows that, with high probability, the list size needed grows like n divided by log n. This settles a guess made by earlier researchers, who had only shown a weaker upper limit.",
-    "why": "The result closes a gap between an earlier upper bound and a matching order of growth, which makes the answer for dense random graphs essentially known. The text also notes a consequence for the correspondence version of Hadwiger's conjecture, a well-known open problem linking colouring to graph minors, though the text does not say how far this moves that conjecture itself.",
+    "ai": true,
     "background": "- Graph colouring: assigning labels (colours) to vertices so that adjacent vertices get different labels; the chromatic number is the fewest colours needed.\n- List colouring: each vertex has its own allowed list of colours, and the question is how long lists must be to guarantee a valid colouring.\n- Correspondence (DP) colouring: a generalisation where each edge carries a matching saying which colour pairs clash; it is harder than list colouring.\n- Random graph G(n,p): n vertices, each pair joined independently with probability p; \"with high probability\" means the chance of the claim failing goes to zero as n grows.\n- Big-Theta notation: the quantity is bounded above and below by constant multiples of n/log n.\n- Hadwiger's conjecture: a graph with no large complete-graph minor is colourable with few colours; its correspondence analogue is the setting of the consequence.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The paper determines, up to constant factors, the correspondence chromatic number of dense Erdős–Rényi random graphs G(n,p) as Θ(n/log n) with high probability, confirming a conjecture of Dvořák and Yepremyan that had been known only up to an upper bound of O(n/√log n).",
+    "plain": "The paper studies how many colours are needed to colour a network of points and connections when each point is only allowed to choose from its own list, and the rule for clashing choices is a flexible matching rather than a fixed \"different colours\" rule. It looks at random networks where every pair of points is joined with a fixed chance p, and shows that, with high probability, the list size needed grows like n divided by log n. This settles a guess made by earlier researchers, who had only shown a weaker upper limit.",
+    "why": "The result closes a gap between an earlier upper bound and a matching order of growth, which makes the answer for dense random graphs essentially known. The text also notes a consequence for the correspondence version of Hadwiger's conjecture, a well-known open problem linking colouring to graph minors, though the text does not say how far this moves that conjecture itself."
    },
    "abstract": "Correspondence colouring generalises list colouring by allowing the pairs of conflicting colours to be specified by a matching on each edge. The correspondence chromatic number $\\chi_{DP}(G)$ is the least list size that guarantees a colouring for every such assignment. We prove that, for every fixed $0<p<1$, with high probability, $$\\chi_{DP}(G(n,p))=\\Theta\\left(\\frac{n}{\\log n}\\right).$$ This confirms a conjecture of Dvo\\v r\\'ak and Yepremyan, who proved an upper bound of $O(n/\\sqrt{\\log n})$. As a consequence, with high probability a dense random graph satisfies the correspondence colouring analogue of Hadwiger's conjecture.",
    "source": "arxiv"
@@ -38,12 +38,12 @@
    "primary_category": "math.LO",
    "date": "2026-12-18",
    "summary": {
-    "one_liner": "The paper gives a relational, finitely bounded class with strong amalgamation that admits no precompact Ramsey expansion, refuting the Ramsey expansion conjecture in that setting.",
-    "plain": "This work is about a question in combinatorics: whether certain infinite structures, described by lists of relations between their elements, can always be enriched with extra information so that a strong Ramsey-type property holds in a controlled way. The paper constructs a specific family of such structures for which this enrichment is impossible, which answers the question negatively. The provided text is only the abstract, so the details of the construction are not shown here.",
-    "why": "It settles a conjectured general principle by giving a counterexample, which tells researchers the principle cannot be assumed as stated. Its connection to wider areas such as model theory and topological dynamics is plausible given the terminology, but the text does not spell this out.",
+    "ai": true,
     "background": "- Ramsey theory: when a large enough structure is split into pieces, some piece must contain a regular pattern.\n- Amalgamation class: a family of finite structures closed under gluing them together in a consistent way; \"strong\" amalgamation is a stricter gluing condition.\n- Finitely bounded: the family is described by a finite set of forbidden small patterns.\n- Expansion: adding extra relations or colours to a structure without changing its underlying elements.\n- Precompact: a topological finiteness condition on the expanded structure's automorphism group, relevant to how it can be studied as a topological object.\n- Conjecture: a proposed general statement that this paper shows is false for some cases.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The paper gives a relational, finitely bounded class with strong amalgamation that admits no precompact Ramsey expansion, refuting the Ramsey expansion conjecture in that setting.",
+    "plain": "This work is about a question in combinatorics: whether certain infinite structures, described by lists of relations between their elements, can always be enriched with extra information so that a strong Ramsey-type property holds in a controlled way. The paper constructs a specific family of such structures for which this enrichment is impossible, which answers the question negatively. The provided text is only the abstract, so the details of the construction are not shown here.",
+    "why": "It settles a conjectured general principle by giving a counterexample, which tells researchers the principle cannot be assumed as stated. Its connection to wider areas such as model theory and topological dynamics is plausible given the terminology, but the text does not spell this out."
    },
    "abstract": "We construct a relational finitely bounded strong amalgamation class with no precompact Ramsey expansion.",
    "source": "arxiv"
@@ -803,51 +803,6 @@
     "why": "The question was reported as open for more than 50 years, so a construction resolving it is a notable result in combinatorics on words. The text does not say what broader applications or connections it may have, so beyond the field itself its significance is unclear."
    },
    "abstract": "An additive square over $\\mathbb{N}$ is two consecutive nonempty blocks of the same length and same sum. For example, 1423 is an additive square, since 14 and 23 both have length 2 and sum 5. Solving a problem that has been open for more than 50 years, we give an example of an infinite word over a 6-letter subset of N that avoids additive squares.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.23485",
-   "title": "Ramsey Theory for Edge Ideals",
-   "url": "https://arxiv.org/abs/2611.23485v2",
-   "authors": [
-    "Alexander Engström"
-   ],
-   "label": "arXiv:2611.23485v2",
-   "primary_category": "math.AC",
-   "date": "2026-11-18",
-   "summary": {
-    "ai": true,
-    "background": "- Graph: a set of vertices joined by edges.\n- Edge ideal: for a graph G, the ideal generated by the monomial x_u x_v for each edge uv; it encodes the graph as a polynomial object.\n- Betti number beta_{i,j}: a count of minimal generators/relations at each step i and degree j in the algebraic resolution of an ideal; it measures how complicated the ideal is.\n- Ramsey theory: results saying that sufficiently large structures must contain a well-ordered substructure whatever colouring is used.\n- m-colouring: assigning one of m colours to each edge; F_l is the subgraph of edges of colour l.",
-    "difficulty": "research-level",
-    "one_liner": "The paper initiates Ramsey theory for edge ideals of graphs, proving that for any Betti number index pair (i,j) and any number of colors m, there is a graph F with at most jm^2 vertices such that every m-coloring of its edges leaves some color class whose edge ideal has a nonzero Betti number beta_{i,j}.",
-    "plain": "The paper asks a Ramsey-style question: if you take a large enough network (graph) and colour its connections with a few colours, must some colour still carry a certain algebraic signature? Ramsey theory says that enough structure forces some order no matter how you colour, and here the \"signature\" is a Betti number, a count of certain building blocks in the algebraic description of a graph. The authors prove that such a graph always exists, and they give a bound on how many vertices it needs.",
-    "why": "It links two areas, extremal combinatorics and commutative algebra, by showing a Ramsey-type guarantee for an algebraic invariant. The text gives only the main theorem and a vertex bound, so its wider reach and the sharpness of the bound are not shown here."
-   },
-   "abstract": "We initiate the study of Ramsey theory for edge ideals. The edge ideal I_G is generated by the monomials x_ux_v for all edges uv of G. A central invariant measuring structure in algebraic geometry and commutative algebra are the betti number beta_{i,j}(S/I) for some ideal I in a ring S. We prove the Ramsey Theorem for Edge Ideals: For any betti number indices i,j, and any number of colors m, there is a graph F such that for every m-coloring of the edges of F, there is a color l such that beta_{i,j}(S/I_{F_l}) >0, where F_l is the subgraph of F whose edges are in color l. Moreover, the number of vertices of F is at most jm^2.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.22535",
-   "title": "Asymptotic enumeration of histories and limit laws in two random graph evolution models",
-   "url": "https://arxiv.org/abs/2611.22535v1",
-   "authors": [
-    "Nadja Azzouz",
-    "Olivier Bodini",
-    "Francis Durand",
-    "Bernhard Gittenberger"
-   ],
-   "label": "arXiv:2611.22535v1",
-   "primary_category": "math.CO",
-   "date": "2026-11-18",
-   "summary": {
-    "ai": true,
-    "background": "",
-    "difficulty": "",
-    "one_liner": "The paper counts histories of two random graph growth models (undirected and directed, with vertex and edge creations logged by time stamps), derives asymptotics via discrete Laplace method and Hayman admissibility, and proves normal limit laws for the number of vertices.",
-    "plain": "The paper studies how random networks can grow over time, where each new vertex or edge is recorded with a time stamp so the full growth history can be replayed. It asks how many such histories exist when the graph gets large, and what a typical history looks like. The authors find formulas and approximations for these counts in two model variants, and show that the number of vertices in a random history follows a bell-shaped (normal) distribution.</plain>\n<parameter name=\"why\">Counting histories links random graph growth to classical combinatorial sequences such as generalized Legendre-Stirling numbers and to set partitions with even block sizes. The text does not indicate applications beyond this combinatorial setting, so its wider significance is unclear from the abstract alone.</why>\n<parameter name=\"background\">- A random graph: a network of vertices (nodes) joined by edges, grown by a random process.\n- A history: a record of the order in which vertices and edges were added, via time stamps.\n- Generating function: a formal power series whose coefficients count objects of each size; its radius of convergence describes how fast those counts grow.\n- Asymptotic enumeration: finding a simple formula that approximates a count as size goes to infinity.\n- Laplace method: a standard way to estimate sums and integrals dominated by a peak.\n- Hayman admissibility: a technical condition under which coefficients of a power series can be estimated accurately.\n- Central limit theorem / normal limit law: the statement that a suitably centred and scaled random quantity looks bell-shaped for large sizes.\n- Set partition: splitting a set into non-overlapping groups; \"even block sizes\" means every group has an even number of elements.\n- Boltzmann sampler: a randomized algorithm that generates structures of a given class uniformly at random.</background>\n<parameter name=\"difficulty\">research-level",
-    "why": ""
-   },
-   "abstract": "We study growth models for random graphs where the growth is established by vertex or edge creations and where there is no dependence between vertices and edges. Creations are logged by time stamps such that the history of the resulting graph can be reconstructed. We investigate two prototypical models, an undirected and a directed one, called undirected independent growth model (UIG-model) and directed independent growth model (DIG-model). The generating functions for the number of histories have radius of convergence equal to zero. In the UIG-model, we express the asymptotic number of histories as a sum that is amenable to the discrete Laplace method. We derive the asymptotic number of histories, study the number of vertices of a random history, and prove a central limit theorem. In the DIG-model we use a rescaled Borel transform to get an entire function. Then we show that this function is Hayman admissible, which enables us to derive the asymptotic number of histories in this model. The counting sequence is closely related to the framework of generalized Legendre-Stirling numbers. To determine the number of vertices in a random history, we prove that the bivariate generating function is e-admissible and infer that again a normal limit law holds. Finally, we discuss a correspondence to set partitions with even block sizes and present an algorithm based on Boltzmann samplers that generates such graphs uniformly at random.",
    "source": "arxiv"
   }
  ]

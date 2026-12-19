@@ -1,6 +1,6 @@
 {
  "slug": "computer-vision",
- "updated": "2026-12-18",
+ "updated": "2026-12-19",
  "papers": [
   {
    "uid": "arxiv:2612.29408",
@@ -27,12 +27,12 @@
    "primary_category": "cs.CV",
    "date": "2026-12-18",
    "summary": {
-    "one_liner": "AutoCV-Bench is a 46-problem benchmark testing whether frontier AI models can autonomously build deployable computer vision systems, either end-to-end or by guiding a fixed coding agent, compared against human expert references.",
-    "plain": "The paper asks whether today's most capable AI models can act as engineers who build working image-analysis systems on their own, rather than just looking at an image and answering directly. The authors created a test of 46 real-world vision tasks across six areas, each with a human expert's result and a compute limit. They report that the models, on average, matched the human reference points and beat a basic coding-agent baseline, though the best model depended on the setup.",
-    "why": "It shifts the question from AI models answering visual questions to AI models building the vision tools themselves, which could matter for how such systems are developed and costed. The text is a summary only, so the strength of the evidence and how the benchmark generalizes beyond these tasks are not clear from it.</why>\n<parameter name=\"background\">- Computer vision: getting software to interpret images or video, e.g., detecting objects or segmenting regions.\n- Frontier models: the largest, most capable general AI models.\n- Coding agent: an AI system that writes and runs code to complete a task.\n- Benchmark: a standard set of tasks used to compare systems.\n- Token cost: the amount of text processed by a model, which drives usage expense.\n- Distribution shift, noisy labels: common real-world problems where training data differs from deployment data or contains errors.\n- Mask / error overlay: image annotations showing which pixels a model labels or gets wrong.</background>\n<parameter name=\"difficulty\">intermediate",
+    "ai": true,
     "background": "",
     "difficulty": "",
-    "ai": true
+    "one_liner": "AutoCV-Bench is a 46-problem benchmark testing whether frontier AI models can autonomously build deployable computer vision systems, either end-to-end or by guiding a fixed coding agent, compared against human expert references.",
+    "plain": "The paper asks whether today's most capable AI models can act as engineers who build working image-analysis systems on their own, rather than just looking at an image and answering directly. The authors created a test of 46 real-world vision tasks across six areas, each with a human expert's result and a compute limit. They report that the models, on average, matched the human reference points and beat a basic coding-agent baseline, though the best model depended on the setup.",
+    "why": "It shifts the question from AI models answering visual questions to AI models building the vision tools themselves, which could matter for how such systems are developed and costed. The text is a summary only, so the strength of the evidence and how the benchmark generalizes beyond these tasks are not clear from it.</why>\n<parameter name=\"background\">- Computer vision: getting software to interpret images or video, e.g., detecting objects or segmenting regions.\n- Frontier models: the largest, most capable general AI models.\n- Coding agent: an AI system that writes and runs code to complete a task.\n- Benchmark: a standard set of tasks used to compare systems.\n- Token cost: the amount of text processed by a model, which drives usage expense.\n- Distribution shift, noisy labels: common real-world problems where training data differs from deployment data or contains errors.\n- Mask / error overlay: image annotations showing which pixels a model labels or gets wrong.</background>\n<parameter name=\"difficulty\">intermediate"
    },
    "abstract": "Frontier models show strong semantic understanding, yet direct visual inference remains unreliable on precision-demanding tasks and costly at scale. Instead of using them as predictors, we study autonomous computer vision engineering, where frontier models build deployable vision systems. We introduce AutoCV-Bench , 46 application-level computer vision problems across six domains, diverse visual inputs, and practical challenges, each with a human expert reference and compute budget. We evaluate four frontier models as an Independent CV Agent handling end-to-end development and as a CV Expert guiding a fixed coding agent. Across the benchmark, frontier models surpass the coding-agent baseline and reach human references on average, yet rankings depend on the setting: Claude Fable 5.2 leads Independent CV Agent, whereas Gemini 4 Neon performs best in CV Expert, with delegation lifting scores from 68.9 to 69.5 at 59% lower token cost. Although 75% of lower-performing runs select a suitable specialist family, quality hinges on problem formulation, visual representations, spatial decomposition, and adaptation, leaving hidden shifts, noisy labels, and trained multi-model pipelines hard. Models also use direct vision to inspect data, masks, and error overlays to refine pipelines, showing a new role: not replacing dedicated vision models, but autonomously building better ones.",
    "source": "arxiv"
@@ -51,12 +51,12 @@
    "primary_category": "cs.CV",
    "date": "2026-12-18",
    "summary": {
-    "one_liner": "ETCounts uses frame-to-frame self-similarity and a dynamic residual correction to improve counting in Video-LLMs while keeping general video reasoning intact, evaluated on a new multi-action counting dataset (Q-Count) alongside Video-MME and MVBench.",
-    "plain": "Video AI models that answer questions about clips are often poor at counting things, such as how many times someone repeats an action. Training them harder on counting examples helps, but it tends to make them worse at everything else. This paper proposes a way to add fine-grained counting information to such a model while leaving its general video skills mostly unchanged.",
-    "why": "Counting is a clear weak spot for video models, and the paper targets the trade-off between specializing and keeping general ability. The authors report counting error reduced by up to 60%, but the text gives no further detail on how that figure was measured, so the size of the gain is best checked against the full paper.",
+    "ai": true,
     "background": "- Video-LLM: a large language model extended to take video frames as input and answer questions about them.\n- Self-similarity: measuring how much each part of a video resembles other parts, which can reveal repeated motion.\n- Fine-tuning: further training a pretrained model on a narrower dataset, which can cause it to forget other skills.\n- Residual correction: adding a small learned adjustment on top of a model's existing output instead of retraining everything.\n- Benchmarks: Video-MME and MVBench are standard tests of general video understanding; Q-Count is the authors' own counting dataset.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "ETCounts uses frame-to-frame self-similarity and a dynamic residual correction to improve counting in Video-LLMs while keeping general video reasoning intact, evaluated on a new multi-action counting dataset (Q-Count) alongside Video-MME and MVBench.",
+    "plain": "Video AI models that answer questions about clips are often poor at counting things, such as how many times someone repeats an action. Training them harder on counting examples helps, but it tends to make them worse at everything else. This paper proposes a way to add fine-grained counting information to such a model while leaving its general video skills mostly unchanged.",
+    "why": "Counting is a clear weak spot for video models, and the paper targets the trade-off between specializing and keeping general ability. The authors report counting error reduced by up to 60%, but the text gives no further detail on how that figure was measured, so the size of the gain is best checked against the full paper."
    },
    "abstract": "Video-LLMs have emerged as powerful tools for video understanding, but they still struggle with fine-grained tasks like counting. Simple fine-tuning on counting data improves this, however it comes at a cost of general video understanding performance. To address this, we propose ETCounts, a method which leverages self-similarity to capture local fine-grained counting information. We inject this into the model using a dynamic residual correction framework to preserve general video reasoning performance. We evaluate this approach on our curated counting dataset Q-Count, featuring longer videos and multiple actions per video as opposed to current single-action repetitive counting datasets. Experiments on Q-Count, Video-MME and MVBench show that our approach reduces counting error by up to 60% while maintaining effectiveness on other tasks.",
    "source": "arxiv"
@@ -941,57 +941,6 @@
     "why": "Most proactive video systems rely on task-specific training or extra trigger modules, so a strong no-training baseline is useful for judging whether those added parts are needed. Its relevance beyond these benchmarks, such as to live assistants or monitoring tools, is not addressed in the text."
    },
    "abstract": "Proactive video understanding requires vision-language models (VLMs) to decide not only what to answer as a video unfolds, but also when newly arrived evidence warrants a response and when to remain silent. Although modern VLMs excel at offline long-video understanding, they struggle in proactive streaming settings, leading prior work to introduce task-specific reinforcement learning or auxiliary triggering modules. We find that explicit reporting rules and structured streaming context substantially improve a frozen VLM's proactive response performance. We exploit this observation to build SIMPLEPRO, a training-free baseline for proactive video understanding. At each decision step, the model combines recent high-resolution frames, bounded historical observations, and prior answer records to determine whether new information warrants a response and, when needed, generate a concise answer. The system then filters consecutive duplicate answers while retaining the raw outputs as context for subsequent decisions. Without any parameter updates or auxiliary triggers, SIMPLEPRO with a 4B backbone consistently outperforms specialized proactive systems across OVO-Bench, StreamingBench-PO, and ProactiveVideoQA. SIMPLEPRO shows overall performance gains as backbone size increases from 2B to 32B. We hope this simple yet effective method will serve as a strong baseline for proactive video understanding, and we will release our code and inference pipeline to support future research.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.23007",
-   "title": "Tracking Ethological Behaviors of Broiler Chickens Through Computer Vision (YoloV11) Using an Android Mobile Device",
-   "url": "https://arxiv.org/abs/2611.23007v1",
-   "authors": [
-    "Ryan Davi Oliveira de Meneses",
-    "Glauber da Rocha Balthazar"
-   ],
-   "label": "arXiv:2611.23007v1",
-   "primary_category": "cs.CV",
-   "date": "2026-11-18",
-   "summary": {
-    "ai": true,
-    "background": "- Object detection models (such as YOLO) find and label objects in images or video frames.\n- AP (average precision) and precision/recall are standard scores: precision is how often a detection is correct, recall is how many true cases are found.\n- Annotation means humans labeling example images so the model can learn from them.\n- TFLite is a format that lets trained models run on phones.\n- Ethology is the scientific study of animal behavior; broiler chickens are meat-production birds.\n- Precision farming uses sensors and data to manage livestock and crops more finely.",
-    "difficulty": "intermediate",
-    "one_liner": "A YOLOv11 object-detection model was trained on annotated public videos to classify broiler chicken postures (sitting, standing, feeding) and deployed in an Android app via TFLite conversion, with per-class accuracy reported on unseen images.",
-    "plain": "Farmers need to know how chickens are behaving, since changes in posture or eating can signal welfare problems, but watching thousands of birds by eye is impractical. This paper describes training a computer vision model to recognize three behaviors from videos (sitting, standing, and feeding) and running it on a phone. The model did well on sitting, moderately on standing, and worst on feeding, which is the most movement-based behavior.",
-    "why": "Automated, low-cost monitoring of animal behavior could support earlier welfare checks on farms, which is the stated motivation. The text is limited, though: it reports per-class scores and small-sample accuracies but gives little detail on dataset size, test conditions, or how well results would hold on commercial farms, so the practical value is still unproven."
-   },
-   "abstract": "This study developed and evaluated a computer vision model for automated ethological behavior classification of broiler chickens in climate-controlled poultry houses. Using publicly available videos preprocessed and manually annotated into three classes (sitting, standing, and feeding), the YOLOv11 model was trained and deployed on an Android application via TFLite conversion. Exploratory analysis ensured dataset consistency and visual quality, while evaluation showed class-dependent performance: higher robustness for static postures (sitting, AP=0.531; precision=100%) and lower accuracy for dynamic behaviors (feeding, AP=0.292; recall=0.20). Tests with unseen images demonstrated significant improvements, achieving accuracies of 98.04% for sitting, 83.33% for standing, and 67.65% for feeding. The model showed effective generalization in real farm environments, supporting its potential for continuous behavioral monitoring, early welfare assessments, and decision-making in precision poultry farming. These findings establish a technical foundation for future mobile-based applications at commercial scale, reinforcing the role of computer vision in automated animal welfare evaluation.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.22815",
-   "title": "Visual Harness Scales General VLMs to Medical Images",
-   "url": "https://arxiv.org/abs/2611.22815v2",
-   "authors": [
-    "Shaowen Wan",
-    "Hanqi Jiang",
-    "Zihao Wu",
-    "Junhao Chen",
-    "Weihang You",
-    "Ruiyu Yan",
-    "Bowen Chen",
-    "Tianming Liu",
-    "Lin Zhao"
-   ],
-   "label": "arXiv:2611.22815v2",
-   "primary_category": "cs.CV",
-   "date": "2026-11-18",
-   "summary": {
-    "ai": true,
-    "background": "- Vision-language model (VLM): an AI system that takes images and text as input and answers in text.\n- Agentic loop: the model repeatedly acts (for example, inspects an image), checks results, and revises its answer.\n- Harness: the software scaffolding around a model that supplies tools, memory, and feedback, without changing the model's weights.\n- Lossless memory: a store that keeps all gathered findings intact for later use.\n- Medical imaging modalities: the types of scans, such as CT or X-ray; the paper covers four.\n- Benchmarks are reported as percentage accuracy; the text does not describe the datasets in detail.",
-    "difficulty": "intermediate",
-    "one_liner": "VERA is a medical \"visual harness\" that wraps general vision-language models in interactive image tools and an evidence memory, and reports gains across 11 medical imaging tasks.",
-    "plain": "General AI models that read both pictures and text often struggle with medical scans. This paper proposes a wrapper, called VERA, that lets such a model zoom in, take measurements, and keep notes on what it has found. It then reviews its own answer and goes back to look again until it has enough evidence.",
-    "why": "The paper reports large gains on some tasks, such as detecting pulmonary nodules (small spots in the lung), for both an open model and a commercial API model. It suggests that the surrounding tooling around a model may matter as much as the model itself, though the text gives no independent validation or clinical testing."
-   },
-   "abstract": "We show that an appropriate visual harness can substantially improve the performance of general vision-language models (VLMs) across diverse medical imaging tasks. We introduce VERA, a medical visual harness that equips general VLMs with interactive visual tools and systematic diagnostic evidence management. With VERA, general VLMs interactively explore medical images and progressively acquire diagnostic evidence, which is preserved in a lossless memory for subsequent retrieval and use. After submitting an initial answer, the VLM receives an assessment of potential omissions and the reliability of identified findings. This assessment guides further image inspection and measurement, followed by answer revision in an iterative agentic loop until sufficient evidence is obtained. Across 11 tasks and four imaging modalities, VERA improves performance on all tasks with Qwen3.8-27B, with notable gains in spleen measurement (63.3% to 98.3%), renal search (57.5% to 71.2%), and pulmonary nodule detection (0.0% to 28.2%). High-capability API-based VLMs achieve even higher performance with VERA. For example, GPT-6.1 Sol improves pulmonary nodule detection from 10.8% to 69.2% with VERA, demonstrating the complementary benefits of stronger model capabilities and an effective medical visual harness. Our results highlight the potential of visual harnesses as a new paradigm for scaling general VLMs to medical imaging tasks.",
    "source": "arxiv"
   }
  ]

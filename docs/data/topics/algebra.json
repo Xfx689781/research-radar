@@ -1,6 +1,6 @@
 {
  "slug": "algebra",
- "updated": "2026-12-18",
+ "updated": "2026-12-19",
  "papers": [
   {
    "uid": "arxiv:2612.29031",
@@ -14,12 +14,12 @@
    "primary_category": "math.GR",
    "date": "2026-12-18",
    "summary": {
-    "one_liner": "The paper proves that finite p-groups whose nonlinear irreducible characters take exactly two distinct codegrees have nilpotency class at most 4.",
-    "plain": "The paper studies finite groups of a special kind (p-groups, where the size is a power of a prime) and how their \"representations\" behave. A key measure is the codegree, a number built from the group's size and a representation's dimension. The authors show that if every non-trivial representation in such a group has one of exactly two codegree values, the group cannot be too tangled: its layered structure is limited to at most 4 levels.",
-    "why": "The result gives a concrete, checkable bound on how complicated these groups can be under a tight numerical constraint, which is the kind of classification statement algebraists aim for. The text itself does not say what wider applications it has, so its broader significance is uncertain beyond this line of research.",
+    "ai": true,
     "background": "- Finite group: a group with finitely many elements.\n- p-group: a finite group whose order is a power of a prime p.\n- Irreducible character: a basic building block of how a group acts on vectors (a representation), with a dimension, called its degree.\n- Codegree: for a character χ, the size of G divided by the size of the kernel of χ, then divided by χ(1); a number attached to each representation.\n- Nonlinear character: an irreducible character with degree greater than 1.\n- Nilpotency class: how many layers of commutator steps it takes to collapse the group to the identity; a measure of how far the group is from abelian.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The paper proves that finite p-groups whose nonlinear irreducible characters take exactly two distinct codegrees have nilpotency class at most 4.",
+    "plain": "The paper studies finite groups of a special kind (p-groups, where the size is a power of a prime) and how their \"representations\" behave. A key measure is the codegree, a number built from the group's size and a representation's dimension. The authors show that if every non-trivial representation in such a group has one of exactly two codegree values, the group cannot be too tangled: its layered structure is limited to at most 4 levels.",
+    "why": "The result gives a concrete, checkable bound on how complicated these groups can be under a tight numerical constraint, which is the kind of classification statement algebraists aim for. The text itself does not say what wider applications it has, so its broader significance is uncertain beyond this line of research."
    },
    "abstract": "For an irreducible character $\\chi$ of a finite group $G$, its codegree is defined by $cod(\\chi)=|G:\\ker\\chi|/\\chi(1)$. We proved that finite $p$-groups in which all nonlinear irreducible characters have exactly two codegrees have nilpotency class at most $4$.",
    "source": "arxiv"
@@ -36,12 +36,12 @@
    "primary_category": "math.DG",
    "date": "2026-12-18",
    "summary": {
-    "one_liner": "The paper proves that flat pseudo-Riemannian Lie algebras (and groups) of index at most two are solvable, shows the bound is sharp via a seven-dimensional counterexample in signature (3,4), and deduces that non-solvable examples need dimension at least seven.",
-    "plain": "The paper studies a classification question about certain symmetric shapes built on groups of continuous symmetries (Lie groups). It asks when such a group that carries a \"flat\" geometry, where the curvature is zero in a suitable sense, must be solvable, meaning built up in a simple layered way. The authors show that this is always true when the metric's index (the smaller count of positive or negative directions) is at most two, and they give a seven-dimensional example where it fails for index three.",
-    "why": "This settles a question posed by Baues and closes a gap between earlier results in index 0 and 1 and a known non-solvable example in signature (4,4). It is a precise, self-contained result in algebra and geometry; its wider significance beyond this specialist area is not stated in the text.",
+    "ai": true,
     "background": "- Lie group: a smooth group of continuous symmetries; its Lie algebra is its linearised version.\n- Pseudo-Riemannian metric: a way of measuring lengths and angles that may be positive in some directions and negative in others; the signature (p, n-p) counts these directions.\n- Index: the smaller of p and n-p; index at most two means at most two negative (or positive) directions.\n- Flat: the Levi-Civita curvature is zero, so the geometry is locally like flat space.\n- Solvable: built up by repeatedly taking commutators into a chain that ends at zero; a mild form of \"simplicity\" in group structure.\n- Semisimple ideal and Levi subalgebra: standard structural pieces of a Lie algebra used in the proof.\n- Totally isotropic subspace: a subspace on which the metric vanishes identically.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The paper proves that flat pseudo-Riemannian Lie algebras (and groups) of index at most two are solvable, shows the bound is sharp via a seven-dimensional counterexample in signature (3,4), and deduces that non-solvable examples need dimension at least seven.",
+    "plain": "The paper studies a classification question about certain symmetric shapes built on groups of continuous symmetries (Lie groups). It asks when such a group that carries a \"flat\" geometry, where the curvature is zero in a suitable sense, must be solvable, meaning built up in a simple layered way. The authors show that this is always true when the metric's index (the smaller count of positive or negative directions) is at most two, and they give a seven-dimensional example where it fails for index three.",
+    "why": "This settles a question posed by Baues and closes a gap between earlier results in index 0 and 1 and a known non-solvable example in signature (4,4). It is a precise, self-contained result in algebra and geometry; its wider significance beyond this specialist area is not stated in the text."
    },
    "abstract": "We settle the solvability problem for connected Lie groups carrying a flat left-invariant pseudo-Riemannian metric: such a Lie group, of signature $(p,n-p)$, is necessarily solvable if and only if $\\min(p,n-p)\\le 2$ or $n\\le 6$. At the level of Lie algebras, a flat pseudo-Riemannian Lie algebra is a real Lie algebra with a nondegenerate symmetric bilinear form whose Levi-Civita product is flat. These were known to be solvable in index $0$ by a theorem of Milnor and in index $1$ by the work of Duncan and Ihrig, whereas a non-solvable example of signature $(4,4)$ was known. We prove that every flat pseudo-Riemannian Lie algebra of index at most two is solvable; no assumption of unimodularity, completeness or nilpotency is made. We also show that this is sharp: the seven-dimensional Lie algebra $\\mathfrak{gl}_2(\\mathbb{R})\\ltimes\\mathfrak{h}_3$ carries a flat metric of signature $(3,4)$ without being solvable, and direct sums with flat abelian Lie algebras yield non-solvable examples in every signature $(p,n-p)$ with $\\min(p,n-p)\\ge3$ and $n\\ge7$. This answers both parts of a question of Baues. The solvability theorem is deduced from three statements which hold in every signature and which concern semisimple ideals and the action of a Levi subalgebra on invariant totally isotropic subspaces. Finally, we show that a non-solvable flat pseudo-Riemannian Lie algebra has dimension at least seven, so that the example has minimal dimension.",
    "source": "arxiv"

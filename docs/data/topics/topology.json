@@ -1,6 +1,6 @@
 {
  "slug": "topology",
- "updated": "2026-12-18",
+ "updated": "2026-12-19",
  "papers": [
   {
    "uid": "arxiv:2612.27289",
@@ -14,12 +14,12 @@
    "primary_category": "cs.GR",
    "date": "2026-12-18",
    "summary": {
-    "one_liner": "A theoretical and empirical study of how subsampling a 2D or higher scalar field affects persistent homology, bounding the loss in persistence barcodes and the displacement of creator/destroyer vertices under Lipschitz assumptions.",
-    "plain": "Scientific simulations often produce huge grids of measurements, and one cheap way to shrink them is to keep only every few points. This paper asks what that shrinking does to the shapes and features (peaks, loops, valleys) that a topological tool called persistent homology extracts from the data. The authors find that the loss of information grows with how coarsely the data is subsampled and how steeply the data changes, and that the spots where features are located can move a lot under small changes, though under extra assumptions they can bound how far those locations move for 1D features in 2D data.",
-    "why": "As data sets grow, people need principled ways to reduce them without losing the features that matter, and this gives explicit statements about when simple subsampling is safe. The text does not indicate specific applications or adoption beyond the authors' own experiments, so its practical reach is unclear from the abstract alone.",
+    "ai": true,
     "background": "- Scalar field: a value (like temperature or density) defined at every point of a grid or domain.\n- Persistent homology: a method that tracks holes, loops and connected pieces of the data across all threshold levels, recording when each feature appears and disappears.\n- Persistence barcode: a set of bars, one per feature, showing how long each feature lasts; the main summary persistent homology produces.\n- Creator and destroyer vertices: the grid locations where a feature is born and where it dies, which tell you where in the original data the feature sits.\n- Subsampling stride: how many grid points are skipped between kept points.\n- Lipschitz constant: a bound on how fast the data can change from point to point; a larger value means rougher data.\n- Stability: whether small changes in input cause only small changes in output; the abstract says locators are generally unstable.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "A theoretical and empirical study of how subsampling a 2D or higher scalar field affects persistent homology, bounding the loss in persistence barcodes and the displacement of creator/destroyer vertices under Lipschitz assumptions.",
+    "plain": "Scientific simulations often produce huge grids of measurements, and one cheap way to shrink them is to keep only every few points. This paper asks what that shrinking does to the shapes and features (peaks, loops, valleys) that a topological tool called persistent homology extracts from the data. The authors find that the loss of information grows with how coarsely the data is subsampled and how steeply the data changes, and that the spots where features are located can move a lot under small changes, though under extra assumptions they can bound how far those locations move for 1D features in 2D data.",
+    "why": "As data sets grow, people need principled ways to reduce them without losing the features that matter, and this gives explicit statements about when simple subsampling is safe. The text does not indicate specific applications or adoption beyond the authors' own experiments, so its practical reach is unclear from the abstract alone."
    },
    "abstract": "Topological features play an important role in analyzing scalar field data, with persistent homology being one of the major tools for extracting such features. Due to the increasingly large size of scalar fields being produced, one naturally seeks data reduction techniques for lowering the cost of handling such data. Among all the data reduction techniques, subsampling remains a fundamental one due to its simplicity. This paper provides a theoretical study of the impact of subsampling on the topological features provided by persistent homology. We first find that the information loss on the persistence barcodes (the main topological descriptors provided by persistent homology) increases with the subsampling strides and the Lipschitz constant of the data. We then study the impact of the subsampling on the creator and destroyer vertices for persistent homology, which help locate the topological features in the original data domain. We find that the creator and destroyer vertices can exhibit arbitrarily large changes over slight perturbations caused by subsampling. This is consistent with the general observation that persistence homology locators are unstable under perturbations of the data. Despite this, by making additional assumptions on the data, we are able to prove a bound on the distances between the creator and destroyer vertices before and after the subsampling for 1-dimensional persistent homology on 2D scalar fields. We also conduct experiments on various datasets that empirically support our theoretical findings.",
    "source": "arxiv"
@@ -37,12 +37,12 @@
    "primary_category": "math.AT",
    "date": "2026-12-18",
    "summary": {
-    "one_liner": "Relates smooth nontrivial C_p-actions (odd prime p) on exotic spheres to equivariant stable homotopy theory, yielding existence results for such actions in many dimensions and families, and restrictions on fixed-point dimensions where actions may exist.",
-    "plain": "The paper asks which \"exotic\" spheres, which are strange smooth versions of the ordinary round sphere, can be given a symmetry of order p (p an odd prime) that rotates them without being trivial. It connects this question to a tool from algebraic topology called equivariant stable homotopy theory. The authors report that all exotic spheres below a certain dimension admit such symmetries when p is at least 5, and that many explicit infinite families do too.",
-    "why": "It sharpens classical results about symmetries of exotic spheres and extends them to a broad class, including spheres detected by chromatic homotopy theory families. The connection to deep tools in homotopy theory is the main point of interest; the full significance for the field depends on details not in the summary.",
+    "ai": true,
     "background": "- Sphere: the set of points at equal distance from a center; in high dimensions, a smooth manifold.\n- Exotic sphere: a smooth manifold that is topologically a sphere but not smoothly equivalent to the standard one.\n- Group action: a way a group (here the cyclic group of order p, C_p) acts on a space by symmetries.\n- Fixed points: points left unchanged by the symmetry; their dimension is a key invariant.\n- Stable homotopy theory: a framework for classifying maps between spheres, with equivariant versions for groups acting.\n- Chromatic homotopy theory and v_n-periodic families: organized families of stable homotopy elements used to detect exotic spheres.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "Relates smooth nontrivial C_p-actions (odd prime p) on exotic spheres to equivariant stable homotopy theory, yielding existence results for such actions in many dimensions and families, and restrictions on fixed-point dimensions where actions may exist.",
+    "plain": "The paper asks which \"exotic\" spheres, which are strange smooth versions of the ordinary round sphere, can be given a symmetry of order p (p an odd prime) that rotates them without being trivial. It connects this question to a tool from algebraic topology called equivariant stable homotopy theory. The authors report that all exotic spheres below a certain dimension admit such symmetries when p is at least 5, and that many explicit infinite families do too.",
+    "why": "It sharpens classical results about symmetries of exotic spheres and extends them to a broad class, including spheres detected by chromatic homotopy theory families. The connection to deep tools in homotopy theory is the main point of interest; the full significance for the field depends on details not in the summary."
    },
    "abstract": "Let $p$ be an odd prime. We relate smooth nontrivial $C_p$-actions on exotic spheres to equivariant stable homotopy theory, allowing us to recover, refine, and generalize many classical results about group actions on exotic spheres. We show that all exotic spheres of dimension less than $2p^3-2p^2+2p-5$ admit smooth nontrivial $C_p$-actions for primes $p \\geq 5$. We also show that many explicit infinite families of exotic spheres admit smooth nontrivial $C_p$-actions, and for other infinite families, we obtain restrictions on the possible dimensions of the fixed points of such actions if they exist. Finally, we show that almost all exotic spheres detected by any ``$v_n$-periodic family\" (for instance, exotic spheres detected by Greek letter families from chromatic homotopy theory) admit smooth nontrivial $C_p$-actions.",
    "source": "arxiv"
@@ -786,50 +786,6 @@
     "why": "It gives partial but concrete support for a open conjecture about a well-studied invariant, and it extends the result to a family of satellite knots (knots built by embedding one knot inside a solid torus). The text does not indicate further consequences beyond this."
    },
    "abstract": "Sivek conjectured that, for every nontrivial knot $K\\subset S^3$, the dimension of the next-to-top term of $\\widehat{\\mathrm{HFK}}(K)$ is at least that of the top term. We show that this inequality holds for knots with $U$-torsion order one in either the minus theory $\\mathrm{HFK}^-$ or the unoriented theory $\\mathrm{HFK}'$. Combined with Eftekhary's work, this implies that knots with rational unknotting number one satisfy the conjecture. In particular, the result applies to every nontrivial satellite knot whose pattern can be unknotted in the solid torus by a single rational tangle replacement.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.22653",
-   "title": "Almost-Global Coordinates on Matrix Manifolds",
-   "url": "https://arxiv.org/abs/2611.22653v1",
-   "authors": [
-    "Bingjie Li",
-    "Jiaxiang Wang",
-    "Zhigang Yao"
-   ],
-   "label": "arXiv:2611.22653v1",
-   "primary_category": "math.DG",
-   "date": "2026-11-18",
-   "summary": {
-    "ai": true,
-    "background": "- Smooth manifold: a curved space that locally looks like ordinary Euclidean space.\n- Coordinates / parametrization: a map from a simple set of numbers to points on the space.\n- Measure zero: a set so small it has no volume, so ignoring it does not change integrals.\n- Matrix groups, Stiefel manifolds, Grassmannians, flag manifolds: families of matrices or subspaces with geometric structure.\n- Cayley transform: a standard way to map skew-symmetric matrices to rotation-like matrices.\n- Riemannian gradient and Haar integral: tools for optimization and averaging over curved spaces.",
-    "difficulty": "research-level",
-    "one_liner": "The paper gives elementary proofs that compact smooth manifolds admit coordinate charts covering everything except a measure-zero closed set, and builds such explicit coordinates for classical matrix groups, Stiefel manifolds, Grassmannians and real flag manifolds using Cayley transforms, graphs of linear maps and block Gaussian elimination.",
-    "plain": "Shapes like rotations or subspaces can be described by a set of numbers, called coordinates. This paper studies when one such set of coordinates can describe almost the whole shape at once, leaving out only a thin set that has zero volume. The authors show this is always possible for compact smooth shapes and then build explicit versions of this description for several families of matrix-based shapes.",
-    "why": "Having one explicit coordinate system that covers nearly everything makes it easier to do calculations such as integration and optimization on these spaces. The text itself does not say much about wider applications, so any link beyond these calculations is uncertain."
-   },
-   "abstract": "We study global coordinates on smooth manifolds outside some closed subsets of measure zero. We first give an elementary proof that every compact smooth manifold admits such coordinates, allowing the Euclidean parameter domain to be disconnected. We then study parametrizations of classical matrix groups, Stiefel manifolds, Grassmannians and real flag manifolds. For these parametrizations, we describe the inverse maps and compute the codimensions of the omitted subsets. We construct these parametrizations using Cayley transforms, graphs of linear maps and block Gaussian elimination. We also give formulas for Riemannian gradients and Haar integrals in these coordinates.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.23166",
-   "title": "A bordism perspective on ends of manifolds",
-   "url": "https://arxiv.org/abs/2611.23166v1",
-   "authors": [
-    "Fadi Mezher"
-   ],
-   "label": "arXiv:2611.23166v1",
-   "primary_category": "math.AT",
-   "date": "2026-11-18",
-   "summary": {
-    "ai": true,
-    "background": "- Manifold: a space that locally looks like ordinary Euclidean space, e.g. a sphere or torus.\n- Compact exhaustion: writing a manifold as an increasing union of compact (closed and bounded) pieces.\n- End of a manifold: the behaviour of the space near infinity, captured up to homotopy.\n- Pro-homotopy type: a way of recording a system of spaces indexed by these pieces, rather than a single space.\n- Bordism: a higher-dimensional region whose boundary is a given manifold; bordisms can be composed like morphisms in a category.\n- ∞-category: a category with higher-dimensional morphisms, used to organise bordisms and spaces coherently.\n- Diffeomorphism group: the group of smooth, invertible, structure-preserving maps of a manifold to itself.\n- Fibre sequence: a standard homotopy-theory pattern relating a total space, a base and a fibre.",
-    "difficulty": "research-level",
-    "one_liner": "The paper refines the pro-homotopy type of a manifold's end by recording the boundaries of a compact exhaustion and the bordisms between them, obtaining a functorial, exhaustion-independent invariant valued in the free sequential colimit completion of the bordism ∞-category.",
-    "plain": "A manifold is a smooth curved space, such as a surface or a higher-dimensional analogue. Its \"end\" describes how the space looks when you go out toward infinity, which is what remains after you cut away larger and larger compact pieces. This paper refines that picture by also keeping track of the boundary surfaces of those pieces and of the higher-dimensional \"bordisms\" (shapes that connect one boundary to another).",
-    "why": "The text claims a clean criterion: a manifold is the interior of a compact manifold exactly when this new invariant is representable. It also links the diffeomorphism groups (the symmetries of a space) to a fibre sequence involving a space of these ends, which may be of interest to researchers in geometric topology and homotopy theory. The abstract does not show how widely these tools will be applied beyond the results stated."
-   },
-   "abstract": "We refine the classical pro-homotopy type of the end of a manifold by recording the boundaries of a compact exhaustion together with the bordisms between them. We show that this assignment, the bordism-end, is functorial in embeddings, and independent of the choice of exhaustion. Its target is the free sequential colimit completion of the bordism $\\infty$-category. Along the way of defining the bordism-end, we show that the category of all smooth $d$-dimensional manifolds and embeddings is formally obtained from the analogous category of compact manifolds. Through the formalism of the bordism-end, it follows that a manifold is diffeomorphic to the interior of a compact manifold if and only if its bordism-end is representable. Moreover, this formalism yields a fibre sequence relating the classifying spaces of the compactly supported diffeomorphism group of a manifold and its full diffeomorphism group, and a space of bordism-ends. Finally, we set up the pro-end functorially in embeddings, with target the cospan $\\infty$-category of pro-spaces, and show that it factors through the bordism-end.",
    "source": "arxiv"
   }
  ]

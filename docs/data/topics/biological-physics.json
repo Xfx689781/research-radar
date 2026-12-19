@@ -1,6 +1,6 @@
 {
  "slug": "biological-physics",
- "updated": "2026-12-18",
+ "updated": "2026-12-19",
  "papers": [
   {
    "uid": "arxiv:2612.27614",
@@ -15,12 +15,12 @@
    "primary_category": "cond-mat.soft",
    "date": "2026-12-18",
    "summary": {
-    "one_liner": "All-atom molecular dynamics simulations measure the spontaneous curvature of model cristae membranes built from asymmetric, S-shaped periodic bilayers, and show how cardiolipin concentration and its protonation state change that curvature.",
-    "plain": "Mitochondria, the energy-producing parts of cells, fold their inner membrane into shelves called cristae, and the shape of those folds matters for how they work. This paper uses computer simulations of tiny model membranes containing cardiolipin, a fat molecule special to mitochondria, to ask how strongly the membrane prefers to bend. The authors found that when cardiolipin loses one hydrogen ion (mono-deprotonated form), the membrane bends in a negative direction more strongly as cardiolipin content rises, while the doubly deprotonated form gives almost no bending.",
-    "why": "It suggests a possible chemical switch, changes in cardiolipin's protonation state, that could help cells regulate how cristae take shape. The text does not test this in living cells, so the link to real mitochondria remains a hypothesis.",
+    "ai": true,
     "background": "- Mitochondria: cell compartments that make most of the cell's usable energy; their inner membrane is folded into cristae.\n- Membrane spontaneous curvature: the bend a membrane sheet 'prefers' when it is not under outside forces; negative values mean bending in the opposite sense to the preferred direction of the leaflet, and the radius is the inverse of the curvature magnitude.\n- Cardiolipin (CL): a lipid with two phosphate groups that can carry different numbers of protons, so its charge depends on pH and environment.\n- Protonation/deprotonation: gaining or losing hydrogen ions, which changes a molecule's electrical charge and shape.\n- All-atom molecular dynamics: computer simulations that track every atom over time to model molecular motion.\n- Periodic boundary conditions: a simulation setup that repeats the system so it has no edges, here used to let an S-shaped membrane form its own curvature.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "All-atom molecular dynamics simulations measure the spontaneous curvature of model cristae membranes built from asymmetric, S-shaped periodic bilayers, and show how cardiolipin concentration and its protonation state change that curvature.",
+    "plain": "Mitochondria, the energy-producing parts of cells, fold their inner membrane into shelves called cristae, and the shape of those folds matters for how they work. This paper uses computer simulations of tiny model membranes containing cardiolipin, a fat molecule special to mitochondria, to ask how strongly the membrane prefers to bend. The authors found that when cardiolipin loses one hydrogen ion (mono-deprotonated form), the membrane bends in a negative direction more strongly as cardiolipin content rises, while the doubly deprotonated form gives almost no bending.",
+    "why": "It suggests a possible chemical switch, changes in cardiolipin's protonation state, that could help cells regulate how cristae take shape. The text does not test this in living cells, so the link to real mitochondria remains a hypothesis."
    },
    "abstract": "The mechanical properties of cristae membranes play an important role in mitochondrial function. Using all-atom molecular dynamics simulations, we measured the spontaneous curvature of model cristae membranes, focusing on cardiolipin (CL), a key mitochondrial lipid. We designed asymmetric membranes in which two halves with opposite lipid asymmetry are joined into an S-shaped periodic membrane, allowing spontaneous curvature to develop under periodic boundary conditions and to be determined directly from the membrane shape, without relying on pressure-tensor-based methods. Measuring the curvature of these S-shaped membranes as a function of CL concentration and protonation state, we find that mono-deprotonated CL (HCL$^-$) induces a negative spontaneous curvature whose magnitude grows with CL content (up to \\qty{-0.055}{\\per\\nano\\metre}, i.e.\\ a radius of $\\approx$ \\qty{18}{\\nano\\metre}), whereas doubly deprotonated CL (CL$^{2-}$) yields near-zero or slightly positive curvature. Cardiolipin protonation thus provides a potential mechanism for regulating cristae membrane shape, with implications for cristae morphogenesis.",
    "source": "arxiv"
@@ -37,12 +37,12 @@
    "primary_category": "cond-mat.soft",
    "date": "2026-12-18",
    "summary": {
-    "one_liner": "A simulation study of non-interacting active Brownian particles moving through a 2D channel with randomly placed soft obstacles, examining how obstacle stiffness and the translational and rotational diffusion rates control mean velocity, trapping, and anomalous diffusion.",
-    "plain": "The paper asks how tiny self-propelled swimmers, such as microorganisms or synthetic microrobots, move through a crowded, messy space filled with squishy obstacles. The authors simulated particles in a flat channel with randomly placed soft obstacles and varied how stiff those obstacles were. They found that the average particle speed peaks at an intermediate stiffness, and that intermediate stiffness also produces a type of irregular, \"anomalous\" spreading rather than simple random spreading or full trapping.",
-    "why": "Transport of swimmers through porous or disordered materials matters for environmental, biological, and engineering settings, so the link between obstacle stiffness and trapping is of interest. The text does not show how far the results carry to real porous media or living systems; the authors only state that they hope to help explain such transport.",
+    "ai": true,
     "background": "- Active Brownian particles: self-propelled particles that move in a set direction while being jostled randomly by heat-driven noise.\n- Translational diffusion (D_t): random jiggling of position; rotational diffusion (D_r): random drift of the heading direction, which makes the swimmer's path lose its straight-line persistence over time.\n- Diffusion: spreading of particles over time; normal diffusion grows with time in a simple linear way, while anomalous diffusion follows a different scaling, often from trapping or obstacles.\n- Soft obstacles: obstacles that deform on contact, with stiffness k controlling how strongly they push back.\n- Disordered media: materials with randomly arranged obstacles, such as porous rock or tissue.\n- Non-interacting: particles are assumed not to affect one another, only the obstacles and noise.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "A simulation study of non-interacting active Brownian particles moving through a 2D channel with randomly placed soft obstacles, examining how obstacle stiffness and the translational and rotational diffusion rates control mean velocity, trapping, and anomalous diffusion.",
+    "plain": "The paper asks how tiny self-propelled swimmers, such as microorganisms or synthetic microrobots, move through a crowded, messy space filled with squishy obstacles. The authors simulated particles in a flat channel with randomly placed soft obstacles and varied how stiff those obstacles were. They found that the average particle speed peaks at an intermediate stiffness, and that intermediate stiffness also produces a type of irregular, \"anomalous\" spreading rather than simple random spreading or full trapping.",
+    "why": "Transport of swimmers through porous or disordered materials matters for environmental, biological, and engineering settings, so the link between obstacle stiffness and trapping is of interest. The text does not show how far the results carry to real porous media or living systems; the authors only state that they hope to help explain such transport."
    },
    "abstract": "The transport of self-propelled microorganisms and synthetic microswimmers through porous media plays a vital role in environmental, biological, and engineering processes. In this work, we investigate the diffusive nature of non-interacting active Brownian particles (ABPs) in a two-dimensional (2D) flat channel containing randomly distributed soft obstacles. Interestingly, the mean particle velocity exhibits a robust non-monotonic dependence on obstacle stiffness $k$, with a maximum at an intermediate value of $k$ across different realizations of the disordered obstacle landscape. Furthermore, we show that $k$ governs the transition from diffusive motion to trapping through a competition between obstacle-induced confinement and noise-assisted escape, leading to anomalous diffusion at intermediate $k$. Here, the onset of localization is governed primarily by the translational diffusion $D_t$, which controls noise-assisted escape from obstacle-induced traps, whereas rotational diffusion $D_r$ mainly modifies the orientational persistence and the intermediate anomalous-diffusion regime. Our results help elucidate fundamental diffusive transport in disordered environments such as porous media and biological systems.",
    "source": "arxiv"
@@ -765,52 +765,6 @@
     "why": "Viral shells are a model for how protein structures assemble, and the finding that electrostatics matters even in a system known for specific RNA-protein binding is of interest to people studying self-assembly. The text does not say how this applies beyond MS2 and related viruses, so wider relevance is uncertain."
    },
    "abstract": "The protein capsids of many icosahedral RNA viruses can self-assemble in vitro in the absence of any host cell factors. For bacteriophage MS2 and related viruses, previous studies have focused on the role of specific RNA-protein interactions in driving the assembly process. However, the contribution of electrostatics remains unclear. We show that MS2 coat protein dimers can assemble into additional capsid layers around intact wild-type MS2 particles, even in the absence of free RNA. We characterize the size and morphology of the particles through transmission electron microscopy, gel electrophoresis, and dynamic light scattering, and we use binding and infectivity assays to determine how the maturation protein affects layer formation. Our results are consistent with a heterogeneous nucleation-and-growth assembly pathway, in which the nucleation barrier is controlled by the protein concentration, and electrostatic attraction between the positively charged coat proteins and negatively charged capsid drives growth. Interestingly, the secondary layers rarely fully encapsulate the wild-type particles, suggesting that elastic energy may limit their growth. These results highlight the importance of electrostatics in the assembly of protein shells, even in systems such as MS2 that are known for their strong, specific RNA-protein interactions.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.22311",
-   "title": "Stability of Homochiral Peptides in Capillary Environments: Implications for the Origin of Biological Homochirality",
-   "url": "https://arxiv.org/abs/2611.22311v1",
-   "authors": [
-    "Søren Toxvaerd"
-   ],
-   "label": "arXiv:2611.22311v1",
-   "primary_category": "physics.bio-ph",
-   "date": "2026-11-18",
-   "summary": {
-    "ai": true,
-    "background": "- Chirality: a molecule is chiral if it cannot be superimposed on its mirror image, like left and right hands.\n- Homochirality: living organisms use only one handedness of amino acids (proteins) and sugars.\n- Racemic: an equal mix of left- and right-handed forms, as expected from non-biological chemistry.\n- Peptides and proteins: chains of amino acids; secondary structure refers to local folding patterns such as helices.\n- Frank synthesis: a named idea, after Frank's 1953 proposal, that an autocatalytic process could amplify one handedness from a mixture; here the text uses the term for a proposed route.\n- Water activity: a measure of how much water is available in a system, affecting molecular stability.\n- Capillary environment: narrow pores or cracks where water is held and surfaces strongly influence chemistry.",
-    "difficulty": "intermediate",
-    "one_liner": "A theoretical proposal that homochiral peptides (chains of single-handed amino acids) could have formed from racemic amino acids in capillary environments in Earth's crust, with stability tested only as a hypothesis.",
-    "plain": "Living proteins are built from amino acids that all have the same \"handedness,\" and this order slowly decays over time. The paper asks how that handedness first arose before life, and proposes that short chains of one-handed peptides could have formed and persisted in tiny water-filled cracks in rocks deep in the Earth's crust.",
-    "why": "The origin of biological handedness is a long-standing open question in origin-of-life research, so a mechanism tied to specific geological settings is of interest. The text is a short hypothesis based on thermodynamic arguments; it presents no experimental data, so its support is currently limited."
-   },
-   "abstract": "The homochiral proteins in living organisms are rather stable, but they tend to lose their secondary conformations and homochiral order over time. This instability is found in all living organisms, from bacteria to humans. The aging of living organisms, with the destruction of their vital homochiral order, raises the questions about the emergence of homochirality and how the homochiral order in the building molecules was ensured in prebiotic times before life evolved. Based on thermodynamic arguments, we propose that the homochiral order was achieved by a ``Frank-synthesis'' of homochiral peptides from racemic amino acids and in a capillary environment in the vents in the Earth's crust, perhaps at crystalline chiral surfaces, and that the peptides are stable over long times in such an environment. The $hypothesis$ can be confirmed by experimental analysis of the stability of the secondary structures in proteins as a function of water activity and in a capillary environment.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.22902",
-   "title": "A free-energy approach for stochastic reaction-drift-diffusion lattice simulations of crowded biological systems",
-   "url": "https://arxiv.org/abs/2611.22902v1",
-   "authors": [
-    "R. M. Acda",
-    "A. Parvez",
-    "A. T. Apsley",
-    "H. Youk",
-    "Z. Luthey-Schulten"
-   ],
-   "label": "arXiv:2611.22902v1",
-   "primary_category": "physics.bio-ph",
-   "date": "2026-11-18",
-   "summary": {
-    "ai": true,
-    "background": "- Reaction-diffusion simulation: tracking molecules that move randomly (diffuse), drift, and react, often on a grid of small cells (voxels).\n- Stochastic simulation: randomness is modeled explicitly, which matters when only a few molecules are present.\n- Volume exclusion: two objects cannot occupy the same space, so crowded larger particles limit where smaller ones can go.\n- Free energy: a measure of how favorable a configuration is; here it is used to penalize crowded voxels and alter move and reaction rates.\n- Point-particle versus finite-size models: point models treat molecules as having no size; this work accounts for size.\n- Operator splitting: a numerical technique that handles diffusion, drift and reaction in separate steps.\n- Motor proteins and microtubules: molecular walkers that move along filament tracks inside cells; \"traffic jams\" occur when they crowd each other.",
-    "difficulty": "research-level",
-    "one_liner": "A lattice-based stochastic reaction-drift-diffusion framework that encodes volume exclusion among mixed-size particles as a local free-energy functional per voxel, validated against off-lattice interacting-particle simulations and applied to crowding, segregation, and motor-protein traffic on a microtubule-like track.",
-    "plain": "Molecules inside cells are packed so tightly that their size changes where they sit, how fast they move, and how often they react. Simulating every molecule's exact position is very expensive, so this paper builds a faster grid-based method that accounts for crowding through a free-energy term in each grid cell, without tracking each particle's position. The authors compare it with more detailed particle simulations and report that it better captures how particles are distributed and where reactions settle, as well as crowding-driven slowdown and motor-protein traffic jams.",
-    "why": "Crowding is known to affect biochemical reactions and transport inside cells, so a cheaper way to include it in large stochastic simulations could be useful for modeling cell biology. The text does not show how broadly the method performs beyond the cases it tests, so its wider usefulness remains to be seen."
-   },
-   "abstract": "Molecular size alters spatial distributions, reaction equilibria, and transport in crowded mixtures, but resolving individual particle encounters can make large stochastic simulations computationally costly. We developed a lattice-based framework for simulating reaction-drift-diffusion systems with volume exclusion captured as a free energy functional in each voxel. Changes in this free energy, together with external one-body potentials, modify diffusion and reaction propensities. Our framework accommodates mixtures of particle sizes without resolving each particle's position within a voxel. We implemented our framework in an operator splitting scheme and compared our predictions with off-lattice interacting-particle simulations. Inclusion of the local free energy functional improved spatial occupancies and shifts in reaction equilibria relative to point-particle simulations. With separate approximations for larger spheres and polymers, we simulated crowding-induced slowing and spatial segregation. We then modeled motor proteins' traffic jams on a structured track representing a microtubule. Our results demonstrate how local composition can inform stochastic reaction and transport rates without resolving individual encounters.",
    "source": "arxiv"
   }
  ]

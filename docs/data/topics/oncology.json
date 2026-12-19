@@ -1,7 +1,40 @@
 {
  "slug": "oncology",
- "updated": "2026-12-18",
+ "updated": "2026-12-19",
  "papers": [
+  {
+   "uid": "medrxiv:10.64898/2026.12.15.26366014",
+   "title": "The Effects of Pembrolizumab Schedule on Combination of Anti-CD3 x Anti-HER2 Armed Activated T Cells and Pembrolizumab in phase II Clinical Trial for Metastatic Breast Cancer: Induction of Cytotoxic T cells and Modulation of Cytokines/Chemokines and Biomarkers.",
+   "url": "https://www.medrxiv.org/content/10.64898/2026.12.15.26366014v1",
+   "authors": [
+    "Thakur, A.",
+    "Lum, L. G.",
+    "Dillon, P.",
+    "Brenin, C. M.",
+    "Millard, T. A.",
+    "Begun, Z. R.",
+    "Nguyen, E.",
+    "Kassay-McAllister, J.",
+    "Schalk, D. L.",
+    "Amy, S.",
+    "Owens, M. F.",
+    "Hanby, C. L.",
+    "Liu, Q."
+   ],
+   "label": "medRxiv doi:10.64898/2026.12.15.26366014 v1",
+   "primary_category": "oncology",
+   "date": "2026-12-19",
+   "summary": {
+    "one_liner": "A phase II trial testing whether adding the checkpoint inhibitor pembrolizumab to infusions of HER2-bispecific-armed activated T cells is safe and boosts anti-tumor T-cell activity in metastatic breast cancer, comparing three dosing schedules of pembrolizumab.",
+    "plain": "Researchers tested whether giving a immune-boosting drug, pembrolizumab, alongside infusions of a patient's own immune cells that were engineered to target the HER2 protein could help women with advanced breast cancer. Seventeen patients were treated on three different timing schedules for pembrolizumab. The team reports that the combination was safe, that one schedule increased immune cells able to attack breast cancer and leukemia cell lines in lab tests, and that cytokine (immune signaling molecule) levels shifted in measured ways.</plain>\n<parameter name=\"why\">Metastatic breast cancer that has run out of standard options has few good choices, so combining cell therapy with checkpoint inhibition is a question of real interest. The text reports only a small, single-trial group with no comparison arm, so the findings are preliminary and mainly support further, larger studies rather than showing a clinical benefit.</plain>\n<parameter name=\"background\">- Metastatic breast cancer: breast cancer that has spread to other parts of the body.\n- HER2: a protein on some breast cancer cells; \"HER2-positive\" means it is present in high amounts.\n- Bispecific antibody: a engineered molecule that binds two targets at once, here linking T cells (immune killer cells) to HER2 on tumor cells.\n- Activated T cells (ATCs/BATs): a patient's own immune T cells, collected, stimulated and armed with the bispecific antibody before being infused back.\n- Pembrolizumab: a checkpoint inhibitor that releases the brakes on the immune system; it is an approved cancer drug.\n- Phase II trial: a study in a moderate number of patients to look at safety and early effectiveness.\n- Cytokines/chemokines: signaling proteins that immune cells use to communicate; IFN-gamma and TNF are often linked to immune attack.\n- Overall survival (OS) and progression-free survival (PFS): time patients live, and time before disease worsens.\n- Dose-limiting toxicity: a side effect serious enough to stop escalating the dose.",
+    "why": "",
+    "background": "",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "BackgroundEarlier phase I/II trials suggested that anti-CD3 x anti-HER2 bispecific antibody (HER2Bi)-armed activated T cells (HER2 BATs) improved overall survival (OS) and induced endogenous antitumor immunity in metastatic breast cancer (MBC). This study asked whether adding the checkpoint inhibitor pembrolizumab (PBZ) to HER2 BATs would be safe, enhance anti-breast cancer responses, and improve survival. MethodsPatients with MBC received eight infusions of HER2 BATs and up to three infusions of PBZ on 3 schedules: Schedule #1 (PBZ after the 8th infusion); Schedule #2 (PBZ after the 5th and 8th infusions); and Schedule #3 (PBZ before the 1st, after the 5th and 8th infusions). ResultsThe combination of PBZ and HER2 BATs was administered to 17 evaluable patients who received a mean of 4.7 prior lines of therapy (LOT) and were found safe with no dose-limiting toxicities. Median OS was 17.0 months (range, 2.0-52.0 months), and median progression free survival (PFS) was 5.0 months. Schedule #3 induced increased anti-tumor CTL activity directed to SKBR3, MDA-MB-231, and K562 targets as measured by IFN-{gamma} EliSpots. Levels of IFN-{gamma} and TNF- increased and levels of GM-CSF, IL-6, IL-8, MIP-1{beta}, RANTES, GRO-, CD40L, and PDGF-AB/BB generally decreased from Schedule #1 to Schedule #3. ConclusionsThe addition of PBZ to infusions of HER2 BATs was safe and induced anti-breast cancer CTL activity against SK-BR-3 and MDA-MB-231 and K562 targets. These findings provide a rationale for further studies combining HER2 BATs with checkpoint inhibition in women with HER2-positive or HER2-negative MBC.",
+   "source": "medrxiv"
+  },
   {
    "uid": "medrxiv:10.64898/2026.12.16.26370497",
    "title": "Longitudinal CyTOF Profiling Identifies Immunophenotypic and Phosphoproteomic Changes in Acute Myeloid Leukemia Following Venetoclax plus Azacitidine Therapy",
@@ -27,12 +60,12 @@
    "primary_category": "oncology",
    "date": "2026-12-18",
    "summary": {
-    "one_liner": "Longitudinal single-cell CyTOF profiling of 93 adults with AML treated with venetoclax plus azacitidine in the VenEx trial links pre-treatment and early pATR, NF-kB phosphorylation, immune cell levels, and relapse-associated surface markers to response.",
-    "plain": "Acute myeloid leukemia is a blood cancer, and a two-drug regimen (venetoclax plus azacitidine) helps many older patients, but many still resist treatment or relapse. The researchers used a method that measures dozens of proteins inside and on the surface of individual blood cells, tracking 93 patients over time during the trial. They report that certain signaling markers and immune cell levels before treatment distinguished patients who responded from those who did not.",
-    "why": "The study tracks both cancer cells and immune cells in the same patients across treatment, which may help explain why some patients resist therapy. The text does not show whether these markers would be useful for predicting outcomes or guiding treatment in practice; that would require further validation.",
+    "ai": true,
     "background": "- Acute myeloid leukemia (AML): a cancer of the blood-forming cells in the bone marrow.\n- Venetoclax: a drug that blocks BCL-2, a protein that helps cancer cells survive.\n- Azacitidine: a drug that alters how DNA-related genes are switched on and off.\n- CyTOF (mass cytometry): a lab method that tags cells with heavy-metal labels and measures many markers on each cell at once.\n- Phosphorylation: adding a phosphate group to a protein, often switching it on or off; pATR and pNF-kB are phosphorylated forms of two signaling proteins.\n- ATR and NF-kB: signaling proteins involved in DNA damage responses and inflammation/immune signaling, respectively.\n- Clinical trial context: data come from a prospective trial (VenEx) with repeated sampling of patients.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "Longitudinal single-cell CyTOF profiling of 93 adults with AML treated with venetoclax plus azacitidine in the VenEx trial links pre-treatment and early pATR, NF-kB phosphorylation, immune cell levels, and relapse-associated surface markers to response.",
+    "plain": "Acute myeloid leukemia is a blood cancer, and a two-drug regimen (venetoclax plus azacitidine) helps many older patients, but many still resist treatment or relapse. The researchers used a method that measures dozens of proteins inside and on the surface of individual blood cells, tracking 93 patients over time during the trial. They report that certain signaling markers and immune cell levels before treatment distinguished patients who responded from those who did not.",
+    "why": "The study tracks both cancer cells and immune cells in the same patients across treatment, which may help explain why some patients resist therapy. The text does not show whether these markers would be useful for predicting outcomes or guiding treatment in practice; that would require further validation."
    },
    "abstract": "The combination treatment with BCL-2 inhibitor venetoclax and azacitidine (Ven+Aza) has improved response and survival outcomes for elderly patients with acute myeloid leukemia (AML), yet treatment resistance and relapse affect many patients. Here, we utilized single-cell Cytometry by time-of-flight (CyTOF) with 43 phenotypic and intracellular markers to longitudinally profile 93 adult patients with AML who underwent Ven+Aza treatment in the prospective VenEx trial (clinicaltrials.gov NCT04267081). Phosphorylation levels of Ataxia telangiectasia and Rad3-related (ATR) kinase, a key activator of the DNA damage response and replication stress pathway, discriminated non-responders from responders at pre-treatment. Phosphorylated ATR (pATR) remained consistently elevated in the leukemic blasts of non-responders during the first 15 days of Ven+Aza treatment. By contrast, responders exhibited higher levels of immune cells at pre-treatment, particularly CD4 T cells and CD3 double negative T cells, where an increase in NF-kB phosphorylation (pNF-kB) was associated with durable remission. At relapse, the initially responding patients showed reduced levels of B cells, and increased expression of surface proteins CD14, CD15, and CD56 on AML blasts. Collectively, this study highlights the utility of CyTOF for longitudinal profiling of AML patients in a clinical trial context, revealing insights into the dynamics of malignant and immune cells during Ven+Aza therapy.",
    "source": "medrxiv"
@@ -59,12 +92,12 @@
    "primary_category": "oncology",
    "date": "2026-12-18",
    "summary": {
-    "one_liner": "A phase I/II trial reporting that repeated superselective intra-arterial infusions of bevacizumab, given after temporarily opening the blood-brain barrier, were feasible and generally well tolerated in 35 patients with recurrent unifocal high-grade glioma, with median progression-free survival of 2.3 months and median overall survival of 9.7 months.",
-    "plain": "Brain tumors called high-grade gliomas often return after treatment, and standard drugs struggle to reach them. This study tested a method that temporarily loosens the brain's protective barrier and delivers the anti-blood-vessel drug bevacizumab directly through the artery feeding the tumor, repeating it each time the tumor grew back. The authors report that the procedure was manageable for patients and that survival times were in a range similar to other bevacizumab-based approaches.",
-    "why": "Getting drugs past the blood-brain barrier into recurrent brain tumors is a long-standing problem, so a repeatable delivery method is of interest. The text does not include a control group, so it cannot show whether the approach works better than existing treatments; the authors themselves call for a prospective controlled study.",
+    "ai": true,
     "background": "- High-grade glioma: an aggressive primary brain tumor (grades 3 and 4 in the WHO scale), which often recurs.\n- Blood-brain barrier (BBB): a tightly regulated lining of brain blood vessels that blocks many drugs from entering brain tissue.\n- BBB disruption (BBBD): a temporary opening of that barrier, here done so that drugs can pass through.\n- Superselective intra-arterial infusion: delivering a drug through a catheter threaded into the artery that supplies the tumor, rather than through a vein.\n- Bevacizumab: an antibody drug that blocks vascular endothelial growth factor (VEGF), slowing the growth of new blood vessels that tumors rely on.\n- Phase I/II trial: an early-stage clinical study focused on safety and early signs of effectiveness, typically without a control group.\n- Progression-free survival (PFS): time until the disease grows or the patient dies; overall survival (OS): time until death from any cause.\n- Kaplan-Meier estimates: standard statistical curves for estimating survival over time from patient follow-up data.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "A phase I/II trial reporting that repeated superselective intra-arterial infusions of bevacizumab, given after temporarily opening the blood-brain barrier, were feasible and generally well tolerated in 35 patients with recurrent unifocal high-grade glioma, with median progression-free survival of 2.3 months and median overall survival of 9.7 months.",
+    "plain": "Brain tumors called high-grade gliomas often return after treatment, and standard drugs struggle to reach them. This study tested a method that temporarily loosens the brain's protective barrier and delivers the anti-blood-vessel drug bevacizumab directly through the artery feeding the tumor, repeating it each time the tumor grew back. The authors report that the procedure was manageable for patients and that survival times were in a range similar to other bevacizumab-based approaches.",
+    "why": "Getting drugs past the blood-brain barrier into recurrent brain tumors is a long-standing problem, so a repeatable delivery method is of interest. The text does not include a control group, so it cannot show whether the approach works better than existing treatments; the authors themselves call for a prospective controlled study."
    },
    "abstract": "Background: Recurrent high-grade glioma (rHGG) remains difficult to treat because of limited drug delivery and persistent tumor-supporting vascular niches. We investigated the safety and potential efficacy of repeated superselective intra-arterial cerebral infusions (SIACI) of bevacizumab (BV) following blood-brain barrier disruption (BBBD) in patients with rHGG. Methods: The first SIACI BV treatment was designated day 0, with subsequent treatments administered after radiographic progression. Tumor response was assessed radiographically, and progression-free survival (PFS) and overall survival (OS) were estimated using Kaplan-Meier methods. Results: In the cohort of 35 patients, the median PFS was 2.3 months (95% CI, 2.0-3.0), with estimated 1-, 2-, 3-, 4-, 5-, and 6-month PFS rates of 91.4% (95% CI, 75.7-97.2), 68.6% (50.5-81.2), 34.3% (19.3-49.8), 14.3% (5.2-27.7), 11.4% (3.6-24.2), and 8.6% (2.2-20.6), respectively. Median OS was 9.7 months (95% CI, 8.0-11.5), with estimated 6-, 12-, 18-, and 24-month OS rates of 88.3% (95% CI, 71.8-95.4), 32.4% (17.6-48.1), 11.8% (3.7-24.9), and 5.9% (1.1-17.2), respectively. In total, 66 Grade 1, 41 Grade 2, 20 Grade 3, and 2 Grade 4 adverse events were reported. Of these, 9 Grade 1, 2 Grade 2, 8 Grade 3, and 1 Grade 4 events were considered possibly or probably related to the study treatment or procedure. Conclusions: Repeated SIACI BV following BBBD was feasible and generally well tolerated in patients with rHGG. Survival outcomes were comparable to those reported with existing BV-based approaches, supporting further prospective controlled evaluation of repeated SIACI BV delivery.",
    "source": "medrxiv"
@@ -1174,71 +1207,6 @@
     "why": "It is a useful example of how small patient-derived experiments can produce effects that look more certain in standard model-based p values than they are under stricter tests. The authors describe the results as hypothesis-generating only, and the text does not show any link to clinical outcomes."
    },
    "abstract": "Publicly deposited stable-isotope-resolved metabolomics data can be reanalyzed independently, but small patient-derived experiments may produce treatment effects with limited statistical resolution. We reanalyzed a public isotope-resolved metabolomics dataset from patient-derived lung cancer tissue cultures to quantify treatment- and tissue-specific labeling patterns and their uncertainty. We used 38 tissue samples from two patients: matched tumor and non-tumor slices from UK131 treated with vehicle or pembrolizumab and traced with U-13C6-glucose or U-13C5,15N2-glutamine (n = 3 per cell), and a pembrolizumab x WGP {beta}-glucan factorial experiment in UK2035 tumor tissue (n = 3/3/3/2). We recomputed protein-normalized pools, isotopologue distributions, atom-percent excess and pathway summaries. Effects were estimated with log2-scale linear models, Hedges' g, and exact randomization tests that enumerated all assignments compatible with each design; Benjamini-Hochberg q values were calculated within endpoint families. Sixteen macrophage samples were examined only descriptively. In UK131 tumor tissue, labeled non-oxidative pentose phosphate pathway intermediates increased 1.84-fold (model P = 0.036; exact tumor P = 0.10; exact interaction P = 0.16; q = 0.32). Weighted isotopic scrambling increased 1.31-fold (exact interaction P = 0.04; q = 0.20), and glutamine-derived glutathione diversion increased 1.66-fold (exact interaction P = 0.09; q = 0.22). In UK2035, the combination increased the labeled IMP/(ATP+GTP+UTP) ratio 3.64-fold (model interaction P = 3.2 x 10-4; exact P = 0.016; q = 0.097). No endpoint survived Benjamini-Hochberg correction at q < 0.05 in the exact analyses. The reanalysis reproduced the direction of the source study's principal labeling patterns but showed that their statistical support is weaker than model-based P values imply. These results should be treated as hypothesis-generating estimates for larger patient-derived studies, not as evidence of a validated metabolic bottleneck.",
-   "source": "medrxiv"
-  },
-  {
-   "uid": "medrxiv:10.64898/2026.11.13.26368051",
-   "title": "CONSORTiUM-IO: A Phase 1 Study Evaluating VE800 Plus Nivolumab in Treatment of Select Refractory or Metastatic Cancers",
-   "url": "https://www.medrxiv.org/content/10.64898/2026.11.13.26368051v1",
-   "authors": [
-    "Lyon De Ana, C.",
-    "Menon, R.",
-    "Bhattarai, S. K.",
-    "Prince, A. L.",
-    "Buresh, S.",
-    "Darrah, E.",
-    "Norman, J. M.",
-    "Szabady, R. L.",
-    "Bobilev, D.",
-    "Roberts, B.",
-    "Wang, J. S.",
-    "Bucci, V.",
-    "Faith, J. J.",
-    "Silber, J. L.",
-    "Honda, K.",
-    "Olle, B.",
-    "Davar, D."
-   ],
-   "label": "medRxiv doi:10.64898/2026.11.13.26368051 v1",
-   "primary_category": "oncology",
-   "date": "2026-11-18",
-   "summary": {
-    "ai": true,
-    "background": "",
-    "difficulty": "",
-    "one_liner": "A first-in-human phase 1 trial testing VE800, a defined 11-strain commensal bacterial consortium, combined with nivolumab (anti-PD-1) in PD-1-refractory melanoma, PD-1-naive gastric/GEJ adenocarcinoma, and PD-1-naive MSS colorectal cancer, reporting good safety but no clear efficacy gain over historical rates.",
-    "plain": "Researchers tested whether a standardized mix of 11 beneficial gut bacteria, given alongside an immunotherapy drug called nivolumab, could help patients with several hard-to-treat cancers. The combination was found to be well tolerated, but it did not do better than response rates seen in earlier studies. In patients with melanoma, those whose bodies picked up the added bacteria tended to have longer progression-free survival, meaning their disease stayed controlled for longer.</plain>\n<parameter name=\"why\">Gut bacteria are being studied as a way to make cancer immunotherapy work better, and this trial suggests a defined, lab-grown bacterial mix may be safer and more consistent than transplanted stool. The honest takeaway is that the main efficacy result was negative, and the link between bacterial engraftment and survival is only an exploratory finding from a small melanoma group.</why>\n<parameter name=\"background\">- Immunotherapy with anti-PD-1 drugs (such as nivolumab) works by releasing the brakes on the immune system so it can attack tumors.\n- Gut microbiome: the community of bacteria living in the intestine, which can influence immune responses.\n- Fecal microbiota transplantation (FMT): transferring stool from a donor to a patient; it is variable and carries infection risk.\n- VE800: a defined consortium of 11 commensal bacterial strains grown from clonal cell banks, so each batch is intended to be the same.\n- Engraftment: whether the added bacterial strains take hold and persist in the patient's gut.\n- Phase 1 trial: an early study focused mainly on safety and dosing, with efficacy results only preliminary.\n- Progression-free survival (PFS): time until the cancer grows or the patient dies.\n- MSS colorectal cancer: microsatellite-stable tumors, which usually respond poorly to PD-1 drugs.</background>\n<parameter name=\"difficulty\">intermediate",
-    "why": ""
-   },
-   "abstract": "Microbiome modulation can augment responses to immunotherapy in advanced cancer. Early studies of anti-PD-1 therapies in combination with fecal microbiota transplantation (FMT) reported efficacy in immunotherapy-naive and -refractory settings. However, FMTs are variable in composition, difficult to scale, and risk the transfer of emerging pathogens. VE800 is a consortium of 11 strains of commensal bacteria derived from healthy donors and grown from clonal cell banks. VE800 increased anti-PD-1 efficacy in preclinical models of cancer. CONSORTiUM-IO was a first-in-human, open-label phase 1 study that evaluated safety and efficacy of VE800 with nivolumab in advanced PD-1-refractory melanoma, PD-1-naive gastric/gastroesophageal junction (G/GEJ) adenocarcinoma and PD-1-naive microsatellite-stable colorectal cancer (MSS CRC). VE800 plus nivolumab was well tolerated but offered no improvement over historic response rates. Exploratory analyses in patients with melanoma revealed that VE800 strain engraftment was associated with greater progression-free survival (PFS) and increased immune activation peripherally. STATEMENT OF SIGNIFICANCEThe first-in-human study of the safety and efficacy of a defined bacterial consortium in combination with anti-PD-1 treatment in various solid tumors demonstrated the safety of the combination, albeit with low clinical efficacy. The results provide important knowledge and considerations about microbiome modulation in cancer, to help design future trials.",
-   "source": "medrxiv"
-  },
-  {
-   "uid": "medrxiv:10.64898/2026.11.11.26367801",
-   "title": "Feasibility and Psychological Outcomes of a Clinical Meditation Intervention for Patients with Cancer: A Mixed-Methods Pilot Study",
-   "url": "https://www.medrxiv.org/content/10.64898/2026.11.11.26367801v1",
-   "authors": [
-    "Niida, A.",
-    "Koshiyama, T.",
-    "Baba, K.",
-    "Fujisawa, G.",
-    "Iwane, N.",
-    "Ohshita, D.",
-    "Shida, D.",
-    "Boku, N."
-   ],
-   "label": "medRxiv doi:10.64898/2026.11.11.26367801 v1",
-   "primary_category": "oncology",
-   "date": "2026-11-18",
-   "summary": {
-    "ai": true,
-    "background": "- Psychological care (support for distress, anxiety, low mood) is a recognized part of cancer care.\n- Mindfulness-based interventions (MBIs) are structured programs teaching attention-focused meditation; they are widely studied in cancer.\n- Clinical Meditation is a Japanese method that combines traditional Buddhist meditation with a medical-care perspective.\n- Pilot study: a small preliminary test to check whether a program is feasible before a larger trial.\n- Single-arm: all participants receive the intervention; there is no comparison group.\n- Mixed-methods: combines questionnaire scores with participants' written comments, analyzed for common themes.\n- Friedman and Wilcoxon signed-rank tests: statistical tests for comparing repeated measurements in the same people; \"adjusted P\" means values corrected for testing several outcomes.\n- Posttraumatic growth: positive personal change reported after a serious illness or stressful event.\n- Attrition: only 8 of 11 completed the final assessment, and analyses used even smaller subsets.",
-    "difficulty": "intermediate",
-    "one_liner": "A single-arm, mixed-methods pilot of an 8-week Clinical Meditation (Rinsho Meiso-ho) program for patients receiving pharmacotherapy for cancer, reporting feasibility, practice adherence, exploratory changes in spiritual well-being and posttraumatic growth, and thematic participant accounts.",
-    "plain": "Cancer patients often experience worry, low mood, and emotional strain during treatment, and meditation programs are sometimes offered to help. This small study tested whether a Japanese-developed meditation method, Clinical Meditation, could be run and accepted by 11 patients undergoing drug treatment over eight weeks. Most participants stayed in the program and reported feeling more spiritual well-being and personal growth at the midpoint and end, while practice frequency dropped in the second month and no change was seen in anxiety, depression, sleep, or fatigue.",
-    "why": "Meditation-based programs are already part of supportive cancer care in many countries, so knowing whether a different method is workable and acceptable adds to that evidence base. The study is too small and has no control group, so its outcome findings are only exploratory and should not be read as proof of benefit."
-   },
-   "abstract": "BackgroundPsychological care is an important component of cancer care, addressing psychological distress and supporting patients as they cope with illness. Meditation-based approaches, including mindfulness-based interventions (MBIs), have been incorporated into supportive cancer care internationally. Clinical Meditation (Rinsho Meiso-ho), a meditation method developed in Japan, integrates traditional Buddhist meditation with a contemporary medical care perspective. However, its feasibility and psychological outcomes in patients with cancer have not been sufficiently studied. ObjectiveThis study aimed to evaluate the feasibility of a Clinical Meditation intervention and to explore psychological outcomes and participants experiences among patients with cancer who were receiving or scheduled to receive pharmacotherapy at the time of recruitment. MethodsThis single-arm pilot study used a convergent mixed-methods design to evaluate an 8-week program consisting of a 4-week structured phase (1 face-to-face session and 3 brief online group sessions, with prescribed home practice) and a 4-week self-directed phase (1 individual online session, with voluntary home practice). Feasibility was assessed descriptively using retention, attendance, practice frequency, and poststudy feedback. Anxiety, depression, insomnia, fatigue, spiritual well-being (SWB), and posttraumatic growth (PTG) were assessed at baseline, 4 weeks, and 8 weeks. Changes were examined using Friedman tests and exact Wilcoxon signed-rank tests, with adjustment for multiple comparisons. Free-text responses were analyzed thematically and integrated with questionnaire findings at the participant level. ResultsEleven patients were enrolled; 9 (81.8%) completed the 4-week assessment and 8 (72.7%) completed the 8-week assessment. Median practice frequency declined from 5-6 days per week during the structured first month to 3-4 days per week during the self-directed second month (P=.031). Quantitative analyses included 9 participants, of whom 8 completed all 3 assessments; qualitative analyses included 8 participants. SWB and PTG showed significant overall changes (adjusted P=.02 and P=.04, respectively). SWB was higher than baseline at 4 weeks (adjusted P=.012), but the difference was not significant at 8 weeks. PTG was higher than baseline at both 4 and 8 weeks (both adjusted P=.047). No significant changes were observed in anxiety, depression, insomnia, or fatigue. Five themes were identified, encompassing experiences such as relaxation, greater distance from rumination, and meditation as a source of support. Participants accounts generally aligned with increases in SWB and PTG scores, although perceived benefits did not always correspond to changes in all questionnaire measures. ConclusionsThis mixed-methods pilot study suggests that Clinical Meditation may be feasible and acceptable for patients with cancer, although sustaining meditation practice remains challenging. Exploratory increases in SWB and PTG warrant further investigation. Larger controlled studies, comparisons with established MBIs, and deeper qualitative research are needed to evaluate outcomes and clarify the distinctive features of Clinical Meditation.",
    "source": "medrxiv"
   }
  ]

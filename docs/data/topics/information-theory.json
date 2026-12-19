@@ -1,6 +1,6 @@
 {
  "slug": "information-theory",
- "updated": "2026-12-18",
+ "updated": "2026-12-19",
  "papers": [
   {
    "uid": "arxiv:2612.27314",
@@ -13,12 +13,12 @@
    "primary_category": "quant-ph",
    "date": "2026-12-18",
    "summary": {
-    "one_liner": "The paper extends Scott-type bounds, which limit when k-uniform quantum states can exist, to approximate k-uniform states whose k-party reduced density matrices are only close to maximally mixed.",
-    "plain": "The paper looks at quantum systems made of many parts, where every small group of k parts looks completely random when you ignore the rest. Exact versions of such states may not exist for some sizes, and even when they do, they are hard to build in a lab, so researchers relax the requirement to \"close enough.\" The authors show that a known existence limit (a Scott-type bound) can be extended to this relaxed version, meaning some approximate states are also ruled out for certain parameters.",
-    "why": "Knowing which parameters rule out even approximate versions of these states narrows where useful constructions can be sought. The text does not spell out specific applications, so any connection beyond quantum information theory is unclear from the text alone.",
+    "ai": true,
     "background": "- Pure quantum state: a complete description of a closed quantum system, such as a set of qubits.\n- Reduced density matrix: the description of a subset of parts after ignoring the rest.\n- Maximally mixed state: the state of complete randomness, where all outcomes are equally likely.\n- k-uniform state: a pure state in which every group of k parts is maximally mixed on its own.\n- Scott-type bound: a mathematical limit on the parameters (number of parts, dimensions, k) for which such states can exist.\n- Approximate k-uniform state: a relaxed version where the small-group descriptions only need to be close to maximally mixed.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The paper extends Scott-type bounds, which limit when k-uniform quantum states can exist, to approximate k-uniform states whose k-party reduced density matrices are only close to maximally mixed.",
+    "plain": "The paper looks at quantum systems made of many parts, where every small group of k parts looks completely random when you ignore the rest. Exact versions of such states may not exist for some sizes, and even when they do, they are hard to build in a lab, so researchers relax the requirement to \"close enough.\" The authors show that a known existence limit (a Scott-type bound) can be extended to this relaxed version, meaning some approximate states are also ruled out for certain parameters.",
+    "why": "Knowing which parameters rule out even approximate versions of these states narrows where useful constructions can be sought. The text does not spell out specific applications, so any connection beyond quantum information theory is unclear from the text alone."
    },
    "abstract": "A k-uniform state is a pure state whose k-party reduced density matrices are all equal to the maximally mixed state. k-uniform states are important objects in quantum information theory and have been thoroughly studied in the literature. However, k-uniform states may neither exist for certain parameters, nor be exactly realized in physical experiments even when they exist. These limitations motivated a relaxation of kuniform states, namely approximate k-uniform states, whose k-party reduced density matrices are all sufficiently close to the maximally mixed state. Yet, approximate k-uniform states may still not exist for certain parameters, even if they satisfy a relaxed condition. In this paper, we study the non-existence of approximate k-uniform states by extending the Scott-type bound for k-uniform states to approximate k-uniform states.",
    "source": "arxiv"
@@ -36,12 +36,12 @@
    "primary_category": "cs.IT",
    "date": "2026-12-18",
    "summary": {
-    "one_liner": "The paper determines the feedback capacity of a real additive channel with deterministic, norm-bounded noise, shows that a broad class of linear feedback schemes falls short of it, and proposes a nonlinear Signed-SK scheme that reaches it.",
-    "plain": "The paper studies how fast a message can be sent over a noisy line when the sender can see what the receiver got, and the noise is not random but chosen by an adversary subject to a total power limit. The authors show that the best possible rate is half the log of one plus the ratio of signal power to noise limit, and that feedback helps only when the signal power is below the noise limit. They also show that a common family of linear feedback methods, including the classic Schalkwijk-Kailath scheme, cannot reach this best rate, and they give a simple modified scheme that does.",
-    "why": "The result clarifies exactly when feedback helps in a channel with adversarial rather than random noise, and it shows that a small nonlinear change to a classic scheme is enough to close the gap. Its relevance beyond coding theory is not addressed in the text, so any wider connection is uncertain.",
+    "ai": true,
     "background": "- Channel: a path that carries signals from sender to receiver, here real-valued numbers.\n- Capacity: the highest reliable rate, in bits per use, at which information can be sent.\n- Feedback: the receiver's outputs are sent back so the sender can adapt later transmissions.\n- Deterministic (adversarial) noise: noise that is not random but is chosen within a fixed power budget.\n- Power constraint: a limit on the average squared size of the transmitted signal.\n- Schalkwijk-Kailath (SK) scheme: a classic feedback coding method that refines the estimate of the message step by step.\n- Hadamard matrix: a structured grid of plus and minus ones, used here to assign sign patterns.\n- Logarithm in the rate formula: measures how many bits of information the signal-to-noise ratio supports.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The paper determines the feedback capacity of a real additive channel with deterministic, norm-bounded noise, shows that a broad class of linear feedback schemes falls short of it, and proposes a nonlinear Signed-SK scheme that reaches it.",
+    "plain": "The paper studies how fast a message can be sent over a noisy line when the sender can see what the receiver got, and the noise is not random but chosen by an adversary subject to a total power limit. The authors show that the best possible rate is half the log of one plus the ratio of signal power to noise limit, and that feedback helps only when the signal power is below the noise limit. They also show that a common family of linear feedback methods, including the classic Schalkwijk-Kailath scheme, cannot reach this best rate, and they give a simple modified scheme that does.",
+    "why": "The result clarifies exactly when feedback helps in a channel with adversarial rather than random noise, and it shows that a small nonlinear change to a classic scheme is enough to close the gap. Its relevance beyond coding theory is not addressed in the text, so any wider connection is uncertain."
    },
    "abstract": "We study a real additive channel with noiseless feedback and deterministic noise subject to a power constraint $V$. We show that its feedback capacity is $\\frac{1}{2}\\log(1+P/V)$, where $P$ is the input power constraint averaged over messages and maximized over admissible noise sequences. Thus, feedback increases the zero non-feedback capacity when $P < V$ and leaves it unchanged when $P \\geq V$. We further show that a class of linear feedback coding schemes with sublinear embedding dimension, which includes the Schalkwijk-Kailath (SK) scheme, cannot achieve rates exceeding $\\frac{1}{2}\\log(\\max \\{1, P/V\\})$ and thus cannot achieve the feedback capacity. Our main result is a simple capacity-achieving feedback coding scheme, termed Signed-SK. The messages are partitioned into bins and each bin is assigned a time-dependent sign sequence based on the Hadamard matrix. The channel input is the SK coding rule multiplied by the sign assigned to the transmitted message's bin at each time. Thus, a simple nonlinear modification of the SK scheme achieves the full feedback capacity, overcoming the rate limitation of linear schemes.",
    "source": "arxiv"
@@ -824,56 +824,6 @@
     "why": "If the approach holds up, it could make QPE useful on near-term quantum hardware by allowing shorter, shallower circuits for physics problems. The text gives only a brief summary and numerical tests on magnet models, so its broader significance and how it compares with other methods are not established here."
    },
    "abstract": "Learning a Hamiltonian evolution time in Quantum Phase Estimation that produces phase distributions with low Shannon entropy circumvents the fundamental limit of digitization error of phase, independent of the number of phase qubits of accuracy. By introducing an optimization loop to minimize the Shannon entropy of measured eigenvalues produced by a QPE quantum circuit, minimum eigenvalue computation accuracy is greatly improved, which we show numerically on quantum magnet models. This technique works because standard QPE has a natural correspondence between entropy of the phase distribution and the analog accuracy of the minimum eigenvalue phase. This introduces for the first time a type of parameter learning to QPE, which makes near term practicality of QPE for fundamental sciences more feasible by using shorter depth QPE circuits.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.22900",
-   "title": "blaris: Windowless Random-Access LZSS for Constrained Microcontrollers",
-   "url": "https://arxiv.org/abs/2611.22900v1",
-   "authors": [
-    "Ihor Lukianov"
-   ],
-   "label": "arXiv:2611.22900v1",
-   "primary_category": "cs.AR",
-   "date": "2026-11-18",
-   "summary": {
-    "ai": true,
-    "background": "- Compression: shrinking data by replacing repeated pieces with short references to earlier text.\n- LZ77 / LZSS: a family of compression methods that refers back to earlier output; LZSS marks each piece as either a literal or a back-reference.\n- Sliding window: the recent stretch of decoded data kept in RAM so back-references can be resolved; its size trades memory against compression.\n- Microcontroller: a small, low-power chip with very little RAM and flash storage.\n- Execute-in-place (XIP): running or reading code and data straight from flash without copying it into RAM first.\n- Random access: reading a chosen piece of data without decoding everything before it.\n- Checkpoints: stored markers that let a decoder jump to a known position in the stream.\n- Trusted payload: the compressed data is made on a computer ahead of time and assumed valid, so the device skips error checks to save code.",
-    "difficulty": "research-level",
-    "one_liner": "blaris is a windowless LZSS decompressor for execute-in-place random access on RV32IMC microcontrollers, resolving back-references inside the compressed payload using bidirectional token streams with power-of-two checkpoints.",
-    "plain": "Tiny microcontroller chips often store data compressed to save space, but the usual decompression methods need a chunk of working memory that grows with how well the data is squeezed, and reading a small piece from the middle is slow. This paper presents blaris, a decompressor designed to avoid that working memory and to read small pieces of compressed data directly from flash storage. The authors report it fits in roughly 548 to 784 bytes of flash and 104 to 112 bytes of RAM on a RISC-V chip, and that small random reads are far faster than block-indexed versions of two existing decompressors at similar compression ratios.",
-    "why": "Memory is the main limit on very small devices, so a decompressor that needs almost no RAM and still supports fast random reads could matter for firmware and embedded data storage. The text gives benchmark figures but not the full test setup, so the size of the advantage should be checked against the full paper."
-   },
-   "abstract": "Embedded LZ77 decompressors (such as heatshrink and tamp) require an in-RAM sliding window that couples memory usage to compression ratio and incurs high latency on random-access reads. We present blaris, a lightweight, windowless LZSS decompressor for execute-in-place (XIP) random access on constrained microcontrollers. By partitioning tokens into bidirectionally traversable streams with power-of-two checkpoints, blaris resolves back-references directly in the compressed payload, achieving compression ratios comparable to high-window heatshrink and tamp configurations without allocating a RAM window. Targeting compress-on-host, decompress-on-device workflows, blaris assumes trusted build-time payloads and omits runtime error and bounds checks. On RV32IMC, it requires just 548-784 B of Flash and 104-112 B of total RAM, achieving orders-of-magnitude faster small-slice random reads than ratio-matched, block-indexed heatshrink and tamp.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.23503",
-   "title": "Electromagnetic Channel Model and Sensing Performance for ISAC: The Case of a Single Cylindrical Scatterer",
-   "url": "https://arxiv.org/abs/2611.23503v1",
-   "authors": [
-    "Gabriele Gradoni",
-    "Ahmed Elzanaty",
-    "Yadong Yang",
-    "Mohsen Khalily",
-    "Mahmoud Shahabadi",
-    "Fan Wang",
-    "Peiying Zhu",
-    "Wen Tong",
-    "Rahim Tafazolli"
-   ],
-   "label": "arXiv:2611.23503v1",
-   "primary_category": "eess.SP",
-   "date": "2026-11-18",
-   "summary": {
-    "ai": true,
-    "background": "- Channel model: a mathematical description of how a signal travels from transmitter to receiver, including reflections.\n- ISAC (integrated sensing and communication): using one wireless system to both communicate and detect or locate objects.\n- Scattering: how waves are redirected when they hit an object.\n- Near field vs. far field: close to a source, where wave behavior is complex, versus far away, where it simplifies.\n- Permittivity / dielectric constant: how strongly a material responds to an electric field, which affects how it reflects waves.\n- Cramér-Rao lower bound: the best accuracy any unbiased estimator can achieve for a given measurement setup.\n- 3GPP: the standards body that defines cellular network specifications, including channel models.",
-    "difficulty": "research-level",
-    "one_liner": "The paper proposes a physics-based, electromagnetic wireless channel model (an impedance channel transfer matrix from wave scattering theory with boundary conditions) for a single dielectric cylindrical target, valid in both near and far fields, and evaluates target localization accuracy via the Cramér-Rao lower bound for integrated sensing and communication (ISAC).",
-    "plain": "The paper builds a detailed physics model of how radio waves bounce off a single object, here idealized as a cylinder, so that a wireless system can work out where that object is. The model accounts for waves interacting with the object and with each other, and it is meant to work both close to the transmitter and far from it. The authors use it to estimate how precisely the object's position, size, and dielectric constant (how it responds to electric fields) could be measured, but the text does not report specific numerical results.",
-    "why": "Future wireless networks are expected to sense their surroundings as well as carry data, so channel models that capture real electromagnetic effects could matter for that work. The text also mentions possible extensions to extended targets and to 3GPP standard channel modeling, but how far this would carry into practical standards is not shown here."
-   },
-   "abstract": "We propose an electromagnetic wireless channel model for accurate target localization in radar-like sensing scenarios. The model employs a self-consistent method grounded in wave scattering theory and imposing boundary conditions, providing the (impedance) channel transfer matrix for a propagation channel with a single target modeled as a cylindrical scatterer. The model is: 1) physics-based, as it includes electromagnetic interactions between objects; 2) unified, as it is valid in both near- and far-field regions. Within the canonical two-dimensional and 2.5-dimensional configurations with line-source and dipole-source excitations, respectively, the model supports dielectric cylinders with frequency-dependent permittivity. Localization accuracy is assessed via the Cramer-Rao lower bound for a dielectric cylinder with variable position, radius, and dielectric constant. Provisions for future extensions to extended targets are discussed in the context of 3GPP channel modeling.",
    "source": "arxiv"
   }
  ]

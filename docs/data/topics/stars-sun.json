@@ -1,6 +1,6 @@
 {
  "slug": "stars-sun",
- "updated": "2026-12-18",
+ "updated": "2026-12-19",
  "papers": [
   {
    "uid": "arxiv:2612.28167",
@@ -22,12 +22,12 @@
    "primary_category": "astro-ph.SR",
    "date": "2026-12-18",
    "summary": {
-    "one_liner": "Using red giant core spin angles from Kepler asteroseismology and orbital inclinations from Gaia DR4 for 231 binaries, the paper reports that long-period, high-eccentricity binaries are more often spin-orbit misaligned than short-period or low-eccentricity ones.",
-    "plain": "Stars and their companion stars can have tilted spin axes relative to their orbits, and this tilt hints at how the pair formed. The authors compare the tilt of spinning stellar cores, read from their wobble-like vibration patterns, with the orbital tilt from Gaia measurements for 231 systems. They find that close pairs (orbits under about 300 days) are generally aligned, while longer-period pairs that are more elongated in shape tend to be misaligned.",
-    "why": "The result links the geometry of a binary orbit to how misaligned its spins are, which the authors connect to two proposed formation routes: fragmentation of a shared disk versus fragmentation of the core. The text does not establish which mechanism dominates, and the difference between the two inclinations is described as only a lower limit on the true misalignment.",
+    "ai": true,
     "background": "- Spin-orbit obliquity: the angle between a star's spin axis and the orbit of its companion.\n- Asteroseismology: inferring a star's interior rotation from its natural oscillation frequencies; g-modes probe the deep core of red giants.\n- Red giants: evolved, expanded stars that have exhausted core hydrogen.\n- Inclination: the tilt of a spin or orbit relative to the line of sight; only projected or partial angles are directly measured here.\n- Orbital eccentricity: how elongated an orbit is (0 = circle, near 1 = very stretched).\n- Kepler and Gaia: space telescopes; Kepler supplied the stellar oscillation data and Gaia (DR4 data release) the orbit inclinations.\n- Rossiter-McLaughlin effect: a previous method for measuring tilt using transits of planets across rotating stars.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "Using red giant core spin angles from Kepler asteroseismology and orbital inclinations from Gaia DR4 for 231 binaries, the paper reports that long-period, high-eccentricity binaries are more often spin-orbit misaligned than short-period or low-eccentricity ones.",
+    "plain": "Stars and their companion stars can have tilted spin axes relative to their orbits, and this tilt hints at how the pair formed. The authors compare the tilt of spinning stellar cores, read from their wobble-like vibration patterns, with the orbital tilt from Gaia measurements for 231 systems. They find that close pairs (orbits under about 300 days) are generally aligned, while longer-period pairs that are more elongated in shape tend to be misaligned.",
+    "why": "The result links the geometry of a binary orbit to how misaligned its spins are, which the authors connect to two proposed formation routes: fragmentation of a shared disk versus fragmentation of the core. The text does not establish which mechanism dominates, and the difference between the two inclinations is described as only a lower limit on the true misalignment."
    },
    "abstract": "Stellar spin--orbit obliquity encodes information about the formation and evolution of the system. Previous studies have primarily focused on close-in substellar companions measured via the Rossiter--McLaughlin effect, or on statistical measurements of spin--orbit alignment in binary systems using rotational line broadening. Here, we combine stellar core spin inclinations inferred from Kepler red giant g-mode asteroseismology with orbital inclinations obtained from Gaia DR4 for a total of 231 individual systems. The difference between these two inclinations provides a lower limit on the true obliquity (because both inclinations are measured relative to the line of sight). We find that close binaries with orbital periods below 300~d are generally aligned, whereas longer-period binaries exhibit a clear dependence of spin--orbit alignment on orbital eccentricity: systems with low eccentricities ($e<0.4$) are mostly aligned, and those with higher eccentricities tend to be misaligned. These two populations are consistent with two distinct binary formation mechanisms: fragmentation of a common circumstellar disk produces preferentially aligned, low-eccentricity systems, while core fragmentation gives rise to misaligned, eccentric systems. Our findings further suggest that the spin orientations of red giant cores largely retain a memory of their primordial orientations, without being substantially altered during subsequent stellar evolution.",
    "source": "arxiv"
@@ -51,12 +51,12 @@
    "primary_category": "astro-ph.SR",
    "date": "2026-12-18",
    "summary": {
-    "one_liner": "Bayesian detection upper limits on magnetic fields in the MiMeS Classical Be star sample, compared against normal B-type stars and known magnetic stars, using synthetic spectra paired with polarization data to mimic missing emission lines.",
-    "plain": "Some hot, fast-spinning stars called Be stars have a disk of gas around them, and so far no one has clearly detected a magnetic field on one, unlike many similar hot stars. This paper asks whether Be stars really lack magnetism or whether their fields are just harder to measure. The authors set statistical limits on how strong any hidden field could be and compare those limits with other stars.",
-    "why": "It tests whether a known pattern, that about 10% of hot massive stars are magnetic, holds for Be stars, which matter for how stars spin down and how they may form in pairs. The text does not show a final verdict; the result depends on how likely the stated comparison makes the \"same rules\" idea, so the conclusion should be read as a probability rather than a settled answer.",
+    "ai": true,
     "background": "- O- and B-type stars: very hot, massive, bright stars.\n- Magnetic field detection: measured by polarization, the tilt of light waves passing through or reflecting from the star's atmosphere.\n- Dipole magnetic field: a simple north-south magnetic field shape, like a bar magnet.\n- Be stars: B-type stars that spin very fast and have a disk of gas, which produces emission lines in their spectra.\n- Keplerian disk: a gas disk orbiting in the way planets orbit a star.\n- Spin-down: a star slowing its rotation over time.\n- Binary interaction: two stars exchanging mass or merging, a suggested origin of Be stars and possibly of magnetism.\n- Bayesian analysis: a statistical method that combines prior assumptions with data to estimate how likely different values are.\n- Upper limit: the largest field strength consistent with the non-detection.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "Bayesian detection upper limits on magnetic fields in the MiMeS Classical Be star sample, compared against normal B-type stars and known magnetic stars, using synthetic spectra paired with polarization data to mimic missing emission lines.",
+    "plain": "Some hot, fast-spinning stars called Be stars have a disk of gas around them, and so far no one has clearly detected a magnetic field on one, unlike many similar hot stars. This paper asks whether Be stars really lack magnetism or whether their fields are just harder to measure. The authors set statistical limits on how strong any hidden field could be and compare those limits with other stars.",
+    "why": "It tests whether a known pattern, that about 10% of hot massive stars are magnetic, holds for Be stars, which matter for how stars spin down and how they may form in pairs. The text does not show a final verdict; the result depends on how likely the stated comparison makes the \"same rules\" idea, so the conclusion should be read as a probability rather than a settled answer."
    },
    "abstract": "The Magnetism in Massive Stars (MiMeS) survey established that roughly 10% of O- and B- type stars are magnetic and that they have strong, stable, dipole magnetic fields. But Classical Be stars seemingly do not follow this set of rules as none have unambiguously detected magnetic fields. This lack of strong dipolar fields lines up with theoretical studies showing that magnetic fields will destroy Keplerian disks and cause stellar rotation to spin down on observable timescales. On the other hand, a proposed formation scenario for Be stars is through binary interaction, and binary interaction is a theorized mechanism for the generation of magnetic fields in massive stars. So while it is possible that Be stars truly do not follow the same rules, perhaps detecting magnetic fields on Be stars is simply much harder due to their physical properties. To answer whether the MiMeS sample of Be stars may be magnetic, we calculated detection upper limits for the magnetic field by performing a Bayesian statistical analysis on the MiMeS Classical Be star sample. We attempted to account for the added difficulty of detecting magnetic fields in Be stars by using a method that pairs a synthetic stellar spectrum with observed polarization data to simulate the absence of emission lines. From comparing our detection upper limits to that of the normal B-type star MiMeS sample and to the distribution of magnetic field strengths of known magnetic stars, we are able to determine how likely it is that the Be stars in the MiMeS survey play by the same magnetic rules.",
    "source": "arxiv"
@@ -1044,59 +1044,6 @@
     "why": "The paper is a case study of one well-observed star, so its results apply most directly to this object and similar pulsators. It bears on how stellar models are calibrated, since the choice of opacity data (how readily stellar material blocks radiation) changes the predicted position of the star, and the authors note their preference for OPAL does not show that OPAL is generally better."
    },
    "abstract": "AI Velorum is exceptional among high-amplitude δScuti (HADS) stars because of its multimode pulsations. Despite being an excellent target for asteroseismology, this prototype star has not been studied in detail. We determine the stellar parameters, age, and evolutionary stage of AI Vel, constrain envelope convection and convective core overshooting, and test three opacity data sets: OPAL, OP, and OPLIB. We analysed TESS photometry, ground-based Strömgren photometry, and HARPS spectroscopy. Modes were identified using photometric and spectroscopic methods, and empirical values of the non-adiabatic f-parameter were derived for both radial modes. Seismic modelling was performed within a Bayesian framework supported by Monte Carlo simulations. We confirm the radial nature of the two dominant modes and identify one non-radial mode as most likely an axisymmetric dipole or quadrupole mode. Within the explored parameter space, only OPAL models reproduce the observed position of AI Vel in the HR diagram, whereas OP and OPLIB models are too cool and underluminous. All seismic models favour inefficient envelope convection (mixing-length parameter alpha_{mlt}\\lesssim 0.5). Including the non-radial mode substantially reduces the formal posterior uncertainties, but the ambiguity in its identification introduces additional model-dependent uncertainties. AI Vel is an evolved, slowly rotating star in the hydrogen shell-burning phase. Our results demonstrate the diagnostic power of combining pulsation frequencies with empirical f-parameters. The preference for OPAL opacities is consistent with results for several other HADS and SX Phoenicis stars but does not imply a general superiority of OPAL opacities.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.22375",
-   "title": "Resolving Individual Massive Stars in an M31 Star Cluster Exhibiting Wolf-Rayet Features",
-   "url": "https://arxiv.org/abs/2611.22375v1",
-   "authors": [
-    "Yunning Zhao",
-    "Yulong Gao",
-    "Wei Zhang",
-    "Fuzhen Cheng",
-    "Ming Yang",
-    "Shiming Wen",
-    "Shichao Han",
-    "Hong Wu"
-   ],
-   "label": "arXiv:2611.22375v1",
-   "primary_category": "astro-ph.SR",
-   "date": "2026-11-18",
-   "summary": {
-    "ai": true,
-    "background": "- Massive stars: very heavy, hot stars that live short lives and often end as supernovae.\n- Wolf-Rayet (WR) stars: a late, evolved phase of massive stars that has lost its outer layers; WC and WN are two subtypes distinguished by their chemical signatures in the spectrum.\n- OB stars: hot, blue, young massive stars; yellow supergiants are a cooler, later evolutionary stage.\n- M31 (Andromeda): our nearest large neighbouring galaxy, a common target for studying stellar populations from outside the Milky Way.\n- LAMOST: a Chinese wide-field spectroscopic survey telescope; its fibre aperture (3.3 arcseconds here) collects light from a wide patch, so nearby stars blend together.\n- HST (Hubble Space Telescope): its sharper imaging resolves stars that ground telescopes see as one blob. F275W is an ultraviolet filter.\n- Contamination: light from unrelated nearby stars that leaks into a measurement and makes a star look different than it is.",
-    "difficulty": "research-level",
-    "one_liner": "Using HST imaging to resolve individual stars in a young, LAMOST-discovered cluster in M31 that shows Wolf-Rayet features, and quantifying how much crowding contaminates Wolf-Rayet photometry at HST and LAMOST scales.",
-    "plain": "The paper looks at a tight group of young stars in the Andromeda galaxy that shows the spectral signature of Wolf-Rayet stars, which are very hot, stripped-down massive stars. Ground-based telescopes blur such crowded groups together, so the authors used sharper space-telescope images to pick out the individual stars. They identified four Wolf-Rayet candidates, four hot OB-type stars and one yellow supergiant in the cluster.",
-    "why": "The observed ratio of two Wolf-Rayet subtypes (WC/WN) in Andromeda is higher than standard stellar evolution models predict, and the authors argue that contamination from neighbouring stars in crowded regions may be part of the reason the census is incomplete. The text says the approach could eventually give a contamination-corrected WC/WN ratio, but it does not say whether that will resolve the tension with models."
-   },
-   "abstract": "The observed ratio of Wolf-Rayet (WR) star subtypes (e.g., WC/WN) in M31 is significantly higher than the predictions of standard stellar evolution models, yet this key diagnostic discrepancy remains unresolved. This is partly due to incomplete census and the challenge of resolving individual stars in compact clusters with ground-based telescopes. In this work, we report a young cluster with WR features with the (R.A., Dec) = (00:43:39.36, +41:10:08.7), discovered with LAMOST spectra. We use the high spatial resolution of the HST imaging data to resolve the cluster members, leading to the identification of four WR star candidates, four OB stars, and one yellow supergiant. Based on the current known WR sample in M31 observed in the HST F275W filter, about one-third of WRs are contaminated by other sources within a 1. \"1 $\\times$ 1. \"1 aperture, while this fraction can reach up to two-thirds for the LAMOST fiber size of 3. \"3. Applying the approach demonstrated in this work to a larger sample of crowded regions in M31 will yield a more complete census and allow for the measurement of a definitive WC/WN ratio, corrected for contamination. Whether this refined ratio increases or decreases the current tension with models remains to be seen, but it will provide the essential observational constraint needed to advance our understanding.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.22606",
-   "title": "A comprehensive Sun-as-a-star catalog of interplanetary type-III bursts: Statistics and a framework for stellar exospace weather applications",
-   "url": "https://arxiv.org/abs/2611.22606v1",
-   "authors": [
-    "Atul Mohan",
-    "Sachiko Akiyama",
-    "Pertti Makela",
-    "Natchimuthuk Gopalswamy",
-    "Joshua Budram"
-   ],
-   "label": "arXiv:2611.22606v1",
-   "primary_category": "astro-ph.SR",
-   "date": "2026-11-18",
-   "summary": {
-    "ai": true,
-    "background": "- Type-III radio bursts: brief radio emission made by fast electron beams travelling outward from the Sun through interplanetary space.\n- Decameter-hectometric (DH): the wavelength/frequency range, roughly tens to hundreds of metres in wavelength, where these bursts are seen from spacecraft.\n- Soft X-ray (SXR) flares: sudden brightenings of the Sun in X-rays; C5-class is a moderate flare strength on the standard scale.\n- Coronal mass ejections (CMEs): large clouds of magnetised plasma thrown out from the Sun.\n- Solar energetic particle events (SEPEs): bursts of high-energy protons and electrons reaching near-Earth space.\n- Shock-associated (S-type) bursts: type-III bursts that coincide with a DH type-II burst, a signature of a shock wave moving outward.\n- Logistic regression: a standard statistical method that gives the probability of a yes/no outcome from several inputs.\n- Sun-as-a-star: treating the Sun as if it were a distant star, observing only its integrated signal.",
-    "difficulty": "research-level",
-    "one_liner": "A catalog of 538 Sun-as-a-star decameter-hectometric type-III radio bursts linked to C5+ flares (2006–2025), plus logistic-regression and scale-free models that use these bursts with soft X-ray flare data to estimate the odds of coronal mass ejections and solar energetic particle events, and a catalog of 26 shock-associated type-III bursts.",
-    "plain": "Solar flares can throw out fast electron beams, which make radio bursts that travel out through space. This paper builds a large list of such radio bursts from 2006 to 2025 and asks whether they help forecast which flares will be followed by dangerous eruptions of material or high-energy particles. The authors report that combining the radio information with the X-ray strength of the flare gives more accurate and better-calibrated predictions than using X-ray data alone.",
-    "why": "The idea is that the same radio signatures could one day help assess space weather around other stars, where we cannot directly measure particles or eruptions. This link to stellar flares is a proposal in the text rather than something tested here, so it should be read as a possibility."
-   },
-   "abstract": "Decameter-hectometric (DH) type-III bursts, produced by energetic electron beams escaping into interplanetary (IP) space, are often associated with strong soft X-ray (SXR) flares, coronal mass ejections (CMEs), and solar energetic particle events (SEPEs). With future DH missions being planned, these intense bursts could provide reliable exospace weather event diagnostics, given the lack of direct stellar IP particle and CME probes. We present a catalog of DH type-III bursts associated with 538 out of 734 $\\geq$C5-class flares observed by Wind and STEREO spacecraft during 2006-2025. Independent of the SXR flare strength, the occurrence and Sun-as-a-star emission properties of DH type-III bursts distinguish confined flares, CMEs with and without strong IP shocks, and SEPEs. We find that logistic-regression models combining SXR and type-III properties provide more accurate and well-calibrated CME/SEPE occurrence probabilities than a model based only on SXR parameters. Further, a space weather event probability-estimation model based on physically meaningful, scale-free parameters derived from SXR and type-III properties outperforms an SXR parameter-only model. This result presents a way to define solar-calibrated exospace weather prediction models extendable to stellar flares with a range of energy scales but similar underlying physics. We also present a catalog of 26 shock-associated type-III (S-type-III) bursts that appear to start from cotemporal DH type-II bursts and are generally associated with fast halo CMEs and major SEPEs. Our catalogs and the scale-free model form a benchmark for exospace weather studies.",
    "source": "arxiv"
   }
  ]

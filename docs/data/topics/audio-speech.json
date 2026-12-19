@@ -1,6 +1,6 @@
 {
  "slug": "audio-speech",
- "updated": "2026-12-18",
+ "updated": "2026-12-19",
  "papers": [
   {
    "uid": "arxiv:2612.28142",
@@ -19,12 +19,12 @@
    "primary_category": "cs.SD",
    "date": "2026-12-18",
    "summary": {
-    "one_liner": "Audio-NSP fine-tunes pre-trained large audio-language models with blockwise attention so they predict several audio or text tokens per step, using a modality-aware dynamic truncation rule to balance speed against output quality.",
-    "plain": "Audio language models generate their answers one small piece at a time, which is slow when the audio being processed is long. This paper proposes a way to make them produce several pieces at once by changing only how the training data is arranged, without changing the model's design. The authors also found that audio pieces are much less predictable than text, so they use looser acceptance rules for audio and stricter ones for text.",
-    "why": "Faster decoding for speech and audio models matters for real-time use, and the idea of changing training data rather than architecture could make it easier to adopt. The text reports speedups of up to 3.42x and better quality than multi-token prediction baselines, but these are the authors' own experimental claims and the abstract gives no detail on the test setup or how broadly the gains hold.",
+    "ai": true,
     "background": "- Autoregressive decoding: the model produces one token at a time, each depending on the previous ones, which is slow for long outputs.\n- Tokens: small units (pieces of text or chunks of audio) that models read and write.\n- Multi-token prediction: predicting several future tokens in one step to speed generation.\n- Supervised fine-tuning: further training a pre-trained model on labeled examples.\n- Blockwise attention: a masking pattern that controls which tokens can look at which others, so several tokens can be predicted together.\n- Entropy: a measure of how unpredictable something is; audio tokens are far less predictable than text.\n- Speedup and fidelity: speedup is how much faster generation runs; fidelity is how closely the output matches the expected result.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "Audio-NSP fine-tunes pre-trained large audio-language models with blockwise attention so they predict several audio or text tokens per step, using a modality-aware dynamic truncation rule to balance speed against output quality.",
+    "plain": "Audio language models generate their answers one small piece at a time, which is slow when the audio being processed is long. This paper proposes a way to make them produce several pieces at once by changing only how the training data is arranged, without changing the model's design. The authors also found that audio pieces are much less predictable than text, so they use looser acceptance rules for audio and stricter ones for text.",
+    "why": "Faster decoding for speech and audio models matters for real-time use, and the idea of changing training data rather than architecture could make it easier to adopt. The text reports speedups of up to 3.42x and better quality than multi-token prediction baselines, but these are the authors' own experimental claims and the abstract gives no detail on the test setup or how broadly the gains hold."
    },
    "abstract": "Large Audio-Language Models (LALMs) suffer from high latency due to the autoregressive decoding of long audio sequences. We propose Audio-NSP (Next Sequence Prediction), a framework that activates semi-autoregressive parallel generation in pre-trained LALMs solely through data-centric Supervised Fine-Tuning. By restructuring training sequences with blockwise attention, Audio-NSP enables simultaneous multi-token prediction without architectural modifications. Crucially, applying this to audio reveals a decoding dilemma caused by the entropy gap between deterministic text and highly variable audio tokens. To resolve this, we introduce a modality-aware dynamic truncation strategy. It applies strict thresholds for text and lenient thresholds for audio, preventing degeneration into single-step decoding while preserving fidelity. Experiments show Audio-NSP achieves speedups of up to 3.42x while significantly outperforming Multi-Token Prediction baselines in quality preservation.",
    "source": "arxiv"
@@ -43,12 +43,12 @@
    "primary_category": "cs.SD",
    "date": "2026-12-18",
    "summary": {
-    "one_liner": "A low-latency, causal real-time voice conversion framework that adds prosody through an excitation signal, fuses complementary information into global speaker embeddings, and uses encoder-specific information perturbation to improve zero-shot speaker matching.",
-    "plain": "This paper is about making software that changes one person's voice into another's in real time, such as during a live call, using only a short sample of the target voice. The authors say existing fast systems often sound too unlike the target speaker, and they add extra pieces of information about pitch-like rhythm and speaker identity, plus a training trick that keeps the parts of the model from mixing up what they encode. They report better speaker-matching scores than the state-of-the-art real-time systems they compare against.</plain>\n<parameter name=\"why\">Real-time voice conversion matters for accessibility, dubbing, and privacy-related uses, where delay and sounding like the intended speaker both count. The text does not give the size of the gains or the test details, so the scale of the improvement cannot be judged from this summary alone.</why>\n<parameter name=\"background\">- Voice conversion: changing the speaker identity of speech while keeping the words and prosody (rhythm, intonation, pitch pattern).\n- Zero-shot: the system must handle a target speaker it was not trained on, given only a short reference clip.\n- Latency and causal inference: the system can only use past and current audio, not future audio, so output can be produced with little delay.\n- Speaker embedding: a compact numerical vector summarizing a speaker's voice identity.\n- Disentanglement: separating speaker identity from content and prosody so each can be controlled independently.\n- Excitation signal: in speech modeling, the source signal (like vocal-fold vibration) that drives the vocal tract filter; here it is used to carry prosody back in.</background>\n<parameter name=\"difficulty\">research-level",
-    "why": "",
+    "ai": true,
     "background": "",
     "difficulty": "",
-    "ai": true
+    "one_liner": "A low-latency, causal real-time voice conversion framework that adds prosody through an excitation signal, fuses complementary information into global speaker embeddings, and uses encoder-specific information perturbation to improve zero-shot speaker matching.",
+    "plain": "This paper is about making software that changes one person's voice into another's in real time, such as during a live call, using only a short sample of the target voice. The authors say existing fast systems often sound too unlike the target speaker, and they add extra pieces of information about pitch-like rhythm and speaker identity, plus a training trick that keeps the parts of the model from mixing up what they encode. They report better speaker-matching scores than the state-of-the-art real-time systems they compare against.</plain>\n<parameter name=\"why\">Real-time voice conversion matters for accessibility, dubbing, and privacy-related uses, where delay and sounding like the intended speaker both count. The text does not give the size of the gains or the test details, so the scale of the improvement cannot be judged from this summary alone.</why>\n<parameter name=\"background\">- Voice conversion: changing the speaker identity of speech while keeping the words and prosody (rhythm, intonation, pitch pattern).\n- Zero-shot: the system must handle a target speaker it was not trained on, given only a short reference clip.\n- Latency and causal inference: the system can only use past and current audio, not future audio, so output can be produced with little delay.\n- Speaker embedding: a compact numerical vector summarizing a speaker's voice identity.\n- Disentanglement: separating speaker identity from content and prosody so each can be controlled independently.\n- Excitation signal: in speech modeling, the source signal (like vocal-fold vibration) that drives the vocal tract filter; here it is used to carry prosody back in.</background>\n<parameter name=\"difficulty\">research-level",
+    "why": ""
    },
    "abstract": "Real-time voice conversion systems struggle to achieve high speaker similarity in zero-shot scenarios, especially under lightweight computational constraints. This challenge stems from a lack of model expressivity and the difficulty of capturing comprehensive speaker-relevant information within the strict la- tency requirements. We propose a real-time voice conversion framework that addresses this limitation by adding lost prosody explicitly through an excitation signal and by fusing comple- mentary information into the conventional global speaker em- beddings. To ensure robust feature disentanglement, we fur- thermore employ an encoder-specific information perturbation strategy during training. Our approach maintains causal infer- ence requirements and preserves prosodic and linguistic con- tent while operating under low-latency constraints. Experimen- tal evaluations demonstrate improvements in speaker-matching metrics over state-of-the-art real-time baselines.",
    "source": "arxiv"
@@ -925,56 +925,6 @@
     "why": "Most interpretability work on circuits has been done on language models, so applying it to music is a new direction, and the authors say it is the first systematic circuit-discovery study in music. Its wider relevance is uncertain from this text alone, since it covers two models and one chord pattern."
    },
    "abstract": "Mechanistic Interpretability (MI) seeks to decode neural network computations into human-understandable logic. A core methodology in MI is circuit discovery: identifying the information flow in sub-networks that drive specific model behaviors. While circuit discovery has matured within Natural Language Processing (NLP), the interpretable circuits in music models remain largely unexplored. In this work, we identify a music-functional circuit within two symbolic music generative models: ChatMusician and MuPT. The music function we consider is the prediction of the terminal tonic root in a classical harmonic progression pattern $I \\ldots V \\rightarrow I$. We use the Auto-Emergence algorithm to extract a principal sparse sub-network as the identified circuit. Validation via causal intervention confirms that this identified circuit is a primary driver of harmonic progression behaviors in the symbolic music models. To our knowledge, this represents the first systematic circuit-discovery study conducted within the music domain. Our demo page is available at: https://ukiyo23rui.github.io/auto-emergence-demo/.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.22593",
-   "title": "High-Fidelity Binarized Neural Vocoder",
-   "url": "https://arxiv.org/abs/2611.22593v1",
-   "authors": [
-    "Andong Li",
-    "Tong Lei",
-    "Xiaodong Li",
-    "Chengshi Zheng"
-   ],
-   "label": "arXiv:2611.22593v1",
-   "primary_category": "cs.SD",
-   "date": "2026-11-18",
-   "summary": {
-    "ai": true,
-    "background": "- Vocoder: the model that generates the audio waveform from an intermediate speech representation (such as a spectrogram).\n- Full-precision network: a neural network whose weights and activations use ordinary floating-point numbers (many bits each).\n- Binary neural network (BNN): a network that stores and processes values as 1 bit, greatly reducing memory and arithmetic cost, but losing information.\n- Mixed-precision: keeping some parts of a network at higher precision while binarizing the rest.\n- Time-frequency modeling: processing sound as a grid of frequency content over time.\n- Inverse problem / range-null decomposition: a way of framing waveform reconstruction as recovering a signal from partial information, split into the parts the input determines and the parts it leaves open.\n- LibriTTS: a public English speech dataset; out-of-distribution tests use data unlike the training set.",
-    "difficulty": "research-level",
-    "one_liner": "BiVoC is a binary neural network (1-bit weights and activations) time-frequency vocoder that adapts a prior full-precision framework (RNDVoC) and uses a mixed-precision design to keep quality-sensitive parts at full precision.",
-    "plain": "Neural vocoders are programs that turn compact speech representations into audio waveforms, but the best ones are large and costly to run. This paper tries to shrink them by storing and computing with just one bit per value, a technique called binarization, which is harder because it throws away a lot of information. The authors report that their model, BiVoC, does much better than simply binarizing existing vocoders and gets close to several standard full-precision ones at much lower theoretical computing cost.",
-    "why": "Making high-quality speech synthesis cheap enough for small devices is a practical goal, and the text suggests binary networks could be useful in audio generation more broadly. The text reports only objective and subjective listening results on LibriTTS and some out-of-distribution sets, and \"lower cost\" is a theoretical figure, not a measured speed or energy saving, so real-device benefit is not established."
-   },
-   "abstract": "Neural vocoders have achieved remarkable progress in high-fidelity waveform generation in recent years, but most existing methods still rely on full-precision operators, leading to non-negligible storage and computational costs during inference. Binary neural networks (BNNs) provide an alternative direction by quantizing weights and activations to 1 bit. However, directly applying binarization to neural vocoders is rather challenging as it inherently incurs severe information loss. To this end, we propose BiVoC, a BNN-oriented time-frequency neural vocoder for high-fidelity waveform generation. Building on our previous full-precision RNDVoC framework, BiVoC adapts the inverse-problem formulation, range-null decomposition, and fineto-coarse non-uniform subband modeling to the 1-bit setting. Specifically, we develop a simple binarized convolutional unit to provide stable time-frequency feature modeling under binary representations. Furthermore, we analyze the quality-complexity sensitivity of different modules and propose a mixed-precision design to retain quality-sensitive components in full precision while binarizing computation-dominant parts. Extensive experiments are conducted on LibriTTS and multiple out-of-distribution benchmarks. Both objective and subjective results demonstrate that BiVoC substantially outperforms BNN variants obtained by directly binarizing existing vocoders, while achieving competitive performance against several mainstream full-precision vocoder baselines under much lower theoretical computational cost. These results demonstrate the promising potential of BNNs in the audio generation field. Codes and pre-trained weights are available at https://github.com/Andong-Li-speech/BiVoC.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.22627",
-   "title": "Beyond Mimicry: Constrained Exploration with GRPO for Joint Multi-Talker ASR and Diarization under Unknown Speaker Counts",
-   "url": "https://arxiv.org/abs/2611.22627v1",
-   "authors": [
-    "Yunrui Cai",
-    "Dingdong Wang",
-    "Lingwei Meng",
-    "Xixin Wu",
-    "Zhiyong Wu",
-    "Helen Meng"
-   ],
-   "label": "arXiv:2611.22627v1",
-   "primary_category": "cs.SD",
-   "date": "2026-11-18",
-   "summary": {
-    "ai": true,
-    "background": "- ASR (automatic speech recognition): software that turns speech into text.\n- Diarization: working out who spoke when.\n- Multi-talker / overlapping speech: several people talking at the same time.\n- SpeechLLM: a large language model extended to take audio as input.\n- SFT (supervised fine-tuning): training a model on example input-output pairs.\n- Chain-of-thought (CoT): having the model write intermediate reasoning steps before its answer.\n- GRPO (group relative policy optimization): a reinforcement-learning method that scores several sampled outputs against each other and favors the better ones.\n- cpWER (concatenated minimum-permutation word error rate): a transcription error rate that allows speaker labels to be matched in any order; lower is better.\n- WDER (word diarization error rate): the share of words assigned to the wrong speaker; lower is better.\n- Reward: a score that tells the training process how good an output is.",
-    "difficulty": "research-level",
-    "one_liner": "A two-stage training approach for speech-language models that transcribes overlapping multi-speaker audio with speaker labels and timestamps, when the number of speakers is unknown, using chain-of-thought supervised fine-tuning followed by GRPO reinforcement learning with a constraint-aware reward.",
-    "plain": "The paper looks at the task of writing down what several people say at once in a recording, including who said what and when, without being told how many people are talking. The authors report that standard supervised training of a speech-language model is fragile when speech overlaps heavily, producing made-up text and broken speaker or timestamp tags. They add a step where the model first estimates the speaker count, then use a reinforcement-learning method that rewards correct output and penalizes malformed structure.",
-    "why": "Transcribing overlapping speakers with reliable labels is a hard problem for meeting transcription and similar tools, and the reported gains come from a specific training recipe. The text reports results on two test sets (Libri3Mix and a dynamic 2+3 speaker mix) but gives no comparison to other published systems, so how much it advances the field is unclear."
-   },
-   "abstract": "Joint multi-talker ASR with speaker attribution and timestamps is particularly challenging when the speaker count is unknown and the output must follow a strict structure. We observe that Supervised Fine-Tuning (SFT)-only alignment of SpeechLLMs is brittle under dense overlaps, often leading to burst hallucinations and malformed speaker/timestamp tags. We propose a unified two-stage generative framework: (i) CoT-augmented SFT that infers the global speaker count before transcription, and (ii) GRPO-based constrained exploration guided by a Multi-dimensional Constraint-Aware Reward (MCAR) that directly optimizes permutation-invariant accuracy while enforcing counting, temporal, and structural constraints. On Libri3Mix and a Dynamic-Mix (2+3) set (speaker count unknown at test time), our model achieves 14.52%/9.24% cpWER and 1.95%/1.12% WDER, respectively, with GRPO yielding a 35%/54% relative cpWER reduction over SFT+CoT.",
    "source": "arxiv"
   }
  ]

@@ -1,6 +1,6 @@
 {
  "slug": "math-physics",
- "updated": "2026-12-18",
+ "updated": "2026-12-19",
  "papers": [
   {
    "uid": "arxiv:2612.27352",
@@ -13,12 +13,12 @@
    "primary_category": "hep-th",
    "date": "2026-12-18",
    "summary": {
-    "one_liner": "MQTools is an open-source Python package that defines 3d N=4 quiver gauge theories (framed or unframed, with classical or exceptional gauge groups), classifies them, computes their Higgs and Coulomb branch Hilbert series, and identifies flavor symmetries via Lie algebra and character-decomposition routines.",
-    "plain": "This paper presents a software tool for physicists who study a particular family of three-dimensional quantum field theories built from \"quivers,\" which are diagrams of interacting gauge groups. The tool lets a user build these theories, sort them into classes, and compute counting functions (Hilbert series) that summarize the geometry of their Higgs and Coulomb branches. It also includes Lie group tools for finding the symmetries of a theory.",
-    "why": "The text describes a software package rather than a new result, so its value lies in making these calculations repeatable and accessible to researchers. The connection is to the study of supersymmetric field theories and their moduli spaces; the text does not say more about specific applications.",
+    "ai": true,
     "background": "- Three-dimensional N=4 supersymmetric gauge theory: a physics theory with extra symmetry linking particles of different spin, living in three space-time dimensions.\n- Quiver gauge theory: a theory described by a diagram (nodes are gauge groups, arrows are matter fields).\n- Gauge group: the symmetry group whose transformations must be respected by the theory.\n- Higgs and Coulomb branches: two geometric spaces of vacuum states of the theory, which the paper's counting functions describe.\n- Hilbert series: a generating function that counts invariant functions on such a space, graded by degree.\n- Flavor symmetry: symmetries acting on matter fields that are not gauged.\n- Lie algebra and character decomposition: standard tools from representation theory for classifying symmetries.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "MQTools is an open-source Python package that defines 3d N=4 quiver gauge theories (framed or unframed, with classical or exceptional gauge groups), classifies them, computes their Higgs and Coulomb branch Hilbert series, and identifies flavor symmetries via Lie algebra and character-decomposition routines.",
+    "plain": "This paper presents a software tool for physicists who study a particular family of three-dimensional quantum field theories built from \"quivers,\" which are diagrams of interacting gauge groups. The tool lets a user build these theories, sort them into classes, and compute counting functions (Hilbert series) that summarize the geometry of their Higgs and Coulomb branches. It also includes Lie group tools for finding the symmetries of a theory.",
+    "why": "The text describes a software package rather than a new result, so its value lies in making these calculations repeatable and accessible to researchers. The connection is to the study of supersymmetric field theories and their moduli spaces; the text does not say more about specific applications."
    },
    "abstract": "MQTools is a Python package for the study of three-dimensional $\\mathcal{N}=4$ quiver gauge theories. It contains tools to define framed and unframed quivers admitting classical and exceptional gauge groups. In the current version of MQTools, the user is able to define quivers, classify them, and compute their Higgs and Coulomb branch Hilbert series. Moreover, it includes a self-contained module for Lie algebras and compact Lie groups that, together with character-decomposition routines, makes it possible to identify the flavor symmetries of a gauge theory. Further functions are described in the main text, as well as in the online documentation at https://www.amininno.com/mqtools/. The package is open-source and in continuous development, available on GitHub at https://github.com/alexmininno/mqtools.",
    "source": "arxiv"
@@ -36,12 +36,12 @@
    "primary_category": "hep-th",
    "date": "2026-12-18",
    "summary": {
-    "one_liner": "The paper defines quantum (q-)deformed Feynman integrals in one dimension by deforming their Yangian-type symmetries, bootstrapping one-, two- and three-loop examples, and deriving a quantum version of the star-triangle relation.",
-    "plain": "Feynman integrals are standard formulas that physicists use to calculate particle interactions, drawn as networks of points and lines. This paper proposes a \"quantum deformed\" version of these formulas, borrowing a idea from the study of integrable spin chains, where a symmetry is stretched by a parameter q. The authors work in a one-dimensional setting and show how such deformed versions of several small examples can be built from their symmetries.",
-    "why": "The work offers a way to extend known symmetry-based methods for Feynman integrals to a deformed setting, which may matter for the study of Calabi-Yau periods and fishnet graphs. The text does not establish how far the approach extends beyond the one-dimensional examples, so its broader significance is uncertain.",
+    "ai": true,
     "background": "- Feynman integrals: mathematical expressions that compute quantum-field-theory quantities, represented by graphs of vertices and edges.\n- Loop order: how many closed loops a graph contains; one-, two- and three-loop means increasingly complex cases.\n- Yangian symmetry: a hidden, nonlocal symmetry of certain integrals and of integrable spin chains (chains of interacting quantum spins).\n- q-deformation: a one-parameter generalisation of a symmetry, as in the XXZ spin chain, that changes its algebraic structure.\n- Star-triangle relation: an identity relating a star-shaped integral to a triangle-shaped one.\n- Calabi-Yau periods: certain special integrals from algebraic geometry, appearing here via elliptic and K3 ladder integrals.\n- Fishnet graphs: regular lattice-like Feynman graphs studied in conformal field theory.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The paper defines quantum (q-)deformed Feynman integrals in one dimension by deforming their Yangian-type symmetries, bootstrapping one-, two- and three-loop examples, and deriving a quantum version of the star-triangle relation.",
+    "plain": "Feynman integrals are standard formulas that physicists use to calculate particle interactions, drawn as networks of points and lines. This paper proposes a \"quantum deformed\" version of these formulas, borrowing a idea from the study of integrable spin chains, where a symmetry is stretched by a parameter q. The authors work in a one-dimensional setting and show how such deformed versions of several small examples can be built from their symmetries.",
+    "why": "The work offers a way to extend known symmetry-based methods for Feynman integrals to a deformed setting, which may matter for the study of Calabi-Yau periods and fishnet graphs. The text does not establish how far the approach extends beyond the one-dimensional examples, so its broader significance is uncertain."
    },
    "abstract": "Starting from the observation that ordinary Feynman integrals can be defined via their Yangian-type symmetries, we introduce a notion of quantum deformed Feynman integrals. In the language of integrable systems, this represents the Feynman-graph analogue of generalising the Yangian-symmetric XXX Heisenberg spin chain to its XXZ counterpart with quantum affine symmetry. In order to define q-deformed Feynman integration, we focus on the setup of Feynman integrals in one dimension. Examples at one-, two- and three-loop order are bootstrapped using their quantum deformed symmetries. We distinguish conformal and non-conformal integrals and derive a new quantum variant of the star-triangle relation. As geometric examples, we obtain quantum deformations of a dilogarithmic integral as well as the elliptic box and the K3 two-loop ladder integrals, which represent the first in a sequence of fishnet graphs evaluating to q-deformed Calabi-Yau periods. We emphasise that the resulting quantum deformation of Feynman integrals applies to generic position space graphs. Since the employed nonlocal symmetries are present for classical Feynman integrals in any spacetime dimension, this provides a natural starting point for extensions to higher dimensions.",
    "source": "arxiv"
@@ -805,48 +805,6 @@
     "why": "The text motivates the work by questions in quantum field theory, topological phases of matter, and tensor category theory, which is where supercohomology appears. The stated advantage is computational ease in examples, so its wider usefulness is something the abstract only suggests rather than establishes."
    },
    "abstract": "We construct a map of filtered spectra inducing a map from the Atiyah--Hirzebruch spectral sequence (AHSS) to the Baker--Lazarev Adams spectral sequence of a $\\mathit{ko}$-module $M$. Using this and a theorem of Bruner--Rognes, we construct a hastened Adams spectral sequence (HASS) for the Postnikov truncations of $\\mathit{ko}$ and the connective Adams summand. Then, motivated by questions in quantum field theory, topological phases of matter, and tensor category theory, we apply the HASS to supercohomology, the cohomology theory $I_{\\mathbb{C}^\\times}(τ_{\\le 2}\\mathit{ko})$, and observe that in examples of interest it is easier to calculate with than either the AHSS or the usual Adams spectral sequence. We include a User's Guide to the HASS and several worked examples, as well as hastened Adams charts for many commonly encountered $\\mathcal{A}(1)$-modules.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.23032",
-   "title": "On the $φ^4_2$ theory on $\\mathbb R\\times S$",
-   "url": "https://arxiv.org/abs/2611.23032v1",
-   "authors": [
-    "Azam Jahandideh"
-   ],
-   "label": "arXiv:2611.23032v1",
-   "primary_category": "math-ph",
-   "date": "2026-11-18",
-   "summary": {
-    "ai": true,
-    "background": "- Quantum field theory: a framework where particles and forces are described by random-like fields spread over space and time.\n- φ^4 model: a standard toy model with a quartic self-interaction; in two dimensions it is one of the best-understood interacting models.\n- Euclidean theory: the same theory written with imaginary time, which turns quantum problems into probability problems.\n- Stochastic quantization: a way of constructing the measure by evolving the field under a random noise-driven equation until it settles into equilibrium.\n- Renormalization: removing infinities that appear in these models by subtracting carefully chosen terms.\n- Torus and cylinder: a torus is a surface shaped like a donut; a cylinder is what a torus becomes when one loop is made infinitely long.\n- Osterwalder-Schrader axioms: conditions that ensure a Euclidean theory can be converted back into a physical quantum theory.\n- Complex structure: a parameter describing the shape of a torus.",
-    "difficulty": "research-level",
-    "one_liner": "Constructs the Euclidean two-dimensional φ^4 quantum field theory on the infinite cylinder R×S via parabolic stochastic quantization, building finite-volume measures on tori and taking a limit where the torus degenerates into a cylinder, with uniform renormalization and stochastic estimates across varying complex structure.",
-    "plain": "This paper is about building a mathematically rigorous version of a simple quantum field theory, the two-dimensional φ^4 model, on an infinitely long cylinder. The authors approach it by first defining the theory on a family of donut-shaped surfaces (tori) with varying shape, then letting these surfaces stretch into an infinite cylinder. The text says they also check that the resulting theory satisfies the Osterwalder-Schrader axioms, which are the standard consistency conditions that connect Euclidean (imaginary-time) theories to ordinary quantum theories.",
-    "why": "The work is motivated by one-loop scattering amplitudes in string theory, which involve integrating over tori of varying shape, so the construction may be a step toward making such string calculations rigorous. The text does not show how far this connection goes, so the link to string theory should be treated as a motivation rather than an established result."
-   },
-   "abstract": "We present a construction of the Euclidean two-dimensional $φ^4$ quantum field theory model on $\\mathbb R\\times S$ using parabolic stochastic quantization and discuss the Osterwalder-Schrader axioms. Motivated by one-loop string scattering amplitudes, we first construct finite-volume measures on a family of tori with varying geometry. To construct an infinite-volume measure on the cylinder, we establish uniform renormalization and stochastic estimates as the complex structure varies, including the degenerating regime in which the torus approaches an infinite cylinder.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.23515",
-   "title": "A multipurpose system of ordinary differential equations with exponential nonlinearity",
-   "url": "https://arxiv.org/abs/2611.23515v1",
-   "authors": [
-    "Piotr P. Goldstein"
-   ],
-   "label": "arXiv:2611.23515v1",
-   "primary_category": "nlin.SI",
-   "date": "2026-11-18",
-   "summary": {
-    "ai": true,
-    "background": "- Ordinary differential equation (ODE): an equation giving how quantities change in time, here second derivatives set by exponentials of the variables.\n- Symmetric matrix: a square grid of numbers that equals its own transpose; M sets how the equations are coupled.\n- Nonsingular: the matrix can be inverted (no degenerate coupling).\n- Exact solution: a closed-form formula that solves the equations exactly.\n- Unstable solution: a solution that drifts away when slightly disturbed.\n- Completely integrable: enough conserved quantities exist that the system can be solved in principle by exact methods.\n- Toda lattice: a classic model of particles on a line with exponential interactions, known to be integrable.\n- Nearest-neighbour interaction: coupling only between adjacent particles; the paper concerns extra longer-range couplings.",
-    "difficulty": "research-level",
-    "one_liner": "A study of a family of nonlinear ODE systems with exponential terms governed by a symmetric matrix M, showing a two-parameter exact solution family that is unstable for general n and that the only completely integrable cases are equivalent to Toda-lattice-type systems with extra non-nearest-neighbour couplings.",
-    "plain": "The paper looks at a set of coupled equations describing how several quantities change over time, where each rate of change depends on exponentials of the others, with the pattern of coupling set by a grid of numbers (a matrix). The authors find an exact family of solutions with two free settings, but show these solutions are unstable when the number of quantities is general. They also use a known result to argue that the only cases that can be solved fully are close relatives of the Toda lattice, a classic model of particles in a chain.",
-    "why": "Systems of this kind, related to the Toda lattice, appear in integrable systems theory, and classifying which cases are fully solvable is a central question there. The text does not indicate specific applications beyond a few special cases it mentions, so its wider significance is unclear from this summary alone."
-   },
-   "abstract": "A system of ordinary differential equations (ODE) $\\ddot{y}_k=\\sum_{l=1}^n M_{kl}\\exp y_l,~k=1,...,n$, where $M$ is an $n\\times n$ nonsingular symmetric matrix, is discussed in detail. A two-parameter family of exact solutions is found and proved to be unstable for general $n$. A result of Adler and Moerbeke is shown to apply to our systems; it states that the only completely integrable cases of this system are equivalent to the Toda lattice with included non-nearest neighbour interactions. A few interesting applications are shown for some special $n$'s.",
    "source": "arxiv"
   }
  ]

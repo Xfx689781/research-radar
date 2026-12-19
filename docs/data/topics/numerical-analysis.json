@@ -1,6 +1,6 @@
 {
  "slug": "numerical-analysis",
- "updated": "2026-12-18",
+ "updated": "2026-12-19",
  "papers": [
   {
    "uid": "arxiv:2612.28903",
@@ -13,12 +13,12 @@
    "primary_category": "math.NA",
    "date": "2026-12-18",
    "summary": {
-    "one_liner": "The paper studies H^1 and L^2 orthogonal projections into high-order (odd degree k ≥ 3) Crouzeix–Raviart finite element spaces, showing the H^1 projection differs from the degree-of-freedom quasi-interpolant, is globally supported, and the L^2 projection decays exponentially away from a locally supported source.",
-    "plain": "Numerical methods often approximate a smooth function by a combination of simple piecewise pieces on a mesh. This paper looks at two standard ways of making that best-fit approximation for a family of such pieces (Crouzeix–Raviart elements of odd degree three or higher). It finds that one natural shortcut for the best fit does not match the true best fit, and that the true best fit for one measure spreads out over the whole mesh. For the other measure, a localized input has an effect that fades exponentially with distance, which the authors check with numerical experiments.",
-    "why": "The exponential decay result matters for designing and analysing numerical solvers, since it suggests local changes need only be accounted for nearby. The text does not say how far these results reach beyond the cases studied, so their wider practical impact is uncertain.",
+    "ai": true,
     "background": "- Finite element method: solving equations by splitting a domain into small cells and using simple polynomial pieces on each.\n- Crouzeix–Raviart elements: a specific finite element type whose functions are continuous only at the midpoints of cell faces, not across the whole shared edge.\n- Degree k: the polynomial order of the pieces; higher degree means more accurate local approximation.\n- Orthogonal projection: the best approximation of a function within a given space, measured in a chosen norm (H^1 measures function plus slope size; L^2 measures overall size).\n- Quasi-interpolation: an approximation built directly from local values, cheaper to compute but not always the best fit.\n- Globally vs. locally supported: a locally supported function is nonzero only near its source; a globally supported one is nonzero across the whole domain.\n- Exponential decay: influence shrinks rapidly, like e to the power of minus distance.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The paper studies H^1 and L^2 orthogonal projections into high-order (odd degree k ≥ 3) Crouzeix–Raviart finite element spaces, showing the H^1 projection differs from the degree-of-freedom quasi-interpolant, is globally supported, and the L^2 projection decays exponentially away from a locally supported source.",
+    "plain": "Numerical methods often approximate a smooth function by a combination of simple piecewise pieces on a mesh. This paper looks at two standard ways of making that best-fit approximation for a family of such pieces (Crouzeix–Raviart elements of odd degree three or higher). It finds that one natural shortcut for the best fit does not match the true best fit, and that the true best fit for one measure spreads out over the whole mesh. For the other measure, a localized input has an effect that fades exponentially with distance, which the authors check with numerical experiments.",
+    "why": "The exponential decay result matters for designing and analysing numerical solvers, since it suggests local changes need only be accounted for nearby. The text does not say how far these results reach beyond the cases studied, so their wider practical impact is uncertain."
    },
    "abstract": "This paper investigates both the $H^1$ and $L^2$ orthogonal projections into Crouzeix--Raviart finite element spaces of odd degree $k \\geq 3$. We prove that the degree of freedom induced quasi-interpolation operator into high-order Crouzeix--Raviart finite element spaces of odd degree $k \\geq 3$ does not constitute the $H^1$ orthogonal projection as it is the case for the lowest order Crouzeix-Raviart finite element space. Furthermore, we show that the $H^1$ orthogonal projection is in general a globally supported Crouzeix--Raviart function. Additionally, we prove that the $L^2$ orthogonal projection of a locally supported source function decays exponentially away from the support of the source. This theoretical exponential decay result is supported with numerical experiments.",
    "source": "arxiv"
@@ -37,12 +37,12 @@
    "primary_category": "math.NA",
    "date": "2026-12-18",
    "summary": {
-    "one_liner": "A dual-wind discontinuous Galerkin discretization of the first-order optimality system for an elliptic optimal control problem with a convection-dominated convection-diffusion-reaction state equation, with well-posedness and quasi-optimal a priori energy-norm error estimates.",
-    "plain": "This paper studies how to find the best way to steer a physical process, such as spreading or transport of a substance, so that it matches a target while using a control input. The process is modeled by a partial differential equation where flow carries material along strongly, which is hard to simulate accurately. The authors build a numerical method that splits the problem into small pieces on a mesh, prove that the resulting computational system is solvable, and give mathematical guarantees on how accurate the answers are. Numerical tests are included to check the theory.",
-    "why": "Convection-dominated problems, where transport outweighs diffusion, are notoriously difficult for standard numerical methods, so reliable error bounds for optimal control of such equations are useful to engineers and scientists modeling flows and transport. The text does not indicate specific applications or how the method compares with existing approaches beyond the stated theory and experiments.",
+    "ai": true,
     "background": "- Optimal control: choosing an input to a system so that its output is as close as possible to a goal, subject to the system's governing equations.\n- Elliptic partial differential equation: a steady-state equation describing balance (e.g., diffusion) over a region, with no time variable.\n- Convection-diffusion-reaction equation: a model in which material spreads (diffusion), is carried by a flow (convection), and may be created or destroyed (reaction).\n- Convection-dominated regime: the case where carrying by flow dominates spreading, producing sharp layers that are hard to resolve numerically.\n- Discontinuous Galerkin (DG) method: a numerical technique that splits the domain into elements and allows the solution to jump across element boundaries, with the jumps controlled by penalty terms.\n- Upwind scheme: a way of discretizing transport that takes information from the direction the flow comes from, improving stability.\n- A priori error estimate: a bound on the numerical error derived before computing, in terms of mesh size and solution smoothness.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "A dual-wind discontinuous Galerkin discretization of the first-order optimality system for an elliptic optimal control problem with a convection-dominated convection-diffusion-reaction state equation, with well-posedness and quasi-optimal a priori energy-norm error estimates.",
+    "plain": "This paper studies how to find the best way to steer a physical process, such as spreading or transport of a substance, so that it matches a target while using a control input. The process is modeled by a partial differential equation where flow carries material along strongly, which is hard to simulate accurately. The authors build a numerical method that splits the problem into small pieces on a mesh, prove that the resulting computational system is solvable, and give mathematical guarantees on how accurate the answers are. Numerical tests are included to check the theory.",
+    "why": "Convection-dominated problems, where transport outweighs diffusion, are notoriously difficult for standard numerical methods, so reliable error bounds for optimal control of such equations are useful to engineers and scientists modeling flows and transport. The text does not indicate specific applications or how the method compares with existing approaches beyond the stated theory and experiments."
    },
    "abstract": "In this paper, we propose and analyze a dual-wind discontinuous Galerkin (DWDG) method for an elliptic optimal control problem governed by a convection-diffusion-reaction state equation in the convection-dominated regime. We discretize the first-order optimality system based on the DG finite element differential calculus framework, with a dual-wind discretization of the diffusion operator and an upwind DG discretization of the convection term. We prove well-posedness of the discrete system and derive quasi-optimal a priori error estimates in an energy norm. Numerical experiments are provided to support the theoretical results.",
    "source": "arxiv"
@@ -815,51 +815,6 @@
     "why": "Mathematical guarantees on accuracy tell engineers and scientists how far to trust simulations of heat-driven flows, such as weather or industrial convection models. The text does not indicate how the results compare with existing methods beyond the stated analysis, so the practical reach is best judged by specialists."
    },
    "abstract": "In this paper, we develop and analyze a local discontinuous Galerkin (LDG) finite element method for the Boussinesq system of equations, and employ an upwind scheme to effectively manage the nonlinear convective terms, thereby ensuring stability and accuracy. Our analysis establishes new \\emph{a priori} regularity estimates for the semidiscrete LDG approximations. We establish optimal \\emph{a priori} error estimates for the velocity approximation in $\\bL^2$--norm, the pressure approximation in $L^2$--norm and for temperature in $L^2$--norm for all $t>0$. Our proof relies on the standard elliptic and parabolic duality arguments and modified Stokes operators defined on appropriate broken Sobolev spaces. Under suitable smallness assumptions on the given data, we further establish error estimates that remain uniform in time. Furthermore, the backward Euler scheme is considered for a full discretization, and optimal fully discrete error estimates are derived. Finally, we carry out numerical experiments to substantiate our theoretical findings.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.23036",
-   "title": "Finite element nonlinear nudging for the Navier-Stokes equations",
-   "url": "https://arxiv.org/abs/2611.23036v1",
-   "authors": [
-    "Elizabeth Carlson",
-    "Rui Fang",
-    "Ali Pakzad"
-   ],
-   "label": "arXiv:2611.23036v1",
-   "primary_category": "math.NA",
-   "date": "2026-11-18",
-   "summary": {
-    "ai": true,
-    "background": "- Navier-Stokes equations: the standard equations describing how viscous fluids such as air and water move.\n- Data assimilation / nudging: adding a term to a simulation that pushes it toward real measurements, so the model tracks the actual system.\n- Linear vs nonlinear nudging: linear nudging corrects in proportion to the error; the nonlinear version uses a stronger, nonlinear correction as the error gets smaller.\n- Finite element method: a way of splitting a domain into small pieces (a mesh) to approximate solutions of differential equations, well suited to irregular shapes.\n- Mesh size: the spacing of the grid; finer meshes give more accurate results but cost more computation.\n- Implicit-explicit (IMEX) scheme: a time-stepping method that treats some terms implicitly for stability and others explicitly for speed.\n- Inf-sup stability: a mathematical condition on the pairing of velocity and pressure approximations that prevents spurious numerical results.\n- Super-exponential convergence: error shrinking faster than any simple exponential decay.",
-    "difficulty": "research-level",
-    "one_liner": "The paper analyzes an implicit-explicit finite element scheme for nonlinear nudging (data assimilation with a feedback term that grows stronger as the error shrinks) applied to the 3D incompressible Navier-Stokes equations, proving long-time stability and finite-time error convergence for the spatially semi-discrete scheme, with a mesh-resolution condition χ = O(H^{-1}) and numerical tests in 2D.",
-    "plain": "The paper studies how to pull a computer simulation of fluid flow (such as air or water moving around an object) onto the real flow, using sparse measurements taken from the actual flow. The authors use a correction term whose strength increases as the mismatch shrinks, which they report makes the simulation lock onto the true flow faster than the standard correction. The text reports that the method is proven stable and accurate under conditions on mesh size, and that tests on three 2D flows show faster synchronization, including when measurements cover only part of the region.",
-    "why": "Fluid flow prediction from partial, noisy observations matters for weather, ocean, and engineering modeling, and this work gives a finite element method (a standard tool for complex shapes and boundaries) with stated proofs for the nonlinear version. Its practical relevance beyond these test cases is not established by the text alone."
-   },
-   "abstract": "Nonlinear nudging augments the classical linear nudging (continuous data as- similation) term with a nonlinear feedback that strengthens as the observed error decreases, and yields super-exponential convergence to the true state. In this paper, we study nonlinear nudging for the 3-dimensional incompressible Navier-Stokes equations with the finite element method, which allows complex geometries and physical boundary conditions. We propose an implicit-explicit (IMEX) finite element scheme with inf-sup stable elements, prove its unconditional long-time stability, and show for the spatially semi-discrete scheme that the error reaches a prescribed tolerance in finite time. Our analysis also suggests that the non- linear nudging term requires the mesh resolution to be fine enough (${χ= O(H^{-1})}$, where $χ$ is the nonlinear nudging intensity and ${H}$ is the observation mesh size). Further, our error estimates suggest that a larger nonlinear exponent $γ$ requires finer observational resolution, which is confirmed by numerical tests. Numerical experiments, including two-dimensional forced viscous flow in a periodic box, flow past a cylinder, and flow over a flat plate, show that nonlinear nudging synchronizes with the true solution considerably faster than linear nudging. We also show that observations in a subregion suffice to synchronize the whole flow",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.22066",
-   "title": "Finite volume neural networks for singularly perturbed boundary value problems",
-   "url": "https://arxiv.org/abs/2611.22066v1",
-   "authors": [
-    "Gung-Min Gie",
-    "Junghwa Kim"
-   ],
-   "label": "arXiv:2611.22066v1",
-   "primary_category": "math.NA",
-   "date": "2026-11-18",
-   "summary": {
-    "ai": true,
-    "background": "- Boundary value problem: an equation solved on a region with values fixed at its edges.\n- Singular perturbation: a small parameter multiplies the highest-order derivative, so the solution changes abruptly in a thin boundary layer.\n- Boundary-layer corrector: an added term that captures the rapid change near the edge.\n- Finite volume method: a numerical method that enforces conservation by balancing fluxes across the faces of small cells.\n- Physics-informed neural network (PINN): a neural network trained to satisfy the governing equation and boundary conditions.\n- Convection-dominated / Burgers-type problems: transport-heavy equations where shocks or steep fronts can form.",
-    "difficulty": "research-level",
-    "one_liner": "The paper proposes sl-FVNN, a finite volume neural network augmented with analytically derived boundary-layer correctors, to solve singularly perturbed boundary value problems and compares it with singular-layer PINNs on reaction-diffusion and Burgers-type equations.",
-    "plain": "The paper looks at equations where a tiny parameter makes the solution change very sharply in a thin strip near the edge of the domain. The authors build a neural-network solver that enforces conservation of quantities over small cells, and adds known mathematical correction terms for those thin edge regions. Their tests cover very small parameter values, from 10^-4 down to 10^-12, and they report more uniform accuracy and better convergence than a conventional version of the method.",
-    "why": "Sharp, thin-layer behavior is hard for standard solvers, including neural ones, so a method that handles it stably is of practical interest for multiscale modeling. The text claims comparable accuracy to an existing physics-informed approach on some problems and better convergence on convection-dominated nonlinear ones; the evidence is limited to the abstract, so these claims are not independently checked here."
-   },
-   "abstract": "We develop a singular-layer enhanced Finite Volume Neural Network (sl-FVNN) methodology for solving singularly perturbed boundary value problems. The proposed framework combines flux-conserving finite volume residuals with analytically derived boundary layer correctors, enabling stable and efficient approximation of sharp boundary variations induced by small perturbation parameters. Numerical experiments over a broad range of small perturbation parameters ($10^{-4}$ to $10^{-12}$), demonstrate that the sl-FVNN yields uniformly accurate predicted solutions and significantly improved convergence behavior compared to conventional FVNN methods. Further comparisons with sl-PINNs from (Gie, Hong, Jung, Appl. Anal. 2024) show that our sl-FVNNs attain comparable accuracy for reaction--diffusion and Burgers equations, while achieving significantly improved convergence for convection-dominated nonlinear problems. These results highlight the effectiveness of incorporating asymptotic layer structures into finite volume based neural networks, offering a practical and scalable framework for multiscale PDE learning in stiff regimes.",
    "source": "arxiv"
   }
  ]

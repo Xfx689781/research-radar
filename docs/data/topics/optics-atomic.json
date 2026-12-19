@@ -1,6 +1,6 @@
 {
  "slug": "optics-atomic",
- "updated": "2026-12-18",
+ "updated": "2026-12-19",
  "papers": [
   {
    "uid": "arxiv:2612.28721",
@@ -13,12 +13,12 @@
    "primary_category": "physics.optics",
    "date": "2026-12-18",
    "summary": {
-    "one_liner": "A review of the transmission matrix approach to light propagation through scattering media, revisiting its mesoscopic-physics roots and surveying its uses in imaging, quantum optics, optical computing and biophysics.",
-    "plain": "Light passing through something cloudy, like frosted glass or biological tissue, gets scrambled, so the image is lost. This review looks at a way of measuring how a scattering material transforms light, first reported in 2010, and describes how that one measurement can be used in several different ways. It covers examples from microscopy of living tissue to quantum optics and light-based computing, and ends with the approach's limitations and open challenges.",
-    "why": "Turning scattering, which normally blocks imaging, into something that can be measured and used is a useful idea for imaging through tissue and for optical computing. The text is a review, so it reports the field's progress rather than new experimental results, and its claims about future impact are not something the excerpt itself establishes.",
+    "ai": true,
     "background": "- Scattering: light bouncing randomly off particles or tissue, which blurs or hides images.\n- Transmission matrix: a table of numbers that records how each input light pattern comes out on the other side of a scattering material.\n- Mesoscopic physics: the study of systems that are between microscopic (single atoms) and large-scale (everyday objects), where wave interference still matters.\n- Quantum optics: the study of light at the level of single photons and their correlations.\n- Optical computing: performing calculations with light rather than electronic circuits.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "A review of the transmission matrix approach to light propagation through scattering media, revisiting its mesoscopic-physics roots and surveying its uses in imaging, quantum optics, optical computing and biophysics.",
+    "plain": "Light passing through something cloudy, like frosted glass or biological tissue, gets scrambled, so the image is lost. This review looks at a way of measuring how a scattering material transforms light, first reported in 2010, and describes how that one measurement can be used in several different ways. It covers examples from microscopy of living tissue to quantum optics and light-based computing, and ends with the approach's limitations and open challenges.",
+    "why": "Turning scattering, which normally blocks imaging, into something that can be measured and used is a useful idea for imaging through tissue and for optical computing. The text is a review, so it reports the field's progress rather than new experimental results, and its claims about future impact are not something the excerpt itself establishes."
    },
    "abstract": "The propagation of waves in complex media, and of optical waves in particular, is a very active field of research. In this article, we revisit the measurement of the transmission matrix of light through a scattering medium, introduced in 2010, which laid the foundation for our group's work. Starting from its roots in mesoscopic physics, we show how a single object, the transmission matrix, can be read in three complementary ways, and we review the applications it has found across a range of fields, from biological imaging to quantum optics, and from optical computing to biophysics. We conclude with some reflections on the limitations of the approach and the challenges ahead.",
    "source": "arxiv"
@@ -34,12 +34,12 @@
    "primary_category": "quant-ph",
    "date": "2026-12-18",
    "summary": {
-    "one_liner": "Lecture notes from a graduate course that collect the operator-algebra and phase-space mathematics used in theoretical quantum optics, including three compared methods for disentangling operator exponentials, Wigner and Glauber-Sudarshan quasi-probability functions, and POVMs with Naimark's theorem.",
-    "plain": "These notes are a teaching guide to the mathematical toolkit that physicists use to describe light at the quantum level. They work through the rules for handling quantum operators (the mathematical objects that stand for measurements), explain how quantum measurements differ from classical random outcomes, and describe ways of drawing quantum states as quasi-probability pictures in phase space. Each chapter ends with worked exercises, 116 in total.</plain>\n<parameter name=\"why\">The text is a methods reference rather than a report of new findings, so its value is as a self-contained derivation source for students and researchers. The text does not claim new results, and its connections beyond quantum optics are not discussed.</why>\n<parameter name=\"background\">- Quantum harmonic oscillator: a model of a system with evenly spaced energy levels, used to describe a light mode.\n- Operators and commutators: in quantum mechanics, the order in which you apply two operations can change the result.\n- Quasi-probability distribution: a function like a probability over position and momentum that can go slightly negative, so it is not a true probability.\n- Coherent states: the most classical-like states of light, such as the output of an ideal laser.\n- Spectral theorem and POVMs: the general rules for how quantum measurements produce outcome probabilities.</why>\n<parameter name=\"difficulty\">research-level",
-    "why": "",
+    "ai": true,
     "background": "",
     "difficulty": "",
-    "ai": true
+    "one_liner": "Lecture notes from a graduate course that collect the operator-algebra and phase-space mathematics used in theoretical quantum optics, including three compared methods for disentangling operator exponentials, Wigner and Glauber-Sudarshan quasi-probability functions, and POVMs with Naimark's theorem.",
+    "plain": "These notes are a teaching guide to the mathematical toolkit that physicists use to describe light at the quantum level. They work through the rules for handling quantum operators (the mathematical objects that stand for measurements), explain how quantum measurements differ from classical random outcomes, and describe ways of drawing quantum states as quasi-probability pictures in phase space. Each chapter ends with worked exercises, 116 in total.</plain>\n<parameter name=\"why\">The text is a methods reference rather than a report of new findings, so its value is as a self-contained derivation source for students and researchers. The text does not claim new results, and its connections beyond quantum optics are not discussed.</why>\n<parameter name=\"background\">- Quantum harmonic oscillator: a model of a system with evenly spaced energy levels, used to describe a light mode.\n- Operators and commutators: in quantum mechanics, the order in which you apply two operations can change the result.\n- Quasi-probability distribution: a function like a probability over position and momentum that can go slightly negative, so it is not a true probability.\n- Coherent states: the most classical-like states of light, such as the output of an ideal laser.\n- Spectral theorem and POVMs: the general rules for how quantum measurements produce outcome probabilities.</why>\n<parameter name=\"difficulty\">research-level",
+    "why": ""
    },
    "abstract": "These lecture notes, based on a graduate course given at the University of Erlangen-Nuremberg, present the mathematical methods that theoretical quantum optics uses every day, with complete derivations. After the quantum harmonic oscillator and the quantization of the electromagnetic field, the notes develop the algebra of bosonic operators: functions of operators, normal and antinormal ordering, and the disentangling of operator exponentials. The disentangling problem is solved by three independent methods, compared side by side: differential equations for the coefficients, faithful two-dimensional representations of SU(2) and SU(1,1), and the technique of integration within an ordered product (IWOP) introduced by Fan Hong-yi, which is rarely covered in standard textbooks. A theorem on the normal ordering of products of exponentials gives the normally ordered vacuum projector, which yields an independent derivation of the position eigenstates. Quantum observables are compared with classical random variables through the spectral theorem in Dirac notation, which leads to quasi-probability distributions for incompatible observables. The phase-space part treats the Wigner function as a Liouville representation built on the Weyl operators, coherent states and their Bargmann representation, the reconstruction of an operator from its diagonal coherent-state matrix elements, and the Glauber-Sudarshan P function. The notes close with functional derivatives, the quantum beam splitter, and positive operator-valued measures with Naimark's theorem. Three appendices summarize linear spaces, probability and commutator identities. Every lecture and appendix ends with exercises with complete solutions, 116 in all.",
    "source": "arxiv"
@@ -940,62 +940,6 @@
     "why": "Squeezed light is used in precision measurements such as gravitational-wave detectors, so a route that avoids crystals could matter for that kind of work. The text is a proposal and modeling study, and it does not show that the scheme has been built or tested, so its practical value is still uncertain."
    },
    "abstract": "A squeezed laser undergoes a lasing transition into a squeezed cavity mode, where stimulated emission generates a bright coherent field with a laser-like coherence time while maintaining one field quadrature below the vacuum noise level. Here we propose an optical implementation that needs neither a nonlinear crystal nor injected squeezed light, based on engineered interactions between ensembles of rubidium atoms and a squeezed cavity mode via cavity-assisted Raman transitions. A first ensemble cools the cavity into a squeezed vacuum, a mechanism we term squeezed cooling, yielding up to 9 dB in the intracavity field, surpassing the 3 dB limit of optical parametric oscillators. Tuned for output instead, it reaches up to 18 dB of output squeezing. Incoherently pumping a second ensemble drives a lasing transition into the squeezed mode, emitting a bright beam with long coherence time and noise below vacuum spanning a megahertz-wide band, away from the sharp phase-diffusion peak of excess noise at the carrier frequency, and robust to relaxation oscillations. We characterize lasing thresholds, superradiant emission, and linewidth narrowing, and identify the experimentally accessible regime where the system exhibits the defining features of a squeezed laser.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.22729",
-   "title": "Optical rectification and Pockels effect in the organic nonlinear crystal MBI for quasi-discrete THz time-domain spectroscopy",
-   "url": "https://arxiv.org/abs/2611.22729v1",
-   "authors": [
-    "Agata M. Kotulska",
-    "Jakub Mnich",
-    "Weifeng Zhang",
-    "Xinyuan Zhang",
-    "Zhanggui Hu",
-    "Ning Ye",
-    "Jarosław Sotor",
-    "Łukasz A. Sterczewski"
-   ],
-   "label": "arXiv:2611.22729v1",
-   "primary_category": "physics.optics",
-   "date": "2026-11-18",
-   "summary": {
-    "ai": true,
-    "background": "- Terahertz (THz) radiation: electromagnetic waves between microwave and infrared frequencies (1 THz is about 1 trillion cycles per second); used to study molecular vibrations and material properties.\n- Optical rectification: a nonlinear optical effect in which a strong laser pulse in a crystal generates a THz pulse at low frequencies.\n- Pockels effect: a change in a crystal's refractive index under an electric field; used here to detect THz pulses by how they alter a probe laser's polarization.\n- Time-domain spectroscopy: measuring the THz electric field pulse over time, then computing its frequency spectrum.\n- Telecom wavelength (~1.5 μm): the infrared band used in fiber-optic communications, where cheap, reliable lasers exist.\n- MHz-rate femtosecond fiber laser: a laser emitting ultrashort pulses millions of times per second.\n- Dynamic range (dB): the ratio between the strongest and weakest signals a measurement can distinguish; 40 dB is a factor of 10,000.",
-    "difficulty": "research-level",
-    "one_liner": "The paper reports terahertz (THz) generation and electro-optic detection in the organic nonlinear crystal MBI pumped by a 1.5 μm MHz-rate femtosecond fiber laser, yielding quasi-discrete emission spanning 1–30 THz with a prominent peak at 11.8 THz.",
-    "plain": "Terahertz light sits between microwaves and infrared light, and it is useful for probing materials by how they absorb it. This paper describes making and detecting this kind of light with a special organic crystal (MBI) driven by a telecom-wavelength laser, the same wavelength family used in fiber-optic internet equipment. The authors report that the crystal emits roughly 1 microwatt of THz light across a very wide range, and that a measurement with more than 40 dB of dynamic range can be done within minutes.",
-    "why": "Most strong THz sources need bulkier, more expensive lasers, so a crystal that works with inexpensive, high-repetition-rate fiber lasers could make THz spectroscopy more accessible. The text does not compare this against other sources or give application results, so the practical significance beyond the reported measurements is uncertain."
-   },
-   "abstract": "Organic nonlinear optical (NLO) crystals offer efficient nonlinear frequency conversion for broadband THz spectroscopy. Unfortunately, only a subset of NLO crystals is compatible with the telecom (~1.5 $μ$m) pump wavelength region, where convenient MHz-rate femtosecond fiber lasers are available. Here, we present ultra-broadband (1-30 THz) THz generation and detection using a benzoindolium iodide (MBI, C$_{24}$H$_{24}$NOI) crystal illuminated by a 1.5 $μ$m MHz-rate fiber laser. At 200 mW of average pump power, the crystal delivers ~1 $μ$W of THz radiation as quasi-discrete peaks covering the whole emission region with a prominent peak at 11.8 THz. High-dynamic range (>40 dB) time-domain spectroscopy is demonstrated within minutes of integration.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.22196",
-   "title": "Microwave hinge states in an all-dielectric woodpile photonic crystal insulator",
-   "url": "https://arxiv.org/abs/2611.22196v1",
-   "authors": [
-    "S. Takahashi",
-    "Y. Ashida",
-    "H. T. Phan",
-    "S. Kamei",
-    "K. Yamashita",
-    "T. Ueda",
-    "K. Wakabayashi",
-    "S. Iwamoto"
-   ],
-   "label": "arXiv:2611.22196v1",
-   "primary_category": "physics.optics",
-   "date": "2026-11-18",
-   "summary": {
-    "ai": true,
-    "background": "- Photonic crystal: a periodic structure whose repeating pattern blocks waves in certain frequency ranges, the way a crystal affects electrons.\n- Photonic bandgap: a range of frequencies that cannot propagate through the structure in any direction.\n- Topological insulator: a material that is an insulator in its bulk but supports protected edge or surface waves at its boundaries.\n- Higher-order topology: a generalization in which protected states appear at lower-dimensional features, here hinges (edges where two surfaces meet), not just surfaces.\n- Woodpile structure: a stack of crossing rods or layers forming a 3D lattice.\n- Microwaves: electromagnetic waves with wavelengths of about a millimeter to a centimeter, which is why the lattice can be built at millimeter scale.\n- Boundary polarization: a label describing how the material's charge-like response is arranged at a boundary; matching or mismatching labels determine whether a hinge state exists.",
-    "difficulty": "research-level",
-    "one_liner": "The paper reports experimental observation of higher-order topological hinge states, localized at intersections of two interfaces, in a millimeter-scale all-dielectric woodpile photonic crystal at microwave frequencies, and shows their absence at intersections where boundary polarizations are equivalent.",
-    "plain": "Researchers built a three-dimensional structure out of a non-metallic material that blocks microwaves in a full range of directions, somewhat like a crystal that blocks light. Where two special boundaries of this structure meet along an edge, the team found that microwaves can travel along that edge and stay trapped there. They also found that at other meeting points, where the boundaries are equivalent, no such edge-trapped wave appears, as the theory predicted.",
-    "why": "The work tests a theoretical prediction about a newer class of topological states, in which waves are confined to edges (hinges) rather than surfaces. It is worth attention as an experimental check of higher-order topology in three dimensions, though the text does not indicate specific applications."
-   },
-   "abstract": "Higher-order topological states are studied in a woodpile photonic crystal (PhC) having a large complete photonic bandgap. According to theoretical predictions, we fabricate a three-dimensional all-dielectric PhC with a millimeter-scale lattice period. The structure consists of two distinct lattice types that coincide through a structural displacement, where their interface intersection gives rise to hinge states. Microwave transmission measurements reveal transmission peaks and spatial localization at the intersection, demonstrating the hinge states. Furthermore, we confirm the absence of hinge states at a specific intersection. As theoretically predicted, hinge states emerge at intersections where the localized boundary polarizations are topologically different, whereas they are absent at intersections where the boundary polarizations are equivalent.",
    "source": "arxiv"
   }
  ]

@@ -1,6 +1,6 @@
 {
  "slug": "economics",
- "updated": "2026-12-18",
+ "updated": "2026-12-19",
  "papers": [
   {
    "uid": "arxiv:2612.27537",
@@ -14,12 +14,12 @@
    "primary_category": "econ.EM",
    "date": "2026-12-18",
    "summary": {
-    "one_liner": "The paper gives geometric conditions under which sequential multivariate probit models (chains of linked yes/no choices with correlated normal errors) are globally identified, and proves existence and strong consistency of maximum likelihood estimators, with asymptotic normality under further assumptions, including extensions such as endogenous switching.",
-    "plain": "The paper studies statistical models for a chain of connected yes/no decisions, where each step depends on the previous one and the errors are correlated. It asks when the data can uniquely pin down the model's parameters and when the standard estimation method works reliably. The authors give conditions on the explanatory variables, show that the estimator is consistent under mild assumptions, and extend the results to some more general settings.",
-    "why": "Sequential probit models are widely used in applied economics and social science for sequential choices and selection problems, so rigorous identification and consistency results matter for trusting their estimates. The paper also states mathematical bounds on derivatives of the multivariate normal log-CDF that it considers of independent interest; the text does not say how widely these bounds will be used beyond this setting.",
+    "ai": true,
     "background": "- Probit model: a regression for yes/no outcomes where a latent normal variable crosses a threshold.\n- Multivariate normal CDF: the probability that several correlated normal variables fall below set values.\n- Identification: whether different parameter values could produce the same data distribution; if not, the parameters are identified.\n- Maximum likelihood estimation: choosing parameters that make the observed data most probable.\n- Strong consistency: the estimator converges to the true value almost surely as the sample grows.\n- Fisher information matrix: a measure of how much information the data carry about parameters; its positive definiteness supports asymptotic normality.\n- Endogenous switching: a setting where the regime a unit falls into is itself chosen in a way correlated with outcomes.\n- Real analyticity: a smoothness property of functions that can be expressed as convergent power series.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The paper gives geometric conditions under which sequential multivariate probit models (chains of linked yes/no choices with correlated normal errors) are globally identified, and proves existence and strong consistency of maximum likelihood estimators, with asymptotic normality under further assumptions, including extensions such as endogenous switching.",
+    "plain": "The paper studies statistical models for a chain of connected yes/no decisions, where each step depends on the previous one and the errors are correlated. It asks when the data can uniquely pin down the model's parameters and when the standard estimation method works reliably. The authors give conditions on the explanatory variables, show that the estimator is consistent under mild assumptions, and extend the results to some more general settings.",
+    "why": "Sequential probit models are widely used in applied economics and social science for sequential choices and selection problems, so rigorous identification and consistency results matter for trusting their estimates. The paper also states mathematical bounds on derivatives of the multivariate normal log-CDF that it considers of independent interest; the text does not say how widely these bounds will be used beyond this setting."
    },
    "abstract": "We develop identification and maximum likelihood estimation theory for sequential multivariate probit models with an arbitrary number of selection criteria and extend the analysis to more general observation mechanisms. Combining real analyticity of the multivariate normal CDF with limiting-probability arguments, we derive geometric identification conditions on regression coefficients and extend these arguments to directional derivatives of sequential probabilities. The proposed conditions, imposed only at the true parameter vector, ensure global identification without requiring exclusion restrictions, independent variation of all indices or unbounded regressor support. Four is the smallest number of continuous regressors for which these conditions can hold for an arbitrary number of binary equations. Under the identification conditions and standard sampling and compactness assumptions, maximum likelihood estimators exist and are strongly consistent without moment restrictions on the regressors. Finite second moments of the regressors additionally ensure finiteness and positive definiteness of the Fisher information matrix and, under further standard regularity conditions, asymptotic normality. Identification and strong consistency extend to more general observation mechanisms, including endogenous switching in binary equations, through sequential subsystems whose outcomes can be reconstructed from the observed data. Of independent mathematical interest, we establish sharp linear and quadratic growth bounds in the norm of the centered arguments for mixed argument--covariance derivatives and second covariance derivatives of the multivariate normal log-CDF, respectively.",
    "source": "arxiv"
@@ -36,12 +36,12 @@
    "primary_category": "econ.EM",
    "date": "2026-12-18",
    "summary": {
-    "one_liner": "The paper studies regressions with a binary confounder measured only by a binary classifier's prediction, showing when including the noisy proxy adds included variable bias, and proposes a validation-free test of whether proxy error correlates with treatment.",
-    "plain": "Researchers often want to control for a yes/no factor, such as whether a person has a condition, but only have an automated classifier's guess about it. This paper looks at what goes wrong in a regression when that guess is used in place of the true factor. It finds that adding the guess can make bias worse, and that the problem is most serious when the guess's errors are linked to the treatment being studied.",
-    "why": "Machine-learning predictions are increasingly used as stand-ins for variables that are costly or impossible to measure directly, so whether including them is safe matters for applied causal estimates. The text does not say how widely this issue has been studied elsewhere, so its broader significance is unclear from the excerpt alone.",
+    "ai": true,
     "background": "- Omitted variable bias: leaving out a factor that affects both treatment and outcome distorts the estimated effect of treatment.\n- Proxy: a measurable stand-in for a factor that cannot be observed directly.\n- Included variable bias: bias introduced by adding a variable to a regression that is itself affected by the treatment or otherwise distorted.\n- Binary classifier: a model that sorts cases into two categories, such as yes or no.\n- Validation data: a small sample where the true values are known, used to check the proxy's accuracy.\n- Eigendecomposition: a matrix technique for extracting underlying patterns, here used to recover error rates from observed frequencies.\n- Size and power: how often a test wrongly rejects when there is no effect, and how often it correctly rejects when there is one.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The paper studies regressions with a binary confounder measured only by a binary classifier's prediction, showing when including the noisy proxy adds included variable bias, and proposes a validation-free test of whether proxy error correlates with treatment.",
+    "plain": "Researchers often want to control for a yes/no factor, such as whether a person has a condition, but only have an automated classifier's guess about it. This paper looks at what goes wrong in a regression when that guess is used in place of the true factor. It finds that adding the guess can make bias worse, and that the problem is most serious when the guess's errors are linked to the treatment being studied.",
+    "why": "Machine-learning predictions are increasingly used as stand-ins for variables that are costly or impossible to measure directly, so whether including them is safe matters for applied causal estimates. The text does not say how widely this issue has been studied elsewhere, so its broader significance is unclear from the excerpt alone."
    },
    "abstract": "We study regressions with a binary confounder proxied by a binary classifier prediction. Omitting the proxy leaves omitted variable bias; including it can introduce included variable bias. If the proxy error is uncorrelated with treatment and the proxy is informative, inclusion does not increase bias or change its sign. If the error is correlated with treatment, inclusion bias can have the opposite sign and be larger. We propose a test of this correlation that requires no validation data. With binary treatment and three proxies, eigendecomposition within treatment cells identifies error rates. Simulations show good size and power.",
    "source": "arxiv"
@@ -829,54 +829,6 @@
     "why": "Difference-in-differences is one of the most widely used tools for judging policy effects, and this work states its assumptions in a way that is weaker than the usual parallel-trends requirement. The Oregon experiment is a well-known health policy study, so the application makes the ideas concrete; the broader practical impact is not established by the text provided."
    },
    "abstract": "I study fuzzy difference-in-differences designs from a design-based perspective, in which potential outcomes and treatment decisions are fixed and only the assignment of a policy is random, with heterogeneous and possibly unknown assignment probabilities. The Wald-DiD design estimand equals an assignment-weighted complier effect plus contamination from switchers, from changes in always-takers' effects and from trends in untreated outcomes. I derive the conditions under which the estimand holds a clear causal interpretation. The conditions are weaker than parallel trends in both outcomes and treatments. We propose an Anderson--Rubin-type test with a conservative Neyman variance that remains valid under weak first stages, a sensitivity analysis for the complier effect, and estimators for designs with known assignment probabilities. An application to the Oregon Health Insurance Experiment illustrates the results.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.22984",
-   "title": "Long-Term Quantile Treatment Effects with Combined Experimental and Observational Data",
-   "url": "https://arxiv.org/abs/2611.22984v1",
-   "authors": [
-    "Nan Liu",
-    "Yanbo Liu",
-    "Yuya Sasaki",
-    "Yichong Zhang"
-   ],
-   "label": "arXiv:2611.22984v1",
-   "primary_category": "econ.EM",
-   "date": "2026-11-18",
-   "summary": {
-    "ai": true,
-    "background": "- Treatment effect: the difference in outcomes caused by an intervention, compared with not receiving it.\n- Quantile treatment effect: the effect at a given rank in the outcome distribution, such as the median or the 90th percentile, rather than the average.\n- Experimental vs. observational data: randomized experiments assign treatment by chance; observational data record what happened without such assignment.\n- Unconfoundedness: the assumption that, after accounting for observed characteristics, treatment is as good as random.\n- Latent unconfoundedness: a version of this assumption that works through unobserved (latent) variables linking the short-term and long-term data.\n- Efficient influence function: a tool that describes the most precise possible estimator for a quantity and underlies its variance.\n- Multiplier bootstrap and simultaneous confidence bands: resampling methods that produce a band covering the whole curve of effects across quantiles with a stated probability.",
-    "difficulty": "research-level",
-    "one_liner": "The paper identifies, estimates, and performs uniform inference on long-term quantile treatment effects by combining short-term experimental data with long-term observational data under a latent unconfoundedness assumption, using efficient influence functions and a multiplier bootstrap for simultaneous confidence bands.",
-    "plain": "Researchers often want to know how a policy or treatment affects outcomes years later, but experiments that run long enough to measure those outcomes are rare. This paper asks how to estimate the effect on the whole distribution of long-term outcomes (not just the average) by pairing a short experiment with long-term observational records. The authors state an estimation method and a way to draw confidence bands across many quantile levels at once.",
-    "why": "Policy evaluation frequently needs long-run effects that short trials cannot observe directly, so methods that combine data sources could matter for fields such as labor economics and program evaluation. The text itself does not report empirical applications or comparisons, so the practical reach of the method is not shown here."
-   },
-   "abstract": "This paper studies the identification, estimation, and inference of long-term quantile treatment effects (LTQTEs) when short-term experimental data are supplemented with long-term observational data. Under a latent unconfoundedness framework, we establish identification of the LTQTE curve and derive the corresponding efficient influence functions. Building on these influence functions, we propose a semiparametrically efficient estimation procedure and develop a multiplier bootstrap method for uniform inference on the LTQTE curve, yielding valid simultaneous confidence bands over a continuum of quantile indices.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.22793",
-   "title": "Does the AI Reviewer Alleviate or Aggravate the Maintenance Burden? Evidence from GitHub Copilot Reviewer",
-   "url": "https://arxiv.org/abs/2611.22793v1",
-   "authors": [
-    "Feiyang",
-    "Xu",
-    "Poonacha K. Medappa",
-    "Murat M. Tunc"
-   ],
-   "label": "arXiv:2611.22793v1",
-   "primary_category": "econ.GN",
-   "date": "2026-11-18",
-   "summary": {
-    "ai": true,
-    "background": "- Open-source software: publicly shared code that anyone can view, use, or contribute to, often maintained by unpaid volunteers.\n- Pull request (PR): a proposed code change submitted for review before it is merged into a project.\n- Maintainer: a person who reviews, accepts, and looks after a project.\n- Bot: an automated account that submits or handles changes without a human writing them.\n- Natural experiment: a real-world event (here, a product launch) that changes conditions for some users but not others, letting researchers study its effects without running a controlled trial.\n- Survival analysis: a statistical method for how long until an event happens, here how long until a PR is reviewed or merged; it is used here to compare review speed.",
-    "difficulty": "intermediate",
-    "one_liner": "A natural-experiment study of how the 2025 rollout of GitHub Copilot Reviewer, an AI code-review tool, changed pull-request volume, maintainer review workload, and review speed in open-source projects.",
-    "plain": "Open-source software is built by volunteers and companies who submit proposed code changes, called pull requests, which project maintainers must check before accepting. This paper looks at what happened when GitHub added an AI tool, Copilot Reviewer, that automatically reviews these changes. The authors use the tool's 2025 introduction as a natural experiment to compare how projects changed afterward.",
-    "why": "Maintainer time is a real bottleneck for open-source work, and AI tools are being pushed as a fix, so evidence on whether they reduce or increase that load matters for software practice and for how we think about automation in volunteer communities. The text does not show the size of the effects or the statistical details, so the strength of the conclusions cannot be judged from it alone."
-   },
-   "abstract": "This study examines how AI-based code reviewers reshape contribution behavior and maintenance dynamics in open-source software (OSS) communities. AI reviewers provide scalable, fast, and standardized evaluations. They reshape contributions as well as maintainers' workload. Leveraging the introduction of GitHub Copilot Reviewer on GitHub as a natural experiment in 2025, we investigate how AI review affects maintainers' workload and review efficiency as well as contribution behavior. We find that repository maintainers initially face a sharp increase in PR submissions and a higher review workload after the adoption of the AI reviewer. Over time, human contributions decline while the increase in bot-generated PRs is sustained. Interestingly, survival analysis reveals that AI reviewers increase review efficiency for human PR contributions, whereas bot PRs take longer to review and merge. Our findings suggest that while AI reviewers increase review efficiency, they aggravate the maintenance burden by encouraging more code contributions via humans and bots.",
    "source": "arxiv"
   }
  ]

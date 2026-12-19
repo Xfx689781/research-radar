@@ -1,7 +1,61 @@
 {
  "slug": "biochemistry",
- "updated": "2026-12-18",
+ "updated": "2026-12-19",
  "papers": [
+  {
+   "uid": "biorxiv:10.64898/2026.12.11.773234",
+   "title": "Characterization of a glycoside hydrolase that cleaves the rareGalNAcβ1->2(4,6-O-pyruvyl)Gal motif within a bacterial exopolysaccharide",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.11.773234v1",
+   "authors": [
+    "Kietzmann, V. D.",
+    "Mrozek, P.",
+    "Boehlich, G. J.",
+    "Hallgren, H. K.",
+    "Rohr, A. K.",
+    "Westereng, B.",
+    "Vaaje-Kolstad, G."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.12.11.773234 v1",
+   "primary_category": "biochemistry",
+   "date": "2026-12-19",
+   "summary": {
+    "one_liner": "Two GH123 glycoside hydrolases from the bacterium Luteolibacter sp. VK1 degrade a Lactiplantibacillus pentosus exopolysaccharide, with one enzyme (Lvk1GH123B) cleaving an unreported GalNAc-to-pyruvylated-Gal linkage and mutagenesis of Asp589/Glu590 supporting a substrate-assisted mechanism.",
+    "plain": "Bacteria make large sugar chains that form a protective slime outside their cells. This paper looks at a bacterial enzyme that cuts one such sugar chain, from a lactic acid bacterium, into smaller pieces. The authors found that one of the two candidate enzymes does most of the cutting, and that it breaks a specific sugar link that had not been reported before for this kind of enzyme.",
+    "why": "It adds a new cutting activity to the GH123 enzyme family, which is useful for understanding how bacteria break down complex sugars. The text does not say whether this has practical uses, so any wider application is unclear.",
+    "background": "- Exopolysaccharide (EPS): a long sugar polymer that bacteria release outside their cells.\n- Glycoside hydrolase (GH): an enzyme that cuts sugar chains at specific bonds; families (such as GH123) group enzymes by shared sequence and structure.\n- Endo-type cleavage: cutting inside the chain rather than peeling sugars off the end.\n- GalNAc and Gal: two sugar building blocks (N-acetylgalactosamine and galactose); pyruvyl is a small chemical group attached to the galactose.\n- Size-exclusion chromatography, NMR and mass spectrometry: lab methods for sorting molecules by size and identifying their structure.\n- Catalytic residues: amino acids (here aspartate and glutamate) that carry out the chemical cut; mutating them and measuring lost activity tests their role.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Bacterial exopolysaccharides (EPS) are a diverse group of glycans that can serve a variety of functions in bacterial communities. Their utilization requires carbohydrate-active enzymes capable of depolymerizing the polymer by acting on its backbone to generate smaller products. Here, we report the characterization of two glycoside hydrolases from the Gram-negative bacterium Luteolibacter sp. VK1 that degrade a high-molecular-mass EPS from Lactiplantibacillus pentosus KW1 (EPSLp) by an endo-type mechanism. The two enzymes, designated Lvk1GH123A and Lvk1GH123B, were assigned to the GH123 family based on sequence and structural analyses, with the latter identified as a distant homolog due to its low sequence similarity to known family members. While Lvk1GH123A showed only limited activity, size-exclusion chromatography revealed that Lvk1GH123B rapidly depolymerized EPSLp into smaller oligosaccharides. Nuclear magnetic resonance spectroscopy and mass spectrometry further demonstrated that Lvk1GH123B, cleaved the internal GalNAc{beta}1[-&gt;]2(4,6-O-pyruvyl)Gal linkage in EPSLp, a reaction that has not previously been reported. Substitution of putative active site residues Asp589 and Glu590 markedly reduced activity, supporting their respective roles as the auxiliary aspartate and catalytic glutamate, consistent with the proposed substrate-assisted catalytic mechanism of GH123 enzymes. Together, these findings expand the known catalytic repertoire of GH123 and highlight a previously unreported activity involved in bacterial EPS utilization.",
+   "source": "biorxiv"
+  },
+  {
+   "uid": "biorxiv:10.64898/2026.12.17.774941",
+   "title": "When Molecular Handedness Rewrites Enzyme Selectivity",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.17.774941v1",
+   "authors": [
+    "Goonetilleke, C. I.",
+    "Shikha, S.",
+    "Shrivastava, Y. S.",
+    "Mates, E.",
+    "Mondal, J.",
+    "Maiti, S.",
+    "Sen, A."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.12.17.774941 v1",
+   "primary_category": "biochemistry",
+   "date": "2026-12-19",
+   "summary": {
+    "one_liner": "Mirror-image forms of phenylalanine reverse their inhibitory effect on alkaline phosphatase depending on whether the substrate is a phosphomonoester or a phosphodiester, with molecular dynamics pointing to differential stabilization of catalytic intermediates.",
+    "plain": "Enzymes are biological catalysts that speed up chemical reactions, and many of them can act on several different targets. This paper looks at alkaline phosphatase, an enzyme that cuts phosphate groups off molecules, and asks whether small \"mirror-image\" versions of the amino acid phenylalanine can steer it. The authors report that the left-handed form blocks the enzyme's action on one type of phosphate-containing substrate, while the right-handed form blocks it much more strongly on another type, by as much as 50-fold.",
+    "why": "The work suggests that molecular handedness (chirality) could be used to direct a multifunctional enzyme toward one reaction rather than another, which may matter for understanding biological selectivity and for designing enzyme regulators. The text does not show applications beyond this enzyme, so the broader significance is still unclear.",
+    "background": "- Chirality: molecules that are mirror images of each other, like left and right hands, can behave differently in living systems.\n- Enantiomers: the two mirror-image forms of a molecule (here L- and D-phenylalanine).\n- Enzyme inhibition: a molecule that slows or blocks an enzyme's activity.\n- Phosphomonoester vs. phosphodiester: two classes of phosphate-containing molecules that enzymes break apart in different ways.\n- Oligonucleotide: a short strand of DNA or RNA; the study tests cutting of purine-rich sequences.\n- Kinetic and thermodynamic analyses: measurements of reaction speed and energy changes used to characterize binding and reactions.\n- Molecular dynamics simulation: a computer model that tracks how atoms move, used here to propose how intermediates are stabilized.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Molecular chirality is fundamental to biological recognition, yet how chiral additives regulate enzyme activity remains poorly understood. Here, we describe a striking substrate-dependent reversal of inhibition of alkaline phosphatase (ALP) activity by added phenylalanine enantiomers. L-phenylalanine (L-Phe) strongly inhibits ALP-catalyzed phosphomonoester hydrolysis, whereas D-phenylalanine (D-Phe) becomes a substantially more potent inhibitor for phosphodiester substrates, exhibiting up to 50-fold stronger inhibition. This inversion extends to oligonucleotide substrates, where D-Phe preferentially suppresses cleavage of purine-rich sequences. Kinetic and thermodynamic analyses show that this stereochemical switch is not due to changes in overall enzyme-ligand affinity. Instead, molecular dynamics simulations reveal preferential stabilization of distinct substrate-derived catalytic intermediates by the two enantiomers. Our results establish that molecular handedness can be used to selectively redirect the activity of multifunctional enzymes across different reaction pathways.",
+   "source": "biorxiv"
+  },
   {
    "uid": "biorxiv:10.64898/2026.12.18.775095",
    "title": "Expression, purification, and structural characterization of Chelonia mydas G6PC3",
@@ -16,12 +70,12 @@
    "primary_category": "biochemistry",
    "date": "2026-12-18",
    "summary": {
-    "one_liner": "A methods report on expressing, purifying and doing early cryo-EM screening of the green sea turtle ortholog of the ER membrane enzyme G6PC3, including particle dimers and an ALFA-tag nanobody test.",
-    "plain": "This paper is about preparing a protein from the green sea turtle, a version of a human enzyme linked to a blood disorder, so that its three-dimensional shape can be studied. The authors tested several versions from different species and picked the turtle one because it made enough protein and behaved well in a purification step. They then produced, purified, and looked at it with an electron microscope, seeing particles that pair up as dimers.",
-    "why": "Loss of this enzyme in people causes severe congenital neutropenia, a condition with too few neutrophils (infection-fighting white blood cells), so a usable structure could help explain how it works. The text reports only a workflow and early 2D images, not a full structure, so its wider significance is still uncertain.",
+    "ai": true,
     "background": "- G6PC3 is a membrane enzyme in the endoplasmic reticulum, an internal compartment of the cell.\n- It removes a sugar-like metabolite (1,5-anhydroglucitol-6-phosphate) that can block glycolysis, the cell's sugar-burning pathway, when it builds up.\n- Loss-of-function mutations in the human gene cause severe congenital neutropenia type 4.\n- An ortholog is the same gene in a different species; scientists screen orthologs to find one that is easier to make in the lab.\n- Cryo-EM (cryogenic electron microscopy) freezes molecules and images them to reveal their shape; 2D classification groups the particle images into view types.\n- Membrane proteins must be extracted with detergent-like agents to be purified; an ALFA tag is a small added sequence used to help identify or bind the protein, here via a nanobody (a small antibody fragment).",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "A methods report on expressing, purifying and doing early cryo-EM screening of the green sea turtle ortholog of the ER membrane enzyme G6PC3, including particle dimers and an ALFA-tag nanobody test.",
+    "plain": "This paper is about preparing a protein from the green sea turtle, a version of a human enzyme linked to a blood disorder, so that its three-dimensional shape can be studied. The authors tested several versions from different species and picked the turtle one because it made enough protein and behaved well in a purification step. They then produced, purified, and looked at it with an electron microscope, seeing particles that pair up as dimers.",
+    "why": "Loss of this enzyme in people causes severe congenital neutropenia, a condition with too few neutrophils (infection-fighting white blood cells), so a usable structure could help explain how it works. The text reports only a workflow and early 2D images, not a full structure, so its wider significance is still uncertain."
    },
    "abstract": "Glucose-6-phosphatase catalytic subunit 3 (G6PC3), also known as G6Pase-{beta}, is an endoplasmic reticulum (ER) membrane phosphatase that plays a crucial role in neutrophil function and survival. Together with the glucose-6-phosphate transporter (G6PT), G6PC3 removes 1,5-anhydroglucitol-6-phosphate, a metabolite that inhibits hexokinases and impairs glycolysis when it builds up. Loss-of-function variants in the human G6PC3 gene cause severe congenital neutropenia type 4. Structural studies of G6PC3 require the production of purified, homogeneous protein suitable for cryo-electron microscopy (cryo-EM). Here, we screened G6PC3 orthologs by transient transfection and identified the green sea turtle (Chelonia mydas) G6PC3 ortholog (ChmG6PC3) as a promising candidate based on its expression level and size-exclusion chromatography (SEC) profile. We then expressed ChmG6PC3 in HEK293S GnTI- cells using the pEG-BacMam system and purified it in lauryl maltose neopentyl glycol and cholesteryl hemisuccinate. SEC analysis and cryo-EM two-dimensional (2D) classification revealed particles assembled in dimers. To provide an additional feature for particle analysis, we fused an ALFA tag to the C terminus of ChmG6PC3. Cryo-EM 2D classification of the tagged protein in the presence of an anti-ALFA nanobody showed features consistent with nanobody binding. This workflow provides a starting point for further optimization and structural characterization of G6PC3 by cryo-EM.",
    "source": "biorxiv"
@@ -45,12 +99,12 @@
    "primary_category": "biochemistry",
    "date": "2026-12-18",
    "summary": {
-    "one_liner": "Cryo-EM and crystal structures of full-length human MARCH5 reveal a homodimer whose C-terminal extension docks onto the partner's RING domain, and mutagenesis and reconstitution assays link this RING-CTE interface to dimer integrity and ubiquitylation of the membrane protein Fis1.",
-    "plain": "Cells use small tags called ubiquitin to mark damaged or unneeded proteins for removal, and enzymes called E3 ligases decide which proteins get tagged. This paper studies MARCH5, an E3 ligase anchored in the membrane of mitochondria, the cell's energy-producing compartments. The authors determined its three-dimensional shape at moderate-to-high resolution and found that two copies pair up, with one part of each copy fitting onto the active region of the other.",
-    "why": "MARCH5 affects mitochondrial shape and cell death and has been flagged as a possible cancer vulnerability, so a structural map of how it works may help in designing inhibitors. The text also suggests a similar arrangement may exist in the yeast relative Doa10 and in the related MARCH family, but this is a suggestion from one yeast ortholog rather than a broad demonstration.",
+    "ai": true,
     "background": "- E3 ubiquitin ligase: an enzyme that attaches ubiquitin tags to target proteins, marking them for disposal or signaling.\n- MARCH family: membrane-anchored E3 ligases that help control quality of membrane proteins in various cell compartments.\n- RING domain: a compact structural module in many E3 ligases that carries out the tagging chemistry.\n- C-terminal extension (CTE): the tail end of the protein chain, here shown to contact the partner copy.\n- Homodimer: two identical protein copies bound together.\n- Cryo-EM and crystal structures: imaging and X-ray methods for determining 3D protein shapes at atomic or near-atomic detail.\n- Fis1: a mitochondrial membrane protein used here as a full-length substrate.\n- Reconstitution: rebuilding the process from purified parts in a test tube to see what each part is needed for.\n- Knockout and complementation: deleting a gene in cells, then restoring a version of it to test which features matter.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "Cryo-EM and crystal structures of full-length human MARCH5 reveal a homodimer whose C-terminal extension docks onto the partner's RING domain, and mutagenesis and reconstitution assays link this RING-CTE interface to dimer integrity and ubiquitylation of the membrane protein Fis1.",
+    "plain": "Cells use small tags called ubiquitin to mark damaged or unneeded proteins for removal, and enzymes called E3 ligases decide which proteins get tagged. This paper studies MARCH5, an E3 ligase anchored in the membrane of mitochondria, the cell's energy-producing compartments. The authors determined its three-dimensional shape at moderate-to-high resolution and found that two copies pair up, with one part of each copy fitting onto the active region of the other.",
+    "why": "MARCH5 affects mitochondrial shape and cell death and has been flagged as a possible cancer vulnerability, so a structural map of how it works may help in designing inhibitors. The text also suggests a similar arrangement may exist in the yeast relative Doa10 and in the related MARCH family, but this is a suggestion from one yeast ortholog rather than a broad demonstration."
    },
    "abstract": "The MARCH family of membrane-anchored RING-CH E3 ubiquitin ligases play key roles in membrane protein quality control across cellular compartments, yet structural information on metazoan family members has been limited. MARCH5, the only mitochondrial member of the family, regulates mitochondrial dynamics and apoptosis and has emerged as a cancer vulnerability. How MARCH5 is organized and regulated has remained unclear. Here, we report a 4.1 angstrom cryo-EM structure of full-length human MARCH5 that reveals a homodimer in which the C-terminal extension (CTE) of one protomer docks onto the RING domain of the other, and a 2.4 angstrom crystal structure that resolves this RING-CTE interface in detail. Using a reconstituted system that exhibits physiological substrate selectivity, we show that disrupting the RING-CTE interface compromises dimer integrity and impairs ubiquitylation of Fis1, a full-length membrane protein substrate. A similar requirement for the CTE in yeast Doa10, the ortholog of MARCH6, suggests that this interface may be shared across MARCH ligases. Structure-guided mutagenesis further implicates a conserved amphipathic helix and auto-ubiquitylation in MARCH5 function, and complementation of MARCH5 knockout cells largely corroborates these findings. Together, our results identify the RING-CTE interface as important for supporting MARCH5 dimer integrity and ligase activity and provide a structural basis for developing MARCH5 inhibitors.",
    "source": "biorxiv"
@@ -1537,54 +1591,6 @@
     "why": "The approach offers a general route to making engineered signaling proteins drug-controllable, which may matter for designing cell-based immunotherapies that can be dialed up or down. The text reports the effect in Jurkat cells only, so its relevance to therapy in patients is not established here."
    },
    "abstract": "Controlling signaling enzymes with small molecules is a central goal in chemical biology and is of great utility for engineering cell-derived immunotherapies. Yet strategies for conferring selective small-molecule sensitivity without disrupting a protein's native function remain limited. Here we present a generalizable approach to engineering small molecule-controlled multidomain protein kinases. Using deep mutational scanning of full-length Lck, a tyrosine kinase essential for T cell receptor (TCR) signaling, we measured the effect of nearly all single amino acid substitutions in the kinase domain on phosphotransferase activity. The resulting activity landscape defined the domain's tolerance to substitution, mapped the regulatory interfaces that tune phosphotransferase activity, and, by treating bulky substitutions as ligand proxies, nominated cryptic pockets where covalent liganding is predicted to allosterically inhibit Lck. In parallel screens, we measured the sensitization of each variant to five clinically approved, reversible drugs: dabrafenib, erlotinib, gefitinib, imatinib, and nilotinib. Together, these landscapes identified substitutions that preserved or enhanced activity while sensitizing Lck to inhibition. Sensitizing substitutions were distributed throughout the kinase domain, including positions more than 30 [A] from the ATP-binding site, implicating long-range allosteric networks linking distal perturbations to ATP-binding site conformation and inhibitor potency. Integrating the activity and sensitization landscapes yielded a nilotinib-sensitized variant, I312S, that supports TCR signaling and, upon drug treatment, selectively suppresses proximal signaling and IL-2 production in Jurkat cells even in the presence of endogenous Lck.",
-   "source": "biorxiv"
-  },
-  {
-   "uid": "biorxiv:10.64898/2026.11.16.767027",
-   "title": "Cryo-EM structure of plant ABCC1 reveals mode of arsenic transport",
-   "url": "https://www.biorxiv.org/content/10.64898/2026.11.16.767027v1",
-   "authors": [
-    "Wathukoralage, M.",
-    "Culbertson, A."
-   ],
-   "label": "bioRxiv doi:10.64898/2026.11.16.767027 v1",
-   "primary_category": "biochemistry",
-   "date": "2026-11-18",
-   "summary": {
-    "ai": true,
-    "background": "- ABC transporters: membrane proteins that use energy from ATP to move molecules across cell membranes.\n- Vacuole: a storage compartment inside plant cells where waste and toxins can be sequestered.\n- Phytochelatins (PCs): short peptides that bind heavy metals; PC2 and PC3 are versions with two and three units.\n- Arsenic(III): a toxic form of arsenic that binds strongly to sulfur atoms.\n- ATPase activity: the rate at which a protein breaks down ATP to power transport; used here as a readout of function.\n- Cryo-EM: an electron microscopy method that images frozen molecules to reconstruct their three-dimensional atomic structure.\n- Apo state: the protein without any bound substrate.\n- Note: the abstract text is missing the co-factor after \"in the presence of\", so the exact assay conditions cannot be stated.",
-    "difficulty": "research-level",
-    "one_liner": "Cryo-EM structures of maize ABCC1, a plant vacuolar transporter, in apo form and bound to a PC2-As(III) complex, with ATPase assays showing how phytochelatin chain length affects transport.",
-    "plain": "Plants can trap toxic heavy metals such as arsenic by binding them to small peptides called phytochelatins and then pumping the complexes into a storage compartment inside the cell. This paper uses a very high-resolution imaging method to look at the maize pump protein, ABCC1, both empty and holding an arsenic-peptide complex. The authors show where the arsenic sits and which protein residues help hold it.",
-    "why": "Knowing exactly how this pump grabs arsenic could help plant scientists think about engineering crops that tolerate contaminated soil, though the text itself does not test any crop. The work is a structural study, so its practical value is still speculative."
-   },
-   "abstract": "Plant ATP-binding cassette transporter C1 (ABCC1) mediates the vacuolar sequestration of heavy metal-phytochelatin (PC) complexes for cytosolic detoxification, yet the structural mechanisms of substrate recognition and metal coordination remain uncharacterized. Here, we report functional assays and single-particle cryo-EM structures of maize ABCC1 (ZmABCC1) in its apo state and bound to an PC2-As(III) complex. Functional assays demonstrate that ZmABCC1 ATPase activity is sequentially increased by glutathione, PC2, and PC3 in the presence of , supporting that longer PC chain lengths increase transport efficiency. The substrate-bound structure reveals the mode of substrate binding of the heavy metal complex, with the As(III) atom coordinated in a trigonal pyramidal geometry by three sulfur atoms from two PC2 ligands. Arg1200 plays a key role through nonpolar interaction with As(III) through its aliphatic side chain and an electrostatic interaction with the carboxyl group of PC2. These results define the molecular basis of PC-mediated heavy metal transport by plant ABCC1 which could be utilized to inform efforts to engineer crop stress resilience.",
-   "source": "biorxiv"
-  },
-  {
-   "uid": "biorxiv:10.64898/2026.11.13.766417",
-   "title": "IMPRESS: AI-coupled HPC workflows for protein design",
-   "url": "https://www.biorxiv.org/content/10.64898/2026.11.13.766417v1",
-   "authors": [
-    "Khare, S.",
-    "Jha, S.",
-    "Hooten, M.",
-    "Liyanaarachchi, A.",
-    "Alsaadi, A.",
-    "Goliyad, M."
-   ],
-   "label": "bioRxiv doi:10.64898/2026.11.13.766417 v1",
-   "primary_category": "biochemistry",
-   "date": "2026-11-18",
-   "summary": {
-    "ai": true,
-    "background": "- Protein design: inventing amino-acid sequences and 3D shapes that fold and perform a chosen function.\n- Backbone: the main chain of a protein's 3D structure, generated first by a generative model.\n- Inverse folding: predicting a sequence that would fold into a given backbone shape.\n- Structure predictor: a model that estimates the 3D shape a sequence will fold into.\n- Active-site motif: the few residues in an enzyme that do the chemistry; \"discontinuous\" means they are far apart in the sequence.\n- Binder: a molecule or protein that attaches to a target; PDZ domains are a common protein-binding module.\n- In silico: done by computer simulation or prediction, not in a physical experiment.\n- HPC workflow: software that runs many compute-heavy jobs across a high-performance computing cluster, here asynchronously.",
-    "difficulty": "research-level",
-    "one_liner": "IMPRESS is a runtime framework in which chained AI protein-design pipelines (backbone generation, inverse folding, structure prediction) adaptively halt, resample, or branch based on their own results, evaluated asynchronously, and is tested on enzyme active-site motifs, small-molecule binder design, and PDZ binder redesign using in silico metrics.",
-    "plain": "Designing new proteins with AI usually runs a fixed chain of models, where each stage filters candidates and the effort split between stages is set in advance. This paper describes IMPRESS, a system where each design pipeline can change its own course while it runs, such as trying more of the cheap steps or branching into new searches. The authors report that this helped on some hard enzyme-site problems that the fixed chain could not solve, though all their comparisons are computer-based predictions rather than lab experiments.",
-    "why": "Fixed pipelines can only discard candidates and may find nothing for targets far from what the AI models were trained on, so a way to redirect effort at runtime addresses a real limitation. The claims rest on in silico metrics only, and the authors themselves expect the benefit to matter most for distant targets, which they have not shown experimentally."
-   },
-   "abstract": "Protein design campaigns are often run as multi-stage pipelines with a generative backbone model, an inverse-folding model, and a structure predictor chained together in that order. The stages differ by one to two orders of magnitude in cost per candidate, and the allocation of sampling effort across them is fixed before a campaign begins. Such a filter cascade can only discard candidates. It cannot redirect sampling toward the regions of design space a model stack can reach, and for targets whose constraints are far from the generative model's training distribution it may return no solution at any practical sample count. We present IMPRESS (Integrated Machine-learning for PRotein Structures at Scale), a framework in which design pipelines are stateful objects that halt, continue, resample, or branch at runtime from their own accumulated results. Adaptive decisions are evaluated asynchronously with respect to execution, so a campaign refines itself without global synchronization. We apply IMPRESS to three problems: backbone generation on discontinuous enzyme active-site motifs, de novo small molecule binder design, and PDZ binder redesign. Adaptive parameterization solves active-site motifs carried on three or more discontinuous residue islands that a fixed cascade does not solve, shifts the realized task mix toward inexpensive sequence exploration, and produces sequence ensembles that explore broadly but stay near their inputs. All comparisons reported here are between in silico metrics. We expect that adaptive parameterization will matter most for targets furthest from the training distributions of the underlying models, and that the same primitives will accommodate experimental measurement as a steering signal.",
    "source": "biorxiv"
   }
  ]

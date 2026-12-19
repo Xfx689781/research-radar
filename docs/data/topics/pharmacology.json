@@ -1,7 +1,32 @@
 {
  "slug": "pharmacology",
- "updated": "2026-12-18",
+ "updated": "2026-12-19",
  "papers": [
+  {
+   "uid": "biorxiv:10.64898/2026.12.11.772815",
+   "title": "AI-agent-assisted discovery of first-in-class covalent inhibitors of Menin-MLL interaction with GPU-accelerated SCARdock",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.11.772815v1",
+   "authors": [
+    "Ai, Y.",
+    "Huang, X.",
+    "Li, H.",
+    "Wang, Z.",
+    "Liu, S."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.12.11.772815 v1",
+   "primary_category": "pharmacology and toxicology",
+   "date": "2026-12-19",
+   "summary": {
+    "one_liner": "A computational covalent-docking platform (SCARdock 2.0) with an AI-agent interface was used to find new covalent inhibitors that block the Menin-MLL protein interaction by binding Cys241 on Menin, with biochemical and cell-based follow-up.",
+    "plain": "The paper is about drug candidates that try to block two proteins, Menin and MLL, from sticking together. Menin-MLL interaction drives certain leukemias, so blocking it is a clinical goal. The authors used a computer docking tool, sped up with graphics processors and steered by a natural-language AI agent, to screen commercial compound libraries, and found three ligands that bind Menin, two of them by forming a permanent chemical bond to a cysteine residue (Cys241).",
+    "why": "It offers a new cysteine site on Menin (Cys241) as a possible target for covalent drugs, and the text argues that the short-peptide test used in many Menin-MLL screens can miss true inhibitors, a point that may matter for how such drugs are screened. The text is limited to a single paper with a small set of compounds, so its broader impact on drug development is not yet established.",
+    "background": "- Protein-protein interaction (PPI): two proteins binding together; inhibitors block that contact.\n- Menin and MLL (KMT2A) proteins: their interaction is linked to KMT2A-rearranged and NPM1-mutant leukemias; Menin-MLL inhibitors are already in clinical trials.\n- Covalent inhibitor: a drug that forms a stable chemical bond with a specific amino acid on its target, here cysteine (a sulfur-containing amino acid).\n- Covalent docking: computer simulation predicting how a molecule fits into a protein and can bond to it.\n- Fluorescence polarization (FP): a lab assay that measures how fast a fluorescent peptide tumbles, used to detect binding.\n- Mass shift: a change in a protein's measured molecular weight, used as evidence that a covalent bond formed.\n- MYC: a growth-promoting gene; cell lines with high MYC were more sensitive to the compounds.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Menin-MLL protein-protein interaction (PPI) inhibitors are clinical-stage therapies for KMT2A-rearrangement and NPM1-mutant leukemia, yet covalent inhibitors targeting Menin to date engage Cys329 at the mouth of the MLL-binding pocket and exceeds 500 Da, limiting their developability. W develope SCARdock 2.0, a GPU-accelerated covalent-docking platform with a natural-language AI-agent interface and use it to discover new Menin-MLL covalent inhibitors. Dual Cys329- and Cys241-directed screens of two commercial libraries, validated by fluorescence polarization (FP), yielded three ligands: LHX-2 and LHX-12 engage Cys241 covalently, whereas LHX-1 binds non-covalently. Covalent adduct formation was established by Cys241-dependent, Cys329-independent mass shifts. Because the 12-mer MLL4-15 FP format reports stabilization rather than displacement by these compounds, inhibition was confirmed with a longer MLLMBM1-LBM construct, which showed time- and concentration-dependent blockade of the Menin-MLL interaction, strongest for LHX-12. LHX-2 and LHX-12 were more cytotoxic in the MYC-high cell line MDA-MB-231 than in the MYC-low cell line T47D. This work identifies Cys241 as a covalently targetable site on Menin, delivers the first Cys241-directed Menin-MLL covalent inhibitors, documents a false-negative mode of the short-peptide FP assay for Menin-MLL inhibitors, and provides the first PPI discovery case for SCARdock. SCARdock 2.0 is freely available at https://github.com/SenLiu-Lab/SCARdock-v2.",
+   "source": "biorxiv"
+  },
   {
    "uid": "biorxiv:10.64898/2026.12.11.773251",
    "title": "AI-Driven Drug Repurposing for Glioblastoma with Experimental Validation",
@@ -15,12 +40,12 @@
    "primary_category": "pharmacology and toxicology",
    "date": "2026-12-18",
    "summary": {
-    "one_liner": "A computational screen (Boltz-2 and AutoDock Vina docking of 244 FDA-approved drugs against TOP2A, filtered for brain penetration) followed by lab tests of three top hits on GL261 mouse glioblastoma cells, finding amsacrine most potent.",
-    "plain": "Glioblastoma is an aggressive brain cancer with a grim outlook, and finding new uses for existing approved drugs can be faster than developing new ones. The researchers used computer models to predict which approved drugs would bind best to a cancer-linked protein called TOP2A, then tested the top three in mouse glioblastoma cells. All three killed cells in a dose- and time-dependent way, and the order of lab potency matched the order of predicted binding strength.",
-    "why": "The study tests whether a fast computer prediction can serve as a first-pass filter for choosing cancer drugs to test in the lab, which could save time and cost. It flags amsacrine, a drug that has received little attention for this cancer, as a candidate for further work. Whether the approach generalizes beyond these three compounds, one cell line, and one protein is not shown by this text.</why>\n<parameter name=\"background\">- Glioblastoma (GBM): the most common and deadliest primary brain tumor in adults; median survival is about 15 to 18 months.\n- Drug repurposing: finding new uses for drugs already approved for other conditions, which skips some early safety and development steps.\n- Molecular docking: computer simulation of how well a small molecule fits and binds to a protein; more negative kcal/mol values indicate stronger predicted binding.\n- TOP2A (topoisomerase II alpha): an enzyme needed when cells divide; it is more active in tumor tissue here.\n- TCGA and GTEx: public databases of gene activity in tumors and normal tissue, used to compare them.\n- GL261: a mouse brain tumor cell line used as a laboratory model; results in mouse cells do not directly establish effects in humans.\n- Blood-brain barrier: the filter that limits which drugs reach the brain.\n- Dose- and time-dependent: effect grows with higher concentration and longer exposure.\n- Micromolar (µM): a very small concentration unit.</background>\n<parameter name=\"difficulty\">research-level",
+    "ai": true,
     "background": "",
     "difficulty": "",
-    "ai": true
+    "one_liner": "A computational screen (Boltz-2 and AutoDock Vina docking of 244 FDA-approved drugs against TOP2A, filtered for brain penetration) followed by lab tests of three top hits on GL261 mouse glioblastoma cells, finding amsacrine most potent.",
+    "plain": "Glioblastoma is an aggressive brain cancer with a grim outlook, and finding new uses for existing approved drugs can be faster than developing new ones. The researchers used computer models to predict which approved drugs would bind best to a cancer-linked protein called TOP2A, then tested the top three in mouse glioblastoma cells. All three killed cells in a dose- and time-dependent way, and the order of lab potency matched the order of predicted binding strength.",
+    "why": "The study tests whether a fast computer prediction can serve as a first-pass filter for choosing cancer drugs to test in the lab, which could save time and cost. It flags amsacrine, a drug that has received little attention for this cancer, as a candidate for further work. Whether the approach generalizes beyond these three compounds, one cell line, and one protein is not shown by this text.</why>\n<parameter name=\"background\">- Glioblastoma (GBM): the most common and deadliest primary brain tumor in adults; median survival is about 15 to 18 months.\n- Drug repurposing: finding new uses for drugs already approved for other conditions, which skips some early safety and development steps.\n- Molecular docking: computer simulation of how well a small molecule fits and binds to a protein; more negative kcal/mol values indicate stronger predicted binding.\n- TOP2A (topoisomerase II alpha): an enzyme needed when cells divide; it is more active in tumor tissue here.\n- TCGA and GTEx: public databases of gene activity in tumors and normal tissue, used to compare them.\n- GL261: a mouse brain tumor cell line used as a laboratory model; results in mouse cells do not directly establish effects in humans.\n- Blood-brain barrier: the filter that limits which drugs reach the brain.\n- Dose- and time-dependent: effect grows with higher concentration and longer exposure.\n- Micromolar (µM): a very small concentration unit.</background>\n<parameter name=\"difficulty\">research-level"
    },
    "abstract": "Glioblastoma multiforme (GBM) remains the most lethal primary brain malignancy in adults, with a median prognosis of 15 to 18 months. Drug repurposing offers a way for new therapeutics that would bypass the cost and timeframe of de novo development, but candidate prioritization remains a bottleneck. This study asked whether deep learning-based docking affinity predicts cellular efficacy well enough to serve as a first-pass screen for GBM drug candidates. Differential expression analysis of TCGA-GBM against GTEX normal brain tissue identified 17,936 differentially expressed genes from 55,798 tested. Topoisomerase II alpha (TOP2A) was selected as the primary target on the basis of strong upregulation in tumor tissue and a significant association between high expression and reduced overall survival (log-rank p = 0.031). A library of 244 FDA-approved compounds was docked against TOP2A using Boltz-2 with AutoDock Vina as a corroborating method and filtered for predicted blood-brain barrier penetration using CNS Multiparameter Optimization scoring. The three highest-affinity compounds clearing the filter were amsacrine (-10.3 kcal/mol), teniposide (-9.7 kcal/mol), and doxorubicin (-8.9 kcal/mol). All three compounds were tested against GL261 murine glioblastoma cells at 0.04, 0.2, and 1.0 micro Molar over four days, quantified by two independent methods: automated cell counting at the Day 4 endpoint and daily phase-contrast imaging with AI-based segmentation. Every compound reduced viability in a dose- and time-dependent manner, reaching approximately 99% inhibition at 1.0 micro Molar. At the two sub-saturating concentrations, experimental potency ranked amsacrine > teniposide > doxorubicin, matching the rank order of predicted binding affinity, with significant cross-compound differences at both 0.04 micro molar (F = 56.3, p = 1.3 X 10-) and 0.2 micro lolar (F = 11.1, p = 0.0096). The two quantification methods agreed on this order independently. Amsacrine, which has received little attention in the GBM repurposing literature relative to teniposide and doxorubicin, was the most potent compound tested. These results support deep learning docking affinity as a useful prioritization signal for GBM drug repurposing and identify amsacrine as a candidate warranting evaluation in human glioblastoma cell lines and in vivo models.",
    "source": "biorxiv"
@@ -718,64 +743,6 @@
     "why": "Gemcitabine resistance is a central problem in pancreatic cancer, and the paper offers a proof-of-concept way to pair an RNA-targeting tool with chemotherapy. Because the silencing is meant to be transient, it may suit safer, temporary treatments, but the text is a single preclinical study in one xenograft model, so clinical relevance is unproven."
    },
    "abstract": "Pancreatic ductal adenocarcinoma (PDAC) remains one of the deadliest cancers, largely due to its poor response to chemotherapy and the development of drug resistance. Survivin (BIRC5), an inhibitor of apoptosis frequently overexpressed in PDAC, contributes to tumor cell survival and gemcitabine resistance, making it an attractive therapeutic target. Here, we developed a lipid nanoparticle (LNP)-based platform for the delivery of preassembled spCas13b ribonucleoproteins (RNPs) to achieve transient and sequence-specific RNA silencing in pancreatic cancer cells. We optimized ionizable lipid formulations for Cas13b RNP encapsulation and identified a formulation achieving approximately 80% encapsulation efficiency, with sustained colloidal stability and gene-silencing activity during seven days of storage at 4{degrees}C. LNP-delivered Cas13b RNPs efficiently silenced endogenous BIRC5 in three pancreatic cancer cell lines, reducing survivin protein levels and inducing apoptosis. In gemcitabine-resistant PANC-1 cells, BIRC5 silencing synergistically enhanced the cytotoxic effect of gemcitabine in vitro. This therapeutic combination was further evaluated in a PANC-1 xenograft model, where only the combined administration of BIRC5-targeting Cas13b RNP-LNPs and gemcitabine significantly inhibited tumor growth, without apparent systemic toxicity. Intratumoral administration also restricted nanoparticle distribution to the injected tumors. These findings establish LNP-mediated delivery of Cas13b RNPs as a new strategy for transient RNA-targeted therapy and provide proof of concept for combining survivin silencing by Cas13b with chemotherapy to address gemcitabine resistance in pancreatic cancer.",
-   "source": "biorxiv"
-  },
-  {
-   "uid": "biorxiv:10.64898/2026.11.16.766943",
-   "title": "Native-like 3D colonoids reveal mechanisms of colonic drug disposition",
-   "url": "https://www.biorxiv.org/content/10.64898/2026.11.16.766943v1",
-   "authors": [
-    "Hammar, R.",
-    "Lundquist, P.",
-    "Vo, D. S.",
-    "Tzioufa, F.",
-    "Eriksson, J.",
-    "Lopes, A. C. C.",
-    "Hammer, H. S.",
-    "Pötz, O.",
-    "Di Martino, M. L.",
-    "Graf, W.",
-    "Hubert, M.",
-    "Sundbom, M.",
-    "Sellin, M. E.",
-    "Artursson, P."
-   ],
-   "label": "bioRxiv doi:10.64898/2026.11.16.766943 v1",
-   "primary_category": "pharmacology and toxicology",
-   "date": "2026-11-18",
-   "summary": {
-    "ai": true,
-    "background": "- Organoids: small 3D clusters of cells grown in a dish from stem cells that mimic parts of an organ.\n- Colonoid: an organoid grown from colon tissue.\n- ADME-T: absorption, distribution, metabolism, excretion and toxicity, the body's handling of a drug.\n- Transporters (P-gp, BCRP) pump drugs in or out of cells; enzymes (CYP3A4, UGT1A, SULT1A) chemically modify drugs.\n- Apical vs basal-out: whether the cells' inner-facing or outer-facing surface is exposed to the liquid around them.\n- Microvilli: tiny projections on intestinal cells that greatly enlarge the absorbing surface.\n- Proteomics and lipidomics: measuring the sets of proteins and fats in cells.\n- HEK293: a standard, simpler human cell line used as a reference.\n- Fic: intracellular bioavailability, the fraction of a drug that is free to reach targets inside cells.",
-    "difficulty": "research-level",
-    "one_liner": "Establishes adult colonic stem-cell-derived 3D organoids (colonoids) as a more native-like model for studying how drugs are absorbed, metabolised and transported in the large intestine, and links microvillar surface architecture to intracellular drug availability.",
-    "plain": "Drug researchers have mostly studied how medicines pass through the small intestine using lab-grown mini-organs, and the large intestine (colon) has received much less attention. This paper grows colon mini-organs from adult stem cells and compares them with real colon tissue and with cells taken directly from it. The authors report that the cells taken from tissue were a better reference than the tissue itself, and that certain mini-organ setups matched that reference most closely.",
-    "why": "Colon drug handling matters for oral medicines and for predicting how drugs behave in the body, and better lab models could make such predictions more reliable. The finding that the shape of the cell surface (microvilli, the tiny finger-like projections) affects how drugs enter cells may be relevant to drug design, though the text alone does not show how far this extends to patients."
-   },
-   "abstract": "Intestinal organoid research in drug absorption, distribution, metabolism, excretion, and toxicity (ADME-T) has focused predominantly on small intestinal enteroids, leaving colonic drug handling comparatively unexplored. Here, we established and characterized adult colonic stem cell-based three-dimensional (3D) organoid (colonoid) models as physiologically relevant New Approach Methodologies (NAMs). Donor-matched mucosal tissue, isolated primary epithelial cells, and 3D colonoids were characterized using global and targeted proteomics, fixed and live-cell microscopy, functional ADME-T assays and targeted lipidomics. This complementary analysis identified isolated primary epithelial cells as a more representative native epithelial reference than excised mucosal tissue. Suspended differentiated apical- and basal-out colonoid configurations more closely matched this reference across the assessed characteristics. Together, these two configurations provided access to both apical and basolateral epithelial surfaces, enabling functional studies of key drug transporters (P-gp, BCRP) and metabolizing enzymes (CYP3A4, UGT1A, SULT1A) in a native-like setting. Measurement of intracellular bioavailability (Fic), reflecting drug availability to intracellular targets, revealed lipophilicity-dependent microvillar absorption mechanisms. Hydrophilic compounds exploited the enlarged membrane surface provided by microvilli, whereas highly permeable lipophilic compounds seemingly entered only at the microvillus tips. Compared with HEK293 cells, an established reference model for Fic measurements, colonoids combined native-like epithelial geometry with higher phospholipid content and generally stronger intracellular drug binding, highlighting the importance of both architecture and cellular composition for studying colonic drug disposition. These colonoid models provide a physiologically relevant platform for investigating colonic ADME-T and reveal how microvillar architecture shapes intracellular drug bioavailability.",
-   "source": "biorxiv"
-  },
-  {
-   "uid": "biorxiv:10.64898/2026.11.16.766960",
-   "title": "Pharmacolibrary: Interoperable executable models for PK, PD and PGx derived from published evidence",
-   "url": "https://www.biorxiv.org/content/10.64898/2026.11.16.766960v1",
-   "authors": [
-    "Kulhanek, T.",
-    "Denil, S.",
-    "Izmirli, B.",
-    "Ertaylan, G."
-   ],
-   "label": "bioRxiv doi:10.64898/2026.11.16.766960 v1",
-   "primary_category": "pharmacology and toxicology",
-   "date": "2026-11-18",
-   "summary": {
-    "ai": true,
-    "background": "- Pharmacokinetics (PK): what the body does to a drug, such as absorption, distribution and clearance.\n- Pharmacodynamics (PD): what the drug does to the body, such as its effect on a target.\n- Pharmacogenomics (PGx): how a person's genes change their response to drugs.\n- Executable model: a mathematical model written in software code that can be run to simulate outcomes.\n- Standard formats (Modelica, FMI, SBML, CellML, MATLAB): shared file types that let models be exchanged between tools.\n- Large language model (LLM): an AI system that reads and generates text; here used to extract numbers from papers.\n- Open-weight model: an AI model whose trained parameters are publicly released, so it can be run locally.\n- Provenance tracking: recording where each piece of data came from.",
-    "difficulty": "research-level",
-    "one_liner": "Pharmacolibrary v26.11 is a source-traceable resource that uses a multi-agent LLM-plus-validation workflow to turn published pharmacokinetic, pharmacodynamic and pharmacogenomic evidence into executable models in several standard modelling formats.",
-    "plain": "Knowledge about how drugs move through and act on the body is scattered across journal papers, databases and existing computer models, which makes it hard to reuse or check. This paper describes a system that uses AI language models to pull drug parameters out of the published literature, checks them with fixed rules, records where each value came from, and turns them into runnable simulation models with browser-based demos. The authors report only preliminary tests, which suggested that splitting extraction into several steps worked better than a single pass, and that locally run open-source models performed at least comparably to leading commercial AI models.",
-    "why": "Automated, auditable curation of drug data could make pharmacological models easier to reuse, compare and reproduce across research, simulation and teaching. The evaluation is described only as preliminary, so the reliability of the extracted parameters at scale is not yet established by the text."
-   },
-   "abstract": "Published pharmacological knowledge is distributed across heterogeneous scientific literature, databases, and computational models, making systematic reuse, comparison, and reproducibility difficult. We present Pharmacolibrary v26.11, a source-traceable resource that connects pharmacokinetic (PK), pharmacodynamic (PD), and pharmacogenomic (PGx) knowledge with executable models, simulations, and interactive visualizations. A multi-agent workflow combines LLM-assisted literature retrieval and extraction with deterministic validation, ontology mapping, provenance tracking, automated model generation, and rule-based review. The system transforms published evidence and extracted parameters into executable models across Modelica, FMI, SBML, MATLAB, and CellML and provides browser-based simulations for research and education. Preliminary evaluation indicates that decomposing literature extraction into multiple stages improves parameter recovery compared with single-pass extraction and that locally deployed open-weight models can provide performance that is at least comparable with frontier commercial LLMs. Pharmacolibrary provides a foundation for scalable, auditable curation of pharmacological knowledge and for connecting published evidence to reusable computational models across research, simulation, and education.",
    "source": "biorxiv"
   }
  ]

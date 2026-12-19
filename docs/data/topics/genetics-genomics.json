@@ -1,7 +1,54 @@
 {
  "slug": "genetics-genomics",
- "updated": "2026-12-18",
+ "updated": "2026-12-19",
  "papers": [
+  {
+   "uid": "biorxiv:10.64898/2026.12.16.774678",
+   "title": "Human germline mutation hotspots span multiple genomic scales and highlight a prominent role of maternal mutagenesis",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.16.774678v1",
+   "authors": [
+    "Cramer, N.",
+    "Gao, Z.",
+    "Moorjani, P. G."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.12.16.774678 v1",
+   "primary_category": "genomics",
+   "date": "2026-12-19",
+   "summary": {
+    "one_liner": "The paper introduces HOTSPOTS, a wavelet-based method for finding regions of elevated germline mutation density at multiple genomic scales, and applies it to putatively neutral variants from 54,773 European and African-ancestry genomes in gnomAD.",
+    "plain": "The DNA a person inherits from their parents is not copied evenly across the genome: some stretches accumulate new mutations more often than others. This paper describes a new statistical tool that scans genomes at several zoom levels to flag these \"hotspots\" of unusually dense mutations. The authors report that hotspots for most mutation types carry more mutations inherited from mothers than from fathers, which points to the egg-producing side of reproduction as a major source of this uneven pattern.",
+    "why": "Knowing where and why mutation rates differ across the genome matters for understanding human genetic variation and disease-linked mutations. The maternal bias is a specific, testable claim about biology, though the text alone does not show how strong or robust it is beyond the reported simulations and dataset.",
+    "background": "- Germline mutations are changes in DNA passed from parent to child, in sperm or egg cells.\n- Mutation rate varies across the genome, so some regions have more changes than others.\n- \"Wavelet-based\" means the method analyses patterns at multiple sizes at once, like looking at a map at several zoom levels.\n- Hotspots here are regions of unusually high mutation density, covering roughly 1 to 14 percent of the genome depending on mutation type, at scales of about 100 kilobases to 10 megabases.\n- \"Putatively neutral\" variants are changes assumed not to affect survival or reproduction, so they mostly reflect mutation rather than selection.\n- gnomAD is a large public database of human genome sequences.\n- \"Maternal vs paternal\" refers to whether a de novo mutation was inherited from the mother or the father.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Mutation rates vary across the human genome, yet their spatial organization and underlying mechanisms remain poorly understood. We introduce HOTSPOTS, a wavelet-based method for detecting localized elevations in mutation density across genomic scales. Simulations demonstrate that the method is accurate and outperforms fixed-window approaches. Application to putatively neutral variants from 54,773 genomes of European and African ancestry in the Genome Aggregation Database identifies hotspots across seven mutation types that vary in genomic coverage (1--14% of the genome) and characteristic spatial scales (100kb -- 10Mb). These hotspots are conserved between populations and enriched for de novo mutations but exhibit mutation type-specific associations with genomic features. Notably, hotspots for most mutation types show greater enrichment for maternal than paternal mutations, implicating both female germline-specific and sex-shared mutational processes in shaping regional heterogeneity. Our findings establish a framework for multiscale hotspot discovery and provide new insights into the mechanisms underlying mutation rate variation.",
+   "source": "biorxiv"
+  },
+  {
+   "uid": "biorxiv:10.64898/2026.12.17.775036",
+   "title": "Haplotype-resolved genome assembly of the Australian mulloway (Argyrosomus japonicus)",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.17.775036v1",
+   "authors": [
+    "Subramanian, S.",
+    "Freeman, M.",
+    "Hughes, J.",
+    "Becker, A."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.12.17.775036 v1",
+   "primary_category": "genomics",
+   "date": "2026-12-19",
+   "summary": {
+    "one_liner": "A chromosome-level, haplotype-resolved reference genome (696 Mb, scaffold N50 30.46 Mb) for the Australian mulloway (Argyrosomus japonicus), assembled from Hi-C and HiFi long-read data and benchmarked with BUSCO and Compleasm.",
+    "plain": "Mulloway is a large saltwater fish found around Australia that is fished recreationally, commercially and culturally. This study built a high-quality, near-complete reference copy of its genetic code, which did not previously exist for Australian mulloway. The authors say it will serve as a base for later comparisons across fish from different locations.",
+    "why": "A reference genome is a basic tool: it lets researchers compare fish from different places to see how populations differ, which matters for decisions such as stocking and avoiding harm from mixing genes between populations. The text reports quality scores and about 23,295 predicted protein-coding genes, but does not itself test any fisheries outcome, so its management value is a stated expectation rather than a demonstrated result.",
+    "background": "- Genome: the complete set of an organism's DNA, here split into chromosomes.\n- Haplotype-resolved: the two inherited copies of each chromosome are assembled separately instead of blended together.\n- Hi-C and HiFi: sequencing methods; HiFi gives long, accurate DNA reads and Hi-C shows which pieces sit on the same chromosome.\n- De novo assembly: building a genome from scratch from short and long reads, without a pre-existing reference.\n- N50: a measure of how contiguous an assembly is; larger means fewer, longer pieces.\n- BUSCO and Compleasm: tools that check what fraction of expected single-copy genes are present and complete (scores near 100% are good).\n- Resequencing and stocking: sequencing many individuals to study population structure; stocking means releasing hatchery fish, which can mix genes between populations.",
+    "difficulty": "intermediate",
+    "ai": true
+   },
+   "abstract": "Mulloway (Argyrosomus japonicus) is a saltwater fish species found in Australia and distributed across the Pacific and Indian Oceans. It is an important target species for recreational, commercial and cultural fisheries in Australian estuaries and coastal regions... Whole-genome data provide an ideal resource for understanding fine-scale genetic structure among populations and is useful for fisheries management approaches such as stocking, where the translocation of genes and outbreeding depression is a risk. As a complete nuclear genome sequence for Australian mulloway is currently unavailable, the primary aim of this study was to generate a high-quality reference genome. Using Hi-C and HiFi sequencing technologies, the genome sequence data reads were generated, which were used to reconstruct the whole genome through de novo assembly at the chromosomal level. The resulting high-quality haplotype-resolved genome assembly has a total size of 696 Mb, with scaffold and contig N50 values of 30.46 Mb and 19.59 Mb, respectively. Benchmarking Universal Single-Copy Orthologs (BUSCO) analysis showed completeness scores of 99.7% for the genome and 99.6% for the proteome. Compleasm benchmarking produced similarly high completeness scores of 99.9% and 99.7% for the genome and proteome, respectively. Genome annotation identified 23,295 protein-coding genes. This study will provide a foundation for resequencing mulloway from various locations, which will help to understand the genetic structure, evolution of those populations and sustainable management of the species.",
+   "source": "biorxiv"
+  },
   {
    "uid": "biorxiv:10.64898/2026.12.16.773803",
    "title": "Sex-biased population genetic models of local ancestry: a phase-type distribution approach",
@@ -16,12 +63,12 @@
    "primary_category": "genomics",
    "date": "2026-12-18",
    "summary": {
-    "one_liner": "The paper extends tract-length-based inference of admixture history to sex-biased migration and the X chromosome, using Markovian approximations of recombination modeled as quotient Markov chains and phase-type distributions, implemented in the tracts 2.0 software.",
-    "plain": "When populations mix, each person's genome becomes a patchwork of stretches inherited from different ancestral groups. The lengths of these stretches reveal when the mixing happened and how much it happened, and this paper extends that method so it can also tell whether the mixing was driven more by men or by women. The authors applied the updated tool to six admixed populations from the 1000 Genomes Project, analyzing autosomes and the X chromosome together.",
-    "why": "Using the X chromosome, which men inherit from their mothers only, lets researchers separate male and female contributions to gene flow, which the earlier autosome-only tools could not do. The reported findings, such as male-biased European gene flow and recurrent gene flow, match or extend prior work, but the text does not establish how these results compare with other independent evidence.",
+    "ai": true,
     "background": "- Admixture: mixing of previously separate populations, which leaves mixed ancestry in descendants' genomes.\n- Local ancestry tracts: continuous stretches of DNA from one source population; they shorten over generations because recombination (the shuffling of DNA during egg and sperm formation) breaks them up.\n- Markov model: a model in which the next step depends only on the current state; used here as an approximation of how tract lengths change.\n- Phase-type distribution: a standard probability distribution built from a chain of hidden stages, used here to describe tract lengths.\n- X chromosome: men carry one copy from their mother only, so its ancestry pattern is sensitive to sex-biased migration.\n- Sex-biased migration: a difference between how many men versus women move between or contribute from populations.\n- Demes: a standard file format for describing demographic models.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The paper extends tract-length-based inference of admixture history to sex-biased migration and the X chromosome, using Markovian approximations of recombination modeled as quotient Markov chains and phase-type distributions, implemented in the tracts 2.0 software.",
+    "plain": "When populations mix, each person's genome becomes a patchwork of stretches inherited from different ancestral groups. The lengths of these stretches reveal when the mixing happened and how much it happened, and this paper extends that method so it can also tell whether the mixing was driven more by men or by women. The authors applied the updated tool to six admixed populations from the 1000 Genomes Project, analyzing autosomes and the X chromosome together.",
+    "why": "Using the X chromosome, which men inherit from their mothers only, lets researchers separate male and female contributions to gene flow, which the earlier autosome-only tools could not do. The reported findings, such as male-biased European gene flow and recurrent gene flow, match or extend prior work, but the text does not establish how these results compare with other independent evidence."
    },
    "abstract": "The genomes of admixed individuals can be modeled as mosaics of segments, or tracts, inherited from different source populations. Because recombination breaks down these tracts over generations, their length distribution is informative about the timing and magnitude of admixture. Existing inference tools using tract lengths rely on Markovian approximations that are biased for recent admixture and are restricted to autosomes, which prevents the inference of sex-specific migration. Here we generalize tract-length inference to include sex-biased migration and the X chromosome. To do so, we present a framework to build Markovian approximations of genetic transmission, which starts by modeling recombination during a single meiosis as a Markov process along the genome, and then derives Markov models of ancestral lineages as Quotient Markov Chains. This framework clarifies the relationship between classical Markovian approximations, provides generic formulae for their transition rates, and yields models of increasing accuracy and biological realism. We then show that, under any such model, the distribution of tract lengths can be expressed as a phase-type distribution (or a mixture of them), which avoids tedious model-specific calculations. These methods are implemented in tracts 2.0, which also adopts a standardized, Demes-based specification of demographic models. The suitability of tracts 2.0 is illustrated through demographic inference from local ancestry on six admixed populations from the 1000 Genomes Project, in which tracts on the autosomes and the X chromosome are analyzed jointly. Inferred models with a single pulse of gene flow recapitulate previously documented patterns of male-biased European gene flow in most populations. The best-fit models, however, feature recurrent gene flow. In the Colombian and Puerto Rican populations, inferred gene flow in more recent generations features male bias from multiple source populations, implying a female-biased contribution from the admixed population.",
    "source": "biorxiv"
@@ -40,12 +87,12 @@
    "primary_category": "genomics",
    "date": "2026-12-18",
    "summary": {
-    "one_liner": "This paper builds an integrated RNA-seq, ATAC-seq and Hi-C resource in the ReNcell VM human ventral midbrain progenitor line during neuronal differentiation, and uses it to prioritize candidate effector genes at GWAS loci for ADHD, OCD and risk tolerance.",
-    "plain": "Genetic studies have found many spots in the human genome linked to traits such as ADHD, obsessive-compulsive disorder and risk-taking, but it is often unclear which nearby genes those spots actually affect and how. The authors grew a cultured human brain-precursor cell line, turned it into neuron-like cells, and mapped which DNA regions were open, which genes were active, and how the DNA folds in 3D at each stage. They then used these maps to suggest likely target genes for the trait-linked variants, finding that most suggested genes were not the nearest gene to the variant.",
-    "why": "Most genetic variants linked to brain-related traits sit in non-coding DNA, so pointing to the genes they act through is a central bottleneck for turning association studies into biology. The resource is public-facing for other researchers to test, though the text does not show that the predicted genes have been experimentally confirmed, so its value rests on how well these predictions hold up.",
+    "ai": true,
     "background": "- GWAS (genome-wide association study): scans many people's DNA to find variants statistically linked to a trait; a \"locus\" is a region where such variants cluster.\n- Effector gene: the gene that a variant actually changes to influence a trait, which is often not the closest gene.\n- ATAC-seq: a method that finds open, accessible stretches of DNA, often where regulatory switches sit.\n- Hi-C: a method that maps which distant DNA segments physically contact each other when the genome folds in the nucleus; TADs and A/B compartments are large-scale folding patterns.\n- RNA-seq: measures which genes are switched on and how strongly.\n- Stratified LD score regression: a statistical test asking whether trait heritability concentrates in particular genomic annotations.\n- Neural progenitor and differentiation: immature cells that can mature into specific cell types such as neurons; ReNcell VM is an expandable line of these cells from the ventral midbrain, which contains dopamine-producing regions.\n- Promoter: the DNA region just before a gene where transcription starts.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "This paper builds an integrated RNA-seq, ATAC-seq and Hi-C resource in the ReNcell VM human ventral midbrain progenitor line during neuronal differentiation, and uses it to prioritize candidate effector genes at GWAS loci for ADHD, OCD and risk tolerance.",
+    "plain": "Genetic studies have found many spots in the human genome linked to traits such as ADHD, obsessive-compulsive disorder and risk-taking, but it is often unclear which nearby genes those spots actually affect and how. The authors grew a cultured human brain-precursor cell line, turned it into neuron-like cells, and mapped which DNA regions were open, which genes were active, and how the DNA folds in 3D at each stage. They then used these maps to suggest likely target genes for the trait-linked variants, finding that most suggested genes were not the nearest gene to the variant.",
+    "why": "Most genetic variants linked to brain-related traits sit in non-coding DNA, so pointing to the genes they act through is a central bottleneck for turning association studies into biology. The resource is public-facing for other researchers to test, though the text does not show that the predicted genes have been experimentally confirmed, so its value rests on how well these predictions hold up."
    },
    "abstract": "Genome-wide association studies (GWAS) have identified numerous loci associated with neuropsychiatric and behavioral traits, but the regulatory mechanisms and effector genes underlying these associations remain difficult to resolve. Here, we generated an integrated transcriptomic and regulatory genomic resource in ReNcell VM, an expandable human ventral midbrain neural progenitor line that differentiates into neurons with dopaminergic and GABAergic features. Using RNA-seq, ATAC-seq, and Hi-C, we characterized changes in gene expression, chromatin accessibility, and three-dimensional genome organization during neuronal differentiation. RNA-seq revealed a transition from proliferative progenitor-associated programs toward neuronal differentiation and synaptic function, accompanied by increased transcriptional similarity to human brain tissues, including substantia nigra. ATAC-seq identified extensive regulatory remodeling, with differentiation-associated accessibility gains preferentially occurring in distal genomic regions rather than at gene promoters. Hi-C revealed largely conserved A/B compartment and TAD organization, accompanied by changes in focal chromatin interactions. Integrating TF footprint enrichment in promoter-associated accessible regions with gene expression and inferred motif activity identified candidate transcriptional regulators and revealed differentiation-associated changes in their expression and inferred regulatory activity. We applied these regulatory maps to interpret GWAS loci for attention-deficit/hyperactivity disorder (ADHD), obsessive-compulsive disorder (OCD), and risk tolerance. Stratified LD score regression revealed distinct patterns of heritability enrichment across differentiation states, with significant enrichment in promoter-connected regulatory regions for all three traits. Integrating GWAS-associated variants with ATAC-seq, Hi-C, and RNA-seq prioritized 84 candidate effector genes in undifferentiated cells and 50 in differentiated cells, supported by both promoter accessibility and gene expression. Notably, across all SNP-gene assignments, more than 80% implicated genes other than the nearest annotated gene. At the risk-tolerance-associated PHC2 locus, coordinated changes in chromatin accessibility, promoter contact frequency, and gene expression illustrated the value of convergent regulatory evidence. Together, these findings establish an integrated regulatory resource in a tractable human neuronal model for prioritizing candidate regulatory variants, effector genes, and mechanisms underlying neuropsychiatric and behavioral GWAS associations.",
    "source": "biorxiv"
@@ -1621,63 +1668,6 @@
     "why": "Standard gene-level measurements can average out differences between versions of a gene that behave differently, so this approach may reveal regulatory control hidden from current tools. The link to metastasis and the CRISPRi migration experiment are a potential route to new mechanistic or therapeutic questions, but the text alone does not establish clinical relevance, and the cohort and cell-line evidence is limited in scope."
    },
    "abstract": "Gene regulation is commonly modeled at the gene level, yet genes express multiple isoforms from distinct transcription start sites whose regulatory architecture is not resolved by current approaches. Here we introduce FULL-seq, a scalable single-cell multiomic platform that jointly profiles chromatin accessibility and full-length transcript coverage from the same cell, enabling direct coupling of regulatory elements to alternative first exon (AFE) usage. FULL-seq achieves high sensitivity for both transcriptome and chromatin accessibility while providing transcript-wide coverage across mRNAs up to 15 kb with precise exon-level mapping. We uncover diverse promoter-AFE regulatory architectures, revealing distinct transcription factor programs across alternative first exons of the same gene, and show that gene-level annotation frameworks can obscure regulatory relationships in multi-promoter genes. Applying FULL-seq to human cancer cells further reveals metastasis-associated AFE programs that are not apparent from gene-level expression. These AFE programs were reproduced in independent colorectal cancer cell-line datasets, and CALB1 AFE activation was observed in a subset of liver metastases from an independent patient cohort. Furthermore, CRISPRi-mediated repression of metastasis-associated CALB1 AFEs reduced colorectal cancer cell migration. Together, our findings establish alternative promoter and first-exon usage as a functionally relevant layer of gene regulation and demonstrate that FULL-seq enables regulatory relationships and cellular phenotypes to be connected at the promoter-isoform level.",
-   "source": "biorxiv"
-  },
-  {
-   "uid": "biorxiv:10.64898/2026.11.14.766719",
-   "title": "Genome survival and descent in population pedigrees",
-   "url": "https://www.biorxiv.org/content/10.64898/2026.11.14.766719v1",
-   "authors": [
-    "Thompson, E."
-   ],
-   "label": "bioRxiv doi:10.64898/2026.11.14.766719 v1",
-   "primary_category": "genetics",
-   "date": "2026-11-18",
-   "summary": {
-    "ai": true,
-    "background": "- Diploid: organisms carry two copies of each chromosome, one from each parent.\n- Dioecious: species with separate males and females.\n- Founders: the original individuals whose genomes enter a population.\n- Pedigree: a family tree showing who descends from whom.\n- Meiosis: cell division that makes eggs and sperm, shuffling and splitting parental DNA.\n- Identity by descent: sharing a segment because both copies trace back to one ancestor.\n- Variance: how much a quantity fluctuates across repeated outcomes.",
-    "difficulty": "research-level",
-    "one_liner": "A population-genetics study of how much of each founder's genome survives, and how many descendant copies it leaves, in a pedigree of a diploid dioecious population started from a small founder group, with variance and dependence among founders analysed.",
-    "plain": "This paper asks what happens to the DNA that a small group of founding animals passes into a population over many generations: how much of their genome segments survive, and how many copies end up in living descendants. The authors use a model of a random-mating population, such as 100 males and 100 females, and build on earlier methods for tracing the ancestry of a single genome. They report that the amount of surviving genome varies about as much from meiosis (the random shuffling when eggs and sperm form) as it does between different pedigrees, and that the first few generations matter most.",
-    "why": "The work is motivated by keeping genetic variation in a highly endangered species, where a small founder group may be all that remains, so it bears on how much diversity a managed population can hold. The text does not describe any applied conservation outcome, so its practical reach beyond the modelling is uncertain."
-   },
-   "abstract": "Motivated by issues of the maintenance of genetic variation in a highly endangered species, we continue earlier studies into the population genetics ancestry and descent of genome segments. In this paper, we focus on the survival and descent of genome in a population pedigree of a diploid dioecious species. We consider a population potentially being maintained from a small founder base, taking the canonical example a random-mating population of 100 males and 100 females. We show how previous methods to examine the ancestry of a single genome in such a population can also be used to account the survival genetic lengths and number of descendant copies of founder genome segments, and explore the variance of these measures. We show the variance of the population distribution over realizations within a pedigree is scarcely smaller then the variance over pedigrees: variation is in meiosis rather than in pedigree. While all founders continue to lose genome over time, the very first generations are critical to determining the amount of surviving genome. Dependence among founders is slight, except for between the two genomes of a founder: however when monogamy is enforced this high dependence extends to founder mates. We briefly consider extensions of population size (both smaller and larger), of mating structure, and of variance in offspring number, including variance in male reproductive success.",
-   "source": "biorxiv"
-  },
-  {
-   "uid": "biorxiv:10.64898/2026.11.15.766459",
-   "title": "Deciphering the genetic bases of canine longevity",
-   "url": "https://www.biorxiv.org/content/10.64898/2026.11.15.766459v1",
-   "authors": [
-    "Adiwal, D.",
-    "Mottier, S.",
-    "Houel, A.",
-    "Guyon, R.",
-    "Dufaure de Citres, C.",
-    "Sauvaget, F.",
-    "Brun, J.",
-    "Chevallier, L.",
-    "Coubertin, A.",
-    "Leroy, G.",
-    "Labadie, J.",
-    "Abadie, J.",
-    "Abitbol, M.",
-    "Andre, C.",
-    "Derrien, T.",
-    "Hedan, B."
-   ],
-   "label": "bioRxiv doi:10.64898/2026.11.15.766459 v1",
-   "primary_category": "genomics",
-   "date": "2026-11-18",
-   "summary": {
-    "ai": true,
-    "background": "- Genome-wide association study (GWAS): a scan of DNA across many individuals to find small genetic variants that statistically track with a trait.\n- Breed-level versus individual-level analysis: breed averages (weight, median lifespan) describe whole groups, while age at death describes each dog; the two can be confounded.\n- Low-pass sequencing and imputation: a cheap, partial genome read that is filled in statistically using reference data.\n- Replication cohort: a separate group used to check whether findings hold up.\n- Orthologous region: the stretch of DNA in another species that corresponds to the same gene region.\n- Loci: specific locations in the genome where variants are found.",
-    "difficulty": "research-level",
-    "one_liner": "A genome-wide association study in 540 dogs from 27 breeds, with replication in 3,024 Golden Retrievers, separates genetic lifespan signals from breed body size and flags three candidate loci (CDH4, TSHZ3, TSC22D2) linked to individual lifespan.",
-    "plain": "Bigger dog breeds tend to die younger, but it has been unclear which genes cause this, partly because size and lifespan move together across breeds. The authors sampled 20 dogs from each of 27 breeds, scanned their genomes for DNA variants linked to body weight and age at death, and then checked promising hits in a much larger group of Golden Retrievers. They report three genetic regions linked to how long individual dogs live, beyond what body size alone explains.",
-    "why": "Dogs have large, well-recorded differences in size and lifespan, so they offer a useful route to finding genetic leads on ageing. Two of the three candidate genes, CDH4 and TSHZ3, have been linked to longevity in humans, and the third region has been associated with markers of biological ageing; these connections are suggestive, and the text does not show that the dog genes act the same way in people."
-   },
-   "abstract": "Across dog breeds, the inverse correlation between body size and lifespan is well documented, but its genetic basis remains poorly understood, in part because size and lifespan are confounded at the breed level. Here, we assembled the Cani-DNA discovery cohort of 540 dogs from 27 breeds, with 20 dogs per breed, genotyped by low-pass whole-genome sequencing and imputation. We performed genome-wide association studies (GWAS) of breed-average body weight, breed-median lifespan and individual age at death, and tested the age-at-death loci for replication in the GRLS replication cohort of 3,024 Golden Retrievers. The GWAS of breed-average body weight recovered established body-size loci, confirming that the cohort could detect known associations. Of the 69 breed-weight loci, 30 were shared with breed-median lifespan, and at all of them the allele increasing body weight was associated with shorter lifespan. At the individual level, age at death, with breed-average body weight as a covariate, identified loci distinct from all breed-level loci. Three of them, the CDH4, TSHZ3 and TSC22D2 loci, replicated in the GRLS replication cohort. In humans, CDH4 and TSHZ3 have been implicated in longevity, and the region orthologous to the TSC22D2 locus has been associated with markers of biological ageing. Together, these results identify genetic variation associated with the lifespan of individual dogs beyond breed body size, and support the dog as a model in which genetic leads on ageing can be identified.",
    "source": "biorxiv"
   }
  ]

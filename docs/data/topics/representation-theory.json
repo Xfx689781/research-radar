@@ -1,6 +1,6 @@
 {
  "slug": "representation-theory",
- "updated": "2026-12-18",
+ "updated": "2026-12-19",
  "papers": [
   {
    "uid": "arxiv:2612.28636",
@@ -13,12 +13,12 @@
    "primary_category": "math.QA",
    "date": "2026-12-18",
    "summary": {
-    "one_liner": "The paper constructs an elliptic analogue of the GKLO map, sending the elliptic quantum group of a simple Lie algebra to an algebra of difference operators, and relates its classical limit to the Poisson structure on Feigin-Odesskii moduli spaces of Borel structures on elliptic-curve bundles.",
-    "plain": "This paper is about a mathematical dictionary between two algebraic objects that come from symmetry theory in physics and mathematics. The authors build a new map of this kind in the elliptic setting, where the usual setting is replaced by one tied to an elliptic curve (a smooth doughnut-shaped curve in algebraic geometry). They also check what happens in the classical limit, where the algebra becomes a Poisson structure, a geometric way of describing how quantities interact.",
-    "why": "The text presents this as an elliptic version of an existing construction for Yangians and quantum affine algebras, and it links that construction to moduli spaces studied in geometry. The text does not say what further applications it may have, so its wider significance is unclear from the summary alone.",
+    "ai": true,
     "background": "- Lie algebra: an abstract algebraic structure describing continuous symmetries.\n- Quantum group: a deformed, non-commutative version of a symmetry algebra, used in integrable systems.\n- Yangian / quantum affine algebra: related families of quantum groups, the setting of the original GKLO map.\n- GKLO map: a known homomorphism (structure-preserving map) from these quantum groups into algebras of difference operators (shift operators acting on functions).\n- Elliptic curve: a smooth cubic curve with a group structure; \"elliptic\" versions replace trigonometric or rational functions with elliptic functions.\n- Poisson structure: a bracket on functions giving the classical (non-quantum) shadow of a quantum algebra.\n- Moduli space: a geometric space whose points classify certain objects, here Borel structures on vector bundles over elliptic curves.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The paper constructs an elliptic analogue of the GKLO map, sending the elliptic quantum group of a simple Lie algebra to an algebra of difference operators, and relates its classical limit to the Poisson structure on Feigin-Odesskii moduli spaces of Borel structures on elliptic-curve bundles.",
+    "plain": "This paper is about a mathematical dictionary between two algebraic objects that come from symmetry theory in physics and mathematics. The authors build a new map of this kind in the elliptic setting, where the usual setting is replaced by one tied to an elliptic curve (a smooth doughnut-shaped curve in algebraic geometry). They also check what happens in the classical limit, where the algebra becomes a Poisson structure, a geometric way of describing how quantities interact.",
+    "why": "The text presents this as an elliptic version of an existing construction for Yangians and quantum affine algebras, and it links that construction to moduli spaces studied in geometry. The text does not say what further applications it may have, so its wider significance is unclear from the summary alone."
    },
    "abstract": "In this paper, we introduce a homomorphism from the elliptic quantum group of a simple Lie algebra to the algebra of difference operators, an elliptic version of the Gerasimov-Kharchev-Lebedev-Oblezin map for Yangians and quantum affine algebras. We relate its classical limit to the Poisson structure on Feigin-Odesskii moduli spaces of Borel structures on bundles on elliptic curves.",
    "source": "arxiv"
@@ -34,12 +34,12 @@
    "primary_category": "math.QA",
    "date": "2026-12-18",
    "summary": {
-    "one_liner": "The paper shows that a known involution (a symmetry swapping two generator indices) on the Kashiwara-Vergne Lie algebra also preserves the subalgebras in Felder's descending filtration, by lifting it to a chain involution on a graph complex that respects the internal loop number filtration.",
-    "plain": "This paper studies a mathematical structure called the Kashiwara-Vergne Lie algebra, which lives inside a larger algebra of symmetries of a free (non-commuting) algebra on n generators. The author looks at a built-in \"reflection\" of this structure, which swaps two of the generators, and at a nested sequence of smaller pieces called Felder's filtration. The result is that the reflection keeps every piece of that nested sequence in place, and the proof works by transferring the reflection onto a related combinatorial object built from graphs.",
-    "why": "The text is brief and gives only the statement and proof strategy, so its wider significance is not shown here. It sits in the study of Kashiwara-Vergne Lie algebras, which are linked to deformation quantization and to the Grothendieck-Teichmüller group, but the abstract does not say how this result feeds into those links.",
+    "ai": true,
     "background": "- Lie algebra: a vector space with a bracket operation, used to describe symmetries.\n- Free Lie algebra on n generators: the Lie algebra built from n symbols with no relations beyond the bracket rules.\n- Derivation: a rule for applying a symbol-changing map that obeys a product-rule-like law; \"special\" derivations satisfy an extra condition.\n- Involution: a map that, applied twice, returns you to the start (a kind of mirror symmetry).\n- Descending filtration: a nested chain of subspaces, each contained in the previous one.\n- Graph complex: a chain-like structure whose pieces are graphs, used to encode algebraic objects combinatorially.\n- Internal loop number: a count of independent cycles inside a graph, used here to grade the filtration.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The paper shows that a known involution (a symmetry swapping two generator indices) on the Kashiwara-Vergne Lie algebra also preserves the subalgebras in Felder's descending filtration, by lifting it to a chain involution on a graph complex that respects the internal loop number filtration.",
+    "plain": "This paper studies a mathematical structure called the Kashiwara-Vergne Lie algebra, which lives inside a larger algebra of symmetries of a free (non-commuting) algebra on n generators. The author looks at a built-in \"reflection\" of this structure, which swaps two of the generators, and at a nested sequence of smaller pieces called Felder's filtration. The result is that the reflection keeps every piece of that nested sequence in place, and the proof works by transferring the reflection onto a related combinatorial object built from graphs.",
+    "why": "The text is brief and gives only the statement and proof strategy, so its wider significance is not shown here. It sits in the study of Kashiwara-Vergne Lie algebras, which are linked to deformation quantization and to the Grothendieck-Teichmüller group, but the abstract does not say how this result feeds into those links."
    },
    "abstract": "We study involutions on descending filtrations constructed by M. Felder associated with the Kashiwara--Vergne Lie algebras. For each integer $n\\ge2$, the Kashiwara--Vergne Lie algebra is realized as a Lie subalgebra of the special derivations of the free Lie algebra on $n$ generators. It admits an involution corresponding to the transposition exchanging $1$ and $n+1$. We prove that this involution also preserves the Lie subalgebras in Felder's filtration associated with the Kashiwara--Vergne Lie algebra. The proof lifts this involution to a chain involution on the graph complex that preserves the filtration by internal loop number.",
    "source": "arxiv"
@@ -788,51 +788,6 @@
     "why": "The support theory is meant to match an existing invariant, the Balmer spectrum, which organises the structure of tensor triangulated categories, so the work links two frameworks. The authors state the main matching is only conjectured and proved in a weak form and in special cases (Tannakian categories and characteristic 0), so its full scope is not yet settled."
    },
    "abstract": "We introduce the notion of semi-exact functors between abelian categories, which are characterised by either preserving or breaking exactness of sequences. We prove semi-exact functors are always exact with respect to a canonically determined exact structure. For a symmetric tensor category $\\Cs$, we define a support theory by considering all $\\Bbbk$-linear symmetric monoidal, semi-exact functors $\\mathscr{C}\\to\\operatorname{Ver}_{p^\\infty}$ up to equivalence, and conjecture that it agrees with the Balmer spectrum of the stable category when $\\mathscr{C}$ is finite. We prove a weak form of this conjecture and other results for Tannakian categories and in characteristic 0. Critical to the positive characteristic case is a functor constructed by Coulembier and Flake who were interested in higher Frobenius functors. We show that their construction, which relies on the theory of abelian envelopes, gives a natural source for semi-exact functors, and at least in the Tannakian setting gives all $\\Bbbk$-linear, symmetric monoidal, semi-exact functors.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.22265",
-   "title": "Algebraic Vector Fields on Compact Homogeneous Spaces are 2-generated",
-   "url": "https://arxiv.org/abs/2611.22265v1",
-   "authors": [
-    "Yiyang Jiang",
-    "Xudong Chen"
-   ],
-   "label": "arXiv:2611.22265v1",
-   "primary_category": "math.DG",
-   "date": "2026-11-18",
-   "summary": {
-    "ai": true,
-    "background": "- Manifold: a smooth curved space that locally looks like ordinary Euclidean space (e.g., a sphere).\n- Compact Lie group: a continuous symmetry group that is closed and bounded, such as rotations of a sphere.\n- Transitive action: the group can move any point of the space to any other point.\n- Vector field: an assignment of a direction and speed at each point, generating a flow of motions.\n- Lie algebra: the linear-algebra structure that encodes infinitesimal symmetries of a group; \"generated by two elements\" means every element is obtained from two by brackets and linear combinations.\n- Diffeomorphism group: all smooth reversible reshapings of the manifold; its identity component is the part connected to doing nothing.\n- Dense subgroup: a set whose elements can get arbitrarily close to any element of the target.",
-    "difficulty": "research-level",
-    "one_liner": "For a compact connected manifold with a transitive action of a compact Lie group K, the Lie algebra of algebraic vector fields is shown to be generated by two vector fields, so the flows of these two generate a dense subgroup of the identity component of the diffeomorphism group, with explicit generators for spheres obtained from earlier results on spherical vector fields.",
-    "plain": "This paper studies smooth \"flows\" that move every point of a closed, curved shape (a manifold such as a sphere) in a continuous way. It considers a special family of such motions, the \"algebraic\" vector fields, which behave nicely under a symmetry group acting on the shape. The main result is that this whole family can be built from just two basic motions, and that repeatedly applying those two motions can get arbitrarily close to any smooth deformation of the shape that can be reached continuously from doing nothing.",
-    "why": "It gives a compact description of a large family of motions on symmetric spaces using only two generators, which is a structural statement of interest in Lie theory and differential geometry. The text does not show further applications, so its wider relevance beyond this area is unclear."
-   },
-   "abstract": "Let $M$ be a compact, connected manifold on which a compact Lie group $K$ acts smoothly and transitively. We show that the Lie algebra of algebraic vector fields on $M$, i.e., of smooth vector fields whose translates under $K$ span finite-dimensional spaces, is generated by two vector fields. Consequently, the subgroup generated by the flows of these two vector fields is dense in the identity component of the diffeomorphism group of $M$. For spheres, explicit generators are obtained from earlier results on spherical vector fields.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.23377",
-   "title": "The Holomorphic-Topological Poisson Sigma Model and Quantization of Affine W-algebras",
-   "url": "https://arxiv.org/abs/2611.23377v1",
-   "authors": [
-    "Niklas Garner",
-    "Brian R. Williams",
-    "Paul-Hermann Balduf"
-   ],
-   "label": "arXiv:2611.23377v1",
-   "primary_category": "hep-th",
-   "date": "2026-11-18",
-   "summary": {
-    "ai": true,
-    "background": "- Lie algebra: a mathematical structure describing continuous symmetries; sl_2 is the simplest nontrivial case.\n- Poisson structure and deformation quantization: a classical way of describing a system's observables, and a systematic way of turning it into a quantum version controlled by a small parameter (here ħ).\n- W-algebra: an algebra of symmetry-type observables that generalizes the Virasoro algebra of two-dimensional conformal field theory.\n- Affine current algebra and level k: the basic symmetry algebra of a chiral theory, with a number k that labels its strength; the abstract states a shift of this level by the dual Coxeter number h^∨ times ħ.\n- Chern–Simons theory and 3D gravity: topological and gauge-theoretic models in three dimensions; chiral gravity is a specific proposed gravity theory.\n- Boundary conditions (oper and Dirichlet): rules for how fields behave at the edge of the space.\n- Perturbative quantum equivalence and 1-loop exactness: agreement of two quantum theories order by order in a small expansion parameter.",
-    "difficulty": "research-level",
-    "one_liner": "The paper builds explicit deformation quantizations of classical principal affine W-algebras for every simple Lie algebra, using the holomorphic-topological Poisson sigma model, and proves a perturbative quantum equivalence between sl_2 Chern–Simons theory and three-dimensional chiral gravity.",
-    "plain": "The paper concerns a family of algebraic structures (affine W-algebras) that arise as the boundary observables of a physics model living in three dimensions. The authors construct \"quantum\" versions of these structures, meaning versions where the quantities no longer commute in the naive way, using a specific field-theory framework. For the simplest case, sl_2, they argue that two physical descriptions, Chern–Simons theory and chiral gravity, agree at the quantum level and state how their parameters relate.",
-    "why": "It links quantization of W-algebras, which are central objects in representation theory and conformal field theory, to a concrete three-dimensional physical model. The text does not show wider consequences beyond these constructions, so the broader significance is uncertain from the abstract alone."
-   },
-   "abstract": "We construct explicit deformation quantizations of classical principal affine $W$-algebras for every simple Lie algebra $\\mathfrak g$ using the holomorphic-topological Poisson sigma model of A. Khan and K. Zeng. A linear differential-graded presentation identifies the universal bulk with Chern--Simons theory near a principal nilpotent background, where holomorphic gauge gives a finite, 1-loop exact quantization. The quantum oper boundary observables form the principal affine $W$-algebra at level $k-h^\\vee\\hbar$; we also obtain this level shift directly for affine current algebras. For $\\mathfrak{sl}_2$, we prove a perturbative quantum equivalence between Chern--Simons theory and three-dimensional chiral gravity, including their oper and Dirichlet boundary conditions, and determine the quantum relation between their parameters.",
    "source": "arxiv"
   }
  ]

@@ -1,6 +1,6 @@
 {
  "slug": "pde",
- "updated": "2026-12-18",
+ "updated": "2026-12-19",
  "papers": [
   {
    "uid": "arxiv:2612.28401",
@@ -15,12 +15,12 @@
    "primary_category": "math.AP",
    "date": "2026-12-18",
    "summary": {
-    "one_liner": "The paper proves regularity and a global classification for minimizers of a two-phase quasilinear Bernoulli free boundary problem, extending Alt–Caffarelli–Friedman's two-phase theory to the quasilinear setting, including C^{1,η} regularity of interior two-phase free boundaries.",
-    "plain": "The paper studies a mathematical model in which a function fills two regions (two \"phases\") separated by a boundary that must be found as part of the solution. The authors show that the boundary between the regions is smooth in the sense of being a C^{1,η} surface, meaning it has a continuous tangent direction that varies in a controlled way, near points where both phases meet. They do this by showing that minimizers are locally Lipschitz (their slopes are bounded) and that, in the whole-space case, the only such minimizers with the right properties are flat two-plane solutions.",
-    "why": "Free boundary problems of this kind model shapes separating two media, such as in fluid flow or electrostatics, so knowing how smooth the interface is matters for the theory. The text presents the result as an extension of earlier two-phase work by Alt, Caffarelli and Friedman to a quasilinear setting; its wider applications are not discussed in the text, so I cannot say more.",
+    "ai": true,
     "background": "- Elliptic PDE: equations describing steady states, where a solution is determined by its values across a region rather than evolving in time.\n- Free boundary problem: the domain where the solution has a certain form is itself unknown and must be determined along with the solution.\n- Two-phase: the solution takes two different behaviours (positive in one region, zero in another, or two nonzero phases), and the interface between them is the free boundary.\n- Quasilinear: the highest-order terms depend on the solution and its gradient, making the equation nonlinear but not fully general.\n- Lipschitz regularity: the solution's slope is bounded, a basic smoothness property.\n- C^{1,η} regularity: the boundary is a surface with a Hölder-continuous tangent direction, a standard notion of smoothness.\n- Flatness and flat decay: measuring how close the boundary is to a plane at small scales, and showing this closeness improves at smaller scales.\n- Blow-up and classification: zooming into a point and identifying all possible limiting global solutions.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The paper proves regularity and a global classification for minimizers of a two-phase quasilinear Bernoulli free boundary problem, extending Alt–Caffarelli–Friedman's two-phase theory to the quasilinear setting, including C^{1,η} regularity of interior two-phase free boundaries.",
+    "plain": "The paper studies a mathematical model in which a function fills two regions (two \"phases\") separated by a boundary that must be found as part of the solution. The authors show that the boundary between the regions is smooth in the sense of being a C^{1,η} surface, meaning it has a continuous tangent direction that varies in a controlled way, near points where both phases meet. They do this by showing that minimizers are locally Lipschitz (their slopes are bounded) and that, in the whole-space case, the only such minimizers with the right properties are flat two-plane solutions.",
+    "why": "Free boundary problems of this kind model shapes separating two media, such as in fluid flow or electrostatics, so knowing how smooth the interface is matters for the theory. The text presents the result as an extension of earlier two-phase work by Alt, Caffarelli and Friedman to a quasilinear setting; its wider applications are not discussed in the text, so I cannot say more."
    },
    "abstract": "This paper investigates the regularity of the two-phase quasilinear Bernoulli elliptic free boundary problem. We first prove a partial boundary Harnack inequality at two-phase free boundary points. It gives a uniform decay of the flatness at such points, and hence the $C^{1,\\eta}$ regularity of the flat part of the free boundary. A dichotomy argument then yields the local Lipschitz regularity of minimizers, without any monotonicity formula. Using a quadratic improvement of flatness, we prove a global classification theorem: a globally Lipschitz minimizer in $\\mathbb R^d$ with the origin as a two-phase point and a zero set of measure zero is a two-plane solution, with slopes bounded below by the corresponding Bernoulli constants and satisfying the same Bernoulli relation. Consequently, each phase boundary is a $C^{1,\\eta}$ graph near any two-phase point where the zero phase has vanishing lower density. In particular, the interior two-phase free boundary is locally a $C^{1,\\eta}$ hypersurface. This interior regularity result extends the work of Alt, Caffarelli and Friedman [Trans. Amer. Math. Soc., 282, 1984; Ann. Scuola Norm. Sup. Pisa Cl. Sci. (4), 11, 1984] to the two-phase quasilinear setting. The proofs combine linear and quadratic improvement of flatness, which give uniform flat decay at two-phase points, with a linear dichotomy and a nonlinear dichotomy.",
    "source": "arxiv"
@@ -37,12 +37,12 @@
    "primary_category": "math.DG",
    "date": "2026-12-18",
    "summary": {
-    "one_liner": "The paper studies a gradient flow of maps from closed three-dimensional Riemannian manifolds into closed Riemannian manifolds, driven by a sesquiharmonic energy (the geometric mean of the Dirichlet energy and the squared L²-norm of the covariant Hessian), covering smoothness, continuation, and convergence results in nondegenerate and degenerate regimes.",
-    "plain": "The paper looks at a process that gradually reshapes a map between two curved spaces so that a certain energy goes down over time. The energy is built as the geometric mean of two standard measures of how much the map stretches and bends. The authors show the process stays smooth under certain conditions, and in some cases that it settles into a smooth, simple final map.",
-    "why": "Flows like this are a standard tool for finding special, canonical maps between geometric spaces, and the paper gives conditions under which the flow is guaranteed to behave well. The text does not say how these results compare with other work or what applications they have, so the wider significance is unclear from the abstract alone.",
+    "ai": true,
     "background": "- Riemannian manifold: a smooth curved space, such as a surface or higher-dimensional curved shape, with a rule for measuring lengths and angles.\n- Gradient flow: a process that moves a object step by step in the direction that most quickly lowers an energy, like a ball rolling downhill.\n- Dirichlet energy: a measure of how much a map stretches or distorts distances, averaged over the space.\n- Covariant Hessian: a measure of how much the map's rate of change itself changes, i.e. how it bends, defined in a way that respects the curved geometry.\n- Sesquiharmonic map: a map that is a critical point of the combined energy; it generalises harmonic maps, which minimise only the Dirichlet energy.\n- Smoothness and convergence: whether solutions stay differentiable without breaking, and whether they settle to a limit (here in C² or L² senses).\n- Totally geodesic map: a map that carries straight-line paths (geodesics) to straight-line paths.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The paper studies a gradient flow of maps from closed three-dimensional Riemannian manifolds into closed Riemannian manifolds, driven by a sesquiharmonic energy (the geometric mean of the Dirichlet energy and the squared L²-norm of the covariant Hessian), covering smoothness, continuation, and convergence results in nondegenerate and degenerate regimes.",
+    "plain": "The paper looks at a process that gradually reshapes a map between two curved spaces so that a certain energy goes down over time. The energy is built as the geometric mean of two standard measures of how much the map stretches and bends. The authors show the process stays smooth under certain conditions, and in some cases that it settles into a smooth, simple final map.",
+    "why": "Flows like this are a standard tool for finding special, canonical maps between geometric spaces, and the paper gives conditions under which the flow is guaranteed to behave well. The text does not say how these results compare with other work or what applications they have, so the wider significance is unclear from the abstract alone."
    },
    "abstract": "We study the gradient flow associated with a sesquiharmonic energy functional defined as the geometric mean of the Dirichlet energy and the squared $L^2$-norm of the covariant Hessian. We derive the corresponding Euler--Lagrange equation and investigate the smoothness and limiting behaviour of the associated gradient flow from closed three-dimensional Riemannian manifolds into closed Riemannian manifolds. Since the coefficients of the evolution equation depend on the evolving map through its energies, we distinguish between nondegenerate and degenerate regimes. In the nondegenerate regime, we establish smoothness of the solution and show that smooth solutions can be continued as long as both energies remain bounded above and below by positive constants. In the degenerate regime, under a suitable topological assumption on the initial map, we prove that if the squared $L^2$-norm of the covariant Hessian has zero lower limit at a finite time, then concentration of the critical $L^3$-energy of the differential cannot occur. Consequently, the flow converges in $C^2$ to a smooth totally geodesic map. We also investigate the regime in which the Dirichlet energy has zero lower limit at a finite time, proving convergence in $L^2$ to a constant map. Finally, we establish topological conditions that prevent the Dirichlet energy from vanishing.",
    "source": "arxiv"
@@ -791,50 +791,6 @@
     "why": "The text says this closes an open problem from Murphy's 2021 paper and, together with earlier results, pins down the exact mass range where every finite-energy solution scatters. This is a precise mathematical classification rather than a practical application; the text does not claim any physical or engineering consequences."
    },
    "abstract": "We study the planar cubic--quintic nonlinear Schrödinger equation \\[ i\\partial_tu+Δu=-|u|^2u+|u|^4u, \\qquad (t,x)\\in\\mathbb R\\times\\mathbb R^2, \\] with initial data $u_0\\in H^1_x(\\mathbb R^2)$. We prove scattering in both time directions when the mass of \\(u_0\\) equals the mass of the ground state for the focusing cubic equation. This resolves the nonradial threshold scattering problem posed by Murphy [\\emph{Comm.\\ Partial Differential Equations} \\textbf{46} (2021), 2213--2234]. Together with the known subthreshold scattering theory and the existence of standing waves at every larger mass, this identifies the sharp mass range in which every $H^1$ solution scatters. The proof combines localized interaction Morawetz estimates with propagation estimates on moving halfspaces to control exterior kinetic energy.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.22127",
-   "title": "Heat-wave semigroup estimates and the compressible Navier-Stokes Equations",
-   "url": "https://arxiv.org/abs/2611.22127v1",
-   "authors": [
-    "Rongshan Chen",
-    "Zihua Guo"
-   ],
-   "label": "arXiv:2611.22127v1",
-   "primary_category": "math.AP",
-   "date": "2026-11-18",
-   "summary": {
-    "ai": true,
-    "background": "- Partial differential equations: equations relating a function to its rates of change in space and time.\n- Compressible Navier-Stokes equations: the standard model of a gas or fluid whose density can change, with viscosity (internal friction).\n- Heat semigroup: a family of operators describing how heat-type diffusion smooths out a function over time; the wave analogue describes oscillating, propagating disturbances.\n- Local smoothing: a harmonic-analysis result stating that wave solutions become smoother when averaged over space and time.\n- Besov spaces: a scale of function spaces that measure smoothness and size at many frequency levels; \"critical\" means the space matches the equation's natural scaling.\n- Global well-posedness: solutions exist, are unique, and depend continuously on the data for all time.",
-    "difficulty": "research-level",
-    "one_liner": "The paper links space-time estimates for the heat-wave semigroup, derived from local smoothing for wave equations, to global well-posedness of the compressible Navier-Stokes equations in optimal critical Besov spaces, using a new iteration framework.",
-    "plain": "This paper is about the equations that describe how a compressible fluid, such as a gas, flows and changes density. The authors show that these equations have both a diffusion-like (heat-like) and a wave-like side, and they use newer tools from harmonic analysis to handle both. The result is a proof that solutions exist and stay well-behaved over all time for the relevant class of starting conditions.",
-    "why": "Showing that a fluid model has well-behaved solutions for all time, under the sharpest natural assumptions on the starting data, is a core question in the mathematics of fluids. The text does not say how far the method extends beyond this specific system, so its wider reach is uncertain."
-   },
-   "abstract": "We study the connection between the heat-wave semigroup and the compressible Navier-Stokes (CNS) equations. On one hand, the parabolic-hyperbolic nature of the CNS motivated the study of space-time estimates for the heat-wave semigroup by using recent harmonic analysis development, in particular, the local smoothing estimates for the wave equations; on the other hand, we apply the new estimates to obtain global well-posedness for CNS in the optimal critical Besov spaces. For the latter purpose, we introduce a new iteration framework for CNS that exploits some intrinsic structures of the equations, so that we can successfully apply these estimates.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.22860",
-   "title": "Global strong solutions and large-time behavior for the two-dimensional Navier--Stokes--Poisson system with general bulk viscosity",
-   "url": "https://arxiv.org/abs/2611.22860v1",
-   "authors": [
-    "Jing Han",
-    "Yanfang Peng"
-   ],
-   "label": "arXiv:2611.22860v1",
-   "primary_category": "math.AP",
-   "date": "2026-11-18",
-   "summary": {
-    "ai": true,
-    "background": "- Navier–Stokes equations: standard equations describing viscous fluid flow; here extended to compressible fluids where density changes.\n- Poisson coupling: the fluid's density generates an electric potential that pushes particles apart (the \"repulsive\" case).\n- Bulk viscosity: the fluid's resistance to being compressed or expanded, here allowed to depend on density.\n- Strong solution: a solution smooth enough that its derivatives make sense and it is uniquely determined by its starting data.\n- Vacuum: regions where the density is zero; these make the equations degenerate and hard to analyze.\n- Torus vs. whole space: periodic domain (a box with edges wrapped around) versus unbounded space; the latter needs extra decay assumptions.\n- Global existence and large-time behavior: the solution does not break down in finite time, and its long-term behavior is studied.",
-    "difficulty": "research-level",
-    "one_liner": "Proves global existence and uniqueness of strong solutions, including vacuum regions, for the two-dimensional repulsive Navier–Stokes–Poisson system with general density-dependent bulk viscosity, with exponential relaxation on the torus and qualitative convergence in the whole space.",
-    "plain": "This paper studies a mathematical model of a compressible fluid, such as a gas or plasma, whose particles also repel each other through an electric-type force. It shows that, in two dimensions, solutions exist for all time and are unique for arbitrarily large starting conditions, even where the fluid is absent (vacuum). It also describes how the fluid settles toward equilibrium over time.",
-    "why": "The result covers a broad class of how the fluid resists compression (bulk viscosity), so it applies to many power-law and near-linear cases rather than one special form. The text also notes that the density-gradient blow-up at vacuum points is a limit on the result; how it connects to applications beyond the model is not stated in the text."
-   },
-   "abstract": "The global existence and uniqueness of strong solutions to the two-dimensional repulsive Navier--Stokes--Poisson system with general density-dependent bulk viscosity is established for arbitrarily large initial data allowing vacuum. The periodic problem and the Cauchy problem with a positive constant background are treated under a common growth condition on the viscosity primitive. The coefficient class includes every superlinear power law and near-linear laws with logarithmic gains. A density upper bound and low-order estimates, uniform in time and independent of a positive density lower bound, are obtained without an initial acceleration compatibility condition. Exponential relaxation is proved on the torus, and qualitative convergence to equilibrium is established in the whole space under a finite electric energy condition and without spatial moment assumptions. If the initial density vanishes at a point, the vacuum persists and density gradients become unbounded as time tends to infinity.",
    "source": "arxiv"
   }
  ]

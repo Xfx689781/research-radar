@@ -1,7 +1,70 @@
 {
  "slug": "immunology-microbiology",
- "updated": "2026-12-18",
+ "updated": "2026-12-19",
  "papers": [
+  {
+   "uid": "biorxiv:10.64898/2026.12.17.775000",
+   "title": "Immunogenicity and Protective Efficacy of Three Antigen Doses of an Inactivated Avian H9N2 Influenza Vaccine in Chickens",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.17.775000v1",
+   "authors": [
+    "Rauf, A.",
+    "Seo, H.",
+    "Seo, S. H."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.12.17.775000 v1",
+   "primary_category": "microbiology",
+   "date": "2026-12-19",
+   "summary": {
+    "one_liner": "A challenge study testing a formalin-inactivated, oil-adjuvanted H9N2 avian influenza vaccine made from a 2024 Korean chicken isolate at three antigen doses (100, 200, 400 HA units) in SPF chickens, measuring HAI antibody responses and homologous challenge protection.",
+    "plain": "Bird flu viruses of the H9N2 type circulate widely in chickens and sometimes pass genes to more dangerous flu strains. This study made a vaccine from a recent Korean chicken virus, inactivated it so it cannot replicate, and tested three different amounts of it in young chickens. All amounts produced antibodies, and vaccinated birds showed no detectable virus after being infected with the same strain, while unvaccinated controls shed virus and had lung lesions.",
+    "why": "H9N2 is endemic in poultry and has re-emerged in Korea despite vaccination, so a candidate seed strain for updated vaccines matters for animal health and, indirectly, for public health. The finding that a lower dose still worked could matter for cheaper large-scale production, though the text only supports this for the conditions tested.",
+    "background": "- H9N2 is a low-pathogenic avian influenza subtype (the \"H\" and \"N\" are surface proteins; \"9\" and \"2\" identify the type).\n- Inactivated vaccine: virus killed with formalin so it cannot multiply, but still triggers immunity.\n- Oil-emulsion adjuvant (Montanide ISA 70 VG): an ingredient that boosts the immune response to the vaccine.\n- HA units: a measure of how much viral surface protein is in a dose.\n- HAI titer: a lab test of antibodies that block the virus from binding red blood cells; GMT is the average titer across birds on a log-based scale.\n- SPF chickens: specific-pathogen-free birds raised without known infections, used for controlled experiments.\n- Challenge study: vaccinated and unvaccinated birds are later exposed to the virus to test protection.",
+    "difficulty": "intermediate",
+    "ai": true
+   },
+   "abstract": "H9N2 low-pathogenic avian influenza virus (AIV) is endemic in global poultry, zoonotic and donates internal genes to H5Nx and H7N9 viruses. It has evolved since 2001 in Korean poultry and re-emerged in 2020 despite vaccination programs. This study tested the immunogenicity and homologous protective efficacy of a formalin-inactivated oil-emulsion vaccine prepared from H9N2 (A/Chicken/Korea/S1/2024) AIV at three antigen doses. The egg-propagated virus was inactivated with 0.02% formalin at 4C. It was formulated with Montanide ISA 70 VG (30:70 antigen:adjuvant) at 100, 200 or 400 hemagglutination (HA) units per dose and was inoculated in three-week-old SPF chickens. Serum HAI titers were measured on days 10, 20 and 30 post-vaccinations and geometric mean titers (GMTs) were evaluated. On day 30, vaccinated birds and unvaccinated controls were challenged intranasally with homologous virus. All doses induced measurable HAI antibodies. GMTs rose from 1:113 1:211 on day 10 and were 1:269 1:780 on day 30 and did not differ significantly among doses at any sampling day. Viral shedding was detected in challenge control birds and histopathological lesions were also seen in lungs. No virus was detected in pooled tracheal, cloacal or lung samples from any vaccinated group. A single dose (even 100HA units) of the inactivated H9N2 (A/Chicken/Korea/S1/2024) AIV vaccine induced antibody titers and induced protection. These findings support this isolate as a candidate seed strain for updated H9N2 vaccines in Korea and suggest that lower dose can be useful for vast level vaccine production.",
+   "source": "biorxiv"
+  },
+  {
+   "uid": "biorxiv:10.64898/2026.12.14.773037",
+   "title": "Viral mimicry licenses mRNA cancer vaccine efficacy",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.14.773037v1",
+   "authors": [
+    "Chih, Y.-C.",
+    "Reid Cahn, A.",
+    "Rosenberg, L.",
+    "Rocanin Arjo, A.",
+    "Singh, B.",
+    "Ward, R.",
+    "Mestrallet, G.",
+    "Saffon, A.",
+    "Karekar, N.",
+    "Brown, M.",
+    "Ananthanarayanan, A.",
+    "Sun, S.",
+    "O'Donnell, T.",
+    "Nelson, D.",
+    "Xie, H.",
+    "Solovyov, A.",
+    "Greenbaum, B. D.",
+    "Brown, B.",
+    "Bhardwaj, N.",
+    "VABRET, N."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.12.14.773037 v1",
+   "primary_category": "immunology",
+   "date": "2026-12-19",
+   "summary": {
+    "one_liner": "In mouse tumors, the DNA methyltransferase inhibitor azacitidine triggers a viral-mimicry state (transposable-element RNA/DNA sensed via MAVS and STING, driving type I interferon and antigen presentation) that enhances the expansion of vaccine-specific T cells and improves tumor control when combined with therapeutic mRNA vaccination.",
+    "plain": "Cancer mRNA vaccines teach the immune system to recognize tumors, but often the tumor itself is too quiet to draw immune cells in. This paper tests whether a drug that switches on dormant \"viral-looking\" genetic material inside cancer cells can make the tumor look like an infection and so help the vaccine work. In mice, the drug combined with the vaccine produced more vaccine-specific T cells in the tumor, better tumor control, and longer survival.",
+    "why": "It offers a mechanistic reason why cancer vaccines underperform and a combination strategy that could make them work better. The text reports mouse experiments only, so whether this carries over to patients is not shown here.",
+    "background": "- mRNA vaccines deliver instructions for a protein (here a tumor antigen) so immune cells learn to attack cells displaying it.\n- T cells are immune cells that kill targeted cells; they must be recruited into and expand within a tumor to be effective.\n- Transposable elements are repetitive DNA sequences (\"jumping genes\") that make up a large part of the genome and are normally silenced.\n- Viral mimicry: when these sequences are reactivated, cells make nucleic acid structures that look like viral material, triggering innate sensors (MAVS, STING) and type I interferon, an alarm signal that boosts immune activity.\n- DNA methyltransferase inhibitors such as azacitidine remove chemical silencing marks from DNA, which can reactivate these sequences.\n- Results here come from mouse tumor models; no human trial data is described in the text.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Despite recent advances in mRNA-based vaccines for cancer treatment, clinical responses can be limited due to poor tumor immunogenicity, leading to suboptimal T cell infiltration, expansion, and function in tumors. Epigenetic therapy can improve the immunogenicity of cancer cells through the reactivation and subsequent innate sensing of immunogenic nucleic acid structures formed by transposable element (TE) sequences, a phenomenon called viral mimicry. However, the potential of viral mimicry to improve cancer vaccination remains unexplored. Here we show that the DNA methyltransferase inhibitor azacitidine induces a state of viral mimicry in mouse tumors, where TE induction leads to the upregulation of type I interferon responses and antigen presentation. This immunogenic state, mediated by the intracellular MAVS and STING sensing pathways, is required for the reprogramming of the immunosuppressive microenvironment and the expansion of vaccine antigen-specific T cells in the tumor. Combining viral mimicry treatment with therapeutic vaccination significantly improved tumor control and survival. Altogether our findings establish targeting the viral mimicry response as an effective strategy to license therapeutic cancer vaccination.",
+   "source": "biorxiv"
+  },
   {
    "uid": "biorxiv:10.64898/2026.12.16.774315",
    "title": "mRNA vaccine-launched protein nanoparticles elicit superior B cell activation and protection from viral disease",
@@ -33,12 +96,12 @@
    "primary_category": "immunology",
    "date": "2026-12-18",
    "summary": {
-    "one_liner": "In mice, mRNA vaccines encoding the monkeypox M1 antigen displayed as multimeric protein nanoparticles drove stronger germinal center B-cell and antibody responses and better protection against orthopoxvirus challenge than monomeric, trimeric, or membrane-anchored forms, while membrane-anchored M1 gave more consistent T-cell responses.",
-    "plain": "Vaccines teach the immune system by showing it a piece of a virus, and the shape that piece takes matters. This study used mice and a monkeypox virus protein to compare several shapes delivered by mRNA, the same kind of genetic instruction used in some COVID-19 vaccines. Packaging the protein into large nanoparticles gave the strongest antibody response and better protection, but anchoring it to cell surfaces produced more reliable T-cell responses, so the best design depends on which immune response is wanted.",
-    "why": "Earlier work showed that clustering protein antigens into nanoparticles helps in traditional protein vaccines, but it was unclear whether this also holds for mRNA vaccines, which can also make membrane-bound forms. The reported trade-off between antibody and T-cell responses suggests that antigen design should be matched to the goal, though the results come from mice and a single model antigen.",
+    "ai": true,
     "background": "- mRNA vaccine: a molecular message that cells read to make a viral protein, which then triggers immunity.\n- Antigen: the part of a pathogen the immune system recognizes.\n- Nanoparticle display: attaching many copies of a protein to a small self-assembling particle so the immune system sees a dense, repeated pattern.\n- Monomer / trimer: single protein unit versus a group of three joined units.\n- Germinal centers: sites in lymph nodes where B cells mature and improve antibodies.\n- B cells and T cells: B cells make antibodies; T cells directly attack infected cells and help coordinate immunity.\n- Orthopoxvirus: a virus family that includes monkeypox and smallpox.\n- Mouse study: results show promise but do not yet establish effects in humans.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "In mice, mRNA vaccines encoding the monkeypox M1 antigen displayed as multimeric protein nanoparticles drove stronger germinal center B-cell and antibody responses and better protection against orthopoxvirus challenge than monomeric, trimeric, or membrane-anchored forms, while membrane-anchored M1 gave more consistent T-cell responses.",
+    "plain": "Vaccines teach the immune system by showing it a piece of a virus, and the shape that piece takes matters. This study used mice and a monkeypox virus protein to compare several shapes delivered by mRNA, the same kind of genetic instruction used in some COVID-19 vaccines. Packaging the protein into large nanoparticles gave the strongest antibody response and better protection, but anchoring it to cell surfaces produced more reliable T-cell responses, so the best design depends on which immune response is wanted.",
+    "why": "Earlier work showed that clustering protein antigens into nanoparticles helps in traditional protein vaccines, but it was unclear whether this also holds for mRNA vaccines, which can also make membrane-bound forms. The reported trade-off between antibody and T-cell responses suggests that antigen design should be matched to the goal, though the results come from mice and a single model antigen."
    },
    "abstract": "For recombinant protein vaccines, assembly of antigens into large multimeric nanoparticles enhances immune responses compared with monomeric or small oligomeric forms of the same target. It is unknown if this hierarchy extends to mRNA vaccines, especially since mRNA can additionally generate integral membrane variants arrayed on the cell surface. We used M1 from monkeypox virus as a model antigen in mice to explore the optimal protein architectures for mRNA vaccines, comparing monomeric, trimeric, membrane and protein nanoparticle-displayed M1 delivered by mRNA immunization. mRNA encoding nanoparticle-displayed M1 elicited stronger and broader germinal center B-cell responses and superior antibody production, translating to enhanced protection from orthopoxvirus challenges. In contrast, membrane-anchored M1 induced more consistent T-cell responses, highlighting a potential trade-off between humoral and cellular immunogenicity. These findings show that optimal antigen design for mRNA vaccines depends on the desired immune profile and support integrating mRNA and protein nanoparticle technologies in next-generation vaccines.",
    "source": "biorxiv"
@@ -56,12 +119,12 @@
    "primary_category": "microbiology",
    "date": "2026-12-18",
    "summary": {
-    "one_liner": "ANDROMEDA is a non-redundant gene catalog of roughly 7 million genes from over 100,000 oral microbial genomes and metagenome-assembled genomes, annotated with taxonomic and functional information to support shotgun metagenomic and metatranscriptomic analysis.",
-    "plain": "Researchers built a large reference library of genes found in the bacteria and other microbes that live in the human mouth. Each gene is labeled with which microbe it likely comes from and what it probably does, so that sequencing data from mouth samples can be matched against it. The authors present this as a resource and analysis toolkit for understanding how the oral microbiome works.",
-    "why": "The oral microbiome is linked to health, but the text says a lack of mechanistic, functional detail limits practical interventions. A shared gene catalog could help researchers connect specific microbes to specific functions, though the text does not report specific findings or clinical results from the resource.",
+    "ai": true,
     "background": "- Microbiome: the community of microorganisms living in a part of the body, here the mouth.\n- Shotgun metagenomics: sequencing all DNA in a sample to find which genes are present and which microbes carry them.\n- Metatranscriptomics: sequencing RNA in a sample to see which genes are actively being used.\n- Gene catalog: a reference list of gene sequences that sequencing reads can be matched against.\n- Non-redundant: duplicate or near-identical genes have been merged so each appears once.\n- Metagenome-assembled genomes (MAGs): genome sequences reconstructed computationally from mixed microbial DNA, not grown in a lab.\n- Taxonomic vs functional annotation: identifying which organism a gene belongs to versus what the gene does.",
     "difficulty": "intermediate",
-    "ai": true
+    "one_liner": "ANDROMEDA is a non-redundant gene catalog of roughly 7 million genes from over 100,000 oral microbial genomes and metagenome-assembled genomes, annotated with taxonomic and functional information to support shotgun metagenomic and metatranscriptomic analysis.",
+    "plain": "Researchers built a large reference library of genes found in the bacteria and other microbes that live in the human mouth. Each gene is labeled with which microbe it likely comes from and what it probably does, so that sequencing data from mouth samples can be matched against it. The authors present this as a resource and analysis toolkit for understanding how the oral microbiome works.",
+    "why": "The oral microbiome is linked to health, but the text says a lack of mechanistic, functional detail limits practical interventions. A shared gene catalog could help researchers connect specific microbes to specific functions, though the text does not report specific findings or clinical results from the resource."
    },
    "abstract": "Despite growing evidence supporting a role for the oral microbiome in human health, limited mechanistic and functional insight hinders the development of tractable clinical interventions that leverage the microbiome. State-of-the-art omics approaches that can provide such insight include shotgun metagenomics and metatranscriptomics, which assess microbial community composition and transcriptional activity, respectively. However, analyzing and interpreting these complex datasets remains challenging. To facilitate these efforts, we developed ANDROMEDA, a non-redundant gene catalog for the oral microbiome and a complementary analytical framework. Over a 100,000 microbial genomes and metagenome-assembled genomes were processed to generate the ~ 7 million non-redundant genes in ANDROMEDA. The genes are annotated with taxonomic and functional information, enabling the characterization of microbial composition, functional potential, and gene expression. This approach allows ANDROMEDA to attribute specific functions to individual taxa, thereby providing a detailed investigation of the oral microbiome. As we demonstrate, ANDROMEDA provides a foundational resource and analytical framework to advance mechanistic understanding of the oral microbiome, which will accelerate translational applications.",
    "source": "biorxiv"
@@ -1931,90 +1994,6 @@
     "why": "Finding new antimicrobial candidates matters because antibiotic resistance is a growing problem, and the paper suggests ancient microbiomes are a largely unexplored source. The main practical value is the comparison of methods, though the candidates themselves still need laboratory testing before any claim of antimicrobial activity can be made."
    },
    "abstract": "Antimicrobial peptides (AMPs) offer a promising alternative to conventional antibiotics amid the growing global threat of antimicrobial resistance. Expanding AMP discovery requires both effective computational tools to accurately identify candidate peptides and access to underexplored biological resources that may harbor novel AMPs. However, the comparative performance of existing computational methods remains poorly understood, while ancient microbiomes have received limited attention as potential reservoirs of AMPs. Here, we systematically benchmarked six machine learning methods across with twelve feature configurations spanning sequence, structural, and protein language model features under a unified framework using eight curated AMP datasets. The best-performing methods were subsequently applied to three ancient metagenomic datasets representing the human gut (archaeological fecal sediments), human oral cavity (dental calculus), and mammoth-associated communities (teeth, skulls, and skin). In parallel, we employed reinforcement learning to select candidate peptides directly from ancient sequence pools without relying on modern AMP labels. Our benchmarking shows that protein language model embeddings provide the most informative features, and deep learning models, including convolutional, transformer-based, and recurrent architectures, outperform classical methods. Applying these models to ancient microbiomes identified candidates occupied the physicochemical space characteristic of AMPs but differed from those of candidates predicted from modern microbiome catalogs. We identified 111, 76, and 50 high-confidence candidate AMPs from the Neanderthal gut, ancient oral, and mammoth-associated communities, respectively. Reinforcement learning selected additional candidate AMPs with distinct properties compared with those predicted by models trained on modern AMP databases. Together, these findings establish a systematic benchmark for AMP prediction and highlight ancient microbiomes as an untapped source of antimicrobial peptide candidates. By integrating supervised machine learning with reinforcement learning, this study expands AMP discovery beyond modern microbiome catalogs and provides new opportunities to identify potentially novel AMPs.",
-   "source": "biorxiv"
-  },
-  {
-   "uid": "biorxiv:10.64898/2026.11.15.766779",
-   "title": "Seroprotection and improved polyfunctional immunity conferred by a YF17D-vectored rabies vaccine",
-   "url": "https://www.biorxiv.org/content/10.64898/2026.11.15.766779v1",
-   "authors": [
-    "Sanchez-Felipe, L.",
-    "Alpizar, Y. A.",
-    "Terryn, S.",
-    "Wu, G.",
-    "Verstrepen, B. E.",
-    "Tima, H. G.",
-    "Percier-Lehebel, P.",
-    "Koopman, G.",
-    "Boszormenyi, K. P.",
-    "Mishra, N.",
-    "Debayeve, S.",
-    "Geerts, K.",
-    "Ma, J.",
-    "Vercruysse, T.",
-    "Thibaut, H. J.",
-    "Banyard, A. C.",
-    "Leyssen, P.",
-    "Vandermeulen, C.",
-    "Bogers, W.",
-    "Denis, O. C.",
-    "Romano, M.",
-    "Verschoor, E.",
-    "Fooks, A. R.",
-    "Van Gucht, S.",
-    "Neyts, J.",
-    "Coelmont, L.",
-    "Dallmeier, K."
-   ],
-   "label": "bioRxiv doi:10.64898/2026.11.15.766779 v1",
-   "primary_category": "immunology",
-   "date": "2026-11-18",
-   "summary": {
-    "ai": true,
-    "background": "- Rabies is a viral disease that is almost always fatal once symptoms start; vaccination after exposure or before it is the main protection.\n- Live-attenuated vaccine: a weakened but still replicating virus that triggers a strong immune response without causing disease.\n- YF17D: a long-used, weakened yellow fever vaccine virus, here used as a carrier (\"vector\") for a rabies gene.\n- Glycoprotein (RabG): the rabies virus surface protein that the immune system targets.\n- Neutralizing antibodies: immune proteins that block a virus from infecting cells; their level is used as a benchmark (\"correlate\") of protection.\n- Lyssaviruses: a genus of viruses related to rabies, including Mokola and Lagos bat viruses.\n- Non-human primates, mice and hamsters: animal models used before human testing.",
-    "difficulty": "research-level",
-    "one_liner": "Preclinical study of YF-RabG, a live-attenuated yellow fever 17D vaccine vector expressing the rabies glycoprotein, reporting neutralizing antibody responses, protection in mouse challenge models, durability to one year, and adaptation to other lyssaviruses.",
-    "plain": "Rabies is a deadly virus, and the usual preventive shots need several doses and repeated clinic visits. This study tests a possible single-dose rabies vaccine built on a weakened yellow fever virus that carries a rabies surface protein. In animal experiments, one dose produced strong immune responses, and the authors report that it protected mice against lethal rabies and kept protective antibody levels for at least a year.",
-    "why": "A single-dose rabies vaccine would be useful where repeated visits are hard, and the paper also suggests the same platform could be adapted to related lyssaviruses. Whether this holds in people is not shown here; the work is in animals and would need clinical trials."
-   },
-   "abstract": "Rabies remains a major public-health challenge, with pre-exposure vaccination strategies constrained by the need for multiple doses and repeated healthcare visits. Here we describe YF-RabG, a live-attenuated rabies vaccine candidate based on the yellow fever 17D (YF17D) vaccine backbone that stably expresses the rabies virus glycoprotein (RabG). YF-RabG exhibited an attenuated phenotype and favourable safety profile compared with parental YF17D across several preclinical models, including neonatal and immunocompromised mice. A single immunization induced robust humoral and cell-mediated immune responses in non-human primates. Rabies virus-neutralizing antibody titres readily exceeded the widely accepted correlate of protection in mice, hamsters and non-human primates by several orders. Accordingly, vaccination conferred protection against lethal rabies challenge in a range of stringent mouse models, maintained seroprotective antibody levels for at least one year, and increased following a boost using a licensed rabies vaccine. Furthermore, the YF17D vector was readily adapted to accommodate glycoproteins from distant lyssaviruses, generating protective vaccine candidates against Mokola, Lagos bat and Lleida bat lyssaviruses. Collectively, these findings identify YF-RabG as a promising single-dose rabies vaccine candidate and highlight the versatility of the YF17D platform for lyssavirus vaccine development.",
-   "source": "biorxiv"
-  },
-  {
-   "uid": "biorxiv:10.64898/2026.11.16.766905",
-   "title": "Spatially-Organized Adaptive Immune Niches in Granulomas Dictate Local Defense and Correlate with Disease Severity in Tuberculosis Patients",
-   "url": "https://www.biorxiv.org/content/10.64898/2026.11.16.766905v1",
-   "authors": [
-    "Qi, F.",
-    "Cao, Y.",
-    "Yang, Q.",
-    "Wang, H.",
-    "Huang, R.",
-    "Qiao, K.",
-    "Liao, M.",
-    "Cheng, Z.",
-    "Zhang, W.",
-    "Ren, T.",
-    "Luo, G.",
-    "Zhao, J.",
-    "Boraschi, D.",
-    "Neto, L. M. M.",
-    "Yang, Y.",
-    "Yan, B.",
-    "Zhang, Z."
-   ],
-   "label": "bioRxiv doi:10.64898/2026.11.16.766905 v1",
-   "primary_category": "immunology",
-   "date": "2026-11-18",
-   "summary": {
-    "ai": true,
-    "background": "- Granuloma: a organized ball of immune cells that forms around TB bacteria; its centre can become dead tissue (necrotic core).\n- Tertiary lymphoid structure (TLS): a lymph-node-like cluster that forms in inflamed tissue, where B cells and helper T cells interact.\n- Germinal center-like features: signs of B cells maturing and improving their antibodies, here linked to FCRL5-expressing antibody-producing cells.\n- CD8 T cells: killer T cells; effector memory (TEM) cells are experienced cells ready to act quickly.\n- Single-cell multi-omics and spatial transcriptomics: methods that measure genes in individual cells and record where in the tissue they sit.\n- LGALS9: a signalling protein (galectin-9) that macrophages produce here in high amounts.\n- Zebrafish: a small fish model used to study mycobacterial infection, with an lgals9 gene variant used to test the macrophage role.\n- H&E staining: the standard coloured stain on pathology slides; AI here predicts gene activity from these images.",
-    "difficulty": "research-level",
-    "one_liner": "Single-cell multi-omics, spatial transcriptomics and immune receptor profiling of human tuberculosis granulomas identify two concentric adaptive immune niches (a tertiary lymphoid outer layer and a CD8 effector-memory T cell inner layer) organized by LGALS9-high macrophages, with supporting zebrafish experiments and an AI-based link to disease severity.",
-    "plain": "Tuberculosis forms small clusters of immune tissue called granulomas that wall off the infection. This paper maps how immune cells are arranged inside human granulomas and finds two rings around a dead central core: an outer ring that looks like a mini lymph node where B cells mature, and an inner ring of memory T cells that appear to be drawn in and expanded locally by a particular type of macrophage. Experiments in zebrafish suggest these macrophages help bring in T and B cells and limit bacterial growth.",
-    "why": "Granulomas are where the body fights TB, so knowing how immune cells are arranged there may help guide host-directed treatments and vaccines. The finding that predicted lymph-node-like structures rise with disease severity, inferred from routine tissue slides, could in principle be useful for clinical assessment, but the text does not show that this has been tested as a diagnostic."
-   },
-   "abstract": "The cellular composition and spatial organization of immune responses within tuberculosis (TB) granulomas have been increasingly characterized, yet how these spatially organized immune cell populations coordinate local adaptive immunity remains largely unknown. Here, we integrated single-cell multi-omics, spatial transcriptomics, and immune receptor profiling to construct a comprehensive spatial atlas of human TB granulomas. We identified two concentric adaptive immune niches surrounding the central necrotic core. The outer niche comprised granuloma-associated tertiary lymphoid structures (TLSs) that supported TFH-B cell interactions and exhibited functional germinal center-like features associated with antigen-driven B-cell maturation toward FCRL5 antibody-producing cells. The inner niche contained antigen-experienced and Mtb-reactive effector memory CD8 T cells (TEM), which were recruited from distal lung regions by LGALS9high chemokine-expressing macrophages and activated to undergo local clonal expansion. In lgals9l1 deficient zebrafish, macrophage depletion was accompanied by marked reductions in T- and B-cell enrichment within granulomas and increased bacterial loads, supporting a role for LGALS9high macrophages in coordinating local adaptive immunity against TB infection. Finally, AI-based prediction of spatial gene expression from clinical hematoxylin and eosin-stained specimens revealed that inferred TLS abundance increased with TB disease severity. These findings identify spatially interconnected adaptive immune niches that organize protective immune responses within human TB granulomas, therefore providing a foundation for understanding granuloma adaptive immunity and developing host-directed therapies and vaccines for TB (https://tbomics.smart-nbc.org.cn/).",
    "source": "biorxiv"
   }
  ]

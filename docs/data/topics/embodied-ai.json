@@ -1,6 +1,6 @@
 {
  "slug": "embodied-ai",
- "updated": "2026-12-18",
+ "updated": "2026-12-19",
  "papers": [
   {
    "uid": "arxiv:2612.28344",
@@ -17,12 +17,12 @@
    "primary_category": "cs.RO",
    "date": "2026-12-18",
    "summary": {
-    "one_liner": "GrimoDex is a code-as-policy framework in which robot-use agents explore and refine programs for dexterous, multi-finger bimanual manipulation across 12 arm-hand setups, using physical knowledge and tactile feedback, and reports an 80.3% success rate on 26 Bench2Dex tasks.",
-    "plain": "Robots with multi-fingered hands are hard to program because each hand behaves differently and vision alone often cannot tell whether a finger is touching an object. This paper presents GrimoDex, a system where an AI agent writes small programs that control the robot, uses touch sensing to improve them, and reuses the skills it learns across tasks. The authors report an 80.3% success rate on 26 contact-rich two-handed tasks and say that analysing how the programs changed over trials gave four insights into what helps and limits this approach.",
-    "why": "It addresses how an agent can adapt one manipulation approach to many different robot hands, which matters for scaling dexterous robots with less human demonstration data. The paper also suggests its generated programs could produce demonstrations for training other policies, though the text does not test this, so that link remains a stated hope rather than a shown result.",
+    "ai": true,
     "background": "- Dexterous manipulation: using a robot hand with several fingers to grasp and handle objects, as opposed to a simple two-jaw gripper.\n- Embodiment: the physical body of a robot (arm plus hand); \"cross-embodiment\" means working across different bodies.\n- Code-as-policy: the robot's behaviour is written as a program rather than a neural network that outputs actions directly.\n- Recursive self-improvement: the agent repeatedly revises its own programs based on the results of trials.\n- Tactile feedback: touch-sensor readings that indicate contact, which cameras often cannot show reliably.\n- Bimanual: involving both arms/hands.\n- Success rate is reported on the Bench2Dex benchmark; the text does not give baseline numbers, so the size of the gain over other systems cannot be judged from this summary alone.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "GrimoDex is a code-as-policy framework in which robot-use agents explore and refine programs for dexterous, multi-finger bimanual manipulation across 12 arm-hand setups, using physical knowledge and tactile feedback, and reports an 80.3% success rate on 26 Bench2Dex tasks.",
+    "plain": "Robots with multi-fingered hands are hard to program because each hand behaves differently and vision alone often cannot tell whether a finger is touching an object. This paper presents GrimoDex, a system where an AI agent writes small programs that control the robot, uses touch sensing to improve them, and reuses the skills it learns across tasks. The authors report an 80.3% success rate on 26 contact-rich two-handed tasks and say that analysing how the programs changed over trials gave four insights into what helps and limits this approach.",
+    "why": "It addresses how an agent can adapt one manipulation approach to many different robot hands, which matters for scaling dexterous robots with less human demonstration data. The paper also suggests its generated programs could produce demonstrations for training other policies, though the text does not test this, so that link remains a stated hope rather than a shown result."
    },
    "abstract": "Recent work has shown that robot-use agents (RUA) can develop policies for gripper-based manipulation through online exploration and recursive self-improvement (RSI). Yet it remains unclear how far RUA can reach in dexterous manipulation across embodiments. A central challenge is that coordinating multiple fingers for stable manipulation requires physical knowledge of each dexterous hand, which varies across embodiments, and inference of contact states that vision alone cannot reliably reveal. To bridge this gap, we present GrimoDex, a physically grounded RUA framework for cross-embodiment dexterous manipulation that follows the code-as-policy (CaP) paradigm. Our key idea is to guide exploration across embodiments with physical knowledge while leveraging tactile feedback to refine policies. GrimoDex combines this knowledge with object-agnostic gestures and robot-agnostic primitives to discover object-centric grasps and accumulate reusable skills across tasks. At test time, the resulting policies run as standalone programs without demonstrations or language model calls. Across all 26 contact-rich bimanual tasks and 12 arm--hand configurations in Bench2Dex, GrimoDex achieves the state-of-the-art success rate of 80.3%, outperforming all the existing vision-language-action models, world action models, and RUA on the leaderboard. Our primary aim, however, is to understand what determines this performance. By tracing policy revisions across trials and conducting targeted ablations, we derive four insights into what enables and limits RUA in dexterous manipulation. At this early stage of RUA research, we hope our findings guide efforts to scale dexterous manipulation for agentic robots with fewer human demonstrations and that our programs can in turn generate demonstrations for cross-embodiment policy learning.",
    "source": "arxiv"
@@ -41,12 +41,12 @@
    "primary_category": "cs.RO",
    "date": "2026-12-18",
    "summary": {
-    "one_liner": "MOTIF is a 65.7-hour, language-annotated motion capture dataset that includes finger motion, released in BVH, SMPL-X, and Unitree G1 formats, with rotation-repair and T-pose-continuation methods for format conversion and robot retargeting.",
-    "plain": "Researchers built a large library of recorded human movements that includes detailed finger motion, not just whole-body motion. Each clip comes with three written descriptions, and the data is provided in formats usable by animators and by humanoid robots. The authors report that a robot motion tracker trained only on this data completed 98.2 percent of rollouts on unseen clips from another dataset.",
-    "why": "Robots that can copy human hand and body movement need more varied training data, and finger motion has been largely missing from existing datasets. The paper's reported gains in format conversion are specific, but the text does not show how the dataset performs beyond the authors' own tests, so its broader impact is uncertain.",
+    "ai": true,
     "background": "- Motion capture: sensors record a real person's movements, stored as joint angles over time.\n- BVH and SMPL-X: file and body-model formats for animation; SMPL-X includes hands and face.\n- Retargeting: mapping human motion onto a robot's different body, which can fail when joint layouts differ.\n- Rotation repair: fixing joint-angle errors that appear as sudden jumps when converting formats.\n- T-pose: a standard arm-out reference posture used as a starting point for alignment.\n- Motion tracker: a learned controller that makes a robot imitate a reference motion; \"rollout\" is one attempted run.\n- Language annotation: short text descriptions attached to each clip, useful for linking words to movements.",
     "difficulty": "intermediate",
-    "ai": true
+    "one_liner": "MOTIF is a 65.7-hour, language-annotated motion capture dataset that includes finger motion, released in BVH, SMPL-X, and Unitree G1 formats, with rotation-repair and T-pose-continuation methods for format conversion and robot retargeting.",
+    "plain": "Researchers built a large library of recorded human movements that includes detailed finger motion, not just whole-body motion. Each clip comes with three written descriptions, and the data is provided in formats usable by animators and by humanoid robots. The authors report that a robot motion tracker trained only on this data completed 98.2 percent of rollouts on unseen clips from another dataset.",
+    "why": "Robots that can copy human hand and body movement need more varied training data, and finger motion has been largely missing from existing datasets. The paper's reported gains in format conversion are specific, but the text does not show how the dataset performs beyond the authors' own tests, so its broader impact is uncertain."
    },
    "abstract": "Human motion capture datasets, long used in computer graphics and animation, are now essential resources for humanoid robot learning. By retargeting human motions to robots and training them to track these motions, humanoid robots can perform diverse, natural human-like movements, including locomotion, sports, and object interaction. Motion capture datasets have recently also been released to support humanoid robot learning. However, existing human motion datasets primarily focus on whole-body motion and cover only a limited range of motion categories. We present MOTIF, a language-annotated motion capture dataset with integrated finger motion. MOTIF contains 7,620 motion clips (65.7 hours), including finger data. To support both computer animation and humanoid robot learning, we release the motions in BVH, SMPL-X, and Unitree G1 formats. We describe challenges in converting between these formats and present two solutions: rotation repair for BVH-to-SMPL-X conversion and T-pose continuation for robot retargeting. Each motion is annotated with three language captions designed for different use cases. MOTIF achieves motion quality comparable to state-of-the-art baselines for both whole-body and finger motion. Rotation repair reduces incorrect joint jumps from 7.65 to 2.71 per 100,000 steps, while T-pose continuation reduces mean wrist orientation error from 8.6 degrees to 1.7 degrees compared with the baseline. Finally, we demonstrate the dataset's utility for computer animation and humanoid motion tracking. A motion tracker trained only on MOTIF completes 98.2 percent of rollouts on unseen BONES-SEED clips.",
    "source": "arxiv"
@@ -1013,63 +1013,6 @@
     "why": "The reported gains on a real arm (83.3% task success versus 53.3% for the language model alone) and the claim of fewer costly model calls suggest that checking plans in a compact imagined space is a practical route to more reliable robot planning. The results come from one lab's six-task setup and a simulation benchmark, so how far they generalize is not yet clear."
    },
    "abstract": "Vision-Language Models (VLMs) can propose multi-step manipulation plans, but they have no grounded model of how a scene will change, and the pixel-level world models that could check those plans are slow and drift over long horizons. We present Verify2Act, a modular verification framework that separates semantic action proposal from latent physical verification. A VLM proposes candidate plans, a latent world model (V2A-WM) imagines each of them in the DINOv2 feature space, and a dual-head critic checks the imagined rollouts for temporal consistency and goal satisfaction before anything is executed. V2A-WM extends recent flow-matching world models with cross-attention action grounding and a causal temporal history window. We deploy the full system on a low-cost robot arm, training the world model and critic only on data generated in a digital twin. Across six language-conditioned tasks, Verify2Act reaches 83.3\\% task success, compared with 61.7\\% for a latent world model without our architectural changes, 53.3\\% for the VLM alone, and 46.7\\% for a pixel-diffusion world model. It verified every plan it executed and incurred no planning-induced failures: all of its failed episodes were caused by low-level grasp or placement slips. In simulation, Verify2Act obtains the highest five-task chain success on CALVIN among the compared baselines with 30$\\times$ fewer reflective VLM calls than pixel-diffusion verification, and the highest success on cluttered nut assembly.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.22691",
-   "title": "Making the World React Realistically: A Closed-Loop Interactive World Model for Autonomous Driving",
-   "url": "https://arxiv.org/abs/2611.22691v1",
-   "authors": [
-    "Jia Hu",
-    "Yang Chang",
-    "Panqu Wang",
-    "Zhijun Fu",
-    "Chang Liu",
-    "Changjian Yu",
-    "Jintao Lai"
-   ],
-   "label": "arXiv:2611.22691v1",
-   "primary_category": "cs.RO",
-   "date": "2026-11-18",
-   "summary": {
-    "ai": true,
-    "background": "- World model: a learned simulator that generates what a sensor would see and how other agents move, given the ego car's actions.\n- Closed loop: the simulated traffic responds to the car being tested, and that car reacts to the simulation in turn.\n- Imitation learning and reinforcement learning: copying recorded behavior versus learning by trial and reward; multi-agent RL means several simulated cars learn together.\n- End-to-end planner: a driving model that maps camera images directly to steering and speed.\n- 3D Gaussian splatting: a way of representing objects as many small colored blobs that can be rendered from new viewpoints.\n- View-dependent color: appearance that changes with viewing angle (reflections, shading); under-observed parts are unreliable.\n- PSNR (peak signal-to-noise ratio): a standard image-quality score in decibels; higher is closer to the reference image.\n- Long-tail scenario: a rare situation that seldom appears in recorded driving data.",
-    "difficulty": "research-level",
-    "one_liner": "A closed-loop interactive world model for driving that co-trains background-vehicle behavior (via multi-agent RL against an end-to-end ego planner) and per-Gaussian 3D vehicle rendering, including rendered turn-signal and brake-light states tied to driving intent.",
-    "plain": "Self-driving cars are tested on simulated traffic, and this paper tries to make that simulated traffic act and look realistic. Other cars are first taught to drive by copying recorded human driving, then refined so they react to the car being tested, and their 3D appearance is repaired from the viewpoints actually seen. The authors also render vehicle signal lights according to what each car intends to do.",
-    "why": "Realistic simulation of other road users is a bottleneck for testing autonomous driving on rare, dangerous situations, so this is a relevant direction. The paper reports an 85% reduction in behavioral divergence from real logs and a 2.0 dB PSNR gain on novel views over the prior state of the art on long-tail scenarios; these are the authors' own results and I have not checked them against other evaluations."
-   },
-   "abstract": "World models (WMs) generate driving scenarios beyond recorded logs, enabling the training and evaluation of autonomous driving systems in unseen interactions. However, existing WMs struggle to ensure both behavioral realism and visual fidelity, since they overlook the relationship between vehicle interactions and the ego visual observations. We propose a closed-loop interactive WM that couples behavior modeling and visual rendering. First, imitation-learned background-vehicle (BV) policies are fine-tuned with multi-agent reinforcement learning in the closed loop against an end-to-end ego planner that reacts to the rendered images, so that their interaction behaviors match those in real logs. Second, the viewpoints exposed by these interactions guide a per-Gaussian diagnosis of each 3D Gaussian vehicle asset, which attenuates view-dependent colors on under-observed Gaussians and fills never-observed surfaces with generated Gaussians, while preserving the observed appearance. Third, signal lights are rendered according to the driving intentions of the vehicles, by an editor that learns the light states unobserved for a vehicle through counterfactual fine-tuning with a light-state classifier. On long-tail closed-loop scenarios, our method reduces the divergence from real-world interaction behaviors by 85% and improves novel-view vehicle PSNR by 2.0dB over the state-of-the-art WM. The significance of BV light signaling in WMs is shown, as the rendered signal lights conveying BV driving intentions indirectly impact ego driving behaviors in a quarter of the scenarios.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.22445",
-   "title": "Autonomous Track Racing with a Commercially Available Humanoid: System Design and Real-World Deployment",
-   "url": "https://arxiv.org/abs/2611.22445v1",
-   "authors": [
-    "Koki Inami",
-    "Takashi Sato",
-    "Hiroyuki Oka",
-    "Shota Takizawa",
-    "Yuya Takahashi",
-    "Amon Suzuki",
-    "Hayato Ono",
-    "Kohtaro Ihara",
-    "Yuki Noka",
-    "Shohei Matsugu"
-   ],
-   "label": "arXiv:2611.22445v1",
-   "primary_category": "cs.RO",
-   "date": "2026-11-18",
-   "summary": {
-    "ai": true,
-    "background": "- Humanoid robot: a human-shaped walking/running robot; the Unitree G1 is a commercially sold general-purpose model.\n- Reinforcement learning (RL): training a control policy by trial and error in simulation or on hardware, rewarded for good behavior.\n- Human motion prior: reference data from human movement that guides the robot toward natural-looking gaits.\n- IMU (inertial measurement unit): a motion sensor measuring acceleration and rotation; here used with leg odometry to estimate position during flight phases when no foot touches the ground.\n- Head-camera stabilization: correcting camera images for the body's bouncing motion so lane detection works.\n- Motor heating and torque: motors that work hard get hot, and hot motors must be slowed down; the paper penalizes hip torque during training to reduce this.\n- Temperature-based speed limiting: the controller caps speed as motors heat up, and sets pacing per race distance.",
-    "difficulty": "intermediate",
-    "one_liner": "A complete autonomous running system for a commercially available humanoid (Unitree G1), combining vision-based lane tracking, an RL-trained running policy with a human motion prior, and temperature-aware pacing, deployed in 100 m, 400 m, and 1500 m races at the World Humanoid Robot Games 2026.",
-    "plain": "The paper describes a small humanoid robot that ran races on a track by itself, staying in its lane and finishing without help. The team built the full system and reports how it did: 13th of 74 in the 100 m, 10th of 44 in the 400 m first round (then a fall in the semifinal), and seventh of 35 in the 1500 m. The main limit it found was overheating motors, which set the pace in every event, and the one fall was traced to a lane-detection error.",
-    "why": "Few reports describe a complete autonomous humanoid system operating in an actual competition, so this is a useful real-world record of what currently limits robot running, especially heat in the motors. It is a single deployment on one robot model, so the findings may not generalize widely beyond that setting."
-   },
-   "abstract": "Learning-based methods now let humanoids run robustly, and they have begun to compete in athletic events. Yet few reports describe a complete autonomous humanoid running system in an actual race, where the robot must follow a lane at a new venue, pace itself within hardware limits, and finish without intervention. We report such a system deployed on the Unitree G1, a commercially available general-purpose humanoid, in the 100 m, 400 m, and 1500 m events of the World Humanoid Robot Games 2026. The system integrates vision-based lane perception, path tracking, and a running policy trained by reinforcement learning with a human motion prior. To address the challenges of humanoid running, we stabilize head-camera images against body motion and use IMU-assisted leg odometry to bridge flight phases. To manage motor heating, we penalize hip-pitch torque during training, add heat-dissipation plates, and apply temperature-based speed limiting with event-specific pacing. The robot placed 13th of 74 in the 100 m, 10th of 44 in the 400 m first round before falling in the semifinal, and seventh of 35 in the 1500 m. In this deployment, thermal margin set the pace in every event, and the semifinal fall followed a lane-detection error.",
    "source": "arxiv"
   }
  ]

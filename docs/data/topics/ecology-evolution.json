@@ -1,7 +1,59 @@
 {
  "slug": "ecology-evolution",
- "updated": "2026-12-18",
+ "updated": "2026-12-19",
  "papers": [
+  {
+   "uid": "biorxiv:10.64898/2026.12.16.774356",
+   "title": "A Bayesian inference framework for trait-dependent punctuated evolution reveals geographic variation in Indo-European lexical change",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.16.774356v1",
+   "authors": [
+    "Ciuffi, E.",
+    "Bickel, B.",
+    "Vaughan, T. G.",
+    "Stadler, T."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.12.16.774356 v1",
+   "primary_category": "evolutionary biology",
+   "date": "2026-12-19",
+   "summary": {
+    "one_liner": "The paper extends a Bayesian phylogenetic model of punctuated (burst-like) evolution so that burst sizes and diversification rates depend on a discrete lineage trait, implements it in BEAST 2, and applies it to basic vocabulary of 161 Indo-European languages to test whether terrain ruggedness is linked to larger lexical bursts at language splits.",
+    "plain": "Languages often change most sharply at the moment a community splits into two, rather than changing steadily over time. This paper builds a statistical tool that lets that split-linked change depend on a feature of the lineage, and uses it on basic words from 161 Indo-European languages. The authors report that languages spoken in rugged terrain, where contact between groups may be harder, show substantially larger bursts of vocabulary change at splits, while evidence about overall splitting and extinction rates is less clear.",
+    "why": "It offers a way to test whether geography shapes how language change happens, using a method now available in a widely used software platform. The link to terrain is an association from one dataset, so it suggests a mechanism (reduced contact speeding divergence) rather than establishing it.",
+    "background": "- Phylogenetics: methods that reconstruct family trees (here, of languages) from data and estimate how traits change along branches.\n- Punctuated vs gradual evolution: change concentrated at branching events (\"bursts\") versus steady change over time.\n- Bayesian inference: a statistical approach that estimates parameters with uncertainty, using prior assumptions and data.\n- BEAST 2: an open-source software platform for Bayesian evolutionary analysis.\n- Basic vocabulary: common everyday words used in comparative linguistics as a proxy for language change.\n- Terrain ruggedness: a measure of how rough or hilly the land is, used here as a proxy for limited contact between communities.\n- Sensitivity analyses: checks that the result holds when key assumptions are varied.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Evolutionary change can be concentrated at lineage splits, a pattern known as punctuated evolution. Existing phylogenetic inference models can separate this discontinuous change from gradual evolution, but assume punctuational burst sizes follow the same distribution across lineages, irrespective of ecological or demographic context. Here we extend one such model so that diversification rates can vary through time and, together with burst-size distributions, depend on a discrete lineage type (trait). We implement and validate the model within the Bayesian inference platform BEAST~2, making it accessible to a broad user community. Applying it to basic vocabulary from 161 Indo-European languages, we test whether terrain ruggedness, which can reduce contact between newly separated communities, is associated with larger bursts of lexical change at language splits, independent of branching and extinction rates. We estimate that mean burst size is substantially larger in high-ruggedness lineages than in low-ruggedness lineages, a pattern that holds across a range of sensitivity analyses, whereas evidence for differences in net diversification and lineage turnover is less conclusive. Overall, our findings indicate that rugged terrain amplifies punctuated lexical change at language splits, consistent with reduced contact accelerating divergence between newly separated communities.",
+   "source": "biorxiv"
+  },
+  {
+   "uid": "biorxiv:10.64898/2026.12.15.774385",
+   "title": "Estimation of Eastern Migratory Cape Churchill caribou reproductive success using a minimally invasive camera trap method in Wapusk National Park",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.15.774385v1",
+   "authors": [
+    "Lebel, K.",
+    "Colpitts, J.",
+    "Turner, R.",
+    "Clark, D.",
+    "Harris, K.",
+    "Van Egmond, M.",
+    "Combe, P.",
+    "Brook, R. K."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.12.15.774385 v1",
+   "primary_category": "ecology",
+   "date": "2026-12-19",
+   "summary": {
+    "one_liner": "A two-year camera-trap study estimating weekly calf-to-adult ratios and calves per 100 cows for the Eastern Migratory Cape Churchill caribou herd in Wapusk National Park, from calving through weaning (May 15 to Aug 20, 2022–2023).",
+    "plain": "Migratory caribou herds in Canada have been declining, and wildlife managers need reliable counts of how many calves survive to the point of weaning. This study used unattended cameras placed in Wapusk National Park in Manitoba to record calves and adults over the spring and summer of 2022 and 2023, which avoids disturbing the animals. The researchers used these images to estimate how the calf-to-adult ratio changed week by week, and then converted that into calves per 100 cows so the results can be compared with other studies.",
+    "why": "Calf survival is a key factor in whether a caribou herd can grow or shrink, so a low-disturbance way to measure it could help conservation planning. The text reports that calves per 100 cows peaked in late July (median 42.1, 95% CI 36.4 to 50.2) and the authors expect that a longer, wider study would give more precise results; beyond this text, I cannot say how the method compares with aerial or ground surveys.",
+    "background": "- Caribou (reindeer) are migratory deer; they give birth in late spring (calving) and calves are weaned in late summer.\n- \"Recruitment\" means how many young animals survive to join the population.\n- \"Calves per 100 cows\" is a standard way to express reproductive success: the number of calves for every 100 breeding females.\n- A \"95% confidence interval\" is the range within which the true value is likely to fall, given the data.\n- Camera traps are motion- or timer-triggered cameras left in the field to record wildlife without people present.\n- The study period was May 15 to Aug 20, covering calving through weaning.\n- The text is only an abstract-level summary; details on camera placement, image processing and the statistical model are not included here.",
+    "difficulty": "intermediate",
+    "ai": true
+   },
+   "abstract": "Migratory caribou (Rangifer tarandus (L., 1758)) populations across Canada are experiencing alarming declines. Accurate estimates of calf birth rates and recruitment success are critical for developing effective conservation strategies. This study aimed to evaluate the reproductive success of the Eastern Migratory Cape Churchill caribou population in Wapusk National Park, Manitoba, Canada by estimating the weekly change and standard error in calf: adult ratios from the calving to weaning periods (May 15 to Aug 20) for two consecutive years (2022 to 2023) using an innocuous camera trap method. Calf: adult ratios were then modeled to estimate probable calf: cow ratios to facilitate comparison with other studies utilizing the standard metric of calves per 100 cows. We predicted that calf observations would peak at the end of the parturition period in June, with a steady decrease during the pre-weaning period (Jul to Aug), as this is when calves are most vulnerable to environmental changes and predation. Estimated calves per 100 cows, averaged across both years, peaked during Jul 24 to Jul 30 (median=42.1; 95% CI [36.4, 50.2])) before decreasing thereafter. A multi-year study monitoring changes in reproductive rates and recruitment across a broader geographical zone will allow for more precise analysis of population dynamics and overall reproductive and recruitment success.",
+   "source": "biorxiv"
+  },
   {
    "uid": "biorxiv:10.64898/2026.12.16.772532",
    "title": "Even better? How community structure matters for ecosystem functioning",
@@ -15,12 +67,12 @@
    "primary_category": "ecology",
    "date": "2026-12-18",
    "summary": {
-    "one_liner": "This perspective argues that species evenness (how equally abundance is spread among species) deserves a larger role in biodiversity-ecosystem functioning research, and proposes a three-part conceptual framework linking evenness to species interactions and ecosystem function.",
-    "plain": "Ecologists have long studied how many species live in a community, but less often how evenly their numbers or biomass are spread out. This paper reviews published studies on how evenness relates to ecosystem functions such as productivity, and argues that the relationship depends on how evenness was produced and on the type of organism. It then offers a framework, tested with simulations and some experimental data, for why evenness sometimes helps and sometimes hurts ecosystem function.",
-    "why": "Evenness has received less attention than species richness, and the text reports that results across studies vary widely. The framework is meant to explain that variation by linking it to competition and coexistence theory, which may help interpret future experiments. The text does not show how far these ideas will hold beyond the systems it describes.",
+    "ai": true,
     "background": "- Biodiversity-ecosystem functioning research asks how the variety of living things affects processes like biomass production and nutrient cycling.\n- Species richness is the count of species; evenness describes how equal their abundances are (a community dominated by one species is uneven).\n- The mass-ratio hypothesis says ecosystem function is driven mainly by the traits of the dominant species.\n- The complementarity hypothesis says functioning rises when species use resources in different ways.\n- Modern coexistence theory separates niche differences (species limiting themselves more than others) from fitness differences (some species simply being better competitors).\n- Simulations are computer models used to test how the proposed mechanisms would behave.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "This perspective argues that species evenness (how equally abundance is spread among species) deserves a larger role in biodiversity-ecosystem functioning research, and proposes a three-part conceptual framework linking evenness to species interactions and ecosystem function.",
+    "plain": "Ecologists have long studied how many species live in a community, but less often how evenly their numbers or biomass are spread out. This paper reviews published studies on how evenness relates to ecosystem functions such as productivity, and argues that the relationship depends on how evenness was produced and on the type of organism. It then offers a framework, tested with simulations and some experimental data, for why evenness sometimes helps and sometimes hurts ecosystem function.",
+    "why": "Evenness has received less attention than species richness, and the text reports that results across studies vary widely. The framework is meant to explain that variation by linking it to competition and coexistence theory, which may help interpret future experiments. The text does not show how far these ideas will hold beyond the systems it describes."
    },
    "abstract": "We argue that evenness, long neglected in favor of richness, can play an expanded role in biodiversity-ecosystem functioning research. Despite high variability in published results, evenness-functioning relationships differ systematically by study type: the strongest evidence for positive relationships comes from studies directly manipulating evenness. When evenness varies naturally or as a consequence of other manipulations, outcomes differ by organism: mixed evenness-functioning relationships in plants, negative ones in phytoplankton and animals, and positive ones in bacteria. We synthesize a conceptual framework explaining how these relationships arise from species interactions. First, greater variation in species abundance (i.e., unevenness) may reflect trait variation with no effect on competitive ability, thus having no effect on total functioning (our neutral variation hypothesis). Second, unevenness reflects whether competition allows productive species to dominate, increasing functioning (i.e., the fitness-function relationship, generalizing the literature's mass-ratio hypothesis). Finally, unevenness indicates the degree to which unbalanced competitive impacts drive some species to rarity (i.e., the balance between modern coexistence theory's niche and fitness differences), decreasing ecosystem functioning (i.e., differential competitive impacts, analogous to the complementarity hypothesis). As we illustrate using simulations and experimental data, untangling these components provides mechanistic insight into varying evenness-functioning relationships.",
    "source": "biorxiv"
@@ -48,12 +100,12 @@
    "primary_category": "ecology",
    "date": "2026-12-18",
    "summary": {
-    "one_liner": "A fully factorial lake experiment crossing perch introduction with nutrient addition tracks monthly eDNA-based eukaryotic community richness and composition over 12 months, finding that top-predator absence mainly altered genus composition while nutrients and their interaction had little effect.",
-    "plain": "Scientists asked how the presence of a top predator (perch) and extra nutrients, which feed the base of the food web, jointly shape the many small organisms living in lakes. They set up lakes with and without perch and with and without added nutrients, and sampled the water every month for a year, reading traces of DNA to identify the organisms present. The main finding was that removing perch tended to change which types of organisms were present, while nutrients had little effect, and seasonal change mattered more than the treatments for how many types were found.",
-    "why": "It shows that top-down (predator) effects may matter more than bottom-up (nutrient) effects for the makeup of lake communities, which is relevant to managing lakes under multiple stresses. The text does not establish how general these results are beyond the studied lakes.",
+    "ai": true,
     "background": "- Top-down effects: predators controlling the abundance of prey further down the food chain.\n- Bottom-up effects: resources such as nutrients at the base of the food web driving growth higher up.\n- Fully factorial experiment: every combination of treatments is tested (here, perch present/absent crossed with nutrients added/not added).\n- eDNA (environmental DNA): genetic material shed by organisms into water, used to detect which species or genera are present without catching them.\n- Eukaryotes: organisms with complex cells, including algae, protists, and small animals; protists are single-celled eukaryotes such as flagellates and ciliates.\n- Richness vs. composition: richness is how many kinds are present; composition is which kinds are present.\n- Genus: a group of closely related species, used here as the level of identification.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "A fully factorial lake experiment crossing perch introduction with nutrient addition tracks monthly eDNA-based eukaryotic community richness and composition over 12 months, finding that top-predator absence mainly altered genus composition while nutrients and their interaction had little effect.",
+    "plain": "Scientists asked how the presence of a top predator (perch) and extra nutrients, which feed the base of the food web, jointly shape the many small organisms living in lakes. They set up lakes with and without perch and with and without added nutrients, and sampled the water every month for a year, reading traces of DNA to identify the organisms present. The main finding was that removing perch tended to change which types of organisms were present, while nutrients had little effect, and seasonal change mattered more than the treatments for how many types were found.",
+    "why": "It shows that top-down (predator) effects may matter more than bottom-up (nutrient) effects for the makeup of lake communities, which is relevant to managing lakes under multiple stresses. The text does not establish how general these results are beyond the studied lakes."
    },
    "abstract": "Top-down and bottom-up mechanisms shape biodiversity, yet their joint effects remain elusive due to limited multitrophic assessments in ecologically realistic experiments. We implemented a fully factorial experiment crossing top-predator introduction (perch Perca fluviatilis) with nutrient addition in lake ecosystems and monitored eukaryotic community richness and composition monthly using eDNA over 12 months. Top-predator absence tended to alter genus composition, whereas nutrient addition and their statistical interaction had little effect. Richness was more strongly associated with seasonal variation than with treatments. The genera most associated with each treatment combination spanned all trophic groups, from primary producers to secondary consumers and decomposers, such as the primary consumer Collodictyon with lakes with top-predators and without nutrient addition, the green alga Wislouchiella with lakes with top-predators and nutrient addition, the predatory flagellate Katablepharis with lakes without top-predators or nutrient addition, and the predatory ciliate Arcuospathidium with lakes without top-predators and with nutrient addition. Our results show that top-predator loss might restructure lake eukaryotic communities, mostly driven by shifts in protists and small metazoan diversity. Monitoring top-down and bottom-up effects across eukaryotic communities over time is needed for understanding how several facets of biodiversity respond to multiple stressors at once.",
    "source": "biorxiv"
@@ -1491,58 +1543,6 @@
     "why": "The work bears on animal welfare in research settings, where cheap ways to reduce boredom are useful and evidence-based care guidelines are still being developed. The reported findings are modest and based on very few animals, so they are best read as preliminary, not as proof that caregiver interaction works."
    },
    "abstract": "Enrichment is pivotal to captive animal welfare. Social enrichment is of particular importance for social animals who, due to laboratory space or protocols, are not housed in larger groups. The objective of our study was to see if caregivers could act as an additional source of social enrichment to pair-housed research macaques. 5 adult Rhesus (Macaca Mulatta) and 3 adult Cynomolgus macaques (Macaca fascicularis) were enrolled in the study. Every day, for 3 weeks, caregivers would spend 6 minutes interacting with the monkeys during afternoon feeding. Half the monkeys received human behaviour (HB), where the caregivers interacted with the monkeys using human body language and speaking softly. The other half received monkey-like behaviour (MB), in which caregivers would attempt to imitate monkey behaviour, all the while avoiding eye-contact or speaking (both of which may be perceived as aggressive). Our results showed that monkeys were more likely to engage in interactions before feeding, indicating that this may be an ideal time to provide social enrichment. Monkeys from both groups showed a 3.5 {+/-} 1.5 (F54 = 3.34, p = 0.058) decrease in the frequency of cage-directed abnormal behaviours and a 1.2 {+/-} 0.53 (F54 = 2.78, p = 0.067) decrease in the frequency of stereotypic abnormal over the course of the experiment. In addition, all monkeys saw a 12.9 {+/-} 6.1% (F54 = 2.40, p = 0.010) increase in the proportion of time spent interacting positively with cage-mates, including a 10.6 {+/-} 4.78% (F54.1 = 2.47, p = 0.077) increase in time spent grooming. This research contributes to the enhancement of animal care by helping to establish evidence-based guidelines for the proper care of non-human primates in research. It further deepens our understanding of social enrichment provided by humans as a cost-effective way of managing boredom.",
-   "source": "biorxiv"
-  },
-  {
-   "uid": "biorxiv:10.64898/2026.11.13.766465",
-   "title": "Taxonomic turnover with phylogenetic conservation in subaerial biofilm (SAB) communities of marble monuments",
-   "url": "https://www.biorxiv.org/content/10.64898/2026.11.13.766465v1",
-   "authors": [
-    "Grattepanche, J.-D.",
-    "Jacob, J. M.",
-    "Tenore, A.",
-    "Russo, F.",
-    "Buttaro, B.",
-    "Sanders, R. W.",
-    "Klapper, I."
-   ],
-   "label": "bioRxiv doi:10.64898/2026.11.13.766465 v1",
-   "primary_category": "ecology",
-   "date": "2026-11-18",
-   "summary": {
-    "ai": true,
-    "background": "- Subaerial biofilm: a thin layer of microbes (mostly bacteria) growing on surfaces exposed to air and weather.\n- Taxonomic turnover: the replacement of one set of species by another across places or samples.\n- Phylogenetic similarity: how closely related the organisms are on the evolutionary family tree, regardless of exact species.\n- SSU rRNA amplicon sequencing: a method that reads a standard gene region to identify which bacteria are present and roughly how they are related.\n- Core assemblage: a set of lineages found consistently across sites.\n- Inferred ecological composition: functional roles estimated from the identities of the organisms, not measured directly here.\n- Chlorophyll-containing bacteria: photosynthetic bacteria that use light for energy.\n- Environmental filtering: the idea that local conditions select which organisms can survive.",
-    "difficulty": "intermediate",
-    "one_liner": "Amplicon sequencing of subaerial biofilm bacteria on marble monuments in New York, Washington DC and Philadelphia finds strong taxonomic turnover among sites but conserved phylogenetic structure and inferred ecological composition, with a shared core of lineages.",
-    "plain": "Thin films of microbes grow on the outside of stone buildings and statues exposed to weather. This study looked at the bacteria living on marble at two historic monuments in different cities, Federal Hall in New York and the Lincoln Memorial in Washington, DC, and also sampled a third building in Philadelphia. The bacterial species differed from site to site, but the types of bacteria were closely related and played similar inferred roles.",
-    "why": "It asks whether differences in which microbes live in a community reflect deeper evolutionary or ecological differences, a question relevant to how microbial communities assemble in harsh environments. The text does not establish how these findings bear on stone conservation or other systems, so broader implications remain unclear."
-   },
-   "abstract": "Subaerial biofilms (SABs) colonizing exposed stone surfaces provide natural systems for investigating microbial community assembly under challenging environmental conditions. Although bacterial diversity on stone has been widely described, whether taxonomic variation reflects broader phylogenetic and ecological differences remains unclear. Here, we characterized SAB communities inhabiting two geographically separated historic urban marble monuments, Federal Hall National Memorial (New York) and the Lincoln Memorial (Washington, DC), using SSU rRNA amplicon sequencing. Additional samples from the Merchants' Exchange Building (Philadelphia) were also examined. Bacterial communities exhibited pronounced taxonomic turnover but substantially greater phylogenetic similarity, indicating that community variation primarily reflected replacement among closely related bacterial lineages rather than turnover among distantly related clades. Despite this taxonomic turnover, core assemblage analyses identified conserved bacterial lineages shared across monuments, several of which were also detected in the independent Philadelphia samples. Consistent with these patterns, inferred ecological composition remained remarkably similar among monuments, with chlorophyll-containing bacteria dominating all communities. Together, these findings demonstrate that these monuments harbor distinct bacterial assemblages while maintaining a conserved phylogenetic and inferred ecological framework, suggesting that environmental filtering and local ecological processes may contribute to SAB community assembly across spatial scales.",
-   "source": "biorxiv"
-  },
-  {
-   "uid": "biorxiv:10.64898/2026.11.12.765769",
-   "title": "Revisiting homoploid hybrid speciation in Australian cotton (Gossypium) species",
-   "url": "https://www.biorxiv.org/content/10.64898/2026.11.12.765769v1",
-   "authors": [
-    "Ning, W.",
-    "Arick, M. A.",
-    "Udall, J. A.",
-    "Grover, C. E.",
-    "Wendel, J. F."
-   ],
-   "label": "bioRxiv doi:10.64898/2026.11.12.765769 v1",
-   "primary_category": "evolutionary biology",
-   "date": "2026-11-18",
-   "summary": {
-    "ai": true,
-    "background": "- Homoploid hybrid speciation: a new species forms from a cross between two species without a change in chromosome number.\n- Plastome / chloroplast genome: the small genome inside plant energy-producing organelles, usually inherited from the mother only in cotton-type plants.\n- Nuclear genome: the main genome in the cell nucleus, inherited from both parents.\n- Phylogenetics: reconstructing evolutionary family trees from DNA sequences.\n- Discordance / incongruence: when trees from different genomes give different branching patterns.\n- Introgression: the transfer of genes between species through repeated crossing.\n- Nuclear swamping: a rare hybrid lineage's organelle DNA can be overwhelmed by nuclear DNA from the more numerous parent population.\n- Sections: taxonomic groupings below genus level.",
-    "difficulty": "research-level",
-    "one_liner": "A genome-wide reanalysis of Australian Gossypium (cotton) species, using ~18,800 nuclear genes and whole plastomes, re-tests an early homoploid hybrid speciation claim for G. bickii and finds plastid-nuclear discordance without clear nuclear signs of introgression.",
-    "plain": "Scientists revisited a 35-year-old claim that one Australian wild cotton species, G. bickii, formed when two other species crossed and kept the same chromosome number. They sampled nearly all of the 17 Australian cotton species and compared thousands of nuclear genes with the chloroplast (plastid) genome. The chloroplast family tree conflicts with the nuclear one, but the nuclear genes showed no strong sign of mixing between species.",
-    "why": "It matters because plant family trees built from different genomes often disagree, and hybridization is one common explanation; this paper tests that explanation with much more data than the original study. The authors suggest the plastid mismatch may reflect old, early hybridization whose nuclear traces were later diluted, but the text does not establish this beyond their analyses."
-   },
-   "abstract": "One of the earliest described cases of putative homoploid hybrid speciation was 35 years ago for the Australian cotton species, Gossypium bickii. This inference was based on discordance between chloroplast- and nuclear-based phylogenetic reconstructions, a type of incongruence that has become a relatively common observation in plants. Here we reevaluate evidence bearing on the evolutionary history of G. bickii in the context of an expanded sampling of all but one of the 17 described Australian cotton species, using whole-genome resequencing data based on 18,784 single-copy nuclear genes and entire plastome sequences. Genome-wide phylogenomic analyses resolved three well-defined sections (Sturtia, Hibiscoidea and Grandicalyx) and recapitulate the previously reported discordance between nuclear and plastid phylogenies. Although plastome inferences mirror phylogenetic discordance inferred earlier for G. bickii and G. cunninghamii, genome-wide nuclear data did not reveal compelling signals of interspecific introgression, perhaps because of population genetic nuclear swamping by a quantitatively larger paternal population and by subsequent genomic divergence. All analyses, including genome-wide phylogenetics and dating estimation, support a narrative in which there was early and rapid diversification of the three Australian sections, accompanied by early intersectional reticulation of plastomes without residual evidence in the nuclear genome.",
    "source": "biorxiv"
   }
  ]

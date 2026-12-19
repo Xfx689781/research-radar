@@ -1,7 +1,73 @@
 {
  "slug": "cell-molecular-biology",
- "updated": "2026-12-18",
+ "updated": "2026-12-19",
  "papers": [
+  {
+   "uid": "biorxiv:10.64898/2026.12.16.774598",
+   "title": "Mitochondrial protein synthesis drives the metabolic maturation for early cortical neuronal development.",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.16.774598v1",
+   "authors": [
+    "Koludarova, L.",
+    "Owusu, R.",
+    "Hlushchuk, I.",
+    "Huovinen, V.",
+    "Monteuuis, G.",
+    "Yak, N.",
+    "Belevich, I.",
+    "Ng, K. Y.",
+    "Juutila, J. H.",
+    "Jokitalo, E.",
+    "Joensuu, M.",
+    "Jackson, C. B.",
+    "Nyman, T. A.",
+    "Airavaara, M.",
+    "Najumudeen, A.",
+    "Battersby, B. J."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.12.16.774598 v1",
+   "primary_category": "cell biology",
+   "date": "2026-12-19",
+   "summary": {
+    "one_liner": "In developing human and mouse cortical neurons, mitochondrial protein synthesis drives inner-membrane cristae remodelling and early metabolic maturation independently of respiration, while mature neurons tolerate its inhibition.",
+    "plain": "Brain cells called cortical neurons need their power plants, the mitochondria, to mature in a particular order. This study asks whether the mitochondria's own internal protein-making machinery helps drive that change. The authors report that this machinery reshapes the folds of the mitochondrial inner membrane and sets the cell's metabolism and protein makeup early on, even without the usual energy-producing respiration. Once the neurons were mature, blocking this machinery had surprisingly little effect.",
+    "why": "It links how mitochondria are built internally to how developing neurons change their metabolism, which matters for understanding brain development. The text is a short summary only, so we cannot judge how broad or robust the findings are, or what they mean for disease.",
+    "background": "- Mitochondria: small compartments inside cells that produce most of the cell's energy.\n- Mitochondrial ribosomes: the mitochondria's own protein factories, separate from those in the rest of the cell.\n- Cristae: folds of the mitochondrial inner membrane where energy-making chemistry happens; their shape affects function.\n- Cellular respiration: the process of burning fuel to make energy, which depends on the inner membrane.\n- Metabolic maturation: the shift in how a cell fuels itself as it develops.\n- Cortical neurons: nerve cells in the outer layer of the brain, the cerebral cortex.\n- The abstract gives no methods or numerical results, so details of the experiments are unknown here.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Mitochondrial metabolism sets the pace of cortical neuron development in humans and mice. Here, we investigated the role of protein synthesis on mitochondrial ribosomes in this metabolic maturation programme. We found that mitochondrial protein synthesis drives a progressive remodelling of the organelle inner membrane ultrastructure for cristae biogenesis which determines the cellular metabolic profile and proteome early in cortical neuron development independently of mitochondrial respiration. Once mature, cortical neurons demonstrated an unexpected resilience to the inhibition of mitochondrial protein synthesis. Together, our findings identify mitochondrial protein synthesis as a key regulator for driving the organelle compartmentalisation and metabolism needed early for the development of cortical neurons.",
+   "source": "biorxiv"
+  },
+  {
+   "uid": "biorxiv:10.64898/2026.12.16.773031",
+   "title": "Levels of BMP Within the Early Foregut Determine Subsequent Organ Domain Competence",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.16.773031v1",
+   "authors": [
+    "Le Suer, J. A.",
+    "Rankin, S. A.",
+    "Bawa, P. S.",
+    "Jay, A. J.",
+    "Matte, T. M.",
+    "Wang, F.",
+    "Tajsharghi, A.",
+    "Ikonomou, L.",
+    "Zorn, A. M.",
+    "Hawkins, F. J."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.12.16.773031 v1",
+   "primary_category": "developmental biology",
+   "date": "2026-12-19",
+   "summary": {
+    "one_liner": "Using human iPSC-derived endoderm and a statistical design-of-experiments approach, the authors report that discrete low levels of BMP signaling in the early foregut set up later lung competence, while stronger BMP inhibition shifts patterning toward anterior pharyngeal pouch domains at the expense of lung.",
+    "plain": "The paper studies how the earliest part of the gut tube, the foregut, decides which organs it will later form, such as the lungs. The researchers grew human stem cells in lab dishes and varied the amounts of two signaling molecules, BMP and TGF-beta, using a structured statistical experiment design. They found that small, specific amounts of BMP signaling early on are needed for the foregut to later be able to make lung tissue, and that blocking BMP more strongly pushes it toward front-of-throat structures instead.",
+    "why": "It suggests that the dose of a single signal, not just its presence, determines organ identity, which matters for making lung and airway cells from stem cells in the lab. The text also says the dose-dependent pattern was seen in frog, mouse, and human models, though the text alone does not show how far these findings extend beyond these systems.",
+    "background": "- The gut begins as a flat sheet of endoderm that folds into a tube; different regions later become organs such as the throat pouches, lungs, and stomach.\n- Signaling molecules (BMP, Wnt, FGF, retinoic acid, TGF-beta) are chemical messages that tell cells what to become, and their timing and concentration matter.\n- BMP is a growth factor; \"BMP inhibition\" means blocking its activity, and lower BMP activity generally pushes cells toward more anterior (front) fates here.\n- Pluripotent stem cells (including induced pluripotent stem cells, iPSCs, made from adult cells) can be guided in a dish to form cell types, which serves as a model of development.\n- Design of experiments (DOE) is a statistical method for testing several factors at once across planned combinations of levels.\n- \"Competence\" means a tissue's ability to respond to later signals and form a particular organ.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Growth factor-mediated tissue interactions and gradients pattern the endoderm to induce cell type- and location-specific lineage commitment in the developing gut tube. During early foregut patterning, tightly controlled dynamic, temporal and spatial regulation of evolutionarily conserved signaling pathways such as BMP, Wnt, FGF, and RA is essential in specifying unique organ domains. The directed differentiation of pluripotent stem cells (PSCs) has proven to be a useful model to elucidate the signaling required for proper endoderm patterning. Here we leverage this approach using human induced pluripotent stem cells (hiPSCs) paired with the systematic statistical methodology of multifactorial design of experiment (DOE) to investigate the roles of BMP and TGF-{beta} signaling on early foregut patterning. We find that discrete low levels of BMP signaling in the early foregut are critical for subsequent lung competence and that increasing BMP inhibition patterns the foregut towards more anterior pharyngeal pouch organ domains at the expense of lung. Precise levels of BMP signaling during early foregut patterning dictate later organ competence across Xenopus, murine, and human models of endoderm development. This data highlights the importance of dose-dependent effects of signaling pathways on cell fate decisions and demonstrates how precise modulation of signals increases the developmental relevance of iPSC directed differentiations.",
+   "source": "biorxiv"
+  },
   {
    "uid": "biorxiv:10.64898/2026.12.09.769791",
    "title": "Human pluripotent stem cells are selectively vulnerable to mesendoderm gene activation",
@@ -23,12 +89,12 @@
    "primary_category": "developmental biology",
    "date": "2026-12-18",
    "summary": {
-    "one_liner": "A CRISPRi Perturb-seq screen of 1,983 transcription factors and chromatin regulators in human pluripotent stem cells and during definitive endoderm differentiation identifies SOX4 and SOX11 as restrictors of an endoderm gene module, and shows that mesendoderm genes are derepressed more often than neuroectoderm genes across 230 published perturbations.",
-    "plain": "Stem cells that can become any tissue in the body keep genes for later cell types switched off but ready to switch on. This paper asks whether that switching-off is equally firm for all cell types, and reports that in human stem cells, removing two regulators (SOX4 and SOX11) let genes for the early germ-layer lineage \"mesendoderm\" turn on. Across many earlier published experiments, these mesendoderm genes also tended to switch on more often than neural genes when stem cells were disturbed.",
-    "why": "It suggests the stem cell state is not uniformly held in place: some developmental programs are more easily released than others, which matters for how reliably stem cells are kept undifferentiated and steered into specific tissues. The text supports the asymmetry as an observation across the screen and the literature, but the proposed mechanism (SOX4/11 acting through Polycomb and CoREST expression) is a hypothesis the authors put forward and is not established by the summary alone.",
+    "ai": true,
     "background": "- Human pluripotent stem cells (hPSCs): cells that can develop into many cell types, including embryonic stem cells and induced pluripotent stem cells.\n- Transcription factors: proteins that switch genes on or off; chromatin regulators control how tightly DNA is packaged and so how accessible genes are.\n- CRISPRi: a gene-silencing method using a modified CRISPR system to turn genes down without cutting DNA.\n- Perturb-seq: pairing CRISPR perturbations with single-cell RNA sequencing to read each cell's gene activity and which gene was disturbed.\n- Definitive endoderm and mesendoderm: early embryonic germ-layer states that give rise to gut and related tissues; neuroectoderm gives rise to the nervous system.\n- Polycomb and CoREST: protein complexes that help keep genes silenced.\n- Pluripotency genes such as NANOG; SOX17 marks endoderm.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "A CRISPRi Perturb-seq screen of 1,983 transcription factors and chromatin regulators in human pluripotent stem cells and during definitive endoderm differentiation identifies SOX4 and SOX11 as restrictors of an endoderm gene module, and shows that mesendoderm genes are derepressed more often than neuroectoderm genes across 230 published perturbations.",
+    "plain": "Stem cells that can become any tissue in the body keep genes for later cell types switched off but ready to switch on. This paper asks whether that switching-off is equally firm for all cell types, and reports that in human stem cells, removing two regulators (SOX4 and SOX11) let genes for the early germ-layer lineage \"mesendoderm\" turn on. Across many earlier published experiments, these mesendoderm genes also tended to switch on more often than neural genes when stem cells were disturbed.",
+    "why": "It suggests the stem cell state is not uniformly held in place: some developmental programs are more easily released than others, which matters for how reliably stem cells are kept undifferentiated and steered into specific tissues. The text supports the asymmetry as an observation across the screen and the literature, but the proposed mechanism (SOX4/11 acting through Polycomb and CoREST expression) is a hypothesis the authors put forward and is not established by the summary alone."
    },
    "abstract": "Human pluripotent stem cells (hPSCs) keep developmental genes restrained yet poised for activation. Whether this restraint is equally robust across lineages remains unclear. We performed CRISPRi Perturb-seq to investigate 1,983 transcription factors and chromatin regulators across pluripotency and definitive endoderm differentiation. Diverse perturbations converged on an endoderm gene module during differentiation, with SOX4 and SOX11 among its strongest restrictors. In hPSCs, combined SOX4/11 loss activated mesendoderm genes while reducing neuroectoderm expression, with approximately one quarter of double-knockout cells coexpressing NANOG and SOX17 proteins versus <1% of controls. We propose that SOX4/11 support neural-associated transcription while suppressing mesendoderm genes, in part by sustaining Polycomb and CoREST expression. More broadly, across 230 published hPSC perturbations, mesendoderm genes were upregulated significantly more frequently than neuroectoderm genes, often without coordinated downregulation of pluripotency genes. Thus, developmental gene programs in hPSCs respond asymmetrically to regulatory perturbations, with the pluripotent state selectively vulnerable to mesendoderm derepression.",
    "source": "biorxiv"
@@ -54,12 +120,12 @@
    "primary_category": "molecular biology",
    "date": "2026-12-18",
    "summary": {
-    "one_liner": "In alveolar rhabdomyosarcoma, the fusion transcription factor PAX3::FOXO1 forms phase-separated hubs at target genes via its disordered region, and enhancing these hubs appears to shift gene expression from myogenic (muscle-differentiation) programs toward oncogenic ones.",
-    "plain": "Alveolar rhabdomyosarcoma is a cancer of muscle-like cells driven by an abnormal fusion protein, PAX3::FOXO1, that switches genes on and off. This study tracked where that protein sits inside cancer cells and found it clusters into small, dense spots on its target genes, which the normal parent proteins do not do. The authors also developed a tool that boosts this clustering, and found that more clustering suppressed muscle genes while switching on cancer-promoting genes.",
-    "why": "It offers a mechanistic link between a protein's physical behavior (clustering into condensates) and its opposing effects on gene expression in a cancer, which may suggest new ways to target the fusion protein. The text alone does not show whether this translates to therapy, and the findings come from cell-based experiments.",
+    "ai": true,
     "background": "- Transcription factor: a protein that binds DNA and controls how strongly nearby genes are turned on.\n- Fusion protein: a hybrid protein made from two genes joined by a chromosome rearrangement; here PAX3 and FOXO1 are joined.\n- Phase separation / hubs: some proteins, especially those with long flexible \"intrinsically disordered\" regions, condense into droplet-like clusters, much like oil separating in water, concentrating machinery in one spot.\n- RNA polymerase II (Ser5-phosphorylated form): the enzyme that copies genes into RNA; this modified form marks active early transcription.\n- Myogenic genes: genes that direct muscle cell development; oncogenic genes: genes that drive cancer growth.\n- Single-molecule imaging: tracking individual protein molecules in living cells to measure how long they stay bound to DNA.\n- CRISPR genome editing: a method for precisely modifying genes in cells.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "In alveolar rhabdomyosarcoma, the fusion transcription factor PAX3::FOXO1 forms phase-separated hubs at target genes via its disordered region, and enhancing these hubs appears to shift gene expression from myogenic (muscle-differentiation) programs toward oncogenic ones.",
+    "plain": "Alveolar rhabdomyosarcoma is a cancer of muscle-like cells driven by an abnormal fusion protein, PAX3::FOXO1, that switches genes on and off. This study tracked where that protein sits inside cancer cells and found it clusters into small, dense spots on its target genes, which the normal parent proteins do not do. The authors also developed a tool that boosts this clustering, and found that more clustering suppressed muscle genes while switching on cancer-promoting genes.",
+    "why": "It offers a mechanistic link between a protein's physical behavior (clustering into condensates) and its opposing effects on gene expression in a cancer, which may suggest new ways to target the fusion protein. The text alone does not show whether this translates to therapy, and the findings come from cell-based experiments."
    },
    "abstract": "The oncogenic fusion transcription factor (TF) PAX3::FOXO1 (P3F) rewires gene expression in alveolar rhabdomyosarcoma (aRMS), but how it exerts opposing effects on myogenic and oncogenic transcriptional programs remains unclear. Here, we investigate the behavior and function of P3F using CRISPR-mediated genome editing, quantitative and single-molecule imaging, chemically inducible phase-separation tools, and functional assays. We show that endogenous P3F forms local high-concentration hubs at its target genes in aRMS cells through multivalent interactions mediated by its intrinsically disordered region (IDR), and that neither parental protein exhibits this hub-forming ability. Endogenous P3F hubs average 117 nm in diameter, preferentially enrich Ser5-phosphorylated RNA polymerase II, and play an important role in transcriptional activation. Live-cell single-molecule imaging further reveals that P3F hub formation stabilizes its binding to chromatin. Using PhaseID, we find that the P3F IDR engages a substantially broader multivalent interactome than the PAX3 IDR. We further develop Phase-separation-induced Endogenous hub Amplification (PhasEAmp) to induce TF IDR condensation at endogenous TF hubs. PhasEAmp-mediated enhancement of P3F hub formation suppresses myogenic gene expression while activating oncogenic transcriptional programs, linking a neomorphic property of the fusion protein to its opposing transcriptional effects.",
    "source": "biorxiv"
@@ -1726,67 +1792,6 @@
     "why": "The screen points to nuclear processes that were not previously expected to affect mitochondrial gene expression, such as the Rim101 signaling pathway and vesicle trafficking. Because mitochondrial dysfunction is linked to aging and many diseases, a platform like this could help future studies, though the text itself does not show how these links apply outside yeast."
    },
    "abstract": "Mitochondria, the central axis of metabolism and energy transformation has emerged as a focal point for understanding the aging process and a plethora of human diseases. Yet, how the mitochondrial and nuclear genomes communicate is still unclear. This work aims to allow the analysis of such crosstalk by developing a genome-wide platform for studying genetic interactions between the mitochondrial and nuclear genomes. Using yeast as a model system in which mitochondrial homoplasmy and stable alterations in the mitochondrial genome can be generated by biolistic bombardment, we created a genome-wide library of yeast cells carrying nuclear deletions and temperature-sensitive mutations together with a superfolder-GFP reporter for the expression of the mitochondrial-encoded COX2 gene. Using this approach, we found links between nuclear-encoded processes and mitochondrial gene expression not previously anticipated, including a requirement for genes involved in MVB (multivesicular body) sorting/RIM signaling, vesicle trafficking/glycosylation, polarity, and peroxisome biogenesis, for maintaining mitochondrial COX2 expression. In contrast, defects in the autophagy machineries, ribosome biogenesis, and nuclear transcription and chromatin organization resulted in increased expression of COX2. While reduced COX2 expression correlated with a reduced expression of the nuclear-encoded TOM70 gene in mutants defect in mitochondrial functions, expression of the mitochondrial and nuclear genes responded differently to defects in cytoplasmic ribosome biogenesis and autophagy. When creating the COX2 expression library, we also found that cells devoid of mitochondrial DNA rely on the Rim101 signaling pathway, and many of its auxiliary regulatory factors, to maintain fitness. As mutations in the Rim101 signaling pathway also caused down-regulation of COX2 expression, it appears that Rim101 signaling is central for maintaining proper control of mitochondrial function. We believe the approach will allow for future genome-wide studies on how nuclear-encoded processes influence the translation, protein folding, and processing of mitochondria-encoded genes.",
-   "source": "biorxiv"
-  },
-  {
-   "uid": "biorxiv:10.64898/2026.11.15.766739",
-   "title": "Alkyladenine DNA glycosylase regulates TDG-mediated demethylation and neuronal gene expression by competitive substrate binding",
-   "url": "https://www.biorxiv.org/content/10.64898/2026.11.15.766739v1",
-   "authors": [
-    "Aksu, E. M.",
-    "Grooms, K.",
-    "Gjosaether, A.",
-    "Ertresvaag Zachariadis, N.",
-    "Flatberg, A.",
-    "Schaich, M. A.",
-    "Dumaru, R.",
-    "Broberg Vagbo, C.",
-    "Bordin, D. L.",
-    "Saetrom, P.",
-    "Van Houten, B.",
-    "van Loon, B."
-   ],
-   "label": "bioRxiv doi:10.64898/2026.11.15.766739 v1",
-   "primary_category": "molecular biology",
-   "date": "2026-11-18",
-   "summary": {
-    "ai": true,
-    "background": "- DNA methylation: a chemical tag on DNA (mainly on cytosine) that usually silences genes.\n- Active demethylation: removing these tags through oxidized forms (such as 5fC) and repair enzymes, not just by passive dilution.\n- DNA glycosylases (TDG, AAG): enzymes that cut out damaged or modified bases as the first step of repair.\n- Single-strand break (SSB): a nick in one strand of the DNA backbone, which can be an intermediate of demethylation.\n- Neurospheres and induced neurons (iNs): lab-grown clusters of neural cells and neurons made from other cells, used as models of brain development.\n- Single-cell RNA sequencing: measuring which genes are active in individual cells.",
-    "difficulty": "research-level",
-    "one_liner": "Mouse and human neuronal models show that the glycosylase AAG competes with TDG for oxidized methylcytosine substrates (notably 5fC), and this competition tunes active DNA demethylation, single-strand break formation, and neurodevelopmental gene expression.",
-    "plain": "Cells sometimes remove chemical tags from their DNA to switch genes on or off, and this process briefly leaves small cuts in the DNA strand. This paper asks whether a second repair enzyme, AAG, takes part in that process during brain cell development, alongside the enzyme TDG. The authors found that losing AAG disturbed the timing of neuron-related gene activity in developing mouse and human neurons, and that AAG and TDG compete for the same DNA targets.",
-    "why": "It suggests that the balance between two DNA-repair enzymes, rather than one enzyme alone, can set how finely genes are timed during neurodevelopment. The text does not link these findings to any disease, so any clinical relevance is unclear from this work alone."
-   },
-   "abstract": "Endogenous single-strand DNA breaks (SSBs) that arise during active DNA demethylation, regulate neurodevelopmental gene expression. Thymine (TDG) and alkyladenine (AAG) DNA glycosylases recognize oxidized methylcytosines. While TDG is required for excision, role of AAG in active demethylation and neurodevelopment remains unknown. Using mouse neurospheres, hippocampus, and human induced neurons (iNs), we show that AAG is needed for neurogenesis. Loss of AAG contributes to delayed neurodevelopmental and premature synaptic gene expression, evident from single-cell RNA sequencing of differentiating iNs. Synaptic gene expression is co-regulated by both AAG and TDG, with loss of single glycosylase inducing an opposing effect, implying competition. Single-molecule and biochemical assays directly demonstrate this competition, with AAG inhibiting TDG on 5fC. Without AAG, TDG has higher affinity, resulting in reduced global 5fC and increased SSB intermediates. In summary, AAG substrate competition plays an important role in fine tuning active demethylation, thereby regulating gene expression and DNA breaks during neurogenesis.",
-   "source": "biorxiv"
-  },
-  {
-   "uid": "biorxiv:10.64898/2026.11.13.766570",
-   "title": "ORGANOID- BASED ASSESSMENT OF ENHANCER ACTIVITY VIA RECOMBINATION-MEDIATED TRANGENESIS",
-   "url": "https://www.biorxiv.org/content/10.64898/2026.11.13.766570v1",
-   "authors": [
-    "Manes-Garcia, J.",
-    "Martin-Sanz, D.",
-    "Pajda-Szeligowska, E.",
-    "Marco-Ferreres, R.",
-    "Tabanera, N.",
-    "Zakirova, E.",
-    "Nicolis, S. K.",
-    "Bovolenta, P.",
-    "Beccari, L."
-   ],
-   "label": "bioRxiv doi:10.64898/2026.11.13.766570 v1",
-   "primary_category": "developmental biology",
-   "date": "2026-11-18",
-   "summary": {
-    "ai": true,
-    "background": "- Enhancer: a DNA segment that controls when and where a nearby gene is turned on.\n- Cis-regulatory element (CRE): a DNA sequence that regulates genes on the same chromosome; enhancers are one type.\n- Transgenesis: inserting an extra piece of engineered DNA into an organism or cell to study it.\n- Reporter construct: a DNA piece that makes a visible signal (such as a fluorescent protein) when the enhancer under test is active.\n- Copy number and position effects: random insertions can differ in how many copies they add and where they land, which can distort results.\n- PhiC31 recombinase: an enzyme that inserts DNA at a defined site in the genome, allowing controlled single-copy insertion.\n- iPS cells: adult cells reprogrammed into stem cells that can become many cell types.\n- Organoid: a small 3D tissue culture grown from stem cells, here modeling parts of the developing brain.\n- FOXG1 and POU3F2: transcription factor genes important in brain development.",
-    "difficulty": "research-level",
-    "one_liner": "The paper introduces RepoV, a PhiC31-mediated transgenesis vector that places single-copy enhancer reporters into human iPS cells, which are then used to test candidate neurodevelopmental enhancers (including POU3F2 and FOXG1 elements) in neural organoids.",
-    "plain": "Genes are switched on and off by short stretches of DNA called enhancers, and many disease-linked changes in human DNA sit in these regions. This paper describes a way to test such stretches in human stem cells that are grown into small brain-like tissue clumps (organoids), rather than only in mice or zebrafish. The authors report that the method reproduced the activity of enhancers already known to work, and that two FOXG1 enhancers behaved differently in zebrafish than in human organoids, with the organoid results matching the gene's real expression pattern and patient-linked findings.",
-    "why": "Many human genetic variants found in patients fall outside genes, and it is hard to tell whether they matter. A human-cell test that controls for how many copies of a construct are inserted and where it lands could make such tests more reliable. The text does not report the size of the study or statistical strength, so its general usefulness remains to be seen in wider testing."
-   },
-   "abstract": "Functional characterization of cis-regulatory elements (CREs) is essential for understanding developmental gene regulation and interpreting human noncoding variation. However, conventional transgenesis assays are limited by integration copy number variability and genomic position effects, while species-specific developmental differences constrain the study of human regulatory sequences in classical model organisms, demanding assays based on human-specific contexts. Here, we developed RepoV, a transgenesis vector enabling single-copy integration of enhancer reporter constructs in the genome of human iPS cells through PhiC31-mediated recombination. Transgenic iPSCs were subsequently used to assess candidate neurodevelopmental enhancers in neural organoids. RepoV recapitulated the expected activity of previously characterized regulatory elements and enabled the evaluation of candidate sequences associated with the neurodevelopmental genes POU3F2 and FOXG1. Notably, two FOXG1 enhancers displayed different activities in zebrafish larvae and human neural organoids. The organoid results were more consistent with endogenous the FOXG1 expression and the pathological phenotypes associated with disease-related regulatory variants identified in patients. Together, these findings establish RepoV transgenesis combined with human organoid cultures as a valuable platform for the functional evaluation of human developmental regulatory sequences.",
    "source": "biorxiv"
   }
  ]

@@ -1,6 +1,6 @@
 {
  "slug": "human-computer-interaction",
- "updated": "2026-12-18",
+ "updated": "2026-12-19",
  "papers": [
   {
    "uid": "arxiv:2612.28477",
@@ -16,12 +16,12 @@
    "primary_category": "cs.HC",
    "date": "2026-12-18",
    "summary": {
-    "one_liner": "A survey study of 399 U.S. grade 7-12 students, before and after a two-hour AI lesson, examines how they rate AI's relevance to seven career fields and how their written explanations differ by field.",
-    "plain": "This study asks how high school and middle school students think artificial intelligence will fit into their future jobs. Researchers surveyed 399 students at five U.S. schools before and after a two-hour lesson about AI. Overall, the students' ratings changed little, with the biggest drop in science, technology, engineering, and math, while their explanations showed different views of where AI should and should not play a role depending on the career.",
-    "why": "It offers a snapshot of how young people weigh what AI can do against what should stay human, which is relevant to designing AI literacy courses. The text does not show whether these views last beyond the lesson or affect actual career choices.",
+    "ai": true,
     "background": "- AI literacy: understanding what AI systems can and cannot do, and their ethical limits.\n- Pre/post survey design: students answer questions before and after an intervention to see whether views shift.\n- Career fields in the study: Business, STEM, Healthcare, Arts, Trades, and public-facing fields, among seven in total.\n- Open-ended explanations: students wrote reasons, which the authors analyzed alongside the ratings.\n- The study covers only five U.S. schools, so findings may not generalize.",
     "difficulty": "introductory",
-    "ai": true
+    "one_liner": "A survey study of 399 U.S. grade 7-12 students, before and after a two-hour AI lesson, examines how they rate AI's relevance to seven career fields and how their written explanations differ by field.",
+    "plain": "This study asks how high school and middle school students think artificial intelligence will fit into their future jobs. Researchers surveyed 399 students at five U.S. schools before and after a two-hour lesson about AI. Overall, the students' ratings changed little, with the biggest drop in science, technology, engineering, and math, while their explanations showed different views of where AI should and should not play a role depending on the career.",
+    "why": "It offers a snapshot of how young people weigh what AI can do against what should stay human, which is relevant to designing AI literacy courses. The text does not show whether these views last beyond the lesson or affect actual career choices."
    },
    "abstract": "How do young people see artificial intelligence (AI) fitting into their future careers? We examined surveys from 399 students in grades 7-12 at five U.S. schools before and after a two-hour lesson about AI. Students rated AI's connection to seven career fields and explained its role in fields that interested them. Ratings changed little overall, with the largest decrease in science, technology, engineering, and mathematics. Students' explanations showed different views of AI's appropriate role across career fields. Students considering Business and STEM careers generally saw broad roles and few limitations for AI, while those considering Healthcare, Arts, Trades, and public-facing fields drew clearer boundaries around patient care, creative authorship, hands-on work, and decisions affecting people. Across fields, students considered both what AI could contribute and what work should remain human. These findings suggest that AI literacy education should support students in critically evaluating AI's relevance to their intended future careers.",
    "source": "arxiv"
@@ -38,12 +38,12 @@
    "primary_category": "cs.HC",
    "date": "2026-12-18",
    "summary": {
-    "one_liner": "The paper proposes evaluating AI-mediated visual analytics by tracking who bears the cost of reasoning at each encode-decode handoff, classifying each reasoning element as transmitted, offloaded, misattributed, or evaporated, rather than judging the polish of the final artifact.",
-    "plain": "Charts, captions, and interaction logs from AI-assisted data analysis can look carefully reasoned even when the person did little of the thinking and mostly approved what the model produced. The paper argues that the finished output cannot reveal this, so it proposes following the thinking step by step to see who actually did the work at each stage, and notes that people asked about it often took part in the process themselves.",
-    "why": "As AI tools take a larger role in analysis for high-stakes decisions, a polished result may hide a failure of human judgment, so evaluation methods need to look beyond the output. The text is a conceptual framework and gives no empirical test, so its practical value is not yet shown.",
+    "ai": true,
     "background": "- Visual analytics: using interactive charts and graphics to help people reason about data.\n- Encode-decode handoffs: the points where a person's intent is turned into a chart or text (encoding) and where a reader turns that artifact back into understanding (decoding).\n- Offloading: passing a mental task to a tool, such as an AI model.\n- Misattribution: the tool did the work but the record credits the human.\n- Evaporation: a conclusion appears in the output though no one actually reasoned it out.\n- The paper is a position or framework piece; it reports no experiments, datasets, or numerical results.",
     "difficulty": "intermediate",
-    "ai": true
+    "one_liner": "The paper proposes evaluating AI-mediated visual analytics by tracking who bears the cost of reasoning at each encode-decode handoff, classifying each reasoning element as transmitted, offloaded, misattributed, or evaporated, rather than judging the polish of the final artifact.",
+    "plain": "Charts, captions, and interaction logs from AI-assisted data analysis can look carefully reasoned even when the person did little of the thinking and mostly approved what the model produced. The paper argues that the finished output cannot reveal this, so it proposes following the thinking step by step to see who actually did the work at each stage, and notes that people asked about it often took part in the process themselves.",
+    "why": "As AI tools take a larger role in analysis for high-stakes decisions, a polished result may hide a failure of human judgment, so evaluation methods need to look beyond the output. The text is a conceptual framework and gives no empirical test, so its practical value is not yet shown."
    },
    "abstract": "Visual analytics began with a cognitive ambition rather than a graphical one: it was defined as the science of analytical reasoning carried out through a principled combination of interactivity and visual representations of data. That ambition needs to be reoriented in the modern AI era. The goal of this paper is to recalibrate what analytical reasoning looks like in human-AI collaboration, because that recalibration is what tells us how to evaluate and design these systems: a chart, a caption, or an interaction log can look thoroughly reasoned while a person did little more than approve what a model produced, and the visible trace gives no sign of the difference. What it cannot show is who actually paid the cost of the reasoning. Instead of judging critical thinking by the coherence of the final artifact, we judge it by how the cost of reasoning is borne, passed on, or lost at each handoff. The handoffs are not chosen ad hoc; they are the encode-decode transitions, where intent becomes encoding, encoding becomes artifact, and artifact becomes interpretation. As it crosses a handoff, a reasoning element can sit in one of four states: transmitted, when the human bore the cost and the trace says so; offloaded, when the model bore it in the open; misattributed, when the model bore it, but the trace credits the human; and evaporated, when no one bore it, yet the artifact carries it anyway. Three of these four states can leave behind the same visible trace, so an evaluator who reads only the finished output cannot tell the reasoning an analyst genuinely did from the convincing appearance of reasoning that no one did. Asking the analyst does not rescue the judgment either: whoever is best placed to report on a handoff usually took part in it. In high-consequence settings, tracking who paid at each handoff is what turns a trace into a diagnosis of collaboration gone wrong.",
    "source": "arxiv"
@@ -887,57 +887,6 @@
     "why": "Game opponents that move more varied and believable could reduce the labor of hand-authoring animations and make VR training or sparring feel more natural. The text reports a user study and a working prototype, but it does not give the study's results or sample size, so how strong the gains are cannot be judged from this text alone."
    },
    "abstract": "Animating virtual opponents is an important yet challenging task in game development. In martial arts games, opponent motions must not only be physically plausible but also exhibit appropriate technique, timing, transitions, and target-directed intent. Traditional game animations often rely on handcrafted clips, state machine transitions, and procedural adjustments, which can be labor-intensive and may limit the behavioral diversity of non-player characters. This paper presents a martial arts motion skills learning framework for character animation in virtual sparring games. Inspired by Tang Soo Do, we collected a martial arts motion capture dataset containing isolated attacking and defending techniques, technique combinations and transitions, and contextual sparring variations. We first pretrained a reusable repertoire of martial arts motion skills from the captured data using reinforcement learning (RL) with adversarial style rewards, and then adapted these skills with task-specific rewards for target-directed striking and threat-aware evasion. We evaluated the motions generated by the learned policy through a user study, in which participants assessed their physical plausibility, smoothness, and martial arts form. To demonstrate their applicability to interactive gameplay, we developed a VR sparring prototype for Meta Quest headsets. The prototype combines policy-generated motion clips with lightweight state-based control to support interactive opponent behavior. Together, these findings support the feasibility of using a learned martial arts skill repertoire as a motion foundation for animating opponents in VR sparring games.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.23147",
-   "title": "AI Companions for Young Adult Caregivers: Practical Advice, Emotional Depth, and the Limits of Metric Evaluation",
-   "url": "https://arxiv.org/abs/2611.23147v1",
-   "authors": [
-    "Trizal Garg",
-    "Xuelong Fu",
-    "Dhruv Shah",
-    "Jin Huang",
-    "Shrigopal Maheshwari",
-    "Atiksh Aggarwal",
-    "Yash Sinha",
-    "Dhruv Kumar",
-    "Siddharth Mehrotra"
-   ],
-   "label": "arXiv:2611.23147v1",
-   "primary_category": "cs.HC",
-   "date": "2026-11-18",
-   "summary": {
-    "ai": true,
-    "background": "- Young adult caregivers (YACs): people aged 18 to 25 looking after a chronically ill person.\n- Large language model (LLM): an AI system that generates text, here built on Gemma 3-27B, an openly released model.\n- Fine-tuning: further training a model on a specific dataset so it behaves in a targeted way.\n- Retrieval-augmented generation (RAG): the model looks up reference material before answering.\n- LLM judge: another AI model used to automatically compare and score responses.\n- Metric evaluation vs. user perception: automated scores versus what real people actually experience.\n- Well-being experts: the paper's human reviewers who first chose the fine-tuned version.",
-    "difficulty": "intermediate",
-    "one_liner": "This paper presents Carebot, a fine-tuned open-weight language model (Gemma 3-27B) for young adult caregivers aged 18 to 25, and reports a 90-participant user study showing that automated judge scores and user perceptions of its emotional versus practical tone diverged.",
-    "plain": "Many people aged 18 to 25 look after a sick family member, partner, or friend, and this paper asks whether an AI chat companion can help them. The authors built a version of an AI model tuned on conversations with these caregivers and a psychologist. Experts and an automated judge preferred it, but when 90 real caregivers tried it, they found it too practical and short on emotional support.",
-    "why": "It shows that a tool that scores well on automated tests can still feel wrong to the people it is meant to help, which matters for anyone evaluating AI support tools. The text does not show how well the findings would generalize beyond this one group and setup."
-   },
-   "abstract": "Young adult caregivers (YACs) are individuals aged 18 to 25 currently taking care of a family member, partner, or friend facing chronic illness. AI companions designed specifically for YACs remain underexplored in prior works. We present Carebot, it uses an open-weight LLM (Gemma 3-27B) as its base model, on which we compared fine-tuning, retrieval-augmented generation (RAG), and a combination of both. The fine-tuning was performed based on an existing dataset of conversations with YACs and a psychologist. Three well-being experts evaluated these configurations and preferred the fine-tuned model for the warmth of its responses and its actionable advice tailored to YACs. Based on their choice, we adopted the fine-tuned model as Carebot's final configuration and used it for all subsequent evaluations. An LLM judge preferred this Carebot's responses over the base model's in 85% of evaluated pairs. We then conducted a user study with 90 YACs, half of whom interacted with the base model and half with Carebot. The user study revealed a discrepancy between metric evaluation and actual user perception. Participants who used Carebot were more likely to characterize its replies as overly practical and brief, noting that it favored advice over emotional support. Conversely, participants who used the base model indicated that its responses were more emotionally oriented than practical. Although, fine-tuning made Carebot's replies more practical, but they were not emotionally supportive for users. We argue that support tools for YACs require situation-sensitive emotional depth and aligned evaluation frameworks to study their effectiveness.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.22885",
-   "title": "The Whole Warps the Parts: Attentional Certainty Modulates Ensemble-Induced Bias in Visualizations",
-   "url": "https://arxiv.org/abs/2611.22885v1",
-   "authors": [
-    "Jennifer E. Corbett",
-    "Brian W. Anthony"
-   ],
-   "label": "arXiv:2611.22885v1",
-   "primary_category": "cs.HC",
-   "date": "2026-11-18",
-   "summary": {
-    "ai": true,
-    "background": "- Ensemble statistics: summary properties (such as average size) computed across a set of similar objects.\n- Ensemble-induced bias: an individual item's perceived value being shifted toward or away from the group average.\n- Repulsion vs. attraction: repulsion means the item is judged further from the average; attraction means it is judged closer to it.\n- Identification vs. discrimination: identification asks for the item's size directly; discrimination asks which of two sizes is larger.\n- Pre-cue / post-cue / no-cue: whether the viewer is told which item to judge before or after seeing the group, or not told at all.\n- Attentional certainty: how sure the viewer is about where to direct attention.\n- Study 2 uses charts of startup valuations and precinct vote contributions as applied examples.",
-    "difficulty": "intermediate",
-    "one_liner": "A visualization-perception study showing that whether a viewer knows in advance which item to judge within an ensemble of marks flips the direction of ensemble-induced bias from repulsion to attraction, with identification precision falling as target cues are removed.",
-    "plain": "When people look at a crowd of similar shapes, such as a group of circles on a chart, the overall average size of the group can pull their judgment of one circle away from or toward that average. This paper asks why earlier studies found opposite effects, and reports that the answer seems to be how certain the viewer is about which item to attend to. When the target circle was named beforehand, the group tended to push judgments away from the average; when no target was specified, the bias reversed and pulled judgments toward it.",
-    "why": "Charts and dashboards routinely ask people to read both group summaries and single values, so knowing when context distorts individual readings matters for design. The authors also extend the idea from precision alone to how attention-directing choices set which bias a viewer is subject to; the text does not show how far this generalizes beyond the tested displays."
-   },
-   "abstract": "Data visualizations often require viewers to extract both ensemble statistics and individual values from collections of graphical marks. Yet individual items embedded within an ensemble can be systematically biased by that context. Prior studies have reported both repulsion away from and attraction toward ensemble statistics, but these effects have been observed across different conditions. We test whether task or attentional certainty explains these opposing forms of ensemble-induced bias. In Study 1, observers briefly viewed ensembles of differently sized circles and then judged the size of an individual circle embedded within the ensemble. Using a common stimulus generation framework, we tested both identification and discrimination when the target was specified before or after the ensemble, and an additional no-cue identification condition without a specified target. Under the shared cued conditions, effects were predominantly repulsive or near zero in both identification and discrimination. In contrast, eliminating target-specific information reversed ensemble-induced bias from repulsion to attraction. Identification precision also decreased systematically from pre-cue to post-cue to no-cue conditions. Study 2 replicated this cue-dependent pattern in graphical displays of startup valuations and precinct vote contributions. Our findings isolate attentional certainty as a key determinant of whether ensemble context repels or attracts individual-item representations, extending the design question beyond precision to how attention directing choices determine which bias the viewer will be operating under.",
    "source": "arxiv"
   }
  ]

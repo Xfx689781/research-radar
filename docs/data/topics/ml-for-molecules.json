@@ -1,6 +1,6 @@
 {
  "slug": "ml-for-molecules",
- "updated": "2026-12-18",
+ "updated": "2026-12-19",
  "papers": [
   {
    "uid": "arxiv:2612.28723",
@@ -14,12 +14,12 @@
    "primary_category": "physics.chem-ph",
    "date": "2026-12-18",
    "summary": {
-    "one_liner": "This paper benchmarks the transferable machine-learned force field MACE-OFF24(M) on bulk and interfacial properties of 146 neat organic solvents and traces its errors to specific chemical families, such as halogenated compounds and flexible aliphatics.",
-    "plain": "Computer simulations can predict how liquids behave, but they rely on a set of rules for how molecules push and pull on each other. This paper tests one such AI-trained rule set on 146 common organic liquids and compares its predictions with lab measurements and a standard older method. The authors found the errors depend strongly on the type of chemistry: the model overestimates some squeezing and expansion behaviour and underestimates surface tension for halogenated compounds and flexible hydrocarbons, but does better for liquids with several hydrogen-bonding groups.",
-    "why": "Machine-learned force fields are increasingly used as fast stand-ins for expensive quantum calculations, so knowing where they systematically fail is needed before trusting them for real condensed-phase work. The paper points to concrete remedies, such as sampling more chemically targeted bulk and interface configurations, but the text does not show that these fixes have been tried.",
+    "ai": true,
     "background": "- Interatomic potential: a mathematical rule giving the energy of a set of atoms from their positions; used to drive molecular dynamics simulations.\n- Machine-learned potential (MLIP): a potential whose rules are fitted to quantum-chemistry calculations, offering near-quantum accuracy at much lower cost.\n- Transferable force field: one trained once and applied to many different molecules without retraining.\n- Thermodynamic response functions: properties describing how a liquid's volume or energy changes under pressure or temperature, such as isothermal compressibility and volumetric expansion coefficient.\n- Enthalpy of vaporisation and surface tension: measures of how strongly molecules hold together in the liquid and at its surface.\n- Molecular clustering: a comparison method that checks how the model handles small groups of molecules, used here as a reference against experiment and an empirical force field.\n- Training dataset: the set of quantum-calculated structures the model learned from; its gaps can explain its errors.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "This paper benchmarks the transferable machine-learned force field MACE-OFF24(M) on bulk and interfacial properties of 146 neat organic solvents and traces its errors to specific chemical families, such as halogenated compounds and flexible aliphatics.",
+    "plain": "Computer simulations can predict how liquids behave, but they rely on a set of rules for how molecules push and pull on each other. This paper tests one such AI-trained rule set on 146 common organic liquids and compares its predictions with lab measurements and a standard older method. The authors found the errors depend strongly on the type of chemistry: the model overestimates some squeezing and expansion behaviour and underestimates surface tension for halogenated compounds and flexible hydrocarbons, but does better for liquids with several hydrogen-bonding groups.",
+    "why": "Machine-learned force fields are increasingly used as fast stand-ins for expensive quantum calculations, so knowing where they systematically fail is needed before trusting them for real condensed-phase work. The paper points to concrete remedies, such as sampling more chemically targeted bulk and interface configurations, but the text does not show that these fixes have been tried."
    },
    "abstract": "Machine-learned interatomic potentials (MLIPs) offer a route to simulations with ab initio accuracy at orders of magnitude lower computational cost, but their development for condensed-phase applications requires identifying systematic deficiencies in their description of intermolecular interactions. Here, we use MACE-OFF24(M), a short-range transferable force field for organic molecules, to evaluate density, isothermal compressibility, volumetric expansion coefficient, enthalpy of vaporisation and surface tension, starting from a benchmark of 146 neat organic solvents from the Virtual Chemistry database. Comparison with experimental data and an empirical force field through molecular clustering reveals a pronounced dependence of prediction errors on molecular chemistry, with particularly large overestimations of thermodynamic response functions and underestimations of surface tension for halogenated compounds and flexible aliphatics, contrasting with the considerably better description of response functions in polyfunctional hydrogen-bonding liquids. These findings, together with an analysis of the training dataset, motivate chemically targeted sampling of bulk and interfacial configurations, alongside an assessment of the choice of reference electronic structure method and interaction range.",
    "source": "arxiv"
@@ -42,12 +42,12 @@
    "primary_category": "cond-mat.mtrl-sci",
    "date": "2026-12-18",
    "summary": {
-    "one_liner": "FieldForge is a flow-matching crystal generator trained in three stages (pretraining, supervised fine-tuning, and reinforcement learning with a critic-free GRPO-style update) that aims to produce stable, unique, and novel crystal structures, evaluated on the LeMat-GenBench MP-20 and Alex-MP-20 tracks.",
-    "plain": "This paper describes an AI system that invents new crystal structures, the atomic arrangements that make up materials like metals, ceramics, and semiconductors. The goal is to generate materials that are physically stable enough to make, but still different from anything already catalogued. The authors report that their pretrained model scores best on two standard measures of stable, unique, novel outputs, and that adding fine-tuning and reinforcement learning improves results further.",
-    "why": "Finding new stable materials is slow and expensive, so generative models that propose candidates could speed up screening for useful properties. The text reports that three candidates show promising mechanical, dielectric, or electronic transport properties, but these are preliminary computational estimates, not experimental confirmation.",
+    "ai": true,
     "background": "- A crystal is a solid whose atoms sit in a repeating three-dimensional pattern; a \"unit cell\" is the smallest repeating block.\n- Generative AI here means a model that learns from known examples and then produces new ones.\n- Flow matching is a training method that learns how to smoothly move random noise into realistic structures.\n- Pretraining, fine-tuning, and reinforcement learning (RL) are successive training stages; RL improves the model by rewarding good outputs.\n- GRPO is a reinforcement learning recipe that compares outputs within a group rather than training a separate value-estimating critic.\n- Stability is estimated with an interatomic potential, a fast approximate energy model, not with full quantum calculations.\n- SUN/MSUN rates: the share of outputs that are stable (or metastable), unique, and novel relative to known databases such as Materials Project (MP-20 and Alex-MP-20 are benchmark subsets).\n- Approximate computational estimates still require experimental or higher-accuracy validation.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "FieldForge is a flow-matching crystal generator trained in three stages (pretraining, supervised fine-tuning, and reinforcement learning with a critic-free GRPO-style update) that aims to produce stable, unique, and novel crystal structures, evaluated on the LeMat-GenBench MP-20 and Alex-MP-20 tracks.",
+    "plain": "This paper describes an AI system that invents new crystal structures, the atomic arrangements that make up materials like metals, ceramics, and semiconductors. The goal is to generate materials that are physically stable enough to make, but still different from anything already catalogued. The authors report that their pretrained model scores best on two standard measures of stable, unique, novel outputs, and that adding fine-tuning and reinforcement learning improves results further.",
+    "why": "Finding new stable materials is slow and expensive, so generative models that propose candidates could speed up screening for useful properties. The text reports that three candidates show promising mechanical, dielectric, or electronic transport properties, but these are preliminary computational estimates, not experimental confirmation."
    },
    "abstract": "Generating thermodynamically competitive crystals while retaining novelty remains a central challenge in materials discovery. To address this challenge, we present FieldForge, a flow-based training framework that unifies pretraining (PT), supervised fine-tuning (SFT), and reinforcement learning (RL) within a single crystal generator. Pretraining combines a Transformer supporting variable atom counts with flow matching, while respecting crystal geometry throughout the generative process. SFT then adapts the pretrained generative distribution through controlled data selection, preparing the generator for RL without introducing additional training structures. RL uses a GRPO-inspired critic-free policy update to refine the same velocity field using stability, novelty, and diversity rewards, with stability estimates provided by an interatomic potential. On the MP-20 track of LeMat-GenBench, the pretrained FieldForge model achieves state-of-the-art stable-unique-novel (SUN) and metastable-unique-novel (MSUN) rates, combining thermodynamic quality with uniqueness and novelty. SFT followed by RL further improves generation performance on both MP-20 and Alex-MP-20, demonstrating the effectiveness of the complete training framework. Generated crystals match 55 ICSD-linked Materials Project entries absent from MP-20. Property calculations identify three candidates with promising mechanical, dielectric, or electronic transport properties.",
    "source": "arxiv"
@@ -991,61 +991,6 @@
     "why": "It links a measurable electrical signal during curing to specific molecular rotations and checks a fast machine learning potential against expensive quantum calculations for this kind of soft material. The text does not show how far the approach generalizes beyond this one resin and fragment, so its wider significance is uncertain."
    },
    "abstract": "Photopolymerization of acrylated epoxidized soybean oil (AESO) is a convenient model of a self-organizing process in a soft, bio-based material: ultraviolet light starts a free-radical chain reaction, the growing network releases heat, and the mobility of molecular groups changes on several time scales at once. We follow this process from two sides. Experimentally, the real and imaginary parts of the dielectric permittivity of an AESO:VDM (1:0.5) mixture with 3 mol% of the photoinitiator DMPA were recorded at 500-5000 Hz under an intermittent on/off illumination protocol, and the resulting time series were analysed with a sliding-window Shannon entropy and the Grassberger-Procaccia correlation integral. Both measures show that short light pulses at the start of curing trigger strongly correlated, collective relaxation, which fades as the network forms, leaving only localized reorientations active. We describe these reorientations as orientational defects and quantify their energetics with the MACE-OFF23 machine learning interatomic potential, using relaxed dihedral scans of five rotational modes ($α$, $α/β$, $β$, $γ$, $δ$) of an AESO fragment. Compared with density functional theory (DFT) reference profiles, MACE reproduces the shape of all five profiles (Pearson $r=0.95$-$0.98$) and the hierarchy of barriers - from 2.9 eV for the constrained main-chain rotation, through 0.54-0.81 eV for the acrylate rotations, to 0.16-0.18 eV for the methyl and 0.06 eV for the hydroxyl rotation - while underestimating the barrier heights by 3-20%. A simple Arrhenius estimate shows that the acrylate rotations are the modes closest to the frequency window of the dielectric measurement.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.22444",
-   "title": "Efficient Machine Learning Interatomic Potentials",
-   "url": "https://arxiv.org/abs/2611.22444v1",
-   "authors": [
-    "Yury Lysogorskiy",
-    "Anton Bochkarev",
-    "Ralf Drautz"
-   ],
-   "label": "arXiv:2611.22444v1",
-   "primary_category": "cond-mat.mtrl-sci",
-   "date": "2026-11-18",
-   "summary": {
-    "ai": true,
-    "background": "- Interatomic potential: a formula giving the energy of a group of atoms from their positions; used to run molecular simulations.\n- Quantum mechanical reference calculations: expensive first-principles computations (e.g., density functional theory) that MLIPs are trained to imitate.\n- Basis expansion: writing a complicated function as a weighted sum of simpler building blocks.\n- Equivariant model: one whose predictions rotate consistently with the molecule's orientation.\n- Embedded-atom method: a classical, hand-designed interatomic potential.\n- Matbench Discovery: a public leaderboard that ranks models for predicting material stability.\n- Pareto front: the set of options where you cannot improve accuracy without increasing cost, or vice versa.",
-    "difficulty": "research-level",
-    "one_liner": "A review that uses the Atomic Cluster Expansion (ACE) and its graph generalization (GRACE) as a common framework to compare the computational efficiency and accuracy of machine learning interatomic potentials, including Matbench Discovery results.",
-    "plain": "Machine learning interatomic potentials are fast stand-ins for quantum calculations of how atoms push and pull on each other, and this review asks which design choices make them efficient. The authors put many different models into one shared mathematical form so they can be compared on equal terms. They report that much of the variety among these models comes from how they handle non-linearity, layers, and optimization rather than from the physical interactions they can capture.",
-    "why": "Simulating materials at useful scales depends on how cheaply these potentials can be run, so a systematic comparison of cost against accuracy could guide which models researchers choose. The text is a review and does not show that its framing will change practice; its specific benchmark claims are limited to what the abstract states."
-   },
-   "abstract": "Machine learning interatomic potentials (MLIPs) reach an accuracy close to quantum mechanical reference calculations at a small fraction of the cost. Efficiency is the purpose of MLIPs, yet strategies for efficient MLIPs have not been reviewed systematically. This review takes efficiency as its guideline. To compare MLIPs on a common footing, we represent them in a complete basis expansion, the Atomic Cluster Expansion (ACE) and its graph generalization (GRACE). The expansion is canonical, built from products of single-particle functions. Classical interatomic potentials, such as the embedded-atom method, and many modern MLIPs, including equivariant transformers, can be represented within this expansion. Much of the apparent diversity of MLIP architectures therefore reflects how non-linearity, layer coupling and optimization are handled rather than which interactions the models can represent. We show how the cost of an MLIP becomes linear in system size and, at fixed rank of the tensor decomposition, in model complexity, and we discuss the role of machine learning, which provides non-linear parameterizations and optimization. Because efficiency is meaningful only at a given accuracy, we also compare accuracy and cost. On the Matbench Discovery leaderboard, models with three to five layers approach the accuracy of deeper models, and one basis, truncated along the Pareto front of error and speed, spans more than two orders of magnitude in cost. Ultimately, training data determine the quality of any MLIP.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.22230",
-   "title": "Discovery of new antiviral agents through artificial intelligence: in vitro and in vivo results",
-   "url": "https://arxiv.org/abs/2611.22230v1",
-   "authors": [
-    "Roza Izmailyan",
-    "Mher Matevosyan",
-    "Hamlet Khachatryan",
-    "Anastasiya Shavina",
-    "Smbat Gevorgyan",
-    "Artur Ghazaryan",
-    "Irina Tirosyan",
-    "Yeva Gabrielyan",
-    "Marusya Ayvazyan",
-    "Boris Martirosyan",
-    "Vardan Harutyunyan",
-    "Hovakim Zakaryan"
-   ],
-   "label": "arXiv:2611.22230v1",
-   "primary_category": "q-bio.BM",
-   "date": "2026-11-18",
-   "summary": {
-    "ai": true,
-    "background": "- Influenza has types A and B; neuraminidase is a viral enzyme that helps new virus particles leave infected cells. Oseltamivir (Tamiflu) is an existing drug that targets it.\n- Reinforcement learning is a machine learning approach where a system improves by receiving rewards for good outputs, here for generating molecules with desirable properties.\n- In vitro means in test tubes or lab dishes; in vivo means in living animals.\n- EC50 is the concentration needed to reduce viral activity by half; lower means more potent. Micromolar means millionths of a mole per liter.\n- H275Y is a mutation that makes some flu strains resistant to oseltamivir.\n- Molecular dynamics simulations are computer models of how molecules move and bind to a target.\n- The text gives no details on the AI model's architecture, the mouse study design, or comparison statistics.",
-    "difficulty": "research-level",
-    "one_liner": "A deep reinforcement learning molecule-design platform generated candidate compounds against influenza neuraminidase, and two non-sialic-acid compounds were tested in vitro, in cells, and in mice.",
-    "plain": "Researchers used an AI system that learns by trial and reward to invent new small molecules that might stop influenza viruses. Out of tens of thousands of generated molecules, nine were picked for lab tests, and two of them blocked the flu enzyme neuraminidase in both influenza A and B, including a drug-resistant variant. In mice, these two compounds protected a substantial share of animals from infection (65% to 100%, depending on compound and virus).",
-    "why": "It is an early test of whether AI-generated molecules can reach real antiviral activity in living animals, which matters for faster drug discovery. The text reports only a small number of compounds and mouse experiments, so it is too early to judge whether these compounds would work as medicines."
-   },
-   "abstract": "In this research, we employed a deep reinforcement learning (RL)-based molecule design platform to generate a diverse set of compounds targeting the neuraminidase (NA) of influenza A and B viruses. A total of 60291 compounds were generated, of which 86.5% displayed superior physicochemical properties compared to oseltamivir. After narrowing down the selection through computational filters, nine compounds with non-sialic acid-like structures were selected for in vitro experiments. We identified two compounds, DS-22-inf-009 and DS-22-inf-021 that effectively inhibited the NAs of both influenza A and B viruses (IAV and IBV), including H275Y mutant strains at low micromolar concentrations. Molecular dynamics simulations revealed a similar pattern of interaction with amino acid residues as oseltamivir. In cell-based assays, DS-22-inf-009 and DS-22-inf-021 inhibited IAV and IBV in a dose-dependent manner with EC50 values ranging from 0.29 uM to 2.31 uM. Furthermore, animal experiments showed that both DS-22-inf-009 and DS-22-inf-021 exerted antiviral activity in mice, conferring 65% and 85% protection from IAV (H1N1 pdm09), and 65% and 100% protection from IBV (Yamagata lineage), respectively. Thus, these findings demonstrate the potential of RL to generate compounds with promising antiviral properties.",
    "source": "arxiv"
   }
  ]

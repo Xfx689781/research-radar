@@ -1,7 +1,66 @@
 {
  "slug": "infectious-diseases",
- "updated": "2026-12-18",
+ "updated": "2026-12-19",
  "papers": [
+  {
+   "uid": "medrxiv:10.64898/2026.12.17.26370741",
+   "title": "Shigellosis caused by Shigella flexneri differs by phylogroup and is associated with pINV instability",
+   "url": "https://www.medrxiv.org/content/10.64898/2026.12.17.26370741v1",
+   "authors": [
+    "Chong, C. E.",
+    "Bengtsson, R. J.",
+    "De Silva, P. M.",
+    "Xiong, X.",
+    "Tennant, S. M.",
+    "Kotloff, K. L.",
+    "GEMS Consortium,",
+    "Ingle, D. J.",
+    "Hawkey, J.",
+    "Baker, K. S."
+   ],
+   "label": "medRxiv doi:10.64898/2026.12.17.26370741 v1",
+   "primary_category": "infectious diseases",
+   "date": "2026-12-19",
+   "summary": {
+    "one_liner": "A bacterial genome-wide association study of 629 Shigella flexneri isolates from South Asia and sub-Saharan Africa links specific genotypes, and 339 genetic variants (9-fold enriched on the virulence plasmid), to disease status, with plasmid instability in Phylogroup 1 proposed to drive enrichment among asymptomatic carriers.",
+    "plain": "Shigella is a gut bacterium that is a leading cause of serious diarrhoea in young children in poorer countries. The researchers compared the genomes of many Shigella flexneri samples from people with and without disease, and with different levels of illness severity, to look for genetic differences linked to causing illness. They found that many differences sit on a plasmid (a small extra loop of DNA that carries virulence genes), and their experiments suggest that this plasmid being unstable in one bacterial group helps explain why those bacteria are more often found in people without symptoms.",
+    "why": "Shigella is a WHO priority for antimicrobial resistance and has no widely available licensed vaccine, so knowing which bacterial genetic features affect disease could guide biomarkers and new treatments. The text itself suggests these variants are candidates rather than confirmed targets, so their practical value remains to be tested.",
+    "background": "- Shigella: a bacterium that causes dysentery (bloody diarrhoea), mainly in children in lower- and middle-income countries.\n- S. flexneri: one of the main Shigella species; its strains are grouped into phylogroups (related lineages) and serotypes (surface-based subtypes, e.g. 1b).\n- Genome-wide association study (GWAS): a method that scans genomes for DNA differences statistically linked to a trait, here adapted to bacteria (bGWAS).\n- Virulence plasmid (pINV): a circular piece of DNA carrying genes needed to invade gut cells and cause disease.\n- Plasmid instability: when a plasmid is not reliably kept in every daughter cell as bacteria divide, so it can be lost.\n- Asymptomatic vs symptomatic: carrying the bacteria without illness versus having diarrhoea.\n- Antimicrobial resistance (AMR): bacteria surviving antibiotics.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Shigella spp. are the leading bacterial cause of moderate-to-severe childhood diarrhoea in lower- and middle- income countries (LMICs) and a WHO antimicrobial resistance (AMR) priority organism, owing to increasing resistance and the lack of widely available licensed vaccine. Understanding pathogen-specific factors responsible influencing disease is critical to inform future treatment and management strategies but, the genetic determinants that contribute to disease manifestation are incompletely understood. To identify key genetic determinants of clinical disease we performed bacterial Genome Wide Association Studies (bGWAS) on 629 Shigella flexneri isolates from South Asia and sub-Saharan Africa coupled with case-control and clinical severity data. We find that specific S. flexneri genotypes are associated with disease and clinical severity and further identified 339 genetic variants associated with disease status. These were enriched (9-fold) on the virulence plasmid and experimental data indicates that virulence plasmid instability in Phylogroup 1 (comprised of 66.7% serotype 1b) drives its enrichment among asymptomatic individuals. This, and other credible genetic variants identified, represent candidates for disease biomarkers and/or targets for novel therapeutics.",
+   "source": "medrxiv"
+  },
+  {
+   "uid": "medrxiv:10.64898/2026.12.16.26370708",
+   "title": "Case-ascertained household study of SARS-CoV-2 transmission across the pre-vaccine to vaccine era in Southeast Michigan, 2020-2022",
+   "url": "https://www.medrxiv.org/content/10.64898/2026.12.16.26370708v1",
+   "authors": [
+    "Uelmen, J. A.",
+    "Svenson, E. L.",
+    "Gibes, S.",
+    "Petrie, J. G.",
+    "McSpadden, E. J.",
+    "Bendall, E. E.",
+    "Monto, A. S.",
+    "Lauring, A. S.",
+    "Martin, E. T."
+   ],
+   "label": "medRxiv doi:10.64898/2026.12.16.26370708 v1",
+   "primary_category": "infectious diseases",
+   "date": "2026-12-19",
+   "summary": {
+    "one_liner": "A case-ascertained household cohort in Southeast Michigan (MHome, Nov 2020 to Mar 2022) compares SARS-CoV-2 household transmission across the pre-vaccine, Alpha, Delta and early Omicron periods, including the effect of index-case vaccination.",
+    "plain": "This study followed households in Southeast Michigan during the COVID-19 pandemic, starting before vaccines were available and continuing into 2022. Each household began with a person who had a confirmed infection, and the researchers tracked whether the other members caught the virus, using regular nasal swabs and daily symptom diaries. The team found that household members of fully vaccinated index cases were less likely to be infected than those of unvaccinated index cases, though infections after vaccination still happened often.",
+    "why": "Household studies that use the same methods across several virus variants and changing vaccination rates are useful for comparing how transmission changed over time, which bears on vaccination policy and preparation for future respiratory outbreaks. The text reports the findings within one study, so comparisons across different studies should be made with care.",
+    "background": "- Household transmission studies follow people who live with an infected person to see who else gets infected.\n- Secondary attack rate (SAR): the share of household contacts who become infected; here 52.7% overall.\n- Serial interval: the average time between one person's infection and the infection of the person they passed it to (here 4.3 days).\n- PCR test: a lab test that detects viral genetic material; \"laboratory-confirmed\" means a positive PCR.\n- Whole-genome sequencing: reading the full virus genome to identify its variant (e.g., Alpha, Delta, Omicron).\n- Adjusted odds ratio: a measure of how much a factor (here, index-case vaccination) changes the odds of infection after accounting for other factors; 0.40 means lower odds.\n- Variants succeeded each other over the study period, and vaccines were rolled out in stages, so period effects and vaccination effects are intertwined.",
+    "difficulty": "intermediate",
+    "ai": true
+   },
+   "abstract": "Although challenging to conduct, case-ascertained household studies offer a consistent setting for comparative studies of transmission as the pandemic evolved from pre-vaccination circulation to infection in the context of high vaccination rates. MHome, a case-ascertained household study in Southeast Michigan, was established in 2020 to characterize household transmission across multiple SARS-CoV-2 variants and rising vaccination coverage. From November 18, 2020, to March 1, 2022, 149 symptomatic, PCR-positive index cases identified at the University of Michigan Health System and their 222 household contacts (371 participants from 149 households) were enrolled. Nasal specimens were self-collected from all household contacts on days 0, 5, and 10 regardless of symptoms, with daily symptom diaries for 14 days; variants were assigned by whole-genome sequencing. Of 222 household contacts, 117 became laboratory-confirmed secondary cases (secondary attack rate [SAR] = 52.7%; 95% CI 46.1-59.3), with a mean serial interval of 4.3 days (3.1-5.4). Among secondary cases with a severity classification, 96.2% were symptomatic, and only 2 contacts (1.9%), neither vaccinated at the time of infection, were hospitalized. Contacts of fully vaccinated index cases had a lower SAR than contacts of unvaccinated index cases (40.6% vs 58.2%; adjusted odds ratio 0.40, 95% CI 0.19-0.83), although infections after full vaccination were common (48 index cases and 27 contacts). Severe illness was too infrequent to estimate an effect of vaccination on severity. Children <12 years, who were ineligible for vaccination during the majority of the study period, and their parents (ages 30-50) had the highest attack rates. The Alpha variant produced the highest SAR (61.9%), while Delta and early Omicron infections, which occurred as vaccination coverage rose, showed lower attack rates, shorter serial intervals, and milder illness. These comparisons, made within a single study using consistent methods, inform vaccination strategy and pandemic preparedness for respiratory pathogens.",
+   "source": "medrxiv"
+  },
   {
    "uid": "medrxiv:10.64898/2026.12.15.26370257",
    "title": "Acquaintance Referral Can Reduce Time Required for Vaccine Efficacy Trials",
@@ -20,12 +79,12 @@
    "primary_category": "infectious diseases",
    "date": "2026-12-18",
    "summary": {
-    "one_liner": "A simulation study on mobility-based contact networks (Portland, Oregon) testing whether asking early trial volunteers to refer their acquaintances can shorten the time needed to confirm vaccine efficacy in a simulated COVID-19 phase III trial.",
-    "plain": "The paper asks how to finish vaccine testing faster during an outbreak, since trials need enough infections among volunteers to show a vaccine works. The authors used computer simulations built on real movement data from Portland, Oregon, mimicking a 2020 COVID-19 epidemic and a phase III trial. They found that having early volunteers recruit people they know, rather than enrolling those volunteers themselves, could shorten the time to confirm efficacy by up to 5 days (random acquaintances) or up to 17 days (acquaintances with the most physical contact).",
-    "why": "Faster vaccine trials matter for the goal of having vaccines ready within about 100 days of a new pandemic pathogen. The idea rests on the friendship paradox, and the results come only from simulation, so real-world benefit is untested.",
+    "ai": true,
     "background": "- Vaccine efficacy (VE) trial: a study that checks whether a vaccine prevents infection by comparing infection rates in vaccinated and unvaccinated volunteers.\n- Phase III trial: the large final stage of testing before approval.\n- CEPI: a coalition whose target is new vaccines within 100 days of a pandemic pathogen being identified.\n- Friendship paradox: on average, your friends have more friends than you do, so people chosen through friends tend to be more connected.\n- Contact network: a map of who meets whom, here built from mobility data.\n- Simulation: a computer model of an epidemic and trial, not a real-world test.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "A simulation study on mobility-based contact networks (Portland, Oregon) testing whether asking early trial volunteers to refer their acquaintances can shorten the time needed to confirm vaccine efficacy in a simulated COVID-19 phase III trial.",
+    "plain": "The paper asks how to finish vaccine testing faster during an outbreak, since trials need enough infections among volunteers to show a vaccine works. The authors used computer simulations built on real movement data from Portland, Oregon, mimicking a 2020 COVID-19 epidemic and a phase III trial. They found that having early volunteers recruit people they know, rather than enrolling those volunteers themselves, could shorten the time to confirm efficacy by up to 5 days (random acquaintances) or up to 17 days (acquaintances with the most physical contact).",
+    "why": "Faster vaccine trials matter for the goal of having vaccines ready within about 100 days of a new pandemic pathogen. The idea rests on the friendship paradox, and the results come only from simulation, so real-world benefit is untested."
    },
    "abstract": "The Coalition for Epidemic Preparedness Innovation (CEPI) aims to have new vaccines available within 100 days of the next pandemic pathogen. However, the Phase III trials for COVID-19 vaccines took 75 days or more. Therefore, novel methods are needed to reduce the time required for vaccine efficacy (VE) trials. Here, we propose trial participant recruitment methods that exploit the friendship paradox (the phenomenon that, on average, an individuals acquaintances have more acquaintances than the individual). We used mobility-based network data from Portland, Oregon for our network-based simulations, and mimicked the COVID-19 epidemic in the US and a phase III trial in 2020. The results show that the proposed approach, in which seed individuals who initially express interest in contributing to a VE trial are not enrolled but instead refer their random acquaintances or best acquaintances (those maintaining the highest physical contacts) for trial participation, can reduce the time required to confirm VE by up to 5 and 17 days, respectively.",
    "source": "medrxiv"
@@ -48,12 +107,12 @@
    "primary_category": "infectious diseases",
    "date": "2026-12-18",
    "summary": {
-    "one_liner": "A global monthly analysis of 1,204 tropical cyclones across 30 countries and territories (1981–2022) estimates how wind and rainfall from storms shift dengue case counts, finding nonlinear rainfall effects and a peak about two months later within 100 km of storm tracks.",
-    "plain": "Tropical storms can change how many people catch dengue, a mosquito-borne viral illness, but it has been unclear whether the net effect is up or down. The researchers matched monthly dengue case records with wind and rainfall data for storms over four decades. They found that stronger winds were linked to more dengue, while rain helped at low amounts and hurt at high amounts, and that the strongest added cases showed up about two months later near storm paths.",
-    "why": "Storms are becoming a planning concern for health services, and this work suggests where and when extra dengue response may be needed. The text does not show how well the patterns would hold in places outside the studied set, so its practical use is still an open question.",
+    "ai": true,
     "background": "- Dengue is a viral disease spread by mosquitoes, and its case numbers rise and fall with weather.\n- Tropical cyclones (hurricanes or typhoons) bring strong winds and heavy rain, which can both help and hinder mosquito breeding and human exposure.\n- \"Nonlinear\" means the effect of rain does not rise in a straight line: it can help at some levels and harm at others.\n- \"Background rain conditions\" refers to how wet the area already was before the storm arrived.\n- Monthly case data and storm track records were combined statistically to estimate effects; this is observational, so it shows associations rather than proven causes.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "A global monthly analysis of 1,204 tropical cyclones across 30 countries and territories (1981–2022) estimates how wind and rainfall from storms shift dengue case counts, finding nonlinear rainfall effects and a peak about two months later within 100 km of storm tracks.",
+    "plain": "Tropical storms can change how many people catch dengue, a mosquito-borne viral illness, but it has been unclear whether the net effect is up or down. The researchers matched monthly dengue case records with wind and rainfall data for storms over four decades. They found that stronger winds were linked to more dengue, while rain helped at low amounts and hurt at high amounts, and that the strongest added cases showed up about two months later near storm paths.",
+    "why": "Storms are becoming a planning concern for health services, and this work suggests where and when extra dengue response may be needed. The text does not show how well the patterns would hold in places outside the studied set, so its practical use is still an open question."
    },
    "abstract": "Tropical cyclones bring damaging winds and heavy rainfall that can shape dengue transmission, yet their net effect remains unclear, with plausible pathways differing in magnitude and sign. Combining monthly dengue case data with wind and rainfall data between 1981-2022, we estimate how dengue responds to 1,204 observed cyclones across 30 countries and territories. Dengue rises with wind speed, whereas rainfall increases dengue at low levels but decreases it at high levels, with the overall effect depending on background rain conditions when a storm hits. A storm's net effect masks heterogeneous local impacts, and we identify where and when to target storm response: dengue incidence peaked two months post-exposure and within 100 km of storm tracks, where strong winds, not rainfall, drove the added case burden.",
    "source": "medrxiv"
@@ -1598,66 +1657,6 @@
     "why": "It offers a rare historical natural experiment on how a vaccine and its waning protection shape which age groups a disease hits and how severe it looks. The authors argue that high vaccination can make a dangerous virus look like a milder one, which may matter for interpreting modern outbreak data, though the text does not spell out such links."
    },
    "abstract": "BackgroundHistorically, the Variola virus caused deadly smallpox epidemics in children. In Copenhagen, transmission was halted by 1810 when [~]90% of children were vaccinated following the introduction of a mandatory single-dose vaccine program. A 14-year honeymoon period followed, but in 1824 smallpox re-emerged as a milder disease of adults. We set out to study smallpox epidemics between 1824 and 1835 when all smallpox patients in Copenhagen were quarantined. MethodWe analyze data from 3795 smallpox patients reported by the treating physicians between 1824 and 1835. The data include age, vaccination status, and outcome. We estimate age-specific case fatality ratios (CFR) and vaccine effectiveness (VE) against mortality. FindingsFor the four outbreaks while quarantine was mandatory (1824-1834), the CFR was [~]1% among the vaccinated and [~]25% among the unvaccinated, corresponding to a VE of [~]95%. For the fifth outbreak in 1835, we found that CFR was low among the vaccinated but increased with age, which is evidence of waning vaccine protection. Almost no cases were over 40 years of age, suggesting lifelong immunity from smallpox infection. InterpretationAs the unvaccinated CFR was high and comparable to the pre-vaccine era, the milder post-honeymoon smallpox disease cannot be explained by genetic changes in the virus. Rather, high coverage with an effective vaccine combined with waning vaccine protection in adulthood explains the changing face of smallpox. We demonstrates how high vaccine coverage can disguise an outbreak of highly pathogenic smallpox as the milder Variola minor.",
-   "source": "medrxiv"
-  },
-  {
-   "uid": "medrxiv:10.64898/2026.11.16.26367621",
-   "title": "Old lineages, new threat: the re-emergence of pneumococcal serotype 14 in adults in Catalonia, Spain (2023-2025).",
-   "url": "https://www.medrxiv.org/content/10.64898/2026.11.16.26367621v1",
-   "authors": [
-    "Gonzalez-Diaz, A.",
-    "Broner, S.",
-    "Calvo-Silveria, S.",
-    "Grau, I.",
-    "Quesada, M. D.",
-    "Belles, A.",
-    "del Corral, E.",
-    "Pico-Plana, E.",
-    "Clapes, E.",
-    "Vinado, B.",
-    "Berbel, D.",
-    "Llopis, M. A.",
-    "Dominguez, M. A.",
-    "Marti, S.",
-    "Camara, J.",
-    "Ciruela, P.",
-    "Ardanuy, C."
-   ],
-   "label": "medRxiv doi:10.64898/2026.11.16.26367621 v1",
-   "primary_category": "infectious diseases",
-   "date": "2026-11-18",
-   "summary": {
-    "ai": true,
-    "background": "- Pneumococcus (Streptococcus pneumoniae) is a bacterium that can cause pneumonia, blood infection and meningitis.\n- Serotype: a variant of the bacterium defined by its outer sugar coat (capsule); vaccines target specific serotypes.\n- Conjugate vaccines: vaccines that train immunity against these capsules; paediatric schedules in recent years use more serotypes (\"higher valency\").\n- Herd protection: indirect protection of unvaccinated people when many others are vaccinated; the paper notes its limits here.\n- Lineage / clone: a family of closely related bacteria; GPSC is a naming system for pneumococcal lineages.\n- Genotyping methods: PFGE and MLST (older fingerprinting and gene-typing), and whole-genome sequencing by Illumina (newer, more detailed).\n- Quellung: a classic microscope-based serotyping test.",
-    "difficulty": "intermediate",
-    "one_liner": "A retrospective genomic and clinical study of adult invasive pneumococcal disease in Catalonia (1996-2025) reports a 2023-2025 resurgence of vaccine-type serotype 14, driven by several previously circulating lineages rather than one new clone or capsule variant.",
-    "plain": "Pneumococcal bacteria cause serious infections such as blood infections and pneumonia, and vaccines have cut these infections a lot. This paper looks at a type of these bacteria called serotype 14, which had become rare in adults in the Catalan region of Spain but has become more common again in 2025. The authors compared older bacterial samples with recent ones and looked at patients' health records.",
-    "why": "Vaccine-covered types coming back in adults is a concern for public health planning, and the paper suggests the rise may reflect general shifts in circulation rather than a new, more dangerous strain. The authors themselves say the causes are uncertain, so the explanations offered are possibilities, not established findings."
-   },
-   "abstract": "IntroductionThe introduction of pneumococcal conjugate vaccines resulted in a decline in invasive pneumococcal disease (IPD). Nevertheless, recent studies report a re-emergence of vaccine-included serotypes. AimTo describe the recent re-emergence of serotype 14 IPD among adults in Catalonia and to investigate the factors underlying its resurgence. MethodsWe analysed two collections of adult IPD isolates: a historical series from Hospital Universitari de Bellvitge (1996-2025) and a multicentre series from seven tertiary hospitals in Catalonia (2023-2025). Isolates were serotyped (Quellung) and genotyped by PFGE/MLST (1996-2022) or Illumina sequencing (2023-2025). Clinical data were retrospectively collected. ResultsThe historical series showed that, after peaking in 2009, serotype 14 frequency gradually declined, with only 0-4 cases reported annually between 2016 and 2020. However, the number of serotype 14 isolates increased again in 2025, reaching 11.0% of all isolates at HUB and 10.8% across Catalonia. Genomic data showed that this increase involved multiple previously circulating lineages (GPSC6, GPSC18, GPSC16 and GPSC39), with no dominant clone. Analysis of the capsular locus revealed substantial genetic diversity, with no association between capsular variants and either lineage or year of isolation. A substantial proportion of patients (56.3%) had multiple comorbidities and only 18.8% were appropriately vaccinated. DiscussionThe re-emergence of serotype 14 was not associated with a novel lineage or capsular variant. Instead, it may reflect a combination of post-pandemic transmission changes, higher-valency paediatric vaccines, and natural fluctuations in serotype circulation. These findings highlight the limits of herd protection and underscore the need to strengthen adult vaccination, particularly among at-risk populations.",
-   "source": "medrxiv"
-  },
-  {
-   "uid": "medrxiv:10.64898/2026.11.15.26368163",
-   "title": "Frequency and antibiotic susceptibility of urinary Klebsiella in Lahore",
-   "url": "https://www.medrxiv.org/content/10.64898/2026.11.15.26368163v1",
-   "authors": [
-    "Kalsoom, Z.",
-    "Khan, M. M.",
-    "Rashid, S. R."
-   ],
-   "label": "medRxiv doi:10.64898/2026.11.15.26368163 v1",
-   "primary_category": "infectious diseases",
-   "date": "2026-11-18",
-   "summary": {
-    "ai": true,
-    "background": "- Urinary tract infection (UTI): an infection of the urinary system, usually by bacteria that enter the bladder.\n- Klebsiella: a group of bacteria, including the species K. pneumoniae and K. oxytoca, that can cause UTIs and other infections.\n- Antibiotic susceptibility: whether a bacterial sample is killed or held back by a given antibiotic in lab testing; \"susceptible\" means it responds, \"resistant\" means it does not.\n- Isolate: one bacterial sample grown from one patient's specimen.\n- Carbapenems (imipenem, meropenem): strong, broad-spectrum antibiotics often kept for serious infections.\n- Cephalosporins, fluoroquinolones, aminoglycosides: other antibiotic families mentioned as frequently ineffective here.\n- Limitation: the paper reports results for 18 isolates per drug in aggregate, and notes species-level susceptibility was not verified.",
-    "difficulty": "introductory",
-    "one_liner": "A small single-hospital study from Lahore, Pakistan (95 urine samples, July–December 2023) reporting how often Klebsiella bacteria caused urinary infections and how susceptible those isolates were to common antibiotics.",
-    "plain": "Urinary tract infections are often caused by bacteria that respond differently to different antibiotics, so doctors need local data to choose treatment. The authors examined urine samples from 95 patients at one hospital in Lahore and found bacteria grew in 63 of them. Among these, 18 were Klebsiella, and the lab tests suggested that imipenem and meropenem worked against almost all of those 18 isolates.",
-    "why": "Rising antibiotic resistance is a worldwide concern, and local resistance patterns help show which drugs may still work. However, the sample is small, from a single hospital, and the authors themselves say the results are not yet reliable enough to guide local treatment policy."
-   },
-   "abstract": "Urinary tract infections are commonly caused by bacteria whose antibiotic susceptibility varies between clinical settings.1 We studied urinary isolates from 95 patients with suspected infection at Lahore General Hospital, Pakistan, between July and December 2023. Urine culture showed significant bacterial growth in 63 specimens (66.3%). Escherichia coli accounted for 30 isolates, followed by 18 Klebsiella isolates, comprising 16 Klebsiella pneumoniae and two Klebsiella oxytoca. Klebsiella was recovered from 12 female and six male patients, and the largest number of Klebsiella isolates occurred in patients aged 21-30 years. The aggregate susceptibility results, recorded for 18 isolates per antibiotic, showed the highest susceptibility to imipenem and meropenem (17/18 each), followed by nitrofurantoin (16/18). Resistance to several cephalosporins, fluoroquinolones and aminoglycosides was frequent. These findings describe the bacterial distribution and reported susceptibility patterns in a small hospital sample. Larger studies with verified species-specific susceptibility data are needed before these findings can guide local treatment policy.",
    "source": "medrxiv"
   }
  ]

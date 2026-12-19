@@ -1,7 +1,92 @@
 {
  "slug": "mental-health",
- "updated": "2026-12-18",
+ "updated": "2026-12-19",
  "papers": [
+  {
+   "uid": "medrxiv:10.64898/2026.12.14.26370271",
+   "title": "Clinical Genetic Testing in Parkinson's Disease: Update from 34,575 PD GENEration Participants",
+   "url": "https://www.medrxiv.org/content/10.64898/2026.12.14.26370271v1",
+   "authors": [
+    "Dilliott, A. A.",
+    "Ghosh Galvelis, K.",
+    "Caboy, L.",
+    "Dini, M.",
+    "Bothwick, N.",
+    "De Leon, R.",
+    "Osborne, S.",
+    "Thom, M. G.",
+    "Azcarate, I.",
+    "Coral-Zambrano, A.",
+    "Doshier, K.",
+    "Finke, M.",
+    "Nicewaner, M.",
+    "Ruffner, J.",
+    "Yake, A.",
+    "Cook, L.",
+    "Foroud, T.",
+    "Hall, A.",
+    "Heathers, L.",
+    "Woody Lawrence, S.",
+    "Marder, K.",
+    "Mata, I.",
+    "Mencacci, N. E.",
+    "Naito, A.",
+    "Nance, M.",
+    "Poma, J.",
+    "Schneider, R. B.",
+    "Schwarzschild, M. A.",
+    "Simuni, T.",
+    "Verbrugge, J.",
+    "Wills, A.-M.",
+    "Lu, Y.",
+    "Anunciacion, D.",
+    "Trinh, E.",
+    "Vij, G.",
+    "Gao, H.",
+    "Blauwendraat, C.",
+    "Singleton, A. B.",
+    "Beck, J. C.",
+    "Alcalay, R. N.",
+    "The Parkinson's Foundation PD GENEration Study,"
+   ],
+   "label": "medRxiv doi:10.64898/2026.12.14.26370271 v1",
+   "primary_category": "neurology",
+   "date": "2026-12-19",
+   "summary": {
+    "one_liner": "A report of clinical genetic testing and results return in 34,575 people with Parkinson's disease enrolled in the international PD GENEration study, focused on variants in seven PD-related genes, with GBA1 and LRRK2 as the most frequent findings.",
+    "plain": "Researchers looked at genetic test results from over 34,000 people with Parkinson's disease who joined a free international testing and counseling program. About 12% carried a gene variant that is disease-causing or relevant to Parkinson's risk, with the most common ones in the GBA1 and LRRK2 genes. The team also found that limiting LRRK2 testing to only certain ancestry groups would have missed more than half of the carriers.",
+    "why": "Genetic results can shape which patients qualify for precision-medicine trials, so knowing how often each gene variant appears across diverse populations matters for who gets access. The finding that narrow population-based screening would miss about half of LRRK2 carriers suggests broader testing may be needed, though the text does not show how these results translate to patient outcomes.",
+    "background": "- Parkinson's disease (PD) is a progressive brain disorder affecting movement; most cases are not clearly inherited, but some involve single-gene variants.\n- A gene variant is a change in DNA; \"pathogenic\" or \"likely pathogenic\" means it is judged likely to cause disease, while \"risk factor\" variants raise the chance without guaranteeing disease.\n- Exome sequencing reads the protein-coding part of the genome; whole genome sequencing reads nearly all of it.\n- Zygosity means whether a person carries one copy or two copies of a variant, which affects whether it matters for a given gene's inheritance pattern.\n- LRRK2, GBA1, PRKN, SNCA, PINK1, PARK7 and VPS35 are the seven genes examined.\n- Ashkenazi Jewish and Basque populations are groups in which certain LRRK2 variants are known to be more common.\n- \"Positivity rate\" means the share of tested people who carry a relevant variant.",
+    "difficulty": "intermediate",
+    "ai": true
+   },
+   "abstract": "ObjectivesDespite significant advances, the genetics of Parkinsons disease (PD) remain incompletely characterized due to a historical focus on select genes, variants, or populations. PD GENEration is an international study providing genetic testing and counseling to people with PD (PwP) at no cost to advance genetic discovery and facilitate precision medicine trial enrollment. Here, we characterize genetic findings from the expanded international cohort. MethodsPwP enrolled in PD GENEration underwent clinical exome or whole genome sequencing at a clinically certified laboratory with variants curated for seven PD-related genes (LRRK2, GBA1, PRKN, SNCA, PINK1, PARK7, and VPS35). Pathogenic, likely pathogenic, or risk factor variants were reported to participants. ResultsAmong 34,575 PwP who completed testing, 12.2% carried at least one variant of appropriate zygosity to be disease-causing or PD-relevant based on gene-specific inheritance patterns. The most frequently identified variants were in GBA1 and LRRK2, with positivity rates of 9.3% and 2.3%, respectively. Despite expanded international recruitment and increased inclusion of underrepresented populations, gene positivity rates remained relatively consistent with our previous report. Importantly, our findings underscore the importance of diverse enrollment, as restricting LRRK2 assessment to selected populations, such as Ashkenazi Jewish and Basque PwP, would have missed 52.1% of identified variant carriers. InterpretationThis represents the largest report of clinical genetic testing and return of results in PD to date. Findings demonstrate the importance of comprehensive testing to characterize PD genetic prevalence and supporting equitable access to genetic testing to facilitate precision medicine trials across populations.",
+   "source": "medrxiv"
+  },
+  {
+   "uid": "medrxiv:10.64898/2026.12.14.26370496",
+   "title": "Psychometric Properties of the French Short Form of the Cognitive Emotion Regulation Questionnaire - CERQ-SF",
+   "url": "https://www.medrxiv.org/content/10.64898/2026.12.14.26370496v1",
+   "authors": [
+    "Grados, C.",
+    "Orosz, G.",
+    "Gignon, M.",
+    "Hainselin, M."
+   ],
+   "label": "medRxiv doi:10.64898/2026.12.14.26370496 v1",
+   "primary_category": "psychiatry and clinical psychology",
+   "date": "2026-12-19",
+   "summary": {
+    "one_liner": "Validation study of a French 18-item short form of the Cognitive Emotion Regulation Questionnaire in 465 university students, testing its nine-factor structure, internal consistency, convergent validity, cross-major measurement invariance, and links to depression and anxiety.",
+    "plain": "This paper checks whether a short French questionnaire measures how students mentally cope with emotionally upsetting events, such as blaming themselves or dwelling on negative thoughts. The authors gave it to 465 French-speaking university students, mostly women and mostly from medical or psychology programs, and tested whether its structure and scores held up. They found the nine-part structure fit the data well and that two strategies, catastrophizing and self-blame, were the strongest links to depression and anxiety scores.",
+    "why": "A brief, validated French tool could make it easier to study emotion regulation and mood in French-speaking students through quick surveys. The text reports only one sample of students, and reliability for several subscales was borderline or modest, so it is a measurement step rather than evidence about treatment.",
+    "background": "- Emotion regulation: the mental strategies people use to manage feelings, such as accepting, refocusing, or blaming oneself.\n- Questionnaire validation: checking that a survey measures what it claims, consistently and in the intended structure.\n- Exploratory and confirmatory factor analysis: statistical methods that find groups of related questions, then test whether those groups hold in new data.\n- Internal consistency (Cronbach's alpha, Spearman-Brown rho): how strongly items within one subscale hang together; values near 0.7 are often called acceptable.\n- Convergent validity: whether scores correlate with related measures as expected (here, r = .84 to .93 with a related measure).\n- Measurement invariance: whether the questionnaire works the same way across groups, here academic majors.\n- R-squared: the share of variation in an outcome that the predictors explain (here, 33% for depression and 25% for anxiety).",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Cognitive emotion regulation strategies are associated with symptoms of depression and anxiety among university students; however, no validated French short-form instrument is currently available for brief survey assessment. This study evaluated the psychometric properties of the French version of the Cognitive Emotion Regulation Questionnaire-Short Form (CERQ-Short) in a sample of 465 university students (medical and health sciences students, n = 237; psychology, n = 228; 81.1% women; M age = 18.6 years, SD = 3.0). We conducted an exploratory factor analysis (EFA; ML estimator, oblimin rotation) on the original 18 items questionnaire, followed by a confirmatory factor analysis (CFA; MLR estimator). Internal consistency was estimated with Cronbachs and Spearman - Brown {rho}. Scalar measurement invariance was tested across academic majors. The nine-factor oblique structure replicated with a very good model fit. Internal consistencies were borderline or acceptable for seven of nine subscales (mean = .69). Convergent validity was high (r = .84-.93). Catastrophizing and Self-blame were the strongest predictors of depression (R{superscript 2} = .33) and anxiety (R{superscript 2} = .25). Scalar invariance was supported across academic majors. The French CERQ-short demonstrates adequate psychometric properties and structural validity for research involving French-speaking university students.",
+   "source": "medrxiv"
+  },
   {
    "uid": "medrxiv:10.64898/2026.12.12.26370320",
    "title": "Attenuated gait-phase-related spectral dynamics in early Parkinson's disease",
@@ -20,12 +105,12 @@
    "primary_category": "neurology",
    "date": "2026-12-18",
    "summary": {
-    "one_liner": "A small cross-sectional EEG study comparing gait-phase-related cortical spectral modulation in early Parkinson's disease and healthy controls during single- and dual-task walking on wide and narrow lanes.",
-    "plain": "People with Parkinson's disease often walk worse when they must also think about something else or when the path is narrow. This study recorded brain activity with a cap of 128 EEG sensors while 11 people with early Parkinson's and 13 healthy older adults walked. The researchers found that the brain's rhythmic activity changed less across each step in the Parkinson's group, especially during the swing phase of the leg.",
-    "why": "Brain signals that track each step could in principle serve as markers of gait problems in Parkinson's, but the authors say their translational value is still unclear. The study is small, so the findings are best treated as preliminary.",
+    "ai": true,
     "background": "- Parkinson's disease: a progressive neurological disorder affecting movement; early stage here means mild disease.\n- Dual-tasking: performing a walking task and a cognitive task at the same time, which typically worsens gait.\n- Gait phases: the stance (foot on ground) and swing (foot in air) parts of each step; double-support is when both feet touch the ground.\n- EEG: electrodes on the scalp measuring electrical brain activity; beta and low-gamma are frequency bands of that activity.\n- Desynchronization: a drop in power within a frequency band, often linked to active movement planning.\n- Cluster-based permutation statistics: a statistical method for finding patterns across many electrodes and time points while correcting for multiple comparisons.\n- Cross-sectional: data collected at one point in time, so it cannot show cause and effect or change over time.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "A small cross-sectional EEG study comparing gait-phase-related cortical spectral modulation in early Parkinson's disease and healthy controls during single- and dual-task walking on wide and narrow lanes.",
+    "plain": "People with Parkinson's disease often walk worse when they must also think about something else or when the path is narrow. This study recorded brain activity with a cap of 128 EEG sensors while 11 people with early Parkinson's and 13 healthy older adults walked. The researchers found that the brain's rhythmic activity changed less across each step in the Parkinson's group, especially during the swing phase of the leg.",
+    "why": "Brain signals that track each step could in principle serve as markers of gait problems in Parkinson's, but the authors say their translational value is still unclear. The study is small, so the findings are best treated as preliminary."
    },
    "abstract": "Gait impairments in Parkinsons disease (PD) become more pronounced when walking is combined with a cognitive task (dual-tasking) or constrained by the environment. However, it is not well understood how the disease, cognitive load, and environmental constraints interact during walking, and how this interaction is reflected in cortical activity. In this cross-sectional study, 11 individuals with PD (61.7 {+/-} 6.5 years; 4 women) and 13 healthy controls (HC; 63.0 {+/-} 6.8 years; 5 women) completed a walking task, manipulating task condition (single-vs. cognitive-motor dual-task) and lane width (wide vs. narrow). A 128-channel mobile electroencephalography (EEG) synchronized with motion capture recorded neural activity, and gait-phase-related spectral modulations were analysed using cluster-based permutation statistics. During dual-task walking, all participants walked more slowly and showed increased stride time, double-support time, and swing-phase variability. Compared to HC, participants with PD walked more slowly, showed longer double-support times, and exhibited reduced gait-phase-related beta and low-gamma desynchronization during the swing phase at central and frontal midline electrodes. Participants subjectively prioritized the cognitive task, consistent with preserved cognitive performance despite gait deterioration. Both PD and dual-tasking promoted a cautious gait pattern. Attenuated cortical modulation in early-stage PD may reflect disrupted timing linked to altered afferent feedback. Future studies should assess more challenging tasks to clarify compensatory strategies and the potential translational value of cortical gait markers.",
    "source": "medrxiv"
@@ -51,12 +136,12 @@
    "primary_category": "psychiatry and clinical psychology",
    "date": "2026-12-18",
    "summary": {
-    "one_liner": "A cross-sectional analysis of the Italian subsample (N = 532) of the Global Psychedelic Survey 2025 that relates reasons for psychedelic use, perceived stigma, and self-rated experience to self-reported post-acute anxiety and depression, using both yes/no symptom presence and a composite burden index.",
-    "plain": "Psychedelic drugs such as psilocybin and LSD are being studied as possible treatments, but most evidence comes from clinical trials, not everyday use. This paper uses survey answers from Italian people who had used psychedelics to ask whether their reasons for taking them, and whether they felt stigmatized, went along with anxiety or depression in the days and weeks after use. Reasons framed around self-improvement were linked to lower depression and anxiety burden, while having many different reasons for use and feeling stigmatized were linked to more problems.",
-    "why": "It addresses a gap between controlled trial results and real-world experience, and suggests that why people use these substances and how they are treated socially may matter for safety. Because the data are self-reported and cross-sectional, the findings show associations, not cause and effect, and should be read as hypotheses for further study.",
+    "ai": true,
     "background": "- Psychedelics: substances such as psilocybin (magic mushrooms), LSD and DMT that alter perception and mood.\n- Global Psychedelic Survey: an online questionnaire of people who have used these substances; this paper uses only the Italian responses.\n- Post-acute outcomes: symptoms reported after the acute drug effects have worn off.\n- Binary outcome: simply whether a symptom was present or not.\n- Total Burden index: a single score combining how often symptoms occur, how long they last, how severe they are, and how much they interfere with daily life.\n- Motivation categories: recreational use is the reference group; others include enhancement-oriented (e.g., personal growth) and motivational breadth (how many different reasons a person gives).\n- Regression models: statistical methods that estimate associations while adjusting for factors such as age, sex, experience and stigma.\n- Stigma: perceived social disapproval of drug use.",
     "difficulty": "intermediate",
-    "ai": true
+    "one_liner": "A cross-sectional analysis of the Italian subsample (N = 532) of the Global Psychedelic Survey 2025 that relates reasons for psychedelic use, perceived stigma, and self-rated experience to self-reported post-acute anxiety and depression, using both yes/no symptom presence and a composite burden index.",
+    "plain": "Psychedelic drugs such as psilocybin and LSD are being studied as possible treatments, but most evidence comes from clinical trials, not everyday use. This paper uses survey answers from Italian people who had used psychedelics to ask whether their reasons for taking them, and whether they felt stigmatized, went along with anxiety or depression in the days and weeks after use. Reasons framed around self-improvement were linked to lower depression and anxiety burden, while having many different reasons for use and feeling stigmatized were linked to more problems.",
+    "why": "It addresses a gap between controlled trial results and real-world experience, and suggests that why people use these substances and how they are treated socially may matter for safety. Because the data are self-reported and cross-sectional, the findings show associations, not cause and effect, and should be read as hypotheses for further study."
    },
    "abstract": "Rationale: Psychedelic substances show therapeutic promise, but evidence largely comes from controlled trials. Real-world post-acute difficulties, particularly anxiety and depression, remain underexamined in relation to motivations for use and socio-cultural factors such as stigma. Objectives: To examine whether motivations for psychedelic use, motivational breadth, self-rated experience, and perceived stigma are associated with post-acute anxiety and depressive outcomes, assessed both as binary symptom presence and as continuous burden using a composite Total Burden index. Methods: Data came from the Italian subsample of the Global Psychedelic Survey 2025 (N = 532). Post-acute anxiety and depression were assessed as binary outcomes and through a Total Burden index integrating symptom presence, duration, severity, and functional interference. Motivations were modeled compositionally, with recreational use as reference. Regression models adjusted for age, sex, self-rated psychedelic experience, and perceived stigma. Results: Post-acute anxiety was reported by 18.5% of respondents and depression by 37.4%. Enhancement-oriented motivations were associated with lower likelihood and burden of depressive outcomes and lower anxiety burden. Greater motivational breadth was associated with higher likelihood of anxiety and depression presence and increased burden across outcomes. Perceived stigma was positively associated with anxiety and depression presence and with depression burden. Younger age and female sex were associated with depression outcomes but not anxiety. Findings were robust across alternative model specifications. Conclusions: Motivational structure and perceived stigma were associated with post-acute psychological outcomes in this naturalistic Italian sample, supporting intention- and stigma-sensitive approaches to psychedelic risk assessment, harm reduction, and public health policy.",
    "source": "medrxiv"
@@ -1850,67 +1935,6 @@
     "why": "Evidence on dementia from Central Africa is scarce, so a study from this region adds data that most dementia research has not covered. The authors note the sample is not representative and that the data cannot show cause and effect, so the findings are best read as associations that may point to areas for further study."
    },
    "abstract": "Background: Evidence linking social, behavioral, and environmental factors to dementia in Central Africa remains limited. Objective: To examine associations between 16 factors and dementia status in the Democratic Republic of the Congo (DRC), and quantify incremental model fit beyond age and sex. Methods: This cross sectional analysis included 721 participants (232 cognitively unimpaired; 489 with dementia, including 247 with suspected Alzheimers disease). Logistic regression jointly modeled 16 factors, age, sex, and missing-category indicators. Continuous covariates with missing values were mean-imputed and standardized. Model fit was assessed using Nagelkerke pseudo R squared, likelihood-ratio testing, and 1,000 bootstrap replicates. Results: Nagelkerke pseudo-R2 increased from 0.106 with age and sex to 0.368 after adding the factors (change in R2 = 0.262; bootstrap 95% CI: 0.241-0.371; chi-square(27) = 163.62, p < 0.001). Poverty (adjusted odds ratio [aOR] = 2.34, 95% CI: 1.52-3.60), low resilience (aOR = 1.84, 95% CI: 1.18-2.86), and depression (aOR = 1.53, 95% CI: 1.02-2.31) were associated with higher dementia odds. Higher education (aOR = 0.51, 95% CI: 0.39-0.66, per standard deviation increase) and obesity (aOR = 0.31, 95% CI: 0.10-0.90) showed inverse associations; obesity data were 79.9% missing. Alcohol consumption and PM2.5 exposure were not significantly associated with dementia. Conclusions: Poverty, lower resilience, depression, and education were associated with dementia status in this nonrepresentative cohort. Incremental model fit does not quantify preventable dementia burden, and causality cannot be inferred from these cross-sectional data.",
-   "source": "medrxiv"
-  },
-  {
-   "uid": "medrxiv:10.64898/2026.11.14.26368080",
-   "title": "Normative Modeling of Structural and Diffusion MRI for Epilepsy Diagnosis and Classification",
-   "url": "https://www.medrxiv.org/content/10.64898/2026.11.14.26368080v1",
-   "authors": [
-    "Zhou, D. J.",
-    "Jaskir, M.",
-    "Hutchinson, R.",
-    "Eisenberg, E. S.",
-    "Gal, J.",
-    "Imtiaz, T. J.",
-    "Goldblum, Z.",
-    "Vadali, C.",
-    "Lucas, A.",
-    "Josyula, M.",
-    "Gugger, J. J.",
-    "Conrad, E. C.",
-    "Das, S.",
-    "Stein, J. M.",
-    "Davis, K. A.",
-    "Sinha, N."
-   ],
-   "label": "medRxiv doi:10.64898/2026.11.14.26368080 v1",
-   "primary_category": "neurology",
-   "date": "2026-11-18",
-   "summary": {
-    "ai": true,
-    "background": "- Epilepsy: recurrent seizures caused by abnormal electrical activity in the brain. Functional seizures look similar but come from a different cause, not abnormal electrical discharges, so telling them apart matters.\n- Focal vs generalized epilepsy: seizures starting in one area of the brain versus seizures involving both sides from the outset.\n- Drug-resistant epilepsy: seizures that continue despite trials of appropriate medicines.\n- T1-weighted MRI: a standard brain scan that measures brain structure, such as cortical thickness and the volume of deep brain structures.\n- Diffusion MRI: a scan that tracks how water moves along white-matter fibres; fractional anisotropy and mean diffusivity are summary measures of this.\n- Normative modeling: comparing one person's measurements with a large reference group of healthy people, expressed as how many standard deviations away they fall.\n- AUC (area under the ROC curve): a 0.5 score means chance and 1.0 means perfect separation. Values around 0.6 are weak.\n- Multiple-comparison correction (Benjamini-Hochberg): an adjustment that reduces false positives when many tests are run.",
-    "difficulty": "research-level",
-    "one_liner": "A retrospective study of 273 patients with epilepsy and 32 with functional seizures tests whether normative brain-deviation scores from clinical T1 and diffusion MRI can separate epilepsy from functional seizures, focal from generalized epilepsy, and drug-resistant from drug-responsive epilepsy, finding little discrimination in the primary analyses.",
-    "plain": "Doctors sometimes must tell apart different kinds of seizure disorders from brain scans, but the scans often look normal or show abnormalities spread across the brain. This study asked whether comparing each patient's scan with a large group of healthy people could help sort patients into these groups. In the main analyses it did not: none of the regional or tract measures separated the groups well, and the best overall signal, a general measure of how far the whole brain deviated from healthy norms, only modestly separated epilepsy from functional seizures.",
-    "why": "The paper is a useful check on a promising idea: normative brain-comparison methods were proposed as a route to individual-level biomarkers in epilepsy, and this work reports that such measures, as applied to routine clinical scans, do not yet support individual classification. It may matter for how much weight future imaging tools are given in epilepsy care, though the authors' suggested next steps (network-level analysis and combining data types) are proposals, not tested results."
-   },
-   "abstract": "Background and ObjectivesNormative modeling expresses an individuals brain measures as deviations from a large healthy reference and has been advanced as a route to precision imaging biomarkers in epilepsy, where structural abnormality is distributed rather than confined to the presumed focus. Whether this framework can inform clinical classification from clinically acquired T1-weighted and diffusion MRI is untested. We asked whether normative deviations discriminate between (1) epilepsy and functional seizures; (2) focal and generalized epilepsy; and (3) drug-resistant and drug-responsive epilepsy. MethodsWe retrospectively studied patients with epilepsy or functional seizures without comorbid epilepsy who underwent 3-Tesla epilepsy-protocol MRI at the University of Pennsylvania. Morphometric deviation scores (cortical thickness, subcortical volume) were derived from CentileBrain (n>37,000 healthy references). White matter fractional anisotropy and mean diffusivity profiles were referenced to harmonized Human Connectome Project cohorts. Lobar composites, hemispheric asymmetry indices, and whole-tract means were compared with rank-sum tests; discrimination was summarized as area under the ROC curve (AUC) with bootstrap confidence intervals and Benjamini-Hochberg correction. Whole-brain deviation burden was examined as a secondary analysis. Minimum detectable effects were estimated by Monte Carlo simulation at 80% power (=0.05). ResultsWe included 273 patients with epilepsy (203 focal, 37 generalized, 33 unclassified; 97 drug-resistant, 176 drug-responsive) and 32 with functional seizures. In the primary analyses, no regional or tract-level normative measure distinguished epilepsy from functional seizures, focal from generalized epilepsy, or drug-resistant from drug-responsive epilepsy; AUCs did not exceed 0.62, with upper confidence limits up to 0.72. In the secondary analysis, whole-brain morphometric deviation burden was modestly higher in epilepsy than in functional seizures (AUC 0.66, 95% CI 0.57-0.74) but did not separate the within-epilepsy comparisons. The study could detect AUC [&ge;]0.65 for epilepsy versus functional seizures, [&ge;]0.64 for focal versus generalized, and [&ge;]0.60 for drug-resistant versus drug-responsive epilepsy. DiscussionUnivariate normative deviation summaries from clinical MRI do not currently distinguish these groups well enough to guide care. Whole-brain deviation burden, the only summary measure that differed after correction, was detectable at the group level but insufficient for individual-level classification. Progress may require network-targeted analysis of patient-specific deviations and multimodal integration.",
-   "source": "medrxiv"
-  },
-  {
-   "uid": "medrxiv:10.64898/2026.11.14.26368127",
-   "title": "White Matter Pathway-Specific Effects of Subthalamic Deep Brain Stimulation on Vergence Motor Strategy and Binocular Stability",
-   "url": "https://www.medrxiv.org/content/10.64898/2026.11.14.26368127v1",
-   "authors": [
-    "Quagraine, I.",
-    "Guha, A.",
-    "Kilbane, C.",
-    "Ghasia, F. F.",
-    "Shaikh, A. G."
-   ],
-   "label": "medRxiv doi:10.64898/2026.11.14.26368127 v1",
-   "primary_category": "neurology",
-   "date": "2026-11-18",
-   "summary": {
-    "ai": true,
-    "background": "- Vergence: the inward (convergence) or outward (divergence) turning of the eyes so both point at the same object at different distances.\n- Saccade: a fast, jerky eye movement that shifts gaze from one point to another.\n- Gaze holding: keeping the eyes steady on a target once they are aligned.\n- Subthalamic nucleus (STN): a small brain region involved in starting and stopping movements; deep brain stimulation (DBS) delivers electrical pulses through an implanted electrode.\n- Parkinson's disease: a movement disorder caused by loss of certain brain cells that control movement.\n- White-matter pathways: bundles of nerve fibers connecting brain regions. The field of Forel and cerebellothalamic pathways are two such bundles discussed here.\n- Modeled stimulation anatomy: estimates, from computer models, of which fiber bundles the electrical current reaches around each electrode.\n- Go/no-go control: the brain's process of deciding whether to start or hold back an action.",
-    "difficulty": "research-level",
-    "one_liner": "In 23 people with Parkinson's disease, switching subthalamic nucleus deep brain stimulation on and off changed how the eyes converge and how steadily they hold alignment, with effects linked to modeled stimulation location in white-matter pathways.",
-    "plain": "People with Parkinson's disease often have implanted electrodes that stimulate a deep brain region, and this study asked how that stimulation affects the coordinated movement of both eyes. Researchers recorded eye movements with the stimulator on and off, then compared the results with computer models of where the current spread in the brain. Stimulation reduced how much the eyes wobbled after they had moved into alignment, and the size of this change was linked to stimulation reaching particular nerve-fiber bundles.",
-    "why": "Keeping both eyes aligned is a simple, measurable window into how the basal ganglia and cerebellum shape movement, which may help guide more targeted stimulation in Parkinson's. The links to specific pathways are based on modeling and correlations in a modest sample, so they are suggestive rather than settled."
-   },
-   "abstract": "ObjectiveClear vision across viewing distances requires the eyes to achieve binocular alignment and hold it steady. Alignment can be established through smooth dysconjugate eye movement, vergence, alone or in conjunction with rapid saccades. The circuits governing movement strategy and subsequent gaze holding remain less understood. MethodsWe used subthalamic nucleus (STN) deep brain stimulation (DBS) to probe these components in 23 participants with Parkinsons disease (PD), comparing binocular eye movements with stimulation on and off and relating behavioral changes to modeled stimulation anatomy. ResultsCombined saccade-vergence responses predominated in both stimulation states, but individual strategy changes were associated with stimulation location. Greater field of Forel coverage was associated with reduced saccade-assisted divergence, and stimulation anatomy helped predict individual changes in this movement strategy. Greater right associative STN coverage correlated with shorter convergence latency. The clearest group effect emerged after movement ended; DBS reduced gaze-holding variance by 37.0% after convergence and 29.4% after divergence, an overall reduction of 33.3% (95% confidence interval, 13.7-49.3%; p{approx}0.008). Participants with improved gaze holding had numerically greater modeled exposure to Forel and cerebellothalamic pathways. ConclusionsThese findings suggest distinct contributions of associative STN to initiation, consistent with go/no-go control, and Forel pathways to movement strategy. Improved gaze holding raises the novel possibility that stimulation engaging Forel and cerebellar outflow pathways enhances vergence neural integration. SignificanceBinocular eye movements reveal how basal ganglia and cerebellar pathways establish movement strategy and sustain alignment, guiding targeted stimulation studies in PD.",
    "source": "medrxiv"
   }
  ]

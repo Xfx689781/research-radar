@@ -1,7 +1,68 @@
 {
  "slug": "bioengineering",
- "updated": "2026-12-18",
+ "updated": "2026-12-19",
  "papers": [
+  {
+   "uid": "biorxiv:10.64898/2026.12.16.774653",
+   "title": "Robust assembly of plant plastomes in yeast for synthetic biology",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.16.774653v1",
+   "authors": [
+    "Meaney, J. S.",
+    "Walker, E. J. L.",
+    "Lefevre-Morand, R. Y. L.",
+    "Nasrollahi, V.",
+    "Tahir, M. S.",
+    "Robertson, W. E.",
+    "Pfotenhauer, A. C.",
+    "Lenaghan, S. C.",
+    "Karas, B. J."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.12.16.774653 v1",
+   "primary_category": "synthetic biology",
+   "date": "2026-12-19",
+   "summary": {
+    "one_liner": "The paper compares three yeast-based strategies for assembling complete chloroplast genomes (plastomes) of potato and tobacco, and reports that a pre-cloned assembly approach reached at least 90% efficiency for an engineered potato and a redesigned tobacco plastome.",
+    "plain": "Chloroplasts are the small green structures in plant cells that carry their own small genome, called the plastome. This paper is about building whole, custom versions of that genome outside the plant, using baker's yeast as a tool to stitch DNA pieces together. The authors tried three methods on potato and tobacco; two failed in those species, while a pre-cloned method worked well.",
+    "why": "Being able to build and edit a plant's chloroplast genome reliably is a practical prerequisite for engineering chloroplasts, which could matter for crops and bioproduction. The text presents this as an early step rather than a finished capability, and it does not show any field-level or agricultural outcome.",
+    "background": "- Chloroplasts are organelles in plant cells that do photosynthesis and carry their own DNA (the plastome).\n- Synthetic biology means designing and building genetic parts or whole genetic systems on purpose.\n- Yeast homologous recombination: yeast cells can join overlapping DNA fragments together by matching their matching ends, which is used to assemble large DNA constructs.\n- TAR cloning, PCR-based assembly and pre-cloned assembly are three ways of building such constructs; the pre-cloned route starts from pieces already cloned into bacteria or yeast.\n- Potato and tobacco both belong to the nightshade family (Solanaceae).\n- The method was adapted from an earlier workflow used for diatom (Phaeodactylum tricornutum) chloroplast genomes.\n- The text reports assembly efficiency and maintenance in bacteria but gives no detail on the exact numbers, controls or how the plants themselves were tested.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Synthetic plastomes represent an emerging frontier in plant engineering, offering the potential to redesign chloroplast function and introduce complex, coordinated genetic modifications with applications in biotechnology, agriculture, and environmental sustainability. However, extensive manipulation of plastid genomes remains a significant technical challenge. Here, we evaluated strategies for assembling complete plastomes in two members of the Solanaceae family, potato (Solanum tuberosum) and tobacco (Nicotiana tabacum), using yeast homologous recombination. Three approaches were investigated: transformation-associated recombination (TAR) cloning, PCR-based assembly, and pre-cloned assembly. While TAR cloning and PCR-based methods were unsuccessful in the respective species, the pre-cloned strategy achieved assembly efficiencies of [&ge;]90% for both an engineered potato plastome and a redesigned synthetic tobacco plastome. This approach, adapted from a recently established workflow for constructing Phaeodactylum tricornutum chloroplast genomes, demonstrates the feasibility and transferability of extending plastome assembly across distantly related photosynthetic eukaryotes. Successful recovery across yeast and bacterial hosts, together with sustained maintenance of the potato plastome in bacteria, further demonstrates the utility of microbial chassis for iterative plastome engineering. Given the conservation of plastome architecture across plant lineages, this framework is broadly applicable to the assembly of higher plant plastomes. Establishing a reliable method for synthetic plastome assembly represents an important first step toward overcoming the practical barriers to engineering synthetic chloroplasts and, ultimately, synthetic plants.",
+   "source": "biorxiv"
+  },
+  {
+   "uid": "biorxiv:10.64898/2026.12.17.774123",
+   "title": "SaltEnPep: Sandwich Strategy-based Expression and Systems Biology-guided Evaluation of Saltiness-Enhancing Peptides",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.17.774123v1",
+   "authors": [
+    "Ravindran, R.",
+    "Andrew, M.",
+    "Mohan, V. D.",
+    "Ramanujam, D. T.",
+    "SenthilKumar, L.",
+    "Iyer, T. B.",
+    "Jayashankar, S. P.",
+    "Gopal, S. S.",
+    "Stanley, A. G.",
+    "Manikandan, A. K.",
+    "Subramaniyan, T.",
+    "Kumar, S."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.12.17.774123 v1",
+   "primary_category": "synthetic biology",
+   "date": "2026-12-19",
+   "summary": {
+    "one_liner": "A dual-intein \"sandwich\" expression system in E. coli is used to produce two saltiness-enhancing peptides and a tandem fusion, with chitin-alginate affinity purification, UHPLC purity checks, and electronic-tongue sensory readouts.",
+    "plain": "Cutting salt in foods is hard because salt also affects preservation and texture, so researchers look for peptides that make food taste saltier at lower sodium levels. This paper describes a way to make such peptides using engineered E. coli bacteria instead of extracting them from protein digests, which needs several purification steps. The authors built the genetic constructs, checked them by DNA sequencing, tuned the purification conditions, and used an electronic tongue to show that all three peptides shifted the instrument's salt-associated response upward compared with salt alone.",
+    "why": "Reducing dietary sodium is a public-health goal linked to hypertension and heart and kidney disease, so cheaper ways to make salt-boosting ingredients could matter for food reformulation. The text reports electronic-tongue results only, not human taste tests, and does not show that the peptides work in real foods, so its practical impact is still unproven.",
+    "background": "- Saltiness-enhancing peptides: short chains of amino acids that can make salty taste stronger, potentially allowing less sodium.\n- Recombinant expression: having bacteria manufacture a protein or peptide from an inserted gene.\n- Intein: a self-cutting protein segment; here two inteins flank the peptide so it can be released without extra tags.\n- Chitin-binding domain: a tag that sticks to chitin beads, enabling affinity purification.\n- Hill-function model: a standard mathematical curve describing how gene expression responds to inducer (IPTG) concentration.\n- SDS-PAGE, immunoblotting, UHPLC: lab methods for checking protein size, identity, and purity.\n- Electronic tongue: a sensor array that gives numerical taste profiles; it is an instrument proxy, not a human taste panel.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Excess dietary sodium remains a major contributor to hypertension, cardiovascular disease, and renal dysfunction, yet reformulation is difficult because salt simultaneously governs taste, preservation, texture, and processing performance. Saltiness-enhancing peptides could preserve perceived salt intensity at lower sodium concentrations, but conventional recovery from protein hydrolysates requires multiple purification steps, whereas direct recombinant expression of short peptides is limited by degradation, translational stress, and potential truncation during purification. We developed SaltEnPep, an integrated synthetic biology and process-engineering platform for producing defined saltiness-enhancing peptides in Escherichia coli. Two reported peptides, Pep_1 (EDEGEQPRPF) and Pep_2 (NQITKPNDVY), and a tandem fusion, Pep_3 (EDEGEQPRPFNQITKPNDVY), were embedded between Sce VMA1 and Mxe GyrA intein modules carrying chitin-binding domains, creating a dual-intein sandwich architecture designed for affinity purification and tagless peptide release. Molecular validation by NdeI/XhoI restriction analysis and Sanger sequencing of the full expression cassettes confirmed the expected inserts of the 7,338-bp Pep_1 and Pep_2 plasmids and the 7,368-bp Pep_3 plasmid. A Hill-function model linked IPTG concentration, promoter cooperativity, and protein-length-dependent expression capacity, predicting a broad saturation regime and potential expression constraints in the 781-791-residue fusions. SDS-PAGE and anti-CBD immunoblotting detected full-length products near 86 kDa after induction. Sequential optimization of chitin-alginate chromatography identified 5-mm beads, a 10-cm bed, pH 7.5, and 50 mM DTT as the most productive tested conditions, with maximal recovery after 28-29 h. UHPLC supported recombinant peptide recovery with relative purities of 50.8% for Pep_1, 92.7% for Pep_2, and 95.4% for Pep_3. Electronic-tongue profiling showed that all peptide-NaCl combinations shifted toward higher salt-associated responses than NaCl alone, corresponding to increases in the instrument's salt-associated score of 77.08%, 68.75%, and 70.83% for Pep_1, Pep_2, and Pep_3, respectively. SaltEnPep therefore connects regulatory modelling, recombinant expression, affinity processing, chemical characterization, and sensory phenotype within a single systems-oriented workflow, providing a modular foundation for microbial production and future food-matrix validation of peptide-enabled sodium-reduction strategies. By treating construct architecture, induction, translation load, cleavage kinetics, product purity, and taste output as coupled design layers, the platform also establishes a quantitative basis for iterative optimization rather than isolated empirical screening across scales. This integration supports future optimization of scalable, food-compatible peptide manufacturing.",
+   "source": "biorxiv"
+  },
   {
    "uid": "biorxiv:10.64898/2026.12.16.774481",
    "title": "Structural and functional insight into how the RNA aptamer Nap1 activates transcription of NagR-controlled gene expression",
@@ -29,12 +90,12 @@
    "primary_category": "synthetic biology",
    "date": "2026-12-18",
    "summary": {
-    "one_liner": "A crystal structure and biophysical study of the RNA aptamer Nap1 bound to the DNA-binding domain of the Bacillus subtilis repressor NagR, showing how it switches on NagR-controlled gene expression and how it differs from the related DasR-binding aptamer.",
-    "plain": "Cells switch genes on and off using proteins that latch onto DNA, and researchers want extra tools to control these switches. This paper describes a short piece of RNA, called Nap1, that was selected for its ability to bind a bacterial repressor protein called NagR and stop it from gripping DNA, so the gene turns on. The authors used X-ray crystallography and other measurements to show the shape of the RNA-protein complex and to show that the RNA is mostly floppy until it meets the protein.",
-    "why": "The work suggests Nap1 could serve as a precise, separate control knob for gene expression in synthetic biology, which the authors say opens a range of applications; the text does not describe any such application being tested. Its finding that a related aptamer binds the same sites through an unrelated structure is a useful comparison for how RNA can be engineered to control proteins.",
+    "ai": true,
     "background": "- Repressor protein: a protein that binds DNA near a gene and blocks it from being read.\n- Operator: the specific DNA sequence a repressor binds.\n- RNA aptamer: a short, lab-selected RNA molecule that binds a target protein or molecule with high specificity, somewhat like an engineered antibody.\n- GntR/HutC family: a large family of related bacterial repressors that share a similar DNA-binding domain.\n- In vitro selection: a test-tube method that picks out RNA sequences that bind a target from a huge random library.\n- X-ray crystallography: a method that determines a molecule's 3D atomic arrangement from how it scatters X-rays through a crystal; 1.6 Å is a high-resolution level.\n- NMR spectroscopy and single-molecule force spectroscopy: techniques that probe molecular shape and flexibility in solution and by pulling on single molecules.\n- Non-canonical base pairs: RNA base pairings that differ from the standard A–U and G–C pairs.\n- Orthogonal gene regulation: control of a gene that works independently of the cell's native regulatory systems.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "A crystal structure and biophysical study of the RNA aptamer Nap1 bound to the DNA-binding domain of the Bacillus subtilis repressor NagR, showing how it switches on NagR-controlled gene expression and how it differs from the related DasR-binding aptamer.",
+    "plain": "Cells switch genes on and off using proteins that latch onto DNA, and researchers want extra tools to control these switches. This paper describes a short piece of RNA, called Nap1, that was selected for its ability to bind a bacterial repressor protein called NagR and stop it from gripping DNA, so the gene turns on. The authors used X-ray crystallography and other measurements to show the shape of the RNA-protein complex and to show that the RNA is mostly floppy until it meets the protein.",
+    "why": "The work suggests Nap1 could serve as a precise, separate control knob for gene expression in synthetic biology, which the authors say opens a range of applications; the text does not describe any such application being tested. Its finding that a related aptamer binds the same sites through an unrelated structure is a useful comparison for how RNA can be engineered to control proteins."
    },
    "abstract": "RNA aptamers targeting bacterial repressor proteins are promising tools in synthetic biology by adding a new layer to established protein-based gene regulation. In the present study, we selected an RNA aptamer binding the transcriptional repressor and GntR/HutC family member NagR from Bacillus subtilis by a combination of in vitro selection and in vivo screening. A detailed structural and functional characterization revealed that the aptamer Nap1 prevents operator binding, thereby activating NagR-controlled gene expression. We determined the crystal structure of Nap1 in complex with the DNA-binding domain of NagR at 1.6 A resolution. The aptamer folds into a helix that presents a 19-nucleotide-binding region characterised by numerous non-canonical base pairs. Nuclear magnetic resonance spectroscopy and single-molecule force spectroscopy reveal that the binding region of the free RNA is largely unstructured and adopts its tertiary fold only in the presence of the protein. A comparison with a recently described RNA aptamer that binds to the related repressor DasR reveals no structural similarities, even though both aptamers bind to identical sites of the corresponding proteins. Overall, this work establishes Nap1 as a precise molecular tool for orthogonal gene regulation and opens a wide range of applications.",
    "source": "biorxiv"
@@ -54,12 +115,12 @@
    "primary_category": "synthetic biology",
    "date": "2026-12-18",
    "summary": {
-    "one_liner": "EasyGuide 4 is a yeast (S. cerevisiae) CRISPR vector platform that assembles guide RNA and DNA donor cassettes inside the yeast cells from PCR fragments, enabling multi-gRNA genome editing, CRISPRi/CRISPRa/base editing, and barcoded pooled stress screens.",
-    "plain": "This paper describes a set of genetic tools for editing the genome of baker's yeast, a common organism used to make fuels and chemicals. Normally the guide molecules and repair templates used in CRISPR editing must first be built and copied in E. coli bacteria, which takes time. The authors instead let the yeast cells assemble these pieces themselves from short DNA fragments, reporting that the whole process can be done in about a day.",
-    "why": "Faster, cheaper ways to engineer yeast strains matter for industrial biotechnology, such as building cells that tolerate harsh conditions in biofuel production. The text reports knockout efficiencies of up to 100% for single genes and a pooled screen of 31 engineered strains under industrial stresses, but it gives no independent assessment of how the platform compares with existing methods.",
+    "ai": true,
     "background": "- CRISPR: a gene-editing system that uses a guide RNA to direct a cutting enzyme (Cas9) to a specific DNA site.\n- gRNA (guide RNA): the short RNA sequence that tells Cas9 where to cut.\n- Donor DNA: a repair template that the cell uses to insert or replace a gene after a cut.\n- Knockout: deleting or disabling a gene.\n- CRISPRi / CRISPRa: using a modified, non-cutting Cas9 to switch genes down or up; base editing changes a single DNA letter without a full cut.\n- Episome: a separate circular DNA piece that replicates independently of the chromosome; selectable markers let researchers pick cells carrying it.\n- PCR amplicon: a DNA fragment copied in a test tube by the polymerase chain reaction.\n- Pooled screen with barcodes: many strains are mixed and grown together, and each strain's unique guide sequence is read by sequencing to track which grow better.",
     "difficulty": "intermediate",
-    "ai": true
+    "one_liner": "EasyGuide 4 is a yeast (S. cerevisiae) CRISPR vector platform that assembles guide RNA and DNA donor cassettes inside the yeast cells from PCR fragments, enabling multi-gRNA genome editing, CRISPRi/CRISPRa/base editing, and barcoded pooled stress screens.",
+    "plain": "This paper describes a set of genetic tools for editing the genome of baker's yeast, a common organism used to make fuels and chemicals. Normally the guide molecules and repair templates used in CRISPR editing must first be built and copied in E. coli bacteria, which takes time. The authors instead let the yeast cells assemble these pieces themselves from short DNA fragments, reporting that the whole process can be done in about a day.",
+    "why": "Faster, cheaper ways to engineer yeast strains matter for industrial biotechnology, such as building cells that tolerate harsh conditions in biofuel production. The text reports knockout efficiencies of up to 100% for single genes and a pooled screen of 31 engineered strains under industrial stresses, but it gives no independent assessment of how the platform compares with existing methods."
    },
    "abstract": "CRISPR/Cas9 technologies have transformed synthetic biology in Saccharomyces cerevisiae, yet many genome-editing workflows remain constrained by the need to pre-clone functional components in Escherichia coli. Here, we present EasyGuide 4, a next-generation vector platform that unifies diverse CRISPR applications via in vivo assembly of gRNA and DNA donor cassettes from PCR amplicons in yeast. The streamlined pEasyG4 series offers a range of selectable markers (nat, hph, zeo, kan, URA3) and replication origins (2micron and CEN/ARS), enabling standardized PCR amplification and modular multi-gRNA assembly, with the potential to express up to six gRNAs across independently selectable episomes. Combined with the EasyOligo strategy, it condenses donor generation, gRNA vector assembly, and strain transformation into a single-day workflow without in vitro ligation or bacterial propagation. For genomic deletions, pEasyG4 vectors achieved efficiencies of up to 100% for single-gene knockouts, 63-80% for double knockouts, and over 80% for simultaneous triple-gene deletion driven by a tripartite donor. We further demonstrate that pEasyG4 enables straightforward in vivo assembly of multi-gRNA vectors for CRISPRi, CRISPRa, and cytidine base editing. Complementary to gRNA cloning, EasyAssembler and EasyFusion facilitate the construction of multipart DNA donors and expression cassettes. To demonstrate its applicability to pooled phenotypic screening, we competed 31 CRISPR-modified strains alongside four controls under industrial stresses (acetic acid, furfural, and lignocellulosic hydrolysate), tracking strain dynamics by sequencing 20-nt gRNA spacers as intrinsic barcodes. Altogether, EasyGuide 4 provides a robust, flexible, and cost-effective platform for streamlining genome engineering and accelerating yeast cell factory development.",
    "source": "biorxiv"
@@ -1651,61 +1712,6 @@
     "why": "Long-term recording from 3D tissue is hard, so a standardized, commercially compatible platform with a published stability benchmark could help disease modelling and drug screening. The text does not show how it compares with other devices beyond the authors' own characterization, and its value for those uses is still to be tested by others."
    },
    "abstract": "Objective: Conventional microelectrode arrays (MEAs) are suboptimal for long-term electrophysiology of three-dimensional (3D) excitable tissues, as limited oxygenation, nutrient diffusion, and tissue-electrode coupling compromise recording stability. Air-liquid interface (ALI) culture mitigates these constraints, but existing ALI MEA platforms are limited in channel count, flexibility, and compatibility with commercial multichannel acquisition systems. We developed and comprehensively characterized a next-generation ALI MEA for standardized, long-term recordings across multiple 3D excitable tissue models. Approach: The novel ALI MEA60 is composed of a porous polyimide membrane that integrates an array of 60 thin film microelectrodes (59 recording, one reference) and a basal perfusion chamber with Luer-lock connectors for controlled medium exchange and pharmacological wash-in/wash-out. It is compatible with the MEA2100-Mini data acquisition system (Multi Channel Systems). We characterized electrode impedance and noise across 41 ALI MEA60 devices, assessed 60-day stability with human iPSC-derived neural spheroids (N = 7 MEAs, 121 recordings) using a standardized longitudinal framework and linear mixed-effects models, and evaluated its versatility through pharmacological assays and recordings from human neural spheroids, brain organoids, ex vivo brain slices, and cardiac organoids. Main results: The platform showed reproducible electrical performance (median impedance 56 kOhms; at 1 kHz) and low noise (approx. 5uV Root Mean Square (RMS) in saline, 10-20 uV in medium), resolving spikes and local field potentials simultaneously. Recording remained stable for at least 60 days, with a stable noise floor and ~85% persistence of initial functional channels. Neural spheroids reproduced the standard qualitative signatures to gabazine, 4-aminopyridine (4-AP), and 6-Cyano-7-nitroquinoxaline-2,3-dione/D-2-amino-5-phosphonovalerate (CNQX/D-AP5), while cardiac organoids showed the expected beta-adrenergic response to isoproterenol. The ALI MEA60 can similarly record signals from human brain slices and organoids without hardware modification. Significance: The ALI MEA60 combines ALI culture, chronic recording stability, standardized pharmacological testing and cross-tissue compatibility in a single ready-to-use platform. It also establishes a reproducible framework for benchmarking long-term electrophysiological performance, thereby supporting disease modelling, drug discovery, organ-on-chip technologies and future chronic 3D electrophysiology systems. Keywords: microelectrode array (MEA); air-liquid interface (ALI); 3D excitable tissues; neural spheroids; cardiac organoids; chronic electrophysiology.",
-   "source": "biorxiv"
-  },
-  {
-   "uid": "biorxiv:10.64898/2026.11.13.766565",
-   "title": "Reprogramming a thiosulfate bacterial two-component system into a perchlorate biosensor",
-   "url": "https://www.biorxiv.org/content/10.64898/2026.11.13.766565v1",
-   "authors": [
-    "Lim, S.",
-    "McCann, J. J.",
-    "Kumar, P.",
-    "Xia, Z.",
-    "Henson, W. R.",
-    "Koder, R. L.",
-    "Banta, S."
-   ],
-   "label": "bioRxiv doi:10.64898/2026.11.13.766565 v1",
-   "primary_category": "bioengineering",
-   "date": "2026-11-18",
-   "summary": {
-    "ai": true,
-    "background": "- Two-component system (TCS): a bacterial signalling circuit with a membrane sensor (histidine kinase) that detects a molecule and passes the signal to a response protein that switches genes on or off.\n- Whole-cell biosensor: a living bacterium engineered so that a gene output, often light or colour, reports the presence of a target chemical.\n- Directed evolution: repeated rounds of random mutation and selection in the lab to find variants with a desired trait.\n- Computational protein design: software that proposes specific amino acid changes to a protein, here protCAD, which uses physics-informed reinforcement learning.\n- Perchlorate: a persistent oxyanion (a negatively charged oxygen-containing ion) found as a contaminant, related to thiosulfate and similar ions.\n- Ligand: the small molecule a sensor binds to.",
-    "difficulty": "research-level",
-    "one_liner": "The authors reprogram the membrane-bound sensor kinase of a thiosulfate-responsive bacterial two-component system (ThsSR from Shewanella halifaxensis) to respond to perchlorate, combining directed evolution with the protCAD computational design method, and use the result in a whole-cell biosensor.",
-    "plain": "Bacteria often sense chemicals using a two-part switch: a sensor protein on the cell membrane and a partner that turns on genes in response. This paper takes a bacterial sensor that normally detects thiosulfate and evolves it to detect perchlorate, a pollutant for which no natural bacterial sensor was known. The researchers combined lab evolution, which selects for better variants, with a computer design method, and then tested the resulting engineered cells on unsterile environmental samples.",
-    "why": "Engineered bacteria that detect specific pollutants could offer cheap, programmable field monitoring, so the approach matters for environmental sensing. The text reports the method and a proof-of-use test, but does not give detection limits or field performance details here, so the practical reach is not yet clear."
-   },
-   "abstract": "Engineering bacterial two-component systems (TCSs) to sense new molecules would enable programmable whole-cell biosensors, but retargeting membrane-bound sensor histidine kinases is challenging because ligand recognition and signal transduction are tightly coupled. Here, we reprogram the thiosulfate-responsive TCS from Shewanella halifaxensis (ThsSR) to detect perchlorate, for which no naturally occurring TCS sensor has been reported. Using a dual growth selection, we simultaneously selected for perchlorate-dependent signaling and against native thiosulfate responsiveness. This strategy first converted wild-type ThsS into a perchlorate-responsive generalist and then produced specialized variants with improved sensitivity, greatly reduced thiosulfate response, and discrimination against related oxyanions. We next applied the physicsinformed reinforcement learning design method protCAD to functional intermediates identified by directed evolution. protCAD-selected substitutions further enhanced sensitivity or signaling output in specialized sensors, even in backgrounds that were refractory to additional random mutagenesis and gene shuffling. As a final demonstration, we used the engineered TCS sensor in a whole cell biosensor to detect perchlorate in unsterile environmental samples. Together, these results define a productive division of labor between experiment and computation: directed evolution discovers signaling-competent, specificity-altered sequence space, while computation explores that evolved space more completely to refine performance. This evolution-computational strategy provides a framework for reprogramming TCS biosensors toward non-native analytes.",
-   "source": "biorxiv"
-  },
-  {
-   "uid": "biorxiv:10.64898/2026.11.13.766399",
-   "title": "CDK phospho-degron tags for dynamic protein regulation",
-   "url": "https://www.biorxiv.org/content/10.64898/2026.11.13.766399v1",
-   "authors": [
-    "Ord, M.",
-    "Shtaida, N.",
-    "Looke, M.",
-    "Agerova, A.",
-    "Bulatovic, L.",
-    "Strelchenko, S.",
-    "Valk, E.",
-    "Faustova, I."
-   ],
-   "label": "bioRxiv doi:10.64898/2026.11.13.766399 v1",
-   "primary_category": "synthetic biology",
-   "date": "2026-11-18",
-   "summary": {
-    "ai": true,
-    "background": "- Protein degradation: cells tag unwanted proteins so they are broken down; engineering this changes how long a protein lasts.\n- Phosphorylation: adding a phosphate group to a protein, often acting as an on/off switch.\n- CDK (cyclin-dependent kinase): an enzyme whose activity rises and falls through the cell cycle, driving division steps.\n- Degron: a short sequence that marks a protein for destruction.\n- Budding yeast: a single-celled fungus widely used as a model organism in cell biology.\n- Transcription factor: a protein that switches genes on or off; its abundance sets how strongly those genes are expressed.\n- Synthetic biology: designing biological parts and circuits with predictable behavior.",
-    "difficulty": "research-level",
-    "one_liner": "The paper introduces modular, CDK-responsive phospho-degron tags derived from the Far1 regulatory region that give tunable, cell-cycle-dependent control of protein stability in budding yeast, and shows they can be combined with localization modules and tuned by culture density.",
-    "plain": "Cells control their own division with a chemical \"on/off\" signal: an enzyme called CDK adds phosphate tags to proteins at specific times. This paper builds short, reusable tags based on a piece of the yeast protein Far1 that cause a protein to be destroyed when that signal is active. The authors report that changing parts of the tag gives different destruction speeds and thresholds, which lets them adjust how much of a regulator protein, and the genes it controls, a cell has.",
-    "why": "Most synthetic biology tools control gene switching at the DNA level, so a set of parts that controls protein stability after translation, tied to a natural cell-cycle signal, could offer a second, faster layer of control. The text does not show how well these tags would work outside yeast or in more complex systems, so their broader usefulness remains to be tested."
-   },
-   "abstract": "Cyclin-dependent kinase (CDK) activity underpins cell cycle progression through dynamic and temporally ordered phosphorylation events. While transcriptional regulation has been extensively exploited in synthetic biology, the rational engineering of post-translational signaling circuits remains underdeveloped. Here, we introduce modular CDK-responsive phospho-degron tags derived from the Far1 regulatory region and demonstrate their ability to confer tunable, cell cycle-dependent control over protein stability in budding yeast. By systematically modifying cyclin docking motifs and Cks1 priming sites, we generate degron variants with distinct degradation kinetics and phosphorylation thresholds. These modules enable predictable modulation of transcription factor abundance and downstream gene expression. We further combine CDK-responsive degrons with phosphorylation-controlled localization modules for multi-layered regulation of sequential nuclear import and degradation. We encode multiple kinase activity thresholds within a single protein, demonstrating how complex phosphorylation logic can be compactly implemented. Finally, we show that degron performance is strongly influenced by culture conditions, particularly cell density and associated changes in CDK activity. Together, our results establish CDK-driven phospho-degrons as versatile building blocks for engineering dynamic protein regulation and provide a foundation for constructing synthetic post-translational signaling circuits.",
    "source": "biorxiv"
   }
  ]

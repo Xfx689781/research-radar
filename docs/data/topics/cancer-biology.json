@@ -1,7 +1,94 @@
 {
  "slug": "cancer-biology",
- "updated": "2026-12-18",
+ "updated": "2026-12-19",
  "papers": [
+  {
+   "uid": "biorxiv:10.64898/2026.12.10.772826",
+   "title": "Fusobacterium is associated with favourable survival in head and neck cancer and mediates tumour cytotoxicity through butyrate production.",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.10.772826v1",
+   "authors": [
+    "Chander, A.",
+    "Lim, H.",
+    "Licata, A. G.",
+    "Griffiths, J.",
+    "Pellon, A.",
+    "Coulson, A.",
+    "Yang, X.",
+    "Lynham, S.",
+    "Le Guennec, A.",
+    "Butterworth, V.",
+    "Sears, C.",
+    "Bachrach, G.",
+    "Grigoriadis, A.",
+    "Maher, J.",
+    "Guerrero Urbano, T.",
+    "Lei, M.",
+    "Petkar, I.",
+    "Kong, A.",
+    "Vasiliadou, I.",
+    "Aduse-Opoku, J.",
+    "Naglik, J.",
+    "Franceschini, M.",
+    "Iacovelli, N. A.",
+    "Zoppi, M.",
+    "De Cecco, L.",
+    "Rancati, T.",
+    "Moyes, D.",
+    "Iacovacci, J.",
+    "Reis Ferreira, M."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.12.10.772826 v1",
+   "primary_category": "cancer biology",
+   "date": "2026-12-19",
+   "summary": {
+    "one_liner": "In head and neck cancer cohorts, higher Fusobacterium abundance tracked with better survival, and in cell and organoid models Fusobacterium secretions killed tumour cells largely via butyrate, acting through cell cycle arrest and intrinsic apoptosis.",
+    "plain": "Head and neck cancers often have poor survival, and this study asked whether a bacterium called Fusobacterium, which lives in the mouth and gut, relates to how patients do. Across two patient groups, people with more Fusobacterium in their tumours or saliva tended to survive longer, while no similar link appeared in colorectal cancer. In laboratory cells and tumour samples grown from patients, the bacterium's secretions killed cancer cells, with a fatty acid called butyrate as the main active ingredient.",
+    "why": "It links a microbe found in the mouth to a possible protective effect in a hard-to-treat cancer, which runs against Fusobacterium's usual reputation as harmful in colorectal cancer. The mechanism is still only shown in lab models and correlations in patient data, so it is not yet clear whether it could guide treatment.",
+    "background": "- Fusobacterium: a bacterium common in the mouth and gut; it has mostly been linked to worse outcomes in colorectal cancer.\n- Microbiome: the community of microbes living in and on the body.\n- Butyrate: a short-chain fatty acid made by some bacteria by breaking down food; it can slow growth and trigger cell death in cancer cells in lab studies.\n- Secretome: the mix of substances a cell or microbe releases into its surroundings.\n- Apoptosis: programmed self-destruction of a cell; intrinsic apoptosis is the version triggered from inside the cell.\n- Cell cycle arrest: stopping a cell from dividing.\n- Organoids: small 3D clusters of cells grown from a patient's tissue, used as a lab model.\n- Survival analysis and cohorts: statistical comparison of how long groups of patients live; the study used two independent patient groups (N=157 and N=176).\n- The text is an abstract-style summary; methods, effect sizes and statistics are not shown here.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Background: Head and neck cancers (HNCs) are aggressive, with poor survival. We explored the relevance and potential mechanism of Fusobacterium in defining HNC prognosis. Results: Patient data from The Cancer Microbiome Atlas (TCMA; N=157) and the independent MicroLearner HNC cohort (N=176) were analysed. Detectable or higher Fusobacterium abundance was associated with better survival outcomes in two independent HNC cohorts, whereas no similar associations were observed in colorectal cancer (CRC). In cell cultures and patient-derived organoids, the Fn secretome induced robust HNC cytotoxicity, with butyrate identified as the dominant effector. Fn and purified butyrate induced cell cycle arrest, metabolic stress and intrinsic apoptosis via similar pathways, attenuated in a butyrate-deficient Fn strain and, separately, by irradiation-induced suppression of butyrate production. Fusobacterium-related butyrate biosynthesis pathway abundance was enriched in patients with higher salivary Fusobacterium abundance. Human tumours with higher Fusobacterium abundance or greater inferred community-wide butyrate biosynthetic potential displayed transcriptional features concordant with biological processes observed in vitro. Conclusions: Fusobacterium is associated with favourable survival in HNC and promotes tumour apoptosis through catabolic butyrate production with potential impact in human HN-SCC behaviour.",
+   "source": "biorxiv"
+  },
+  {
+   "uid": "biorxiv:10.64898/2026.12.09.772237",
+   "title": "Galectin-9Δ5 links breast cancer radioresistance to immunosuppressive microenvironment",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.09.772237v1",
+   "authors": [
+    "Kotaich, N.",
+    "De Boni, M.",
+    "Cartier, L.",
+    "Laassili, c.",
+    "Bangoura, M. M.",
+    "Chapuis, P.",
+    "Fournet, r.",
+    "Maquin, C.",
+    "Guendouzen, S.",
+    "Guilbert, P.",
+    "Bensussan, A.",
+    "Vignot, S.",
+    "Le Jan, S.",
+    "Pommier, A.",
+    "Piot, O.",
+    "Trussardi-Regnier, A.",
+    "Merrouche, Y.",
+    "Potteaux, S."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.12.09.772237 v1",
+   "primary_category": "cancer biology",
+   "date": "2026-12-19",
+   "summary": {
+    "one_liner": "In breast cancer, radiotherapy raises levels of a splice variant of galectin-9 (Gal-9Δ5), which appears to help radioresistant tumor cells protect neighboring cells and reshape the surrounding tissue toward an immune-suppressive, mesenchymal state.",
+    "plain": "Radiation is a standard breast cancer treatment, but some tumors adapt and survive it. This paper looks at one altered version of a protein, galectin-9, made when a piece of its gene is skipped during copying, and asks whether it helps tumors resist radiation and evade the immune system. The authors report that radiation increases this version in breast cancer cells, that cells producing it can protect nearby cancer cells, and that material from these cells changes patient-derived tumor spheres in ways linked to immune suppression.",
+    "why": "It offers a possible molecular link between radiation stress, resistance to treatment, and immune evasion in breast cancer, which could matter for future combination therapies. The text is only an abstract, though, so the strength of the evidence, the models used, and any clinical relevance are not visible here and should be checked in the full paper.",
+    "background": "- Galectin-9 is a protein that binds sugar molecules on cell surfaces and can influence immune cell behavior.\n- A splice isoform is a variant version of a protein produced when a cell skips some segments of a gene's RNA copy (here, exon 5).\n- Radioresistance means cancer cells survive radiation better than expected.\n- Immunosuppressive microenvironment refers to the tissue around a tumor that dampens immune attacks.\n- Paracrine signaling means cells affect neighbors by releasing molecules into the surrounding fluid; conditioned media is that fluid taken from cultured cells.\n- MCF-7 is a common breast cancer cell line; tumorospheres are clusters of tumor cells grown in lab culture.\n- miR-194-3p is a small RNA molecule that can reduce the levels of specific genes.\n- The findings come from cell culture, public datasets, and patient-derived samples; the abstract does not describe animal or clinical trial results.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Radiotherapy is a cornerstone of breast cancer treatment, yet the mechanisms by which tumors adapt to irradiation and reshape their microenvironment remain elusive. Here, we uncover Gal 9{Delta}5, the dominant splice isoform of galectin 9 (Gal 9), as a key molecular link between radioresistance and immune evasion. Cross-cohort analyses of public datasets showed LGALS9 is upregulated in aggressive breast tumors, with Gal 9{Delta}5 as the predominant isoform. Radiotherapy further amplified LGALS9{Delta}5, via exon 5-skipping. In vitro, irradiation elevates Gal 9{Delta}5 in breast cancer cells, a response attenuated by miR 194 3p. Loss of Gal 9 compromised tumor survival, while radioresistant sublines produced Gal 9{Delta}5, particularly in initially radiosensitive MCF 7 cells, and protect nearby cancer cells via paracrine signaling. Conditioned media from Gal 9{Delta}5 overexpressing MCF 7 cells reprogramed patient-derived tumorospheres, inducing immunoregulatory and mesenchymal transcriptional programs. Together, these findings position Gal 9{Delta}5 as a mechanistic driver of breast cancer progression, linking radiotherapy-induced stress to tumor microenvironment remodeling and therapy evasion.",
+   "source": "biorxiv"
+  },
   {
    "uid": "biorxiv:10.64898/2026.12.16.774512",
    "title": "Miro1 Links Mitochondrial Distribution to mTORC1-MYC Signaling to Regulate Melanoma Metastasis",
@@ -32,12 +119,12 @@
    "primary_category": "cancer biology",
    "date": "2026-12-18",
    "summary": {
-    "one_liner": "In a mouse melanoma model, deleting the mitochondrial trafficking adaptor Miro1 reduced cell migration, focal adhesion maturation, lung colonization, and c-MYC-driven metabolic signaling, linking mitochondrial positioning to metastatic behavior.",
-    "plain": "Cancer cells that spread to new organs must move, stick to surfaces, and fuel themselves. This paper studies a protein called Miro1, which helps move mitochondria (the cell's energy-producing parts) to particular places inside a cell. When the researchers removed Miro1 from melanoma cells, the cells moved and invaded less, formed fewer lung colonies in mice, and showed weaker growth and energy-related signaling.",
-    "why": "It suggests that where mitochondria sit inside a cell may influence how cancer spreads, not just how much energy the cell makes. The text does not show whether this would hold in human tumors or be useful as a treatment target, so that link remains open.",
+    "ai": true,
     "background": "- Metastasis: the spread of cancer from its original site to other organs, such as the lungs.\n- Mitochondria: small structures inside cells that produce most of the cell's chemical energy (ATP).\n- Miro1: a protein that attaches mitochondria to the cell's transport machinery and helps position them.\n- Focal adhesions: anchor points where a cell grips the surface it crawls on; they must mature to support movement.\n- mTORC1, AMPK, and sestrin2: cellular sensors that track nutrients and energy and switch growth programs on or off.\n- c-MYC: a master regulator gene that drives expression of genes for growth and sugar breakdown (for example HK2 and LDHA).\n- G1/S transition: the cell-cycle checkpoint where a cell commits to copying its DNA and dividing.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "In a mouse melanoma model, deleting the mitochondrial trafficking adaptor Miro1 reduced cell migration, focal adhesion maturation, lung colonization, and c-MYC-driven metabolic signaling, linking mitochondrial positioning to metastatic behavior.",
+    "plain": "Cancer cells that spread to new organs must move, stick to surfaces, and fuel themselves. This paper studies a protein called Miro1, which helps move mitochondria (the cell's energy-producing parts) to particular places inside a cell. When the researchers removed Miro1 from melanoma cells, the cells moved and invaded less, formed fewer lung colonies in mice, and showed weaker growth and energy-related signaling.",
+    "why": "It suggests that where mitochondria sit inside a cell may influence how cancer spreads, not just how much energy the cell makes. The text does not show whether this would hold in human tumors or be useful as a treatment target, so that link remains open."
    },
    "abstract": "Mitochondrial distribution regulates cancer cell motility; however, its contribution to tumor metastasis and metabolism remains unclear. Here, we investigated the role of mitochondrial trafficking adaptor protein Miro1 in mouse model of melanoma metastasis. Miro1 deletion impaired wound healing, invasion from 3D spheroids and reduced lung colonization in C57BL/6J mice. Miro1 loss was associated with smaller focal adhesions (FAs), impaired FA maturation, disrupted actin cytoskeleton organization, and impaired actin-FA coupling. Although mitochondrial abundance, membrane potential, and basal respiration remained unchanged, Miro1 loss altered mitochondrial morphology, reduced glycolytic ATP production, and decreased the peripheral ATP:ADP index. Furthermore, Miro1 loss increased sestrin2/AMPK activation, decreased mTORC1 signaling, reduced c-MYC-target gene and protein expression, including HK2 and LDHA, and accelerated c-MYC turnover. These changes were associated with increased p21 expression and delayed G1/S transition. Our work provides novel insights into the role of Miro1-dependent mitochondrial positioning in the metabolic regulation of metastatic progression.",
    "source": "biorxiv"
@@ -68,12 +155,12 @@
    "primary_category": "cancer biology",
    "date": "2026-12-18",
    "summary": {
-    "one_liner": "Single-cell barcoding of patient-derived EML4-ALK lung cancer models treated with the ALK inhibitor brigatinib shows how resistant subclones emerge in vitro and in vivo, and links CEACAM6 gain and expression to both drug resistance and reduced killing by T cells.",
-    "plain": "Some lung cancers are driven by a specific abnormal gene fusion (EML4-ALK), and targeted drugs that block it work well for many patients, but tumors eventually become resistant. The authors tracked thousands of individual tumor cells, each tagged with a unique DNA barcode, to see which cell groups survive and grow under the drug. They found that cells with extra copies of a region carrying the CEACAM6 gene were favored, had higher CEACAM6 levels, and tolerated the drug and immune T cell attack better in lab tests.",
-    "why": "Resistance that does not come from the cancer's own drug target, but from an outside factor such as immune cell killing, is a harder problem to solve. The text suggests CEACAM6 may be one such mediator, which could point to a future marker or combination target, but the text does not show that this translates to patients, so that link remains untested here.",
+    "ai": true,
     "background": "- Lung cancer subtype: a share of lung cancers carry an EML4-ALK gene fusion, a rearranged gene that drives growth.\n- ALK inhibitors (such as brigatinib): drugs that block the ALK protein; many patients respond for years, but resistance eventually appears.\n- Clonal evolution: a tumor is a mix of cell lineages (clones); drugs can select for clones that happen to survive.\n- Persister cells: cells that survive drug exposure without carrying a permanent genetic change.\n- Copy number variation: extra or missing copies of a DNA segment, which can raise the expression of genes within it.\n- Single-cell barcoding: labeling each cell's descendants with a unique DNA tag to trace lineages over time.\n- CEACAM6: a cell-surface protein; here it is linked to resistance both to the drug and to T cell killing.\n- Immunocompromised mice: animals lacking a normal immune system, used to grow human tumor cells in vivo.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "Single-cell barcoding of patient-derived EML4-ALK lung cancer models treated with the ALK inhibitor brigatinib shows how resistant subclones emerge in vitro and in vivo, and links CEACAM6 gain and expression to both drug resistance and reduced killing by T cells.",
+    "plain": "Some lung cancers are driven by a specific abnormal gene fusion (EML4-ALK), and targeted drugs that block it work well for many patients, but tumors eventually become resistant. The authors tracked thousands of individual tumor cells, each tagged with a unique DNA barcode, to see which cell groups survive and grow under the drug. They found that cells with extra copies of a region carrying the CEACAM6 gene were favored, had higher CEACAM6 levels, and tolerated the drug and immune T cell attack better in lab tests.",
+    "why": "Resistance that does not come from the cancer's own drug target, but from an outside factor such as immune cell killing, is a harder problem to solve. The text suggests CEACAM6 may be one such mediator, which could point to a future marker or combination target, but the text does not show that this translates to patients, so that link remains untested here."
    },
    "abstract": "Although lung cancer remains the leading causes of cancer related mortality overall, subgroups have been identified that show long-term benefit from molecularly targeted therapy. Particularly, recent studies in patients with lung cancer driven by EML4 ALK fusion oncogenes showcase this precision oncology paradigm with more than 50% of patients without progression at 7 years. Nevertheless, emerging on-target and off-target resistance mechanisms ultimately limit treatment efficacy. Here, we used patient derived EML4 ALK positive lung cancer models in vitro and in vivo and high-complexity single-cell barcoding to recapitulate clonal evolution and selection processes under ALK inhibitor brigatinib treatment. Drug-tolerant persisters and drug-tolerant expanding persisters in vitro exhibited genomic heterogeneity and clonal selection. By contrast, tumor-initiating capacity rather than drug-induced selection drove the clonal composition of transplanted tumor cells in vivo in immunocompromised mice. Importantly, we identified treatment-enriched clones characterized by copy number variations that included gains the CEACAM6 locus concomitant with enhanced CEACAM6 expression. CEACAM6-high clones displayed increased resistance to ALK inhibition. Additionally, CEACAM6 levels associated with resistance of ALK-positive lung cancer cells to T cell-mediated killing in vitro. These findings suggest a novel role of CEACAM6 in resistance beyond cell-intrinsic mechanisms. In conclusion, ALK inhibitor therapy selects clonal evolution of resistance with CEACAM6 being a novel mediator of off-target resistance in ALK-positive lung cancer.",
    "source": "biorxiv"
@@ -1879,77 +1966,6 @@
     "why": "The paper suggests that these proteins help cancer cells sense and pull on their surroundings, and that the balance among the three may act as a checkpoint for spread. The text is only an abstract, so the size and generality of the effect are not clear from it; it may matter for thinking about mechanical targets in metastasis, but that link is a possibility rather than a demonstrated outcome."
    },
    "abstract": "Metastasis requires cancer cells to overcome anchorage dependence and rewire mechanosensing pathways. Here, we identify the ERM proteins ezrin, radixin, and moesin as key but antagonistic regulators of breast cancer metastasis. Expression profiling across matched low- and high-metastatic breast cancer models revealed consistent upregulation of all three ERM proteins in highly metastatic cells. Despite this, ezrin depletion reduced colony formation, invasion, and lung metastasis, whereas radixin or moesin depletion enhanced these phenotypes. Loss of radixin or moesin increased ezrin localization at the cell edge, while ezrin depletion reduced membrane-associated moesin, indicating a dynamic balance among ERM proteins. Ezrin depletion also increased focal adhesion size and number, FAK activation, and force transmission to the extracellular matrix, whereas radixin or moesin silencing produced opposite effects. Cellular force magnitude was inversely correlated with invasion, and pharmacological modulation of contractility reverted the effects of ERM depletion. These findings reveal an ERM-dependent mechanosensing checkpoint that regulates metastasis through control of adhesion dynamics and force transmission.",
-   "source": "biorxiv"
-  },
-  {
-   "uid": "biorxiv:10.64898/2026.11.15.766807",
-   "title": "A thermoreversible hydrogel model for in situ and ex situ analysis of tumor-immune interactions",
-   "url": "https://www.biorxiv.org/content/10.64898/2026.11.15.766807v1",
-   "authors": [
-    "Escalona-Noguero, C.",
-    "Anseeuw, N.",
-    "Solis-Fernandez, G.",
-    "Huysecom, S.",
-    "Nunes, S. P.",
-    "Shaghaghi, B.",
-    "Kouwer, P.",
-    "Elia, I.",
-    "Rocha, S."
-   ],
-   "label": "bioRxiv doi:10.64898/2026.11.15.766807 v1",
-   "primary_category": "cancer biology",
-   "date": "2026-11-18",
-   "summary": {
-    "ai": true,
-    "background": "- Immunotherapy: treatments that boost the patient's own immune system to attack cancer.\n- CD8+ T cells: immune cells that can directly kill cancer cells.\n- Spheroids: small 3D clusters of cells grown in the lab that mimic parts of a tumour.\n- Hydrogel: a water-rich gel that holds cells in a scaffold, similar to a soft, jelly-like environment.\n- Matrigel: a common gel extracted from animal tumour material; its composition varies between batches.\n- Thermoreversible: the gel turns liquid or solid with temperature changes, so cooling can release the embedded cells.\n- Metabolic profiling: measuring small molecules such as lactate and amino acids to see how cells are fuelling themselves.\n- Flow cytometry: a method that counts and characterises individual cells by their surface and internal markers.",
-    "difficulty": "intermediate",
-    "one_liner": "A defined, thermoreversible synthetic polyisocyanopeptide hydrogel is used as a 3D co-culture system for melanoma spheroids and primary CD8+ T cells, enabling in situ imaging and rapid cold-based cell recovery for metabolic and flow cytometry analysis.",
-    "plain": "Immunotherapy works for many cancer patients but not all, so scientists want lab models where tumour cells and immune cells can be studied together in three dimensions. This paper describes a lab gel made from a defined synthetic material, rather than a biologically derived mix like Matrigel, in which skin-cancer clusters and immune T cells are grown together. The authors report that the T cells survived and moved through the gel, that tumour cells showed more cell death during co-culture, and that cooling the gel released nearly all the cells in under 3 minutes for further testing.",
-    "why": "Reproducible, chemically defined culture systems could make it easier to compare how immune cells behave and what they do to tumours, which is relevant to understanding treatment response. The text is a summary of a study design and early measurements; its wider relevance to patient outcomes or clinical use is not shown here."
-   },
-   "abstract": "Despite the clinical success of cancer immunotherapy, many patients fail to respond or develop resistance, highlighting the need to understand how interactions between tumor and immune cells influence treatment outcomes. Three-dimensional in vitro models allow these interactions to be studied under controlled conditions. However, Matrigel and other biologically derived scaffolds can vary in composition, offer limited independent control over matrix properties, and require cell-recovery procedures that complicate downstream analysis. Here, we present a co-culture model of melanoma spheroids and primary CD8+ T cells based on a defined, thermoreversible synthetic polyisocyanopeptide (PIC) hydrogel. PIC supported T cell viability and migration, with mean motility parameters similar to those in Matrigel and lower variability between experiments. Fluorescence imaging revealed CD8+ T cell infiltration and increased melanoma-cell apoptosis during co-culture. Cooling enabled recovery of nearly all embedded cells in less than 3 min without chemical or enzymatic matrix digestion. Metabolic profiling of recovered T cells identified time-dependent changes in intracellular lactate, amino acids, and tricarboxylic acid cycle intermediates, alongside changes in extracellular metabolite availability. Flow cytometry distinguished T cell populations with different effector profiles, with higher expression of effector markers in the fraction associated with melanoma spheroids. By combining a defined synthetic matrix with in situ imaging and rapid recovery for ex situ analysis, this model connects the spatial dynamics of tumor-immune interactions with metabolic and immune phenotypes, providing a basis for studies of immune-cell function and responses to immunotherapy.",
-   "source": "biorxiv"
-  },
-  {
-   "uid": "biorxiv:10.64898/2026.11.16.766881",
-   "title": "Recurrent astrocyte transcriptional states with spatial and functional specialization are induced by brain metastases independently of their primary tumor origin",
-   "url": "https://www.biorxiv.org/content/10.64898/2026.11.16.766881v1",
-   "authors": [
-    "Hernandez-Oliver, C.",
-    "Cordon-Barris, L.",
-    "Sartorius-Yanez, A.",
-    "Gonzalez-Bermejo, M.",
-    "Maspero, D.",
-    "Elosua-Bayes, M.",
-    "Priego, N.",
-    "Cuarental, L.",
-    "Alvaro-Espinosa, L.",
-    "Sanchez, O.",
-    "Fernandez, V.",
-    "Palou-Marquez, G.",
-    "Parra-Perez, C.",
-    "Stammberger, A.",
-    "Rosado, A.",
-    "Dopazo, A.",
-    "Moro, M. A.",
-    "Schmitz, M.",
-    "Heyn, H.",
-    "RENACER,",
-    "Al-Shahrour, F.",
-    "Valiente, M."
-   ],
-   "label": "bioRxiv doi:10.64898/2026.11.16.766881 v1",
-   "primary_category": "cancer biology",
-   "date": "2026-11-18",
-   "summary": {
-    "ai": true,
-    "background": "- Astrocytes are star-shaped support cells of the brain; \"reactive\" astrocytes change state in response to injury or disease.\n- A \"niche\" is the local surrounding environment that a tumor depends on.\n- Single-cell transcriptomics measures which genes are active in each cell; spatial transcriptomics also records where in the tissue each cell sits.\n- Syngeneic models are mice with immune systems matched to the tumor cells, used to study cancer in a living animal.\n- AP-1, STAT3 and HOPX are gene regulators or markers; AP-1 and c-FOS are involved in stress and inflammatory signaling.\n- \"Peritumoral interface\" means the boundary zone around a tumor.\n- Preprint-style claims on mouse models do not automatically carry over to human patients.",
-    "difficulty": "research-level",
-    "one_liner": "Single-cell and spatial transcriptomics in syngeneic breast, lung and melanoma mouse models of brain metastasis identify recurrent, spatially organized astrocyte states, including an AST-BrM subset with AP-1-high and STAT3+/HOPX+-associated programs that were tested by genetic and pharmacological perturbation.",
-    "plain": "When cancer spreads to the brain, the nearby support cells called astrocytes change their behavior. This study mapped those changes in mice with breast, lung, or skin (melanoma) tumors that had spread to the brain, looking at individual cells and their locations in tissue. The authors report that a subset of these astrocytes changes specifically at the edge of the tumor, and that similar changes appear regardless of where the cancer started.",
-    "why": "Brain metastases are hard to treat, and the tissue around a tumor can help it grow. If the astrocyte programs described here hold up, they could point to new targets that act on the tumor's surroundings rather than the cancer cells alone. The text reports perturbation experiments and a link to clinical outcome, but the strength of these links cannot be judged from the abstract alone."
-   },
-   "abstract": "Reactive astrocytes have emerged as important components of the brain metastasis niche, yet a state-resolved framework for metastasis-associated astrocyte biology is still lacking. Here, we integrate single-cell and spatial transcriptomics across syngeneic breast, lung and melanoma models of brain metastases to define a state-resolved astrocyte landscape. We identify recurrent tumor-associated astrocyte states shared across tumor origins, map their spatial distribution, and find that a subset, which we term AST-BrM, becomes selectively reprogrammed at the tumor-microenvironment interface, supporting niche-coupled organization rather than a diffuse brain-wide reactive response. AST-BrM defines distinct metastasis-associated astrocyte states at the peritumoral interface, distinguishes them from homeostatic-like astrocytes beyond generic inflammatory activation, and resolves into two therapeutically actionable programs: an AP-1-high axis and a STAT3+/HOPX+-associated axis. Genetic and pharmacologicall perturbations establish functional relevance, and an AP-1/c-FOS-driven signature is associated with clinical outcome. Together, these findings define conserved, spatially organized and actionable astrocyte programs that drive brain metastasis progression.",
    "source": "biorxiv"
   }
  ]

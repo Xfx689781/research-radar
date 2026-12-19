@@ -1,6 +1,6 @@
 {
  "slug": "harmonic-analysis",
- "updated": "2026-12-18",
+ "updated": "2026-12-19",
  "papers": [
   {
    "uid": "arxiv:2612.27935",
@@ -13,12 +13,12 @@
    "primary_category": "math.CA",
    "date": "2026-12-18",
    "summary": {
-    "one_liner": "The paper constructs, in every dimension n≥2, an odd kernel in the spherical Hardy space H^1(S^{n-1}) for which the principal-value singular integral fails to be of weak type (1,1), and extends the counterexample to integrable odd kernels and to the maximal truncation operator.",
-    "plain": "The paper studies a family of averaging-type operators (singular integrals) that smooth or average a function using a direction-dependent weight on the sphere. It shows that for a specific odd weight, these operators fail a basic size-control property: they can map a concentrated, nonnegative bump of unit total mass to outputs whose weak size measure grows without bound. The authors also obtain related counterexamples, including one for even kernels and one for a rough maximal operator.",
-    "why": "Whether weak type (1,1) bounds hold for odd singular integrals with H^1 kernels was a known open-style question in harmonic analysis, so a counterexample settles which conjectured or expected estimates cannot hold. The text does not discuss applications outside analysis, so any wider connection is uncertain.",
+    "ai": true,
     "background": "- Singular integral: an operator that convolves a function with a kernel having a non-integrable singularity at the origin, defined as a principal value (a symmetric limit that cancels the singularity).\n- Weak type (1,1): a bound saying the operator maps integrable functions into functions whose level sets have measure controlled by the L^1 norm; it is weaker than strong L^1 boundedness, and failing it means outputs can be badly concentrated.\n- Spherical Hardy space H^1(S^{n-1}): a refined size class for functions on the unit sphere, used to measure the kernel; odd kernels satisfy Ω(-x)=-Ω(x).\n- Maximal truncation and maximal operator: taking the supremum over truncated versions of the operator, a standard tool for pointwise control.\n- Frequency projections and square waves: decompositions into oscillating pieces, used here to build the counterexample and to estimate variance.\n- Restricted weak type: a special case of weak type tested only on indicator functions of sets.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The paper constructs, in every dimension n≥2, an odd kernel in the spherical Hardy space H^1(S^{n-1}) for which the principal-value singular integral fails to be of weak type (1,1), and extends the counterexample to integrable odd kernels and to the maximal truncation operator.",
+    "plain": "The paper studies a family of averaging-type operators (singular integrals) that smooth or average a function using a direction-dependent weight on the sphere. It shows that for a specific odd weight, these operators fail a basic size-control property: they can map a concentrated, nonnegative bump of unit total mass to outputs whose weak size measure grows without bound. The authors also obtain related counterexamples, including one for even kernels and one for a rough maximal operator.",
+    "why": "Whether weak type (1,1) bounds hold for odd singular integrals with H^1 kernels was a known open-style question in harmonic analysis, so a counterexample settles which conjectured or expected estimates cannot hold. The text does not discuss applications outside analysis, so any wider connection is uncertain."
    },
    "abstract": "For every $n\\ge2$ we construct a real odd kernel $\\Omega\\in H^1(S^{n-1})$ for which the principal-value singular integral $T_\\Omega$ fails to be of weak type $(1,1)$. With $\\Omega$ fixed, the weak $L^1$ quasi-norms of the outputs tend to infinity along a sequence of nonnegative smooth compactly supported functions of integral one. This also gives a counterexample for integrable odd kernels, both for the principal value and for the maximal truncation. In the plane we realize a finite tree of frequency projections by sector multipliers. By conditioning on the signs of square waves we obtain a lower bound for the variance of a sum of conjugate terms. A lifting argument preserves oddness and the spherical Hardy space bound in higher dimensions. We also recover the even-kernel counterexample and prove that the rough maximal operator associated with our odd kernel fails to be of restricted weak type $(1,1)$.",
    "source": "arxiv"
@@ -37,12 +37,12 @@
    "primary_category": "math.CA",
    "date": "2026-12-18",
    "summary": {
-    "one_liner": "The paper studies endpoint (L log L and weak (1,1)) bounds for the maximal truncation and the operator itself for planar homogeneous singular integrals with mean-zero H^1(S^1) kernels, including a counterexample showing weak (1,1) can fail and two sufficient conditions that restore it.",
-    "plain": "The paper is about a family of averaging operators on the plane, called singular integrals, that smooth or average a function by weighting it with a direction-dependent kernel. Such operators are central to analysis, but at the borderline \"endpoint\" integrability they can misbehave. The authors prove partial positive results, show that one natural endpoint estimate fails in general with an explicit counterexample, and give two conditions on the kernel under which the estimate does hold.",
-    "why": "Endpoint estimates decide exactly where these operators stay well-behaved, so pinning down which kernel conditions suffice (and which do not) clarifies a classical question in harmonic analysis. The text does not claim applications beyond this area, so its wider significance is unclear from the excerpt alone.",
+    "ai": true,
     "background": "- Singular integral: an operator that averages a function against a kernel with a singularity at the origin, here homogeneous (scale-invariant) in the plane.\n- Omega on the unit circle: the kernel's angular part; mean zero means it averages to zero over directions, which gives cancellation.\n- H^1(S^1) and L log L: function spaces slightly larger than or near the borderline of integrability; the \"endpoint\" is the edge case where ordinary L^1 bounds fail.\n- Weak (1,1) estimate: a bound saying the operator maps integrable functions to functions whose large values are controlled in measure, the standard endpoint substitute for boundedness.\n- Maximal truncation: the supremum of the operator over all cutoff radii, a standard tool for controlling the operator.\n- Fourier coefficients (Omega-hat at 2m): the frequency content of the angular kernel; positivity here is what the counterexample uses.\n- Taibleson–Weiss block space: a class of kernels with a specific size and cancellation structure, here the odd kernels that satisfy the positive result.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The paper studies endpoint (L log L and weak (1,1)) bounds for the maximal truncation and the operator itself for planar homogeneous singular integrals with mean-zero H^1(S^1) kernels, including a counterexample showing weak (1,1) can fail and two sufficient conditions that restore it.",
+    "plain": "The paper is about a family of averaging operators on the plane, called singular integrals, that smooth or average a function by weighting it with a direction-dependent kernel. Such operators are central to analysis, but at the borderline \"endpoint\" integrability they can misbehave. The authors prove partial positive results, show that one natural endpoint estimate fails in general with an explicit counterexample, and give two conditions on the kernel under which the estimate does hold.",
+    "why": "Endpoint estimates decide exactly where these operators stay well-behaved, so pinning down which kernel conditions suffice (and which do not) clarifies a classical question in harmonic analysis. The text does not claim applications beyond this area, so its wider significance is unclear from the excerpt alone."
    },
    "abstract": "Let $T_\\Omega$ be the homogeneous singular integral on $\\mathbb R^2$ and $T_\\Omega^*$ its maximal truncation. For $\\Omega\\in H^1(S^1)$ of mean zero, we establish an $L\\log L$ distribution estimate and a local integral estimate for $T_\\Omega^*$. The logarithmic exponent in the latter estimate is sharp. The weak $(1,1)$ estimate for $T_\\Omega$ fails in general for mean-zero $H^1(S^1)$ kernels. In fact, we construct a real even counterexample satisfying $\\widehat\\Omega(2m)>0$ for every nonzero integer $m$. We prove that $T_\\Omega^*$ is of weak type $(1,1)$ if $\\Omega$ admits a decomposition into mean-zero functions supported on pairs of antipodal arcs, with a uniform local $L\\log L$ bound and a logarithmic summability condition on the coefficients. In particular, this holds for odd kernels in the Taibleson--Weiss block space. If each function is supported on a single arc and satisfies the same size and cancellation conditions, we obtain a weak $(1,1)$ estimate for $T_\\Omega$ under a weaker summability condition. We group the arcs according to their lengths and impose the logarithmic summability condition only on the sums of the absolute values of the coefficients in each group. Arbitrary overlap is allowed. The two resulting classes of kernels are incomparable and both strictly contain the mean-zero subspace of $L\\log L(S^1)$.",
    "source": "arxiv"
@@ -797,53 +797,6 @@
     "why": "The text gives exact constants for specific graph families and shows when a sharp bound holds, which gives concrete benchmarks for this kind of inequality. Its connection to wider analysis or applications is not spelled out in the text, so any broader significance is unclear from this abstract alone."
    },
    "abstract": "We study edge variation estimates for the centered fractional maximal operator on finite connected graphs. For $0<α<1$, we determine the optimal coefficient in the uniform estimate of the oscillation of the maximal function by the edge $p$-variation of the original function. We also obtain two-sided variation bounds involving the number of vertices and the diameter. On complete graphs, we prove that the sharp $(p,q)$ constant is $(1-n^{α-1})(n-1)^{1/q-1/p}$ for all $0<p\\leq q\\leq\\infty$. On star graphs with $n\\geq4$, we determine the sharp infinite-exponent constant and show that the sharp constant for $p=2$ equals $1-n^{α-1}$ if and only if $n^{α-1}\\geq1/2$. Combining this with the known estimate for $p=1$, we also obtain sharp mixed estimates. Extremizers and counterexamples are given.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.22465",
-   "title": "Power loss for the local Mizohata--Takeuchi estimate on smooth hypersurfaces",
-   "url": "https://arxiv.org/abs/2611.22465v1",
-   "authors": [
-    "Hannah Cairo",
-    "Inbo Gottlieb Fenves",
-    "Vjekoslav Kovač",
-    "Itamar Oliveira",
-    "Dmitrii Zakharov",
-    "Ruixiang Zhang"
-   ],
-   "label": "arXiv:2611.22465v1",
-   "primary_category": "math.CA",
-   "date": "2026-11-18",
-   "summary": {
-    "ai": true,
-    "background": "- Fourier restriction: asking how well a function's Fourier transform (its decomposition into frequencies) can be restricted to a curved surface and still控制 its size.\n- Hypersurface: a curved surface of one lower dimension inside a higher-dimensional space, such as a sphere or paraboloid.\n- Second fundamental form: a measure of how strongly a surface bends at a point; nonzero means it is genuinely curved there.\n- C^{2,β} smoothness: the surface has continuous second derivatives that are additionally Hölder continuous with exponent β, a precise notion of \"slightly better than twice-differentiable\".\n- Local Mizohata–Takeuchi constant: the best constant in a localized weighted inequality bounding a surface integral of a Fourier transform by a volume-type integral; a conjecture predicted it stays bounded.\n- Power-type lower bound: the constant must grow at least like a fixed power of some parameter, so it cannot stay bounded.",
-    "difficulty": "research-level",
-    "one_liner": "The paper proves power-type lower bounds for local Mizohata–Takeuchi constants on C^{2,β} hypersurfaces (0<β≤1) with nonvanishing second fundamental form at some point, thereby disproving the local Mizohata–Takeuchi conjectures for the paraboloid and the sphere.",
-    "plain": "This is a result in harmonic analysis, the mathematics of splitting functions into waves and studying how their energy is spread over curved surfaces. The authors study a weighted inequality tied to the Mizohata–Takeuchi problem for smooth curved surfaces such as the paraboloid and the sphere. They show that for a broad class of smooth surfaces the constants in this inequality must grow at least like a power, which rules out a conjectured bound for those two classic surfaces.",
-    "why": "The result shows that a general weighted approach to Fourier restriction problems for these classical surfaces cannot work in the form conjectured, so it narrows the set of available proof strategies. Its connection to broader Fourier restriction theory is stated in the text, but the wider implications beyond that are not spelled out here."
-   },
-   "abstract": "We prove power-type lower bounds for the local Mizohata--Takeuchi constants for $C^{2,β}$ hypersurfaces with $0<β\\leq1$ whose second fundamental form is nonzero at some point. This result, in particular, disproves the so-called local Mizohata--Takeuchi conjectures for the paraboloid and the sphere and, in turn, presents an obstruction to a general weighted approach to the theory of Fourier restriction of those classical surfaces.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.22097",
-   "title": "A counterexample to the one-supremum conjecture and sharp logarithmic weighted bounds for Calderón--Zygmund operators",
-   "url": "https://arxiv.org/abs/2611.22097v1",
-   "authors": [
-    "Xi Cen"
-   ],
-   "label": "arXiv:2611.22097v1",
-   "primary_category": "math.CA",
-   "date": "2026-11-18",
-   "summary": {
-    "ai": true,
-    "background": "- Calderón–Zygmund operators: a broad class of singular integral operators, including the Hilbert transform and Riesz transforms, central to harmonic analysis.\n- Weights: nonnegative functions used to reweight measurements; a weighted norm measures how an operator behaves under this reweighting.\n- A_p and A_infinity characteristics: numerical measures of how well-behaved a weight is; they are computed by averaging over cubes (small boxes), with A_p for the weight and A_infinity for its dual.\n- Logarithmic loss: a bound that is off by a factor like (1+log A), which grows slowly but matters for sharp results.\n- Conjecture: a proposed general inequality that the paper shows is false in a precise strong form.\n- Research-level context: the paper relies on the setting of Hytönen–Lacey and Lerner–Moen; the text alone does not give the full proofs.",
-    "difficulty": "research-level",
-    "one_liner": "The paper gives a negative answer to the one-supremum conjecture of Hytönen and Lacey (in the strong form stated by Lerner and Moen), by constructing weights for which a fixed Hilbert transform loses a logarithmic factor, and proves a logarithmically corrected weighted bound for Calderón–Zygmund operators.",
-    "plain": "This paper is about weighted inequalities: how much a standard averaging-type operator (a Calderón–Zygmund singular integral, such as the Hilbert transform) can amplify functions when each function is reweighted by a weight. A conjectured bound, stated in terms of two quantities each measured on a single cube, is shown to be false: the authors build explicit weights where the proposed bound fails even for one fixed Hilbert transform. They also prove a weaker bound with a logarithmic correction and argue that the correction exponent is the best possible.",
-    "why": "It settles a open question posed by experts in the area by showing the natural conjecture cannot hold, and it clarifies what information from a single cube can and cannot capture. Its connection to wider applications is not stated in the text, so I cannot say more than that it concerns sharp constants in weighted harmonic analysis."
-   },
-   "abstract": "We give a negative answer to the one-supremum conjecture of Hytönen and Lacey~\\cite[Remark~1.3]{HL}, in the strong-type form stated by Lerner and Moen~\\cite[Conjecture~1.3, formula~(9)]{LM}. The conjecture asks whether the mixed $A_p$--$A_\\infty$ characteristics $K_p(w)$ and $K_{p'}(σ)$, with both factors evaluated on the same cube, control Calderón--Zygmund operators without a logarithmic loss. For every $1<p<\\infty$, we construct explicit weights for which $K_p(w)+K_{p'}(σ)\\eqsim_p m$, but one fixed Hilbert transform has weighted norm at least $m(1+\\log m)^{γ_p}$, where $γ_p=\\max\\{1/p,1/p'\\}$. Thus the proposed bound fails even for a fixed singular integral. The counterexample also extends to a fixed Riesz transform in each dimension $n\\ge2$. We further establish a logarithmically corrected bound for Calderón--Zygmund operators, with powers $1/p'$ and $1/p$ on the respective one-supremum terms. Together, the lower and upper bounds identify $γ_p$ as the optimal common logarithmic exponent and give the sharp worst-case growth $(1+\\log A)^{γ_p}$ under the constraint $[w]_{A_p}\\le A$. The results show why information from any one cube cannot fully capture the accumulation of a singular integral across many scales.",
    "source": "arxiv"
   }
  ]

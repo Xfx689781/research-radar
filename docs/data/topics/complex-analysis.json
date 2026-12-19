@@ -1,6 +1,6 @@
 {
  "slug": "complex-analysis",
- "updated": "2026-12-18",
+ "updated": "2026-12-19",
  "papers": [
   {
    "uid": "arxiv:2612.28084",
@@ -17,12 +17,12 @@
    "primary_category": "math.CV",
    "date": "2026-12-18",
    "summary": {
-    "one_liner": "The paper answers affirmatively Astala and Koskela's question of whether a quasiconformal analogue of the Riesz theorem on conjugate functions holds, and determines the sharp lower bound for the exponents involved.",
-    "plain": "This paper is about a question in the mathematics of stretching and bending the plane. Two researchers had asked whether a classic result about paired functions, the Riesz theorem on conjugate functions, has a version for quasiconformal maps, which are maps that distort shapes only by a bounded amount. The author shows that such a version does exist and works out the best possible limit on the relevant exponents.",
-    "why": "The result settles an open problem posed by Astala and Koskela as part of building Hardy space theory for quasiconformal mappings, so it fills a gap in that program. The abstract alone does not show wider applications, so beyond this theory the scope is unclear from the text.",
+    "ai": true,
     "background": "- Quasiconformal mapping: a smooth-ish deformation of the plane that stretches small circles into ellipses with bounded eccentricity.\n- Hardy spaces: families of analytic functions with integrability conditions, used to measure how well-behaved a function is near the boundary.\n- Conjugate function: for a function on a circle, the partner function obtained by a specific transform (the Hilbert transform); Riesz's theorem says the partner is controlled in the same size scale under suitable conditions.\n- Exponents and sharp bounds: the paper finds the smallest exponent for which the estimate holds, meaning no smaller exponent works.\n- The text given is only the abstract, so details of the proof are not available here.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The paper answers affirmatively Astala and Koskela's question of whether a quasiconformal analogue of the Riesz theorem on conjugate functions holds, and determines the sharp lower bound for the exponents involved.",
+    "plain": "This paper is about a question in the mathematics of stretching and bending the plane. Two researchers had asked whether a classic result about paired functions, the Riesz theorem on conjugate functions, has a version for quasiconformal maps, which are maps that distort shapes only by a bounded amount. The author shows that such a version does exist and works out the best possible limit on the relevant exponents.",
+    "why": "The result settles an open problem posed by Astala and Koskela as part of building Hardy space theory for quasiconformal mappings, so it fills a gap in that program. The abstract alone does not show wider applications, so beyond this theory the scope is unclear from the text."
    },
    "abstract": "In their work on constructing the theory of Hardy spaces for quasiconformal mappings, Astala and Koskela raised the following fundamental problem: does there exist a quasiconformal analogue of the Riesz theorem on conjugate functions ([Pure and Applied Mathematics Quarterly, 2011])? The main purpose of this paper is to give an affirmative answer to this problem, and also, the sharp lower bound for the exponents is obtained.",
    "source": "arxiv"
@@ -39,12 +39,12 @@
    "primary_category": "math.CV",
    "date": "2026-12-18",
    "summary": {
-    "one_liner": "The paper shows that every complete totally geodesic complex submanifold of a Teichmüller space is biholomorphic to a bounded domain, and that in complex dimension at least two such domains have no locally convex boundary points, with a classification of the dimension-two cases into five examples.",
-    "plain": "The paper studies special smooth \"flat-like\" slices inside a space that parametrizes shapes of Riemann surfaces (Teichmüller space). It asks what these slices look like when viewed as complex regions. The authors find that each one can be mapped, in a smooth and reversible way, onto a bounded region, and that none of the higher-dimensional ones has a boundary point where the region bends convexly, which the abstract presents as a key constraint.",
-    "why": "Teichmüller spaces are central to the geometry of surfaces and to complex analysis, so knowing which special sub-regions exist and what shape they can take is a structural question. The text does not say how these results connect to other areas, so the wider significance is unclear from the abstract alone.",
+    "ai": true,
     "background": "- Teichmüller space: a space whose points represent different complex structures (ways of measuring shape) on one fixed surface.\n- Complex submanifold: a smooth subset that is itself a complex space, locally like complex coordinates.\n- Totally geodesic: a subset that contains the shortest paths (geodesics) between its own points, so it is \"flat\" in the surrounding space's geometry.\n- Biholomorphic: there is a smooth, invertible, complex-preserving map between two regions; they are the same complex shape.\n- Bounded domain: an open region that fits inside some finite ball.\n- Locally convex boundary point: near that point the boundary curves so the region lies on one side, like the inside of a ball.\n- Dihedral surfaces, Desboves locus: specific named examples of surfaces or subspaces, not defined in the text.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The paper shows that every complete totally geodesic complex submanifold of a Teichmüller space is biholomorphic to a bounded domain, and that in complex dimension at least two such domains have no locally convex boundary points, with a classification of the dimension-two cases into five examples.",
+    "plain": "The paper studies special smooth \"flat-like\" slices inside a space that parametrizes shapes of Riemann surfaces (Teichmüller space). It asks what these slices look like when viewed as complex regions. The authors find that each one can be mapped, in a smooth and reversible way, onto a bounded region, and that none of the higher-dimensional ones has a boundary point where the region bends convexly, which the abstract presents as a key constraint.",
+    "why": "Teichmüller spaces are central to the geometry of surfaces and to complex analysis, so knowing which special sub-regions exist and what shape they can take is a structural question. The text does not say how these results connect to other areas, so the wider significance is unclear from the abstract alone."
    },
    "abstract": "In this paper, we prove that every connected complete totally geodesic complex submanifold of a Teichm\\\"uller space is biholomorphic to a bounded domain. Moreover, if the complex dimension of the submanifold is at least two, then no such domain has a locally convex boundary point. In complex dimension two, we show that up to biholomorphism there are exactly five such submanifolds, namely the Teichm\\\"uller space of the five-punctured sphere and the lifts of the three dihedral surfaces and the Desboves locus.",
    "source": "arxiv"
@@ -795,54 +795,6 @@
     "why": "Particle systems with singular interactions show up in several areas of probability and mathematical physics, so a consolidated map of methods and links may help newcomers. The text does not state specific new theorems, so its value is mainly as an orientation guide, and I cannot judge from the abstract how complete the coverage is."
    },
    "abstract": "Diffusions with singular drifts appear naturally in the study of certain classes of interesting particle systems. Due to the singularities involved in the equations describing them, studying their dynamics is both interesting and challenging as they fall outside of the usual regularity assumptions on the vector fields in the literature. One needs to introduce and study them with different methods, with the use of symmetric polynomials being a particularly promising approach. In this expository work, we give an overview of some models and methods, and we further explore their interactions with the areas of Multiple Loewner chains (in particular, multiple Schramm-Loewner Evolutions), the new links with Random Matrices, and the novel area of Machine Learning for Singular Dynamics.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.22677",
-   "title": "A Quasiconformal Squeezing function and Fridman invariant and applications",
-   "url": "https://arxiv.org/abs/2611.22677v1",
-   "authors": [
-    "Diganta Borah",
-    "Steven G. Krantz",
-    "Prachi Mahajan",
-    "Kaushal Verma"
-   ],
-   "label": "arXiv:2611.22677v1",
-   "primary_category": "math.CV",
-   "date": "2026-11-18",
-   "summary": {
-    "ai": true,
-    "background": "- Domain: an open connected region in space (here, in the complex plane or in R^n).\n- Conformal map: a smooth map that preserves angles locally; quasiconformal maps are allowed to distort angles by a bounded amount K.\n- Biholomorphic invariant: a quantity unchanged by one-to-one holomorphic (complex-differentiable) maps between domains, used to classify domains.\n- Squeezing function: measures how well a domain can be mapped into the unit ball, giving a number between 0 and 1.\n- Fridman invariant: a related biholomorphic invariant built from the domain's geometry.\n- Spherically extreme point: a boundary point where the domain locally looks like a ball in a extremal sense; used to study boundary behaviour.\n- Ferrand–Obata and Wong–Rosay theorems: rigidity results saying that certain conformal or holomorphic maps are forced to be special (ball-like) when a boundary or invariant condition holds.",
-    "difficulty": "research-level",
-    "one_liner": "The paper defines quasiconformal (angle-distorting, conformal-type) analogues of the squeezing function and Fridman invariant, studies their basic properties and boundary behaviour, relates them to each other, and proves variants of the Ferrand–Obata theorem for domains in R^n.",
-    "plain": "This paper is about shape measurements of regions in space, of the kind used in complex analysis. The authors build new versions of two existing measurements that work when you allow a controlled amount of distortion in the mapping rather than requiring perfect conformal (angle-preserving) maps. They then check how these new measures behave, show they are related to each other, and use them to state and prove versions of a known rigidity theorem for regions in ordinary n-dimensional space.",
-    "why": "The squeezing function and Fridman invariant are established tools for telling domains apart and for studying their boundaries, so extending them to quasiconformal maps widens that toolkit to settings beyond complex structure. The stated link between the Ferrand–Obata and Wong–Rosay theorems suggests a useful parallel, though the text alone does not show how far the results reach beyond the authors' own statements."
-   },
-   "abstract": "The squeezing function and Fridman invariant are two examples of biholomorphic invariants that have proved to be useful in exploring questions in complex geometry. Motivated by their construction, we define conformal analogues of these invariants by using suitable families of $K$-quasiconformal mappings, and study several basic properties such as continuity, domain dependence and boundary behaviour near spherically extreme points. It is also shown that these conformal invariants are explicitly related. As an application, we propose and prove variants of the Ferrand--Obata theorem in conformal geometry that apply to domains in $\\mbb R^n$. This highlights the close analogy that exists between the Ferrand--Obata and Wong--Rosay theorems.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.22516",
-   "title": "A Burns-Krantz theorem on convex domains",
-   "url": "https://arxiv.org/abs/2611.22516v1",
-   "authors": [
-    "Cheng Lou",
-    "Jianyong Qiao",
-    "Hongyu Wang",
-    "Yumin Zhong"
-   ],
-   "label": "arXiv:2611.22516v1",
-   "primary_category": "math.CV",
-   "date": "2026-11-18",
-   "summary": {
-    "ai": true,
-    "background": "- Holomorphic map: a smooth map between complex spaces that respects complex structure; roughly, a complex-differentiable function applied to several complex variables.\n- Bounded convex domain: a bounded region of complex n-dimensional space with no dents in its boundary.\n- Self-map: a map sending the region into itself.\n- Identity map: the map that leaves every point fixed.\n- Boundary rigidity: the idea that behaviour at a single boundary point severely restricts the whole map.\n- Non-tangential approach region: a cone-shaped way of approaching a boundary point, not skimming along the boundary.\n- Tangent cone and sector angle: geometric measures of how sharply the boundary bends at a point.\n- Little-o and big-O notation: ways of saying one quantity is much smaller than, or bounded by a constant times, another as points approach a limit.",
-    "difficulty": "research-level",
-    "one_liner": "The paper proves boundary rigidity theorems for holomorphic self-maps of bounded convex domains in C^n, showing that a self-map which agrees with the identity to high order at a boundary point must be the identity, and it proves a conjecture of Zimmer in the non-smooth case.",
-    "plain": "The paper studies maps that send a region of complex space back into itself in a smooth, complex-differentiable way. It asks: if such a map barely moves points near one point on the region's edge, is it forced to be the do-nothing map everywhere? The authors show that, under the stated conditions, the answer is yes.",
-    "why": "This is a sharpened version of a classical rigidity result (the Burns-Krantz theorem), and the non-smooth-boundary result is said in the text to prove a conjecture of Zimmer. The text does not say what wider applications it has, so its broader importance is unclear from this text alone."
-   },
-   "abstract": "We prove two boundary rigidity theorems for holomorphic self-maps of bounded convex domains. Let $Ω\\subset\\C^n$, $n\\geq1$, and suppose that $\\partialΩ$ is $C^{1,α}$ near $p\\in\\partialΩ$ for some $0<α\\leq1$. If a holomorphic self-map $f$ satisfies $f(z)=z+o(|z-p|^3)$ as $z\\to p$ in one fixed non-tangential approach region at $p$, then $f=\\id_Ω$. We also prove a rigidity theorem for bounded convex domains $Ω$ without assuming boundary smoothness. If a holomorphic self-map $f$ of $Ω$ satisfies $f(z)-z=O(|z-p|^m)$ as $z\\to p\\in\\partialΩ$ for some $m>1+2π/θ_p$, where $θ_p$ is the supremum of sector angles in the open tangent cone at $p$, taken over complex lines through its vertex, then $f=\\id_Ω$, which proves a conjecture of Zimmer.",
    "source": "arxiv"
   }
  ]

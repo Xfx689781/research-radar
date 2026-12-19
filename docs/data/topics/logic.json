@@ -1,6 +1,6 @@
 {
  "slug": "logic",
- "updated": "2026-12-18",
+ "updated": "2026-12-19",
  "papers": [
   {
    "uid": "arxiv:2612.29340",
@@ -14,12 +14,12 @@
    "primary_category": "math.LO",
    "date": "2026-12-18",
    "summary": {
-    "one_liner": "The paper shows that every accessible category is co-well-powered exactly when there is a proper class of almost strongly compact cardinals, closing the converse direction left open by earlier work.",
-    "plain": "The paper studies a question about how structured mathematical objects can be sorted and compared, in a setting called accessible categories. It asks when a certain finiteness-type property always holds, and it links the answer to how large some infinite numbers (called cardinals) must be. The authors show the property holds for all such categories if and only if there are a proper class of these large cardinals, and they build a counterexample for the case where those cardinals are bounded.",
-    "why": "It pins down exactly how strong a set-theoretic assumption is needed for a basic categorical property, connecting category theory to the study of large cardinals. The text gives no wider applications, so its reach beyond this foundational question is unclear.",
+    "ai": true,
     "background": "- Category: a collection of objects and structure-preserving maps between them.\n- Accessible category: a category built up from \"small\" pieces in a controlled way, generalizing familiar settings such as models of algebraic theories.\n- Co-well-powered: for each object, the epimorphisms (maps that are \"surjective\" in a categorical sense) leaving it form only a set, not a proper class.\n- Cardinal: a measure of infinite size; large cardinals are infinite sizes whose existence cannot be proved in standard set theory (ZFC).\n- Strongly compact and almost strongly compact cardinals: specific kinds of large cardinals with strong compactness properties.\n- Proper class: a collection too large to be a set.\n- Stationary partition: a combinatorial tool from set theory used in the construction.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The paper shows that every accessible category is co-well-powered exactly when there is a proper class of almost strongly compact cardinals, closing the converse direction left open by earlier work.",
+    "plain": "The paper studies a question about how structured mathematical objects can be sorted and compared, in a setting called accessible categories. It asks when a certain finiteness-type property always holds, and it links the answer to how large some infinite numbers (called cardinals) must be. The authors show the property holds for all such categories if and only if there are a proper class of these large cardinals, and they build a counterexample for the case where those cardinals are bounded.",
+    "why": "It pins down exactly how strong a set-theoretic assumption is needed for a basic categorical property, connecting category theory to the study of large cardinals. The text gives no wider applications, so its reach beyond this foundational question is unclear."
    },
    "abstract": "We prove that every accessible category is co-well-powered if and only if there is a proper class of almost strongly compact cardinals. The implication from the large-cardinal hypothesis was established in earlier work. For the converse, when the almost strongly compact cardinals are bounded, we use stationary partitions to construct an accessible category with an initial object admitting epimorphisms to structures of arbitrarily large cardinality.",
    "source": "arxiv"
@@ -36,12 +36,12 @@
    "primary_category": "math.LO",
    "date": "2026-12-18",
    "summary": {
-    "one_liner": "The paper proves Miller's conjecture: for expansions of the real field that do not define the integers, the open core satisfies the strong tameness property that every definable set is an open set plus a nowhere dense set, and as a consequence topological and Assouad dimensions agree on such sets.",
-    "plain": "The paper is about how \"tame\" geometric shapes can be when you extend the ordinary real numbers with extra built-in operations. It claims to prove a conjecture by Chris Miller saying that, under the condition that the extended structure cannot describe the integers, every shape it defines splits into an open part and a leftover part that is nowhere dense (thin enough to have no interior). The authors also say this yields a result answering a question by Hieronymi and Miller about two ways of measuring dimension.</plain>\n<parameter name=\"why\">It settles a named open conjecture in model theory, the study of which geometric structures are well behaved, and it resolves a question about dimension. The text does not say what wider applications it may have, so further impact is unclear from this abstract alone.</why>\n<parameter name=\"background\">- Expansion of the real field: the real numbers with extra functions or relations added, studied in model theory.\n- o-minimality: a tameness condition saying definable subsets of the real line are finite unions of intervals and points; this paper concerns a generalization of it.\n- Open core: the collection of sets definable in the structure that are open, a simpler \"tame part\" of the structure.\n- Nowhere dense set: a set that is so thin it has no open region inside its closure.\n- Defining Z: a structure that can describe the integers is wild enough to break tameness, which is why this condition matters.\n- Topological and Assouad dimension: two different ways of assigning a dimension number to a set.\n- Cell decomposition: cutting a set into simple pieces, here in an infinitary form.</background>\n<parameter name=\"difficulty\">research-level",
-    "why": "",
+    "ai": true,
     "background": "",
     "difficulty": "",
-    "ai": true
+    "one_liner": "The paper proves Miller's conjecture: for expansions of the real field that do not define the integers, the open core satisfies the strong tameness property that every definable set is an open set plus a nowhere dense set, and as a consequence topological and Assouad dimensions agree on such sets.",
+    "plain": "The paper is about how \"tame\" geometric shapes can be when you extend the ordinary real numbers with extra built-in operations. It claims to prove a conjecture by Chris Miller saying that, under the condition that the extended structure cannot describe the integers, every shape it defines splits into an open part and a leftover part that is nowhere dense (thin enough to have no interior). The authors also say this yields a result answering a question by Hieronymi and Miller about two ways of measuring dimension.</plain>\n<parameter name=\"why\">It settles a named open conjecture in model theory, the study of which geometric structures are well behaved, and it resolves a question about dimension. The text does not say what wider applications it may have, so further impact is unclear from this abstract alone.</why>\n<parameter name=\"background\">- Expansion of the real field: the real numbers with extra functions or relations added, studied in model theory.\n- o-minimality: a tameness condition saying definable subsets of the real line are finite unions of intervals and points; this paper concerns a generalization of it.\n- Open core: the collection of sets definable in the structure that are open, a simpler \"tame part\" of the structure.\n- Nowhere dense set: a set that is so thin it has no open region inside its closure.\n- Defining Z: a structure that can describe the integers is wild enough to break tameness, which is why this condition matters.\n- Topological and Assouad dimension: two different ways of assigning a dimension number to a set.\n- Cell decomposition: cutting a set into simple pieces, here in an infinitary form.</background>\n<parameter name=\"difficulty\">research-level",
+    "why": ""
    },
    "abstract": "We prove the Miller conjecture on first-order expansions of the real field. Let $\\mathcal{R}$ be an expansion of the real field that does not define $\\mathbb{Z}$ (equivalently: does not define every projective subset of every $\\mathbb{R}^n$). We show that the open core of $\\mathcal{R}$ satisfies the maximal generalization of o-minimality: every definable set is the union of an open set and a nowhere dense set. The proof goes through an infinitary cell decomposition for definable sets in the open core. It follows that topological and Assouad dimensions coincide on such sets, answering a question of Hieronymi and Miller.",
    "source": "arxiv"
@@ -782,29 +782,6 @@
     "why": "Certifying results from untrusted numerical software matters for safety verification of cyber-physical systems, where a wrong prediction could hide a dangerous state. The approach is modeled on proof checking for SAT solvers, which is a useful precedent, though the text alone does not show how widely it will be adopted."
    },
    "abstract": "This paper introduces a proof format and proof checker for certifying reachability computations of ordinary differential equations (ODEs) with polynomial vector fields. Establishing a proof checking framework for certifying ODE reachability is similar to the checking of UNSAT proofs for propositional satisfiability solving, but it is even more important due to the challenges inherent in dealing with ODEs, and even more challenging due to the numerical nature of ODE reachability algorithms. The proofs are expressed in differential dynamic logic (dL), and can be independently verified with symbolic theorem provers for dL (e.g. KeYmaeraX). Such proofs are naturally generated by reachability algorithms based on Taylor models, a popular technique to obtain rigorous bounds on approximations of ODEs. This paper proves the completeness of such proofs - if an approximation was correctly computed by some (possibly untrusted) reachability algorithm via Taylor models, then a corresponding proof in dL can be automatically generated and checked to be correct in dL's proof calculus. A dedicated proof checker is implemented in Lean4 for improved performance, which is capable of formally verifying benchmarks in the ARCH competition.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.22871",
-   "title": "Relative computability and definability for nonregular oracles",
-   "url": "https://arxiv.org/abs/2611.22871v1",
-   "authors": [
-    "Yong Liu",
-    "Cheng Peng",
-    "Mengzhou Sun"
-   ],
-   "label": "arXiv:2611.22871v1",
-   "primary_category": "math.LO",
-   "date": "2026-11-18",
-   "summary": {
-    "ai": true,
-    "background": "- Computable set: one where a procedure can decide membership for any input.\n- Computably enumerable (c.e.): one whose members can be listed by a procedure, though non-members may never be confirmed.\n- Oracle: extra information handed to a procedure for free; \"relative to X\" means computing with X as the oracle.\n- Turing reducibility: A is Turing reducible to X if X-powered procedures can decide A.\n- Pointwise vs. strong reducibility: two variants of the reduction notion that can differ.\n- Nonstandard model of arithmetic: a model of the arithmetic truths that contains extra, non-standard numbers; true arithmetic is the set of all sentences true in the standard integers.\n- ISigma_1: a fragment of induction axioms restricted to simple formulas, used to say how much arithmetic is assumed.\n- Delta_1 set: one that is both c.e. and co-c.e. (so decidable in the simple sense).",
-    "difficulty": "research-level",
-    "one_liner": "In nonstandard models of true arithmetic, the classical equivalence between computability and \"both the set and its complement are c.e. relative to an oracle\" is shown to fail for general (nonregular) oracles, with the regular case still holding over ISigma_1.",
-    "plain": "This paper works in logic about what can be computed from a given body of information (an \"oracle\"). The authors build a countable nonstandard model of arithmetic in which a set A and its complement can both be listed by a procedure using oracle X, yet A cannot be obtained from X by a standard step-by-step reduction. The result is a counterexample, and the authors also prove that the usual equivalence does hold for regular oracles.",
-    "why": "It shows that a classical equivalence in computability theory depends on the kind of oracle used, which clarifies the boundaries of a basic principle. The text does not say what further applications it may have, so its wider connections are unclear from the given material."
-   },
-   "abstract": "Classically, a set is computable from an oracle if both the set and its complement are computably enumerable (c.e.) relative to that oracle. We construct a countable nonstandard model of true arithmetic with sets A and X such that both A and its complement are c.e. relative to X, yet A is not pointwise Turing reducible to X. The Turing functionals used here are single-valued at every oracle. For regular oracles, we prove that the classical equivalence holds over ISigma_1. Two further phenomena, each known from earlier work, are realized with the same oracle X that witnesses our main separation. Strong and pointwise Turing reducibility differ for this X, and some Delta_1^X set is not X-c.e.",
    "source": "arxiv"
   }
  ]

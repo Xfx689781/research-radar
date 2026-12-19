@@ -1,6 +1,6 @@
 {
  "slug": "theoretical-physics",
- "updated": "2026-12-18",
+ "updated": "2026-12-19",
  "papers": [
   {
    "uid": "arxiv:2612.29315",
@@ -13,12 +13,12 @@
    "primary_category": "hep-th",
    "date": "2026-12-18",
    "summary": {
-    "one_liner": "The paper estimates operator product expansion coefficients of 3D conformal field theories from a single critical ground state, using entanglement bootstrap to reconstruct the dilatation operator from modular Hamiltonians of spherical regions, and checks the results on fuzzy-sphere Ising, O(2) and O(3) Wilson-Fisher models.",
-    "plain": "Physicists describe critical systems, such as materials at a phase transition, by a set of numbers that say how their basic building blocks combine. This paper proposes a way to estimate those numbers using only the quantum ground state of one such system, rather than computing many excited states. The authors report that for three well-known 3D models, their estimates match those from the standard excited-state approach to within about one percent at the same size.",
-    "why": "It offers a route to extracting key critical-system data from a single ground state, which could help in numerical studies of quantum materials and lattice models. The text does not say how broadly the method applies beyond the three tested models, so its wider reach is uncertain.",
+    "ai": true,
     "background": "- Conformal field theory (CFT): a quantum field theory describing systems at a critical point, where scale changes leave the physics looking the same.\n- Operator product expansion (OPE) coefficients: numbers that describe how local operators fuse together; they are the \"structure constants\" in the title.\n- Ground state: the lowest-energy quantum state of a system.\n- Entanglement bootstrap: a program that builds up the properties of a quantum state from constraints on how its regions are entangled.\n- Modular Hamiltonian: an operator that generates the reduced state of a region; for spherical regions it is tied to local physics.\n- Dilatation operator: the generator of scale transformations, whose eigenstates correspond to energy levels in the CFT picture.\n- Wilson-Fisher CFTs: standard critical models of magnetism (Ising, O(2), O(3)); the fuzzy sphere is a numerical lattice setup for studying them.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The paper estimates operator product expansion coefficients of 3D conformal field theories from a single critical ground state, using entanglement bootstrap to reconstruct the dilatation operator from modular Hamiltonians of spherical regions, and checks the results on fuzzy-sphere Ising, O(2) and O(3) Wilson-Fisher models.",
+    "plain": "Physicists describe critical systems, such as materials at a phase transition, by a set of numbers that say how their basic building blocks combine. This paper proposes a way to estimate those numbers using only the quantum ground state of one such system, rather than computing many excited states. The authors report that for three well-known 3D models, their estimates match those from the standard excited-state approach to within about one percent at the same size.",
+    "why": "It offers a route to extracting key critical-system data from a single ground state, which could help in numerical studies of quantum materials and lattice models. The text does not say how broadly the method applies beyond the three tested models, so its wider reach is uncertain."
    },
    "abstract": "We show how to estimate operator product expansion (OPE) coefficients of a conformal field theory (CFT) from a single critical ground state. Using the entanglement bootstrap, we reconstruct the dilatation operator from the modular Hamiltonians of spherical caps and compute matrix elements of microscopic densities between its eigenstates. For the three-dimensional Ising, $O(2)$ and $O(3)$ Wilson--Fisher CFTs on the fuzzy sphere, the leading scalar and current estimates agree at the percent level with those obtained from Hamiltonian eigenstates at the same size.",
    "source": "arxiv"
@@ -34,12 +34,12 @@
    "primary_category": "hep-th",
    "date": "2026-12-18",
    "summary": {
-    "one_liner": "Lecture notes introducing the functional renormalization group and the asymptotic safety program for quantum gravity, covering the non-Gaussian fixed point, the Einstein-Hilbert truncation, and its physical interpretation.",
-    "plain": "This is a set of lecture notes about an approach to making gravity consistent at the smallest scales, where the usual quantum rules break down. The approach asks whether gravity can be described by a special \"fixed point\" in a scale-dependent description, rather than by the simplest non-interacting theory. The notes explain the main tools, how they are applied to gravity, and what the resulting picture might mean physically.",
-    "why": "Quantum gravity is one of the central unsolved problems in fundamental physics, so a clear teaching overview of one major candidate approach is useful. The text does not report new results, and whether asymptotic safety is the right description of gravity remains open, so its connection to observation is uncertain.",
+    "ai": true,
     "background": "- Quantum field theory: physical theories describe particles and forces as fields whose behavior depends on the energy or distance scale examined.\n- Renormalization group: a method for tracking how a theory's effective couplings (strengths of interactions) change as one zooms in or out in scale.\n- Fixed point: a scale at which the couplings stop changing; a \"non-Gaussian\" one is a nontrivial version that is not the simple free theory.\n- Ultraviolet (UV) completion: a theory that stays well-defined at arbitrarily high energies or short distances.\n- Einstein-Hilbert action: the standard classical formulation of general relativity, used here as a simplified approximation (truncation) of the full theory.\n- Functional renormalization group: a practical exact flow equation used to approximate how the full set of couplings evolves.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "Lecture notes introducing the functional renormalization group and the asymptotic safety program for quantum gravity, covering the non-Gaussian fixed point, the Einstein-Hilbert truncation, and its physical interpretation.",
+    "plain": "This is a set of lecture notes about an approach to making gravity consistent at the smallest scales, where the usual quantum rules break down. The approach asks whether gravity can be described by a special \"fixed point\" in a scale-dependent description, rather than by the simplest non-interacting theory. The notes explain the main tools, how they are applied to gravity, and what the resulting picture might mean physically.",
+    "why": "Quantum gravity is one of the central unsolved problems in fundamental physics, so a clear teaching overview of one major candidate approach is useful. The text does not report new results, and whether asymptotic safety is the right description of gravity remains open, so its connection to observation is uncertain."
    },
    "abstract": "These lecture notes introduce renormalization group methods in quantum gravity, with emphasis on asymptotic safety. Since the free theory cannot serve as the ultraviolet completion of a quantum field theory of the metric, Wilson's framework suggests an alternative: a non-Gaussian fixed point with finitely many relevant directions. We introduce the functional renormalization group, from the exact flow equation to its application to gravity in the Einstein-Hilbert truncation. In these lectures, we focus on the physical content of the fixed point: essential couplings, relational observables and self-consistent running geometries. Throughout, we highlight the underlying ideas, current developments and the relation to other approaches to quantum gravity.",
    "source": "arxiv"
@@ -816,49 +816,6 @@
     "why": "Love numbers describe how easily an object deforms under tides, and they can be read off from gravitational-wave signals of merging compact objects. A nonzero, scale-independent cubic value is notable because the text calls it surprising, but the text does not show how it would feed into observations, so its practical reach is unclear."
    },
    "abstract": "Static Love numbers of Schwarzschild black holes vanish at linear and quadratic order in General Relativity, while generic nonlinear tides remain less understood. We solve a specific non-axisymmetric octupolar tide at cubic order and, building on the symmetry of static General Relativity exploited by Parra-Martinez and Podo, match the result to a worldline effective field theory (EFT) using dimensional regularization. Surprisingly, we find a Love number that neither vanishes nor runs.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.23597",
-   "title": "Comment on \"Exact, nonsingular black holes from a phantom DBI field as primordial dark matter\"",
-   "url": "https://arxiv.org/abs/2611.23597v1",
-   "authors": [
-    "Mustapha Azreg-Aïnou",
-    "Marco A. A. de Paula"
-   ],
-   "label": "arXiv:2611.23597v1",
-   "primary_category": "gr-qc",
-   "date": "2026-11-18",
-   "summary": {
-    "ai": true,
-    "background": "- Black hole: a region of spacetime from which nothing, including light, can escape, bounded by an event horizon.\n- Singularity: a point where the curvature of spacetime becomes infinite and standard physics breaks down; \"nonsingular\" means avoiding this.\n- General relativity: Einstein's theory linking spacetime geometry (the metric) to energy and matter.\n- Scalar field: a field with a single value at each point in space, used in many dark matter and cosmology models.\n- Dirac-Born-Infeld (DBI) field: a nonlinear scalar field theory, originally from string theory, with a built-in maximum speed for its dynamics; \"phantom\" refers to a sign choice giving negative energy density.\n- Field equations: the coupled differential equations that a metric and fields must satisfy together; a \"branch\" is one solution path of these equations.\n- Primordial dark matter: dark matter thought to have formed in the early universe.",
-    "difficulty": "research-level",
-    "one_liner": "A comment arguing that a proposed exact black hole solution sourced by a phantom Dirac-Born-Infeld scalar field, offered as primordial dark matter, fails to satisfy the full field equations across the event horizon.",
-    "plain": "This is a short critical reply to a earlier paper that claimed to have found a black hole built from a special kind of field, which the earlier work suggested could be a form of primordial dark matter. The author checks the proposed solution against the full set of equations for that field and reports that it does not hold in the region around the horizon, the boundary past which light cannot escape. So, according to this comment, the proposed object is not a valid black hole of that theory.",
-    "why": "It bears on whether a specific exotic model of dark matter can produce black holes without singularities, a question of interest to people studying black holes and cosmology. The text is only the abstract of a comment, so the details of the calculation and any response from the original authors are not available here."
-   },
-   "abstract": "We demonstrate that the metric and scalar configuration proposed in Ref.~[1] do not satisfy the complete set of field equations of the Dirac-Born-Infeld (DBI) field theory minimally coupled to general relativity on a radial domain containing the event horizon. The physical DBI branch for this gravitational setup terminates outside the event horizon. Thus, the proposed configuration does not describe a black hole solution of that theory.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.23396",
-   "title": "ER=EPR and IMP wormholes in quantum gravity",
-   "url": "https://arxiv.org/abs/2611.23396v1",
-   "authors": [
-    "Eyoab Bahiru"
-   ],
-   "label": "arXiv:2611.23396v1",
-   "primary_category": "hep-th",
-   "date": "2026-11-18",
-   "summary": {
-    "ai": true,
-    "background": "- Entanglement: a quantum link between particles that holds even when they are far apart.\n- ER=EPR: a conjecture that entanglement (EPR pairs) corresponds to wormholes (Einstein–Rosen bridges).\n- General relativity: Einstein's theory where gravity is the curvature of space-time, described by the Einstein equations.\n- Cauchy slice: a snapshot of space at one moment, used to set up the initial data for evolving a universe.\n- Constant mean curvature: a condition on how a snapshot of space bends, used to make the construction consistent.\n- AdS/CFT: a correspondence relating gravity in an anti-de Sitter universe to a quantum field theory on its boundary.\n- Perturbation theory: approximating a hard problem by expanding in a small parameter, here Newton's constant G_N.",
-    "difficulty": "research-level",
-    "one_liner": "The paper refines the ER=EPR conjecture by building IMP (Isenberg–Mazzeo–Pollack) wormhole solutions to Einstein's equations in AdS/CFT, using the conformal method to set up perturbation theory in quantum gravity, including the limit where Newton's constant G_N is zero.",
-    "plain": "The paper studies a proposal that two quantum-entangled particles are linked by a tiny wormhole (a shortcut through space-time). It does this by constructing special wormhole-shaped solutions to Einstein's gravity equations that add a handle to a known universe while leaving the data elsewhere unchanged. The authors also set up a way to do calculations in quantum gravity for these backgrounds, both for small effects and beyond small-effect approximations.",
-    "why": "Connecting entanglement to geometry is an active question in theoretical physics, and the ER=EPR idea is one of the proposals that tries to do this. The text does not state specific results, so its significance beyond the stated construction is unclear from this excerpt alone."
-   },
-   "abstract": "We analyze and refine the ER=EPR conjecture by studying IMP (Isenberg, Mazzeo and Pollack \\cite{Isenberg:2001qe}) wormholes in QFT and quantum gravity, in the AdS/CFT context. IMP wormholes are solutions to the Einstein equations constructed from another general solution of Einstein's equations by gluing a handle on a Cauchy slice with a constant mean curvature, so that the initial data on the slice does not change in the regions away from the handle. This is made possible by using what is called the conformal method. This same method also enables one to recover a well defined perturbation theory in quantum gravity, and particularly for asymptotically AdS spacetimes \\cite{Witten:2022xxp}. Thus we construct the perturbation theory on these backgrounds in addition to exploring ER=EPR when $G_{N}=0$, in the limit it is perturbatively small and beyond perturbation theory.",
    "source": "arxiv"
   }
  ]
