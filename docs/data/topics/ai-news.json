@@ -3,6 +3,27 @@
  "updated": "2026-12-19",
  "papers": [
   {
+   "uid": "news:a064e7997338f178",
+   "title": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
+   "url": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
+   "authors": [
+    "Anthony Ha"
+   ],
+   "label": "AI News & Artificial Intelligence | TechCrunch",
+   "primary_category": "techcrunch.com",
+   "date": "2026-12-19",
+   "summary": {
+    "one_liner": "A news piece asks whether Anthropic's decision to restrict some AI research is driven by safety concerns or by a wish to weaken rivals, quoting the company's remark that it expects the approach to be unpopular.",
+    "plain": "The article looks at a choice by the AI company Anthropic to limit some of its research work. The question it raises is whether the reason is genuine caution about safety or a strategy to slow down competitors. The only text available is the title and one quoted line from the company, so the article's details and evidence are not visible here.",
+    "why": "Decisions by leading AI labs about what to publish or withhold can shape how fast safer or riskier systems spread across the industry. The text provided is too thin to say what was actually restricted or how strong the evidence is for either motive.",
+    "background": "- Anthropic is an AI company that develops large language models such as the Claude assistant.\n- \"Restricting research\" here likely means limiting what the company shares publicly, such as papers, methods or access, though the text does not specify.\n- Safety-motivated restriction means withholding something because it could be misused or is risky.\n- \"Kneecap its competitors\" is an idiom meaning to deliberately weaken rivals; the article is questioning whether this motive is at play.\n- Companies often cite both safety and competition when explaining such choices, so readers should look for evidence beyond stated motives.",
+    "difficulty": "introductory",
+    "ai": true
+   },
+   "abstract": "Anthropic said, \"We expect this approach to be unpopular.\"",
+   "source": "rss"
+  },
+  {
    "uid": "news:bab42aca1526c7eb",
    "title": "How Deutsche Telekom turns conversation into connection",
    "url": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
@@ -11,33 +32,14 @@
    "primary_category": "openai.com",
    "date": "2026-12-19",
    "summary": {
-    "one_liner": "A short promotional-style news item describing how Deutsche Telekom reportedly uses OpenAI models and Codex to add real-time AI translation to phone calls.",
-    "plain": "Deutsche Telekom, the German telecom company, is said to be using AI tools from OpenAI to translate phone conversations as they happen, so people speaking different languages can talk to each other. The text also says this speeds up the company's product development. It gives no details on how the system works, how accurate it is, or how many people use it.",
-    "why": "Real-time speech translation on phone networks would matter to businesses and travelers, and it shows how large telecom firms are putting language AI into everyday services. The text is a brief vendor-style announcement, so its claims are unverified and it does not show the result is a major advance.",
-    "background": "- Real-time translation: converting speech to another language while a conversation is still going, not after.\n- OpenAI models: large AI models from the company OpenAI that handle language and speech tasks.\n- Codex: an OpenAI tool that generates and helps write computer code, which the text says was used in development.\n- Telecom operator: a company that provides phone and mobile network services.\n- The text is a short promotional summary; it gives no technical design, accuracy figures, or independent evaluation.",
+    "one_liner": "A short promotional-style news item saying Deutsche Telekom uses OpenAI models and Codex to add real-time AI translation to phone calls, with few technical details given.",
+    "plain": "Deutsche Telekom, a large German telecom company, is reported to be using AI tools from OpenAI to translate phone conversations as they happen, so people speaking different languages can talk to each other. The text is brief and mostly describes the goal, so it does not say how well the system works or how it was built.",
+    "why": "It shows a major phone provider moving live translation into everyday calls, which may matter for customer service and cross-language communication. The text gives no results or user figures, so its real-world impact is unclear.",
+    "background": "- Deutsche Telekom: a large European telecom operator that runs phone and internet services.\n- OpenAI models: AI language models, the same family of technology behind chatbots, used here for understanding and translating speech.\n- Codex: an OpenAI tool that helps write software code, suggesting the system was built partly with AI-assisted programming.\n- Real-time translation: converting speech to another language while the conversation is still going, rather than afterward.\n- Source type: a company or vendor-style article, so its claims are not independently verified in the text.",
     "difficulty": "introductory",
     "ai": true
    },
    "abstract": "Discover how Deutsche Telekom uses OpenAI models and Codex to build real-time AI translation into phone calls, breaking language barriers and accelerating innovation.",
-   "source": "rss"
-  },
-  {
-   "uid": "news:73dd2a7b8870ab58",
-   "title": "Market beyond your means",
-   "url": "https://openai.com/index/market-beyond-your-means",
-   "authors": [],
-   "label": "OpenAI News",
-   "primary_category": "openai.com",
-   "date": "2026-12-19",
-   "summary": {
-    "one_liner": "A short promotional item announcing a Marketing plugin for ChatGPT that is said to help turn customer research into campaign briefs, emails, ads, and videos.",
-    "plain": "The text is a brief product announcement for a new add-on, called a \"plugin,\" for ChatGPT, the AI chat tool. It says the add-on can help marketing teams go from customer research to finished materials such as campaign plans, emails, ads, and videos. The text gives no details on how it works, how well it performs, or who it is for beyond marketers.",
-    "why": "It shows one way AI chat tools are being packaged for specific jobs like marketing, which may matter to businesses deciding how to produce content. The text itself offers no evidence of results, so its practical value is unclear.",
-    "background": "- ChatGPT is an AI chatbot from OpenAI that generates text and other content in response to prompts.\n- A \"plugin\" is an add-on that extends the chatbot with extra tools or specialized abilities for a task.\n- A \"campaign brief\" is a document laying out the goals, audience, and message for a marketing push.\n- \"On-brand\" means content that matches a company's established voice and visual style.\n- The text is a short promotional blurb, so it reports claims, not tested findings.",
-    "difficulty": "introductory",
-    "ai": true
-   },
-   "abstract": "Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin.",
    "source": "rss"
   },
   {
@@ -51,10 +53,10 @@
    "primary_category": "techcrunch.com",
    "date": "2026-12-19",
    "summary": {
-    "one_liner": "The Electronic Frontier Foundation (EFF) is asking Google to give users an option to disable AI features in Search and has released a free browser extension that hides AI-generated summaries on Google and Bing.",
-    "plain": "A digital rights group, the Electronic Frontier Foundation, wants Google to let people switch off the AI-written summaries that appear at the top of search results. To help people now, it has also released a free add-on for web browsers that hides those summaries on Google and Bing. The text is a short news item, so it does not give details on how the extension works or how Google has responded.",
-    "why": "Search engines are a main way people find information, so how AI summaries are shown and whether users can opt out affects many readers. The text does not say what Google has said in reply, so the wider impact is unclear.",
-    "background": "- AI summaries: short answers generated by artificial intelligence that appear above regular search links.\n- Electronic Frontier Foundation (EFF): a US nonprofit that campaigns for digital privacy and user control over technology.\n- Browser extension: a small add-on program that changes how a web browser displays pages.\n- Opt-out: a setting that lets users turn a feature off rather than having it always on.\n- The source is a brief news item; it gives only the headline-level facts.",
+    "one_liner": "The Electronic Frontier Foundation (EFF), a digital rights group, is asking Google to give users an option to turn off AI features in Search and has released a free browser extension that hides AI-generated summaries on Google and Bing.",
+    "plain": "A digital rights group says people should be able to switch off the AI-written summaries that appear at the top of Google search results. To show what it wants, the group released a free add-on for web browsers that removes those summaries from both Google and Bing. The article is short, so it gives few details beyond this.",
+    "why": "It raises a question about user choice: whether people who search the web should be able to avoid AI-generated answers. The text does not say how Google has responded or how many people the tool affects, so its wider impact is unclear.",
+    "background": "- EFF (Electronic Frontier Foundation): a US nonprofit that campaigns on digital privacy and online freedom.\n- AI-generated summaries: short answers written by AI that appear above regular search links.\n- Browser extension: a small add-on program that changes how a web browser displays pages.\n- Google Search and Bing: two large search engines; the extension works on both.\n- The article is brief and gives no details on Google's position or the extension's technical method.",
     "difficulty": "introductory",
     "ai": true
    },
@@ -72,10 +74,10 @@
    "primary_category": "technologyreview.com",
    "date": "2026-12-19",
    "summary": {
-    "one_liner": "A news piece summarizing ten charts on 2026 AI developments, covering reported cyberattacks, math problem-solving, AI self-improvement, and the concentration of AI power among a few countries and companies, with China described as catching up.",
-    "plain": "This is a news article built around ten charts that look back at how artificial intelligence changed over 2026. The excerpt we have says AI was used in large cyberattacks, helped solve some hard math problems, and was said to help improve itself. It also says that AI development remains concentrated in a few countries and companies, with China catching up. The text we have is only the opening paragraph, so the specific chart data are not visible here.",
-    "why": "It gives a broad, year-in-review snapshot of AI trends in security, science, and industry competition, which may matter to policy and business readers. Because we only see the introduction, we cannot judge how well the charts support these claims.",
-    "background": "- \"Charts\" here means graphs of data collected over time, such as counts, shares, or benchmark scores.\n- A \"cyberattack\" is an attempt to break into or disrupt computer systems; the article says AI was used in large ones, but the excerpt gives no details.\n- \"Concentrate power\" means that a small number of firms or countries control most of the key resources, such as advanced chips, models, or computing capacity.\n- \"AI improving itself\" refers to AI helping build or refine AI systems; the excerpt does not say how far this goes.\n- Treat the article as a summary of reported trends, not as a measured study; the underlying data sources are not shown in the excerpt.",
+    "one_liner": "A news piece summarizing ten charts on AI developments in 2026, touching on AI-enabled cyberattacks, progress on hard math problems, self-improving AI, and the concentration of AI power among a few countries and companies, with China described as catching up.",
+    "plain": "This article uses a set of ten charts to recap how AI changed over 2026. The excerpt we have says the technology was used in large cyberattacks, helped solve some difficult math problems, and was involved in improving itself. It also says power in the AI boom remains concentrated in a few countries and companies, with China catching up quickly.",
+    "why": "It gives a year-end snapshot of several trends at once: security risks, scientific progress, and who controls the technology. The excerpt is only a short teaser, so the specific figures and evidence behind each claim cannot be checked from it.",
+    "background": "- AI \"boom\": a rapid rise in investment, products, and attention around AI systems, mostly large models trained on huge amounts of data.\n- Cyberattacks: attempts to break into or disrupt computer systems; AI can be used to automate or scale them.\n- \"Improving itself\": AI systems helping to design or build better AI, a topic of both excitement and concern.\n- Concentration of power: a small number of firms and countries control most of the computing hardware, data, and models.\n- The text is a short excerpt, so details and sources are not available here.",
     "difficulty": "introductory",
     "ai": true
    },
@@ -83,22 +85,22 @@
    "source": "rss"
   },
   {
-   "uid": "news:b14cd55ce9234312",
-   "title": "Beyond the bottleneck: Rapid AI prototyping with Model Specializer",
-   "url": "https://research.google/blog/beyond-the-bottleneck-rapid-ai-prototyping-with-model-specializer/",
+   "uid": "news:73dd2a7b8870ab58",
+   "title": "Market beyond your means",
+   "url": "https://openai.com/index/market-beyond-your-means",
    "authors": [],
-   "label": "The latest research from Google",
-   "primary_category": "research.google",
+   "label": "OpenAI News",
+   "primary_category": "openai.com",
    "date": "2026-12-19",
    "summary": {
-    "one_liner": "A short piece, filed under Health & Bioscience, introducing \"Model Specializer\" as a tool for quickly building AI prototypes, though the text provided is only a title and section label.",
-    "plain": "The article is about a tool called Model Specializer, which its title suggests is meant to help people build early versions (prototypes) of AI systems more quickly, and it is filed under health and bioscience. The text I was given contains only the title and the section label, so I cannot tell what the tool does in detail, what problem it addresses beyond the title's \"bottleneck,\" or what was tested.",
-    "why": "Speeding up how quickly AI models can be adapted for specific jobs could matter for health research, where custom models are often needed. Beyond that inference, I can't say how significant it is, since the article's content is not included.",
-    "background": "- A \"prototype\" is an early, working version used to test an idea before full development.\n- A \"model\" in AI is a program trained on data to perform tasks such as classifying images or answering questions.\n- \"Specializing\" a model usually means adapting a general-purpose AI to a narrower task or field.\n- A \"bottleneck\" is the step that slows a whole process down.\n- The health and bioscience label suggests the intended applications, but the article text itself is not available to confirm this.",
-    "difficulty": "intermediate",
+    "one_liner": "A short promotional item announcing a Marketing plugin for ChatGPT that is said to help turn customer research into campaign briefs, emails, ads, and videos.",
+    "plain": "This is a short product announcement about a new add-on, called a plugin, for ChatGPT, the AI chatbot made by OpenAI. The text says the add-on can help marketing teams turn information about customers into planning documents, brand-consistent emails, advertisements, and videos. The text gives no details on how it works, how well it performs, or what it costs.",
+    "why": "It shows AI chatbots being offered as tools for creating marketing content, a use that could change how small and large businesses produce advertising. The text is too thin to judge the actual capability, so any real impact is unclear.",
+    "background": "- ChatGPT: a conversational AI system that generates text and other content in response to written prompts.\n- Plugin: an add-on that extends a software tool with extra features, often built by a third party or the tool's maker.\n- Campaign brief: a planning document that sets out the goals, audience, and message for a marketing campaign.\n- Brand voice (\"on-brand\"): the consistent tone and style a company uses across its communications.\n- Note: the text is a single promotional sentence and does not include independent testing or claims about results.",
+    "difficulty": "introductory",
     "ai": true
    },
-   "abstract": "Health & Bioscience",
+   "abstract": "Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin.",
    "source": "rss"
   },
   {

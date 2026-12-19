@@ -3,6 +3,39 @@
  "updated": "2026-12-19",
  "papers": [
   {
+   "uid": "biorxiv:10.64898/2026.12.18.775265",
+   "title": "Causal mapping reveals a ubiquitin cascade that amplifies WNT signaling in differentiation and cancer",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.18.775265v1",
+   "authors": [
+    "Smolyar, K.",
+    "Qu, Y.",
+    "Saunders, R. A.",
+    "Joung, J.",
+    "Kotliar, D.",
+    "Jiang, J.",
+    "Hickey, K. L.",
+    "Muthukumar, G.",
+    "Paulo, J. A.",
+    "Garcia, K. C.",
+    "Harper, J. W.",
+    "Loh, K. M.",
+    "Weissman, J. S."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.12.18.775265 v1",
+   "primary_category": "cell biology",
+   "date": "2026-12-19",
+   "summary": {
+    "one_liner": "A genome-wide CRISPRi and Perturb-seq study in human pluripotent stem cells identifies a UBA6-UBE2Z-UBR1/2 ubiquitin cascade that amplifies WNT signaling by degrading cytoplasmic E-cadherin tails, releasing inhibition of beta-catenin during primitive streak formation and in APC-mutant colorectal carcinoma growth.",
+    "plain": "Early in an embryo, stem cells must choose between becoming skin-like (ectoderm) or the primitive streak, which gives rise to later tissues. This paper used gene-silencing screens on human stem cells to find the molecular machinery behind that choice. The authors report a chain of protein-tagging enzymes that boosts a key developmental signal, WNT, and they also tested whether the same chain matters in a type of colon cancer.",
+    "why": "It describes a previously unknown way that the WNT pathway is turned up, which matters for both development and cancer. The authors suggest it may reveal a drug target in APC-mutant colorectal cancers, which are hard to treat directly, but the text does not show whether such a target would work clinically.",
+    "background": "- Pluripotent stem cells can become any cell type; gastrulation is the early embryonic stage where the three basic germ layers form.\n- CRISPRi is a method that switches off individual genes to see what each one does; Perturb-seq combines such switching with single-cell RNA sequencing to read out the effects.\n- The WNT pathway is a signaling route that controls cell fate; its central effector is beta-catenin, which is normally kept in check.\n- E-cadherin is a cell-adhesion protein whose cytoplasmic tail can bind beta-catenin and restrain it.\n- Ubiquitin is a small tag that marks proteins for degradation; an E1-E2-E3-type enzyme cascade attaches it. UBA6, UBE2Z and UBR1/2 are members of this system.\n- APC mutations are common in colorectal cancer and make WNT signaling constitutively active.\n- NANOG is a pluripotency transcription factor whose downregulation is part of the ectoderm decision.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "The first lineage decision during gastrulation is the bifurcation of pluripotent stem cells into ectoderm and primitive streak. To identify its regulators, we combined genome-wide CRISPRi screening, Perturb-seq, and mechanistic studies during human pluripotent stem cell differentiation. Ectoderm differentiation entails multilayered downregulation of pluripotency factor NANOG at the protein, mRNA stability, and transcriptional levels. Primitive streak differentiation instead required a hitherto-unknown mechanism of WNT pathway amplification. The UBA6-UBE2Z-UBR1/2 ubiquitin cascade amplified WNT signaling by promoting the degradation of cytoplasmic E-cadherin tails, thus alleviating their inhibition of WNT effector {beta}-catenin. APC-mutant colorectal carcinoma growth likewise depended on UBE2Z to amplify WNT signaling. We thus discover a new mode of WNT pathway regulation in development and cancer. This reveals a potential vulnerability in otherwise difficult-to-target APC-mutant cancers.",
+   "source": "biorxiv"
+  },
+  {
    "uid": "biorxiv:10.64898/2026.12.16.774598",
    "title": "Mitochondrial protein synthesis drives the metabolic maturation for early cortical neuronal development.",
    "url": "https://www.biorxiv.org/content/10.64898/2026.12.16.774598v1",
@@ -28,44 +61,14 @@
    "primary_category": "cell biology",
    "date": "2026-12-19",
    "summary": {
-    "one_liner": "In developing human and mouse cortical neurons, mitochondrial protein synthesis drives inner-membrane cristae remodelling and early metabolic maturation independently of respiration, while mature neurons tolerate its inhibition.",
-    "plain": "Brain cells called cortical neurons need their energy-producing compartments, mitochondria, to mature at the right pace during early development. This study asks whether the mitochondria's own small protein factories, which build proteins inside the organelle, help drive that maturation. The authors report that making these proteins shapes the folded inner membrane of mitochondria and sets the cell's metabolic profile and protein makeup early on, though not through energy output (respiration) alone.",
-    "why": "It links the internal structure of mitochondria to how neurons develop, which may matter for understanding brain development and disorders that involve mitochondria. The text is only an abstract, so the strength of the evidence and any link to disease cannot be judged from it.",
-    "background": "- Mitochondria: organelles in cells that produce most cellular energy; they have their own DNA and their own ribosomes.\n- Mitochondrial ribosomes: small machines that build proteins inside mitochondria, separate from the ribosomes in the rest of the cell.\n- Cristae: folds of the mitochondria's inner membrane, where energy-producing chemistry takes place.\n- Cellular respiration: the process by which mitochondria use oxygen to make energy.\n- Metabolic maturation: the change in how a cell fuels itself as it matures.\n- Cortical neurons: nerve cells in the outer layer of the brain.\n- Research context: the text is a short summary, so methods and detailed results are not available here.",
+    "one_liner": "In developing human and mouse cortical neurons, mitochondrial protein synthesis drives inner membrane cristae remodelling and metabolic maturation early on, independently of respiration, while mature neurons are relatively resilient to its inhibition.",
+    "plain": "Mitochondria are the small power plants inside cells, and they carry their own tiny set of genes and ribosomes to make some of their proteins. This paper asks whether making those mitochondrial proteins is needed for brain cortex neurons to mature early in development. The authors report that it is: blocking this protein-making step reshapes the folds of the mitochondrial inner membrane and changes the cell's metabolism and protein profile, even without affecting breathing-based energy production. Once neurons were mature, blocking it had much less effect.",
+    "why": "It links the internal structure of mitochondria to how neurons develop, suggesting that energy metabolism may guide development rather than only supply energy. The text does not show what this means for disease or therapy, so any wider connection is a possibility to explore rather than a established finding.",
+    "background": "- Mitochondria are organelles that produce cellular energy and have their own small genome and ribosomes.\n- Mitochondrial ribosomes make a few proteins encoded by mitochondrial DNA, which are core parts of the energy-producing chain.\n- Cristae are the folded inner membranes of mitochondria; their shape affects how efficiently they work.\n- Cortical neurons are nerve cells in the outer layer of the brain; their development involves a shift in metabolism.\n- Mitochondrial respiration is the oxygen-dependent process that generates most cellular energy; the paper says the effect is independent of it.\n- The abstract is brief, so details of methods, sample sizes and effect sizes are not available here.",
     "difficulty": "research-level",
     "ai": true
    },
    "abstract": "Mitochondrial metabolism sets the pace of cortical neuron development in humans and mice. Here, we investigated the role of protein synthesis on mitochondrial ribosomes in this metabolic maturation programme. We found that mitochondrial protein synthesis drives a progressive remodelling of the organelle inner membrane ultrastructure for cristae biogenesis which determines the cellular metabolic profile and proteome early in cortical neuron development independently of mitochondrial respiration. Once mature, cortical neurons demonstrated an unexpected resilience to the inhibition of mitochondrial protein synthesis. Together, our findings identify mitochondrial protein synthesis as a key regulator for driving the organelle compartmentalisation and metabolism needed early for the development of cortical neurons.",
-   "source": "biorxiv"
-  },
-  {
-   "uid": "biorxiv:10.64898/2026.12.16.773031",
-   "title": "Levels of BMP Within the Early Foregut Determine Subsequent Organ Domain Competence",
-   "url": "https://www.biorxiv.org/content/10.64898/2026.12.16.773031v1",
-   "authors": [
-    "Le Suer, J. A.",
-    "Rankin, S. A.",
-    "Bawa, P. S.",
-    "Jay, A. J.",
-    "Matte, T. M.",
-    "Wang, F.",
-    "Tajsharghi, A.",
-    "Ikonomou, L.",
-    "Zorn, A. M.",
-    "Hawkins, F. J."
-   ],
-   "label": "bioRxiv doi:10.64898/2026.12.16.773031 v1",
-   "primary_category": "developmental biology",
-   "date": "2026-12-19",
-   "summary": {
-    "one_liner": "Using human iPSC-derived foregut cultures and a statistical design-of-experiments approach, this paper reports that discrete low levels of BMP signaling early in foregut patterning set later lung competence, while stronger BMP inhibition shifts fate toward anterior pharyngeal pouch domains.",
-    "plain": "The gut tube of an embryo is divided into regions that will later become organs such as the lung. This study used stem cells grown in a dish, and tested combinations of signaling molecules (BMP and TGF-beta) in a structured way, to see how they shape which region of the early foregut forms. The authors report that a small, specific amount of BMP signaling early on is needed for the cells to later become lung, and that blocking BMP more strongly pushes them toward front-of-gut structures instead.",
-    "why": "Lung and other organs made from stem cells in the lab often fail to take on the right identity, so knowing the exact signal dose that matters could help make those cultures more realistic. The text also says the dose effect was seen in frog, mouse, and human models, which supports the idea, though the full scope of that comparison is not described in the abstract alone.",
-    "background": "- Foregut: the front part of the embryonic gut, which gives rise to organs such as the lung, esophagus, and thyroid.\n- Signaling pathways (BMP, TGF-beta, Wnt, FGF, RA): chemical messages that cells use to decide their fate; BMP is a family of such messages.\n- Competence: the ability of a tissue to respond to a later cue and form a given organ.\n- Pluripotent stem cells (iPSCs): adult cells reprogrammed to an embryonic-like state that can be coaxed into many cell types in culture.\n- Design of experiment (DOE): a statistical method that tests several factors at once across planned combinations to find how they interact.\n- Dose-dependent effect: the outcome depends on how much of a signal is present, not just whether it is present.\n- Xenopus: African clawed frog, a common model for early embryo development.",
-    "difficulty": "research-level",
-    "ai": true
-   },
-   "abstract": "Growth factor-mediated tissue interactions and gradients pattern the endoderm to induce cell type- and location-specific lineage commitment in the developing gut tube. During early foregut patterning, tightly controlled dynamic, temporal and spatial regulation of evolutionarily conserved signaling pathways such as BMP, Wnt, FGF, and RA is essential in specifying unique organ domains. The directed differentiation of pluripotent stem cells (PSCs) has proven to be a useful model to elucidate the signaling required for proper endoderm patterning. Here we leverage this approach using human induced pluripotent stem cells (hiPSCs) paired with the systematic statistical methodology of multifactorial design of experiment (DOE) to investigate the roles of BMP and TGF-{beta} signaling on early foregut patterning. We find that discrete low levels of BMP signaling in the early foregut are critical for subsequent lung competence and that increasing BMP inhibition patterns the foregut towards more anterior pharyngeal pouch organ domains at the expense of lung. Precise levels of BMP signaling during early foregut patterning dictate later organ competence across Xenopus, murine, and human models of endoderm development. This data highlights the importance of dose-dependent effects of signaling pathways on cell fate decisions and demonstrates how precise modulation of signals increases the developmental relevance of iPSC directed differentiations.",
    "source": "biorxiv"
   },
   {
