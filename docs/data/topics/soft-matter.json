@@ -1,6 +1,6 @@
 {
  "slug": "soft-matter",
- "updated": "2026-12-19",
+ "updated": "2026-12-20",
  "papers": [
   {
    "uid": "arxiv:2612.28110",
@@ -838,31 +838,6 @@
     "why": "The results suggest that how polymers are connected and how stiff they are can matter more than how crowded the space is, which may be relevant to how cells and active particles move through biological tissue or synthetic materials. The text is a simulation study, so its relevance to real biological systems is suggested by the authors' motivation rather than shown directly."
    },
    "abstract": "Branched macromolecular architectures are ubiquitous in living systems and synthetic polymeric systems, create topologically complex media that strongly influence tracer dynamics beyond simple packing fraction-driven crowding effects. Motivated by biological systems such as amoebae, astrocytes, cytoskeletal assemblies, and cyclic bottlebrushes, we investigate active and passive tracer transport in polymeric environments of topologically distinct architectures. Here, using Langevin dynamics simulations, we focus on how polymer topology alters diffusion behavior in a branched-ring polymeric (BRP) environment. To isolate the role of intramolecular topology from monomer density, we specifically benchmark the BRP dynamics against an unlinked linear-ring polymer mixture (LRM). In general, we find that while passive tracers are largely unaffected by the polymer connectivity and bending rigidity, the self-propelled active tracers strongly distinguish between the two architectures. Increasing chain rigidity facilitates active diffusion in the unlinked LRM but strongly restricts mobility in the BRP matrix, driving a transition to pronounced long-time subdiffusion that becomes more prominent with propulsion strength. Different physical observables reveal that interconnected topological cages are formed in the stiff limit, leading to transient weak ergodicity breaking and leptokurtic displacement statistics. Further, the self-intermediate scattering function confirms that the short-range dynamics remain unaltered by the matrix connectivity, while relaxation at large spatial length scales is governed by the topological caging. Finally, varying the branch length and number, we identified an optimal branch architecture that maximizes active trapping. Our results establish that macromolecular connectivity and stiffness dominate the active transport even in the system of identical packing fraction.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.25008",
-   "title": "A Liquid Film Can Survive without Being Bulk-Like: Rupture and Mechanical Isotropy Set Different Thickness Limits in Lennard-Jones Films",
-   "url": "https://arxiv.org/abs/2611.25008v1",
-   "authors": [
-    "Jose Luis Altamirano-Corona",
-    "Alfonso Lemus-Solorio",
-    "Francisco Villanueva-Mejia",
-    "Mariana Ramos-Estrada",
-    "Jose L. Rivera"
-   ],
-   "label": "arXiv:2611.25008v1",
-   "primary_category": "cond-mat.soft",
-   "date": "2026-11-19",
-   "summary": {
-    "ai": true,
-    "background": "- Lennard-Jones fluid: a standard simple model of atoms attracting at long range and repelling at short range, used in simulations; sigma (length) and epsilon (energy) are its units.\n- Free-standing film: a thin liquid layer with vacuum on both sides, so it has two surfaces and a middle region.\n- Molecular dynamics: computer simulation that moves atoms according to forces between them.\n- Cutoff (rc): the distance beyond which interatomic forces are ignored in the simulation; longer cutoffs mean longer-range interactions.\n- Bulk liquid: the large-volume, surface-free behaviour of a liquid; the film centre is judged against it.\n- Lateral pressure / tangential anisotropy: the difference between pressure sideways along the film and pressure perpendicular to it; zero in bulk, nonzero near surfaces and in thin films. Computed here with the Irving-Kirkwood stress definition.\n- Surface tension: the force per length acting along a liquid surface.\n- Activated event: a rare process that needs a thermal fluctuation to overcome an energy barrier.\n- Scale: for argon, sigma is about 0.34 nm, and tau is the simulation time unit (about 2 ps for argon).",
-    "difficulty": "research-level",
-    "one_liner": "Molecular dynamics study of free-standing Lennard-Jones liquid films showing that the thickness needed for rupture-free survival (6-7 sigma) and for the film center to reach bulk-like tangential pressure (h* about 11-15 sigma, depending on cutoff) differ, with the stress revealing confinement before density or surface tension does.",
-    "plain": "This paper asks how thick a liquid film must be before its middle part acts like ordinary bulk liquid. Using computer simulations of simple model liquids in thin free-standing films, the authors found two different answers: films thinner than about 6-7 molecular diameters tear apart within about 0.2 microseconds, while the middle only behaves like bulk liquid at a larger thickness. Even though the film stays intact and its density and surface tension look normal, its internal pressure is still noticeably disturbed.",
-    "why": "Free-standing films are a standard simulation setup for computing surface properties and a simple stand-in for soap films, coatings and polymer layers, so knowing how thick a film must be before its interior is trustworthy matters for interpreting those calculations. The text reports that the stress-based criterion is more sensitive than density, but its relevance to real soap films or coatings is not addressed in the text and should be treated as unclear."
-   },
-   "abstract": "How thick must a liquid film be before its middle behaves like ordinary bulk liquid? Free-standing films are the standard geometry for computing surface properties by molecular simulation and the simplest model of soap and foam films, coatings and polymer layers, yet the question is seldom answered quantitatively. We answer it for Lennard-Jones films by comparing two criteria: whether the film survives without rupturing, and whether the lateral pressure at its center has relaxed to the bulk value. Covering three interaction ranges (cutoffs rc = 3.5-7.5 times sigma), three temperatures and lateral system sizes from 20 to 100 times sigma, we find that the two criteria give different thicknesses and respond to different parameters. Films thinner than 6-7 times sigma (about 2 nm for argon) rupture within 105 tau (~0.2 microseconds); this kinetic limit hardly depends on the interaction range but grows with the lateral size of the system, and close to it rupture is an activated event. The center becomes mechanically bulk-like only at a larger thickness h*, where the tangential anisotropy computed with the Irving-Kirkwood definition falls below 0.003 epsilon x sigma^3; h* grows from ~11 times sigma (3.8 nm) to ~15 times sigma (5 nm) as the cutoff increases from 3.5 to 7.5 times sigma, but it is nearly independent of temperature and of lateral size. Between the two limits films are long-lived yet perturbed throughout. Neither the surface tension, which shows no thickness dependence, nor the central density, whose relative deficit is about 16 times smaller than the relative anisotropy, reveals this perturbation: the stress detects confinement before the structure does.",
    "source": "arxiv"
   }
  ]

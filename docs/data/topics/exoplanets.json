@@ -1,6 +1,6 @@
 {
  "slug": "exoplanets",
- "updated": "2026-12-19",
+ "updated": "2026-12-20",
  "papers": [
   {
    "uid": "arxiv:2612.27699",
@@ -2595,57 +2595,6 @@
     "why": "It links grain growth and star chemistry (metallicity) to whether disk instability can make giant planets, a question of how planets like those seen in exoplanet surveys form. The text suggests the effect may matter most around metal-rich stars, but this is a modelling study of early clump evolution only, so its broader implications remain uncertain."
    },
    "abstract": "The formation of gas giant planets by the gas disk gravitational instability (GDGI) mechanism depends sensitively on the thermodynamics of the protoplanetary disk gas: disk gas must be able to cool on orbital timescales for dense clumps to become gravitationally unstable and contract to form protoplanets. Since disk cooling is regulated by the opacity of the dust grains embedded in the gas, the properties of these dust grains are critical for the GDGI mechanism. Grain growth to larger sizes than assumed in traditional opacity models for solar metallicity, as well as protostars with sub-solar metallicity, should have lower opacity disks that are more conducive to planet formation by GDGI. Here we use a three dimensional radiative hydrodynamics and gravitation code to compute the evolution of the GDGI in $0.091 M_\\odot$ disks with varied initial minimum values (1.3 to 2.7) of the Toomre criterion orbiting solar-mass protostars. Three sets of eight models are computed: one with the standard opacity, and two more with the opacity reduced by arbitrary factors of 10 or 100. As expected, the reduced opacity models result in enhanced disk fragmentation by the GDGI and the production of more self-gravitating clumps than the standard opacity models. Nevertheless, all three opacities form similar self-gravitating clumps at this early phase of clump evolution, with masses of 0.2 to 0.7 $M_{Jup}$ and semimajor axes between 6 and 13 au. Significant dust grain growth should enhance the ability of the GDGI to form protoplanets around super-solar metallicity protostars.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.25255",
-   "title": "Transition Zone from ExoEarth to ExoVenus: Critical Insight from Planets on the Edge",
-   "url": "https://arxiv.org/abs/2611.25255v1",
-   "authors": [
-    "Lisa Kaltenegger",
-    "Abigail Bohl",
-    "Connor Novak",
-    "Gillis Lowry"
-   ],
-   "label": "arXiv:2611.25255v1",
-   "primary_category": "astro-ph.EP",
-   "date": "2026-11-19",
-   "summary": {
-    "ai": true,
-    "background": "- Habitable Zone: the range of distances from a star where liquid surface water can in principle exist.\n- Venus Zone / Venus Evolution Zone: closer-in orbits where a planet is more likely to lose its water and develop a runaway greenhouse climate.\n- Transition Zone: the overlap between these two, where planets may be either Earth-like or Venus-like.\n- Exoplanet Archive: a NASA catalogue of confirmed planets around other stars; Gaia DR3 is a European Space Agency star-mapping data release used to refine stellar properties.\n- JWST: the James Webb Space Telescope, which can analyse planetary atmospheres.\n- Exo-Venus / exo-Earth: planets around other stars that resemble Venus or Earth.",
-    "difficulty": "intermediate",
-    "one_liner": "The paper builds a target list of 23 rocky exoplanets in an \"Earth-to-Venus Transition Zone\" (plus 2 in the Venus Evolution Zone), using NASA Exoplanet Archive data updated with Gaia DR3, and assesses their demographics and follow-up observing potential.",
-    "plain": "Earth and Venus are similar in size and mass but ended up with very different climates, and scientists want to know why. This paper proposes studying rocky planets around other stars that sit between the zone where Earth-like water can persist and the zone where Venus-like conditions likely occur. The authors compiled a list of 23 such planets, plus 2 in the Venus zone, to help astronomers choose which ones to observe.",
-    "why": "Such planets could test how starlight strength affects whether a planet keeps its surface water, and could offer evidence about Venus's past that complements future Venus missions. The text presents this as a planning and target-selection tool; whether these observations will settle the Earth–Venus question is not shown here."
-   },
-   "abstract": "Venus and Earth, planets with similar masses and radii, provide astonishingly different environments, raising the question of why these two rocky worlds evolved so differently. Explaining this divergence is a central challenge in comparative planetology and astrobiology. Now, atmospheric studies of exoplanets can explore the possibilities of terrestrial planet evolution, especially in the era of JWST; however, we have not yet realized the critical insights rocky exoplanets in the Transition Zone (TZ) can provide. These TZ planets in the overlap between the Habitable Zone and Venus Zone can test how incident stellar irradiation affects surface water retention and habitability. Observations of exoplanets in the TZ can probe not only the emergence and decline of exoplanet habitability but also test hypotheses about Venus' past, complementing upcoming Venus flagship missions. Here, we analyze NASA's Exoplanet Archive, updated with Gaia DR3 data, and provide a target list of 23 rocky exoplanets in the Earth-to-Venus Transition Zone, along with 2 planets in the Venus Evolution Zone (EV). We examine their demographics and quantify their potential for follow-up observations. This list of rocky TZ and EV planets allows observers to optimize target selection and observing strategy for specific instruments. Characterizing exoplanets in the Transition Zone will be critical to investigating open questions about the emergence and decline of habitability on rocky worlds, the evolution from an exo-Earth to an exo-Venus, and Earth's future.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.23818",
-   "title": "NEXONN: Advancing the NEXOTRANS Exoplanet Atmospheric Retrieval Framework with Transformer-Based Neural Posterior Estimation for JWST Transmission Spectroscopy of WASP-39b",
-   "url": "https://arxiv.org/abs/2611.23818v1",
-   "authors": [
-    "Tasneem Basra Khan",
-    "Liton Majumdar",
-    "Mithun Patra",
-    "Tonmoy Deka",
-    "Swastik Dewan",
-    "Priyankush Ghosh",
-    "Vishal Meena"
-   ],
-   "label": "arXiv:2611.23818v1",
-   "primary_category": "astro-ph.EP",
-   "date": "2026-11-19",
-   "summary": {
-    "ai": true,
-    "background": "- Transmission spectroscopy: measuring how much starlight passes through a planet's atmosphere at different wavelengths, which reveals its chemistry.\n- Atmospheric retrieval: working backwards from a measured spectrum to the most likely atmospheric composition and temperature, with uncertainties.\n- Bayesian posterior: the range of plausible parameter values, with probabilities, consistent with the data.\n- C/O ratio: the balance of carbon to oxygen in the atmosphere, relevant to how the planet formed.\n- [M/H]: a measure of how metal-rich the atmosphere is compared with the Sun.\n- Neural posterior estimation: training a neural network on simulations so it can produce these probability ranges quickly once trained.\n- Normalizing flow and transformer: types of neural network architectures used for this task.\n- JWST instruments (NIRISS, NIRSpec, MIRI): infrared instruments aboard the telescope that cover different wavelength ranges.",
-    "difficulty": "research-level",
-    "one_liner": "NEXONN applies a transformer-conditioned normalizing-flow neural posterior estimator within the NEXOTRANS retrieval framework to infer WASP-39b's atmospheric properties from JWST transmission spectra, benchmarked against PyMultiNest.",
-    "plain": "Astronomers try to work out what a distant planet's atmosphere is made of by analysing the faint dimming of starlight as the planet passes in front of its star. The standard method of doing this is slow, so this paper builds a machine-learning tool that gives similar answers in seconds. The authors test it on simulated data and on real James Webb Space Telescope observations of the planet WASP-39b.",
-    "why": "Faster analysis could make it practical to study many planets at once, which is needed to understand how planets form and change over time. The text reports close agreement with the standard method on most parameters but also notes some parameter-dependent differences, so the tool's reliability is still being assessed rather than settled."
-   },
-   "abstract": "The James Webb Space Telescope is delivering unprecedented constraints on exoplanet atmospheres, but computationally intensive Bayesian retrievals challenge the transition from individual planets to population-level studies of planetary formation and evolution. We introduce NEXONN, a transformer-conditioned normalizing-flow framework within NEXOTRANS that enables rapid atmospheric posterior estimation with uncertainty quantification. Incorporating PandExo-based JWST noise, we benchmark NEXONN against PyMultiNest using simulated spectra and JWST observations of WASP-39 b (0.6-12 microns). For simulated MIRI/LRS data, eight posteriors achieve a mean overlap of 80.32%. Retrievals of combined NIRISS, NIRSpec, and MIRI observations yield consistent atmospheric properties. For the full dataset, NEXONN infers C/O = 0.82 (+0.01/-0.02) and [M/H] = 1.13 (+0.04/-0.04), compared with PyMultiNest values of 0.80 (+0.03/-0.01) and 1.19 (+0.05/-0.03). Divergence metrics, Wasserstein distances, posterior overlaps, and coverage tests assess posterior fidelity and uncertainty calibration, revealing parameter-dependent differences. Once trained, NEXONN performs posterior inference within seconds, enabling scalable population studies of exoplanet atmospheric composition, formation, and evolution.",
    "source": "arxiv"
   }
  ]

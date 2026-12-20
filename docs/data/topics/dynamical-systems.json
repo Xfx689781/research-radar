@@ -1,6 +1,6 @@
 {
  "slug": "dynamical-systems",
- "updated": "2026-12-19",
+ "updated": "2026-12-20",
  "papers": [
   {
    "uid": "arxiv:2612.27407",
@@ -760,54 +760,6 @@
     "why": "Data assimilation is used in weather forecasting and similar fields, where repeated state updates are costly, so a cheaper method with explicit uncertainty could be useful there. The text reports only benchmark experiments, so how well it transfers to real, large-scale systems is not established here."
    },
    "abstract": "Data assimilation (DA) in partially observed nonlinear systems requires repeated estimation of both hidden states and their uncertainty. Conventional nonlinear filtering can be computationally expensive and often relies on an explicit dynamical model. In this paper, we develop the Neural Conditional Gaussian Model (Neural CGM), a data-driven dynamical model that maps unobserved physical states into a learned latent space, where the dynamics of the latent states follow a conditional Gaussian structure. This structure allows closed-form DA updates in the latent space, while nonlinear encoder-decoder mappings retain the flexibility needed to represent complex dynamics in physical space. A key feature of Neural CGM is its treatment of uncertainty in DA. The latent posterior mean and covariance are mapped to the physical variables through a Gaussian decoder that combines local moment propagation with learned nonlinear corrections. The resulting physical-space posterior statistics depend on the sequentially updated latent distribution rather than on a separate post-processing estimate. The same statistics enter a Gaussian negative log-likelihood during training, so both the posterior mean and uncertainty affect the learned model. Because Neural CGM learns the dynamical model itself, it can also be used for state forecasting and simulation without explicit knowledge of the governing equations. Numerical experiments on benchmark nonlinear dynamical systems show accurate state estimation and forecasting while substantially reducing online assimilation cost relative to conventional nonlinear DA methods. Neural CGM is therefore suited to repeated state estimation, uncertainty quantification, and prediction from partial observations.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.23662",
-   "title": "Conditional limit theorems in dynamical systems",
-   "url": "https://arxiv.org/abs/2611.23662v1",
-   "authors": [
-    "Jason Atnip",
-    "Gary Froyland",
-    "Cecilia González-Tokman",
-    "Yushi Nakano",
-    "Sandro Vaienti"
-   ],
-   "label": "arXiv:2611.23662v1",
-   "primary_category": "math.DS",
-   "date": "2026-11-19",
-   "summary": {
-    "ai": true,
-    "background": "- Dynamical system: a rule that moves a point forward in time, step by step.\n- Hole (open system): a region where trajectories are considered lost once they enter it.\n- Transfer operator: a mathematical tool that tracks how the distribution of points evolves under the dynamics.\n- Spectral gap: a property of that operator implying that the system forgets its starting distribution at a fast, exponential rate.\n- Conditional limit theorem: a statistical law stated for trajectories conditioned on not having entered the hole.\n- Limit theorems (LLN, CLT, LDP, Berry–Esseen): standard results describing averages, fluctuations and rare deviations over long times.\n- Quenched random system: a random system where the randomness is fixed once and for all, and results must hold for almost every choice.",
-    "difficulty": "research-level",
-    "one_liner": "The paper builds a general set of conditional limit theorems (conditioning, Yaglom, decay of correlations, SLLN, CLT, LDP, Berry–Esseen) for open dynamical systems with a hole, under a spectral gap assumption on the open transfer operator, covering deterministic and quenched random cases.",
-    "plain": "The paper studies what happens to a system that moves step by step, when any trajectory that falls into a designated \"hole\" is lost and never returns. It asks how the behaviour of the orbits that survive, given that they have avoided the hole so far, can be described statistically. The authors prove a collection of such statistical laws and describe the long-run patterns they settle into.",
-    "why": "Open systems with holes model escape, leakage and transient behaviour, so results on the statistics of surviving trajectories may be relevant to those settings. The text does not indicate specific applications, so the broader practical reach is unclear from the abstract alone."
-   },
-   "abstract": "This paper develops a comprehensive theory of conditional limit theorems for open dynamical systems. We study the statistical properties of the dynamics within transient regimes by establishing a suite of limit theorems describing the behavior of trajectories under the condition that they remain outside a ``hole'', or region of no return. Under a spectral gap assumption for the associated open transfer operator, we first establish conditioning and Yaglom limits and identify the corresponding conditionally invariant and conditionally ergodic measures. We then establish conditional exponential decay of correlations and the Strong Law of Large Numbers for both deterministic and quenched random systems. We also obtain a conditional Central Limit Theorem, Large Deviation Principle, and Berry--Esseen theorem, with additional assumptions in the quenched random case. We also derive standard (non-conditional) limit theorems on the surviving set of points that never enter the hole.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.24040",
-   "title": "Stability analysis of stochastic differential equations with the Koopman operator",
-   "url": "https://arxiv.org/abs/2611.24040v1",
-   "authors": [
-    "François-Grégoire Bierwart",
-    "Gaëtan Louvet",
-    "Alexandre Mauroy"
-   ],
-   "label": "arXiv:2611.24040v1",
-   "primary_category": "math.DS",
-   "date": "2026-11-19",
-   "summary": {
-    "ai": true,
-    "background": "- Stochastic differential equations: equations of motion with a random noise term, such as particles jittering in a fluid.\n- Stability and attractivity: whether a system returns to or settles near a state, and whether it does so with probability one or in some other sense.\n- Koopman operator: a linear operator acting on functions of the state; it describes how observables evolve under the dynamics.\n- Koopman semigroup: the family of such operators indexed by time, for stochastic systems.\n- Eigenfunctions: special functions that the operator only rescales over time; their decay rates reveal long-run behaviour.\n- The deterministic version of these results already exists, and this paper extends it.",
-    "difficulty": "research-level",
-    "one_liner": "The paper links convergence of the Koopman semigroup to stability properties of stochastic differential equations, and shows that certain Koopman eigenfunctions capture stochastic attractivity, illustrated with two numerical examples.",
-    "plain": "The paper studies whether a system that is pushed around by random noise will settle toward a stable state over time. It uses the Koopman operator, a mathematical tool that tracks how measurements of a system evolve rather than the system's states themselves. The authors connect this tool's convergence behaviour to stability, and show that certain special functions tied to it capture when the noisy system tends to settle, with two numerical examples.",
-    "why": "Extending Koopman-based stability methods from deterministic to random systems could give a linear-algebra style route to analysing noisy dynamics. The text does not say how broadly the approach applies beyond the two examples, so its practical reach is unclear."
-   },
-   "abstract": "This paper investigates the stability of stochastic systems through the lens of the Koopman operator framework. In particular, we establish the connection between the convergence properties of the Koopman semigroup and specific stability properties of the underlying stochastic system. Moreover, we demonstrate that specific Koopman eigenfunctions capture stochastic attractivity properties and we illustrate these results with two numerical examples. This work mirrors existing Koopman operator-based stability results for deterministic systems and extends them to the stochastic framework.",
    "source": "arxiv"
   }
  ]

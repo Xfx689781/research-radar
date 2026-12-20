@@ -1,6 +1,6 @@
 {
  "slug": "harmonic-analysis",
- "updated": "2026-12-19",
+ "updated": "2026-12-20",
  "papers": [
   {
    "uid": "arxiv:2612.27935",
@@ -753,50 +753,6 @@
     "why": "The result settles exactly when a symmetric swap of two subspaces is possible, and it shows the group of symmetries of this small lattice of subspaces is always complemented. It is a structural statement in operator theory; the text does not indicate applications beyond this area."
    },
    "abstract": "Let $\\mathscr{M}$ and $\\mathscr{N}$ be non-trivial closed subspaces of a separable Hilbert space $\\mathscr{H}$ such that $\\mathscr{M}\\cap\\mathscr{N}=\\{0\\}$ and $\\mathscr{M}+\\mathscr{N}$ is dense in $\\mathscr{H}$. We characterize when there exists an invertible operator on $\\mathscr{H}$ which maps $\\mathscr{M}$ onto $\\mathscr{N}$ and $\\mathscr{N}$ onto $\\mathscr{M}$. We prove that such an operator exists if and only if $\\mathscr{M}$ and $\\mathscr{N}$ have a common algebraic complement. This happens if and only if either neither of the operators $(I-P)Q$ and $(I-Q)P$ is compact, or $P-Q$ is compact and $\\dim(\\mathscr{M}\\cap\\mathscr{N}^\\perp)=\\dim(\\mathscr{M}^\\perp\\cap\\mathscr{N})$, where $P$ and $Q$ are the orthogonal projections onto $\\mathscr{M}$ and $\\mathscr{N}$. Moreover, the operator can be chosen to be an involution. Consequently, the group of collineations of the diamond lattice $\\{\\{0\\},\\mathscr{M},\\mathscr{N},\\mathscr{H}\\}$ which fix $\\mathscr{M}$ and $\\mathscr{N}$ is always complemented in the group of all its collineations.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.24180",
-   "title": "Variational Estimates for the Hardy--Littlewood Maximal Operator on Finite Graphs",
-   "url": "https://arxiv.org/abs/2611.24180v1",
-   "authors": [
-    "Shengzhe Lu",
-    "Fayou Zhao"
-   ],
-   "label": "arXiv:2611.24180v1",
-   "primary_category": "math.CA",
-   "date": "2026-11-19",
-   "summary": {
-    "ai": true,
-    "background": "- Graph: a set of points (vertices) joined by edges; \"finite connected\" means finitely many points, all reachable from each other.\n- Maximal operator: for each point, take the largest average of the function over neighbourhoods centred there; this gives a new function.\n- Edge variation: the total size of changes in a function's values across edges of the graph.\n- Variational constant: a number bounding how much the maximal function's edge variation can exceed the original's.\n- Star graph: one central point joined to several outer points.\n- Exponent: a parameter p in the setting of function-size measures; results are stated for p greater than one.\n- Extremizer: a function that makes the inequality as tight as possible.",
-    "difficulty": "research-level",
-    "one_liner": "The paper establishes sharp uniform and graph-specific bounds on the edge variation of the centered Hardy–Littlewood maximal operator on finite connected graphs, and determines the optimal constant on star graphs for exponents above one.",
-    "plain": "The paper studies a way of averaging values on a network of points connected by edges, called a finite graph. It asks how much the averaged values can jump along edges compared with the original values. The authors find the best possible general constant for this, estimate the constant for each individual graph, and work out the exact answer for star-shaped graphs.",
-    "why": "The text is limited to the abstract, so its wider significance is unclear. It concerns discrete versions of a classical tool from analysis, the maximal operator, which is used in areas such as harmonic analysis and partial differential equations; any connection to those applications is not described in the text."
-   },
-   "abstract": "We study edge variation for the centered Hardy--Littlewood maximal operator on finite connected graphs. We determine the optimal uniform coefficient controlling the oscillation of the maximal function by the edge variation of the original function and derive two-sided estimates for the variational constant of an individual graph. These estimates involve point-mass tests, the diameter, and the number of edges. On star graphs, we determine the sharp constant for exponents greater than one and characterize all nonconstant real-valued extremizers for every exponent.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.24189",
-   "title": "Variational Estimates for the Fractional Maximal Operator on Finite Graphs",
-   "url": "https://arxiv.org/abs/2611.24189v1",
-   "authors": [
-    "Shengzhe Lu",
-    "Fayou Zhao"
-   ],
-   "label": "arXiv:2611.24189v1",
-   "primary_category": "math.CA",
-   "date": "2026-11-19",
-   "summary": {
-    "ai": true,
-    "background": "- Graph: a set of vertices (nodes) joined by edges; \"finite connected\" means finitely many nodes, all reachable from one another.\n- Maximal operator: replaces the value at a node with the largest (here, fractionally weighted) average over nearby nodes.\n- Fractional exponent α with 0<α<1: weights decay with distance in a non-integer power, interpolating between local and global averaging.\n- p-variation: a measure of how much a function changes along edges, using the p-th power of differences (p=∞ means the largest single jump).\n- Sharp constant: the smallest coefficient that makes an inequality hold for all functions, shown with extremal examples.\n- Complete graph: every pair of vertices is joined; star graph: one central vertex connected to all others.",
-    "difficulty": "research-level",
-    "one_liner": "The paper proves sharp edge-variation estimates for the centered fractional maximal operator on finite connected graphs, including exact constants on complete and star graphs.",
-    "plain": "The paper studies a way of averaging values over nearby points on a network of nodes and connecting lines, where a fractional exponent controls how quickly distant points lose influence. It asks how much this averaging can make a function's changes along the edges grow, measured in a \"variation\" sense. The authors find exact best-possible constants for the uniform oscillation estimate, and for complete graphs and star graphs they compute sharp constants and show when certain bounds hold.",
-    "why": "The text gives exact constants for specific graph families and shows when a sharp bound holds, which gives concrete benchmarks for this kind of inequality. Its connection to wider analysis or applications is not spelled out in the text, so any broader significance is unclear from this abstract alone."
-   },
-   "abstract": "We study edge variation estimates for the centered fractional maximal operator on finite connected graphs. For $0<α<1$, we determine the optimal coefficient in the uniform estimate of the oscillation of the maximal function by the edge $p$-variation of the original function. We also obtain two-sided variation bounds involving the number of vertices and the diameter. On complete graphs, we prove that the sharp $(p,q)$ constant is $(1-n^{α-1})(n-1)^{1/q-1/p}$ for all $0<p\\leq q\\leq\\infty$. On star graphs with $n\\geq4$, we determine the sharp infinite-exponent constant and show that the sharp constant for $p=2$ equals $1-n^{α-1}$ if and only if $n^{α-1}\\geq1/2$. Combining this with the known estimate for $p=1$, we also obtain sharp mixed estimates. Extremizers and counterexamples are given.",
    "source": "arxiv"
   }
  ]

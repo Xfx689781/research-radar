@@ -1,7 +1,68 @@
 {
  "slug": "bioengineering",
- "updated": "2026-12-19",
+ "updated": "2026-12-20",
  "papers": [
+  {
+   "uid": "biorxiv:10.64898/2026.12.18.775146",
+   "title": "A framework for exploiting evolutionary regulatory sequence diversity for large-scale synthetic biology.",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.18.775146v1",
+   "authors": [
+    "Alvarez-Gonzalez, G.",
+    "Williamson, J. J.",
+    "Fulton, S.",
+    "Ludlam, E. L.",
+    "Ellis, H. M.",
+    "Heap, J. T.",
+    "Blount, B. A."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.12.18.775146 v1",
+   "primary_category": "synthetic biology",
+   "date": "2026-12-20",
+   "summary": {
+    "one_liner": "A framework that screens evolutionarily divergent species for promoter and 3'UTR regulatory sequences against five design criteria, yielding a diverse characterised yeast (S. cerevisiae) parts library that improved stability in multi-gene pathways.",
+    "plain": "Engineers who build genetic circuits in cells often use short DNA \"switches\" that control how strongly a gene is turned on. These switches can behave differently once they sit next to other parts, which can break or destabilise a design. This paper describes a method for finding many new, varied switches in yeast-related species, then tests a chosen set of them and reports that the variety helped multi-gene designs stay stable over time.",
+    "why": "Long, multi-part genetic constructs often fail or drift, and a larger, well-characterised toolkit of parts could make bigger designs more reliable. The text reports measured gene expression across about three orders of magnitude and over 6,000 further candidate sequences, but it does not show how broadly the approach transfers beyond yeast.",
+    "background": "- Promoter: a DNA segment that switches on a gene and sets how strongly it is expressed.\n- 3'UTR: the untranslated region after a gene's coding sequence; it influences how stable the resulting messenger RNA is and how much protein is made.\n- Orthologue: the equivalent gene in a different species.\n- Synthetic biology: designing genetic parts and circuits so cells carry out new tasks.\n- Genetic stability: whether a built construct keeps working across generations without mutating or being lost.\n- Homology: sequence similarity; similar sequences can recombine or interfere, which is why the framework screens for it.\n- Saccharomyces cerevisiae: baker's or brewer's yeast, a common model organism.",
+    "difficulty": "intermediate",
+    "ai": true
+   },
+   "abstract": "In synthetic biology, DNA toolkits commonly rely on regulatory parts characterised in isolation. As designs increase in complexity and size, emergent properties between these parts and their context can arise that compromise the assembly, integrity and long-term stability of constructs. To address this, we developed a hierarchical framework for identifying regulatory sequences across evolutionarily divergent species, that selects candidates against five criteria simultaneously: functional diversity, unintended context-dependent activity, homology to the host genome, sequence repetition and homology within the library, and compatibility with existing DNA assembly methods. Using this framework we generated a highly sequence-diverse collection of promoters and 3'UTRs for Saccharomyces cerevisiae. From this collection, unsupervised clustering-based sampling selected a diversified subset of 225 promoters and 226 3'UTRs for characterisation. Gene expression from these parts spanned three orders of magnitude and both mirrored and extended beyond the distributions of their endogenous orthologues. We additionally provide over 6,000 sequences meeting the same design criteria. We further demonstrate the use of the diverse characterised parts in combinatorial multi-gene pathways, showing improved genetic stability over constructs derived from less diverse toolkits. The framework developed here provides a generalisable approach for generating regulatory sequence libraries for stable, large-scale synthetic genetic designs.",
+   "source": "biorxiv"
+  },
+  {
+   "uid": "biorxiv:10.64898/2026.12.14.773951",
+   "title": "De novo design of high-affinity miniproteins that inhibit α-synuclein fibril formation",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.14.773951v1",
+   "authors": [
+    "Bachas, S.",
+    "Tran, V. Q.",
+    "Werner, S.",
+    "Collins, K. M.",
+    "Kunka, A.",
+    "Sangkhapreecha, P.",
+    "Calman, I.",
+    "lawton, a.",
+    "Nelliat, A.",
+    "Benjamin, D.",
+    "Lakomek, N.",
+    "Buell, A. K.",
+    "Hoyer, W.",
+    "Shaykhalishahi, H."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.12.14.773951 v1",
+   "primary_category": "bioengineering",
+   "date": "2026-12-20",
+   "summary": {
+    "one_liner": "Computationally designed miniproteins, built around a β-hairpin segment of α-synuclein, bind the monomeric protein with nanomolar affinity and slow its aggregation into fibrils in vitro.",
+    "plain": "Parkinson's disease is linked to a protein called α-synuclein that clumps into harmful fibers in the brain. The researchers used computer-based protein design to create small synthetic proteins that grab onto a specific piece of this protein, aiming to block the clumping. They report that the best candidates bind tightly, keep their shape at high temperature, and slow fiber formation when present in small amounts.",
+    "why": "Disordered proteins such as α-synuclein are hard drug targets because they lack a stable shape to grip, so a binder that works on one defined region is a notable design step. The work is laboratory-only, and the text does not show any effect in cells, animals or patients, so its relevance to treating disease is still unproven.",
+    "background": "- α-synuclein: a brain protein involved in signaling between nerve cells; in Parkinson's and related disorders it misfolds and aggregates into amyloid fibrils.\n- Intrinsically disordered protein: a protein without a fixed 3D shape, which makes it hard to target with drugs.\n- β-hairpin / β-strand: a pair of protein strands folded back on each other, a common structural motif.\n- Miniprotein: a small, engineered protein of a few dozen to about a hundred amino acids.\n- Dissociation constant (KD): a measure of binding strength; lower means tighter binding (nanomolar = billionths of a molar).\n- Biolayer interferometry, FIDA, NMR, CD: laboratory methods for measuring binding, binding strength in solution, atomic-level binding site, and secondary structure.\n- Seeded growth / elongation: adding existing fibril fragments to speed up new fiber formation, used to test inhibitors.\n- Fc fusion: attaching a protein to an antibody fragment to improve stability or handling.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "De novo protein design enables programmable molecular recognition, yet intrinsically disordered proteins (IDPs) remain challenging targets because they lack well-defined structural interfaces. -synuclein (Syn), a protein involved in synaptic vesicle regulation, undergoes pathological aggregation into amyloid fibrils associated with Parkinson's disease and related synucleinopathies. Selective stabilization of local conformational states offers a potential strategy for modulating amyloid assembly. Here, we use {beta}-strand augmentation as a design principle and the Syn segment encompassing the AS69-bound {beta}-hairpin core as a biologically informed template to generate miniproteins that inhibit fibril formation. Combining generative protein design with rapid cell-free expression and biolayer interferometry (BLI), we identified BB-6, a single-domain miniprotein with a dissociation constant (KD) of 60.1 nM for full-length Syn, from an initial panel of 24 designs. Flow-induced dispersion analysis (FIDA) independently supported recognition of full-length monomeric Syn in solution, yielding an apparent KD of 31 nM. Subsequent phage-display screening of 1,000 computationally designed miniproteins expanded the sequence and predicted scaffold diversity of the binder panel. Selected fragment crystallizable (Fc) fusions exhibited apparent single-digit nanomolar binding affinities. BB-6 and HS-31 retained nanomolar binding to the familial Parkinson's disease-associated A53T and E46K variants. Chemical protein footprinting and residue-resolved nuclear magnetic resonance (NMR) measurements supported recognition of the intended Syn region, while circular dichroism (CD) revealed binding-associated gains in ordered secondary structure. BB-6 exhibited low nonspecific binding in a baculovirus-particle enzyme-linked immunosorbent assay (BVP ELISA) in both His-tagged and Fc-fused formats. HS-31 displayed an apparent melting temperature of 76 {degrees}C, and BB-6 remained incompletely unfolded at 90 {degrees}C. Both miniproteins inhibited spontaneous aggregation at substoichiometric concentrations, reduced elongation-dominated seeded growth by more than 90% at equimolar concentrations relative to Syn monomer. Together, these findings demonstrate that biologically informed conformational templates, generative protein design and experimental optimization enable the engineering of high-affinity, thermally robust miniproteins that modulate the assembly of IDPs, providing a framework for targeting pathological protein aggregation.",
+   "source": "biorxiv"
+  },
   {
    "uid": "biorxiv:10.64898/2026.12.16.774653",
    "title": "Robust assembly of plant plastomes in yeast for synthetic biology",
@@ -21,12 +82,12 @@
    "primary_category": "synthetic biology",
    "date": "2026-12-19",
    "summary": {
-    "one_liner": "The paper compares three yeast-based strategies for assembling complete chloroplast genomes (plastomes) of potato and tobacco, finding that a pre-cloned assembly approach reached at least 90% efficiency for an engineered potato and a redesigned tobacco plastome.",
-    "plain": "Plants carry a small, separate genome inside their chloroplasts, the organelles that do photosynthesis. This paper is about building complete copies of these genomes in the lab, with planned changes, so they can later be tested in plants. The authors tried three ways of stitching the DNA together using yeast, and only one, a pre-cloned approach, worked well for both potato and tobacco.",
-    "why": "Being able to build and edit whole chloroplast genomes is a prerequisite for designing new chloroplast functions in crops, which the authors link to agriculture and sustainability goals. The text presents this as an early methods step rather than a demonstrated crop or product, so its practical reach is still uncertain.",
+    "ai": true,
     "background": "- Plastome: the complete DNA of a chloroplast, a small circular genome separate from the plant's nuclear DNA.\n- Chloroplast: the organelle inside plant cells where photosynthesis happens.\n- Yeast homologous recombination: a natural DNA-repair process in yeast that joins DNA pieces sharing matching end sequences; used here as a tool to assemble large DNA constructs.\n- TAR cloning (transformation-associated recombination): a yeast-based method for capturing large DNA segments.\n- Solanaceae: the nightshade plant family, including potato and tobacco.\n- Pre-cloned assembly: building the genome from pieces that were first cloned separately, adapted from a prior workflow for a marine diatom (Phaeodactylum tricornutum).\n- Assembly efficiency: the share of attempts that yield a correctly built genome.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The paper compares three yeast-based strategies for assembling complete chloroplast genomes (plastomes) of potato and tobacco, finding that a pre-cloned assembly approach reached at least 90% efficiency for an engineered potato and a redesigned tobacco plastome.",
+    "plain": "Plants carry a small, separate genome inside their chloroplasts, the organelles that do photosynthesis. This paper is about building complete copies of these genomes in the lab, with planned changes, so they can later be tested in plants. The authors tried three ways of stitching the DNA together using yeast, and only one, a pre-cloned approach, worked well for both potato and tobacco.",
+    "why": "Being able to build and edit whole chloroplast genomes is a prerequisite for designing new chloroplast functions in crops, which the authors link to agriculture and sustainability goals. The text presents this as an early methods step rather than a demonstrated crop or product, so its practical reach is still uncertain."
    },
    "abstract": "Synthetic plastomes represent an emerging frontier in plant engineering, offering the potential to redesign chloroplast function and introduce complex, coordinated genetic modifications with applications in biotechnology, agriculture, and environmental sustainability. However, extensive manipulation of plastid genomes remains a significant technical challenge. Here, we evaluated strategies for assembling complete plastomes in two members of the Solanaceae family, potato (Solanum tuberosum) and tobacco (Nicotiana tabacum), using yeast homologous recombination. Three approaches were investigated: transformation-associated recombination (TAR) cloning, PCR-based assembly, and pre-cloned assembly. While TAR cloning and PCR-based methods were unsuccessful in the respective species, the pre-cloned strategy achieved assembly efficiencies of [&ge;]90% for both an engineered potato plastome and a redesigned synthetic tobacco plastome. This approach, adapted from a recently established workflow for constructing Phaeodactylum tricornutum chloroplast genomes, demonstrates the feasibility and transferability of extending plastome assembly across distantly related photosynthetic eukaryotes. Successful recovery across yeast and bacterial hosts, together with sustained maintenance of the potato plastome in bacteria, further demonstrates the utility of microbial chassis for iterative plastome engineering. Given the conservation of plastome architecture across plant lineages, this framework is broadly applicable to the assembly of higher plant plastomes. Establishing a reliable method for synthetic plastome assembly represents an important first step toward overcoming the practical barriers to engineering synthetic chloroplasts and, ultimately, synthetic plants.",
    "source": "biorxiv"
@@ -53,12 +114,12 @@
    "primary_category": "synthetic biology",
    "date": "2026-12-19",
    "summary": {
-    "one_liner": "A dual-intein \"sandwich\" expression platform in E. coli produces two reported saltiness-enhancing peptides and a tandem fusion, with chitin-alginate affinity purification and electronic-tongue sensory readouts.",
-    "plain": "The paper looks for ways to make salt-boosting peptides, which could let food makers cut sodium while keeping a salty taste. Instead of extracting peptides from protein hydrolysates, the authors engineered E. coli bacteria to make three peptides inside a carrier protein that is later cut to release them. The peptides were purified and tested with an electronic tongue, which reported higher salt-associated responses when peptides were added to salt.",
-    "why": "Excess dietary sodium is linked to hypertension and heart disease, so cheaper ways to keep food tasting salty are of public health interest. The work is a laboratory and instrument-based proof of concept; the text does not show effects in real foods or in people, so its relevance to actual sodium reduction is not yet established.",
+    "ai": true,
     "background": "- Saltiness-enhancing peptides: short chains of amino acids that can make a food taste saltier at lower sodium levels.\n- Recombinant expression: having bacteria manufacture a protein or peptide from an inserted gene.\n- Plasmid: a small circular DNA molecule used to carry the engineered gene into bacteria.\n- Intein: a self-cutting protein segment; here two inteins with chitin-binding tags allow capture on a chitin column and release of the peptide without leftover tags.\n- IPTG: a chemical used to switch on gene expression in bacteria.\n- Hill-function model: a standard mathematical curve describing how a switch-like response changes with inducer concentration.\n- SDS-PAGE and immunoblotting: lab methods that check protein size and identity.\n- UHPLC: a high-resolution liquid chromatography method used to estimate purity.\n- Electronic tongue: an instrument with sensors that gives a numerical taste profile; it is not a human taste test.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "A dual-intein \"sandwich\" expression platform in E. coli produces two reported saltiness-enhancing peptides and a tandem fusion, with chitin-alginate affinity purification and electronic-tongue sensory readouts.",
+    "plain": "The paper looks for ways to make salt-boosting peptides, which could let food makers cut sodium while keeping a salty taste. Instead of extracting peptides from protein hydrolysates, the authors engineered E. coli bacteria to make three peptides inside a carrier protein that is later cut to release them. The peptides were purified and tested with an electronic tongue, which reported higher salt-associated responses when peptides were added to salt.",
+    "why": "Excess dietary sodium is linked to hypertension and heart disease, so cheaper ways to keep food tasting salty are of public health interest. The work is a laboratory and instrument-based proof of concept; the text does not show effects in real foods or in people, so its relevance to actual sodium reduction is not yet established."
    },
    "abstract": "Excess dietary sodium remains a major contributor to hypertension, cardiovascular disease, and renal dysfunction, yet reformulation is difficult because salt simultaneously governs taste, preservation, texture, and processing performance. Saltiness-enhancing peptides could preserve perceived salt intensity at lower sodium concentrations, but conventional recovery from protein hydrolysates requires multiple purification steps, whereas direct recombinant expression of short peptides is limited by degradation, translational stress, and potential truncation during purification. We developed SaltEnPep, an integrated synthetic biology and process-engineering platform for producing defined saltiness-enhancing peptides in Escherichia coli. Two reported peptides, Pep_1 (EDEGEQPRPF) and Pep_2 (NQITKPNDVY), and a tandem fusion, Pep_3 (EDEGEQPRPFNQITKPNDVY), were embedded between Sce VMA1 and Mxe GyrA intein modules carrying chitin-binding domains, creating a dual-intein sandwich architecture designed for affinity purification and tagless peptide release. Molecular validation by NdeI/XhoI restriction analysis and Sanger sequencing of the full expression cassettes confirmed the expected inserts of the 7,338-bp Pep_1 and Pep_2 plasmids and the 7,368-bp Pep_3 plasmid. A Hill-function model linked IPTG concentration, promoter cooperativity, and protein-length-dependent expression capacity, predicting a broad saturation regime and potential expression constraints in the 781-791-residue fusions. SDS-PAGE and anti-CBD immunoblotting detected full-length products near 86 kDa after induction. Sequential optimization of chitin-alginate chromatography identified 5-mm beads, a 10-cm bed, pH 7.5, and 50 mM DTT as the most productive tested conditions, with maximal recovery after 28-29 h. UHPLC supported recombinant peptide recovery with relative purities of 50.8% for Pep_1, 92.7% for Pep_2, and 95.4% for Pep_3. Electronic-tongue profiling showed that all peptide-NaCl combinations shifted toward higher salt-associated responses than NaCl alone, corresponding to increases in the instrument's salt-associated score of 77.08%, 68.75%, and 70.83% for Pep_1, Pep_2, and Pep_3, respectively. SaltEnPep therefore connects regulatory modelling, recombinant expression, affinity processing, chemical characterization, and sensory phenotype within a single systems-oriented workflow, providing a modular foundation for microbial production and future food-matrix validation of peptide-enabled sodium-reduction strategies. By treating construct architecture, induction, translation load, cleavage kinetics, product purity, and taste output as coupled design layers, the platform also establishes a quantitative basis for iterative optimization rather than isolated empirical screening across scales. This integration supports future optimization of scalable, food-compatible peptide manufacturing.",
    "source": "biorxiv"
@@ -1632,86 +1693,6 @@
     "why": "The reported gains are measured in mice and pigs and include partial rescue of photoreceptors in a mouse degeneration model and reduced laser-induced blood vessel growth, so they are preliminary and not yet tested in patients. If the approach holds up, it could make retinal gene therapy simpler to deliver, but the text does not show clinical safety or efficacy."
    },
    "abstract": "Inherited retinal diseases are leading candidates for gene therapy, but photoreceptor-directed adeno-associated virus (AAV) vectors still require subretinal injection, which treats only part of the retina and carries surgical risk. Intravitreal delivery is simple and panretinal, yet inner-retinal barriers block most capsids, and capsids selected in one species rarely translate. Mapping retinal glycans across seven mammals, we found heparan sulfate (HS) marking the inner limiting membrane and terminal N-acetylglucosamine (GlcNAc) enriched on photoreceptor segments. These invariants defined a two-part design principle, attenuated HS binding with strong terminal GlcNAc engagement, implemented as a sequential in vitro selection, Conserved Receptor-Selection Technology (CReST). Its lead GlcNAc-selected capsid, AAV2.IvtB, increased retinal transgene expression 6.5-fold over AAV2.7m8 in mice and photoreceptor transduction 2.5-fold in pigs, acting through terminal GlcNAc engagement. It partially preserved photoreceptors in rd10 mice and suppressed laser-induced choroidal neovascularization. CReST is a receptor-guided, animal-free route to capsids with a defined, conserved mechanism.",
-   "source": "biorxiv"
-  },
-  {
-   "uid": "biorxiv:10.64898/2026.11.16.767176",
-   "title": "VINCIT: A virus-incorporated biomaterial niche enables spatially controlled in vivo CAR T cell engineering",
-   "url": "https://www.biorxiv.org/content/10.64898/2026.11.16.767176v1",
-   "authors": [
-    "Goodier, K. D.",
-    "Zhu, Y.",
-    "Wei, C.",
-    "Jiang, Z.",
-    "Jiang, Y.",
-    "Lu, X.",
-    "Chen, S.",
-    "Greco, A.",
-    "Yu, D.",
-    "Liu, X.",
-    "Choy, J.",
-    "Su, Y.",
-    "Ma, J.",
-    "Lin, J.",
-    "Kong, J.",
-    "Wang, E.",
-    "Luong, D.",
-    "Wilson, D. S.",
-    "Doloff, J. C.",
-    "Schneck, J.",
-    "Konig, M. F.",
-    "Mao, H.-Q."
-   ],
-   "label": "bioRxiv doi:10.64898/2026.11.16.767176 v1",
-   "primary_category": "bioengineering",
-   "date": "2026-11-19",
-   "summary": {
-    "ai": true,
-    "background": "- CAR T cells: a patient's own immune T cells fitted with a synthetic receptor that lets them recognize and kill a specific target, here CD19 on B cells.\n- Viral vectors: engineered viruses (adeno-associated and lentiviral) used as delivery vehicles to insert genes into cells; \"transduction\" means successful gene delivery into a cell.\n- Hydrogel / nanofiber composite: a water-swollen, gel-like material built from very fine fibers that can be injected and act as a local depot.\n- Humanized mouse model: a mouse given human immune cells or tissues so that human-like immune responses can be studied.\n- Neutrophils: common white blood cells that help recruit other immune cells; the paper reports depleting them reduced recruitment and T cell programming.\n- Preclinical: tested in animals or cells, not yet in human patients.",
-    "difficulty": "research-level",
-    "one_liner": "VINCIT is an injectable nanofiber hydrogel that retains viral vectors locally to recruit immune cells and generate CAR T cells in vivo, reporting spatially confined transgene expression, CD19+ B cell depletion, and extended survival in a humanized lymphoma mouse model.",
-    "plain": "Cell therapies that reprogram a patient's T cells to attack cancer usually require removing cells from the body and engineering them in a lab first. This paper describes a gel that is injected under the skin and holds gene-delivery viruses in one place, so immune cells that pass through can be modified there and then travel back into the bloodstream. In the mouse experiments described, this local approach confined gene expression to the site better than intravenous virus delivery and transduced more T cells than injecting free virus alone.",
-    "why": "Making CAR T cells inside the body could avoid the costly, slow manufacturing step and reduce off-target gene delivery to other tissues. The text reports a single treatment extending median survival in a mouse lymphoma model from 32 to 110 days, but this is preclinical work in mice, so its relevance to human therapy is not yet established."
-   },
-   "abstract": "In vivo generation of chimeric antigen receptor (CAR) T cells could bypass the complex manufacturing required for conventional cell therapies, but systemic gene delivery remains limited by off target exposure and inefficient access to target immune cells. Here, we develop VINCIT (Virus Incorporated Niche for Cellular ImmunoTherapy), an injectable nanofiber hydrogel composite that establishes a localized immune-engineering niche for CAR T cell generation in vivo. VINCIT spatially retains viral vectors while recruiting endogenous immune cells, enabling local transduction of T cells, after which the engineered T cells enter the circulation. VINCIT spatially confines transgene expression compared with intravenous viral delivery and markedly enhances T cell transduction compared with subcutaneously injected free virus. VINCIT is compatible with both adeno-associated and lentiviral vectors, and CAR T cells generated in vivo exhibit antigen-specific effector responses and mediate CD19+ B cell depletion. In a humanized mouse model of lymphoma, a single VINCIT administration produces sustained tumor control and extends median survival from 32 to 110 days. Mechanistically, efficient CAR T cell generation requires coordinated interactions among multiple immune populations, with neutrophil depletion markedly reducing cellular recruitment and subsequent T cell programming. These findings establish a localized biomaterial niche for spatially controlled in vivo immune cell engineering.",
-   "source": "biorxiv"
-  },
-  {
-   "uid": "biorxiv:10.64898/2026.11.16.766976",
-   "title": "ALI MEA60: A porous thin-film microelectrode array for air-liquid interface electrophysiology of 3D excitable tissues",
-   "url": "https://www.biorxiv.org/content/10.64898/2026.11.16.766976v1",
-   "authors": [
-    "Friscourt, F.",
-    "Stoppini, L.",
-    "Sivakumar, S.",
-    "Heuschkel, M. O.",
-    "Nikles, L.",
-    "Ribierre, T.",
-    "Nguyen, T.-T.",
-    "Puceat, M.",
-    "Jaconi, M.",
-    "Scapozza, L.",
-    "Armada-Moreira, A.",
-    "Monni, L.",
-    "Di Clemente, A.",
-    "Giugliano, M.",
-    "Alvarez-Collazo, J.",
-    "Meents, J. E.",
-    "Schoenecker, S.",
-    "Roux, A."
-   ],
-   "label": "bioRxiv doi:10.64898/2026.11.16.766976 v1",
-   "primary_category": "bioengineering",
-   "date": "2026-11-19",
-   "summary": {
-    "ai": true,
-    "background": "- Microelectrode array (MEA): a flat dish or chip with many tiny electrodes that record electrical activity from cells sitting on it.\n- Spheroid / organoid: a small 3D ball of cells grown in a dish that imitates some features of an organ, such as brain or heart.\n- Excitable tissue: tissue, like nerve or heart muscle, that produces electrical spikes.\n- Air-liquid interface (ALI) culture: the tissue sits on a porous membrane with its top exposed to air and its base fed by medium, which improves oxygen and nutrient supply.\n- Spikes vs. local field potentials: spikes are fast signals from single neurons; local field potentials are slower signals from groups of cells.\n- Impedance and noise: how much an electrode resists current and how much random electrical background it adds; lower values mean cleaner recordings.\n- Pharmacological wash-in/wash-out: adding a drug to the tissue and then rinsing it away to see the effect.\n- Linear mixed-effects model: a statistical method for tracking repeated measurements from the same samples over time.",
-    "difficulty": "research-level",
-    "one_liner": "A porous polyimide microelectrode array with 60 thin-film electrodes and a basal perfusion chamber, designed for long-term air-liquid interface recordings from 3D excitable tissues such as neural spheroids, organoids, and brain slices, characterized for impedance, noise, 60-day stability, and pharmacological responses.",
-    "plain": "Researchers built a small chip that listens to electrical signals from three-dimensional clumps of nerve or heart cells grown in the lab, and keeps them alive by exposing their top surface to air while feeding them from below. They tested it on 41 devices for electrical noise and resistance, and followed neural spheroids for 60 days, with about 85% of the working channels still working at the end. The chip also picked up the expected drug responses in neural and heart tissue and recorded from brain slices and brain organoids.",
-    "why": "Long-term recording from 3D tissue is hard, so a standardized, commercially compatible platform with a published stability benchmark could help disease modelling and drug screening. The text does not show how it compares with other devices beyond the authors' own characterization, and its value for those uses is still to be tested by others."
-   },
-   "abstract": "Objective: Conventional microelectrode arrays (MEAs) are suboptimal for long-term electrophysiology of three-dimensional (3D) excitable tissues, as limited oxygenation, nutrient diffusion, and tissue-electrode coupling compromise recording stability. Air-liquid interface (ALI) culture mitigates these constraints, but existing ALI MEA platforms are limited in channel count, flexibility, and compatibility with commercial multichannel acquisition systems. We developed and comprehensively characterized a next-generation ALI MEA for standardized, long-term recordings across multiple 3D excitable tissue models. Approach: The novel ALI MEA60 is composed of a porous polyimide membrane that integrates an array of 60 thin film microelectrodes (59 recording, one reference) and a basal perfusion chamber with Luer-lock connectors for controlled medium exchange and pharmacological wash-in/wash-out. It is compatible with the MEA2100-Mini data acquisition system (Multi Channel Systems). We characterized electrode impedance and noise across 41 ALI MEA60 devices, assessed 60-day stability with human iPSC-derived neural spheroids (N = 7 MEAs, 121 recordings) using a standardized longitudinal framework and linear mixed-effects models, and evaluated its versatility through pharmacological assays and recordings from human neural spheroids, brain organoids, ex vivo brain slices, and cardiac organoids. Main results: The platform showed reproducible electrical performance (median impedance 56 kOhms; at 1 kHz) and low noise (approx. 5uV Root Mean Square (RMS) in saline, 10-20 uV in medium), resolving spikes and local field potentials simultaneously. Recording remained stable for at least 60 days, with a stable noise floor and ~85% persistence of initial functional channels. Neural spheroids reproduced the standard qualitative signatures to gabazine, 4-aminopyridine (4-AP), and 6-Cyano-7-nitroquinoxaline-2,3-dione/D-2-amino-5-phosphonovalerate (CNQX/D-AP5), while cardiac organoids showed the expected beta-adrenergic response to isoproterenol. The ALI MEA60 can similarly record signals from human brain slices and organoids without hardware modification. Significance: The ALI MEA60 combines ALI culture, chronic recording stability, standardized pharmacological testing and cross-tissue compatibility in a single ready-to-use platform. It also establishes a reproducible framework for benchmarking long-term electrophysiological performance, thereby supporting disease modelling, drug discovery, organ-on-chip technologies and future chronic 3D electrophysiology systems. Keywords: microelectrode array (MEA); air-liquid interface (ALI); 3D excitable tissues; neural spheroids; cardiac organoids; chronic electrophysiology.",
    "source": "biorxiv"
   }
  ]

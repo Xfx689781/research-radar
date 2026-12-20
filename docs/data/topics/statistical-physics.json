@@ -1,6 +1,6 @@
 {
  "slug": "statistical-physics",
- "updated": "2026-12-19",
+ "updated": "2026-12-20",
  "papers": [
   {
    "uid": "arxiv:2612.27377",
@@ -786,58 +786,6 @@
     "why": "It reframes head specialization as something governed by how much data is available, not only by training duration, which could inform how much data is needed before internal structure forms. The text does not establish how far these simplified-model results carry over to large real models, so that link remains open."
    },
    "abstract": "Attention heads specialize into distinct functions during training, often emerging in stages together with sharp changes in model behavior. While this phenomenon has mostly been studied as a function of training time, we ask how head specialization depends on the amount of available training data. Empirically, we find that heads specialized to syntactic relations in BERT emerge as the dataset size increases. We then study this phenomenon in a solvable high-dimensional model of multi-head attention and establish that, in this model, head specialization is a genuine phase transition in sample complexity, corresponding to a non-analyticity in the test error and other observables. Depending on data structure and regularization, specialization can follow uninformative head differentiation or occur through a cascade of phase transitions that progressively recover weaker latent features, providing a statistical form of simplicity bias. Finally, we relate these statistical transitions to the stagewise emergence of specialized heads during online learning, disentangling statistical from dynamical origins of head specialization.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.25178",
-   "title": "The phase diagram of fluid hydrogen near melting from machine-learned interatomic potentials trained on quantum Monte Carlo",
-   "url": "https://arxiv.org/abs/2611.25178v1",
-   "authors": [
-    "Shubhang Goswami",
-    "Hongwei Niu",
-    "Ilnur Saitov",
-    "Mathieu Istas",
-    "Yubo Yang",
-    "Scott Jensen",
-    "Markus Holzmann",
-    "Carlo Pierleoni",
-    "David Ceperley"
-   ],
-   "label": "arXiv:2611.25178v1",
-   "primary_category": "cond-mat.str-el",
-   "date": "2026-11-19",
-   "summary": {
-    "ai": true,
-    "background": "- Hydrogen molecules are pairs of atoms; at high pressure and temperature they can dissociate into single atoms.\n- A first-order phase transition is an abrupt change, like ice melting, with a jump in density; it ends at a critical point where the distinction between the two phases disappears.\n- A triple point is where three phases (here, two liquids and a solid) coexist.\n- Molecular dynamics simulates how atoms move over time; path-integral methods include quantum effects of light nuclei.\n- Machine-learned interatomic potentials are fitted models that predict forces between atoms much faster than direct quantum calculations.\n- Quantum Monte Carlo is a high-accuracy numerical method for solving the quantum many-body problem; finite-size scaling is a way to locate critical points from simulations of different system sizes.\n- Ramp compression is an experimental technique that compresses a sample smoothly over time to high pressure.",
-    "difficulty": "research-level",
-    "one_liner": "Classical and quantum path-integral molecular dynamics with two machine-learned interatomic potentials trained on quantum Monte Carlo data map the liquid phase diagram of dense hydrogen near melting, reporting a molecular-to-atomic liquid transition, its critical points, and triple points.",
-    "plain": "This paper studies how hydrogen changes when it is squeezed and heated near its melting point, specifically whether its molecules (pairs of atoms) break apart in a sudden jump or gradually. The authors ran computer simulations using machine-learned models that were trained on very accurate quantum calculations. They report that both models show a sudden, first-order change from molecular liquid to atomic liquid, which ends at critical points, and that triple points lie where this change meets the melting curve.",
-    "why": "Dense hydrogen matters for planetary interiors such as those of giant planets, and the paper says its predicted triple points should produce clear signatures in ramp-compression experiments. The text does not go further, so the link to specific experiments or planetary models is something a reader should check in the full paper."
-   },
-   "abstract": "Dissociation of molecular hydrogen increasing temperature or pressure may either occur gradually or abruptly, via a phase transition. Despite considerable experimental and theoretical efforts, the phase diagram of dense hydrogen at temperatures above solid melting is not precisely known. Here, we perform classical and quantum Path Integral molecular dynamics simulations of dense hydrogen using two machine-learned interatomic potentials both trained on quantum Monte Carlo energies and forces. The resulting phase diagram is constructed using state-of-the-art techniques. Both models show a first-order phase transition from the molecular to the atomic liquid terminating in critical points whose locations were determined using finite-size scaling techniques. Triple points, located at the highest temperature of the melting curve, are found at the intersection of the liquid-liquid lines with the melting curve and should lead to clear signatures in ramp compression experiments.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.24560",
-   "title": "A Monte Carlo study of closely packed two-patch particles with frustrated interactions",
-   "url": "https://arxiv.org/abs/2611.24560v1",
-   "authors": [
-    "Rui Ding",
-    "Yan-Wei Li",
-    "Hao Hu"
-   ],
-   "label": "arXiv:2611.24560v1",
-   "primary_category": "cond-mat.stat-mech",
-   "date": "2026-11-19",
-   "summary": {
-    "ai": true,
-    "background": "- Patchy particles: particles with localized attractive or repulsive regions (patches) that control how they bond.\n- Close packing: particles arranged so that they nearly touch with little empty space, here in two dimensions.\n- Frustration: when interactions conflict so no single arrangement can satisfy all of them, often leaving many near-equal lowest-energy states.\n- Ground state: the lowest-energy configuration of a system, here found by simulation rather than exact solution.\n- Monte Carlo simulation: a computer method that makes random trial changes and accepts them by probabilistic rules to sample configurations.\n- Orientational order and nematic order parameter: measures of how aligned particle directions are; disorder means no preferred alignment.\n- BKT (Berezinskii–Kosterlitz–Thouless) transition: a two-dimensional phase transition involving vortex-like defects, referenced from an earlier paper.\n- Correlation decay: how quickly the orientation of one particle stops influencing distant ones; exponential decay means a short correlation length.",
-    "difficulty": "research-level",
-    "one_liner": "A Monte Carlo study of closely packed two-patch particles in 2D, showing that competing (frustrated) patch and nonpatch interactions lead to disordered orientational ground states with exponentially decaying correlations.",
-    "plain": "This paper looks at tiny particles with two sticky spots (\"patches\") packed tightly on a flat surface, and asks how their orientations arrange themselves. The authors set up interaction rules that pull in competing directions, so the particles cannot satisfy all of them at once. They then used a computer simulation with a special update method to search for the lowest-energy arrangements and found that these arrangements are disordered, with the orientation links fading quickly with distance.",
-    "why": "It suggests that designing patchy particles could be a way to build orientationally disordered two-dimensional materials, which is a state that is otherwise hard to engineer. The text does not show how far this extends beyond the specific model studied, so its wider relevance is uncertain."
-   },
-   "abstract": "Recently it was found that closely packed two-patch particles exhibit rich orientational ordering behaviors, e.g., nonmonotonic changes of the nematic order parameter and double BKT phase transitions [arXiv:2509.03981]. In this work, we show that, with repulsive patch-patch, attractive patch-nonpatch and intermediate nonpatch-nonpatch interactions, there exist frustrations in the system of closely packed two-patch particles. To investigate the ground states of the system, we design a Markov Chain Monte Carlo algorithm with single-defect propagation. The simulation results show that the ground states are disordered and the correlation functions decay exponentially with the distance. These results demonstrate that in 2D close packing one could design patchy particles to explore orientationally disordered systems.",
    "source": "arxiv"
   }
  ]

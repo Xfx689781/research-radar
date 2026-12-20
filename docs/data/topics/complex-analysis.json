@@ -1,6 +1,6 @@
 {
  "slug": "complex-analysis",
- "updated": "2026-12-19",
+ "updated": "2026-12-20",
  "papers": [
   {
    "uid": "arxiv:2612.28084",
@@ -750,51 +750,6 @@
     "why": "Problems of this kind arise in systems and control theory and in operator theory, where positive real functions describe passive systems. The text says the results also yield numerical algorithms for computing a solution, but it does not give details of those algorithms or their performance, so the practical reach is unclear from this text alone."
    },
    "abstract": "We study the single matrix point interpolation problem for positive real matrix valued functions on the right half-plane, both in the single variable setting and in the noncommutative multivariable setting. In the single variable case, a careful analysis is done for when the solution may or must have a pole at infinity. In the multivariable setting, as the pole structure at infinity can be more complicated, we focus on the case when there is no pole at infinity. The results also yield numerical algorithms for finding a solution.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.24922",
-   "title": "The Holomorphic Reduction of Pseudoconvex Homogeneous Manifolds",
-   "url": "https://arxiv.org/abs/2611.24922v1",
-   "authors": [
-    "Bruce Gilligan"
-   ],
-   "label": "arXiv:2611.24922v1",
-   "primary_category": "math.CV",
-   "date": "2026-11-19",
-   "summary": {
-    "ai": true,
-    "background": "- Complex manifold: a space that locally looks like complex-number coordinates, with holomorphic (complex-differentiable) functions on it.\n- Complex Lie group and homogeneous space G/H: a group of complex symmetries G acting transitively on the space, with H the stabiliser of a point.\n- Pseudoconvex: a shape condition, here defined by the existence of a continuous plurisubharmonic exhaustion function (a function that grows to infinity toward the edge and is \"convex\" in complex directions).\n- Holomorphic reduction: the largest quotient of the space that still separates its holomorphic functions, so that it has the same holomorphic functions as the original.\n- Stein space: a complex space that is holomorphically separable and has good cohomological properties; it is the complex analogue of an affine variety.\n- Holomorphically separable: any two distinct points can be told apart by some holomorphic function.",
-    "difficulty": "research-level",
-    "one_liner": "For a pseudoconvex homogeneous complex manifold G/H (G a connected complex Lie group, H a closed complex subgroup), the paper shows that the holomorphic reduction G/J is Stein and that the fibre J/H carries no non-constant holomorphic functions.",
-    "plain": "The paper studies a certain kind of smooth space built from a symmetry group acting on a complex space, where the space is \"pseudoconvex,\" a shape condition on how its boundary-like behaviour can be measured. It starts from a known result that such a space can be simplified by a canonical quotient, called the holomorphic reduction, which keeps all its complex-valued functions. The authors show that, under the pseudoconvexity assumption, this simplified quotient is a Stein space (a especially well-behaved type of complex space) and that the leftover piece has only constant complex functions.",
-    "why": "The result sharpens the general picture of how homogeneous complex spaces decompose, which is a structural question in complex geometry. The text itself does not describe applications beyond this classification-style statement, so its wider significance is unclear from the excerpt."
-   },
-   "abstract": "Suppose $G$ is a connected complex Lie group and $H$ is a closed complex subgroup. Then there exists a closed complex subgroup $J$ of $G$ containing $H$ such that the fibration $π:G/H \\to G/J$ is the holomorphic reduction of $G/H$, i.e., $G/J$ is holomorphically separable and ${\\mathcal O}(G/H) \\cong π^*{\\mathcal O}(G/J)$. In this paper we prove that if $G/H$ is pseudoconvex, i.e., if $G/H$ admits a continuous plurisubharmonic exhaustion function, then $G/J$ is Stein and $J/H$ has no non-constant holomorphic functions.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.24610",
-   "title": "Recent developments in stochastic systems with singular dynamics -- a brief survey --",
-   "url": "https://arxiv.org/abs/2611.24610v1",
-   "authors": [
-    "Sergio Andraus",
-    "Nicole Hufnagel",
-    "Jacek Małecki",
-    "Vlad Margarint"
-   ],
-   "label": "arXiv:2611.24610v1",
-   "primary_category": "math.PR",
-   "date": "2026-11-19",
-   "summary": {
-    "ai": true,
-    "background": "- Stochastic differential equation: an equation describing motion with random noise, such as a particle jiggling while being pushed by a force (the \"drift\").\n- Singular drift: a force that becomes infinitely strong or undefined at certain points, so the usual smoothness assumptions fail.\n- Interacting particle system: many randomly moving objects whose motion depends on each other.\n- Symmetric polynomials: polynomials unchanged when variables are swapped; used here as a tool to handle the equations.\n- Loewner chain / Schramm-Loewner evolution: a family of growing random curves in the plane, used in modeling random shapes such as boundaries of random clusters.\n- Random matrices: matrices with random entries, whose eigenvalues often form interacting particle systems.",
-    "difficulty": "research-level",
-    "one_liner": "An expository survey of stochastic differential equations with singular drifts, covering symmetric-polynomial methods and their links to multiple Schramm-Loewner evolutions, random matrices, and machine learning.",
-    "plain": "This is an overview paper about random motion of interacting particles whose governing equations blow up or behave badly at certain points, so standard mathematical tools do not directly apply. The author surveys several models and the methods used to study them, especially an approach based on symmetric polynomials. The text also points to connections with random curves, random matrices, and machine learning, though it is a survey rather than a report of new results.",
-    "why": "Particle systems with singular interactions show up in several areas of probability and mathematical physics, so a consolidated map of methods and links may help newcomers. The text does not state specific new theorems, so its value is mainly as an orientation guide, and I cannot judge from the abstract how complete the coverage is."
-   },
-   "abstract": "Diffusions with singular drifts appear naturally in the study of certain classes of interesting particle systems. Due to the singularities involved in the equations describing them, studying their dynamics is both interesting and challenging as they fall outside of the usual regularity assumptions on the vector fields in the literature. One needs to introduce and study them with different methods, with the use of symmetric polynomials being a particularly promising approach. In this expository work, we give an overview of some models and methods, and we further explore their interactions with the areas of Multiple Loewner chains (in particular, multiple Schramm-Loewner Evolutions), the new links with Random Matrices, and the novel area of Machine Learning for Singular Dynamics.",
    "source": "arxiv"
   }
  ]

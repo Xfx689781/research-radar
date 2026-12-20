@@ -1,6 +1,6 @@
 {
  "slug": "human-computer-interaction",
- "updated": "2026-12-19",
+ "updated": "2026-12-20",
  "papers": [
   {
    "uid": "arxiv:2612.28477",
@@ -837,56 +837,6 @@
     "why": "Video is a common but hard-to-search medium, and better navigation tools matter for learning, research, and everyday viewing. The work is a small-sample user study, so its findings are preliminary, but it connects human-computer interaction design with ideas about how people forage for information."
    },
    "abstract": "People often watch videos to find information, but locating relevant moments can be difficult and time-consuming. Existing strategies like scrubbing rely primarily on visual scanning and linear search, providing limited support for goal-directed navigation. We present VideoTrail, an AI-powered browser extension that supports information seeking in videos through a hierarchical visualization. Inspired by information foraging theory, VideoTrail surfaces semantic and structural cues as information scent, creating an explorable roadmap of segments. The system is multimodal and adaptive, prioritizing visual or textual scent based on the video's content. In a user study (N=16), VideoTrail helped participants efficiently locate key moments and enabled new navigation strategies compared to traditional timelines, highlighting how exposing an adaptive video structure can enhance goal-directed viewing.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.25263",
-   "title": "AI Deactivation Reduces Loneliness and Increases Social Interaction",
-   "url": "https://arxiv.org/abs/2611.25263v1",
-   "authors": [
-    "Dora Zhao",
-    "Grace Wang",
-    "Yutong Zhang",
-    "Lujain Ibrahim",
-    "Robert E. Kraut",
-    "Diyi Yang"
-   ],
-   "label": "arXiv:2611.25263v1",
-   "primary_category": "cs.HC",
-   "date": "2026-11-19",
-   "summary": {
-    "ai": true,
-    "background": "- Deactivation experiment: participants are asked to stop using a tool for a set period, and outcomes are compared with a group that stops for less time (here, one day).\n- Longitudinal: measurements taken over time, here including a follow-up two weeks after people resumed AI use.\n- Loneliness and social interaction are measured through self-report and participants' descriptions of their time, as described in the text.\n- β (beta) is a regression coefficient: the estimated size and direction of the effect. p-values indicate how likely a result this large would be by chance under the study's assumptions.\n- Instrumental use means using a tool to get a practical job done, such as writing, planning, or research, as opposed to social or emotional use.\n- Open-ended responses are free-text answers, used here to describe what people did instead of using AI, such as asking other people for help.",
-    "difficulty": "intermediate",
-    "one_liner": "A randomized longitudinal deactivation experiment (N=625 active ChatGPT users) finds that a two-week break from general-purpose AI assistants, mostly used for instrumental tasks, reduced self-reported loneliness and increased in-person social interaction relative to a one-day control.",
-    "plain": "Many people now use AI chatbots like ChatGPT mainly for everyday work tasks rather than for companionship. This study asked whether giving those tools up for two weeks changes how lonely people feel and how much they socialize. Participants were randomly assigned to go without AI for either two weeks or one day, and the two-week group reported less loneliness and more in-person contact.",
-    "why": "Most research on AI and social life has looked at people using AI explicitly as companions, so this suggests that ordinary productivity use may also matter for connection. It is a single study as described in this text, and the authors' interpretation that AI may \"inadvertently\" reduce social contact is one reading of the data rather than a settled finding."
-   },
-   "abstract": "General-purpose artificial intelligence (AI) assistants are increasingly embedded in everyday life, transforming how people accomplish tasks and potentially reshaping how they interact with others. Prior research has focused on how using AI for explicitly social purposes affects users' psychological well-being and social lives. Yet such uses account for only a small portion of interactions with general-purpose AI assistants. Whether using AI for everyday, instrumental tasks affects users' psychological well-being and social behavior remains unclear. Here we investigate these effects through a longitudinal deactivation experiment with active ChatGPT users (N=625), in which participants were randomly assigned to abstain from using AI assistants for either fourteen days (treatment) or one day (control). Participants used AI predominantly for instrumental purposes, with 84.7% reporting productivity as their most frequent use case. Two weeks of deactivation significantly reduced loneliness relative to the control group ($β= -0.10$, $p=0.03$), with reductions persisting two weeks after participants resumed using AI ($β= -0.16$, $p=0.02$). Deactivation also significantly increased the number of people participants interacted with in person and the time they spent socializing over the intervention period. Open-ended responses indicate that during the deactivation period participants sought help from others for tasks they otherwise would have delegated to AI and redirected attention toward social interaction. Overall, our findings suggest that even when AI is used primarily to accomplish instrumental tasks, it may inadvertently reduce opportunities for social interaction and connection.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.23825",
-   "title": "Learning Martial Arts Motion Skills for Animating Opponents in VR Sparring Games",
-   "url": "https://arxiv.org/abs/2611.23825v1",
-   "authors": [
-    "Jiqing Wen",
-    "Qixuan Shi",
-    "Robert LiKamWa",
-    "Pavan Turaga"
-   ],
-   "label": "arXiv:2611.23825v1",
-   "primary_category": "cs.HC",
-   "date": "2026-11-19",
-   "summary": {
-    "ai": true,
-    "background": "- Character animation: making virtual figures move; games often use pre-recorded clips and state machines (rules for switching between clips).\n- Motion capture: recording a real person's movements with sensors or cameras to use as reference data.\n- Reinforcement learning (RL): training a program by rewarding behavior that achieves a goal; here a simulated character learns to move.\n- Adversarial style rewards: a learned judge that rewards movements looking like the captured human motion.\n- Task-specific rewards: extra scoring for goals such as hitting a target or evading an attack.\n- Meta Quest: a consumer VR headset; the prototype runs on it.\n- Tang Soo Do: a Korean martial art whose techniques informed the dataset.",
-    "difficulty": "research-level",
-    "one_liner": "A reinforcement-learning framework that pretrains a reusable repertoire of martial arts motion skills from motion-capture data and adapts them with task rewards to animate VR sparring opponents, evaluated by a user study and a Meta Quest prototype.",
-    "plain": "The paper looks at how to make computer-controlled fighters in virtual reality move like real martial artists, instead of relying only on hand-made animation clips. The authors recorded motion-capture data of Tang Soo Do techniques, learned a set of reusable movement skills from it, and then tuned those skills so the character can aim strikes at a target and dodge threats. Participants rated the resulting motions, and the team built a small VR sparring demo.",
-    "why": "Game opponents that move more varied and believable could reduce the labor of hand-authoring animations and make VR training or sparring feel more natural. The text reports a user study and a working prototype, but it does not give the study's results or sample size, so how strong the gains are cannot be judged from this text alone."
-   },
-   "abstract": "Animating virtual opponents is an important yet challenging task in game development. In martial arts games, opponent motions must not only be physically plausible but also exhibit appropriate technique, timing, transitions, and target-directed intent. Traditional game animations often rely on handcrafted clips, state machine transitions, and procedural adjustments, which can be labor-intensive and may limit the behavioral diversity of non-player characters. This paper presents a martial arts motion skills learning framework for character animation in virtual sparring games. Inspired by Tang Soo Do, we collected a martial arts motion capture dataset containing isolated attacking and defending techniques, technique combinations and transitions, and contextual sparring variations. We first pretrained a reusable repertoire of martial arts motion skills from the captured data using reinforcement learning (RL) with adversarial style rewards, and then adapted these skills with task-specific rewards for target-directed striking and threat-aware evasion. We evaluated the motions generated by the learned policy through a user study, in which participants assessed their physical plausibility, smoothness, and martial arts form. To demonstrate their applicability to interactive gameplay, we developed a VR sparring prototype for Meta Quest headsets. The prototype combines policy-generated motion clips with lightweight state-based control to support interactive opponent behavior. Together, these findings support the feasibility of using a learned martial arts skill repertoire as a motion foundation for animating opponents in VR sparring games.",
    "source": "arxiv"
   }
  ]

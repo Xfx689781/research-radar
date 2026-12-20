@@ -1,6 +1,6 @@
 {
  "slug": "statistics-theory",
- "updated": "2026-12-19",
+ "updated": "2026-12-20",
  "papers": [
   {
    "uid": "arxiv:2612.28949",
@@ -762,50 +762,6 @@
     "why": "Many weak mediators acting together is a plausible situation in fields like genomics and epidemiology, so relaxing sparsity matters for those applications. The text reports asymptotic bias correction, Gaussian limits, and variance estimators, but it does not report empirical or simulation results, so its practical performance is not shown here."
    },
    "abstract": "Mediation analysis plays an important role in psychology, epidemiology, and genomics. Al- though high-dimensional mediation has been studied extensively, existing inferential methods typically rely on sparsity assumptions that may be difficult to justify when many individually weak mediators collectively produce a substantial effect. We study inference for both the over- all indirect effect and the effect transmitted through an individual mediator in a proportional high-dimensional regime, where the number of mediators and the sample size grow at compa- rable rates, without imposing sparsity on the mediator effects. Standard debiasing procedures for high-dimensional inference commonly rely on design-covariance information or additional structural assumptions on precision-matrix directions. In mediation models, however, the full outcome-design covariance depends on unknown mediator-model coefficients, creating an addi- tional challenge when such information or structure is unavailable. To address this challenge, we introduce an approximate debiasing procedure based on partial ridge regression and show that the resulting estimator is asymptotically bias-corrected and Gaussian. We also develop a cross-fitted estimator with a smaller asymptotic variance than its sample-split counterpart. In addition, we construct consistent estimators of the limiting variances of both the sample-split and cross-fitted estimators. Together, these results provide feasible inferential procedures for global and pathwise mediation effects.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.25007",
-   "title": "Geometry, Local Minimax Risk, and the Limits of Sample Average Approximation in Linear Stochastic Optimization",
-   "url": "https://arxiv.org/abs/2611.25007v1",
-   "authors": [
-    "Hanbo Yang",
-    "Ming Yuan"
-   ],
-   "label": "arXiv:2611.25007v1",
-   "primary_category": "math.ST",
-   "date": "2026-11-19",
-   "summary": {
-    "ai": true,
-    "background": "- Stochastic optimization: choosing a decision that performs well when some quantity is random, judged on average.\n- Expected regret: the average extra loss compared with the best decision had the true distribution been known.\n- Sample average approximation (SAA): replacing the unknown average with the average over observed data, then optimizing.\n- Minimax rate: the best worst-case error any method can guarantee, as sample size n grows.\n- Support function and linearization: a way of describing a convex set by its extent in each direction, and its local straight-line approximation.\n- Kullback–Leibler (KL) ball: a set of probability distributions close to a reference distribution, measured by an information distance.\n- Gaussian mean model: a simplified setting where the data are normal, used as a benchmark.",
-    "difficulty": "research-level",
-    "one_liner": "A local minimax analysis of linear stochastic optimization shows how the geometry of the feasible set sets the best achievable expected decision regret, when sample average approximation (SAA) is optimal, and how a truncated SAA rule and a KL-ball robustness model change the picture.",
-    "plain": "The paper asks how hard it is to make a good decision when you only have data about an uncertain quantity, and how much that difficulty depends on the shape of the set of allowed decisions. It finds that the achievable error rate can be n to the power of minus one half, minus one, minus two, or an unusual non-power rate, depending on that shape. It also shows that a simple averaging method is best in some cases, but can do worse when rare extreme data points dominate the average, and that a modified rule avoids this.",
-    "why": "The text gives a theoretical characterization rather than an application, so its practical reach is unclear from the text alone. It may matter for anyone choosing decisions from limited data under possible distribution shift, since it quantifies a cost of robustness, but the text does not show how it connects to specific applied problems."
-   },
-   "abstract": "We study how the local geometry of a linear stochastic optimization problem determines its statistical difficulty, measured by expected decision regret. The optimal local rate is governed by how fast the support function of the feasible set grows away from its linearization at the true mean; depending on the instance, it can be $n^{-1/2}$, $n^{-1}$, $n^{-2}$, or a non-power rate, and sample average approximation (SAA) attains these rates in a Gaussian mean model. At smooth instances, SAA also attains the classical sharp local minimax constant. We then allow the data distribution to vary in a Kullback--Leibler (KL) ball of radius proportional to $1/n$ around a reference distribution $P$. The exact local minimax limit of this benchmark, which may depend on $P$, coincides with that of a Gaussian model whose local parameter set is the covariance ellipsoid of $P$. A simple coordinatewise truncated SAA rule, which does not use $P$, attains the minimax rate, and at smooth instances its constant matches the minimax constant as the neighborhood radius grows. Ordinary SAA, in contrast, can have strictly suboptimal worst-case expected regret when the local rate is fast relative to the tails of $P$, because rare tail events then dominate the expectation. The results delineate when SAA is sharply optimal, rate-optimal, or statistically suboptimal, and quantify the local price of distributional robustness.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.24228",
-   "title": "Functional Principal Component Analysis: Minimax Optimality from Sparse to Dense Designs and Beyond",
-   "url": "https://arxiv.org/abs/2611.24228v1",
-   "authors": [
-    "Shunxing Yan",
-    "Fang Yao"
-   ],
-   "label": "arXiv:2611.24228v1",
-   "primary_category": "math.ST",
-   "date": "2026-11-19",
-   "summary": {
-    "ai": true,
-    "background": "- Functional data: each subject gives a whole curve (e.g., a growth trajectory), observed only at scattered time points with noise.\n- Principal components: the main modes of variation in the data, here extended to functions; eigenfunctions are these modes and eigenvalues measure their importance.\n- Minimax rate: the best worst-case error any estimator can achieve; matching it means the method is essentially optimal.\n- Sparse vs. dense design: few vs. many observation points per curve, which changes how much information is available.\n- Sieve method: approximating unknown functions by a growing family of simple basis functions.\n- Functional linear regression: predicting a scalar outcome from a whole curve, here via its principal components.",
-    "difficulty": "research-level",
-    "one_liner": "This paper establishes minimax-optimal rates for sieve-based functional principal component analysis under noisy, discretely sampled random designs, covering eigenfunctions with diverging indices and growing principal subspaces, from sparse to dense sampling.",
-    "plain": "The paper studies how to find the main patterns in curves that are measured at a handful of points each, with noise, and how well that can be done at best. It proves the best achievable accuracy for estimating these patterns, including higher-order ones, across the full range from very sparse to very dense sampling. It also shows that the resulting method, applied to functional linear regression, reaches the same best-possible rates.",
-    "why": "The text says the minimax theory for this setting had been open for over two decades, so the rates fill a known gap in statistical theory. Its claimed link to a wider class of spectral estimation problems is stated by the authors, and the text does not show how far that reaches beyond FPCA."
-   },
-   "abstract": "Functional principal component analysis (FPCA) plays a central role as a dimension-reduction and representation tool in functional data analysis, but its minimax theory for diverging spectral indices under noisy discrete observation has remained open for over two decades. To fill this gap, we consider a sieve-based FPCA framework that pools discrete measurements across subjects and accommodates sampling frequencies ranging from sparse to dense under random designs. We begin by establishing new minimax rates for covariance estimation over general bivariate function classes beyond tensor-product low-complexity structures, thereby identifying the intrinsically two-dimensional optimal rate. Our central theoretical contribution is to establish minimax optimal rates for both individually labelled eigenfunctions with diverging indices and leading principal subspaces of increasing dimensions, under explicit growth and regularity conditions. To establish these results, we develop a general framework for sharp minimax analysis of FPCA under discrete observation, separating spectral approximation from stochastic perturbations and exploiting their distinct structures, thereby offering a new approach to a broad class of nonparametric spectral estimation problems. For both spectral targets, the optimal rates reveal two distinct statistical mechanisms, spectral identification and nonparametric reconstruction, whose interplay gives rise to either four or two sampling regimes. This yields, for the first time, a precise characterization of the impact of discrete sampling across the full range from sparse to dense designs. Finally, as a downstream application, we analyze FPCA-based functional linear regression and show that the FPCA-based estimator attains the minimax-optimal rates.",
    "source": "arxiv"
   }
  ]

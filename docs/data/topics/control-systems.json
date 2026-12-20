@@ -1,6 +1,6 @@
 {
  "slug": "control-systems",
- "updated": "2026-12-19",
+ "updated": "2026-12-20",
  "papers": [
   {
    "uid": "arxiv:2612.28358",
@@ -842,51 +842,6 @@
     "why": "Being able to control a system from measured data alone, with safety limits respected, is useful for plants where building an accurate model is costly or impractical. The text reports theoretical guarantees and a simulation demonstration, but does not show hardware experiments, so its practical reach beyond the simulated reactor is not established."
    },
    "abstract": "Constrained regulation of the internal state of an unknown linear system is challenging when only input-output measurements are available online. In this work, we develop a data-enabled output-feedback predictive control (DeoPC) framework for constrained state regulation using input-output data. Specifically, a data-driven state estimate is constructed from past input-output data via a subspace-based singular value decomposition. Based on this state representation, we formulate a predictive controller that directly penalizes the state and control effort while enforcing the system constraints. Under persistent excitation and initialization conditions, we establish recursive feasibility and closed-loop stability of DeoPC in both noise-free and bounded-noise settings. In addition, we show that DeoPC can be calibrated to the physical state coordinates using a few offline state measurements, or treated as a model predictive control tuning problem when no state measurements are available. The effectiveness of DeoPC is demonstrated through simulations on an unstable batch reactor system.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.23654",
-   "title": "Radar-Native Control Barrier Functions: Doppler Range Rate as a Measured Barrier Derivative",
-   "url": "https://arxiv.org/abs/2611.23654v1",
-   "authors": [
-    "Johannes Mootz",
-    "Hesam Mojtahedi",
-    "Reza Akhavian"
-   ],
-   "label": "arXiv:2611.23654v1",
-   "primary_category": "cs.RO",
-   "date": "2026-11-19",
-   "summary": {
-    "ai": true,
-    "background": "- Control barrier function (CBF): a mathematical safety boundary; a controller is kept so that the distance to an obstacle never drops below a safe limit.\n- Range rate: how fast the distance to an object is changing.\n- FMCW radar: a radar that sends a continuously varying signal; it reports distance and, via the Doppler effect (the frequency shift of reflected waves from moving objects), radial speed.\n- Kalman filter: a standard method that estimates hidden quantities such as speed from noisy measurements; the paper compares against constant-velocity and constant-acceleration versions.\n- Buffer incursion: entering the safety margin around the robot.\n- Ego-centered: measured relative to the robot itself.\n- Unitree Go1: a small quadruped (four-legged) robot used in the experiment.",
-    "difficulty": "research-level",
-    "one_liner": "The paper uses an FMCW radar's direct Doppler velocity measurement as the time derivative of an ego-centered range control barrier function, yielding a closed-form forward-velocity safety filter with a sensor-error margin.",
-    "plain": "Robots that move near other objects need to know how far away each object is and how fast it is closing in. This paper tests a radar that measures closing speed directly, rather than estimating it from a series of distance readings, and uses that speed to limit how fast the robot can drive forward. In 508 paired encounters, the direct-speed approach caused 2 buffer incursions, versus 15 for one estimator and 25 for another; a small quadruped robot also stopped at about 0.78 m where 0.76 m was predicted.",
-    "why": "It addresses a concrete delay in safety control: range-rate estimates lag behind changes in obstacle motion, and a sensor that measures velocity directly may shorten that lag. Its scope is narrow (longitudinal range channel, bounded errors, continuously available detections), so its relevance to other settings is not established by the text."
-   },
-   "abstract": "Safe control around dynamic obstacles requires information about both distance and relative motion. Range-based filters commonly reconstruct the required range rate from successive range measurements or from obstacle-state estimators, which can introduce estimator delay or sensitivity to range noise when obstacle motion changes. A frequency-modulated continuous-wave (FMCW) radar measures radial relative velocity directly through Doppler. We use this measurement as the derivative of an ego-centered range control barrier function (CBF) and obtain a closed-form filter on the robot's forward velocity. A measurement margin constructed from sensor error bounds accounts for errors in range, Doppler, ego velocity, and bearing. In 508 paired encounters within the platform's retreat capability, direct Doppler produces two buffer incursions, compared with 15 for a constant-acceleration and 25 for a constant-velocity Kalman filter. On a Unitree Go1, the controller stops at $0.777 \\pm 0.015$ m against the predicted $0.758$ m and reacts to a farther approaching object while a nearer static return remains. The guarantee covers the longitudinal range channel under bounded measurement errors and continuously available detections. Direct Doppler removes the need to reconstruct range rate in the safety loop, reducing the delay between a change in obstacle motion and its effect on the safety command.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.23867",
-   "title": "Control-Aware Separating Hyperplanes for Control Barrier Functions in Planar Navigation",
-   "url": "https://arxiv.org/abs/2611.23867v1",
-   "authors": [
-    "Aadarsh Ramachandiran",
-    "Rachel Kalpana Kalaimani"
-   ],
-   "label": "arXiv:2611.23867v1",
-   "primary_category": "eess.SY",
-   "date": "2026-11-19",
-   "summary": {
-    "ai": true,
-    "background": "- Control barrier function (CBF): a safety condition that a controller must keep a robot inside a safe region, enforced by modifying its commands.\n- Separating hyperplane: a straight line (or plane) that divides the robot's safe space from an obstacle; its angle affects how the safety rule acts.\n- Control intervention: how much the applied command must differ from the robot's originally intended command to stay safe.\n- Minkowski difference: a geometric shape formed by subtracting one shape from another, used to express when two shapes collide.\n- Non-convex optimization: finding the best choice when the problem has many local best points, so local solvers can get stuck.\n- Polynomial-size candidate set: the number of options checked grows at a manageable rate as obstacles are added, unlike grids that grow exponentially.",
-    "difficulty": "research-level",
-    "one_liner": "A solver-free method that picks control-aware separating hyperplane orientations for control barrier function collision avoidance by enumerating a polynomial set of candidate control interventions and choosing the feasible one of minimum norm, for planar polygonal robots among polygonal obstacles.",
-    "plain": "Robots that steer around obstacles often use a safety rule that depends on how a imaginary dividing line (a \"separating hyperplane\") is angled between the robot and each obstacle. This paper shows how to choose those angles so that the robot deviates as little as possible from where it wanted to go, without running a slow, possibly unreliable optimizer at each step. The authors report that, across 250 simulated navigation scenarios, the method lowered total control deviation cost by 3.6% at the median and 27.3% at the 90th percentile compared with a local nonlinear solver, and reported a 6.1x per-step speedup with 16 obstacles.",
-    "why": "Collision avoidance for autonomous robots and vehicles depends on how safety constraints are set up, and this work targets a specific trade-off between safety and deviation from the intended path. It may matter for real-time planning where solver latency is a concern, but the text only covers simulations of planar polygon scenarios, so transfer to real or 3D systems is unknown."
-   },
-   "abstract": "Separating hyperplanes are widely used in Control Barrier Function (CBF)-based collision avoidance, yet their orientations strongly govern control intervention-the deviation of the applied control from the robot's nominal command. Existing methods typically select hyperplane orientations from geometry alone. Jointly optimizing orientations and control yields a continuous, non-convex problem in which local nonlinear solvers suffer from initialization sensitivity, local minima, and unpredictable latency, while discretized orientation grids scale exponentially with obstacle count. For planar navigation of a polygonal robot among polygonal obstacles, we present a solver-free, control-aware separating hyperplane selection method that directly computes a global optimum of this joint problem at each step whenever it is feasible. Exploiting the geometry of Minkowski difference polygons, we reduce this continuous non-convex optimization to evaluating a polynomial-size set of candidate control interventions via closed-form algebraic checks, selecting the feasible candidate of minimum norm. Across 250 simulated navigation scenarios, our method reduces cumulative intervention cost by 3.6% at the median and 27.3% at the 90th percentile compared to a local nonlinear solver, and completion time by 0.6% and 5.6%, respectively. In scalability benchmarks, it achieves a 6.1x per-step speedup at 16 simultaneous obstacles.",
    "source": "arxiv"
   }
  ]

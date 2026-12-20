@@ -1,7 +1,64 @@
 {
  "slug": "neuroscience",
- "updated": "2026-12-19",
+ "updated": "2026-12-20",
  "papers": [
+  {
+   "uid": "biorxiv:10.64898/2026.12.15.774330",
+   "title": "Reward-referenced navigational encoding in the mouse subiculum supports adaptive behavior",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.15.774330v1",
+   "authors": [
+    "Wilmerding, L. K.",
+    "Bhatia, A.",
+    "Malone, Z.",
+    "Grienberger, C."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.12.15.774330 v1",
+   "primary_category": "neuroscience",
+   "date": "2026-12-20",
+   "summary": {
+    "one_liner": "Head-fixed Neuropixels recordings in mice show that subicular neurons (and population codes) track reward-relative位置 after an uncued reward shift, with subicular consistency before the shift predicting which animals adapt well.",
+    "plain": "Animals must change what they do when the place where they get a reward moves. This study recorded brain cells in mice as the reward location shifted on a familiar track, comparing the subiculum (an output region of the hippocampus) with CA1 (the hippocampal region that feeds it). Mice that adapted well had many subiculum cells whose location-tuning moved with the reward, while poorer adapters had many cells lose their tuning.",
+    "why": "The paper links the subiculum's activity to how well individual animals adjust to a change, and reports that its activity before the change predicted later adaptation, which could serve as a neural marker of future flexibility. The text alone does not show how general this is beyond these mice and this task, so its broader significance is still an open question.",
+    "background": "- The hippocampus helps animals remember where things are; \"place cells\" fire when an animal is in a particular spot.\n- CA1 is a hippocampal region; the subiculum is a downstream region that sends signals onward.\n- \"Track-referenced\" means a representation tied to the physical track; \"reward-referenced\" means tied to where the reward is.\n- Neuropixels is a dense silicon probe that records many single neurons at once.\n- \"Head-fixed\" means the mouse's head is held still while it runs on a track.\n- \"Decoding\" means predicting the animal's position from neural activity.\n- The abstract gives no detail on sample sizes or statistics, so the strength of the findings cannot be judged from it.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Successful behavior requires animals to flexibly adapt to changes in their environment, such as a shift in the location of reward. Such shifts reorganize hippocampal CA1 place cells, with implications for future behavioral and memory performance. The subiculum is one of the principal output regions of the hippocampus and receives a mixture of track-referenced and reward-referenced spatial representations from CA1. However, whether the subiculum simply relays or transforms this information, and whether its representations reflect individual differences in how animals adapt to a new goal, is unknown. We used head-fixed Neuropixels recordings to examine the single-unit and population-level representations in the subiculum and CA1 before and after mice experienced an uncued shift in reward location on an otherwise familiar linear track. In mice that adapted successfully, many subicular units shifted their fields with the reward, and the learned task structure generalized to the new goal location. In mice that adapted poorly, many subicular units lost their spatial tuning, and the remaining code stayed largely anchored to the track. Compared to CA1, the subiculum preserved spatial tuning across the shift in a larger fraction of units and decoded position more accurately, suggesting that it strengthens the reward-relative information it receives. Notably, the consistency of subicular population dynamics prior to the shift predicted how well each animal would adapt. Together, our findings suggest that the subiculum's capacity to generalize hippocampal representations across changing goals may support adaptive behavior, offering a neural measure of future flexibility.",
+   "source": "biorxiv"
+  },
+  {
+   "uid": "biorxiv:10.64898/2026.12.16.774491",
+   "title": "Shark vision reveals how conserved neurons build divergent circuits",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.16.774491v1",
+   "authors": [
+    "Kafetzis, G.",
+    "Seifert, M.",
+    "Tommasini, D.",
+    "Seth, P. K.",
+    "Moukam, L.",
+    "Yoshimatsu, T.",
+    "Yovanovich, C. A. M.",
+    "Steel, L.",
+    "Forsthofer, M.",
+    "Knecht, S.",
+    "Shekhar, K.",
+    "Berson, D. M.",
+    "Baden, T."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.12.16.774491 v1",
+   "primary_category": "neuroscience",
+   "date": "2026-12-20",
+   "summary": {
+    "one_liner": "A comparative study of catshark retina, combining physiology, pharmacology, transcriptomics and connectomics, finds that shark ON and OFF visual pathways split information differently from mammals despite using largely the same neuron types, with a rod bipolar pathway reorganising the layered architecture.",
+    "plain": "This paper asks how the nervous system can produce new kinds of vision processing from the same basic cell types that are shared across very different animals. The authors studied the retina of catsharks, which see in dim light, and compared it with mammal retinas. They found that the shark's bright-light-brightening (ON) and dimming (OFF) pathways carve up the visual signal differently than in mammals, mainly by rearranging and reconnecting neurons rather than inventing new ones.",
+    "why": "It offers a concrete example of how evolution may generate new neural computations by rewiring and reweighting a conserved set of cells, which is relevant to how circuits diversify across species. The text does not show how broadly this principle applies beyond the catshark retina, so that wider link is a reasonable hypothesis rather than a demonstrated result.",
+    "background": "- The retina is the light-sensing layer at the back of the eye; it sends processed signals to the brain.\n- Rods are photoreceptors that work in dim light; cones work in bright light and colour.\n- Bipolar cells relay signals from photoreceptors; ON pathways respond to increases in light, OFF pathways to decreases.\n- Connectomics means mapping the wiring diagram of individual neurons and their connections.\n- Transcriptomics means measuring which genes are active in each cell type, used to classify cells.\n- Comparative work across species helps reveal which circuit features are ancient and which are newly evolved.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "How new neural computations arise from deeply conserved cellular building blocks remains a fundamental question in neuroscience. Combining comparative physiology, pharmacology, transcriptomics and connectomics, we examine this question in the retina of catsharks. Despite broadly similar retinal output in dim-light-adapted sharks and mammals, their ON and OFF pathways divide visual information differently. Rather than encoding similar features of opposite polarity, shark OFF pathways encode diverse temporal patterns, whereas ON pathways transmit fast, sensitive but kinetically stereotyped signals across a broad range of spatial scales. These computations are performed by a set of neurons largely shared with mammals, including conventional bipolar cells that receive direct rod input in the absence of cones. However, these neurons are arranged and connected differently in sharks and mammals. An ancient rod bipolar pathway occupies a distinct layer between the ON and OFF territories, reorganising the retinal architecture. This pathway dominates signalling in both channels while apparently suppressing the contributions of parallel pathways. Thus, new neural computations can arise by rearranging, reconnecting and reweighting a deeply conserved repertoire of neurons.",
+   "source": "biorxiv"
+  },
   {
    "uid": "biorxiv:10.64898/2026.12.11.773288",
    "title": "A Population-Threshold Mechanism for Probabilistic Action Initiation",
@@ -14,12 +71,12 @@
    "primary_category": "neuroscience",
    "date": "2026-12-19",
    "summary": {
-    "one_liner": "In Drosophila, a small identified neural population that triggers aggressive actions is shown to act as a collective, threshold-based (quorum-like) system whose probabilistic output is explained by neurons independently crossing a spike threshold within a time window.",
-    "plain": "This paper asks how a group of brain cells turns its activity into a chance that a fruit fly starts a specific aggressive action, and when. The researchers studied one identified group of neurons that quickly triggers several aggressive behaviors. They found that the neurons work together rather than as specialized units, and that randomly activating them only triggers behavior when enough of them are recruited in the same hemisphere.",
-    "why": "The work offers a concrete, testable account of how noisy neural activity becomes a probabilistic decision to act, which matters for understanding behavioral variability in general. How far the mechanism extends beyond this fly circuit is not established by the text.",
+    "ai": true,
     "background": "- Drosophila (fruit fly) is a common model organism for studying neural circuits and behavior.\n- Identified neural population: a specific, named set of neurons whose role can be tracked and manipulated.\n- Spiking activity: the brief electrical pulses neurons fire; a spike threshold is the level of input needed to fire.\n- Stochastic activation: stimulating neurons with randomized timing or strength, to test how their collective activity drives behavior.\n- Rise-to-threshold model: a model in which activity accumulates until it crosses a criterion, here a population-level one; \"quorum-like\" means a group must reach a minimum number before acting.\n- Hemisphere: one side of the brain; the paper reports the threshold is within a hemisphere.\n- Latency: the delay between stimulus or activation and the behavior.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "In Drosophila, a small identified neural population that triggers aggressive actions is shown to act as a collective, threshold-based (quorum-like) system whose probabilistic output is explained by neurons independently crossing a spike threshold within a time window.",
+    "plain": "This paper asks how a group of brain cells turns its activity into a chance that a fruit fly starts a specific aggressive action, and when. The researchers studied one identified group of neurons that quickly triggers several aggressive behaviors. They found that the neurons work together rather than as specialized units, and that randomly activating them only triggers behavior when enough of them are recruited in the same hemisphere.",
+    "why": "The work offers a concrete, testable account of how noisy neural activity becomes a probabilistic decision to act, which matters for understanding behavioral variability in general. How far the mechanism extends beyond this fly circuit is not established by the text."
    },
    "abstract": "Many natural behaviors are composed of discrete actions whose occurrence and timing are inherently probabilistic, yet the neural mechanisms that govern action initiation remain poorly understood. Using an identified neural population that rapidly elicits multiple aggressive actions in Drosophila, we investigated how neuronal activity is transformed into the probability of action initiation. Individual neurons exhibit homogeneous, adapting spiking activity and function collectively rather than as specialized modules. Stochastic activation experiments reveal a sharp population threshold: behavioral initiation requires coordinated recruitment of multiple neurons within a hemisphere. Behavioral probability, variability, and latency distributions are explained by a distributed rise-to-threshold mechanism in which a downstream decoder detects whether multiple neurons independently exceed a spike threshold within a critical time window. The population receives visual, auditory, and mechanosensory inputs and produces directionally biased behavioral outputs. Together, these findings identify a quorum-like population-threshold mechanism that converts sensory inputs into directed, probabilistic actions.",
    "source": "biorxiv"
@@ -37,12 +94,12 @@
    "primary_category": "neuroscience",
    "date": "2026-12-19",
    "summary": {
-    "one_liner": "Multi-shell cortical diffusion MRI metrics (DTI, NODDI, MAP-MRI), combined with cortical thickness and machine learning, are evaluated as a non-invasive proxy for PET-defined tau positivity in 212 older adults from two datasets.",
-    "plain": "Tau is a protein that builds up in the brain in Alzheimer's disease, and the standard way to detect it is an expensive PET scan that uses radioactive tracers. This paper asks whether a regular MRI scan, analysed with a specialised water-diffusion method and computer models, can tell which people are likely to have tau. The authors report that diffusion measures alone gave moderate accuracy, and that adding cortical thickness improved it.",
-    "why": "A cheaper, widely available scan that flags likely tau could help screen people before costly PET imaging, which is the main motivation stated. Whether it works outside these two datasets is not shown in the text, so its practical value remains to be tested.",
+    "ai": true,
     "background": "- Tau: a brain protein whose abnormal clumping is a hallmark of Alzheimer's disease; it spreads along a predictable path (Braak staging).\n- PET scan: an imaging method using radioactive tracers; the gold standard for detecting tau but costly and not widely available.\n- Diffusion-weighted MRI: measures how water molecules move through brain tissue, reflecting microstructure.\n- DTI, NODDI, MAP-MRI: three mathematical models of that water movement.\n- Cortical thickness: how thick the brain's outer layer is, a sign of atrophy.\n- AUC: a 0 to 1 score of how well a test separates two groups; 0.5 is chance, 1.0 is perfect.\n- Machine learning: algorithms (logistic regression, random forest, gradient boosting, support vector machines) that learn patterns from data to make predictions.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "Multi-shell cortical diffusion MRI metrics (DTI, NODDI, MAP-MRI), combined with cortical thickness and machine learning, are evaluated as a non-invasive proxy for PET-defined tau positivity in 212 older adults from two datasets.",
+    "plain": "Tau is a protein that builds up in the brain in Alzheimer's disease, and the standard way to detect it is an expensive PET scan that uses radioactive tracers. This paper asks whether a regular MRI scan, analysed with a specialised water-diffusion method and computer models, can tell which people are likely to have tau. The authors report that diffusion measures alone gave moderate accuracy, and that adding cortical thickness improved it.",
+    "why": "A cheaper, widely available scan that flags likely tau could help screen people before costly PET imaging, which is the main motivation stated. Whether it works outside these two datasets is not shown in the text, so its practical value remains to be tested."
    },
    "abstract": "Tau pathology, a key hallmark of Alzheimer's disease, spreads along a stereotyped anatomical trajectory. While PET imaging is the gold standard for detecting tau, its high cost, radiation exposure, and limited availability highlight the need for scalable, non-invasive alternatives. Diffusion-weighted imaging (DWI) captures microstructural grey matter changes prior to macrostructural atrophy, offering promise for early detection. We evaluated whether multi-shell cortical diffusion metrics predict tau positivity across 212 subjects from two independent datasets. Diffusion metrics were extracted using DTI, NODDI, and MAP-MRI. Machine learning models were trained to predict tau status, systematically incorporating structural and demographic features. Single-region logistic regression models yielded moderate performance (AUC $\\approx$ 0.70). Feature selection identified perpendicular non-Gaussianity, fractional anisotropy, and axial diffusivity as key diffusion predictors, with the right precuneus achieving an AUC of 0.803. NODDI performed comparatively worse due to violations of its fixed axial diffusivity assumption in tau-positive brains. Integrating cortical thickness markedly enhanced performance, raising AUCs to 0.843 (gradient boosting) and 0.850 (random forest). Voxel-wise support vector machines highlighted the bilateral temporal lobe and precuneus as primary predictive regions, aligning with established Braak staging. Multimodal MRI combining grey matter microstructure and cortical thickness provides a robust, non-invasive proxy for tau status, offering an accessible screening alternative to PET for early Alzheimer's disease detection.",
    "source": "biorxiv"
@@ -1611,54 +1668,6 @@
     "why": ""
    },
    "abstract": "Adaptive behavior is commonly framed as an optimization problem, in which organisms learn to maximize reward. Here we show that simple networks with local, Hebbian-like learning rules, which have no reward objective, nonetheless reproduce hallmark features of animal reward-seeking when placed in closed-loop environments where rewards arrive as ordinary sensory input. Six canonical local learning rules were tested under these conditions, and despite most rules being designed for unsupervised representation learning, all rules learned to seek out signal. However, at the parameters tested, only one rule, prospective configuration, robustly captured all of a set of tested phenomena: reward-magnitude-dependent learning rates, probability matching, memory retention across contexts, and switching between exploration and exploitation with heavy-tailed statistics. In these networks, actions that produce input become self-sustaining states (attractors) of network dynamics. Attractors reside in an activity-weight space and mediate behaviors, and adapt to their environments rather than being fixed properties of the networks. These flexible geometries provide a parsimonious account of how heavy-tailed runs of repeated choices, which resemble Levy flights seen in foraging, also change with the environment. A single framework then makes predictions about behavior and neural population geometries that can be used to investigate the learning dynamics of the brain.",
-   "source": "biorxiv"
-  },
-  {
-   "uid": "biorxiv:10.64898/2026.11.18.767508",
-   "title": "Precision of sensory representations in cortex is indexed by alpha power and pupil dilation, and tracks the dynamics of correlated noise",
-   "url": "https://www.biorxiv.org/content/10.64898/2026.11.18.767508v1",
-   "authors": [
-    "Chekroud, S. R.",
-    "Kolling, N.",
-    "O'Reilly, J. X."
-   ],
-   "label": "bioRxiv doi:10.64898/2026.11.18.767508 v1",
-   "primary_category": "neuroscience",
-   "date": "2026-11-19",
-   "summary": {
-    "ai": true,
-    "background": "- EEG: recording electrical activity of the brain through electrodes on the scalp; it is non-invasive but coarse in space.\n- Population coding: the idea that information is carried by the joint activity of many neurons tuned to different features (here, orientation), not by one neuron alone.\n- Encoding-decoding framework: a model is fit to predict brain signals from a stimulus, then inverted to estimate the stimulus or the tuned responses from new brain data.\n- Correlated variability (noise correlations): trial-to-trial fluctuations that neurons share; when they are similar in tuning, they can limit how precisely a population encodes information.\n- Alpha power: strength of roughly 8–12 Hz rhythmic EEG activity, often linked to cortical idling or gating.\n- Pupil dilation: a non-invasive index of arousal and neuromodulatory state (e.g., noradrenergic activity).\n- Working memory: holding information briefly in mind for later use.",
-    "difficulty": "research-level",
-    "one_liner": "Using EEG with an encoding-decoding approach, this paper reconstructs orientation-tuned population responses in humans and shows that moment-to-moment representational precision tracks correlated variability between decoded channels, prestimulus alpha power, and pupil size.",
-    "plain": "The brain's internal picture of what we see gets sharper or blurrier from moment to moment, and this affects how well we perceive and remember things. The authors recorded brain activity with EEG (electrodes on the scalp) while people viewed and remembered orientations, then used a statistical decoding method to reconstruct how groups of neurons were responding over time. They found that the sharpness of this internal picture predicted later memory performance, and that it was linked to a particular pattern of shared noise among similar neural channels and to two easily measured signals: alpha brain rhythms before a stimulus and pupil size.",
-    "why": "The work offers candidate mechanisms and non-invasive markers (alpha power, pupil size) for how precise sensory representations are, which could be useful for studying attention, memory and brain state in humans. The text does not show how far these markers generalise beyond this task, so their wider value remains to be tested."
-   },
-   "abstract": "Sensory representations fluctuate in precision from moment to moment, shaping the fidelity of perception and memory. Population-coding theory proposes that these fluctuations are constrained by correlated variability within neural populations, yet linking these mechanisms to behaviour and brain state in humans has remained challenging. Here we combined EEG with an encoding-decoding framework to reconstruct orientation-selective population responses and quantify representational precision dynamically over time. Precision predicted subsequent working-memory performance and evolved in close correspondence with the dynamics of correlated variability between decoded orientation channels. Following stimulus onset, correlated variability was selectively suppressed among similarly tuned channels, the pattern predicted to maximise coding fidelity. Prestimulus alpha power and pupil size independently predicted representational precision, linking these dynamics to endogenous cortical and neuromodulatory state. Together, these findings identify candidate mechanisms and accessible physiological markers of representational precision in humans.",
-   "source": "biorxiv"
-  },
-  {
-   "uid": "biorxiv:10.64898/2026.11.16.767170",
-   "title": "PreSMA population dynamics keep the beat atop the primate audiomotor hierarchy",
-   "url": "https://www.biorxiv.org/content/10.64898/2026.11.16.767170v1",
-   "authors": [
-    "Marquez, P.",
-    "Ayala, Y.",
-    "Prado, L.",
-    "Mendoza, G.",
-    "Merchant, H."
-   ],
-   "label": "bioRxiv doi:10.64898/2026.11.16.767170 v1",
-   "primary_category": "neuroscience",
-   "date": "2026-11-19",
-   "summary": {
-    "ai": true,
-    "background": "- Audiomotor circuit: brain areas linking hearing to movement.\n- Neural population activity: the joint firing pattern of many neurons, analyzed as a single trajectory or shape.\n- Manifold: a low-dimensional shape that population activity traces out; here described as cone-shaped.\n- Interstimulus interval: the time gap between successive metronome clicks.\n- Pre-supplementary motor area (preSMA): a frontal cortex region involved in planning and timing movements.\n- Tempo: the speed of the beat.\n- Synchronization-continuation tapping: tapping in time with a beat and then keeping the rhythm after the sound stops.",
-    "difficulty": "research-level",
-    "one_liner": "Recordings from 4,719 neurons across six nodes of the monkey audiomotor circuit show that the pre-supplementary motor area (preSMA) carries a population-level, cone-shaped timing manifold that encodes tempo, produced interval, and tap phase during beat-synchronized tapping.",
-    "plain": "Humans can tap along to a musical beat, but how the brain builds the internal sense of that beat is not well understood. The researchers recorded activity from thousands of nerve cells in monkeys tapping in time with metronomes at different speeds, and compared several brain regions involved in hearing and movement.",
-    "why": "The paper argues that a specific frontal region, preSMA, holds a hierarchical timing signal that sits above auditory and motor areas, which could help explain how rhythm guides movement. The text reports these findings from one study, so how well they generalize to other animals or to human timing is not shown here."
-   },
-   "abstract": "Humans move in time with musical beats, yet how the brain builds the internal beat that guides movement is unknown. We recorded 4,719 neurons in six nodes of the audiomotor circuit while monkeys tapped in synchrony with auditory metronomes at different tempos. We found a clear functional dissociation in the temporal-frontal axis. Auditory cortex detected metronome clicks and contained local clocks that tiled each interstimulus interval, whereas parietal, striatal, and motor areas, most strongly the pre-supplementary motor area (preSMA), generated movement-aligned neural sequences that rescaled with tempo. Only in preSMA did population activity formed a cone-shaped manifold that jointly encoded tempo in its height, the produced interval in its width, and the timing of each tap relative to the beat in its position along the trajectory. During timing errors, preSMA activity kept conical shape but drifted toward shorter or longer tempos, revealing a hierarchical neural clock for beat synchronization.",
    "source": "biorxiv"
   }
  ]

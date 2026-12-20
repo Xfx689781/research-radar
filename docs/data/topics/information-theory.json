@@ -1,6 +1,6 @@
 {
  "slug": "information-theory",
- "updated": "2026-12-19",
+ "updated": "2026-12-20",
  "papers": [
   {
    "uid": "arxiv:2612.27314",
@@ -776,54 +776,6 @@
     "why": "The results give explicit one-shot bounds for private communication and key distillation, which connects quantum information theory to practical secret-key questions. The text does not show how these bounds compare with other methods in practice, so their practical reach is unclear."
    },
    "abstract": "How many independent quantum systems does it take to hide one system that is correlated with a reference? An observer can measure all the systems together with the reference to detect the correlation. We turn any such measurement into binary tests on a single system and the reference. For each test we bound the probability of declaring a signal when an independent pair was prepared. Averaging the largest signal acceptance probabilities allowed by these bounds controls the normalized trace distance in the convex-split lemma. A second bound gives a sufficient number of systems by minimizing the hypothesis-testing relative entropy over the state of the reference. Both bounds hold for density operators on separable Hilbert spaces. Comparing two distributions for the location of the hidden system gives one-shot bounds for private communication and one-way secret key distillation, including the public information available to an eavesdropper. For a fixed finite-alphabet model with separable quantum outputs and positive information advantage and variances, we recover the known Gaussian corrections to the attainable number of private or key bits from $n$ independent repetitions and bound the remaining loss by $\\log_2 n+O(1)$ at fixed errors. The position-based key distillation protocol attains this bound with $O(n)$ public bits.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.23794",
-   "title": "Benchmarking Traditional and Learning-Based Reference-Free Compressors for Long-Read Sequencing Data",
-   "url": "https://arxiv.org/abs/2611.23794v1",
-   "authors": [
-    "Huidong Ma",
-    "Hui Sun",
-    "Xinyan Shi",
-    "Cheng Zhong",
-    "Xiaoguang Liu",
-    "Gang Wang"
-   ],
-   "label": "arXiv:2611.23794v1",
-   "primary_category": "cs.IT",
-   "date": "2026-11-19",
-   "summary": {
-    "ai": true,
-    "background": "",
-    "difficulty": "intermediate",
-    "one_liner": "A benchmark and survey of 35 reference-free lossless compressors (traditional and learning-based) evaluated on 16 real Oxford Nanopore and PacBio long-read sequencing datasets, comparing compression ratio, runtime, memory, and robustness.",
-    "plain": "Modern DNA sequencing machines produce very large files, which are costly to store and send. This paper tests many software tools that shrink these files without needing a reference genome (a standard DNA text to compare against). The authors ran 35 such tools on 16 real datasets and compared how much they shrink the data, how fast they run, how much memory they use, and how consistent they are.</plain>\n<parameter name=\"why\">Storage and transfer costs are a practical bottleneck for long-read sequencing, so knowing which tools work best without a reference is useful to labs. The text reports that CoLoRd gave the best overall compression in these tests, but the results only cover the datasets and settings the authors used.</plain>\n<parameter name=\"background\">- Lossless compression: shrinking a file so it can be restored exactly, bit for bit.\n- Compression ratio: original size divided by compressed size; higher means smaller output.\n- Long-read sequencing: technology (Oxford Nanopore, PacBio) that reads DNA in long pieces, producing large files.\n- Reference-based vs reference-free: reference-based tools compress by comparing to a known genome; reference-free tools do not need one, which matters when no suitable genome exists.\n- Learning-based compressors: tools that use machine-learning models to predict the data, usually slower and more costly to run.\n- Multithreading: running parts of a program on several processor cores at once to speed it up.",
-    "why": ""
-   },
-   "abstract": "Long-read sequencing technologies generate large volumes of data, creating substantial storage and transmission demands. Although reference-based compressors can achieve high compression, their reliance on an appropriate reference genome limits their use. We present LRCBench, a benchmark and survey of reference-free lossless compressors for long-read sequencing data. We review traditional and learning-based general-purpose and sequencing-specific methods, then evaluate 35 compressors on 16 real-world datasets from Oxford Nanopore and PacBio platforms. We compare compression ratio, storage savings, runtime, peak memory use, and robustness across datasets. Learning-based compressors are evaluated on six MinION datasets because of their high computational costs. CoLoRd achieves the best overall compression ratios in our experiments, while other methods offer trade-offs in speed, memory use, and robustness. We also examine multithreaded speedup and discuss future directions in parallel acceleration, privacy protection, adaptive parameter tuning, and hardware-algorithm co-design.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.25124",
-   "title": "Learning Integer Winding Evolution Times in Quantum Phase Estimation",
-   "url": "https://arxiv.org/abs/2611.25124v1",
-   "authors": [
-    "Elijah Pelofske",
-    "Stephan Eidenbenz"
-   ],
-   "label": "arXiv:2611.25124v1",
-   "primary_category": "quant-ph",
-   "date": "2026-11-19",
-   "summary": {
-    "ai": true,
-    "background": "- Quantum Phase Estimation (QPE): a quantum algorithm that reads out an eigenvalue (energy level) of an operator as a phase angle.\n- Hamiltonian: the operator describing a system's energy; evolving under it for a time t imprints phases tied to energies.\n- Eigenvalue / minimum eigenvalue: the lowest energy level, often the target of ground-state calculations.\n- Qubits and digitization error: the phase is stored in a finite number of binary digits, so precision is limited by the number of qubits.\n- Shannon entropy: a measure of spread or uncertainty in a probability distribution; low entropy means outcomes cluster tightly.\n- Quantum magnet models: standard test systems (spin lattices) used to benchmark quantum algorithms.\n- Near-term quantum computing: work targeting current noisy hardware where shallow circuits are needed.",
-    "difficulty": "research-level",
-    "one_liner": "The paper proposes learning the Hamiltonian evolution time in Quantum Phase Estimation (QPE) by minimizing the Shannon entropy of the measured phase distribution, reporting improved minimum-eigenvalue accuracy on quantum magnet models.",
-    "plain": "Quantum Phase Estimation is a quantum-computing procedure for finding the lowest energy of a physical system, and its accuracy is normally limited by how finely the answer can be encoded in qubits. This paper adds an optimization loop that tunes the evolution time so the measured results are less spread out (lower Shannon entropy, a measure of how unpredictable a set of outcomes is). The authors report that this improves the estimate of the minimum energy in numerical tests on quantum magnet models.",
-    "why": "If the approach holds up, it could make QPE useful on near-term quantum hardware by allowing shorter, shallower circuits for physics problems. The text gives only a brief summary and numerical tests on magnet models, so its broader significance and how it compares with other methods are not established here."
-   },
-   "abstract": "Learning a Hamiltonian evolution time in Quantum Phase Estimation that produces phase distributions with low Shannon entropy circumvents the fundamental limit of digitization error of phase, independent of the number of phase qubits of accuracy. By introducing an optimization loop to minimize the Shannon entropy of measured eigenvalues produced by a QPE quantum circuit, minimum eigenvalue computation accuracy is greatly improved, which we show numerically on quantum magnet models. This technique works because standard QPE has a natural correspondence between entropy of the phase distribution and the analog accuracy of the minimum eigenvalue phase. This introduces for the first time a type of parameter learning to QPE, which makes near term practicality of QPE for fundamental sciences more feasible by using shorter depth QPE circuits.",
    "source": "arxiv"
   }
  ]

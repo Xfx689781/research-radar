@@ -1,6 +1,6 @@
 {
  "slug": "ml-for-molecules",
- "updated": "2026-12-19",
+ "updated": "2026-12-20",
  "papers": [
   {
    "uid": "arxiv:2612.28723",
@@ -938,59 +938,6 @@
     "why": "Estimating how fast rare events occur is a long-standing bottleneck in chemistry, biology and materials design, so a faster route to accurate rates would matter if it holds up. The abstract's claims of an order-of-magnitude speedup and use with a machine learning interatomic potential are reported by the authors and are not independently checked here; the stated goal of \"foundation models\" for rare events is an aspiration rather than a demonstrated result."
    },
    "abstract": "Rare events drive transformations across physics, chemistry and biology, yet predicting their mechanisms and rates remains a fundamental challenge. Here we introduce Pharos, a framework that learns to make rare transitions accessible while predicting how frequently they occur under physical dynamics. Through stochastic optimal control, Pharos jointly learns the probability of completing a transition and how to steer simulations toward it, allowing sampling and learning to improve one another. Across biomolecular benchmarks, Pharos learns accurate transition probabilities with order-of-magnitude gains in convergence speed over previous algorithms. It transfers across ion assembly systems in explicit solvent while maintaining accurate reaction rate predictions, scales to host-guest binding systems that span millisecond timescales, and enables chemical reaction studies with a computationally demanding machine learning interatomic potential. By combining efficient sampling, quantitative kinetics, and transferability, Pharos opens a route toward foundation models of rare event mechanisms and rates across molecular systems.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.24901",
-   "title": "Toward high-throughput, low-latency structural biology using light, Part I: Protein-ligand pose determination",
-   "url": "https://arxiv.org/abs/2611.24901v1",
-   "authors": [
-    "Brian K. Petkov",
-    "David R. Klug"
-   ],
-   "label": "arXiv:2611.24901v1",
-   "primary_category": "physics.chem-ph",
-   "date": "2026-11-19",
-   "summary": {
-    "ai": true,
-    "background": "- Drug discovery often depends on knowing the 3D shape of how a drug binds its protein target.\n- Crystallography, the standard method, needs crystals, which many proteins do not form easily.\n- Infrared spectroscopy measures how molecules absorb infrared light at vibration frequencies that act as fingerprints of their chemical bonds.\n- Two-dimensional infrared (2DIR) spectroscopy spreads these signals across two frequency axes, revealing couplings between vibrations.\n- Hydrogen bonds are weak attractions between atoms that help hold a drug in place; their pattern defines the binding geometry.\n- Docking and cofolding are computer methods that predict how a ligand fits into a protein.\n- Quantum-mechanical calculations predict spectra from first principles, without fitting to experiments.",
-    "difficulty": "research-level",
-    "one_liner": "A computational study showing that simulated electron-vibration-vibration two-dimensional infrared (EVV 2DIR) spectra of 92 protein-ligand complexes can distinguish correct from incorrect hydrogen-bonding patterns in predicted drug-binding poses.",
-    "plain": "The paper asks whether a laser-based optical method could help work out how a drug molecule sits inside a protein, which is usually done with slow and demanding X-ray crystallography. The authors used quantum-mechanical calculations to predict the light spectra for 92 drug-protein pairs, using both known crystal structures and computer-generated guesses at binding positions. They report that the spectral features linked to binding were consistent for each binding mode and differed for each distinct hydrogen-bonding arrangement.",
-    "why": "If the approach holds up experimentally, it could make checking drug-binding shapes much faster and less demanding on sample material, which matters for drug discovery. The text is only a computational preview; the authors say experimental follow-up is planned in forthcoming manuscripts, so the practical claims remain unverified here."
-   },
-   "abstract": "We demonstrate for the first time that an optical spectroscopy - electron-vibration-vibration two-dimensional infrared spectroscopy (EVV 2DIR) - has sufficient structural competence to enable the reconstruction of the three-dimensional geometries of drug-protein binding at the level needed for practical drug discovery applications. Klug et al. previously demonstrated experimental detection of drug binding to a kinase using EVV 2DIR. Here we use a quantum mechanical approach to calculate and assign elements of EVV 2DIR spectra for the spectral region 1200-1800 cm$^{-1}$ / 1100-1800 cm$^{-1}$ of 92 protein-ligand complexes. This dataset includes ligand-target poses drawn from existing crystal structures and ligand-target poses created by docking and cofolding models. We find that binding-dependent spectral features are robust, interpretable, and consistent across poses in a given binding mode, and distinct for each unique hydrogen bonding geometry. We construct a spectral distance metric to distinguish poses that conform to the ligand-target hydrogen-bonding pattern of the crystal structure from those that do not. These results show that, given a set of predicted ligand-target poses containing the correct geometry, the hydrogen-bonding pattern of the valid pose may be rapidly identified by comparing simulated and experimental EVV 2DIR spectra. Finally, we discuss the practical implications for a new, high throughput structural biology for drug discovery that will be the subject of forthcoming manuscripts, noting that the base technologies to perform EVV 2DIR quickly and efficiently already exist and will enable a novel structure to be determined in only minutes for each sample. Moreover, this can be achieved without the need for crystallization, isotopic labeling, or low temperatures, non-destructively using picogram quantities of material.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.24148",
-   "title": "Machine learning interatomic potentials and orientational defects in polymers",
-   "url": "https://arxiv.org/abs/2611.24148v1",
-   "authors": [
-    "Arnold Kiv",
-    "Volodymyr Soloviev",
-    "Andrii Tuzhykov",
-    "Andrii Bielinskyi",
-    "Taras Kavetskyy",
-    "Nataliia Hoivanovych",
-    "Ondrej Šauša",
-    "Jaroslav Rusnák",
-    "Helena Švajdlenková",
-    "Jolita Ostrauskaite",
-    "Mykola Slusarenko"
-   ],
-   "label": "arXiv:2611.24148v1",
-   "primary_category": "cond-mat.mtrl-sci",
-   "date": "2026-11-19",
-   "summary": {
-    "ai": true,
-    "background": "- Photopolymerization: UV light triggers a free-radical chain reaction that links small molecules into a solid network.\n- Dielectric permittivity: a measure of how a material responds electrically; shifts over time can reveal molecular motion.\n- Shannon entropy and Grassberger-Procaccia correlation integral: statistical tools that measure how random or how coordinated a time series is.\n- Orientational defect: a local molecular group that rotates between orientations, here treated as a source of relaxation.\n- Dihedral scan: calculating the energy as a bond rotates step by step, giving an energy barrier.\n- DFT (density functional theory): a quantum-mechanical method used as the accurate reference.\n- Machine learning interatomic potential (MACE-OFF23): a trained model that predicts atomic energies much faster than DFT.\n- Arrhenius estimate: a simple formula relating an energy barrier to the rate of a process at a given temperature.",
-    "difficulty": "research-level",
-    "one_liner": "Dielectric measurements during UV photopolymerization of an acrylated epoxidized soybean oil mixture are analysed with entropy and correlation-integral methods, and the resulting localized orientational defects are energetically benchmarked against DFT using the MACE-OFF23 machine learning potential.",
-    "plain": "This work studies how a bio-based plant-oil resin hardens when UV light starts a chain reaction that turns liquid into a network. The authors recorded the material's electrical response while the light was switched on and off, and found that early light pulses cause coordinated molecular motion that fades as the network forms, leaving only small local twists of molecular groups. They then used a machine learning model to estimate how much energy it takes for those groups to rotate, and it roughly matched quantum-chemistry reference calculations in shape and ranking, though it tended to underestimate the energy barriers by 3 to 20%.",
-    "why": "It links a measurable electrical signal during curing to specific molecular rotations and checks a fast machine learning potential against expensive quantum calculations for this kind of soft material. The text does not show how far the approach generalizes beyond this one resin and fragment, so its wider significance is uncertain."
-   },
-   "abstract": "Photopolymerization of acrylated epoxidized soybean oil (AESO) is a convenient model of a self-organizing process in a soft, bio-based material: ultraviolet light starts a free-radical chain reaction, the growing network releases heat, and the mobility of molecular groups changes on several time scales at once. We follow this process from two sides. Experimentally, the real and imaginary parts of the dielectric permittivity of an AESO:VDM (1:0.5) mixture with 3 mol% of the photoinitiator DMPA were recorded at 500-5000 Hz under an intermittent on/off illumination protocol, and the resulting time series were analysed with a sliding-window Shannon entropy and the Grassberger-Procaccia correlation integral. Both measures show that short light pulses at the start of curing trigger strongly correlated, collective relaxation, which fades as the network forms, leaving only localized reorientations active. We describe these reorientations as orientational defects and quantify their energetics with the MACE-OFF23 machine learning interatomic potential, using relaxed dihedral scans of five rotational modes ($α$, $α/β$, $β$, $γ$, $δ$) of an AESO fragment. Compared with density functional theory (DFT) reference profiles, MACE reproduces the shape of all five profiles (Pearson $r=0.95$-$0.98$) and the hierarchy of barriers - from 2.9 eV for the constrained main-chain rotation, through 0.54-0.81 eV for the acrylate rotations, to 0.16-0.18 eV for the methyl and 0.06 eV for the hydroxyl rotation - while underestimating the barrier heights by 3-20%. A simple Arrhenius estimate shows that the acrylate rotations are the modes closest to the frequency window of the dielectric measurement.",
    "source": "arxiv"
   }
  ]

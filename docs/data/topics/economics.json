@@ -1,6 +1,6 @@
 {
  "slug": "economics",
- "updated": "2026-12-19",
+ "updated": "2026-12-20",
  "papers": [
   {
    "uid": "arxiv:2612.27537",
@@ -786,49 +786,6 @@
     "why": "Adapting models with little new data is a common practical problem in economic forecasting and policy evaluation, so combining model-adaptation methods with economic knowledge is worth attention. The reported gains come from a simulation rather than real data, so how far they carry to actual credit markets is an open question the text does not settle."
    },
    "abstract": "How should a predictor trained on historical data be adapted to a new economic environment or task when few target observations are available? We propose structural fine-tuning, a framework that introduces economic restrictions to guide the adaptation of pretrained predictors. The framework does not require a complete structural model; instead, it utilizes constraints based on economic knowledge, ranging from simple, ubiquitous assumptions to particular workhorse models. Theoretically, we characterize conditions when economic restrictions improve prediction over the original model and ordinary fine-tuning. Then, we illustrate the framework through a simulation exercise of a credit issuer's credit-limit decision following a Medicaid-style expansion in medical payments. Imposing restrictions based on eligibility, outstanding medical bills, cash flows, and group-level risk bounds, our framework lowers the root mean squared error of predicted risk by 28 to 39 percent and the issuer's policy regret by 3 to 10 percent relative to ordinary neuron gating, LoRA, and full fine-tuning.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.25222",
-   "title": "Network-Adaptive Instrumental Variables",
-   "url": "https://arxiv.org/abs/2611.25222v1",
-   "authors": [
-    "Yi Niu",
-    "Zhengyan Xu"
-   ],
-   "label": "arXiv:2611.25222v1",
-   "primary_category": "econ.EM",
-   "date": "2026-11-19",
-   "summary": {
-    "ai": true,
-    "background": "- Endogeneity: when an explanatory variable is correlated with the error term, so ordinary regression is biased.\n- Instrumental variable (IV): an outside variable that affects the outcome only through the explanatory variable, used to isolate clean variation.\n- Interference / spillovers: one unit's outcome depends on other units' outcomes or characteristics, often via a network.\n- Spatial autoregressive (SAR) model: a regression where each unit's outcome depends on a weighted average of its neighbours' outcomes, with weights given by a network matrix.\n- Network weights: numbers describing how strongly each unit is connected to each other unit; here they are unknown and must be estimated.\n- GMM (generalized method of moments): an estimation method that chooses parameters so that sample averages of chosen moment conditions are close to zero.\n- Identification: whether parameters can be uniquely recovered from the data under the assumptions.\n- Consistency and asymptotic normality: estimates converge to the truth as data grow, and their spread is approximately bell-shaped, which justifies standard confidence intervals.",
-    "difficulty": "research-level",
-    "one_liner": "The paper constructs network-adaptive instrumental variables for a spatial autoregressive model with endogenous covariates and unknown network weights, and develops GMM estimation and inference for the resulting coefficients and spillover parameters.",
-    "plain": "When people or units influence one another through a network, a standard regression can give misleading answers because the variables are tangled together. This paper proposes a way to build helpful \"instrument\" variables that work even when the true pattern of who influences whom is not known. The authors show the model's key parameters can be identified under stated conditions, and they test their estimation method with computer simulations.",
-    "why": "Network interference shows up in many applied settings, such as peer effects, spillovers between regions, and contagion, so estimators that do not require the network to be known could be useful there. The text supports the theoretical claims and simulation tests, but it does not report how the method performs on real data, so its practical reach is still unclear."
-   },
-   "abstract": "Three mechanisms generate endogeneity in regressions under interference. We address them by constructing network-adaptive instrumental variables (NIV) for a spatial autoregressive (SAR) model with endogenous covariates and unknown network weights. Under network-conditional exclusion and information equivalence, the resulting instruments yield valid moments without knowing the true network. We establish joint identification of the structural mean coefficients and the network parameters, providing two sufficient routes. Then under additional covariance restrictions, we identify the disturbance spillover coefficient and the innovation variance. We develop NIV-GMM estimation, establish consistency and asymptotic normality, and give feasible inference and a test for mean network spillovers. Monte Carlo simulations examine their finite-sample performance.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.24402",
-   "title": "Design-Based Inference for Fuzzy Difference-in-Differences",
-   "url": "https://arxiv.org/abs/2611.24402v1",
-   "authors": [
-    "Pedro Picchetti"
-   ],
-   "label": "arXiv:2611.24402v1",
-   "primary_category": "econ.EM",
-   "date": "2026-11-19",
-   "summary": {
-    "ai": true,
-    "background": "- Difference-in-differences: comparing the change over time in a treated group with the change in a comparison group.\n- Parallel trends: the usual assumption that, without treatment, both groups would have changed at the same rate.\n- Fuzzy design: assignment is random (for example, a lottery), but actual treatment uptake may differ from assignment.\n- Wald estimator: the ratio of the outcome difference to the take-up difference, which recovers the effect for \"compliers\" (people whose uptake follows the assignment).\n- Design-based inference: randomness comes only from the random assignment, not from sampling people from a larger population.\n- Weak first stage: when assignment barely changes take-up, making estimates unstable and tests unreliable.\n- Anderson–Rubin test: a test for effects that stays valid even when the first stage is weak.",
-    "difficulty": "research-level",
-    "one_liner": "The paper develops design-based inference for fuzzy difference-in-differences (where a policy is assigned at random but take-up is not), deriving when the Wald-DiD estimand has a causal reading, proposing an Anderson–Rubin-type test with a conservative Neyman variance valid under weak first stages, a sensitivity analysis for the complier effect, and estimators for known assignment probabilities, illustrated with the Oregon Health Insurance Experiment.",
-    "plain": "The paper looks at studies where a policy or program is offered to some people at random, but not everyone who is offered it signs up, and outcomes are compared before and after across groups. The author treats the people and their choices as fixed and only the random offer as the source of chance, and asks when the usual comparison-based estimate still means what we want it to mean. The paper gives conditions for that, proposes statistical tests and a sensitivity check, and applies the methods to the Oregon Health Insurance Experiment.",
-    "why": "Difference-in-differences is one of the most widely used tools for judging policy effects, and this work states its assumptions in a way that is weaker than the usual parallel-trends requirement. The Oregon experiment is a well-known health policy study, so the application makes the ideas concrete; the broader practical impact is not established by the text provided."
-   },
-   "abstract": "I study fuzzy difference-in-differences designs from a design-based perspective, in which potential outcomes and treatment decisions are fixed and only the assignment of a policy is random, with heterogeneous and possibly unknown assignment probabilities. The Wald-DiD design estimand equals an assignment-weighted complier effect plus contamination from switchers, from changes in always-takers' effects and from trends in untreated outcomes. I derive the conditions under which the estimand holds a clear causal interpretation. The conditions are weaker than parallel trends in both outcomes and treatments. We propose an Anderson--Rubin-type test with a conservative Neyman variance that remains valid under weak first stages, a sensitivity analysis for the complier effect, and estimators for designs with known assignment probabilities. An application to the Oregon Health Insurance Experiment illustrates the results.",
    "source": "arxiv"
   }
  ]

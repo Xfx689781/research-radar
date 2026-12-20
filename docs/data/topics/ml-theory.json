@@ -1,6 +1,6 @@
 {
  "slug": "ml-theory",
- "updated": "2026-12-19",
+ "updated": "2026-12-20",
  "papers": [
   {
    "uid": "arxiv:2612.27910",
@@ -770,50 +770,6 @@
     "why": "It offers a single ratio, L/C, as a candidate quantity governing when the simplified infinite-width picture stops being accurate for CNNs, which matters for anyone relying on that picture to understand training. The text does not show how far the finding generalizes beyond the experiments run, so its wider significance is unclear."
    },
    "abstract": "The concentration and training-time constancy of the neural tangent kernel (NTK) depend on the interplay between network width, depth, and initialization. While joint depth-width scaling has been studied in fully-connected, residual, and recurrent networks, its effects in convolutional neural networks (CNNs) remain less understood. We investigate these effects numerically in CNNs, examining NTK dispersion at initialization and kernel rotation during training. Let depth $L$ be the number of convolutional layers, and width $C$ the number of channels per layer. We find that NTK dispersion increases with $L/C$ in the critical and chaotic initialization regimes, but remains small in the ordered regime. At critical initialization, dispersion curves approximately collapse as a function of $L/C$, suggesting a nontrivial joint scaling regime. During training, kernel rotation generally increases with $L/C$, even in the ordered regime where initial dispersion is small. Together, these results suggest that $L/C$ may govern NTK deviations from the infinite-width limit in certain regimes, and that NTK concentration at initialization and stability during training exhibit different scaling behaviors.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.24602",
-   "title": "Diffusion Models are Provably Efficient Priors for Sparse Recovery",
-   "url": "https://arxiv.org/abs/2611.24602v1",
-   "authors": [
-    "Ivan Lee",
-    "Xingyu Xu",
-    "Yuejie Chi"
-   ],
-   "label": "arXiv:2611.24602v1",
-   "primary_category": "stat.ML",
-   "date": "2026-11-19",
-   "summary": {
-    "ai": true,
-    "background": "- Sparse signal: a vector where most entries are zero; compressed sensing recovers it from far fewer measurements than its length.\n- Linear measurements: each observation is a weighted sum of the unknown signal's entries.\n- Ill-posed inverse problem: many different signals could explain the same measurements, so a prior is needed to choose a plausible one.\n- Prior: a probability distribution over signals encoding what they typically look like; here a Bernoulli-Gaussian model (each entry is zero with some probability, otherwise Gaussian).\n- Diffusion model: a generative model that learns to turn noise into data by reversing a gradual noising process.\n- Langevin sampling: an iterative method that moves toward high-probability regions with added random noise, used to draw samples from a distribution.\n- Sample complexity: how many measurements are needed for recovery; \"near-optimal\" means close to the theoretical minimum.\n- Total variation distance: a measure of how different two probability distributions are.\n- Posterior sampling: drawing signals consistent with both the measurements and the prior.",
-    "difficulty": "research-level",
-    "one_liner": "The paper proves that a pretrained diffusion model used as a prior, combined with a likelihood-guided annealed Langevin sampler, can provably recover sparse signals from few linear measurements in polynomial time with near-optimal sample complexity, and gives total variation guarantees for posterior sampling when the signal follows the assumed prior.",
-    "plain": "The paper studies how to reconstruct a signal that is mostly zeros from a small number of indirect measurements, a classic problem in compressed sensing. It asks whether a generative model trained to produce such signals (a diffusion model) can be used as a guide for this reconstruction, with a theoretical guarantee rather than only empirical success. The authors show that, under stated assumptions, the method recovers the signal efficiently and with a near-minimal number of measurements.",
-    "why": "Diffusion models are widely used as priors for imaging and sensing problems, but their theoretical behavior has been poorly understood, and prior guarantees were often asymptotic or computationally costly. This work offers finite, polynomial-time guarantees for a clean model problem, which may help explain when such solvers can be trusted; the extent to which the results carry over to real images is not established by the text."
-   },
-   "abstract": "Diffusion models have transformed generative modeling through their ability to capture and generate samples from complex data distributions. This success has spurred substantial interest in using pretrained diffusion models as expressive priors for highly ill-posed inverse problems in imaging and sensing. Despite strong empirical performance, theoretical understanding of this approach remains limited: existing guarantees are often asymptotic or entail prohibitive computational costs in the worst case. In this paper, we address this gap by studying sparse recovery from a small number of linear measurements, a classical problem in compressed sensing. We show that, given an accurate diffusion model capturing a sparsity-promoting Bernoulli-Gaussian prior, a likelihood-guided annealed Langevin sampler provably recovers the sparse signal in polynomial time with near-optimal sample complexity for a broad family of random and deterministic sensing matrices. When the signal is indeed drawn from the postulated prior, we further establish total variation guarantees for posterior sampling after a final denoising step. These results lay a theoretical foundation for statistically and computationally efficient inverse solvers with diffusion priors.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.24329",
-   "title": "Distribution-Free Uncertainty Quantification for Weather Forecasting: Conformal Prediction Under Spatiotemporal Dependence",
-   "url": "https://arxiv.org/abs/2611.24329v1",
-   "authors": [
-    "Mariya"
-   ],
-   "label": "arXiv:2611.24329v1",
-   "primary_category": "cs.LG",
-   "date": "2026-11-19",
-   "summary": {
-    "ai": true,
-    "background": "- Forecast interval: a range around a predicted value meant to contain the outcome a chosen share of the time (e.g. 90%).\n- Conformal prediction: a family of methods that builds such ranges from past errors, with guaranteed average coverage under exchangeability assumptions.\n- Marginal coverage: the long-run fraction of cases covered at one location, averaged over time.\n- Spatial and temporal dependence: nearby places and consecutive days tend to have correlated errors, which breaks the independence assumptions behind many standard statistics.\n- Overdispersion: variance larger than what independent cases would produce; here, the day-to-day spread in the fraction of the map covered.\n- ERA5 and HRES: a reanalysis dataset used as the \"truth\" and ECMWF's operational forecast model; a CNN is a small neural-network forecaster.\n- Interval score: a single number rewarding narrow intervals that still cover the outcome, penalising misses.",
-    "difficulty": "research-level",
-    "one_liner": "A benchmark of eight conformal prediction interval methods for gridded 2 m temperature forecasts (CNN and ECMWF HRES, ERA5 target), showing that near-nominal marginal coverage hides strong day-to-day and temporal clustering of misses, which is largely driven by days with large errors across much of the grid.",
-    "plain": "Weather forecasts often come with a \"plus or minus\" range meant to contain the true temperature a set share of the time. This paper checks whether those ranges are right not just on average over many places, but also within a single day across the whole map and across consecutive days. The authors find that the average coverage looks fine, yet on some days many places are missed together, and misses bunch up in time; a simple daily-scale correction helps only slightly.",
-    "why": "Calibrated uncertainty matters for anyone who acts on forecast ranges, and the paper suggests that a method can pass a standard average-coverage check while still failing on joint, day-level behaviour. The study is limited to one variable, one coarse grid, a reanalysis target and two forecasters, so its findings should be read as a case study rather than a general verdict."
-   },
-   "abstract": "Conformal prediction gives finite-sample, distribution-free marginal coverage and has begun to be applied to gridded weather forecasts. Marginal coverage concerns the long-run fraction of covered points at a location, not how coverage behaves jointly across space and time on a given day. I benchmark eight interval-construction procedures (Gaussian, pooled and per-cell split conformal, per-season, adaptive conformal inference and rolling windows) for gridded 2 m temperature forecasts at eight lead times from 6 hours to 10 days, using ERA5 at 5.625 degree resolution, a deliberately modest convolutional forecaster and ECMWF's operational HRES, with calibration in 2017-2018 and testing in 2019-2021. Alongside coverage, width and interval score, I report dependence diagnostics: a spatial overdispersion index, quantiles of daily spatial coverage and miss persistence relative to a shuffled-days null. Per-cell methods reach near-nominal marginal coverage, yet the day-to-day variance of the fraction of cells covered is roughly 3 to 10 times what independent cells would give, and misses cluster in time; both effects grow with lead time for the CNN, also appear for HRES, and are shared by all methods. An oracle that divides each day's normalised errors by that day's mean removes 81 to 92 percent of the excess dispersion for the CNN and 93 to 98 percent for HRES, so days of large errors across much of the grid account for most of it. A day-scale predicted from seasonal terms and already-verified errors lowers the overdispersion index without widening intervals but improves interval score by at most 0.6 percent; on HRES from 12 hours to 3 days it has the lowest overdispersion index while ACI or season-conditional calibration has the best interval score, so no method is best on both. The study covers one variable, one coarse grid, a reanalysis target and two forecasters.",
    "source": "arxiv"
   }
  ]

@@ -1,6 +1,6 @@
 {
  "slug": "statistical-methods",
- "updated": "2026-12-19",
+ "updated": "2026-12-20",
  "papers": [
   {
    "uid": "arxiv:2612.27417",
@@ -781,55 +781,6 @@
     "why": "Many sampling-free methods assume the output uncertainty is Gaussian, which the authors note can be inaccurate in applied problems. The reported results (lowest calibration error on CIFAR-100, and better capture of tail uncertainty on an insurance claims dataset) suggest the approach may matter for applied uncertainty estimation, though the text alone does not show how broadly it generalizes."
    },
    "abstract": "Bayesian neural networks provide principled uncertainty estimates, but training them with Monte Carlo sampling can be expensive. Sampling-free variational inference algorithms make training Bayesian neural networks feasible, but existing approaches assume a Gaussian output distribution, which can be inaccurate in applied problems. Here, we introduce CF-Prop, an uncertainty propagation method that uses characteristic functions to compute the exact output distribution of a Bayesian ReLU layer, without any sampling, even in non-Gaussian settings. Because CF-Prop propagates characteristic functions, the evidence lower bound---the objective of variational training---can be computed in closed form for a broad class of likelihoods, including the Gaussian, Poisson, and Gamma. This allows to implement an efficient resulting variational inference algorithm, CF-VI. On CIFAR-100, CF-VI achieves the lowest calibration error of any tested method, improving on the next best method by about 35%. On a heavy-tailed insurance claim dataset, CF-VI accurately captures tail uncertainty that is severely underestimated by both other sampling-free methods and Monte Carlo methods.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.24143",
-   "title": "Fill-Distance-Guided Active Learning for Causal Function Recovery under Network Interference",
-   "url": "https://arxiv.org/abs/2611.24143v1",
-   "authors": [
-    "Peiyao Liu",
-    "Hongtao Zhu",
-    "Sizhe Zhang",
-    "Yang Su",
-    "Zhenyu Zhao",
-    "Nan Chen"
-   ],
-   "label": "arXiv:2611.24143v1",
-   "primary_category": "stat.ME",
-   "date": "2026-11-19",
-   "summary": {
-    "ai": true,
-    "background": "- Causal inference: estimating how outcomes would change under different interventions.\n- Network interference (spillovers): one unit's outcome depends on others' treatments, so the treatment effect depends on the neighborhood exposure pattern.\n- Response function: the curve or surface giving the average outcome for each exposure pattern.\n- Active learning: choosing the next data points adaptively to learn a function efficiently under a limited budget.\n- Gaussian processes: flexible statistical models for unknown nonlinear functions that also give uncertainty estimates.\n- Fill distance: a measure of the largest gap between data points in a space; small fill distance means the space is well covered.\n- Uniform error bounds: guarantees on estimation error holding across the whole domain, not only at selected points.",
-    "difficulty": "research-level",
-    "one_liner": "FANCI uses fill-distance-guided active learning with treatment-specific Gaussian processes to recover the full exposure-dependent population-average response function under network interference, with uniform error bounds and a target-screening approximation analysis.",
-    "plain": "When people in a network influence each other, one person's outcome depends on their own treatment and on their neighbors' treatments. This paper asks how to run a limited number of experiments so that the whole curve of outcomes across these neighborhood exposure patterns can be learned, rather than just one or two comparisons. The authors propose a method that chooses new experiments in regions where the data is sparse, and they report simulations and an online-game experiment where it recovers nonlinear effects better.",
-    "why": "Most causal methods focus on specific contrasts or on how precisely they are estimated, so learning the whole response shape under interference is a less-explored goal. The approach may be relevant to platform experiments, public health, and social-network interventions, though the text alone does not show how broadly it transfers."
-   },
-   "abstract": "Causal inference seeks to learn how outcomes change under alternative interventions, but network interactions complicate this task. Under network interference, outcomes depend on both own treatment and neighbors' treatments, making causal effects functions of neighborhood exposure rather than single treatment contrasts. Existing methods primarily target prespecified causal contrasts or their estimation precision, leaving global response-function recovery largely unexplored. We study sequential experimentation under a limited experimental budget, with the goal of recovering the full exposure-dependent population-average response function. To this end, we propose FANCI (Fill-Distance-Guided Active Learning for Network-Interference Causal Inference). For function learning, treatment-specific Gaussian processes flexibly model nonlinear conditional response surfaces. For experimental design, we formulate global response-function recovery as a coverage problem and propose a fill-distance criterion that guides new experiments toward poorly covered regions. To account for network constraints on attainable exposure patterns, we develop full-network and target-screened strategies for selecting feasible network--assignment pairs. Theoretically, we derive uniform error bounds linking fill distance to response-function estimation and characterize the approximation loss from target screening. Simulations and an online-game experiment show that FANCI improves recovery of nonlinear exposure-dependent effects and reveals treatment patterns obscured when network interference is ignored.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.24335",
-   "title": "Global sensitivity analysis of transient regimes in non-Newtonian dam-break flows applied in rheometry",
-   "url": "https://arxiv.org/abs/2611.24335v1",
-   "authors": [
-    "Yuri Taglieri Sáo",
-    "João Batista Pereira",
-    "Geraldo de Freitas Maciel"
-   ],
-   "label": "arXiv:2611.24335v1",
-   "primary_category": "physics.flu-dyn",
-   "date": "2026-11-19",
-   "summary": {
-    "ai": true,
-    "background": "- Non-Newtonian fluid: a material whose resistance to flow changes with how it is pushed (e.g., paste, concrete, some foods), unlike water.\n- Dam-break flow: what happens when a retaining barrier is removed and the fluid collapses and spreads.\n- Rheometry: the measurement of how a material flows and deforms.\n- Yield stress: the minimum push needed before the material starts to flow.\n- Slump test / Bostwick consistometer: simple empirical tests that measure how far a sample spreads under its own weight.\n- Global sensitivity analysis: a statistical way to rank how much each input variable contributes to output variation across its full range; here adapted to outputs that change over time.\n- High-fidelity simulation: detailed computer modelling, here done with ANSYS Fluent software.",
-    "difficulty": "research-level",
-    "one_liner": "A global sensitivity analysis adapted for time-series outputs, applied to ANSYS Fluent simulations, that maps how lifting velocity, viscosity and initial sample geometry influence the time-evolving dynamics of non-Newtonian dam-break flows used in rheometry.",
-    "plain": "When a container holding a thick, paste-like material is lifted, the material spreads out, and how it spreads depends on how fast the container is lifted and on the material's properties. This paper uses computer simulations of that spreading and a statistical method to measure how much each input (mainly lifting speed) matters at different stages. It finds three phases, and the lifting speed matters most in the first two.",
-    "why": "Simple field tests such as the slump test and Bostwick consistometer test estimate a material's flow properties from how it spreads, so unwanted effects from lifting the container could bias those estimates. The paper's time-resolved sensitivity curves give a way to see when those effects matter, though the text itself does not report how far the findings transfer to real test equipment."
-   },
-   "abstract": "Non-Newtonian dam-break flows are a classical problem with numerous engineering applications. These flows are particularly important in alternative rheometry, where they are used to rapidly and affordably estimate rheological properties, such as in the slump test and Bostwick consistometer test. However, the lifting dynamics of the containing obstacle introduce inertial effects that can compromise the accurate estimation of these properties. These effects are influenced by the lifting velocity, the fluid's viscosity, and the initial geometry of the sample. This study aims to quantify the influence of lifting velocity and to provide physical insights into how inertial effects influence the flow. A global sensitivity analysis (GSA) framework adapted for functional outputs (e.g., time series) is employed, using data generated from high-fidelity simulations with ANSYS Fluent. The GSA produces sensitivity curves that track the evolving importance of each input parameter over time. Three distinct flow regimes are identified, namely mobilization, transition and viscous regimes, each governed by different dominant factors. The first two regimes are significantly affected by the lifting velocity, revealing the influence of inertial effects, whereas the viscous regime is dominated by fluid rheology and shows a increasing importance of the yield stress. These results are contextualized in terms of traditional rheometry tests.",
    "source": "arxiv"
   }
  ]

@@ -1,7 +1,66 @@
 {
  "slug": "epidemiology",
- "updated": "2026-12-19",
+ "updated": "2026-12-20",
  "papers": [
+  {
+   "uid": "medrxiv:10.64898/2026.12.16.26370145",
+   "title": "Impact of Botswana's 2-dose HPV vaccination program on HPV prevalence among women with HIV, 2023-2024",
+   "url": "https://www.medrxiv.org/content/10.64898/2026.12.16.26370145v1",
+   "authors": [
+    "Mathoma, A.",
+    "Nthoiwa, N.",
+    "Lewis, R. M.",
+    "Nyepetsi, N.",
+    "Querec, T. D.",
+    "Onyekwuluje, J.",
+    "Omolo, J.",
+    "Morroni, C.",
+    "Luckett, R.",
+    "Markowitz, L. E.",
+    "Gargano, J. W.",
+    "Ramogola-Masire, D."
+   ],
+   "label": "medRxiv doi:10.64898/2026.12.16.26370145 v1",
+   "primary_category": "epidemiology",
+   "date": "2026-12-20",
+   "summary": {
+    "one_liner": "Repeat cross-sectional comparison of vaginal HPV type prevalence among sexually experienced young women living with HIV aged 18-22 in Botswana, before (2019-2020) and after (2023-2024) a 2-dose quadrivalent HPV vaccination program for girls.",
+    "plain": "Botswana started giving girls aged 9 to 13 a two-dose HPV vaccine in 2015, and this study asks whether that program has lowered HPV infections in young women living with HIV. Researchers compared swab test results from women tested in 2019-2020 with those from women tested in 2023-2024. They found that infections with the four HPV types covered by the vaccine were much less common in the later group, while other HPV types stayed about the same.",
+    "why": "Vaccine-type HPV infection is the step that leads to cervical cancer, so a clear drop in these types in a group at higher risk suggests the program is working as intended. The study is observational and small (175 and 265 women), so it shows an association over time rather than proof of fewer cancers, which the authors say could follow but did not measure.",
+    "background": "- HPV (human papillomavirus) is a common virus spread by sex; certain types cause most cervical cancers.\n- The 4-valent vaccine (4vHPV) targets HPV types 6, 11, 16 and 18.\n- HIV weakens the immune system, so women living with HIV may carry HPV longer and face higher cancer risk.\n- Perinatally acquired HIV means infection from mother to child at birth or in infancy; non-perinatal means infection later in life.\n- Prevalence is the share of people in a group who test positive at one time point.\n- Prevalence ratio (aPR) compares prevalence between two groups; values below 1 mean lower prevalence after adjusting for age and sexual behavior. The 95% confidence interval shows the range of likely values.\n- Repeat cross-sectional study: two separate samples taken at different times, not the same women followed over time.",
+    "difficulty": "intermediate",
+    "ai": true
+   },
+   "abstract": "In 2015, Botswana introduced 2-dose quadrivalent (4vHPV) human papillomavirus (HPV) vaccination for girls aged 9-13 years. We assessed HPV vaccine impact among sexually experienced women living with HIV (WLHIV) aged 18-22 years using repeat cross-sectional studies conducted in 2019-2020 and 2023-2024 (first vaccinated cohort). Participants self-reported demographic, vaccination, and behavioral characteristics. Vaccination was verified using school and health facility records for 2023-2024 participants. Self-collected vaginal swabs were tested for 28 HPV types. Prevalences of 4vHPV types (HPV6/11/16/18) and 24 non-4vHPV types in 2023-2024 (N=175) were compared to prevalences in 2019-2020 (N=265) using prevalence ratios adjusted for demographic and sexual behavior characteristics (aPR) among sexually experienced WLHIV with valid HPV typing results. In 2023-2024, 122 WLHIV had non-perinatally acquired HIV (WLHIV-nPA) and 53 had perinatally-acquired HIV (WLHIV-PA). The 2019-2020 study included 200 WLHIV-nPA and 65 WLHIV-PA. Most WLHIV (89.1%) in 2023-2024 had received >=1 HPV vaccine dose. 4vHPV-type prevalence was 80% lower in 2023-2024 than 2019-2020 (7.4% vs 37.4%; aPR [95% CI]: 0.20 [0.12, 0.36]) among WLHIV overall, 70% lower among WLHIV-nPA (9.8% vs 36.0%; aPR: 0.30 [0.16, 0.53]), and 96% lower among WLHIV-PA (1.9% vs. 41.5%; aPR: 0.04 [0.01, 0.32]). Non-4vHPV-type prevalence (range: 81.1%-86.9%) was comparable between 2023-2024 and 2019-2020 in each group (aPR range: 1.00-1.02). Our study demonstrates impact of Botswana's high-coverage, school-based 2-dose 4vHPV vaccination program on vaccine-type prevalence among young WLHIV, which could lead to reductions in cervical cancer in Botswana.",
+   "source": "medrxiv"
+  },
+  {
+   "uid": "medrxiv:10.64898/2026.12.14.26370466",
+   "title": "Screening Utility and Short-Form Validation of the CEBRACS among Non-Clinical College Students: An Integrated CFA, Rasch, and ROC Analysis",
+   "url": "https://www.medrxiv.org/content/10.64898/2026.12.14.26370466v1",
+   "authors": [
+    "Castaneda, G.",
+    "Lee, M. J.",
+    "Kang, J.",
+    "Colby, S.",
+    "Olfert, M.",
+    "Barnett, T. E.",
+    "Mathews, A."
+   ],
+   "label": "medRxiv doi:10.64898/2026.12.14.26370466 v1",
+   "primary_category": "epidemiology",
+   "date": "2026-12-20",
+   "summary": {
+    "one_liner": "A psychometric evaluation of the CEBRACS questionnaire among 750 non-clinical college freshmen, testing its three-factor hierarchical structure, Rasch item calibration, ROC classification accuracy, and a proposed 8-item short form for screening early weight-conscious drinking risk.",
+    "plain": "This study looks at a questionnaire that measures compensatory eating behaviors linked to alcohol use, such as eating less or exercising to offset drinking, in first-year college students. The researchers tested whether the questionnaire's structure holds up, whether it sorts students by risk about as accurately as a simple total score, and whether a shorter 8-item version performs similarly. They report that the full scale and the short form had similar, modest accuracy at identifying risk, and they also describe screening procedures for campus use.",
+    "why": "Early identification of students at risk for weight-conscious drinking could inform campus screening and prevention, but the text reports only modest classification accuracy (AUCs of about .57 to .68) and internal cross-validation only, so practical value is still unproven. The paper's claims about automated triage and risk-tailored interventions go beyond what the reported analyses directly show.",
+    "background": "- Psychometrics: the study of whether questionnaires measure what they claim to measure, reliably and consistently.\n- Confirmatory factor analysis (CFA): tests whether survey items group into the subscales the researchers expected; fit indices like CFI and RMSEA near .99 and .04 indicate good fit.\n- Second-order CFA: checks whether several subscales themselves roll up into one broader factor.\n- Rasch / rating scale model: a method that estimates how hard each item is to endorse, on a common scale called logits.\n- Differential functioning (Mantel-Haenszel tests): checks whether items behave differently for men and women.\n- ROC analysis and AUC: measures how well a score separates people with and without a condition; 0.5 is chance, 1.0 is perfect. DeLong tests compare two AUCs.\n- Weight-conscious drinking: drinking motivated by concern about weight or calories, linked to compensatory eating or exercise.\n- Short form: a reduced version of a questionnaire meant to be quicker to administer.\n- Floor effect: when many respondents score at the lowest possible value, compressing differences.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "This study conducted a multi-stage psychometric evaluation among non-clinical college freshmen across eight U.S. universities (N = 750) to assess the screening utility and short-form validation of the Compensatory Eating Behaviors in Response to Alcohol Consumption Scale (CEBRACS) for detecting early-stage weight-conscious drinking (WCD) risk. Expanding on the three-factor structure of Enea et al. (2026), a second-order confirmatory factor analysis (SO-CFA) confirmed a robust hierarchical multidimensional structure (CFI = .99; TLI = .99; RMSEA = .04). Item calibration via the rating scale model (RSM) yielded item difficulty estimates ranging from -1.27 to 1.80 logits, and RSM-adjusted Mantel-Haenszel tests confirmed gender invariance across all subscales. ROC analyses and DeLong tests revealed that CFA-weighted RSM scores yielded equivalent classification accuracy compared to raw sum scores across all subscales and the composite (ps > .05; AUCs = .57-.68). Internal cross-validation supported the development and initial validation of the CEBRACS-8 short-form, which achieved identical discriminatory capacity (AUC = .68), excellent consistency (t = .95), and high classification concordance ( = .84) with the composite. To optimize campus screening, this study developed the Temporal-Progressive Administrative Sequencing (TPAS) and Hierarchical Dual-Cutoff Screening-Triage Protocol (HDSTP) frameworks. Concomitantly, the adaptive item-sequencing of TPAS and sequential triage gating of HDSTP function synergistically to preserve screening sensitivity while mitigating the inflation of false-negative rates driven by floor compression. Together, the validated composite and CEBRACS-8 screening instruments provide a scalable blueprint for automated campus triage, capable of capturing early-stage WCD risk and guiding risk-tailored interventions for the non-clinical college population.",
+   "source": "medrxiv"
+  },
   {
    "uid": "medrxiv:10.64898/2026.12.17.26370727",
    "title": "Risk Trajectories of Internalizing and Externalizing Disorders Among Children and Adolescents Following Sibling Mental Disorders",
@@ -18,12 +77,12 @@
    "primary_category": "epidemiology",
    "date": "2026-12-19",
    "summary": {
-    "one_liner": "A Finnish register-based cohort study tracking how the risk of internalizing and externalizing disorders in children and adolescents changes over time after a sibling receives a mental disorder diagnosis.",
-    "plain": "When a brother or sister is diagnosed with a mental health condition, children in the same family may face higher risks of their own problems, such as anxiety or depression (internalizing) or behavioral problems such as hyperactivity or conduct issues (externalizing). Using national health records for about 364,000 children born in Finland between 2006 and 2017, the researchers tracked how these risks change in the years after a sibling's diagnosis. Risks were higher than in children without an affected sibling, and the pattern over time depended on the type of sibling diagnosis and the outcome.",
-    "why": "The findings suggest the family effect of a mental disorder lasts for years rather than fading quickly, which may support longer-term monitoring and family-centred support. The study is observational, so it shows association rather than cause, and the text does not establish why the link exists.",
+    "ai": true,
     "background": "- Internalizing disorders: mainly inward-directed problems such as anxiety and depression.\n- Externalizing disorders: mainly outward-directed behaviour problems such as ADHD and conduct disorder.\n- Register-based cohort study: follows people over time using national administrative health records.\n- Hazard ratio: how much more often an event happens at a given moment in one group compared with another; values above 1 mean higher risk.\n- Cumulative incidence: the share of people who have developed a condition by a given age.\n- Competing risks: accounting for events such as death or emigration that stop follow-up.\n- Flexible parametric survival models: statistical models that let risk change smoothly over time without fixed shapes.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "A Finnish register-based cohort study tracking how the risk of internalizing and externalizing disorders in children and adolescents changes over time after a sibling receives a mental disorder diagnosis.",
+    "plain": "When a brother or sister is diagnosed with a mental health condition, children in the same family may face higher risks of their own problems, such as anxiety or depression (internalizing) or behavioral problems such as hyperactivity or conduct issues (externalizing). Using national health records for about 364,000 children born in Finland between 2006 and 2017, the researchers tracked how these risks change in the years after a sibling's diagnosis. Risks were higher than in children without an affected sibling, and the pattern over time depended on the type of sibling diagnosis and the outcome.",
+    "why": "The findings suggest the family effect of a mental disorder lasts for years rather than fading quickly, which may support longer-term monitoring and family-centred support. The study is observational, so it shows association rather than cause, and the text does not establish why the link exists."
    },
    "abstract": "Importance: Although mental disorders cluster among siblings, it remains unclear whether the risks of internalizing and externalizing disorders vary with the time elapsed since a sibling's diagnosis during childhood or adolescence. Objective: To examine how relative and absolute risks of internalizing and externalizing disorders vary with time since a sibling's mental disorder diagnosis. Design: Register-based cohort study. Setting: Finland. Participants: Individuals born in Finland between 2006 and 2017, followed from age 1 year (or the first sibling's first birthday, whichever occurred later) until diagnosis of an internalizing or externalizing disorder, death, emigration, or December 31, 2023. Exposure: A sibling's first diagnosis of an internalizing or externalizing disorder occurring after follow-up began. Main Outcomes and Measures: Internalizing and externalizing disorders. Time-varying associations were estimated using flexible parametric survival models with multiple timescales, and cumulative incidences were estimated using multistate competing-risk analyses. Results: The analytical cohort included 364 466 (50.9% male) individuals (median age at start of follow-up, 1.0 [IQR, 1.0-3.1]). Hazard ratios for an internalizing disorder increased gradually over time following a sibling's mental disorder diagnosis, regardless of the sibling's diagnostic category. Hazard ratios for externalizing disorders followed an inverted U-shaped pattern following a sibling's diagnosis of an externalizing disorder and increased over time following a sibling's internalizing disorder diagnosis. By age 17 years, cumulative incidences of internalizing and externalizing disorders were 40.2% and 34.9% following a sibling's internalizing disorder, and 33.2% and 48.9% following a sibling's externalizing disorder. The corresponding estimates among children without an affected sibling were 15.3% and 14.1%, and 14.9% and 12.9%, respectively. Conclusions and Relevance: A sibling's mental disorder diagnosis was associated with higher risks of internalizing and externalizing disorders in children and adolescents. Although the magnitude and temporal patterns varied by sibling diagnosis and outcome, associations persisted over an extended period, suggesting potential value in long-term clinical surveillance and family-centered mental health support.",
    "source": "medrxiv"
@@ -41,12 +100,12 @@
    "primary_category": "epidemiology",
    "date": "2026-12-19",
    "summary": {
-    "one_liner": "In 309,462 UK Biobank participants, a health perception gap (HPG) measuring how much people overrate their health relative to objective measures predicted mortality, disease onset, proteomic organ ageing, brain structure and genetic loci, beyond self-rated health alone.",
-    "plain": "People often rate their own health, and that rating can differ from what medical data show. This study measured how far each person's self-rating ran ahead of their disease history and 16 physical measurements, calling the result a \"health perception gap.\" Among people who rated their health as excellent, a bigger gap was linked to higher risks of death and of 32 of 44 diseases studied.",
-    "why": "Self-rated health is a cheap, widely used question in health research and clinics, so knowing when it is misleadingly reassuring could matter for prevention. The abstract reports links to biological ageing and brain regions involved in bodily sensing, but these are associations, and the text does not show that correcting the bias would change outcomes.",
+    "ai": true,
     "background": "- Self-rated health (SRH): a person's own answer to how healthy they feel, which predicts mortality beyond diagnoses.\n- UK Biobank: a large UK cohort study with health records, blood and imaging data, and genetic data.\n- Health perception gap (HPG): in this paper, a score for how much someone's self-rating exceeds what their objective measures suggest; higher means more overestimation.\n- Proteomic organ ageing: estimating organ age from blood protein patterns; higher values suggest faster ageing.\n- Interoception: the brain's sense of internal bodily states; the insula and anterior cingulate cortex are involved.\n- Genome-wide association: scanning the genome for variants linked to a trait; \"loci\" are the regions found.\n- Observational design: findings show associations and do not by themselves establish cause.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "In 309,462 UK Biobank participants, a health perception gap (HPG) measuring how much people overrate their health relative to objective measures predicted mortality, disease onset, proteomic organ ageing, brain structure and genetic loci, beyond self-rated health alone.",
+    "plain": "People often rate their own health, and that rating can differ from what medical data show. This study measured how far each person's self-rating ran ahead of their disease history and 16 physical measurements, calling the result a \"health perception gap.\" Among people who rated their health as excellent, a bigger gap was linked to higher risks of death and of 32 of 44 diseases studied.",
+    "why": "Self-rated health is a cheap, widely used question in health research and clinics, so knowing when it is misleadingly reassuring could matter for prevention. The abstract reports links to biological ageing and brain regions involved in bodily sensing, but these are associations, and the text does not show that correcting the bias would change outcomes."
    },
    "abstract": "Human health decisions rely on how accurately people perceive their bodily state, yet self-rated health (SRH), a subjective appraisal of overall health that predicts mortality beyond clinical diagnoses, often diverges from objective physiology. Overestimating one's health can obscure emerging pathology, delay preventive behaviour and carry serious clinical consequences. In 309,462 UK Biobank participants, we quantified this bias as a health perception gap (HPG) against disease history and 16 physical measurements, with higher scores indicating greater relative overestimation. Even within excellent SRH, higher HPG predicted substantially elevated risks of all-cause mortality and 32 of 44 representative diseases, particularly chronic obstructive pulmonary disease (COPD) and type 2 diabetes. Combining HPG with SRH consistently improved 15-year disease and mortality prediction compared with SRH alone. Unlike SRH, which tracked depressive symptoms, higher HPG persisted alongside pain and socioeconomic deprivation and varied with lifestyle and activity. Biologically, higher HPG was associated with accelerated proteomic organ ageing in the kidney, pancreas and brain, immune and inflammatory protein enrichment, and structural differences in interoceptive brain regions including the insula and anterior cingulate cortex. Genome-wide analyses identified 50 HPG loci and revealed shared genetic susceptibility across chronic diseases, notably type 2 diabetes, COPD and asthma. Together, these findings show that self-rated health perception bias reveals concealed biological and disease risk heterogeneity within identical health ratings, challenging reliance on reassuring self-assessments and underscoring the importance of aligning perceived health with objective physiological reality for timely prevention.",
    "source": "medrxiv"
@@ -1552,81 +1611,6 @@
     "why": "Starting blood pressure medication is a practical, clinically important event, so a link to activity suggests exercise may matter in day-to-day cardiovascular care. The sex difference was not clearly established (interaction p = 0.058), so it should be treated as a hint rather than a finding, and the study is observational, so it cannot prove activity caused the difference."
    },
    "abstract": "Background: We aimed to investigate the association between moderate-to-vigorous leisure-time physical activity (MVLTPA) and longitudinal trajectories of systolic (SBP) and diastolic (DBP) blood pressure, as well as the incidence of high blood pressure and antihypertensive drug initiation, in adults aged 60-80 years at high cardiovascular risk. Methods: In participants from the PREDIMED trial (61% women; 5,254 participants), MVLTPA was assessed using the Minnesota Leisure Time Physical Activity Questionnaire and expressed as cumulative average metabolic equivalent of task-minutes/day. SBP and DBP trajectories were modelled using mixed-effects models with cubic splines (>100 [adequate] vs <100 [insufficient] metabolic equivalent of task-minutes/day). First occurrence of high blood pressure (SBP >140 mmHg or DBP >90 mmHg) and antihypertensive drug initiation were assessed with Cox models (adequate vs insufficient, and continuous MVLTPA). Results: SBP and DBP declined with increasing age, with no clinically meaningful differences between MVLTPA groups. The association between adequate MVLTPA and incident high blood pressure was null (HR 1.11, 95% CI 0.94-1.32). However, adequate MVLTPA was associated with a 17% lower risk of antihypertensive drug initiation (HR 0.83, 95% CI 0.71-0.98). The association appeared stronger in women (HR 0.74, 95% CI 0.58-0.94) than in men (HR 0.98, 95% CI 0.78-1.22) (p-value for sex interaction = 0.058). A modest inverse linear dose-response association between MVLTPA and risk of antihypertensive drug initiation was also observed (per 25 metabolic equivalent of task-minutes/day: HR 0.99, 95% CI 0.97-1.00; p-value = 0.022). Conclusions: In older adults at high cardiovascular risk, MVLTPA was not associated with clinically meaningful differences in SBP or DBP trajectories or incident high blood pressure, but was associated with a lower risk of antihypertensive drug initiation. These findings support promoting habitual physical activity as part of cardiovascular risk management in older adults.",
-   "source": "medrxiv"
-  },
-  {
-   "uid": "medrxiv:10.64898/2026.11.16.26368157",
-   "title": "The plateau in liver disease mortality in Germany: contrasting trends by age, region and ICD-10 code, 2000-2024",
-   "url": "https://www.medrxiv.org/content/10.64898/2026.11.16.26368157v1",
-   "authors": [
-    "Kumpf, M.",
-    "Stambollxhiu, E.",
-    "Wende, E.",
-    "Lenhart, N.",
-    "Graf, M.",
-    "Ziegelmayer, S.",
-    "Makowski, M.",
-    "Bressem, K.",
-    "Adams, L."
-   ],
-   "label": "medRxiv doi:10.64898/2026.11.16.26368157 v1",
-   "primary_category": "epidemiology",
-   "date": "2026-11-19",
-   "summary": {
-    "ai": true,
-    "background": "- Cirrhosis: scarring of the liver, often found only when it causes complications (decompensation).\n- Age-standardised rate: a death rate adjusted to a standard age structure so populations can be compared fairly.\n- ICD-10: the international coding system doctors and registries use to classify causes of death; K70–K77 covers liver disease, K74.6 is \"unspecified cirrhosis.\"\n- Birth cohort: a group of people born in the same years; comparing cohorts helps separate lifetime exposures from calendar-year effects.\n- Global Burden of Disease (GBD) 2023: a modelled global estimate that assigns liver deaths to causes such as alcohol, viral hepatitis, and metabolic disease, partly using statistical models rather than recorded causes.\n- Case fatality: the share of hospitalised patients who die during that stay.",
-    "difficulty": "intermediate",
-    "one_liner": "A registry-based analysis of German and European liver disease mortality (2000–2024) by age, sex, federal state and detailed ICD-10 code, compared with Global Burden of Disease 2023 aetiology estimates, finds that Germany's cirrhosis mortality plateau reflects rising deaths at ages 65–74, concentrated in unspecified cirrhosis (K74.6) and in eastern Germany.",
-    "plain": "Germany's death rate from chronic liver disease has stopped falling while several neighbouring countries' rates have dropped. This paper looks at death certificates, hospital records and modelled global estimates to find where the plateau comes from. The authors report that deaths are still falling under age 65 but are rising among people aged 65 to 74, especially in the east, and that most of these cirrhosis deaths are recorded without a stated cause.",
-    "why": "The findings point to older cohorts with high past alcohol exposure as a possible driver, and suggest that older adults may need earlier detection and better treatment access. The authors also warn that global models assigning causes to cirrhosis deaths cannot be checked against routine death registration data, so those cause-specific figures should be read cautiously."
-   },
-   "abstract": "BackgroundCirrhosis is often diagnosed only at decompensation, making identification of high-risk groups important for prevention and early detection. Chronic liver disease mortality has fallen in southern Europe and France since 2010, but not in Germany. Whether the German plateau reflects birth-cohort alcohol exposure, metabolic liver disease or certification practice is unknown. MethodsDeaths by ICD-10 code, sex and age group were extracted from the WHO Mortality Database for 16 European countries (2000-2022), with Eurostat rates (2011-2023), German state-level mortality (1998-2024) and hospital diagnoses (2000-2023). Registry and Global Burden of Disease Study (GBD) 2023 estimates were summarised for ages 45-64, 65-74 and 75 years and over, with registry rates standardised to the European Standard Population 2013. FindingsGermanys age-standardised chronic liver disease mortality was 16.6 per 100 000 in 2011 and 16.0 in 2023, against declines of 21-37% in France, Italy and Spain. Between 2010 and 2022, alcoholic liver disease mortality at ages 45-64 fell by 17% in men and 25% in women, whereas fibrosis and cirrhosis (K74) mortality at ages 65-74 rose by 27% and 28%, with larger K70-K77 mortality increases in eastern than western Germany. Hospitalisation rates showed similar age-specific patterns, while in-hospital case fatality declined. Fewer than 0.5% of liver deaths were certified as fatty liver. GBD 2023 showed a similar age-specific increase but attributed rising mortality to all five modelled aetiologies. InterpretationThe German plateau reflects continued decline below age 65 and rising mortality at ages 65-74, compatible with cohorts born 1945-59 reaching this age band, particularly in eastern Germany. Consumption records and surveys indicate differing regional patterns of alcohol exposure. Much of the cirrhosis in these cohorts is certified without aetiology, and GBDs aetiological estimates cannot be verified in registration data. FundingNone. Research in context Evidence before this studyPubMed was searched without language restriction from inception to October 15, 2026, for registry-based analyses of cirrhosis or chronic liver disease mortality in Germany or in European comparisons, and for comparisons of GBD estimates with vital registration, using combinations of the terms cirrhosis, liver disease, alcohol-related liver disease, mortality, Germany, Europe, age-period-cohort, Global Burden of Disease and vital registration. Registry analyses have documented an east-to-west gradient of cirrhosis mortality across Europe and, in Germany, period and birth-cohort effects on alcohol-related mortality, with lower risks in later-born cohorts. A nationwide hospital study reported rising admissions for cirrhosis with falling in-hospital mortality. GBD publications acknowledge that ICD coding cannot reliably distinguish cirrhosis aetiologies, which are assigned using statistical models. We found no previous study combining detailed ICD-10 mortality analyses, age-specific European comparison, German federal-state trends and comparison with GBD aetiological estimates. Added value of this studyWe compared GBD 2023 estimates with European mortality registration data and examined German mortality by detailed ICD-10 code, age, sex and federal state, alongside hospital diagnosis statistics. The German plateau reflects rising mortality at 65-74 years, especially in eastern Germany, while mortality continues to decline at 45-64 years. The increase was concentrated in deaths coded as unspecified cirrhosis (K74.6) and accompanied by rising cirrhosis hospitalisation rates. At the same time, in-hospital case fatality and admissions for chronic viral hepatitis declined. GBD identified a similar age-specific increase but estimated rising mortality for all five aetiological sub-causes despite their differing representation in routine data. Implications of all the available evidenceThe absence of a decline in cirrhosis mortality in Germany is consistent with older birth cohorts with high cumulative alcohol exposure, although the aetiology of cirrhosis is often unspecified. Differences in alcohol consumption patterns, obesity and conditions after reunification may contribute to higher mortality in parts of eastern Germany. The findings support earlier detection and improved treatment access for older adults, age-specific surveillance in Germany and other European countries, and cautious interpretation of modelled aetiological fractions in countries without multiple-cause mortality data.",
-   "source": "medrxiv"
-  },
-  {
-   "uid": "medrxiv:10.64898/2026.11.16.26367927",
-   "title": "Influenza activity in the United States during the 2025-26 influenza season",
-   "url": "https://www.medrxiv.org/content/10.64898/2026.11.16.26367927v1",
-   "authors": [
-    "Busbee, A. L.",
-    "Howa, A.",
-    "Zhou, Y.",
-    "Smith, R.",
-    "Dempster, N.",
-    "Daly, P.",
-    "Merced-Morales, A.",
-    "Colon, A.",
-    "Hawkins, D.",
-    "Moon, S.",
-    "Reinhart, K.",
-    "Huang, S.",
-    "Zhang, C.",
-    "Iuliano, A. D.",
-    "O'Halloran, A.",
-    "Habeck, J.",
-    "Ujamaa, D.",
-    "Bozio, C. H.",
-    "Mathis, S. M.",
-    "Nguyen, H. T.",
-    "Patel, M. C.",
-    "Gubareva, L.",
-    "Zheng, X.-Y.",
-    "Kondor, R.",
-    "Kniss, K.",
-    "Budd, A."
-   ],
-   "label": "medRxiv doi:10.64898/2026.11.16.26367927 v1",
-   "primary_category": "epidemiology",
-   "date": "2026-11-19",
-   "summary": {
-    "ai": true,
-    "background": "- Influenza (flu) is a common respiratory virus; A and B are its main types for seasonal epidemics.\n- Subclades are finer genetic groupings within a flu type; H3N2 is a specific A-type subtype.\n- \"Antigenically drifted\" means the virus's surface proteins have changed enough that vaccine-induced immunity may match it less well.\n- Vaccines are chosen each year from reference strains predicted to match the upcoming season's viruses.\n- Surveillance means ongoing collection of case, hospital and death data to track disease.\n- The severity rating here uses CDC's established framework, which grades the season as low, moderate or high for each age group.\n- The text gives a data window ending October 3, 2026 and a pediatric death count as of October 29, 2026, which is inconsistent with a 2025-26 season report; readers should check these dates against the original source.",
-    "difficulty": "intermediate",
-    "one_liner": "CDC's season summary of U.S. influenza activity for 2025-26, covering timing, two epidemic waves, dominant A(H3N2) subclade K viruses, vaccine mismatch, age-specific severity, and pediatric deaths.",
-    "plain": "This is an official government report on how the flu season went in the United States from late September 2025 onward. It tracks lab test results, doctor and emergency room visits, hospital stays and deaths, then rates how severe the season was. The main findings are that flu peaked in late December 2025, earlier than the previous season, and that a strain called A(H3N2) subclade K dominated, with a smaller second wave of a B-type strain.",
-    "why": "The report flags that children had their highest cumulative flu hospitalization rate in 16 years and that most circulating viruses differed antigenically from the vaccine strains, which matters for vaccine planning and child health. The text itself concludes the season was within historic norms for timing and severity, so the child-specific findings are the main point of interest."
-   },
-   "abstract": "BackgroundComprehensive influenza surveillance is conducted year-round in the United States to monitor changes in influenza activity. This report summarizes the 2025-26 U.S. influenza season. MethodsData from September 28, 2025 through October 3, 2026 were collected from national surveillance systems monitoring influenza through laboratory testing, outpatient and emergency department visits, hospitalizations, and mortality. Data modeled disease burden and assessed severity using established criteria. A subset of influenza positive specimens were genetically and antigenically characterized and assessed for antiviral susceptibility. ResultsInfluenza activity peaked during the week ending December 27, 2025, five weeks earlier than the 2024-25 season. There were two waves of influenza activity with influenza A(H3N2) subclade K viruses predominating the season overall and during the first wave followed by a smaller B/Victoria wave. The majority of circulating A(H3N2) and B/Victoria viruses were antigenically drifted from 2025-26 influenza vaccine reference strains. Season severity was classified as moderate overall, with children (0-17 years old) experiencing a high severity season and adults experiencing a moderate severity season. Children experienced the highest percent of influenza-associated outpatient and emergency department visits compared to other age groups. This seasons cumulative influenza-associated hospitalization rate in children is the highest hospitalization rate in the past 16 years. Additionally, there were 198 influenza-associated pediatric deaths reported to CDC as of October 29, 2026. ConclusionsAlthough antigenically drifted A(H3N2) viruses predominated, the 2025-26 U.S. influenza season occurred within historic norms for timing and severity. Year-round surveillance remains critical for detecting changes in influenza viruses and monitoring influenza-associated morbidity and mortality. Key PointsO_LICDCs severity assessment framework classified the 2025-26 U.S. influenza season as moderate across all age groups C_LIO_LINationally, peak influenza activity occurred in late December 2025 C_LIO_LIInfluenza A(H3N2) subclade K viruses predominated during the 2025-26 season C_LI",
    "source": "medrxiv"
   }
  ]

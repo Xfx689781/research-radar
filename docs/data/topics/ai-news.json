@@ -1,7 +1,104 @@
 {
  "slug": "ai-news",
- "updated": "2026-12-19",
+ "updated": "2026-12-20",
  "papers": [
+  {
+   "uid": "news:b14cd55ce9234312",
+   "title": "Beyond the bottleneck: Rapid AI prototyping with Model Specializer",
+   "url": "https://research.google/blog/beyond-the-bottleneck-rapid-ai-prototyping-with-model-specializer/",
+   "authors": [],
+   "label": "The latest research from Google",
+   "primary_category": "research.google",
+   "date": "2026-12-20",
+   "summary": {
+    "one_liner": "A news piece, filed under health and bioscience, introducing \"Model Specializer,\" a tool described in its title as enabling rapid AI prototyping.",
+    "plain": "The article is about a tool called Model Specializer, which its title says helps teams build AI prototypes quickly and gets past a \"bottleneck.\" The text provided is only a title and a section label, so it does not explain what the tool does, how it works, or what results were achieved.",
+    "why": "Faster ways to build AI prototypes could matter for health and bioscience work, but the provided text does not show this or give any evidence. I cannot tell from the title alone how significant the tool is.",
+    "background": "- A \"prototype\" is an early, working test version of a product or system.\n- A \"bottleneck\" is a step that slows down the whole process.\n- An AI model is a program trained on data to make predictions or generate outputs; \"specializing\" a model usually means adapting a general one to a particular task.\n- The article's section label is \"Health & Bioscience,\" which suggests a health-related application, but this is not confirmed in the text.",
+    "difficulty": "introductory",
+    "ai": true
+   },
+   "abstract": "Health & Bioscience",
+   "source": "rss"
+  },
+  {
+   "uid": "news:d89c0cd582d77935",
+   "title": "From better models to faster inference with Etched",
+   "url": "https://openai.com/index/faster-inference-with-etched",
+   "authors": [],
+   "label": "OpenAI News",
+   "primary_category": "openai.com",
+   "date": "2026-12-20",
+   "summary": {
+    "one_liner": "A short news item reporting that OpenAI's models sped up inference (running a trained model to produce answers) on Etched's custom chips, with a Kimi-K3 kernel (low-level code for one computation step) reaching 97% of its estimated performance ceiling after 28 hours of work.",
+    "plain": "This item is about making AI models answer faster on a specific kind of computer chip made by a company called Etched. According to the text, OpenAI's models helped write and tune a small piece of low-level code for the Kimi-K3 model, and in 28 hours it got that code to about 97% of the speed the team estimated was the best possible on that hardware.",
+    "why": "Speeding up inference lowers the cost and delay of using AI tools, so it matters to anyone who depends on them. The text does not say how broadly this gain applies or whether it holds outside this one kernel, so its wider significance is uncertain.",
+    "background": "- Inference: running a trained AI model to produce an answer, as opposed to training it.\n- Kernel: a small, specialized program that performs one heavy computation inside a larger model.\n- Performance ceiling: an estimate of the maximum speed the hardware could theoretically reach.\n- Etched: a chip company building hardware for AI workloads; the text gives no further details about its chips.\n- Kimi-K3: the name of an AI model, mentioned only as the target of this optimization.\n- The text is a single short paragraph with no methods, benchmarks, or independent confirmation, so it is thin.",
+    "difficulty": "intermediate",
+    "ai": true
+   },
+   "abstract": "OpenAI models sped up inference on Etched chips. In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97% of its estimated performance ceiling.",
+   "source": "rss"
+  },
+  {
+   "uid": "news:f4110be563fa6a85",
+   "title": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
+   "url": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
+   "authors": [],
+   "label": "Hugging Face - Blog",
+   "primary_category": "huggingface.co",
+   "date": "2026-12-20",
+   "summary": {
+    "one_liner": "A news item titled \"Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch,\" with no body text available, so its content can only be inferred from the title.",
+    "plain": "This item is titled as an update to something called Granite Switch, described as a way to add to or extend \"frontier\" AI models, meaning the most advanced large AI systems. The text itself is missing, so I cannot say what the update does, how it works, or how well it performs.",
+    "why": "The title suggests a tool for enhancing large AI models, which may matter to people building on them, but the source gives no details to confirm its significance. Treat this as unverified until the full article is available.",
+    "background": "- \"Frontier models\" are the most capable, large-scale AI systems currently available.\n- \"Granite\" is the name of IBM's family of AI models, so this is likely a product or software release from that line, though the text does not say so explicitly.\n- A version number like \"4.1.2\" usually marks a minor software update rather than a new generation.\n- \"Augmenting\" here likely means adding capabilities or components to an existing model, but the mechanism is not described.",
+    "difficulty": "intermediate",
+    "ai": true
+   },
+   "abstract": "",
+   "source": "rss"
+  },
+  {
+   "uid": "news:c8730a398a65be67",
+   "title": "Meta’s Muse wants to be the voice of your app",
+   "url": "https://techcrunch.com/2026/12/17/metas-muse-wants-to-be-the-voice-of-your-app/",
+   "authors": [
+    "Russell Brandom"
+   ],
+   "label": "AI News & Artificial Intelligence | TechCrunch",
+   "primary_category": "techcrunch.com",
+   "date": "2026-12-20",
+   "summary": {
+    "one_liner": "Meta is making the voice model behind its Muse product available to outside app developers, according to a short news item whose text is very brief.",
+    "plain": "Meta has a product called Muse that can hold spoken conversations. The same underlying AI model that powers those voice conversations is now offered to software developers, so they can use it in their own apps. The source text is only a single sentence, so it does not say how the model works, how well it performs, or what it costs.",
+    "why": "Companies offering their voice AI models to outside developers affects which tools app builders can choose from. It is unclear from this text whether the release is significant beyond that, since no details on terms, capabilities, or comparisons are given.",
+    "background": "- Muse: the name of Meta's product that supports voice interactions, as given in the headline.\n- Voice model: an AI system that understands and generates spoken language.\n- Developers: people who build software apps, who can add AI features through an offered model.\n- The text is too thin to judge the model's quality, pricing, or access conditions; those would need the full article.",
+    "difficulty": "introductory",
+    "ai": true
+   },
+   "abstract": "The same model powering Muse's voice interactions is now available to developers.",
+   "source": "rss"
+  },
+  {
+   "uid": "news:d7e1ba763c15f50e",
+   "title": "How we built Intelligent UI in ChatGPT",
+   "url": "https://openai.com/index/how-we-built-intelligent-ui",
+   "authors": [],
+   "label": "OpenAI News",
+   "primary_category": "openai.com",
+   "date": "2026-12-20",
+   "summary": {
+    "one_liner": "A short article describing how OpenAI built \"Intelligent UI\" in ChatGPT, using a new response format, a server-side compiler, a client runtime, and platform-native renderers.",
+    "plain": "The article covers how ChatGPT's answers can be shown as interactive visual interfaces rather than only plain text. According to the summary provided, OpenAI describes a set of parts that work together: a new format for the AI's responses, a compiler that runs on OpenAI's servers, a runtime on the user's device, and renderers that draw the result in each platform's native style. The text given is only a one-line description, so the details of how well it works are not available here.",
+    "why": "It shows one company's approach to turning AI chat output into structured, interactive screens, which may matter for how future chat tools present information. The text is too brief to judge how broadly this applies or how it performs in practice.",
+    "background": "- ChatGPT: OpenAI's AI chat assistant, used on web, desktop and mobile.\n- Response format: the structured form in which the AI's output is written, so software can read it and act on it.\n- Compiler: a program that turns one form of instructions into another, here likely turning the AI's output into interface code (inferred from the name, not stated in the text).\n- Client runtime: the software running on the user's own device that handles display and interaction.\n- Native renderers: components that draw the interface using each platform's built-in look and controls, such as on iOS or the web.",
+    "difficulty": "intermediate",
+    "ai": true
+   },
+   "abstract": "Learn how OpenAI built Intelligent UI in ChatGPT using a new response format, server-side compiler, client runtime, and platform-native renderers.",
+   "source": "rss"
+  },
   {
    "uid": "news:a064e7997338f178",
    "title": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
@@ -13,12 +110,12 @@
    "primary_category": "techcrunch.com",
    "date": "2026-12-19",
    "summary": {
-    "one_liner": "A news piece asks whether Anthropic's decision to restrict some AI research is driven by safety concerns or by a wish to weaken rivals, quoting the company's remark that it expects the approach to be unpopular.",
-    "plain": "The article looks at a choice by the AI company Anthropic to limit some of its research work. The question it raises is whether the reason is genuine caution about safety or a strategy to slow down competitors. The only text available is the title and one quoted line from the company, so the article's details and evidence are not visible here.",
-    "why": "Decisions by leading AI labs about what to publish or withhold can shape how fast safer or riskier systems spread across the industry. The text provided is too thin to say what was actually restricted or how strong the evidence is for either motive.",
+    "ai": true,
     "background": "- Anthropic is an AI company that develops large language models such as the Claude assistant.\n- \"Restricting research\" here likely means limiting what the company shares publicly, such as papers, methods or access, though the text does not specify.\n- Safety-motivated restriction means withholding something because it could be misused or is risky.\n- \"Kneecap its competitors\" is an idiom meaning to deliberately weaken rivals; the article is questioning whether this motive is at play.\n- Companies often cite both safety and competition when explaining such choices, so readers should look for evidence beyond stated motives.",
     "difficulty": "introductory",
-    "ai": true
+    "one_liner": "A news piece asks whether Anthropic's decision to restrict some AI research is driven by safety concerns or by a wish to weaken rivals, quoting the company's remark that it expects the approach to be unpopular.",
+    "plain": "The article looks at a choice by the AI company Anthropic to limit some of its research work. The question it raises is whether the reason is genuine caution about safety or a strategy to slow down competitors. The only text available is the title and one quoted line from the company, so the article's details and evidence are not visible here.",
+    "why": "Decisions by leading AI labs about what to publish or withhold can shape how fast safer or riskier systems spread across the industry. The text provided is too thin to say what was actually restricted or how strong the evidence is for either motive."
    },
    "abstract": "Anthropic said, \"We expect this approach to be unpopular.\"",
    "source": "rss"
@@ -32,12 +129,12 @@
    "primary_category": "openai.com",
    "date": "2026-12-19",
    "summary": {
-    "one_liner": "A short promotional-style news item saying Deutsche Telekom uses OpenAI models and Codex to add real-time AI translation to phone calls, with few technical details given.",
-    "plain": "Deutsche Telekom, a large German telecom company, is reported to be using AI tools from OpenAI to translate phone conversations as they happen, so people speaking different languages can talk to each other. The text is brief and mostly describes the goal, so it does not say how well the system works or how it was built.",
-    "why": "It shows a major phone provider moving live translation into everyday calls, which may matter for customer service and cross-language communication. The text gives no results or user figures, so its real-world impact is unclear.",
+    "ai": true,
     "background": "- Deutsche Telekom: a large European telecom operator that runs phone and internet services.\n- OpenAI models: AI language models, the same family of technology behind chatbots, used here for understanding and translating speech.\n- Codex: an OpenAI tool that helps write software code, suggesting the system was built partly with AI-assisted programming.\n- Real-time translation: converting speech to another language while the conversation is still going, rather than afterward.\n- Source type: a company or vendor-style article, so its claims are not independently verified in the text.",
     "difficulty": "introductory",
-    "ai": true
+    "one_liner": "A short promotional-style news item saying Deutsche Telekom uses OpenAI models and Codex to add real-time AI translation to phone calls, with few technical details given.",
+    "plain": "Deutsche Telekom, a large German telecom company, is reported to be using AI tools from OpenAI to translate phone conversations as they happen, so people speaking different languages can talk to each other. The text is brief and mostly describes the goal, so it does not say how well the system works or how it was built.",
+    "why": "It shows a major phone provider moving live translation into everyday calls, which may matter for customer service and cross-language communication. The text gives no results or user figures, so its real-world impact is unclear."
    },
    "abstract": "Discover how Deutsche Telekom uses OpenAI models and Codex to build real-time AI translation into phone calls, breaking language barriers and accelerating innovation.",
    "source": "rss"
@@ -53,12 +150,12 @@
    "primary_category": "techcrunch.com",
    "date": "2026-12-19",
    "summary": {
-    "one_liner": "The Electronic Frontier Foundation (EFF), a digital rights group, is asking Google to give users an option to turn off AI features in Search and has released a free browser extension that hides AI-generated summaries on Google and Bing.",
-    "plain": "A digital rights group says people should be able to switch off the AI-written summaries that appear at the top of Google search results. To show what it wants, the group released a free add-on for web browsers that removes those summaries from both Google and Bing. The article is short, so it gives few details beyond this.",
-    "why": "It raises a question about user choice: whether people who search the web should be able to avoid AI-generated answers. The text does not say how Google has responded or how many people the tool affects, so its wider impact is unclear.",
+    "ai": true,
     "background": "- EFF (Electronic Frontier Foundation): a US nonprofit that campaigns on digital privacy and online freedom.\n- AI-generated summaries: short answers written by AI that appear above regular search links.\n- Browser extension: a small add-on program that changes how a web browser displays pages.\n- Google Search and Bing: two large search engines; the extension works on both.\n- The article is brief and gives no details on Google's position or the extension's technical method.",
     "difficulty": "introductory",
-    "ai": true
+    "one_liner": "The Electronic Frontier Foundation (EFF), a digital rights group, is asking Google to give users an option to turn off AI features in Search and has released a free browser extension that hides AI-generated summaries on Google and Bing.",
+    "plain": "A digital rights group says people should be able to switch off the AI-written summaries that appear at the top of Google search results. To show what it wants, the group released a free add-on for web browsers that removes those summaries from both Google and Bing. The article is short, so it gives few details beyond this.",
+    "why": "It raises a question about user choice: whether people who search the web should be able to avoid AI-generated answers. The text does not say how Google has responded or how many people the tool affects, so its wider impact is unclear."
    },
    "abstract": "The digital rights group also introduced a free browser extension that removes AI-generated summaries from Google and Bing.",
    "source": "rss"
@@ -74,12 +171,12 @@
    "primary_category": "technologyreview.com",
    "date": "2026-12-19",
    "summary": {
-    "one_liner": "A news piece summarizing ten charts on AI developments in 2026, touching on AI-enabled cyberattacks, progress on hard math problems, self-improving AI, and the concentration of AI power among a few countries and companies, with China described as catching up.",
-    "plain": "This article uses a set of ten charts to recap how AI changed over 2026. The excerpt we have says the technology was used in large cyberattacks, helped solve some difficult math problems, and was involved in improving itself. It also says power in the AI boom remains concentrated in a few countries and companies, with China catching up quickly.",
-    "why": "It gives a year-end snapshot of several trends at once: security risks, scientific progress, and who controls the technology. The excerpt is only a short teaser, so the specific figures and evidence behind each claim cannot be checked from it.",
+    "ai": true,
     "background": "- AI \"boom\": a rapid rise in investment, products, and attention around AI systems, mostly large models trained on huge amounts of data.\n- Cyberattacks: attempts to break into or disrupt computer systems; AI can be used to automate or scale them.\n- \"Improving itself\": AI systems helping to design or build better AI, a topic of both excitement and concern.\n- Concentration of power: a small number of firms and countries control most of the computing hardware, data, and models.\n- The text is a short excerpt, so details and sources are not available here.",
     "difficulty": "introductory",
-    "ai": true
+    "one_liner": "A news piece summarizing ten charts on AI developments in 2026, touching on AI-enabled cyberattacks, progress on hard math problems, self-improving AI, and the concentration of AI power among a few countries and companies, with China described as catching up.",
+    "plain": "This article uses a set of ten charts to recap how AI changed over 2026. The excerpt we have says the technology was used in large cyberattacks, helped solve some difficult math problems, and was involved in improving itself. It also says power in the AI boom remains concentrated in a few countries and companies, with China catching up quickly.",
+    "why": "It gives a year-end snapshot of several trends at once: security risks, scientific progress, and who controls the technology. The excerpt is only a short teaser, so the specific figures and evidence behind each claim cannot be checked from it."
    },
    "abstract": "It’s been a crazy year for AI. The technology is being used to launch massive cyberattacks around the world, solve some of the hardest problems in mathematics, and even improve itself. At the same time, the AI boom continues to concentrate power among a handful of countries and companies, with China quickly catching up to…",
    "source": "rss"
@@ -93,12 +190,12 @@
    "primary_category": "openai.com",
    "date": "2026-12-19",
    "summary": {
-    "one_liner": "A short promotional item announcing a Marketing plugin for ChatGPT that is said to help turn customer research into campaign briefs, emails, ads, and videos.",
-    "plain": "This is a short product announcement about a new add-on, called a plugin, for ChatGPT, the AI chatbot made by OpenAI. The text says the add-on can help marketing teams turn information about customers into planning documents, brand-consistent emails, advertisements, and videos. The text gives no details on how it works, how well it performs, or what it costs.",
-    "why": "It shows AI chatbots being offered as tools for creating marketing content, a use that could change how small and large businesses produce advertising. The text is too thin to judge the actual capability, so any real impact is unclear.",
+    "ai": true,
     "background": "- ChatGPT: a conversational AI system that generates text and other content in response to written prompts.\n- Plugin: an add-on that extends a software tool with extra features, often built by a third party or the tool's maker.\n- Campaign brief: a planning document that sets out the goals, audience, and message for a marketing campaign.\n- Brand voice (\"on-brand\"): the consistent tone and style a company uses across its communications.\n- Note: the text is a single promotional sentence and does not include independent testing or claims about results.",
     "difficulty": "introductory",
-    "ai": true
+    "one_liner": "A short promotional item announcing a Marketing plugin for ChatGPT that is said to help turn customer research into campaign briefs, emails, ads, and videos.",
+    "plain": "This is a short product announcement about a new add-on, called a plugin, for ChatGPT, the AI chatbot made by OpenAI. The text says the add-on can help marketing teams turn information about customers into planning documents, brand-consistent emails, advertisements, and videos. The text gives no details on how it works, how well it performs, or what it costs.",
+    "why": "It shows AI chatbots being offered as tools for creating marketing content, a use that could change how small and large businesses produce advertising. The text is too thin to judge the actual capability, so any real impact is unclear."
    },
    "abstract": "Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin.",
    "source": "rss"
@@ -2814,103 +2911,6 @@
     "why": "Widespread outages in systems people rely on for travel, money, and work can be disruptive, so the question of whether they share a cause is worth following. The title links them to AI agents (software that takes actions on its own), but the text does not establish that connection, so it should be treated as an open question."
    },
    "abstract": "Are the recent outages in the airline booking systems, banking platforms, and productivity platforms really a coincidence? There's actually likely something deeper going on, cybersecurity experts say.",
-   "source": "rss"
-  },
-  {
-   "uid": "news:679cee5ea1466f1f",
-   "title": "Rumble-2-Flash: an open 0.5B speech model for 40+ languages",
-   "url": "https://huggingface.co/blog/rumble-2-flash",
-   "authors": [],
-   "label": "Hugging Face - Blog",
-   "primary_category": "huggingface.co",
-   "date": "2026-11-19",
-   "summary": {
-    "ai": true,
-    "background": "- A \"model\" in AI is a trained program that learns patterns from large amounts of data; here it is likely one that turns speech into text or handles spoken language.\n- \"0.5B\" means about 500 million adjustable settings (parameters); smaller models generally need less computing power, though often perform less well than larger ones.\n- \"Open\" usually means the model's files are publicly available for others to download and use, though licence terms vary.\n- \"40+ languages\" means it is claimed to handle more than forty languages; performance may differ widely across them.\n- Speech models are often judged by error rates on standard test sets, which this item does not provide.",
-    "difficulty": "intermediate",
-    "one_liner": "A news item titled \"Rumble-2-Flash: an open 0.5B speech model for 40+ languages\" announces a small, openly released speech model covering over 40 languages, but the article body is empty so its details cannot be verified.",
-    "plain": "The item is about a new computer program that deals with spoken language, described as a small model that works across more than 40 languages and is shared openly. The text provided contains no body, so there are no details on how it was built, how well it performs, or who made it. Only the title can be relied on.",
-    "why": "Small open speech models covering many languages could matter for people who use less common languages or need tools that run on modest hardware, but the text gives no evidence of how well this one works. Its connection to other tools is unknown from the information available."
-   },
-   "abstract": "",
-   "source": "rss"
-  },
-  {
-   "uid": "news:bf1424b145e4fc73",
-   "title": "Time-Series Models in the Streamhouse: A New Frontier and Use Cases",
-   "url": "https://huggingface.co/blog/ibm-research/time-series-powered-streamhouse",
-   "authors": [],
-   "label": "Hugging Face - Blog",
-   "primary_category": "huggingface.co",
-   "date": "2026-11-19",
-   "summary": {
-    "ai": true,
-    "background": "- Time-series data: measurements recorded in order over time, such as sensor readings, prices, or website traffic.\n- Time-series models: statistical or machine-learning methods that predict or analyze such data.\n- Streaming data: information that arrives continuously and is processed as it comes in, rather than in batches.\n- Streamhouse: a term that appears to combine streaming and data-warehouse systems; its exact meaning in this article is not confirmed by the text.\n- Note: the source text is missing, so this brief relies only on the title.",
-    "difficulty": "intermediate",
-    "one_liner": "A news piece titled \"Time-Series Models in the Streamhouse: A New Frontier and Use Cases\" that, as provided, has no body text, so its specific claims cannot be assessed.",
-    "plain": "This item is about using time-series models (software that learns from data recorded over time, such as readings taken every second) together with a \"streamhouse,\" which appears to mean a data system that handles live streams of data and stored data in one place. The text provided is empty, so I cannot tell what problems were addressed, what was tried, or what was found.",
-    "why": "The title suggests a topic of practical interest for companies that work with live data, such as monitoring or forecasting, but the lack of text means its importance and novelty cannot be judged. It may connect to wider work on real-time data infrastructure and forecasting, though I am not certain of that from the title alone."
-   },
-   "abstract": "",
-   "source": "rss"
-  },
-  {
-   "uid": "news:9fa731b0ef6c1da9",
-   "title": "Research acceleration: The jagged frontier",
-   "url": "https://openai.com/index/research-acceleration-jagged-frontier",
-   "authors": [],
-   "label": "OpenAI News",
-   "primary_category": "openai.com",
-   "date": "2026-11-19",
-   "summary": {
-    "ai": true,
-    "background": "- Coding agent: an AI system that writes, runs, and fixes code on its own across multiple steps.\n- AI research acceleration: using AI tools to make experiments and engineering faster.\n- Recursive self-improvement: the hypothetical case where AI improves the process that builds AI, and each gain speeds the next.\n- \"Jagged frontier\": a phrase for capability that is strong on some tasks and weak on similar-looking ones, rather than uniformly good.\n- The source is a short description; the full article likely contains the evidence.",
-    "difficulty": "intermediate",
-    "one_liner": "An OpenAI news piece examining how AI coding agents are speeding up AI research, where their performance is inconsistent, and what that may suggest about recursive self-improvement.",
-    "plain": "The article looks at whether AI \"coding agents,\" programs that write and test software with little human help, are actually making the work of building AI faster. It reports that their usefulness is uneven: they do some tasks well and others poorly. The text is a short summary, so it does not give the specific tests or figures behind this.",
-    "why": "It matters because if AI systems can meaningfully speed up the research that produces better AI, progress could compound, which is why the idea of recursive self-improvement gets attention. The summary alone does not show how large the effect is, so treat its conclusions as provisional."
-   },
-   "abstract": "OpenAI measures how coding agents are accelerating AI research, where their performance remains uneven, and what this signals about recursive self-improvement.",
-   "source": "rss"
-  },
-  {
-   "uid": "news:c7d3ecb006439a13",
-   "title": "Advancing chip design with OpenAI models",
-   "url": "https://openai.com/index/advancing-chip-design-with-our-models",
-   "authors": [],
-   "label": "OpenAI News",
-   "primary_category": "openai.com",
-   "date": "2026-11-19",
-   "summary": {
-    "ai": true,
-    "background": "- Chip design: engineers lay out the circuits that make up a processor, a slow and expert-heavy process.\n- Circuit optimization: adjusting a design to make it faster, smaller, or use less power.\n- RISC-V: an open, freely available instruction set that defines how a processor core understands software commands.\n- Processor core: the central computing unit within a chip.\n- Silicon: the semiconductor material chips are built on; \"Jalapeño silicon\" refers to a specific chip named in the article.\n- \"GPT-6 Astra\" is named in the text but not explained; the article does not say what it is beyond being the model involved.",
-    "difficulty": "intermediate",
-    "one_liner": "A short news item reporting that OpenAI models were used to optimize circuits in the \"Jalapeño\" silicon and to improve RISC-V processor core designs, described as progress in AI-assisted chip design with \"GPT-6 Astra.\"",
-    "plain": "The article says OpenAI's AI models helped improve the layout of electronic circuits, including in a chip called Jalapeño and in designs for RISC-V processor cores (the basic computing engines inside chips). It is a brief announcement, so it gives no details on how much better the designs became or how the work was done.",
-    "why": "Using AI to help design the chips that run AI is a topic many people are watching, since faster chip design could speed up hardware progress. The text is too thin to show how large the gains were, so treat the claim as unverified until more detail is available."
-   },
-   "abstract": "OpenAI models optimized circuits used in Jalapeño silicon and improved RISC‑V core designs, showing progress in AI-assisted chip design with GPT‑6 Astra.",
-   "source": "rss"
-  },
-  {
-   "uid": "news:bb3ee1cf50e29f40",
-   "title": "The AI Hype Index: AI is everywhere",
-   "url": "https://www.technologyreview.com/2026/11/18/1148650/ai-hype-index-ai-is-everywhere/",
-   "authors": [
-    "Amit Katwala"
-   ],
-   "label": "Artificial intelligence – MIT Technology Review",
-   "primary_category": "technologyreview.com",
-   "date": "2026-11-19",
-   "summary": {
-    "ai": true,
-    "background": "- \"AI Overviews\" are AI-written summaries that Google places at the top of some search results.\n- \"Hype\" means excitement or promotion that can run ahead of what technology actually delivers.\n- \"Advertising revenue\" is the money companies earn from showing ads; AI summaries may reduce clicks on ads.\n- \"Humanoid robot\" means a robot with a human-like body shape.\n- The text is an excerpt; the full article's examples and conclusions are not included here.",
-    "difficulty": "introductory",
-    "one_liner": "A satirical-style news column that uses vivid everyday examples to argue that artificial intelligence products are showing up in almost every part of life, with the text available here covering only the opening lines.",
-    "plain": "This is a short opinion-style piece about how AI tools seem to be appearing everywhere, from search results to household robots. The excerpt we have is only the opening paragraph, so it does not show a full list of examples, data, or a firm conclusion. It reads as commentary rather than a report of a new study.",
-    "why": "It captures a common public feeling that AI is being pushed into products quickly, sometimes at a cost to users or companies. The excerpt alone does not show what evidence the author uses, so the strength of the argument cannot be judged from it."
-   },
-   "abstract": "Like a nasty rash, AI seems to spread everywhere. Google crams AI Overviews down your throat even though it costs the company billions of dollars in lost ad revenue. Leave your apartment, and you might pass two people heaving an AI-powered humanoid robot up the stairs to clean someone’s rooms. Go to the supermarket, and…",
    "source": "rss"
   }
  ]

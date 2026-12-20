@@ -1,6 +1,6 @@
 {
  "slug": "fluids-plasma",
- "updated": "2026-12-19",
+ "updated": "2026-12-20",
  "papers": [
   {
    "uid": "arxiv:2612.28228",
@@ -813,83 +813,6 @@
     "why": "Energy transfer across scales is central to how turbulent plasmas heat up and dissipate, which matters for space and astrophysical plasmas and for laboratory fusion. The text does not establish how these results apply to any specific observed system, so the connection to real plasmas should be treated as a possibility rather than a demonstrated result."
    },
    "abstract": "We present a systematic study of energy transfers in three-dimensional (3D) decaying Hall-magnetohydrodynamics (HMHD) turbulence. Our study has been designed to investigate the dependence of these transfers on initial energy spectra, the ion-inertial length $d_{i}$, and the magnetic Prandtl number $Pr_{m}$. Using shell-to-shell decomposition, we compute the energy transfer rates for (a) kinetic-to-kinetic, (b) magnetic-to-magnetic, (c) kinetic-to-magnetic, and (d) magnetic-to-kinetic interactions by carrying out extensive pseudospectral direct numerical simulations (DNSs) of 3D HMHD and its MHD counterpart. Furthermore, we examine the magnetic-to-magnetic and current-density-to-magnetic energy transfers arising from the Hall term in this framework. Energy transfers between like fields -- namely, kinetic-to-kinetic and magnetic-to-magnetic -- are predominantly local and forward in direction, cascading energy from large to small length scales. This behavior is consistent with a self-similar flow structure in the inertial range. Cross-field transfers, between kinetic and magnetic energy, are found to be forward but non-local in character. At low and high $Pr_{m}$, the transfers become local, and the nonlinear energy transfer is significantly suppressed. Moreover, we observe that the Hall term drives both inverse and forward transfers of magnetic energy, associated with local and non-local transfer, respectively.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.24009",
-   "title": "A Lie-Group Approach to Alfvénic Turbulence: The SO(3) Rotational p-model",
-   "url": "https://arxiv.org/abs/2611.24009v1",
-   "authors": [
-    "Daniele Telloni",
-    "Sabrina Guastavino",
-    "Gary P. Zank",
-    "Luca Sorriso-Valvo",
-    "Michele Piana"
-   ],
-   "label": "arXiv:2611.24009v1",
-   "primary_category": "physics.plasm-ph",
-   "date": "2026-11-19",
-   "summary": {
-    "ai": true,
-    "background": "- Alfvénic fluctuations: wave-like ripples in a magnetized plasma (such as the solar wind) in which the magnetic field bends and twists while its overall strength stays roughly constant.\n- Intermittency: turbulence that is not evenly spread out but arrives in sudden, concentrated bursts.\n- Multifractal: a pattern whose scaling differs from place to place, so it needs a range of exponents rather than one.\n- Spectrum: a breakdown of how much fluctuation energy sits at each timescale or size.\n- Stochastic differential equation: an equation with random noise driving it; the Stratonovich form is a convention for handling that noise on curved surfaces.\n- Lie group / Lie algebra so(3): the mathematics of 3D rotations; the sphere S² is the set of possible directions of a vector of fixed length.\n- Waiting time statistics: the distribution of gaps between successive bursts.",
-    "difficulty": "research-level",
-    "one_liner": "The paper proposes a \"rotational p-model\" that generates intermittent Alfvénic magnetic-field fluctuations by applying a multifractal measure to rotations in the Lie algebra so(3), integrated as Stratonovich SDEs on the sphere S².",
-    "plain": "Magnetic fields in the solar wind fluctuate in bursts across many scales, and simple random models of these fluctuations can accidentally make the field appear to compress, which real plasma does not do. This paper builds a new random model in which the magnetic field only changes direction by rotation, so its strength is kept fixed. The authors report that this approach reproduces the observed spectral shape and bursty directional behavior while preserving the field's magnitude.",
-    "why": "Solar-wind turbulence is a major open topic in space physics, and a model that respects the physical constraints of the plasma could be a useful tool for studying it. The text itself does not provide comparisons against spacecraft data beyond general claims, so the strength of the match with observations should be checked in the full paper."
-   },
-   "abstract": "The inner heliosphere is permeated by fully developed, highly intermittent nonlinear turbulence. Conventional stochastic models synthesize these multiscale fluctuations by injecting additive noise within a flat Euclidean space. However, such approaches fundamentally violate the topological constraints of ideal magnetohydrodynamics, inadvertently breaking the kinetic incompressibility of the plasma and introducing spurious magnetic compressibility. To preserve the exact geometrical invariants of Alfvénic fluctuations, a novel mathematical framework is presented: the rotational p-model. By mapping a multifractal singular measure directly into the Lie algebra $\\mathfrak{so}(3)$ and integrating the associated stochastic differential equations in the Stratonovich sense on the spherical manifold $S^{2}$, the model generates highly intermittent, scale-dependent rotational dynamics. This Lie-group formulation conserves the magnetic field modulus while perfectly reproducing the fractional spectral envelopes and the non-Gaussian directional intermittency observed in space plasmas. Furthermore, by isolating purely directional reorientations, the framework provides exact analytical control over the waiting time statistics of magnetic intermittent bursts and the multifractal scaling exponents of angular deflections, offering a powerful new paradigm for the study of nonlinear turbulent phenomena.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.23895",
-   "title": "DIVO: a direct divertor configuration plasma start-up scheme aimed at tokamak fusion reactors",
-   "url": "https://arxiv.org/abs/2611.23895v1",
-   "authors": [
-    "Wenbin Liu",
-    "Jinping Qian",
-    "Long Zeng",
-    "Rui Ding",
-    "Yuehang Wang",
-    "Richard A. Pitts",
-    "Ernesto Lerche",
-    "D. B. King",
-    "Bin Zhang",
-    "Xianzu Gong",
-    "Zhengping Luo",
-    "Yao Huang",
-    "Binfu Gao",
-    "Dalong Chen",
-    "Pengfei Zhou",
-    "Fang Ding",
-    "Liqing Xu",
-    "Yanmin Duan",
-    "Chaowei Mai",
-    "Weixi Cao",
-    "Wei Gao",
-    "Shouxin Wang",
-    "Weiye Xu",
-    "Handong Xu",
-    "Bin Cao",
-    "Kedong Li",
-    "Zhe Gao",
-    "Ximan Li",
-    "Ling Zhang",
-    "Yunxin Cheng",
-    "Kangning Geng",
-    "Hailing Zhao"
-   ],
-   "label": "arXiv:2611.23895v1",
-   "primary_category": "physics.plasm-ph",
-   "date": "2026-11-19",
-   "summary": {
-    "ai": true,
-    "background": "- Tokamak: a doughnut-shaped magnetic bottle used to confine plasma for nuclear fusion.\n- Plasma start-up: the first phase where gas is ionised and heated into plasma.\n- Limiter vs divertor: a limiter is a physical contact point on the inner wall; a divertor is a magnetic configuration that steers edge plasma to dedicated plates away from the core.\n- Inductive electric field: a voltage induced by changing current in the central magnet; large superconducting machines can supply only limited voltage for this.\n- Electron cyclotron wave: microwave heating that drives electrons spinning around magnetic field lines, letting plasma form without induction.\n- Impurities: unwanted atoms from the wall that cool the plasma if they enter it.\n- EAST: a superconducting tokamak in China used as a test device.",
-    "difficulty": "research-level",
-    "one_liner": "The paper describes DIVO, a tokamak plasma start-up scheme using only a divertor geometry and electron cyclotron wave heating, first demonstrated on the EAST superconducting tokamak, which avoids the low inductive electric field and high impurity sources of the conventional limiter start-up.",
-    "plain": "Fusion reactors called tokamaks need to turn a cold gas into hot plasma at the very start of each run, and this gets harder in large superconducting machines like ITER. The paper reports a new start-up method, called DIVO, tested on the EAST tokamak in China. It forms the plasma without relying on a strong electric field induced by the magnet coils, and it was found to release fewer impurities from the walls.",
-    "why": "Reliable start-up is one of the practical problems facing future tokamak power plants, so a scheme that cuts impurity contamination and works without strong induction may matter for ITER-class devices. The text reports robustness checks across gas pressure, impurity level and inductive field, but it is a single-device demonstration described in a short summary, so wider applicability to reactors is not yet shown."
-   },
-   "abstract": "The tokamak, one of the mainstream approaches to magnetic confinement in nuclear fusion devices, will be the first approach to reach reactor class prototyping. Plasma start-up is expected to be more challenging in large superconducting next-step tokamaks such as ITER due to the low inductive toroidal electric field and potentially long durations in limiter configuration when plasma-wall interactions lead to easier impurity contamination of the confined plasma. Such limiter start-up is the standard way of early plasma formation in the vast majority of today's experimental devices and is planned on ITER. To mitigate these issues, a novel plasma start-up scheme with divertor geometry only (DIVO start-up) was recently developed for the first time on the EAST superconducting tokamak. The key breakthrough in this work is the use of a non-inductive, electron cyclotron wave generated plasma formed in a poloidal field configuration which is a superposition of a barrel-like geometry around the centre of the vacuum vessel and a mirror-like geometry across the whole vessel cross-section. Such a non-inductive discharge avoids the drawback of low inductive electric field which is unavoidable in large superconducting devices as a consequence of the relatively low voltages which can be applied to the magnet coils. In addition to the low toroidal electric field, the DIVO start-up scheme as demonstrated on EAST significantly reduces impurity sources compared to the conventional limiter phase approach, even in cases with relatively poorly conditioned plasma-facing surfaces. The robustness of the DIVO start-up has also been verified on EAST with varying prefill gas pressure, impurity level and inductive electric field. It thus offers a potential solution to one of the main issues facing routine successful start-up on large tokamak reactors.",
    "source": "arxiv"
   }
  ]

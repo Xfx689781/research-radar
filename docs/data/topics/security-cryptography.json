@@ -1,6 +1,6 @@
 {
  "slug": "security-cryptography",
- "updated": "2026-12-19",
+ "updated": "2026-12-20",
  "papers": [
   {
    "uid": "arxiv:2612.27818",
@@ -798,55 +798,6 @@
     "why": "Private AI predictions that are fast enough to use in practice could let companies share or screen sensitive compounds without exposing them. The text reports a competition result and speed figures, but it does not show how the approach would perform outside this benchmark setup."
    },
    "abstract": "Deep learning models that predict drug--target interactions (DTI) can speed up drug discovery, but the candidate drugs they score are valuable intellectual property that their owners cannot reveal. Secure multiparty computation (MPC) lets two servers compute a prediction on a secret-shared drug, without either server learning the drug. However, secure inference of deep models is slow. Non-linear operations require communication between the servers, and MPC arithmetic does not map naturally to GPUs. In this paper, we present our solution to Track~III of the iDASH 2026 privacy and security competition, which asked for fast two-party secure DTI inference on GPUs. Our solution is built on the co-design of MPC-friendly models and MPC protocols. On the model side, we design SlimDTA, a DTI model that reduces the operations on the secret drug, and in particular the non-linear operations that require communication. On the protocol side, we build a GPU framework that evaluates the linear layers with additive secret sharing and the non-linear layers with function secret sharing, including a custom CUDA kernel for the comparisons. Our solution won first place in the competition, at under 10,ms per prediction on average, and its secure predictions match the plaintext model to within 0.02%.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.24623",
-   "title": "Robust, Lightweight Locally Differentially Private Histogram Estimation and the Role of Dropout Attacks",
-   "url": "https://arxiv.org/abs/2611.24623v1",
-   "authors": [
-    "Haochen Sun",
-    "Jacob Imola",
-    "Xi He"
-   ],
-   "label": "arXiv:2611.24623v1",
-   "primary_category": "cs.CR",
-   "date": "2026-11-19",
-   "summary": {
-    "ai": true,
-    "background": "- Local differential privacy: each user randomizes their own data before it leaves their device, so the collector never sees raw values.\n- Histogram estimation: counting how many users fall into each category, such as the frequency of each item.\n- RAPPOR and Hadamard Response: two specific randomized-response schemes for reporting category counts under this privacy model.\n- Zero-knowledge proofs: a way for a client to prove its report was computed correctly without revealing the underlying data.\n- Homomorphic encryption: a method for computing on encrypted values; prior work using it is costly, which motivates this paper's lighter approach.\n- Selective dropout: a participant ending their participation after seeing their output, which is the residual attack the paper studies.\n- Server-side consistency checks: tests the collector runs on received reports, without changing what clients do.",
-    "difficulty": "research-level",
-    "one_liner": "The paper proposes a lightweight three-message verification protocol using proofs of plaintext evaluation for robust locally differentially private histogram estimation (PI-RAPPOR, Hadamard Response), restricting malicious clients to selective dropout, and offers server-side consistency checks for RAPPOR and Hadamard Response as a client-unmodified alternative.",
-    "plain": "Privacy-preserving surveys let each person add noise to their answer before sending it, so a server can estimate overall counts without seeing anyone's true answer. The weakness is that a dishonest participant can send a falsified answer to skew the totals. This paper shows how to limit such cheating to just dropping out of the survey after seeing their own output, and reports that the checks run in under half a second per client in the settings tested.",
-    "why": "Estimates from privacy-preserving data collection are used in products and government statistics, so resistance to manipulation matters. The authors also give error bounds claiming that restricting attackers to dropping out reduces attack-dependent error by a factor on the order of the square root of the domain size; the text does not show how general that claim is beyond the mechanisms named."
-   },
-   "abstract": "Local differential privacy (LDP) is vulnerable to output manipulation by malicious clients. Zero-knowledge proofs can enforce correct report computation, but clients may still selectively drop out after inspecting their outputs. Prior work combines zero-knowledge proofs with homomorphic encryption to hide reports from clients and prevent selective dropout, but incurs substantial computational cost. We instead develop a three-message lightweight verification framework for robust histogram estimation that uses proofs of plaintext evaluation to restrict output manipulation to selective dropout. Across the evaluated settings for PI-RAPPOR and Hadamard Response, mean per-client online latency remains below 500 milliseconds. We further establish tight error bounds showing that, for RAPPOR, PI-RAPPOR, and Hadamard Response, restricting malicious clients to selective dropout reduces attack-dependent error by a factor proportional to the square root of the domain size compared with output manipulation. Additionally, when client protocols cannot be modified, we propose server-side consistency checks for RAPPOR and Hadamard Response. These checks improve robustness without client-side cryptography and can be applied post-hoc to collected reports, offering an alternative under different deployment constraints. Experiments demonstrate that both verification and consistency checks substantially reduce attack error for certain mechanisms, with consistency checks yielding errors intermediate between those obtained with verification and those under unrestricted output manipulation.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.25073",
-   "title": "PriTabICL: Differentially Private Tabular In-Context Learning with Task-Aligned Cluster-Wise Synthesis",
-   "url": "https://arxiv.org/abs/2611.25073v1",
-   "authors": [
-    "Syed Ahzaz Shah",
-    "Evan Bramblett",
-    "Héber H. Arcolezi",
-    "Chen Gong",
-    "Qianqian Tong",
-    "Xiaochen Li"
-   ],
-   "label": "arXiv:2611.25073v1",
-   "primary_category": "cs.CR",
-   "date": "2026-11-19",
-   "summary": {
-    "ai": true,
-    "background": "- In-context learning: giving a language model a few labeled examples in its prompt, instead of retraining it.\n- Tabular data: records organized in rows and columns, like a spreadsheet or database table.\n- Differential privacy (DP): a mathematical guarantee that the output reveals little about any single person's record, achieved by adding carefully calibrated randomness and tracking a \"privacy budget\" that limits how much can be learned.\n- DP data synthesis: generating a fake dataset that statistically resembles the real one while satisfying DP.\n- Clustering: grouping similar records together.\n- Workload: the set of feature-and-label relationships the method chooses to preserve accurately.",
-    "difficulty": "research-level",
-    "one_liner": "PriTabICL applies differentially private data synthesis, clustering records and using a fixed feature-target workload, to generate privacy-preserving demonstrations for tabular in-context learning with LLMs.",
-    "plain": "Large language models can make predictions on spreadsheet-style data by reading a few labeled examples placed in their prompt, but those examples may reveal private personal information. This paper proposes a way to create artificial example sets that keep the useful patterns for prediction while carrying formal privacy guarantees. The approach splits the data into groups, builds a separate synthetic set for each group, and sends each new query to the matching group.",
-    "why": "Privacy-safe prompting matters for anyone who wants to use LLMs on sensitive records such as health or financial tables without leaking individual entries. The paper reports that one variant beat a global synthesis method in 8 of 12 settings and beat existing private approaches in nearly all settings across four datasets; the text does not show how far these gains would carry to other data."
-   },
-   "abstract": "Tabular in-context learning (TabICL) enables large language models (LLMs) to predict target records using a handful of labeled demonstrations in their prompts. However, these demonstrations often contain sensitive personal information. Differential privacy (DP) offers principled protection, but noise-based methods introduce substantial noise, distorting the feature-label relationships essential for accurate prediction, especially as data dimensionality grows. In this work, we study DP data synthesis for generating privacy-preserving TabICL demonstrations. We identify two limitations of directly applying general-purpose DP synthesis to entire datasets: modeling a global distribution can obscure local structure and minority patterns in heterogeneous data, while measuring broad attribute dependencies under a limited privacy budget can reduce the accuracy available for relationships most relevant to prediction. More broadly, global statistical fidelity may fail to preserve heterogeneous structures needed by downstream predictive and generative models. To address these challenges, we propose PriTabICL, a general framework compatible with existing DP synthesis algorithms. It partitions records into DP clusters and synthesizes each independently, using a fixed feature-target workload to prioritize prediction-relevant statistical relationships. At inference, each query is routed to a DP cluster, and demonstrations are sampled from its synthetic dataset without additional privacy loss for the original records. Experiments on four real-world datasets demonstrate the effectiveness of our methods across heterogeneous datasets. In particular, one of our instantiations, PriTabICL-PrivSyn, improves over global PrivSyn in 8 out of 12 settings and outperforms existing private TabICL approaches in nearly all evaluated settings. Open-source code is available.",
    "source": "arxiv"
   }
  ]

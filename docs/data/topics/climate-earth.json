@@ -1,6 +1,6 @@
 {
  "slug": "climate-earth",
- "updated": "2026-12-19",
+ "updated": "2026-12-20",
  "papers": [
   {
    "uid": "arxiv:2612.27690",
@@ -836,56 +836,6 @@
     "why": "Training hybrid models over longer and finer simulations is a stated bottleneck for realistic geophysical work, so cheaper gradients could matter for that. The text reports peak memory cuts of up to tenfold and runtime cuts of up to fourfold, with comparable accuracy, but these are the authors' results on three test systems and their wider applicability is not shown here."
    },
    "abstract": "Differentiable programming enables online calibration of numerical models by minimizing errors accumulated along simulated trajectories. This includes estimating physical parameters and training neural sub-models in hybrid configurations. Gradients are typically computed using adjoint methods, or backpropagation through time (BPTT), whose computational and memory costs grow with the length of the training window. This limits the duration and resolution of hybrid-model training, a major bottleneck for realistic geophysical applications. Approaches like truncated BPTT reduces memory use by discarding sensitivities across truncation boundaries, introducing gradient bias and neglecting long-range dependencies. We propose a class of gradient approximation methods that preserve the adjoint recurrence over the full trajectory while approximating only the pullback operators within it. Exact pullbacks are computed by automatic differentiation at sparse anchor states only. Between anchors, sensitivities propagate either through the identity (Zero-order) or through a reused, frozen pullback (Pullback Reuse). This approximation makes the parameter pullback constant within each chunk, allowing the gradient sum to factorize so that a single evaluation per chunk replaces one per time step. We evaluate both on three systems of increasing complexity, an incomplete Lorenz-63 model, a large-eddy closure for two-dimensional quasi-geostrophic turbulence, and bias correction in a multilayer quasi-geostrophic ocean model. Peak memory falls by up to an order of magnitude and runtime up to fourfold, with Pullback Reuse staying closest to the exact gradient direction. In all three cases, approximate gradients support hybrid-model training at comparable accuracy, showing that effective online learning does not require exact gradients.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.23863",
-   "title": "Comparing Data-Driven and Numerical Weather Prediction Forecasts of Extreme Weather: A Review",
-   "url": "https://arxiv.org/abs/2611.23863v1",
-   "authors": [
-    "Gabriele Messori",
-    "Hiu-Wang Lau",
-    "Chenyu Dong",
-    "Gianmarco Mengaldo",
-    "Leonardo Olivetti"
-   ],
-   "label": "arXiv:2611.23863v1",
-   "primary_category": "physics.ao-ph",
-   "date": "2026-11-19",
-   "summary": {
-    "ai": true,
-    "background": "- Numerical weather prediction (NWP): forecasts produced by solving equations of atmospheric physics on a computer grid.\n- Data-driven model: a machine-learning model trained on past weather records (often reanalysis, a gridded reconstruction of past weather) to predict the next state.\n- Lead time: how far ahead a forecast is made, from nowcasting (minutes to hours) to subseasonal (several weeks).\n- Extreme and record-breaking events: rare events at the tail of the historical distribution, which learned models may rarely have seen in training.\n- Verification: the scoring methods used to judge forecast accuracy; the choice of metric can change which model appears better.\n- Hybrid systems: combinations that post-process physics-based output with machine learning or couple the two.\n- Grey literature: non-peer-reviewed reports, excluded from the formal review.",
-    "difficulty": "intermediate",
-    "one_liner": "A review of peer-reviewed studies comparing data-driven (machine-learning) and physics-based numerical weather prediction forecasts for extreme and record-breaking weather, from nowcasting to subseasonal lead times, with recommendations for more trustworthy evaluation.",
-    "plain": "Weather forecasters now have two broad tools: traditional computer models that simulate atmospheric physics, and newer models that learn patterns from historical weather records. This review asks whether the newer learned models are also better at forecasting extreme events such as heatwaves, cyclones, heavy rain and record-breaking weather. The authors report that learned models mostly do better for temperature extremes, cyclone tracks and the placement of weather systems, that the evidence is mixed for extreme rain, and that physics-based models still tend to do better at estimating how intense an event will be and at predicting records.",
-    "why": "Extreme weather is where forecast errors carry the greatest human and economic cost, so whether data-driven models can be trusted there matters for warnings. The paper also argues that headline scores and choices of verification method and case studies can explain much of the disagreement between studies, which is useful for anyone judging new forecasting claims."
-   },
-   "abstract": "Data-driven weather forecasting models, chiefly trained on reanalysis data, now match or beat physics-based numerical weather prediction (NWP) models on most headline scores, but whether this advantage extends to extreme weather is contested. We review peer-reviewed studies that directly compare data-driven forecasts with NWP for extremes, from nowcasting to subseasonal lead times. We discuss grey literature in the outlook but do not include it in the formal review. There is good agreement on the fact that data-driven models mostly outperform NWP on temperature extremes, tropical cyclone tracks and the location of synoptic features across time scales. The evidence is mixed for extreme precipitation and feature-based extreme event detection such as extremes related to atmospheric rivers, while it leans toward better NWP performance for estimating event intensity. For record-breaking events that lie outside the training distribution, the evidence is narrower. Nonetheless, both a systematic global evaluation and several case studies find that physics-based models retain the advantage, with data-driven models underestimating both the frequency and the magnitude of records. Hybrid systems that post-process NWP with machine-learning (ML), or couple data-driven forecasts with physics-based models, deliver some of the largest and most consistent gains. We argue that headline scores, verification choices and case selection explain much of the apparent disagreement in the literature, and provide recommendations for a more trustworthy and interpretable evaluation of data-driven models for extreme and record-breaking weather.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.24260",
-   "title": "Vertical Structure-Based Composites for Analyzing Atmospheric Front Environments",
-   "url": "https://arxiv.org/abs/2611.24260v1",
-   "authors": [
-    "Anne Gossing",
-    "Miriam Kliemann",
-    "Vijay Natarajan",
-    "Stephan Pfahl",
-    "Daniel Baum"
-   ],
-   "label": "arXiv:2611.24260v1",
-   "primary_category": "physics.ao-ph",
-   "date": "2026-11-19",
-   "summary": {
-    "ai": true,
-    "background": "- A \"composite\" is an average of many similar events, aligned on a common reference, used to reveal a typical pattern.\n- An atmospheric front is a boundary between air masses of different temperature and humidity; a cold front is where cooler air pushes under warmer air.\n- Fronts tilt with height, so a front line drawn at one pressure level does not match the front at other levels.\n- ERA5 is a widely used reanalysis: a gridded historical weather dataset that combines models with observations.\n- Thermodynamic fields describe temperature and moisture; kinematic fields describe wind and motion.\n- Mid-latitudes are the temperate zones between the tropics and polar regions, where Europe lies.",
-    "difficulty": "research-level",
-    "one_liner": "The paper proposes vertical composites of atmospheric frontal environments that align data to the actual front position at each height, rather than to a single front line at one pressure level, and demonstrates it on ERA5 reanalysis for 50 European cold fronts.",
-    "plain": "Weather fronts are boundaries between air masses, and many extreme rainfall events in mid-latitudes happen near them. This paper describes a new way of averaging weather data around fronts so that the averages stay sharp at every height, because fronts tilt with altitude. The authors tested it on 50 cold fronts over Europe and report that the resulting patterns are sharper and more spatially coherent than those from the older method.",
-    "why": "Extreme precipitation is a high-impact hazard, and better frontal composites could make it easier to study the conditions that produce it. The text presents this as a general framework applicable to different front definitions, but it does not report any link to precipitation outcomes, so its practical payoff is not shown here."
-   },
-   "abstract": "In many mid-latitude regions, a substantial fraction of extreme precipitation events occur in the vicinity of atmospheric fronts. To understand the processes that lead to such extreme precipitation, it is important to study the environment of the front. In this paper, we introduce a new method for computing vertical composites of frontal environments. Existing approaches construct such composites relative to front lines that represent the front at a single pressure level. However, fronts are vertically tilted and can exhibit substantial geometric variability, both within an individual front and between distinct events. Therefore, at levels away from the reference front line, the alignment of front environments based on a single front line commonly blurs the signals in the analyzed atmospheric variables. Our method accounts for the vertical structure of the front by computing composites relative to the actual front position at all height levels. We showcase the method using ERA5 reanalysis data for 50 cold fronts over Europe and apply it to thermodynamic and kinematic fields. Compared with conventional line-based composites, the new approach yields signals that are sharper and spatially more coherent. It also provides a visualization in which front-relative distances can be interpreted directly throughout the vertical column. Our method offers a general framework to study atmospheric processes in frontal environments and can be applied to different types and definitions of fronts.",
    "source": "arxiv"
   }
  ]

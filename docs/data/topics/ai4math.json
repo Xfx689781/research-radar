@@ -1,6 +1,6 @@
 {
  "slug": "ai4math",
- "updated": "2026-12-19",
+ "updated": "2026-12-20",
  "papers": [
   {
    "uid": "arxiv:2612.28835",
@@ -799,54 +799,6 @@
     "why": "The reported gains are largest when the compute budget is tightest, which matters for anyone wanting cheaper generation. The text reports results only on code generation and math reasoning benchmarks, with one example of a 7.44 percentage-point average gain at one-eighth of the full budget, so how far it generalizes is not established here."
    },
    "abstract": "Diffusion language models offer an architectural route to low-budget generation by updating multiple tokens in parallel, which can reduce the number of sequential decoding steps relative to token-by-token autoregressive decoding. However, realizing this advantage at low budgets is challenging, as generation quality often declines when the number of denoising and refinement steps is reduced. Editable diffusion models address this quality loss through post-draft refinement, but useful intermediate results may still be lost before final submission. We introduce CaRR (Commitment-aware Refinement and Recovery), a training-free framework which improves submission quality from a fixed editable checkpoint through updated-context refill and trajectory-based recovery within its existing forward schedule. Token Commitment Remasking (TCR) remasks selected native pure replacements and refills them on the next scheduled edit forward using the updated context. Submission Commitment Recovery (SCR) uses the resulting refinement trajectory to recover supported candidates when the final response does not satisfy task-specific output requirements. Both modules operate within the native mask/edit schedule without additional backbone forwards. Experiments on code generation and mathematical reasoning show consistent gains in average accuracy over native ME-DLM across four inference budgets, with the largest gains under tight budgets. At one-eighth of the full scheduled forward budget, CaRR improves the six-metric average accuracy by 7.44 pp, including gains of 11.37 and 10.05 on MBPP and MBPP+.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.24846",
-   "title": "Atomic MathReasoner: Instance-Level Composition of Atomic Reasoning Skills for Mathematical LLMs",
-   "url": "https://arxiv.org/abs/2611.24846v1",
-   "authors": [
-    "Jiashu Li",
-    "Tianyu Gao",
-    "Qinglong Liu",
-    "Jinping Wang",
-    "Ye Wei",
-    "Zhiqiang Gao"
-   ],
-   "label": "arXiv:2611.24846v1",
-   "primary_category": "cs.LG",
-   "date": "2026-11-19",
-   "summary": {
-    "ai": true,
-    "background": "- LLM: a large language model trained on text, here applied to math problems.\n- Mathematical reasoning benchmark: a standard test set used to measure how accurately a model solves problems.\n- LoRA (low-rank adaptation): a small add-on set of trainable weights that specializes a large model for a task without retraining all of it.\n- Expert/router: in this setting, the LoRA add-ons are \"experts\" and a router decides which to activate or how to combine them.\n- Negative log-likelihood: a measure of how surprised a model is by a reference answer; lower means the model finds it more likely.\n- Pseudo-label: an automatically generated label used as training target when no human label exists.\n- Gradient-free optimization: searching for good settings by trying candidates rather than using gradient-based training.",
-    "difficulty": "research-level",
-    "one_liner": "Atomic MathReasoner trains a set of skill-specific LoRA experts for LLMs and uses a lightweight router, distilled from pseudo-labels derived from reference-solution likelihoods, to pick a per-problem composition of those experts on the AtomicMath benchmark.",
-    "plain": "Large language models often handle math as one general ability, even though different problems need different kinds of reasoning. This paper splits math reasoning into smaller \"atomic\" skills, trains a separate small add-on module for each, and teaches a small router to choose which combination to use for each individual problem. On the AtomicMath benchmark, the authors report gains for a math-specialized 7B model, for example average field accuracy rising from 64.4% to 68.1% at Level 1.",
-    "why": "Routing each problem to a tailored mix of skills is a modular alternative to making one model do everything, and it avoids expensive per-problem optimization at inference time. The text reports consistent gains but only on one benchmark and a few model families, so how well it generalizes beyond these experiments is unclear from the text alone."
-   },
-   "abstract": "Most existing approaches enhance mathematical reasoning in large language models (LLMs) as a monolithic capability, despite the fact that different mathematical problems require different reasoning skills. Recent work has explored a more fine-grained perspective by decomposing mathematical reasoning into atomic skills and developing specialized modules for individual capabilities. However, how to effectively utilize these atomic abilities remains underexplored. To address this challenge, we propose Atomic MathReasoner (AMR), an instance-level framework for composing atomic reasoning skills. AMR first trains a library of capability-specific LoRA experts and performs gradient-free optimization over held-out validation subsets to discover a diverse set of low-loss composition prototypes. It evaluates the preference of each prototype using the token-level negative log-likelihood of reference solutions, filters ambiguous assignments through a confidence margin, and distills the resulting pseudo-labels into a lightweight router. During inference, the router selects an appropriate composition prototype for each problem, enabling problem-specific utilization of atomic skills without costly online optimization. Experiments on the AtomicMath benchmark across general and mathematics-specialized LLMs demonstrate consistent improvements. On Qwen2.5-Math-Instruct-7B, AMR increases average field accuracy from 64.4% to 68.1% at Level 1 and from 59.3% to 63.7% at Level 2, while improving average logical reasoning performance from 39.4% to 46.8%. These results demonstrate that effectively composing specialized atomic skills provides a promising approach to strengthening mathematical reasoning in LLMs.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.24788",
-   "title": "Isabelle Pool Server: a pooled verification service for prover training and multi-agent proving",
-   "url": "https://arxiv.org/abs/2611.24788v1",
-   "authors": [
-    "Xuanwei Ren",
-    "Wenda Li"
-   ],
-   "label": "arXiv:2611.24788v1",
-   "primary_category": "cs.LO",
-   "date": "2026-11-19",
-   "summary": {
-    "ai": true,
-    "background": "- Isabelle: a proof assistant, software that checks formal mathematical proofs step by step.\n- Headless session: a proof-checking process running without a graphical interface, which can be controlled by a program.\n- Warm pool: sessions started in advance so requests do not pay the startup cost.\n- HTTP API: a standard way for programs to send requests to a server over the web.\n- Admission control: deciding whether to accept new work based on available memory.\n- Checkpoint and backtracking: saving a proof state so one can try alternatives and return to it.\n- MCP server: a connector that lets AI agents call external tools.\n- Multi-agent proving: several AI programs attempting proofs at the same time.",
-    "difficulty": "intermediate",
-    "one_liner": "The paper presents Isabelle Pool Server, an HTTP service that manages a pool of pre-started headless Isabelle proof sessions for step-wise, block-level and whole-theory verification, with admission control, time budgets, and checkpoints for branching and backtracking.",
-    "plain": "Isabelle is a computer system where mathematical proofs are written and checked by machine. This paper describes a server that keeps a pool of ready-to-use proof-checking sessions, so that programs (including AI agents) can ask it to check proof steps or whole proofs without waiting for a fresh start each time. The authors report that it handles many parallel requests on one machine and refuses new work rather than crashing existing sessions when memory runs low.",
-    "why": "Automated provers used to train or guide AI systems need to check many candidate proofs quickly, so shared infrastructure of this kind may matter for that work. The text itself gives only the authors' own measurements, and it does not show how it performs on real training or proving tasks beyond those tests."
-   },
-   "abstract": "Isabelle Pool Server (IPS), a verification service with a pool of warm headless Isabelle sessions behind an HTTP API, with session leasing and reclamation, memory-aware admission control, and a time budget on every call. Its verification interface spans single-step execution, block-level proof checking and whole-theory builds, with checkpoints for cheap branching and backtracking, and a build from scratch as the final arbiter. The service runs as a single container with monitoring and is accessible via a Python client, two MCP servers and a raw HTTP API. In our measurements IPS is level with PIDE MCP, a PIDE frontend for agents, at one worker and ahead of it at eight, at its commit of October 2026 (the tool is now PIDE AI). Once its sessions are up it scales to 32 concurrent workers on one host at 24 times the single-worker rate, and under memory pressure it refuses new sessions rather than losing existing ones. IPS is free software and publicly available at https://github.com/Deep-LCF/Isabelle-Pool-Server",
    "source": "arxiv"
   }
  ]

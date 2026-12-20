@@ -1,6 +1,6 @@
 {
  "slug": "algebraic-geometry",
- "updated": "2026-12-19",
+ "updated": "2026-12-20",
  "papers": [
   {
    "uid": "arxiv:2612.27618",
@@ -733,52 +733,6 @@
     "why": "Uniform bounds of this kind tell specialists that a complicated family of geometric objects has a limit on how wild its boundary behaviour can get. The text does not say what wider applications this has, so its connections beyond algebraic geometry are unclear from the abstract alone."
    },
    "abstract": "We prove uniform bounds for the Stein degrees of boundary divisors on generalised log Calabi-Yau fibrations of Fano type over arbitrary fields of characteristic zero. The main ingredient is the birational case for which we provide two approaches.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.24456",
-   "title": "Tropical Geometry of $G_2$",
-   "url": "https://arxiv.org/abs/2611.24456v1",
-   "authors": [
-    "Michael Joswig",
-    "Kevin Kuehn",
-    "Bernd Sturmfels",
-    "Mathieu Vallée"
-   ],
-   "label": "arXiv:2611.24456v1",
-   "primary_category": "math.CO",
-   "date": "2026-11-19",
-   "summary": {
-    "ai": true,
-    "background": "- Algebraic variety: the solution set of a system of polynomial equations.\n- Tropical geometry: a piecewise-linear \"shadow\" of an algebraic variety, obtained by replacing multiplication with addition and taking minimums, so curved objects become polyhedral ones.\n- Grassmannian and flag variety: standard spaces parametrizing subspaces and nested subspaces; here they are attached to the exceptional group G2.\n- Dressian: a combinatorial space containing the tropical Grassmannian, whose points are tree-like objects.\n- Toric degeneration and Newton-Okounkov polytope: tools for simplifying a variety into a toric (lattice-polytope) form that is easier to study.\n- Mukai theory: a classical correspondence relating certain curves of genus 10 to the G2 setting.\n- Reductive group: a class of symmetry groups (like G2) central to Lie theory.",
-    "difficulty": "research-level",
-    "one_liner": "The paper tropicalizes the Grassmannian and flag variety of the exceptional algebraic group G2, showing their tropical varieties sit strictly inside the associated Dressians and describing them via G2-forests and G2-orchards, with classification of toric degenerations and Newton-Okounkov polytopes.",
-    "plain": "This paper studies a piece of algebraic geometry: shapes that describe solutions to polynomial equations, here tied to G2, one of the exceptional symmetry groups. The authors replace these shapes with a simpler \"tropical\" version made of straight-line pieces and trees, which is easier to count and compare. The text reports that the tropical versions are strictly contained in larger known spaces (the Dressians), that their points are described as trees in a \"G2-forest\" and decorated trees in a \"G2-orchard\", and that the resulting structures form hexagons in incidence geometry.",
-    "why": "The work is a foundational example for applying tropical geometry to reductive groups beyond the more familiar type A case, and the authors call it a blueprint for such studies. The text also links it to Mukai theory and tropical canonical curves of genus 10, though the abstract does not explain those connections in detail, so their full significance is unclear from this text alone."
-   },
-   "abstract": "We tropicalize the Grassmannian and the flag variety of the algebraic group of type $G_2$. The two tropical varieties are strictly contained in the associated Dressians. Their points are trees in the $G_2$-forest and decorated trees in the $G_2$-orchard. These form hexagons in incidence geometry. We classify all toric degenerations and their Newton-Okounkov polytopes. Mukai theory leads us to tropical canonical curves of genus 10. This article serves as a blueprint for studies of reductive groups in tropical geometry.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.23707",
-   "title": "Functorial height and Orlov's rationality conjecture",
-   "url": "https://arxiv.org/abs/2611.23707v1",
-   "authors": [
-    "Xun Lin",
-    "Shizhuo Zhang"
-   ],
-   "label": "arXiv:2611.23707v1",
-   "primary_category": "math.AG",
-   "date": "2026-11-19",
-   "summary": {
-    "ai": true,
-    "background": "- Smooth projective variety: a smooth geometric object (here a complex surface) cut out by polynomial equations in projective space.\n- Derived category: an algebraic universe of complexes of sheaves attached to a variety; its objects can be thought of as generalized spaces.\n- Exceptional collection: a sequence of objects with no maps between them in the wrong directions and with trivial self-maps; a full one generates the whole category.\n- Line bundle: a basic twisted-function object on a variety, the algebraic analogue of a sheaf of rank one.\n- Skyscraper sheaf: an object concentrated at a single point.\n- Hochschild cohomology: an invariant measuring natural transformations from the identity functor to its shifts; Kuznetsov's height is defined through it.\n- Endofunctor: a functor from a category to itself; the paper replaces the identity by an arbitrary one.\n- Rational surface: a surface birational to the projective plane, i.e. essentially a plane in disguise.\n- Orlov's rationality conjecture: the claim that a surface is rational exactly when its derived category has a suitable full exceptional collection.",
-    "difficulty": "research-level",
-    "one_liner": "The paper generalizes Kuznetsov's height of exceptional collections from the identity functor to an arbitrary endofunctor F, applies it to line bundles and skyscraper sheaves on surfaces, and uses it to study Orlov's rationality conjecture for smooth projective complex surfaces.",
-    "plain": "The paper studies whether a geometric object (a smooth surface) can be described by a complete set of standard building blocks in its \"derived category,\" a bookkeeping universe of objects and maps. It introduces a generalized measure, called the height with coefficient F, of how far a set of building blocks fails to generate everything, and uses it to make partial progress on a conjecture of Orlov about when surfaces are rational. The text claims several special cases are settled, such as surfaces whose product with the projective line has a full collection of line bundles, and that the general case reduces to two maps being bijective.",
-    "why": "Rationality of surfaces is a classical question, and Orlov's conjecture links it to a purely algebraic description via exceptional collections, so partial results and an exact reformulation are useful to specialists. The text does not indicate wider consequences beyond this area, and I have not checked the proofs or how the new results compare with prior work."
-   },
-   "abstract": "An exceptional collection in the derived category of a smooth projective variety may fail to generate the whole category, and this failure cannot be detected by K-theory or by Hochschild homology. Kuznetsov's height detects it through Hochschild cohomology, that is, through natural transformations from the identity functor to its shifts. We replace the identity functor by an arbitrary endofunctor $F$ and define the height of a collection with coefficient $F$. It controls, in a range of degrees, the restriction of natural transformations $\\mathrm{id}\\to F$ to the orthogonal complement of the collection, and it is computed from the collection by a finite complex. For collections of line bundles on surfaces whose Hom divisors have nonnegative canonical degree, the tensor product with a skyscraper sheaf has height exactly two, and the projections of skyscraper sheaves form a two-dimensional family of point-like objects in the orthogonal complement. We apply these tools to Orlov's rationality conjecture. A smooth projective complex surface is rational if its derived category has a full exceptional collection in which all members except possibly one are line bundles, or one that consists of at most three completely orthogonal blocks of arbitrary objects; we also obtain rationality in several cases with four blocks or with a hereditary component. If $S\\times\\mathbb P^1$ has a full exceptional collection of the form $(M_i\\boxtimes\\mathcal O(a_i))$, then the $M_i$ with relative degrees of a fixed parity form a full exceptional collection on $S$; consequently $S$ is rational whenever $S\\times\\mathbb P^1$ has a full exceptional collection of line bundles. Finally, we show that the general case of the conjecture for surfaces is equivalent to the surjectivity and injectivity of two maps in Hochschild cohomology.",
    "source": "arxiv"
   }
  ]

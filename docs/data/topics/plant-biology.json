@@ -1,7 +1,63 @@
 {
  "slug": "plant-biology",
- "updated": "2026-12-19",
+ "updated": "2026-12-20",
  "papers": [
+  {
+   "uid": "biorxiv:10.64898/2026.12.10.768450",
+   "title": "Transcriptomic Insights into the Response of Eucalyptus occidentalis to Exogenous Gibberellin Application",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.10.768450v1",
+   "authors": [
+    "Bidadi, H.",
+    "Chamani Mohases, F.",
+    "Barzegar Touchahi, F.",
+    "Edrisi Maryan, K.",
+    "Abugessaisa, I.",
+    "Farzam, R.",
+    "Mohsenpour, M.",
+    "Bidadi, S.",
+    "Saboori, E."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.12.10.768450 v1",
+   "primary_category": "plant biology",
+   "date": "2026-12-20",
+   "summary": {
+    "one_liner": "RNA sequencing of Eucalyptus occidentalis seedlings treated with gibberellic acid (GA) or the gibberellin-blocking compound paclobutrazol (PAC) reveals shared and distinct transcriptional changes in hormone signaling, stress-related genes, and secondary metabolism pathways.",
+    "plain": "Plant growth hormones called gibberellins control how tall and how fast a plant grows, but little is known about how they affect woody trees beyond growth. The researchers applied a gibberellin (GA) and a gibberellin-blocking chemical (PAC) to eucalyptus seedlings and measured which genes switched on or off by sequencing their RNA. GA caused a wider set of gene changes than PAC, and both treatments lowered genes for photosynthesis.",
+    "why": "Eucalyptus is economically and ecologically important, and the study links gibberellin signaling to hormone crosstalk, defense-related genes, and the production of secondary (defensive or specialized) compounds. These are candidate genes and pathways only; the text does not show that any of them cause the observed effects, so the work is best seen as a starting map for further study.",
+    "background": "- Gibberellins: plant hormones that promote growth and stem elongation.\n- Paclobutrazol (PAC): a chemical that blocks gibberellin production, often used to slow plant growth.\n- Transcriptomics / RNA sequencing: measuring which genes are actively being copied into RNA, showing which genes are turned up or down.\n- Gene Ontology and KEGG analyses: standard ways of grouping many genes by their likely biological function or pathway.\n- Hormonal crosstalk: how different plant hormones (e.g., brassinosteroids, abscisic acid, auxin) influence one another.\n- Secondary metabolism: production of specialized compounds such as phenylpropanoids, which often serve defense roles.\n- Gene-level results here are descriptive; the abstract reports patterns of expression, not measured physiological outcomes.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Background Gibberellins are key regulators of plant growth and development, but their involvement in hormonal crosstalk, stress-associated responses, and secondary metabolism remains poorly understood, particularly in woody plants. In Eucalyptus occidentalis, a species valued for its environmental adaptability and diverse secondary metabolites, the transcriptional responses to altered gibberellin status remain largely unexplored. In this study, RNA sequencing was used to investigate the responses of E. occidentalis seedlings to exogenous gibberellic acid (GA) and paclobutrazol (PAC), an inhibitor of gibberellin biosynthesis, with a focus on hormonal signaling, stress-associated responses, and secondary metabolic pathways. Results Both treatments induced extensive transcriptional reprogramming, with GA eliciting a broader response than PAC. Gene Ontology enrichment analysis revealed shared downregulation of photosynthesis-associated genes and transcriptional changes in redox metabolism, protein phosphorylation, and hormone-related processes. KEGG pathway analysis further highlighted plant hormone signal transduction, MAPK signaling, and secondary metabolite biosynthesis as prominent pathways associated with treatment responses. Within hormone signaling, GA predominantly upregulated genes associated with brassinosteroid signaling, including nine of ten BAK1-annotated genes and all six TCH4-annotated genes, whereas PAC downregulated four of five AUX/IAA-annotated genes. Analysis of overlapping hormone and MAPK signaling pathways revealed differential expression of BAK1, MYC2, PP2C, and PYL genes, alongside transcriptional changes in defense-associated genes, including PR1, CHIB, and WRKY33. Analysis of secondary metabolism-related genes revealed contrasting responses in phenylpropanoid biosynthesis, with several peroxidase-encoding genes showing higher expression under GA, whereas COMT-associated genes exhibited higher expression under PAC. Furthermore, differential expression of GA20ox, GA3ox, and GA2ox genes suggested potential feedback regulation of gibberellin metabolism, while changes in NCED- and CYP707A-associated genes indicated treatment-dependent transcriptional regulation of abscisic acid metabolism. Conclusions These findings reveal both shared and distinct transcriptional responses to GA and PAC treatments, extending beyond gibberellin-associated growth regulation to photosynthetic processes, hormonal signaling, stress-associated responses, and secondary metabolism. The differential expression of hormone- and secondary metabolism-related genes highlights the broader transcriptional changes associated with altered gibberellin regulation. This study provides a transcriptomic foundation for understanding hormonal interactions in Eucalyptus occidentalis and identifies candidate genes and pathways for further investigation of the relationship between hormonal regulation and secondary metabolite biosynthesis.",
+   "source": "biorxiv"
+  },
+  {
+   "uid": "biorxiv:10.64898/2026.12.16.774508",
+   "title": "Exometabolomics-transcriptomics reveals plant transporter-exudate associations",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.16.774508v1",
+   "authors": [
+    "Niu, F.",
+    "Theodorou, C.",
+    "Yang, S.",
+    "Crocoll, C.",
+    "Mutwil, M.",
+    "Lee, J. M.",
+    "Xu, D."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.12.16.774508 v1",
+   "primary_category": "plant biology",
+   "date": "2026-12-20",
+   "summary": {
+    "one_liner": "The paper combines exometabolomics (profiling compounds released by roots or leaves) with transcriptomics (gene expression) in Arabidopsis to predict which transporter genes export specific metabolites under immune-elicitor and nutrient-deprivation stress, and validates one case, UMAMIT29 exporting long-chain glucosinolates under nutrient deprivation.",
+    "plain": "Plants release chemicals from their roots and leaves into the surrounding soil or surface, and this release changes when they are stressed. The authors grew Arabidopsis seedlings in liquid, exposed them to immune triggers or a lack of nutrients, and measured the chemicals both inside the plant and in the liquid around it. They then linked those chemical patterns to gene activity to suggest which transporter proteins might move each chemical out of the cell.",
+    "why": "Knowing which molecular pumps move compounds out of plant cells helps explain how plants communicate chemically with microbes and neighbours. The work offers a general strategy and a dataset for finding such exporters, though its predictions rest on correlations and only one case was checked experimentally, so the wider reach is still to be shown.",
+    "background": "- Exudates: substances plants release from roots (rhizosphere) or leaves (phyllosphere) into their surroundings.\n- Metabolites: small chemical molecules made or used by cells, such as sugars, amino acids and defence compounds.\n- Metabolomics: measuring many such molecules at once; exometabolomics specifically measures those outside the plant.\n- Transcriptomics: measuring which genes are switched on, as a proxy for which proteins a cell is making.\n- Transporters: membrane proteins that move molecules across cell boundaries.\n- Co-expression and structural equation modelling: statistical ways of finding genes whose activity rises and falls together with, or causally upstream of, a metabolite's level.\n- Glucosinolates: sulfur-containing defence compounds typical of the cabbage family, including Arabidopsis.\n- Immune elicitors: molecules that trigger a plant's defence response.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Plants actively reshape the chemistry of the rhizosphere and phyllosphere through the release of specialized and primary metabolites, yet how stress-induced intracellular metabolic reprogramming is coupled to selective exudation remains poorly understood. Here we establish an integrated exometabolomics-transcriptomics framework to identify candidate exporters underlying stress-responsive exudation in Arabidopsis thaliana. Using hydroponically grown seedlings exposed to immune elicitors and nutrient deprivation, we profiled metabolites in paired seedling tissues and exudates and found that each perturbation generated a distinct chemical signature, with exudates exhibiting stronger treatment specificity than internal metabolite pools. To connect exudate responses to transporter function, we integrated metabolite variation with transporter gene expression using structural equation modelling and co-expression analysis, assigning candidate exporters to metabolites across four treatments. Transcript modules associated with exudate metabolites were enriched for transporter genes, whereas those associated with seedling metabolites mainly reflected broader metabolic reprogramming. Predicted transporter-metabolite pairs recapitulated previous experimental evidence, and were validated in a case study on the exudation of long-chain glucosinolates by UMAMIT29 in response to nutrient deprivation. Together, this work provides a general strategy for linking exudate chemistry to candidate exporters and a resource for dissecting the molecular basis of plant chemical communication.",
+   "source": "biorxiv"
+  },
   {
    "uid": "biorxiv:10.64898/2026.12.11.772714",
    "title": "Evidence of early senescence in Quebec native plants treated with high doses of lithium",
@@ -18,12 +74,12 @@
    "primary_category": "plant biology",
    "date": "2026-12-19",
    "summary": {
-    "one_liner": "A controlled mesocosm study of 21 Quebec native plant species exposed to high soil lithium (200 mg/L, about 1 g Li total) finds mixed responses, with early leaf senescence and reduced photosynthesis in deciduous trees such as sugar maple, yellow birch and trembling aspen.",
-    "plain": "Lithium is mined for the batteries used in electronics and electric vehicles, and mining can leave it in soil. This study grew 21 wild Quebec plant species in containers with high lithium levels and compared them with unexposed plants. Lithium-exposed trees, especially sugar maple, yellow birch and trembling aspen, lost their leaves early and showed yellowing and drying, and their photosynthesis (the process of making food from sunlight) dropped.",
-    "why": "Most earlier work on lithium and plants looked at crops, while this study looks at wild species that surround mining sites, which matters for assessing environmental risk from lithium extraction. The text does not show how these container results would carry over to real field soils or forests, so the ecological significance is still uncertain.",
+    "ai": true,
     "background": "- Lithium (Li) is a metal used in rechargeable batteries; demand is rising with electric vehicles and electronics.\n- Mesocosm: a controlled, enclosed experimental setup that holds plants and soil in containers, somewhere between a lab test and a real field.\n- Senescence: the natural aging and shedding of leaves at the end of a growing season; early senescence means leaves age and drop before the usual time.\n- Photosynthesis: the process by which plants convert light into chemical energy; a decrease signals stress.\n- Phylogenetic signal: whether related species respond similarly; the authors found no clear pattern of this kind.\n- The text gives only the concentration in mg/L and a total amount of lithium; it does not describe the soil type or the exact number of replicates.",
     "difficulty": "intermediate",
-    "ai": true
+    "one_liner": "A controlled mesocosm study of 21 Quebec native plant species exposed to high soil lithium (200 mg/L, about 1 g Li total) finds mixed responses, with early leaf senescence and reduced photosynthesis in deciduous trees such as sugar maple, yellow birch and trembling aspen.",
+    "plain": "Lithium is mined for the batteries used in electronics and electric vehicles, and mining can leave it in soil. This study grew 21 wild Quebec plant species in containers with high lithium levels and compared them with unexposed plants. Lithium-exposed trees, especially sugar maple, yellow birch and trembling aspen, lost their leaves early and showed yellowing and drying, and their photosynthesis (the process of making food from sunlight) dropped.",
+    "why": "Most earlier work on lithium and plants looked at crops, while this study looks at wild species that surround mining sites, which matters for assessing environmental risk from lithium extraction. The text does not show how these container results would carry over to real field soils or forests, so the ecological significance is still uncertain."
    },
    "abstract": "Lithium (Li) exploitation has increased substantially with the emergence of technologies requiring Li-based batteries. However, the impact of soil contamination on terrestrial plants after mining activities remains uncertain. Recent studies have mostly focused on species relevant to the food industry, while little is known for native and wild plants. This study aims to expand knowledge of the impact of Li contamination in soil on plant communities surrounding mining sites. We selected 21 plant species with a broad phylogenetic representation and a wide distribution across Quebec (Canada). Plants were exposed to Li concentrations of 200 mg/L (1 g Li total) in a controlled mesocosm experiment. We observed both positive and negative responses to the treatment but did not find a clear phylogenetic signal in these patterns. Li-exposed plants, notably Acer saccharum, Betula alleghaniensis, and Populus tremuloides, showed early leaf senescence and strong signs of ageing, such as yellowing and drying, on older leaves in September. All deciduous trees in the Li-contaminated substrate showed early senescence in mid-October, accompanied by a decrease in photosynthesis. Our results indicate that Li exposure strongly affects multiple native plant species, highlighting the potential environmental risks associated with the mining and extraction of this critical metal.",
    "source": "biorxiv"
@@ -53,12 +109,12 @@
    "primary_category": "plant biology",
    "date": "2026-12-19",
    "summary": {
-    "one_liner": "A domain-specific large language model (Qwen3.5 27B base, continually pre-trained and fine-tuned) for tropical fruit science, paired with a provenance-aware knowledge database covering 13 crops.",
-    "plain": "Knowledge about tropical fruits is scattered across thousands of journal articles, books, and farming standards, which is hard to search and compare across species. The authors built an AI chat model specialized in 13 tropical fruit crops, trained on about 32,000 papers and 356 books plus technical resources, and a linked database that records where each piece of information came from.",
-    "why": "It offers one way to make fragmented crop research searchable and traceable, which could help breeders and growers compare evidence across species. The text describes the framework and its intended uses, but it does not report measured accuracy or user results, so its practical value is not yet shown.",
+    "ai": true,
     "background": "- A large language model (LLM) is an AI system trained on large amounts of text to answer questions and write in natural language.\n- \"Continual pre-training\" means extra training on a specialized body of text; \"supervised fine-tuning\" means further training on example question-answer pairs.\n- Provenance-aware means each answer can be linked back to its source documents.\n- Semantic vectors are numerical representations of meaning used to search by concept rather than exact keywords.\n- Tropical fruit biology covers taxonomy (classification), breeding, disease, stress physiology, fruit quality, and postharvest handling.",
     "difficulty": "intermediate",
-    "ai": true
+    "one_liner": "A domain-specific large language model (Qwen3.5 27B base, continually pre-trained and fine-tuned) for tropical fruit science, paired with a provenance-aware knowledge database covering 13 crops.",
+    "plain": "Knowledge about tropical fruits is scattered across thousands of journal articles, books, and farming standards, which is hard to search and compare across species. The authors built an AI chat model specialized in 13 tropical fruit crops, trained on about 32,000 papers and 356 books plus technical resources, and a linked database that records where each piece of information came from.",
+    "why": "It offers one way to make fragmented crop research searchable and traceable, which could help breeders and growers compare evidence across species. The text describes the framework and its intended uses, but it does not report measured accuracy or user results, so its practical value is not yet shown."
    },
    "abstract": "Research on tropical fruit crops spans systematics, genetics and breeding, cultivation, disease management, stress physiology, fruit quality, and postharvest biology. However, relevant evidence is widely dispersed across journal articles, books, technical standards, and agronomic resources, making it difficult to retrieve, integrate, and compare knowledge across species using conventional keyword based approaches. Domain specific large language models, combined with structured knowledge databases, offer a promising means of transforming these fragmented resources into accessible and traceable knowledge. Here, we developed TropicalfruitLLM, a domain-specific large language model covering 13 tropical fruit crops. Its training corpus comprises 31,989 publications and 356 books, supplemented with technical standards and agronomic resources, processed through a unified quality control and data mixing pipeline. Based on Qwen3.5 27B, the model underwent continual pre training and supervised fine tuning with approximately 200,000 high quality question answer pairs. A three level question system was established to evaluate basic knowledge, comprehensive synthesis, and advanced reasoning across key research topics. In parallel, we constructed a tropical fruit knowledge database integrating bibliographic, taxonomic, genetic, phenotypic, environmental, cultivation, and evidence provenance information with semantic vectors. This study aims to establish an integrated artificial intelligence framework for organizing, retrieving, and synthesizing tropical fruit knowledge. By combining domain adapted language modeling with structured, provenance aware knowledge management, the proposed framework converts dispersed resources into a searchable, traceable, and continuously updateable knowledge infrastructure. TropicalfruitLLM is expected to support scientific question answering, evidence based production decisions, and cross species knowledge transfer, thereby accelerating research and technological innovation in tropical fruit science.",
    "source": "biorxiv"
@@ -1586,56 +1642,6 @@
     "why": "Immune receptors like these help determine which pathogens a crop can resist, so understanding how they are conserved across wheat species may matter for breeding. The text is a computational study only and does not test disease resistance directly, so any link to real-world crop protection is still an open question."
    },
    "abstract": "The plant nucleotide-binding leucine-rich repeat (NLR) immune receptors are known to play a crucial role in plant host defence against a variety of biotic stresses. Several NLR proteins contain integrated domains (NLR-ID) like ankyrin (ANK) and WRKY transcription factor domains and are important evolutionary adaptations in plant immunity. They are responsible for the perception of effector molecules from invading pathogens and pests and subsequent activation of plant immune responses. However, the functional roles these ANK-NLR-WRKY proteins play in wheat (Triticum aestivum) against various pathogens and pests remain poorly understood. Computational tools employed for comparative sequence and phylogenetic analyses revealed that TaAdnr1 is highly conserved across diploid (T. urartu), tetraploid (T. dicoccoides), and hexaploid (T. aestivum) wheat species, including its well characterised orthologue YrU1 from T. urartu. Three-dimensional (3D) protein structural modelling using AlphaFold2 supported strong conservation in the multiple domains of these NLR orthologues, more specifically within the integrated WRKY domain. This conservation may suggest a strong evolutionary maintenance of TaADNR1. Furthermore, this may also suggest TaADNR1 reflects specificity in effector recognition and regulation. Therefore, the integration of functional genomics studies, sequence analysis, evolutionary analysis and structural modelling possesses the potential to provide new insights into the pleiotropic roles of integrated domain NLRs in wheat.",
-   "source": "biorxiv"
-  },
-  {
-   "uid": "biorxiv:10.64898/2026.11.16.766973",
-   "title": "2-Cys peroxiredoxins facilitate phosphatidylglycerol unsaturation and contribute to PSII recovery from high-light photoinhibition",
-   "url": "https://www.biorxiv.org/content/10.64898/2026.11.16.766973v1",
-   "authors": [
-    "Hernandez, M. L.",
-    "Jimenez-Lopez, J.",
-    "Rodriguez-Marin, F.",
-    "Ojeda, V.",
-    "Galvez-Ramirez, A.",
-    "Cejudo, F. J.",
-    "Perez-Ruiz, J. M."
-   ],
-   "label": "bioRxiv doi:10.64898/2026.11.16.766973 v1",
-   "primary_category": "plant biology",
-   "date": "2026-11-19",
-   "summary": {
-    "ai": true,
-    "background": "- Chloroplasts are the organelles where photosynthesis happens; thylakoids are their internal membranes.\n- Unsaturated fats have one or more carbon-carbon double bonds; more double bonds (trienoic = three) make membranes more fluid, which matters in cold and stress.\n- Desaturases (FAD7, FAD8) are enzymes that add these double bonds.\n- Phosphatidylglycerol (PG) is a lipid making up part of thylakoid membranes.\n- Peroxiredoxins are enzymes that neutralise peroxides and help regulate cell redox (electron-balance) signals, typically via cysteine amino acids.\n- Photosystem II (PSII) is the light-driven protein complex that splits water; high light damages it and it must be repaired.\n- Arabidopsis thaliana is a small model plant; mutants lacking specific genes are used to test function.",
-    "difficulty": "research-level",
-    "one_liner": "In Arabidopsis, chloroplast 2-Cys peroxiredoxins are shown to promote trienoic fatty acid synthesis in thylakoid lipids, especially phosphatidylglycerol, via interaction with the FAD7/FAD8 omega-3 desaturases, and to help PSII recover from high-light damage, without a classical cysteine redox switch on the desaturases.",
-    "plain": "Plants build the fatty oils in their light-harvesting membranes, and how many double bonds these oils carry affects how well plants cope with stress. This study looked at a family of plant enzymes called 2-Cys peroxiredoxins and found that they help make one of these membrane fats, phosphatidylglycerol, more highly unsaturated. Plants lacking both these enzymes and the fat-making enzymes recovered poorly after being hit with too much bright light.",
-    "why": "It links two processes usually studied separately: membrane fat composition and the repair of the light-capturing machinery after strong sunlight. The text suggests the enzymes may act as helpers or scaffolds rather than through the usual redox switch, but this is a proposal the authors raise, not something established here."
-   },
-   "abstract": "The level of fatty acid unsaturation of chloroplast lipids is a key determinant of plant acclimation to different environmental stresses. Though the enzymes catalysing fatty acid desaturation are well known, the regulatory mechanisms linking their activity to environmental signals remain poorly understood. In this work, we have addressed the role of chloroplast 2-Cys peroxiredoxins (Prxs), thiol peroxidases that play a central role in redox regulation, in {omega}-3 fatty acid desaturation in lipids of the organelle, and their contribution to plant acclimation to environmental stress. Genetic and lipidomic analyses of Arabidopsis (Arabidopsis thaliana) mutants lacking 2-Cys Prxs and/or the chloroplast {omega}-3 fatty acid desaturases FAD7 and FAD8 revealed that 2-Cys Prxs are required for the efficient synthesis of trienoic fatty acids in thylakoid membrane lipids, particularly in phosphatidylglycerol (PG). Different approaches show the in vivo interaction of 2-Cys Prxs with FAD7 and FAD8. However, no redox changes of these desaturases were observed regardless the contents of 2-Cys Prxs, thus indicating a regulatory mechanism independent of the classical cysteine-based redox switch. The combined absence of 2-Cys Prxs and chloroplast {omega}-3 desaturases severely compromised recovery from high-light photoinhibition, indicating that both systems act concertedly to maintain photosystem II (PSII) function under stress. Together, our results uncover a novel role of 2-Cys Prxs controlling the level of chloroplast PG cis-unsaturation and raise the possibility that the chaperone/scaffold activity of these enzymes links membrane lipid remodelling to photosynthetic stress response.",
-   "source": "biorxiv"
-  },
-  {
-   "uid": "biorxiv:10.64898/2026.11.16.766952",
-   "title": "L-Phenylalanine acts as a broad-spectrum plant growth biostimulator for both dicotyledonous and monocotyledonous crops",
-   "url": "https://www.biorxiv.org/content/10.64898/2026.11.16.766952v1",
-   "authors": [
-    "Elad, Y.",
-    "Rav-David, D.",
-    "Oren-Shamir, M."
-   ],
-   "label": "bioRxiv doi:10.64898/2026.11.16.766952 v1",
-   "primary_category": "plant biology",
-   "date": "2026-11-19",
-   "summary": {
-    "ai": true,
-    "background": "- Amino acids are the building blocks of proteins; phenylalanine is one of them and is also a precursor for many plant defense and signaling compounds.\n- A biostimulator is a substance that improves plant growth or yield through physiological effects, not by supplying nutrients or killing pests.\n- Dicots (like cucumber, tomato, lettuce) and monocots (like wheat) are the two main groups of flowering plants; they differ in leaf and stem structure.\n- A net-house is a mesh-walled growing structure that protects crops while allowing near-field conditions.\n- Fertigation means delivering fertilizer dissolved in irrigation water; here nitrogen was supplied at 150 mg/L throughout.\n- mM (millimolar) is a unit of concentration; 4 mM is a fixed amount of the compound per liter of solution.\n- Previous work reportedly linked phenylalanine at higher concentrations to pathogen resistance; this study examined growth effects in the absence of disease pressure.",
-    "difficulty": "intermediate",
-    "one_liner": "Field trials in net-houses show that weekly drench or foliar sprays of L-phenylalanine at or above 4 mM enhance vegetative and reproductive growth in cucumber, tomato, lettuce and wheat, with the authors attributing the effect to physiological biostimulation rather than added nutrition.",
-    "plain": "Farmers and researchers often use substances that help plants grow without fertilizing them directly. This study tested whether one common amino acid, L-phenylalanine, sprayed on or poured around plants, could make several crops grow bigger and yield more. In the reported trials, concentrations of 4 mM or higher gave clear gains in height, leaves, flowers, fruit and wheat tillers, while weaker doses were inconsistent.",
-    "why": ""
-   },
-   "abstract": "L-phenylalanine (Phe), an aromatic amino acid known to induce plant pathogen resistance at concentrations >4 mM, also functions as a broad-spectrum plant growth biostimulator in the total absence of biotic stress. To evaluate its biostimulatory potential, drench and foliar spray applications of Phe (1-16 mM) were tested on dicotyledonous (cucumber, tomato, lettuce) and monocotyledonous (wheat) crops grown under commercial-like net-house conditions with full NPK fertigation (150 mg/ L N). Weekly applications significantly enhanced vegetative growth across all species, increasing plant height by [&ge;]22-26%, node numbers by [&ge;]23-40%, and leaf/leaflet area by [&ge;]36-48% in cucumber and tomato, as well as expanding leaf area in lettuce. In reproductive stages, Phe treatments increased flower initiation, set fruits ([&ge;]23-27%), total fruit number ([&ge;]31%), and fruit yield per plant ([&ge;]30-36%) in cucumber and tomato. In wheat, Phe increased tiller formation, total spike counts by [&ge;]36%, and fresh/dry plant biomass. Growth enhancement required a strict concentration threshold of [&ge;]4 mM; lower concentrations (1-2 mM) were inconsistent, and applying 2 mM twice weekly failed to replicate the significant gains of a single 4 mM weekly treatment. Because background fertigation provided a continuous and ample nitrogen supply, periodic trace applications of Phe contributed negligible amounts of nutritional N or C. This supports the conclusion that Phe acts through concentration-dependent physiological and metabolic biostimulation rather than nutrient supplementation.",
    "source": "biorxiv"
   }
  ]

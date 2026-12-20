@@ -1,6 +1,6 @@
 {
  "slug": "quantum",
- "updated": "2026-12-19",
+ "updated": "2026-12-20",
  "papers": [
   {
    "uid": "arxiv:2612.27779",
@@ -827,56 +827,6 @@
     "why": "If the claims hold, this would suggest that quantum computation itself, not just entanglement or better control, can improve sensing precision, and it links sensing to the design of quantum algorithms. The text is an abstract only, so the strength of the claims, the assumptions behind them, and whether they survive realistic hardware cannot be judged from it."
    },
    "abstract": "We introduce a unified framework for sensing time-dependent fields through the lens of classical and quantum algorithms. First, we develop three pulse sequence protocols, namely randomized, matched, and pooled spectroscopy, which outperform established approaches such as dynamical decoupling across a wide range of tasks. These protocols attain the optimal sensitivity for linear and nonlinear AC sensing on conventional spin or qubit platforms, improving existing devices by changing only their pulse sequences. We then introduce quantum computational spectroscopy (QCS), which couples quantum sensors to a quantum processor. QCS combines two new primitives: a quantum computational frequency comb that coherently converts any classical signal into a quantum oracle, and a family of quantum algorithms that use the oracle to extract signal information in superposition. Variations can be implemented on current platforms with only one memory ancilla. We show that the ultimate limit imposed by quantum mechanics lies polynomially beyond the Heisenberg limit, and that QCS achieves it. Attaining this new limit requires quantum computation, establishing a fundamental separation between conventional and quantum computational sensing. Moreover, QCS retains beyond-Heisenberg scaling for broadband signals under constant-strength sensor depolarization, while we prove that the same noise limits any protocol lacking quantum computation to standard-quantum-limit scaling. Our result provides the first asymptotic, beyond-quadratic quantum advantage in AC metrology when noise is aligned with the signal, proving that Lindblad span conditions do not apply to broadband quantum sensing. Our work builds an algorithmic theory for designing sensing protocols and establishes quantum sensing as a new frontier for quantum algorithms, with quantum advantages that surpass the Heisenberg limit and that persist under noise.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.24013",
-   "title": "Topological Quantum Reservoir Computing",
-   "url": "https://arxiv.org/abs/2611.24013v1",
-   "authors": [
-    "Zhi-Lei Zhang",
-    "Lianxiang Cui",
-    "C. P. Sun",
-    "Kohei Nakajima",
-    "Kazuyuki Aihara"
-   ],
-   "label": "arXiv:2611.24013v1",
-   "primary_category": "quant-ph",
-   "date": "2026-11-19",
-   "summary": {
-    "ai": true,
-    "background": "- Quantum reservoir computing: feeding a signal into a complex physical system and reading out its response, with only a simple final readout trained.\n- Qubit: the quantum version of a bit, and the basic unit of quantum information.\n- Majorana edge modes: special states that sit at the ends of certain superconducting wires and are unusually resistant to local noise; they are a candidate for protected storage.\n- Kitaev chain: a simple one-dimensional chain model that hosts Majorana edge modes.\n- Bulk versus edge: the bulk is the interior of the chain; the edge is its end, where the protected states live.\n- Fault tolerance: designing computation so that errors are corrected or suppressed faster than they accumulate.",
-    "difficulty": "research-level",
-    "one_liner": "The paper proposes topological quantum reservoir computing, using protected Majorana edge modes of a one-dimensional Kitaev chain as memory and the bulk's fast dynamics as the processing step, and reports tradeoffs and improved performance on long-term temporal memory tasks.",
-    "plain": "Building large quantum computers is hard because the delicate quantum states that store information are easily disturbed. This paper proposes a way to use a special, well-protected part of a quantum system, the edge of a one-dimensional chain, as a long-lived memory, while the rest of the system handles fast processing of incoming signals. The authors work this out on a simple model and report that the arrangement helps with tasks that require remembering timing information for a long time.",
-    "why": "It suggests a way to make use of protected quantum states that are already being built, which could matter for near-term quantum machine learning. The text is a theoretical study on one model, so how far the idea carries to real hardware is not shown here."
-   },
-   "abstract": "Scaling universal quantum computation and implementing quantum machine learning with protected logical qubits remain challenging. To harness the computational potential of existing fault-tolerant quantum platforms, we introduce topological quantum reservoir computing, a novel approach using protected degrees of freedom for storage and the host system's intrinsic dynamics for information processing. Using a one-dimensional Kitaev chain, we show how long-lived Majorana edge modes and fast bulk responses support these complementary functions within the same many-body system. We identify the tradeoffs governing access to protected memory and show how matched interfaces enable programmable writing and interactions enable autonomous information consolidation from the bulk to the edge. These mechanisms improve performance on tasks requiring long-term retention of temporal information. Our results establish topology as a new resource for quantum reservoir computing and open a route toward near-term quantum computing and quantum machine learning.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.24044",
-   "title": "Accelerating Quantum Error Correction Simulations under Coherent Noise with Compiled Clifford-Augmented Matrix Product States",
-   "url": "https://arxiv.org/abs/2611.24044v1",
-   "authors": [
-    "Jiale Huang",
-    "Yaojian Chen",
-    "Ke Liu",
-    "Dingshun Lv",
-    "Mingpu Qin"
-   ],
-   "label": "arXiv:2611.24044v1",
-   "primary_category": "quant-ph",
-   "date": "2026-11-19",
-   "summary": {
-    "ai": true,
-    "background": "- Quantum error correction: encoding information across many physical qubits so that errors can be detected and fixed.\n- Coherent noise: systematic, phase-like errors where small rotations add up, unlike random bit flips.\n- Pauli twirling: a standard trick that converts coherent errors into simpler random errors for easier analysis.\n- Tensor networks / matrix product states: a compressed way to represent quantum states of many qubits, whose cost grows with \"bond dimension\" (a measure of how much entanglement can be captured).\n- Clifford circuits: a special class of quantum operations that can be simulated efficiently on classical computers.\n- Sampling / shots: repeating a simulated experiment many times to estimate error rates.\n- Surface code and bivariate bicycle code: two families of error-correcting codes; [[72,12,6]] denotes 72 physical qubits encoding 12 logical qubits with distance 6.",
-    "difficulty": "research-level",
-    "one_liner": "A compiled Clifford-augmented matrix product state (CAMPS) simulator that reuses Clifford transformations across shots, recycles measured qubits, and fuses rotations to speed up sampling-based simulation of quantum error correction under coherent noise.",
-    "plain": "Quantum computers are fragile, and error-correction schemes protect them, but errors that add up coherently (as smooth, consistent tilts rather than random flips) are hard to simulate on a classical computer. This paper presents a faster classical simulation method for this kind of noise, tested on surface-code and a larger bivariate bicycle code. The authors report that their compiled version reaches accurate answers with smaller computing budgets and samples about ten times faster than the uncompiled version at the same settings.",
-    "why": "Coherent errors can behave differently from the random errors that most error-correction estimates assume, so better tools for checking their effect on logical performance matter for designing fault-tolerant hardware. The text reports agreement with a standard approximation (Pauli twirling) on the tested cases, but says nothing about hardware experiments or how far the method scales beyond the tested sizes."
-   },
-   "abstract": "Reliable assessment of quantum error correction requires understanding how coherent errors affect logical performance. Although tensor networks naturally capture coherent interference, entanglement growth and large qubit counts make repeated sampling costly. Here we develop a compiled Clifford-Augmented Matrix Product State (CAMPS) framework that reuses Clifford transformations across shots, recycles qubits released by measurements, evolves a compressed residual state, and accelerates sampling through rotation fusion and compilation tailored to the MPS layout. Surface-code benchmarks under fixed-sign coherent noise yield accurate logical error estimates at small bond dimensions, while random-sign simulations up to distance $d=9$ and on the $[[72,12,6]]$ bivariate bicycle code match the Pauli-twirling approximation results. Compared with uncompiled CAMPS, compiled CAMPS converges at smaller bond dimensions and achieves order-of-magnitude sampling speedups at equal bond dimension, opening a scalable route to studying coherent error propagation in larger fault-tolerant circuits.",
    "source": "arxiv"
   }
  ]

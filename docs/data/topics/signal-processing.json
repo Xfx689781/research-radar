@@ -1,6 +1,6 @@
 {
  "slug": "signal-processing",
- "updated": "2026-12-19",
+ "updated": "2026-12-20",
  "papers": [
   {
    "uid": "arxiv:2612.27267",
@@ -878,58 +878,6 @@
     "why": "Reordering labels is a low-cost way to make an existing learned codec more robust, since the decoder and payload size stay the same and the result is a static lookup table. It may matter for edge or semantic communication systems where channels fluctuate, though the text reports results only for a binary symmetric channel at one main error rate and I cannot judge how it generalizes to real radio links."
    },
    "abstract": "This paper investigates the adaptive codebook design for task-oriented token communication over wireless networks with dynamic channels. This paper proposes the channel-aware codebook (CAC), a joint channel- and reconstruction-driven framework that reorders the labels of a frozen 14-bit VQGAN codebook. In the considered framework, a balanced geometric partition forms prefix groups, a prefix bijection places the groups on the label hypercube, and bijective suffix assignments place the codewords within each group. The problem is formulated to minimize the expected full-image perceptual distortion of the frozen decoder under a binary symmetric channel, averaged over a design set of bit error rates (BERs) and retaining simultaneous token errors. An offline algorithm alternates prefix and suffix exchanges and screens and confirms candidates on paired batches under a fixed decoder-evaluation budget. The assignment preserves the error-free reconstruction and the payload and deploys as static lookup tables without retraining. Under the binary symmetric channel at BER $0.01$, it reduces LPIPS by $12.3\\%$ and improves COCO AP by $14.1\\%$ ($1.72$ points) relative to the native labels, and it lowers LPIPS by a further $4.5\\%$ relative to a related assignment adaptation at the same payload.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.24064",
-   "title": "Toward Massive MIMO HAPS Networks: Antenna Architectures and Design",
-   "url": "https://arxiv.org/abs/2611.24064v1",
-   "authors": [
-    "Shasha Liu",
-    "Abla Kammoun",
-    "Mohamed Slim Alouini"
-   ],
-   "label": "arXiv:2611.24064v1",
-   "primary_category": "eess.SP",
-   "date": "2026-11-19",
-   "summary": {
-    "ai": true,
-    "background": "",
-    "difficulty": "",
-    "one_liner": "A review of antenna array architectures for massive MIMO high-altitude platform stations (HAPS), comparing existing designs under a 3GPP non-terrestrial network channel model and proposing two new array architectures.",
-    "plain": "This paper looks at how to build the antennas for wireless base stations that fly in the stratosphere, roughly 20 km up, on balloons or aircraft. It surveys the main antenna layouts people have proposed and compares them in a common simulation setup. The authors also put forward two new antenna designs intended to point better at users on the ground and improve signal quality.",
-    "why": "Flying base stations could extend mobile coverage to remote or underserved areas as part of future 6G networks, and the antenna is a key limit on how well they perform. The text does not report the size of the gains from the two proposed designs in the excerpt provided, so their practical value is not yet clear from this summary alone.</why>\n<parameter name=\"background\">- HAPS: aircraft or balloons that hover in the stratosphere and act as wireless towers in the sky.\n- MIMO: using many antennas at once to send and receive several signal streams, improving speed and reliability; \"massive\" means very large numbers of antennas.\n- Antenna array: a grid or line of small antennas whose combined signal can be steered toward a target.\n- 6G: the next generation of cellular networks after 5G, still under development.\n- 3GPP NTN channel model: a standard mathematical model, from the mobile industry's standards body, of how radio signals behave between satellites or platforms and phones.\n- Antenna-user alignment: keeping the antenna's beam pointed at the right ground area as the platform moves.</background>\n<parameter name=\"difficulty\">intermediate"
-   },
-   "abstract": "High-altitude platform stations (HAPS) are expected to become an important component of sixth-generation (6G) and beyond wireless networks by providing wide-area wireless connectivity through massive multiple-input multiple-output (mMIMO) technology. As the communication performance of HAPS systems is fundamentally determined by the antenna array architecture, efficient antenna design has become a critical research topic. Motivated by these considerations, this article provides a comprehensive overview of antenna array design for mMIMO-enabled HAPS systems and proposes two novel antenna architectures to improve antenna-user alignment and communication performance. Specifically, the representative applications of mMIMO-enabled HAPS are first introduced, followed by the key design requirements for HAPS antenna arrays. Representative antenna architectures are then systematically reviewed and compared under a unified simulation framework based on the 3GPP NTN channel model. Finally, several promising research directions are discussed to provide insights into the design of next-generation intelligent HAPS antenna systems.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.24271",
-   "title": "Constellation Shaping for OFDM-ISAC Systems: A Systematic and Experimental Comparison",
-   "url": "https://arxiv.org/abs/2611.24271v1",
-   "authors": [
-    "Benedikt Geiger",
-    "Daniel Gil Gaviria",
-    "Christian Karle",
-    "Delcho Donev",
-    "Charlotte Muth",
-    "Thomas Zwick",
-    "Jürgen Becker",
-    "Benjamin Nuss",
-    "Laurent Schmalen"
-   ],
-   "label": "arXiv:2611.24271v1",
-   "primary_category": "eess.SP",
-   "date": "2026-11-19",
-   "summary": {
-    "ai": true,
-    "background": "- Integrated sensing and communications (ISAC): one radio signal used both to transmit data and to detect objects by their reflections, like radar.\n- Monostatic: the transmitter and receiver sit in the same place, so the device listens to echoes of its own signal.\n- OFDM: a modulation scheme that splits data across many narrow frequency subcarriers.\n- Constellation shaping: choosing which signal points (symbols) are used and how often each is sent, to improve performance.\n- Unit-modulus signal: a signal whose strength stays constant, which radar prefers.\n- Sensing channel estimators (matched, reciprocal, Wiener filters): methods for estimating the echo response from the transmitted and received signals.\n- Entropy and probabilistic amplitude shaping (PAS): measures of information content and a technique for sending some symbols more often than others.\n- Autoencoder: a neural network trained to compress and reconstruct data, here used to search for good constellations.\n- Hardware-in-the-loop: testing with real radio hardware connected to a simulated environment.",
-    "difficulty": "research-level",
-    "one_liner": "This paper analyzes how constellation shaping (choosing the set and probabilities of transmitted symbols) interacts with three sensing channel estimators in monostatic OFDM integrated sensing and communications, using analytical derivations, autoencoder-based optimization, simulations, and hardware-in-the-loop experiments.",
-    "plain": "Wireless systems are being designed to both send data and sense their surroundings using the same radio signal, but the best way to shape the transmitted signal for communication can conflict with what sensing needs. This paper studies how to shape that signal and how it interacts with different sensing methods, using both mathematical analysis and tests on hardware. The authors report that the sensing result mainly depends on which sensing estimator is used, while data performance mainly depends on the shaping method, with one combination (Wiener filter with joint shaping) giving the best overall trade-off.",
-    "why": "As radio devices such as future mobile networks and vehicles try to combine communication and radar-like sensing on one signal, the choice of modulation affects both jobs at once, so this trade-off matters for practical design. The text reports both simulations and hardware experiments, but the summary given here does not show the size of the gains, so the practical impact is best judged from the full paper."
-   },
-   "abstract": "Emerging integrated sensing and communications (ISAC) systems reuse the communications signal for radar-like sensing to provide environmental awareness. However, this integrated design imposes conflicting constraints on the modulation format, as communications systems use higher-order modulation formats while sensing systems use unit-modulus signals, making constellation shaping a key performance driver in ISAC systems. This paper develops a unified analytical and experimental framework for constellation shaping in monostatic orthogonal frequency division multiplexing ISAC systems and systematically analyzes its interaction with the three canonical sensing channel estimators (SCEs): the matched filter, the reciprocal filter, and the Wiener filter (WF). We begin by deriving constellation-dependent image signal-to-interference-and-noise ratio (ISINR) expressions for the SCEs that account for practical effects such as windowing and multi target scenarios. Based on this, we derive the corresponding entropy-maximizing channel input distributions. We generalize an autoencoder framework to optimize geometric, probabilistic, including conventional and generalized low-complexity probabilistic amplitude shaping (PAS), and joint constellation shaping across all three SCEs. Extensive simulations and hardware-in-the-loop experiments validate the derived ISINR and show that sensing performance is governed by the SCE choice, while communications performance is dominated by the shaping method. Notably, the WF combined with joint shaping achieves the best ISAC trade-off. Low-complexity PAS variants closely approach this performance, offering a flexible trade-off and outperforming legacy modulation formats.",
    "source": "arxiv"
   }
  ]

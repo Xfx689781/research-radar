@@ -1,6 +1,6 @@
 {
  "slug": "optimization-control",
- "updated": "2026-12-19",
+ "updated": "2026-12-20",
  "papers": [
   {
    "uid": "arxiv:2612.27279",
@@ -783,52 +783,6 @@
     "why": ""
    },
    "abstract": "We develop a Hamiltonian potential optimization method for partially observed stochastic optimal control with continuous-time state dynamics and discrete-time noisy observations, including controlled sensing. Rather than solving the infinite-dimensional belief-space Hamilton-Jacobi-Bellman equation, we optimize over parametrized potentials depending on the state variable and the available observation history. The associated Hamiltonian minimizers induce admissible continuous controls and, when observations are controlled, sensing decisions. An extended Hamiltonian incorporating a cost multiplier provides a common representation of the induced belief dynamics and running and observation costs. This construction yields a finite-dimensional optimization problem, with gradients computed by a forward simulation and a backward discrete adjoint sweep. The numerical implementation uses Gaussian beliefs represented by conditional means and covariances. For nonsmooth Hamiltonians arising from switching controls, we introduce smooth Hamiltonian approximations to enable gradient-based optimization. To assess the resulting policies, we develop belief-space information relaxation lower bounds. A separate optimization of the dual test functional provides a lower bound which, paired with the admissible policy cost, yields an a posteriori primal-dual diagnostic. Numerical experiments investigate scalar and multidimensional linear-quadratic-Gaussian problems, controlled sensing with and without control bounds, a nonquadratic obstacle penalty, and Hamiltonian smoothing for a discontinuous control selector.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.24151",
-   "title": "Nearly Tight Almost Sure Convergence Rates for the Last iterate of SGD",
-   "url": "https://arxiv.org/abs/2611.24151v1",
-   "authors": [
-    "Weiming Ou",
-    "Andrea Paudice",
-    "Xiao Wang"
-   ],
-   "label": "arXiv:2611.24151v1",
-   "primary_category": "math.OC",
-   "date": "2026-11-19",
-   "summary": {
-    "ai": true,
-    "background": "- Gradient descent: repeatedly nudging a guess downhill along the slope of a function to find its minimum.\n- Stochastic gradient descent (SGD): the same method using noisy slope estimates, typical in machine learning training.\n- Convex function: a bowl-shaped function with one overall low region, which makes minimization well-behaved.\n- Smooth vs. nonsmooth: smooth functions have no sharp corners or kinks; nonsmooth ones do.\n- Last iterate: the final point the algorithm outputs, as opposed to an average over the run.\n- Almost sure convergence: convergence that holds for essentially every random run, not just on average.\n- Convergence rate and exponent: how fast the error shrinks as steps k grow; k^{-1/3} means error scales like one over the cube root of k.\n- Polylogarithmic factors: extra slowly growing log terms ignored in the rate.\n- Lower bound: a proof that no method can do better than a given rate on a problem class.",
-    "difficulty": "research-level",
-    "one_liner": "This paper proves almost sure last-iterate convergence rates for SGD on convex objectives, with rates of k^{-1/3} for smooth problems with a stationary minimizer and k^{-1/4} otherwise (up to polylog factors), extends the latter to nonsmooth convex problems, and gives matching lower bounds for the exponents.",
-    "plain": "The paper studies a standard method for finding the lowest point of a function when only noisy estimates of its slope are available, as in training many machine learning models. It asks how close the final point produced by the method gets to the best possible answer, and how that gap shrinks as the number of steps grows. The authors show the gap shrinks at specific speeds, about k to the power -1/3 for smooth problems and -1/4 in other cases (ignoring logarithmic factors), and they show these speeds cannot be improved in general.",
-    "why": "Results of this kind pin down how many steps a noisy optimizer needs, and the matching lower bounds indicate the rates are tight rather than just proven upper bounds. The text does not discuss specific applications, so its practical impact is unclear from the abstract alone."
-   },
-   "abstract": "We study the almost sure convergence of the last-iterate optimization error of Stochastic (sub)Gradient Descent (SGD) for convex objectives. For smooth objectives, we establish convergence rates of order $k^{-1/3}$ when a stationary minimizer exists, and $k^{-1/4}$ otherwise, up to polylogarithmic factors, where $k$ denotes the iteration counter. We further show that the latter rate extends to nonsmooth convex objectives. All these rates are achieved by deterministic, anytime stepsize policies. Finally, we establish matching lower bounds showing that the exponents $-1/3$ and $-1/4$ are optimal, up to polylogarithmic factors, for the corresponding problem classes.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.24454",
-   "title": "Conditional Mean-Field Type Linear Quadratic Optimal Control Problem for Regime-Switching Diffusions with Indefinite Coefficients",
-   "url": "https://arxiv.org/abs/2611.24454v1",
-   "authors": [
-    "Zhongbin Guo",
-    "Guangchen Wang",
-    "Shupeng Wang"
-   ],
-   "label": "arXiv:2611.24454v1",
-   "primary_category": "math.OC",
-   "date": "2026-11-19",
-   "summary": {
-    "ai": true,
-    "background": "- Optimal control: choosing a decision rule over time to minimize a cost.\n- Linear-quadratic problem: linear dynamics and a cost that is quadratic (squared-error-like) in state and control.\n- Regime-switching: the system's parameters change depending on a hidden Markov chain that jumps between discrete states.\n- Mean-field type: the dynamics and cost depend on averages (expectations) of the state and control, here conditioned on the chain's history.\n- Riccati equations: matrix equations that give the optimal feedback gain.\n- Backward stochastic differential equations: equations solved backward in time from a terminal condition, used to describe optimal adjoint variables.\n- Indefinite weights: cost weights that are not all positive or all negative, which breaks standard convexity arguments.\n- Mean-variance portfolio: an investment problem balancing expected return against variance of wealth.",
-    "difficulty": "research-level",
-    "one_liner": "The paper solves a conditional mean-field type linear-quadratic optimal control problem for regime-switching diffusions with indefinite weights, using an equivalent-cost-functional transformation and coupled Riccati and backward SDE systems, and applies it to conditional mean-variance portfolio selection with exogenous liability.",
-    "plain": "The paper studies how to steer a randomly evolving system, whose dynamics switch between regimes according to a hidden Markov chain, so that a cost tied to averages of the state and control is minimized. Under standard conditions the authors show the best strategy exists, is unique, and can be written as a feedback rule. For cases where the cost weights are \"indefinite\" (not all of one sign), they use a change of cost function to reduce the problem to the standard case.",
-    "why": "The method is offered as a way to establish solvability of coupled forward-backward equations that fail certain monotonicity conditions, which the text presents as the main technical gain. The worked application to portfolio selection with a liability suggests relevance to finance and insurance, though the text does not report numerical examples or comparisons with other methods."
-   },
-   "abstract": "We study a conditional mean-field type linear quadratic optimal control problem for regime-switching diffusions with indefinite weights. The dynamics and cost depend on conditional expectations of the state and control given the history of the Markov chain. Under standard definiteness conditions, we establish the existence and uniqueness of the optimal control and derive its feedback representation and optimal cost through two sets of coupled Riccati equations and a linear backward stochastic differential equation driven by the Markov chain. To treat the case of indefinite weights, we extend the equivalent cost functional approach to this setting using regime-dependent quadratic adjustments for the conditional mean of the state and its deviation from that mean. When the transformed weights in the equivalent cost functional satisfy standard definiteness conditions, this construction yields unique solvability of the original Hamiltonian system and a feedback representation of the unique optimal control. The proposed results also provide an effective method for establishing the solvability of fully coupled linear conditional mean-field forward-backward stochastic differential equations that do not satisfy certain existing monotonicity conditions. We further apply the results to conditional mean-variance portfolio selection with exogenous liability in an incomplete regime-switching market and derive the optimal investment strategy.",
    "source": "arxiv"
   }
  ]

@@ -1,6 +1,6 @@
 {
  "slug": "materials-science",
- "updated": "2026-12-19",
+ "updated": "2026-12-20",
  "papers": [
   {
    "uid": "arxiv:2612.27353",
@@ -932,51 +932,6 @@
     "why": "As devices and materials shrink and become more varied internally, heat behaves differently at local defects and interfaces, so fast, accurate thermal mapping matters for electronics and materials design. The text is a general overview and does not report new experimental results, so its practical impact is best judged by the specific studies it surveys."
    },
    "abstract": "The ability to measure thermal properties and visualize heat transport processes with high spatial resolution is becoming increasingly important for materials discovery, next-generation electronics, and advanced manufacturing. As critical dimensions and architectures of novel materials and high performance electronics shrink and become more heterogeneous, thermal transport is no longer governed by bulk material properties alone, but by local variations in microstructure, such as interfaces and defects, while the operating conditions can also play a role. With the development of non-contact pump-probe thermoreflectance techniques, specific heat, thermal conductivity, and interface conductance can be mapped either through wide-field thermos-reflectance images or by scanning technique. However, key challenges remain such as the balance between imaging throughput and measurement accuracy, the extraction of multiple parameters with high confidence, and non-intrusive subsurface characterization, etc. This Review highlights recent advancements in artificial intelligence (AI)-assistance in high-throughput data processing, visualizing interfacial thermal transport, and nonintrusive subsurface analysis, and offers outlooks for future research directions such as spectral mapping of heat carriers, three-dimensional property mapping, and AI-agentic experimental designs. We anticipate this Review will motivate future efforts in combining AI with experimental techniques to achieve unprecedented capabilities for thermal characterization of nanoscale materials and device characterization, facilitating materials discovery and electronics revolution.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.23760",
-   "title": "Physics-Guided Crystal Structure Elucidation from Powder X-Ray Diffraction with Universal Machine-Learning Interatomic Potentials",
-   "url": "https://arxiv.org/abs/2611.23760v1",
-   "authors": [
-    "Yunsung Lim",
-    "Seungwoo Hwang",
-    "Seungwu Han"
-   ],
-   "label": "arXiv:2611.23760v1",
-   "primary_category": "cond-mat.mtrl-sci",
-   "date": "2026-11-19",
-   "summary": {
-    "ai": true,
-    "background": "- Powder X-ray diffraction (PXRD): shining X-rays on a powdered sample produces a pattern of peaks whose positions and heights reflect the arrangement of atoms in the crystal.\n- Crystal structure: the repeating 3D arrangement of atoms in a solid, described by a unit cell (box size and angles) and a space group (its symmetry).\n- Wyckoff sites: the symmetry-defined positions atoms can occupy within a space group.\n- Structure prediction / evolutionary search: generating many candidate arrangements, keeping and mutating the better ones, much like natural selection.\n- Machine-learning interatomic potential (MLIP): a trained model that estimates the energy of an atomic arrangement quickly, standing in for slower quantum calculations.\n- Convex hull / meV per atom: a measure of whether a structure is stable relative to competing phases; energies are small energy differences per atom (meV = thousandths of an electron-volt).\n- DFT (density functional theory): a standard quantum-mechanical calculation used here as a more accurate check.\n- ICSD (Inorganic Crystal Structure Database): a catalogue of known experimentally determined inorganic structures, used to test whether candidates are new.",
-    "difficulty": "research-level",
-    "one_liner": "XCAPE is a symmetry-aware evolutionary crystal structure prediction framework that uses experimental powder X-ray diffraction data, composition, cell parameters and space group, with a universal machine-learning interatomic potential to speed up relaxations, to propose atomic structures for unresolved materials.",
-    "plain": "Researchers often shoot X-rays at a powdered sample and get a pattern of peaks, but turning that pattern back into exact atom positions is often ambiguous. This paper describes a computer method that combines the measured pattern with known chemistry and symmetry, then searches for atomic arrangements that are both energetically reasonable and match the pattern. The authors report that it recovered most of a set of known benchmark structures and proposed 12 new candidate structures that do not appear in a standard crystal database.",
-    "why": ""
-   },
-   "abstract": "Determining unique atomic coordinates from powder X-ray diffraction (PXRD) remains challenging because peak overlap, weak scattering from light elements, limited scattering contrast between elements with similar atomic numbers, and experimental noise render the inverse problem underdetermined. Here, we present XCAPE (XRD-Constrained Accelerated Prediction Engine), a crystal structure prediction (CSP) framework that integrates experimentally derived composition, unit cell parameters, space group, and PXRD data into a symmetry-aware evolutionary search. XCAPE explores Wyckoff-site configurations using tailored mutation operations, evaluates candidates by both energetic stability and diffraction agreement, and accelerates geometry optimization using a universal machine-learning interatomic potential (MLIP). The framework recovered 71 of 77 database-derived benchmark structures (92.2%) from simulated PXRD patterns and all 12 reference structures from experimental PXRD patterns. It further identified 12 candidate structure assignments that are consistent with experimental PXRD patterns, lack matching entries in the Inorganic Crystal Structure Database (ICSD), and are thermodynamically competitive at the MLIP level. Density functional theory (DFT) calculations showed that 10 of these 12 candidates lie within 10 meV/atom of the convex hull. By bridging experimental diffraction data and physically plausible atomistic models, XCAPE can provide structural insight into previously unresolved materials and support accelerated materials discovery in automated research workflows.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.23837",
-   "title": "Materials representations organize transferable supervision for chemical extrapolation",
-   "url": "https://arxiv.org/abs/2611.23837v1",
-   "authors": [
-    "Enda Xiao",
-    "Terumasa Tadano"
-   ],
-   "label": "arXiv:2611.23837v1",
-   "primary_category": "cond-mat.mtrl-sci",
-   "date": "2026-11-19",
-   "summary": {
-    "ai": true,
-    "background": "- Machine-learning property prediction: models learn from labeled examples (for example, measured or computed formation energies and bandgaps) and predict values for new compounds.\n- Chemical extrapolation: predicting for compounds containing elements that do not appear in the training data.\n- Engineered descriptors: hand-designed numerical features describing a compound from elemental properties (such as electronegativity).\n- Crystal-graph encoder: a neural network that represents a crystal structure as a graph of atoms and bonds and learns a numerical representation of it, here pretrained on other data.\n- Formation energy and bandgap: standard materials properties; errors are reported in meV per atom (thousandths of an electron-volt) and meV.\n- Periodic groups: columns of the periodic table, a simple chemical grouping used as a baseline.",
-    "difficulty": "research-level",
-    "one_liner": "The paper shows that materials representations can rank chemical elements by how much transferable training supervision their compounds provide for predicting properties of compounds containing unseen elements, without target labels, with a pretrained crystal-graph encoder outperforming engineered descriptors and periodic-table groupings.",
-    "plain": "Machine-learning models that predict material properties often have to make guesses about compounds built from chemical elements they never saw in training. This paper asks which compounds made of other elements actually help with such guesses. The authors found that a pretrained neural encoder ranks elements by how useful their compounds are, and removing the compounds of its top-ranked elements from training hurt prediction accuracy far more than removing those of lower-ranked elements.",
-    "why": "Choosing which data to label or collect is expensive in materials discovery, so a ranking that can be computed before training could guide dataset assessment and label acquisition. The text reports consistency across properties, regressors and datasets, but it is a single preprint-style abstract, so how far the result generalizes beyond the tested settings is not established here."
-   },
-   "abstract": "Materials discovery often requires chemical extrapolation beyond labeled data. When target compounds contain elements absent from training, which compounds of other elements provide transferable supervision remains unclear. Here we show that, without target-property labels, materials representations rank other elements by the supervision their compounds provide. Engineered descriptors rank them largely by elemental-property similarity, whereas a pretrained crystal-graph encoder ranks them by the geometry of its learned representation. At fixed training-set size, excluding the compounds of the encoder's six top-ranked elements raises formation-energy and bandgap errors by 100-110 meV per atom and 42-85 meV, versus little change for six lower-ranked elements. The rankings hold across properties, regressors and datasets. The encoder's ranking outperforms elemental-property similarity and periodic groups, suggesting that it captures how elements behave within compounds. Materials representations thus organize transferable supervision, which can be identified before model training, informing dataset assessment and label acquisition.",
    "source": "arxiv"
   }
  ]

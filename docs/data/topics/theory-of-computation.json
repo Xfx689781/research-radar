@@ -1,6 +1,6 @@
 {
  "slug": "theory-of-computation",
- "updated": "2026-12-19",
+ "updated": "2026-12-20",
  "papers": [
   {
    "uid": "arxiv:2612.27990",
@@ -762,52 +762,6 @@
     "why": "It settles an open question posed by Friggstad in 2013 and gives improved constant-factor results for related routing problems such as vehicle routing with regret bounds and unit-weight Path ATSP. The text does not say how these results compare with other recent work, so their wider significance is uncertain."
    },
    "abstract": "Asymmetric Multi-Path TSP is the generalization of the Asymmetric Traveling Salesperson Problem where we are looking for $k$ walks, each with prescribed start $s_i$ and prescribed end $t_i$, such that every vertex is visited by at least one of the walks. The objective is to minimize the total length of all walks. In general, it is NP-hard to find any approximation for this problem in polynomial time (even if the approximation factor is allowed to depend on the number of vertices). We show that one can obtain an $O(k)$-approximation in time $n^{O(k)}$, answering an open question by Friggstad [2013]. For the special case where all tour start vertices $s_i$ are identical and all end vertices $t_i$ are identical, we obtain an $O(k)$-approximation in polynomial time, as well as an $(O(\\frac{1}ε), 1+ε)$-bicriteria approximation. For the multi-depot setting, where $s_i =t_i$ for all $i$, we obtain a constant-factor approximation in polynomial time. Finally, our results imply improved constant-factor approximation algorithms for Asymmetric Regret-Bounded Vehicle Routing and unit-weight Path ATSP.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.24709",
-   "title": "The computational complexity of Undirected Vertex Geography with maximum height 3",
-   "url": "https://arxiv.org/abs/2611.24709v1",
-   "authors": [
-    "Craig Tennenhouse",
-    "Kanae Yoshiwatari"
-   ],
-   "label": "arXiv:2611.24709v1",
-   "primary_category": "cs.CC",
-   "date": "2026-11-19",
-   "summary": {
-    "ai": true,
-    "background": "- Impartial game: both players have the same moves available, and the player who cannot move loses.\n- Vertex Geography: a game where a token moves along edges of a graph (dots and lines) to unvisited dots; the standard version is solvable in polynomial time.\n- Heights: a modification where each dot has a number that counts down with each move from it, limiting how often it can be used.\n- Polynomial time vs PSPACE-complete: \"easy to solve efficiently\" versus \"believed to need a very large amount of memory or time as the game grows.\"\n- Reduction: showing one problem is at least as hard as another by converting instances of the known hard problem into instances of the new one.\n- Planar graph: a network that can be drawn on a flat surface with no crossing lines. Bipartite: dots can be split into two groups with lines only between groups. Maximum degree: the largest number of lines meeting at one dot.",
-    "difficulty": "research-level",
-    "one_liner": "The paper settles the complexity of the impartial game Undirected Vertex Geography with maximum height 3 (UIR3) by reducing from Directed Vertex Geography, showing it remains hard on planar graphs of maximum degree 3, on bipartite graphs of maximum degree 4, and on bipartite graphs of maximum degree 5 with heights restricted to 1 and 3.",
-    "plain": "This is a theory paper about a two-player game played on a network of dots connected by lines, where a token is moved along the lines one step at a time. Each dot carries a height number that drops by one each time the token leaves it, and the question is how hard it is to work out who wins. The authors show that the height-3 version is hard to solve in general, even when the network is drawn flat or has special structure, by translating a known hard game into this one.",
-    "why": "The result closes an open question the authors identify: the difficulty of the height-3 case was unknown, sitting between a case known to be easy (height 2) and one known to be hard (height 4). It is mainly of interest to researchers in game complexity and computational complexity theory; the text does not claim applications beyond that."
-   },
-   "abstract": "The impartial game Undirected Vertex Geography is known to be polynomial time solvable. The variant in which vertices are assigned heights with maximum value m that reduce by 1 whenever the token is moved from that vertex, denoted UIRm, is known to be polynomial time solvable when m=2 and PSPACE-complete when m=4. We solve the open question of the computational complexity of UIR3 by a reduction from Directed vertex geography, and show that the complexity holds when the underlying graph is planar and (a) has degree at most 3, (b) is bipartite with maximum degree 4, or (c) is bipartite with maximum degree 5 and only has heights of 1 and 3.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.24526",
-   "title": "Two $(2+ε)$-Approximation Algorithms for Minimum Spanning Tree Interdiction",
-   "url": "https://arxiv.org/abs/2611.24526v1",
-   "authors": [
-    "Junjie Luo",
-    "Changjun Wang",
-    "Chenhao Wang",
-    "Wei Yu"
-   ],
-   "label": "arXiv:2611.24526v1",
-   "primary_category": "cs.DS",
-   "date": "2026-11-19",
-   "summary": {
-    "ai": true,
-    "background": "- Graph: points (vertices) joined by weighted links (edges).\n- Spanning tree: a set of links connecting all points with no loops; the minimum spanning tree (MST) is the one with the smallest total weight.\n- Interdiction: an adversary deletes edges within a budget to hurt the network; here the goal is to maximize the MST weight after deletions.\n- Approximation factor: an efficient algorithm guarantees a result within a stated multiple of the best possible value; (2+ε) means within about twice optimal, for any small ε>0.\n- Hardness assumptions: the Small Set Expansion Hypothesis and P≠NP are unproven conjectures; the lower bound holds only if they are true.\n- Metric TSP: the traveling salesman problem where distances satisfy the triangle inequality.\n- Lagrangian rounding: a standard technique that replaces a budget constraint with a penalty term and then rounds the solution.",
-    "difficulty": "research-level",
-    "one_liner": "The paper gives two deterministic (2+ε)-approximation algorithms for minimum spanning tree interdiction (improving a previous factor of 4), shows a matching (2−δ) hardness under the Small Set Expansion Hypothesis and P≠NP, and derives a (4+ε)-approximation for metric TSP interdiction.",
-    "plain": "The problem asks how to remove a limited number of connections from a network so that the cheapest way to connect all points, the minimum spanning tree, becomes as expensive as possible. The authors present two computer procedures that get within a factor of about two of the best possible damage, improving on a previous factor of four. They also argue, under standard but unproven complexity assumptions, that no efficient procedure can do much better than two.",
-    "why": "It narrows a gap between known upper and lower bounds for a well-defined optimization problem, and the hardness result is said to be tight up to an arbitrarily small constant. The text does not say how it affects practical applications, and the TSP result is only a consequence of the spanning tree guarantee."
-   },
-   "abstract": "Minimum spanning tree interdiction asks for edge deletions within a budget that maximize the weight of a remaining minimum spanning tree. We give two deterministic $(2+ε)$-approximation algorithms for every fixed $ε>0$, improving the previous best factor of $4$. Both algorithms respect the original budget and run in $N^{O(1/ε)}$ time for $0<ε\\le1$, where $N$ is the binary input size. The first algorithm uses two weight thresholds to choose initial deletions that force every remaining spanning tree to contain edges at or above these thresholds. It then uses the remaining budget to further increase the MST weight through Lagrangian rounding. The second algorithm achieves the same guarantee through a different decomposition: it enumerates vertex partitions and heavy trees connecting their parts, then approximates a bounded-weight interdiction problem within the parts. An objective-preserving reduction from Maximum Components shows that, assuming the Small Set Expansion Hypothesis and $\\mathsf P\\ne\\mathsf{NP}$, no deterministic polynomial-time $(2-δ)$-approximation exists for any fixed $0<δ<1$, even on simple graphs with weights in $\\{0,1\\}$. Thus, our approximation guarantee is conditionally tight up to an arbitrarily small additive constant. Finally, the MST guarantee yields a $(4+ε)$-approximation for metric-TSP interdiction.",
    "source": "arxiv"
   }
  ]

@@ -1,6 +1,6 @@
 {
  "slug": "game-theory",
- "updated": "2026-12-19",
+ "updated": "2026-12-20",
  "papers": [
   {
    "uid": "arxiv:2612.29275",
@@ -815,49 +815,6 @@
     "why": "This settles a question that an earlier paper left open and conjectured, so it matters for anyone designing fair task-sharing rules over time. The link to social cost is a concrete trade-off: a small loosening of the fairness requirement permits efficient computation, which may be relevant to practical scheduling or allocation systems, though the text itself does not discuss applications."
    },
    "abstract": "We study the fair division of indivisible chores that must be assigned in a prescribed order. The complete instance is known in advance, but assignments cannot be changed. Temporal envy-freeness up to one chore (TEF1) requires envy-freeness up to one chore after every arrival. For goods, TEF1 allocations need not exist, and deciding whether one exists is NP-hard. For chores, Elkind et al. (AAMAS 2025) showed that TEF1 allocations exist for two agents, but left open whether they always exist, conjecturing that they do not, and whether deciding their existence is hard. We resolve both questions, confirming the conjecture in a strong form: for every $n\\ge3$ and every finite factor, some $n$-agent instance admits no allocation satisfying TEF1 even up to that factor. This holds even when all agents have the same multiset of individual chore costs, with nine chores sufficing for three agents. Deciding TEF1 existence is NP-complete for every fixed $n\\ge3$, even when all costs lie within a factor $1+2^{-m}$ of one another, where $m$ is the number of chores. Instances without TEF1 allocations exist arbitrarily close to the uniform cost matrix with $O(n\\log n)$ chores, and just nineteen for three agents. We then relate fairness to social cost. Even when a TEF1 allocation is supplied, minimizing social cost subject to TEF1 admits no polynomial-time approximation within any factor polynomial in the number of chores unless P$=$NP, already for three agents with strictly positive normalized costs. In contrast, for every fixed number of agents, we give an FPTAS for the optimal temporal EF1 factor, the smallest factor up to which TEF1 can be satisfied, whose output has social cost no larger than that of the cheapest allocation attaining this factor. Thus a slight relaxation of fairness permits a social-cost guarantee that, unless P$=$NP, no polynomial-time algorithm can provide under exact TEF1.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.23782",
-   "title": "Temporal Fair Division: Simultaneous Guarantees for Goods and Chores",
-   "url": "https://arxiv.org/abs/2611.23782v1",
-   "authors": [
-    "Tianqi Chen"
-   ],
-   "label": "arXiv:2611.23782v1",
-   "primary_category": "cs.GT",
-   "date": "2026-11-19",
-   "summary": {
-    "ai": true,
-    "background": "- Fair division: splitting indivisible items among agents so that each feels treated fairly.\n- Goods vs. chores: goods are things agents like to receive; chores are costs agents want to minimize.\n- Temporal setting: items arrive one by one in a known order and each must be assigned immediately and permanently.\n- Proportionality up to one item (PROP1): each agent gets at least their fair share, up to a single item's margin.\n- Maximin share (MMS): the best guaranteed share an agent could secure by splitting items into groups themselves; a 'temporal' version requires this at every step.\n- Envy-freeness up to one item (EF1): no agent prefers another's bundle after removing one item from it.\n- Approximation factor: a multiplier showing how close a guarantee comes to the ideal; 1/n and 2-1/n are such factors.\n- Scheduling lower bounds: known limits from job scheduling that transfer to this problem.",
-    "difficulty": "research-level",
-    "one_liner": "Online-style fair division of indivisible goods and chores where items arrive over time and must be assigned irrevocably, giving algorithms that simultaneously meet several temporal fairness notions (TPROP1, TMMS, TEF1) with tight approximation factors for chores.",
-    "plain": "This paper studies how to split a stream of items among several people when each item must be handed out right away and cannot be taken back, and the split has to look fair after every new item arrives. The items can be goods people want or chores people want to avoid. The authors give procedures that keep several fairness standards satisfied at once, and for chores they show some limits on how well those standards can be met.",
-    "why": "Many real allocation problems, such as assigning tasks or resources as they come in, work this way, so guarantees that hold at every step matter. The text gives tight bounds (the goods result for maximin share is stated as optimal, and the chores bounds are shown optimal for some cases), which makes the results more than just an algorithm; how these results apply outside the abstract model is not addressed in the text."
-   },
-   "abstract": "We study temporal fair division of indivisible items in both the goods and chores settings, with $n \\ge 2$ agents and nonnegative additive values or costs. Items arrive one at a time and must be assigned immediately and irrevocably. The arrival order and all agents' values or costs are known in advance, and the cumulative allocation must satisfy the fairness requirements after each arrival. For goods, we give a polynomial-time algorithm that simultaneously achieves exact temporal proportionality up to one item (TPROP1), a $1/n$ approximation to temporal maximin share (TMMS), and a $1/(n-1)$ approximation to temporal envy-freeness up to one item (TEF1). The TMMS factor is optimal. For chores, we give a polynomial-time algorithm that simultaneously achieves exact TPROP1 and a $2-1/n$ approximation to TMMS. Classical scheduling lower bounds based on fixed sequences carry over to chores TMMS, establishing the optimality of this factor for $n=2,3$. For every $n \\ge 2$, we further show that $2-1/n$ is the optimal TMMS factor subject to exact TPROP1. For every fixed $n \\ge 3$ and every finite $β\\ge 1$, we construct an instance of chores admitting no $β$-TEF1 allocation.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.24920",
-   "title": "The Optimal Competitive Ratio for Subadditive Online Combinatorial Auctions is Less Than 1/2",
-   "url": "https://arxiv.org/abs/2611.24920v1",
-   "authors": [
-    "Andrés Cristi",
-    "Jiechen Zhang"
-   ],
-   "label": "arXiv:2611.24920v1",
-   "primary_category": "cs.GT",
-   "date": "2026-11-19",
-   "summary": {
-    "ai": true,
-    "background": "- Combinatorial auction: a sale where buyers bid on bundles of items, not single items.\n- Online: decisions must be made as each buyer arrives, without knowing future buyers.\n- Competitive ratio: the worst-case fraction of the best possible (offline, all-knowing) value that an online rule guarantees.\n- Subadditive valuation: a buyer's value for a bundle is at most the sum of its values for the separate items, so bundles have diminishing extra worth.\n- Independent valuations: each buyer's values are drawn without depending on the others.\n- Expected welfare: the average total value delivered to buyers under random values.\n- Lower bound by construction: showing a ratio is impossible by exhibiting a hard instance.",
-    "difficulty": "research-level",
-    "one_liner": "The paper builds a four-buyer online combinatorial auction with independent subadditive valuations and a fixed arrival order, showing that no online allocation rule can guarantee half of the expected offline optimum, and that a 1/2 guarantee holds when there are at most three buyers.",
-    "plain": "This paper looks at a selling problem where buyers arrive one at a time and each must be given items immediately, without knowing who comes later. The authors build a specific example with four buyers and show that every possible online selling rule ends up with strictly less than half of the best total value an all-knowing seller could have achieved. They also state that the half-value target does hold when there are at most three buyers.",
-    "why": "It sharpens a known limit in online auction design by showing the best achievable guarantee is below one half for this setting, which matters for anyone hoping for a simple benchmark. The text does not say how this relates to wider applications, so its broader significance is uncertain from the abstract alone."
-   },
-   "abstract": "We construct a four-buyer online combinatorial auction with independent subadditive valuations and a fixed, known arrival order in which every online rule earns strictly less than $1/2$ of the expected offline optimum. A common partition, revealed at the third arrival, gives the first three buyers one unit of welfare per item. If the rule uses three distinct partitions, either an item allocated early contributes zero or the fourth buyer's expected value for the remaining bundle is one less than its size. We compute the optimal online and offline welfare exactly and show that a $1/2$ guarantee always holds with at most three buyers.",
    "source": "arxiv"
   }
  ]

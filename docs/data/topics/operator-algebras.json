@@ -1,6 +1,6 @@
 {
  "slug": "operator-algebras",
- "updated": "2026-12-19",
+ "updated": "2026-12-20",
  "papers": [
   {
    "uid": "arxiv:2612.29318",
@@ -742,49 +742,6 @@
     "why": "It settles, in the spectrum-preserving setting, a long-standing question associated with Kaplansky's conjecture about isometries of operator algebras, so it is of interest to specialists in the area. The abstract does not say how the results are used beyond the stated application to Fredholm essential spectra, so their wider impact is unclear from the text alone."
    },
    "abstract": "We prove that every unital surjective complex-linear spectral isometry between complex unital semisimple Banach algebras is a Jordan isomorphism, thereby giving an affirmative answer to the spectrum-preserving form of Kaplansky's conjecture. We also characterize surjective complex-linear maps between arbitrary unital Banach algebras that preserve invertibility in either direction, satisfy either spectral inclusion, or preserve the spectral radius. In particular, for a complex-linear bijection between semisimple Banach algebras, preservation of invertibility in either direction implies preservation in both directions, and either spectral inclusion implies equality of spectra, even without assuming unitality. As an application, we study preservers of the Fredholm essential spectrum and essential spectral radius.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.24787",
-   "title": "A Poisson boundary solution to Connes' bicentralizer conjecture and Kadison's problem on MASA",
-   "url": "https://arxiv.org/abs/2611.24787v1",
-   "authors": [
-    "Shuoxing Zhou"
-   ],
-   "label": "arXiv:2611.24787v1",
-   "primary_category": "math.OA",
-   "date": "2026-11-19",
-   "summary": {
-    "ai": true,
-    "background": "- Von Neumann algebra: an algebra of bounded operators on a Hilbert space, closed under taking limits; a basic object of quantum mechanics and operator theory.\n- Inclusion M ⊂ P: one such algebra sitting inside a larger one.\n- Conditional expectation: a projection-like map from the larger algebra onto the smaller one that preserves its structure.\n- Factor types (I, II, III): a classification of von Neumann algebras; type III_1 is a particularly subtle case.\n- Continuous core: a construction that turns an algebra with a state-like weight into a new algebra with a canonical action.\n- Weak Dixmier property: a property of an inclusion describing how the algebra's elements can be approximated by averages of unitaries, a tool for structure results.\n- Maximal abelian subalgebra (MASA): a commutative subalgebra not contained in any larger commutative one.\n- Poisson boundary: a measure-theoretic object associated with a random walk or group action, used here in a non-commutative setting.",
-    "difficulty": "research-level",
-    "one_liner": "The paper proves that continuous cores of inclusions of countably decomposable von Neumann algebras have the weak Dixmier property, which yields new proofs of Connes' bicentralizer conjecture and Marrakchi's relative version, and a new route to Kadison's problem on maximal abelian subalgebras, via a Poisson boundary theory for general von Neumann algebras.",
-    "plain": "This is research in the theory of operator algebras, which are infinite-dimensional analogues of matrix algebras used to describe quantum systems. The paper addresses two long-standing open questions in that area: Connes' bicentralizer conjecture and Kadison's problem about maximal abelian subalgebras. The authors build a general \"Poisson boundary\" framework, extending an existing theory for finite algebras, and use it to give new, shorter proofs of both results under the stated hypotheses.",
-    "why": ""
-   },
-   "abstract": "We prove that, for every inclusion $M\\subset P$ of countably decomposable von Neumann algebras with a normal faithful conditional expectation, $M\\subset c(P)$ has the weak Dixmier property, where $c(P)$ is the continuous core of $P$. By Haagerup's characterization, we have a completely new proof of Connes' bicentralizer conjecture, independent of the recent proof of Houdayer--Marrakchi. By Marrakchi's characterization, we also prove his relative bicentralizer conjecture. We also give a new solution to Kadison's problem after Popa and Marrakchi: further assuming that $M$ and $P$ have separable preduals and $M'\\cap P=\\mathcal Z(M)$, then there is a maximal abelian subalgebra of $M$ that is also maximal abelian in $P$. The proofs are based on a Poisson boundary theory for general von Neumann algebras, developed here as an extension of the theory of Das--Peterson for finite von Neumann algebras. Once this theory is established, the proofs for Connes' bicentralizer conjecture and Kadison's problem are short (around 7 pages each) and self-contained, relying only on results established by 1990. In both proofs, no separate treatment is needed for the type $\\mathrm{III}_1$ case.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.24299",
-   "title": "Boundaries of groups with compact-by-amenable decomposition",
-   "url": "https://arxiv.org/abs/2611.24299v1",
-   "authors": [
-    "Hannes Wendt",
-    "Makoto Yamashita"
-   ],
-   "label": "arXiv:2611.24299v1",
-   "primary_category": "math.GR",
-   "date": "2026-11-19",
-   "summary": {
-    "ai": true,
-    "background": "- Group: a set with a consistent way of combining elements (e.g. rotations).\n- Topological group: a group where nearby elements are well defined, so it can be studied continuously.\n- Compact subgroup: a subgroup that is closed and bounded in a suitable sense, like a rotation group of a sphere.\n- Amenable group: one that admits averaging rules, roughly \"no paradoxical decomposition\"; a standard notion in analysis.\n- Harmonic function: a function equal to the average of its neighbours under a random step rule.\n- Liouville property: every bounded harmonic function is constant.\n- Poisson and Furstenberg boundaries: the spaces where random walks on the group settle down.\n- Gelfand pair: a pair of groups where a certain averaging algebra is commutative.\n- Reductive algebraic group over a local field: matrix-type groups over fields like the p-adic numbers or real numbers.",
-    "difficulty": "research-level",
-    "one_liner": "The paper studies the Liouville property (no non-constant bounded harmonic functions) for topological groups relative to a compact subgroup, shows Gelfand pairs have it, characterises it via a product decomposition G = KS with S amenable, and identifies Poisson and Furstenberg boundaries, with application to reductive algebraic groups over local fields.",
-    "plain": "The paper asks when a group that contains a compact piece behaves in a \"rigid\" way when you random-walk on it: specifically, whether every bounded function that stays balanced under averaging must be constant. The authors show this holds for Gelfand pairs, and that it holds exactly when the group can be written as a product of a compact subgroup and a amenable subgroup. They also identify the boundaries that random walks converge to, and note this covers reductive algebraic groups over local fields.",
-    "why": "Boundaries of groups describe where random walks end up, and they connect harmonic analysis, probability and geometry of groups. The text gives a clean if/only if criterion, but its wider significance beyond this setting is not stated in the text, so I cannot say more."
-   },
-   "abstract": "We look at the Liouville property (triviality of harmonic functions) of topological groups G relative to a compact subgroup K. We show that Gelfand pairs have this property. Furthermore, we show that this property holds if and only if G admits a product decomposition G = K S for an amenable subgroup S. We identify the Poisson and Furstenberg boundaries of these groups. This applies in particular to reductive algebraic groups over local fields.",
    "source": "arxiv"
   }
  ]

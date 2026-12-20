@@ -1,6 +1,6 @@
 {
  "slug": "condensed-matter",
- "updated": "2026-12-19",
+ "updated": "2026-12-20",
  "papers": [
   {
    "uid": "arxiv:2612.27740",
@@ -885,51 +885,6 @@
     "why": "Precision resistance standards underpin electrical measurement, so a way to validate large arrays without invasive checks could matter for metrology. The text also suggests possible uses in quantum computing and semiconductor testing, but it does not show results for those areas, so that connection remains unverified."
    },
    "abstract": "The scaling of multi-element quantized Hall array resistance standards necessitates rigorous validation that internal quantization has not broken down without relying on the verification of dissipationless edge state transport. One proposed solution is to use a Symmetric Precision Quantization Reliability criterion, a mathematical framework that statistically assures such validation strictly through outer terminal measurements of Cn-symmetric designs. This criterion essentially bounds the likelihood of hidden localized defects arising from quantum Hall breakdown and has potential uses in quantum computing and semiconductor testing but is presented in the context of its application toward quantum electrical standards.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.25051",
-   "title": "Quantum many-body scars and zero modes in the spin-1 Kitaev chain",
-   "url": "https://arxiv.org/abs/2611.25051v1",
-   "authors": [
-    "Ayush Sharma",
-    "Jay Pandey"
-   ],
-   "label": "arXiv:2611.25051v1",
-   "primary_category": "cond-mat.str-el",
-   "date": "2026-11-19",
-   "summary": {
-    "ai": true,
-    "background": "- Quantum spin: a tiny magnetic degree of freedom; spin-1 means three possible states per site.\n- Kitaev chain: a one-dimensional model of interacting spins with direction-dependent couplings.\n- Zero modes: states with exactly zero energy; chiral symmetry is a mathematical symmetry that protects them.\n- Hilbert-space connectivity: which basis states can be reached from which others by the dynamics.\n- Quantum many-body scars: special non-thermal states that show slow, repeating dynamics instead of scrambling.\n- PXP model: a standard toy model in which scars were first studied; FSA is an approximation that maps the dynamics onto a simpler effective hopping problem.\n- Tight-binding: a simple model of particles hopping between neighbouring sites.\n- Jacobsthal number: an integer sequence; here it gives a lower bound on the zero-mode count.",
-    "difficulty": "research-level",
-    "one_liner": "The paper finds exponentially many exact zero-energy modes protected by chiral symmetry in the spin-1 Kitaev chain, and identifies an embedded tight-binding defect structure that gives PXP-like quantum many-body scars in several sectors, described by a universal forward-scattering approximation Hamiltonian.",
-    "plain": "This paper studies a chain of tiny quantum magnets (spin-1 particles) arranged in a line, with a specific pattern of interactions. The authors show the chain has a very large number of special states that do not change energy over time, and they find that some other special states keep returning to their starting pattern when the system is run forward. They explain much of this with a simple picture of defects moving between barriers.",
-    "why": "Quantum many-body scars are unusual states that resist the usual tendency of isolated quantum systems to scramble and heat up, which matters for quantum simulation and quantum computing. The text reports a counting result and an analytic construction, but its wider significance beyond this model is not established in the excerpt provided."
-   },
-   "abstract": "We study the spin-1 Kitaev chain and, by analyzing its Hilbert-space connectivity in the Cartesian basis, show that it hosts an exponentially large number of exact zero-energy modes protected by chiral symmetry. For even-length periodic chains, their count is lower-bounded by the Jacobsthal number $(2^{L+1}+1)/3$, where $L$ is the chain length. We then construct an exponentially large number ($2^{L/2}$) of zero modes with an analytic expression that have a maximally mixed density matrix for a contiguous bipartition using the operator-state mapping. We further identify an embedded tight-binding structure governing defect dynamics that supports PXP-like quantum many-body scars (QMBS) in multiple sectors previously not reported. The associated forward-scattering approximation (FSA) Hamiltonian takes a universal form across the scarred sectors studied. A simple physical picture of defects propagating between walls provides an intuitive description of these dynamics and a structural guide to identifying sectors with fidelity revivals, while its limitations point to additional scarring mechanisms.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.24935",
-   "title": "Exact Parent Hamiltonians for Partially Magnetized Chiral Spin Liquids",
-   "url": "https://arxiv.org/abs/2611.24935v1",
-   "authors": [
-    "Xin Shen",
-    "Guangyue Ji",
-    "Jie Wang"
-   ],
-   "label": "arXiv:2611.24935v1",
-   "primary_category": "cond-mat.str-el",
-   "date": "2026-11-19",
-   "summary": {
-    "ai": true,
-    "background": "- Spin liquid: a magnet whose spins stay disordered and entangled even at very low temperature.\n- Chiral spin liquid: a spin liquid that breaks time-reversal symmetry, giving it a definite handedness.\n- Topological order: a kind of order described by global patterns of entanglement, not by local symmetry breaking; it can carry fractional excitations.\n- Fractional quantum Hall (FQH) states: electron or boson states in strong magnetic fields with fractionally charged excitations; \"Abelian\" and \"non-Abelian\" refer to how those excitations exchange statistics.\n- Parent Hamiltonian: an engineered local energy function whose exact ground state is a target wavefunction.\n- Kalmeyer-Laughlin state: the original chiral spin liquid model, which this work generalizes.\n- Hubbard model: a lattice model of particles hopping between sites with an on-site repulsion; the limit of infinite repulsion removes doubly occupied sites.\n- Superexchange: an effective spin-spin interaction arising at second order from virtual electron hopping.",
-    "difficulty": "research-level",
-    "one_liner": "The paper constructs exact spin parent Hamiltonians for partially magnetized chiral spin liquids realizing bosonic topological orders, via a Hubbard-type parent Hamiltonian for bosonic lattice fractional quantum Hall states taken to infinite on-site repulsion and mapped onto spins.",
-    "plain": "The paper concerns a exotic magnetic state of matter called a chiral spin liquid, in which spins are strongly entangled and do not order, yet carry a built-in handedness. The authors write down simple, exactly solvable model rules (Hamiltonians) that have these states as their ground states, by starting from a known exactly solvable model of bosons in a lattice version of the fractional quantum Hall effect and translating it into spin language. They also outline how such spin models might be realized in electron systems with tailored hoppings and interactions, though the text presents these as derivations rather than experiments.",
-    "why": "Exact, solvable models are valuable benchmarks because they let researchers study topological order without approximations, and this work extends the classic Kalmeyer-Laughlin spin model to a wider family of bosonic states, including non-Abelian ones. Its relevance to real materials or quantum devices is not established by the text alone, so that connection should be treated as speculative."
-   },
-   "abstract": "Chiral spin liquids (CSLs) are paradigmatic fractionalized phases, yet simple exact parent Hamiltonians for them remain scarce. In this work, we construct exact spin parent Hamiltonians for partially magnetized CSLs realizing various bosonic topological orders. Our construction relies on an exact Hubbard-type parent Hamiltonian for bosonic lattice fractional quantum Hall (FQH) states, valid at arbitrary repulsive interaction strengths. Taking the on-site repulsion to infinity and applying local boson-spin mappings yields exact parent Hamiltonians for the CSLs. Our two-spin construction generalizes the Kalmeyer-Laughlin spin Hamiltonian to a broader class of bosonic FQH model states, including Abelian states and non-Abelian parton states. We derive controlled microscopic realizations of these two-spin Hamiltonians via second-order superexchange in generalized spinful Hofstadter-Hubbard models with tailored hoppings and interactions. With more general local constraints and interactions, boson-spin mappings yield exact higher-spin and multispin parent Hamiltonians for partially magnetized CSLs.",
    "source": "arxiv"
   }
  ]

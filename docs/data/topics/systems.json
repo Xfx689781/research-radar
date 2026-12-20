@@ -1,6 +1,6 @@
 {
  "slug": "systems",
- "updated": "2026-12-19",
+ "updated": "2026-12-20",
  "papers": [
   {
    "uid": "arxiv:2612.28095",
@@ -915,62 +915,6 @@
     "why": "It is a concrete attempt to use frontier AI models for hardware design, a task that usually needs large engineering teams, so small research groups could potentially benefit. The text does not show how general the gains are beyond this one core, one process technology and one benchmark suite, so the wider impact remains to be seen."
    },
    "abstract": "Improving microprocessor performance while meeting ASIC implementation constraints like area and frequency is a complex and labor-intensive task that requires expertise across computer architecture, hardware design, and performance analysis and profiling. While large teams in industry can afford the engineering resources to target this problem across performance modeling, RTL design, and ASIC implementations, small teams of researchers and engineers cannot take on this huge engineering burden while keeping up with the pace of advancement in processor microarchitecture. Recent advancements in large language model (LLM) agents present a promising substrate to accelerate this traditionally human-intensive process. In this work, we build and evaluate MiracleGro, an agentic AI-based system that, without human intervention, analyzes cycle-level RTL behavior and synthesis results, identifies performance bottlenecks, and translates architectural ideas into RTL implementation in a leading open-source out-of-order superscalar application core, the Berkeley Out-of-Order Machine (BOOM). Taking into account cycle-exact performance, area, and critical path, MiracleGro automatically produces improved BOOM designs that drastically increase the human-optimized BOOM's performance on substantial workload suites such as SPEC CPU2017 with full reference inputs. MiracleGro achieves an 85% IPC speedup and a frequency improvement of 27% in SkyWater 130nm, resulting in a 2.34x wall-clock time speedup on the full SPEC CPU2017 intspeed benchmarks (30 trillion instructions). This result demonstrates the enormous opportunity to harness frontier models to improve state-of-the-art RTL-driven platforms for implementation-grounded microarchitecture research across hardware designs.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.24460",
-   "title": "TechReport: Implementing CHERI in gem5",
-   "url": "https://arxiv.org/abs/2611.24460v1",
-   "authors": [
-    "Philipp Schmitz",
-    "Vishwas Vasuki Gautam",
-    "Tobias Jauch",
-    "Anna Lena Duque Antón",
-    "Johannes Müller",
-    "Dominik Stoffel",
-    "Wolfgang Kunz"
-   ],
-   "label": "arXiv:2611.24460v1",
-   "primary_category": "cs.AR",
-   "date": "2026-11-19",
-   "summary": {
-    "ai": true,
-    "background": "- Memory safety: preventing programs from accessing memory beyond what they are meant to use, a common source of security flaws.\n- CHERI (Capability Hardware Enhanced RISC Instructions): a processor extension where pointers carry hardware-checked permissions and bounds, called capabilities.\n- ISA (instruction set architecture): the set of basic instructions a processor understands; simulators model these.\n- gem5: an open-source simulator that models processor hardware in detail, used for architecture research.\n- Microarchitecture: the internal organization of a processor (pipelines, caches) that determines speed.\n- CheriBSD: a version of the FreeBSD operating system adapted for CHERI.",
-    "difficulty": "research-level",
-    "one_liner": "The paper presents gem5-CHERI, an extension of the gem5 microarchitectural simulator that adds CHERI capability-based memory protection and can boot the CheriBSD operating system and run custom workloads, with the code released open-source on GitHub.",
-    "plain": "Software often fails because programs read or write memory they should not touch, and many security bugs come from this. The authors describe CHERI, a hardware design approach that tags memory references with built-in limits, and they add it to gem5, a widely used computer simulator, so designers can test how such protection behaves in detailed models of processors. The text says the simulator can boot a CHERI-enabled version of FreeBSD (CheriBSD) and run custom programs.",
-    "why": "Before this, there was no detailed simulator for CHERI designs, so the speed cost of this protection was described as understudied. A tool like this could let researchers measure that cost and explore design choices, though the text does not report any performance results."
-   },
-   "abstract": "Despite countless mitigation efforts, memory safety issues still prevail. The recently discovered security issues in PHP underline this fact. One of the most promising approaches to solving this problem is the concept of Capability Hardware Enhanced RISC Instructions (CHERI). There is a well-developed ecosystem of ISA simulators, compilers, operating systems, and hardware designs that support CHERI. However, the lack of a simulator modeling microarchitectural detail hinders efficient and fast design space exploration for CHERI-enhanced designs means the performance impact of CHERI remains understudied. Therefore, we present gem5-CHERI: a CHERI-enhanced adaptation of the gem5 simulator that can boot the CheriBSD operating system and run custom workloads. The simulator is available open-source on GitHub.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.23644",
-   "title": "Polymorph: Operating System Kernel Optimization Through Artificial Intelligence",
-   "url": "https://arxiv.org/abs/2611.23644v1",
-   "authors": [
-    "Dean Sysman",
-    "Georgios Liargkovas",
-    "Tal Zussman",
-    "Hasan Zengin",
-    "Petra Hedesiu",
-    "Hubertus Franke",
-    "Tamar Eilam",
-    "Kostis Kaffes",
-    "Asaf Cidon"
-   ],
-   "label": "arXiv:2611.23644v1",
-   "primary_category": "cs.OS",
-   "date": "2026-11-19",
-   "summary": {
-    "ai": true,
-    "background": "- Kernel: the core software that manages a computer's hardware, memory and running programs.\n- Page cache: memory the system uses to keep recently read disk data ready, so it doesn't have to be re-read from disk.\n- LRU (least recently used): a simple rule that evicts the data that has gone unused the longest.\n- Process scheduler: the part of the OS that decides which program gets the processor next.\n- eBPF and sched_ext: mechanisms that let user-written code extend parts of the Linux kernel safely without recompiling it.\n- Tokens: units of text processed by an AI model; the paper uses token counts as a proxy for AI cost.\n- Throughput: how much work gets completed per unit time.",
-    "difficulty": "research-level",
-    "one_liner": "Polymorph uses an AI agent to write a generalized eBPF/sched_ext policy for the Linux page cache and process scheduler once, then lets a user-space tuner adjust its parameters online without an LLM in the loop.",
-    "plain": "Modern operating systems like Linux let developers plug in custom rules for how the computer manages memory caching and deciding which task runs next, without rebuilding the whole system. This paper asks whether an AI system can write those rules automatically. The authors report that their approach, Polymorph, gives a modest throughput gain for the page cache on data it was not trained on, and a larger speedup for the scheduler across six test workloads, at a lower AI cost than prior search methods.",
-    "why": "Choosing the right kernel policy for each workload is a practical problem for anyone running large servers, so automating it could matter. The text reports specific numbers (8.4% on unseen data, 2.75x versus 2.27x for the best fixed scheduler policy), but these come from the authors' own evaluation, and I cannot judge from the abstract alone how broadly they hold."
-   },
-   "abstract": "While popular operating systems such as Linux and Windows were originally designed as monolithic kernels, an increasing number of kernel subsystems have become extensible using eBPF. Users can now define custom policies for essential kernel mechanisms, such as the process scheduler, page cache, and network stack, without recompiling the kernel. These mechanisms give developers significant freedom to fit the kernel to their applications' workloads, but the question of which policy to deploy remains open. We study how to use agentic AI to automate kernel policy development, selection, and deployment, focusing on the page cache and the process scheduler as two representative subsystems. We show that existing approaches fall short: evolutionary and agentic search runs offline, is relatively expensive, and often fails to generalize to online workloads, while online knob tuners are encumbered by the knobs' lack of expressivity. In contrast, we propose Polymorph, which learns online: an AI agent writes a generalized, granular policy once, and a user mode tuner adjusts its parameters during runtime, with no LLM in the loop. For the page cache, Polymorph improves throughput over Linux's LRU by 8.4% on unseen data, nearly twice the gain of the best existing policy, while adapting to workload changes at runtime and costing only 16M tokens once, versus 125-240M tokens per workload for agentic offline search. For the process scheduler, it improves on Linux's default by 2.75x across six workloads, versus 2.27x for the best fixed sched_ext policy.",
    "source": "arxiv"
   }
  ]

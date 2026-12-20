@@ -1,6 +1,6 @@
 {
  "slug": "theoretical-physics",
- "updated": "2026-12-19",
+ "updated": "2026-12-20",
  "papers": [
   {
    "uid": "arxiv:2612.29315",
@@ -773,49 +773,6 @@
     "why": "It offers a concrete, controlled setting in which string interactions are argued to drive the onset of quantum chaos, which is a question of interest across quantum gravity and holography. The text itself is limited to an abstract, so the strength of the evidence and how far the result generalizes are not something I can judge from it."
    },
    "abstract": "We study quantum-gravitational corrections to the planar integrable structure of the symmetric product orbifold $\\text{Sym}^N(\\mathbb{T}^4)$ that is dual to tensionless string theory on AdS$_3\\times$S$^3\\times \\mathbb{T}^4$. We consider the deformation that switches on R-R flux in the bulk, and analyze the associated level spacing statistics. The leading non-planar corrections lift the planar degeneracies and produce signs of random-matrix behavior. Our results provide a controlled example of string interactions driving the onset of quantum chaos.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.24063",
-   "title": "Long lived QNM for multiple black holes",
-   "url": "https://arxiv.org/abs/2611.24063v1",
-   "authors": [
-    "Ning Tang",
-    "Zhongkai Tao"
-   ],
-   "label": "arXiv:2611.24063v1",
-   "primary_category": "gr-qc",
-   "date": "2026-11-19",
-   "summary": {
-    "ai": true,
-    "background": "- Black hole \"ringing\" (quasinormal modes): damped oscillations a black hole gives off after being disturbed, each with a characteristic frequency and decay rate.\n- Extremal black hole: a black hole with the largest charge or spin allowed for its mass, which here makes several of them can sit in equilibrium together.\n- Majumdar–Papapetrou spacetime: an exact solution of Einstein's equations describing several charged black holes in static balance.\n- Null geodesic: the path light takes through curved spacetime.\n- Trapped set: the set of light paths that neither escape to infinity nor fall into a black hole.\n- Elliptic (stable) orbit: a light path that stays bounded and returns near itself, like a stable planetary orbit; such orbits are why ringing decays slowly.\n- Exponential convergence to the real axis: the modes' decay rates shrink toward zero very quickly, meaning long-lived ringing.",
-    "difficulty": "research-level",
-    "one_liner": "The paper gives a rigorous definition of quasinormal modes for Majumdar–Papapetrou spacetimes containing several extremal black holes, and shows that for two equal-mass holes, stable elliptic orbits in the trapped set produce quasinormal modes that approach the real axis exponentially fast.",
-    "plain": "When a black hole is disturbed, it \"rings\" like a bell at characteristic frequencies, called quasinormal modes, which fade away over time. This paper studies that ringing for a model universe containing several extremal (maximally charged) black holes rather than just one. The authors give a precise mathematical definition of these modes for this setting and find that, for two equal-mass holes, some light paths can circle stably between them, which yields ringing that decays very slowly.",
-    "why": "The text describes this as the first mathematical result on quasinormal modes for multiple black holes, which is why it is notable within a field that has mostly studied single black holes. The text does not say how these results would be checked against observations of gravitational waves, so any link to astronomy is unclear from this abstract alone."
-   },
-   "abstract": "We provide a rigorous definition of quasinormal modes (QNM) for the Majumdar--Papapetrou spacetimes with multiple extremal black holes. For certain configurations, the trapped set of the null geodesic flow contains stable (elliptic) orbits. We analyze this phenomenon in the case of two black holes of equal mass and show that it produces QNM converging exponentially fast to the real axis. QNM for black holes have been extensively studied for $\\textit{single}$ black holes and this appears to be the first $\\textit{mathematical}$ result for the case of multiple black holes.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.25059",
-   "title": "Nonzero cubic Love numbers of Schwarzschild black holes",
-   "url": "https://arxiv.org/abs/2611.25059v1",
-   "authors": [
-    "Bruno Bucciotti"
-   ],
-   "label": "arXiv:2611.25059v1",
-   "primary_category": "hep-th",
-   "date": "2026-11-19",
-   "summary": {
-    "ai": true,
-    "background": "- Tidal Love number: a number measuring how much an object deforms under an external tidal field; it characterises its internal response.\n- Schwarzschild black hole: the simplest non-spinning, non-charged black hole in General Relativity.\n- Linear, quadratic, cubic order: successively higher powers of the tidal strength; nonlinear effects enter at quadratic and cubic order.\n- Worldline effective field theory (EFT): a method that treats a compact object as a point particle with extra terms describing its internal response, letting calculations be organised systematically.\n- Dimensional regularization: a mathematical technique for handling divergent intermediate integrals by temporarily working in a non-integer number of dimensions.\n- \"Runs\": a coupling that depends on the energy or length scale used in calculations; a non-running value is scale-independent.\n- Octupolar: a tidal pattern with angular structure of degree three, more complex than the simple quadrupolar pattern.",
-    "difficulty": "research-level",
-    "one_liner": "The paper computes a cubic-order static Love number for Schwarzschild black holes under a non-axisymmetric octupolar tidal field, matching the result to a worldline effective field theory using dimensional regularization, and reports a nonzero value that neither vanishes nor runs with scale.",
-    "plain": "The paper asks how a black hole responds when it sits in an external gravitational \"squeeze\" that is stronger than the simple linear case. Earlier work found that a non-spinning black hole's static response vanishes at the first two orders, so the authors looked at the third order for one specific lopsided, non-symmetric pattern of squeezing. They report that the response at this order is nonzero and does not change with the mathematical scale used in the calculation.",
-    "why": "Love numbers describe how easily an object deforms under tides, and they can be read off from gravitational-wave signals of merging compact objects. A nonzero, scale-independent cubic value is notable because the text calls it surprising, but the text does not show how it would feed into observations, so its practical reach is unclear."
-   },
-   "abstract": "Static Love numbers of Schwarzschild black holes vanish at linear and quadratic order in General Relativity, while generic nonlinear tides remain less understood. We solve a specific non-axisymmetric octupolar tide at cubic order and, building on the symmetry of static General Relativity exploited by Parra-Martinez and Podo, match the result to a worldline effective field theory (EFT) using dimensional regularization. Surprisingly, we find a Love number that neither vanishes nor runs.",
    "source": "arxiv"
   }
  ]

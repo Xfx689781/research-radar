@@ -1,7 +1,63 @@
 {
  "slug": "cell-molecular-biology",
- "updated": "2026-12-19",
+ "updated": "2026-12-20",
  "papers": [
+  {
+   "uid": "biorxiv:10.64898/2026.12.17.774738",
+   "title": "A divergent TATA box-binding protein is essential for protein coding gene transcription in Toxoplasma gondii",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.17.774738v1",
+   "authors": [
+    "Beauchamp, O. H.",
+    "Loto, S.",
+    "Sevigny, J.",
+    "Martorelli Di Genova, B.",
+    "Thomas, W. K.",
+    "Jeffers, V."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.12.17.774738 v1",
+   "primary_category": "molecular biology",
+   "date": "2026-12-20",
+   "summary": {
+    "one_liner": "In the parasite Toxoplasma gondii, three divergent TATA-box-binding protein homologs are reported, with TgTBP1 shown by inducible knockdown to be essential for protein-coding gene transcription and parasite replication.",
+    "plain": "Toxoplasma is a parasite that can infect most warm-blooded animals and stay in the body for life. This paper looks at how the parasite switches its genes on and off, focusing on the first step of reading a gene, which is recruiting the cell's machinery to the starting point. The authors found three related proteins of this type in the parasite and showed that knocking down one of them, TgTBP1, quickly stops the parasite from multiplying and disrupts the activity of many of its genes.",
+    "why": "The parasite lacks the classic TATA-box starting signal that most eukaryotes use, so how it starts transcription is an open question with possible relevance to how it survives and changes stages in hosts. The text does not discuss drug targets or applications, so any wider significance is uncertain.",
+    "background": "- Genes are copied into RNA (transcription) before being made into proteins; the first step needs a set of helper proteins to be assembled at a gene's start point.\n- TATA-box-binding protein (TBP) is a core helper that binds a DNA sequence called the TATA box in many organisms; this parasite lacks that sequence.\n- Homologs are related versions of the same protein found in different genes or species.\n- Knockdown means reducing a gene's product, here switched on by an inducible system, to see what happens when it is missing.\n- Endodyogeny is the way Toxoplasma divides, making two daughter cells inside the parent.\n- Apicomplexans are a group of single-celled parasites that includes Toxoplasma and malaria parasites.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Toxoplasma gondii is a globally prevalent apicomplexan parasite capable of establishing lifelong infection in a broad range of hosts. Persistence and maintenance of infection of the parasite is highly dependent on dynamic regulation of gene expression between developmental stages. While significant advances have been made in understanding how epigenetic and DNA-binding transcriptional regulators modulate gene expression in Toxoplasma, the mechanisms governing transcriptional initiation remain poorly defined. Unlike canonical eukaryotic systems, Toxoplasma lacks classical promoter elements such as the TATA box, with transcriptional start sites embedded within the +1 nucleosome, raising fundamental questions about how basal transcription machinery recognizes promoters and recruits RNA Polymerases. Here, we report that Toxoplasma encodes three essential TATA-Binding Protein (TBP) homologs, TgTBP1-TgTBP3, each exhibiting divergent structural features, including a TBP-like protein (TgTBP3) predicted to lack DNA binding capability. Inducible knockdown of one of these homologs, TgTBP1, results in rapid cessation of parasite replication, severe defects in endodyogeny, and rapid widespread transcriptional dysregulation, demonstrated by significant downregulation of nuclear-encoded protein coding genes. Together, these findings establish TgTBP1 as the sole TBP regulator of protein-coding gene expression in Toxoplasma and highlight a critical gap in our understanding of transcriptional initiation in apicomplexan parasites.",
+   "source": "biorxiv"
+  },
+  {
+   "uid": "biorxiv:10.64898/2026.12.16.773031",
+   "title": "Levels of BMP Within the Early Foregut Determine Subsequent Organ Domain Competence",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.16.773031v1",
+   "authors": [
+    "Le Suer, J. A.",
+    "Rankin, S. A.",
+    "Bawa, P. S.",
+    "Jay, A. J.",
+    "Matte, T. M.",
+    "Wang, F.",
+    "Tajsharghi, A.",
+    "Ikonomou, L.",
+    "Zorn, A. M.",
+    "Hawkins, F. J."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.12.16.773031 v1",
+   "primary_category": "developmental biology",
+   "date": "2026-12-20",
+   "summary": {
+    "one_liner": "Using human iPSC-derived endoderm and a statistical design-of-experiments approach, the authors report that low, discrete levels of BMP signaling in the early foregut set later lung competence, while stronger BMP inhibition shifts patterning toward anterior pharyngeal pouch domains.",
+    "plain": "Early in embryo development, the front part of the gut tube must be divided into regions that will become organs like the lung and the structures of the throat. This study grew human stem cells in a dish into this kind of gut tissue and varied the amount of signaling molecules, including BMP and TGF-beta, in a structured way to see which settings favored lung tissue. The authors report that small, specific amounts of BMP signaling were needed for lung fate, and that blocking BMP more strongly pushed cells toward throat-like regions instead.",
+    "why": "It suggests that the dose of a single signal, not just its presence, decides which organ a tissue can later become, which matters for making more realistic lung or airway cells from stem cells. The text also says the same dose relationship was seen in frog, mouse, and human models, though how far this generalizes beyond these experiments is not shown in the excerpt.",
+    "background": "- Endoderm: the innermost embryonic layer that forms the gut, lungs, and related organs.\n- Foregut: the front portion of the gut tube, which gives rise to the throat, lungs, and other organs.\n- Pharyngeal pouches: paired outpocketings in the embryonic throat region that become structures such as parts of the ears, glands, and throat tissue.\n- BMP and TGF-beta: signaling proteins that cells use to receive instructions about identity; their effect depends on concentration.\n- Induced pluripotent stem cells (hiPSCs): adult cells reprogrammed to an embryonic-like state that can be guided to form many cell types.\n- Design of experiments (DOE): a statistical method for testing several factors at once across planned combinations.\n- Competence: the ability of a tissue to respond to a signal and form a particular organ later on.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Growth factor-mediated tissue interactions and gradients pattern the endoderm to induce cell type- and location-specific lineage commitment in the developing gut tube. During early foregut patterning, tightly controlled dynamic, temporal and spatial regulation of evolutionarily conserved signaling pathways such as BMP, Wnt, FGF, and RA is essential in specifying unique organ domains. The directed differentiation of pluripotent stem cells (PSCs) has proven to be a useful model to elucidate the signaling required for proper endoderm patterning. Here we leverage this approach using human induced pluripotent stem cells (hiPSCs) paired with the systematic statistical methodology of multifactorial design of experiment (DOE) to investigate the roles of BMP and TGF-{beta} signaling on early foregut patterning. We find that discrete low levels of BMP signaling in the early foregut are critical for subsequent lung competence and that increasing BMP inhibition patterns the foregut towards more anterior pharyngeal pouch organ domains at the expense of lung. Precise levels of BMP signaling during early foregut patterning dictate later organ competence across Xenopus, murine, and human models of endoderm development. This data highlights the importance of dose-dependent effects of signaling pathways on cell fate decisions and demonstrates how precise modulation of signals increases the developmental relevance of iPSC directed differentiations.",
+   "source": "biorxiv"
+  },
   {
    "uid": "biorxiv:10.64898/2026.12.18.775265",
    "title": "Causal mapping reveals a ubiquitin cascade that amplifies WNT signaling in differentiation and cancer",
@@ -25,12 +81,12 @@
    "primary_category": "cell biology",
    "date": "2026-12-19",
    "summary": {
-    "one_liner": "A genome-wide CRISPRi and Perturb-seq study in human pluripotent stem cells identifies a UBA6-UBE2Z-UBR1/2 ubiquitin cascade that amplifies WNT signaling by degrading cytoplasmic E-cadherin tails, releasing inhibition of beta-catenin during primitive streak formation and in APC-mutant colorectal carcinoma growth.",
-    "plain": "Early in an embryo, stem cells must choose between becoming skin-like (ectoderm) or the primitive streak, which gives rise to later tissues. This paper used gene-silencing screens on human stem cells to find the molecular machinery behind that choice. The authors report a chain of protein-tagging enzymes that boosts a key developmental signal, WNT, and they also tested whether the same chain matters in a type of colon cancer.",
-    "why": "It describes a previously unknown way that the WNT pathway is turned up, which matters for both development and cancer. The authors suggest it may reveal a drug target in APC-mutant colorectal cancers, which are hard to treat directly, but the text does not show whether such a target would work clinically.",
+    "ai": true,
     "background": "- Pluripotent stem cells can become any cell type; gastrulation is the early embryonic stage where the three basic germ layers form.\n- CRISPRi is a method that switches off individual genes to see what each one does; Perturb-seq combines such switching with single-cell RNA sequencing to read out the effects.\n- The WNT pathway is a signaling route that controls cell fate; its central effector is beta-catenin, which is normally kept in check.\n- E-cadherin is a cell-adhesion protein whose cytoplasmic tail can bind beta-catenin and restrain it.\n- Ubiquitin is a small tag that marks proteins for degradation; an E1-E2-E3-type enzyme cascade attaches it. UBA6, UBE2Z and UBR1/2 are members of this system.\n- APC mutations are common in colorectal cancer and make WNT signaling constitutively active.\n- NANOG is a pluripotency transcription factor whose downregulation is part of the ectoderm decision.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "A genome-wide CRISPRi and Perturb-seq study in human pluripotent stem cells identifies a UBA6-UBE2Z-UBR1/2 ubiquitin cascade that amplifies WNT signaling by degrading cytoplasmic E-cadherin tails, releasing inhibition of beta-catenin during primitive streak formation and in APC-mutant colorectal carcinoma growth.",
+    "plain": "Early in an embryo, stem cells must choose between becoming skin-like (ectoderm) or the primitive streak, which gives rise to later tissues. This paper used gene-silencing screens on human stem cells to find the molecular machinery behind that choice. The authors report a chain of protein-tagging enzymes that boosts a key developmental signal, WNT, and they also tested whether the same chain matters in a type of colon cancer.",
+    "why": "It describes a previously unknown way that the WNT pathway is turned up, which matters for both development and cancer. The authors suggest it may reveal a drug target in APC-mutant colorectal cancers, which are hard to treat directly, but the text does not show whether such a target would work clinically."
    },
    "abstract": "The first lineage decision during gastrulation is the bifurcation of pluripotent stem cells into ectoderm and primitive streak. To identify its regulators, we combined genome-wide CRISPRi screening, Perturb-seq, and mechanistic studies during human pluripotent stem cell differentiation. Ectoderm differentiation entails multilayered downregulation of pluripotency factor NANOG at the protein, mRNA stability, and transcriptional levels. Primitive streak differentiation instead required a hitherto-unknown mechanism of WNT pathway amplification. The UBA6-UBE2Z-UBR1/2 ubiquitin cascade amplified WNT signaling by promoting the degradation of cytoplasmic E-cadherin tails, thus alleviating their inhibition of WNT effector {beta}-catenin. APC-mutant colorectal carcinoma growth likewise depended on UBE2Z to amplify WNT signaling. We thus discover a new mode of WNT pathway regulation in development and cancer. This reveals a potential vulnerability in otherwise difficult-to-target APC-mutant cancers.",
    "source": "biorxiv"
@@ -61,12 +117,12 @@
    "primary_category": "cell biology",
    "date": "2026-12-19",
    "summary": {
-    "one_liner": "In developing human and mouse cortical neurons, mitochondrial protein synthesis drives inner membrane cristae remodelling and metabolic maturation early on, independently of respiration, while mature neurons are relatively resilient to its inhibition.",
-    "plain": "Mitochondria are the small power plants inside cells, and they carry their own tiny set of genes and ribosomes to make some of their proteins. This paper asks whether making those mitochondrial proteins is needed for brain cortex neurons to mature early in development. The authors report that it is: blocking this protein-making step reshapes the folds of the mitochondrial inner membrane and changes the cell's metabolism and protein profile, even without affecting breathing-based energy production. Once neurons were mature, blocking it had much less effect.",
-    "why": "It links the internal structure of mitochondria to how neurons develop, suggesting that energy metabolism may guide development rather than only supply energy. The text does not show what this means for disease or therapy, so any wider connection is a possibility to explore rather than a established finding.",
+    "ai": true,
     "background": "- Mitochondria are organelles that produce cellular energy and have their own small genome and ribosomes.\n- Mitochondrial ribosomes make a few proteins encoded by mitochondrial DNA, which are core parts of the energy-producing chain.\n- Cristae are the folded inner membranes of mitochondria; their shape affects how efficiently they work.\n- Cortical neurons are nerve cells in the outer layer of the brain; their development involves a shift in metabolism.\n- Mitochondrial respiration is the oxygen-dependent process that generates most cellular energy; the paper says the effect is independent of it.\n- The abstract is brief, so details of methods, sample sizes and effect sizes are not available here.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "In developing human and mouse cortical neurons, mitochondrial protein synthesis drives inner membrane cristae remodelling and metabolic maturation early on, independently of respiration, while mature neurons are relatively resilient to its inhibition.",
+    "plain": "Mitochondria are the small power plants inside cells, and they carry their own tiny set of genes and ribosomes to make some of their proteins. This paper asks whether making those mitochondrial proteins is needed for brain cortex neurons to mature early in development. The authors report that it is: blocking this protein-making step reshapes the folds of the mitochondrial inner membrane and changes the cell's metabolism and protein profile, even without affecting breathing-based energy production. Once neurons were mature, blocking it had much less effect.",
+    "why": "It links the internal structure of mitochondria to how neurons develop, suggesting that energy metabolism may guide development rather than only supply energy. The text does not show what this means for disease or therapy, so any wider connection is a possibility to explore rather than a established finding."
    },
    "abstract": "Mitochondrial metabolism sets the pace of cortical neuron development in humans and mice. Here, we investigated the role of protein synthesis on mitochondrial ribosomes in this metabolic maturation programme. We found that mitochondrial protein synthesis drives a progressive remodelling of the organelle inner membrane ultrastructure for cristae biogenesis which determines the cellular metabolic profile and proteome early in cortical neuron development independently of mitochondrial respiration. Once mature, cortical neurons demonstrated an unexpected resilience to the inhibition of mitochondrial protein synthesis. Together, our findings identify mitochondrial protein synthesis as a key regulator for driving the organelle compartmentalisation and metabolism needed early for the development of cortical neurons.",
    "source": "biorxiv"
@@ -1745,56 +1801,6 @@
     "why": "It shows how a tiny, early bias passed between neighboring tissues can be turned into a reliable large-scale body shape by physical forces alone. The text does not discuss implications beyond fly development, so any link to vertebrate left-right patterning or human organ malformations would be speculative."
    },
    "abstract": "Chiral organs such as the gut develop complex, stereotyped shapes, despite variability in the molecular and cellular processes that build them. How cell activity specifies tissue-scale handedness and reproducibly shapes whole organs remains unclear. Here, we use the embryonic Drosophila midgut to understand how a symmetric tubular organ reliably coils into a complex loop of alternating handedness, without any known left-right asymmetric gene expression.Through multi-view light-sheet imaging, 3D geometric analysis, and physical modeling, we show that midgut handedness is specified by epithelial cells in a neighboring organ, relayed across all three germ layers, and finally amplified and canalized by the mechanics of confined gut elongation. Myosin 1C expression in the hindgut epithelium controls midgut handedness up to hundreds of microns away, transmitting chiral bias to the midgut through migratory cells that form the longitudinal muscle. As the midgut elongates, a buckling instability then amplifies early left-right asymmetric constrictions, and confinement funnels the organ into a stereotyped coil. Tissue mechanics thus canalizes organ shape into one of two chiral forms, selected by an inter-organ cellular relay.",
-   "source": "biorxiv"
-  },
-  {
-   "uid": "biorxiv:10.64898/2026.11.16.767081",
-   "title": "STL1267 alters HIF-1α and REV-ERBα localization and transcriptional responses in CoCl2-treated HeLa cells",
-   "url": "https://www.biorxiv.org/content/10.64898/2026.11.16.767081v1",
-   "authors": [
-    "Makhija, S.",
-    "Griffett, J. D.",
-    "Griffett, K."
-   ],
-   "label": "bioRxiv doi:10.64898/2026.11.16.767081 v1",
-   "primary_category": "cell biology",
-   "date": "2026-11-19",
-   "summary": {
-    "ai": true,
-    "background": "- HIF-1α: a protein that accumulates when oxygen is low and switches on genes for adapting to hypoxia.\n- CoCl2 (cobalt chloride): a chemical used in labs to mimic low-oxygen conditions.\n- REV-ERB (REV-ERBα): a nuclear receptor, a protein that sits in the cell's nucleus and regulates gene activity, including circadian (daily) rhythm and metabolism.\n- Agonist: a molecule that activates a receptor; STL1267 is described as a REV-ERB agonist.\n- ATF4: a stress-response transcription factor that turns on amino-acid and one-carbon metabolism genes.\n- RNA sequencing: a method that measures how active each gene is by counting its RNA messages.\n- Immunofluorescence: staining proteins with fluorescent markers to see where they are in cells under a microscope.\n- False discovery rate (FDR): a statistical threshold used to limit false positives when testing thousands of genes.",
-    "difficulty": "research-level",
-    "one_liner": "In CoCl2-treated HeLa cells, the REV-ERB agonist STL1267 shifted HIF-1α and REV-ERBα protein localization and reshaped hypoxia-linked gene expression, notably inducing an ATF4-associated amino-acid and one-carbon metabolism program.",
-    "plain": "Cells often respond to low oxygen by switching which genes they use and how they process nutrients. This study used cobalt chloride, a chemical that mimics low oxygen, on cultured cervical cancer cells, and tested a drug-like compound (STL1267) that targets REV-ERB, a protein that helps control daily rhythms and metabolism. The researchers looked at where certain proteins sat inside the cells and measured which genes switched on or off.",
-    "why": "It suggests a possible link between where regulatory proteins sit inside a cell and how the cell copes with metabolic stress, which could matter for understanding how cells adapt to low oxygen, such as in tumors. The text is a small study in one cell line, so any wider significance is uncertain and would need follow-up work."
-   },
-   "abstract": "Background: REV-ERB nuclear receptors regulate gene expression and cellular metabolism, but their role in the response to hypoxia-associated stress remains unclear. We examined how the REV-ERB agonist STL1267 affects protein distribution and gene expression in HeLa cells exposed to cobalt chloride (CoCl2). Methods and Results: Immunofluorescence microscopy and RNA sequencing were used to compare vehicle-treated controls, cells exposed to CoCl2 plus vehicle, and cells exposed to CoCl2 plus STL1267. Representative images showed stronger nuclear HIF-1 staining after CoCl2 exposure. Nuclear staining was less pronounced with STL1267, while REV-ERB showed more extranuclear staining. CoCl2 exposure altered 267 genes, and STL1267 treatment during CoCl2 exposure altered 132 genes at a false discovery rate below 0.05. STL1267 increased ATF4 expression alongside genes involved in amino-acid synthesis and one-carbon metabolism, including ASNS, PHGDH, PSAT1, PSPH and MTHFD2. CTH and CHAC1 also increased, highlighting changes in sulfur-amino-acid metabolism and glutathione turnover. Among the genes induced by CoCl2, CA9, BNIP3 and LDHA decreased with STL1267, whereas HK2, PDK1 and VEGFA did not change significantly. Conclusions: STL1267 selectively reshapes hypoxia-associated gene expression and induces an ATF4-associated metabolic transcriptional program in CoCl2-treated HeLa cells, alongside qualitative changes in HIF-1 and REV-ERB distribution. These findings identify a potential connection between protein compartmentalization and metabolic stress responses, providing a basis for investigating how REV-ERB ligands influence cellular adaptation to oxygen limitation.",
-   "source": "biorxiv"
-  },
-  {
-   "uid": "biorxiv:10.64898/2026.11.16.766915",
-   "title": "Development of synthetic genetic arrays for studying interactions between the mitochondrial and nuclear genomes",
-   "url": "https://www.biorxiv.org/content/10.64898/2026.11.16.766915v1",
-   "authors": [
-    "Schneider, K. L.",
-    "Braam, S.",
-    "Hao, X.",
-    "Hanzen, S.",
-    "Ott, M.",
-    "Cvijovic, M.",
-    "Nyström, T."
-   ],
-   "label": "bioRxiv doi:10.64898/2026.11.16.766915 v1",
-   "primary_category": "cell biology",
-   "date": "2026-11-19",
-   "summary": {
-    "ai": true,
-    "background": "- Mitochondria are organelles that produce cellular energy and have their own small genome, separate from the nuclear genome.\n- COX2 is a mitochondrial gene that encodes part of a respiratory enzyme; its expression serves as the readout here.\n- Yeast is a simple single-celled model organism widely used for genetic screens.\n- Genetic interaction: when a mutation in one gene changes the effect of a mutation in another, suggesting the two gene products work together or in related processes.\n- Homoplasmy means all copies of mitochondrial DNA in a cell are the same version.\n- Biolistic bombardment is a method of firing DNA-coated particles into cells to introduce changes to mitochondrial DNA.\n- Temperature-sensitive mutants work normally at one temperature but lose function at a higher one.\n- Superfolder GFP is a bright, fast-folding green fluorescent protein used as a reporter of gene activity.\n- Rim101 is a yeast signaling pathway that responds to environmental cues such as pH.",
-    "difficulty": "research-level",
-    "one_liner": "The authors built a genome-wide yeast library of nuclear gene deletions and temperature-sensitive mutants carrying a superfolder-GFP reporter for mitochondrial COX2 expression, and used it to map nuclear genes that raise or lower mitochondrial gene expression.",
-    "plain": "Mitochondria are the cell's energy-producing compartments, and they carry a small set of their own genes alongside the many genes stored in the cell nucleus. This paper asks how those two sets of genes talk to each other. The authors used baker's yeast, where they could change the mitochondrial DNA, and tagged a mitochondrial gene (COX2) with a fluorescent glow marker so they could measure its activity across thousands of nuclear gene mutants.",
-    "why": "The screen points to nuclear processes that were not previously expected to affect mitochondrial gene expression, such as the Rim101 signaling pathway and vesicle trafficking. Because mitochondrial dysfunction is linked to aging and many diseases, a platform like this could help future studies, though the text itself does not show how these links apply outside yeast."
-   },
-   "abstract": "Mitochondria, the central axis of metabolism and energy transformation has emerged as a focal point for understanding the aging process and a plethora of human diseases. Yet, how the mitochondrial and nuclear genomes communicate is still unclear. This work aims to allow the analysis of such crosstalk by developing a genome-wide platform for studying genetic interactions between the mitochondrial and nuclear genomes. Using yeast as a model system in which mitochondrial homoplasmy and stable alterations in the mitochondrial genome can be generated by biolistic bombardment, we created a genome-wide library of yeast cells carrying nuclear deletions and temperature-sensitive mutations together with a superfolder-GFP reporter for the expression of the mitochondrial-encoded COX2 gene. Using this approach, we found links between nuclear-encoded processes and mitochondrial gene expression not previously anticipated, including a requirement for genes involved in MVB (multivesicular body) sorting/RIM signaling, vesicle trafficking/glycosylation, polarity, and peroxisome biogenesis, for maintaining mitochondrial COX2 expression. In contrast, defects in the autophagy machineries, ribosome biogenesis, and nuclear transcription and chromatin organization resulted in increased expression of COX2. While reduced COX2 expression correlated with a reduced expression of the nuclear-encoded TOM70 gene in mutants defect in mitochondrial functions, expression of the mitochondrial and nuclear genes responded differently to defects in cytoplasmic ribosome biogenesis and autophagy. When creating the COX2 expression library, we also found that cells devoid of mitochondrial DNA rely on the Rim101 signaling pathway, and many of its auxiliary regulatory factors, to maintain fitness. As mutations in the Rim101 signaling pathway also caused down-regulation of COX2 expression, it appears that Rim101 signaling is central for maintaining proper control of mitochondrial function. We believe the approach will allow for future genome-wide studies on how nuclear-encoded processes influence the translation, protein folding, and processing of mitochondria-encoded genes.",
    "source": "biorxiv"
   }
  ]

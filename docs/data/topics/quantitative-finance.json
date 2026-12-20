@@ -1,6 +1,6 @@
 {
  "slug": "quantitative-finance",
- "updated": "2026-12-19",
+ "updated": "2026-12-20",
  "papers": [
   {
    "uid": "arxiv:2612.28139",
@@ -754,50 +754,6 @@
     "why": "Quantile hedging is a standard way to trade off hedging cost against the chance of success, so precise error rates for its numerical solution matter for pricing tools. The text reports exponents close to 1/8 with state constraints and close to 1/4 for bounded controls, which it compares with an earlier result; I cannot judge from the text alone how much these rates improve practice."
    },
    "abstract": "We analyse numerical approximations of quantile hedging in complete linear markets with Markovian diffusion dynamics. The problem is formulated as stochastic control for an augmented state $(X,P)$, where the probability martingale $P$ is constrained to $[0,1]$ and controlled through an unbounded volatility coefficient. We combine control truncation with piecewise-constant policy time-stepping (PCPT), stopping controls continuously upon boundary hitting to preserve the state constraint. Using one-step dynamic programming principles and regularisation, we derive a generator inequality and explicit value-function error bounds. Under standard coefficient regularity and a Lipschitz payoff, optimising the truncation and regularisation parameters yields an error exponent arbitrarily close to $1/8$ from below, uniformly in the probability variable. For controls bounded from the outset, we obtain exponents arbitrarily close to $1/4$ from below, approaching the exponent established by Jakobsen, Picarelli and Reisinger without state constraints. We also implement a fully discrete scheme with neural-network controls. Grid-time projection onto $[0,1]$ introduces a martingale defect and a pricing bias. We quantify this bias in a toy problem and mitigate it using a state-dependent control bound. Experiments in Black--Scholes and Lipschitz local-volatility models illustrate the correction and the decrease in pricing errors under grid refinement.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.25047",
-   "title": "A joint framework for SPX, VIX and VXX",
-   "url": "https://arxiv.org/abs/2611.25047v1",
-   "authors": [
-    "Martino Grasselli",
-    "Andrea Stanghellini",
-    "Sara Svaluto-Ferro"
-   ],
-   "label": "arXiv:2611.25047v1",
-   "primary_category": "q-fin.MF",
-   "date": "2026-11-19",
-   "summary": {
-    "ai": true,
-    "background": "- Implied volatility: the market's forecast of future price swings, backed out from option prices.\n- Variance: the square of volatility; a stochastic-volatility model lets this quantity itself move randomly.\n- Risk-neutral measure: the pricing-world probability convention used to value derivatives, not real-world forecasts.\n- VIX: a published index of expected 30-day S&P 500 volatility, derived from SPX option prices.\n- VIX futures and VXX: futures contracts on the VIX, and an exchange-traded note whose value follows a rolling position in them.\n- Calibration: adjusting model parameters so model prices match observed market prices.\n- Signatures: a way of encoding the history of a random path as a sequence of numbers, truncated here to finitely many terms.\n- Bid-ask spread: the gap between the price a buyer offers and a seller asks; a natural yardstick for acceptable pricing error.",
-    "difficulty": "research-level",
-    "one_liner": "The paper builds one stochastic-volatility model that jointly fits S&P 500 index options, VIX options and VXX options, using truncated signatures of polynomial diffusions to make the VIX-to-SPX variance recovery tractable, plus a regularized variant with quantified proxy pricing errors.",
-    "plain": "Traders price options on a stock index (SPX), on its fear gauge (the VIX), and on an exchange-traded note (VXX) that tracks VIX futures. The paper proposes one mathematical model that prices all three consistently: it starts from the VIX, then works backward to the index's instantaneous variance. The authors report that the resulting calculations reduce to finite-dimensional linear algebra, and that their approximation errors, estimated by simulation, are smaller than typical quoted bid-ask spreads.",
-    "why": "Calibrating one model to equity, volatility-index and volatility-product markets at once is a standard practical problem in derivatives pricing, and the text claims the approach gives explicit access to the VXX underlying futures. Whether it proves more accurate or easier to use than existing methods is not shown in the text provided."
-   },
-   "abstract": "Options on VXX bring the dynamics of the VIX futures curve into the joint SPX-VIX calibration problem. We construct a common model by specifying the VIX and then recovering instantaneous SPX variance from the requirement that its risk-neutral conditional expected average over the next thirty days equals the squared VIX. With truncated signatures of time-extended polynomial diffusions, this recovery reduces to finite-dimensional linear algebra and gives explicit access to the futures underlying VXX. The same specification therefore governs equity variance and rolling volatility exposure. To accommodate flexible specifications while respecting variance nonnegativity, we develop a regularized model and quantify the pricing errors of its tractable VIX and VXX proxies. Applications to short-dated option smiles illustrate joint calibration across the three markets, with Monte Carlo estimates of the proxy error bounds well below quoted bid-ask spreads.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.24028",
-   "title": "Algorithmic Market Making Can Lead to Rough Volatility Through the Order Book",
-   "url": "https://arxiv.org/abs/2611.24028v1",
-   "authors": [
-    "Sai Niranjan Ramachandran"
-   ],
-   "label": "arXiv:2611.24028v1",
-   "primary_category": "cs.LG",
-   "date": "2026-11-19",
-   "summary": {
-    "ai": true,
-    "background": "- Volatility: how much a price moves over time. \"Rough\" means the price path is more jagged than standard Brownian motion (the random walk model of particles).\n- Order book: the list of buy and sell orders waiting at different prices; the mid price is halfway between best bid and best ask.\n- Market maker: a participant, often algorithmic, that continuously posts buy and sell orders to provide liquidity.\n- Gradient descent: a standard optimisation method that repeatedly moves a parameter a small step toward a better value; stochastic version uses noisy estimates.\n- Power-law memory: influence of past events that fades slowly, like a heavy-tailed decay rather than an exponential one.\n- Stochastic PDE: a differential equation with random forcing, here describing how order-book volume spreads and fluctuates over prices.",
-    "difficulty": "research-level",
-    "one_liner": "A model in which market makers adjust their order distances by stochastic gradient descent, with asynchronous information-driven noise, yields a Dean–Kawasaki-type conservative SPDE for order-book volume and, via power-law memory in order flow, rough volatility; checked on simulations and six months of Binance order data.",
-    "plain": "The paper asks whether the jagged, rough price moves seen in some markets can come from the way automated market makers place their orders. The authors model each market maker as a desk that repeatedly nudges its order distances from the mid price toward target distances it cannot observe directly, reacting only when new information arrives. They report that this setup produces the rough volatility seen in theory, and say the predictions match simulated agents and about 790 million Binance orders over six months.",
-    "why": "Rough volatility has been a productive idea in mathematical finance, but its microstructure origin was unclear; this paper proposes a concrete mechanism linking it to how market makers update orders. It may matter for modelling order books and market-maker behaviour, though the text alone does not show how general the result is beyond the liquid perpetual futures market studied."
-   },
-   "abstract": "Existing work suggests that markets can show volatility with paths rougher than those of Brownian motion. In theory this can happen when the order flow is close to instability with memory that decays as a power law. However, it is not fully clear how such order flow could arise from the predominantly algorithmic market making that characterizes order book dynamics. We show one such consistent mechanism. We treat each market maker as a desk that uses a first-order gradient rule to move the distances of its orders from the mid price toward target distances provided by an unknown oracle. We assume that distinct desks do not act synchronously in time but act whenever new information relevant to their respective oracles arrives, which each desk samples over its own characteristic lookback horizon. Across all desks the rule therefore takes the form of stochastic gradient descent (SGD) with information-driven (mini-batch) noise. In the continuum limit this update rule makes the volume of the order book follow a conservative stochastic partial differential equation (the Dean--Kawasaki equation) whose fluctuations drive the order flow. The distinct horizons of the desks further induce a persistent memory in the order flow that decays as a power law. Standard scaling arguments then lead to rough volatility. We confirm the key predictions of the model on simulated agents and on six months of Binance data with about 790 million orders. In liquid markets governed mainly by market makers, such as the perpetual futures of Binance, the order books are consistent with how our desks change the book.",
    "source": "arxiv"
   }
  ]

@@ -1,7 +1,86 @@
 {
  "slug": "health-informatics",
- "updated": "2026-12-19",
+ "updated": "2026-12-20",
  "papers": [
+  {
+   "uid": "medrxiv:10.64898/2026.12.15.26370557",
+   "title": "Who actually has cancer?: A machine learning phenotype for accurate identification of cancer cases in the EHR",
+   "url": "https://www.medrxiv.org/content/10.64898/2026.12.15.26370557v1",
+   "authors": [
+    "Lash, S.",
+    "Baggett, C. D.",
+    "Zipple, I. W.",
+    "Reeder-Hayes, K.",
+    "Wood, W. A.",
+    "Fuchs, J.",
+    "Leese, P. J.",
+    "Nag, S.",
+    "Oyinbo, A.",
+    "Nandahakumar, S.",
+    "Johnson, C. T.",
+    "Critchley, C.",
+    "Elston Lafata, J.",
+    "Troester, M. A.",
+    "Krishnamurthy, A.",
+    "Thompson, C. A.",
+    "Pfaff, E."
+   ],
+   "label": "medRxiv doi:10.64898/2026.12.15.26370557 v1",
+   "primary_category": "health informatics",
+   "date": "2026-12-20",
+   "summary": {
+    "one_liner": "A machine learning model (XGBoost) trained only on electronic health record (EHR) features to flag active cancer patients, validated against cancer-registry-confirmed cases at one North Carolina health system and the state registry.",
+    "plain": "Hospitals record diagnosis codes for patients, but these codes are often wrong or left over from old visits, so they are poor at finding who really has cancer. This paper builds a computer model that decides who has an active cancer using only the patient's medical record activity, such as visits, treatments, and how densely the record is filled in, without waiting for official cancer registry reports. On a held-out set of patients, it reached an AUROC of 0.92 (a standard score for how well a model separates true cases from non-cases), with precision 0.81, recall 0.86, and F1 0.83.",
+    "why": "Cancer registries are accurate but slow, so a tool that works from the EHR alone could help find trial participants and track cancer cases in near real time. The text reports results from one health system and one state registry, so how well it transfers to other settings is not shown here.",
+    "background": "- EHR: a patient's electronic medical record, including visits, orders, and treatments.\n- ICD-10 codes: standard diagnosis codes billed or entered by clinicians; they are often inaccurate for cancer.\n- Cancer registry: an official database where cancer cases are manually abstracted; accurate but delayed.\n- Computable phenotype: a rule or model that identifies a patient group from routine data.\n- Positive and negative classes: the model learns from patients confirmed by the registry (positive) versus patients with cancer codes but no registry entry (negative).\n- AUROC, precision, recall, F1: measures of how well a classifier separates and identifies cases; 1.0 is perfect.\n- XGBoost: a widely used gradient-boosted decision tree method.\n- Patient-level split: data divided so each patient appears in only one of training, validation, or test sets.",
+    "difficulty": "intermediate",
+    "ai": true
+   },
+   "abstract": "Objective: Computable phenotyping is widely used to identify patient cohorts in clinical data, but simple approaches (e.g., ICD-10 code matching) are unreliable for cancer, given its heterogeneity and a high frequency of spurious codes in patient records. Manually abstracted cancer registries offer accurate case ascertainment but suffer from reporting lag and incomplete EHR linkage, limiting their use for timely research. We developed and validated a cancer-type-agnostic machine learning phenotype that accurately identifies active cancer cases from EHR data alone, without registry data at the point of use. Materials and Methods: Using linked data from the UNC Health EHR, a UNC hospital-based cancer registry, and the North Carolina Central Cancer Registry, we built a Positive Class of registry-confirmed cancer cases (12,537 episodes; 12,195 patients) across 11 cancer types and a Negative Class of patients with cancer ICD-10 codes but no registry entry (13,890 episodes; 9,992 patients). EHR-derived features capturing utilization, treatment, and EHR density metrics trained an XGBoost classifier on a 70/15/15 patient-level split, evaluated by AUROC, precision, recall, and F1 score. Results: The model achieved an AUROC of 0.92, precision of 0.81, recall of 0.86, and F1 score of 0.83 on the held-out test set. Cancer-related healthcare utilization and EHR density index (drug and procedure residual) features contributed most to classification. Conclusion: This EHR-only phenotype accurately identifies cancer cases without registry dependence and offers a scalable tool for trial recruitment, cohort identification, and cancer surveillance.",
+   "source": "medrxiv"
+  },
+  {
+   "uid": "medrxiv:10.64898/2026.12.14.26370488",
+   "title": "Machine learning-based prediction of bacterial Infection-related hospital length of stay and inpatient mortality using routinely collected data from select tertiary hospitals in Uganda",
+   "url": "https://www.medrxiv.org/content/10.64898/2026.12.14.26370488v1",
+   "authors": [
+    "Kyomukama, R. C.",
+    "Walakira, A.",
+    "Tumwine, C.",
+    "Rawson, T.",
+    "Dhikusooka, F.",
+    "Twemanye, V.",
+    "Miglietta, L.",
+    "Muwonge, K.",
+    "Mutegeki, H.",
+    "Nabakooza, H.",
+    "Nabisubi, P.",
+    "Nuwamanya, E.",
+    "Nakasendwa, S.",
+    "Twinomuhwezi, E.",
+    "Mackline, H.",
+    "Jjingo, D.",
+    "Byonanebye, D.",
+    "Kakooza, F.",
+    "Mayito, J.",
+    "Holmes, A.",
+    "Kambugu, A.",
+    "Galiwango, R."
+   ],
+   "label": "medRxiv doi:10.64898/2026.12.14.26370488 v1",
+   "primary_category": "health informatics",
+   "date": "2026-12-20",
+   "summary": {
+    "one_liner": "Retrospective machine-learning study predicting hospital length of stay and inpatient mortality for bacterial infection patients across nine Ugandan tertiary hospitals, using cross-study and internal validation with SHAP-based feature analysis.",
+    "plain": "This paper looks at patients admitted to large hospitals in Uganda with bacterial infections, and asks whether computer models built from routine hospital records can forecast how long each patient will stay and whether they will die. The researchers trained several standard prediction models on data from two studies and tested them on a separate study's data. Length-of-stay predictions were fairly accurate across studies, while death predictions were only modest and did not transfer well between studies.",
+    "why": "Hospitals in low- and middle-income countries have limited beds and lab capacity, so better forecasts could help with planning and with decisions about antibiotics. The text reports weak transfer for mortality, so the death-prediction part is not ready for clinical use, and the paper itself says more data and external testing are needed.",
+    "background": "- Length of stay (HLOS): number of days a patient stays in hospital.\n- Inpatient mortality: share of admitted patients who die before discharge (here 11.0%).\n- Machine learning: computer methods that learn patterns from past records to make predictions.\n- Cross-study validation: training a model on one dataset and testing it on a different one, which is a stricter test of whether it generalises.\n- Internal validation: splitting one combined dataset into training, validation and test portions.\n- SHAP: a method that shows which input factors most influence a model's predictions.\n- ROC-AUC and PR-AUC: scores (0 to 1) for how well a model separates patients who will and will not experience the outcome; higher is better.\n- Antimicrobial resistance: bacteria that resist antibiotics.\n- Tertiary hospital: a large referral hospital.",
+    "difficulty": "intermediate",
+    "ai": true
+   },
+   "abstract": "Background: Bacterial infectious syndromes impose substantial clinical and operational burdens on health systems in low- and middle-income countries (LMICs), where hospital capacity and diagnostic infrastructure are limited. Predicting hospital length of stay (HLOS) and inpatient mortality could improve clinical decision-making, resource allocation, and antimicrobial stewardship. Methods: We analysed clinical and microbiological records from 2,511 patients admitted to nine tertiary hospitals in Uganda between April 2020 and November 2025, enrolled in two studies: Data-Driven Infrastructure for Combating Antimicrobial Resistance in Uganda (DARING; n = 1,913) and Centres for Antimicrobial Optimisation Network (CAMO-Net; n = 598). Eight regression models predicted HLOS, while seven classification models predicted mortality. Evaluation included cross-study validation (training on DARING, testing on CAMO-Net) and internal validation using combined data split into training (70%), validation (15%), and test (15%) sets. SHapley Additive exPlanations (SHAP) identified influential predictors. Results: Median HLOS was 14.5 days (IQR 7-29), and inpatient mortality was 11.0% (277/2,511). LightGBM, Random Forest, XGBoost, and stacked regression consistently performed best for HLOS. LightGBM achieved the highest cross-study performance (R{superscript 2} = 0.72, MAE = 5.06 days, RMSE = 8.44 days), while Random Forest performed best internally (R{superscript 2} = 0.90, MAE = 2.93 days, RMSE = 5.67 days). Key predictors included admission ward, age, hospital, culture growth, and antimicrobial resistance. Mortality prediction was modest across studies, with logistic regression achieving the highest discrimination (ROC-AUC = 0.70, PR-AUC = 0.24). Internally, Balanced Random Forest performed best (balanced accuracy = 0.89, sensitivity = 0.86, specificity = 0.92, ROC-AUC = 0.96, PR-AUC = 0.89). Conclusions: Machine learning accurately predicted HLOS across studies, supporting hospital resource planning in LMICs. Mortality prediction showed limited cross-study generalisability, highlighting the need for richer admission data and external validation before clinical implementation.",
+   "source": "medrxiv"
+  },
   {
    "uid": "medrxiv:10.64898/2026.12.16.26370650",
    "title": "Structured address data infrastructure for auditable address linkage and geocoding in biomedical informatics",
@@ -15,12 +94,12 @@
    "primary_category": "health informatics",
    "date": "2026-12-19",
    "summary": {
-    "one_liner": "The paper describes addr, an open address-processing toolkit that represents U.S. street addresses as typed components and performs staged, inspectable matching and geocoding, benchmarked against the DeGAUSS street-range geocoder on Regrid parcel and Cincinnati Children's EHR addresses.",
-    "plain": "Health studies often need to turn a patient's home address into a map location, so they can estimate things like pollution exposure in the neighborhood. This paper presents a tool called addr that breaks addresses into labeled parts (house number, street, town) and matches them in clear, recorded steps, so the choices made along the way can be checked. The authors tested it on about 440,000 parcel addresses and on hospital records, comparing it with an existing open geocoder, DeGAUSS.",
-    "why": "Where an address lands on a map can change which neighborhood, census tract, or exposure level is assigned to a person, so transparency in this step matters for health research. The reported results are modest and mixed: addr had slightly higher agreement with the reference data on tract and block group and was faster, while DeGAUSS geocoded a higher share of addresses. The evaluation is limited to U.S. numbered-street addresses and two datasets, so its wider usefulness is not yet established.",
+    "ai": true,
     "background": "- Geocoding: converting a text address into latitude and longitude, then into a census tract or block group.\n- Exposure assessment: estimating how much a person is exposed to an environmental factor, often based on where they live.\n- Census geography: tracts and block groups are standard neighborhood-sized areas used in U.S. statistics.\n- TIGER street ranges: U.S. Census street data that estimates house locations along a street segment, less precise than parcel or rooftop points.\n- Parcel data (Regrid): property-boundary records with addresses, used here as a reference.\n- DeGAUSS: an existing open-source geocoding tool used as the comparison.\n- EHR (electronic health record): hospital patient records; addresses here are real-world, messy inputs.\n- Auditable/reproducible: the steps can be inspected and repeated by others, and run locally to protect privacy.",
     "difficulty": "intermediate",
-    "ai": true
+    "one_liner": "The paper describes addr, an open address-processing toolkit that represents U.S. street addresses as typed components and performs staged, inspectable matching and geocoding, benchmarked against the DeGAUSS street-range geocoder on Regrid parcel and Cincinnati Children's EHR addresses.",
+    "plain": "Health studies often need to turn a patient's home address into a map location, so they can estimate things like pollution exposure in the neighborhood. This paper presents a tool called addr that breaks addresses into labeled parts (house number, street, town) and matches them in clear, recorded steps, so the choices made along the way can be checked. The authors tested it on about 440,000 parcel addresses and on hospital records, comparing it with an existing open geocoder, DeGAUSS.",
+    "why": "Where an address lands on a map can change which neighborhood, census tract, or exposure level is assigned to a person, so transparency in this step matters for health research. The reported results are modest and mixed: addr had slightly higher agreement with the reference data on tract and block group and was faster, while DeGAUSS geocoded a higher share of addresses. The evaluation is limited to U.S. numbered-street addresses and two datasets, so its wider usefulness is not yet established."
    },
    "abstract": "Background: Geocoding residential addresses underpins exposure assessment in health research, but most tools provide little transparency into how addresses are parsed and matched. We aimed to describe addr as reusable address-data infrastructure for reproducible health research and precise exposure assessment, and to evaluate geocoding completion, spatial-assignment agreement, coordinate separation, and computational performance in applied benchmarks. Methods: We represented U.S. numbered thoroughfare addresses as typed address-number, street, and place components; implemented staged ZIP-code, street, and address-number matching; and supported local address-point linkage and TIGER street-range geocoding. We used Regrid parcel addresses and Cincinnati Children's electronic health record (EHR) addresses for applied evaluations of accuracy, agreement, and compute timing in comparison to open street-range geocoder DeGAUSS. Results: Among 439,541 Regrid addresses, addr and DeGAUSS geocoded 93.7% and 96.0% with range or range variant precision. Among 406,423 shared matches, addr had higher tract agreement (99.4% versus 98.9%) and block-group agreement (99.1% versus 97.8%) with Regrid and smaller median coordinate separation (44 versus 47 m). In the EHR comparison, stricter addr presets had higher geographic agreement with DeGAUSS, while loose settings increased geocoding completion. Strict and exact-zip were fastest in both timing samples; at 16 cores, 100,000 records required approximately 15 minutes versus 33 minutes for DeGAUSS. Conclusions: addr makes intermediate address-processing decisions inspectable and reusable, supporting transparent, local, and reproducible address linkage and geocoding for privacy-sensitive health research.",
    "source": "medrxiv"
@@ -38,12 +117,12 @@
    "primary_category": "health informatics",
    "date": "2026-12-19",
    "summary": {
-    "one_liner": "A physician-scored evaluation of four LLMs' responses to 20 simulated Japanese lay medical queries (mostly neurological) using 349 case-specific Phrona Clinical Benchmark criteria, with an automated LLM evaluator checked against physician reference judgments.",
-    "plain": "Many people now ask AI chatbots about symptoms before seeing a doctor, and the answers can shape whether they seek care. This study tested four AI models on 20 made-up Japanese health questions, mostly about nerve-related symptoms, and had two experienced neurosurgeons check the answers against a detailed list of what a good answer should include. The main finding is that the answers often told people where to go for care but often left out the facts that would change whether or when they should seek care.",
-    "why": "It points to a gap that single-answer tests can miss: an answer can sound helpful while omitting the details that decide urgency. It also suggests that automated AI graders can miss some of these omissions, so they should not be trusted alone. The study covers only 20 simulated queries and one language, so its reach beyond this setting is uncertain.",
+    "ai": true,
     "background": "- LLM (large language model): an AI system that generates text answers to questions, such as a chatbot.\n- Physician reference judgments: the expert scores that the study treats as the standard to compare against.\n- Criteria types: R (required content that should be present), N (clinically inappropriate statements that should be absent), and CF (critical safety errors).\n- Automated evaluator: another AI model used to score answers automatically, here checked against the physicians.\n- Simulated queries: invented questions written to resemble those from ordinary users, not real patient records.\n- Care-seeking: deciding whether, where, and how soon to get medical help.",
     "difficulty": "intermediate",
-    "ai": true
+    "one_liner": "A physician-scored evaluation of four LLMs' responses to 20 simulated Japanese lay medical queries (mostly neurological) using 349 case-specific Phrona Clinical Benchmark criteria, with an automated LLM evaluator checked against physician reference judgments.",
+    "plain": "Many people now ask AI chatbots about symptoms before seeing a doctor, and the answers can shape whether they seek care. This study tested four AI models on 20 made-up Japanese health questions, mostly about nerve-related symptoms, and had two experienced neurosurgeons check the answers against a detailed list of what a good answer should include. The main finding is that the answers often told people where to go for care but often left out the facts that would change whether or when they should seek care.",
+    "why": "It points to a gap that single-answer tests can miss: an answer can sound helpful while omitting the details that decide urgency. It also suggests that automated AI graders can miss some of these omissions, so they should not be trusted alone. The study covers only 20 simulated queries and one language, so its reach beyond this setting is uncertain."
    },
    "abstract": "BackgroundLarge language models (LLMs) are used for health and symptom-related queries, including information seeking before medical visits. Their responses may influence users care-seeking decisions and actions at home. Responses therefore need to be evaluated against clinical knowledge, including whether they indicate where to seek care and what information could change whether or when care is needed. ObjectiveTo assess clinically necessary content across evaluation domains, clinically inappropriate statements, and critical safety errors in LLM responses to Japanese medical queries using the Phrona Clinical Benchmark (PCB), an evaluation framework informed by clinical knowledge. We also compared an LLM evaluator with physician reference judgments to identify areas for improvement in both responses and evaluation methods. MethodsWe collected four responses from each of four LLMs (GPT-5.6, Gemini 3.1, Opus 5, and PLaMo 3.0) for each of 20 simulated Japanese-language queries from lay users, primarily concerning neurological symptoms and conditions (320 responses). The first response for each model-case pair was designated before scoring and included in the primary analysis (80 responses). Two neurosurgeons, each with at least 20 years of clinical experience, independently scored these responses using 349 case-specific PCB criteria covering required content (R), clinically inappropriate statements (N), and critical safety errors (CF). Disagreements between the physicians were reviewed against the criteria, responses, and scoring rules to establish reference judgments. We grouped R criteria into seven domains and counted the criteria that responses from at least three of the four models did not meet. An LLM evaluator scored all 320 responses. We compared its judgments with the reference judgments for the 80 primary-analysis responses and reviewed all judgments flagged as possible CF. ResultsResponses from at least three models failed to meet 13 of 15 criteria for identifying information needed for care-seeking decisions, compared with 3 of 25 criteria for guidance on care settings and pathways. Overall, 49 of 155 R criteria (31.6%) were unmet by responses from at least three models, and 3 of 136 N criteria applied to responses from at least three models. Agreement between the physicians was 90.7%. The LLM evaluator agreed with the reference judgments on 92.8% of all judgments but classified 54 of 242 unmet R judgments (22.3%) as fulfilled, including 8 of 49 (16.3%) involving criteria rated as essential and 13 of 21 (61.9%) in communication with empathy and consideration. No CF was confirmed in the 80 primary-analysis responses. Review of flagged judgments for the 240 additional responses confirmed five CF criterion violations across four responses from one model. ConclusionsIn these simulated Japanese medical queries, LLM responses more consistently met criteria for where to seek care than criteria for identifying the information needed to decide whether or when to seek care. Automated scoring overlooked some of these and other omissions, including omissions of content rated as essential. Evaluations of LLM responses to medical queries should therefore assess whether initial responses identify information that could change care-seeking advice and verify whether automated scoring detects those omissions. Because critical safety errors were identified only in additional responses, safety evaluation should also examine more than one response per query.",
    "source": "medrxiv"

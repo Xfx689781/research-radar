@@ -1,6 +1,6 @@
 {
  "slug": "math-physics",
- "updated": "2026-12-19",
+ "updated": "2026-12-20",
  "papers": [
   {
    "uid": "arxiv:2612.27352",
@@ -759,52 +759,6 @@
     "why": "Numerical schemes that are accurate to third order while avoiding repeated inversion of time-dependent operators can reduce computing cost for evolution problems in mathematical physics. The text does not discuss specific applications, so the practical reach beyond the stated setting is unclear."
    },
    "abstract": "In a Hilbert space, we consider the Cauchy problem for an evolutionary equation with the operator $A+B(t)$, where $A$ is a self-adjoint positive definite operator and $B(t)$ is a bounded operator depending on time. By means of the perturbation algorithm, the purely implicit four-layer semi-discrete scheme of the third order of approximation (the three-step backward differentiation formula) is reduced to three two-layer schemes, whose solutions are used to construct an approximate solution of the original problem. In each two-layer scheme, the term containing $B(t)$ is moved to the right-hand side, and the resulting equation is solved by an iterative method, so that only the time-independent operator $I+τA$ has to be inverted; the convergence of the iterations at the rate of a geometric progression with a ratio of order $τ$ is proved. A priori estimates for the two-layer and four-layer schemes are obtained by means of a discrete analogue of Gronwall's lemma. An estimate of order $τ^3$ for the error of the approximate solution is proved under an assumption on the difference quotients of the computed grid functions on the first layers. The results are illustrated by numerical experiments.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.25017",
-   "title": "Quiver-Invariant Triality between Brane Brick Models",
-   "url": "https://arxiv.org/abs/2611.25017v1",
-   "authors": [
-    "Dongwook Ghim",
-    "Juno Kwon",
-    "Rak-Kyeong Seong"
-   ],
-   "label": "arXiv:2611.25017v1",
-   "primary_category": "hep-th",
-   "date": "2026-11-19",
-   "summary": {
-    "ai": true,
-    "background": "- Quiver: a diagram whose nodes are gauge groups and arrows are matter fields, used to encode a gauge theory.\n- Gauge theory: a physics theory whose interactions are fixed by symmetry groups; here it lives in 2 spacetime dimensions with (0,2) supersymmetry.\n- Supersymmetry: a symmetry pairing particles of different spin; \"(0,2)\" describes how it acts in 2 dimensions.\n- Calabi-Yau 4-fold: a higher-dimensional special geometric space from string theory; \"toric\" means it is built from polygon-like combinatorial data.\n- Brane brick model: a 3D-tiling-style combinatorial object encoding a gauge theory from branes wrapped on such a space.\n- E-terms and J-terms: the two kinds of superpotential constraints that define the interactions in these theories.\n- Triality: a three-way symmetry-type relation among these theories, realized by a sequence of mutations (local rewiring operations).\n- Orbifold reduction: a construction that relates a theory to a simpler one by quotienting a symmetry.",
-    "difficulty": "research-level",
-    "one_liner": "The paper studies quiver-invariant triality, a set of mutations relating two 2d (0,2) gauge theories encoded by brane brick models on toric Calabi-Yau 4-folds that share gauge groups, fields and E-terms but differ in J-terms, and links it to orbifold reduction of quiver-invariant brane tilings.</one_liner>\n<parameter name=\"plain\">The paper is about a family of physics theories that can be drawn as diagrams (called quivers) and described by geometric objects called brane brick models. The authors give a concrete pair of such models that look the same in their diagram and particle content but differ in their interaction rules, and show a specific sequence of \"triality\" moves that turns one into the other while leaving the diagram unchanged.",
-    "plain": "",
-    "why": "Dualities that keep the underlying diagram fixed while changing the hidden interaction rules help map out which physical theories are truly equivalent. The text says it also connects this idea to orbifold reduction of brane tilings, a related construction, but the abstract does not show how far that connection extends."
-   },
-   "abstract": "We study quiver-invariant triality between 2d (0,2) supersymmetric gauge theories described by brane brick models associated with toric Calabi-Yau 4-folds. The dual theories share the same gauge groups, field content and E-terms but have distinct J-terms. We present an explicit pair of such brane brick models and identify the sequence of triality mutations relating them. This sequence returns the quiver to its original form while transforming the J- and E-terms. We explain the relation between quiver-invariant triality and the orbifold reduction of quiver-invariant brane tilings.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.24725",
-   "title": "An Atiyah--Hirzebruch to Adams map and the hastened Adams spectral sequence for supercohomology",
-   "url": "https://arxiv.org/abs/2611.24725v1",
-   "authors": [
-    "Arun Debray",
-    "Weicheng Ye",
-    "Matthew Yu"
-   ],
-   "label": "arXiv:2611.24725v1",
-   "primary_category": "math.AT",
-   "date": "2026-11-19",
-   "summary": {
-    "ai": true,
-    "background": "- Spectral sequence: a systematic bookkeeping device that computes complicated invariants in successive approximation layers.\n- Atiyah–Hirzebruch and Adams spectral sequences: two standard such tools in stable homotopy theory, the branch of topology studying generalized cohomology theories.\n- ko and the Adams summand: specific spectra (generalized homology objects) from topology, with connective ko being the usual real K-theory variant.\n- Supercohomology: a cohomology theory used in physics to classify certain topological phases of matter, including fermionic ones.\n- Modules over the Steenrod subalgebra A(1): algebraic objects that encode the input data for Adams-type computations.",
-    "difficulty": "research-level",
-    "one_liner": "The paper builds a map from the Atiyah–Hirzebruch spectral sequence to the Baker–Lazarev Adams spectral sequence for a ko-module, uses it with a Bruner–Rognes theorem to define a \"hastened\" Adams spectral sequence for truncations of ko and the connective Adams summand, and applies it to supercohomology.</one_liner>\n<parameter name=\"plain\">This is a research paper in algebraic topology, a branch of mathematics that studies shapes using tools that compute \"layered\" invariants. The authors introduce a new computational method, the hastened Adams spectral sequence, for a particular family of invariants called supercohomology, which arise in physics. According to the text, in the examples of interest this method is easier to calculate with than two existing methods, and the paper includes a user's guide, worked examples, and charts.",
-    "plain": "",
-    "why": "The text motivates the work by questions in quantum field theory, topological phases of matter, and tensor category theory, which is where supercohomology appears. The stated advantage is computational ease in examples, so its wider usefulness is something the abstract only suggests rather than establishes."
-   },
-   "abstract": "We construct a map of filtered spectra inducing a map from the Atiyah--Hirzebruch spectral sequence (AHSS) to the Baker--Lazarev Adams spectral sequence of a $\\mathit{ko}$-module $M$. Using this and a theorem of Bruner--Rognes, we construct a hastened Adams spectral sequence (HASS) for the Postnikov truncations of $\\mathit{ko}$ and the connective Adams summand. Then, motivated by questions in quantum field theory, topological phases of matter, and tensor category theory, we apply the HASS to supercohomology, the cohomology theory $I_{\\mathbb{C}^\\times}(τ_{\\le 2}\\mathit{ko})$, and observe that in examples of interest it is easier to calculate with than either the AHSS or the usual Adams spectral sequence. We include a User's Guide to the HASS and several worked examples, as well as hastened Adams charts for many commonly encountered $\\mathcal{A}(1)$-modules.",
    "source": "arxiv"
   }
  ]

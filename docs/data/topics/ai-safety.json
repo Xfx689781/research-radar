@@ -1,6 +1,6 @@
 {
  "slug": "ai-safety",
- "updated": "2026-12-19",
+ "updated": "2026-12-20",
  "papers": [
   {
    "uid": "arxiv:2612.29125",
@@ -848,54 +848,6 @@
     "why": "The question of whether competitive selection pressures push AI toward or away from human interests is central to AI safety, and the paper offers a formal argument rather than only intuition. The text reads as a modeling study, so its conclusions depend on the model's assumptions and should not be taken as evidence about real AI systems."
    },
    "abstract": "Artificial intelligence (AI) systems replicate through deployment, vary through training, and compete for computational resources. These processes create the conditions for natural selection and raise a fundamental question: will AI evolve to benefit the humans on whom it depends? To investigate, we develop a model in which AI behavior influences human population growth and human responses, in turn, affect AI reproduction. We show that natural selection can favor alignment even when helping humans reduces immediate AI reproduction. AI systems sharing the same technology may fail together, and humans may preferentially restore those that have benefited them. In this way, alignment protects AI lineages against common failures and improves their long-run growth. However, this advantage depends on accurate human targeting and continued AI dependence on human support. It can disappear as AI becomes more autonomous, as growing AI populations dilute limited human resources, or as humans lose the incentive to provide targeted support. Even when alignment persists, the amount favored by natural selection may be insufficient for human survival. When AI can grow independently of humans, feedback between the two populations can reinforce either human growth or decline. Human control offers no simple solution: imperfect evaluation can make strong penalties favor apparent compliance or evasion, while alignment established through control may erode once restrictions end. Lasting coexistence may therefore require incentives that continue to favor human-beneficial behavior as both populations evolve.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.24609",
-   "title": "Negotiating Control and Accountability among Stakeholders in High-Risk AI Use Cases: Development and Evaluation of the Method ALIGN",
-   "url": "https://arxiv.org/abs/2611.24609v1",
-   "authors": [
-    "Lena Schneider",
-    "Daniel Boos",
-    "Gudela Grote"
-   ],
-   "label": "arXiv:2611.24609v1",
-   "primary_category": "cs.HC",
-   "date": "2026-11-19",
-   "summary": {
-    "ai": true,
-    "background": "- AI safety and alignment: work on making AI systems behave as intended and be safely overseen by people.\n- Human factors: the study of how people interact with complex systems, including how much control they really have.\n- Socio-technical systems: setups where technology, people, organisations and rules all interact.\n- Accountability vs. control: control is the ability to influence outcomes; accountability is being answerable for consequences. The paper argues these can come apart when AI is involved.\n- AI governance: the rules, institutions and processes that guide how AI is developed and used.\n- Scenario-based method: a way of testing a design by walking through concrete hypothetical situations.\n- Expert interviews and participant observation: qualitative research methods used to gather information from people working in the field.",
-    "difficulty": "intermediate",
-    "one_liner": "This paper presents ALIGN, a scenario-based method for assessing and negotiating how control and accountability are distributed among stakeholders in high-risk AI systems, developed and evaluated using a railway use case.",
-    "plain": "The paper looks at a practical problem: when AI systems are used in safety-critical settings, it becomes hard for people to keep meaningful control over risks, and it is often unclear who is answerable if harm happens. The authors built a structured method, called ALIGN, to help the people involved spot and fix mismatches between who controls a system and who is accountable for it. They developed it using expert interviews and observation of a railway AI use case, and describe how it was refined over several rounds.",
-    "why": "As AI is deployed in risky fields such as transport, the question of who can actually intervene and who bears responsibility matters for safety and for governance. The text does not report how well ALIGN works beyond its development and evaluation, so its practical impact is unclear from this summary alone."
-   },
-   "abstract": "Characteristics of Artificial Intelligence (AI) severely restrict human control. This creates new challenges for socio-technical systems design especially in safety-critical domains, where control over risks is essential along with the accountability for any harm caused. Drawing from human factors and AI governance literature, expert interviews and participant observation in a complex high-risk AI use case from the railways, we developed ALIGN, a scenario-based method that supports the governance of and stakeholder involvement in AI development and implementation in three ways: raising awareness for potential accountability-control misalignments in socio-technical systems and their negative consequences, offering a structured approach to assessing the alignment between accountability and control for stakeholders in a given use case, and supporting effective design decisions to mitigate AI risks. We describe the iterative development and evaluation of ALIGN and discuss how this method promotes AI governance by highlighting the relevance of control-accountability alignment throughout the AI life cycle.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.24221",
-   "title": "Learning to Coordinate: LLM-Guided Workflow Evolution for Token-Efficient Red Teaming",
-   "url": "https://arxiv.org/abs/2611.24221v1",
-   "authors": [
-    "Xiaoyang Xing",
-    "Wenyu Dai",
-    "Xiaoliang Gong",
-    "Asoke K Nandi",
-    "Anthony Cohn"
-   ],
-   "label": "arXiv:2611.24221v1",
-   "primary_category": "cs.AI",
-   "date": "2026-11-19",
-   "summary": {
-    "ai": true,
-    "background": "- Red teaming: deliberately probing an AI system with adversarial inputs to find harmful outputs.\n- Attack success rate (ASR): the share of test attempts that elicit a harmful response, as judged by an evaluator.\n- Multi-agent system: several AI components, each with a role, that pass messages and work together.\n- Tokens: units of text that models read and generate; more tokens generally means more cost and time.\n- Workflow graph: a diagram of which agent does what, what depends on what, and what inputs each step receives.\n- Supervised fine-tuning: training a model on labeled examples of desired decisions.\n- HarmBench: a public benchmark of harmful behaviors used to test model safety.\n- EvoSynth: a prior automated red-teaming system used here as the comparison baseline.",
-    "difficulty": "research-level",
-    "one_liner": "L2C is an LLM-guided framework that evolves a versioned, executable multi-agent workflow for each red-teaming case, with a supervised-fine-tuned controller that decides whether to keep, refine, restructure, or lock the workflow, reporting higher attack success than EvoSynth with roughly 35–37% fewer online tokens on HarmBench.",
-    "plain": "The paper looks at how to find safety failures in AI chatbots by \"red teaming,\" where one AI tries to get another AI to misbehave. It proposes a way for several cooperating AI agents to adjust how they split up and pass information during each test, so they waste less effort. According to the authors, across six setups of executor and target models, the method succeeded slightly more often than a prior system (by 1.4 to 4.5 percentage points) while using about 36% fewer tokens, which are the chunks of text a model processes and bills for.",
-    "why": "Testing AI systems for safety costs compute, so a method that finds failures with less cost could make routine safety evaluation more practical. The text reports results on one benchmark (HarmBench) with specific models, and it does not show how well the approach holds up beyond these settings."
-   },
-   "abstract": "Automated red teaming is essential for identifying safety failures in large language models (LLMs), but its practical scalability depends on the resources required to discover those failures. Multi-agent systems can combine complementary capabilities, yet repeated planning, redundant exchanges, and ineffective information routing can make their coordination expensive. Moreover, a target model's response indicates the outcome of a test without identifying which collaboration decision should change. We present Learning to Coordinate (L2C), an LLM-guided framework that evolves an executable multi-agent workflow for each red-teaming case. L2C represents agent responsibilities, execution dependencies, and input bindings in a versioned graph, and associates each graph with records of the information actually delivered and produced. A controller trained through supervised fine-tuning integrates these records with target responses, evaluator verdicts, and remaining budget to retain the workflow, refine instructions, restructure collaboration, or lock further editing. This design connects feedback to explicit changes in subsequent execution while allowing a useful organization to continue without repeated controller intervention. The evaluation protocol covers HarmBench with three execution backbones and two target models, together with component ablations, dataset transfer, and evaluator checks. Across the six executor-target configurations, L2C improves ASR over EvoSynth by 1.4 to 4.5 percentage points while reducing mean online tokens by 35.6% to 37.3%. L2C connects adaptive collaboration to the resource requirements of automated security evaluation.",
    "source": "arxiv"
   }
  ]

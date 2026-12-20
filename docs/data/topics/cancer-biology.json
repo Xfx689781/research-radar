@@ -1,7 +1,97 @@
 {
  "slug": "cancer-biology",
- "updated": "2026-12-19",
+ "updated": "2026-12-20",
  "papers": [
+  {
+   "uid": "biorxiv:10.64898/2026.12.12.773424",
+   "title": "Organoid-learned inference of microenvironment states reveals niche-directed therapeutic vulnerabilities",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.12.773424v1",
+   "authors": [
+    "Adnan-Awad, S.",
+    "Buchanan, A.",
+    "Bhalla, R.",
+    "Abacka, H.",
+    "Shen, Y.",
+    "Reyat, J. S.",
+    "Potluri, S.",
+    "Gurashi, K.",
+    "Watson, S. C.",
+    "Chen, P.",
+    "North, D.",
+    "Watson, E.",
+    "Brierley, C. K.",
+    "Psaila, B.",
+    "Kellaway, S. G.",
+    "Crossley, R.",
+    "Mead, A.",
+    "Gooding, S.",
+    "Khan, A. O."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.12.12.773424 v1",
+   "primary_category": "cancer biology",
+   "date": "2026-12-20",
+   "summary": {
+    "one_liner": "The paper builds patient-derived human bone marrow \"chimeroids\" to link blood-cancer cell gene activity to surrounding niche states, trains a model (OLiMPUS) to infer those niche programmes from blood-cell transcription alone, and tests two niche-directed drug targets in multiple myeloma and secondary AML.",
+    "plain": "Blood cancers grow inside bone marrow, and the surrounding support cells and signals shape how the cancer behaves and whether it resists treatment. Standard patient tests often miss this surrounding environment, so the authors grew patient-derived bone marrow models in the lab and used them to learn how cancer-cell activity relates to the environment around it. They then built a model that estimates these environment signals from cancer-cell gene activity alone, and reported that inhibiting two of the signalling pathways it pointed to slowed growth of malignant cells in lab tests.",
+    "why": "Being able to estimate tumour-surrounding environment from routine blood-cell sequencing could help study patients who lack direct environment measurements. The text reports lab inhibition results only; whether these targets matter clinically is not shown in the text provided.",
+    "background": "- Bone marrow niche: the supportive tissue (stromal, immune and connective cells and their chemical signals) surrounding blood cells.\n- Single-cell sequencing: measuring which genes are active in each individual cell, used to map cell types and programmes.\n- Transcription: the cell's process of reading genes into RNA; \"transcription alone\" means using only these gene-activity readouts.\n- Organoid / chimeroid: a small lab-grown 3D tissue model; here, a human bone marrow model engrafted with patient cells.\n- Myelofibrosis and sAML (secondary acute myeloid leukaemia): blood cancers that can arise from or alongside other blood disorders; myeloma is a cancer of plasma cells.\n- Imputation: estimating values that were not directly measured, using learned relationships with measured data.\n- Preclinical: tested in cells or animals, not yet in patient treatment trials.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "The tumour microenvironment shapes cancer progression and therapeutic resistance yet remains poorly captured in conventional patient profiling. Here, we establish patient-engrafted human bone marrow chimeroids as an experimental reference linking haematopoietic transcription to disease-associated niche states. Paired single-cell sequencing across four blood cancers reveals distinct remodelling programmes, including divergent fibro-inflammatory responses in myelofibrosis and secondary acute myeloid leukaemia (sAML). We develop OLiMPUS (Organoid-Learned iMPUtation of niche States), a model that imputes experimentally defined niche programmes from haematopoietic transcription alone. In independent patient datasets lacking direct niche measurements, OLiMPUS recovers selected disease-associated programmes, including a mast-associated state across myeloma progression without directly sampled mast cells. We validate two niche-directed targets: cyclooxygenase-2/prostaglandin signalling in multiple myeloma and activin-associated signalling in sAML, demonstrating that pharmacological inhibition reduces malignant-cell growth. Together, we establish a framework to infer unmeasured niche states from organoid-learned relationships and functionally interrogate therapeutic vulnerabilities in a patient-relevant preclinical model.",
+   "source": "biorxiv"
+  },
+  {
+   "uid": "biorxiv:10.64898/2026.12.17.774758",
+   "title": "Chromosomal instability and genomic evolution in gastrointestinal stromal tumors",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.17.774758v1",
+   "authors": [
+    "Gomez-Peregrina, D.",
+    "Aguirre-Carrillo, J. A.",
+    "Arbones, M.",
+    "Sobczuk, P.",
+    "Guscott, M. A.",
+    "Kremlyakova, Y.",
+    "Conchillo, L.",
+    "Romandini, D.",
+    "Rosell, J.",
+    "Garcia-Valverde, A.",
+    "Bauer, S.",
+    "Colombo, C.",
+    "Dufresne, A.",
+    "Rutkowski, P.",
+    "Schoffski, P.",
+    "Boye, K.",
+    "Gut, M.",
+    "Parra, G.",
+    "Morgan, C. C.",
+    "Valverde, C.",
+    "Castro-Boix, S.",
+    "Landolfi, S.",
+    "Mayor-Ruiz, C.",
+    "Stephan-Otto Attolini, C.",
+    "Fletcher, J. A.",
+    "Martinez-Jimenez, F.",
+    "Cortes-Ciriano, I.",
+    "Espejo Valle-Inclan, J.",
+    "Pillay, N.",
+    "McClelland, S. E.",
+    "Serrano, C."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.12.17.774758 v1",
+   "primary_category": "cancer biology",
+   "date": "2026-12-20",
+   "summary": {
+    "one_liner": "A multi-omic study of 148 gastrointestinal stromal tumor (GIST) biopsies, with single-cell clonal evolution and mitotic experiments, argues that chromosomal instability drives genomic evolution alongside KIT/PDGFRA oncogene dependence.",
+    "plain": "Gastrointestinal stromal tumors are cancers of the gut wall that are driven by a single faulty growth-signal switch, and they usually have relatively few genetic changes. This paper asks whether these tumors still change their chromosome structure and number as they grow and respond to drugs. The authors analyzed 148 patient samples and found many large chromosome losses and copy-number changes linked to worse outcomes, along with signs of ongoing chromosome instability.",
+    "why": "It suggests that a cancer with a simple, well-known driver can still evolve through chromosome-level changes, which may matter for how resistance to targeted drugs develops. The text reports paired biopsies hinting at this under drug treatment in some cases, but the evidence in this summary is limited to the abstract, so the broader clinical significance is uncertain.",
+    "background": "- Chromosomal instability (CIN): a tendency for cells to gain or lose whole chromosomes or chunks of them during division, creating varied genetic populations.\n- KIT / PDGFRA: growth-signaling proteins (receptor kinases) whose mutations drive most GISTs; tyrosine kinase inhibitors are drugs that block them.\n- Loss of heterozygosity (LOH): losing one of the two copies of a chromosome region, often leaving only the mutated or altered copy.\n- Whole genome duplication (WGD): the whole set of chromosomes is doubled in one event.\n- Chromothripsis: a catastrophic event where a chromosome shatters and reassembles in scrambled form.\n- Multi-omic: combining several layers of data (e.g., DNA copy number, sequencing, clinical records).\n- Mitotic phenotyping: examining cell division to see how chromosomes are sorted.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Chromosomal instability (CIN) fuels cancer evolution, but its role in oncogene-driven tumors with relatively simple genomes remains poorly understood. Gastrointestinal stromal tumor (GIST) is defined by KIT or PDGFRA dependency, low mutational burden and relatively simple karyotypes. In a clinically annotated multi-omic cohort of 148 biopsies spanning the entire spectrum of GIST clinical evolution, we uncovered pervasive chromosomal alterations associated with impaired patient outcomes. Initial near-diploid tumors accumulated loss of heterozygosity (LOH) prior to whole genome duplication (WGD), which was followed by additional numerical and structural alterations, including chromothripsis, while preserving pre-WGD LOH architecture, resulting in a distinctive loss-dominant cytogenetic model of tumor progression. Single-cell clonal evolution experiments and mitotic phenotyping demonstrated ongoing CIN and rapid karyotypic diversification, while paired biopsies suggested CIN-mediated evolution under tyrosine kinase inhibitor exposure in a subset of cases. Together, these findings establish CIN as a complementary evolutionary force alongside KIT/PDGFRA dependence.",
+   "source": "biorxiv"
+  },
   {
    "uid": "biorxiv:10.64898/2026.12.10.772826",
    "title": "Fusobacterium is associated with favourable survival in head and neck cancer and mediates tumour cytotoxicity through butyrate production.",
@@ -41,12 +131,12 @@
    "primary_category": "cancer biology",
    "date": "2026-12-19",
    "summary": {
-    "one_liner": "Retrospective patient-cohort and cell/organoid study linking higher Fusobacterium abundance in head and neck cancer to better survival, with butyrate from the bacterium identified as the main driver of tumour cell death in vitro.",
-    "plain": "Head and neck cancers are often deadly, and this study asks whether a common oral bacterium, Fusobacterium, relates to how long patients survive. Using two patient datasets, the authors found that patients with detectable or higher Fusobacterium levels tended to do better, and that no such link appeared in colorectal cancer. In lab experiments on cancer cells and patient-derived tumour organoids (small 3D cell clusters grown from patient tissue), a substance from Fusobacterium, mainly butyrate, killed tumour cells.",
-    "why": "It suggests a possible microbial link to better outcomes in head and neck cancer and points to butyrate as a candidate mechanism, which could matter for prognosis or future treatment ideas. The text does not show whether this applies to patients directly, and the evidence is largely correlational plus lab work, so the clinical implications remain unclear.",
+    "ai": true,
     "background": "- Fusobacterium: a bacterium common in the mouth and gut; it has been linked to colorectal cancer, often in a harmful way, which makes its association with better survival here notable.\n- Microbiome: the community of microbes living in and on the body.\n- Butyrate: a short-chain fatty acid made by some bacteria during fermentation; it can affect cell growth and death.\n- Cytotoxicity: the ability to kill cells.\n- Apoptosis: programmed, orderly cell self-destruction; \"intrinsic\" means triggered from inside the cell.\n- Cell cycle arrest: a stop in cell division.\n- Organoids: small lab-grown tissue models made from patient cells.\n- Observational cohorts (TCMA, MicroLearner): patient datasets analysed after the fact; they show association, not cause.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "Retrospective patient-cohort and cell/organoid study linking higher Fusobacterium abundance in head and neck cancer to better survival, with butyrate from the bacterium identified as the main driver of tumour cell death in vitro.",
+    "plain": "Head and neck cancers are often deadly, and this study asks whether a common oral bacterium, Fusobacterium, relates to how long patients survive. Using two patient datasets, the authors found that patients with detectable or higher Fusobacterium levels tended to do better, and that no such link appeared in colorectal cancer. In lab experiments on cancer cells and patient-derived tumour organoids (small 3D cell clusters grown from patient tissue), a substance from Fusobacterium, mainly butyrate, killed tumour cells.",
+    "why": "It suggests a possible microbial link to better outcomes in head and neck cancer and points to butyrate as a candidate mechanism, which could matter for prognosis or future treatment ideas. The text does not show whether this applies to patients directly, and the evidence is largely correlational plus lab work, so the clinical implications remain unclear."
    },
    "abstract": "Background: Head and neck cancers (HNCs) are aggressive, with poor survival. We explored the relevance and potential mechanism of Fusobacterium in defining HNC prognosis. Results: Patient data from The Cancer Microbiome Atlas (TCMA; N=157) and the independent MicroLearner HNC cohort (N=176) were analysed. Detectable or higher Fusobacterium abundance was associated with better survival outcomes in two independent HNC cohorts, whereas no similar associations were observed in colorectal cancer (CRC). In cell cultures and patient-derived organoids, the Fn secretome induced robust HNC cytotoxicity, with butyrate identified as the dominant effector. Fn and purified butyrate induced cell cycle arrest, metabolic stress and intrinsic apoptosis via similar pathways, attenuated in a butyrate-deficient Fn strain and, separately, by irradiation-induced suppression of butyrate production. Fusobacterium-related butyrate biosynthesis pathway abundance was enriched in patients with higher salivary Fusobacterium abundance. Human tumours with higher Fusobacterium abundance or greater inferred community-wide butyrate biosynthetic potential displayed transcriptional features concordant with biological processes observed in vitro. Conclusions: Fusobacterium is associated with favourable survival in HNC and promotes tumour apoptosis through catabolic butyrate production with potential impact in human HN-SCC behaviour.",
    "source": "biorxiv"
@@ -79,12 +169,12 @@
    "primary_category": "cancer biology",
    "date": "2026-12-19",
    "summary": {
-    "one_liner": "In breast cancer, radiotherapy raises levels of a splice isoform of galectin-9 (Gal-9Δ5, produced by skipping exon 5), which appears to help radioresistant cells protect neighbouring cancer cells and reshape the tumour's immune environment.",
-    "plain": "Radiation treatment is a standard way to treat breast cancer, but some tumours survive it and change the tissue around them. This paper looks at one protein variant, Gal-9Δ5, made from a version of the galectin-9 gene with one segment left out. The authors report that radiation increases this variant in breast cancer cells, and that it can be passed to nearby cells and push tumour samples toward immune-suppressing and more mesenchymal (invasive-like) behaviour.",
-    "why": "Radioresistance is a major reason radiotherapy fails, and the link to immune suppression could make Gal-9Δ5 a candidate target or marker. The text does not show clinical testing, so its relevance to patients is still unproven.",
+    "ai": true,
     "background": "- Radiotherapy: using high-energy radiation to kill cancer cells; some cells resist it (radioresistance).\n- Galectin-9 (Gal-9): a secreted protein that can dampen immune cell activity.\n- Splice isoform: one gene can produce several protein versions by including or skipping pieces (exons) of its message; Gal-9Δ5 skips exon 5.\n- MCF-7: a widely used breast cancer cell line, here initially radiosensitive.\n- Paracrine signalling: a cell releases substances that act on neighbouring cells, here tested using conditioned media (liquid from cultured cells).\n- Tumorospheres: small 3D clusters of cancer cells grown in culture, used as a lab model of tumour tissue.\n- miR-194-3p: a small RNA that can reduce expression of target genes; here it attenuated the radiation-induced increase.\n- The work mixes public dataset analysis, cell culture and patient-derived samples; the abstract alone gives no sample sizes or effect sizes.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "In breast cancer, radiotherapy raises levels of a splice isoform of galectin-9 (Gal-9Δ5, produced by skipping exon 5), which appears to help radioresistant cells protect neighbouring cancer cells and reshape the tumour's immune environment.",
+    "plain": "Radiation treatment is a standard way to treat breast cancer, but some tumours survive it and change the tissue around them. This paper looks at one protein variant, Gal-9Δ5, made from a version of the galectin-9 gene with one segment left out. The authors report that radiation increases this variant in breast cancer cells, and that it can be passed to nearby cells and push tumour samples toward immune-suppressing and more mesenchymal (invasive-like) behaviour.",
+    "why": "Radioresistance is a major reason radiotherapy fails, and the link to immune suppression could make Gal-9Δ5 a candidate target or marker. The text does not show clinical testing, so its relevance to patients is still unproven."
    },
    "abstract": "Radiotherapy is a cornerstone of breast cancer treatment, yet the mechanisms by which tumors adapt to irradiation and reshape their microenvironment remain elusive. Here, we uncover Gal 9{Delta}5, the dominant splice isoform of galectin 9 (Gal 9), as a key molecular link between radioresistance and immune evasion. Cross-cohort analyses of public datasets showed LGALS9 is upregulated in aggressive breast tumors, with Gal 9{Delta}5 as the predominant isoform. Radiotherapy further amplified LGALS9{Delta}5, via exon 5-skipping. In vitro, irradiation elevates Gal 9{Delta}5 in breast cancer cells, a response attenuated by miR 194 3p. Loss of Gal 9 compromised tumor survival, while radioresistant sublines produced Gal 9{Delta}5, particularly in initially radiosensitive MCF 7 cells, and protect nearby cancer cells via paracrine signaling. Conditioned media from Gal 9{Delta}5 overexpressing MCF 7 cells reprogramed patient-derived tumorospheres, inducing immunoregulatory and mesenchymal transcriptional programs. Together, these findings position Gal 9{Delta}5 as a mechanistic driver of breast cancer progression, linking radiotherapy-induced stress to tumor microenvironment remodeling and therapy evasion.",
    "source": "biorxiv"
@@ -1902,70 +1992,6 @@
     "why": "It suggests that mitochondrial stress and the mTORC1 signalling pathway could be possible targets for future cancer treatments, though the text only flags them for further investigation. It also shows that a link between a protein and drug response does not necessarily run through the mitochondria, which matters for interpreting such results."
    },
    "abstract": "Metabolic flexibility helps cancer cells survive targeted therapy, and BRAF-mutant melanoma rewires mitochondrial metabolism in response to BRAF/MEK inhibitors (BRAF/MEKi). We previously showed that connexin43 (Cx43) acts as a tumour suppressor in BRAF-mutant melanoma and enhances the response to BRAF/MEKi. Here, we investigated whether mitochondrial remodelling contributes to these effects. Cx43 upregulation promoted mitochondrial biogenesis including selective increase of CI and CV, enhanced oxidative phosphorylation (OXPHOS), and increased reactive oxygen species (ROS) production, alongside DRP1-associated mitochondrial fragmentation. Despite enhanced mitochondrial biogenesis and OXPHOS, Cx43 upregulation was associated with respiratory chain remodelling, characterised by loss of complex IV, increased ER and mitochondrial stress, and enhanced mTORC1-associated signalling. These changes were accompanied by an adaptive unfolded protein response that did not engage the pro-apoptotic ATF4-CHOP axis. Notably, BRAF/MEK inhibition largely attenuated the mitochondrial biogenesis phenotype and most of the stress markers associated with Cx43 upregulation, while promoting mitochondrial network elongation and markedly increasing mitochondrial ROS. Despite this impact, Cx43-expressing tumour cells retained higher membrane potential, ROS levels and survival under glucose-limiting conditions. Collectively, these findings reveal a dissociation between the mitochondrial effects of Cx43 and its enhancement of the response to BRAF/MEKi, highlighting the complexity of Cx43-mediated metabolic regulation in BRAF-mutant melanoma. By distinguishing mitochondrial remodelling from therapeutic sensitisation, this study provides new insights into the response to BRAF/MEK inhibition and highlights mTORC1-associated signalling and mitochondrial oxidative stress as potential therapeutic vulnerabilities for further investigation.",
-   "source": "biorxiv"
-  },
-  {
-   "uid": "biorxiv:10.64898/2026.11.16.762837",
-   "title": "B7-H3 Orchestrates Fibro-Immune Spatial Organisation in Pancreatic Cancer",
-   "url": "https://www.biorxiv.org/content/10.64898/2026.11.16.762837v1",
-   "authors": [
-    "Legrini, A.",
-    "Zhang, T.",
-    "McGuigan, M.-C.",
-    "Wood, C.",
-    "Patricia Schubert Santana, L.",
-    "McNickle, L.",
-    "Hatthakarnkul, P.",
-    "Pennel, K.",
-    "Kennedy Dietrich, C.",
-    "Doncheva, Y.",
-    "Latifi, G.",
-    "Vasquez, J.",
-    "Leslie, H.",
-    "Nixon, C.",
-    "Rakovic, K.",
-    "McLaren, A.",
-    "Doukas, M.",
-    "Edwards, J.",
-    "Jamieson, N."
-   ],
-   "label": "bioRxiv doi:10.64898/2026.11.16.762837 v1",
-   "primary_category": "cancer biology",
-   "date": "2026-11-19",
-   "summary": {
-    "ai": true,
-    "background": "- PDAC: the most common form of pancreatic cancer, usually diagnosed late and rarely responsive to treatment.\n- Desmoplastic stroma: the dense, fibrous scar-like tissue that surrounds many pancreatic tumours and can block immune cells.\n- Immune checkpoint: a molecule that can switch off immune responses; drugs targeting these are a major cancer therapy approach.\n- B7-H3 (CD276): a checkpoint-type molecule being studied as a drug target in pancreatic cancer trials.\n- Spatial profiling: measuring molecules while keeping track of where each cell sits in the tissue.\n- Neoadjuvant: treatment given before surgery to shrink a tumour.\n- Single-cell analysis: examining the features of individual cells rather than averaging across a tissue sample.",
-    "difficulty": "research-level",
-    "one_liner": "A multiscale spatial profiling study of treatment-naive resected human pancreatic ductal adenocarcinoma (PDAC) that maps B7-H3 (CD276) expression across regional and single-cell contexts and proposes it as a spatial organiser linked to a fibro-inflammatory, immunosuppressive tumour state, with a similar state reported in neoadjuvant (pre-surgery treated) samples.",
-    "plain": "Pancreatic cancer is very hard to treat, partly because the tissue around the tumour is dense with scar-like support cells and immune cells that fail to fight it. This study looked at where a molecule called B7-H3 sits within pancreatic tumour tissue, both in broad regions and in individual cells. The authors report that B7-H3 may help shape how tumour, support and immune cells are arranged, and that this pattern is linked to poorer outcomes.",
-    "why": "B7-H3 is already being tested in early-phase clinical trials for pancreatic cancer, so understanding its role in the tissue layout could inform how those treatments are interpreted. The text does not establish causation, and it is only a description of tissue patterns in a limited set of samples, so the findings are best read as hypothesis-generating."
-   },
-   "abstract": "Pancreatic ductal adenocarcinoma (PDAC) remains one of the most lethal cancers in the western world and is largely resistant to treatment. A major barrier to effective treatment is the highly desmoplastic and immunosuppressive tumour microenvironment, where the organisation of tumour, stromal and resident immune cells limit immune infiltration. B7-H3 (CD276) is an emerging immune checkpoint marker investigated in phase I and Ib/2 clinical trials in PDAC, yet its biological role within the tumour environment remains poorly understood. We performed an integrated multiscale spatial profiling study to map B7-H3 expression across regional and single-cell spatial contexts in treatment-naive resected human PDAC. Furthermore, we explored the B7-H3 landscape in the neoadjuvant setting. Our results demonstrate that B7-H3 is not simply overexpressed in cancer but may act as a spatial organiser of the PDAC microenvironment, associated with a transition from epithelial-intrinsic tumour architecture to fibro-inflammatory immune states that underpin immune suppression, aggressive disease and poor prognosis. This fibro-inflammatory state appears conserved within the neoadjuvant landscape.",
-   "source": "biorxiv"
-  },
-  {
-   "uid": "biorxiv:10.64898/2026.11.16.767111",
-   "title": "ERM proteins antagonistically control cancer invasion and metastasis via mechanosensing regulation",
-   "url": "https://www.biorxiv.org/content/10.64898/2026.11.16.767111v1",
-   "authors": [
-    "Amer, M.",
-    "McCann, J. V.",
-    "Napso Shogan, T.",
-    "Ewald, A. J.",
-    "Wolfenson, H."
-   ],
-   "label": "bioRxiv doi:10.64898/2026.11.16.767111 v1",
-   "primary_category": "cancer biology",
-   "date": "2026-11-19",
-   "summary": {
-    "ai": true,
-    "background": "- Metastasis: the spread of cancer from its original site to other organs.\n- ERM proteins: ezrin, radixin and moesin, which connect the cell's internal scaffold (actin) to its membrane.\n- Focal adhesions: anchor points where a cell grips the surrounding matrix.\n- Focal adhesion kinase (FAK): an enzyme that signals inside the cell when adhesions form and mature.\n- Mechanosensing: how cells detect and respond to physical forces such as pulling and stiffness.\n- Anchorage dependence: normal cells need to be attached to a surface to grow; metastatic cells often lose this need.\n- Contractility: the cell's internal pulling force generated by its actin and myosin network.\n- Models used: matched low- and high-metastatic breast cancer cell lines, with lung metastasis tested in animals.",
-    "difficulty": "research-level",
-    "one_liner": "In breast cancer cell models, the ERM proteins (ezrin, radixin, moesin) act as antagonistic regulators of invasion and lung metastasis, with ezrin promoting and radixin or moesin restraining these traits through effects on focal adhesions and cellular force transmission.",
-    "plain": "Cancer spreads when cells break away from a tumour, move through tissue, and form new tumours elsewhere, such as in the lungs. This study looked at three related proteins, ezrin, radixin and moesin, that link a cell's internal skeleton to its outer surface. The authors found that all three were raised in the more spreading breast cancer cells, yet removing ezrin reduced invasion and lung spread in their models, while removing radixin or moesin increased them.",
-    "why": "The paper suggests that these proteins help cancer cells sense and pull on their surroundings, and that the balance among the three may act as a checkpoint for spread. The text is only an abstract, so the size and generality of the effect are not clear from it; it may matter for thinking about mechanical targets in metastasis, but that link is a possibility rather than a demonstrated outcome."
-   },
-   "abstract": "Metastasis requires cancer cells to overcome anchorage dependence and rewire mechanosensing pathways. Here, we identify the ERM proteins ezrin, radixin, and moesin as key but antagonistic regulators of breast cancer metastasis. Expression profiling across matched low- and high-metastatic breast cancer models revealed consistent upregulation of all three ERM proteins in highly metastatic cells. Despite this, ezrin depletion reduced colony formation, invasion, and lung metastasis, whereas radixin or moesin depletion enhanced these phenotypes. Loss of radixin or moesin increased ezrin localization at the cell edge, while ezrin depletion reduced membrane-associated moesin, indicating a dynamic balance among ERM proteins. Ezrin depletion also increased focal adhesion size and number, FAK activation, and force transmission to the extracellular matrix, whereas radixin or moesin silencing produced opposite effects. Cellular force magnitude was inversely correlated with invasion, and pharmacological modulation of contractility reverted the effects of ERM depletion. These findings reveal an ERM-dependent mechanosensing checkpoint that regulates metastasis through control of adhesion dynamics and force transmission.",
    "source": "biorxiv"
   }
  ]

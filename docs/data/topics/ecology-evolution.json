@@ -1,7 +1,62 @@
 {
  "slug": "ecology-evolution",
- "updated": "2026-12-19",
+ "updated": "2026-12-20",
  "papers": [
+  {
+   "uid": "biorxiv:10.64898/2026.12.15.771850",
+   "title": "Delayed recovery of microscopic biodiversity compared to macroscopic biodiversity in restored seagrass meadow sediments",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.15.771850v1",
+   "authors": [
+    "Kesy, K.",
+    "Schuster, J.",
+    "Lattuada, M.",
+    "Brauer, A.",
+    "O Corcora, T.",
+    "Infantes, E.",
+    "Paul, M.",
+    "Schröder, B.",
+    "Stevenson, A.",
+    "Thomsen, E.",
+    "Reusch, T. B. H.",
+    "Bengtsson, M. M."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.12.15.771850 v1",
+   "primary_category": "ecology",
+   "date": "2026-12-20",
+   "summary": {
+    "one_liner": "Field study tracking how sediment prokaryotes and microbial eukaryotes versus macrozoobenthos recover over 1 to 72 months after Zostera marina transplantation in the German Baltic Sea, with a Swedish reference site.",
+    "plain": "Seagrass meadows are underwater grass beds that shelter wildlife and store carbon, but many have been lost, and restoration by replanting has had mixed results. This study followed replanted eelgrass beds in the Baltic Sea for up to two years, and one older restoration site for six years, checking the grass itself, the larger animals living in the seabed, and the microbes in the sediment. The microbes recovered much more slowly than the grass and the larger animals.",
+    "why": "It suggests that restoration success judged by plant cover and visible animals may miss slower-changing microbial communities that drive nutrient and carbon cycling. Whether this changes restoration practice depends on how microbial function is linked to ecosystem services, which the text only predicts from gene data rather than measures directly.",
+    "background": "- Seagrass (Zostera marina, eelgrass): flowering plants that grow in shallow seawater and form dense meadows.\n- Restoration by transplanting: replanting shoots from a healthy donor meadow into bare sediment.\n- Sediment microbiota: bacteria, archaea (a separate group of single-celled microbes) and microbial eukaryotes living in the seabed mud.\n- Macrozoobenthos: larger animals living on or in the seabed, such as worms and snails.\n- 16S and 18S rRNA gene sequencing: DNA-based methods for identifying which bacteria/archaea and which microbial eukaryotes are present.\n- Anaerobes and methanogens: organisms that live without oxygen; methanogens produce methane.\n- Ecosystem functions and services: processes like nutrient recycling and carbon storage that benefit ecosystems and people.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Seagrass meadows are unique habitats and biodiversity hotspots, providing coastal protection and carbon sequestration potential worldwide. However, seagrass coverage is declining, and attempts to restore lost meadows have achieved variable results. A key goal of restoration efforts is the return of biodiversity and its associated ecosystem services. Microbial biodiversity, such as sediment bacteria, archaea and microbial eukaryotes, drive key ecosystem functions in nutrient transformation and biogeochemical cycles, yet are rarely considered in restoration projects, which have largely focused on macroscopic biodiversity. We followed the development of Zostera marina meadow sediment microbiota and macrozoobenthos composition 1-2, 3, 12, and 24 months after transplanting shoots at three newly planted and bare control sites in the German Baltic Sea. A reference restoration site on the Swedish West coast was additionally sampled for microbiota diversity 72 months after transplantation. Microbial community composition and diversity was assessed using 16S and 18S rRNA gene amplicon sequencing, further allowing prediction of microbial functional traits. Seagrass establishment was successful, but showed location-specific constrains. Sites reached shoot densities of 47% - 73% of donor meadow densities within 12-24 months. While macrozoobenthos richness and composition recovered up to 85% within 24 months, prokaryotic communities only recovered up to 28% in planted sediments and remained more similar to bare sediments than donor meadows; this pattern was corroborated even after 72 months at the Swedish site. Natural meadows featured higher abundances of clades comprising obligate anaerobe, potentially fermentative sugar-degrading heterotrophs and putative methanogens. This suggests that plant influence on sediment microbiota remains limited in a two- to six-year time frame despite dense seagrass establishment. Rather, microbial recovery is likely driven by the gradual accumulation of organic matter and detritus, suggesting that sediment microbial communities and their associated ecosystem functions may require longer recovery times than eelgrass shoot density and macrofaunal communities.",
+   "source": "biorxiv"
+  },
+  {
+   "uid": "biorxiv:10.64898/2026.12.18.775214",
+   "title": "Alignment-free, multimodal phylogenetic reconstruction with hyperdimensional computing",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.18.775214v1",
+   "authors": [
+    "Vigil-Vasquez, C.",
+    "Stock, M.",
+    "Devos, D. P."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.12.18.775214 v1",
+   "primary_category": "evolutionary biology",
+   "date": "2026-12-20",
+   "summary": {
+    "one_liner": "PhyloHD is an alignment-free hyperdimensional-computing framework that builds phylogenetic trees from combined ribosomal RNA and ribosomal protein data, and the paper reports how reconstruction quality depends on hypervector size and architecture.",
+    "plain": "This paper asks whether family-tree-style diagrams of life can be built by combining different kinds of ribosome molecules (RNA and protein) without the usual step of lining up their sequences. The authors encode each molecule as a very long vector of numbers, combine those vectors, and compare them. They report that single-molecule trees roughly match trees from standard alignment methods, that combined trees often agree better with known classifications, and that they built a three-domain tree using all ribosomal components.",
+    "why": "It shows that a single shared representation can integrate heterogeneous molecular data, which could extend to other data types, but the text alone does not show how it compares with the best existing methods across all datasets. Its broader value depends on follow-up tests beyond the ribosomal case described.",
+    "background": "- Phylogenetic tree: a diagram showing how organisms are related by descent from common ancestors.\n- Sequence alignment: lining up DNA, RNA or protein letters across organisms so that matching positions can be compared; standard tree-building relies on this.\n- Ribosome: the cell's protein-making machinery, built from RNA molecules and proteins; its parts are widely used to infer the tree of life.\n- Small- and large-subunit rRNA: the two main RNA pieces of the ribosome, commonly used as evolutionary markers.\n- Hyperdimensional computing: representing data as very long random-like vectors (hypervectors) that can be combined and compared with simple arithmetic operations.\n- Hypervector size and architecture: the length of these vectors and the particular scheme used to encode them; longer vectors generally hold more information.\n- Taxonomic congruence and branch support: how well a tree matches established classifications and how confident the tree is at each split.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Phylogenetic trees describe evolutionary relationships between organisms and support research across biology. Most trees are inferred by aligning one or more molecular markers between organisms. Organisms, however, contain evolutionary information distributed across molecular components that differ in sequence type, structure and function, each differing in evolutionary speed and mode. Combining these components usually requires marker-specific preprocessing and a common correspondence among them, which limits the joint analysis of heterogeneous data. Hyperdimensional computing offers an alternative by representing different data types as high-dimensional vectors that can be combined and compared using a common set of operations. Whether this representation can preserve phylogenetic signal while integrating distinct molecular markers has remained unknown. Here we show that PhyloHD, an alignment-free framework based on hyperdimensional computing, reconstructs phylogenetic trees from unified representations of small-subunit rRNA, large-subunit rRNA and ribosomal proteins. Single-marker reconstructions closely reproduced the broad topology of alignment-based trees. Combining ribosomal components generally increased taxonomic congruence relative to individual components and alignment-based rRNA references, while integrated trees occupied interpretable positions relative to their component trees in phylogenetic tree space. Reconstruction quality and branch support increased with hypervector size, and differences among vector architectures were greatest at low dimensionality, consistent with their expected information capacity. Using this approach, we reconstruct, to our knowledge, the first-of-its-kind pan-ribosomal Tree of Life, recovering the three domains as distinct groups, an association between Archaea and Eukaryota, and monophyly in major bacterial phyla, in a three-domain topology. Because the shared representation is not restricted to ribosomal sequences, PhyloHD provides a route for incorporating other data types and levels of biological organization into system-level phylogenetics.",
+   "source": "biorxiv"
+  },
   {
    "uid": "biorxiv:10.64898/2026.12.16.774356",
    "title": "A Bayesian inference framework for trait-dependent punctuated evolution reveals geographic variation in Indo-European lexical change",
@@ -16,12 +71,12 @@
    "primary_category": "evolutionary biology",
    "date": "2026-12-19",
    "summary": {
-    "one_liner": "The paper extends a Bayesian phylogenetic model of punctuated evolution so that burst sizes and diversification rates depend on a discrete lineage trait, implements it in BEAST 2, and applies it to basic vocabulary of 161 Indo-European languages to test whether terrain ruggedness is linked to larger lexical bursts at language splits.",
-    "plain": "Languages often change most sharply when a community splits into two, rather than changing steadily over time. This study asks whether rugged terrain, which makes contact between newly separated groups harder, is linked to bigger bursts of vocabulary change at those splits. The authors built a statistical tool for this, tested it on basic word lists from 161 Indo-European languages, and report that bursts were substantially larger in high-ruggedness lineages, while evidence about overall branching and turnover rates was less conclusive.",
-    "why": "It offers a way to test a specific idea, that reduced contact speeds divergence, using language family trees, and the tool is released within a widely used platform so others can apply it. The text does not show how well the result holds beyond the sensitivity analyses reported, and the link between terrain and language change is an association rather than proven cause.",
+    "ai": true,
     "background": "- Phylogenetics: methods that infer family trees (here, language family trees) from data, and estimate how fast traits change along branches.\n- Punctuated versus gradual evolution: change concentrated at splitting events (bursts) versus steady drift along lineages.\n- Bayesian inference: a statistical approach that combines prior assumptions with data to estimate parameters with uncertainty.\n- BEAST 2: an open software platform for Bayesian evolutionary analysis.\n- Basic vocabulary: core everyday words (such as body parts or numbers) used to track language change, as in comparative linguistics.\n- Diversification and turnover rates: how fast lineages split and how fast they die out or are replaced.\n- Terrain ruggedness: a geographic measure of how rough or hilly the land is, used here as a proxy for limited contact.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The paper extends a Bayesian phylogenetic model of punctuated evolution so that burst sizes and diversification rates depend on a discrete lineage trait, implements it in BEAST 2, and applies it to basic vocabulary of 161 Indo-European languages to test whether terrain ruggedness is linked to larger lexical bursts at language splits.",
+    "plain": "Languages often change most sharply when a community splits into two, rather than changing steadily over time. This study asks whether rugged terrain, which makes contact between newly separated groups harder, is linked to bigger bursts of vocabulary change at those splits. The authors built a statistical tool for this, tested it on basic word lists from 161 Indo-European languages, and report that bursts were substantially larger in high-ruggedness lineages, while evidence about overall branching and turnover rates was less conclusive.",
+    "why": "It offers a way to test a specific idea, that reduced contact speeds divergence, using language family trees, and the tool is released within a widely used platform so others can apply it. The text does not show how well the result holds beyond the sensitivity analyses reported, and the link between terrain and language change is an association rather than proven cause."
    },
    "abstract": "Evolutionary change can be concentrated at lineage splits, a pattern known as punctuated evolution. Existing phylogenetic inference models can separate this discontinuous change from gradual evolution, but assume punctuational burst sizes follow the same distribution across lineages, irrespective of ecological or demographic context. Here we extend one such model so that diversification rates can vary through time and, together with burst-size distributions, depend on a discrete lineage type (trait). We implement and validate the model within the Bayesian inference platform BEAST~2, making it accessible to a broad user community. Applying it to basic vocabulary from 161 Indo-European languages, we test whether terrain ruggedness, which can reduce contact between newly separated communities, is associated with larger bursts of lexical change at language splits, independent of branching and extinction rates. We estimate that mean burst size is substantially larger in high-ruggedness lineages than in low-ruggedness lineages, a pattern that holds across a range of sensitivity analyses, whereas evidence for differences in net diversification and lineage turnover is less conclusive. Overall, our findings indicate that rugged terrain amplifies punctuated lexical change at language splits, consistent with reduced contact accelerating divergence between newly separated communities.",
    "source": "biorxiv"
@@ -44,12 +99,12 @@
    "primary_category": "ecology",
    "date": "2026-12-19",
    "summary": {
-    "one_liner": "A two-year camera-trap study estimates weekly calf-to-adult ratios and calves per 100 cows for the Eastern Migratory Cape Churchill caribou in Wapusk National Park, Manitoba, from calving through weaning (May 15 to Aug 20, 2022-2023).",
-    "plain": "Caribou herds in Canada are declining, and wildlife managers need to know how many calves survive to the point of weaning. This paper uses unobtrusive cameras placed in the landscape to count calves and adults over the spring and summer, then models those counts to estimate how many calves there are per 100 cows. The averaged estimate peaked in late July, at a median of 42.1 calves per 100 cows (95% confidence range 36.4 to 50.2).",
-    "why": "Calf-to-cow ratios are a standard way to gauge whether a herd is reproducing well, so a low-disturbance method for measuring them could help conservation planning for declining migratory herds. The text does not show how the camera estimates compare with other survey methods, and the authors themselves call for longer, broader multi-year monitoring before drawing firm population conclusions.",
+    "ai": true,
     "background": "- Rangifer tarandus is the scientific name for caribou/reindeer.\n- Calving (parturition) is when females give birth; weaning is when calves stop depending on milk.\n- Calf:adult or calves per 100 cows is a standard measure of herd reproductive success and recruitment (how many young join the population).\n- Camera traps are automatic cameras that photograph or film wildlife without handling or disturbing animals.\n- A median with a 95% confidence interval gives a best estimate and a range of plausible values.\n- The authors predicted calf sightings would peak in June and decline through July and August; the reported peak in late July differs from that prediction, which the text does not explain.",
     "difficulty": "intermediate",
-    "ai": true
+    "one_liner": "A two-year camera-trap study estimates weekly calf-to-adult ratios and calves per 100 cows for the Eastern Migratory Cape Churchill caribou in Wapusk National Park, Manitoba, from calving through weaning (May 15 to Aug 20, 2022-2023).",
+    "plain": "Caribou herds in Canada are declining, and wildlife managers need to know how many calves survive to the point of weaning. This paper uses unobtrusive cameras placed in the landscape to count calves and adults over the spring and summer, then models those counts to estimate how many calves there are per 100 cows. The averaged estimate peaked in late July, at a median of 42.1 calves per 100 cows (95% confidence range 36.4 to 50.2).",
+    "why": "Calf-to-cow ratios are a standard way to gauge whether a herd is reproducing well, so a low-disturbance method for measuring them could help conservation planning for declining migratory herds. The text does not show how the camera estimates compare with other survey methods, and the authors themselves call for longer, broader multi-year monitoring before drawing firm population conclusions."
    },
    "abstract": "Migratory caribou (Rangifer tarandus (L., 1758)) populations across Canada are experiencing alarming declines. Accurate estimates of calf birth rates and recruitment success are critical for developing effective conservation strategies. This study aimed to evaluate the reproductive success of the Eastern Migratory Cape Churchill caribou population in Wapusk National Park, Manitoba, Canada by estimating the weekly change and standard error in calf: adult ratios from the calving to weaning periods (May 15 to Aug 20) for two consecutive years (2022 to 2023) using an innocuous camera trap method. Calf: adult ratios were then modeled to estimate probable calf: cow ratios to facilitate comparison with other studies utilizing the standard metric of calves per 100 cows. We predicted that calf observations would peak at the end of the parturition period in June, with a steady decrease during the pre-weaning period (Jul to Aug), as this is when calves are most vulnerable to environmental changes and predation. Estimated calves per 100 cows, averaged across both years, peaked during Jul 24 to Jul 30 (median=42.1; 95% CI [36.4, 50.2])) before decreasing thereafter. A multi-year study monitoring changes in reproductive rates and recruitment across a broader geographical zone will allow for more precise analysis of population dynamics and overall reproductive and recruitment success.",
    "source": "biorxiv"
@@ -1499,50 +1554,6 @@
     "why": "It bears on whether conservation forecasts of how species will respond to warming should account for parental effects and epigenetics, not just standing genetic variation. The text reports the findings without independent replication or wider context, so their generality beyond this system is not established."
    },
    "abstract": "Climate change is imposing strong selection pressures on many wild populations, forcing them to adapt or face extinction. Conservation biology attempts to predict evolutionary responses to inform management but is hampered by a poor understanding of how variation arises. For many populations, responses to warming may rely substantially upon phenotypic plasticity, with cues from parental and offspring environments shaping development. However, how information from the environment, the genome, and the epigenome interacts to produce phenotypic variation is poorly understood. We investigated these factors, and their interactions, by using Icelandic populations of threespine stickleback (Gasterosteus aculeatus) that have adapted to geothermal warming. Using a split-temperature F1 to F2 hybrid cross, a novel morphometric approach, and reduced representation bisulphite sequencing, we elucidated the genetic architecture of transgenerational plasticity (TGP), within-generation plasticity (WGP), and that of morphological and methylation variation. This revealed that TGP and WGP have distinct genetic architectures involving different biological functions. The genetic architecture of traits was strongly influenced by both the parental and offspring thermal environments, potentially exposing different genetic variation to selection. Finally, we showed that TGP is favoured by selection and driven by the exposure of allelic variation by methylation. Our results suggested that predicting climate change responses should move beyond assessments of standing genetic variation to understand how TGP, WGP and the environment interact. More broadly, these findings improve our understanding of the processes that generate variation during adaptive divergence.",
-   "source": "biorxiv"
-  },
-  {
-   "uid": "biorxiv:10.64898/2026.11.13.766574",
-   "title": "A unifying framework for structured population dynamics in modern coexistence theory",
-   "url": "https://www.biorxiv.org/content/10.64898/2026.11.13.766574v1",
-   "authors": [
-    "Brennan, J."
-   ],
-   "label": "bioRxiv doi:10.64898/2026.11.13.766574 v1",
-   "primary_category": "ecology",
-   "date": "2026-11-19",
-   "summary": {
-    "ai": true,
-    "background": "- Coexistence theory: the study of why competing species can persist together instead of one driving the others out.\n- Population structure: differences among individuals within a species (such as strain, age, or life stage) that may change how they compete or are affected by predators.\n- Niche overlap and fitness difference: two standard measures of how similar species are in their resource use and how unequal their competitive strengths are.\n- Mutual invasibility: each species can increase when rare, which is a common test for stable coexistence.\n- Apparent competition: two prey species that seem to compete only because they share a predator.\n- Foraging-predation risk tradeoff: animals that feed more often tend to be more exposed to predators.",
-    "difficulty": "research-level",
-    "one_liner": "The paper proposes a general framework for adding within-population variation (structured populations) to modern coexistence theory, and illustrates it with three case studies: influenza substrains, competing perennial plants, and apparently competing prey with a foraging-predation risk tradeoff.",
-    "plain": "Species in nature are not uniform: individuals differ in age, size, or type, and these differences can affect whether competing species can live together. This paper offers a common way to account for such differences when studying how species coexist, and tests it on three examples. The text describes the framework and examples only at a high level, so the specific findings are not given in this summary.",
-    "why": "Several subfields of ecology have been building similar tools separately, so a shared framework could help them compare results and link population-level and community-level processes. Its practical value depends on how well the three case studies work in detail, which the provided text does not show."
-   },
-   "abstract": "Variation within populations is ubiquitous in nature, yet many models and frameworks in community ecology assume that all individuals within a population interact with the community identically. Modern coexistence theory is no exception; however, several subfields of ecology have independently been integrating coexistence theory, each asking the same underlying question: how do structured population dynamics shape coexistence outcomes? Here, I propose a unifying framework for integrating population variation into modern coexistence theory that is applicable across all fields of ecology. The application of this framework is presented in three case studies: niche overlap and fitness differences between influenza substrains, mutual invasibility between competing perennial plants, and fluctuation-dependent invasion outcomes in apparently competing prey with a foraging-predation risk tradeoff. Together, these examples illustrate the framework's broad applicability, power to resolve the interaction between population and community level processes, and its potential to reveal novel ecological phenomena.",
-   "source": "biorxiv"
-  },
-  {
-   "uid": "biorxiv:10.64898/2026.11.16.767050",
-   "title": "Making monkeys of caregivers: Evaluating the use of caregiver behaviour as social enrichment for lab-housed Rhesus and Cynomolgus Macaques",
-   "url": "https://www.biorxiv.org/content/10.64898/2026.11.16.767050v1",
-   "authors": [
-    "Vasseur, E.",
-    "Aigueperse, N.",
-    "van Vliet, R."
-   ],
-   "label": "bioRxiv doi:10.64898/2026.11.16.767050 v1",
-   "primary_category": "animal behavior and cognition",
-   "date": "2026-11-19",
-   "summary": {
-    "ai": true,
-    "background": "- Macaques (Rhesus and Cynomolgus) are monkeys widely used in biomedical research.\n- Social enrichment means improving an animal's environment through social contact, which matters for highly social species.\n- \"Pair-housed\" means two animals share a cage.\n- \"Abnormal behaviours\" are repetitive or unusual actions, such as cage-directed behaviour or stereotypies (fixed repetitive movements), often taken as signs of stress or boredom.\n- Grooming, picking through fur, is a common friendly interaction between monkeys.\n- Statistical notes: the reported F values and p-values come from comparisons; p-values near or above 0.05 are weak evidence, and several reported effects are at or above that level.\n- The study had only 8 animals, split between two groups.",
-    "difficulty": "intermediate",
-    "one_liner": "A small study of eight lab-housed pair-housed macaques tests whether caregivers interacting with them during feeding, either using human-style or monkey-like body language, can serve as added social enrichment.",
-    "plain": "Monkeys kept in research labs often have little social contact, which can lead to boredom and unhealthy repetitive behaviours. The researchers tested whether caregivers spending six minutes a day with the animals during feeding, for three weeks, could act as a source of social stimulation. Half the monkeys were approached with human-style body language and soft speech, and half with monkey-like behaviour that avoided eye contact and talking.",
-    "why": "The work bears on animal welfare in research settings, where cheap ways to reduce boredom are useful and evidence-based care guidelines are still being developed. The reported findings are modest and based on very few animals, so they are best read as preliminary, not as proof that caregiver interaction works."
-   },
-   "abstract": "Enrichment is pivotal to captive animal welfare. Social enrichment is of particular importance for social animals who, due to laboratory space or protocols, are not housed in larger groups. The objective of our study was to see if caregivers could act as an additional source of social enrichment to pair-housed research macaques. 5 adult Rhesus (Macaca Mulatta) and 3 adult Cynomolgus macaques (Macaca fascicularis) were enrolled in the study. Every day, for 3 weeks, caregivers would spend 6 minutes interacting with the monkeys during afternoon feeding. Half the monkeys received human behaviour (HB), where the caregivers interacted with the monkeys using human body language and speaking softly. The other half received monkey-like behaviour (MB), in which caregivers would attempt to imitate monkey behaviour, all the while avoiding eye-contact or speaking (both of which may be perceived as aggressive). Our results showed that monkeys were more likely to engage in interactions before feeding, indicating that this may be an ideal time to provide social enrichment. Monkeys from both groups showed a 3.5 {+/-} 1.5 (F54 = 3.34, p = 0.058) decrease in the frequency of cage-directed abnormal behaviours and a 1.2 {+/-} 0.53 (F54 = 2.78, p = 0.067) decrease in the frequency of stereotypic abnormal over the course of the experiment. In addition, all monkeys saw a 12.9 {+/-} 6.1% (F54 = 2.40, p = 0.010) increase in the proportion of time spent interacting positively with cage-mates, including a 10.6 {+/-} 4.78% (F54.1 = 2.47, p = 0.077) increase in time spent grooming. This research contributes to the enhancement of animal care by helping to establish evidence-based guidelines for the proper care of non-human primates in research. It further deepens our understanding of social enrichment provided by humans as a cost-effective way of managing boredom.",
    "source": "biorxiv"
   }
  ]

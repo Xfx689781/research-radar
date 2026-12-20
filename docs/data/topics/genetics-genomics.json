@@ -1,7 +1,91 @@
 {
  "slug": "genetics-genomics",
- "updated": "2026-12-19",
+ "updated": "2026-12-20",
  "papers": [
+  {
+   "uid": "biorxiv:10.64898/2026.12.18.775295",
+   "title": "Allele-resolved maps of imprinted gene regulation in the hypothalamus test the kinship theory across mammals",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.18.775295v1",
+   "authors": [
+    "Ferris, E.",
+    "Spotswood, R.",
+    "Steinwand, S.",
+    "Traenkner, D.",
+    "Gregg, C."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.12.18.775295 v1",
+   "primary_category": "genomics",
+   "date": "2026-12-20",
+   "summary": {
+    "one_liner": "Allele-resolved H3K27ac PLAC-seq promoter-contact maps and allelic RNA-seq in hypothalamus of reciprocal hybrid mice test whether relaxed parental conflict (monogamy, paternal care, pair bonds) leaves a regulatory signature at imprinted genes across mammals.",
+    "plain": "Some genes are switched on from only the copy inherited from one parent; this is called genomic imprinting. The kinship theory suggests such genes evolved from a tug-of-war between mother and father over how much the offspring should take, and that species where parents cooperate (monogamy, paternal care) should show weaker imprinting. The authors mapped which distant DNA regions physically contact imprinted genes in the mouse hypothalamus, separating the two parental copies, and then checked for a similar pattern in conserved DNA across mammals.",
+    "why": "It is a direct test of a long-standing evolutionary explanation for imprinting, and the result is a negative one: the regulatory elements show no detectable signal of relaxed conflict. Its weight depends on the cross-mammal comparison, which the text describes only briefly, so the conclusion should be read as a result from this dataset rather than a settled answer.",
+    "background": "- Genomic imprinting: for certain genes, only the maternal or only the paternal copy is active.\n- Kinship theory: an evolutionary idea that imprinting arises from conflict between maternally and paternally inherited genes over offspring resources.\n- Promoter contacts: a promoter is the switch where a gene starts; distant regulatory DNA can loop over to touch it. PLAC-seq is a lab method that detects these physical contacts, and H3K27ac is a chemical mark on active DNA regions used to locate them.\n- Allelic RNA-seq: measuring gene activity separately for each parental copy, using genetic differences between two mouse strains in reciprocal hybrids.\n- Conserved elements and accelerated evolution: DNA sequences shared across species that have changed faster than expected in certain lineages.\n- Hypothalamus: a brain region involved in hormones and behaviour.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Kinship theory proposes that genomic imprinting evolved from conflict between maternally and paternally inherited genes over maternal investment, and predicts that genetic monogamy and paternal care, which align the parents' interests, relax selection on imprinted genes. This prediction is largely untested, because imprinting has been measured in few mammals and the brain regulatory elements of imprinted genes are largely unmapped. Here we built allele-resolved maps of promoter contacts (H3K27ac PLAC-seq) from the hypothalamus of reciprocal hybrid mice alongside allelic RNA-seq. The maps link 1,673 distal regions to 145 imprinted genes and identify 790 contacts at 77 of them that favour one parental allele, 84% toward the expressed allele. Contacts favoured the expressed parental allele for 108 of 145 imprinted genes (74%), and genes with significant parental contact bias were almost all imprinted (72% versus 0.5% of other genes). Such bias was largely confined to known imprinted domains, apart from one new candidate, Col22a1. Across mammals, conserved elements accelerated in lineages with genetic monogamy, paternal care or pair bonds were not concentrated at imprinted-gene contacts, even in the lineages with the strongest evidence for these traits. These regulatory elements therefore carry no detectable signature of relaxed parental conflict.",
+   "source": "biorxiv"
+  },
+  {
+   "uid": "biorxiv:10.64898/2026.12.16.774511",
+   "title": "The development-specific genetic regulatory effects in chickens",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.16.774511v1",
+   "authors": [
+    "An, B.",
+    "Zheng, J.",
+    "Yang, Z.",
+    "Liu, P.",
+    "Li, Z.",
+    "Zhu, D.",
+    "He, Z.",
+    "Zeng, X.",
+    "Guan, D.",
+    "Li, H.",
+    "Gong, M.",
+    "Lin, B.",
+    "Zhang, Z.",
+    "Liu, X.",
+    "Zheng, W.",
+    "Zhang, T.",
+    "Liu, D.",
+    "Ying, F.",
+    "Li, S.",
+    "Pan, Z.",
+    "Zhao, P.",
+    "Cui, H.",
+    "Wang, Q.",
+    "Liu, L.",
+    "Li, Q.",
+    "Zheng, M.",
+    "Zhou, H.",
+    "Zhao, X.",
+    "MacHugh, D. E.",
+    "Lund, M.",
+    "Janss, L.",
+    "Li, B.",
+    "Crooijmans, R.",
+    "Wen, J.",
+    "Zhang, H.",
+    "Hou, Y.",
+    "Liu, R.",
+    "Fang, L.",
+    "Zhao, G."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.12.16.774511 v1",
+   "primary_category": "genomics",
+   "date": "2026-12-20",
+   "summary": {
+    "one_liner": "Chicken-dGTEx maps how genetic variants regulate gene expression across 16 tissues, three postnatal ages, and both sexes in commercial broilers, with a single-nucleus atlas of 84 cell types and links to metabolite and trait GWAS.",
+    "plain": "Genes are switched on or off at different strengths depending on a chicken's genetic makeup, and this study asks whether those effects change as the bird grows. The team measured gene activity in 16 body tissues from 942 commercial broilers at days 1, 20 and 40 after hatching, and also profiled over 860,000 individual cell nuclei. They report that the genetic control of gene activity varies by tissue, sex and age.",
+    "why": "The work offers a public-style reference dataset for linking early-life gene regulation to traits seen later, such as growth and metabolism, and for studying how intensive breeding has shaped chickens. The text does not show how far these links will hold up in practice, so the practical value remains to be tested by others.",
+    "background": "- Gene expression: how much a gene is turned on, measured here by RNA sequencing (reading the RNA copies in a sample).\n- Regulatory variant: a small DNA difference between individuals that changes how strongly a nearby gene is expressed.\n- Whole-genome sequencing: reading an animal's full DNA so variants can be identified.\n- GWAS (genome-wide association study): a scan that finds genetic variants statistically linked to a trait.\n- Single-nucleus transcriptomics: measuring gene activity in individual cell nuclei, which separates cell types within a tissue.\n- Broilers vs. indigenous chickens: fast-growing commercial meat birds versus traditional local breeds, used for comparison.\n- Postnatal stages: ages after hatching.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "How the regulatory effects of genomic variants shift across development to influence complex and adaptive traits remains poorly understood. Here, we present Chicken developmental Genotype-Tissue Expression (Chicken-dGTEx) project, an integrative resource comprising 14,659 RNA-seq datasets and matched whole-genome sequencing from 942 commercial broilers across 16 primary tissues, three postnatal stages (days 1, 20, and 40), and balanced sexes, complemented by a single-nucleus transcriptomic atlas of 861,863 nuclei spanning 84 cell types. We uncover extensive developmental dynamics in genetic regulation of gene expression characterized by pronounced tissue, and sex specificity. Integrating these regulatory effects with genome-wide associations for 1,496 metabolites and 60 complex traits links early developmental regulation to phenotypic variation later in life. Comparisons with indigenous chicken populations further implicate development-dependent regulatory variants in the effects of intensive artificial selection during modern broiler breeding, while cross-species analyses suggest conserved vertebrate regulatory mechanisms. Together, Chicken-dGTEx provides a valuable resource for investigating developmental genetic regulation, complex traits, and artificial selection, and comparative biology.",
+   "source": "biorxiv"
+  },
   {
    "uid": "biorxiv:10.64898/2026.12.16.774678",
    "title": "Human germline mutation hotspots span multiple genomic scales and highlight a prominent role of maternal mutagenesis",
@@ -15,12 +99,12 @@
    "primary_category": "genomics",
    "date": "2026-12-19",
    "summary": {
-    "one_liner": "The paper introduces HOTSPOTS, a wavelet-based method for finding localized regions of elevated mutation density across scales, and applies it to putatively neutral variants from 54,773 European and African-ancestry genomes in gnomAD to map seven mutation types.",
-    "plain": "Mutation rates in human DNA are not uniform; some stretches of the genome pick up changes far more often than others. The authors built a new statistical tool that finds these clusters of elevated mutation at several different sizes, and tested it on tens of thousands of genomes. They report that these hotspots are shared between populations and are enriched for new mutations, with hotspots for most mutation types showing more mutations inherited from mothers than from fathers.",
-    "why": "Knowing where and why mutations cluster matters for understanding inherited disease risk and how the genome evolves. The maternal bias suggests that processes specific to the female germline, such as those in egg cells, contribute to regional mutation differences; the text does not establish the underlying mechanisms, so this remains a suggestion supported by the authors' analysis.",
+    "ai": true,
     "background": "- Germline mutations are changes in DNA passed from parents to children, arising in egg or sperm cells.\n- De novo mutations are new changes present in a child but not in either parent.\n- Mutation density means how many changes occur per stretch of DNA; a hotspot is a region where this is unusually high.\n- Wavelets are a mathematical technique for analyzing patterns at multiple scales at once, here used to find clusters of different sizes (roughly 100 kilobases to 10 megabases).\n- gnomAD is a large public database of human genome sequences; \"putatively neutral\" variants are those assumed to have little effect on fitness.\n- The maternal versus paternal comparison concerns which parent's germline the mutations came from.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The paper introduces HOTSPOTS, a wavelet-based method for finding localized regions of elevated mutation density across scales, and applies it to putatively neutral variants from 54,773 European and African-ancestry genomes in gnomAD to map seven mutation types.",
+    "plain": "Mutation rates in human DNA are not uniform; some stretches of the genome pick up changes far more often than others. The authors built a new statistical tool that finds these clusters of elevated mutation at several different sizes, and tested it on tens of thousands of genomes. They report that these hotspots are shared between populations and are enriched for new mutations, with hotspots for most mutation types showing more mutations inherited from mothers than from fathers.",
+    "why": "Knowing where and why mutations cluster matters for understanding inherited disease risk and how the genome evolves. The maternal bias suggests that processes specific to the female germline, such as those in egg cells, contribute to regional mutation differences; the text does not establish the underlying mechanisms, so this remains a suggestion supported by the authors' analysis."
    },
    "abstract": "Mutation rates vary across the human genome, yet their spatial organization and underlying mechanisms remain poorly understood. We introduce HOTSPOTS, a wavelet-based method for detecting localized elevations in mutation density across genomic scales. Simulations demonstrate that the method is accurate and outperforms fixed-window approaches. Application to putatively neutral variants from 54,773 genomes of European and African ancestry in the Genome Aggregation Database identifies hotspots across seven mutation types that vary in genomic coverage (1--14% of the genome) and characteristic spatial scales (100kb -- 10Mb). These hotspots are conserved between populations and enriched for de novo mutations but exhibit mutation type-specific associations with genomic features. Notably, hotspots for most mutation types show greater enrichment for maternal than paternal mutations, implicating both female germline-specific and sex-shared mutational processes in shaping regional heterogeneity. Our findings establish a framework for multiscale hotspot discovery and provide new insights into the mechanisms underlying mutation rate variation.",
    "source": "biorxiv"
@@ -39,12 +123,12 @@
    "primary_category": "genomics",
    "date": "2026-12-19",
    "summary": {
-    "one_liner": "A chromosome-level, haplotype-resolved reference genome (696 Mb, scaffold N50 30.46 Mb) for the Australian mulloway (Argyrosomus japonicus), assembled from Hi-C and HiFi sequencing, with BUSCO and Compleasm completeness of 99.6–99.9%.",
-    "plain": "Mulloway is a large saltwater fish caught by anglers, commercial fishers and Indigenous cultural fishers along Australian coasts. This paper reports building a near-complete, high-quality map of its genetic code (its genome) from Australian fish, which had not existed before. The authors list 23,295 protein-coding genes and report that the assembly is very complete by standard checks.",
-    "why": "A reference genome is the baseline that later studies compare against, so this one is meant to support work on how mulloway populations differ genetically and how stocking or moving fish between areas could affect them. The text does not report any population-level results, so its practical value for management is still to be shown by future resequencing work.",
+    "ai": true,
     "background": "- Genome: the full set of DNA instructions in an organism; a \"reference genome\" is a draft against which other individuals are compared.\n- De novo assembly: stitching short DNA reads together without an existing template.\n- HiFi and Hi-C: two sequencing methods; HiFi gives long, accurate reads, and Hi-C captures which DNA segments sit close together in the cell, helping order them into chromosome-sized pieces.\n- Haplotype-resolved: the two copies of each chromosome (one from each parent) are assembled separately.\n- N50: a size measure where half the genome lies in pieces at least this long; larger means more contiguous.\n- BUSCO / Compleasm: tools that check what share of expected single-copy conserved genes is found in the assembly.\n- Outbreeding depression: loss of fitness when genetically distinct populations interbreed.",
     "difficulty": "intermediate",
-    "ai": true
+    "one_liner": "A chromosome-level, haplotype-resolved reference genome (696 Mb, scaffold N50 30.46 Mb) for the Australian mulloway (Argyrosomus japonicus), assembled from Hi-C and HiFi sequencing, with BUSCO and Compleasm completeness of 99.6–99.9%.",
+    "plain": "Mulloway is a large saltwater fish caught by anglers, commercial fishers and Indigenous cultural fishers along Australian coasts. This paper reports building a near-complete, high-quality map of its genetic code (its genome) from Australian fish, which had not existed before. The authors list 23,295 protein-coding genes and report that the assembly is very complete by standard checks.",
+    "why": "A reference genome is the baseline that later studies compare against, so this one is meant to support work on how mulloway populations differ genetically and how stocking or moving fish between areas could affect them. The text does not report any population-level results, so its practical value for management is still to be shown by future resequencing work."
    },
    "abstract": "Mulloway (Argyrosomus japonicus) is a saltwater fish species found in Australia and distributed across the Pacific and Indian Oceans. It is an important target species for recreational, commercial and cultural fisheries in Australian estuaries and coastal regions... Whole-genome data provide an ideal resource for understanding fine-scale genetic structure among populations and is useful for fisheries management approaches such as stocking, where the translocation of genes and outbreeding depression is a risk. As a complete nuclear genome sequence for Australian mulloway is currently unavailable, the primary aim of this study was to generate a high-quality reference genome. Using Hi-C and HiFi sequencing technologies, the genome sequence data reads were generated, which were used to reconstruct the whole genome through de novo assembly at the chromosomal level. The resulting high-quality haplotype-resolved genome assembly has a total size of 696 Mb, with scaffold and contig N50 values of 30.46 Mb and 19.59 Mb, respectively. Benchmarking Universal Single-Copy Orthologs (BUSCO) analysis showed completeness scores of 99.7% for the genome and 99.6% for the proteome. Compleasm benchmarking produced similarly high completeness scores of 99.9% and 99.7% for the genome and proteome, respectively. Genome annotation identified 23,295 protein-coding genes. This study will provide a foundation for resequencing mulloway from various locations, which will help to understand the genetic structure, evolution of those populations and sustainable management of the species.",
    "source": "biorxiv"
@@ -1608,66 +1692,6 @@
     "why": "Vertebral fractures are a major concern in bone disease, and the text suggests that genetic studies done in one bone may not carry over to another or to different diets. The paper identifies candidate genes at several high-priority loci, but the text does not show whether these hold up in humans, so the link to clinical bone health remains unestablished."
    },
    "abstract": "Vertebral fracture risk is influenced by trabecular bone (Tb) microarchitecture, a phenotype that is regulated by genetic and environmental factors. We examined the genetic architecture of Tb microarchitecture in the fifth lumbar vertebra (L5) and its modification by dietary calcium (Ca). Male mice from 51 BXD recombinant inbred lines were fed adequate (0.5%) or low (0.25%) Ca diets from 4 to 12 weeks of age. Micro-computed tomography (CT) was used to assess seven L5 Tb phenotypes, and the response to Ca restriction (RCR) was calculated for each phenotype. Quantitative trait loci (QTL) were identified by composite interval mapping and compared with previously reported femoral Tb QTL from the same mice. Genetic background significantly influenced all L5 phenotypes and their responses to Ca restriction. We identified 127 QTL distributed across 61 loci. First, very few L5 QTL overlapped those previously identified in the femur, providing strong evidence for skeletal site-specific genetic regulation of Tb microarchitecture. Second, QTL detection was strongly dependent on dietary Ca, with only 4 of 33 loci identified under adequate Ca intake also detected under low Ca intake. Third, QTL controlling the RCR were largely distinct from those controlling L5 phenotypes under either dietary condition. Many loci affected multiple phenotypes, suggesting shared genetic regulation of Tb characteristics. Integration of genetic variation, expression QTL, and existing functional evidence identified plausible candidate genes at several high-priority loci. Together, these findings demonstrate that genetic regulation of Tb microarchitecture is both skeletal site-specific and diet-dependent, and that adaptation to dietary Ca restriction has a distinct genetic component.",
-   "source": "biorxiv"
-  },
-  {
-   "uid": "biorxiv:10.64898/2026.11.17.767085",
-   "title": "ChIMe-seq enables multimodal epigenetic profiling in single molecules and single cells",
-   "url": "https://www.biorxiv.org/content/10.64898/2026.11.17.767085v1",
-   "authors": [
-    "Verity-Legg, J.",
-    "Joly-Smith, E.",
-    "Straver, R.",
-    "Mourragui, S.",
-    "Clark, S.",
-    "Bhardwaj, V.",
-    "Blotenburg, M.",
-    "Mattiroli, F.",
-    "Torres-Garcia, S.",
-    "Reik, W.",
-    "de Ridder, J.",
-    "Zeller, P.",
-    "van Oudenaarden, A."
-   ],
-   "label": "bioRxiv doi:10.64898/2026.11.17.767085 v1",
-   "primary_category": "genomics",
-   "date": "2026-11-19",
-   "summary": {
-    "ai": true,
-    "background": "- Epigenetics: chemical marks that change how genes are read without altering the DNA sequence.\n- Nucleosome: a unit of DNA wound around histone proteins; its position affects gene access.\n- Histone modification: chemical tags on histone proteins that signal active or silent chromatin.\n- DNA methylation: addition of a methyl group to DNA, often linked to gene silencing.\n- Single-molecule and single-cell sequencing: reading the DNA of individual strands or cells rather than averaging over a mixed population.\n- Methyltransferase: an enzyme that adds methyl groups; here it is used to write marks onto DNA near histones as a readout.\n- Short-read vs long-read sequencing: short reads cover small DNA fragments; long reads cover much longer stretches, keeping more context.",
-    "difficulty": "research-level",
-    "one_liner": "ChIMe-seq is a method that uses an exogenous methyltransferase to tag histone-modification and nucleosome context on long DNA, allowing histone marks, DNA methylation and nucleosome positioning to be profiled together in single molecules and single cells.",
-    "plain": "Cells control which genes are active using several chemical layers that sit on or around DNA, such as tags on the histone proteins DNA wraps around and methyl marks on DNA itself. This paper describes a new lab method, ChIMe-seq, that reads several of these layers from the same DNA strand and from individual cells at once. The authors report that DNA methylation tracks how densely nucleosomes (DNA-packing spools) sit in a region, and that this relationship changes depending on nearby histone marks and cell type.",
-    "why": "Most existing methods measure only one epigenetic layer at a time, or chop DNA into short pieces that lose information about which marks occur together. Being able to see several layers on the same molecule may help explain how these controls coordinate, though the text does not show how broadly the method will be adopted or how it performs against existing tools."
-   },
-   "abstract": "Recent advances in single-cell and single-molecule sequencing have enabled high-resolution characterization of epigenetic states. However, methods that jointly measure multiple layers of epigenetic regulation within the same molecules and cells remain limited. Here, we developed Chromatin Immuno-Methylation sequencing (ChIMe-seq), a multimodal approach that simultaneously profiles histone modifications, DNA methylation, and nucleosome positioning genome-wide in single molecules and single cells. In contrast to recent approaches that rely on enzymatic fragmentation, ChIMe-seq preserves long DNA molecules by using a methyltransferase to deposit exogenous methylation marks that report on proximal histone modifications. This enables integration of multiple epigenetic features within individual molecules and supports short-read, long-read, and single-cell sequencing. These multimodal measurements are integrated into a novel mathematical framework that captures the coupling between nucleosome positioning, histone modifications, and DNA methylation. Both single-molecule and single-cell analyses reveal that DNA methylation is linked to nucleosome density in a manner modulated by local histone modifications, whilst differences in nucleosome:DNA structures are observed depending on epigenetic context and cell-type. Together, these results establish ChIMe-seq as a framework to investigate multifaceted epigenetic coordination across scales, from single-nucleotide resolution to long-range chromatin organization in single molecules and single cells.",
-   "source": "biorxiv"
-  },
-  {
-   "uid": "biorxiv:10.64898/2026.11.17.767299",
-   "title": "FULL-seq reveals isoform-specific regulatory architecture in single cells",
-   "url": "https://www.biorxiv.org/content/10.64898/2026.11.17.767299v1",
-   "authors": [
-    "Wang, M.",
-    "Qi, J.",
-    "Monticolo, F.",
-    "Chen, X.",
-    "Qiao, A.",
-    "Zou, L.",
-    "Shu, J."
-   ],
-   "label": "bioRxiv doi:10.64898/2026.11.17.767299 v1",
-   "primary_category": "genomics",
-   "date": "2026-11-19",
-   "summary": {
-    "ai": true,
-    "background": "- Gene regulation: cells control how much of each gene is made, often by switching chromatin (DNA packaged with proteins) between open and closed states.\n- Transcription start site (promoter): the position where a gene's copying into RNA begins.\n- Isoform: alternative versions of a gene's product, here produced by different starting points.\n- Alternative first exon (AFE): the first coding-region segment of an RNA, which differs depending on which promoter is used.\n- Single-cell multiomics: measuring two or more kinds of molecular data from the same individual cell.\n- Transcription factor: a protein that binds DNA to turn genes on or off.\n- CRISPRi: a gene-silencing technique that blocks gene activity without cutting DNA.\n- Metastasis: cancer spreading from its original site to other organs.",
-    "difficulty": "research-level",
-    "one_liner": "FULL-seq is a single-cell method that jointly measures chromatin accessibility and full-length transcripts in the same cell, linking promoter/regulatory elements to alternative first-exon usage in multi-promoter genes, and applies this to colorectal cancer metastasis-associated CALB1 programs.",
-    "plain": "Many genes can be switched on from several different starting points, producing different versions of the same gene product. This paper introduces FULL-seq, a method that reads, in each individual cell, both which parts of the DNA are open for switching on and which full-length versions of the messages are being made. Applied to cancer cells, it found programs tied to specific starting points that the usual gene-level view misses, including ones linked to metastasis, and reducing one of them (CALB1) slowed cell migration in lab tests.",
-    "why": "Standard gene-level measurements can average out differences between versions of a gene that behave differently, so this approach may reveal regulatory control hidden from current tools. The link to metastasis and the CRISPRi migration experiment are a potential route to new mechanistic or therapeutic questions, but the text alone does not establish clinical relevance, and the cohort and cell-line evidence is limited in scope."
-   },
-   "abstract": "Gene regulation is commonly modeled at the gene level, yet genes express multiple isoforms from distinct transcription start sites whose regulatory architecture is not resolved by current approaches. Here we introduce FULL-seq, a scalable single-cell multiomic platform that jointly profiles chromatin accessibility and full-length transcript coverage from the same cell, enabling direct coupling of regulatory elements to alternative first exon (AFE) usage. FULL-seq achieves high sensitivity for both transcriptome and chromatin accessibility while providing transcript-wide coverage across mRNAs up to 15 kb with precise exon-level mapping. We uncover diverse promoter-AFE regulatory architectures, revealing distinct transcription factor programs across alternative first exons of the same gene, and show that gene-level annotation frameworks can obscure regulatory relationships in multi-promoter genes. Applying FULL-seq to human cancer cells further reveals metastasis-associated AFE programs that are not apparent from gene-level expression. These AFE programs were reproduced in independent colorectal cancer cell-line datasets, and CALB1 AFE activation was observed in a subset of liver metastases from an independent patient cohort. Furthermore, CRISPRi-mediated repression of metastasis-associated CALB1 AFEs reduced colorectal cancer cell migration. Together, our findings establish alternative promoter and first-exon usage as a functionally relevant layer of gene regulation and demonstrate that FULL-seq enables regulatory relationships and cellular phenotypes to be connected at the promoter-isoform level.",
    "source": "biorxiv"
   }
  ]

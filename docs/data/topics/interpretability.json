@@ -1,6 +1,6 @@
 {
  "slug": "interpretability",
- "updated": "2026-12-19",
+ "updated": "2026-12-20",
  "papers": [
   {
    "uid": "arxiv:2612.27328",
@@ -809,51 +809,6 @@
     "why": "Solar forecasts feed into grid planning and electricity trading, so trustworthy error estimates matter, and the paper's emphasis on comparable benchmarks and honest validation addresses a real problem in the field. The results come from a single small plant and one dataset, so they show what happened there rather than a general rule."
    },
    "abstract": "Machine learning (ML) is now a standard tool for forecasting the output of solar photovoltaic (PV) plants, yet published accuracy figures are often hard to compare and harder to trust. Many studies validate with random splits, report no reference forecast, and present feature attributions without saying what they can and cannot show. This paper reviews the main families of ML methods for PV power forecasting and resource assessment, from tree ensembles to deep and foundation models, and sets out a reproducible workflow that combines automated model search with explainable AI. The workflow is then tested on an openly available dataset: a 16.32 kWp plant in Porto, Portugal, forecast one day ahead from a 4 km numerical weather prediction grid. Over a full test year, the best models reach a normalised root mean square error (nRMSE) of 11.6% of installed capacity, about half the error of smart persistence. The choice of input features changed accuracy far more than the choice among strong algorithms, and shuffled cross-validation was mildly optimistic. After conformal calibration, the nominal 80% prediction intervals covered 81.7% of observations, against 64.5% before. SHAP rankings stayed stable when the model was retrained on different periods but shifted when correlated inputs were removed, so attributions should be read as properties of a model rather than of the plant. The paper closes with practical lessons and open problems, including deployment on edge hardware and the effect of a changing climate.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.25165",
-   "title": "Separating Interpretability and Reconstruction in Sparse Autoencoders",
-   "url": "https://arxiv.org/abs/2611.25165v1",
-   "authors": [
-    "Anh Tien Nguyen",
-    "Dimitris Samaras",
-    "Mahdi S. Hosseini"
-   ],
-   "label": "arXiv:2611.25165v1",
-   "primary_category": "cs.LG",
-   "date": "2026-11-19",
-   "summary": {
-    "ai": true,
-    "background": "- Neural network representation: the numerical internal signals a model uses for an input such as an image or sentence.\n- Autoencoder: a model that compresses an input into a code and then tries to rebuild the original from that code.\n- Sparse autoencoder (SAE): an autoencoder that forces only a few code entries to be active at once, so each entry tends to correspond to a distinct idea.\n- Reconstruction fidelity: how closely the rebuilt signal matches the original.\n- Monosemanticity: a score for whether a code feature corresponds to one clear concept rather than several mixed ones.\n- Decorrelation loss: a training penalty that discourages two outputs from carrying the same information.\n- Steering: nudging a model's behavior by adjusting its internal features.",
-    "difficulty": "research-level",
-    "one_liner": "DualSAE augments a standard sparse autoencoder with a plug-in Residual Branch, decorrelated from a Sparse Branch, so that interpretability and reconstruction fidelity are handled by separate components.",
-    "plain": "Researchers study how to break a neural network's internal signals into simple, human-readable pieces. A common tool does this with one set of pieces that must both explain the signal accurately and be easy to interpret, but those two goals may pull against each other. The paper proposes splitting the job into two parts: one part keeps the main meaning, and a second part captures the leftover details, with a penalty that keeps the two parts from overlapping.",
-    "why": "The paper reports gains in reconstruction accuracy (about 29%) and in a measure of interpretability called monosemanticity (about 34%) across vision and language tests, plus improvements in topic modeling, hypothesis generation, and steering a language model. These are the authors' own reported averages from the abstract, and the text does not show how robust they are beyond those experiments. It may matter for efforts to understand what large AI models represent internally."
-   },
-   "abstract": "Sparse Autoencoders (SAEs) are effective tools for mechanistic interpretability by decomposing neural representations into sparse and interpretable features. However, a single sparse representation in traditional SAEs is responsible for both reconstruction fidelity and interpretability, which are not guaranteed to align. To separate these objectives, we propose DualSAE, a modular framework that augments standard SAEs with a plug-in Residual Branch. A standard SAE serves as the Sparse Branch, learning a sparse code that contains the dominant semantics of the input. The added Residual Branch models the non-semantic information omitted by the Sparse Branch. We ensure that the contributions of the two branches towards the overall reconstruction have minimal overlap through a decorrelation loss. We also adopt a two-stage training strategy that first stabilizes sparse representation learning before coupling with the Residual Branch. Across diverse encoder-SAE configurations on two vision datasets and two language corpora, DualSAE achieves mean relative improvements of approximately 29% in reconstruction fidelity and 34% in interpretability (measured by monosemanticity score). Moreover, with more interpretable representations, DualSAE yields consistent performance gains in the downstream applications of topic modeling, hypothesis generation, and LLM steering. Qualitative analysis further suggests that the Sparse Branch indeed preserves dominant semantic content, whereas the Residual Branch captures non-semantic information to improve reconstruction fidelity.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.24619",
-   "title": "GateWatch: Low-Overhead LLM Monitoring with Boolean Circuits",
-   "url": "https://arxiv.org/abs/2611.24619v1",
-   "authors": [
-    "Firas Spanioli",
-    "Yaniv David"
-   ],
-   "label": "arXiv:2611.24619v1",
-   "primary_category": "cs.AI",
-   "date": "2026-11-19",
-   "summary": {
-    "ai": true,
-    "background": "- Activation probe: a small classifier trained on a model's internal numbers (activations) to detect a property, such as unsafe output.\n- Sparse autoencoder (SAE): a tool that re-expresses internal activations as a larger set of sparse features, many of which can be interpreted by humans.\n- Boolean logic / logic gates: rules built from AND, OR and NOT on yes/no inputs; here, SAE features are first turned into on/off values.\n- Gate budget: a limit on how many logic gates a rule may use, keeping it small and interpretable.\n- KV cache: memory a language model keeps for previously processed tokens; losing capacity to monitors reduces serving efficiency.\n- vLLM: a widely used open-source system for serving language models efficiently.",
-    "difficulty": "research-level",
-    "one_liner": "GateWatch is a compact monitor for LLM activations that expresses its decision as Boolean logic over a few binarized sparse-autoencoder features, and is evaluated on 24 tasks with Gemma-2-9B and inside vLLM serving.",
-    "plain": "Large language models are increasingly used in agents, and developers want cheap ways to spot unsafe or unintended behavior while the model runs. This paper proposes GateWatch, a small classifier that makes its yes/no decision with simple AND/OR/NOT-style rules over a handful of readable internal features of the model. On 24 tasks with Gemma-2-9B, the authors report about 80.5% mean test accuracy using roughly 4 features and 3.5 logic gates per probe, about 1.2 points below probes that use all 16K features, while cutting probe memory by 99.98%.",
-    "why": "Monitoring that is both cheap and human-readable could matter for safety checks on deployed models, since the decision rule can be inspected rather than being a black box. The text reports serving results inside vLLM (97-98% of baseline throughput with 1,000 concurrent classifiers), but the evaluation is limited to one model family and the paper's own tasks, so how well it generalizes is not established here."
-   },
-   "abstract": "As large language models (LLMs) and LLM-based agents are increasingly deployed, monitoring their behavior becomes important for detecting unsafe or unintended actions. Activation probes offer an efficient approach, but existing methods face trade-offs between accuracy, interpretability, and computational overhead. Probes on raw activations lack interpretable inputs, whereas sparse autoencoder (SAE) probes use interpretable features but often rely on additive classifiers and large SAE encoders, limiting interpretability and increasing memory overhead. We introduce GateWatch, a compact, interpretable classifier that expresses its entire decision rule as an explicit Boolean logic over a small number of binarized SAE features. We explore three approaches to constructing these circuits under a specified gate budget. For efficient deployment, GateWatchServe computes only selected SAE features, enables streaming of their binary values across layers during inference, and evaluates multiple GateWatch classifiers in parallel using compact lookup tables. Across 24 tasks on Gemma-2-9B, GateWatch achieves 80.49% mean test accuracy using only 3.8 SAE features and 3.5 logic gates per probe on average, just 1.17 percentage points below full 16K-feature SAE probes, while matching or outperforming them on 10 tasks and reducing probe memory by 99.98%. Inside vLLM, 1,000 concurrent multi-layer, multi-token GateWatch classifiers retain 97-98% of baseline throughput and 99.8% of KV-cache capacity.",
    "source": "arxiv"
   }
  ]

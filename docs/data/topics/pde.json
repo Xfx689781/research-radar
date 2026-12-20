@@ -1,6 +1,6 @@
 {
  "slug": "pde",
- "updated": "2026-12-19",
+ "updated": "2026-12-20",
  "papers": [
   {
    "uid": "arxiv:2612.28401",
@@ -746,51 +746,6 @@
     "why": "Regularity results like these decide whether the boundary between regions is well behaved enough for further analysis, so they matter for the theory of such problems. The text itself only states the improvement over an earlier assumption from Kriventsov and Weiss; it does not claim wider applications, and I have not checked how it fits into the broader literature."
    },
    "abstract": "In this note, we improve the regularity of Hölder continuous stationary solutions with respect to inner variations which are harmonic outside their zero set. We obtain a $\\sqrt{\\log}$-Lipschitz estimate for a class of solutions allowing a generalized phase variable and including the two-phase problem. In the case of the one-phase problem, we can improve to Lipschitz regularity. In particular, we show that the initial Lipschitz assumption in the class of variational solutions considered by Kriventsov and Weiss can be replaced by any positive Hölder exponent",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.24246",
-   "title": "Quadratic Convexity for Closed and Free Boundary High Codimension Mean Curvature Flow",
-   "url": "https://arxiv.org/abs/2611.24246v1",
-   "authors": [
-    "Huy The Nguyen",
-    "Artemis A. Vogiatzi"
-   ],
-   "label": "arXiv:2611.24246v1",
-   "primary_category": "math.DG",
-   "date": "2026-11-19",
-   "summary": {
-    "ai": true,
-    "background": "- Mean curvature flow: a family of shapes moving in the direction that reduces their area, with normal speed given by mean curvature.\n- Codimension: how many extra dimensions a submanifold has beyond its own dimension; high codimension means the shape sits in a space with many extra directions.\n- Second fundamental form: the object measuring how a surface bends in each direction; \"pinching\" means bounding it relative to the mean curvature.\n- Round point: a point where the shape looks like a perfect sphere after rescaling, the typical end state of the flow.\n- Free boundary: the submanifold has its edge lying on a fixed sphere and meets it at right angles; the limit is a round hemisphere.\n- Finite-time convergence: the shape reaches its limiting round form in a finite amount of time.",
-    "difficulty": "research-level",
-    "one_liner": "The paper introduces a \"quadratic convexity\" condition for mean curvature flow of high-codimension submanifolds and uses it to prove finite-time convergence to round points (closed case, n≥5 with extra pinching for 5≤n≤7) and to round hemispheres (spherical free boundary case, n≥4).",
-    "plain": "The paper studies how a curved, multi-dimensional shape evolves when it is allowed to shrink under its own curvature, a process called mean curvature flow. It defines a new convexity-type condition that controls the curvature in more directions than earlier criteria, and shows that shapes satisfying it stay that way and eventually become round. The authors state that, for shapes with a spherical free boundary, this is the first such convergence result in arbitrary codimension, and that some dimension ranges need an extra assumption.",
-    "why": "Convergence of shrinking shapes to round ones is a central question in geometric analysis, and the high-codimension setting is much harder than the hypersurface case. The paper's new inequality also covers some curvature tensors that the classical Andrews-Baker pinching condition does not, which may matter for future work on this flow; the text does not say more about applications."
-   },
-   "abstract": "We introduce quadratic convexity for mean curvature flow in high codimension. It combines quantitative convexity in the mean curvature direction with control of the full second fundamental form. Strict Andrews-Baker quadratic pinching implies quadratic convexity, while the new inequality also admits curvature tensors beyond the critical quadratic ratio. For compact connected closed submanifolds of dimension $n\\geq5$, we prove preservation of quadratic convexity and convergence in finite time to a round point. For compact connected submanifolds of dimension $n\\geq4$ with spherical free boundary, we prove preservation and convergence to a round hemisphere in a uniquely determined $(n+1)$-plane. To our knowledge, this is the first such convergence theorem for spherical free boundary MCF in arbitrary codimension. The closed theorem requires additional quadratic pinching for $5\\leq n\\leq7$, and the free boundary theorem for $4\\leq n\\leq7$. For $n\\geq8$, the necessary quadratic bound follows from quadratic convexity. We also establish preservation of ordinary quadratic pinching $|A|^2\\leq c|H|^2$ under spherical free boundary flow for $n\\ge2$ and $\\frac{9}{8n}\\leq c\\leq\\frac{4}{3n}$, including both endpoints.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.23741",
-   "title": "Nonradial threshold scattering for the planar cubic--quintic NLS",
-   "url": "https://arxiv.org/abs/2611.23741v1",
-   "authors": [
-    "Bo Yang",
-    "Lei Zhang",
-    "Bin Liu"
-   ],
-   "label": "arXiv:2611.23741v1",
-   "primary_category": "math.AP",
-   "date": "2026-11-19",
-   "summary": {
-    "ai": true,
-    "background": "- Nonlinear Schrödinger equation (NLS): a model for waves whose behaviour depends on their own amplitude, used in optics, plasma and condensed matter.\n- Cubic–quintic term: the equation has a nonlinear term of power 3 (|u|^2 u) with a focusing sign and a higher-order term of power 5 (|u|^4 u) that changes the long-run behaviour.\n- Mass: the total squared size of the wave, conserved over time.\n- Ground state / standing wave: a special stationary solution that holds its shape; the threshold is set by the mass of this shape.\n- Scattering: the solution eventually behaves like a free wave, with its nonlinear self-interaction fading away over time.\n- Nonradial: solutions are not assumed to be symmetric around a central point, which makes the analysis harder.\n- H^1: the space of functions with finite energy and finite mass; the natural class of solutions.\n- Morawetz estimates: integral inequalities that control how waves spread out, used as a key tool.",
-    "difficulty": "research-level",
-    "one_liner": "Proves scattering in both time directions for nonradial H^1 solutions of the planar cubic–quintic NLS at exactly the mass of the focusing cubic ground state, answering a question posed by Murphy (2021).",
-    "plain": "This paper studies a wave-like equation that describes how a light beam or wave packet spreads and interacts with itself in a two-dimensional medium. The question is whether solutions with a given amount of \"mass\" (total intensity) eventually disperse into free-flowing waves rather than staying bunched together. The authors show that at one specific threshold mass, every solution with no special symmetry disperses in both time directions.",
-    "why": "The text says this closes an open problem from Murphy's 2021 paper and, together with earlier results, pins down the exact mass range where every finite-energy solution scatters. This is a precise mathematical classification rather than a practical application; the text does not claim any physical or engineering consequences."
-   },
-   "abstract": "We study the planar cubic--quintic nonlinear Schrödinger equation \\[ i\\partial_tu+Δu=-|u|^2u+|u|^4u, \\qquad (t,x)\\in\\mathbb R\\times\\mathbb R^2, \\] with initial data $u_0\\in H^1_x(\\mathbb R^2)$. We prove scattering in both time directions when the mass of \\(u_0\\) equals the mass of the ground state for the focusing cubic equation. This resolves the nonradial threshold scattering problem posed by Murphy [\\emph{Comm.\\ Partial Differential Equations} \\textbf{46} (2021), 2213--2234]. Together with the known subthreshold scattering theory and the existence of standing waves at every larger mass, this identifies the sharp mass range in which every $H^1$ solution scatters. The proof combines localized interaction Morawetz estimates with propagation estimates on moving halfspaces to control exterior kinetic energy.",
    "source": "arxiv"
   }
  ]

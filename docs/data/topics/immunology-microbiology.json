@@ -1,7 +1,62 @@
 {
  "slug": "immunology-microbiology",
- "updated": "2026-12-19",
+ "updated": "2026-12-20",
  "papers": [
+  {
+   "uid": "biorxiv:10.64898/2026.12.17.774659",
+   "title": "De novo designed proteins can focus immune response to generate broadly neutralizing antibodies to β-Coronaviruses",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.17.774659v1",
+   "authors": [
+    "Sasidharan, S.",
+    "Sokhanran, P.",
+    "Hsueh, S. C. C.",
+    "Garg, P.",
+    "Tokuriki, N.",
+    "Plotkin, S. S."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.12.17.774659 v1",
+   "primary_category": "immunology",
+   "date": "2026-12-20",
+   "summary": {
+    "one_liner": "The paper reports de novo designed protein scaffolds (AEGIS) that display two conserved, transiently exposed epitopes from the spike S2 hinge region to focus rabbit antibody responses toward conserved sites across beta-coronaviruses.",
+    "plain": "Current COVID vaccines mostly prompt the immune system to target the spike protein's variable outer parts, which new virus variants can escape. This work designed artificial protein scaffolds that display a conserved, hard-to-reach region of the spike's stalk, and used them to immunize rabbits. The rabbit antibodies neutralized several SARS-CoV-2 lineages, SARS-CoV-1 and MERS-CoV in laboratory test systems.",
+    "why": "Broad protection against many related coronaviruses would be valuable for pandemic preparedness, and the text suggests that a commonly used stabilizing mutation (2P, K986P/V987P) in mRNA vaccines lies within one of these conserved epitopes, which may reduce breadth. Its relevance to human vaccines is not established by this text, which reports only rabbit immunizations and pseudovirus assays.",
+    "background": "- Spike protein: the surface protein coronaviruses use to enter cells; it has a variable head (S1) and a more conserved stalk (S2).\n- Epitope: the specific part of an antigen that an antibody recognizes.\n- Immunodominant: parts of a protein the immune system tends to respond to most strongly, often not the most conserved ones.\n- Broadly neutralizing antibodies: antibodies that block infection by many related virus variants.\n- Pseudotyped lentiviral assay: a lab test using harmless viral particles carrying a spike protein to measure neutralization without live virus.\n- De novo designed protein: a protein whose structure is built computationally rather than copied from nature.\n- Beta-coronaviruses: a genus that includes SARS-CoV-2, SARS-CoV-1 and MERS-CoV.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "The ongoing emergence of new viral strains underscores the need for pandemic preparedness and prevention. However, current SARS-CoV-2 vaccines generate immune responses largely toward immunodominant yet variable spike regions, limiting cross-variant breadth and allowing for antigenic escape. An alternative strategy is to redirect immune responses toward conserved, functionally important spike regions, enabling pan-{beta}-coronavirus protection. Toward this goal, we developed AI-Engineered Grafted Immunogen Scaffolds (AEGIS): de novo-designed proteins presenting native conformations of two functionally important, transiently accessible, discontiguous epitopes within the highly conserved S2 subunit hinge region. Rabbit immunizations with two designed constructs elicited broadly reactive antibodies that neutralized SARS-CoV-2 lineages, SARS-CoV-1 and MERS-CoV in pseudotyped lentiviral assays. Notably, prefusion-stabilizing 2P substitutions (K986P/V987P) used in mRNA vaccines map to one of these conserved epitopes, potentially diminishing antibody response breadth. These findings demonstrate that computationally designed, epitope-focused immunogens can redirect immune response towards conserved spike regions and elicit broad neutralization across divergent {beta}-coronaviruses.",
+   "source": "biorxiv"
+  },
+  {
+   "uid": "biorxiv:10.64898/2026.12.17.774859",
+   "title": "XFG-directed COVID-19 mRNA vaccination boosts serum neutralization of all currently dominant SARS-CoV-2 variants",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.17.774859v1",
+   "authors": [
+    "Silva, A. K.",
+    "Daniel, K.",
+    "Hong, H.",
+    "Mohri, H.",
+    "Huang, C.-Y.",
+    "Yin, M. T.",
+    "Guo, Y.",
+    "Ho, D. D.",
+    "Mellis, I. A."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.12.17.774859 v1",
+   "primary_category": "microbiology",
+   "date": "2026-12-20",
+   "summary": {
+    "one_liner": "A serology study of 17 US adults finds that a booster based on the XFG-strain mRNA COVID-19 vaccine raised neutralizing antibody titers against currently dominant SARS-CoV-2 variants, with limited back-boosting against the ancestral strain.",
+    "plain": "The newest COVID-19 vaccines target a virus version called XFG, but the virus keeps changing and several other versions are now circulating. This study took blood samples from 17 American adults after an XFG booster and tested how well their antibodies blocked a range of current and older virus variants. The boost raised antibody levels against all the variants tested, with the biggest gains against XFG-related and other JN.1-family variants and a smaller gain against the more distant BA.3.2.2 variant.",
+    "why": "It speaks to whether the current vaccine still works against the mix of variants people are actually catching, which matters for choosing future vaccine strains. The text does not show how these antibody levels relate to real-world protection from infection or severe disease, so that link remains unestablished here.",
+    "background": "mRNA vaccines teach the immune system to make antibodies against the spike protein of one virus version. Neutralizing titer measures how strongly a person's serum blocks a virus from infecting cells in the lab; a higher number means more blocking. Fold-change compares antibody levels before and after the booster. Geometric mean titer (GMT) is an average of such titers. Variants are named by lineage (e.g., JN.1 family, BA.3.2.2), and XFG is a sublineage of the JN.1 family. Immune imprinting is the tendency of the first exposure to a virus to shape later antibody responses, so the ancestral (original) strain's effect on new responses is a key question. The study is a small sample of 17 adults, with a preprint-style single-cohort design.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "In August 2026, the U.S. Food and Drug Administration approved updated mRNA COVID-19 vaccines targeting the XFG strain of SARS-CoV-2, the sublineage that was most dominant several months prior (XFG MV). However, current reported human infections are now explained by a dynamic mixture of dominant SARS-CoV-2 variants, including XFG subvariants ST.1, SW.2.1, and TA.1; NB.1.8.1 sublineages, most notably PQ.16.1.1; the XFJ-derived subvariant RW.1.1; and the saltatory JN.1 subvariant PJ.2.1; all competing against earlier variants, including the highly divergent BA.3.2.2. It is essential to understand the extent to which XFG MVs boost immune responses against all currently dominant variants. Since immune imprinting shapes variant-specific immune responses against SARS-CoV-2, it is also important to determine how effectively XFG MVs mitigate ancestral imprinting. Here, we measured XFG-MV34 elicited neutralizing titers against all dominant circulating variants and historical variants, using serum samples collected from 17 adults in the United States. We found that XFG MV boosters elicited increased neutralizing titers against all tested variants, with substantial on-target boosts against all tested XFG subvariants and other JN.1 subvariants (fold-change range [7.7x, 15.3x], post-boost geometric mean titer (GMT) range [3,887, 12,385]) and more modestly against BA.3.2.2 (fold-change 2.8x, post-boost GMT 893). We observed limited back-boosting against the ancestral strain, suggesting that XFG MVs mitigate ancestral immune imprinting. Altogether, our findings show that a XFG MV booster elicits increased neutralizing antibodies against all currently circulating dominant SARS-CoV-2 variants.",
+   "source": "biorxiv"
+  },
   {
    "uid": "biorxiv:10.64898/2026.12.17.775000",
    "title": "Immunogenicity and Protective Efficacy of Three Antigen Doses of an Inactivated Avian H9N2 Influenza Vaccine in Chickens",
@@ -15,12 +70,12 @@
    "primary_category": "microbiology",
    "date": "2026-12-19",
    "summary": {
-    "one_liner": "A challenge study in SPF chickens testing a formalin-inactivated, oil-adjuvanted H9N2 avian influenza vaccine (A/Chicken/Korea/S1/2024) at three antigen doses (100, 200, 400 HA units), measuring serum HAI antibodies over 30 days and protection after homologous intranasal challenge.",
-    "plain": "Low-pathogenic bird flu H9N2 has circulated in poultry in Korea for years and reappeared in 2020 even though vaccines are used. This study made a vaccine from a recent Korean H9N2 virus, killed with formalin and mixed into an oil adjuvant, and gave it to young chickens at three different doses. The authors report that all doses produced antibodies, that the birds were protected against the same virus when challenged, and that even the lowest dose worked after a single shot.",
-    "why": "Poultry vaccines matter for limiting this virus, which can also donate genes to more dangerous bird flu strains such as H5Nx and H7N9. The finding that a lower antigen dose gave similar antibody levels and protection could matter for cheaper large-scale production, but the text only covers one virus, one challenge setting, and young SPF chickens, so wider field relevance is uncertain.",
+    "ai": true,
     "background": "- Avian influenza (bird flu): flu viruses infecting birds; H9N2 is usually low-pathogenic but is widespread in poultry.\n- H9N2 can exchange internal genes with other flu strains, such as H5Nx and H7N9, which can cause severe disease.\n- Inactivated vaccine: virus killed with chemicals (here formalin) so it cannot replicate but still triggers immunity.\n- Oil-emulsion adjuvant (Montanide ISA 70 VG): a substance added to boost the immune response.\n- HA units: a measure of how much viral surface protein (hemagglutinin) is in a dose.\n- HAI (hemagglutination inhibition) titer: a lab test of antibodies that block the virus from binding red blood cells; a higher titer (e.g., 1:269) means more blocking antibody. GMT is the geometric average across birds.\n- SPF chickens: specific-pathogen-free birds raised without known infections, used for controlled experiments.\n- Challenge: deliberately infecting vaccinated and control birds to see whether the vaccine protects.",
     "difficulty": "intermediate",
-    "ai": true
+    "one_liner": "A challenge study in SPF chickens testing a formalin-inactivated, oil-adjuvanted H9N2 avian influenza vaccine (A/Chicken/Korea/S1/2024) at three antigen doses (100, 200, 400 HA units), measuring serum HAI antibodies over 30 days and protection after homologous intranasal challenge.",
+    "plain": "Low-pathogenic bird flu H9N2 has circulated in poultry in Korea for years and reappeared in 2020 even though vaccines are used. This study made a vaccine from a recent Korean H9N2 virus, killed with formalin and mixed into an oil adjuvant, and gave it to young chickens at three different doses. The authors report that all doses produced antibodies, that the birds were protected against the same virus when challenged, and that even the lowest dose worked after a single shot.",
+    "why": "Poultry vaccines matter for limiting this virus, which can also donate genes to more dangerous bird flu strains such as H5Nx and H7N9. The finding that a lower antigen dose gave similar antibody levels and protection could matter for cheaper large-scale production, but the text only covers one virus, one challenge setting, and young SPF chickens, so wider field relevance is uncertain."
    },
    "abstract": "H9N2 low-pathogenic avian influenza virus (AIV) is endemic in global poultry, zoonotic and donates internal genes to H5Nx and H7N9 viruses. It has evolved since 2001 in Korean poultry and re-emerged in 2020 despite vaccination programs. This study tested the immunogenicity and homologous protective efficacy of a formalin-inactivated oil-emulsion vaccine prepared from H9N2 (A/Chicken/Korea/S1/2024) AIV at three antigen doses. The egg-propagated virus was inactivated with 0.02% formalin at 4C. It was formulated with Montanide ISA 70 VG (30:70 antigen:adjuvant) at 100, 200 or 400 hemagglutination (HA) units per dose and was inoculated in three-week-old SPF chickens. Serum HAI titers were measured on days 10, 20 and 30 post-vaccinations and geometric mean titers (GMTs) were evaluated. On day 30, vaccinated birds and unvaccinated controls were challenged intranasally with homologous virus. All doses induced measurable HAI antibodies. GMTs rose from 1:113 1:211 on day 10 and were 1:269 1:780 on day 30 and did not differ significantly among doses at any sampling day. Viral shedding was detected in challenge control birds and histopathological lesions were also seen in lungs. No virus was detected in pooled tracheal, cloacal or lung samples from any vaccinated group. A single dose (even 100HA units) of the inactivated H9N2 (A/Chicken/Korea/S1/2024) AIV vaccine induced antibody titers and induced protection. These findings support this isolate as a candidate seed strain for updated H9N2 vaccines in Korea and suggest that lower dose can be useful for vast level vaccine production.",
    "source": "biorxiv"
@@ -55,12 +110,12 @@
    "primary_category": "immunology",
    "date": "2026-12-19",
    "summary": {
-    "one_liner": "In mouse tumors, the DNA methyltransferase inhibitor azacitidine induces a viral-mimicry state (via TE reactivation and MAVS/STING sensing) that enhances expansion of vaccine-specific T cells and improves tumor control when combined with an mRNA cancer vaccine.",
-    "plain": "Cancer vaccines based on mRNA can teach the immune system to attack tumors, but often the tumor is too quiet to be noticed or too hostile for immune cells to work inside it. This study tested whether a drug that resets gene silencing, azacitidine, can make tumors look like a virus infection to the immune system. In mice, the drug made tumors show that \"viral\" alarm, which helped vaccine-targeted immune cells build up inside the tumor, and the combination controlled tumors and improved survival better than the vaccine alone.",
-    "why": "It offers a mechanistic route for making mRNA cancer vaccines work better in tumors that otherwise respond poorly. The evidence so far is from mouse tumor models described in the abstract only, so whether it carries over to patients is unknown.",
+    "ai": true,
     "background": "- mRNA vaccine: a synthetic messenger RNA that instructs cells to make a target protein (antigen) so the immune system learns to recognize it.\n- T cells: immune cells that find and kill cells displaying the target; they must infiltrate and multiply inside the tumor.\n- Transposable elements (TEs): repetitive DNA \"jumping gene\" sequences normally kept silent; when reactivated they can form RNA structures that look like viral genetic material.\n- Viral mimicry: a state in which cancer cells trigger the same innate antiviral alarms (type I interferon) as an infected cell.\n- MAVS and STING: intracellular sensors that detect viral-like RNA and DNA and switch on these alarms.\n- Azacitidine: a DNA methyltransferase inhibitor, a drug that removes silencing marks from DNA and so reactivates TEs.\n- Epigenetic therapy: treatments that alter gene activity without changing the DNA sequence itself.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "In mouse tumors, the DNA methyltransferase inhibitor azacitidine induces a viral-mimicry state (via TE reactivation and MAVS/STING sensing) that enhances expansion of vaccine-specific T cells and improves tumor control when combined with an mRNA cancer vaccine.",
+    "plain": "Cancer vaccines based on mRNA can teach the immune system to attack tumors, but often the tumor is too quiet to be noticed or too hostile for immune cells to work inside it. This study tested whether a drug that resets gene silencing, azacitidine, can make tumors look like a virus infection to the immune system. In mice, the drug made tumors show that \"viral\" alarm, which helped vaccine-targeted immune cells build up inside the tumor, and the combination controlled tumors and improved survival better than the vaccine alone.",
+    "why": "It offers a mechanistic route for making mRNA cancer vaccines work better in tumors that otherwise respond poorly. The evidence so far is from mouse tumor models described in the abstract only, so whether it carries over to patients is unknown."
    },
    "abstract": "Despite recent advances in mRNA-based vaccines for cancer treatment, clinical responses can be limited due to poor tumor immunogenicity, leading to suboptimal T cell infiltration, expansion, and function in tumors. Epigenetic therapy can improve the immunogenicity of cancer cells through the reactivation and subsequent innate sensing of immunogenic nucleic acid structures formed by transposable element (TE) sequences, a phenomenon called viral mimicry. However, the potential of viral mimicry to improve cancer vaccination remains unexplored. Here we show that the DNA methyltransferase inhibitor azacitidine induces a state of viral mimicry in mouse tumors, where TE induction leads to the upregulation of type I interferon responses and antigen presentation. This immunogenic state, mediated by the intracellular MAVS and STING sensing pathways, is required for the reprogramming of the immunosuppressive microenvironment and the expansion of vaccine antigen-specific T cells in the tumor. Combining viral mimicry treatment with therapeutic vaccination significantly improved tumor control and survival. Altogether our findings establish targeting the viral mimicry response as an effective strategy to license therapeutic cancer vaccination.",
    "source": "biorxiv"
@@ -1940,60 +1995,6 @@
     "why": "It suggests that a diet label alone may hide differences in gut microbes that matter for health, which could help explain mixed results on plant-based diets. The study is observational and cross-sectional, so it shows an association at one point in time and cannot establish that these foods cause the change."
    },
    "abstract": "Plant-based diets are usually defined by what they exclude, overlooking which plant foods are eaten and how processed they are. Here we examine whether this overlooked dimension is related to the gut microbiome. In a cross-sectional study of 172 omnivorous, lacto-ovo-vegetarian and vegan adults profiled by shotgun metagenomics, vegetarians and vegans harboured fewer gut species than omnivores. Within this group, however, each standard deviation increase in minimally processed plant-food intake was associated with 27 additional species (p = 0.001), independently of fibre intake, and richness in participants with the highest intake approached that of omnivores. No such association was seen among omnivores. Higher intake was also linked to more species previously associated with favourable cardiometabolic health and to better health-related quality of life. Dietary labels alone may therefore conceal meaningful variation in the gut microbiome, and characterising how plant foods are processed may help in understanding how plant-based diets relate to health.",
-   "source": "biorxiv"
-  },
-  {
-   "uid": "biorxiv:10.64898/2026.11.16.767123",
-   "title": "Cell identity and activation state determine the innate immune response to nanoplastics",
-   "url": "https://www.biorxiv.org/content/10.64898/2026.11.16.767123v1",
-   "authors": [
-    "Ignes-Romeu, A.",
-    "Ivanova, Y. I.",
-    "Owens, J. M.",
-    "Ginter, E. L.",
-    "Burleson, J. W.",
-    "Radke, M.",
-    "Weppner, H. K.",
-    "Hibbard, L. P.",
-    "Hind, L. E."
-   ],
-   "label": "bioRxiv doi:10.64898/2026.11.16.767123 v1",
-   "primary_category": "immunology",
-   "date": "2026-11-19",
-   "summary": {
-    "ai": true,
-    "background": "- Nanoplastics: plastic fragments smaller than about a micrometre, which can enter the body.\n- Biocorona: a layer of proteins and other molecules that sticks to a particle once it is in body fluids, changing how cells see it.\n- Innate immune system: the body's fast, general-purpose defenses, including neutrophils (first responders), macrophages (cells that engulf debris and signal to others) and endothelial cells (lining of blood vessels).\n- M0, M1, M2 macrophages: macrophage states; M1 is pro-inflammatory, M2 is more anti-inflammatory and tissue-repairing, M0 is resting.\n- Cytokines (e.g., TNF-α, IL-6): chemical messengers that signal inflammation.\n- Myeloperoxidase: an enzyme released by neutrophils that can damage tissue.\n- Autoimmunity: the immune system attacking the body's own tissues.",
-    "difficulty": "research-level",
-    "one_liner": "In primary human neutrophils, macrophages and endothelial cells, biocorona-coated polystyrene nanoplastics at physiologically relevant concentrations were internalized without loss of viability but produced cell-type- and activation-state-dependent changes in innate immune function, with M1 macrophages upregulating inflammatory cytokines (including TNF-α and IL-6).",
-    "plain": "Tiny plastic particles, far smaller than a grain of sand, are found in the environment and may be linked to the rise in autoimmune disease, though no direct link has been shown. The researchers exposed several types of human immune and blood-vessel cells grown in the lab to these particles at levels they considered realistic. The cells took the particles up without dying, but each cell type responded differently: some released more inflammatory signals, some released fewer, and some did not change much.",
-    "why": "Inflammation is a key step in the onset of autoimmunity, so knowing how everyday environmental particles change immune cell behavior is relevant to public health questions. The text itself does not establish a causal link to autoimmune disease, and the work is limited to cells in the lab, so its connection to disease in people remains a hypothesis."
-   },
-   "abstract": "Autoimmune disease is on the rise, and while no direct connection has been made, evidence suggests environmental toxins such as nanoplastics may be contributing to the increased incidence. A key factor in the onset of autoimmunity is inflammation; yet how nanoplastics impact innate immune function is unclear. Here, we exposed primary human neutrophils, macrophages, and endothelial cells to biocorona-coated polystyrene nanoplastics at physiologically relevant concentrations. All cells internalized nanoplastics without viability loss, but functional consequences diverged. Neutrophils increased myeloperoxidase release as nanoplastic concentration increased. Endothelial cells reduced leukocyte-recruiting mediator secretion and had decreased neutrophil adhesion following inflammatory stimulation. M1 macrophages broadly upregulated inflammatory cytokine secretion (including TNF- and IL-6), whereas M0 and M2 macrophages exhibited no significant secretory changes. Collectively, these findings indicate physiologically relevant nanoplastic concentrations do not universally increase inflammation but rather dysregulate innate immune populations in a manner that could contribute to autoimmunity.",
-   "source": "biorxiv"
-  },
-  {
-   "uid": "biorxiv:10.64898/2026.11.17.767431",
-   "title": "Benchmarking Machine Learning Methods for Antimicrobial Peptide Prediction and Discovery in Ancient Microbiomes",
-   "url": "https://www.biorxiv.org/content/10.64898/2026.11.17.767431v1",
-   "authors": [
-    "Zhao, Q.",
-    "Ma, Q.",
-    "Luo, J.",
-    "Chen, C.",
-    "Ke, S."
-   ],
-   "label": "bioRxiv doi:10.64898/2026.11.17.767431 v1",
-   "primary_category": "microbiology",
-   "date": "2026-11-19",
-   "summary": {
-    "ai": true,
-    "background": "- Antimicrobial peptides (AMPs): short chains of amino acids produced by organisms that can kill or inhibit bacteria, fungi, or viruses.\n- Metagenomics: sequencing all DNA from a sample (such as soil or teeth) to learn which organisms and genes are present, without culturing them.\n- Machine learning classifiers: computer models trained on labeled examples to predict whether a new sequence is an AMP.\n- Feature configurations: different ways of describing a peptide to a model, such as its sequence, predicted 3D structure, or embeddings from protein language models (models trained on protein sequences, analogous to language models trained on text).\n- Reinforcement learning: a trial-and-reward approach where a program learns to pick good candidates by receiving feedback.\n- Benchmarking: a fair side-by-side comparison of methods on the same data.\n- Dental calculus: hardened dental plaque that preserves microbial DNA over long periods.",
-    "difficulty": "research-level",
-    "one_liner": "A systematic benchmark of six machine learning methods and twelve feature sets for predicting antimicrobial peptides, applied to ancient metagenomes (archaeological gut sediments, dental calculus, and mammoth-associated communities) and paired with reinforcement learning for candidate selection.",
-    "plain": "Antimicrobial peptides are small protein fragments that can kill microbes, and they are being studied as possible alternatives to antibiotics. This paper compares many computer methods for spotting these peptides in genetic data, then uses the best ones to search DNA-derived protein sequences from ancient samples such as old gut sediments, dental tartar, and mammoth remains. The authors report that protein language model features worked best and that deep learning models outperformed older classical methods.",
-    "why": "Finding new antimicrobial candidates matters because antibiotic resistance is a growing problem, and the paper suggests ancient microbiomes are a largely unexplored source. The main practical value is the comparison of methods, though the candidates themselves still need laboratory testing before any claim of antimicrobial activity can be made."
-   },
-   "abstract": "Antimicrobial peptides (AMPs) offer a promising alternative to conventional antibiotics amid the growing global threat of antimicrobial resistance. Expanding AMP discovery requires both effective computational tools to accurately identify candidate peptides and access to underexplored biological resources that may harbor novel AMPs. However, the comparative performance of existing computational methods remains poorly understood, while ancient microbiomes have received limited attention as potential reservoirs of AMPs. Here, we systematically benchmarked six machine learning methods across with twelve feature configurations spanning sequence, structural, and protein language model features under a unified framework using eight curated AMP datasets. The best-performing methods were subsequently applied to three ancient metagenomic datasets representing the human gut (archaeological fecal sediments), human oral cavity (dental calculus), and mammoth-associated communities (teeth, skulls, and skin). In parallel, we employed reinforcement learning to select candidate peptides directly from ancient sequence pools without relying on modern AMP labels. Our benchmarking shows that protein language model embeddings provide the most informative features, and deep learning models, including convolutional, transformer-based, and recurrent architectures, outperform classical methods. Applying these models to ancient microbiomes identified candidates occupied the physicochemical space characteristic of AMPs but differed from those of candidates predicted from modern microbiome catalogs. We identified 111, 76, and 50 high-confidence candidate AMPs from the Neanderthal gut, ancient oral, and mammoth-associated communities, respectively. Reinforcement learning selected additional candidate AMPs with distinct properties compared with those predicted by models trained on modern AMP databases. Together, these findings establish a systematic benchmark for AMP prediction and highlight ancient microbiomes as an untapped source of antimicrobial peptide candidates. By integrating supervised machine learning with reinforcement learning, this study expands AMP discovery beyond modern microbiome catalogs and provides new opportunities to identify potentially novel AMPs.",
    "source": "biorxiv"
   }
  ]

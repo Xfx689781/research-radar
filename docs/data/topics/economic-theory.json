@@ -1,6 +1,6 @@
 {
  "slug": "economic-theory",
- "updated": "2026-12-19",
+ "updated": "2026-12-20",
  "papers": [
   {
    "uid": "arxiv:2612.27903",
@@ -700,49 +700,6 @@
     "why": "The chain-store paradox is a well-known benchmark for how reputation can deter entry, so showing that outside information can undercut that reputation effect is a useful refinement. The text does not indicate applications beyond this theoretical setting, so its wider relevance is unclear from the excerpt alone."
    },
    "abstract": "We revisit the classic chain-store paradox by introducing exogenous public signals about the incumbent's private type that arrive each period over a finite horizon. We fully characterize perfect Bayesian equilibria in terms of sequences of reputation cutoffs that increase over time: entrants enter below their cutoff, while the normal incumbent mixes below its cutoff and fights above it. The equilibrium outcome is generically unique. Information arrival dampens the incentive to build a reputation, so full deterrence need not emerge as the horizon grows arbitrarily long, even when the incumbent is very patient. We characterize exactly when there is full deterrence in the limit, along with the limiting equilibrium when there is not.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.25280",
-   "title": "Folk Theorems for Social Learning",
-   "url": "https://arxiv.org/abs/2611.25280v1",
-   "authors": [
-    "Daniel Luo",
-    "Alex Wolitzky"
-   ],
-   "label": "arXiv:2611.25280v1",
-   "primary_category": "econ.TH",
-   "date": "2026-11-19",
-   "summary": {
-    "ai": true,
-    "background": "- Repeated games: the same interaction happens many times, so players can reward or punish past behaviour.\n- Folk theorem: a family of results saying that many payoff outcomes can be sustained as equilibria when players are patient enough.\n- Conditionally independent signal: each player's private clue is independent of others' clues once the true state is known.\n- Informational externality: a player's action affects what others learn, but not their own payoff directly.\n- Autarky: the payoff from acting alone with only your own information, without learning from others.\n- Myopic play: each player only optimizes the current period, ignoring future effects.\n- Full-information payoff: the payoff if everyone's information were pooled.",
-    "difficulty": "research-level",
-    "one_liner": "The paper proves folk-theorem-style results for repeated social learning games with purely informational externalities, showing that both information-aggregating and non-aggregating equilibria can exist when there are many, patient players.",
-    "plain": "The paper studies a group of people who each get one private clue about an unknown state of the world, then make repeated public choices that others can see. It asks whether, if the players care about the long run and are patient, they can coordinate so that everyone's combined clues are effectively pooled, or alternatively so that they end up no better off than if each acted alone.",
-    "why": "The result matters for understanding when groups learn well from observing each other's actions, and it suggests that the outcome depends heavily on how forward-looking agents expect others to behave. The text does not indicate applications beyond this theoretical setting, so the wider relevance is uncertain."
-   },
-   "abstract": "We study repeated games with purely informational externalities. Each player observes a single conditionally independent signal and then repeatedly takes publicly observed actions to maximize their expected discounted payoff, which depends only on the state and their own action. We show that, when there are sufficiently many players and they are sufficiently patient, there exist equilibria where information is aggregated: the players' payoffs approximate the full-information payoff. This holds even if actions are uninformative under myopic play. Conversely, even if myopic play reveals the state, there also exist equilibria where information is not aggregated: payoffs approximate those under autarky. Our results speak to the range of possible outcomes of social learning games with forward-looking agents.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.24614",
-   "title": "On the equilibrium lattice of supermodular games",
-   "url": "https://arxiv.org/abs/2611.24614v1",
-   "authors": [
-    "Philip R. Neary"
-   ],
-   "label": "arXiv:2611.24614v1",
-   "primary_category": "econ.TH",
-   "date": "2026-11-19",
-   "summary": {
-    "ai": true,
-    "background": "- Game theory: a game is a set of players, each choosing an action to best respond to others' actions.\n- Equilibrium: a set of actions where no player wants to change unilaterally.\n- Supermodular game: a game where players' actions are complements, so raising one player's action tends to raise others' incentives to raise theirs.\n- Lattice: a partially ordered set in which any two elements have a greatest lower bound (meet) and least upper bound (join); here the equilibria form such a structure.\n- Best-response dynamics: a process where players repeatedly switch to their best reply to current play; \"asynchronous\" means players update one at a time, in any order.\n- Fixed-point and order theory (e.g. Tarski's theorem) is helpful background but not required for the main idea.",
-    "difficulty": "research-level",
-    "one_liner": "The paper constructs the meet and join of any two equilibria in a supermodular game using two one-directional best-response processes (\"contagion up\" and \"contagion down\") and studies the resulting equilibrium envelope.",
-    "plain": "This paper is about games where several players each choose an action and want to respond to what the others do, and where the stable outcomes (equilibria) form a structured family. The author shows how to build two particular stable outcomes, the lowest and highest, from any starting point by repeatedly letting players adjust their actions in one direction only. The endpoints of this construction can only move closer together as players keep revising their actions.",
-    "why": "Knowing how equilibria relate to one another tells us how a strategic system might settle, and which outcomes are reachable through gradual adjustment. The text does not say what applications it may have beyond the theory itself, so its wider relevance is unclear from this passage alone."
-   },
-   "abstract": "This paper shows how the meet and join of any pair of equilibria in a super- modular game can be constructed. The method relies on two one-directional best-response processes that I call contagion up and contagion down. Starting from any action profile, applying this pair of processes in opposite orders produces two equilibria that define its equilibrium envelope. The endpoints of the envelope are precisely the least and greatest equilibria reachable through arbitrary asynchronous best-response dynamics, and can only move closer together as players revise their actions. These and other results show how appending one-directional adjustment processes to the familiar equilibrium lattice structure allows us to explore the relationships between equilibria further.",
    "source": "arxiv"
   }
  ]

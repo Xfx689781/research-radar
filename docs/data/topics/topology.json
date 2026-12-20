@@ -1,6 +1,6 @@
 {
  "slug": "topology",
- "updated": "2026-12-19",
+ "updated": "2026-12-20",
  "papers": [
   {
    "uid": "arxiv:2612.27289",
@@ -742,50 +742,6 @@
     "why": "Density results like this tell us which kinds of dynamical behaviour are generic rather than rare in a large space of operators. The paper also separates two closely related notions of convergence, which clarifies how much the choice of topology matters; its broader connections are not spelled out in the text."
    },
    "abstract": "We prove that the set of invertible Koopman operators attached to the usual interval probability space is dense (and hence dense $G_δ$) in the space of bistochastic operators in the polynomial weak topology. This extends the non-polynomial analogue (due to Brown/Vershik/Ryzhikov/Eisner). We also show that the plain and polynomial weak topologies are distinct on bistochastic operators, confirming the distinction between the two results.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.25295",
-   "title": "Kernel Regression using Persistence Diagrams",
-   "url": "https://arxiv.org/abs/2611.25295v1",
-   "authors": [
-    "Saksham Aggarwal",
-    "James Nichols",
-    "Katharine Turner"
-   ],
-   "label": "arXiv:2611.25295v1",
-   "primary_category": "math.ST",
-   "date": "2026-11-19",
-   "summary": {
-    "ai": true,
-    "background": "- Persistence diagram: a compact summary of the holes and loops in data across scales, drawn as a set of points.\n- Wasserstein distance: a way to measure how far apart two sets of points are, by the minimum cost of moving one onto the other.\n- Nonparametric regression: predicting an outcome from inputs without assuming a fixed formula, often by averaging nearby examples.\n- Kernel estimator: a local average where closer inputs get more weight.\n- Consistency and convergence rate: the estimator approaches the true answer as data grows, and the rate says how fast.\n- L^2 theory: error is measured as the average squared difference between prediction and truth.",
-    "difficulty": "research-level",
-    "one_liner": "The paper studies kernel-based local averaging regression where the inputs are persistence diagrams, compared via Wasserstein distance, and proves consistency and convergence-rate bounds in the L^2 sense.",
-    "plain": "The paper looks at how to predict a single number from a shape summary of data, called a persistence diagram, which records the loops and holes that appear in a dataset at different scales. The authors build a prediction method that works directly on these diagrams, averaging outcomes from similar diagrams, and measure how similar two diagrams are with a distance called the Wasserstein distance. They prove the method gets closer to the right answer as data grows, and report experiments where it performs well, especially when data is scarce.",
-    "why": "Many scientific datasets are better described by their shape than by a fixed list of numbers, so a predictor that works directly on shape summaries could be useful in areas like materials science or biology. The text does not say how it compares with other methods beyond the claimed strong performance in low-data settings, so its practical reach is still unclear."
-   },
-   "abstract": "Persistence diagrams are widely used in topological data analysis to summarize topological and geometric structure in data. We study nonparametric regression where inputs are persistence diagrams and outputs are real-valued. Using kernel-based local averaging estimators defined directly over diagram space with Wasserstein distance, we establish consistency and derive bounds on the rate of convergence under suitable assumptions in the $L^2$-theory. We also present computational experiments that demonstrate strong performance of the proposed estimator, particularly in low data regimes.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.24539",
-   "title": "Torsion order and the next-to-top term of knot Floer homology",
-   "url": "https://arxiv.org/abs/2611.24539v1",
-   "authors": [
-    "Kai Zhu"
-   ],
-   "label": "arXiv:2611.24539v1",
-   "primary_category": "math.GT",
-   "date": "2026-11-19",
-   "summary": {
-    "ai": true,
-    "background": "- Knot: a closed loop in 3D space, considered up to bending and stretching without cutting.\n- Knot Floer homology (HFK): an algebraic invariant assigned to a knot, built from counting solutions to equations in a related space; it comes as a graded collection of vector spaces.\n- \"Top\" and \"next-to-top\" terms: the pieces of this invariant at the two highest grading levels.\n- U-torsion order: a measure of how many times the algebraic operator U must be applied before a class vanishes; order one is the simplest case.\n- Unknotting number: the minimum number of crossing changes needed to turn a knot into the unknot; the rational version allows more general tangle replacements.\n- Satellite knot: a knot formed by placing a pattern knot inside a solid torus around another knot.\n- Conjecture (Sivek): the claimed inequality that the next-to-top term is at least as large as the top term for nontrivial knots.",
-    "difficulty": "research-level",
-    "one_liner": "The paper proves Sivek's conjectured inequality between the next-to-top and top terms of knot Floer homology for knots with U-torsion order one (in HFK^- or HFK'), and deduces it for knots with rational unknotting number one, including certain satellite knots.",
-    "plain": "The paper is about knots, which are closed loops tied in three-dimensional space, and a set of algebraic invariants called knot Floer homology that act as fingerprints for them. A conjecture by Sivek predicts a comparison between two of these fingerprint pieces for every nontrivial knot. The authors show the predicted comparison holds for a specific class of knots, namely those where a certain algebraic \"torsion order\" equals one, and for knots that can be undone by one rational tangle replacement.",
-    "why": "It gives partial but concrete support for a open conjecture about a well-studied invariant, and it extends the result to a family of satellite knots (knots built by embedding one knot inside a solid torus). The text does not indicate further consequences beyond this."
-   },
-   "abstract": "Sivek conjectured that, for every nontrivial knot $K\\subset S^3$, the dimension of the next-to-top term of $\\widehat{\\mathrm{HFK}}(K)$ is at least that of the top term. We show that this inequality holds for knots with $U$-torsion order one in either the minus theory $\\mathrm{HFK}^-$ or the unoriented theory $\\mathrm{HFK}'$. Combined with Eftekhary's work, this implies that knots with rational unknotting number one satisfy the conjecture. In particular, the result applies to every nontrivial satellite knot whose pattern can be unknotted in the solid torus by a single rational tangle replacement.",
    "source": "arxiv"
   }
  ]

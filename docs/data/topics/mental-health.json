@@ -1,7 +1,80 @@
 {
  "slug": "mental-health",
- "updated": "2026-12-19",
+ "updated": "2026-12-20",
  "papers": [
+  {
+   "uid": "medrxiv:10.64898/2026.12.17.26370047",
+   "title": "Digital Mobility Measures Detect Progression in Prodromal Parkinson's: Implications for Clinical Trials",
+   "url": "https://www.medrxiv.org/content/10.64898/2026.12.17.26370047v1",
+   "authors": [
+    "Ziv, A.",
+    "Levanon, N.",
+    "Vacknin-Greenblat, R.",
+    "Raushbach, G.",
+    "Thaler, A.",
+    "Alcalay, R. N.",
+    "Brumm, M. C.",
+    "Lafontant, D.-E.",
+    "Coffey, C. S.",
+    "Siderowf, A.",
+    "Kapur, R.",
+    "Rainaldi, E.",
+    "Vaidyanathan, U.",
+    "Flagg, E.",
+    "Frasier, M.",
+    "Kopil, C.",
+    "Xiao, Y.",
+    "Simuni, T.",
+    "Marek, K.",
+    "Mirelman, A."
+   ],
+   "label": "medRxiv doi:10.64898/2026.12.17.26370047 v1",
+   "primary_category": "neurology",
+   "date": "2026-12-20",
+   "summary": {
+    "one_liner": "A wearable-derived mobility index (the Digital Proximity Index) from 24/7 lower-back accelerometry is reported to track motor progression in prodromal Parkinson's disease, be more sensitive than MDS-UPDRS-III, and need fewer participants per trial arm.",
+    "plain": "Parkinson's disease can begin years before a clinical diagnosis, and trials of new treatments need sensitive ways to detect early change. This study used a small sensor worn on the lower back to record movement over days, combined the movement features into one score, and compared that score with standard clinical exams in people at different biological stages and in healthy controls. The authors report that the score rose across stages and over a year of follow-up, while the standard exam stayed flat until diagnosis.",
+    "why": "If the reported sensitivity holds up, a passively recorded measure could make early-stage trials smaller or shorter, which matters for testing disease-modifying drugs. The text is a summary abstract only, so the findings should be treated as preliminary until checked in full report and independent samples.",
+    "background": "- Prodromal stage: the early phase of a disease before clear symptoms or diagnosis; here defined biologically (NSD-ISS staging).\n- Accelerometer: a motion sensor that records movement; worn 24/7 here.\n- Digital Proximity Index (DPI): the study's single composite score built from 117 movement features using a regularized logistic regression (a statistical model that weights features to separate groups).\n- MDS-UPDRS-III: the standard clinical motor exam used as the gold-standard comparison.\n- DaT binding: a brain scan measure of dopamine-producing nerve terminals; the DPI correlated inversely with it (r = -0.23).\n- Sample size and power: how many participants are needed to detect a given effect reliably (80% power here).\n- Caveat: the model was trained to separate early PD from healthy controls, and the abstract gives only summary numbers.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Background Digital mobility measures have been used to identify subtle motor changes in early Parkinson's disease (PD) however there is lack of evidence on their ability to identify progression in the prodromal stage. Objectives To test whether a wearable-derived Digital Proximity Index (DPI) tracks motor progression and is more sensitive than the gold-standard clinical outcomes. Methods Lower-back 24/7 accelerometry was collected from 532 biologically defined (NSD-ISS-staged) prodromal, healthy controls (HC) and clinically diagnosed persons with PD. An L2-regularized logistic regression discriminated early PD (<=2 years) from HC using 117 features, yielding the digital index score. DPI was compared between NSD-ISS stages and over time. Association to neuronal deficits and implications for sample size were examined. Results Median DPI rose monotonically across NSD-ISS stages (p<0.001) distinguishing HC from prodromal stage (p<=0.042), whereas MDS-UPDRS-III remained unchanged until clinical diagnosis. DPI correlated inversely with DaT binding (r=-0.23, p=0.005). Among 72 prodromal participants with a one-year follow-up, DPI increased by +6.1 points in prodromal participants versus no comparable drift in HC (-0.9 points/year). As a single endpoint, the digital index required approximately one-third of the per-arm sample needed by MDS-UPDRS-III to detect 30% slowing of progression at 80% power. Conclusions Passively recorded mobility measures, summarized as a single composite score, are more sensitive than standard clinical assessment in the prodromal stage of PD and capture disease progression. Sample size analyses showed that this digital endpoint requires fewer participants to assess motor progression than traditional clinical outcomes supporting the potential integration in disease-modifying trials.",
+   "source": "medrxiv"
+  },
+  {
+   "uid": "medrxiv:10.64898/2026.12.17.26370747",
+   "title": "Comparing dimensions of interoception in epilepsy and functional non-epileptic seizures",
+   "url": "https://www.medrxiv.org/content/10.64898/2026.12.17.26370747v1",
+   "authors": [
+    "Elkommos, S.",
+    "Koreki,, A.",
+    "Spencer, R.",
+    "Fox, C.",
+    "Mula, M.",
+    "Agrawal, N.",
+    "Cope, S.",
+    "Eilon, T.",
+    "Critchley, H. D.",
+    "Edwards, M. J. D.",
+    "Garfinkel, S. N.",
+    "Richardson, M. P.",
+    "Yogarajah, M."
+   ],
+   "label": "medRxiv doi:10.64898/2026.12.17.26370747 v1",
+   "primary_category": "neurology",
+   "date": "2026-12-20",
+   "summary": {
+    "one_liner": "Compares three dimensions of interoception (heartbeat tracking accuracy, self-reported body awareness, and confidence-performance metacognition) across people with epileptic seizures, functional seizures and healthy controls.",
+    "plain": "Doctors see two kinds of seizures: those caused by abnormal electrical activity in the brain (epilepsy) and those that are real but not caused by that activity (functional seizures). This study asked how well people in each group sense signals from inside their bodies, such as their heartbeat, and how well they judge whether their own sense of those signals is accurate. Both seizure groups reported heightened body awareness and were worse than healthy controls at tracking their heartbeat, but the functional seizure group was less confident in the accuracy of their heartbeat-discrimination judgements than the epilepsy group.",
+    "why": "The finding that the two groups look alike on body perception but differ in how they judge that perception may help explain how seizures are perceived and reported, and why some people with epilepsy develop functional seizures. The text does not show whether this difference could be used clinically, and the study is a comparison rather than a test of cause.",
+    "background": "- Interoception: the brain's sense of signals from inside the body, such as heartbeat, breathing and gut feelings.\n- Epileptic seizures: caused by abnormal electrical firing in the brain.\n- Functional (dissociative) seizures: seizure-like episodes linked to brain network function and stress rather than abnormal electrical firing; they are a recognised neurological condition.\n- Heartbeat tracking and discrimination tasks: participants count or compare their own heartbeats without touching their pulse, and accuracy is scored.\n- Metacognitive awareness: how well a person's confidence ratings match whether their answers were correct.\n- Body Perception Questionnaire: a self-report survey about how people feel their body's internal signals.\n- Group sizes: 37 functional seizure, 48 epilepsy and 34 healthy control participants.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Abstract Objectives: Interoception encompasses the perception, integration and interpretation of internal bodily signals. Alterations in interoception have been demonstrated in people with functional/dissociative seizures (FS), but relatively little is known about interoception in epilepsy. We compared multiple dimensions of interoception in people with epileptic seizures (ES), FS and healthy controls (HC). We hypothesised that people with ES would exhibit alterations in interoception compared with HC, and that metacognitive interoceptive awareness would differ between ES and FS groups. Methods: Thirty-seven participants with FS, 48 with ES and 34 HC completed measures of (1) interoceptive accuracy, assessed using a heartbeat tracking task (HTT) and heartbeat discrimination task (HDT); (2) interoceptive sensibility, assessed using the Body Perception Questionnaire; and (3) metacognitive interoceptive awareness, assessed through the correspondence between trial-by-trial confidence ratings and objective interoceptive task performance. Results: Both ES and FS groups demonstrated significantly elevated interoceptive sensibility and reduced HTT accuracy compared with HC, with no significant differences between the clinical groups on these measures. Whilst HDT accuracy did not differ significantly between groups, metacognitive interoceptive awareness on the HDT was significantly lower in FS than ES (mean 0.50 vs 0.60, p = 0.005), surviving correction for multiple comparisons. The association between HDT awareness and diagnostic group persisted after accounting for anxiety and depression (p = 0.009). Conclusions: People with epilepsy and functional seizures exhibit similarities in subjective bodily experiences and cardiac interoceptive task performance, but differ in their metacognitive appraisal of interoceptive information on the HDT. These findings highlight the importance of distinguishing bodily perception from the ability to evaluate the reliability of that perception. Further investigation of these dimensions may advance our understanding of seizure perception and reporting in epilepsy, and vulnerability to the development of comorbid functional seizures.",
+   "source": "medrxiv"
+  },
   {
    "uid": "medrxiv:10.64898/2026.12.14.26370271",
    "title": "Clinical Genetic Testing in Parkinson's Disease: Update from 34,575 PD GENEration Participants",
@@ -53,12 +126,12 @@
    "primary_category": "neurology",
    "date": "2026-12-19",
    "summary": {
-    "one_liner": "A report on clinical genetic testing and return of results for 34,575 people with Parkinson's disease enrolled in the international PD GENEration study, covering variants in seven PD-related genes and gene positivity rates.",
-    "plain": "Researchers looked at genetic test results from over 34,000 people with Parkinson's disease who took part in a free international testing program. They checked seven genes linked to the disease and found that about 12% of participants carried a variant that is disease-causing or relevant to Parkinson's risk. The most common findings were in the GBA1 and LRRK2 genes, and the authors argue that testing a broad, diverse group of people catches far more carriers than testing only a few selected populations.",
-    "why": "Genetic information is increasingly used to decide who can join targeted Parkinson's trials, so knowing how common these variants are across different populations matters for fair access. The text reports the study as the largest of its kind, but it does not go beyond these results to describe treatment effects.",
+    "ai": true,
     "background": "- Parkinson's disease is a progressive brain disorder affecting movement; most cases are not clearly inherited, but some involve specific gene changes (variants).\n- Exome or whole genome sequencing reads a person's DNA either in its protein-coding parts (exome) or in full (genome).\n- \"Pathogenic\" or \"likely pathogenic\" means a variant is considered likely to cause disease; \"risk factor\" means it raises the chance of disease without guaranteeing it.\n- Zygosity refers to whether a person carries one copy or two copies of a variant, which affects whether it matters for a given gene.\n- Positivity rate is the share of tested people carrying a relevant variant.\n- LRRK2, GBA1, PRKN, SNCA, PINK1, PARK7 and VPS35 are the seven genes examined.\n- Precision medicine trials recruit participants based on their genetic profile.",
     "difficulty": "intermediate",
-    "ai": true
+    "one_liner": "A report on clinical genetic testing and return of results for 34,575 people with Parkinson's disease enrolled in the international PD GENEration study, covering variants in seven PD-related genes and gene positivity rates.",
+    "plain": "Researchers looked at genetic test results from over 34,000 people with Parkinson's disease who took part in a free international testing program. They checked seven genes linked to the disease and found that about 12% of participants carried a variant that is disease-causing or relevant to Parkinson's risk. The most common findings were in the GBA1 and LRRK2 genes, and the authors argue that testing a broad, diverse group of people catches far more carriers than testing only a few selected populations.",
+    "why": "Genetic information is increasingly used to decide who can join targeted Parkinson's trials, so knowing how common these variants are across different populations matters for fair access. The text reports the study as the largest of its kind, but it does not go beyond these results to describe treatment effects."
    },
    "abstract": "ObjectivesDespite significant advances, the genetics of Parkinsons disease (PD) remain incompletely characterized due to a historical focus on select genes, variants, or populations. PD GENEration is an international study providing genetic testing and counseling to people with PD (PwP) at no cost to advance genetic discovery and facilitate precision medicine trial enrollment. Here, we characterize genetic findings from the expanded international cohort. MethodsPwP enrolled in PD GENEration underwent clinical exome or whole genome sequencing at a clinically certified laboratory with variants curated for seven PD-related genes (LRRK2, GBA1, PRKN, SNCA, PINK1, PARK7, and VPS35). Pathogenic, likely pathogenic, or risk factor variants were reported to participants. ResultsAmong 34,575 PwP who completed testing, 12.2% carried at least one variant of appropriate zygosity to be disease-causing or PD-relevant based on gene-specific inheritance patterns. The most frequently identified variants were in GBA1 and LRRK2, with positivity rates of 9.3% and 2.3%, respectively. Despite expanded international recruitment and increased inclusion of underrepresented populations, gene positivity rates remained relatively consistent with our previous report. Importantly, our findings underscore the importance of diverse enrollment, as restricting LRRK2 assessment to selected populations, such as Ashkenazi Jewish and Basque PwP, would have missed 52.1% of identified variant carriers. InterpretationThis represents the largest report of clinical genetic testing and return of results in PD to date. Findings demonstrate the importance of comprehensive testing to characterize PD genetic prevalence and supporting equitable access to genetic testing to facilitate precision medicine trials across populations.",
    "source": "medrxiv"
@@ -77,12 +150,12 @@
    "primary_category": "psychiatry and clinical psychology",
    "date": "2026-12-19",
    "summary": {
-    "one_liner": "Validation study of a French 18-item short form of the Cognitive Emotion Regulation Questionnaire in 465 French-speaking university students, testing factor structure, internal consistency, convergent validity, invariance across academic majors, and prediction of depression and anxiety.",
-    "plain": "This paper checks whether a short French questionnaire measures the ways students think about stressful experiences, such as blaming themselves or catching themselves dwelling on bad events. The researchers gave it to 465 university students, mostly women and mostly medical or psychology students, and tested whether its nine scales hold together statistically. They report that the structure fits well and that two strategies, catastrophizing and self-blame, were the strongest predictors of depression and anxiety scores.",
-    "why": "A validated French tool would let researchers quickly survey how students regulate emotions and relate this to mental health, which matters for student well-being work. The text does not indicate any clinical use, and the reliability of several subscales was only borderline or acceptable, so the instrument's value depends on further testing.",
+    "ai": true,
     "background": "- Emotion regulation: the mental strategies people use to manage feelings, such as reframing a situation or dwelling on it.\n- Cognitive emotion regulation: strategies that work through thoughts rather than behavior; the CERQ is a questionnaire that measures nine of them.\n- Short form: a shortened version of a questionnaire (here 18 items) built for quick surveys.\n- Exploratory vs. confirmatory factor analysis: statistical methods for finding which survey items group into underlying scales, then checking that grouping on new data.\n- Model fit: how well the statistical model matches the observed answers.\n- Internal consistency (Cronbach's alpha, Spearman-Brown rho): how strongly items within one scale hang together; values around .70 are usually considered acceptable.\n- Convergent validity: whether scores correlate with related measures as expected.\n- Measurement invariance: whether the questionnaire means the same thing across groups, here academic majors.\n- R-squared: the share of variation in an outcome that the predictors explain.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "Validation study of a French 18-item short form of the Cognitive Emotion Regulation Questionnaire in 465 French-speaking university students, testing factor structure, internal consistency, convergent validity, invariance across academic majors, and prediction of depression and anxiety.",
+    "plain": "This paper checks whether a short French questionnaire measures the ways students think about stressful experiences, such as blaming themselves or catching themselves dwelling on bad events. The researchers gave it to 465 university students, mostly women and mostly medical or psychology students, and tested whether its nine scales hold together statistically. They report that the structure fits well and that two strategies, catastrophizing and self-blame, were the strongest predictors of depression and anxiety scores.",
+    "why": "A validated French tool would let researchers quickly survey how students regulate emotions and relate this to mental health, which matters for student well-being work. The text does not indicate any clinical use, and the reliability of several subscales was only borderline or acceptable, so the instrument's value depends on further testing."
    },
    "abstract": "Cognitive emotion regulation strategies are associated with symptoms of depression and anxiety among university students; however, no validated French short-form instrument is currently available for brief survey assessment. This study evaluated the psychometric properties of the French version of the Cognitive Emotion Regulation Questionnaire-Short Form (CERQ-Short) in a sample of 465 university students (medical and health sciences students, n = 237; psychology, n = 228; 81.1% women; M age = 18.6 years, SD = 3.0). We conducted an exploratory factor analysis (EFA; ML estimator, oblimin rotation) on the original 18 items questionnaire, followed by a confirmatory factor analysis (CFA; MLR estimator). Internal consistency was estimated with Cronbachs and Spearman - Brown {rho}. Scalar measurement invariance was tested across academic majors. The nine-factor oblique structure replicated with a very good model fit. Internal consistencies were borderline or acceptable for seven of nine subscales (mean = .69). Convergent validity was high (r = .84-.93). Catastrophizing and Self-blame were the strongest predictors of depression (R{superscript 2} = .33) and anxiety (R{superscript 2} = .25). Scalar invariance was supported across academic majors. The French CERQ-short demonstrates adequate psychometric properties and structural validity for research involving French-speaking university students.",
    "source": "medrxiv"
@@ -1870,71 +1943,6 @@
     "why": "The text reports that the two phenotypes relate differently to later cognitive decline, with the axonal type showing the strongest link (41% of explained variance), and that the RKI metrics added to a model classifying clinical impairment. This may help with earlier tracking of disease, but the text does not show clinical use, and the findings come from a single cohort reported in the abstract only."
    },
    "abstract": "White matter (WM) pathology is increasingly recognized as an early, mechanistically relevant feature of Alzheimer's disease (AD), yet sensitive in-vivo biomarkers remain limited. Here, we introduce an MRI-based Relaxation Kurtosis Imaging (RKI) technique sensitive to WM microstructure. RKI metrics differentiate two distinct phenotypes of white matter that follow divergent microstructural trajectories in preclinical and early symptomatic AD. We examined their relationships to AD progression, gray matter (GM) pathology, and clinical impairment in 305 adults spanning amyloid-negative to amyloid-positive stages with normal cognition, preclinical AD, and early symptomatic AD. Pathological changes in one phenotype reflected axonal alterations without myelin loss and were anatomically coupled to GM cortical pathology, strengthening with disease stage - a signature of Wallerian degeneration. Alterations in the other phenotype represented WM demyelination. A model incorporating RKI-metrics, age, sex, amyloid status, APOE genotype, and brain volume classified Clinical Dementia Rating (CDR)-based impairment with an area under the receiver operating curve (AUC) = 0.933, with the RKI-metrics contributing 27% (second only to amyloid at 40%). While both phenotypes related comparably to concurrent cognition (each ~27%), the \"axonal\" phenotype showed the strongest relationship to subsequent cognitive decline (41% of explained variance), with the \"myelin\" phenotype contributing 31%. These RKI-defined dual white matter phenotypes provide new insight into AD pathology, adding diagnostic and prognostic value for tracking both current cognitive status and future cognitive decline.",
-   "source": "medrxiv"
-  },
-  {
-   "uid": "medrxiv:10.64898/2026.11.16.26368235",
-   "title": "α-synuclein seed amplification assay positivity is associated with motor progression in the prodromal stage independent of phenoconversion",
-   "url": "https://www.medrxiv.org/content/10.64898/2026.11.16.26368235v1",
-   "authors": [
-    "Deng, X.",
-    "Zeynali, M.",
-    "Neo Xiumin, S.",
-    "Kumar Manharlal, P.",
-    "Ng, J. H.",
-    "Saffari, S. E.",
-    "Tan, L. C.",
-    "Tan, E.-K.",
-    "Xiao, B."
-   ],
-   "label": "medRxiv doi:10.64898/2026.11.16.26368235 v1",
-   "primary_category": "neurology",
-   "date": "2026-11-19",
-   "summary": {
-    "ai": true,
-    "background": "- Parkinson's disease (PD) is a brain disorder involving loss of movement control; the \"prodromal\" stage is the period of early signs before a diagnosis is made.\n- Alpha-synuclein is a brain protein that can misfold and clump; these clumps are thought to drive PD and related conditions.\n- A seed amplification assay (SAA) copies tiny amounts of misfolded protein in a lab so they can be detected; \"kinetic parameters\" describe how fast the reaction proceeds.\n- MDS-UPDRS Part III is a standard clinical motor exam score; Hoehn and Yahr is a 5-step disease stage scale; MoCA is a cognitive screening test.\n- Phenoconversion means progressing from the prodromal state to a full diagnosis (here PD or dementia with Lewy bodies).\n- Linear mixed-effects models track changes over time in repeated measurements; time-to-event analysis estimates the risk of an event over time, with hazard ratios comparing groups.",
-    "difficulty": "research-level",
-    "one_liner": "In the PPMI prodromal cohort, baseline alpha-synuclein seed amplification assay (Syn-SAA) positivity was associated with faster MDS-UPDRS Part III motor progression over up to 12 years, persisting after excluding phenoconverters, and with higher hazard of phenoconversion to Parkinson's disease or dementia with Lewy bodies, while assay kinetic parameters were not associated with phenoconversion.",
-    "plain": "This study looks at people who show early warning signs of Parkinson's disease but do not yet have a full diagnosis. A lab test that detects a misfolded protein clump (alpha-synuclein) was run at the start, and researchers tracked these people's movement scores, stage ratings and thinking scores for up to 12 years. Those who tested positive got worse on movement scores faster than those who tested negative, and they were much more likely to develop the disease later.",
-    "why": "If a blood or spinal-fluid test can flag who is likely to decline, it could help choose participants for future trials of treatments that aim to slow the disease. The authors suggest this as a prognostic marker, but the work is observational, so it shows association rather than proof that the test should guide care."
-   },
-   "abstract": "Background-Synuclein seed amplification assay (Syn-SAA) has emerged as a promising biomarker for detecting underlying -synuclein pathology and predicting phenoconversion in prodromal Parkinsons disease (PD). However, its association with longitudinal clinical progression during the prodromal stage remains unclear. We investigated whether baseline Syn-SAA status and kinetic parameters were associated with motor and cognitive progression and subsequent phenoconversion in prodromal individuals. MethodsClinical progression was assessed using the Movement Disorder Society-Sponsored Revision of the Unified Parkinsons Disease Rating Scale (MDS-UPDRS) Part III motor scores, Hoehn and Yahr (H&Y) stage, and Montreal Cognitive Assessment (MoCA) scores. Linear mixed-effects models were utilized to examine the associations between baseline Syn-SAA status, kinetic parameters, and longitudinal changes in these clinical measures. Additionally, time-to-event analyses were performed to assess the associations between SAA measurements and phenoconversion to PD or dementia with Lewy bodies. ResultsWe identified 2,532 participants with available baseline Syn-SAA status in the Parkinsons Progression Markers Initiative (PPMI) prodromal cohort. This longitudinal study, which included up to 12 years of follow-up, comprised 1,714 Syn-SAA-positive and 818 Syn-SAA-negative individuals. Over the follow-up period, Syn-SAA-positive participants exhibited significantly faster motor progression measured by MDS-UPDRS Part III motor score than Syn-SAA-negative participants (0.611 vs. 0.139 points/year; P<0.001). This association persisted after excluding phenoconverters (0.430 vs. 0.202 points/year; P=0.014) and restricting follow-up to seven years (0.588 vs. 0.137 points/year; P<0.001). Among the 1,796 participants included in the time-to-event analyses, 181 phenoconversion events occurred. Baseline Syn-SAA positivity was associated with a significantly higher hazard of phenoconversion (adjusted hazard ratio 5.72, 95% confidence interval 3.78-8.68; P<0.001), whereas kinetic parameters showed no significant associations with phenoconversion risk. ConclusionsBaseline Syn-SAA positivity was associated with accelerated motor progression during the prodromal stage independent of phenoconversion. These findings support the potential utility of Syn-SAA positivity as a prognostic biomarker for motor progression and phenoconversion, with implications for risk stratification and participant selection in future disease-modifying trials.",
-   "source": "medrxiv"
-  },
-  {
-   "uid": "medrxiv:10.64898/2026.11.16.26368211",
-   "title": "Modifiable and Context-Specific Factors Associated with Dementia in the Democratic Republic of the Congo: A Community-Derived Cross-Sectional Study",
-   "url": "https://www.medrxiv.org/content/10.64898/2026.11.16.26368211v1",
-   "authors": [
-    "Ikanga, J.",
-    "Patel, S. S.",
-    "Zhang, P.",
-    "Yang, J.",
-    "Obenauf, C.",
-    "Gikelekele, G.",
-    "Epenge, E.",
-    "Potshi, J. M.",
-    "Tomadia, T.",
-    "Tsangu, J. P.",
-    "Mampunza, S.",
-    "Mananga, L.",
-    "Bukabau, J.",
-    "Karikari, T.",
-    "Gross, A. L.",
-    "Alonso, A."
-   ],
-   "label": "medRxiv doi:10.64898/2026.11.16.26368211 v1",
-   "primary_category": "neurology",
-   "date": "2026-11-19",
-   "summary": {
-    "ai": true,
-    "background": "- Dementia: a group of conditions causing progressive loss of memory and thinking skills.\n- Cross-sectional study: data collected at one point in time; it can show that factors and conditions occur together but not which came first.\n- Logistic regression: a statistical method that estimates how the odds of an outcome change with each factor; an adjusted odds ratio (aOR) above 1 means higher odds, below 1 means lower odds.\n- Nagelkerke pseudo R-squared: a rough 0 to 1 measure of how much a model explains outcome differences, not the same as R-squared in ordinary regression.\n- Bootstrap: a resampling method that re-runs the analysis many times to estimate uncertainty.\n- Mean imputation: filling in missing values with the average; obesity data were 79.9% missing, so that result is weak.\n- PM2.5: fine airborne particles from pollution.",
-    "difficulty": "research-level",
-    "one_liner": "A cross-sectional study of 721 community participants in the Democratic Republic of the Congo tests how 16 social, behavioral, and environmental factors relate to dementia status, and how much they add to a model that already includes age and sex.",
-    "plain": "This paper looks at what might be linked to dementia, a condition that affects memory and thinking, in people living in the Democratic Republic of the Congo. The researchers compared 232 people without cognitive impairment with 489 people who had dementia, and checked 16 factors such as poverty, education, mood, and alcohol use. Poverty, low resilience, and depression were linked to higher odds of dementia, while more education was linked to lower odds.",
-    "why": "Evidence on dementia from Central Africa is scarce, so a study from this region adds data that most dementia research has not covered. The authors note the sample is not representative and that the data cannot show cause and effect, so the findings are best read as associations that may point to areas for further study."
-   },
-   "abstract": "Background: Evidence linking social, behavioral, and environmental factors to dementia in Central Africa remains limited. Objective: To examine associations between 16 factors and dementia status in the Democratic Republic of the Congo (DRC), and quantify incremental model fit beyond age and sex. Methods: This cross sectional analysis included 721 participants (232 cognitively unimpaired; 489 with dementia, including 247 with suspected Alzheimers disease). Logistic regression jointly modeled 16 factors, age, sex, and missing-category indicators. Continuous covariates with missing values were mean-imputed and standardized. Model fit was assessed using Nagelkerke pseudo R squared, likelihood-ratio testing, and 1,000 bootstrap replicates. Results: Nagelkerke pseudo-R2 increased from 0.106 with age and sex to 0.368 after adding the factors (change in R2 = 0.262; bootstrap 95% CI: 0.241-0.371; chi-square(27) = 163.62, p < 0.001). Poverty (adjusted odds ratio [aOR] = 2.34, 95% CI: 1.52-3.60), low resilience (aOR = 1.84, 95% CI: 1.18-2.86), and depression (aOR = 1.53, 95% CI: 1.02-2.31) were associated with higher dementia odds. Higher education (aOR = 0.51, 95% CI: 0.39-0.66, per standard deviation increase) and obesity (aOR = 0.31, 95% CI: 0.10-0.90) showed inverse associations; obesity data were 79.9% missing. Alcohol consumption and PM2.5 exposure were not significantly associated with dementia. Conclusions: Poverty, lower resilience, depression, and education were associated with dementia status in this nonrepresentative cohort. Incremental model fit does not quantify preventable dementia burden, and causality cannot be inferred from these cross-sectional data.",
    "source": "medrxiv"
   }
  ]

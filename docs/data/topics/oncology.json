@@ -1,7 +1,72 @@
 {
  "slug": "oncology",
- "updated": "2026-12-19",
+ "updated": "2026-12-20",
  "papers": [
+  {
+   "uid": "medrxiv:10.64898/2026.12.17.26369409",
+   "title": "First-in-human clinical trial of WTX-330, a tumor-activated IL-12 molecule, in patients with advanced solid tumors",
+   "url": "https://www.medrxiv.org/content/10.64898/2026.12.17.26369409v1",
+   "authors": [
+    "Mahalingam, D.",
+    "Opyrchal, M.",
+    "Luke, J. J.",
+    "Fountzilas, C.",
+    "Rodriguez-Rivera, I. I.",
+    "Bilen, M. A.",
+    "Subramanian, K. K.",
+    "Morris, K.",
+    "Park, S.",
+    "Chapman-Rounds, M.",
+    "Isaacs, R.",
+    "Chopra, S. S.",
+    "Moser, J. C."
+   ],
+   "label": "medRxiv doi:10.64898/2026.12.17.26369409 v1",
+   "primary_category": "oncology",
+   "date": "2026-12-20",
+   "summary": {
+    "one_liner": "A first-in-human Phase 1 trial of WTX-330, a tumor-activated prodrug form of recombinant human IL-12, in 25 patients with advanced solid tumors, reporting safety, pharmacokinetics, on-treatment tumor biopsy changes, and early response.",
+    "plain": "Researchers tested a new cancer drug, WTX-330, in patients whose solid tumors had returned or spread and no longer responded to standard treatment. The drug is designed to switch on its immune-boosting signal mainly inside tumors, because the older form of this signal (IL-12) caused severe side effects when given throughout the body. In 25 patients, the drug was generally tolerated, tumor samples showed more immune activity, and one patient had a confirmed partial response among 18 evaluable patients.",
+    "why": "Interleukin-12 has long been a promising cancer immune booster that was held back by toxicity, so a version designed to act mainly in tumors is of interest. The evidence is early: only one partial response and five stable-disease results in 18 evaluable patients, so it shows feasibility and a possible signal rather than proven benefit.",
+    "background": "- Solid tumors: cancers forming masses, such as lung, breast or colon cancer, as opposed to blood cancers.\n- Phase 1 trial: an early study mainly checking safety and the right dose, with only limited checks on effectiveness.\n- Cytokines: signaling proteins that coordinate immune responses; IL-12 strongly activates immune cells but causes serious inflammatory side effects.\n- Prodrug: an inactive form that is converted to its active form at the site of action, here intended to be inside tumors.\n- Pharmacokinetics (PK): how the body absorbs, distributes and clears a drug; pharmacodynamics (PD): the drug's biological effects.\n- Cytokine release syndrome: an excessive inflammatory reaction, the most common side effect reported here (64% of patients).\n- Partial response and stable disease: standard tumor-response categories, meaning tumor shrinkage of a set size, or no major change.\n- Dose given as mg/kg: milligrams of drug per kilogram of body weight.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Interleukin-12 is a potent proinflammatory cytokine whose development as an anticancer therapy was impeded by severe toxicities. Here we conducted a Phase 1 dose escalation and expansion study of WTX-330, a tumor-activated recombinant human IL-12 (rhIL-12) prodrug, in patients with relapsed/refractory, advanced or metastatic solid tumors. The primary objectives were safety/tolerability, recommended dose (Part 1) and clinical response (Part 2). Secondary objectives included pharmacokinetics (PK), pharmacodynamics (PD) and immunogenicity. Twenty-five patients received 0.016-0.032 mg/kg WTX-330 intravenously every two weeks. WTX-330 had a manageable safety profile associated primarily with Grade 1-2 treatment-related adverse events, most frequently cytokine release syndrome (64% of patients). When dosed at 0.024 mg/kg, WTX-330 had 22-fold greater plasma exposure than rhIL-12 historically, but with 5-fold less exposure of active cytokine. On-treatment tumor biopsies showed increased expression of IL-12/STAT4-regulated genes, improved CD8+ T cell infiltration and PD-L1 upregulation. Among 18 response evaluable patients, one patient had a confirmed partial response and five had a best overall response of stable disease. We conclude that WTX-330 produces IL-12-mediated immune activation in tumors but with low systemic exposure of active cytokine, resulting in evidence of antitumor efficacy with markedly improved tolerability compared to conventional rhIL-12 therapy.",
+   "source": "medrxiv"
+  },
+  {
+   "uid": "medrxiv:10.64898/2026.12.17.26370641",
+   "title": "Rapid metabolization of -FAC precludes its use as a PET surrogate biomarker of gemcitabine uptake in pancreatic cancer patients",
+   "url": "https://www.medrxiv.org/content/10.64898/2026.12.17.26370641v1",
+   "authors": [
+    "Grkovski, M.",
+    "Russell, J.",
+    "Pillarsetty, N. V. K.",
+    "Veach, D. R.",
+    "Lyashchenko, S.",
+    "Burnazi, E.",
+    "Franca Velo, A.",
+    "Zanzonico, P.",
+    "Wu, A.",
+    "Yu, K.",
+    "Schoder, H.",
+    "Humm, J. L."
+   ],
+   "label": "medRxiv doi:10.64898/2026.12.17.26370641 v1",
+   "primary_category": "oncology",
+   "date": "2026-12-20",
+   "summary": {
+    "one_liner": "A small clinical study (six pancreatic cancer patients) finding that the PET tracer [18F]-FAC, a gemcitabine-like nucleoside, is metabolized too quickly in vivo to serve as a surrogate imaging marker of gemcitabine delivery to tumors.",
+    "plain": "Doctors sometimes want to see where a chemotherapy drug travels in the body, and this study tested whether a radioactive tracer that looks like the drug gemcitabine could show that in pancreatic tumors. The researchers scanned six patients after injecting the tracer and measured its breakdown in the blood. Most of the tracer was broken down within five minutes, so little built up in the tumors and the scans did not show clear tumor signals.",
+    "why": "It is a negative result that tells other researchers a candidate imaging approach for tracking chemotherapy delivery does not work as hoped, which saves effort on the same route. Its wider relevance is limited by the very small sample of six patients, and the text does not describe other tracers or follow-up work.",
+    "background": "- PET (positron emission tomography) scans detect a small amount of radioactive tracer injected into the body, showing where it goes.\n- Gemcitabine is a common chemotherapy drug for pancreatic cancer; it is a nucleoside analog, meaning a molecule built like a natural DNA building block that gets mistaken for one.\n- [18F]-FAC is a radioactive version of a gemcitabine-like molecule, meant to act as a stand-in (\"surrogate\") for tracking the real drug.\n- Metabolization means the body chemically breaks a substance down; radiometabolites are the radioactive breakdown products.\n- HPLC (high performance liquid chromatography) is a lab method for separating and measuring chemical components in a sample.\n- Pancreatic ductal adenocarcinoma is the most common form of pancreatic cancer.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Background: [18F]-FAC (2'-deoxy-2'-[18F] fluoro-{beta}-D-arabinofuranosylcytosine) is a nucleoside analog with close structural similarity to gemcitabine, a common chemotherapeutic agent for pancreatic cancer. We investigated the feasibility of imaging drug delivery to tumors with [18F]-FAC positron emission tomography (PET). Results: Six patients with pancreatic ductal adenocarcinoma underwent dynamic PET (0-30 min) after intravenous [18F]-FAC injection, followed by a whole-body PET. Blood samples were collected and counted for all patients. Radiometabolites were analyzed with high performance liquid chromatography. Most of the [18F]-FAC was found to be metabolized within the first 5 minutes. Consequently, minimal accumulation and no significant focal abnormal uptake was noted in the investigated lesions, which were generally better visualized on the contrast-enhanced CTs. Conclusions: Rapid metabolization of 18F-FAC in vivo precludes its use as a PET imaging agent of drug delivery in pancreatic cancer. Key words: [18F]-FAC; Gemcitabine; Drug delivery; Metabolites; Pancreatic cancer;",
+   "source": "medrxiv"
+  },
   {
    "uid": "medrxiv:10.64898/2026.12.15.26366014",
    "title": "The Effects of Pembrolizumab Schedule on Combination of Anti-CD3 x Anti-HER2 Armed Activated T Cells and Pembrolizumab in phase II Clinical Trial for Metastatic Breast Cancer: Induction of Cytotoxic T cells and Modulation of Cytokines/Chemokines and Biomarkers.",
@@ -25,12 +90,12 @@
    "primary_category": "oncology",
    "date": "2026-12-19",
    "summary": {
-    "one_liner": "A phase II trial testing whether adding the checkpoint inhibitor pembrolizumab to infusions of anti-CD3 x anti-HER2 bispecific antibody-armed activated T cells is safe and produces anti-tumor T cell responses in metastatic breast cancer, comparing three pembrolizumab dosing schedules.",
-    "plain": "This study looks at a cancer treatment for advanced breast cancer that uses a patient's own immune cells, loaded with an antibody that targets the HER2 protein on tumor cells, and combines it with pembrolizumab, a drug that releases the brakes on the immune system. Researchers tried three timing schedules for the pembrolizumab doses. They report that the combination was safe in 17 evaluable patients and that one schedule was linked to stronger immune cell activity against breast cancer cell lines in lab tests.</plain>\n<parameter name=\"why\">Combining cell-based immune therapy with checkpoint inhibitors is an active question in cancer care, and this trial offers early safety and lab-immune data on timing. The text is a small phase II study with no comparison group, so its survival and response figures are preliminary and cannot show that the combination works better than existing care.</plain>\n<parameter name=\"background\">- Metastatic breast cancer: breast cancer that has spread to other parts of the body.\n- HER2: a protein on some breast cancer cells; HER2-positive tumors make too much of it.\n- Bispecific antibody: a lab-made antibody that binds two targets at once; here one arm grabs T cells (CD3) and the other grabs HER2 on tumor cells.\n- Activated T cells: immune cells that are primed to attack; \"armed\" means they carry the antibody.\n- Pembrolizumab: a checkpoint inhibitor that blocks a signal tumors use to hide from the immune system.\n- Phase II trial: a study in a modest number of patients to assess safety and early effect.\n- IFN-gamma ELISpot: a lab test counting immune cells that release interferon-gamma when they meet target cells, a sign of attack activity.\n- Median overall survival and progression-free survival: the midpoint time patients lived, and the midpoint time before disease worsened.",
-    "why": "",
+    "ai": true,
     "background": "",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "A phase II trial testing whether adding the checkpoint inhibitor pembrolizumab to infusions of anti-CD3 x anti-HER2 bispecific antibody-armed activated T cells is safe and produces anti-tumor T cell responses in metastatic breast cancer, comparing three pembrolizumab dosing schedules.",
+    "plain": "This study looks at a cancer treatment for advanced breast cancer that uses a patient's own immune cells, loaded with an antibody that targets the HER2 protein on tumor cells, and combines it with pembrolizumab, a drug that releases the brakes on the immune system. Researchers tried three timing schedules for the pembrolizumab doses. They report that the combination was safe in 17 evaluable patients and that one schedule was linked to stronger immune cell activity against breast cancer cell lines in lab tests.</plain>\n<parameter name=\"why\">Combining cell-based immune therapy with checkpoint inhibitors is an active question in cancer care, and this trial offers early safety and lab-immune data on timing. The text is a small phase II study with no comparison group, so its survival and response figures are preliminary and cannot show that the combination works better than existing care.</plain>\n<parameter name=\"background\">- Metastatic breast cancer: breast cancer that has spread to other parts of the body.\n- HER2: a protein on some breast cancer cells; HER2-positive tumors make too much of it.\n- Bispecific antibody: a lab-made antibody that binds two targets at once; here one arm grabs T cells (CD3) and the other grabs HER2 on tumor cells.\n- Activated T cells: immune cells that are primed to attack; \"armed\" means they carry the antibody.\n- Pembrolizumab: a checkpoint inhibitor that blocks a signal tumors use to hide from the immune system.\n- Phase II trial: a study in a modest number of patients to assess safety and early effect.\n- IFN-gamma ELISpot: a lab test counting immune cells that release interferon-gamma when they meet target cells, a sign of attack activity.\n- Median overall survival and progression-free survival: the midpoint time patients lived, and the midpoint time before disease worsened.",
+    "why": ""
    },
    "abstract": "BackgroundEarlier phase I/II trials suggested that anti-CD3 x anti-HER2 bispecific antibody (HER2Bi)-armed activated T cells (HER2 BATs) improved overall survival (OS) and induced endogenous antitumor immunity in metastatic breast cancer (MBC). This study asked whether adding the checkpoint inhibitor pembrolizumab (PBZ) to HER2 BATs would be safe, enhance anti-breast cancer responses, and improve survival. MethodsPatients with MBC received eight infusions of HER2 BATs and up to three infusions of PBZ on 3 schedules: Schedule #1 (PBZ after the 8th infusion); Schedule #2 (PBZ after the 5th and 8th infusions); and Schedule #3 (PBZ before the 1st, after the 5th and 8th infusions). ResultsThe combination of PBZ and HER2 BATs was administered to 17 evaluable patients who received a mean of 4.7 prior lines of therapy (LOT) and were found safe with no dose-limiting toxicities. Median OS was 17.0 months (range, 2.0-52.0 months), and median progression free survival (PFS) was 5.0 months. Schedule #3 induced increased anti-tumor CTL activity directed to SKBR3, MDA-MB-231, and K562 targets as measured by IFN-{gamma} EliSpots. Levels of IFN-{gamma} and TNF- increased and levels of GM-CSF, IL-6, IL-8, MIP-1{beta}, RANTES, GRO-, CD40L, and PDGF-AB/BB generally decreased from Schedule #1 to Schedule #3. ConclusionsThe addition of PBZ to infusions of HER2 BATs was safe and induced anti-breast cancer CTL activity against SK-BR-3 and MDA-MB-231 and K562 targets. These findings provide a rationale for further studies combining HER2 BATs with checkpoint inhibition in women with HER2-positive or HER2-negative MBC.",
    "source": "medrxiv"

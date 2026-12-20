@@ -1,6 +1,6 @@
 {
  "slug": "nuclear-physics",
- "updated": "2026-12-19",
+ "updated": "2026-12-20",
  "papers": [
   {
    "uid": "arxiv:2612.27411",
@@ -784,50 +784,6 @@
     "why": ""
    },
    "abstract": "u3lib is a C++ library for U(3)/SU(3) representation-theory calculations in nuclear structure and related applications. It evaluates Wigner coupling and Racah recoupling coefficients using the procedure proposed in 2024 by Dang et al., which avoids the binomial coefficients and alternating sums used in earlier formulations. The library also provides irreducible representations (irreps), dimensions, Casimir invariants, conjugation, and tensor-product decompositions with outer multiplicities. It supports the canonical Gelfand-Tsetlin basis and the physical SU(3) $\\supset$ SO(3) basis, including inner multiplicities and the transformation between the two bases. Generator routines return matrix elements in the canonical basis and reduced matrix elements in the physical basis. Python bindings mirror the C++ API. Domain skills supplied with the repository allow an AI assistant with code-execution access to call these routines from natural-language requests.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.24303",
-   "title": "Effects of charm-strange resonances on charmed meson production by recombination in relativistic heavy ion collisions",
-   "url": "https://arxiv.org/abs/2611.24303v1",
-   "authors": [
-    "Sungtae Cho",
-    "Su Houng Lee"
-   ],
-   "label": "arXiv:2611.24303v1",
-   "primary_category": "nucl-th",
-   "date": "2026-11-19",
-   "summary": {
-    "ai": true,
-    "background": "- Heavy-ion collisions at the LHC create a quark-gluon plasma, a short-lived state of matter where quarks and gluons are not locked inside protons or neutrons.\n- Charm quarks are heavy and are produced early in the collision, so they carry information about the plasma.\n- Mesons are particles made of a quark and an antiquark; D mesons contain a charm quark, and D_s mesons also contain a strange quark.\n- \"Strangeness enhancement\" means strange-containing particles are produced more often than expected in a plasma-free environment.\n- Quark recombination (coalescence) is a model in which quarks that meet in the plasma bind together to form hadrons, instead of forming them one by one from scratch.\n- Transverse momentum is the momentum sideways to the beam; the shape of its distribution reveals how particles were produced.\n- Resonances are short-lived excited states that decay into lighter particles, so measured yields depend partly on these decays.",
-    "difficulty": "research-level",
-    "one_liner": "A theoretical study of how charm-strange hadrons, including heavier excited states such as D_s0*(2317) and D_s1(2460), are produced by quark recombination in the quark-gluon plasma formed in 5.02 TeV Pb-Pb-type heavy-ion collisions at the LHC, and how their yields and transverse-momentum ratios compare with D and D_s measurements.",
-    "plain": "When heavy atomic nuclei collide at very high energy, they briefly melt into a hot soup of free quarks and gluons, called the quark-gluon plasma. This paper asks how charmed particles, which contain a heavy \"charm\" quark, form out of that soup. The authors include not only the common charmed mesons but also several heavier, short-lived charm-strange particles, and they calculate how many of each are made and how fast they move. They then compare ratios between particle types with what the Large Hadron Collider has measured.",
-    "why": "Measurements of D and D_s mesons in heavy-ion collisions are a way to probe how the hot medium makes new particles and whether it favors strange quarks. The paper suggests that the heavier resonances, which are often left out of such models, may matter for matching the data; the text does not show how large this effect is beyond the stated comparisons."
-   },
-   "abstract": "We discuss charmed mesons in heavy-ion collisions by focusing on their production from the quark-gluon plasma by quark recombination. We consider the production of not only the $D$, $D^*$, $D_s$, and $D_s^*$, but also the $D_{s0}^*(2317)$, $D_{s1}(2460)$, $D_{s1}(2536)$, and $D_{s2}^*(2573)$, thereby investigating the important role of heavier charm-strange resonances in understanding the measurements of the $D$ and $D_s$ mesons at the Large Hadron Collider at $\\sqrt{s_{NN}}=5.02$ TeV. We calculate their yields and transverse momentum distributions, and also evaluate ratios of the transverse momentum distribution between various charmed mesons, i.e., the $D_s$ and $D^0$, the $D_s$ and $D^+$, $D_s^*$ and $D^{*0}$, and $D_s^*$ and $D^{*+}$. Through this analysis, we attempt to understand in more detail the effects of strangeness enhancement on charmed meson production in heavy-ion collisions at $\\sqrt{s_{NN}}=5.02$ TeV.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.24673",
-   "title": "Fluctuations and Correlations of Conserved Charges in Isobar Collisions at $\\sqrt{s_{NN}}$ = 200 GeV with the STAR Detector",
-   "url": "https://arxiv.org/abs/2611.24673v1",
-   "authors": [
-    "Changfeng Li",
-    "Hanwen Feng"
-   ],
-   "label": "arXiv:2611.24673v1",
-   "primary_category": "nucl-ex",
-   "date": "2026-11-19",
-   "summary": {
-    "ai": true,
-    "background": "- Heavy-ion collisions: nuclei collided at high energy produce a short-lived hot, dense state of quarks and gluons.\n- Conserved charges: baryon number, electric charge and strangeness are quantities conserved in the strong interaction; their fluctuations are studied as signals of the underlying matter.\n- Isobars: nuclei with the same mass number but different proton counts (Ru and Zr), useful for comparing systems with nearly identical size.\n- Cumulants and correlations: statistical measures of how much event-to-event counts vary and move together.\n- Centrality: how head-on a collision is; peripheral means glancing, central means head-on.\n- Lattice QCD: numerical simulation of quark-gluon theory on a grid; UrQMD: a transport model of hadronic collisions used as a baseline.\n- Magnetic field: colliding heavy ions create very strong transient magnetic fields, which lattice calculations predict could affect charge correlations.",
-    "difficulty": "research-level",
-    "one_liner": "STAR measures second-order cumulants and correlations of proxies for baryon number, electric charge and strangeness in Ru+Ru and Zr+Zr collisions at 200 GeV, compares baryon-strangeness correlations with lattice QCD and UrQMD, and examines charge-correlation ratios versus centrality in light of a predicted magnetic-field signature.",
-    "plain": "Heavy nuclei are smashed together at high speed in the STAR detector at Brookhaven to briefly recreate the very hot, dense matter that filled the early universe. This paper uses two nearly identical isobar systems, ruthenium and zirconium, and tracks how the numbers of particles carrying different \"charges\" fluctuate and correlate from one collision to the next. The two systems look similar within uncertainties, and certain ratios in peripheral (glancing) collisions follow the ordering that lattice calculations predict for matter in a strong magnetic field.",
-    "why": "Fluctuations of conserved charges are a way to probe the phase structure of strongly interacting matter, and the magnetic-field angle connects this to extreme conditions in heavy-ion collisions and the early universe. The text reports only a qualitative match and says quantitative studies are still needed, so the magnetic-field interpretation remains open."
-   },
-   "abstract": "We report measurements of second-order cumulants and correlations of experimentally accessible baryon number, electric charge, and strangeness proxies in Ru+Ru and Zr+Zr collisions at $\\sqrt{s_{NN}} = 200$~GeV with the STAR experiment. The results exhibit similar centrality dependences in the two isobar systems within uncertainties. The baryon-strangeness correlation $C_{BS}$ is compared with lattice-QCD and UrQMD calculations. Motivated by recent lattice-QCD predictions for QCD matter in an external magnetic field, several ratios of conserved-charge correlations are studied as functions of centrality. In peripheral collisions, the measured ratios exhibit the same ordering as the lattice-QCD prediction. A qualitatively similar hierarchy is also found in UrQMD, although the model underpredicts the observed peripheral-to-central enhancement. These results motivate further quantitative studies of possible magnetic-field contributions and other sources of the observed centrality dependence.",
    "source": "arxiv"
   }
  ]

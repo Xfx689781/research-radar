@@ -1,6 +1,6 @@
 {
  "slug": "financial-markets",
- "updated": "2026-12-19",
+ "updated": "2026-12-20",
  "papers": [
   {
    "uid": "arxiv:2612.27852",
@@ -786,29 +786,6 @@
     "why": "Government bond yields underpin borrowing costs and pricing across the economy, so a compact model of how whole yield curves co-move across countries could be useful for risk and pricing work. The text does not show how it compares with other models or whether it performs well out of sample, so its practical value is unclear from this summary alone."
    },
    "abstract": "This article extends the forward rate curve model of Baaquie and Bouchaud (2004) and Le Coz and Bouchaud (2024) to the multi-country setting of government bond markets. Cross-country blocks of correlation matrices of realized yield changes are found to display significant asymmetry between maturities. In the framework of the proposed model, this amounts to give to each country an idiosyncratic time scale. Each time scale describes how the perceived time between future dates depends on the dates themselves. The differences between these time scales structure the interactions between curves and reproduce the characteristic asymmetry of cross-country correlation matrices. The proposed model captures the full set of cross-curve correlations simultaneously at both daily and intra-day frequencies. When calibrated on government bonds issued by nine countries of the euro-zone, the typical reconstruction error is 1.7%.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.24845",
-   "title": "Vibe-Trading: Towards Agent-Native Trading",
-   "url": "https://arxiv.org/abs/2611.24845v1",
-   "authors": [
-    "Haozhe Wu",
-    "Zhonghang Li",
-    "Chao Huang"
-   ],
-   "label": "arXiv:2611.24845v1",
-   "primary_category": "cs.AI",
-   "date": "2026-11-19",
-   "summary": {
-    "ai": true,
-    "background": "- AI agent: a program that uses language models to plan steps, call tools, and produce outputs over several stages.\n- Backtesting: running a trading strategy on historical prices to see how it would have performed.\n- Paper trading: simulating trades with fake money on live market data, with no real orders.\n- Broker execution: sending real buy and sell orders through a brokerage account.\n- Provenance / reproducibility: recording where data and results came from so others can rerun and verify them.\n- Authority gate: a control that decides which actions an agent is allowed to take, such as placing live trades.",
-    "difficulty": "intermediate",
-    "one_liner": "Vibe-Trading is an all-in-one agent-native framework for financial trading that connects research results, evidence, run history, and an explicit authority gate between strategy research and live execution.",
-    "plain": "The paper describes a software workspace for building and testing AI agents that do financial trading work, such as researching markets, generating strategies, backtesting them on past data, and paper trading. Its main point is that each result is kept tied to where it came from, the time period it covers, its settings, and the run that produced it, so it can be checked and repeated later. It also separates testing a strategy from actually placing real trades, which only happens under explicit permission.",
-    "why": "Trading decisions depend heavily on timing and data, so a result that loses track of its context can be misleading; the paper targets this traceability problem for AI agents. The text is a system description and does not report measured performance, so its practical value is not established by what is given here."
-   },
-   "abstract": "Existing AI agents can retrieve information, call tools, run experiments, and produce multi-step outputs. Yet most are built around relatively static workflows and struggle to preserve reliable state as the environment changes. Financial trading makes this limitation especially consequential: prices, news, market conditions, portfolio positions, and available capital evolve continuously. A result is useful only when it remains tied to the correct time, data snapshot, and execution context. We present Vibe-Trading, a comprehensive agent-native trading framework and all-in-one workspace for building, evaluating, and evolving agents for financial trading. It unifies market research, financial data, strategy generation, backtesting, portfolio analysis, paper trading, multi-agent collaboration, and optional broker execution. Its central contribution is an architecture that keeps results, evidence, research history, and trading authority connected throughout the research-to-action process. Each result retains its source, temporal scope, configuration, and producing run. Shared evidence grounding enables verification, versioned research records support reproducible continuation, and an explicit authority gate separates strategy research from live execution. Together, these designs provide a practical foundation for trading agents whose results can be traced, reproduced, and acted on only under explicit authority.",
    "source": "arxiv"
   }
  ]

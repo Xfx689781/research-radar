@@ -1,6 +1,6 @@
 {
  "slug": "numerical-analysis",
- "updated": "2026-12-19",
+ "updated": "2026-12-20",
  "papers": [
   {
    "uid": "arxiv:2612.28903",
@@ -769,52 +769,6 @@
     "why": "Structure-preserving integrators matter when simulations must run for long times without drifting away from physical laws, and the paper links this to attitude synchronization among coupled rotating bodies. The text does not show how widely these methods would be adopted, so their practical reach beyond the stated examples is uncertain."
    },
    "abstract": "We develop fixed-step variational integrators for time-dependent Lagrangian systems on Lie groups, derive their reduced dynamics, and analyze their long-time behavior by backward error analysis. We derive the continuous Euler-Lagrange equations, energy balance, and Noether conservation laws, and construct time-indexed discrete Lagrangians using retractions, with the midpoint-Cayley scheme treated explicitly. On their regularity domains, the resulting phase-space maps are symplectic. For left-invariant discrete Lagrangians, they reduce to Lie-Poisson maps that preserve coadjoint orbits and, when $G$ is connected, every Casimir function. A variational error analysis establishes second-order accuracy of the midpoint-Cayley method. We also construct an exactly symplectic, projectable extension on $T^*(\\mathbb R\\times G)$ whose formal modified Hamiltonian is affine in the momentum conjugate to time and admits symmetry reduction. Under uniform analyticity, coefficient bounds, and domain-containment assumptions, optimal truncation yields exponentially accurate interpolation and near-conservation of the modified extended Hamiltonian over exponentially long intervals. For a connected attitude network on $SO(3)^N$ with damping and uniformly positive, non-increasing coupling weights, we prove local asymptotic stability of the static consensus set for the continuous dynamics and exact preservation of total spatial momentum by the discrete scheme. Numerical experiments on the network and on a time-dependent rigid body on $SO(3)$ illustrate second-order convergence and the extended energy balance.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.24355",
-   "title": "Stable admissible neural classes and convergent physics-informed neural networks",
-   "url": "https://arxiv.org/abs/2611.24355v1",
-   "authors": [
-    "Leevan Ling",
-    "Shu Ma",
-    "Yizhong Sun"
-   ],
-   "label": "arXiv:2611.24355v1",
-   "primary_category": "math.NA",
-   "date": "2026-11-19",
-   "summary": {
-    "ai": true,
-    "background": "- PDE (partial differential equation): an equation relating a function to its rates of change in space, used to model physical systems such as heat or elasticity.\n- Elliptic Dirichlet problem: a steady-state PDE with prescribed values on the boundary of the domain.\n- Residual: how far a candidate solution is from satisfying the equation, evaluated at sample points.\n- Least-squares loss: a training objective that sums squared residuals over points.\n- Kansa collocation: a classical meshfree method that uses kernel functions and point-wise residuals, with an established convergence theory.\n- Trial class: the family of functions (here neural networks) the approximate solution is searched within.\n- Tanh-MLP: a multilayer perceptron, a standard feedforward neural network, using the tanh activation function.\n- Stability and consistency: the two properties needed so that small discrete error implies small true error.",
-    "difficulty": "research-level",
-    "one_liner": "The paper extends the convergence theory of least-squares kernel collocation (Kansa) to neural trial classes for linear elliptic Dirichlet problems, establishing conditions under which tanh-MLP-based PINNs provably converge.",
-    "plain": "Neural-network methods such as PINNs solve equations describing physical systems by training a network to make the equation's residual small at sample points. This paper asks when that kind of training actually guarantees the network is close to the true solution, and it answers using tools from elliptic regularity (how smooth solutions of steady-state equations behave), discrete stability and consistency. It proves convergence for a constrained version using tanh networks, and gives a conditional result for the standard unconstrained PINN form under joint network and sampling refinement.",
-    "why": "Practitioners use PINNs widely but often without guarantees that a small training loss means a small solution error. The paper's framework may help clarify when such methods can be trusted, though the text alone does not show how well the conditions hold in practice."
-   },
-   "abstract": "Residual-based methods, including physics-informed neural networks (PINNs), physics-informed Kolmogorov--Arnold networks, and some physics-informed neural operator architectures, approximate PDE solutions by minimizing a discrete least-squares loss formed from the PDE and boundary residuals over a prescribed trial class. This structure is shared by classical least-squares Kansa collocation, whose kernel trial spaces admit an established convergence theory. For neural trial classes, approximation power alone does not ensure that discrete residuals control the continuous solution error. For linear elliptic Dirichlet problems, we extend the kernel-based collocation framework to neural trial classes through elliptic regularity, discrete stability, and consistency. Elliptic regularity supplies the PDE estimate relating solution error to continuous residuals. Discrete stability identifies admissible trial subclasses in which continuous residuals are controlled by a computable discrete loss. This step also quantifies the required number of collocation points. Furthermore, the stability analysis naturally demands a scale-dependent, physics-balanced boundary weight. For the constrained problem, consistency requires accurate comparison functions within the same admissible subclass, a requirement not supplied by neural approximation estimates alone. Specializing to multilayer perceptrons with tanh activations (tanh-MLPs), we construct admissible comparison networks and establish convergence for the constrained residual minimization problem. We further obtain conditional convergence of unconstrained physics-balanced PINNs based on tanh-MLPs under joint network and sampling refinement.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.23901",
-   "title": "On global error estimates of a local discontinuous Galerkin method of the Boussinesq system of equations",
-   "url": "https://arxiv.org/abs/2611.23901v1",
-   "authors": [
-    "Debendra K. Swain",
-    "Saumya Bajpai",
-    "Deepjyoti Goswami"
-   ],
-   "label": "arXiv:2611.23901v1",
-   "primary_category": "math.NA",
-   "date": "2026-11-19",
-   "summary": {
-    "ai": true,
-    "background": "- Boussinesq system: a set of partial differential equations coupling fluid velocity, pressure and temperature, used for buoyancy-driven flow.\n- Finite element method: approximating a continuous problem by piecewise simple functions on a mesh.\n- Discontinuous Galerkin (DG): a finite element variant that lets approximate functions jump between mesh cells, with \"local\" (LDG) referring to a specific way of handling derivatives.\n- Upwind scheme: a stabilization that takes flow direction into account when computing transport terms.\n- A priori error estimate: a bound on the approximation error derived before computing, in terms of mesh size and time step.\n- Backward Euler: a simple implicit method for stepping forward in time.\n- Uniform in time: the error bound stays controlled over arbitrarily long times, not just over a fixed interval.",
-    "difficulty": "research-level",
-    "one_liner": "The paper analyzes a local discontinuous Galerkin finite element scheme with upwind treatment of convective terms for the Boussinesq system, proving optimal a priori error estimates (including time-uniform bounds under smallness assumptions) for velocity, pressure and temperature, plus fully discrete backward Euler estimates.",
-    "plain": "The paper studies a numerical method for simulating the Boussinesq equations, a standard model of fluid flow where temperature differences drive motion, such as warm air rising in a room. The authors build a computational scheme that splits the domain into pieces and allows solutions to jump across their edges, then prove how close its approximate velocity, pressure and temperature stay to the true values. They also add a time-stepping version and report numerical experiments that the authors say support the theory.",
-    "why": "Mathematical guarantees on accuracy tell engineers and scientists how far to trust simulations of heat-driven flows, such as weather or industrial convection models. The text does not indicate how the results compare with existing methods beyond the stated analysis, so the practical reach is best judged by specialists."
-   },
-   "abstract": "In this paper, we develop and analyze a local discontinuous Galerkin (LDG) finite element method for the Boussinesq system of equations, and employ an upwind scheme to effectively manage the nonlinear convective terms, thereby ensuring stability and accuracy. Our analysis establishes new \\emph{a priori} regularity estimates for the semidiscrete LDG approximations. We establish optimal \\emph{a priori} error estimates for the velocity approximation in $\\bL^2$--norm, the pressure approximation in $L^2$--norm and for temperature in $L^2$--norm for all $t>0$. Our proof relies on the standard elliptic and parabolic duality arguments and modified Stokes operators defined on appropriate broken Sobolev spaces. Under suitable smallness assumptions on the given data, we further establish error estimates that remain uniform in time. Furthermore, the backward Euler scheme is considered for a full discretization, and optimal fully discrete error estimates are derived. Finally, we carry out numerical experiments to substantiate our theoretical findings.",
    "source": "arxiv"
   }
  ]
