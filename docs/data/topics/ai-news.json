@@ -3,6 +3,27 @@
  "updated": "2026-12-20",
  "papers": [
   {
+   "uid": "news:b58f6db9e0471ae6",
+   "title": "US Senate passes new chip export controls",
+   "url": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/",
+   "authors": [
+    "Anthony Ha"
+   ],
+   "label": "AI News & Artificial Intelligence | TechCrunch",
+   "primary_category": "techcrunch.com",
+   "date": "2026-12-20",
+   "summary": {
+    "one_liner": "A news item reporting that the US Senate has passed a bill tightening export controls on advanced computer chips, with a possible House vote on Monday.",
+    "plain": "The US Senate has approved a new law that would tighten rules on selling advanced computer chips to other countries. The House of Representatives could vote on the same bill as soon as Monday. The text provided is only a single headline and one sentence, so it does not say what the chips, countries, or rules involved are.",
+    "why": "Chips are a core input for AI systems, so rules on who can buy them can affect AI development and trade. The source gives no details, so its wider impact cannot be judged from it alone.",
+    "background": "- Export controls are government rules that limit selling certain technology to other countries, often for national security reasons.\n- The Senate and the House of Representatives are the two chambers of the US Congress; a bill usually needs to pass both, and then be signed into law, to take effect.\n- Advanced AI chips, such as high-end processors used to train large AI models, are the kind of hardware these rules typically target.\n- This source is very brief, so these points are general context rather than details from the article.",
+    "difficulty": "introductory",
+    "ai": true
+   },
+   "abstract": "The House could take up the bill on Monday.",
+   "source": "rss"
+  },
+  {
    "uid": "news:b14cd55ce9234312",
    "title": "Beyond the bottleneck: Rapid AI prototyping with Model Specializer",
    "url": "https://research.google/blog/beyond-the-bottleneck-rapid-ai-prototyping-with-model-specializer/",
@@ -11,11 +32,11 @@
    "primary_category": "research.google",
    "date": "2026-12-20",
    "summary": {
-    "one_liner": "A news piece, filed under health and bioscience, that introduces \"Model Specializer\" as a tool for quickly building AI prototypes, though the provided text is only a title and section label.",
-    "plain": "The article is about a tool called Model Specializer, which is presented as a way to build early versions of AI systems faster, with the title pointing to a \"bottleneck\" that slows this work down. The text we were given contains only the title and the section label \"Health & Bioscience,\" so we cannot tell what the tool does, what problem it solves in detail, or what results were achieved.",
-    "why": "Tools that shorten the time needed to test AI ideas may matter to health and biology teams that want to try models on their own data. Beyond that, the text is too thin to say how significant it is or whether it has been tested.",
-    "background": "- A \"prototype\" is an early, working test version of a system, built to check whether an idea works before full development.\n- \"Specializing\" an AI model usually means adapting a general-purpose model to a narrower task or field, such as medical or biological data.\n- A \"bottleneck\" is the step in a process that slows everything else down.\n- The article's section label suggests a health or bioscience focus, but the body text is missing, so the exact application is unknown.",
-    "difficulty": "introductory",
+    "one_liner": "A short news piece, filed under health and bioscience, introducing \"Model Specializer\" as a tool for quickly building AI prototypes, but the supplied text is only a title and section label with no body.",
+    "plain": "This is a news item about a tool called Model Specializer, described as a way to make AI prototypes faster. The text provided contains only the title, a category label (\"Health & Bioscience\"), and a request template, so it does not say what the tool does, how it works, or what results were reached.",
+    "why": "The title points to a common bottleneck in AI work, the slow step of turning a general model into a usable tool for a specific job, and the health category suggests a possible medical or life-science use. Beyond that, the text does not establish its importance, so this is a guess based on the title alone.",
+    "background": "- An AI \"model\" is a program trained on large amounts of data to make predictions or generate output.\n- \"Prototyping\" means building an early, working version of a product to test an idea.\n- \"Specializing\" a model usually means adapting a general-purpose model to a narrower task, often using extra domain data.\n- A \"bottleneck\" is a step that slows down the whole process.\n- The article's full text is needed to judge the claims; the excerpt given is too thin to assess them.",
+    "difficulty": "intermediate",
     "ai": true
    },
    "abstract": "Health & Bioscience",
@@ -30,10 +51,10 @@
    "primary_category": "openai.com",
    "date": "2026-12-20",
    "summary": {
-    "one_liner": "A short industry item reporting that OpenAI models were used to speed up AI inference (running a trained model to produce answers) on Etched's chips, with a Kimi-K3 kernel reportedly reaching 97% of its estimated performance ceiling in 28 hours.",
-    "plain": "The article describes a claim that OpenAI's models helped make a special-purpose AI chip from a company called Etched run a model faster. According to the text, the work took 28 hours to build and tune a piece of software, called a kernel, for a model named Kimi-K3. The result was said to get 97% of the speed the team estimated was the maximum possible.",
-    "why": "Faster inference lowers the cost and delay of using AI models, which matters to anyone who relies on them. The text does not say how the speed was measured or compared, and it gives only one headline figure, so its wider significance is uncertain.",
-    "background": "- Inference: running an already-trained AI model to generate answers, as opposed to training it.\n- Chip: hardware built for AI workloads; Etched is named as the maker of the chips used here.\n- Kernel: a small, low-level program that tells a chip how to perform a specific calculation efficiently.\n- Performance ceiling: an estimate of the best speed a piece of hardware could theoretically reach on a task.\n- Kimi-K3: the name of the AI model whose kernel was optimized in the text.\n- The text is very brief and gives no independent detail on methods or benchmarks.",
+    "one_liner": "A short news item reporting that OpenAI models sped up inference on Etched chips, with one kernel for a model called Kimi-K3 reaching 97% of its estimated performance ceiling after 28 hours of work.",
+    "plain": "The item is about making AI systems answer questions faster on a particular kind of computer chip made by a company called Etched. It says OpenAI's models were used to build and tune a small piece of low-level code, called a kernel, for a model named Kimi-K3. The team reportedly got it to 97% of the speed that was estimated as the upper limit for that hardware.",
+    "why": "Speed of inference, meaning how quickly a trained model produces answers, affects cost and responsiveness of AI services. The text is brief and gives no benchmark details, so its broader significance is unclear from this alone.",
+    "background": "- Inference: running a trained AI model to generate an output, as opposed to training it.\n- Chip hardware: specialised processors (such as those from Etched) built for AI workloads; performance depends heavily on how software uses them.\n- Kernel: a small, highly optimised program that runs a core computation on the chip.\n- Performance ceiling: an estimated maximum speed for a given hardware and task; 97% means the code runs close to that estimate.\n- Kimi-K3: the name of an AI model that the kernel was written for.\n- The text gives only a headline-style summary; it does not describe methods, baselines, or independent verification.",
     "difficulty": "intermediate",
     "ai": true
    },
@@ -50,10 +71,10 @@
    "date": "2026-12-20",
    "summary": {
     "one_liner": "A news item titled \"Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch,\" but the body text is missing, so only the title can be assessed.",
-    "plain": "This item appears to be about a release called Granite Switch 4.1.2, described as a way to add to or extend large AI models that are considered \"frontier\" (the most capable systems). The text provided is empty, so I cannot say what the release does, what was tested, or what was found.",
-    "why": "The title suggests a product or software update meant to work alongside top-tier AI models, which may matter to developers choosing tools, but the available text is too thin to judge its importance or claims.",
-    "background": "- \"Frontier models\" means the most advanced general-purpose AI systems from leading labs.\n- \"Granite\" is the name of an IBM family of AI models; \"Switch\" in the title likely refers to a feature or add-on, but this is not confirmed by the text.\n- Version numbers like \"4.1.2\" denote a specific software release.\n- Without the body text, details on features, performance, or availability are unknown.",
-    "difficulty": "introductory",
+    "plain": "The item appears to be about Granite Switch, a version 4.1.2 release, and how it adds to or works alongside large \"frontier\" AI models. The text itself is not available, so I cannot say what was announced, tested, or found.",
+    "why": "Its relevance is unclear because there is no body text to check. It may concern how smaller or specialized models are combined with leading general-purpose AI systems, but that is inferred from the title alone.",
+    "background": "- Granite: IBM's family of AI language models, as far as I know; the text does not confirm this.\n- Frontier models: the most capable, large general-purpose AI systems from leading labs.\n- Version number 4.1.2: a minor update to a software release, usually a set of fixes or small additions.\n- \"Augmenting\" usually means adding capabilities to an existing system, such as extra tools or specialized components.",
+    "difficulty": "intermediate",
     "ai": true
    },
    "abstract": "",
@@ -70,33 +91,14 @@
    "primary_category": "techcrunch.com",
    "date": "2026-12-20",
    "summary": {
-    "one_liner": "Meta's Muse voice model, which powers the voice features of its Muse product, is now being offered to outside app developers, according to a short news item.",
-    "plain": "Meta has a product called Muse that lets people talk with an AI. The same underlying model that handles those voice conversations is now available for other companies' developers to build into their own apps. The text is very brief and gives no details on performance, pricing, or how it works.",
-    "why": "It shows a large tech company opening up one of its own AI models to outside software builders, which may matter for how voice assistants spread into everyday apps. The text is too thin to say more about its scale or impact.",
-    "background": "- Voice model: an AI system that understands and generates spoken language.\n- Developers: programmers who build apps and can connect to a company's AI through an interface (an API).\n- Product vs. model: Muse is the consumer product; the model is the underlying AI engine that powers it.\n- The article gives no technical specifics, so details such as capabilities, cost, and access terms are not known from this source.",
+    "one_liner": "Meta is making the voice model behind its Muse assistant's spoken interactions available to outside developers, according to a short news item.",
+    "plain": "Meta has a product called Muse that talks with users by voice. The same underlying AI model that handles those spoken conversations can now be used by app builders, so they can add voice features to their own apps. The text is very brief and gives no details on how it works or how well it performs.",
+    "why": "It suggests a company opening a voice AI tool to outside developers, which may matter to people building voice-enabled apps and to competition among voice AI providers. The article is too thin to say how significant this is, and it does not describe pricing, access terms, or performance.",
+    "background": "- Muse: Meta's product name in the article, described as having voice interactions.\n- Voice model: an AI system trained to understand and generate spoken language.\n- Developers: people who write software; making a model available to them lets them build it into their own apps.\n- API access: a way for outside software to send requests to a company's model, usually over the internet.\n- The source is a short item with only one sentence of substance, so many details are missing.",
     "difficulty": "introductory",
     "ai": true
    },
    "abstract": "The same model powering Muse's voice interactions is now available to developers.",
-   "source": "rss"
-  },
-  {
-   "uid": "news:d7e1ba763c15f50e",
-   "title": "How we built Intelligent UI in ChatGPT",
-   "url": "https://openai.com/index/how-we-built-intelligent-ui",
-   "authors": [],
-   "label": "OpenAI News",
-   "primary_category": "openai.com",
-   "date": "2026-12-20",
-   "summary": {
-    "one_liner": "A short announcement-style article describing how OpenAI built \"Intelligent UI\" in ChatGPT, using a new response format, a server-side compiler, a client runtime, and platform-native renderers.",
-    "plain": "The article is about how ChatGPT's answers can be shown as interactive interface elements rather than only as plain text. According to the description, OpenAI built this with a new format for the model's responses, a piece of software on its servers that turns those responses into a structured form, a runtime that runs on the user's device, and renderers that draw the result using each platform's own native controls. The text is only a summary of the components; it does not give details on how each part works or how well it performs.",
-    "why": "It shows one way AI chat products may move from text-only replies toward richer, app-like interfaces, which could matter for how people use AI tools day to day. The text gives no evaluation or results, so its wider significance is uncertain.",
-    "background": "- ChatGPT: OpenAI's AI chatbot product.\n- Response format: the structured data a model outputs so software can process it, instead of free-flowing text.\n- Compiler: a program that translates one form of instructions into another, here likely turning model output into interface code (inferred, not stated).\n- Client runtime: the software running on the user's phone or computer that displays and updates the interface.\n- Native renderers: display components built into each operating system (e.g., iOS, Android, web), so the interface looks and behaves like the platform's own apps.\n- Note: the text is a brief summary only; full technical details are not included.",
-    "difficulty": "intermediate",
-    "ai": true
-   },
-   "abstract": "Learn how OpenAI built Intelligent UI in ChatGPT using a new response format, server-side compiler, client runtime, and platform-native renderers.",
    "source": "rss"
   },
   {

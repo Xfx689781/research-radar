@@ -7,9 +7,19 @@ New papers posted from about 2026-12-19 to 2026-12-20 (UTC).
 
 ## Highlights
 
-- **[Gene Regulatory Network Simulations and Benchmarking with GeneSPIDER2](https://www.biorxiv.org/content/10.64898/2026.12.12.773499v1)** (Computational and systems biology): The paper is a how-to guide for a software tool that builds artificial models of how genes switch one another on and off, then generates fake experimental data from those models. Researchers can use it to test how well different methods recover the true gene network, since in real biology the true network is usually unknown. The text describes the workflow and its theory but does not report new experimental results.
-- **[A framework for exploiting evolutionary regulatory sequence diversity for large-scale synthetic biology.](https://www.biorxiv.org/content/10.64898/2026.12.18.775146v1)** (Bioengineering and synthetic biology): Engineers who build genetic circuits in cells often rely on a small set of switches and tags that were tested one at a time, and these can behave unpredictably when many are combined in one construct. This paper describes a method for finding a much more varied set of these DNA control elements by borrowing them from many related species. The authors tested 225 promoters and 226 3'UTRs in baker's yeast and report that their expression levels spanned about three orders of magnitude.
-- **[De novo designed proteins can focus immune response to generate broadly neutralizing antibodies to β-Coronaviruses](https://www.biorxiv.org/content/10.64898/2026.12.17.774659v1)** (Immunology and microbiology): Current COVID vaccines mostly prompt the immune system to target the spike protein's variable outer regions, which change as the virus evolves. This study designed small synthetic proteins that show the immune system a hidden, conserved part of the spike instead. In rabbits, these designs produced antibodies that blocked several coronavirus types in lab tests.
+- **[Gene Regulatory Network Simulations and Benchmarking with GeneSPIDER2](https://www.biorxiv.org/content/10.64898/2026.12.12.773499v1)** (Computational and systems biology): Cells control their activity through networks of genes that switch one another on and off, and scientists often try to reconstruct these networks from measured gene activity. This paper is a step-by-step guide to a software toolkit that creates fake but realistic gene networks and fake measurement data, so that reconstruction methods can be tested where the correct answer is known. The text says the full workflow takes about 2-4 hours for networks of 50-100 genes and can scale to thousands of genes with enough computing power.
+- **[A framework for exploiting evolutionary regulatory sequence diversity for large-scale synthetic biology.](https://www.biorxiv.org/content/10.64898/2026.12.18.775146v1)** (Bioengineering and synthetic biology): Engineered genetic circuits often use a small set of on/off switches and control elements that were tested one at a time, and they can behave unpredictably when many are combined. This paper describes a method for finding a wide, varied set of these DNA control elements in related species of yeast-like organisms, filtered so they do not clash with the host or with each other. The authors built a library of 225 promoters and 226 3'UTRs for yeast, tested them, and reported that the resulting gene expression levels spanned about three orders of magnitude.
+- **[De novo designed proteins can focus immune response to generate broadly neutralizing antibodies to β-Coronaviruses](https://www.biorxiv.org/content/10.64898/2026.12.17.774659v1)** (Immunology and microbiology): Current COVID vaccines mostly prompt the immune system to target the spike protein's outer regions, which mutate quickly, so new variants can slip past them. This paper describes designed mini-protein "scaffolds" that display a hidden, more stable part of the spike (the S2 hinge region) so the immune system is steered toward it. In rabbits, two of these designs produced antibodies that neutralized several SARS-CoV-2 variants and also SARS-CoV-1 and MERS-CoV in lab pseudovirus tests.</plain>
+<parameter name="why">Vaccines that aim at conserved parts of a virus could help against future variants and related coronaviruses, which is the goal of pandemic preparedness. The authors also note that a stabilizing mutation used in current mRNA vaccines lies within one of these conserved epitopes and may reduce breadth, though how much this matters in practice is not established by the text.</plain>
+<parameter name="background">- Spike protein: the protein on the coronavirus surface that binds and enters human cells; the S1 part binds the cell, the S2 part drives fusion.
+- Epitope: the specific patch on an antigen that an antibody recognizes.
+- Immunodominant: regions the immune system tends to respond to most, often the most variable ones.
+- Neutralizing antibody: an antibody that blocks a virus from infecting cells.
+- Pseudotyped lentiviral assay: a safe lab test using a harmless virus carrying a coronavirus spike on its surface to measure infection blocking.
+- Prefusion stabilization (2P, K986P/V987P): mutations that keep spike in its pre-fusion shape, used in mRNA vaccines.
+- De novo design: building proteins from scratch with computer tools rather than copying natural ones.
+- Results come from rabbit immunizations and lab pseudovirus tests only; no human data are reported in the text.</plain>
+<parameter name="difficulty">research-level
 
 ## Probability
 
@@ -89,16 +99,34 @@ Nothing notable this time.
 
 ## AI industry news
 
+### [US Senate passes new chip export controls](https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/)
+*Anthony Ha* · `techcrunch.com` · AI News & Artificial Intelligence | TechCrunch · relevance 0.09
+
+- **In one sentence**: A news item reporting that the US Senate has passed a bill tightening export controls on advanced computer chips, with a possible House vote on Monday.
+- **In plain words**: The US Senate has approved a new law that would tighten rules on selling advanced computer chips to other countries. The House of Representatives could vote on the same bill as soon as Monday. The text provided is only a single headline and one sentence, so it does not say what the chips, countries, or rules involved are.
+- **Why it matters**: Chips are a core input for AI systems, so rules on who can buy them can affect AI development and trade. The source gives no details, so its wider impact cannot be judged from it alone.
+- **Background needed**: - Export controls are government rules that limit selling certain technology to other countries, often for national security reasons.
+- The Senate and the House of Representatives are the two chambers of the US Congress; a bill usually needs to pass both, and then be signed into law, to take effect.
+- Advanced AI chips, such as high-end processors used to train large AI models, are the kind of hardware these rules typically target.
+- This source is very brief, so these points are general context rather than details from the article. · level: introductory
+
+<details><summary>Original abstract</summary>
+
+The House could take up the bill on Monday.
+
+</details>
+
 ### [Beyond the bottleneck: Rapid AI prototyping with Model Specializer](https://research.google/blog/beyond-the-bottleneck-rapid-ai-prototyping-with-model-specializer/)
 ** · `research.google` · The latest research from Google · relevance 0.07
 
-- **In one sentence**: A news piece, filed under health and bioscience, that introduces "Model Specializer" as a tool for quickly building AI prototypes, though the provided text is only a title and section label.
-- **In plain words**: The article is about a tool called Model Specializer, which is presented as a way to build early versions of AI systems faster, with the title pointing to a "bottleneck" that slows this work down. The text we were given contains only the title and the section label "Health & Bioscience," so we cannot tell what the tool does, what problem it solves in detail, or what results were achieved.
-- **Why it matters**: Tools that shorten the time needed to test AI ideas may matter to health and biology teams that want to try models on their own data. Beyond that, the text is too thin to say how significant it is or whether it has been tested.
-- **Background needed**: - A "prototype" is an early, working test version of a system, built to check whether an idea works before full development.
-- "Specializing" an AI model usually means adapting a general-purpose model to a narrower task or field, such as medical or biological data.
-- A "bottleneck" is the step in a process that slows everything else down.
-- The article's section label suggests a health or bioscience focus, but the body text is missing, so the exact application is unknown. · level: introductory
+- **In one sentence**: A short news piece, filed under health and bioscience, introducing "Model Specializer" as a tool for quickly building AI prototypes, but the supplied text is only a title and section label with no body.
+- **In plain words**: This is a news item about a tool called Model Specializer, described as a way to make AI prototypes faster. The text provided contains only the title, a category label ("Health & Bioscience"), and a request template, so it does not say what the tool does, how it works, or what results were reached.
+- **Why it matters**: The title points to a common bottleneck in AI work, the slow step of turning a general model into a usable tool for a specific job, and the health category suggests a possible medical or life-science use. Beyond that, the text does not establish its importance, so this is a guess based on the title alone.
+- **Background needed**: - An AI "model" is a program trained on large amounts of data to make predictions or generate output.
+- "Prototyping" means building an early, working version of a product to test an idea.
+- "Specializing" a model usually means adapting a general-purpose model to a narrower task, often using extra domain data.
+- A "bottleneck" is a step that slows down the whole process.
+- The article's full text is needed to judge the claims; the excerpt given is too thin to assess them. · level: intermediate
 
 <details><summary>Original abstract</summary>
 
@@ -109,15 +137,15 @@ Health & Bioscience
 ### [From better models to faster inference with Etched](https://openai.com/index/faster-inference-with-etched)
 ** · `openai.com` · OpenAI News · relevance 0.07
 
-- **In one sentence**: A short industry item reporting that OpenAI models were used to speed up AI inference (running a trained model to produce answers) on Etched's chips, with a Kimi-K3 kernel reportedly reaching 97% of its estimated performance ceiling in 28 hours.
-- **In plain words**: The article describes a claim that OpenAI's models helped make a special-purpose AI chip from a company called Etched run a model faster. According to the text, the work took 28 hours to build and tune a piece of software, called a kernel, for a model named Kimi-K3. The result was said to get 97% of the speed the team estimated was the maximum possible.
-- **Why it matters**: Faster inference lowers the cost and delay of using AI models, which matters to anyone who relies on them. The text does not say how the speed was measured or compared, and it gives only one headline figure, so its wider significance is uncertain.
-- **Background needed**: - Inference: running an already-trained AI model to generate answers, as opposed to training it.
-- Chip: hardware built for AI workloads; Etched is named as the maker of the chips used here.
-- Kernel: a small, low-level program that tells a chip how to perform a specific calculation efficiently.
-- Performance ceiling: an estimate of the best speed a piece of hardware could theoretically reach on a task.
-- Kimi-K3: the name of the AI model whose kernel was optimized in the text.
-- The text is very brief and gives no independent detail on methods or benchmarks. · level: intermediate
+- **In one sentence**: A short news item reporting that OpenAI models sped up inference on Etched chips, with one kernel for a model called Kimi-K3 reaching 97% of its estimated performance ceiling after 28 hours of work.
+- **In plain words**: The item is about making AI systems answer questions faster on a particular kind of computer chip made by a company called Etched. It says OpenAI's models were used to build and tune a small piece of low-level code, called a kernel, for a model named Kimi-K3. The team reportedly got it to 97% of the speed that was estimated as the upper limit for that hardware.
+- **Why it matters**: Speed of inference, meaning how quickly a trained model produces answers, affects cost and responsiveness of AI services. The text is brief and gives no benchmark details, so its broader significance is unclear from this alone.
+- **Background needed**: - Inference: running a trained AI model to generate an output, as opposed to training it.
+- Chip hardware: specialised processors (such as those from Etched) built for AI workloads; performance depends heavily on how software uses them.
+- Kernel: a small, highly optimised program that runs a core computation on the chip.
+- Performance ceiling: an estimated maximum speed for a given hardware and task; 97% means the code runs close to that estimate.
+- Kimi-K3: the name of an AI model that the kernel was written for.
+- The text gives only a headline-style summary; it does not describe methods, baselines, or independent verification. · level: intermediate
 
 <details><summary>Original abstract</summary>
 
@@ -129,12 +157,12 @@ OpenAI models sped up inference on Etched chips. In 28 hours, they built and opt
 ** · `huggingface.co` · Hugging Face - Blog · relevance 0.07
 
 - **In one sentence**: A news item titled "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch," but the body text is missing, so only the title can be assessed.
-- **In plain words**: This item appears to be about a release called Granite Switch 4.1.2, described as a way to add to or extend large AI models that are considered "frontier" (the most capable systems). The text provided is empty, so I cannot say what the release does, what was tested, or what was found.
-- **Why it matters**: The title suggests a product or software update meant to work alongside top-tier AI models, which may matter to developers choosing tools, but the available text is too thin to judge its importance or claims.
-- **Background needed**: - "Frontier models" means the most advanced general-purpose AI systems from leading labs.
-- "Granite" is the name of an IBM family of AI models; "Switch" in the title likely refers to a feature or add-on, but this is not confirmed by the text.
-- Version numbers like "4.1.2" denote a specific software release.
-- Without the body text, details on features, performance, or availability are unknown. · level: introductory
+- **In plain words**: The item appears to be about Granite Switch, a version 4.1.2 release, and how it adds to or works alongside large "frontier" AI models. The text itself is not available, so I cannot say what was announced, tested, or found.
+- **Why it matters**: Its relevance is unclear because there is no body text to check. It may concern how smaller or specialized models are combined with leading general-purpose AI systems, but that is inferred from the title alone.
+- **Background needed**: - Granite: IBM's family of AI language models, as far as I know; the text does not confirm this.
+- Frontier models: the most capable, large general-purpose AI systems from leading labs.
+- Version number 4.1.2: a minor update to a software release, usually a set of fixes or small additions.
+- "Augmenting" usually means adding capabilities to an existing system, such as extra tools or specialized components. · level: intermediate
 
 <details><summary>Original abstract</summary>
 
@@ -145,36 +173,18 @@ OpenAI models sped up inference on Etched chips. In 28 hours, they built and opt
 ### [Meta’s Muse wants to be the voice of your app](https://techcrunch.com/2026/12/17/metas-muse-wants-to-be-the-voice-of-your-app/)
 *Russell Brandom* · `techcrunch.com` · AI News & Artificial Intelligence | TechCrunch · relevance 0.05
 
-- **In one sentence**: Meta's Muse voice model, which powers the voice features of its Muse product, is now being offered to outside app developers, according to a short news item.
-- **In plain words**: Meta has a product called Muse that lets people talk with an AI. The same underlying model that handles those voice conversations is now available for other companies' developers to build into their own apps. The text is very brief and gives no details on performance, pricing, or how it works.
-- **Why it matters**: It shows a large tech company opening up one of its own AI models to outside software builders, which may matter for how voice assistants spread into everyday apps. The text is too thin to say more about its scale or impact.
-- **Background needed**: - Voice model: an AI system that understands and generates spoken language.
-- Developers: programmers who build apps and can connect to a company's AI through an interface (an API).
-- Product vs. model: Muse is the consumer product; the model is the underlying AI engine that powers it.
-- The article gives no technical specifics, so details such as capabilities, cost, and access terms are not known from this source. · level: introductory
+- **In one sentence**: Meta is making the voice model behind its Muse assistant's spoken interactions available to outside developers, according to a short news item.
+- **In plain words**: Meta has a product called Muse that talks with users by voice. The same underlying AI model that handles those spoken conversations can now be used by app builders, so they can add voice features to their own apps. The text is very brief and gives no details on how it works or how well it performs.
+- **Why it matters**: It suggests a company opening a voice AI tool to outside developers, which may matter to people building voice-enabled apps and to competition among voice AI providers. The article is too thin to say how significant this is, and it does not describe pricing, access terms, or performance.
+- **Background needed**: - Muse: Meta's product name in the article, described as having voice interactions.
+- Voice model: an AI system trained to understand and generate spoken language.
+- Developers: people who write software; making a model available to them lets them build it into their own apps.
+- API access: a way for outside software to send requests to a company's model, usually over the internet.
+- The source is a short item with only one sentence of substance, so many details are missing. · level: introductory
 
 <details><summary>Original abstract</summary>
 
 The same model powering Muse's voice interactions is now available to developers.
-
-</details>
-
-### [How we built Intelligent UI in ChatGPT](https://openai.com/index/how-we-built-intelligent-ui)
-** · `openai.com` · OpenAI News · relevance 0.04
-
-- **In one sentence**: A short announcement-style article describing how OpenAI built "Intelligent UI" in ChatGPT, using a new response format, a server-side compiler, a client runtime, and platform-native renderers.
-- **In plain words**: The article is about how ChatGPT's answers can be shown as interactive interface elements rather than only as plain text. According to the description, OpenAI built this with a new format for the model's responses, a piece of software on its servers that turns those responses into a structured form, a runtime that runs on the user's device, and renderers that draw the result using each platform's own native controls. The text is only a summary of the components; it does not give details on how each part works or how well it performs.
-- **Why it matters**: It shows one way AI chat products may move from text-only replies toward richer, app-like interfaces, which could matter for how people use AI tools day to day. The text gives no evaluation or results, so its wider significance is uncertain.
-- **Background needed**: - ChatGPT: OpenAI's AI chatbot product.
-- Response format: the structured data a model outputs so software can process it, instead of free-flowing text.
-- Compiler: a program that translates one form of instructions into another, here likely turning model output into interface code (inferred, not stated).
-- Client runtime: the software running on the user's phone or computer that displays and updates the interface.
-- Native renderers: display components built into each operating system (e.g., iOS, Android, web), so the interface looks and behaves like the platform's own apps.
-- Note: the text is a brief summary only; full technical details are not included. · level: intermediate
-
-<details><summary>Original abstract</summary>
-
-Learn how OpenAI built Intelligent UI in ChatGPT using a new response format, server-side compiler, client runtime, and platform-native renderers.
 
 </details>
 
@@ -319,14 +329,15 @@ Nothing notable this time.
 ### [The bioactive form of the herbicide clomazone stabilises a closed yet dynamic architecture in its target enzyme 1-deoxy-D-xylulose 5-phosphate synthase](https://www.biorxiv.org/content/10.64898/2026.12.17.774788v1)
 *Liu, Z.; Pandya, M.; Mulholland, N. et al.* · `biochemistry` · bioRxiv doi:10.64898/2026.12.17.774788 v1 · relevance 0.07
 
-- **In one sentence**: Structural and biophysical study showing that the ring-opened form of the herbicide metabolite 5-ketoclomazone binds the substrate-product site of DXP synthase (DXS), partially competes with the product, interacts with two conserved arginines, and stabilises a closed but dynamic enzyme conformation.
-- **In plain words**: Clomazone is a widely used farm weedkiller that works by blocking a chemical pathway found in plants and some bacteria but not in humans. This paper studies how the breakdown product of clomazone, 5-ketoclomazone, sticks to and shuts down the enzyme that starts that pathway. The authors combined several lab and computer methods and report that the inhibitor sits where the enzyme's normal product would sit, and that it holds the enzyme's flexible parts in a closed but still moving shape.
-- **Why it matters**: The text reports a mechanism that differs from earlier reports on how this herbicide acts, and it points to the enzyme as a possible target for better weedkillers or antibacterial drugs. Whether this leads to practical agents is not shown in the text, and the work is laboratory-based.
-- **Background needed**: - Clomazone is an agricultural herbicide; 5-ketoclomazone is its active metabolite (a product made by the plant or organism processing it).
-- The target enzyme, 1-deoxy-D-xylulose 5-phosphate synthase (DXS), starts the MEP pathway, which makes isoprenoids (building blocks for many plant and bacterial molecules). Humans do not use this pathway, which is why it is a selective target.
-- "Competitive" inhibition means the inhibitor and the enzyme's normal substrate or product compete for the same binding spot; "partial" means it does not fully block that spot.
-- Methods: NMR spectroscopy (measures molecular structure and interactions in solution), molecular docking (computer prediction of how a small molecule fits a protein), mutagenesis (changing specific amino acids to test their role), and hydrogen-deuterium exchange mass spectrometry (shows which protein regions are flexible or shielded).
-- Arginine is a positively charged amino acid; the paper links the inhibitor to two conserved arginines. · level: research-level
+- **In one sentence**: Biochemical and structural study showing that the ring-opened form of the herbicide metabolite 5-ketoclomazone binds the substrate-product site of DXP synthase, partially competes with the product, and stabilises a closed but dynamic enzyme conformation, with two conserved arginines implicated in binding.
+- **In plain words**: Clomazone is a widely used weed killer that works by blocking a metabolic pathway found in plants and bacteria but not in humans. This paper works out how the active form of the herbicide, after it is broken down inside the plant, sits in and blocks its target enzyme. The authors combined several lab and computer methods and report that the inhibitor occupies the same spot as the enzyme's natural product and holds the enzyme in a closed but still flexible shape.
+- **Why it matters**: Understanding exactly how a herbicide blocks its target can guide the design of better weed killers or antibacterial drugs, since the same pathway exists in many bacteria. The text does not report field performance or drug candidates, so the practical reach of these findings is not yet shown.
+- **Background needed**: - Herbicides are chemicals that kill unwanted plants, often by blocking one enzyme in a pathway.
+- Clomazone is broken down in plants into 5-ketoclomazone, which is thought to be the active inhibitor.
+- DXP synthase is an enzyme that makes 1-deoxy-D-xylulose 5-phosphate, an early step in making isoprenoids (compounds plants and bacteria need); humans lack this pathway.
+- Enzyme inhibition: a molecule that sits in the enzyme's active site and stops it working; "competitive" means it competes with the natural molecule for the same spot.
+- NMR spectroscopy, molecular docking, mutagenesis (changing specific amino acids), and hydrogen-deuterium exchange mass spectrometry are methods for seeing where molecules bind and how flexible protein regions are.
+- Arginines are positively charged amino acids that often bind negatively charged groups such as phosphates. · level: research-level
 
 <details><summary>Original abstract</summary>
 
@@ -337,15 +348,16 @@ Clomazone is a widely used agricultural herbicide that targets a pathway present
 ### [The BRCA2 Tower domain is a nucleation scaffold for RAD51 filament assembly on dsDNA](https://www.biorxiv.org/content/10.64898/2026.12.17.774790v1)
 *Ludzia, P.; Ker, D.-S.; Sun, X. et al.* · `biochemistry` · bioRxiv doi:10.64898/2026.12.17.774790 v1 · relevance 0.06
 
-- **In one sentence**: A cryo-EM and single-molecule study showing that a DNA-binding fragment of BRCA2 (BRCA2DBDC) nucleates RAD51 filaments on double-stranded DNA via its Tower domain, which the authors link to replication fork protection.
-- **In plain words**: BRCA2 is a protein that helps cells repair broken DNA and stops newly copied DNA from being chewed up as it is being made. This paper looks at how a piece of BRCA2 helps assemble RAD51, a protein that forms chain-like filaments on DNA. The authors report that this piece promotes fast RAD51 filament assembly, that RAD51 sits on the double-stranded part of DNA, and that a region called the Tower domain is needed for the filaments to form and spread onto single-stranded DNA.
-- **Why it matters**: Mutations in BRCA2 are linked to inherited breast and ovarian cancer, so understanding how it works at the molecular level may matter for cancer biology. The paper suggests a role for BRCA2 in protecting replication forks that is distinct from its better-known role in repair, though the text does not show how directly this applies to cancer or treatment.
-- **Background needed**: - DNA double-strand breaks are repaired by homologous recombination, in which RAD51 forms filaments on DNA to search for a matching sequence.
-- BRCA2 is a tumour suppressor; its BRC repeats are known to load RAD51 onto single-stranded DNA, and this part is relatively well understood.
-- Replication fork protection means stopping enzymes from degrading newly made DNA at stalled or moving replication forks; BRCA2's role here is less clear.
-- Cryo-EM is a method that images molecules frozen in ice to reveal their 3D structure; crosslinking mass spectrometry maps which protein parts sit close together.
-- AlphaFold is an AI tool that predicts protein structures, used here to guide engineering of the protein.
-- Single-molecule analysis watches individual DNA molecules, rather than averages across many, to see how RAD51 binds over time. · level: research-level
+- **In one sentence**: A cryo-EM, crosslinking mass spectrometry and single-molecule study proposing that the BRCA2 DNA-binding region, via its Tower domain, nucleates RAD51 filament assembly on double-stranded DNA as part of replication fork protection.
+- **In plain words**: BRCA2 is a protein that helps cells repair broken DNA and protects newly copied DNA from being chopped up. This paper looks at how BRCA2 helps build filaments of another protein, RAD51, which coat DNA. The authors report that a BRCA2 fragment speeds up RAD51 filament assembly, that RAD51 is positioned on the double-stranded part of partly single-stranded DNA, and that a part of BRCA2 called the Tower domain is needed for the filament to fully form on the single-stranded region.
+- **Why it matters**: Most of what is known about BRCA2 concerns its role in repair at broken DNA ends, while its role in protecting stalled or replicating forks is less clear; this work suggests a possible mechanism for that second role. It is a laboratory study of purified proteins and DNA, so its relevance to cancer biology or therapy is not shown in the text.
+- **Background needed**: - DNA is a double helix; a "single-stranded" region is one strand exposed, and a "double-stranded" region is the intact helix.
+- Homologous recombination is a repair pathway that fixes broken DNA using an undamaged copy.
+- RAD51 is a protein that forms a filament on DNA and searches for matching sequences.
+- BRCA2 is a tumour suppressor; its BRC repeats load RAD51 onto single-stranded DNA in repair.
+- Replication fork protection means keeping the DNA at a copying junction from being degraded by nucleases (DNA-cutting enzymes).
+- Cryo-EM gives near-atomic 3D structures; crosslinking mass spectrometry maps which parts of proteins sit close together; AlphaFold is an AI tool that predicts protein structures.
+- Single-molecule analysis watches individual DNA molecules, often by microscopy. · level: research-level
 
 <details><summary>Original abstract</summary>
 
@@ -363,15 +375,15 @@ Nothing notable this time.
 *Sonnhammer, E. L. L.* · `bioinformatics` · bioRxiv doi:10.64898/2026.12.12.773499 v1 · relevance 0.25
 
 - **In one sentence**: This protocol describes GeneSPIDER2, a MATLAB toolbox for simulating synthetic gene regulatory networks and bulk or single-cell expression data, running GRN inference methods on them, and benchmarking the results against known ground-truth networks.
-- **In plain words**: The paper is a how-to guide for a software tool that builds artificial models of how genes switch one another on and off, then generates fake experimental data from those models. Researchers can use it to test how well different methods recover the true gene network, since in real biology the true network is usually unknown. The text describes the workflow and its theory but does not report new experimental results.
-- **Why it matters**: Benchmarking tools like this matter because many gene-network inference methods are hard to compare when the correct answer is unknown, so controlled simulations offer a common yardstick. The text does not give evidence of how accurate the methods are or how the toolbox compares with others, so its practical value is best judged from the full protocol.
-- **Background needed**: - Gene regulatory network (GRN): a map of which genes influence which other genes' activity.
-- Gene expression data: measurements of how active genes are, in bulk tissue or in single cells.
-- Inference: estimating the network from measured data.
-- Ground truth: a network known in advance (here, a simulated one), used to check whether inference methods are correct.
-- Benchmarking: systematically testing methods against such known answers.
-- Perturbation: deliberately disturbing a system (for example, knocking a gene down) to see how it responds.
-- MATLAB: a commercial programming environment widely used in engineering and science. · level: research-level
+- **In plain words**: Cells control their activity through networks of genes that switch one another on and off, and scientists often try to reconstruct these networks from measured gene activity. This paper is a step-by-step guide to a software toolkit that creates fake but realistic gene networks and fake measurement data, so that reconstruction methods can be tested where the correct answer is known. The text says the full workflow takes about 2-4 hours for networks of 50-100 genes and can scale to thousands of genes with enough computing power.
+- **Why it matters**: Reliable ways to check how well network-reconstruction methods work are needed before their results on real biological data can be trusted. The text does not report new findings or comparative results, so its value is as a practical reference for researchers who want to run such tests.
+- **Background needed**: - Gene regulatory network (GRN): a map of which genes influence which other genes.
+- Gene expression data: measurements of how active each gene is, here in bulk (averaged over many cells) or single-cell form.
+- Inference: estimating the network from the measurements, a hard problem with many possible answers.
+- Benchmarking: testing a method on data where the true network is known, to measure its accuracy.
+- Ground truth: the known, correct network used as the answer key in simulations.
+- Perturbation: a deliberate change to a gene or system (such as a knockout) used to see how the network responds.
+- MATLAB: a commercial programming environment widely used in engineering and science. · level: intermediate
 
 <details><summary>Original abstract</summary>
 
@@ -382,16 +394,16 @@ Gene regulatory networks (GRNs) represent the complex interactions between genes
 ### [Reconstructing and Augmenting Nanopore Traces](https://www.biorxiv.org/content/10.64898/2026.12.17.774872v1)
 *Charnock, D.; Chau, C. C.; Actis, P. et al.* · `biophysics` · bioRxiv doi:10.64898/2026.12.17.774872 v1 · relevance 0.07
 
-- **In one sentence**: A framework that decomposes nanopore ion-current traces into noise, baseline and event-shape components, then regenerates and augments full traces from a compact representation, with an open-source Python package.
-- **In plain words**: Nanopores are tiny holes that detect molecules by measuring how an electric current flickers as the molecules pass through. Recordings are huge and labelled training examples are scarce, so this paper breaks each recording into its parts, rebuilds it from a small set of stored descriptions, and creates new, realistic-looking recordings from those parts. The authors report that the rebuilt and generated traces closely match the originals and that storage can drop by more than 99% in a conservative worst-case example.
-- **Why it matters**: Machine learning on sensor data is limited by how much labelled data exists, and this offers a way to generate data with known ground truth for each component and to store recordings far more compactly. Its usefulness beyond nanopore sensing is not assessed in the text.
-- **Background needed**: - Nanopore sensing: detecting molecules by the change in ionic current as they pass through a nanoscale pore.
-- Ion-current time series: a signal recorded over time; "traces" are these recordings.
-- Baseline and noise: the steady background current and its random fluctuations, separate from the molecular "events" (dips or spikes).
-- Fractional model: a statistical model for noise whose correlations decay slowly over time; "operational invertibility" means the model can both generate noise and recover it from data.
-- Data augmentation: creating extra synthetic training examples from real ones to improve machine learning.
-- Shape vectors and scaling features: compact descriptions of an event's shape and its size/duration-type properties.
-- Megahertz sampling: recording millions of measurements per second, which produces very large files. · level: research-level
+- **In one sentence**: The paper presents a framework that decomposes nanopore ion-current traces into noise, baseline, and event components, reconstructs them from compact representations, and generates augmented synthetic traces with known component-level ground truth.
+- **In plain words**: Nanopores are tiny holes that detect molecules by measuring how an electrical current through them changes when something passes through. Training machine-learning tools on these signals needs lots of labelled examples, which are slow and costly to collect, and the raw recordings are very large. This paper describes a way to break each recording into its parts, rebuild it from a compact description, and generate new, realistic versions of it.
+- **Why it matters**: Reliable training data is a bottleneck for applying machine learning to nanopore sensing, so a method that makes realistic, labelled synthetic traces and cuts storage needs could be useful. The text reports fidelity checks and a storage reduction of over 99% in a conservative worst-case example, but it does not show how well the synthetic data improves downstream models, so the practical value is not yet established.
+- **Background needed**: - Nanopore sensing: measuring an ion current through a nanoscale pore; molecules passing through cause characteristic current dips called events.
+- Ion-current time series: a recording of current over time, containing a baseline, noise, and event blips.
+- Supervised machine learning: training models on labelled examples; performance depends on how much and how varied the data is.
+- Fractional model: a statistical model of noise whose memory is not simply short-range; here it is used to describe the noise.
+- Shape vectors: a small set of representative event shapes that can be combined to approximate many events.
+- Data augmentation: creating extra synthetic training examples from existing ones.
+- Sampling rate (megahertz): the number of measurements per second; higher rates produce very large files. · level: research-level
 
 <details><summary>Original abstract</summary>
 
@@ -404,16 +416,16 @@ Nanopore sensing produces large and complex ion-current time series, with their 
 ### [Reward-referenced navigational encoding in the mouse subiculum supports adaptive behavior](https://www.biorxiv.org/content/10.64898/2026.12.15.774330v1)
 *Wilmerding, L. K.; Bhatia, A.; Malone, Z. et al.* · `neuroscience` · bioRxiv doi:10.64898/2026.12.15.774330 v1 · relevance 0.06
 
-- **In one sentence**: Head-fixed Neuropixels recordings in mice show that subicular neurons (and a CA1 comparison) keep or remap spatial tuning after an uncued reward-location shift, and that pre-shift population consistency in the subiculum tracks how well each animal adapts.
-- **In plain words**: Animals must adjust when the place where they get a reward moves, even on a track they already know. This study recorded electrical activity from individual brain cells in mice as the reward moved, focusing on the subiculum, a brain region that passes information out of the hippocampus. Mice that adapted well had many subicular cells that shifted their location signals along with the reward, while poor adapters lost much of this spatial tuning.
-- **Why it matters**: The abstract suggests the subiculum may help turn the hippocampus's track-based and reward-based maps into a usable goal-based code, and that the stability of its activity before a change predicts later flexibility. If confirmed, this could point to a neural measure of how adaptable an individual is, but the text alone does not show how strong or general the effect is.
-- **Background needed**: - Hippocampus: a brain region for spatial memory; CA1 is its main output field.
-- Subiculum: a nearby region that receives CA1 signals and sends them onward to other brain areas.
-- Place cells: neurons that fire when an animal is at a particular location.
-- Track-referenced vs. reward-referenced coding: whether a cell's firing is anchored to the room or track layout, or to where the reward is.
-- Neuropixels: high-density silicon probes that record many single neurons at once.
-- Head-fixed: the mouse is held still under the microscope or recording setup while running on a virtual or linear track.
-- Population decoding: estimating an animal's position from the combined activity of many cells. · level: research-level
+- **In one sentence**: Head-fixed Neuropixels recordings in mice show that subicular neurons (and population codes) track reward-relative rather than track-relative position after an uncued reward shift, with subicular consistency before the shift predicting how well each animal later adapted.
+- **In plain words**: Animals must change what they do when the place they get rewarded moves. This study recorded electrical activity from neurons in the subiculum, a brain region that passes signals out of the hippocampus, and in the hippocampal area CA1 that feeds it, before and after the reward location was moved on a familiar track. Mice that adjusted well had many subicular cells that moved their location-sensitive firing along with the reward, while poorly adapting mice lost much of that tuning.
+- **Why it matters**: The paper suggests a possible neural measure of how flexibly an animal will adapt, since activity patterns before the change predicted later adaptation. As a single study of mice on a linear track, its reach beyond this setup is not established by the text.
+- **Background needed**: - Hippocampus: a brain region that builds maps of location and memory.
+- Place cells: neurons that fire when an animal is at a particular spot.
+- CA1 and subiculum: CA1 is a hippocampal subregion; the subiculum receives its output and sends signals onward.
+- Track-referenced vs reward-referenced coding: firing tied to fixed landmarks on the track versus firing tied to where the reward is.
+- Neuropixels: high-density silicon probes that record many neurons at once.
+- Head-fixed: the mouse's head is held still while it runs on a track, which allows stable recording.
+- Population decoding: estimating position from the combined activity of many neurons. · level: research-level
 
 <details><summary>Original abstract</summary>
 
@@ -424,16 +436,15 @@ Successful behavior requires animals to flexibly adapt to changes in their envir
 ### [Shark vision reveals how conserved neurons build divergent circuits](https://www.biorxiv.org/content/10.64898/2026.12.16.774491v1)
 *Kafetzis, G.; Seifert, M.; Tommasini, D. et al.* · `neuroscience` · bioRxiv doi:10.64898/2026.12.16.774491 v1 · relevance 0.06
 
-- **In one sentence**: Using comparative physiology, pharmacology, transcriptomics and connectomics in catshark retina, the paper argues that new visual computations arise by rearranging, reconnecting and reweighting a conserved set of retinal bipolar-type neurons, with an ancient rod bipolar pathway reorganising the ON/OFF layering.
-- **In plain words**: The retina is the light-sensing layer at the back of the eye, and it splits visual signals into "ON" channels (brightening) and "OFF" channels (darkening). This paper studies catsharks, whose retinas work in dim light much like mammal retinas, to ask how different wiring of the same basic cell types can produce different visual processing. The authors report that shark OFF pathways track varied timing patterns, while ON pathways respond quickly and sensitively across many spatial scales, and that a rod-driven pathway sits between the two layers and dominates both.
-- **Why it matters**: It offers a concrete case of how evolution could produce new neural computations from a largely unchanged parts list, rather than from new cell types. The text does not show how far these findings generalise beyond catsharks or to other brain circuits, so that link should be treated as a hypothesis.
-- **Background needed**: - Retina: light-sensitive tissue in the eye; rods handle dim light, cones handle bright light and colour.
-- Bipolar cells: relay neurons between photoreceptors and output cells; they are split into ON and OFF types.
-- ON vs OFF pathways: ON responds to increases in light, OFF to decreases.
-- Connectomics: mapping the wiring diagram of neurons, usually at electron-microscope resolution.
-- Transcriptomics: measuring which genes are active in each cell type, used to identify cell types.
-- Pharmacology: using drugs that block specific receptors to see which pathways contribute to a response.
-- Comparative approach: comparing species to see which features are ancestral and which are newly evolved. · level: research-level
+- **In one sentence**: Using comparative physiology, pharmacology, transcriptomics and connectomics in catshark retina, the paper argues that shark and mammalian retinas reuse a conserved set of bipolar and other neurons but wire and weight them differently, producing distinct ON and OFF pathway computations.
+- **In plain words**: This study looks at the light-sensing layer of the eye in catsharks and compares it with mammal eyes. Both produce similar overall output in dim light, but the researchers found that sharks split the incoming visual signal between their "brighter" and "darker" channels in a different way. The shark retina uses largely the same types of cells as mammals, but arranges and connects them differently, with an ancient rod pathway dominating both channels.
+- **Why it matters**: It offers a concrete example of how new kinds of neural processing can emerge from the rewiring and reweighting of an existing cell toolkit, rather than from new cell types. The text does not claim implications beyond vision, so any wider relevance to other brain circuits is something to check in the full paper.
+- **Background needed**: - The retina is the light-sensing tissue at the back of the eye, made of layered neuron types.
+- Rods are dim-light photoreceptors; cones handle bright light and colour.
+- Bipolar cells relay signals from photoreceptors; "ON" cells respond to light increases and "OFF" cells to light decreases.
+- Connectomics means mapping the physical wiring between individual neurons; transcriptomics means measuring which genes cells switch on.
+- Pharmacology here means using drugs to block specific pathways and see what changes.
+- "Conserved" means a structure shared across species through common ancestry. · level: research-level
 
 <details><summary>Original abstract</summary>
 
@@ -446,16 +457,15 @@ How new neural computations arise from deeply conserved cellular building blocks
 ### [Allele-resolved maps of imprinted gene regulation in the hypothalamus test the kinship theory across mammals](https://www.biorxiv.org/content/10.64898/2026.12.18.775295v1)
 *Ferris, E.; Spotswood, R.; Steinwand, S. et al.* · `genomics` · bioRxiv doi:10.64898/2026.12.18.775295 v1 · relevance 0.09
 
-- **In one sentence**: Allele-resolved H3K27ac PLAC-seq contact maps and allelic RNA-seq in hypothalamus of reciprocal hybrid mice are used to test whether imprinted-gene regulatory elements show relaxed parental conflict across mammalian lineages with genetic monogamy, paternal care or pair bonds.</one_liner>
-<parameter name="plain">Some genes are switched on only from the copy inherited from the mother or the father, a pattern called imprinting. A leading explanation says this arose from a tug-of-war between parents over how much they invest in offspring, and that monogamy and paternal care should ease that tug-of-war. The authors mapped which distant DNA regions physically contact imprinted genes in the mouse hypothalamus, a brain region, and checked for signs of this relaxed conflict across mammal species; they found no such signature in the regulatory elements.</plain>
-<parameter name="why">It directly tests a long-standing evolutionary idea about why imprinting exists, using brain regulatory maps rather than only gene expression. The text reports a null result for the cross-mammal prediction, so it is a measured test rather than a settled answer; the wider significance depends on how well the mouse and comparative data represent the theory.</why>
-<parameter name="background">- Genomic imprinting: for certain genes, only the copy from one parent (maternal or paternal) is active.
-- Kinship theory: the idea that imprinting reflects a conflict between maternally and paternally inherited genes over how much resources an offspring receives.
-- Promoter contacts: a promoter is the switch where a gene starts being read; distant regulatory DNA can fold over and physically touch it. PLAC-seq is a lab method that detects these contacts; H3K27ac is a chemical mark on DNA associated with active regulatory regions.
-- Allele-resolved: results are separated by which parent's copy of the DNA they come from.
-- Reciprocal hybrid mice: crosses between two strains done in both directions, so each parent-of-origin effect can be compared.
-- Accelerated conserved elements: DNA regions that are conserved across species but evolve faster than expected in certain lineages, used here as a signal of relaxed selection.</background>
-<parameter name="difficulty">research-level
+- **In one sentence**: Allele-resolved H3K27ac PLAC-seq contact maps and allelic RNA-seq in hypothalamus of reciprocal hybrid mice test whether imprinted-gene regulatory elements show signatures of relaxed parental conflict predicted by kinship theory, including across mammal lineages.
+- **In plain words**: Some genes are switched on from only one parent's copy, a pattern called genomic imprinting. A leading explanation says this arose from a tug-of-war between mother and father genes over how much the offspring should take from the mother, and predicts the tug-of-war should weaken in species where parents share care and are monogamous. The authors mapped which distant DNA regions physically contact imprinted genes in the mouse hypothalamus, a brain region, and checked whether those contacts favour one parental copy.
+- **Why it matters**: It tests a long-standing evolutionary theory with molecular data from the brain, rather than only from placenta and growth. The text reports that the regulatory elements show no detectable signature of relaxed conflict, which bears on that theory, though the study's scope (mouse brain, a set of mammal lineages) limits how far the conclusion reaches.
+- **Background needed**: - Genomic imprinting: for certain genes, only the copy inherited from one parent is active.
+- Kinship theory: an evolutionary idea that imprinting reflects conflict between maternally and paternally inherited genes over offspring investment.
+- Promoter and distal regulatory elements: a gene's switch-like DNA regions, including distant ones that loop in to touch the gene's start site.
+- PLAC-seq / H3K27ac: lab methods that map which DNA regions physically contact each other and mark active regions.
+- Allele-resolved: distinguishing the copy from mother versus father, here using reciprocal hybrid mice.
+- Conserved, accelerated elements: DNA segments that are stable across species but evolve faster in certain lineages; used to look for selection changes. · level: research-level
 
 <details><summary>Original abstract</summary>
 
@@ -466,15 +476,15 @@ Kinship theory proposes that genomic imprinting evolved from conflict between ma
 ### [The development-specific genetic regulatory effects in chickens](https://www.biorxiv.org/content/10.64898/2026.12.16.774511v1)
 *An, B.; Zheng, J.; Yang, Z. et al.* · `genomics` · bioRxiv doi:10.64898/2026.12.16.774511 v1 · relevance 0.07
 
-- **In one sentence**: Chicken-dGTEx maps how genetic variants control gene expression across 16 tissues at three postnatal ages in commercial broilers, with matched single-nucleus transcriptomics and links to metabolite and complex-trait GWAS.
-- **In plain words**: Genes are switched on and off to different degrees depending on the animal's age, tissue and sex, and the DNA variants that influence this can change over development. This paper builds a large public-style dataset from 942 commercial broiler chickens, sampling 16 organs at days 1, 20 and 40 after hatching, plus a single-cell-level map of about 862,000 cell nuclei. The authors report that these genetic effects shift strongly with development, tissue and sex, and that early-acting variants relate to traits measured later in life.
-- **Why it matters**: Most gene-regulation maps are taken at one time point, so they can miss variants that matter only at certain life stages. The resource may help explain how selective breeding for modern broilers changed regulation, and the authors suggest the cross-species patterns point to conserved vertebrate mechanisms, though the text gives limited detail on how strong that conservation is.
-- **Background needed**: - Gene expression: how much a gene's instructions are being used in a cell or tissue, usually measured by RNA sequencing (RNA-seq).
-- Expression QTL (eQTL): a DNA variant whose presence is linked to higher or lower expression of a nearby gene.
-- Whole-genome sequencing: reading an organism's full DNA so variants can be identified.
-- Single-nucleus transcriptomics: measuring gene activity in individual cell nuclei, which identifies cell types.
-- GWAS (genome-wide association study): scanning many genetic variants to find those statistically linked to a trait, here metabolite levels and complex traits.
-- Artificial selection: breeders choosing animals with desired traits over generations, as in modern broilers versus indigenous chickens. · level: research-level
+- **In one sentence**: Chicken-dGTEx maps how genetic variants control gene expression across 16 tissues at three postnatal stages in commercial broilers, with a single-nucleus atlas and links to metabolite and complex-trait GWAS.
+- **In plain words**: Scientists studied how inherited DNA differences change the activity of genes in chickens, and whether those effects change as the birds grow. They built a large dataset from 942 commercial broiler chickens, sampling 16 body tissues at days 1, 20 and 40 after hatching, plus a map of about 862,000 individual cells. The authors report that the genetic effects on gene activity vary strongly by tissue, sex and age.
+- **Why it matters**: Commercial chicken breeding has changed quickly through selection, so a resource that links early-life gene regulation to traits later in life may help breeders and researchers. The text also suggests some findings may bear on how gene regulation is conserved across vertebrates, though the strength of that comparison is not described in detail here.
+- **Background needed**: - Gene expression: how much a gene is switched on, measured here by RNA sequencing.
+- Genetic regulation (eQTL-type effects): DNA variants that change how strongly nearby genes are expressed.
+- Whole-genome sequencing: reading the full genome of each animal so variants can be matched to expression data.
+- Single-nucleus transcriptomics: measuring gene activity in individual cell nuclei to identify cell types.
+- GWAS (genome-wide association study): finding genetic variants statistically linked to a trait, such as metabolite levels or growth.
+- Artificial selection: breeding animals for chosen traits, here modern broilers compared with indigenous chickens. · level: research-level
 
 <details><summary>Original abstract</summary>
 
@@ -487,15 +497,17 @@ How the regulatory effects of genomic variants shift across development to influ
 ### [A divergent TATA box-binding protein is essential for protein coding gene transcription in Toxoplasma gondii](https://www.biorxiv.org/content/10.64898/2026.12.17.774738v1)
 *Beauchamp, O. H.; Loto, S.; Sevigny, J. et al.* · `molecular biology` · bioRxiv doi:10.64898/2026.12.17.774738 v1 · relevance 0.12
 
-- **In one sentence**: In the parasite Toxoplasma gondii, three divergent TATA-binding protein homologs are reported, with knockdown of TgTBP1 halting replication and broadly reducing expression of nuclear protein-coding genes.
-- **In plain words**: Toxoplasma is a parasite that can infect many kinds of animals, including people, and stays in the body for life. To survive and switch between life stages, it must control which genes are switched on, and this study looks at the early step of that switching. The researchers found three related proteins of a kind that normally helps start gene reading, and when they turned one of them (TgTBP1) down, the parasites stopped dividing and many genes were less active.
-- **Why it matters**: The parasite appears to start gene transcription without the classic TATA box signal that most eukaryotes use, so its basic machinery looks different from familiar systems. The text frames this as a gap in understanding transcription initiation in apicomplexan parasites; how far the findings extend to other parasites or to drug targeting is not addressed in the text.
-- **Background needed**: - Genes are copied into RNA by an enzyme called RNA polymerase, which needs help locating the start of a gene.
-- TATA-binding protein (TBP) is a core helper that recognizes a DNA sequence called the TATA box and recruits the polymerase; most eukaryotes (cells with a nucleus, including humans) rely on it.
-- Toxoplasma lacks a classic TATA box, and its transcription start sites sit within a nucleosome (a spool of DNA wrapped around proteins).
-- "Homologs" are related versions of the same protein; "knockdown" means reducing a gene's output to see what happens.
-- Endodyogeny is the parasite's method of dividing by forming two daughter cells inside the parent.
-- Apicomplexans are a group of single-celled parasites that includes Toxoplasma and malaria parasites. · level: research-level
+- **In one sentence**: In the parasite Toxoplasma gondii, three divergent TATA-box-binding protein homologs are reported, with knockdown of TgTBP1 halting replication and broadly reducing expression of nuclear protein-coding genes, while TgTBP3 is predicted to lack DNA-binding ability.
+- **In plain words**: Toxoplasma is a parasite that can infect many animals, including people, and survive in them for life. This study looks at how the parasite switches its genes on, focusing on a protein that normally helps position the cell's gene-reading machinery at the start of genes. The researchers found the parasite has three versions of this protein, and when they reduced one of them, TgTBP1, the parasite stopped dividing quickly and many genes became less active.
+- **Why it matters**: Toxoplasma does not appear to use the classic TATA-box signal that most eukaryotes use to start gene reading, so this work touches on a basic gap in how these parasites control their genes. It may matter for understanding parasite survival and for future drug targets, though the text does not test either point directly.
+- **Background needed**: - Gene transcription: the first step of gene expression, where a cell copies a gene's DNA into RNA.
+- Promoter: the DNA region just before a gene where the copying machinery binds to start work.
+- TATA box: a short DNA sequence that many organisms use as a landing signal for transcription; Toxoplasma lacks it.
+- TATA-binding protein (TBP): a protein that recognizes and helps assemble the transcription machinery at promoters.
+- Nucleosome: a spool of DNA wrapped around proteins; the +1 nucleosome sits just downstream of the start site.
+- Knockdown: reducing a gene's output, here in an inducible way, to see what happens when the protein is lacking.
+- Endodyogeny: the parasite's internal budding mode of division, producing two daughter cells inside the mother.
+- Apicomplexan: a group of single-celled parasites that includes Toxoplasma and malaria parasites. · level: research-level
 
 <details><summary>Original abstract</summary>
 
@@ -506,15 +518,17 @@ Toxoplasma gondii is a globally prevalent apicomplexan parasite capable of estab
 ### [Levels of BMP Within the Early Foregut Determine Subsequent Organ Domain Competence](https://www.biorxiv.org/content/10.64898/2026.12.16.773031v1)
 *Le Suer, J. A.; Rankin, S. A.; Bawa, P. S. et al.* · `developmental biology` · bioRxiv doi:10.64898/2026.12.16.773031 v1 · relevance 0.12
 
-- **In one sentence**: Using human iPSC-derived endoderm and a statistical design-of-experiments approach, this paper reports that discrete low levels of BMP signaling in the early foregut set later lung competence, while stronger BMP inhibition shifts patterning toward anterior pharyngeal pouch domains.
-- **In plain words**: Cells in an early embryo's gut tube receive chemical signals that decide which organ, such as the lung, each region will later become. This study grew human stem cells in a lab dish and varied the amounts of two signals, BMP and TGF-beta, using a structured statistical experiment design. The authors report that only low, carefully controlled BMP levels kept the lung option open, and that more BMP blocking pushed cells toward front-of-throat tissues instead.
-- **Why it matters**: It addresses how the dose of a single signaling pathway shapes which organ a tissue can later form, a question relevant to making lung cells from stem cells for research or therapy. The text says the dose-dependence was also seen in frog, mouse, and human models, but the summary does not show how broadly that was tested.
-- **Background needed**: - The gut tube is an early embryonic tube whose front part gives rise to the throat region, pharyngeal pouches, and lungs.
-- BMP and TGF-beta are signaling proteins that cells use to receive instructions about their fate.
-- Pluripotent stem cells (including induced pluripotent stem cells, iPSCs, reprogrammed from adult cells) can be coaxed into specific cell types in a dish, which serves as a model of development.
-- "Dose-dependent" means the effect depends on how much of a signal is present, not just whether it is present.
-- Design of experiments (DOE) is a statistical method for testing several factors together, efficiently.
-- Xenopus is a frog used as a developmental model organism. · level: research-level
+- **In one sentence**: Using human iPSC-derived endoderm and a statistical design-of-experiments approach, the authors report that discrete low levels of BMP signaling in the early foregut set up later lung competence, while stronger BMP inhibition shifts patterning toward anterior pharyngeal pouch fates.
+- **In plain words**: The paper asks how the developing gut tube, the embryonic tissue that later becomes organs like the lungs and throat structures, decides which organ it will become. Researchers grew human stem cells into gut-like tissue while varying the strength of signals such as BMP and TGF-beta, using a structured statistical plan to test combinations. They found that small, specific amounts of BMP signaling early on were needed for the tissue to later form lung, and that blocking BMP more strongly pushed it toward front-of-the-throat structures instead.
+- **Why it matters**: It shows that the dose of a single signal, not just its presence, can determine which organ a tissue later becomes, which may help make lab-grown lung and airway tissue more realistic. The text also says the dose-dependent pattern was seen in frog, mouse, and human models, but the summary here relies only on the abstract, so the strength of that cross-species evidence is not something I can judge.
+- **Background needed**: - Endoderm: the innermost embryonic cell layer that forms the gut tube and its organs, including the lungs.
+- Foregut: the front part of the gut tube; it gives rise to the lungs, esophagus, and pharyngeal (throat) pouches.
+- BMP and TGF-beta: signaling proteins that cells use to receive instructions from neighboring cells; they act in graded amounts.
+- Signaling gradient / dose-dependence: the idea that the same signal can produce different outcomes depending on how much of it a cell receives.
+- Induced pluripotent stem cells (iPSCs): adult cells reprogrammed to an embryonic-like state, which can be guided to form many cell types in a dish.
+- Design of experiment (DOE): a statistical method for testing several factors and their combinations efficiently.
+- Competence: the ability of a tissue to respond to later signals and form a particular organ.
+- Xenopus: a frog species widely used in developmental biology studies. · level: research-level
 
 <details><summary>Original abstract</summary>
 
@@ -527,17 +541,18 @@ Growth factor-mediated tissue interactions and gradients pattern the endoderm to
 ### [De novo designed proteins can focus immune response to generate broadly neutralizing antibodies to β-Coronaviruses](https://www.biorxiv.org/content/10.64898/2026.12.17.774659v1)
 *Sasidharan, S.; Sokhanran, P.; Hsueh, S. C. C. et al.* · `immunology` · bioRxiv doi:10.64898/2026.12.17.774659 v1 · relevance 0.17
 
-- **In one sentence**: The paper reports AI-designed scaffold proteins that display two conserved, transiently exposed epitopes from the SARS-CoV-2 spike S2 hinge region, which in rabbits elicited antibodies that neutralized several SARS-CoV-2 lineages, SARS-CoV-1 and MERS-CoV in pseudovirus assays.
-- **In plain words**: Current COVID vaccines mostly prompt the immune system to target the spike protein's variable outer regions, which change as the virus evolves. This study designed small synthetic proteins that show the immune system a hidden, conserved part of the spike instead. In rabbits, these designs produced antibodies that blocked several coronavirus types in lab tests.
-- **Why it matters**: A vaccine that works across many related coronaviruses could help with future outbreaks rather than only the current variant. The authors also note that a stabilizing mutation used in mRNA vaccines lies within one of these conserved sites, which may reduce the breadth of antibodies those vaccines produce; this is a hypothesis from the text, not a tested clinical finding.
-- **Background needed**: - Spike protein: the virus's surface protein that binds and enters human cells; its S2 subunit drives membrane fusion.
-- Epitope: the specific part of a protein that an antibody recognizes.
-- Immunodominant: regions the immune system responds to most strongly, often the variable ones.
-- Broadly neutralizing antibodies: antibodies that block infection by many related virus variants or species.
-- Pseudotyped lentiviral assay: a safe lab test using harmless viral particles carrying a coronavirus spike to measure whether antibodies block entry.
-- 2P substitutions (K986P/V987P): two amino acid changes that lock the spike in its pre-fusion shape, used in current mRNA vaccines.
-- De novo designed protein: a protein built from scratch by computer design rather than taken from nature.
-- Rabbit immunization: animal study in which the designed proteins were injected to test antibody responses; no human data are reported in the text. · level: research-level
+- **In one sentence**: Computationally designed scaffold proteins displaying two conserved, transiently exposed epitopes in the SARS-CoV-2 spike S2 hinge region elicited cross-neutralizing antibodies in rabbits against several beta-coronaviruses in pseudovirus assays.
+- **In plain words**: Current COVID vaccines mostly prompt the immune system to target the spike protein's outer regions, which mutate quickly, so new variants can slip past them. This paper describes designed mini-protein "scaffolds" that display a hidden, more stable part of the spike (the S2 hinge region) so the immune system is steered toward it. In rabbits, two of these designs produced antibodies that neutralized several SARS-CoV-2 variants and also SARS-CoV-1 and MERS-CoV in lab pseudovirus tests.</plain>
+<parameter name="why">Vaccines that aim at conserved parts of a virus could help against future variants and related coronaviruses, which is the goal of pandemic preparedness. The authors also note that a stabilizing mutation used in current mRNA vaccines lies within one of these conserved epitopes and may reduce breadth, though how much this matters in practice is not established by the text.</plain>
+<parameter name="background">- Spike protein: the protein on the coronavirus surface that binds and enters human cells; the S1 part binds the cell, the S2 part drives fusion.
+- Epitope: the specific patch on an antigen that an antibody recognizes.
+- Immunodominant: regions the immune system tends to respond to most, often the most variable ones.
+- Neutralizing antibody: an antibody that blocks a virus from infecting cells.
+- Pseudotyped lentiviral assay: a safe lab test using a harmless virus carrying a coronavirus spike on its surface to measure infection blocking.
+- Prefusion stabilization (2P, K986P/V987P): mutations that keep spike in its pre-fusion shape, used in mRNA vaccines.
+- De novo design: building proteins from scratch with computer tools rather than copying natural ones.
+- Results come from rabbit immunizations and lab pseudovirus tests only; no human data are reported in the text.</plain>
+<parameter name="difficulty">research-level
 
 <details><summary>Original abstract</summary>
 
@@ -548,15 +563,16 @@ The ongoing emergence of new viral strains underscores the need for pandemic pre
 ### [XFG-directed COVID-19 mRNA vaccination boosts serum neutralization of all currently dominant SARS-CoV-2 variants](https://www.biorxiv.org/content/10.64898/2026.12.17.774859v1)
 *Silva, A. K.; Daniel, K.; Hong, H. et al.* · `microbiology` · bioRxiv doi:10.64898/2026.12.17.774859 v1 · relevance 0.11
 
-- **In one sentence**: Serum from 17 US adults shows that an XFG-targeted mRNA COVID-19 booster raised neutralizing antibody titers against currently dominant SARS-CoV-2 variants, with weaker gains against the highly divergent BA.3.2.2 and limited rise against the ancestral strain.
-- **In plain words**: The paper asks whether an updated COVID-19 mRNA vaccine aimed at the XFG version of the virus still helps against the mix of virus versions spreading now. The authors took blood samples from 17 adults before and after the booster and tested how well the antibodies in the blood could block several variants in the lab. They report that antibodies rose against all tested variants, most strongly against XFG-related and other JN.1-family variants, and less against BA.3.2.2.
-- **Why it matters**: The text reports that the booster raised neutralizing antibodies against every tested variant and that it may reduce "immune imprinting," where earlier exposures shape later responses. Because the study uses only 17 people and lab neutralization measurements, it is best read as early evidence on one vaccine update rather than a final answer on real-world protection.
-- **Background needed**: - SARS-CoV-2 is the virus that causes COVID-19; it keeps evolving into new "variants" and "sublineages" with changed surface proteins.
-- mRNA vaccines teach the immune system to make antibodies against a chosen viral protein; updated versions target newer variants.
-- Neutralizing antibodies are antibodies that block the virus from infecting cells; lab tests measure their strength as a "titer" (the highest dilution that still blocks the virus). GMT (geometric mean titer) is the average of these values on a log scale.
-- "Fold change" compares titers before and after the booster.
-- Immune imprinting is the tendency of the first-encountered variant to shape how the immune system responds to later ones.
-- BA.3.2.2 is described in the text as a highly divergent earlier variant; JN.1 is a major family of variants that many current lineages descend from. · level: research-level
+- **In one sentence**: A serum neutralization study of 17 US adults finds that an XFG-targeted mRNA COVID-19 booster raised neutralizing antibody titers against all tested dominant SARS-CoV-2 variants, with limited back-boosting against the ancestral strain, which suggests reduced ancestral immune imprinting.
+- **In plain words**: This paper asks whether an updated COVID-19 mRNA vaccine aimed at the XFG version of the virus still helps the immune system fight the mix of virus variants circulating now. The researchers drew blood serum from 17 adults in the United States and measured how well its antibodies blocked many variants in the lab. They report that the booster raised blocking activity against all the variants tested, most strongly against the newer XFG-related and JN.1-family variants and less strongly against the more distant BA.3.2.2.
+- **Why it matters**: Vaccine updates are chosen months before the virus mix shifts, so checking whether one target strain covers the variants in circulation matters for public health decisions. The finding that the booster did not mainly re-stimulate responses to the original strain may bear on "immune imprinting," where early infection or vaccination history shapes later responses; the text does not establish how this translates to real-world protection.
+- **Background needed**: - mRNA vaccines teach cells to make a viral spike protein, prompting antibodies.
+- Serum neutralization assays measure how well antibodies in blood stop a virus from infecting cells in a lab dish; higher titers mean more blocking.
+- A "geometric mean titer" (GMT) is an average of such measurements on a multiplicative scale; "fold-change" is how much the level rose after the booster.
+- SARS-CoV-2 variants are named by lineage (e.g., XFG, JN.1, BA.3.2.2); "sublineages" are branches of these families.
+- "Immune imprinting" means that an immune system's first exposure shapes how it responds to later, different versions of the virus.
+- "Back-boosting" means a vaccine raising antibodies against an older strain the person was first exposed to.
+- The study is a small sample (17 adults) and reports lab measurements, not clinical outcomes. · level: research-level
 
 <details><summary>Original abstract</summary>
 
@@ -570,16 +586,16 @@ In August 2026, the U.S. Food and Drug Administration approved updated mRNA COVI
 *Adnan-Awad, S.; Buchanan, A.; Bhalla, R. et al.* · `cancer biology` · bioRxiv doi:10.64898/2026.12.12.773424 v1 · relevance 0.10
 
 - **In one sentence**: The paper builds patient-derived human bone marrow "chimeroids" to link blood-cancer cell gene activity to the surrounding niche, trains a model (OLiMPUS) to infer niche states from blood-cell transcription alone, and tests two niche-directed drug targets in myeloma and secondary AML.
-- **In plain words**: Blood cancers grow inside bone marrow, and the surrounding support tissue (the "niche") can help them resist treatment, but standard patient tests rarely measure that tissue. The authors grew patient-derived bone marrow models, compared cancer and niche cells with single-cell sequencing, and trained a model that estimates niche activity from the cancer cells' gene activity alone. They then tested two candidate targets in the lab and reported that blocking them reduced cancer cell growth.
-- **Why it matters**: If the approach holds up, it could let clinicians estimate tumour-surrounding changes from routine blood or marrow data and suggest drugs aimed at the niche rather than only the cancer cells. The text reports lab-level validation of two targets, but it does not show clinical benefit, so the translational value is still unproven.
-- **Background needed**: - Tumour microenvironment: the non-cancer cells and signals around a tumour that can support growth and drug resistance.
-- Bone marrow niche: supporting cells (such as fibroblast-like and immune cells) that host blood-forming and blood-cancer cells.
-- Chimeroid: a lab model combining human cells with a supporting structure, here built from patient samples.
-- Single-cell sequencing: measuring which genes are active in each individual cell.
-- Transcription: the process by which cells switch genes on; gene-activity profiles are used as a readout of cell state.
-- Myelofibrosis, secondary AML, multiple myeloma: blood cancers in which bone marrow scarring, leukaemia, or plasma-cell tumours develop.
-- Imputation: estimating values that were not directly measured, from related data.
-- Prostaglandin / COX-2 and activin signalling: chemical messenger pathways that the authors tested as targets. · level: research-level
+- **In plain words**: Blood cancers grow inside bone marrow, and the surrounding tissue ("niche") can help them resist treatment, but routine patient tests rarely measure that tissue. The authors grew lab models of human bone marrow engrafted with patient cells, measured both the cancer cells and their surroundings, and built a model that estimates those surrounding states from the cancer cells' gene activity alone. They then tested two drug targets suggested by this approach, and report that blocking them slowed the growth of malignant cells in the lab.
+- **Why it matters**: If the approach holds up, it could let researchers estimate tumour-surrounding signals in existing patient datasets that lack direct tissue measurements, which may point to treatable vulnerabilities. The text does not show clinical use, and the validation described is preclinical, so its translational value is still unclear.
+- **Background needed**: - Bone marrow niche: the supporting cells and signals around blood cells that can shape cancer behaviour and drug response.
+- Single-cell sequencing: measuring gene activity in individual cells, showing which genes are switched on.
+- Transcription: the copying of genes into RNA; gene activity levels are read as a proxy for what cells are doing.
+- Organoid / chimeroid: a lab-grown miniature tissue model; here, human bone marrow tissue engrafted with patient cells.
+- Myelofibrosis, secondary AML, multiple myeloma: blood cancers arising in bone marrow; the first two involve scarring and leukaemia respectively, the third is a plasma-cell cancer.
+- Imputation: estimating unmeasured quantities from related measured data.
+- Prostaglandin / COX-2 and activin signalling: chemical messaging pathways inflammation and tissue growth; the paper tests inhibitors of these.
+- Mast cells: immune cells involved in inflammation and tissue remodelling. · level: research-level
 
 <details><summary>Original abstract</summary>
 
@@ -590,15 +606,16 @@ The tumour microenvironment shapes cancer progression and therapeutic resistance
 ### [Chromosomal instability and genomic evolution in gastrointestinal stromal tumors](https://www.biorxiv.org/content/10.64898/2026.12.17.774758v1)
 *Gomez-Peregrina, D.; Aguirre-Carrillo, J. A.; Arbones, M. et al.* · `cancer biology` · bioRxiv doi:10.64898/2026.12.17.774758 v1 · relevance 0.08
 
-- **In one sentence**: A multi-omic study of 148 gastrointestinal stromal tumor (GIST) biopsies links chromosomal instability and a loss-dominant, whole-genome-duplication-associated pattern of evolution to worse patient outcomes and to tumor change under kinase inhibitor treatment.
-- **In plain words**: Gastrointestinal stromal tumors are cancers of the gut wall that are driven by one main switched-on gene, and they usually have fairly simple sets of chromosomes. This paper asks whether these tumors still change their chromosome makeup over time, and it finds that they do: many chromosome segments are lost or rearranged, and this is tied to poorer outcomes. The authors also watched single cells divide and saw the chromosome content diversify quickly, and in some patients the tumors appeared to evolve while on drug treatment.
-- **Why it matters**: It challenges the idea that tumors with simple genomes and a single driving gene evolve little, suggesting chromosomal instability is a second engine of change alongside the drug-targeted gene. Whether this should change how these tumors are monitored or treated is not established by the text.
-- **Background needed**: - Chromosomal instability (CIN): a state where cells gain or lose whole chromosomes or pieces of them at high rates during division.
-- Loss of heterozygosity (LOH): losing one of two parental copies of a chromosome segment, leaving only one copy.
-- Whole genome duplication (WGD): the cell copies its entire chromosome set, often an early step in tumor evolution.
-- Chromothripsis: a single catastrophic event that shatters a chromosome and reassembles the pieces in a scrambled order.
-- KIT/PDGFRA: growth-signal genes whose mutated proteins drive GIST; tyrosine kinase inhibitors are drugs that block them.
-- Multi-omic: combining several kinds of molecular measurements (DNA, RNA, etc.) from the same samples. · level: research-level
+- **In one sentence**: A multi-omic study of 148 gastrointestinal stromal tumor biopsies that links chromosomal instability and a loss-dominant, whole-genome-duplication-based progression model to worse outcomes and tyrosine kinase inhibitor exposure.
+- **In plain words**: This paper looks at gastrointestinal stromal tumors, a rare cancer of the gut, and asks how their chromosomes change as the disease advances. The authors examined 148 tumor samples with linked clinical data and found many large-scale chromosome changes that were tied to poorer patient outcomes. They also report that tumors often lose chunks of genetic material and then double their whole genome, with further chromosome damage afterward, and that cells in lab experiments kept shuffling their chromosomes.
+- **Why it matters**: Most gut-tumor research focuses on single gene mutations, so showing that ongoing chromosome instability also drives this cancer's evolution is a useful addition. The text does not show whether this would change treatment, and its relevance beyond this tumor type is not established.
+- **Background needed**: - Chromosomal instability (CIN): a tendency of cells to gain or lose whole chromosomes or chromosome pieces during division, which lets tumors evolve.
+- KIT / PDGFRA: growth-signal genes whose mutated proteins drive gastrointestinal stromal tumors; tumors depend on them.
+- Tyrosine kinase inhibitors (TKIs): drugs that block these overactive growth signals.
+- Loss of heterozygosity (LOH): losing one of the two copies of a chromosome region, leaving only one copy.
+- Whole genome duplication (WGD): the cell doubles its entire set of chromosomes at once.
+- Chromothripsis: a catastrophic event where one chromosome shatters and reassembles in a scrambled way.
+- Multi-omic: combining several layers of molecular data, such as DNA and RNA measurements. · level: research-level
 
 <details><summary>Original abstract</summary>
 
@@ -611,15 +628,16 @@ Chromosomal instability (CIN) fuels cancer evolution, but its role in oncogene-d
 ### [Delayed recovery of microscopic biodiversity compared to macroscopic biodiversity in restored seagrass meadow sediments](https://www.biorxiv.org/content/10.64898/2026.12.15.771850v1)
 *Kesy, K.; Schuster, J.; Lattuada, M. et al.* · `ecology` · bioRxiv doi:10.64898/2026.12.15.771850 v1 · relevance 0.10
 
-- **In one sentence**: Transplanted Zostera marina (eelgrass) meadows in the German Baltic Sea were tracked for up to 24 months, and a Swedish reference site for 72 months, to compare recovery of sediment prokaryotic and eukaryotic microbes with macrozoobenthos and shoot density.
-- **In plain words**: Seagrass meadows are underwater grass beds that protect coasts and store carbon, but they are declining and restoring them is hit-or-miss. This study replanted eelgrass shoots at new sites in the Baltic Sea and followed the plants and the life in the seabed mud over time. The grass and the larger seabed animals came back fairly well, but the microbes living in the sediment lagged far behind and still looked more like bare mud after several years.
-- **Why it matters**: Restoration projects usually judge success by plant cover and visible animals, so this suggests the invisible microbial layer, which drives nutrient and carbon cycling, may need much longer to recover than those measures show. The text does not measure the carbon or nutrient processes directly, so the link to ecosystem function is inferred from predicted microbial traits.
-- **Background needed**: - Seagrass: flowering plants that grow submerged in shallow coastal water; Zostera marina is common eelgrass.
-- Macrozoobenthos: larger animals living in or on seabed sediment, such as worms and snails, visible without a microscope.
-- Prokaryotes and eukaryotes: bacteria and archaea (prokaryotes) versus microbial eukaryotes such as protists; identified here by sequencing 16S and 18S rRNA marker genes.
-- Amplicon sequencing: reading a standard gene region from a sample to identify which microbes are present and in what proportion.
-- Anaerobe: organism that lives without oxygen; methanogens produce methane, and fermenters break sugars down without oxygen.
-- Donor meadow: the established natural seagrass bed from which shoots were taken for planting. · level: research-level
+- **In one sentence**: Field study tracking how sediment prokaryotes and microbial eukaryotes versus macrofauna recover over 1-72 months after eelgrass (Zostera marina) transplantation in the German Baltic Sea, with a Swedish reference site.
+- **In plain words**: Seagrass meadows are underwater grass beds that are shrinking worldwide, and restoration projects often replant them. This study followed replanted patches on the seafloor in the Baltic Sea and found that the grass and the visible animals living in the sediment came back fairly well, while the bacteria and other microbes in the mud lagged far behind. Even after six years at a reference site, the microbial communities still looked more like bare sand than like natural meadows.
+- **Why it matters**: Restoration is usually judged by plants and large animals, so if the invisible microbial part of the seabed recovers much more slowly, projects may be declaring success too early for the functions those microbes support, such as nutrient cycling. The text suggests the slow step is the gradual buildup of organic matter and detritus, but this is an inference from the study, not a tested mechanism.
+- **Background needed**: - Seagrass: flowering marine plants that form meadows on soft seabeds and store carbon and shelter wildlife.
+- Transplanting shoots: replanting pieces of seagrass from a healthy donor meadow onto bare sediment.
+- Macrozoobenthos: larger animals living on or in the seafloor, such as worms, snails and crustaceans.
+- Prokaryotes and microbial eukaryotes: bacteria and archaea, plus single-celled organisms with nuclei; identified by sequencing their ribosomal RNA marker genes (16S and 18S).
+- Obligate anaerobes and methanogens: microbes that live without oxygen; methanogens produce methane.
+- Functional prediction: inferring what microbes likely do from which groups are present, not measuring their activity directly.
+- Sites were compared against both donor meadows and bare control sediments. · level: intermediate
 
 <details><summary>Original abstract</summary>
 
@@ -630,17 +648,16 @@ Seagrass meadows are unique habitats and biodiversity hotspots, providing coasta
 ### [Alignment-free, multimodal phylogenetic reconstruction with hyperdimensional computing](https://www.biorxiv.org/content/10.64898/2026.12.18.775214v1)
 *Vigil-Vasquez, C.; Stock, M.; Devos, D. P.* · `evolutionary biology` · bioRxiv doi:10.64898/2026.12.18.775214 v1 · relevance 0.09
 
-- **In one sentence**: PhyloHD is an alignment-free hyperdimensional-computing framework that builds phylogenetic trees from unified vector representations of small-subunit rRNA, large-subunit rRNA and ribosomal proteins, and reports how tree quality depends on vector size and architecture.
-- **In plain words**: Scientists build family trees of life by comparing genetic material across organisms, usually by lining up sequences letter by letter. This paper proposes a different route: it turns several kinds of ribosomal molecules into long numerical vectors that can be combined and compared without lining them up. The authors report that the method reproduces the broad shape of standard trees and, when they combine ribosomal parts, yields a three-domain tree of life.
-- **Why it matters**: It offers a way to analyse different kinds of molecular data together without the usual marker-specific preprocessing, which could matter for combining sequences, structures and other biological information. Its broader value is still unclear from this text, since the abstract reports results on one molecular system and the authors suggest, but do not show, extension to other data types.
-- **Background needed**: - Phylogenetic tree: a diagram showing how groups of organisms are related by descent.
-- Ribosome: a cell machine made of RNA and proteins; its parts are used as evolutionary markers.
-- rRNA (small and large subunit): ribosomal RNA molecules that change slowly enough to compare across life.
-- Three domains of life: Bacteria, Archaea and Eukaryota, the broadest top-level groupings.
-- Sequence alignment: the usual step of arranging sequences so matching positions line up before comparison.
-- Hyperdimensional computing: representing data as very long random-like vectors that can be added and compared with simple operations.
-- Hypervector size: the length of these vectors; longer vectors generally hold more information.
-- Branch support: a measure of how confident the method is in each split of the tree. · level: research-level
+- **In one sentence**: PhyloHD is an alignment-free hyperdimensional-computing framework that builds phylogenetic trees from combined small-subunit rRNA, large-subunit rRNA and ribosomal protein data, and reports how vector size and architecture affect reconstruction quality.
+- **In plain words**: Evolutionary family trees are usually built by lining up gene sequences from different organisms, which is hard to do when the data types differ. This paper tests a different approach: it turns ribosomal RNA and ribosomal protein data into very long random-looking vectors that can be combined and compared directly. The authors report that these trees broadly match trees from standard alignment methods, and that combining the components often gives a more consistent picture than any single one alone.
+- **Why it matters**: It offers a way to jointly analyze different kinds of molecular data without marker-by-marker alignment, which could matter for building trees from more heterogeneous biological information. The text presents this as a proof of concept on ribosomal components; how well it generalizes to other data types is stated as a possibility, not shown.
+- **Background needed**: - Phylogenetic tree: a diagram of how organisms are related by descent from common ancestors.
+- Ribosome: the cell's protein-making machinery, built from RNA and proteins; its parts are found in all life, so they are used to compare organisms.
+- Multiple sequence alignment: lining up gene sequences position by position; standard step in most tree-building.
+- Alignment-free: comparing sequences without that lining-up step.
+- Hyperdimensional computing: representing data as very high-dimensional vectors (long lists of numbers) that can be added, combined and compared with simple operations.
+- Branch support / topology: how confident the tree's branching pattern is, and the overall shape of the branching.
+- Three domains of life: Bacteria, Archaea and Eukaryota. · level: research-level
 
 <details><summary>Original abstract</summary>
 
@@ -653,17 +670,18 @@ Phylogenetic trees describe evolutionary relationships between organisms and sup
 ### [Transcriptomic Insights into the Response of Eucalyptus occidentalis to Exogenous Gibberellin Application](https://www.biorxiv.org/content/10.64898/2026.12.10.768450v1)
 *Bidadi, H.; Chamani Mohases, F.; Barzegar Touchahi, F. et al.* · `plant biology` · bioRxiv doi:10.64898/2026.12.10.768450 v1 · relevance 0.04
 
-- **In one sentence**: RNA sequencing of Eucalyptus occidentalis seedlings treated with gibberellic acid (GA) or the growth inhibitor paclobutrazol (PAC) maps shared and distinct gene expression changes in hormone signaling, stress responses, photosynthesis, and secondary metabolism.
-- **In plain words**: Plant growth hormones called gibberellins help control how plants grow, but their wider effects in woody trees are not well understood. This study sprayed or fed young Eucalyptus seedlings with a gibberellin (GA) or with a chemical that blocks gibberellin production (PAC), then measured which genes switched on or off. GA caused a broader set of gene changes than PAC, and both reduced expression of genes linked to photosynthesis.
-- **Why it matters**: Eucalyptus is commercially important and produces many useful plant chemicals, so knowing how growth hormones connect to those chemical pathways may matter for forestry and biotechnology. The paper is a descriptive gene-expression survey, so it identifies candidate genes and pathways to study further rather than proving how they work.
-- **Background needed**: - Gibberellins: plant hormones that promote stem elongation and growth.
-- Paclobutrazol (PAC): a chemical that blocks gibberellin synthesis, making plants shorter.
-- Transcriptome / RNA sequencing: measuring which genes are active (and how strongly) in a tissue at a given time.
-- Differential expression: genes that are more or less active under a treatment compared with controls.
-- Gene Ontology and KEGG: standard databases used to group genes by biological process and pathway.
-- Hormonal crosstalk: how different plant hormones (e.g., brassinosteroids, abscisic acid, auxin) influence one another.
-- Secondary metabolites: plant compounds not needed for basic growth, often involved in defense or useful chemistry.
-- Transcriptomic data show correlation with activity, not direct cause; follow-up experiments are needed. · level: research-level
+- **In one sentence**: RNA sequencing of Eucalyptus occidentalis seedlings treated with gibberellic acid (GA) or the gibberellin-blocking compound paclobutrazol (PAC) maps the transcriptional changes in hormone signaling, stress-related, and secondary metabolism genes.
+- **In plain words**: Plant growth is steered by chemical messengers called hormones, and this study asks how a eucalyptus species responds at the gene level when the level of one hormone, gibberellin, is raised or lowered. The researchers treated seedlings with a gibberellin-like compound or with a chemical that blocks gibberellin production, then measured which genes switched up or down. GA caused a broader set of gene changes than PAC, with shared drops in photosynthesis genes and shifts in genes linked to other hormones, defense, and plant chemical production.
+- **Why it matters**: Woody plants such as eucalyptus are less studied than crop plants, and this work gives a first transcriptomic map for this species. The candidate genes it flags, including those tied to hormone crosstalk and to compounds like phenylpropanoids, may help future work on how hormones relate to the production of useful secondary metabolites; the text itself presents these as candidates for further study rather than established links.</why>
+<parameter name="background">- Gibberellins (GA) are plant hormones that promote stem and leaf growth.
+- Paclobutrazol (PAC) is a chemical that slows gibberellin production, so it works as the opposite treatment.
+- Transcriptomics means measuring which genes are active (transcribed into RNA) under a given condition; RNA sequencing is the usual method.
+- Differential expression means a gene is found at noticeably higher or lower levels than in untreated controls.
+- Hormonal crosstalk is how different hormones influence one another's signaling.
+- Gene Ontology and KEGG are databases used to group genes by function and by biochemical pathway.
+- Secondary metabolites are non-essential compounds (such as those in phenylpropanoid pathways) that plants use for defense and interaction with the environment.
+- Brassinosteroids, abscisic acid, and MAPK signaling are other hormone and signaling systems mentioned in the study.
+- **Background needed**:  · level: research-level
 
 <details><summary>Original abstract</summary>
 
@@ -674,16 +692,18 @@ Background Gibberellins are key regulators of plant growth and development, but 
 ### [Exometabolomics-transcriptomics reveals plant transporter-exudate associations](https://www.biorxiv.org/content/10.64898/2026.12.16.774508v1)
 *Niu, F.; Theodorou, C.; Yang, S. et al.* · `plant biology` · bioRxiv doi:10.64898/2026.12.16.774508 v1 · relevance 0.04
 
-- **In one sentence**: The paper combines exometabolomics (profiling compounds released by roots or leaves) with transcriptomics (gene expression) in Arabidopsis to predict which transporter genes export specific metabolites under immune-elicitor and nutrient-deprivation stress, and validates one case, export of long-chain glucosinolates by UMAMIT29.
-- **In plain words**: Plants release chemicals from their roots and leaves into the surrounding soil or surface, and this release changes with stress. This study measured the chemicals inside Arabidopsis seedlings and the chemicals they released, under several stress conditions, and matched those patterns to the activity of genes that encode transporters, the proteins that move molecules across cell membranes. The authors report that the released chemicals responded more distinctly to each treatment than the internal chemicals did, and that predicted transporter-chemical pairs matched earlier experimental evidence, with one pair tested in more detail.
-- **Why it matters**: The main contribution is a general strategy and a resource for finding candidate exporters of plant exudates, which matters for understanding how plants communicate with soil microbes and neighbours. The text does not show how far the approach generalises beyond these conditions and this species, so its wider impact remains to be seen.
-- **Background needed**: - Exudates: compounds plants secrete from roots (rhizosphere) or leaves (phyllosphere) into their environment.
-- Metabolomics: measuring the many small chemicals in a sample; exometabolomics applies this to what is released outside the plant.
-- Transcriptomics: measuring which genes are active, used here as a proxy for transporter activity.
-- Transporters: membrane proteins that move molecules into or out of cells; "exporters" push molecules out.
+- **In one sentence**: The paper combines exometabolomics (profiling compounds released by roots or leaves) with transcriptomics (gene expression) in Arabidopsis to predict which transporter genes likely export stress-induced metabolites, using structural equation modelling and co-expression analysis, with a case study on UMAMIT29 and long-chain glucosinolate exudation under nutrient deprivation.
+- **In plain words**: Plants release chemicals from their roots and leaves, but it is unclear how the plant's internal chemistry under stress connects to what it lets out. The researchers grew Arabidopsis seedlings in liquid, exposed them to immune-triggering signals or to a lack of nutrients, and measured the chemicals both inside the plant and in the surrounding liquid. They then linked those chemical changes to gene activity in transporter genes to suggest which ones may move each compound out.
+- **Why it matters**: Understanding which transporters move compounds out of plants could help explain how plants communicate with soil microbes and defend themselves. The text reports that predicted transporter-metabolite pairs matched earlier experimental evidence and that one prediction was checked in a case study, but the text does not show how broadly the approach will generalize beyond these conditions and this plant.
+- **Background needed**: - Exudates: compounds a plant releases from its roots (rhizosphere) or leaf surface (phyllosphere) into its environment.
+- Metabolites: small chemical molecules made by an organism, such as sugars, amino acids and defence compounds.
+- Exometabolomics: measuring the metabolites released outside the plant, compared with metabolomics, which measures those inside tissue.
+- Transcriptomics: measuring which genes are switched on and how strongly, here used as a proxy for transporter activity.
+- Transporters: membrane proteins that move molecules across cell boundaries, including out of cells.
+- Immune elicitors: molecules that trigger a plant's defence response, used here to mimic stress.
+- Structural equation modelling and co-expression analysis: statistical methods that find relationships between measured variables, such as gene activity and chemical levels. They suggest links but do not prove cause.
 - Glucosinolates: sulfur-containing defence compounds typical of the mustard family, which includes Arabidopsis.
-- Structural equation modelling and co-expression analysis: statistical methods that link groups of genes to chemical levels.
-- Immune elicitors: molecules that trigger a plant's defence response; nutrient deprivation: removing essential nutrients from the growth medium. · level: research-level
+- UMAMIT29: a specific transporter protein, previously associated with moving compounds out of cells. · level: research-level
 
 <details><summary>Original abstract</summary>
 
@@ -696,16 +716,15 @@ Plants actively reshape the chemistry of the rhizosphere and phyllosphere throug
 ### [A framework for exploiting evolutionary regulatory sequence diversity for large-scale synthetic biology.](https://www.biorxiv.org/content/10.64898/2026.12.18.775146v1)
 *Alvarez-Gonzalez, G.; Williamson, J. J.; Fulton, S. et al.* · `synthetic biology` · bioRxiv doi:10.64898/2026.12.18.775146 v1 · relevance 0.15
 
-- **In one sentence**: A computational framework that screens regulatory DNA sequences (promoters and 3'UTRs) from evolutionarily divergent species against five design criteria, used to build a diverse library of parts for Saccharomyces cerevisiae yeast.
-- **In plain words**: Engineers who build genetic circuits in cells often rely on a small set of switches and tags that were tested one at a time, and these can behave unpredictably when many are combined in one construct. This paper describes a method for finding a much more varied set of these DNA control elements by borrowing them from many related species. The authors tested 225 promoters and 226 3'UTRs in baker's yeast and report that their expression levels spanned about three orders of magnitude.
-- **Why it matters**: Genetic instability in large multi-gene designs is a practical obstacle in synthetic biology, and the paper reports that combinatorial pathways built from the more diverse parts were more stable than those from less diverse toolkits. The framework is described as generalisable, but the text only shows results in one organism, so its wider usefulness is not yet established.
-- **Background needed**: - Promoter: a DNA segment that switches on a gene and sets how strongly it is expressed.
-- 3'UTR: an untranslated region at the end of a gene that affects how stable its messenger RNA is and how much protein is made.
-- Orthologue: the equivalent gene in a different species.
-- Homology: similarity in DNA sequence, often used to suggest shared ancestry.
-- Combinatorial pathway: a set of several genes working together, built in many combinations.
-- Genetic stability: whether a engineered construct keeps working over generations without mutating or being lost.
-- Saccharomyces cerevisiae: baker's or brewer's yeast, a common model organism in biology. · level: intermediate
+- **In one sentence**: A computational framework that screens regulatory DNA sequences (promoters and 3'UTRs) from evolutionarily diverse species against five design criteria, used to build and characterise a diverse parts library for Saccharomyces cerevisiae (baker's yeast).
+- **In plain words**: Engineered genetic circuits often use a small set of on/off switches and control elements that were tested one at a time, and they can behave unpredictably when many are combined. This paper describes a method for finding a wide, varied set of these DNA control elements in related species of yeast-like organisms, filtered so they do not clash with the host or with each other. The authors built a library of 225 promoters and 226 3'UTRs for yeast, tested them, and reported that the resulting gene expression levels spanned about three orders of magnitude.
+- **Why it matters**: Genetic designs that are larger and more complex tend to become unstable, so a more varied parts library may help make multi-gene pathways more reliable. The text reports improved genetic stability in multi-gene pathways built from the more diverse toolkit, but the scope of that test is not described in the summary, so the broader applicability is not yet established.
+- **Background needed**: - Promoters are DNA regions that switch on gene expression; 3'UTRs are regions after a gene that affect how much its message is produced and how long it lasts.
+- Synthetic biology assembles these parts into designed genetic circuits or pathways, often in yeast as a host organism.
+- Orthologues are the matching versions of a gene in different species.
+- Homology means sequence similarity; repetitive or highly similar sequences can cause constructs to recombine or break during assembly or propagation.
+- Genetic stability means a construct keeps working as designed over many cell generations rather than mutating or being lost.
+- Unsupervised clustering groups similar items without labelled examples, used here to pick a varied subset. · level: intermediate
 
 <details><summary>Original abstract</summary>
 
@@ -716,20 +735,18 @@ In synthetic biology, DNA toolkits commonly rely on regulatory parts characteris
 ### [De novo design of high-affinity miniproteins that inhibit α-synuclein fibril formation](https://www.biorxiv.org/content/10.64898/2026.12.14.773951v1)
 *Bachas, S.; Tran, V. Q.; Werner, S. et al.* · `bioengineering` · bioRxiv doi:10.64898/2026.12.14.773951 v1 · relevance 0.05
 
-- **In one sentence**: Generative design and cell-free screening produced small single-domain miniproteins (e.g., BB-6, HS-31) that bind α-synuclein, including disease-linked variants, and slow its spontaneous and seeded fibril formation.
-- **In plain words**: Parkinson's disease is linked to a protein called α-synuclein clumping into fibrils, but this protein has no fixed shape, which makes it hard to target with drugs. The researchers used computer design to build small protein binders that grab a specific stretch of it, then screened and refined them in the lab. Several binders bound the protein with nanomolar affinity, stayed stable at high heat, and slowed clumping in lab tests.
-- **Why it matters**: Targeting disordered proteins that drive amyloid diseases is a hard open problem, so a designed binder that blocks clumping in vitro is of interest. The text reports only lab measurements on purified protein and does not show any effect in cells, animals, or patients, so its therapeutic relevance remains unknown.
-- **Background needed**: - α-synuclein: a brain protein tied to synapses; when it misfolds and stacks into fibrils (amyloid), it is linked to Parkinson's disease.
-- Intrinsically disordered protein: a protein without a stable 3D shape, so it has no fixed pockets for drugs to fit.
-- De novo protein design: building new proteins from scratch with computer tools rather than copying natural ones.
-- Miniprotein: a small, compact designed protein, here acting as a binder.
-- β-strand augmentation: adding extra β-strand segments (flat sheet-like pieces of chain) to a binder to stabilize a target's local shape.
-- Dissociation constant (KD): a measure of how tightly two molecules bind; lower means tighter. Nanomolar means very tight.
-- Biolayer interferometry (BLI), flow-induced dispersion analysis (FIDA): lab methods for measuring binding strength.
-- Phage display: a library screen where binders are displayed on viruses that bacteria carry, used to pick out good binders.
-- Fc fusion: attaching a binder to an antibody constant region to extend its use and measurement.
-- Seeded growth / elongation: adding pre-formed fibril "seeds" to see how fast fresh protein is recruited into fibrils.
-- NMR, circular dichroism, footprinting: methods that show which protein region is contacted and how the structure changes on binding. · level: research-level
+- **In one sentence**: Computationally designed miniproteins that bind alpha-synuclein, a disordered protein tied to Parkinson's disease, and inhibit its aggregation into fibrils, using beta-strand augmentation on a biologically informed template.
+- **In plain words**: Parkinson's disease is linked to a protein called alpha-synuclein clumping into fibrils, a process that is hard to target because the protein has no fixed shape. The researchers used computer-based protein design to build small binding proteins modeled on a region of alpha-synuclein, then screened and refined them. The best candidates bound the protein in the nanomolar range, stayed stable at high temperatures, and slowed both spontaneous clumping and growth from seeds.
+- **Why it matters**: Targeting disordered proteins like alpha-synuclein is a long-standing difficulty, so a designed binder that blocks fibril growth is a useful proof of concept. The work is still at the laboratory stage, with no animal or cell-based disease testing described in the text, so its relevance to treatment is uncertain.
+- **Background needed**: - Alpha-synuclein: a brain protein that normally helps regulate synaptic vesicles; in disease it misfolds and aggregates into amyloid fibrils.
+- Intrinsically disordered protein: a protein without a stable 3D shape, which makes it hard to target with drugs.
+- De novo protein design: building new proteins from scratch with computer tools rather than modifying natural ones.
+- Miniprotein: a small, single-domain engineered protein.
+- Beta-strand / beta-hairpin: common flat, sheet-like structural elements in proteins.
+- KD (dissociation constant): a measure of binding strength; lower means tighter binding. Nanomolar means billionths of a mole per litre.
+- Biolayer interferometry, FIDA, NMR, CD: lab methods for measuring binding, structure and stability.
+- Fc fusion: attaching a protein to an antibody tail region to extend its use or detection.
+- Seeded growth: adding existing fibril fragments to speed up aggregation, used to test inhibitors. · level: research-level
 
 <details><summary>Original abstract</summary>
 
@@ -746,17 +763,16 @@ Nothing notable this time.
 ### [Impact of Botswana's 2-dose HPV vaccination program on HPV prevalence among women with HIV, 2023-2024](https://www.medrxiv.org/content/10.64898/2026.12.16.26370145v1)
 *Mathoma, A.; Nthoiwa, N.; Lewis, R. M. et al.* · `epidemiology` · medRxiv doi:10.64898/2026.12.16.26370145 v1 · relevance 0.05
 
-- **In one sentence**: Repeat cross-sectional comparison (2019-2020 vs 2023-2024) of vaccine-type and non-vaccine-type HPV prevalence among sexually experienced young women living with HIV in Botswana, after its 2-dose quadrivalent HPV vaccine program.
-- **In plain words**: Botswana started giving a school-based human papillomavirus (HPV) vaccine to girls aged 9-13 in 2015. This study compared how often young women living with HIV carried the HPV types covered by that vaccine before the program (2019-2020) and after it (2023-2024). Infection with the vaccine-covered types fell sharply, while infection with other HPV types stayed about the same.</plain>
-<parameter name="why">It offers early real-world evidence that a school-based vaccine program is lowering vaccine-type HPV in a high-risk group, which the authors suggest could eventually reduce cervical cancer. The link to cancer is a projection rather than something measured here, and the sample sizes are modest (175 and 265 women).</plain>
-<parameter name="background">- HPV (human papillomavirus) is a common sexually transmitted virus; some types cause cervical cancer.
-- The 4vHPV vaccine targets four types: HPV 6, 11, 16 and 18.
-- HIV weakens the immune system, so women living with HIV may carry HPV more often and for longer.
-- Perinatally acquired HIV means infection from mother to child at birth or in infancy; non-perinatal means infection later in life.
-- Prevalence is the share of people in a group who test positive at a given time.
-- A prevalence ratio (aPR) compares prevalence between two groups; "adjusted" means it accounts for other differences such as age and sexual behavior. A value of 0.20 means about 80% lower.
-- Repeat cross-sectional study: two separate groups of people sampled at different times, not the same individuals followed over time.</background>
-<parameter name="difficulty">intermediate
+- **In one sentence**: Repeat cross-sectional comparison (2019-2020 vs 2023-2024) of HPV type prevalence among sexually experienced young women living with HIV aged 18-22 in Botswana, after a 2-dose quadrivalent HPV vaccine program for girls was introduced in 2015.
+- **In plain words**: Botswana started giving girls aged 9 to 13 a two-dose HPV vaccine in 2015. This study compared how often the vaccine-targeted HPV types showed up in young women with HIV before and after the program, using vaginal swabs. The vaccine-type infections were about 80% less common in 2023-2024 than in 2019-2020 (7.4% vs 37.4%), while other HPV types stayed about the same.
+- **Why it matters**: Early evidence that a school-based vaccine program is cutting the HPV types it targets in a group at higher risk of HPV infection and cervical cancer, which is relevant to planning vaccine programs in similar settings. The text does not report cervical cancer outcomes, so any link to fewer cancers is a projection the authors suggest, not something measured here.
+- **Background needed**: - HPV (human papillomavirus) is a common sexually transmitted virus; some types cause most cervical cancers.
+- The quadrivalent vaccine (4vHPV) targets four types: HPV 6, 11, 16 and 18.
+- Prevalence means the share of people in a group who test positive at a given time.
+- Prevalence ratio (aPR) compares prevalence between two periods; here it is adjusted for age, demographics and sexual behavior. A value of 0.20 means about one-fifth the prevalence.
+- Women with HIV (WLHIV) are split into those who acquired HIV after birth (non-perinatal) and those who had it from birth (perinatally acquired, WLHIV-PA).
+- Cross-sectional studies sample different people at each time point rather than following the same individuals.
+- Sample sizes are modest (175 women in 2023-2024, 265 in 2019-2020), and the text gives confidence intervals that are wide for the perinatal group. · level: intermediate
 
 <details><summary>Original abstract</summary>
 
@@ -767,18 +783,17 @@ In 2015, Botswana introduced 2-dose quadrivalent (4vHPV) human papillomavirus (H
 ### [Screening Utility and Short-Form Validation of the CEBRACS among Non-Clinical College Students: An Integrated CFA, Rasch, and ROC Analysis](https://www.medrxiv.org/content/10.64898/2026.12.14.26370466v1)
 *Castaneda, G.; Lee, M. J.; Kang, J. et al.* · `epidemiology` · medRxiv doi:10.64898/2026.12.14.26370466 v1 · relevance 0.05
 
-- **In one sentence**: A psychometric evaluation of the CEBRACS questionnaire among 750 non-clinical college freshmen, testing its factor structure, item calibration, classification accuracy for weight-conscious drinking, and a proposed 8-item short form.
-- **In plain words**: This paper looks at a questionnaire that measures whether college students use eating-related behaviors to compensate for drinking alcohol, a pattern linked to weight-conscious drinking. The authors surveyed 750 first-year students at eight U.S. universities and used statistical checks to see whether the questionnaire's structure holds up, how hard each item is, and how well it sorts students by risk. They report that a shorter 8-item version performed about as well as the full scale in their internal testing.
-- **Why it matters**: A short, reliable screening tool could make it easier for campuses to identify students at early risk, which matters for prevention planning. The text reports only internal cross-validation in one sample, and the classification accuracy values (AUC of about .57 to .68) are modest, so its practical value is still unproven.
-- **Background needed**: - Weight-conscious drinking: drinking alcohol while trying to control weight, for example by skipping or limiting food.
-- Confirmatory factor analysis (CFA): a method for testing whether questionnaire items group into the subscales the designers intended.
-- Second-order CFA: a model in which several subscales are themselves grouped under a broader overall factor.
-- Rasch / rating scale model: a method that estimates how difficult each item is and how it behaves on the response scale.
-- Mantel-Haenszel test: a check for whether an item works differently for different groups (here, men and women).
-- ROC analysis and AUC: a way to measure how well a score separates people who have a condition from those who do not; 0.5 is chance and 1.0 is perfect.
-- DeLong test: a statistical test for comparing two AUC values.
-- Short form: a reduced version of a questionnaire meant to save time while keeping accuracy.
-- Internal cross-validation: testing a model on held-out parts of the same dataset, not on a new independent sample. · level: research-level
+- **In one sentence**: A multi-stage psychometric evaluation of the CEBRACS questionnaire among 750 non-clinical college freshmen, testing its three-factor hierarchical structure, item calibration, gender invariance, classification accuracy, and a proposed 8-item short form for detecting early weight-conscious drinking risk.
+- **In plain words**: Researchers looked at a questionnaire that measures eating behaviors some students use to offset calories from alcohol, and asked whether it can reliably flag students at early risk of drinking with weight concerns in mind. They tested it on 750 first-year students at eight U.S. universities and also built a shorter 8-item version. The reported results suggest the full questionnaire and the short form classify students about equally well, though the accuracy numbers are modest (AUCs of 0.57 to 0.68).</plain>
+<parameter name="why">Short, validated screening tools could help universities identify students who may need support before problems develop, but the text is a single study with internal cross-validation only. Its practical value depends on replication in other samples; the text does not show outcomes such as later drinking or health harm.
+- **Background needed**: - Weight-conscious drinking (WCD): drinking alcohol while trying to control weight, for example by cutting food or compensating for calories.
+- CEBRACS: a self-report questionnaire measuring compensatory eating behaviors linked to alcohol use.
+- Confirmatory factor analysis (CFA): a statistical check of whether questionnaire items group into the subscales the designers intended; a second-order version tests a higher-level umbrella factor.
+- Rasch / rating scale model: a method for estimating how hard each item is to endorse, measured in "logits" (a log-odds scale centered near zero).
+- Gender invariance (Mantel-Haenszel tests): checks whether items work the same way for men and women.
+- ROC curve and AUC: measures how well a score separates people with and without a condition; 0.5 is chance and 1.0 is perfect.
+- DeLong test: a method for comparing two AUCs.
+- Cronbach-style consistency and "floor compression": floor compression means scores bunching at the low end, which can hide true cases. · level: research-level
 
 <details><summary>Original abstract</summary>
 
@@ -791,15 +806,15 @@ This study conducted a multi-stage psychometric evaluation among non-clinical co
 ### [Communicating genomic data to microbiological and public health specialists: a customisable clinical genome report and its application to Klebsiella pneumoniae](https://www.medrxiv.org/content/10.64898/2026.12.18.26369356v1)
 *Rodrigues, C. M.; Jolley, K. A.; Crestani, C. et al.* · `infectious diseases` · medRxiv doi:10.64898/2026.12.18.26369356 v1 · relevance 0.05
 
-- **In one sentence**: This paper describes a tailored, automated genome report format, with clinical, epidemiological and technical sections, developed and tested with users for Klebsiella pneumoniae whole-genome sequence data within the KlebNET surveillance platform.
-- **In plain words**: Genetic sequencing of bacteria now produces huge amounts of data that most doctors and infection-control staff cannot read directly. The authors built a set of automatically generated reports, each written for a different audience, and tested them with clinicians, infection-control teams and public health staff. They applied the approach to Klebsiella bacteria, a group of germs that can cause hard-to-treat infections.
-- **Why it matters**: Turning raw genome data into plain, audience-specific summaries is a practical step toward using sequencing in hospital care and public health decisions. The code is open source, so the approach could in principle be reused for other bacterial species, though the text does not show how well it performs in practice beyond the testing described.
-- **Background needed**: - Whole genome sequencing (WGS): reading the full genetic code of a bacterial sample.
-- Klebsiella pneumoniae: a bacterium that can cause infections in hospitals and resists many antibiotics.
-- Genomic surveillance: tracking pathogens over time and place using their genetic data to spot outbreaks and spread.
+- **In one sentence**: This paper describes customisable clinical and technical genome reports, generated automatically from bacterial whole genome sequence data, tailored for clinicians, infection control and public health staff, and applied to Klebsiella pneumoniae within the KlebNET surveillance platform.
+- **In plain words**: Labs can now read the full genetic code of bacteria, but that code is hard for doctors and public health workers to use. This paper describes a way to turn genetic results into short, automatic reports written for different readers: one page for clinicians, a section for infection control and public health staff, and a detailed version for genomics experts. The authors built these for Klebsiella bacteria, which can cause hard-to-treat infections, and made the underlying code freely available.
+- **Why it matters**: Genome sequencing only helps patient care and disease tracking if the results reach non-specialists in a usable form. The paper offers one concrete, open-source approach to that translation step, which may matter for hospitals and surveillance networks more broadly. The text reports user survey and focus group input, but does not measure whether the reports change clinical decisions or outcomes, so its practical impact is still unshown.
+- **Background needed**: - Whole genome sequencing (WGS): reading the complete DNA of a bacterium to identify its type, resistance genes and relatedness to other samples.
+- Klebsiella pneumoniae: a bacterium that causes pneumonia, bloodstream and urinary infections, often in hospitals, and can resist many antibiotics.
+- Genomic surveillance: tracking pathogens across hospitals and countries using their genetic data.
 - BIGSdb: a database platform for storing and analysing bacterial genome data.
-- Bioinformatic tools (Kleborate, Kaptive, PlasmidFinder): software that pulls out features such as resistance genes, capsule types and plasmids (mobile pieces of DNA) from sequence data.
-- Focus group: a small structured discussion with target users to get feedback on a design. · level: intermediate
+- Bioinformatic tools: software programs (here Kleborate, Kaptive, PlasmidFinder) that extract specific information such as resistance genes, capsule types and plasmids from raw genome data.
+- Focus group testing: showing draft materials to target users and collecting their feedback. · level: intermediate
 
 <details><summary>Original abstract</summary>
 
@@ -812,16 +827,17 @@ Background: The increasing availability of bacterial whole genome sequence (WGS)
 ### [Progress Towards Sustainable Development Goal 3 in Ghana: Analysis of Maternal, Neonatal and Child Health Indicators, 2019-2023](https://www.medrxiv.org/content/10.64898/2026.12.14.26370493v1)
 *Piersson, A. D.; Amlalo, J.; Quartei, S. T. et al.* · `public and global health` · medRxiv doi:10.64898/2026.12.14.26370493 v1 · relevance 0.06
 
-- **In one sentence**: A descriptive analysis of Ghana's 2019–2023 routine health-ministry data on maternal, newborn, under-5, malaria, midwifery and stunting indicators, benchmarked against WHO targets and SDG 3 thresholds, with a focus on regional inequities.
-- **In plain words**: This paper checks how Ghana is doing on several health goals for mothers, newborns and young children between 2019 and 2023, using the government's own yearly reports. The authors compare national and regional numbers against international targets and find that the national averages often hide large differences between regions. Progress was uneven: some measures improved, others stalled, and some regions got worse.
-- **Why it matters**: It matters because the UN aims to leave no one behind by 2030, and averages can conceal groups that are being left out. The paper argues that routine national reporting does not capture these regional gaps, which may be relevant to how other countries monitor health goals. The text does not show how far its conclusions would generalise beyond Ghana.
-- **Background needed**: - SDG 3 is the UN Sustainable Development Goal for health and well-being; SDG 3.1 and 3.2 set specific targets for maternal, newborn and under-5 deaths.
-- Maternal mortality is deaths of mothers per 100,000 live births; neonatal and under-5 mortality count deaths of newborns (first 28 days) and children under five per 1,000 live births.
-- Skilled birth attendance means a birth assisted by a trained health professional.
-- Malaria case-fatality is the share of malaria cases that result in death.
-- Stunting is chronically low height for age, a sign of long-term undernutrition.
-- Regional dispersion means how spread out regional values are; more dispersion means larger gaps between regions.
-- Ghana created new regions during the period, so some figures are reported for regions that did not previously exist separately, which complicates comparisons over time. · level: intermediate
+- **In one sentence**: A descriptive analysis of Ghana's 2019–2023 routine health-ministry data on maternal, newborn, under-5, malaria, midwife-density and stunting indicators, benchmarked against WHO targets and SDG 3 thresholds, with a focus on regional inequality.
+- **In plain words**: This paper looks at whether Ghana is making progress on the United Nations goal of better health for mothers, newborns and young children. The authors used the government's own yearly health reports from 2019 to 2023 and compared national and regional figures against international targets. They found that national averages often hid large differences between regions, and that some regions moved in the opposite direction from the country as a whole.
+- **Why it matters**: It shows how a single national average can look like steady progress while some regions lag or get worse, which matters for any goal that promises to "leave no one behind." The paper is descriptive and relies on routine government reports, so its conclusions about cause are limited; it mainly points to where monitoring should be improved.
+- **Background needed**: - SDG 3 is the UN Sustainable Development Goal for good health and well-being, with targets to 2030.
+- Maternal mortality: deaths of women during pregnancy or childbirth, counted per 100,000 live births.
+- Neonatal and under-5 mortality: deaths of newborns (first 28 days) and children under five, per 1,000 live births.
+- Skilled birth attendance: share of births assisted by trained health workers; WHO's aspirational target is 90%.
+- Case-fatality: the share of people with a disease who die from it.
+- Stunting: being too short for one's age due to chronic undernutrition.
+- Regional disaggregation: splitting national figures by region to see differences; Ghana created six new regions during this period, which complicates comparisons over time.
+- Routine reporting: data collected through ordinary administrative health systems rather than dedicated surveys. · level: intermediate
 
 <details><summary>Original abstract</summary>
 
@@ -832,16 +848,16 @@ The reduction of maternal, adolescent, and child mortality remains one of the mo
 ### [Undiagnosed Chronic Obstructive Pulmonary Disease and Multimorbidity in Low and Middle-Income Countries](https://www.medrxiv.org/content/10.64898/2026.12.15.26370500v1)
 *Flores, O. F.; Siddharthan, T.; Mendes, R. G. et al.* · `public and global health` · medRxiv doi:10.64898/2026.12.15.26370500 v1 · relevance 0.05
 
-- **In one sentence**: In a cross-sectional study of 10,709 adults aged 40+ in Nepal, Peru and Uganda, spirometry-confirmed COPD (undiagnosed in 95% of cases) raised multimorbidity prevalence from 6.9% to 8.4% and was linked to lower EQ-5D health-status scores.
-- **In plain words**: Chronic obstructive pulmonary disease (COPD) is a long-term lung condition that often goes unrecognised in lower-income countries. This study looked at adults aged 40 and over in Nepal, Peru and Uganda, and used breathing tests rather than people's own reports to find COPD. Most of the people with COPD on the breathing test had never been told they had it, and counting those cases raised the share of people with several long-term conditions.
-- **Why it matters**: Surveys that rely on self-reported diagnoses may understate how many people have multiple long-term illnesses and how much COPD affects quality of life, which matters for planning care in resource-limited settings. The text does not go beyond these three countries or the associations it reports, so its wider reach is unclear.
-- **Background needed**: - Multimorbidity: having two or more long-term conditions at once (here, self-reported conditions).
-- COPD: a chronic lung disease, usually from smoking or smoke exposure, causing airflow limitation and breathlessness.
-- Spirometry: a breathing test measuring how much air a person can blow out and how fast; quality-assured post-bronchodilator testing is the diagnostic standard used here.
-- Undiagnosed COPD: meeting the breathing-test criteria without ever having been told by a doctor.
-- Cardiometabolic conditions: heart and metabolic illnesses such as hypertension and diabetes.
-- EQ-5D: a standard questionnaire scoring health-related quality of life.
-- Cross-sectional: data collected at one point in time, so it shows associations, not cause and effect. · level: intermediate
+- **In one sentence**: A cross-sectional analysis of 10,709 adults aged 40+ in Nepal, Peru and Uganda finds that spirometry-confirmed COPD, mostly undiagnosed, raises estimated multimorbidity prevalence and is linked to lower EQ-5D health-status scores.
+- **In plain words**: Chronic obstructive pulmonary disease (COPD) is a lung disease that often goes unrecognised in poorer countries. This study used breathing tests in adults over 40 in Nepal, Peru and Uganda to find people with COPD, and compared them with what people reported about their own health. Most people with COPD on the breathing test had never been told they had it, and counting them raised the share of people with several long-term conditions.
+- **Why it matters**: Health surveys that rely on what people say about their diagnoses may miss a common lung disease, which can distort how common multiple long-term conditions appear and how much they affect quality of life. The findings suggest better lung testing could matter for planning care in low- and middle-income countries, though the text does not show what interventions would follow.
+- **Background needed**: - COPD: a long-term lung disease causing breathlessness, usually linked to smoking or smoke exposure, including indoor cooking smoke.
+- Spirometry: a breathing test that measures how much air a person can blow out and how fast; a post-bronchodilator version is taken after an inhaled medicine that opens airways, and is used to confirm COPD.
+- Multimorbidity: having two or more long-term conditions at once, such as diabetes, arthritis, or high blood pressure.
+- Undiagnosed COPD: confirmed by the breathing test but never reported by the person as a diagnosis.
+- EQ-5D: a standard questionnaire scoring self-rated health and quality of life.
+- Cross-sectional: data collected at a single point in time, so it shows association, not cause.
+- Global south: a loose term for lower- and middle-income regions. · level: intermediate
 
 <details><summary>Original abstract</summary>
 
@@ -854,16 +870,16 @@ IntroductionChronic obstructive pulmonary disease (COPD) often remains undiagnos
 ### [Digital Mobility Measures Detect Progression in Prodromal Parkinson's: Implications for Clinical Trials](https://www.medrxiv.org/content/10.64898/2026.12.17.26370047v1)
 *Ziv, A.; Levanon, N.; Vacknin-Greenblat, R. et al.* · `neurology` · medRxiv doi:10.64898/2026.12.17.26370047 v1 · relevance 0.10
 
-- **In one sentence**: A wearable lower-back accelerometry composite score (Digital Proximity Index) is reported to track motor progression in prodromal Parkinson's disease and to need fewer participants than MDS-UPDRS-III for a 30% slowing endpoint, in a 532-person observational cohort.
-- **In plain words**: Parkinson's disease can start years before a doctor can diagnose it, and current clinical tests may miss the earliest changes in movement. This study had people wear a small sensor on the lower back for days at a time, and combined the movement data into one score, the Digital Proximity Index. The authors report that this score rose across stages of biologically defined early disease and changed over one year in people at the prodromal stage, while the standard clinical motor exam stayed flat until diagnosis.
-- **Why it matters**: If a passive wearable measure really detects change earlier and with smaller groups, it could make trials of disease-slowing treatments cheaper and faster. The text supports these claims only at the level of one cohort and a sample-size calculation, so the result still needs replication and independent validation before it changes trial design.
-- **Background needed**: - Prodromal stage: the early period before Parkinson's symptoms are severe enough for a clinical diagnosis.
-- NSD-ISS staging: a biology-based staging system using markers such as dopamine-transporter imaging (DaT binding), not just symptoms.
-- MDS-UPDRS-III: the standard clinician-scored motor exam used as the usual outcome in trials.
-- Accelerometry: recording body movement with a small motion sensor worn on the body.
-- L2-regularized logistic regression: a statistical method that combines many features into one predictive score while limiting overfitting.
-- Sample size and statistical power: how many participants are needed to reliably detect a given effect; fewer needed means a more sensitive measure.
-- The study is observational, and the text reports only a subset (72) with one-year follow-up. · level: research-level
+- **In one sentence**: A wearable lower-back accelerometry composite (the Digital Proximity Index) is reported to track motor progression in prodromal Parkinson's disease more sensitively than MDS-UPDRS-III, with a sample-size estimate favouring the digital endpoint for trials.
+- **In plain words**: Parkinson's disease can start years before doctors can diagnose it, and trials of new treatments need a way to detect early change. This study wore small sensors on people's lower backs for days at a time, combined many movement features into one score, and compared that score with standard clinical exams in people with no symptoms but biological signs of the disease, healthy controls, and early patients. The authors report that the score rose across disease stages and over one year in the prodromal group, while the standard exam did not change until diagnosis.</plain>
+<parameter name="why">If wearable measures can detect early change with fewer participants, they could make trials of disease-slowing drugs smaller and faster. The text supports this only for the reported cohort and sample-size model; whether it holds in other populations or as a regulatory endpoint is not shown here.
+- **Background needed**: - Prodromal stage: the early period before clinical diagnosis, here defined by biological markers (NSD-ISS staging).
+- Accelerometer: a motion sensor; here worn on the lower back for 24/7 recording.
+- Logistic regression with L2 regularization: a statistical method that classifies groups from many features while limiting overfitting.
+- Digital Proximity Index (DPI): the composite score built from 117 movement features, trained to separate early PD from healthy controls.
+- MDS-UPDRS-III: the standard clinician-rated motor exam used in Parkinson's trials.
+- DaT binding: a brain scan measure of dopamine-producing nerve terminals; lower binding indicates more neuronal loss. The reported correlation with DPI is modest (r = -0.23).
+- Sample size and statistical power: the number of participants needed to detect a given effect with a set probability (here 80%). · level: research-level
 
 <details><summary>Original abstract</summary>
 
@@ -874,16 +890,16 @@ Background Digital mobility measures have been used to identify subtle motor cha
 ### [Comparing dimensions of interoception in epilepsy and functional non-epileptic seizures](https://www.medrxiv.org/content/10.64898/2026.12.17.26370747v1)
 *Elkommos, S.; Koreki,, A.; Spencer, R. et al.* · `neurology` · medRxiv doi:10.64898/2026.12.17.26370747 v1 · relevance 0.09
 
-- **In one sentence**: Compares three dimensions of interoception (heartbeat tracking accuracy, self-reported body awareness, and confidence-performance metacognition) across people with epileptic seizures, functional seizures, and healthy controls.
-- **In plain words**: Interoception is the sense of what is happening inside the body, such as heartbeat and breathing. This study asked whether people with epilepsy and people with functional (dissociative) seizures, which are not caused by abnormal electrical activity in the brain, differ in how they sense and judge their internal bodily signals, compared with healthy volunteers. Both seizure groups reported heightened body awareness and were less accurate at tracking their own heartbeats than controls, but people with functional seizures were less accurate at judging how reliable their heartbeat perceptions were on one task.
-- **Why it matters**: The authors argue that separating how well someone perceives bodily signals from how well they judge the reliability of those perceptions may help explain how seizures are perceived and reported, and why some people with epilepsy go on to develop functional seizures. The link to that vulnerability is a suggestion from the authors rather than something this study tests directly.
-- **Background needed**: - Epileptic seizures come from abnormal electrical activity in the brain; functional (dissociative) seizures are real, involuntary episodes without that underlying electrical cause, and both can look similar.
-- Interoception: the brain's processing of signals from inside the body (heartbeat, breathing, gut).
-- Heartbeat tracking task: counting your own heartbeats without touching your pulse; heartbeat discrimination task: judging whether a tone played alongside is in sync with your heartbeat.
-- Interoceptive sensibility: a questionnaire-based measure of how much a person believes they notice body sensations.
-- Metacognitive awareness here means how well confidence ratings match actual task performance.
-- Multiple comparisons correction: an adjustment for testing many outcomes, which reduces false positives.
-- Groups: 37 functional seizures, 48 epilepsy, 34 healthy controls; a single cross-sectional comparison, so no causal conclusions. · level: intermediate
+- **In one sentence**: Compares three dimensions of interoception (heartbeat tracking and discrimination accuracy, self-rated body perception, and metacognitive confidence-accuracy match) across people with epileptic seizures, functional (dissociative) seizures and healthy controls.
+- **In plain words**: Doctors sometimes struggle to tell apart two kinds of seizures: those caused by abnormal electrical activity in the brain (epilepsy) and those that are functional, meaning the brain's control of movement and awareness is disrupted without a typical electrical seizure. This study asked how well people in each group sense their own internal body signals, such as heartbeat, and how well they judge whether their own sensing is accurate. Both seizure groups reported higher body awareness and were less accurate at tracking their heartbeat than healthy controls, but the functional seizure group was less confident in a useful way on one heartbeat task.
+- **Why it matters**: The work points to a possible difference in how people evaluate their own bodily signals, which may matter for how seizures are perceived and reported and for why some people develop functional seizures alongside epilepsy. The text does not show that this difference explains or predicts either condition, so the link remains a hypothesis for further study.
+- **Background needed**: - Interoception: the sense of signals from inside the body, such as heartbeat, breathing and gut feelings.
+- Heartbeat tracking task: the person counts or times their own heartbeats without touching their pulse; accuracy is compared with a measured heart rate.
+- Heartbeat discrimination task: the person judges which of two tone sequences matches their heartbeat.
+- Metacognitive awareness: how well a person's confidence in a judgement matches whether that judgement was actually correct.
+- Functional (dissociative) seizures: seizure-like episodes with no abnormal electrical brain pattern; they are a neurological and psychiatric condition, not faked.
+- Correction for multiple comparisons: an adjustment that reduces false positives when many statistical tests are run.
+- Sample sizes: 37 functional seizure, 48 epilepsy and 34 healthy control participants. · level: research-level
 
 <details><summary>Original abstract</summary>
 
@@ -896,16 +912,16 @@ Abstract Objectives: Interoception encompasses the perception, integration and i
 ### [First-in-human clinical trial of WTX-330, a tumor-activated IL-12 molecule, in patients with advanced solid tumors](https://www.medrxiv.org/content/10.64898/2026.12.17.26369409v1)
 *Mahalingam, D.; Opyrchal, M.; Luke, J. J. et al.* · `oncology` · medRxiv doi:10.64898/2026.12.17.26369409 v1 · relevance 0.03
 
-- **In one sentence**: A first-in-human Phase 1 trial of WTX-330, a tumor-activated prodrug form of recombinant human IL-12, reporting safety, pharmacokinetics, pharmacodynamics, tumor biopsy changes and early response in 25 patients with advanced solid tumors.
-- **In plain words**: Interleukin-12 is a powerful immune-stimulating protein that could help fight cancer, but past versions caused severe side effects. This study tested WTX-330, a version designed to switch on mainly inside tumors, in 25 patients with advanced solid tumors given low doses every two weeks. The authors report that it was manageable, mostly causing mild to moderate reactions, that tumor biopsies showed signs of immune activation, and that one patient had a partial response and five had stable disease.
-- **Why it matters**: It addresses the long-standing problem that IL-12 was too toxic to use well in cancer, and it tests a tumor-targeted activation approach in people. The clinical response data are very limited (one partial response among 18 evaluable patients), so the evidence of benefit is preliminary and should not be taken as proof the approach works.
-- **Background needed**: - Cytokines are signaling proteins that coordinate immune responses; IL-12 is a strong one that activates T cells and natural killer cells.
-- Earlier IL-12 cancer therapies were stopped or limited because of severe toxicity.
-- A prodrug is an inactive form of a drug that is meant to become active only at the target site, here the tumor.
-- Phase 1 trials mainly test safety and dosing, not whether a drug works well.
-- Pharmacokinetics (PK) describes how much drug is in the blood over time; pharmacodynamics (PD) describes the biological effects on the body.
+- **In one sentence**: A first-in-human Phase 1 trial of WTX-330, a tumor-activated prodrug form of recombinant human IL-12, in 25 patients with advanced solid tumors, reporting safety, pharmacokinetics, on-treatment tumor biopsy changes and early response.
+- **In plain words**: Interleukin-12 is a signaling protein that can strongly switch on the immune system against cancer, but in past trials it caused serious side effects. This study tested WTX-330, a version designed to become active mainly inside tumors, in 25 people with hard-to-treat solid tumors given by IV every two weeks. The team reports that side effects were mostly mild to moderate, that tumor samples showed signs of immune activation, and that one patient had a confirmed partial response and five had stable disease.
+- **Why it matters**: It addresses the main reason IL-12 was dropped as a cancer drug, which was toxicity, so a tumor-restricted design is a plausible way to reuse it. The response data are very limited (one partial response among 18 evaluable patients), so this is an early safety and signal-finding study rather than evidence of clinical benefit.
+- **Background needed**: - Cytokines are messenger proteins that coordinate immune responses; IL-12 is a strong one that activates T cells and natural killer cells.
+- A prodrug is an inactive form of a drug that becomes active only after a change in the body; here the intent is activation within tumors.
+- Phase 1 trials mainly test safety and dose; dose escalation means increasing doses in cohorts to find a tolerable level.
+- Pharmacokinetics (PK) describes how much drug is in the blood over time; pharmacodynamics (PD) describes its biological effects.
 - Cytokine release syndrome is an overactive immune reaction causing fever and related symptoms.
-- Stable disease means tumors neither clearly shrank nor grew; a partial response means a confirmed meaningful shrinkage. · level: research-level
+- Stable disease and partial response are standard tumor-response categories, with partial response meaning a clear shrinkage.
+- The text reports 22-fold higher total plasma exposure but 5-fold less active cytokine than historical recombinant IL-12 at the 0.024 mg/kg dose. · level: research-level
 
 <details><summary>Original abstract</summary>
 
@@ -916,16 +932,17 @@ Interleukin-12 is a potent proinflammatory cytokine whose development as an anti
 ### [Rapid metabolization of -FAC precludes its use as a PET surrogate biomarker of gemcitabine uptake in pancreatic cancer patients](https://www.medrxiv.org/content/10.64898/2026.12.17.26370641v1)
 *Grkovski, M.; Russell, J.; Pillarsetty, N. V. K. et al.* · `oncology` · medRxiv doi:10.64898/2026.12.17.26370641 v1 · relevance 0.03
 
-- **In one sentence**: A small clinical study (six pancreatic cancer patients) finds that the PET tracer [18F]-FAC, a gemcitabine-like nucleoside, is broken down so quickly in the body that it cannot serve as a surrogate marker of chemotherapy delivery to tumors.
-- **In plain words**: Doctors wanted to use a radioactive tracer, [18F]-FAC, that looks like the chemotherapy drug gemcitabine, so a PET scanner could show whether the drug reaches a pancreatic tumor. In six patients, most of the tracer was broken down within the first 5 minutes, so little built up in the tumors and the scans showed no clear focal uptake there. The authors conclude the tracer cannot be used this way.
-- **Why it matters**: It is a negative result that warns against using this specific tracer to track drug delivery, which matters for anyone designing imaging to guide cancer treatment. The text does not discuss other tracers or wider implications, and the sample of six patients is small.
-- **Background needed**: - PET (positron emission tomography): a scan that tracks a radioactive tracer injected into the body to show where it goes.
-- Gemcitabine: a standard chemotherapy drug for pancreatic cancer.
-- Nucleoside analog: a molecule similar to the building blocks of DNA, which cells can take up and process.
-- Metabolization: the body's chemical breakdown of a substance into other molecules.
-- Surrogate biomarker: a measurable stand-in for something harder to measure directly, here drug delivery to a tumor.
-- Pancreatic ductal adenocarcinoma: the most common form of pancreatic cancer.
-- CT (computed tomography): an X-ray imaging method; contrast-enhanced CT uses an injected dye to highlight tissues. · level: intermediate
+- **In one sentence**: A small human PET imaging study (six pancreatic cancer patients) finds that the radiolabeled gemcitabine analog [18F]-FAC is broken down so quickly in the body that it cannot serve as a PET marker of drug delivery to tumors.
+- **In plain words**: Doctors often want to see whether a chemotherapy drug actually reaches a tumor. This study tried using a radioactive tracer that resembles the pancreatic cancer drug gemcitabine, so a PET scanner could show where it goes. In six patients, most of the tracer was broken down within the first 5 minutes, and little built up in the tumors, so the scans did not show useful tumor signals.</plain>
+<parameter name="why">It is a negative result that tells researchers this particular tracer is not a usable stand-in for tracking gemcitabine delivery, which is useful for others choosing imaging markers. The text reports only six patients, so it is a limited finding rather than a general verdict on drug-tracking PET.</plain>
+<parameter name="background">- PET (positron emission tomography): a scan that tracks a radioactive tracer injected into the body to show where it accumulates.
+- Gemcitabine: a standard chemotherapy drug used for pancreatic cancer.
+- [18F]-FAC: a radioactive version of a molecule closely related to gemcitabine, proposed as a tracer that would mimic the drug.
+- Metabolization: the body's chemical breakdown of a substance into other products.
+- Radiometabolites: the radioactive breakdown products of the tracer.
+- HPLC (high performance liquid chromatography): a lab method for separating and measuring chemical substances in a sample.
+- Contrast-enhanced CT: an X-ray scan using dye to make tumors easier to see.</background>
+<parameter name="difficulty">intermediate
 
 <details><summary>Original abstract</summary>
 
@@ -938,16 +955,17 @@ Background: [18F]-FAC (2'-deoxy-2'-[18F] fluoro-{beta}-D-arabinofuranosylcytosin
 ### [Who actually has cancer?: A machine learning phenotype for accurate identification of cancer cases in the EHR](https://www.medrxiv.org/content/10.64898/2026.12.15.26370557v1)
 *Lash, S.; Baggett, C. D.; Zipple, I. W. et al.* · `health informatics` · medRxiv doi:10.64898/2026.12.15.26370557 v1 · relevance 0.08
 
-- **In one sentence**: A machine learning model (XGBoost) trained on EHR-only features to identify active cancer cases across 11 cancer types, validated against hospital and state cancer registry data, reporting AUROC 0.92, precision 0.81, recall 0.86 and F1 0.83 on a held-out test set.
-- **In plain words**: Hospitals' electronic health records often list cancer diagnosis codes that are wrong or leftover, so finding the people who truly have cancer is hard. This paper describes a computer model that uses only the patterns in a patient's health record (visits, treatments, how much the record is used) to tell real active cancer cases from people with cancer codes but no registry entry. It was tested on data from one academic health system and a state registry, and it performed well on a set of patients it had not seen during training.
-- **Why it matters**: Cancer registries are accurate but slow to update, so a fast, record-only method could help with trial recruitment and cohort studies. The text reports only internal test performance from one health system, so how well it transfers to other hospitals or cancer types is not shown here.
-- **Background needed**: - EHR: electronic health record, the digital chart a hospital keeps for each patient.
-- ICD-10 codes: standard billing/diagnosis codes; often entered for reasons other than confirmed disease, so they are unreliable for cancer.
-- Cancer registry: a curated database where trained staff record confirmed cancer cases; accurate but delayed.
-- Computable phenotype: a rule or model that finds patients with a given condition from their records.
-- Machine learning classifier (XGBoost): a model that learns from labeled examples to sort cases into groups.
-- AUROC, precision, recall, F1: standard scores for how well a classifier separates and finds positive cases (1.0 is perfect).
-- Train/validation/test split: data divided so performance is checked on patients the model never saw during training. · level: research-level
+- **In one sentence**: A machine learning model (XGBoost) trained only on electronic health record (EHR) features identifies active cancer patients across 11 cancer types, using cancer-registry records as the labeled ground truth, with held-out test results of AUROC 0.92, precision 0.81, recall 0.86 and F1 0.83.
+- **In plain words**: Hospitals often need to know which patients currently have cancer, but simply searching billing codes in medical records gives many false alarms, and official cancer registries are accurate but slow to update. This paper builds a computer model that uses only the information already in a hospital's electronic records, such as how often a patient visits, what treatments they receive, and how dense their record is, to flag likely cancer cases. On a held-out set of patients, the model performed well on the reported measures, though the text describes this as one study at one health system.
+- **Why it matters**: Faster, registry-independent cancer identification could help recruit patients for clinical trials and track cancer cases in near real time. The authors suggest uses in cohort identification and surveillance, but the text does not show how the tool performs at other hospitals or with other record systems.
+- **Background needed**: - EHR (electronic health record): the digital chart a hospital keeps for each patient.
+- ICD-10 codes: standardized diagnosis codes used for billing; they are often entered for reasons other than confirmed cancer, so they are unreliable alone.
+- Cancer registry: a database where trained staff record confirmed cancer diagnoses; accurate but delayed.
+- Computable phenotype: a rule or model that uses record data to decide whether a patient has a given condition.
+- XGBoost: a widely used machine learning method that combines many decision trees.
+- AUROC: a 0 to 1 score for how well a model ranks true cases above non-cases (1 is perfect, 0.5 is chance).
+- Precision / recall / F1: precision is the share of flagged patients who truly have cancer; recall is the share of true cases that were found; F1 balances the two.
+- Training/validation/test split: data divided so the model is judged on patients it never saw during training. · level: intermediate
 
 <details><summary>Original abstract</summary>
 
@@ -958,17 +976,18 @@ Objective: Computable phenotyping is widely used to identify patient cohorts in 
 ### [Machine learning-based prediction of bacterial Infection-related hospital length of stay and inpatient mortality using routinely collected data from select tertiary hospitals in Uganda](https://www.medrxiv.org/content/10.64898/2026.12.14.26370488v1)
 *Kyomukama, R. C.; Walakira, A.; Tumwine, C. et al.* · `health informatics` · medRxiv doi:10.64898/2026.12.14.26370488 v1 · relevance 0.07
 
-- **In one sentence**: Retrospective machine-learning study predicting hospital length of stay and inpatient mortality for bacterial infection patients across nine Ugandan tertiary hospitals, using cross-study and internal validation with SHAP-based predictor analysis.
-- **In plain words**: This paper looks at patients admitted to hospitals in Uganda with bacterial infections, and asks whether computer models built from routine hospital records can forecast how long each person will stay and whether they will die in hospital. The researchers trained several standard prediction models on records from 2,511 patients. Length-of-stay forecasts were fairly accurate, especially when tested on a separate group of patients, while death predictions were only modest and did not transfer well between the two studies.
-- **Why it matters**: Hospitals in low- and middle-income countries often have limited beds and lab testing, so forecasting stays could help with planning and with decisions about antibiotics. The mortality result is a useful caution: the authors say richer admission data and external testing are needed before any clinical use.
-- **Background needed**: - Bacterial infections: illnesses caused by bacteria, often treated with antibiotics; antimicrobial resistance means some bacteria no longer respond to standard drugs.
-- Length of stay (HLOS): number of days a patient stays in hospital; median here was 14.5 days.
-- Inpatient mortality: deaths during the hospital stay; 11% in this cohort.
-- Machine learning models: software that learns statistical patterns from past records to make predictions. Regression models predict a number (days); classification models predict a category (died or survived).
-- Cross-study validation: training a model on one dataset and testing it on a different one, a stricter check of whether it works in new settings.
-- R², MAE, RMSE: measures of how close predictions are to actual values (higher R² is better; lower MAE and RMSE are better). ROC-AUC and PR-AUC: measures of how well a model separates patients who die from those who do not.
-- SHAP: a method that shows which input factors most influenced a model's predictions.
-- Retrospective: analysis of records already collected rather than a new trial. · level: intermediate
+- **In one sentence**: Retrospective machine-learning study predicting hospital length of stay and inpatient mortality for bacterial infection patients across nine Ugandan tertiary hospitals, with cross-study and internal validation and SHAP-based feature attribution.
+- **In plain words**: This paper looks at patients admitted to hospitals in Uganda with bacterial infections and asks whether computer models can predict how long they will stay and whether they will die in hospital, using records that hospitals already collect. The models predicted length of stay fairly well, especially when trained on one study and tested on another, but predicting death was much less reliable across studies. The authors suggest the length-of-stay predictions could help hospitals plan beds and staff, while the death predictions need richer admission data and more testing before any clinical use.
+- **Why it matters**: Hospitals in low- and middle-income countries often have limited beds and lab capacity, so tools that use routine records could support planning and antibiotic decisions. The mixed results on mortality are a useful caution that a model working in one study may not transfer to another.
+- **Background needed**: - Length of stay (HLOS): number of days a patient stays in hospital.
+- Inpatient mortality: share of admitted patients who die before discharge (11.0% here).
+- Machine learning: algorithms that learn patterns from past records to make predictions; models named here include LightGBM, Random Forest and XGBoost.
+- Cross-study validation: training a model on one dataset and testing it on a separate dataset, a stricter check of whether it generalises.
+- Internal validation: splitting one dataset into training, validation and test portions.
+- R², MAE, RMSE: measures of how closely predicted days match actual days (higher R² is better; lower MAE/RMSE is better).
+- ROC-AUC and PR-AUC: measures of how well a model separates patients who die from those who survive; PR-AUC is more sensitive to rare outcomes.
+- SHAP: a method that shows which input factors pushed a prediction up or down.
+- Antimicrobial resistance: bacteria resisting antibiotics that would normally treat them. · level: intermediate
 
 <details><summary>Original abstract</summary>
 
@@ -1031,7 +1050,7 @@ Nothing notable this time.
 | Optimization and control | 0 | 0 | 0 |
 | Statistics theory | 0 | 0 | 0 |
 | Statistical methods and applications | 0 | 0 | 0 |
-| AI industry news | 41 | 30 | 5 |
+| AI industry news | 39 | 29 | 5 |
 | Model architectures and training | 0 | 0 | 0 |
 | Machine learning theory | 0 | 0 | 0 |
 | Large language models | 0 | 0 | 0 |
