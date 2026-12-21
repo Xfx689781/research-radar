@@ -1,7 +1,95 @@
 {
  "slug": "mental-health",
- "updated": "2026-12-20",
+ "updated": "2026-12-21",
  "papers": [
+  {
+   "uid": "medrxiv:10.64898/2026.12.20.26370714",
+   "title": "Multi-day rhythms coordinate seizure risk across the thalamocortical network",
+   "url": "https://www.medrxiv.org/content/10.64898/2026.12.20.26370714v1",
+   "authors": [
+    "Sekar, N. P.",
+    "Glaser, A. C.",
+    "Liu, M.",
+    "Furqan Afzal, M.",
+    "Johnson, L.",
+    "Morrell, M. J.",
+    "Rolston, J. D.",
+    "Chang, E. F.",
+    "Baud, M. O.",
+    "Khambhati, A. N.",
+    "Rao, V. R."
+   ],
+   "label": "medRxiv doi:10.64898/2026.12.20.26370714 v1",
+   "primary_category": "neurology",
+   "date": "2026-12-21",
+   "summary": {
+    "one_liner": "In ten people with Lennox-Gastaut syndrome, chronic bilateral thalamocortical recordings show that circadian and multi-day cycles synchronize epileptic activity across the network, shape seizure timing, and relate to response to neurostimulation.",
+    "plain": "Seizures are often thought to strike at random, but earlier work in focal epilepsy found that they follow repeating cycles. This study used implanted devices that recorded from the thalamus and cortex on both sides of the brain in ten people with a severe epilepsy, and found that daily and multi-day cycles line up activity across these regions. Seizures tended to cluster on the rising phase of the multi-day cycles, and the strength of these cycles was linked to how much seizures dropped with stimulation.",
+    "why": "If seizure cycles are a network-wide property rather than a quirk of one focus, they could help forecast high-risk days and guide when or how stimulation is delivered. The text does not show how well these forecasts perform outside this small group, so the clinical value is still to be tested.",
+    "background": "Epilepsy is a condition where brain networks intermittently produce seizures. Lennox-Gastaut syndrome is a severe, hard-to-treat childhood-onset form linked to widespread networks rather than one small area. The thalamus is a deep brain structure that relays signals to and from the cortex, the brain's outer layer. Corpus callosotomy is a surgery that cuts the main fiber bridge between the two hemispheres. Circadian cycles run about a day; multidien cycles run over several days. Neurostimulation means delivering electrical pulses to the brain to reduce seizures. Forecasting here means predicting which days carry more seizures than usual.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Seizures in epilepsy canonically occur at random, but recent studies involving focal epilepsy have revealed that cycles of epileptiform brain activity organize seizure timing. However, whether these cycles are local properties of seizure foci or distributed, network-level phenomena is unknown. To address this, we leveraged a unique dataset of chronic, intracranial, bilateral thalamocortical recordings from an implanted neurostimulation device in ten individuals with Lennox-Gastaut syndrome, a secondary network epilepsy. Circadian and multidien (multi-day) cycles synchronized epileptic discharges across cortex and thalamus in both hemispheres, and synchrony was reduced in the setting of interhemispheric disconnection by corpus callosotomy. Seizures occurred preferentially on rising phases of multidien cycles, and thalamic cycles reliably forecasted days with highest seizure frequency in a subset of individuals. The relative strength of circadian and multidien cycles predicted seizure reduction with neurostimulation. Thus, seizure cycles are coordinated across bilateral thalamocortical networks and represent clinically relevant disease biomarkers.",
+   "source": "medrxiv"
+  },
+  {
+   "uid": "medrxiv:10.64898/2026.12.16.26370517",
+   "title": "Validation of synaptic vesicle glycoprotein 2A imaging as a biomarker for synapse loss in Alzheimer's disease",
+   "url": "https://www.medrxiv.org/content/10.64898/2026.12.16.26370517v1",
+   "authors": [
+    "King, D.",
+    "Young, L. F. P.",
+    "Chang, Y. Y.",
+    "Holt, K.",
+    "Tulloch, J.",
+    "Khattar, N.",
+    "Carson, R. E.",
+    "Gladstein, S.",
+    "Finnema, S. J.",
+    "Lemoine, L.",
+    "Kulagowska, L.",
+    "Bonsall, D. R.",
+    "Wells, L. A.",
+    "Brinkmalm, A.",
+    "Zetterberg, H.",
+    "Atri, A.",
+    "Beach, T. G.",
+    "Serrano, G. E.",
+    "Lorenzini, I.",
+    "Bendlin, B. B.",
+    "Bovenkamp, D. E.",
+    "Rossi, S. L.",
+    "Lehmann, M.",
+    "Scott, D.",
+    "Burstein, A.",
+    "Owen, M.",
+    "Collins, J.",
+    "Hutchison, R. M.",
+    "Hammond, T. R.",
+    "Hourcade, S.",
+    "Saad, Z. S.",
+    "Szardenings, A. K.",
+    "Salinas, C.",
+    "Sanabria Bohorquez, S. M.",
+    "Weimer, R.",
+    "Smith, D. G.",
+    "Spires-Jones, T. L."
+   ],
+   "label": "medRxiv doi:10.64898/2026.12.16.26370517 v1",
+   "primary_category": "neurology",
+   "date": "2026-12-21",
+   "summary": {
+    "one_liner": "Post-mortem tissue and ante-mortem PET data from Alzheimer's brains test whether reduced SV2A PET signal reflects true synapse loss, with SV2A tracking synaptophysin across several methods.",
+    "plain": "Alzheimer's disease is linked to losing connections between brain cells, called synapses, and researchers want a scan that can measure this loss in living people. This paper asks whether a PET scan using a tracer that binds a synapse protein (SV2A) truly reflects how many synapses are left. The authors checked this in donated brain tissue and in five people who had brain scans before they died.",
+    "why": "A reliable way to measure synapses in living patients could help track disease progression and judge whether treatments are working. The text supports the link in a small sample of five participants, so it is a validation step rather than proof for wider use.",
+    "background": "- Synapses: junctions where nerve cells pass signals; their loss tracks with memory and thinking problems in Alzheimer's.\n- PET scan: an imaging method that uses a small amount of radioactive tracer to map a molecule's density in the living body.\n- SV2A: a protein found in synaptic vesicles (small packets that hold chemical messengers); it serves as a proxy for synapse count.\n- Synaptophysin: a well-established synapse marker used here as a reference for comparison.\n- Post-mortem vs ante-mortem: measurements taken after death versus before death.\n- Entorhinal cortex: a brain region affected early in Alzheimer's, important for memory.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Synapse loss correlates with symptom severity in Alzheimer's disease (AD), driving efforts to identify synaptic biomarkers to track degeneration and treatment response. Positron emission tomography (PET) with SV2A-binding radioligands shows reduced signal in regions affected by pathology, but whether this reflects synapse loss remains unclear. We examined SV2A using high-resolution imaging, mass spectrometry, and radioligand binding in post-mortem brain tissue. We observed loss of SV2A containing synapses in entorhinal cortex of AD brain and strong correlations between SV2A and synaptophysin, a well-validated presynaptic marker across multiple modalities. In five participants who underwent ante-mortem PET imaging followed by tissue donation post-mortem, [18F]SynVesT-1 signal in entorhinal cortex and centrum semiovale positively correlated with SV2A-positive synapse density. Convergent multimodal evidence including ante-mortem/post-mortem validation indicates reduced SV2A PET signal reflects synapse loss rather than reduced SV2A protein levels within remaining synapses, supporting its use as a biomarker of synapse density.",
+   "source": "medrxiv"
+  },
   {
    "uid": "medrxiv:10.64898/2026.12.17.26370047",
    "title": "Digital Mobility Measures Detect Progression in Prodromal Parkinson's: Implications for Clinical Trials",
@@ -32,12 +120,12 @@
    "primary_category": "neurology",
    "date": "2026-12-20",
    "summary": {
-    "one_liner": "A wearable lower-back accelerometry composite (the Digital Proximity Index) is reported to track motor progression in prodromal Parkinson's disease more sensitively than MDS-UPDRS-III, with a sample-size estimate favouring the digital endpoint for trials.",
-    "plain": "Parkinson's disease can start years before doctors can diagnose it, and trials of new treatments need a way to detect early change. This study wore small sensors on people's lower backs for days at a time, combined many movement features into one score, and compared that score with standard clinical exams in people with no symptoms but biological signs of the disease, healthy controls, and early patients. The authors report that the score rose across disease stages and over one year in the prodromal group, while the standard exam did not change until diagnosis.</plain>\n<parameter name=\"why\">If wearable measures can detect early change with fewer participants, they could make trials of disease-slowing drugs smaller and faster. The text supports this only for the reported cohort and sample-size model; whether it holds in other populations or as a regulatory endpoint is not shown here.",
-    "why": "",
+    "ai": true,
     "background": "- Prodromal stage: the early period before clinical diagnosis, here defined by biological markers (NSD-ISS staging).\n- Accelerometer: a motion sensor; here worn on the lower back for 24/7 recording.\n- Logistic regression with L2 regularization: a statistical method that classifies groups from many features while limiting overfitting.\n- Digital Proximity Index (DPI): the composite score built from 117 movement features, trained to separate early PD from healthy controls.\n- MDS-UPDRS-III: the standard clinician-rated motor exam used in Parkinson's trials.\n- DaT binding: a brain scan measure of dopamine-producing nerve terminals; lower binding indicates more neuronal loss. The reported correlation with DPI is modest (r = -0.23).\n- Sample size and statistical power: the number of participants needed to detect a given effect with a set probability (here 80%).",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "A wearable lower-back accelerometry composite (the Digital Proximity Index) is reported to track motor progression in prodromal Parkinson's disease more sensitively than MDS-UPDRS-III, with a sample-size estimate favouring the digital endpoint for trials.",
+    "plain": "Parkinson's disease can start years before doctors can diagnose it, and trials of new treatments need a way to detect early change. This study wore small sensors on people's lower backs for days at a time, combined many movement features into one score, and compared that score with standard clinical exams in people with no symptoms but biological signs of the disease, healthy controls, and early patients. The authors report that the score rose across disease stages and over one year in the prodromal group, while the standard exam did not change until diagnosis.</plain>\n<parameter name=\"why\">If wearable measures can detect early change with fewer participants, they could make trials of disease-slowing drugs smaller and faster. The text supports this only for the reported cohort and sample-size model; whether it holds in other populations or as a regulatory endpoint is not shown here.",
+    "why": ""
    },
    "abstract": "Background Digital mobility measures have been used to identify subtle motor changes in early Parkinson's disease (PD) however there is lack of evidence on their ability to identify progression in the prodromal stage. Objectives To test whether a wearable-derived Digital Proximity Index (DPI) tracks motor progression and is more sensitive than the gold-standard clinical outcomes. Methods Lower-back 24/7 accelerometry was collected from 532 biologically defined (NSD-ISS-staged) prodromal, healthy controls (HC) and clinically diagnosed persons with PD. An L2-regularized logistic regression discriminated early PD (<=2 years) from HC using 117 features, yielding the digital index score. DPI was compared between NSD-ISS stages and over time. Association to neuronal deficits and implications for sample size were examined. Results Median DPI rose monotonically across NSD-ISS stages (p<0.001) distinguishing HC from prodromal stage (p<=0.042), whereas MDS-UPDRS-III remained unchanged until clinical diagnosis. DPI correlated inversely with DaT binding (r=-0.23, p=0.005). Among 72 prodromal participants with a one-year follow-up, DPI increased by +6.1 points in prodromal participants versus no comparable drift in HC (-0.9 points/year). As a single endpoint, the digital index required approximately one-third of the per-arm sample needed by MDS-UPDRS-III to detect 30% slowing of progression at 80% power. Conclusions Passively recorded mobility measures, summarized as a single composite score, are more sensitive than standard clinical assessment in the prodromal stage of PD and capture disease progression. Sample size analyses showed that this digital endpoint requires fewer participants to assess motor progression than traditional clinical outcomes supporting the potential integration in disease-modifying trials.",
    "source": "medrxiv"
@@ -65,12 +153,12 @@
    "primary_category": "neurology",
    "date": "2026-12-20",
    "summary": {
-    "one_liner": "Compares three dimensions of interoception (heartbeat tracking and discrimination accuracy, self-rated body perception, and metacognitive confidence-accuracy match) across people with epileptic seizures, functional (dissociative) seizures and healthy controls.",
-    "plain": "Doctors sometimes struggle to tell apart two kinds of seizures: those caused by abnormal electrical activity in the brain (epilepsy) and those that are functional, meaning the brain's control of movement and awareness is disrupted without a typical electrical seizure. This study asked how well people in each group sense their own internal body signals, such as heartbeat, and how well they judge whether their own sensing is accurate. Both seizure groups reported higher body awareness and were less accurate at tracking their heartbeat than healthy controls, but the functional seizure group was less confident in a useful way on one heartbeat task.",
-    "why": "The work points to a possible difference in how people evaluate their own bodily signals, which may matter for how seizures are perceived and reported and for why some people develop functional seizures alongside epilepsy. The text does not show that this difference explains or predicts either condition, so the link remains a hypothesis for further study.",
+    "ai": true,
     "background": "- Interoception: the sense of signals from inside the body, such as heartbeat, breathing and gut feelings.\n- Heartbeat tracking task: the person counts or times their own heartbeats without touching their pulse; accuracy is compared with a measured heart rate.\n- Heartbeat discrimination task: the person judges which of two tone sequences matches their heartbeat.\n- Metacognitive awareness: how well a person's confidence in a judgement matches whether that judgement was actually correct.\n- Functional (dissociative) seizures: seizure-like episodes with no abnormal electrical brain pattern; they are a neurological and psychiatric condition, not faked.\n- Correction for multiple comparisons: an adjustment that reduces false positives when many statistical tests are run.\n- Sample sizes: 37 functional seizure, 48 epilepsy and 34 healthy control participants.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "Compares three dimensions of interoception (heartbeat tracking and discrimination accuracy, self-rated body perception, and metacognitive confidence-accuracy match) across people with epileptic seizures, functional (dissociative) seizures and healthy controls.",
+    "plain": "Doctors sometimes struggle to tell apart two kinds of seizures: those caused by abnormal electrical activity in the brain (epilepsy) and those that are functional, meaning the brain's control of movement and awareness is disrupted without a typical electrical seizure. This study asked how well people in each group sense their own internal body signals, such as heartbeat, and how well they judge whether their own sensing is accurate. Both seizure groups reported higher body awareness and were less accurate at tracking their heartbeat than healthy controls, but the functional seizure group was less confident in a useful way on one heartbeat task.",
+    "why": "The work points to a possible difference in how people evaluate their own bodily signals, which may matter for how seizures are perceived and reported and for why some people develop functional seizures alongside epilepsy. The text does not show that this difference explains or predicts either condition, so the link remains a hypothesis for further study."
    },
    "abstract": "Abstract Objectives: Interoception encompasses the perception, integration and interpretation of internal bodily signals. Alterations in interoception have been demonstrated in people with functional/dissociative seizures (FS), but relatively little is known about interoception in epilepsy. We compared multiple dimensions of interoception in people with epileptic seizures (ES), FS and healthy controls (HC). We hypothesised that people with ES would exhibit alterations in interoception compared with HC, and that metacognitive interoceptive awareness would differ between ES and FS groups. Methods: Thirty-seven participants with FS, 48 with ES and 34 HC completed measures of (1) interoceptive accuracy, assessed using a heartbeat tracking task (HTT) and heartbeat discrimination task (HDT); (2) interoceptive sensibility, assessed using the Body Perception Questionnaire; and (3) metacognitive interoceptive awareness, assessed through the correspondence between trial-by-trial confidence ratings and objective interoceptive task performance. Results: Both ES and FS groups demonstrated significantly elevated interoceptive sensibility and reduced HTT accuracy compared with HC, with no significant differences between the clinical groups on these measures. Whilst HDT accuracy did not differ significantly between groups, metacognitive interoceptive awareness on the HDT was significantly lower in FS than ES (mean 0.50 vs 0.60, p = 0.005), surviving correction for multiple comparisons. The association between HDT awareness and diagnostic group persisted after accounting for anxiety and depression (p = 0.009). Conclusions: People with epilepsy and functional seizures exhibit similarities in subjective bodily experiences and cardiac interoceptive task performance, but differ in their metacognitive appraisal of interoceptive information on the HDT. These findings highlight the importance of distinguishing bodily perception from the ability to evaluate the reliability of that perception. Further investigation of these dimensions may advance our understanding of seizure perception and reporting in epilepsy, and vulnerability to the development of comorbid functional seizures.",
    "source": "medrxiv"
@@ -1893,56 +1981,6 @@
     "why": "If blood markers can flag which early patients are likely to decline, they could help design clinical trials and guide care, but the text is an association study and does not show that the markers cause or can reliably predict decline for individuals. Its relevance to treatment decisions remains to be tested."
    },
    "abstract": "Objectives: Plasma neurodegeneration biomarkers offer an opportunity to characterize Parkinson's disease (PD) biology. The objective of this study was to investigate such biomarkers in deeply-phenotyped participants in Parkinson's Precision Medicine Initiative (PPMI). Methods: Baseline plasma samples from early (<2 years since diagnosis) sporadic PD participants with a positive CSF alpha-synuclein seed amplification assay (aSyn-SAA) and healthy controls (HC) with a negative aSyn-SAA test were utilized. Plasma P-tau217 (Roche Diagnostics), neurofilament light chain (NfL, Quanterix), glial fibrillary acidic protein (GFAP, Quanterix), and (PD only) amyloid-beta (A{beta}) levels (40 and 42, C2N Diagnostics) were measured. Clinical features at baseline and over up to 11 years were compared across biomarker tertiles in models controlling for age, sex, and baseline outcome variable. Results: The cohort was 97 HC and 523 PD and participants. Median [IQR] biomarker values (pg/mL) for HC and PD were P-tau217: 0.14 [0.06 -0.75], 0.15 [0.06 -0.90]; NfL: 10.6 [3.13 -49.85], 12.26 [3.77-62.67]; GFAP: 66.56 [19.75 -403.48], 87.19 [14.55 -531.82]; and in PD A{beta}40: 391.32 [209.95 -538.38]; A{beta}42: 42.74[27.75 -68.55]. No biomarkers differed between HC and PD. In PD, biomarkers were associated with age. In PD only, higher baseline levels of P-tau217 and NfL were associated with greater hazards of a worse cognitive and balance outcome. P-tau217, NfL, and GFAP levels were associated with change in cognitive score over time. Interpretation: Plasma P-tau217, NfL and GFAP levels in early, sporadic PD with confirmed synucleinopathy predict future cognitive and functional impairment, and these findings can inform clinical research design and clinical care.",
-   "source": "medrxiv"
-  },
-  {
-   "uid": "medrxiv:10.64898/2026.11.17.26368329",
-   "title": "Imaging and Motor Asymmetry in Parkinson's Disease associated with GBA and LRRK2 mutations: Data from the PPMI study",
-   "url": "https://www.medrxiv.org/content/10.64898/2026.11.17.26368329v1",
-   "authors": [
-    "Patsantzopoulos, K.",
-    "Papagiannakis, N.",
-    "Koros, C.",
-    "Stefanis, L.",
-    "The Parkinson's Precision Medicine Initiative,"
-   ],
-   "label": "medRxiv doi:10.64898/2026.11.17.26368329 v1",
-   "primary_category": "neurology",
-   "date": "2026-11-20",
-   "summary": {
-    "ai": true,
-    "background": "- Parkinson's disease (PD) involves loss of dopamine-producing nerve cells, which is seen on DaT scans (a radioactive tracer that binds dopamine transporters in the striatum: caudate and putamen).\n- Alpha-synuclein is a protein that clumps abnormally in PD; the SOC model proposes two subtypes: a symmetric \"body-first\" form with widespread spread and early non-motor symptoms, and an asymmetric \"brain-first\" form with early, localized motor symptoms.\n- GBA and LRRK2 are genes; variants in them raise the risk of PD.\n- iRBD (idiopathic REM sleep behavior disorder) is a sleep condition where people act out dreams and often later develop a synucleinopathy.\n- PPMI is a large public research database of Parkinson's patients and controls.\n- MDS-UPDRS III is a standard clinical rating scale for motor symptoms.\n- Asymmetry index and absolute asymmetry difference are ways of quantifying left-right imbalance.",
-    "difficulty": "research-level",
-    "one_liner": "Cross-sectional PPMI analysis comparing the left-right symmetry of dopamine-transporter imaging and MDS-UPDRS III motor scores in GBA-PD, LRRK2-PD, idiopathic PD and iRBD, used to test whether the SOC subtype model applies to genetic PD.",
-    "plain": "Parkinson's disease often starts on one side of the body and can differ in how it spreads through the brain. This study looked at people with Parkinson's caused by two known gene changes (GBA and LRRK2), compared them with people with no known genetic cause, and with people at risk who have a sleep disorder that often precedes Parkinson's. The researchers measured how evenly brain scan signals and motor symptoms were split between the left and right sides.",
-    "why": "It tests whether a proposed model that sorts Parkinson's into two subtypes also holds for genetic forms, which matters for how patients might be grouped in future studies and trials. The text reports that GBA-PD looked more symmetric and LRRK2-PD did not fit the model, and suggests a possible reason, but this is an observational association and the authors' explanation is speculative."
-   },
-   "abstract": "Background: According to the -Synuclein Origin site and Connectome (SOC) model, idiopathic Parkinson's Disease (iPD) is classified into two distinct subtypes: symmetric body-first, with diffuse spread and early non-motor clinical manifestations, and asymmetric brain-first, with initially circumscribed motor manifestations. Evidence regarding the application of this model to genetic PD remains limited. Objective: To investigate imaging and motor asymmetry in genetic vs iPD and idiopathic REM Sleep Behavior Disorder (iRBD), addressing thus indirectly the SOC model in genetic PD. Methods: We analyzed demographic, imaging and clinical data from 85 GBA PD, 166 LRRK2 PD, and 912 iPD patients, as well as 30 iRBD participants with abnormal DATSCAN from the PPMI database. Imaging asymmetry was assessed both by Asymmetry Index and absolute Asymmetry difference. Motor asymmetry was calculated as the absolute difference between the MDS-UPDRS III scores of the right and left sides. Results: GBA- and LRRK2-PD patients exhibit more symmetric putaminal radioligand uptake than iPD patients, but greater imaging asymmetry than iRBD subjects in the caudate. iRBD is more symmetric than iPD in both caudate and putamen. Consistent with the imaging data, GBA- and LRRK2-PD exhibit greater clinical motor symmetry than iPD. Conclusion: GBA- and LRRK2-PD are more symmetric than iPD on imaging and clinical grounds. GBA-PD appears to be a predominantly symmetric diffuse synucleinopathy, as predicted by the SOC model. The SOC model may not be applicable to LRRK2-PD, with its predominantly circumscribed motor phenotype, possibly because in this case -Synuclein pathology does not determine lateralization of motor manifestations.",
-   "source": "medrxiv"
-  },
-  {
-   "uid": "medrxiv:10.64898/2026.11.17.26368344",
-   "title": "Distinct Relaxation Kurtosis Imaging-Derived White Matter Microstructural Phenotypes Tracking Alzheimer's Disease Pathology and Cognitive Decline",
-   "url": "https://www.medrxiv.org/content/10.64898/2026.11.17.26368344v1",
-   "authors": [
-    "Yablonskiy, D.",
-    "Kothapalli, S. V.",
-    "Eldeniz, C.",
-    "Morris, J. C.",
-    "Benzinger, T. L. S."
-   ],
-   "label": "medRxiv doi:10.64898/2026.11.17.26368344 v1",
-   "primary_category": "neurology",
-   "date": "2026-11-20",
-   "summary": {
-    "ai": true,
-    "background": "- Alzheimer's disease (AD): a progressive brain disease that causes memory and thinking decline; amyloid protein buildup is an early hallmark.\n- Preclinical AD: amyloid or other brain changes are present but symptoms are not yet obvious.\n- White matter: the brain's wiring (nerve fibers), which is wrapped in myelin, a fatty insulating layer.\n- Demyelination: loss of myelin insulation, which slows nerve signals.\n- Axonal damage: injury to the nerve fiber itself.\n- Wallerian degeneration: nerve fibers degenerating after their connected cell bodies are damaged, so damage spreads along the wiring.\n- Gray matter: the outer layers of brain tissue where nerve cell bodies sit.\n- APOE genotype: a gene variant linked to Alzheimer's risk.\n- Clinical Dementia Rating (CDR): a standard scale for staging dementia severity.\n- AUC (area under the curve): a 0 to 1 score of how well a model separates groups; 0.933 is high.",
-    "difficulty": "research-level",
-    "one_liner": "A study introducing Relaxation Kurtosis Imaging (RKI), an MRI method sensitive to white matter microstructure, which separates two white matter phenotypes (axonal versus myelin changes) with different trajectories across the Alzheimer's disease continuum in 305 adults.",
-    "plain": "Alzheimer's disease damages the brain's wiring as well as its gray matter, but the wiring damage is hard to measure in living people. This paper describes an MRI-based technique that splits white matter changes into two types: damage to the nerve fibers themselves, and loss of their myelin insulation. The researchers tracked these in 305 adults ranging from people without amyloid to those with early symptoms.",
-    "why": "The text reports that the two phenotypes relate differently to later cognitive decline, with the axonal type showing the strongest link (41% of explained variance), and that the RKI metrics added to a model classifying clinical impairment. This may help with earlier tracking of disease, but the text does not show clinical use, and the findings come from a single cohort reported in the abstract only."
-   },
-   "abstract": "White matter (WM) pathology is increasingly recognized as an early, mechanistically relevant feature of Alzheimer's disease (AD), yet sensitive in-vivo biomarkers remain limited. Here, we introduce an MRI-based Relaxation Kurtosis Imaging (RKI) technique sensitive to WM microstructure. RKI metrics differentiate two distinct phenotypes of white matter that follow divergent microstructural trajectories in preclinical and early symptomatic AD. We examined their relationships to AD progression, gray matter (GM) pathology, and clinical impairment in 305 adults spanning amyloid-negative to amyloid-positive stages with normal cognition, preclinical AD, and early symptomatic AD. Pathological changes in one phenotype reflected axonal alterations without myelin loss and were anatomically coupled to GM cortical pathology, strengthening with disease stage - a signature of Wallerian degeneration. Alterations in the other phenotype represented WM demyelination. A model incorporating RKI-metrics, age, sex, amyloid status, APOE genotype, and brain volume classified Clinical Dementia Rating (CDR)-based impairment with an area under the receiver operating curve (AUC) = 0.933, with the RKI-metrics contributing 27% (second only to amyloid at 40%). While both phenotypes related comparably to concurrent cognition (each ~27%), the \"axonal\" phenotype showed the strongest relationship to subsequent cognitive decline (41% of explained variance), with the \"myelin\" phenotype contributing 31%. These RKI-defined dual white matter phenotypes provide new insight into AD pathology, adding diagnostic and prognostic value for tracking both current cognitive status and future cognitive decline.",
    "source": "medrxiv"
   }
  ]

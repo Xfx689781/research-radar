@@ -1,7 +1,64 @@
 {
  "slug": "neuroscience",
- "updated": "2026-12-20",
+ "updated": "2026-12-21",
  "papers": [
+  {
+   "uid": "biorxiv:10.64898/2026.12.16.774703",
+   "title": "A cortical basis for ultrasonic call-and-response in gerbils",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.16.774703v1",
+   "authors": [
+    "Peterson, R. E.",
+    "Genecin, M.",
+    "in 't Zandt, E.",
+    "Ivan, V.",
+    "Schneider, D.",
+    "Sanes, D."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.12.16.774703 v1",
+   "primary_category": "neuroscience",
+   "date": "2026-12-21",
+   "summary": {
+    "one_liner": "In Mongolian gerbils, playback of specific ultrasonic vocalizations elicits consistent, individual- and family-specific ultrasonic vocal responses, and auditory cortex inactivation and wireless recordings link that cortex to the call-and-response behavior.",
+    "plain": "The paper asks how an animal hears another's call and answers it, the way people take turns in conversation. Gerbils were played recorded ultrasonic calls and, as they approached the sound, they reliably replied with their own ultrasonic calls. When the auditory cortex (the brain region that processes sound) was temporarily switched off with a drug, the replies stopped, and recordings from that region could tell apart both which call was played and whether the animal responded.",
+    "why": "It offers a concrete animal model for how sound perception is linked to vocal replies, a process that is central to social communication and turn-taking. The text reports the causal link through inactivation, but it does not address how far these findings extend beyond gerbils or to other species.",
+    "background": "- Ultrasonic vocalizations are high-pitched calls above the range of human hearing, used by many small mammals.\n- Antiphonal responses are replies that answer a call, like turn-taking in conversation.\n- Contact calls are calls that help animals keep in touch with group members; here the text says responses resemble them.\n- Auditory cortex is the part of the brain that processes sound.\n- Muscimol is a drug that temporarily silences a brain region, used to test whether that region is needed for a behavior.\n- Decoding means using patterns of neural activity to predict what stimulus or behavior is occurring.",
+    "difficulty": "intermediate",
+    "ai": true
+   },
+   "abstract": "Social communication requires coordination between sensory and motor systems. In humans and other vocal species, this coordination enables turn-taking and other vocalization-evoked behaviors, but the mechanisms that link vocal perception to vocal responses remain uncertain. Here, we demonstrate that Mongolian gerbils produce a coordinated set of social-vocal behaviors in response to playback of specific vocalizations. Animals rapidly and robustly emitted ultrasonic vocal responses while approaching the source of vocalizations. The vocal responses were consistent across many trials and widespread across individuals. Furthermore, they displayed individual- and family-specific spectrotemporal acoustic features, akin to contact calls in other species. Bilateral inactivation of the auditory cortex (AC) with muscimol infusion abolished vocal responses, demonstrating a causal link to sensory processing. Wireless recordings from AC during call-and-response behavior showed that vocalization identity and behavioral responses could each be decoded from neural population activity. Together, our findings identify a novel model for ultrasonic auditory communication, establish that AC is necessary for encoding socially instructive vocalizations, and may contribute to the transformation into coordinated antiphonal responses.",
+   "source": "biorxiv"
+  },
+  {
+   "uid": "biorxiv:10.64898/2026.12.16.774544",
+   "title": "Mesh MEA enables longitudinal electrophysiological recording of cerebral organoids",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.16.774544v1",
+   "authors": [
+    "Foliaki, S. T.",
+    "Cooper, G.",
+    "Thiele, C.",
+    "Nair, V.",
+    "Williams, K.",
+    "Schoenecker, S.",
+    "Groveman, B. R.",
+    "Soufi, H. E.",
+    "Alvarez-Collazo, J.",
+    "Schwarz, B.",
+    "Haigh, C. L."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.12.16.774544 v1",
+   "primary_category": "neuroscience",
+   "date": "2026-12-21",
+   "summary": {
+    "one_liner": "A mesh-type multi-electrode array is used to record electrical activity from cerebral organoids (3D brain tissue cultures) continuously over several weeks, rather than in short stationary sessions on flat electrode surfaces.",
+    "plain": "Lab-grown mini-brains, called cerebral organoids, are useful for studying how brain cells talk to each other, but their electrical activity has usually been measured only briefly on flat electrode dishes, which can damage their 3D structure. This paper reports growing the organoids on a mesh electrode array that the authors say keeps the tissue's structure and connections intact over several weeks. The abstract claims this also reduces metabolic stress and cell death, though the text given here does not show the supporting data.",
+    "why": "Being able to track the same organoid's electrical activity over weeks could make it easier to test slow-acting drugs and model long-term diseases. The abstract states these aims, but the summary text alone does not show how well the method performs or how broadly it applies.",
+    "background": "- Cerebral organoids: small 3D clusters of brain-like cells grown in a dish from stem cells.\n- Multi-electrode array (MEA): a dish or surface with many tiny electrodes that pick up the electrical signals of nearby cells.\n- Planar vs. mesh MEA: planar means a flat electrode surface; a mesh is a porous, three-dimensional electrode layer that organoids can sit on or within.\n- Longitudinal recording: repeated measurements of the same sample over time.\n- Metabolic stress and cell death: signs that cells are struggling for oxygen or nutrients, which can happen in thick 3D tissue.\n- Constant agitation: gentle shaking used to keep organoids supplied with nutrients.",
+    "difficulty": "intermediate",
+    "ai": true
+   },
+   "abstract": "Neuronal network connectivity depends heavily on the 3D architecture of brain tissue models such as cerebral organoids. To preserve this architecture, organoids are often cultured with constant agitation. Assessing the neuroelectrophysiological properties of cerebral organoids has conventionally required short-term stationary recordings on multi-electrode arrays (MEAs) embedded in a planar surface. Such planar MEA studies are limited for longitudinal assessment of brain organoids because they lack technology that preserves the 3D architecture of neural cells. Here, we report that culturing organoids on a mesh MEA enables extended longitudinal recording over several weeks by conserving the neural architecture and synapses of the organoids, while also minimizing metabolic stress and cell death. Longitudinal recording with a mesh MEA will enable investigation of therapeutics with slow kinetics and organoid models of chronic diseases.",
+   "source": "biorxiv"
+  },
   {
    "uid": "biorxiv:10.64898/2026.12.15.774330",
    "title": "Reward-referenced navigational encoding in the mouse subiculum supports adaptive behavior",
@@ -16,12 +73,12 @@
    "primary_category": "neuroscience",
    "date": "2026-12-20",
    "summary": {
-    "one_liner": "Head-fixed Neuropixels recordings in mice show that subicular neurons (and population codes) track reward-relative rather than track-relative position after an uncued reward shift, with subicular consistency before the shift predicting how well each animal later adapted.",
-    "plain": "Animals must change what they do when the place they get rewarded moves. This study recorded electrical activity from neurons in the subiculum, a brain region that passes signals out of the hippocampus, and in the hippocampal area CA1 that feeds it, before and after the reward location was moved on a familiar track. Mice that adjusted well had many subicular cells that moved their location-sensitive firing along with the reward, while poorly adapting mice lost much of that tuning.",
-    "why": "The paper suggests a possible neural measure of how flexibly an animal will adapt, since activity patterns before the change predicted later adaptation. As a single study of mice on a linear track, its reach beyond this setup is not established by the text.",
+    "ai": true,
     "background": "- Hippocampus: a brain region that builds maps of location and memory.\n- Place cells: neurons that fire when an animal is at a particular spot.\n- CA1 and subiculum: CA1 is a hippocampal subregion; the subiculum receives its output and sends signals onward.\n- Track-referenced vs reward-referenced coding: firing tied to fixed landmarks on the track versus firing tied to where the reward is.\n- Neuropixels: high-density silicon probes that record many neurons at once.\n- Head-fixed: the mouse's head is held still while it runs on a track, which allows stable recording.\n- Population decoding: estimating position from the combined activity of many neurons.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "Head-fixed Neuropixels recordings in mice show that subicular neurons (and population codes) track reward-relative rather than track-relative position after an uncued reward shift, with subicular consistency before the shift predicting how well each animal later adapted.",
+    "plain": "Animals must change what they do when the place they get rewarded moves. This study recorded electrical activity from neurons in the subiculum, a brain region that passes signals out of the hippocampus, and in the hippocampal area CA1 that feeds it, before and after the reward location was moved on a familiar track. Mice that adjusted well had many subicular cells that moved their location-sensitive firing along with the reward, while poorly adapting mice lost much of that tuning.",
+    "why": "The paper suggests a possible neural measure of how flexibly an animal will adapt, since activity patterns before the change predicted later adaptation. As a single study of mice on a linear track, its reach beyond this setup is not established by the text."
    },
    "abstract": "Successful behavior requires animals to flexibly adapt to changes in their environment, such as a shift in the location of reward. Such shifts reorganize hippocampal CA1 place cells, with implications for future behavioral and memory performance. The subiculum is one of the principal output regions of the hippocampus and receives a mixture of track-referenced and reward-referenced spatial representations from CA1. However, whether the subiculum simply relays or transforms this information, and whether its representations reflect individual differences in how animals adapt to a new goal, is unknown. We used head-fixed Neuropixels recordings to examine the single-unit and population-level representations in the subiculum and CA1 before and after mice experienced an uncued shift in reward location on an otherwise familiar linear track. In mice that adapted successfully, many subicular units shifted their fields with the reward, and the learned task structure generalized to the new goal location. In mice that adapted poorly, many subicular units lost their spatial tuning, and the remaining code stayed largely anchored to the track. Compared to CA1, the subiculum preserved spatial tuning across the shift in a larger fraction of units and decoded position more accurately, suggesting that it strengthens the reward-relative information it receives. Notably, the consistency of subicular population dynamics prior to the shift predicted how well each animal would adapt. Together, our findings suggest that the subiculum's capacity to generalize hippocampal representations across changing goals may support adaptive behavior, offering a neural measure of future flexibility.",
    "source": "biorxiv"
@@ -49,12 +106,12 @@
    "primary_category": "neuroscience",
    "date": "2026-12-20",
    "summary": {
-    "one_liner": "Using comparative physiology, pharmacology, transcriptomics and connectomics in catshark retina, the paper argues that shark and mammalian retinas reuse a conserved set of bipolar and other neurons but wire and weight them differently, producing distinct ON and OFF pathway computations.",
-    "plain": "This study looks at the light-sensing layer of the eye in catsharks and compares it with mammal eyes. Both produce similar overall output in dim light, but the researchers found that sharks split the incoming visual signal between their \"brighter\" and \"darker\" channels in a different way. The shark retina uses largely the same types of cells as mammals, but arranges and connects them differently, with an ancient rod pathway dominating both channels.",
-    "why": "It offers a concrete example of how new kinds of neural processing can emerge from the rewiring and reweighting of an existing cell toolkit, rather than from new cell types. The text does not claim implications beyond vision, so any wider relevance to other brain circuits is something to check in the full paper.",
+    "ai": true,
     "background": "- The retina is the light-sensing tissue at the back of the eye, made of layered neuron types.\n- Rods are dim-light photoreceptors; cones handle bright light and colour.\n- Bipolar cells relay signals from photoreceptors; \"ON\" cells respond to light increases and \"OFF\" cells to light decreases.\n- Connectomics means mapping the physical wiring between individual neurons; transcriptomics means measuring which genes cells switch on.\n- Pharmacology here means using drugs to block specific pathways and see what changes.\n- \"Conserved\" means a structure shared across species through common ancestry.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "Using comparative physiology, pharmacology, transcriptomics and connectomics in catshark retina, the paper argues that shark and mammalian retinas reuse a conserved set of bipolar and other neurons but wire and weight them differently, producing distinct ON and OFF pathway computations.",
+    "plain": "This study looks at the light-sensing layer of the eye in catsharks and compares it with mammal eyes. Both produce similar overall output in dim light, but the researchers found that sharks split the incoming visual signal between their \"brighter\" and \"darker\" channels in a different way. The shark retina uses largely the same types of cells as mammals, but arranges and connects them differently, with an ancient rod pathway dominating both channels.",
+    "why": "It offers a concrete example of how new kinds of neural processing can emerge from the rewiring and reweighting of an existing cell toolkit, rather than from new cell types. The text does not claim implications beyond vision, so any wider relevance to other brain circuits is something to check in the full paper."
    },
    "abstract": "How new neural computations arise from deeply conserved cellular building blocks remains a fundamental question in neuroscience. Combining comparative physiology, pharmacology, transcriptomics and connectomics, we examine this question in the retina of catsharks. Despite broadly similar retinal output in dim-light-adapted sharks and mammals, their ON and OFF pathways divide visual information differently. Rather than encoding similar features of opposite polarity, shark OFF pathways encode diverse temporal patterns, whereas ON pathways transmit fast, sensitive but kinetically stereotyped signals across a broad range of spatial scales. These computations are performed by a set of neurons largely shared with mammals, including conventional bipolar cells that receive direct rod input in the absence of cones. However, these neurons are arranged and connected differently in sharks and mammals. An ancient rod bipolar pathway occupies a distinct layer between the ON and OFF territories, reorganising the retinal architecture. This pathway dominates signalling in both channels while apparently suppressing the contributions of parallel pathways. Thus, new neural computations can arise by rearranging, reconnecting and reweighting a deeply conserved repertoire of neurons.",
    "source": "biorxiv"
@@ -1600,74 +1657,6 @@
     "why": "If confirmed, this would suggest that a second, cell-level mechanism (intrinsic plasticity) contributes to human motor learning alongside connection-strength changes, which matters for how we understand skill learning and recovery. The text does not show follow-up work or clinical applications, so these links remain speculative."
    },
    "abstract": "Learning is commonly explained by changes in synaptic strength. In animals, however, learning also engages intrinsic plasticity -- changes in how readily neurons convert synaptic input into firing. Its contribution to human learning has been unclear, because conventional non-invasive measures of cortical excitability primarily reflect synaptic strength. Here we used controllable-pulse transcranial magnetic stimulation to estimate two biophysical indices of intrinsic excitability in human motor cortex, before and after motor training. Training produced signatures of increased intrinsic excitability, selectively in the cortical representation of the trained muscle, but not an untrained muscle. Individuals showing larger intrinsic excitability changes learned faster, independently of changes in motor-evoked potential amplitude, an index of synaptic excitability that increased following training but did not predict learning rate. An axon model reproduced the measured changes through small shifts in membrane excitability. These findings provide evidence that intrinsic plasticity is expressed in the intact human brain, and that it represents a behaviourally relevant component of learning-related cortical adaptation.",
-   "source": "biorxiv"
-  },
-  {
-   "uid": "biorxiv:10.64898/2026.11.19.767886",
-   "title": "Universal barcoded connectomics for massively parallel single-neuron projection mapping in diverse vertebrate species",
-   "url": "https://www.biorxiv.org/content/10.64898/2026.11.19.767886v1",
-   "authors": [
-    "Qi, H.",
-    "Wan, X.",
-    "Cheron, J.",
-    "Majeed, M.",
-    "Elorette, C.",
-    "Fan, A.",
-    "Yang, Z.",
-    "Anant, M. M.-G.",
-    "Faltine-Gonzalez, D. Z.",
-    "Shi, C.",
-    "Washington, C.",
-    "Lowman, M.",
-    "Bourne, J. A.",
-    "Horwitz, G. D.",
-    "Rudebeck, P. H.",
-    "Chen, X.",
-    "Long, M. A.",
-    "Sakata, J. T.",
-    "Kebschull, J. M."
-   ],
-   "label": "bioRxiv doi:10.64898/2026.11.19.767886 v1",
-   "primary_category": "neuroscience",
-   "date": "2026-11-20",
-   "summary": {
-    "ai": true,
-    "background": "- Connectomics: mapping which brain cells connect to which others.\n- Projection mapping: following a neuron's long output fibres to their target regions.\n- Barcoding: labelling each neuron with a unique short DNA sequence, delivered by a virus, so that sequencing the target tissue reveals which barcodes arrived where.\n- Viral tropism: a virus's preference for infecting certain cell types; the paper addresses limits here that block the method in some species.\n- HVC: a songbird brain region tied to song production, used here as a test system.\n- Vertebrates: animals with a backbone, including fish, amphibians, birds, and mammals.",
-    "difficulty": "research-level",
-    "one_liner": "The paper reports sequencing-based barcoded connectomics, a method that tags individual neurons' projections with DNA barcodes, adapted to work across seven vertebrate species and validated by mapping thousands of songbird HVC neurons.",
-    "plain": "Scientists want to know which parts of the brain each nerve cell connects to, but good mapping tools exist mainly for a few lab animals. This paper adapts a DNA-barcoding approach so that it works in seven vertebrate species, from frogs and birds to non-human primates. The authors tested it by tracing the projections of thousands of neurons in the songbird HVC, a brain region involved in birdsong, and found one set of reagents that worked across very different species.",
-    "why": "Being able to trace single neurons in many species at once could make it easier to compare brain wiring across animals, which is hard when each species needs its own tools. The text presents ready-to-use reagents and a framework for adapting them, but it does not show how far these results will carry to other brain regions or species."
-   },
-   "abstract": "Neuroscience relies on diverse model species to understand animal behavior and brain function. Yet, tools for rapid, high-resolution brain connectivity mapping remain unavailable in most vertebrate species, slowing progress in many neuroscience models and rendering cross-species circuit comparisons challenging. Here, we overcome this barrier by establishing sequencing-based barcoded connectomics for rapid single-neuron tracing in seven vertebrate species ranging from frogs to birds to non-human primates. We develop a general solution to viral tropism and barcode trafficking, validate our reagents by mapping the projections of thousands of neurons in the songbird HVC, and discover a single set of reagents that functions across highly divergent species. Together, we provide ready-to-use barcoding reagents for diverse species and a simple framework for further adapting them if necessary, enabling high throughput single-neuron tracing across vertebrates.",
-   "source": "biorxiv"
-  },
-  {
-   "uid": "biorxiv:10.64898/2026.11.18.767638",
-   "title": "Adaptive behaviors emerge from Hebbian-like plasticity through flexible attractors",
-   "url": "https://www.biorxiv.org/content/10.64898/2026.11.18.767638v1",
-   "authors": [
-    "Li, C.",
-    "Brenner, J. W.",
-    "Ye, H.",
-    "du Pont, B.",
-    "Kudarauskas, M.",
-    "Aloor, J.",
-    "Duan, C. A.",
-    "Chen, J. A.",
-    "Erlich, J. C."
-   ],
-   "label": "bioRxiv doi:10.64898/2026.11.18.767638 v1",
-   "primary_category": "neuroscience",
-   "date": "2026-11-20",
-   "summary": {
-    "ai": true,
-    "background": "- Hebbian learning: a rule where connections between neurons strengthen when they are active together, roughly \"cells that fire together wire together.\"\n- Local learning rule: an update that uses only information available at the connection itself, with no global reward signal.\n- Closed-loop environment: the network's actions change what sensory input it receives next, which then feeds back into learning.\n- Attractor: a stable pattern of activity a network settles into and tends to stay in; here, actions that produce input become self-sustaining.\n- Probability matching: choosing options in proportion to how often they pay off, rather than always picking the best one.\n- Heavy-tailed runs / Levy flights: movement patterns with many short steps and occasional very long ones, often seen in animal foraging.\n- Reward optimization: the standard framing in which an agent is assumed to learn to maximize a reward value.",
-    "difficulty": "research-level",
-    "one_liner": "Simulated networks trained only with local Hebbian-like learning rules, with no reward objective and rewards delivered as ordinary sensory input, show reward-seeking features, with the prospective configuration rule matching the tested phenomena most consistently and behaviour explained by flexible attractors in activity-weight space.",
-    "plain": "The paper asks whether animals must be maximizing a reward to behave adaptively, or whether simple learning rules that strengthen connections between co-active neurons can produce similar behaviour. The authors built small networks, placed them in closed-loop environments where rewards appear as ordinary sensory input, and tested six standard learning rules. All of them learned to seek out the signal, but only one rule, prospective configuration, consistently reproduced the full set of tested behaviours.",
-    "why": ""
-   },
-   "abstract": "Adaptive behavior is commonly framed as an optimization problem, in which organisms learn to maximize reward. Here we show that simple networks with local, Hebbian-like learning rules, which have no reward objective, nonetheless reproduce hallmark features of animal reward-seeking when placed in closed-loop environments where rewards arrive as ordinary sensory input. Six canonical local learning rules were tested under these conditions, and despite most rules being designed for unsupervised representation learning, all rules learned to seek out signal. However, at the parameters tested, only one rule, prospective configuration, robustly captured all of a set of tested phenomena: reward-magnitude-dependent learning rates, probability matching, memory retention across contexts, and switching between exploration and exploitation with heavy-tailed statistics. In these networks, actions that produce input become self-sustaining states (attractors) of network dynamics. Attractors reside in an activity-weight space and mediate behaviors, and adapt to their environments rather than being fixed properties of the networks. These flexible geometries provide a parsimonious account of how heavy-tailed runs of repeated choices, which resemble Levy flights seen in foraging, also change with the environment. A single framework then makes predictions about behavior and neural population geometries that can be used to investigate the learning dynamics of the brain.",
    "source": "biorxiv"
   }
  ]

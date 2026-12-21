@@ -1,7 +1,51 @@
 {
  "slug": "numerical-analysis",
- "updated": "2026-12-20",
+ "updated": "2026-12-21",
  "papers": [
+  {
+   "uid": "arxiv:2612.29640",
+   "title": "An Asymptotic Preserving IMEX Finite Element Method for the Barotropic Euler Equations at All Mach Numbers",
+   "url": "https://arxiv.org/abs/2612.29640",
+   "authors": [
+    "David C. Pecoraro",
+    "Jean-Luc Guermond",
+    "Matthias Maier"
+   ],
+   "label": "arXiv:2612.29640v1",
+   "primary_category": "math.NA",
+   "date": "2026-12-21",
+   "summary": {
+    "one_liner": "A high-order IMEX finite element scheme for the barotropic compressible Euler equations that is asymptotically preserving across all Mach numbers, built as an explicit invariant-domain-preserving predictor with an implicit elliptic pressure-potential corrector that reduces to a pressure correction method for incompressible flow.",
+    "plain": "Fluid solvers often struggle when flows range from very fast (near or above the speed of sound) to very slow (nearly incompressible, like water or slow air). This paper describes a numerical method meant to work across that whole range. The method splits each time step into an explicit part for the fast-moving transport and an implicit part for the sound waves, and it is tested on a few standard benchmark flows.",
+    "why": "Simulations that must handle both fast compressible and slow nearly incompressible regimes are common in weather, aerodynamics and astrophysics, so a method whose time-step limit does not shrink as the flow slows is useful. The text only describes tests on benchmark problems, so its practical reach beyond these cases is not shown here.",
+    "background": "- Euler equations: the standard equations for inviscid fluid flow (density, momentum, pressure).\n- Mach number: ratio of flow speed to sound speed; low Mach means nearly incompressible flow.\n- Asymptotic preserving: a method that keeps giving the correct limiting behaviour (here, the incompressible limit) as a parameter goes to zero, without the mesh having to resolve the fast scales.\n- IMEX (implicit-explicit) time stepping: treat slow or non-stiff terms explicitly and stiff terms, such as sound waves, implicitly.\n- CFL condition: a limit on the time step set by how fast information travels across grid cells.\n- Finite elements: a way of approximating solutions with piecewise polynomial functions on a mesh; discontinuous elements for density and momentum, continuous elements for the potential.\n- Invariant domain preserving: a property guaranteeing physically admissible states (positive density and pressure) are kept.\n- Pressure correction method: a classic approach for incompressible flow that solves for pressure via a Poisson-type equation.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "An asymptotic preserving finite element method for the barotropic compressible Euler equations at all Mach numbers is developed. The method is a predictor-corrector scheme embedded into IMEX Runge--Kutta schemes. The explicit predictor is an invariant domain preserving convex limiting scheme that solves the Euler equations with a restricted pressure of bounded sound speed. The implicit corrector treats the acoustic part by solving a linear elliptic problem for a pressure potential. Density and momentum are approximated with discontinuous and the potential with continuous $\\mathbb{Q}^1$ finite elements. The method is high-order accurate in time, its CFL condition is determined by the wave speeds of the restricted system, which are bounded uniformly in the Mach number, and in the zero Mach number limit it reduces to a pressure correction method for the incompressible Euler equations. The method is tested on an isentropic vortex, two Riemann problems, and an acoustic pulse crossing a Gresho vortex.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.29953",
+   "title": "The Aggregated Grid Finite Element Method for the Mixed Poisson Problem",
+   "url": "https://arxiv.org/abs/2612.29953",
+   "authors": [
+    "Wei Leng"
+   ],
+   "label": "arXiv:2612.29953v1",
+   "primary_category": "math.NA",
+   "date": "2026-12-21",
+   "summary": {
+    "one_liner": "The paper builds an aggregated mixed finite element method (Raviart-Thomas flux with discontinuous Galerkin pressure) on grids whose coarse cells are unions of fine triangles with polyline edges, and proves unisolvence, inf-sup stability and a priori error estimates under geometric admissibility conditions.",
+    "plain": "This work is about a way to solve the standard equation for steady flow through porous ground (the mixed Poisson problem) on a mesh built by grouping many small triangles into larger, coarser cells. The grouped cells have slightly bent, polyline edges, which classical methods do not handle directly. The authors extend an established method to these cells, using higher-order local reconstructions to define the averages needed across the bent edges.",
+    "why": "Aggregated grids can let a solver work on a coarse structure while keeping the accuracy of a fine mesh, which may matter for large simulations. The text reports theoretical proofs and numerical checks of convergence rates, but it does not show performance comparisons or applications beyond the test problem, so its practical payoff is not established here.",
+    "background": "- Poisson problem: a basic partial differential equation modelling steady diffusion, such as groundwater pressure and flow.\n- Mixed finite element method: solves for flux (flow) and pressure together, each approximated by its own piecewise polynomial functions.\n- Raviart-Thomas elements: a standard choice for the flux that keeps its normal component continuous across cell faces.\n- Discontinuous Galerkin (DG): a method that lets the pressure jump between cells and enforces consistency through edge terms.\n- Inf-sup stability: a compatibility condition ensuring the flux and pressure approximations are well-posed and stable together.\n- Unisolvence: the degrees of freedom uniquely determine the approximating function on each cell.\n- A priori error estimate: a theoretical bound on how the error shrinks as the mesh is refined.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "In this paper, we develop an aggregated mixed finite element method for the mixed Poisson problem on grids composed of polygonal aggregates of fine triangles. Each aggregate corresponds to a logical coarse triangle and has three polyline edges. The flux is approximated by a Raviart-Thomas polynomial field on each aggregate, with normal flux moments defined directly on the polyline edge of the aggregate, whereas the pressure is approximated by discontinuous polynomials. We employ a discontinuous Galerkin discretization on the aggregated grid. The novelty of the method is the use of higher order local reconstruction operators to define averages across the polyline edges, which extends the classical RT/DG discretization to aggregated grids with polyline edges. Under suitable geometric admissibility conditions, we prove the uniform unisolvence of the local flux degrees of freedom, and establish the inf-sup stability of the flux-pressure pair. We further derive a priori error estimates and provide numerical verification of the predicted convergence rates.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.28903",
    "title": "Properties of orthogonal projections into high-order Crouzeix-Raviart finite element spaces",
@@ -723,52 +767,6 @@
     "why": "Choosing solver settings is a practical bottleneck for these methods, and a single selection framework that works across several solver families could be useful. The text reports numerical experiments, including a high-dimensional nonlinear problem, but I cannot judge from the abstract alone how large the practical gains are."
    },
    "abstract": "Mesh-free partial differential equation (PDE) solvers construct discrete systems from residuals at sampled points. These solvers fit coefficients in a parameterized trial representation and select solver-design parameters governing the representation, training-residual weighting, and regularization. These parameters strongly affect solution accuracy, yet existing selection strategies are largely tailored to particular solver classes. To address this limitation, we formulate a unified validation-driven bilevel optimization framework applicable across different solver classes, in which the lower level fits coefficients using training collocation residuals, while the upper level selects solver-design parameters using held-out validation residuals. For nonlinear PDEs, however, solving the nonlinear lower-level problem to high accuracy is costly, while the adjoint system is typically ill-conditioned and indefinite. To address this issue, we propose an efficient implicit hypergradient method that approximates the lower-level response using finite, warm-started damped Gauss-Newton (GN) updates. For the adjoint solve, we use the damped GN matrix to compute an initial adjoint and to precondition a finite number of minimum residual iterations. To quantify the errors introduced by these approximations, we derive local hypergradient error bounds that separate the contributions of the finite lower-level solve, adjoint damping, and the final adjoint residual. Combining this analysis with validation sampling bounds and residual stability, we relate validation residuals to PDE solution accuracy and establish error bounds for the computed PDE solution. Numerical experiments on several nonlinear PDEs, including a high-dimensional problem, demonstrate the accuracy and efficiency of the proposed method across Kansa, random feature and extreme learning machine, and physics-informed neural network solvers.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.25515",
-   "title": "When and why can integral constraints improve the accuracy of physics-informed neural networks?",
-   "url": "https://arxiv.org/abs/2611.25515v1",
-   "authors": [
-    "Myeong-Su Lee"
-   ],
-   "label": "arXiv:2611.25515v1",
-   "primary_category": "math.NA",
-   "date": "2026-11-20",
-   "summary": {
-    "ai": true,
-    "background": "- PDE (partial differential equation): an equation relating a function to its rates of change in several variables, used to model physical processes like heat or flow.\n- PINN (physics-informed neural network): a neural network trained with a loss function that penalizes violations of the governing equation.\n- Loss function: a score measuring how wrong the network is; training pushes it down.\n- Integral constraint: an extra condition obtained by integrating (summing over space or time) the governing equation, added to the loss.\n- Stability estimate: a mathematical bound showing that small errors in the loss cannot produce arbitrarily large errors in the solution.\n- Error components: separate parts of the total error; the paper argues the standard loss controls some of these weakly.",
-    "difficulty": "research-level",
-    "one_liner": "The paper derives stability estimates for physics-informed neural network (PINN) losses with and without integral constraints for several PDEs, showing when integral constraints restore uniform control over certain error components, and checks this with numerical experiments.",
-    "plain": "Neural networks can be trained to approximate solutions of physics equations, such as heat or fluid flow equations, by penalizing them when they break those equations. Some researchers have found that also adding rules obtained by summing the equation over a region improves accuracy, but the reason was not well understood. This paper works out mathematically when that extra rule helps and shows that experiments agree with the explanation.",
-    "why": "It gives a theoretical reason for a practical training trick that has been reported to help in several applications, so users can predict when it is worth the effort. The text does not say how broadly the results extend beyond the PDEs studied, so that wider reach is uncertain."
-   },
-   "abstract": "Adding constraints obtained by integrating governing equations to the loss has been reported to improve the accuracy of physics-informed neural networks (PINNs) in several applications, but mathematical understanding of these benefits remains limited. For several partial differential equations (PDEs), we derive stability estimates for losses with and without integral constraints. The comparison reveals that in certain parameter regimes, the standard loss has very weak control over specific error components, and that the integral constraints restore uniform control of these components. This explains when and why the constraints improve accuracy. Finally, numerical experiments support this interpretation. In parameter regimes where the standard loss is predicted to have weak control over those components, the two losses indeed show clear differences in accuracy. Conversely, in regimes where the standard loss retains sufficient control, both losses yield similar accuracy.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.25313",
-   "title": "Variational integrators for time-dependent Lagrangian systems on Lie groups",
-   "url": "https://arxiv.org/abs/2611.25313v1",
-   "authors": [
-    "Leonardo Colombo",
-    "María Emma Eyrea Irazú",
-    "David Martín de Diego",
-    "María Daniela Sánchez",
-    "Marcela Zuccalli"
-   ],
-   "label": "arXiv:2611.25313v1",
-   "primary_category": "math.NA",
-   "date": "2026-11-20",
-   "summary": {
-    "ai": true,
-    "background": "- Lagrangian mechanics: motion is derived from an action (integral of kinetic minus potential energy) whose stationary paths give the equations of motion.\n- Lie group: a smooth space with a compatible group multiplication, such as rotations SO(3); a Lie group is used to describe orientations.\n- Variational integrator: a discrete-time scheme obtained by applying the action principle to a discretized action, which tends to inherit conservation laws.\n- Symplectic map and Hamiltonian/momentum: geometric structure of phase space that conserved quantities (energy, momentum) respect.\n- Noether's theorem: each continuous symmetry gives a conserved quantity.\n- Backward error analysis: interprets a numerical scheme as the exact flow of a nearby \"modified\" system, explaining long-time accuracy.\n- Consensus/synchronization: coupled agents reaching a common state; \"local asymptotic stability\" means nearby states converge back to that state.",
-    "difficulty": "research-level",
-    "one_liner": "The paper builds fixed-step variational integrators for time-dependent Lagrangian systems on Lie groups, analyzes their reduced dynamics, backward error, and long-time behavior, and proves stability and momentum-preservation results for an attitude consensus network on SO(3)^N.",
-    "plain": "The paper studies how to simulate on a computer the motion of rotating or orientation-like systems whose governing rules change over time, such as a spinning body or a group of coupled orientations. The authors design step-by-step numerical schemes built from a \"discrete action\" principle, which is meant to keep the simulation faithful to the underlying physics. They report that the schemes preserve key geometric structures, that the midpoint-Cayley version is second-order accurate, and that an extended energy quantity is nearly conserved over exponentially long times under stated assumptions.",
-    "why": "Structure-preserving integrators matter when simulations must run for long times without drifting away from physical laws, and the paper links this to attitude synchronization among coupled rotating bodies. The text does not show how widely these methods would be adopted, so their practical reach beyond the stated examples is uncertain."
-   },
-   "abstract": "We develop fixed-step variational integrators for time-dependent Lagrangian systems on Lie groups, derive their reduced dynamics, and analyze their long-time behavior by backward error analysis. We derive the continuous Euler-Lagrange equations, energy balance, and Noether conservation laws, and construct time-indexed discrete Lagrangians using retractions, with the midpoint-Cayley scheme treated explicitly. On their regularity domains, the resulting phase-space maps are symplectic. For left-invariant discrete Lagrangians, they reduce to Lie-Poisson maps that preserve coadjoint orbits and, when $G$ is connected, every Casimir function. A variational error analysis establishes second-order accuracy of the midpoint-Cayley method. We also construct an exactly symplectic, projectable extension on $T^*(\\mathbb R\\times G)$ whose formal modified Hamiltonian is affine in the momentum conjugate to time and admits symmetry reduction. Under uniform analyticity, coefficient bounds, and domain-containment assumptions, optimal truncation yields exponentially accurate interpolation and near-conservation of the modified extended Hamiltonian over exponentially long intervals. For a connected attitude network on $SO(3)^N$ with damping and uniformly positive, non-increasing coupling weights, we prove local asymptotic stability of the static consensus set for the continuous dynamics and exact preservation of total spatial momentum by the discrete scheme. Numerical experiments on the network and on a time-dependent rigid body on $SO(3)$ illustrate second-order convergence and the extended energy balance.",
    "source": "arxiv"
   }
  ]

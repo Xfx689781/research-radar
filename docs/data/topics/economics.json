@@ -1,7 +1,57 @@
 {
  "slug": "economics",
- "updated": "2026-12-20",
+ "updated": "2026-12-21",
  "papers": [
+  {
+   "uid": "arxiv:2612.31299",
+   "title": "Sensitivity Analysis for Treatment Effect Varieties with Application to Difference-in-Differences",
+   "url": "https://arxiv.org/abs/2612.31299",
+   "authors": [
+    "Philipp Bach",
+    "Victor Chernozhukov",
+    "Sven Klaassen",
+    "Jannis Kueck",
+    "Mara Mattes",
+    "Martin Spindler"
+   ],
+   "label": "arXiv:2612.31299v1",
+   "primary_category": "econ.EM",
+   "date": "2026-12-21",
+   "summary": {
+    "one_liner": "The paper extends sensitivity analysis for unobserved confounding to multiple treatment effect targets (ATE, ATT, ATU) using a single calibration parameter, and builds bias bounds and inference for weighted averages of cohort-and-period effects in staggered difference-in-differences designs, with simulations and an application to hospitalization and out-of-pocket medical spending.",
+    "plain": "Studies that compare people who received a treatment with those who did not often worry that unmeasured differences between the groups distort the result. This paper asks how much such hidden differences could bias the answer, under a clear limit on how strong they can be. It proposes a single adjustable number that means the same thing across several common effect measures, and a way to bound the bias when results are averaged over groups and time periods, such as in staggered-adoption designs. The authors apply the method to estimating how hospital stays affect out-of-pocket medical spending.",
+    "why": "Many policy and health evaluations rely on averaged effects across groups and years, and their credibility depends on how robust they are to hidden bias. The text presents a unified sensitivity parameter and inference tools for these averaged targets, but the text does not show how widely they will be adopted or how they perform beyond the reported simulations and single application.",
+    "background": "- Causal effect: the difference in an outcome caused by a treatment, compared with what would have happened otherwise.\n- Unobserved confounding: a hidden factor that affects both who gets treated and the outcome, which can bias estimates.\n- Sensitivity analysis: asking how large hidden bias would need to be to overturn a conclusion.\n- ATE, ATT, ATU: average effect over everyone, over those treated, and over those not treated.\n- Difference-in-differences: comparing changes over time between treated and untreated groups; relies on the \"parallel trends\" assumption that the groups would have followed similar paths absent treatment.\n- Staggered adoption: different groups start treatment at different times.\n- Debiased machine learning: using flexible machine-learning models for nuisance parts of an estimate while correcting their errors, via Neyman-orthogonal scores.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Unobserved confounding threatens the credibility of causal results from observational studies. Sensitivity analysis quantifies the possible bias under explicit restrictions on the strength of the confounding. In this paper, we address two challenges that existing approaches face in complex causal settings. First, the definition and interpretation of the sensitivity parameters depend on the causal model and on the target parameter, such as the average treatment effect (ATE), the ATE on the treated (ATT) or the ATE on the untreated (ATU). Sensitivity conclusions are therefore hard to compare across targets. Second, commonly targeted causal parameters are aggregates, that is, weighted averages of effects for subgroups or periods. For aggregates across cohorts and periods, a formal derivation of the omitted variable bias and inference for the resulting bounds are missing. As a leading example, we consider event-study estimands in staggered-adoption difference-in-differences (DiD) designs and provide sensitivity bounds for violations of the parallel-trends assumption. Building on \\citet{BiasBounds}, we introduce a quasi-Gaussian calibration that summarizes selection on unobservables by a single parameter with the same interpretation for what we call treatment effect varieties, such as the ATE, the ATT and the ATU. We propose a stacking construction that yields bias bounds and inference for weighted averages of the effects of single cohorts and periods. We derive Neyman-orthogonal scores for debiased machine learning, report simulation evidence and apply the method to the effect of hospitalizations on out-of-pocket medical spending.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.29597",
+   "title": "AI and the Distribution of Prosperity: A Unified Framework for Understanding How Technology Shapes Inequality",
+   "url": "https://arxiv.org/abs/2612.29597",
+   "authors": [
+    "Guy Lichtinger",
+    "Seyed M. Hosseini",
+    "Alex Imas",
+    "Benjamin Moll"
+   ],
+   "label": "arXiv:2612.29597v1",
+   "primary_category": "econ.GN",
+   "date": "2026-12-21",
+   "summary": {
+    "one_liner": "A conceptual framework that decomposes income inequality into labor-income concentration, capital-income concentration, and the capital-labor split, then traces how AI could move each component through production effects, the division of productivity gains, and economy-wide demand effects.",
+    "plain": "The paper asks whether the gains from artificial intelligence will be spread widely across society or concentrated among a few people and firms. It does not report a single new experiment; instead it lays out a structured way to think about the question, sorting the possible channels (such as automation, new job creation, and spending by the wealthy) and reviewing the evidence so far for each. It also proposes measurable indicators that could show which direction the economy is moving.",
+    "why": "Concerns about whether AI will widen or narrow income gaps are widely discussed, and a common checklist of mechanisms could help researchers and policymakers organize evidence. The text itself does not show how well the framework performs against real data, so its practical usefulness remains to be seen.",
+    "background": "- Income inequality: how unevenly income is spread across people; here split into pay from work versus income from owning capital (such as investments or equipment).\n- Capital-labor split: the share of total output going to owners of capital versus to workers.\n- Automation vs. augmentation: AI replacing human tasks versus making workers more productive at them.\n- Capital deepening: businesses investing more equipment per worker.\n- Demand effects: how spending and saving by people who gain from AI ripple through the wider economy.\n- Entry barriers: how hard it is for new firms or workers to enter a market.",
+    "difficulty": "intermediate",
+    "ai": true
+   },
+   "abstract": "The dividing line between AI utopia and dystopia is distribution. This paper develops a unified framework for understanding how AI affects the personal income distribution: whether its gains will be broadly shared or captured by a few. We begin by decomposing income inequality into three components: labor-income concentration, capital-income concentration, and the capital-labor split. We then trace the mechanisms through which AI affects these components in three steps: (i) direct effects on production, including automation, augmentation, new-task creation, changes in entry barriers, and capital deepening; (ii) the division of productivity gains between AI suppliers, adopting firms, workers, and consumers, as well as within each group; and (iii) economy-wide demand effects generated by the spending and saving of AI's beneficiaries. For each mechanism, we identify the key factors that determine its direction and magnitude, and synthesize the evidence to date. Finally, we discuss how these mechanisms can combine to produce concentrated gains or shared prosperity, and identify empirical indicators that can signal which direction the economy is heading.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.27537",
    "title": "Identification and maximum likelihood estimation of sequential multivariate probit models and their extensions",
@@ -741,51 +791,6 @@
     "why": "Robust Bayesian methods are widely used when models are only partly identified, so the question of whether to condition on data affects how such results are reported. The text does not show how widely these methods are adopted or what practical errors follow, so the practical stakes are unclear from this abstract alone."
    },
    "abstract": "This paper addresses the normative question of whether one should condition on the data when performing robust Bayesian analysis under partial identification. We provide an ex ante representation of the conditional Gamma-minimax criterion and show that it can violate Aumann plausibility, a set-valued generalization of the rational expectations property. Our main characterization result establishes that Aumann plausibility holds if and only if the decision maker's prior set exhibits partially identified ambiguity. The latter condition requires the prior set to equal the Aumann expectation of a random set of distributions supported on the parameter's identified sets. We interpret these results as suggesting that conditional Gamma-minimax should only be used under partially identified ambiguity. The implications for various robust Bayesian methods are discussed.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.26338",
-   "title": "Structural economic change under the digital transformation",
-   "url": "https://arxiv.org/abs/2611.26338v1",
-   "authors": [
-    "Marco Dueñas",
-    "Antoine Mandel"
-   ],
-   "label": "arXiv:2611.26338v1",
-   "primary_category": "econ.GN",
-   "date": "2026-11-20",
-   "summary": {
-    "ai": true,
-    "background": "- Agent-based model: a simulation where many interacting units (here, industries and households) follow rules, and aggregate outcomes emerge from their interactions.\n- Calibrated: parameters are set so the model reproduces observed economic data.\n- Intermediate inputs: goods and services one industry buys from another to make its own output.\n- Value added: output minus intermediate inputs; roughly the income created at each stage, closely tied to GDP.\n- Embeddedness: how deeply digital inputs are woven into production, here either as ordinary purchased inputs (low) or combined directly with labour and capital (high).\n- Upstream/downstream: positions in a supply chain, closer to raw inputs or to final consumers.\n- Labour reallocation: workers moving between industries as demand and productivity shift.",
-    "difficulty": "research-level",
-    "one_liner": "A calibrated agent-based model of the global economy compares two ways digital inputs can enter production after a common productivity gain in digital-supplier industries, tracing effects on output, value added, utility, and sectoral labour reallocation.",
-    "plain": "The paper asks what happens to whole economies if the industries that supply digital goods and services become much more productive. It simulates this in a computer model of the global economy under two scenarios that differ in how digital inputs are used by other industries. Gross output, household well-being, and GDP rise in both cases, but value added gains are smaller and uneven across sectors, and workers may struggle to move into growing industries.",
-    "why": "It addresses how technology gains spread through supply chains and labour markets, a question relevant to policy on automation and job transitions. The text does not show how well the model's assumptions match real data, so its quantitative conclusions should be read cautiously."
-   },
-   "abstract": "Productivity improvements in digital industries could massively reshape the structure of production networks and drive significant labour reallocation across sectors. We examine these adjustments using a calibrated agent-based model of the global economy. We consider two scenarios with the same cumulative increase in digital-supplier productivity, which differ in how digital inputs in exposed industries are incorporated into production. The key difference is whether digital inputs enter as standard intermediate inputs (low embeddedness) or are combined directly with primary factors (high embeddedness). Across economies, both scenarios generate gains in gross output, household utility, and GDP, although value-added gains are more modest and unevenly distributed across sectors. High embeddedness generally amplifies production responses, particularly in industries highly exposed to digital inputs. Structurally, as digital industries become central in the production network and attract labour from other activities, other industries move further upstream and downstream. Persistent labour reallocation pressures also indicate potential unemployment risks where workers cannot move to expanding industries. These findings stress that, beyond productivity gains derived from advances in digital technologies, economic and social consequences depend on how digital inputs integrate into production and on workers' possibilities to adapt to structural change.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.25420",
-   "title": "Structural Fine-Tuning under Economic Restrictions",
-   "url": "https://arxiv.org/abs/2611.25420v1",
-   "authors": [
-    "Yi Niu",
-    "Yuecheng Su",
-    "Ethan Yang"
-   ],
-   "label": "arXiv:2611.25420v1",
-   "primary_category": "econ.EM",
-   "date": "2026-11-20",
-   "summary": {
-    "ai": true,
-    "background": "- Pretrained predictor: a model fit on historical data, then reused.\n- Fine-tuning: updating a trained model on a smaller new dataset.\n- LoRA and neuron gating: lightweight fine-tuning methods that change only a small part of the model.\n- Root mean squared error (RMSE): a standard measure of prediction error; lower is better.\n- Policy regret: the loss a decision-maker incurs compared with the best possible decision.\n- Economic restrictions: constraints derived from economic theory or institutional rules that the adapted model must respect.\n- Simulation exercise: results come from synthetic data built to mimic a setting, not from observed outcomes.",
-    "difficulty": "research-level",
-    "one_liner": "The paper proposes \"structural fine-tuning,\" which adapts a pretrained predictor to a new economic setting by imposing economic restrictions (ranging from simple assumptions to workhorse models) during fine-tuning, and reports theory plus a simulation of a credit-limit decision.",
-    "plain": "The paper asks how a prediction model trained on past data should be adjusted when a new environment or task has only a few new observations. The authors suggest adding rules drawn from economic knowledge, such as who is eligible or how cash flows work, to guide that adjustment. They test this in a simulated case where a credit issuer sets credit limits after a change resembling a Medicaid-style expansion of medical payments.",
-    "why": "Adapting models with little new data is a common practical problem in economic forecasting and policy evaluation, so combining model-adaptation methods with economic knowledge is worth attention. The reported gains come from a simulation rather than real data, so how far they carry to actual credit markets is an open question the text does not settle."
-   },
-   "abstract": "How should a predictor trained on historical data be adapted to a new economic environment or task when few target observations are available? We propose structural fine-tuning, a framework that introduces economic restrictions to guide the adaptation of pretrained predictors. The framework does not require a complete structural model; instead, it utilizes constraints based on economic knowledge, ranging from simple, ubiquitous assumptions to particular workhorse models. Theoretically, we characterize conditions when economic restrictions improve prediction over the original model and ordinary fine-tuning. Then, we illustrate the framework through a simulation exercise of a credit issuer's credit-limit decision following a Medicaid-style expansion in medical payments. Imposing restrictions based on eligibility, outstanding medical bills, cash flows, and group-level risk bounds, our framework lowers the root mean squared error of predicted risk by 28 to 39 percent and the issuer's policy regret by 3 to 10 percent relative to ordinary neuron gating, LoRA, and full fine-tuning.",
    "source": "arxiv"
   }
  ]

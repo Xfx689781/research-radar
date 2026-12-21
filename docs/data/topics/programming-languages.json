@@ -1,7 +1,55 @@
 {
  "slug": "programming-languages",
- "updated": "2026-12-20",
+ "updated": "2026-12-21",
  "papers": [
+  {
+   "uid": "arxiv:2612.30917",
+   "title": "Beyond AI for Software Engineering: When Agent Skills Leave the Codebase",
+   "url": "https://arxiv.org/abs/2612.30917",
+   "authors": [
+    "Matteo Vaccargiu",
+    "Giuseppe Destefanis",
+    "Daniel Graziotin"
+   ],
+   "label": "arXiv:2612.30917v1",
+   "primary_category": "cs.SE",
+   "date": "2026-12-21",
+   "summary": {
+    "one_liner": "An empirical study of 253,002 GitHub \"agent skill\" instruction files, classifying them by OECD research field with LLM prompting, finding that about 40.8% target non-software professional domains and that these are copied more widely but revised less often, with medical skills the least revised.",
+    "plain": "Software tools called AI agents can be given \"skills,\" which are plain-language instruction files telling them what to do and when. This paper looks at a large collection of these files on GitHub, a public code-sharing site, and asks how many cover professional fields such as medicine, law, or social science rather than software work. The authors found that about 40.8% of the files they selected fall outside software engineering, and that these files are often copied widely but updated less often than software-focused ones.",
+    "why": "The concern is that instructions for medical or legal tasks may reach people who hand such work to agents without being able to check what those instructions say. The paper's point is that the review practices that govern code do not seem to reach these files, which may matter for anyone deploying AI agents in professional settings.",
+    "background": "- An \"agent\" is an AI system that carries out multi-step tasks, often by running tools.\n- A \"skill\" here is a natural-language instruction file, not executable code; it tells an agent a procedure.\n- GitHub is a public site where developers store and share code and files; \"copied\" roughly means forked or reused across repositories, and \"revised\" means edited over time.\n- OECD Fields of Research and Development is a standard classification scheme for academic and scientific fields.\n- Zero-shot LLM prompting means asking a large language model to classify items without training it on labelled examples; the authors say they validated this against manual annotation.\n- The selection used a keyword filter, so the 40.8% figure applies to keyword-selected skills, not all skills.",
+    "difficulty": "intermediate",
+    "ai": true
+   },
+   "abstract": "Generative AI reaches people as patients, clients, and citizens, and software agents extend what it does for them through skills: natural-language instruction files that tell an agent what to do and when. The skill format was designed for software engineering (SE) tasks and carries none of the review that SE applies to code, yet millions of skill files have appeared on GitHub, and which domains they serve is unknown. If skills encode procedures from medicine or law, the format has reached people who hand professional tasks to agents and who may not be able to check what a skill instructs. We select 253,002 skills from the GitSkills dataset with a domain-keyword filter, classify them into the OECD Fields of Research and Development with zero-shot large language model prompting validated against manual annotation, and compare how widely skills in each field are copied and how often they are revised. We find that (i) 40.8% of these keyword-selected skills target professional domains outside SE, led by the social sciences, followed by the humanities, medicine, and the natural sciences; (ii) these skills resemble SE skills in structure but, in most fields, are copied to more repositories and revised less often; and (iii) medical skills are the least revised of any field. Skills on GitHub thus carry procedures from professional domains in a format that records no domain review. The format and the practices that could govern it both belong to software engineering; the review must come from the professions.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.30947",
+   "title": "Inspectable Control for Structure-Preserving Software Regeneration",
+   "url": "https://arxiv.org/abs/2612.30947",
+   "authors": [
+    "Alexey Gavrilov",
+    "Alan-Barsag Gazzaev",
+    "Mikhail Mozikov",
+    "Ilya Makarov",
+    "Sergey Muravyov"
+   ],
+   "label": "arXiv:2612.30947v1",
+   "primary_category": "cs.SE",
+   "date": "2026-12-21",
+   "summary": {
+    "one_liner": "A hierarchical VQ-VAE turns 64-token Python functions into coarse and fine discrete codes, and masked generation then regenerates only unlocked positions, with locking top-level codes raising parse rate on 2,000 preprocessed functions.",
+    "plain": "Software tools often need to change part of a program while keeping its overall shape intact, such as repairing a bug or refining a draft. This paper tries a different control handle: instead of editing raw text tokens, it compresses each short Python function into a small set of coarse and fine hidden codes, then regenerates only the parts left unlocked. Locking four top-level codes raised the share of outputs that parse as valid Python from 0.453 to 0.591, while the unlocked parts still changed substantially.",
+    "why": "It offers early evidence that editing a program through a structured intermediate representation, rather than raw tokens, can give more control over what stays fixed. The authors present this as preliminary, and the text does not show how it compares with existing code-generation or repair methods.",
+    "background": "- Tokens: the small pieces of text (words, symbols) a language model reads and writes.\n- Parse rate: the fraction of generated code that is valid syntax for the language.\n- VQ-VAE (vector-quantized variational autoencoder): a model that compresses data into a finite set of discrete codes and reconstructs it from them.\n- Hierarchical codes: coarse codes capture overall structure, fine codes capture details.\n- Masked generation: regenerating only selected positions while others stay fixed.\n- Edit freedom and diversity: the paper's measures of how much unlocked positions change and how many distinct samples are produced.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Software-engineering workflows such as constrained repair, staged refinement, and structure-preserving modification require control over what changes and what remains fixed. Token-level generation is a weak control surface for these operations because it constrains local surface text rather than the coarse structural invariants that software engineering often aims to preserve. We study hierarchical discrete latents as an inspectable intermediate representation for software artifacts: a hierarchical VQ-VAE compresses a 64-token Python function into coarse and fine discrete codes, and masked discrete generation regenerates only selected positions under partial constraints. On 2,000 preprocessed Python functions, locking four top-level codes improves parse rate from 0.453 to 0.591 while preserving substantial change in unlocked positions (edit freedom, 0.936) and near-maximal sample uniqueness (diversity, 0.998). Under fixed coarse context, lower-level refinement is weaker but remains monotonic, supporting a coarse-to-fine reading of the hierarchy. Overall, these results provide early evidence for a practical control layer that supports bounded, structure-preserving software-artifact regeneration above the token level.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.28403",
    "title": "ContextForge: On-Demand Context Acquisition via Iterative Tool Generation for Multi-Agent Vulnerability Detectio",
@@ -764,56 +812,6 @@
     "why": "Being able to state and verify how a program behaves over time, in modular pieces, matters for software that runs continuously or reacts to its environment. The text does not claim wider impact, so its practical reach beyond the Interaction Trees and Rocq setting is unclear from this summary alone."
    },
    "abstract": "The correctness of modern effectful programs depends not only on their final results but also on the temporal evolution of observable interactions with their environments. Interaction Trees (ITrees) provide a reusable denotational semantics for such programs by representing effectful computations as potentially infinite trees of observable interactions. However, reusable temporal reasoning over ITrees remains largely unexplored. This paper presents a compositional temporal specification framework for ITrees. We introduce iBuchi, a shallowly embedded temporal specification language based on Choice Trees, which represents finite and infinite interaction traces and supports expressive temporal operators, including sequencing, branching, conjunction, repetition, and Linear Temporal Logic modalities. We define trace- and tree-level satisfaction relations between iBuchi specifications and ITrees, together with compositional reasoning principles for modular verification of effectful programs. We integrate iBuchi into the Dijkstra Monads Forever framework, thereby enabling temporal specifications to compose with conventional Hoare-style specifications and supporting a generator-based encoding of future conditions. We have formally developed and verified our framework in Rocq and demonstrated its expressiveness and compositionality through several non-trivial case studies.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.26312",
-   "title": "Static Analysis Guidance for Secure LLM Code Generation",
-   "url": "https://arxiv.org/abs/2611.26312v1",
-   "authors": [
-    "Daniele Lunghi",
-    "Alberick Euraste Djiré",
-    "Zacharie Chenail-Larcher",
-    "Mélissa Tessa",
-    "Quentin Stiévenart",
-    "Jacques Klein",
-    "Florent Avellaneda",
-    "Naouel Moha",
-    "Tegawendé'e F. Bissyandé"
-   ],
-   "label": "arXiv:2611.26312v1",
-   "primary_category": "cs.SE",
-   "date": "2026-11-20",
-   "summary": {
-    "ai": true,
-    "background": "- Static analyzer: a tool that inspects code without running it and reports possible bugs or security issues (alerts).\n- LLM code generation: a language model writes programs token by token; \"output tokens\" is a rough measure of how much text it produces, and so of cost.\n- Iterative repair loop: generate code, check it, feed the report back, and regenerate, repeating several times.\n- Rollback: undoing the partly written output back to the point where the alert fired, then continuing with the finding included.\n- Functional and secure: the program does what the task asks and passes the benchmark's security test.\n- Benchmarks used: RiskyPy and SecEvalPlus are Python test sets for insecure code; the paper's results depend on their oracles (automatic checkers).\n- Qwen2.5, DeepSeek: names of the language models tested.",
-    "difficulty": "research-level",
-    "one_liner": "The paper tests two ways of feeding static-analyzer warnings to an LLM during code generation (rolling back at an alert and inserting the finding as a comment or in the user message), comparing them against iterative repair loops and a no-analyzer control on three Python security benchmarks.",
-    "plain": "AI models that write code often produce insecure programs, and cheap automatic checking tools (static analyzers) can flag problems. This paper asks whether those warnings can be handed to the model while it is writing the code, instead of running a slower check-and-fix loop afterward. The authors found that this in-generation guidance costs much less extra text than repair loops and can help, but it works best with a capable model and fixes that are local, and it can backfire when the warning conflicts with the task.",
-    "why": "Static analyzers are widely used and inexpensive, so a method that uses their output cheaply could matter for AI-assisted coding. The text reports results on three models and three benchmarks, so how well it generalizes beyond these is not established here."
-   },
-   "abstract": "Static analyzers are cheap and widely deployed, which makes their reports a candidate feedback signal for secure LLM code generation. Existing approaches place the analyzer inside an iterative repair loop with intermediate steps, which is costly and makes it hard to isolate the report's effect on the model. We introduce two strategies that give the finding to the model during generation. When the analyzer raises an alert, generation is rolled back, and the finding is inserted either as a code comment (Comment) or in the user message (Steering). We compare them with two iterative approaches and a control without the analyzer, across three models and three Python benchmarks, and we measure security using each benchmark's oracle. Guidance during generation is cheap and can be effective, at 0.9 to 1.9 times the baseline's output tokens against up to 24.1 times for iterative approaches. With DeepSeek-V4.1-flash on RiskyPy, Steering raises the share of functional and secure programs from 52.5% to 64.4%, close to the best iterative approach (66.2%) while using less than a fifth of the tokens. A per-rule analysis shows that rules with a local fix benefit most, and replacing the XML parser is net-positive on two of the three models. The study also identifies when guidance should not be applied. Analyzers flag at most 5.6% of the functional but insecure programs on SecEvalPlus, leaving little guidance to act on. When a static analysis alert (warning or error) contradicts the task, models tend to follow the analyzer and break the program. The two Qwen2.5 models often fail when the fix requires restructuring the code. These results indicate that static-analysis guidance is worth applying with a capable model, on rules with a local fix, and after filtering alerts that conflict with the task specification.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.26400",
-   "title": "On the semantics of conditional branching",
-   "url": "https://arxiv.org/abs/2611.26400v1",
-   "authors": [
-    "Fredrik Dahlqvist"
-   ],
-   "label": "arXiv:2611.26400v1",
-   "primary_category": "cs.LO",
-   "date": "2026-11-20",
-   "summary": {
-    "ai": true,
-    "background": "- Programming semantics: the mathematical meaning assigned to a piece of code.\n- Conditional branching: a program choosing one of two paths based on a test (if-then-else).\n- Categories (category theory): an abstract way of describing mathematical objects and the structure-preserving maps between them.\n- Probabilistic and quantum programs: programs whose outputs are random or involve quantum measurement, so a branch is not simply true or false.\n- Non-deterministic computation: a program where several outcomes are possible and the choice is not fixed.\n- Predicates: yes/no tests or properties whose outcomes are collected and combined algebraically.\n- GKAT and barycentric algebra: named algebraic systems for reasoning about programs and convex mixtures; \"skew-associativity\" is a rule about how grouping of operations can be reordered in a non-symmetric way.",
-    "difficulty": "research-level",
-    "one_liner": "The paper proposes a unifying categorical structure for interpreting if-then-else across classical, probabilistic, quantum and non-deterministic computation, and studies the algebra of predicates it generates, including a shared skew-associativity rule for GKATs and barycentric algebras.",
-    "plain": "The paper looks at what \"if this, then that, otherwise the other\" means in computer programs. In probabilistic and quantum programs, this basic branching step does not behave the way it does in ordinary programs, so researchers have used different definitions. The authors compare these definitions and propose one shared abstract framework that covers many of them.",
-    "why": "Giving several different kinds of computation one common description of branching may make it easier to reason about them together. The text does not say how far this framework will be used in practice, so its wider impact is uncertain from this abstract alone."
-   },
-   "abstract": "Motivated by the non-standard interpretations of if-then-else in probabilistic and quantum programs we review the different semantics of conditional branching and propose a unifying categorical structure for the interpretation of if-then-else. We show that many semantically important categories possess this structure, covering inter alia classical, probabilistic, quantum or non-deterministic computations. We examine algebraic structures related to and generated by this categorical structure, in particular on collections of predicates. In this setting we show that the skew-associativity rules of GKATs and barycentric algebras are two instances of a common skew-associativity rule.",
    "source": "arxiv"
   }
  ]

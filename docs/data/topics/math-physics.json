@@ -1,7 +1,51 @@
 {
  "slug": "math-physics",
- "updated": "2026-12-20",
+ "updated": "2026-12-21",
  "papers": [
+  {
+   "uid": "arxiv:2612.30424",
+   "title": "This Week's Finds in Mathematical Physics (151-200)",
+   "url": "https://arxiv.org/abs/2612.30424",
+   "authors": [
+    "John C. Baez"
+   ],
+   "label": "arXiv:2612.30424v1",
+   "primary_category": "math-ph",
+   "date": "2026-12-21",
+   "summary": {
+    "one_liner": "A compiled collection of John Baez's expository \"This Week's Finds\" column issues (numbers 151–200, June 2000 to December 2003), covering topics such as Dynkin diagrams, Frobenius algebras, M-theory, octonions, and elliptic curves.",
+    "plain": "This is a set of 50 short newsletter-style write-ups by a mathematical physicist, covering a wide range of mathematics and theoretical physics topics from 2000 to 2003. The text itself is only a table of contents-style introduction, so it does not report any new result, and the summary above is based on the topic list it gives.",
+    "why": "It is a guided tour of how mathematical and physics ideas connect, useful as a reading list for someone wanting an overview. The text gives no detail on the content of individual issues, so its depth and accuracy cannot be judged from this excerpt alone.",
+    "background": "- Dynkin diagrams: pictures of simple patterns of dots and lines that classify symmetry groups.\n- Flag varieties: geometric spaces made of nested sequences of subspaces.\n- Frobenius algebras: algebraic structures with a special pairing rule, used in topology and physics.\n- Young diagrams: rows of boxes used to label ways of arranging symmetries.\n- Supergravity and M-theory: proposed theories combining gravity with supersymmetry, in 11 dimensions.\n- Octonions: an eight-dimensional number system that is not associative.\n- Elliptic curves and modular forms: objects from number theory with deep links to physics.\n- Eilenberg-Mac Lane spaces: shapes used in algebraic topology to encode group information.",
+    "difficulty": "intermediate",
+    "ai": true
+   },
+   "abstract": "These are the fourth 50 issues of This Week's Finds of Mathematical Physics, from June 26, 2000 to December 31, 2003. These issues discuss Dynkin diagrams and flag varieties, Frobenius algebras and ambidextrous adjunctions, Young diagrams, 11-dimensional supergravity and M-theory, Jordan algebras and the octonions, elliptic curves and modular forms, classifying spaces and Eilenberg-Mac Lane spaces, and other topics in mathematics and physics. They were typeset in 2020 by Tim Hosgood. If you see typos or other problems please report them.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.30978",
+   "title": "A Farewell to Series: Computing Stokes Constants by Homotopy",
+   "url": "https://arxiv.org/abs/2612.30978",
+   "authors": [
+    "In\\^{e}s Aniceto",
+    "Job Feldbrugge",
+    "Christopher J. Howls"
+   ],
+   "label": "arXiv:2612.30978v1",
+   "primary_category": "math-ph",
+   "date": "2026-12-21",
+   "summary": {
+    "one_liner": "The paper proposes a geometric, homotopy-continuation algorithm to compute signed Stokes constants between saddle points of multidimensional exponential integrals with polynomial or rational exponents, avoiding asymptotic series expansions.",
+    "plain": "The paper is about integrals of rapidly oscillating exponentials, which appear in optics, quantum mechanics and quantum field theory. The key question is which \"saddle points\" (special points where the phase function is stationary) actually contribute to the integral's large-parameter behaviour, and how they switch on and off. The authors describe a geometric method that tracks these points by smoothly deforming a simpler integral into the one of interest, instead of computing long asymptotic series.",
+    "why": "Stokes constants decide which saddle points matter, and standard methods for finding them need asymptotic series computed to high order, which is expensive. A method that avoids those series could make such calculations more practical, though the text does not show how widely it applies beyond the polynomial and rational cases stated.",
+    "background": "- Multidimensional integral: an integral over several variables, here over all of real n-dimensional space.\n- Oscillatory integral: an integral of e^{ik f(x)}, where large k makes the integrand oscillate rapidly.\n- Saddle point: a point where the gradient of f vanishes; it dominates the large-k asymptotics.\n- Asymptotic expansion: an approximation for large k given as a series in 1/k.\n- Stokes phenomenon: a contribution from a subdominant term switching on or off as parameters change.\n- Stokes constant: a number that quantifies how strongly one saddle point's contribution feeds into another's.\n- Homotopy continuation: continuously deforming one problem into another and tracking solutions along the way.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Multidimensional integrals with integrands of the form $e^{i k f(x)}$ are ubiquitously found in optics, quantum mechanics and quantum field theory. The contributions from saddle points of $f$ to the asymptotic representations of these integrals are characterised by so-called adjacency relations and Stokes constants. As we smoothly deform the integral with $k$ (or other parameters), the Stokes constants govern when saddle points turn on and off. Moreover, when integrating over the entire real plane $\\mathbb{R}^n$, the Stokes constants determine which saddle points are relevant, and so contribute to the asymptotic representation of the integral, and which are irrelevant, and so do not. However, finding the Stokes constants is generally computationally expensive, as the Borel--Pad\\'e or hyperasymptotic methods require the evaluation of asymptotic series to high orders. In this paper, we propose a simple geometric algorithm to evaluate the Stokes constants between the saddle points of multidimensional exponential integrals with polynomial and rational exponents, without using the asymptotic expansions. Starting from a reference integral, we deform it into the integral of interest by homotopy continuation, and update the signed Stokes constants at the occurrence of higher-order Stokes phenomena.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.27352",
    "title": "MQTools: A Python module for 3d $\\mathcal{N}=4$ Superconformal Field Theories",
@@ -711,54 +755,6 @@
     "why": "Random density matrices like these are used as benchmarks for what generic quantum states look like, which matters for quantum information and statistical physics. The text offers two routes to the same spectral result, one of which goes through asymptotic freeness, a link to random matrix theory; the broader impact beyond this setting is not addressed in the text."
    },
    "abstract": "In this paper, we study random density matrices constructed by taking partial traces of projections onto random subspaces of a bipartite Hilbert space $\\mathcal{H}_A \\otimes \\mathcal{H}_{B}$ distributed according to the pushforward measure of the action of the unitary group on the Grassmannian $\\text{Gr}_{n}(\\mathcal{H}_A \\otimes \\mathcal{H}_{B})$. This ensemble models a `typical' quantum subspace. All tracial moments of the density operator, as well as mixed tracial moments of reduced density operators, are computed explicitly using Weingarten calculus. There are several consequences of these results. In particular, we prove that the empirical spectral distribution of the density operator converges almost surely to a rescaled Marchenko-Pastur law. We also prove that this ensemble can be written as a sum of asymptotically free random density operators, leading to an alternative proof of the convergence of the spectral distribution. Finally, we compute the asymptotic expansion of the average entanglement entropy.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.26285",
-   "title": "Dynamical Temperley-Lieb algebras from Quiver CFTs",
-   "url": "https://arxiv.org/abs/2611.26285v1",
-   "authors": [
-    "Rob Klabbers",
-    "Elli Pomoni",
-    "Ana L. Retore",
-    "Paul Ryan",
-    "Konstantinos Zoubos"
-   ],
-   "label": "arXiv:2611.26285v1",
-   "primary_category": "hep-th",
-   "date": "2026-11-20",
-   "summary": {
-    "ai": true,
-    "background": "- Gauge theory: a physical theory of forces in which particles are described by fields that transform under a symmetry group (here SU(2)).\n- Superconformal / N=4 and N=2 theories: highly symmetric supersymmetric theories; N=4 SYM is the most symmetric case.\n- Quiver theory: a theory whose gauge groups are arranged as nodes of a graph, with \"bifundamental\" fields as links between nodes; orbifolding is a way of building such theories from simpler ones.\n- Dilatation operator: the operator that generates how quantum corrections change the scaling of operators; at one loop it acts locally on neighbouring fields, like a spin chain Hamiltonian.\n- Temperley-Lieb algebra: an algebra with generators satisfying a quadratic and cubic relation, with a loop fugacity parameter; it underlies the XXZ spin chain and loop models.\n- Dynamical algebra, Drinfeld twist: relations whose constants depend on a label (here the quiver node colour), and a change of basis used to relate algebras.\n- Spin chain: a row of quantum spins with nearest-neighbour interactions, a model for the spectrum of the gauge theory.",
-    "difficulty": "research-level",
-    "one_liner": "The paper derives the algebra of the one-loop dilatation operator of SU(2)-like bosonic sectors directly from Feynman diagrams, recovering the Temperley-Lieb algebra for N=4 SYM and obtaining dynamical (colour-dependent) Temperley-Lieb generalisations for orbifolded N=2 quiver gauge theories.",
-    "plain": "The paper studies a family of quantum field theories whose particles interact in a structured way, described by a \"quiver\" diagram of interacting groups. The authors show that a set of algebraic rules governing how the interaction acts on particle states can be read straight from Feynman diagrams, a standard pictorial bookkeeping for particle interactions. Applied to two kinds of quiver theories, this gives two new families of algebras, one of which has a twist that links it to a known algebra.",
-    "why": "Temperley-Lieb algebras appear in statistical mechanics, knot theory and spin chains, so a graphical, diagram-based route to their colour-dependent generalisations may help in finding the spectrum and the associated loop models. The text does not show how far these structures extend beyond the cases treated, so the wider significance is uncertain."
-   },
-   "abstract": "The one-loop dilatation operator of a superconformal planar gauge theory can be written as a sum of local generators. The algebra these generators satisfy is a powerful organising principle for the spectrum. For SU(2)-like bosonic subsectors we show that this algebra can be read off directly from Feynman diagrams, which we identify as a natural graphical language for it. For N=4 super Yang-Mills this simply reproduces the Temperley-Lieb (TL) algebra of the XXX spin chain. After orbifolding and marginally deforming to N=2 superconformal quiver theories, the same recipe yields dynamical generalisations of the TL algebra. In these theories, the faces of the diagrams are coloured according to the quiver nodes, and separated by domain walls corresponding to bifundamental fields. There are two inequivalent SU(2)-like subsectors, which lead to two different TL algebras. One sector is built from the two bifundamental scalars and (in the simplest case) gives a dynamical TL algebra with a colour-dependent loop fugacity in its quadratic relation. The other sector is built from one bifundamental and one adjoint scalar, and (always) gives a novel algebra, in which the cubic TL relation becomes dynamical. In this latter case, we show that each generator of this new algebra is related to a standard XXZ TL generator by a colour-dependent twist. This twist is local and not an algebra homomorphism, and can be written as a dynamical Drinfeld twist. In both sectors, the TL structure provides a natural graphical approach to the spectral problem, as well as clarifying the structure of the irreducible representations of these chains. Finally, we give a preliminary description of the loop models associated to these algebras.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.26136",
-   "title": "Perturbation Algorithm and Iterative Realization of a Four-Layer Semi-Discrete Scheme for an Evolutionary Problem with a Variable Operator",
-   "url": "https://arxiv.org/abs/2611.26136v1",
-   "authors": [
-    "David Gulua",
-    "Jemal Rogava",
-    "Zurab Vashakidze"
-   ],
-   "label": "arXiv:2611.26136v1",
-   "primary_category": "math.NA",
-   "date": "2026-11-20",
-   "summary": {
-    "ai": true,
-    "background": "- Cauchy problem: an equation giving how a quantity evolves forward in time from a starting state.\n- Hilbert space: a complete space of functions with a notion of length and angle, used to treat the unknown as a single abstract object.\n- Self-adjoint positive definite operator: a well-behaved linear operator (like a symmetric matrix with positive eigenvalues) acting on that space.\n- Bounded operator depending on time: a perturbation of limited size whose form changes with time.\n- Semi-discrete scheme: time is discretized into steps while space is left abstract.\n- Multi-layer (multistep) scheme: each new time step uses several previous steps; the three-step backward differentiation formula is one example.\n- Order of approximation: how fast the error shrinks as the step size tau goes to zero; order tau cubed means error scales as tau^3.\n- Gronwall's lemma: a standard inequality used to bound a quantity that grows at most in proportion to its own accumulated past.",
-    "difficulty": "research-level",
-    "one_liner": "The paper builds and analyzes a purely implicit four-layer, third-order semi-discrete time-stepping scheme for an abstract evolution equation with a self-adjoint positive definite operator plus a time-dependent bounded perturbation, using a perturbation algorithm that splits it into two-layer schemes solved by geometric-convergence iterations.",
-    "plain": "This is a mathematical study of how to compute approximate solutions to a equation that describes something changing over time, where the rule governing the change itself shifts with time. The authors split a multi-step time-stepping method into simpler pieces, and each piece is solved by repeated refinement that converges quickly, so only one fixed, time-independent operator needs to be inverted. The text reports a proof that the error shrinks like the cube of the time step, under an assumption about certain difference quotients on the early steps, and says numerical experiments illustrate the results.",
-    "why": "Numerical schemes that are accurate to third order while avoiding repeated inversion of time-dependent operators can reduce computing cost for evolution problems in mathematical physics. The text does not discuss specific applications, so the practical reach beyond the stated setting is unclear."
-   },
-   "abstract": "In a Hilbert space, we consider the Cauchy problem for an evolutionary equation with the operator $A+B(t)$, where $A$ is a self-adjoint positive definite operator and $B(t)$ is a bounded operator depending on time. By means of the perturbation algorithm, the purely implicit four-layer semi-discrete scheme of the third order of approximation (the three-step backward differentiation formula) is reduced to three two-layer schemes, whose solutions are used to construct an approximate solution of the original problem. In each two-layer scheme, the term containing $B(t)$ is moved to the right-hand side, and the resulting equation is solved by an iterative method, so that only the time-independent operator $I+τA$ has to be inverted; the convergence of the iterations at the rate of a geometric progression with a ratio of order $τ$ is proved. A priori estimates for the two-layer and four-layer schemes are obtained by means of a discrete analogue of Gronwall's lemma. An estimate of order $τ^3$ for the error of the approximate solution is proved under an assumption on the difference quotients of the computed grid functions on the first layers. The results are illustrated by numerical experiments.",
    "source": "arxiv"
   }
  ]

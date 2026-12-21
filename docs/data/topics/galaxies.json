@@ -1,7 +1,51 @@
 {
  "slug": "galaxies",
- "updated": "2026-12-20",
+ "updated": "2026-12-21",
  "papers": [
+  {
+   "uid": "arxiv:2612.31334",
+   "title": "The Milky Way circular velocity curve traced by classical Cepheids in Gaia DR4",
+   "url": "https://arxiv.org/abs/2612.31334",
+   "authors": [
+    "Giacomo Monari"
+   ],
+   "label": "arXiv:2612.31334v1",
+   "primary_category": "astro-ph.GA",
+   "date": "2026-12-21",
+   "summary": {
+    "one_liner": "Using 1893 classical Cepheid variable stars with mid-infrared distances and Gaia DR4 astrometry and radial velocities, this paper fits a Shu distribution function to measure the Milky Way's circular velocity curve out to about 22 kpc, and reports a local circular speed of 230.8 km/s with a relatively high outer-disc speed and no clear Keplerian decline near 19 kpc.",
+    "plain": "This paper asks how fast stars orbit around the centre of our Milky Way at very large distances from it, and whether that speed drops off sharply in the outer disc. The author used about 1900 pulsating stars called Cepheids, whose brightness cycles in a regular way that lets their distances be estimated, together with precise sky-position and motion data from the Gaia satellite. The result is a local orbital speed of about 231 km/s, a rise in speed between about 10.5 and 13 kpc, a fall between 13 and 19 kpc, and a fairly high speed around 22 kpc, with no clear sign of the steep drop seen in some earlier giant-star studies.",
+    "why": "The outer rotation curve is a direct probe of how much unseen dark matter surrounds the galaxy, and a recent giant-star study reported a steep decline beyond 19 kpc. This paper's different result suggests that conclusion may depend on the tracer used, though the author notes that few stars beyond 20 kpc limit how precisely the outer slope is measured.",
+    "background": "- Circular velocity curve: the orbital speed of a circular orbit at each distance from the galactic centre; its shape indicates how much mass lies inside that radius.\n- Keplerian decline: the speed falling off as distance increases if most mass is concentrated in the centre; a flat or rising curve implies substantial dark matter in the halo.\n- kpc (kiloparsec): about 3,262 light-years; 19 kpc is roughly 62,000 light-years from the galactic centre.\n- Classical Cepheids: young, bright pulsating stars whose pulsation period tracks their true brightness, so they serve as distance markers.\n- Gaia DR4: the fourth data release of the European Gaia space telescope's precise star positions, motions and velocities.\n- Shu distribution function: a mathematical model of how stars are distributed in velocity within a rotating disc, used to fit the data.\n- Galactic bar and spiral arms: non-circular structures whose gravitational pull can make stars' motions deviate from pure circles; the paper models their effect.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Recent measurements of the Milky Way rotation curve from giant stars suggest a steep decline beyond 19 kpc, with important implications for the mass of the Galactic halo. I aim to measure the circular velocity curve of the Milky Way out to the largest Galactocentric radii accessible with classical Cepheids in Gaia DR4 and to determine how rapidly the circular speed falls in the outer disc. I combine mid-infrared distances with Gaia DR4 astrometry and line-of-sight velocities for 1893 classical Cepheids. I fit their in-plane velocities with a Shu distribution function, allowing for local variations in the circular speed while fitting the Solar position and motion. I use backward orbit integrations to model the response to a rotating bar and spiral arms. With the GRAVITY and Sgr A* priors, I obtain a local circular speed of $230.8^{+1.2}_{-1.0}\\,\\mathrm{km\\,s^{-1}}$. The circular speed rises by $8.0\\pm1.1\\,\\mathrm{km\\,s^{-1}}$ between 10.5 and 13 kpc and falls by $14.6^{+2.8}_{-2.9}\\,\\mathrm{km\\,s^{-1}}$ between 13 and 19 kpc. Both features persist when I relax the Solar priors or include the bar and spiral arms. At 22 kpc the reference axisymmetric model yields $v_{\\mathrm{c}}=222.5^{+4.8}_{-5.1}\\,\\mathrm{km\\,s^{-1}}$. The Cepheids favour a relatively high circular speed in the outer disc and show little evidence for the onset of a Keplerian decline near 19 kpc. The small number of stars beyond 20 kpc limits the precision with which I can measure the slope there.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.29513",
+   "title": "Shape, kinematics, and cores of cosmologically motivated dry major merger remnants with supermassive black hole binaries",
+   "url": "https://arxiv.org/abs/2612.29513",
+   "authors": [
+    "Thibaut L. Fran\\c{c}ois",
+    "Alessia Gualandris",
+    "Nader Khonji"
+   ],
+   "label": "arXiv:2612.29513v1",
+   "primary_category": "astro-ph.GA",
+   "date": "2026-12-21",
+   "summary": {
+    "one_liner": "High-resolution N-body simulations of 28 cosmologically motivated dry major galaxy mergers, with and without supermassive black hole binaries, quantify how much stellar mass the binaries eject from galaxy cores and which observable proxies track that ejection.",
+    "plain": "Giant elliptical galaxies often have dim, flattened centres, which may be caused by a pair of massive black holes at their heart flinging stars outward as they spiral together. This paper uses computer simulations of 28 galaxy collisions, run with and without the black holes, to measure how many stars the black hole pair removes. It finds that the merger's own geometry shapes the galaxy as a whole, while the black hole pair mainly enlarges the core, and that a combined set of observable measures estimates the ejected mass better than the usual single-profile method.",
+    "why": "Estimating how much stellar mass black hole binaries eject is a way to read the merger history of galaxy centres from observations, so a more reliable estimator could help interpret real galaxy cores. The text does not show how the results compare with real observed galaxies, so their observational impact remains to be tested.",
+    "background": "- Elliptical galaxies: massive, mostly old star systems; \"dry\" mergers combine them without much new gas.\n- Supermassive black hole (SMBH) binary: two black holes, each millions to billions of times the Sun's mass, orbiting each other after their host galaxies merge.\n- Core: the dimmer, flatter central region of a galaxy, where stars have been pushed out.\n- N-body simulation: a computer model that tracks many gravitating particles (stars, dark matter, black holes) over time.\n- Sérsic profile: a standard mathematical curve describing how starlight falls off with distance from a galaxy's centre.\n- Eccentricity of an encounter: how elongated (radial versus circular) the orbit of the two merging galaxies is.\n- Influence radius: the region around a black hole within which its gravity dominates the motion of stars.\n- Anisotropy and prolateness: whether stars move mostly radially or tangentially, and how elongated (cigar-shaped) the galaxy is.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Stellar cores in massive elliptical galaxies may record the action of supermassive black hole (SMBH) binaries, but reconstructing how much stellar mass these binaries eject remains challenging: the original density profile is unknown, and the galaxy merger itself redistributes stars. We investigate this ambiguity using high-resolution $N$-body simulations of 28 cosmologically motivated, low-redshift dry major mergers, with progenitor structures and orbits drawn from IllustrisTNG. Matched simulations with and without SMBHs isolate the binaries' contribution to central stellar depletion. The initial encounter eccentricity governs the remnants' global structure: more radial mergers produce more prolate, more slowly rotating and more radially anisotropic galaxies, with flatter central profiles. SMBH binaries leave the global structure largely unchanged, but enlarge cores and make the centre less prolate and tangentially anisotropic. Because the progenitors already have shallow central profiles, core flattening alone is a poor diagnostic of binary scouring. Core radii ($R_{\\rm b} \\simeq 0.2$-$2$ kpc) scale nearly linearly with the binary influence radius as $R_{\\rm b} \\propto r_{\\rm inf}^{1.09\\pm0.14}$, and increase with binary mass as $R_{\\rm b} \\propto M_{\\rm bin}^{0.66\\pm0.19}$. The inferred ejected mass ($0.25$-$1.7\\,M_{\\rm bin}$) increases approximately linearly with binary mass and rises with encounter eccentricity. Conventional S\\'ersic-based mass deficits can substantially overestimate this mass and correlate only weakly with it ($R^2=0.38$). Combining the mass deficit with stellar velocity dispersion, effective radius and inner density slope improves the fit to $R^2=0.75$, providing an observationally accessible estimator of stellar ejection and a firmer basis for interpreting the signatures of SMBH binaries in galaxy cores.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.27396",
    "title": "A New Astrometric Reference Frame for Measuring Precession of Stellar Orbits Around the Supermassive Black Hole at the Galactic Center: Leveraging the Strengths of W. M. Keck Observatory Adaptive Optics, Hubble Space Telescope, and GAIA",
@@ -1075,55 +1119,6 @@
     "why": "The measurements are said to match Gaia DR3 and HST studies while reaching about 1.5 magnitudes deeper than Gaia, which matters for studying faint bulge stars in crowded fields. The authors also note that the LSST camera uses the same CCD technology, so the calibration approach may help future Rubin Observatory work; the text does not show how far this method generalises beyond this single field."
    },
    "abstract": "A complete characterization of the Galactic bulge stellar populations could offer important clues on the formation and evolution of our Galaxy. However, most bulge fields are hampered by high stellar crowding, strong interstellar extinction, and by heavy contamination from foreground disk stars. We aim to derive proper motions (PMs) towards the Baade's window by using DECam observations, extending kinematic studies of the Galactic bulge below the turn-off to a much larger field of view. We combined three datasets observed with DECam in the $r$-band spanning a ${\\sim}$ 10-year baseline. As a pilot study, we only analyzed the field covered by a single detector. We developed an astrometric calibration pipeline that corrects for the DECam tree-ring pattern and residual distortions, tying all positions to the Gaia DR3 reference frame, and used them to derive PMs. We isolated the bulge population through a strict cut in $μ_{\\ell^\\ast}$, refined with a Gaia DR3 parallax selection. We measured PMs for $48\\,239$ stars in the pilot field, with a median uncertainty of $0.65$ mas yr$^{-1}$ at $r_0<18$ mag. Our PMs agree closely with Gaia DR3, and reaches ${\\sim}1.5$ magnitudes deeper than Gaia and a comparable depth to VIRAC2 in terms of relative completeness. We found velocity dispersions along Galactic longitude and latitude of $σ_{μ_{\\ell^\\ast}}=2.76\\pm0.03$ mas yr$^{-1}$ and $σ_{μ_b}=2.49\\pm0.02$ mas yr$^{-1}$ for the Galactic bulge, consistent with HST studies. We estimated a foreground contamination of ${\\sim}14\\%$ before any kinematic selection. The cleaned color-magnitude diagram reaches below the main-sequence turnoff, and shows no evidence for a large population younger than ${\\sim}4$-$5$ Gyr in this field. Moreover, since the LSST camera shares the same CCD technology as DECam, this work offers a valuable precursor for crowded-field astrometry in the Rubin era.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.26550",
-   "title": "Chemical Cartography Across Time: The Age-Dependent Chemical Structure of the Milky Way with a Homogeneous Sample of 580,000 Giants from Five Surveys",
-   "url": "https://arxiv.org/abs/2611.26550v1",
-   "authors": [
-    "Jeff Shen",
-    "Neige Frankel",
-    "David W. Hogg",
-    "Joshua S. Speagle",
-    "Shirley Ho"
-   ],
-   "label": "arXiv:2611.26550v1",
-   "primary_category": "astro-ph.GA",
-   "date": "2026-11-20",
-   "summary": {
-    "ai": true,
-    "background": "- Galaxy disk: the flat, spinning part of the Milky Way where most stars, including the Sun, sit.\n- Giant stars: evolved, bright stars whose light can be measured across large distances, which makes them useful for mapping.\n- Metallicity ([Fe/H]): the share of elements heavier than hydrogen and helium in a star, here measured through iron relative to hydrogen. Stars formed later usually have more of it.\n- Radial gradient: how a quantity changes with distance from the galactic centre, quoted here in dex per kiloparsec (dex is a logarithmic unit; a kiloparsec is about 3,260 light-years).\n- Alpha elements ([Mg/Fe]): a chemical ratio used to separate the older, puffier thick disk (high-alpha) from the younger thin disk (low-alpha).\n- Inside-out formation: the idea that the inner disk formed first and the outer disk later.\n- Radial migration: stars drifting from their birthplace to other radii over time.\n- Spectroscopic survey: a project that measures the light spectrum of many stars to infer their temperature, composition and other properties.",
-    "difficulty": "research-level",
-    "one_liner": "Using about 580,000 giant stars from five spectroscopic surveys, placed on one consistent parameter scale, the paper maps how the Milky Way's radial metallicity gradient and [Mg/Fe] gradient vary with stellar age.",
-    "plain": "The paper asks how the chemical makeup of our Galaxy varies from its centre outward, and whether that pattern has changed over time. The authors combined star measurements from five large sky surveys, all put on one common scale with one model, so their ages and element measurements can be compared directly. They report that the outward change in iron-to-hydrogen content is gentle for the youngest stars, steepest for stars of roughly 5 to 6 billion years, and nearly flat for the oldest stars.",
-    "why": "The result constrains how the Milky Way's disk built up, which matters for models of galaxy formation in general. The authors interpret it as consistent with inside-out growth, with the oldest stars possibly formed in a well-mixed disk or moved by radial migration; the text does not settle which explanation is right."
-   },
-   "abstract": "Mapping the distribution of elements in the Milky Way and understanding how that distribution has changed over time can give us insight into the formation and evolution of our Galaxy. Here we use homogeneously estimated atmospheric parameters, elemental abundances, distances, and ages for ~580,000 giants from five major spectroscopic surveys---all simultaneously placed on a single, self-consistent scale by one model---allowing us, for the first time, to use a large sample of stars with uniform labels and ages that cumulatively span much of the disk to trace how the metallicity structure of the Milky Way depends on stellar age. Our chrono-chemical analysis shows that the radial metallicity gradient of the disk depends non-monotonically on age: it is shallow for the youngest stars, steepening to a maximum of ~-0.07 dex/kpc at intermediate ages (~5-6 Gyr), and flattening to near zero for the oldest stars. This \"U-shaped\" age dependence is driven largely by the low-alpha (thin-disk) population, with the high-alpha (thick-disk) sequence having weak gradients at all ages. In contrast to [Fe/H], the radial [Mg/Fe] gradient is weak (<~0.01 dex/kpc) at all ages. Together, these trends are consistent with an inside-out formation scenario in which the gradient of the star-forming gas has flattened over at least the last ~6 Gyr, while the near-zero gradient of the oldest stars reflects their formation in a well-mixed disk, efficient radial migration, or both.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.25355",
-   "title": "The Cosmic Infrared Background from Population III.1 Supermassive Stars and Black Holes",
-   "url": "https://arxiv.org/abs/2611.25355v1",
-   "authors": [
-    "Emir Tataroglu",
-    "Jonathan C. Tan",
-    "Rosalia D. O'Brien",
-    "Devesh Nandal"
-   ],
-   "label": "arXiv:2611.25355v1",
-   "primary_category": "astro-ph.GA",
-   "date": "2026-11-20",
-   "summary": {
-    "ai": true,
-    "background": "- Cosmic infrared background (CIB): the diffuse glow of infrared light from all sources over cosmic history, which is hard to separate into individual sources.\n- Population III stars: the first generation of stars, made of pristine hydrogen and helium with no heavier elements.\n- Supermassive black hole (SMBH): a black hole with millions to billions of times the Sun's mass, found at the centres of large galaxies.\n- Seeding: the idea that early black holes grew from smaller \"seed\" black holes formed from collapsing early stars.\n- Dark matter annihilation heating: dark matter particles colliding and releasing energy, which can keep early gas clouds hot and stop them fragmenting into small stars, allowing very massive stars to form.\n- Eddington ratio: how fast a black hole is accreting matter compared with the maximum rate its radiation pressure allows; 0.01 means accreting at about 1% of that limit.\n- Redshift z: a measure of distance and lookback time; z of about 6 to 20 corresponds to the first few hundred million to about a billion years after the Big Bang.\n- Lyman-alpha: a specific ultraviolet/optical emission line of hydrogen that can be scattered by neutral hydrogen in intergalactic space.",
-    "difficulty": "research-level",
-    "one_liner": "This paper models the cosmic infrared background expected from a hypothesized Pop III.1 pathway in which supermassive primordial stars, heated by dark matter annihilation, seed early supermassive black holes, and tests the predicted background against existing observational limits.",
-    "plain": "The paper asks how much faint infrared light the universe should contain if the first giant black holes formed from enormous early stars powered partly by dark matter. The authors model light from those stars, from the black holes' accretion disks, from surrounding glowing gas, and from hydrogen Lyman-alpha radiation scattered through the neutral gas between galaxies. They then compare the totals with existing measurements of this background.",
-    "why": "Measurements of the infrared background are a rare indirect check on very early star and black hole formation that is hard to see directly. The text says the stellar part of the signal in its fiducial model is under 1% of existing measurements, while black hole accretion could be larger at average Eddington ratios near 0.01, and current data limit that ratio to about 0.3 or less. Whether this scenario holds up depends on the underlying model of Petkova et al. (2026), which this text does not evaluate."
-   },
-   "abstract": "We investigate the cosmic infrared background (CIB) that is expected to arise from the Population (Pop) III.1 supermassive black hole (SMBH) formation scenario, which involves early SMBH seeding via supermassive primordial star formation enabled by dark matter annihilation heating. We model the emission from Pop III.1 supermassive stars, including their growth phase, flash ionization phase, and early black hole accretion phase, as well as accompanying emission from lower-mass Pop III.2 stars. The CIB is composed of stellar and SMBH accretion disk continuum radiation, nebular continuum emission, and Ly$α$ radiation redistributed through scattering in the neutral intergalactic medium. Based on the feedback regulated Pop III.1 model of Petkova et al. (2026), our fiducial model assumes $\\sim 10^5\\,M_\\odot$ Pop III.1 stars forming by $z_{\\rm flash}=20$ with a comoving number density of $\\sim0.2\\,{\\rm cMpc}^{-3}$. For this model, the combined stellar contribution is less than $1\\%$ of existing direct and diffuse CIB measurements. However, the contribution to the CIB from $z\\sim6-20$ SMBH accretion is expected to be larger than the Pop III.1 stellar component for average Eddington ratios $λ_{\\text{Edd}} \\sim 0.01$. Latest CIB observations place constraints of $λ_{\\text{Edd}} \\lesssim 0.3$ for the fiducial Pop III.1 model during these epochs.",
    "source": "arxiv"
   }
  ]

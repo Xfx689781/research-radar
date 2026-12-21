@@ -1,7 +1,59 @@
 {
  "slug": "computer-vision",
- "updated": "2026-12-20",
+ "updated": "2026-12-21",
  "papers": [
+  {
+   "uid": "arxiv:2612.30523",
+   "title": "VideoAHE: Annotation-Free Harness Evolution for Multi-Task Video Understanding",
+   "url": "https://arxiv.org/abs/2612.30523",
+   "authors": [
+    "Wenhao Zhang",
+    "Jiaqi Ma",
+    "Yuxuan Chen",
+    "Kuanwei Lin",
+    "Ge Li"
+   ],
+   "label": "arXiv:2612.30523v1",
+   "primary_category": "cs.CV",
+   "date": "2026-12-21",
+   "summary": {
+    "one_liner": "VideoAHE is a framework that uses a coding agent to evolve the surrounding \"harness\" (the scaffolding around a multimodal LLM) for video question answering, temporal grounding, and retrieval, using only unannotated videos and a two-stage explore-then-validate loop.",
+    "plain": "Video AI systems rely on a large language model plus extra scaffolding code that decides how the video is processed and what the model sees. This paper proposes a way to automatically improve that scaffolding without human-labeled answers: it creates its own checkable tasks from raw videos, tries changes, and keeps only the ones that pass new validation tasks. The authors report that the improved versions beat their starting versions on several outside benchmarks, under the same input-token budget.",
+    "why": "Automatically tuning the scaffolding around AI models without labeled data could reduce the manual effort needed to adapt video systems to new tasks. The text reports gains on benchmarks not used during evolution, but it does not show how large the gains are or how the method compares with other approaches beyond the baselines it names, so its broader significance is still unclear.",
+    "background": "- MLLM (multimodal large language model): an AI model that takes in images or video along with text.\n- Harness: the surrounding code and procedures (e.g., how frames are sampled, prompts are built, or tools are called) that wrap a model.\n- Coding agent: an AI that writes and edits code, here used to propose changes to the harness.\n- Temporal grounding: finding the time segment in a video that matches a text description.\n- Retrieval: searching a video collection for clips matching a query.\n- Seed: the starting harness version that evolution begins from.\n- Token budget: a cap on how much text/visual input the model is allowed to consume, kept equal to the seeds for fair comparison.\n- Overfitting: tuning too closely to one dataset so gains do not transfer to others.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "The performance of multimodal large language model (MLLM) systems on video understanding depends on both the model and its harness. Recent work employs a coding agent to iteratively propose, evaluate, and retain harness variants. However, current methods face three limitations: overfitting to a single pre-selected dataset, yielding dataset-specific rather than generalizable gains; lacking prior knowledge to navigate vast search spaces and open-world exploration; and retaining revisions whenever repairs outnumber regressions, regardless of actual capability gains. To address these issues, we propose VideoAHE, a framework that evolves video harnesses directly from unannotated videos. For video question answering, temporal grounding, and retrieval, it automatically generates and verifies evidence-grounded tasks from raw videos. Evolution then proceeds in two stages: an exploration stage actively interacts with the open world, examining the impact of individual component modifications before committing to an evolution direction, and an evolution stage retains a revision only if it passes newly generated validation tasks. Across all three tasks, the evolved harnesses consistently outperform their seeds on multiple external benchmarks never used during evolution, under a cumulative input-token budget matched to the seeds. These results demonstrate the effectiveness and generalizability of VideoAHE for harness evolution.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.30465",
+   "title": "Learning Spatial-Pyramid Visual Representations for Autoregressive Image Generation",
+   "url": "https://arxiv.org/abs/2612.30465",
+   "authors": [
+    "Jinhua Zhang",
+    "Leheng Zhang",
+    "Wei Long",
+    "Zihong Zhang",
+    "Xinchun Ji",
+    "Xun Jiang",
+    "Shuhang Gu"
+   ],
+   "label": "arXiv:2612.30465v1",
+   "primary_category": "cs.CV",
+   "date": "2026-12-21",
+   "summary": {
+    "one_liner": "The paper proposes a multi-scale \"spatial pyramid\" 1D token representation for images, paired with a context model that generates global tokens causally and predicts finer regional levels in parallel, and reports a gFID of 1.21 on ImageNet 256×256 using 19 sequential decoding steps for its large model.",
+    "plain": "The paper is about how computers build pictures one piece at a time. It organizes the compressed pieces of an image so that broad, whole-picture information comes first and finer, local details follow in groups, rather than generating every piece in a single strict order. Using this layout, the authors report that their large model produces ImageNet images with a gFID score of 1.21 (lower is better) while needing only 19 sequential steps.",
+    "why": "It offers a concrete way to cut the number of sequential steps needed for autoregressive image generation while keeping all latent tokens, which matters for generation speed. The text does not compare this against other methods in detail, so its standing relative to competing approaches is unclear from this excerpt alone.",
+    "background": "- Autoregressive generation: producing output one piece at a time, with each piece conditioned on earlier ones (the same idea behind language models, applied to images).\n- Tokenizer: a model that compresses an image into a short sequence of discrete \"tokens\" and can reconstruct the image from them.\n- Latent tokens: the compressed codes that represent the image internally.\n- Spatial granularity: how coarse or fine a region is, e.g., a whole image versus small patches.\n- gFID: a standard score comparing the statistics of generated images to real ones; lower means closer to real.\n- Classifier-free guidance: a sampling trick that steers generation toward a condition (such as a class label) to improve quality.\n- Sequential decoding steps: the number of rounds needed to generate the image; fewer rounds means faster generation.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Autoregressive image generation relies on two coupled components: visual token representation and token distribution modeling. Many existing tokenizers preserve spatial correspondence through single-scale grids or aggregate global information with flat sequences, leaving the organization of tokens across spatial granularities largely unexplored. Although end-to-end training aligns representation learning with generation objectives, it does not by itself determine how hierarchical visual information should be organized for conditional prediction. We introduce a spatial-pyramid 1D visual representation that organizes global tokens and regional tokens at multiple spatial granularities within a single 1D sequence. The corresponding context model generates global tokens causally and predicts each regional level in parallel, conditioned on all coarser groups, yielding a global-to-local factorization. This factorization retains all latent tokens while reducing sequential decoding depth compared with token-wise prediction. We jointly optimize the tokenizer and context model so that the learned representation adapts to the proposed factorization. With distribution-alignment post-training and classifier-free guidance, our large model achieves a gFID of 1.21 on ImageNet at $256\\times256$ resolution using 19 sequential decoding steps.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.29408",
    "title": "AutoCV-Bench: Can Frontier Models Autonomously Solve Computer Vision Problems?",
@@ -840,55 +892,6 @@
     "why": "Many medical AI tasks have little labelled data, so methods that learn useful features without labels could matter in clinical research. The text reports results on a few datasets, but it does not show how well the approach would hold up in routine clinical use, so its wider significance is still to be tested."
    },
    "abstract": "Learning representations of visual images is a challenging task. It requires extracting abstract patterns from high-dimensional data without explicit supervision. This becomes pronounced with 3D MR imaging due to sparse features, higher dimensional inputs, and smaller datasets. Many state-of-the-art representation learning algorithms successfully rely on transformers and diffusion-based architectures. However, these methods struggle with smaller datasets. In effect, solution methods relax the problem by slicing 3D volumes and solving the problem for 2D medical imaging, resulting in a loss of spatial 3D information. We present R2RG, a representation learning method based on Convolutional Neural Networks (CNNs), with Generative Adversarial Networks (GANs) honing the reconstruction task. Our key insights lie in exploiting architectural biases in 3D CNNs, combined with data-efficient auto-encoding GANs and a composite loss function to enhance reconstruction fidelity and stabilize training. Our experiments on three standard datasets and a locally collected dataset show that R2RG not only achieves superior performance but also generalizes to heterogeneous and smaller datasets. Furthermore, representations learned with R2RG outperform those learned with contrastive-based representation learning methods on Parkinson's and Alzheimer's disease classification. Our work demonstrates that reconstruction-based representation learning is a promising direction for 3D medical imaging under limited data availability.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.26262",
-   "title": "Digitization of Analogue Gauges using Computer Vision",
-   "url": "https://arxiv.org/abs/2611.26262v1",
-   "authors": [
-    "Erico Kayumba Mutonkole",
-    "Olasupo Ajayi",
-    "Omowunmi Isafiade"
-   ],
-   "label": "arXiv:2611.26262v1",
-   "primary_category": "cs.CV",
-   "date": "2026-11-20",
-   "summary": {
-    "ai": true,
-    "background": "- Analogue gauge: a dial with a needle that shows a measured value, such as pressure in BAR (a unit of pressure).\n- Computer vision: methods that let computers extract information from images.\n- OpenCV and Scikit-Image: standard software libraries for image processing; here they are used for traditional, hand-designed steps.\n- Deep learning: training a neural network on many examples instead of writing rules by hand.\n- ResNet18 and VGG19: two named neural network designs; ResNet uses \"residual\" shortcut connections, which the authors credit for their result.\n- Data augmentation: creating extra training images by altering existing ones (rotating, adjusting brightness, etc.).\n- Industry 5.0: a term for factory strategies that combine automation with human-centred goals.",
-    "difficulty": "intermediate",
-    "one_liner": "The paper compares three hybrid pipelines (OpenCV with Scikit-Image, OpenCV with ResNet18, OpenCV with VGG19) for automatically reading 0-10 BAR pressure gauges from images, using a 1,848-image dataset built from web scraping, synthetic generation, and augmentation.",
-    "plain": "Many factories still use dial-style pressure gauges that people read by eye, which is slow and prone to mistakes. This paper tests whether a computer can read these dials from photos, comparing three methods on a set of pressure gauge images. The reported result is that a deep learning model called ResNet18 reached 97.3% accuracy, while the other two methods reached about 64%.",
-    "why": "Automatic reading of old analogue instruments could let factories monitor equipment without retrofitting new sensors, which is a practical concern for industrial automation. The text does not say how the accuracy was measured, how the images were split for testing, or how well the results hold for real plant gauges, so the size of the gain should be treated as provisional."
-   },
-   "abstract": "Analogue gauges remain prevalent in manufacturing industries for measuring physical quantities, yet manual monitoring by operators introduces human error and operational inefficiency. This research developed and evaluated an automated gauge reading system using computer vision and deep learning techniques. Three hybrid approaches were implemented and compared: OpenCV with Scikit-Image (traditional computer vision), OpenCV with ResNet18, and OpenCV with VGG19 (deep learning approaches). A comprehensive dataset of 1,848 pressure gauge images (0-10 BAR range) was curated through web scraping, synthetic generation, and augmentation techniques. The experimental results demonstrate that ResNet18 significantly outperforms the alternatives, achieving an accuracy of 97.3%, compared to VGG19's 64.4% and Scikit-Image's 63.8%. The study validates the effectiveness of residual learning architectures for industrial gauge digitization, providing a robust foundation for Industry 5.0 automation applications.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.25847",
-   "title": "TrajCal: Trajectory-Calibrated Time Schedules for Few-Step Flow Sampling",
-   "url": "https://arxiv.org/abs/2611.25847v1",
-   "authors": [
-    "Junchi Zhang",
-    "Zihan Gu",
-    "Jiangcan Jia",
-    "Lulu Zhao",
-    "Wenbo Su",
-    "Hua Zhang"
-   ],
-   "label": "arXiv:2611.25847v1",
-   "primary_category": "cs.CV",
-   "date": "2026-11-20",
-   "summary": {
-    "ai": true,
-    "background": "- Flow matching: a way of training generative models that turns noise into an image or video by following a learned path over time.\n- Sampling steps: generation solves this path in many small increments; each increment needs a full neural network pass, so fewer steps means less compute.\n- Time schedule: the list of time points at which the steps are taken; changing it changes the result without retraining.\n- Few-step sampling: generating with a small number of steps, which is fast but can distort the output.\n- Scatter search: a general optimization method that combines and refines a population of candidate solutions.\n- Fidelity to a reference: how closely the fast output matches the output of a slow, many-step run.",
-    "difficulty": "research-level",
-    "one_liner": "TrajCal is a training-free method that uses scatter search to find one fixed time schedule for few-step flow-matching sampling, chosen to keep outputs closer to a many-step reference for image and video generation.",
-    "plain": "Modern AI image and video generators build their output by taking many small steps, and each step runs a large neural network, which is slow. This paper looks at how to take fewer steps without the result drifting away from what the slow, full-length process would produce. The authors search for a good fixed set of step timings, reuse it on new inputs, and report higher fidelity to the reference at low step budgets.",
-    "why": "Faster generation at similar quality matters for making these models cheaper to run. The text reports gains against baselines, but only in the abstract, so the size and consistency of those gains are not yet clear from this summary alone."
-   },
-   "abstract": "Flow matching enables high-quality image and video generation, but its iterative sampling process requires repeated evaluations of large neural networks. Existing few-step methods can distort the output and reduce its agreement with a many-step reference. We propose TrajCal, a training-free calibration framework for few-step sampling. Based on scatter search, a well-established metaheuristic for difficult optimization problems, TrajCal starts with diverse seed schedules, deforms and combines these candidates, and selects one fixed schedule by final output fidelity for reuse on new inputs. For both image and video generation, TrajCal achieves higher reference fidelity than all compared baselines at low evaluation budgets while maintaining competitive visual quality. The search is effective even with randomly generated seeds, while trajectory-based seeds further improve fidelity. For cross-style generalization, photography-calibrated schedules also improve fidelity on unseen image styles.",
    "source": "arxiv"
   }
  ]

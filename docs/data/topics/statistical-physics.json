@@ -1,7 +1,50 @@
 {
  "slug": "statistical-physics",
- "updated": "2026-12-20",
+ "updated": "2026-12-21",
  "papers": [
+  {
+   "uid": "arxiv:2612.31234",
+   "title": "Postselection in Thermal Correlations: The Sign of Spin Influence in the Ising Model at Fixed Temperature",
+   "url": "https://arxiv.org/abs/2612.31234",
+   "authors": [
+    "Ryu Hayakawa"
+   ],
+   "label": "arXiv:2612.31234v1",
+   "primary_category": "quant-ph",
+   "date": "2026-12-21",
+   "summary": {
+    "one_liner": "The paper shows that deciding whether two spins in the zero-field Ising model are more likely to agree or disagree is complete for postselected classical computation (Promise-PostBPP), with a complexity phase transition at the tree uniqueness threshold on cubic graphs.",
+    "plain": "The paper asks a simple question about a model of magnets: if you fix the temperature, are two chosen magnetic spins more likely to point the same way or opposite ways? The authors prove that answering this is computationally hard in a specific technical sense, matching a class of problems that require \"postselection,\" meaning conditioning on a rare outcome. They also find that on cubic graphs the difficulty switches on at the same temperature where the model's long-range behaviour changes.",
+    "why": "It links a concrete physics question about phase transitions to the complexity classes that govern what efficient computers, classical or quantum, can do. The text suggests that efficient sampling would imply PostBPP = BPP or PostBPP within BQP, which are unlikely-to-be-collapsed statements, but the broader implications beyond this framework are not addressed in the text.",
+    "background": "- Ising model: a grid or graph of spins, each pointing up or down, with pairwise couplings that favour agreement or disagreement.\n- Inverse temperature beta: higher beta means colder and more ordered behaviour.\n- Zero-field: no external magnetic field biases the spins.\n- Spin influence: the difference in the chance two specified spins agree versus disagree.\n- Gibbs uniqueness / tree uniqueness: a threshold where the influence of distant spins on a given spin fades out; on the infinite cubic tree it sits at beta = (1/2) log 3.\n- Complexity classes: BPP (efficient randomized computation), BQP (efficient quantum computation), and PostBPP (randomized computation with postselection on rare events).\n- Promise problem: a decision problem where inputs are guaranteed to be either clearly yes or clearly no, separated by a gap.\n- Completeness: a problem is hardest within its class.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "We study the complexity of determining the sign of spin influence in the zero-field Ising model (equivalently, whether two specified spins are more likely to agree or to disagree). We establish completeness results for postselected classical computation and a computational phase transition coinciding with the tree uniqueness threshold. (i) At inverse temperature $\\beta=1$, the problem is Promise-PostBPP-complete for every fixed promise gap on graphs of bounded degree with couplings $J_e\\in\\{-1,+1\\}$. (ii) Completeness holds even on regular graphs of fixed degree with $J_e=-1$ on every edge and influence of magnitude at least $0.98$. (iii) On cubic graphs with $J_e=-1$, we establish a computational phase transition that coincides with the Gibbs uniqueness transition on the infinite cubic tree. For $\\beta\\le\\beta_c=\\frac{1}{2}\\log 3$, a deterministic polynomial-time algorithm determines the sign of a single influence for every fixed promise gap. For each $\\beta>\\beta_c$, the problem is Promise-PostBPP-complete for some fixed gap under randomized reductions. Our reduction encodes postselection on a possibly exponentially rare event in an unconditional two-spin correlation. In (ii), one Gibbs sample suffices even with total variation error $0.1$. Efficient classical sampling would thus imply $\\mathsf{PostBPP}=\\mathsf{BPP}$, and efficient quantum sampling would imply $\\mathsf{PostBPP}\\subseteq\\mathsf{BQP}$.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.31354",
+   "title": "Bypassing slow metastable relaxation by shaping quantum fluctuations",
+   "url": "https://arxiv.org/abs/2612.31354",
+   "authors": [
+    "Kilian Seibold",
+    "Sayak Ray"
+   ],
+   "label": "arXiv:2612.31354v1",
+   "primary_category": "quant-ph",
+   "date": "2026-12-21",
+   "summary": {
+    "one_liner": "In an unbalanced open Dicke model near a dissipative first-order phase transition, shaping the initial quantum fluctuations (including squeezing the cavity vacuum) lets the system settle into its stationary phase populations directly, bypassing slow metastable switching and producing a strong Mpemba effect.",
+    "plain": "The paper studies a light-matter system (atoms coupled to a leaky cavity) that can get stuck in one of two temporarily stable states, and it can take a very long time to switch between them. The authors show that changing the shape of the random quantum fluctuations present at the start can decide which state the system falls into, so it reaches its final balance quickly instead of waiting for slow switching. They also report that this start-point choice can make a system that begins farther from the final state settle faster than one that begins closer, which is the Mpemba effect.",
+    "why": "The idea that the starting fluctuations, not just the average starting point, control which state wins offers a new handle on slow relaxation in open quantum systems. The text does not say how far the approach extends beyond this model, so its wider relevance is uncertain.",
+    "background": "- Open quantum system: a quantum system exchanging energy with its environment, here through cavity loss.\n- Dicke model: atoms collectively coupled to one light mode of a cavity.\n- Dissipative first-order phase transition: an abrupt change between phases, driven by loss rather than temperature.\n- Metastable phase: a state that is locally stable but can eventually switch to another.\n- Basin of attraction: the set of starting conditions that evolve toward a given state.\n- Fully inverted configuration: all atoms in the excited state, an unstable point here.\n- Squeezing: reshaping quantum noise so it is less spread in one direction and more in another.\n- Mpemba effect: the counterintuitive case where a starting point farther from equilibrium relaxes faster.\n- Parity symmetry: invariance under a sign flip of the system's variables.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Near first-order dissipative phase transitions, rare switching between metastable phases can severely slow relaxation. We show that shaping initial quantum fluctuations can make these phases form directly with their stationary populations, bypassing slow relaxation without changing the switching rates. In the unbalanced open Dicke model, the basins of competing phases alternate in the two-dimensional unstable plane of the fully inverted configuration. This geometry makes phase selection sensitive to the shape of the fluctuations without shifting the mean initial configuration. At a tuned counter-rotating coupling, the inverted preparation relaxes on the fast time scale, whereas the initially closer atomic ground-state preparation remains limited by slow switching, realizing a strong Mpemba effect. Squeezing the initial cavity vacuum also eliminates slow relaxation at fixed system parameters. Parity symmetry suppresses the response linear in coherent displacements, giving rise to a quantum advantage: at fixed atomic inversion, the minimum initial photon number required for a small correction of the slow-mode amplitude scales quadratically with the correction for quantum states but linearly for classical states.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.27377",
    "title": "Landau theory of regularized neural networks: critical exponents and initialization",
@@ -742,50 +785,6 @@
     "why": "The work targets a stated limitation of current topological deep learning, namely that signals can only be raised or lowered one dimension per layer, so it may matter for modelling group interactions in data. The text reports only competitive benchmark performance, not superiority, so the practical gain is unclear from this abstract alone."
    },
    "abstract": "Topological Deep Learning (TDL) is designed to learn features associated not only with nodes but also with edges, triangles and higher dimensional simplices. However, most TDL approaches, being based on boundary operators and Hodge Laplacians, have the limitation that features and signals cannot be lifted or lowered across more than one dimension per layer. To overcome this limitation, in this work, we propose the adoption of the cup and cap products. Specifically, we formulate the Cup and Cap Topological Neural Network (CCNN), a topological deep learning architecture designed to learn node-based variables (or 0-cochains) by taking into account their many-body interactions (e.g. triangles) present in the data. We validate CCNN by assessing its performance on the TopoBench datasets, demonstrating its competitive performance with respect to other simplicial complex neural networks.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.26394",
-   "title": "Nonequilibrium Statistical Mechanics: Physical Concepts & Mathematical Tools",
-   "url": "https://arxiv.org/abs/2611.26394v1",
-   "authors": [
-    "Sagar Chakraborty"
-   ],
-   "label": "arXiv:2611.26394v1",
-   "primary_category": "cond-mat.stat-mech",
-   "date": "2026-11-20",
-   "summary": {
-    "ai": true,
-    "background": "- Equilibrium: a state where a system's large-scale properties no longer change over time, as with a cup of coffee reaching room temperature.\n- Statistical mechanics: explaining large-scale behavior by averaging over the huge number of tiny particles involved.\n- Nonequilibrium: any situation not in such a balanced state, including systems that flow, are driven, or are still relaxing.\n- Familiarity with equilibrium statistical mechanics is assumed by the notes.",
-    "difficulty": "intermediate",
-    "one_liner": "Informal lecture notes introducing core concepts and mathematical tools of classical nonequilibrium statistical mechanics, assuming prior knowledge of equilibrium statistical mechanics.",
-    "plain": "These are lecture notes about the physics of systems that are not settled into a steady, balanced state, such as systems that are still changing or are being driven by outside forces. The author says they aim to explain basic ideas and techniques used in this area, and to show how the same tools are applied beyond physics, in fields like biology, ecology, economics, and sociology. The author states that the material is a selection and presentation of known work, with no claim of originality.",
-    "why": "The text suggests the methods are being used as a common language for complex systems outside physics, which is why the notes may be useful to readers in those fields. The text does not give specific results or examples, so the actual reach of these tools in other fields cannot be judged from this excerpt alone."
-   },
-   "abstract": "As anything not in equilibrium is, by definition, nonequilibrium, there is no universally agreed-upon set of topics that can constitute an exhaustive presentation of nonequilibrium statistical mechanics. At the same time, nonequilibrium statistical mechanics has transcended traditional physics to become a powerful language for complex systems. Prompted by an enthusiastic curiosity about complex systems, these cursory lecture notes attempt to elucidate some introductory concepts and techniques used in classical nonequilibrium statistical mechanics, which find successful applications not only in foundational physics, but also across other fields such as biology, ecology, economics, and sociology. Except for the specific synthesis and presentation of the material, which assumes basic familiarity with equilibrium statistical mechanics, the author claims no originality.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.26228",
-   "title": "Attention Head Specialization: Phase Transitions in Sample Complexity",
-   "url": "https://arxiv.org/abs/2611.26228v1",
-   "authors": [
-    "Léo Catteau",
-    "O. Duranthon",
-    "Lenka Zdeborová"
-   ],
-   "label": "arXiv:2611.26228v1",
-   "primary_category": "cs.LG",
-   "date": "2026-11-20",
-   "summary": {
-    "ai": true,
-    "background": "- Attention head: a component of a transformer network that learns which other parts of the input to focus on.\n- BERT: a widely used pretrained language model based on transformers.\n- Phase transition: an abrupt qualitative change in behavior at a critical point, as with water freezing; here, a sudden change as data increases.\n- Sample complexity: how much training data is needed to learn something reliably.\n- Non-analyticity: a mathematical kink or jump in a smooth curve, which signals a phase transition.\n- High-dimensional solvable model: a simplified mathematical model with many parameters whose behavior can be computed exactly in a limit.\n- Simplicity bias: a tendency to learn simple features first and more complex ones later.\n- Online learning: training on data one example at a time as it arrives.",
-    "difficulty": "research-level",
-    "one_liner": "The paper studies how attention heads in transformers come to specialize as a function of training-set size rather than training time, showing in a solvable high-dimensional multi-head attention model that specialization appears as a genuine phase transition in sample complexity.",
-    "plain": "Large language models contain many \"attention heads,\" each of which can end up handling a different job, such as tracking grammar relations. Most prior work has looked at how this specialization unfolds over training time; this paper asks how it depends on how much data the model sees. The authors report that in BERT, heads specialized to syntactic relations appear as the dataset grows, and that in a simplified mathematical model the change is sharp, like a phase change in physics.",
-    "why": "It reframes head specialization as something governed by how much data is available, not only by training duration, which could inform how much data is needed before internal structure forms. The text does not establish how far these simplified-model results carry over to large real models, so that link remains open."
-   },
-   "abstract": "Attention heads specialize into distinct functions during training, often emerging in stages together with sharp changes in model behavior. While this phenomenon has mostly been studied as a function of training time, we ask how head specialization depends on the amount of available training data. Empirically, we find that heads specialized to syntactic relations in BERT emerge as the dataset size increases. We then study this phenomenon in a solvable high-dimensional model of multi-head attention and establish that, in this model, head specialization is a genuine phase transition in sample complexity, corresponding to a non-analyticity in the test error and other observables. Depending on data structure and regularization, specialization can follow uninformative head differentiation or occur through a cascade of phase transitions that progressively recover weaker latent features, providing a statistical form of simplicity bias. Finally, we relate these statistical transitions to the stagewise emergence of specialized heads during online learning, disentangling statistical from dynamical origins of head specialization.",
    "source": "arxiv"
   }
  ]

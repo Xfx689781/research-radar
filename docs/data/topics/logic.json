@@ -1,7 +1,51 @@
 {
  "slug": "logic",
- "updated": "2026-12-20",
+ "updated": "2026-12-21",
  "papers": [
+  {
+   "uid": "arxiv:2612.30913",
+   "title": "The Parametricity Axiom",
+   "url": "https://arxiv.org/abs/2612.30913",
+   "authors": [
+    "Jem Lord"
+   ],
+   "label": "arXiv:2612.30913v1",
+   "primary_category": "cs.LO",
+   "date": "2026-12-21",
+   "summary": {
+    "one_liner": "Proposes a single general parametricity axiom for dependent type theories and proof assistants, stating that all functions from certain large types L (including the universe U) to small types A are constant, and derives parametricity results such as automatic naturality from it.",
+    "plain": "This paper is about a rule that logicians could add to the foundations used by computer proof assistants, to reason about \"generic\" functions that work the same way on every type. Instead of building up special machinery for each case, the author proposes one general axiom. The text says it implies useful properties of sets and holds in many mathematical models.",
+    "why": "It offers a single, reusable assumption in place of case-by-case machinery for parametric polymorphism, which matters for how programs and proofs about generic functions are checked. The text does not say how widely it will be adopted, so its practical impact is uncertain.",
+    "background": "- Type theory: a formal system where every term has a type, used in proof assistants.\n- Dependent types: types that can depend on values, allowing very expressive statements.\n- Parametric polymorphism: functions that behave uniformly across all types, such as a function that returns its argument unchanged.\n- Parametricity: the principle that such generic functions must respect relations between types, which yields \"free\" theorems.\n- Naturality: a consistency condition saying a transformation commutes with structure-preserving maps.\n- Topos and presheaf category: advanced categorical settings that serve as models of logic.\n- Universe U: a type whose elements are themselves types.</background>\n<parameter name=\"difficulty\">research-level",
+    "difficulty": "",
+    "ai": true
+   },
+   "abstract": "A new approach to parametric polymorphism is proposed: postulating a single general-purpose parametricity axiom, which may be directly assumed in many dependent type theories and proof assistants. The parametricity axiom implies special properties of the category of sets; this enables the derivation of parametricity results inside the theory using elementary reasoning. These properties hold for a wide range of categories and imply results such as automatic naturality of transformations, correctness of impredicative encodings, and higher coherence properties for wild categories. The parametricity axiom has many models, including toposes, internal presheaf categories, $(\\infty,1)$-Grothendieck toposes, cubical assemblies, and internal presheaves of assemblies. The axiom states: for all small types $A : \\mathcal{U}$ and certain large types $L$ including $\\mathcal{U}$, all functions $L \\to A$ are constant.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.30601",
+   "title": "$\\mathfrak{b}_\\kappa$-scale sets in the higher Baire space",
+   "url": "https://arxiv.org/abs/2612.30601",
+   "authors": [
+    "Nick Chapman",
+    "Valentin Haberl",
+    "Micha{\\l} Pawlikowski"
+   ],
+   "label": "arXiv:2612.30601v1",
+   "primary_category": "math.LO",
+   "date": "2026-12-21",
+   "summary": {
+    "one_liner": "The paper studies b_κ-scale sets in higher descriptive set theory (uncountable κ with κ = κ^{<κ}), showing that consistently one such set can be a κ-union of κ-compact spaces, and that these sets are productively κ-Hurewicz.",
+    "plain": "This is research in set theory about special \"spaces\" of infinite sequences of numbers, generalized from the usual countable setting to larger infinite sizes. The authors look at how these spaces can be covered by simpler pieces, and they show that, under a large cardinal assumption, a certain kind of space can consistently be built as a union of compact pieces, which fails in the ordinary setting. The text gives the main claims but not the full proofs, so the details can't be checked from it.",
+    "why": "It addresses when the classical distinction between two covering properties (σ-compactness and the Hurewicz property) survives when we move to uncountable sizes, where the answer changes. Its relevance beyond set theory is unclear from the text alone.",
+    "background": "- Baire space: the set of all infinite sequences of natural numbers, with a standard topology.\n- Higher Baire space: the analogue built on an uncountable cardinal κ, using sequences of length κ.\n- Covering properties: ways of describing whether a space can be covered by countably many (or κ many) simpler pieces, such as compact sets.\n- σ-compact / Hurewicz: two classical covering notions; the Hurewicz property is weaker than σ-compactness in general, and b-scale sets are classical examples separating them.\n- Cardinal characteristics (here the bounding number b): measures of how sequences of functions can be dominated; a b-scale is a set built from an unbounded, well-ordered family.\n- Large cardinal assumption and consistency: the result holds in some models of set theory, not in all of them.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "We study properties of $\\mathfrak{b}$-scale sets in the setting of higher descriptive set theory of an uncountable cardinal $\\kappa = \\kappa^{<\\kappa}$. Such sets are classical examples of spaces separating the combinatorial covering properties of $\\sigma$-compactness and the Hurewicz property. Our main contribution is showing that, consistently, this is no longer the case in the generalized setting: we show that under a suitable large cardinal assumption, it is consistent that there exists a $\\mathfrak{b}_\\kappa$-scale set that is a $\\kappa$-union of $\\kappa$-compact spaces. In the process, we show that every $\\mathfrak{b}_\\kappa$-scale set is productively Hurewicz, as well as all of its $\\alpha$-th powers being $\\kappa$-Hurewicz for every $\\alpha < \\kappa$.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.29340",
    "title": "The large cardinal strength of co-well-poweredness in accessible categories",
@@ -696,48 +740,6 @@
     "why": ""
    },
    "abstract": "We study the computational strength of enumerations of generic and random sets, particularly its interplay with computing these `typical' sets. We show that, while enumerations of $2$-generics can compute $2$-generics, this fails at higher levels---every $3$-generic has an enumeration which computes no weak $3$-generic. The analogous statement holds for randoms---every weak $2$-random has an enumeration which computes no $1$-random. We then analyze the total degrees above a quasiminimal enumeration degree, showing certain restrictions as well as certain positive results on the possible Turing degrees in such a cone. This answers a question of Slaman and Sorbi, by showing that there are quasiminimals with no minimal Turing degrees above them. We also show that while every total degree above some quasiminimals compute dimension $1$ sets, the total degrees above any quasiminimal fail to be a subset of the PA degrees.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.26244",
-   "title": "Invariance and Expressiveness: Modal Variations",
-   "url": "https://arxiv.org/abs/2611.26244v1",
-   "authors": [
-    "Martin Otto"
-   ],
-   "label": "arXiv:2611.26244v1",
-   "primary_category": "cs.LO",
-   "date": "2026-11-20",
-   "summary": {
-    "ai": true,
-    "background": "- Modal logic: a logic with \"necessarily\" and \"possibly\" operators, read over graphs of states and transitions (Kripke structures).\n- Bisimulation: a back-and-forth matching between two state graphs such that matched states agree on their local facts and can mirror each other's moves; the two are then indistinguishable in the logic.\n- Bisimulation invariance: a property of a formula or query whose truth is unchanged by such matchings.\n- Expressive completeness: the claim that a logic can define every property of a given kind that has the relevant invariance.\n- van Benthem–Rosen characterisation: the theorem that, on finite structures, modal logic is exactly the bisimulation-invariant fragment of first-order logic.\n- Lindström theorem: a result saying a logic is maximal among logics satisfying certain abstract criteria.\n- Finite model theory: the study of logic restricted to finite structures, where many standard tools fail.",
-    "difficulty": "research-level",
-    "one_liner": "A survey-style overview of bisimulation invariance in modal logic, covering variant bisimulation notions, matching modalities beyond Kripke structures, and expressive completeness results in the style of van Benthem–Rosen and Lindström theorems.",
-    "plain": "This is a survey-style paper about when a formal language for describing systems (modal logic) can only tell apart situations that are \"the same\" under a particular kind of matching between them, called bisimulation. It reviews classical results and newer extensions, including variants of that matching and settings where the usual tools of finite model theory are hard to apply. The main theme is expressive completeness: showing that a logic captures exactly the properties that respect this matching, and that it is maximal in a suitable sense.",
-    "why": "The text is an abstract-level description, so the specific results are not shown here. It may matter to researchers in logic and computer science who use modal logic to model systems, since expressiveness limits tell you what a language can and cannot say about them."
-   },
-   "abstract": "This contribution focuses on bisimulation invariance as the hallmark of modal model theory and of modal modelling. It exemplifies traditional as well as more recent ramifications \\&\\ extensions of classical results -- involving variant modes of bisimulation equivalence and matching modalities also beyond plain Kripke structures, and emphasising especially the technical challenges in finite model theory and other non-elementary settings. Main results to be discussed revolve about the theme of expressive completeness phenomena: beside expressive completeness under bisimulation invariance in relation to first-order background logics, in the style of van Benthem--Rosen characterisations, this also concerns maximality results under criteria form abstract model theory, in the style of Lindstroem theorems.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.25799",
-   "title": "Computational trust as intuitionistic knowledge",
-   "url": "https://arxiv.org/abs/2611.25799v1",
-   "authors": [
-    "Ivo Pezlar"
-   ],
-   "label": "arXiv:2611.25799v1",
-   "primary_category": "cs.LO",
-   "date": "2026-11-20",
-   "summary": {
-    "ai": true,
-    "background": "- Intuitionistic logic: a version of logic in which a claim counts as known only when you have a constructive proof of it, not merely because its denial leads to contradiction.\n- Modal logic: an extension of ordinary logic with operators such as \"it is necessary that\" or, here, \"one trusts that.\"\n- Proofs-as-programs correspondence: the idea that a formal proof can be read as a program, and a program as a proof of its specification.\n- Verification: checking, by formal reasoning or testing, that a program meets its specification.\n- Fallible knowledge: knowledge that can turn out to be false, unlike infallible knowledge.",
-    "difficulty": "research-level",
-    "one_liner": "The paper argues that computational trust can be modeled as fallible intuitionistic knowledge grounded in verification, and gives a simple constructive modal logic with a trust modality, specified inferentially via proofs-as-programs.",
-    "plain": "The paper asks what it means to trust a computer program. Its answer is that trust can be treated as a kind of knowledge that rests on having verified the program, but that is open to being wrong. The authors build a small formal logic to capture this idea.",
-    "why": "The logic is designed so that verification leads to trust, but trust does not automatically lead to verification, which matches the everyday idea that one can rely on a program on good grounds and still be let down. The abstract does not say how this connects to practical software assurance or other applications, so that link is unclear from the text."
-   },
-   "abstract": "In this paper, we will argue that the notion of computational trust can be understood as a form of fallible intuitionistic knowledge grounded in verification. This approach naturally captures a key aspect of trust: it involves vulnerability. Specifically, it validates the principle that verification leads to trust but does not validate the opposite principle that trust leads to verification. Thus, we can trust on good grounds that some program will perform according to its specification but the program might still fail. We present a simple logic for capturing this notion of computational trust based on constructive modal propositional logic extended with a trust modality, which will be specified in an inferential fashion and by utilizing the proofs-as-programs correspondence.",
    "source": "arxiv"
   }
  ]

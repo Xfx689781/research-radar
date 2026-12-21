@@ -1,7 +1,56 @@
 {
  "slug": "optimization-control",
- "updated": "2026-12-20",
+ "updated": "2026-12-21",
  "papers": [
+  {
+   "uid": "arxiv:2612.31259",
+   "title": "Mirror-Prox for Episodic Mean-Field Games: Linear and Last-Iterate Convergence",
+   "url": "https://arxiv.org/abs/2612.31259",
+   "authors": [
+    "Antoine Guillou",
+    "Etienne Boursier",
+    "Alain Durmus",
+    "Eric Moulines",
+    "Antonio Ocello"
+   ],
+   "label": "arXiv:2612.31259v1",
+   "primary_category": "math.OC",
+   "date": "2026-12-21",
+   "summary": {
+    "one_liner": "A model-based entropic Mirror-Prox method, with conditional relative-entropy regularization, computes episodic finite-horizon mean-field Nash equilibria by solving a variational inequality over state-action measures, with last-iterate O(1/k) convergence under strong monotonicity and geometric convergence when the equilibrium has full support.",
+    "plain": "The paper studies how to compute a stable strategy for a game played by a very large population of similar players, where each player's best move depends on what the crowd is doing. The authors reformulate the search for this equilibrium as a different kind of mathematical problem and propose an iterative method that avoids a costly projection step found in some competing approaches. They prove that the method's final iterate approaches the equilibrium at a rate of order 1/k, and that the convergence becomes geometric (much faster) when the equilibrium uses every state and action.",
+    "why": "Estimating mean-field equilibria is described in the text as an important open challenge, and the method offers explicit updates and provable convergence guarantees under stated assumptions. The text does not say how it performs against other methods in experiments, and its assumptions (known transitions and costs, population-independent transitions, strong monotonicity) limit how far the results reach.",
+    "background": "- Mean-field game: a game with a very large number of players, each responding to the overall distribution of the population rather than to each individual.\n- Nash equilibrium: a strategy profile where no player gains by changing their own strategy alone.\n- Policy and state-action measure: a policy (rule for choosing actions) can be equivalently described by how often each state-action pair is visited; this correspondence is what the paper exploits.\n- Variational inequality: a general formulation of equilibrium problems as finding a point where a vector field points in a restricted direction.\n- Mirror-Prox: an iterative optimization/equilibrium-finding method that takes gradient-like steps measured by a divergence (here relative entropy) rather than plain distance.\n- Relative entropy: a measure of how different two probability distributions are, used here as a regularizer.\n- Last-iterate convergence: the guarantee applies to the most recent iterate, not an average of past iterates.\n- Exploitability: how much a player could gain by deviating from the current strategy; zero at equilibrium.\n- Full support: every state and action has positive probability under the equilibrium.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Mean-field games provide a tractable framework for modeling strategic interactions in large populations, with applications to crowd dynamics and competitive resource allocation. In this context, mean-field Nash equilibria provide stable strategy profiles. However, their estimation still remains an important challenge. In this paper, we tackle this problem by proposing a model-based entropic Mirror-Prox algorithm for discrete-time, finite-horizon games with finite state and action spaces, assuming known transition kernels and cost functions. Building upon the one-to-one correspondence between policies and state-action measures, we show that the equilibrium problem can be recast as a variational inequality in the state-action measure space. Using conditional relative entropy regularization, we derive explicit proximal updates that bypass the costly projections required by some alternative methods. Under population-independent transitions and strong monotonicity with respect to the state-action measure, we characterize the equilibrium to which Mirror-Prox converges. We establish an $O(k^{-1})$ last-iterate convergence rate to this equilibrium in both relative entropy and norm, which also yields an $O(k^{-1})$ bound on exploitability. When the limiting equilibrium has full support, these rates improve to geometric convergence.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.29762",
+   "title": "From Lyapunov Analysis to Algorithm Design in two-sided PL Minimax Optimization",
+   "url": "https://arxiv.org/abs/2612.29762",
+   "authors": [
+    "Mansi Rankawat",
+    "Michael Muehlebach",
+    "Simon Lacoste-Julien",
+    "Damien Scieur"
+   ],
+   "label": "arXiv:2612.29762v1",
+   "primary_category": "math.OC",
+   "date": "2026-12-21",
+   "summary": {
+    "one_liner": "The paper derives a single-loop gradient descent-ascent algorithm (TALDA) for smooth nonconvex-nonconcave minimax problems, using a computable Lyapunov-function surrogate to guarantee linear convergence under a two-sided Polyak-Lojasiewicz condition, with a rate depending on the cross-smoothness constant.</one_liner>\n<parameter name=\"plain\">The paper studies problems where one set of variables tries to minimize a quantity while another tries to maximize it, a setup common in game-like training problems. The authors use a mathematical \"energy\" function (a Lyapunov function), normally used only to check after the fact that an algorithm settles down, as a tool to design the algorithm itself. The resulting method, TALDA, is shown to converge at a linear (geometric) rate under a two-sided PL condition.</plain>\n<parameter name=\"why\">The text claims the method recovers existing worst-case guarantees and gives sharper rates for weakly coupled problems, which would matter for optimization of adversarial or game-style objectives. I cannot judge from the abstract alone how large or general the improvement is, and the text does not give experiments or comparisons.</why>\n<parameter name=\"background\">- Minimax optimization: minimizing over one variable while maximizing over another, as in adversarial training or games.\n- Nonconvex-nonconcave: the objective has no simple bowl or hill shape, so standard convex tools do not apply.\n- Gradient descent-ascent: repeatedly step down the gradient for one variable and up for the other.\n- Polyak-Lojasiewicz (PL) condition: a flatness-type condition ensuring that gradient steps converge quickly toward a solution, even without convexity.\n- Linear convergence: the error shrinks by a fixed fraction each step, i.e., geometrically fast.\n- Lyapunov function: a decreasing \"energy\" measure used to prove that an iterative process settles.\n- Cross-smoothness constant: a number measuring how strongly the two sets of variables interact.</background>\n<parameter name=\"difficulty\">research-level",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": true
+   },
+   "abstract": "We derive algorithms for smooth nonconvex nonconcave minimax optimization and establish linear convergence rates for problems that satisfy the two-sided Polyak-Lojasiewicz (PL) inequality. At the core of our approach is the observation that Lyapunov functions can be used not only to certify convergence a posteriori, but also to design algorithms. By replacing an idealized, intractable Lyapunov function with a computable surrogate based on gradient information, we derive TALDA (Tri-Action Lyapunov Descent Ascent), a single-loop algorithm that enforces Lyapunov descent by construction. TALDA guarantees linear convergence under the two-sided PL condition, with a rate that depends explicitly on the cross-smoothness constant. This recovers existing worst-case guarantees while yielding sharper convergence rates in weakly coupled min-max problems.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.27279",
    "title": "Convergence rates for path-dependent mean field control: from discrete to continuous time",
@@ -730,59 +779,6 @@
     "why": "Robust control of this kind is used in engineering settings where guarantees against disturbances matter, and a provable approximation method makes such designs more practical to compute. The text does not indicate specific applications or how the method performs beyond the single example, so its practical reach is uncertain. It continues earlier work by the same author cited in the text."
    },
    "abstract": "This paper continues the results published in [G. Marinoschi, Appl. Math. Optimiz. 94:44, 1-29, 2026], by presenting an approximating method of calculating the solution to the $H^{\\infty }$-optimal control problem, which solves the robust stabilization of a system by a feedback controller, and to the associated Riccati equation. This method generates a sequence of infinite dimensional systems approximating the original system and the solution to the approximating $H^{\\infty }$-optimal control problem is proved to converge to the solution of the original $H^{\\infty }$-optimal control problem. An example for calculating the solution to the Riccati equation and the feedback controller is provided at the end.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.26171",
-   "title": "The FrontierOR Challenge: Agentic Algorithm Design for Operations Research",
-   "url": "https://arxiv.org/abs/2611.26171v1",
-   "authors": [
-    "Hai Wang",
-    "Bretislav Hajek",
-    "Chonghe Jiang",
-    "Minwei Kong",
-    "Ao Qu",
-    "Huatian Gong",
-    "Bo Dong",
-    "Cynthia Barnhart",
-    "Jinhua Zhao"
-   ],
-   "label": "arXiv:2611.26171v1",
-   "primary_category": "cs.AI",
-   "date": "2026-11-20",
-   "summary": {
-    "ai": true,
-    "background": "- Operations research (OR): mathematical methods for making good decisions under constraints, such as routing or scheduling.\n- Optimization: finding the best option (lowest cost or highest value) among many feasible ones.\n- Solver (e.g., Gurobi): widely used commercial software that solves optimization problems; serves here as the baseline.\n- LLM agent: a large language model that writes code, runs it, checks results, and iterates.\n- Benchmark: a fixed set of test problems used to compare methods.\n- Feasibility: a solution must satisfy all the problem's rules; infeasible answers are not counted.\n- Objective ratio: the solution's cost or value divided by a fixed reference value, averaged over hidden test instances.\n- Sandbox: an isolated computing environment with no network access, used to run submitted code safely.",
-    "difficulty": "intermediate",
-    "one_liner": "A proposed competition (the FrontierOR Challenge) asks teams to build LLM-agent workflows that automatically design and improve algorithms for many operations research problems, scored in two tracks against a frozen reference solution.",
-    "plain": "Operations research is the field of solving practical planning problems such as routing trucks, scheduling jobs, or designing networks. Today, expert specialists often need weeks to build a good method for each new problem. This text describes a challenge that asks teams to build AI agents that write, test, and improve such solution methods on their own, across many problems at once.",
-    "why": "The text reports that even the strongest model in the FrontierOR benchmark's one-shot test matched the commercial solver Gurobi on only 39% of large instances, so the challenge is a way to measure whether AI agents can handle realistic problem sizes. Whether this leads to practical gains is not shown in the text."
-   },
-   "abstract": "Operations research (OR) relies on algorithms that experts tailor to each problem: a new routing, scheduling or network design problem can take weeks of specialist work before it is solved well at scale. Large language model (LLM) agents now write, test and improve code, but whether they can design algorithms that scale to realistic instances is open: in the FrontierOR benchmark's one-shot evaluation, the strongest model matches Gurobi, with an objective within 1% of Gurobi's and no slower, on only 39% of the large instances. The FrontierOR Challenge asks teams to build agentic workflows that design, test, and improve algorithms for many optimization problems at once. Stage 1 releases 60 of the benchmark's 180 audited problems, spanning six application categories and five formulation types, in weekly rounds of 15; Stage 2 introduces new problems outside the benchmark, with unseen instances. Two tracks are ranked separately: in the Main track we run the submitted algorithms in a network-isolated sandbox with open-source dependencies only; in the Self-hosted track teams solve the instances on their own machines, with any software, within a timed window. Every solution is checked for feasibility, and a feasible solution scores the ratio of its objective to a frozen known reference, averaged over hidden instances.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.26295",
-   "title": "Hamiltonian Potential Optimization for Partially Observed Stochastic Optimal Control",
-   "url": "https://arxiv.org/abs/2611.26295v1",
-   "authors": [
-    "Christian Bayer",
-    "Saifeddine Ben Naamia",
-    "Erik von Schwerin",
-    "Raul Tempone"
-   ],
-   "label": "arXiv:2611.26295v1",
-   "primary_category": "math.OC",
-   "date": "2026-11-20",
-   "summary": {
-    "ai": true,
-    "background": "",
-    "difficulty": "",
-    "one_liner": "The paper proposes a finite-dimensional Hamiltonian potential optimization method, with gradients from forward simulation and a backward discrete adjoint sweep, for partially observed continuous-time stochastic optimal control with controlled sensing, using Gaussian beliefs and belief-space information-relaxation lower bounds.",
-    "plain": "The paper studies how to steer a system whose true state is hidden and only seen through noisy, periodic measurements, and where the controller can also decide when and how to measure. Instead of solving an intractable equation over all possible beliefs about the hidden state, the authors optimize a small set of parameterized functions of the current state and observation history. They test this on linear-quadratic-Gaussian examples, controlled sensing with and without bounds, an obstacle penalty, and a discontinuous control switch that they smooth so gradient methods can be used.</plain>\n<parameter name=\"why\">Partially observed control with sensing decisions is hard because the belief-space equation is infinite-dimensional, so a tractable finite-dimensional route with a computable performance check is of practical interest for estimation-and-control problems. The text does not establish how the method compares with existing approaches or how well it scales beyond the listed examples.</why>\n<parameter name=\"background\">- Stochastic optimal control: choosing actions over time under random disturbances to minimize expected cost.\n- Partial observation: the true state is not directly seen; one maintains a \"belief,\" a probability distribution over possible states, updated by noisy measurements.\n- Hamilton-Jacobi-Bellman equation: the partial differential equation whose solution gives the optimal cost; over beliefs it is infinite-dimensional.\n- Hamiltonian: a function combining cost and dynamics whose minimizer gives the control action.\n- Controlled sensing: the controller also chooses when or how to take measurements, which may carry a cost.\n- Linear-quadratic-Gaussian (LQG) problems: linear dynamics, quadratic costs, Gaussian noise; a standard benchmark with known solutions.\n- Gaussian belief: a bell-shaped uncertainty described by a mean and covariance.\n- Adjoint method: a way to compute gradients of a cost with respect to parameters by running a sweep backward in time.\n- Information relaxation: a technique that gives a lower bound on the best achievable cost by giving the controller extra information and penalizing that advantage.\n- Primal-dual gap: the difference between an achievable policy cost and a lower bound, used to certify how close a policy is to optimal.</background>\n<parameter name=\"difficulty\">research-level",
-    "why": ""
-   },
-   "abstract": "We develop a Hamiltonian potential optimization method for partially observed stochastic optimal control with continuous-time state dynamics and discrete-time noisy observations, including controlled sensing. Rather than solving the infinite-dimensional belief-space Hamilton-Jacobi-Bellman equation, we optimize over parametrized potentials depending on the state variable and the available observation history. The associated Hamiltonian minimizers induce admissible continuous controls and, when observations are controlled, sensing decisions. An extended Hamiltonian incorporating a cost multiplier provides a common representation of the induced belief dynamics and running and observation costs. This construction yields a finite-dimensional optimization problem, with gradients computed by a forward simulation and a backward discrete adjoint sweep. The numerical implementation uses Gaussian beliefs represented by conditional means and covariances. For nonsmooth Hamiltonians arising from switching controls, we introduce smooth Hamiltonian approximations to enable gradient-based optimization. To assess the resulting policies, we develop belief-space information relaxation lower bounds. A separate optimization of the dual test functional provides a lower bound which, paired with the admissible policy cost, yields an a posteriori primal-dual diagnostic. Numerical experiments investigate scalar and multidimensional linear-quadratic-Gaussian problems, controlled sensing with and without control bounds, a nonquadratic obstacle penalty, and Hamiltonian smoothing for a discontinuous control selector.",
    "source": "arxiv"
   }
  ]

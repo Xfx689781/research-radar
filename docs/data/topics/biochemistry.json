@@ -1,7 +1,59 @@
 {
  "slug": "biochemistry",
- "updated": "2026-12-20",
+ "updated": "2026-12-21",
  "papers": [
+  {
+   "uid": "biorxiv:10.64898/2026.12.16.774490",
+   "title": "Design of site coupling in a synthetic multi-protein complex through allosteric priming",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.16.774490v1",
+   "authors": [
+    "Koshian, S.",
+    "Baan, L. D.",
+    "Uckelmann, M.",
+    "Sahtoe, D. D."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.12.16.774490 v1",
+   "primary_category": "biochemistry",
+   "date": "2026-12-21",
+   "summary": {
+    "one_liner": "The paper designs a three-component protein-protein interaction system in which an allosteric communication module with two separate binding sites couples two designed ligands, using allosteric priming (mutations away from the binding site that shift conformations toward non-binding states, reversed by a designed effector).",
+    "plain": "Many proteins in living cells switch their activity on and off when a small molecule binds at a site away from their main working site. This paper builds a synthetic protein complex that copies that kind of control: one designed protein has two separate docking sites, and binding a first ligand makes it easier for a second ligand to bind. The second ligand then holds the first one in place for longer.",
+    "why": "The text shows a designed protein system in which one binding event regulates another, which goes beyond the single-function proteins usually made by design. The summary given here does not report sizes of effects or comparisons, so its practical reach is unclear; the stated aim is that it could support more complex designed protein systems for biotechnology and medicine.",
+    "background": "- Proteins are chains of amino acids that fold into shapes; they bind other molecules at specific sites.\n- Allostery: binding at one site changes the shape and behaviour at a different site.\n- Conformational ensemble: the mix of shapes a protein tends to adopt; binding favours some shapes over others.\n- Allosteric priming: mutations shift the protein's shape mix toward states that cannot bind, and a designed effector molecule pushes it back.\n- Ternary complex: a assembly of three molecules bound together.\n- Dissociation rate: how quickly a bound molecule comes off; slower means a more stable complex.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Protein function is often regulated allosterically through effector molecules, giving rise to the complex non-linear behaviour observed in living systems. Designed proteins, however, typically perform a single function and lack the intricate regulation seen in natural systems. The ability to design such regulation would be useful for many biotechnological and biomedical applications. Here we build an allosterically regulated three-component protein-protein interaction system using allosteric priming, an approach in which mutations outside the binding site shift the conformational ensemble towards binding-incompetent states, a shift that a designed effector reverses. In this system, an allosteric communication module (ACM) contains two non-overlapping binding sites that are coupled through engagement with two designed ligands. Binding of ligand 1 to the ACM allosterically promotes engagement of ligand 2. Ligand 2, once bound, allosterically stabilizes the ternary complex by decreasing the rate of dissociation of ligand 1 from the ACM. This framework should enable the design of more complex protein systems.",
+   "source": "biorxiv"
+  },
+  {
+   "uid": "biorxiv:10.64898/2026.12.18.775143",
+   "title": "TurboID biotinylates proximal proteins via alternative transamidation reaction",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.18.775143v1",
+   "authors": [
+    "Trueba Sanchez, M. C.",
+    "Spinelli, L.",
+    "Meijers, K. A. E.",
+    "Valens, J. L.",
+    "Zala, C. A.",
+    "Altelaar, m.",
+    "Li, Z.",
+    "Stecker, K. E."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.12.18.775143 v1",
+   "primary_category": "biochemistry",
+   "date": "2026-12-21",
+   "summary": {
+    "one_liner": "The paper reports that the proximity-labeling enzyme TurboID can use biotin-derived substrates lacking the carboxylic acid needed for its canonical biotinoyl-5'-AMP route, apparently labeling nearby proteins through an alternative transamidation (amide bond cleavage and transfer) pathway, validated with a fluorescent signal-release reporter.",
+    "plain": "Scientists use an enzyme called TurboID as a kind of molecular tag: it sticks a small chemical label onto proteins that sit close to it inside a cell, so those neighbors can later be found and identified. This paper reports that TurboID can also work with modified versions of the tag that should not, by the accepted mechanism, be attachable. The authors suggest it does this by cutting and transferring a chemical bond in a different way, and they used a glowing reporter to check that this happens.",
+    "why": "TurboID is widely used, so if it labels proteins by a second route, researchers may need to reinterpret existing proximity-labeling maps and could design new tagging tools. The text does not show how much this changes practical results in cells, so its wider impact is uncertain.",
+    "background": "- Proximity labeling: an enzyme tags proteins near it, and the tagged proteins are then captured and identified by mass spectrometry (a method that weighs fragments of molecules to identify them).\n- Biotin: a small vitamin-like molecule that binds very tightly to streptavidin, which is used to pull out tagged proteins.\n- TurboID: a fast, engineered version of an enzyme (a biotin ligase) that normally attaches biotin to lysine residues (one of the building-block amino acids of proteins).\n- Canonical mechanism: the accepted route, where ATP (cell energy molecule) helps form an intermediate called biotinoyl-5'-AMP, which then transfers biotin to a lysine.\n- Transamidation: swapping one group on an amide bond for another, here a way to transfer biotin-derived pieces without the usual intermediate.\n- The text is a short abstract only; details of the experiments, controls and quantities are not provided.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "TurboID is a widely used proximity labeling enzyme thought to label nearby proteins through ATP-dependent formation of biotinoyl-5'-AMP and subsequent biotinylation of proximal lysine residues. Here, we uncover a previously unrecognized catalytic activity of TurboID that operates independently of this canonical mechanism. While evaluating modified biotin substrates for alternative peptide enrichment and mass spectrometry workflows, we found that TurboID can utilize substrates lacking the biotin carboxylic acid required for biotinoyl-5'-AMP formation. Instead, our data supports an alternative transamidation-based labeling pathway involving amide bond cleavage and transfer of biotin-derived moieties to proximal proteins. This activity was independently validated using a fluorescent reporter that undergoes signal release upon amide bond processing. Together, these findings reveal unexpected catalytic promiscuity in TurboID, broaden the mechanistic framework of proximity labeling, and provide a foundation for developing new labeling and proteomic detection strategies.",
+   "source": "biorxiv"
+  },
   {
    "uid": "biorxiv:10.64898/2026.12.17.774788",
    "title": "The bioactive form of the herbicide clomazone stabilises a closed yet dynamic architecture in its target enzyme 1-deoxy-D-xylulose 5-phosphate synthase",
@@ -19,12 +71,12 @@
    "primary_category": "biochemistry",
    "date": "2026-12-20",
    "summary": {
-    "one_liner": "Biochemical and structural study showing that the ring-opened form of the herbicide metabolite 5-ketoclomazone binds the substrate-product site of DXP synthase, partially competes with the product, and stabilises a closed but dynamic enzyme conformation, with two conserved arginines implicated in binding.",
-    "plain": "Clomazone is a widely used weed killer that works by blocking a metabolic pathway found in plants and bacteria but not in humans. This paper works out how the active form of the herbicide, after it is broken down inside the plant, sits in and blocks its target enzyme. The authors combined several lab and computer methods and report that the inhibitor occupies the same spot as the enzyme's natural product and holds the enzyme in a closed but still flexible shape.",
-    "why": "Understanding exactly how a herbicide blocks its target can guide the design of better weed killers or antibacterial drugs, since the same pathway exists in many bacteria. The text does not report field performance or drug candidates, so the practical reach of these findings is not yet shown.",
+    "ai": true,
     "background": "- Herbicides are chemicals that kill unwanted plants, often by blocking one enzyme in a pathway.\n- Clomazone is broken down in plants into 5-ketoclomazone, which is thought to be the active inhibitor.\n- DXP synthase is an enzyme that makes 1-deoxy-D-xylulose 5-phosphate, an early step in making isoprenoids (compounds plants and bacteria need); humans lack this pathway.\n- Enzyme inhibition: a molecule that sits in the enzyme's active site and stops it working; \"competitive\" means it competes with the natural molecule for the same spot.\n- NMR spectroscopy, molecular docking, mutagenesis (changing specific amino acids), and hydrogen-deuterium exchange mass spectrometry are methods for seeing where molecules bind and how flexible protein regions are.\n- Arginines are positively charged amino acids that often bind negatively charged groups such as phosphates.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "Biochemical and structural study showing that the ring-opened form of the herbicide metabolite 5-ketoclomazone binds the substrate-product site of DXP synthase, partially competes with the product, and stabilises a closed but dynamic enzyme conformation, with two conserved arginines implicated in binding.",
+    "plain": "Clomazone is a widely used weed killer that works by blocking a metabolic pathway found in plants and bacteria but not in humans. This paper works out how the active form of the herbicide, after it is broken down inside the plant, sits in and blocks its target enzyme. The authors combined several lab and computer methods and report that the inhibitor occupies the same spot as the enzyme's natural product and holds the enzyme in a closed but still flexible shape.",
+    "why": "Understanding exactly how a herbicide blocks its target can guide the design of better weed killers or antibacterial drugs, since the same pathway exists in many bacteria. The text does not report field performance or drug candidates, so the practical reach of these findings is not yet shown."
    },
    "abstract": "Clomazone is a widely used agricultural herbicide that targets a pathway present in plants and bacteria but absent from humans. Using a combination of NMR spectroscopy, molecular docking, mutagenesis, and hydrogen-deuterium exchange mass spectrometry, we establish how clomazone's bioactive metabolite, 5-ketoclomazone, binds to and inhibits its target enzyme 1-deoxy-D-xylulose 5-phosphate synthase. Contrasting with previous reports, our results demonstrate that following hydrolysis to a ring-opened form, 5-ketoclomazone binds to the same site as the product 1-deoxy-D-xylulose-5-phosphate and exhibits partial competitive behaviour. NMR-guided docking, corroborated by mutagenesis, reveals that the inhibitor interacts with two highly conserved arginine residues. Mass spectrometry data show that the inhibited enzyme is stabilized in a closed yet dynamic conformational state, in contrast to the product-bound form, in which the active-site loops are open and disordered. Collectively, these data provide mechanistic insight that may guide the development of improved herbicidal or antibacterial agents.",
    "source": "biorxiv"
@@ -46,12 +98,12 @@
    "primary_category": "biochemistry",
    "date": "2026-12-20",
    "summary": {
-    "one_liner": "A cryo-EM, crosslinking mass spectrometry and single-molecule study proposing that the BRCA2 DNA-binding region, via its Tower domain, nucleates RAD51 filament assembly on double-stranded DNA as part of replication fork protection.",
-    "plain": "BRCA2 is a protein that helps cells repair broken DNA and protects newly copied DNA from being chopped up. This paper looks at how BRCA2 helps build filaments of another protein, RAD51, which coat DNA. The authors report that a BRCA2 fragment speeds up RAD51 filament assembly, that RAD51 is positioned on the double-stranded part of partly single-stranded DNA, and that a part of BRCA2 called the Tower domain is needed for the filament to fully form on the single-stranded region.",
-    "why": "Most of what is known about BRCA2 concerns its role in repair at broken DNA ends, while its role in protecting stalled or replicating forks is less clear; this work suggests a possible mechanism for that second role. It is a laboratory study of purified proteins and DNA, so its relevance to cancer biology or therapy is not shown in the text.",
+    "ai": true,
     "background": "- DNA is a double helix; a \"single-stranded\" region is one strand exposed, and a \"double-stranded\" region is the intact helix.\n- Homologous recombination is a repair pathway that fixes broken DNA using an undamaged copy.\n- RAD51 is a protein that forms a filament on DNA and searches for matching sequences.\n- BRCA2 is a tumour suppressor; its BRC repeats load RAD51 onto single-stranded DNA in repair.\n- Replication fork protection means keeping the DNA at a copying junction from being degraded by nucleases (DNA-cutting enzymes).\n- Cryo-EM gives near-atomic 3D structures; crosslinking mass spectrometry maps which parts of proteins sit close together; AlphaFold is an AI tool that predicts protein structures.\n- Single-molecule analysis watches individual DNA molecules, often by microscopy.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "A cryo-EM, crosslinking mass spectrometry and single-molecule study proposing that the BRCA2 DNA-binding region, via its Tower domain, nucleates RAD51 filament assembly on double-stranded DNA as part of replication fork protection.",
+    "plain": "BRCA2 is a protein that helps cells repair broken DNA and protects newly copied DNA from being chopped up. This paper looks at how BRCA2 helps build filaments of another protein, RAD51, which coat DNA. The authors report that a BRCA2 fragment speeds up RAD51 filament assembly, that RAD51 is positioned on the double-stranded part of partly single-stranded DNA, and that a part of BRCA2 called the Tower domain is needed for the filament to fully form on the single-stranded region.",
+    "why": "Most of what is known about BRCA2 concerns its role in repair at broken DNA ends, while its role in protecting stalled or replicating forks is less clear; this work suggests a possible mechanism for that second role. It is a laboratory study of purified proteins and DNA, so its relevance to cancer biology or therapy is not shown in the text."
    },
    "abstract": "The BRCA2 tumour suppressor mediates RAD51 function in DNA double-strand break repair by homologous recombination and protection of nascent DNA from nucleolytic degradation during replication. Although RAD51 loading on ssDNA by the BRC repeats of BRCA2 in recombinational repair is relatively well understood, the role of BRCA2 in replication fork protection remains unclear. Here we show that a BRCA2 protein comprising its DNA-binding domain and adjoined C-terminal sequence (BRCA2DBDC) promotes fast and dynamic RAD51 filament assembly. Cryo-EM structures of BRCA2-loaded filaments reveal targeting of RAD51 to the duplex portion of tailed DNA. Crosslinking mass spectrometry and AlphaFold-guided engineering of the BRCA2DBDC protein identifies its Tower domain as a previously-unrecognised interface for RAD51 filament formation. Single-molecule analysis of BRCA2DBDC-dependent RAD51 loading on a gapped DNA shows subsequent RAD51 occupancy of ssDNA, which is compromised by a Tower domain deletion. Our data suggest that BRCA2 promotes RAD51 filament nucleation on dsDNA as part of its role in replication fork protection.",
    "source": "biorxiv"
@@ -1538,54 +1590,6 @@
     "why": "It suggests a link between RNA stability and the stress-signaling molecule ppGpp, which may help explain how bacteria adjust gene expression when under stress. The text does not show what this means for cell survival or for other organisms, so the wider significance is uncertain."
    },
    "abstract": "The regulatory landscape of RNA includes diverse non-canonical 5' cap structures, including Nicotinamide Adenine Dinucleotide (NAD+). In E. coli, the NAD cap and its cognate decapping enzyme NudC have provided important insight into NAD+-capped RNA stability; however, broader regulatory control of NAD-capped RNA degradation has remained unclear. Here, we demonstrate that the E. coli Nudix hydrolase RppH, known to act on 5' triphosphorylated RNA, also functions as an NAD+-decapping enzyme. RppH removes NAD caps from both linear and structured (hairpin) RNA substrates, revealing a previously unrecognized role in NAD+-RNA metabolism. These findings suggest that RppH may function alongside NudC to regulate the stability of NAD-capped transcripts. We further establish a direct relationship between NAD-RNA turnover and the alarmone ppGpp. Quantitative inhibition assays demonstrate that ppGpp inhibits decapping of NAD+-RNA by both NudC and RppH and indicate coordinated regulation of NAD-RNA decay during stress conditions. To provide a structural basis for these observations, we determined crystal structures of NudC bound to NADH and ppGpp. These structures reveal that ppGpp occupies the NudC active site, supporting a competitive inhibition mechanism. Together, our findings identify RppH as a novel NAD+-decapping enzyme and establish ppGpp as a regulator of NAD-RNA decay pathways, linking RNA capping and metabolic stress signaling.",
-   "source": "biorxiv"
-  },
-  {
-   "uid": "biorxiv:10.64898/2026.11.17.767387",
-   "title": "SAM-Dependent Precursor Peptide Engagement by Darobactin Maturase DarE",
-   "url": "https://www.biorxiv.org/content/10.64898/2026.11.17.767387v1",
-   "authors": [
-    "Zhu, W."
-   ],
-   "label": "bioRxiv doi:10.64898/2026.11.17.767387 v1",
-   "primary_category": "biochemistry",
-   "date": "2026-11-20",
-   "summary": {
-    "ai": true,
-    "background": "- RiPPs (ribosomally synthesized and post-translationally modified peptides): small peptides made by ribosomes and then chemically modified; many become drugs or antibiotics.\n- Radical SAM enzymes: enzymes that use an iron-sulfur cluster and S-adenosylmethionine (SAM, a common cofactor) to make radical chemistry possible.\n- RRE (RiPP recognition element): a separate protein module that many such enzymes use to bind their peptide; DarE lacks one.\n- Darobactin: an antibiotic whose structure contains C-C and C-O-C crosslinks installed by DarE.\n- HDX-MS: a method that measures how fast backbone hydrogens swap with deuterium from water; regions that are shielded (for example by binding) swap more slowly. Anaerobic use protects oxygen-sensitive iron-sulfur clusters.\n- EPR spectroscopy: a technique that detects unpaired electrons and reports on the local chemical environment of metal clusters.",
-    "difficulty": "research-level",
-    "one_liner": "Using anaerobic hydrogen-deuterium exchange mass spectrometry and EPR spectroscopy, this study maps how the RRE-free radical SAM maturase DarE engages its precursor peptide DarA, and finds that the cofactor SAM contributes to peptide binding.",
-    "plain": "Bacteria make some antibiotics by first building a peptide chain and then having an enzyme stitch parts of it together with chemical crosslinks. This paper looks at how the enzyme DarE grabs its peptide partner, DarA, in the making of the antibiotic darobactin. The authors used a method that tracks which parts of the protein and peptide become shielded when they bind, and found that a region at the front of the enzyme, plus the leader part of the peptide, come together, with extra shielding only when the cofactor SAM is present.",
-    "why": "Most enzymes of this family use a separate helper module to recognise their peptide, but DarE does not, so the paper offers a different recognition route that may apply to other RRE-free enzymes. The text does not establish how general this mechanism is beyond DarE, and the study is limited to a single enzyme-peptide pair."
-   },
-   "abstract": "Radical S-adenosylmethionine (SAM) enzymes that synthesize structurally constrained ribosomally synthesized and post-translationally modified peptides (RiPPs) with therapeutic potential mostly do so by employing a dedicated RiPP recognition element (RRE). With the growing number of RRE-free maturases discovered, how these enzymes engage their substrates remains largely unexplored. In this work, we mapped substrate-enzyme interactions in DarE, an RRE-free radical SAM enzyme that installs the C-C and C-O-C crosslinks of the antibiotic darobactin during the first step of darobactin biosynthesis. Using anaerobic hydrogen-deuterium exchange mass spectrometry (HDX-MS), we simultaneously resolved specific regions within the enzyme and its precursor peptide substrate, DarA, across five complex states. The N-terminal extension and part of the TIM-barrel domain of DarE, along with the leader region of DarA, become protected, revealing the peptide-engagement interface. Additional protection emerged only in the presence of SAM, identifying SAM as a key contributor to precursor-peptide engagement in an RRE-free RiPP maturase. Electron paramagnetic resonance spectroscopy further demonstrated precursor peptide-dependent perturbations of the chemical environment of the iron-sulfur clusters. These findings suggest that SAM-dependent peptide engagement, mediated in part by the N-terminal extension of the radical SAM enzyme, provides an alternative mechanism for precursor-peptide recognition in RRE-free RiPP maturases. Our work also demonstrates the utility of anaerobic HDX-MS for characterizing protein-peptide-small molecule interactions in oxygen-sensitive metalloenzymes.",
-   "source": "biorxiv"
-  },
-  {
-   "uid": "biorxiv:10.64898/2026.11.18.767475",
-   "title": "Unexpected properties of nucleotide condensates could facilitate the RNA world",
-   "url": "https://www.biorxiv.org/content/10.64898/2026.11.18.767475v1",
-   "authors": [
-    "Hauf, S.",
-    "Baidya, L.",
-    "Nakamura, R.",
-    "Fine, J. L.",
-    "Guyen, H. T.",
-    "Moses, A.",
-    "Dindo, M."
-   ],
-   "label": "bioRxiv doi:10.64898/2026.11.18.767475 v1",
-   "primary_category": "biochemistry",
-   "date": "2026-11-20",
-   "summary": {
-    "ai": true,
-    "background": "- RNA world hypothesis: the idea that RNA came before DNA and proteins, carrying both genetic information and some catalysis.\n- Biomolecular condensate: a droplet that forms by molecules separating from water, like oil in vinegar, without a membrane around it.\n- Hydrolysis: water breaking a chemical bond; RNA's backbone is vulnerable to this, especially in acid.\n- Ribozyme: an RNA molecule that catalyses a chemical reaction. The hammerhead ribozyme cuts RNA; religation is the reverse, joining the pieces back together.\n- Divalent cations: positively charged metal ions with a 2+ charge, such as magnesium, that bridge negatively charged phosphate groups.\n- Coarse-grained simulation: a simplified computer model that represents groups of atoms as single beads to study large-scale behaviour.",
-    "difficulty": "research-level",
-    "one_liner": "Nucleotides such as ATP, mixed with divalent cations and a short-chain alcohol or diol in water, form liquid condensates that concentrate RNA and DNA, protect RNA from acid hydrolysis, and shift a hammerhead ribozyme reaction from cleavage toward religation.",
-    "plain": "This paper asks how the earliest RNA-based life could have been kept apart from its surroundings before cell membranes existed. The authors report that simple nucleotide molecules, such as ATP, form droplet-like liquid compartments when mixed with metal ions and a small alcohol in water. Inside these droplets, RNA lasted for days under acidic conditions where it would normally break down quickly, and a ribozyme (an RNA that acts as an enzyme) reacted in the reverse direction.",
-    "why": ""
-   },
-   "abstract": "A key question in the RNA world hypothesis for the origin of life is the nature of the compartment that separates and protects the RNA from its environment. While membranes are a leading candidate for the initial compartment, biomolecular condensates have been proposed as an alternative, possibly simpler route to compartments. Here we show that bona fide liquid condensates form spontaneously when nucleotides (such as ATP) are mixed with divalent cations and a short-chain alcohol or diol in water. These condensates do not require any polymer to form, but can concentrate polymers like RNA and DNA, which show unexpected chemical behavior inside the condensates. Most surprisingly, RNA survives for days inside nucleotide condensates under acidic conditions that cause rapid and extensive hydrolysis in bulk. This effect is also observed for a phosphate-ester model substrate and therefore likely reflects the suppression of backbone cleavage. Coarse-grained simulations suggest that the condensate interior is bound together by magnesium-phosphate bridging interactions and is therefore highly depleted of water. At neutral pH, the same compartment reverses the course of a hammerhead ribozyme reaction, shifting it from cleavage toward religation. Finally, we observe that nucleotide droplets also spontaneously organize phospholipids at their surface, suggesting a possible evolutionary route from biomolecular condensates toward membranes. Thus, we believe that nucleotide condensates, which are built from the same building blocks as the genetic polymers themselves, overcome long-standing challenges with the RNA world hypothesis for the origin of life by protecting nucleic acids and reshaping their chemistry.",
    "source": "biorxiv"
   }
  ]

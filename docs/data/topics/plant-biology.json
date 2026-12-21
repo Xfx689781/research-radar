@@ -1,7 +1,58 @@
 {
  "slug": "plant-biology",
- "updated": "2026-12-20",
+ "updated": "2026-12-21",
  "papers": [
+  {
+   "uid": "biorxiv:10.64898/2026.12.14.773940",
+   "title": "SUNN-mediated signaling modulates shoot carbon-nitrogen balance and symbiotic nitrogen fixation in Medicago truncatula",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.14.773940v1",
+   "authors": [
+    "Wang, Y.",
+    "Singh, A.",
+    "De Silva, K.",
+    "Lubash, E.",
+    "Leonelli, L. B.",
+    "Brooks, M. D."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.12.14.773940 v1",
+   "primary_category": "plant biology",
+   "date": "2026-12-21",
+   "summary": {
+    "one_liner": "In the legume Medicago truncatula, the SUNN receptor kinase, known for controlling nodule number, also shapes shoot carbon-nitrogen signaling, with transcription factors MtNAC1 and MtNAC47 identified as downstream regulators.",
+    "plain": "Legumes such as peas and clover partner with soil bacteria that pull nitrogen from the air into root nodules. A plant protein called SUNN helps the plant limit how many nodules it builds, based on how much nitrogen is available. This study grew normal and SUNN-mutant Medicago plants at two CO2 levels and found that mutants lost biomass when nitrogen was sufficient and CO2 was high, and that SUNN loss disturbed gene activity in the leaves linked to photosynthesis and nitrogen use.",
+    "why": "It suggests the SUNN pathway does more than manage roots: it also affects how leaves balance carbon and nitrogen, which matters for crop growth and fertilizer use. The text reports these links from experiments in one model plant, so how far they extend to crops is not established here.",
+    "background": "- Legumes host nitrogen-fixing rhizobia bacteria in root nodules, turning air nitrogen into plant-usable form.\n- Autoregulation of nodulation (AON) is a long-distance feedback loop: roots send signals to shoots, and shoots send signals back to limit nodule formation.\n- SUNN is a receptor-like kinase, a membrane protein that relays signals into the cell; the sunn-1 mutant has extra nodules but reduced growth.\n- Carbon-nitrogen balance means how a plant coordinates photosynthesis (carbon gain) with nitrogen uptake and use.\n- Co-expression network analysis groups genes whose activity rises and falls together; gene regulatory networks infer which transcription factors (proteins that switch genes on or off) control them.\n- DAP-seq and transient overexpression are lab methods used to test whether predicted transcription factor targets are real.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Legumes form symbiotic relationships with nitrogen-fixing rhizobia, allowing them to acquire atmospheric nitrogen through root nodules. Autoregulation of nodulation is a systemic signaling pathway that enables legumes to regulate nodule development in response to nitrogen availability, balancing symbiosis with plant growth. In the model legume, Medicago truncatula, the receptor-like kinase SUNN plays a central role in this pathway by perceiving root-derived peptide signals and regulating shoot-derived signals back to root to regulate nodule development. Despite having more nodules, sunn-1 mutants showed reduced biomass and nitrogen response plasticity, raising the question of how the SUNN receptor kinase is involved in integrating carbon and nitrogen signaling. By comparing nitrogen responses of Medicago plants at two different CO2 levels, we observe reduced biomass of sunn-1 mutants under sufficient nitrogen and elevated CO2 compared to wild type. Weighted co-expression network analysis revealed that loss of SUNN disrupts leaf nitrogen-responsive transcriptional pathways, including photosynthesis, nitrogen metabolism, and post-translational regulation. By constructing gene regulatory networks, we identified several transcription factors, including MtNAC1 and MtNAC47, as downstream regulators of SUNN-dependent, nitrogen-responsive gene expression. Predicted regulatory relationships with target genes were validated using DNA affinity purification sequencing and transient overexpression of the transcription factors in Medicago leaves. Together, these results suggest that SUNN-mediated autoregulation not only controls nodule development in the root, but is also important for shoot carbon-nitrogen signaling in Medicago truncatula.",
+   "source": "biorxiv"
+  },
+  {
+   "uid": "biorxiv:10.64898/2026.12.17.774777",
+   "title": "Extensive lipid remodelling in the veins of a wounded plant",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.17.774777v1",
+   "authors": [
+    "Morin, H.",
+    "Boccard, J.",
+    "Marcellin-Gros, R.",
+    "Farmer, E. E.",
+    "Wolfender, J.-L."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.12.17.774777 v1",
+   "primary_category": "plant biology",
+   "date": "2026-12-21",
+   "summary": {
+    "one_liner": "Untargeted UHPLC-HRMS/MS metabolomics of Arabidopsis primary veins after wounding, using iAMOPLS multivariate temporal decomposition and molecular networking, reveals wound-responsive lipid remodelling extending well beyond the transient JA-Ile peak.",
+    "plain": "When a plant leaf is damaged, a chemical alarm travels through the plant's vascular \"plumbing\" (the veins) to distant leaves and switches on defences. This study looked at the chemistry inside the veins of a small model plant, Arabidopsis, over the first 90 minutes after a wound, without targeting any particular molecule in advance. It found many fat-like molecules (lipids) changing in the veins, far more than the small set already linked to the defence hormone JA-Ile.",
+    "why": "The text suggests that wounding reshapes a much wider set of vein lipids than previously recognised, including some lipid types not previously linked to wound responses, and that some changes last longer than the hormone signal itself. What these changes do for defence is not established in the text, so their functional role remains unclear.",
+    "background": "- Plants defend themselves when wounded; a signal moves through the veins (vasculature) to distant leaves.\n- JA-Ile (jasmonoyl-isoleucine) is a lipid-derived hormone that switches on defence genes; here it peaks at about 10 minutes.\n- Lipids are fats and fat-like molecules that form cell membranes and also act as signals.\n- Metabolomics measures many small molecules at once; UHPLC-HRMS/MS is a method that separates them and weighs them precisely, and MS/MS fragments them to help identify them.\n- Molecular networking groups molecules with similar fragmentation patterns, helping annotate unknown compounds.\n- Multivariate analysis (here iAMOPLS) finds common patterns across many measured variables over time; \"tp\" components are the time-trend patterns it extracts.\n- Non-bilayer lipids and glucuronosyldiacylglycerols are specific lipid classes; the text does not explain their roles in detail.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "1. Signals generated in wounded leaves propagate through the plant vasculature to activate the distal synthesis of jasmonoyl-isoleucine (JA-Ile), a potent, lipid-derived inducer of plant defence responses. 2. To obtain an unbiased and untargeted overview of metabolite changes in the primary veins of Arabidopsis thaliana upon wounding, UHPLC-HRMS/MS metabolomics was employed with a particular focus on apolar to semi-polar constituents, including lipids. The resulting data were analysed using iAMOPLS-based multivariate decomposition of temporal effects, feature-based molecular networking, and MS/MS-based metabolite annotation. 3. Joint analysis of positive- and negative-ionisation datasets highlighted three major wound-responsive temporal trajectories from predictive component scores (tps). These accounted for 13.5%, 7.0%, and 4.2% of the total metabolomic variability, respectively. Tp1 and tp2 revealed lipid remodelling processes some of which persisted for at least 90 min after wounding, extending well beyond the transient JA-Ile peak observed at 10 min. 4. The extent of lipid remodelling in veins distal to wounds far exceeded the narrow range of molecules known to be associated with JA-Ile synthesis. Unlike previous reports concerning damaged leaves, we found evidence for decreases in oxygenated lipid species in the vasculature. Among the molecules responding to wounding were numerous non-bilayer lipids and other lipids including glucuronosyldiacylglycerols, some of which have not been associated previously with wound responses.",
+   "source": "biorxiv"
+  },
   {
    "uid": "biorxiv:10.64898/2026.12.10.768450",
    "title": "Transcriptomic Insights into the Response of Eucalyptus occidentalis to Exogenous Gibberellin Application",
@@ -21,12 +72,12 @@
    "primary_category": "plant biology",
    "date": "2026-12-20",
    "summary": {
-    "one_liner": "RNA sequencing of Eucalyptus occidentalis seedlings treated with gibberellic acid (GA) or the gibberellin-blocking compound paclobutrazol (PAC) maps the transcriptional changes in hormone signaling, stress-related, and secondary metabolism genes.",
-    "plain": "Plant growth is steered by chemical messengers called hormones, and this study asks how a eucalyptus species responds at the gene level when the level of one hormone, gibberellin, is raised or lowered. The researchers treated seedlings with a gibberellin-like compound or with a chemical that blocks gibberellin production, then measured which genes switched up or down. GA caused a broader set of gene changes than PAC, with shared drops in photosynthesis genes and shifts in genes linked to other hormones, defense, and plant chemical production.",
-    "why": "Woody plants such as eucalyptus are less studied than crop plants, and this work gives a first transcriptomic map for this species. The candidate genes it flags, including those tied to hormone crosstalk and to compounds like phenylpropanoids, may help future work on how hormones relate to the production of useful secondary metabolites; the text itself presents these as candidates for further study rather than established links.</why>\n<parameter name=\"background\">- Gibberellins (GA) are plant hormones that promote stem and leaf growth.\n- Paclobutrazol (PAC) is a chemical that slows gibberellin production, so it works as the opposite treatment.\n- Transcriptomics means measuring which genes are active (transcribed into RNA) under a given condition; RNA sequencing is the usual method.\n- Differential expression means a gene is found at noticeably higher or lower levels than in untreated controls.\n- Hormonal crosstalk is how different hormones influence one another's signaling.\n- Gene Ontology and KEGG are databases used to group genes by function and by biochemical pathway.\n- Secondary metabolites are non-essential compounds (such as those in phenylpropanoid pathways) that plants use for defense and interaction with the environment.\n- Brassinosteroids, abscisic acid, and MAPK signaling are other hormone and signaling systems mentioned in the study.",
+    "ai": true,
     "background": "",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "RNA sequencing of Eucalyptus occidentalis seedlings treated with gibberellic acid (GA) or the gibberellin-blocking compound paclobutrazol (PAC) maps the transcriptional changes in hormone signaling, stress-related, and secondary metabolism genes.",
+    "plain": "Plant growth is steered by chemical messengers called hormones, and this study asks how a eucalyptus species responds at the gene level when the level of one hormone, gibberellin, is raised or lowered. The researchers treated seedlings with a gibberellin-like compound or with a chemical that blocks gibberellin production, then measured which genes switched up or down. GA caused a broader set of gene changes than PAC, with shared drops in photosynthesis genes and shifts in genes linked to other hormones, defense, and plant chemical production.",
+    "why": "Woody plants such as eucalyptus are less studied than crop plants, and this work gives a first transcriptomic map for this species. The candidate genes it flags, including those tied to hormone crosstalk and to compounds like phenylpropanoids, may help future work on how hormones relate to the production of useful secondary metabolites; the text itself presents these as candidates for further study rather than established links.</why>\n<parameter name=\"background\">- Gibberellins (GA) are plant hormones that promote stem and leaf growth.\n- Paclobutrazol (PAC) is a chemical that slows gibberellin production, so it works as the opposite treatment.\n- Transcriptomics means measuring which genes are active (transcribed into RNA) under a given condition; RNA sequencing is the usual method.\n- Differential expression means a gene is found at noticeably higher or lower levels than in untreated controls.\n- Hormonal crosstalk is how different hormones influence one another's signaling.\n- Gene Ontology and KEGG are databases used to group genes by function and by biochemical pathway.\n- Secondary metabolites are non-essential compounds (such as those in phenylpropanoid pathways) that plants use for defense and interaction with the environment.\n- Brassinosteroids, abscisic acid, and MAPK signaling are other hormone and signaling systems mentioned in the study."
    },
    "abstract": "Background Gibberellins are key regulators of plant growth and development, but their involvement in hormonal crosstalk, stress-associated responses, and secondary metabolism remains poorly understood, particularly in woody plants. In Eucalyptus occidentalis, a species valued for its environmental adaptability and diverse secondary metabolites, the transcriptional responses to altered gibberellin status remain largely unexplored. In this study, RNA sequencing was used to investigate the responses of E. occidentalis seedlings to exogenous gibberellic acid (GA) and paclobutrazol (PAC), an inhibitor of gibberellin biosynthesis, with a focus on hormonal signaling, stress-associated responses, and secondary metabolic pathways. Results Both treatments induced extensive transcriptional reprogramming, with GA eliciting a broader response than PAC. Gene Ontology enrichment analysis revealed shared downregulation of photosynthesis-associated genes and transcriptional changes in redox metabolism, protein phosphorylation, and hormone-related processes. KEGG pathway analysis further highlighted plant hormone signal transduction, MAPK signaling, and secondary metabolite biosynthesis as prominent pathways associated with treatment responses. Within hormone signaling, GA predominantly upregulated genes associated with brassinosteroid signaling, including nine of ten BAK1-annotated genes and all six TCH4-annotated genes, whereas PAC downregulated four of five AUX/IAA-annotated genes. Analysis of overlapping hormone and MAPK signaling pathways revealed differential expression of BAK1, MYC2, PP2C, and PYL genes, alongside transcriptional changes in defense-associated genes, including PR1, CHIB, and WRKY33. Analysis of secondary metabolism-related genes revealed contrasting responses in phenylpropanoid biosynthesis, with several peroxidase-encoding genes showing higher expression under GA, whereas COMT-associated genes exhibited higher expression under PAC. Furthermore, differential expression of GA20ox, GA3ox, and GA2ox genes suggested potential feedback regulation of gibberellin metabolism, while changes in NCED- and CYP707A-associated genes indicated treatment-dependent transcriptional regulation of abscisic acid metabolism. Conclusions These findings reveal both shared and distinct transcriptional responses to GA and PAC treatments, extending beyond gibberellin-associated growth regulation to photosynthetic processes, hormonal signaling, stress-associated responses, and secondary metabolism. The differential expression of hormone- and secondary metabolism-related genes highlights the broader transcriptional changes associated with altered gibberellin regulation. This study provides a transcriptomic foundation for understanding hormonal interactions in Eucalyptus occidentalis and identifies candidate genes and pathways for further investigation of the relationship between hormonal regulation and secondary metabolite biosynthesis.",
    "source": "biorxiv"
@@ -48,12 +99,12 @@
    "primary_category": "plant biology",
    "date": "2026-12-20",
    "summary": {
-    "one_liner": "The paper combines exometabolomics (profiling compounds released by roots or leaves) with transcriptomics (gene expression) in Arabidopsis to predict which transporter genes likely export stress-induced metabolites, using structural equation modelling and co-expression analysis, with a case study on UMAMIT29 and long-chain glucosinolate exudation under nutrient deprivation.",
-    "plain": "Plants release chemicals from their roots and leaves, but it is unclear how the plant's internal chemistry under stress connects to what it lets out. The researchers grew Arabidopsis seedlings in liquid, exposed them to immune-triggering signals or to a lack of nutrients, and measured the chemicals both inside the plant and in the surrounding liquid. They then linked those chemical changes to gene activity in transporter genes to suggest which ones may move each compound out.",
-    "why": "Understanding which transporters move compounds out of plants could help explain how plants communicate with soil microbes and defend themselves. The text reports that predicted transporter-metabolite pairs matched earlier experimental evidence and that one prediction was checked in a case study, but the text does not show how broadly the approach will generalize beyond these conditions and this plant.",
+    "ai": true,
     "background": "- Exudates: compounds a plant releases from its roots (rhizosphere) or leaf surface (phyllosphere) into its environment.\n- Metabolites: small chemical molecules made by an organism, such as sugars, amino acids and defence compounds.\n- Exometabolomics: measuring the metabolites released outside the plant, compared with metabolomics, which measures those inside tissue.\n- Transcriptomics: measuring which genes are switched on and how strongly, here used as a proxy for transporter activity.\n- Transporters: membrane proteins that move molecules across cell boundaries, including out of cells.\n- Immune elicitors: molecules that trigger a plant's defence response, used here to mimic stress.\n- Structural equation modelling and co-expression analysis: statistical methods that find relationships between measured variables, such as gene activity and chemical levels. They suggest links but do not prove cause.\n- Glucosinolates: sulfur-containing defence compounds typical of the mustard family, which includes Arabidopsis.\n- UMAMIT29: a specific transporter protein, previously associated with moving compounds out of cells.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The paper combines exometabolomics (profiling compounds released by roots or leaves) with transcriptomics (gene expression) in Arabidopsis to predict which transporter genes likely export stress-induced metabolites, using structural equation modelling and co-expression analysis, with a case study on UMAMIT29 and long-chain glucosinolate exudation under nutrient deprivation.",
+    "plain": "Plants release chemicals from their roots and leaves, but it is unclear how the plant's internal chemistry under stress connects to what it lets out. The researchers grew Arabidopsis seedlings in liquid, exposed them to immune-triggering signals or to a lack of nutrients, and measured the chemicals both inside the plant and in the surrounding liquid. They then linked those chemical changes to gene activity in transporter genes to suggest which ones may move each compound out.",
+    "why": "Understanding which transporters move compounds out of plants could help explain how plants communicate with soil microbes and defend themselves. The text reports that predicted transporter-metabolite pairs matched earlier experimental evidence and that one prediction was checked in a case study, but the text does not show how broadly the approach will generalize beyond these conditions and this plant."
    },
    "abstract": "Plants actively reshape the chemistry of the rhizosphere and phyllosphere through the release of specialized and primary metabolites, yet how stress-induced intracellular metabolic reprogramming is coupled to selective exudation remains poorly understood. Here we establish an integrated exometabolomics-transcriptomics framework to identify candidate exporters underlying stress-responsive exudation in Arabidopsis thaliana. Using hydroponically grown seedlings exposed to immune elicitors and nutrient deprivation, we profiled metabolites in paired seedling tissues and exudates and found that each perturbation generated a distinct chemical signature, with exudates exhibiting stronger treatment specificity than internal metabolite pools. To connect exudate responses to transporter function, we integrated metabolite variation with transporter gene expression using structural equation modelling and co-expression analysis, assigning candidate exporters to metabolites across four treatments. Transcript modules associated with exudate metabolites were enriched for transporter genes, whereas those associated with seedling metabolites mainly reflected broader metabolic reprogramming. Predicted transporter-metabolite pairs recapitulated previous experimental evidence, and were validated in a case study on the exudation of long-chain glucosinolates by UMAMIT29 in response to nutrient deprivation. Together, this work provides a general strategy for linking exudate chemistry to candidate exporters and a resource for dissecting the molecular basis of plant chemical communication.",
    "source": "biorxiv"
@@ -1570,78 +1621,6 @@
     "why": "Resistance that fails under heavy use is a recurring problem in farming, and this work suggests that rotation choices may need to be tailored to each field's worm population rather than applied as one general rule. The text does not describe effects on yields or on field-scale outcomes, so the practical impact is not established here."
    },
    "abstract": "Root-knot nematodes (RKNs) are a major concern for tomato growers worldwide. Management relies heavily on the plant resistance gene Mi-1, which has been bred into most processing tomato cultivars. However, repeated use of Mi-1 has placed strong selection pressure on nematode populations, promoting the emergence of resistance-breaking isolates. Despite the growing impact of resistance-breaking RKNs, their frequency, distribution, and species identity across California remain poorly understood. In this study, we isolated RKN isolates from processing tomato fields at 14 sites across California, identified them to species, and evaluated their reproduction on current rotation crops to determine whether crop rotation could suppress these populations. All 14 sites yielded resistance-breaking populations, and most isolates were M. incognita. A SNP-based principal component analysis revealed substantial genetic diversity among several isolates, suggesting that resistance-breaking emerged independently in multiple fields rather than all spreading from a single population. In greenhouse assays, alfalfa displayed the lowest reproduction of both wild-type and resistance-breaking M. incognita, whereas reproduction on other rotation crops varied by isolate. Together, these results show that rotation decisions should be guided by local RKN population identity and host compatibility rather than generalized strategies across fields.",
-   "source": "biorxiv"
-  },
-  {
-   "uid": "biorxiv:10.64898/2026.11.18.767486",
-   "title": "The intracellular respiratory burst of plant immunity signaling",
-   "url": "https://www.biorxiv.org/content/10.64898/2026.11.18.767486v1",
-   "authors": [
-    "Barreto, P.",
-    "Feitosa-Araujo, E.",
-    "Knorr, L. S.",
-    "Limbaecher, M.",
-    "Niemeier, J.-O.",
-    "Szymlek, M.",
-    "Decros, G.",
-    "Vilchez, A. C.",
-    "Raha, S.",
-    "Rohrbach, C.",
-    "Seifried, A.",
-    "Niebisch, J.",
-    "Doeben, D.",
-    "Zheng, K.",
-    "Althaus, A.",
-    "Cislaghi, A.",
-    "Jaeger, R.",
-    "Ferreira Silva, M.",
-    "Multhoff, J.",
-    "Lichtenauer, S.",
-    "Wagner, S.",
-    "Loo, E.",
-    "Nunes-Nesi, A.",
-    "Maurino, V. G.",
-    "Mueller-Schuessele, S.",
-    "Ischebeck, T.",
-    "Zipfel, C.",
-    "Fernie, A. R.",
-    "Voll, L. M.",
-    "Schwarzlaender, M."
-   ],
-   "label": "bioRxiv doi:10.64898/2026.11.18.767486 v1",
-   "primary_category": "plant biology",
-   "date": "2026-11-20",
-   "summary": {
-    "ai": true,
-    "background": "- Pattern-triggered immunity (PTI): the plant's first-line immune response, switched on when cell-surface receptors detect microbial molecules.\n- Respiratory burst: a rapid release of reactive oxygen species (ROS), molecules that act as signals and can damage microbes.\n- RBOHs: plasma-membrane enzymes that produce the classic surface burst.\n- Glycolysis: the cell's breakdown of sugar into smaller molecules, producing energy carriers.\n- NAD pool: a shared set of molecules that carry electrons; its \"reduced\" form stores energy and electrons.\n- Mitochondria: organelles that generate cellular energy through respiration, which consumes oxygen.\n- Retrograde signaling: messages sent from organelles back to the nucleus to change gene expression.\n- ANAC017: a plant transcription factor involved in stress and mitochondrial signaling.\n- Biosensors: genetically encoded probes that report metabolite or redox levels in living cells.",
-    "difficulty": "research-level",
-    "one_liner": "The paper reports an RBOH-independent, intracellular respiratory burst in plant pattern-triggered immunity, in which glycolysis-driven NADH buildup boosts mitochondrial respiration and mitochondrial ROS that activate ANAC017-dependent retrograde signaling.",
-    "plain": "Plants fight off microbes partly by releasing a quick burst of reactive oxygen molecules, which is usually attributed to enzymes on the cell surface. This paper describes a second, internal burst: when immune receptors are switched on, the cell rapidly breaks down sugar, and the energy-producing power plants inside the cell (mitochondria) then use more oxygen and make reactive oxygen signals that switch on defense genes. The authors used biosensors inside living plants to track these changes.",
-    "why": "It challenges the standard picture of the plant immune burst as purely a surface-enzyme event and links cellular sugar and energy status directly to immune activation. The text also suggests a parallel with metabolic shifts in mammalian immune cells, but how far that parallel holds is not established in this summary."
-   },
-   "abstract": "Pattern-triggered immunity (PTI) is classically associated with an extracellular respiratory burst generated by plasma membrane-localized NADPH oxidases (RBOHs). Here, we identify an ancient RBOH-independent intracellular respiratory burst driven by central carbon metabolism. Using in vivo biosensors, we demonstrate that receptor activation rapidly triggers sugar catabolism via glycolysis, shifting the NAD pool toward its reduced state. This redox pressure drives a burst in mitochondrial respiratory flux and oxygen consumption. Consequent mitochondrial reactive oxygen species (ROS) production activates ANAC017-mediated retrograde signaling to induce broader PTI gene expression. This intracellular respiratory burst represents a conserved early hallmark of immunity across land plants and links cellular carbon status to immune activation. It reveals functional parallels between plant immune metabolism and metabolic reprogramming during mammalian immune-cell activation.",
-   "source": "biorxiv"
-  },
-  {
-   "uid": "biorxiv:10.64898/2026.11.18.767528",
-   "title": "Comparative Analysis of Orthologous ANK-NLR-WRKY Proteins in Wheat Species: Evolutionary Divergence and Structural Characteristics",
-   "url": "https://www.biorxiv.org/content/10.64898/2026.11.18.767528v1",
-   "authors": [
-    "Venter, E.",
-    "Mkhize, N. S."
-   ],
-   "label": "bioRxiv doi:10.64898/2026.11.18.767528 v1",
-   "primary_category": "plant biology",
-   "date": "2026-11-20",
-   "summary": {
-    "ai": true,
-    "background": "- NLR proteins: plant immune receptors that detect signals from invading pathogens and trigger defence.\n- Integrated domain (NLR-ID): an extra protein region added to an NLR that may bind pathogen molecules; here ANK (ankyrin) and WRKY domains.\n- Orthologues: versions of the same gene in different species that descend from a common ancestor.\n- Wheat ploidy: diploid (two sets of chromosomes), tetraploid (four) and hexaploid (six); T. urartu, T. dicoccoides and T. aestivum are the diploid, tetraploid and hexaploid examples.\n- Phylogenetic analysis: comparing sequences to infer evolutionary family trees.\n- AlphaFold2: an AI tool that predicts a protein's 3D structure from its sequence.\n- YrU1: a known, well-characterised orthologue from T. urartu that provides a reference point.",
-    "difficulty": "research-level",
-    "one_liner": "A computational comparison of an ANK-NLR-WRKY immune receptor (TaADNR1) and its orthologues across diploid, tetraploid and hexaploid wheat, using sequence, phylogenetic and AlphaFold2 structural analysis.",
-    "plain": "Wheat plants defend themselves against disease-causing microbes and pests using immune proteins called NLRs. This paper looks at one such protein, TaADNR1, and its matching versions in wild and cultivated wheat relatives. The authors used computer tools to compare the gene sequences, trace evolutionary relationships, and predict the 3D shapes of the proteins, finding that the versions are highly similar, especially in the WRKY part.",
-    "why": "Immune receptors like these help determine which pathogens a crop can resist, so understanding how they are conserved across wheat species may matter for breeding. The text is a computational study only and does not test disease resistance directly, so any link to real-world crop protection is still an open question."
-   },
-   "abstract": "The plant nucleotide-binding leucine-rich repeat (NLR) immune receptors are known to play a crucial role in plant host defence against a variety of biotic stresses. Several NLR proteins contain integrated domains (NLR-ID) like ankyrin (ANK) and WRKY transcription factor domains and are important evolutionary adaptations in plant immunity. They are responsible for the perception of effector molecules from invading pathogens and pests and subsequent activation of plant immune responses. However, the functional roles these ANK-NLR-WRKY proteins play in wheat (Triticum aestivum) against various pathogens and pests remain poorly understood. Computational tools employed for comparative sequence and phylogenetic analyses revealed that TaAdnr1 is highly conserved across diploid (T. urartu), tetraploid (T. dicoccoides), and hexaploid (T. aestivum) wheat species, including its well characterised orthologue YrU1 from T. urartu. Three-dimensional (3D) protein structural modelling using AlphaFold2 supported strong conservation in the multiple domains of these NLR orthologues, more specifically within the integrated WRKY domain. This conservation may suggest a strong evolutionary maintenance of TaADNR1. Furthermore, this may also suggest TaADNR1 reflects specificity in effector recognition and regulation. Therefore, the integration of functional genomics studies, sequence analysis, evolutionary analysis and structural modelling possesses the potential to provide new insights into the pleiotropic roles of integrated domain NLRs in wheat.",
    "source": "biorxiv"
   }
  ]

@@ -1,7 +1,55 @@
 {
  "slug": "reinforcement-learning",
- "updated": "2026-12-20",
+ "updated": "2026-12-21",
  "papers": [
+  {
+   "uid": "arxiv:2612.30074",
+   "title": "ACRL: Structured Multi-Context Reinforcement Learning for Complex Coverage Path Planning",
+   "url": "https://arxiv.org/abs/2612.30074",
+   "authors": [
+    "Jingwen Li",
+    "Yizhou Liu",
+    "Yining Ma",
+    "Jianan Zhou",
+    "Qinmin Zheng",
+    "Zhiguang Cao"
+   ],
+   "label": "arXiv:2612.30074v1",
+   "primary_category": "cs.LG",
+   "date": "2026-12-21",
+   "summary": {
+    "one_liner": "ACRL proposes a structured multi-context reinforcement learning framework that uses a two-dimensional complexity space (topological branching and spatiotemporal heterogeneity) to order training tasks via validation-gated curriculum for complex coverage path planning.",
+    "plain": "This paper is about teaching a robot or vehicle to plan a route that visits every part of an area, such as mowing a lawn or cleaning a floor, when the space has awkward shapes and changing conditions. The authors sort these tasks by two kinds of difficulty, one from the shape of the space and one from how the environment changes over time. They then train a single decision-making policy by gradually moving from easier to harder tasks, and report that it beats several heuristic and learning-based baselines across difficulty regions.</plain>\n<parameter name=\"why\">Coverage planning matters for cleaning, agriculture and inspection robots, and the idea of organizing tasks by difficulty to guide curriculum design may transfer to other reinforcement learning problems. The provided text is only an abstract, so the strength of the results and the details of the experiments cannot be judged from it.</why>\n<parameter name=\"background\">- Coverage path planning: finding a route that passes over every point in a region, e.g. a robot vacuum or crop sprayer.\n- Reinforcement learning (RL): training an agent by trial and error, rewarded for good outcomes.\n- Contextual Markov Decision Process: a model where each task (context) has its own settings, but one policy must handle all of them.\n- Curriculum learning: training on easier tasks first and moving to harder ones as the agent improves.\n- Validation-gated progression: moving to harder tasks only once performance on held-out checks is good enough.\n- Mixture of experts: a design where different sub-networks specialise and a router picks which one to use; here, cluster-routed action experts.</background>\n<parameter name=\"difficulty\">research-level",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": true
+   },
+   "abstract": "Reinforcement learning (RL) has shown promise for Coverage Path Planning (CPP), yet existing methods often rely on manually designed or unstructured task distributions, limiting efficient learning under structured, multi-dimensional task variation. This challenge is central to real-world CPP, where irregular workspace geometry and dynamic environmental influences jointly affect task difficulty and effective coverage behavior. We study Complex Coverage Path Planning (CCPP) as a structured task family and formulate it as a Contextual Markov Decision Process (CMDP). We introduce Topological Branching Complexity (TBC) and Spatiotemporal Heterogeneity Complexity (SHC) to organize geometry- and dynamics-induced variation into a two-dimensional context space. Based on this space, we propose Adaptive Curriculum Reinforcement Learning (ACRL), a structured multi-context RL framework that trains a unified policy via validation-gated curriculum progression. ACRL combines coverage- and environment-aware representations with Cluster-Routed Action Experts (CRAE) for adaptive behavior across contexts. Experiments show that ACRL outperforms strong heuristic and RL baselines across complexity regions. Further analyses reveal adaptive coverage behaviors across the context space. Our study suggests that task factors shaping learning difficulty and effective solution strategies can provide inductive biases for RL over complex tasks, guiding both curriculum design and policy adaptation.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.30689",
+   "title": "Quantum Algorithms for Risk-Sensitive Bandits: Matching Upper and Lower Bounds for Quantum CVaR Estimation",
+   "url": "https://arxiv.org/abs/2612.30689",
+   "authors": [
+    "Vidur Jannapureddy",
+    "Huan-Hsin Tseng"
+   ],
+   "label": "arXiv:2612.30689v1",
+   "primary_category": "cs.LG",
+   "date": "2026-12-21",
+   "summary": {
+    "one_liner": "The paper gives quantum algorithms for risk-sensitive multi-armed bandits, estimating conditional value-at-risk (the average outcome in the worst alpha fraction of cases) with quadratically fewer oracle queries than an analyzed classical sampling baseline, and applies this to best-arm identification, regret, and lower bounds.",
+    "plain": "The paper studies how to choose among several options (like treatments or investments) when you care about bad outcomes in the tail, not just the average. It asks whether a quantum computer can learn about those bad-tail outcomes faster than a classical computer can. The authors report quantum methods that need quadratically fewer queries for the core estimate, and they show matching lower bounds, meaning no method can do much better in their model.",
+    "why": "Risk-aware decision making matters in finance, medicine, and safety-critical control, and this work connects quantum speedups to that setting, which the abstract says had not been done before. The text does not show how these results would carry over to real hardware or real data, so practical impact is uncertain.",
+    "background": "- Multi-armed bandit: repeatedly choosing among options (arms) whose payoffs are unknown, learning as you go.\n- Regret: how much total reward is lost compared with always picking the best option.\n- Best-arm identification: finding the best option with as few trials as possible.\n- Conditional value-at-risk (CVaR): the average outcome in the worst fraction alpha of cases; a standard measure of tail risk.\n- Oracle query: a call to a black-box procedure that returns outcome information; query counts are the cost measure.\n- Quantum speedup: quantum algorithms (e.g., amplitude estimation) can use fewer queries than classical sampling, often quadratically fewer.\n- Lower bound: a proof that no algorithm can beat a given query cost; adversary method is one technique for proving these.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Multi-armed bandit algorithms decide which option to try next when each choice both yields an outcome and reveals information. Standard methods rank options by average reward, but finance, medicine, and safety-critical control care about lower-tail performance, average performance in the worst $\\alpha$ fraction of cases, formalized by the conditional value-at-risk. Quantum algorithms accelerate average-reward bandits, and risk-sensitive bandit theory is well developed classically, but the intersection has been empty. We give the first quantum algorithms for risk-sensitive bandits, with matching lower bounds. Our core primitive estimates conditional value-at-risk using quadratically fewer oracle queries than the analyzed classical sampling baseline, and an amplitude-aware refinement adds a further square-root advantage in the tail level by exploiting the fact that the estimated quantity is intrinsically small deep in the tail. Building on it we obtain best-arm identification that improves quadratically in the arm gap, a coherent variant whose query complexity matches our worst-case lower bound up to logarithmic factors, and regret with no polynomial gap dependence, with high probability and in expectation. Adversary-method lower bounds show the estimator is optimal in both parameters.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.29267",
    "title": "MA-BPTT: Scaling Multi-Agent Reinforcement Learning with Differentiable World Models",
@@ -769,53 +817,6 @@
     "why": "It offers a way to get per-step credit without hand-made step labels or a separately trained critic, which are costly to build. Whether this holds beyond the two benchmarks and one small model (Qwen2.5-1.5B) is not shown in the text, so its broader value remains to be tested."
    },
    "abstract": "Reinforcement learning (RL) from verifiable outcomes gives a language agent one reward per episode: every step is credited alike, and nothing about the task is learned when all rollouts fail. The last mile, step-level credit, usually requires step labels, a learned critic, costly LLM judges or hand-written rules. We introduce DM-PRM, which turns a general-purpose decision model -- one answering yes/no questions with probabilities -- into a general-purpose process reward model (PRM), zero-shot: no step labels, no fine-tuning, no critic. DM-PRM asks one question per step and adds the standardised answers to the advantage. It plugs into any policy-gradient method; one model, with one question text per environment, serves household tasks, web shopping and multiple RL methods. With Qwen2.5-1.5B it lifts GRPO by over twenty points on ALFWorld and over ten on WebShop, overtakes GiGPO on ALFWorld and learns in far fewer iterations; it also improves GiGPO and GraphGPO on both benchmarks and reaches the highest success of our comparison, ahead of critic-based PPO and of state-of-the-art GiGPO, HGPO and GraphGPO. Its scores locate useful steps in failed rollouts, and trained agents drop idle actions and explore instead of circling. DM-PRM shows that step credit need not be learned: it can be asked for.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.25597",
-   "title": "Decision-Focused Reinforcement Learning for LLM Post-Training",
-   "url": "https://arxiv.org/abs/2611.25597v1",
-   "authors": [
-    "Haotian Zhai",
-    "Leqi Liu"
-   ],
-   "label": "arXiv:2611.25597v1",
-   "primary_category": "cs.LG",
-   "date": "2026-11-20",
-   "summary": {
-    "ai": true,
-    "background": "- Large language model (LLM): a neural network trained on text that can also be used to output numbers or predictions.\n- Post-training: extra training applied after a model's initial training, here to shape its predictions.\n- Reinforcement learning (RL): training by giving a model a score (reward) for its outputs and adjusting it to earn higher scores.\n- Supervised fine-tuning (SFT): training a model further on labeled examples, used here as a baseline.\n- Optimization problem: choosing the best action under constraints, such as how much stock to order given predicted demand.\n- Decision regret: the extra cost incurred because a decision was based on a prediction, compared with the best decision possible with perfect information.\n- Knapsack problem: a classic problem of picking items to maximize value within a weight limit.\n- Policy gradient: a standard RL method for adjusting a model's behavior using its reward signal.",
-    "difficulty": "research-level",
-    "one_liner": "The paper proposes decision-focused reinforcement learning (DFRL), which post-trains LLMs to produce optimization parameters by rewarding them with negative downstream decision regret, and introduces two ways to cut the cost of exact reward evaluation.",
-    "plain": "Language models are often used to make forecasts, but a more accurate forecast does not always lead to a cheaper decision when that forecast feeds into an optimization problem, such as planning inventory. This paper trains a language model with reinforcement learning so that it is scored on the cost of the resulting decision rather than on how close its forecast is. On an inventory planning task using H&M transaction data and product descriptions, the authors report that their best setup, where the model reasons before predicting, cut regret by 31.4% relative to a supervised fine-tuning baseline and by 12.4% relative to the strongest conventional forecasting baseline they tested.",
-    "why": "It targets a real gap: forecasts judged only by accuracy can still lead to poor decisions, and training against decision cost directly addresses that. Its relevance beyond the tested problems (synthetic tasks, a knapsack task, and one inventory setting) is not established by the text, so the reach of the approach is still open."
-   },
-   "abstract": "Large language models (LLMs) have shown promise as predictors across various tasks, benefiting from their ability to use information from unstructured context. However, when predictions serve as parameters of downstream optimization problems, higher prediction accuracy does not necessarily translate into lower decision costs. We propose decision-focused reinforcement learning (DFRL), a framework for post-training LLMs to predict optimization parameters using negative downstream decision regret as reward. DFRL trains LLM predictors to minimize the costs of the decisions induced by their predictions, without requiring downstream convexity or differentiability, and integrates readily into existing RL post-training frameworks. To address expensive reward evaluation, we develop two approaches. Heuristic warm-starting uses inexpensive approximate rewards during an initial phase before switching to refinement with exact rewards. Reward correction combines inexpensive estimates with randomized exact evaluations, preserving the expected policy gradient while reducing the expected number of exact solves per update. Experiments on three synthetic optimization problems demonstrate improvements over prediction-loss baselines, while a larger knapsack experiment shows faster early improvement under short training budgets. On inventory planning with H&M transactions and product descriptions, our best configuration, in which the LLM reasons before predicting, reduces regret by 31.4% relative to the SFT baseline and 12.4% relative to the strongest evaluated conventional forecasting baseline.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.25742",
-   "title": "Goal-Guided Reinforcement Learning via Fine-Tuning Vision-Language Models",
-   "url": "https://arxiv.org/abs/2611.25742v1",
-   "authors": [
-    "Yajie Qi",
-    "Wei Wei",
-    "Lin Li",
-    "Lijun Zhang",
-    "Jianye Hao"
-   ],
-   "label": "arXiv:2611.25742v1",
-   "primary_category": "cs.LG",
-   "date": "2026-11-20",
-   "summary": {
-    "ai": true,
-    "background": "- Reinforcement learning (RL): an agent learns by trying actions and getting rewards or penalties.\n- Sparse rewards: rewards arrive rarely, so the agent struggles to learn what to do.\n- Exploration: trying new things to discover useful situations.\n- Craftax-Classic: a grid-based survival and crafting game used as a test environment for RL agents.\n- Vision-language model (VLM): an AI model that takes both images and text as input.\n- Fine-tuning: further training a pretrained model on a specific dataset.\n- Direct Preference Optimization (DPO): training a model to prefer outputs that people or labels ranked higher, without a separate reward model.\n- KL regularization: a penalty that keeps the trained model close to its original behavior.\n- Distributionally robust reweighting: adjusting training weights so the model performs acceptably across uncertain or varied conditions.",
-    "difficulty": "research-level",
-    "one_liner": "The paper fine-tunes a vision-language model on a goal-preference dataset (CCGP-2M) from Craftax-Classic, using a new preference-optimization method (KLTDPO), so that it can propose exploration goals that guide a reinforcement learning agent.",
-    "plain": "Game-playing AI agents often struggle to explore because rewards are rare and tasks are long. This paper uses a model that understands both images and text to suggest high-level goals for the agent, after first training it on a dataset of which goals people or systems preferred in a Craftax-style game. The authors report that their approach collected diamonds earlier than the baselines they compared against and scored highest on score, reward, and most achievement success rates.",
-    "why": "It is a concrete attempt to make language-and-vision models useful for guiding exploration in sparse-reward games, rather than relying on hand-written prompts. The text reports results only on Craftax-Classic, so how well it transfers to other environments or real tasks is not shown here."
-   },
-   "abstract": "Exploration remains a major challenge for reinforcement learning (RL) agents in Craftax-style environments due to sparse rewards and long horizons. Large language models (LLMs) can guide exploration by generating high-level goals, but methods using models without explicit task adaptation often rely on carefully designed prompts and may produce inconsistent or contextually inappropriate goals. We introduce CCGP-2M, a multimodal goal-preference dataset constructed from interaction trajectories in Craftax-Classic, and propose a vision-language model (VLM)-guided RL framework that learns environment-specific goal guidance from this dataset. The framework consists of two stages: offline VLM fine-tuning and online goal-guided RL. In the offline stage, we align the VLM with goal preferences using Kullback-Leibler Token-level Direct Preference Optimization (KLTDPO), which combines token-level KL regularization with distributionally robust reweighting. Experiments on Craftax-Classic show that our method collects diamonds earlier than state-of-the-art baselines, achieves the highest score and reward, and attains the highest success rates on most achievements.",
    "source": "arxiv"
   }
  ]

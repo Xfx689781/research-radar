@@ -1,7 +1,60 @@
 {
  "slug": "model-architectures",
- "updated": "2026-12-20",
+ "updated": "2026-12-21",
  "papers": [
+  {
+   "uid": "arxiv:2612.30417",
+   "title": "DiffAR: Intra-Block Autoregressive Decoding for Efficient Diffusion Language Models",
+   "url": "https://arxiv.org/abs/2612.30417",
+   "authors": [
+    "Peng Xu",
+    "Jingwei Zhang",
+    "Jiacheng Sun"
+   ],
+   "label": "arXiv:2612.30417v1",
+   "primary_category": "cs.CL",
+   "date": "2026-12-21",
+   "summary": {
+    "one_liner": "DiffAR pairs a bidirectional encoder that represents masked blocks in parallel with a causal decoder that emits tokens one at a time, trained with a dual-stream denoising plus exact next-token objective, to close the gap between masked diffusion and autoregressive language models.",
+    "plain": "Most fast text generators write several words at once, which saves time but usually makes them less accurate than models that write one word at a time. This paper proposes a model that splits the job: one part looks at a chunk of masked text in parallel, and another part writes the words in order. The authors report that at 1B and 16B parameters it matches or beats a standard GPT-style model on their benchmarks, with about 1.97x faster decoding at 1B under one of their refresh settings.",
+    "why": "The work targets a real trade-off between generation speed and accuracy in language models, and suggests one model can be run with more or less computation at test time. The text reports its own comparisons only; independent replication and how it fares on other tasks are not shown in this summary, so the size of the advance is unclear.",
+    "background": "- Autoregressive (AR) model: a language model that generates text one token (word fragment) at a time, each conditioned on earlier ones; GPT is the standard example.\n- Masked diffusion language model: a model that starts with hidden (masked) positions and fills many of them in parallel over several steps.\n- Parallel decoding: producing several tokens in one step, which is faster but can introduce errors because the tokens are chosen without seeing each other.\n- Bidirectional vs causal attention: bidirectional lets each position see text on both sides; causal lets it see only earlier text.\n- Pretraining vs midtraining: a broad first training phase, then a further phase on more targeted data.\n- Benchmarks such as MMLU: standardized question sets used to compare model ability.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Masked diffusion language models parallelize generation across positions, yet they trail autoregressive (AR) models at equal training compute and degrade when each step emits multiple tokens. Both costs stem from known properties: masked-diffusion training averages the AR loss over all decoding orders, and parallel emission errs by at least its conditional multi-information. We introduce DiffAR to separate these two roles within an AR architecture. A bidirectional encoder represents each masked block in parallel, and a causal decoder emits tokens sequentially under a dual-stream objective pairing denoising with exact next-token supervision. At 1B, DiffAR matches GPT-1B on a six-task average while decoding 1.97x faster under block refresh, and refreshing the encoder per token on the same weights outperforms GPT-1B. Scaling to 16B at equal training tokens transfers this token-refresh lead across pretraining and midtraining, while midtraining closes the MMLU gap and brings block refresh to six-task parity with AR. Separating parallel block encoding from exact autoregressive emission lets one model trade test-time compute for accuracy.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.30355",
+   "title": "Native Sparse DeltaNet: Scaling Recurrent State via Hardware-Aligned Paging",
+   "url": "https://arxiv.org/abs/2612.30355",
+   "authors": [
+    "Lele Yang",
+    "Muxi Diao",
+    "Zhonghao Yan",
+    "Jiankang Chen",
+    "Bin Wen",
+    "Tingting Gao",
+    "Wentao Zhang",
+    "Kongming Liang",
+    "Zhanyu Ma",
+    "Weiran Xu"
+   ],
+   "label": "arXiv:2612.30355v1",
+   "primary_category": "cs.CL",
+   "date": "2026-12-21",
+   "summary": {
+    "one_liner": "Native Sparse DeltaNet (NSD) is a linear-time recurrent language-model architecture that stores memory in hardware-aligned 4 KiB pages, separates read-only pretrained memory from copy-on-write session memory, and uses a block-sparse WY algorithm for parallel training.",
+    "plain": "Language models that read long texts often squeeze everything they have seen into a fixed-size memory, which limits how well they can recall details from far back. This paper proposes a model that enlarges that memory by organizing it into chunks sized to fit how computer hardware reads data, and it keeps a separate memory for each user session. The authors report better accuracy on long-context tests and lower GPU memory use, though these results come from their own experiments.",
+    "why": "Long-context recall and memory cost are central limits for language models, so an approach that keeps linear-time processing while expanding memory capacity is worth watching. Whether the reported gains hold beyond the authors' small model sizes and benchmarks is not established by the text.",
+    "background": "- Recurrent state: a fixed-size summary a model updates token by token, instead of keeping every past token.\n- Linear attention / linear-time: processing cost grows in proportion to sequence length rather than its square.\n- Delta rule (DeltaNet): an update that overwrites stored associations rather than only adding to them.\n- Sparse memory: only a selected subset of memory rows is written or read on each step.\n- GPU memory and paging: hardware reads memory in fixed-size blocks; aligning data to those blocks makes access faster.\n- Benchmarks: zero-shot accuracy, RULER (long-context retrieval), PG19 perplexity (lower means better prediction of text), needle-in-a-haystack retrieval.\n- Copy-on-write: a memory copy is made only when changed, so shared base memory stays untouched.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Linear attention compresses sequence history into a fixed-size recurrent state, enabling linear-time processing yet bounding long-context recall. Sparse recurrent memory expands state capacity without increasing per-token computation, but row-wise addressing introduces scattered memory accesses that limit hardware efficiency. We introduce Native Sparse DeltaNet (NSD), a purely recurrent, linear-time architecture that organizes recurrent memory into hardware-aligned 4 KiB matrix pages and shares a learned within-page update direction across selected pages. To mitigate associative interference, NSD separates read-only pretrained memory from zero-decay, copy-on-write session memory and gates session updates with local prediction residuals. We derive an exact block-sparse WY algorithm for parallel training. Our analysis predicts that doubling the number of memory rows or halving the write rate doubles the memory horizon at fixed mean write strength. At 0.13B and 0.4B, NSD achieves the highest mean zero-shot accuracy across ten benchmarks. At 64K, our 1.3B model pretrained on 4K-token sequences raises mean RULER answer-token accuracy from 20.9% to 53.0% and lowers PG19 perplexity from 44.99 to 40.52 relative to 3:1 KDA + Full GQA. In single-needle retrieval, peak GPU memory stays at 10.56 GiB as the sequence grows from 128K to 10M tokens. Finally, 4 KiB-aligned paging accelerates block-sparse WY training by 5.9x and enables host-resident session decoding, cutting GPU memory by up to 85% while retaining over 96% of GPU throughput.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.28156",
    "title": "IMPACT: Importance-Aware Prefix Alignment for Cross-Tokenizer Knowledge Distillation",

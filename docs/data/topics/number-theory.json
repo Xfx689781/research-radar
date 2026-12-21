@@ -1,7 +1,50 @@
 {
  "slug": "number-theory",
- "updated": "2026-12-20",
+ "updated": "2026-12-21",
  "papers": [
+  {
+   "uid": "arxiv:2612.29574",
+   "title": "Predicting the rational numbers in Beilinson's conjecture for elliptic curves",
+   "url": "https://arxiv.org/abs/2612.29574",
+   "authors": [
+    "Mathew Rogers"
+   ],
+   "label": "arXiv:2612.29574v1",
+   "primary_category": "math.NT",
+   "date": "2026-12-21",
+   "summary": {
+    "one_liner": "The paper proposes, and numerically tests in 2787 cases, that the rational numbers in Beilinson's conjecture for elliptic curves over Q can be predicted modulo primes as ratios of finite sums involving Mahler measure coefficients and modular symbols, with all congruences conjectural.",
+    "plain": "The paper concerns a conjecture that links a number attached to an elliptic curve (a special kind of smooth cubic curve) to a specific rational number, but does not say which rational number. The authors observe that this rational number, reduced modulo a prime, can be computed from two finite sums with simple arithmetic, and they checked this in 2787 cases. Because it is a conjecture supported by computation, nothing is proven here.",
+    "why": "It offers a way to pin down exact rational numbers that the known theory leaves open, using only finite arithmetic. It also matches older tables of relations from Bloch and Grayson (32 of 36 relations), but the text does not say how this connects to deeper theory, and all the congruences remain unproven.",
+    "background": "- Elliptic curve: a smooth plane cubic curve with a group structure, studied over the rationals Q.\n- L-function L(E,s): an analytic function encoding arithmetic of E; L'(E,0) is its derivative at s=0.\n- K_2 and regulator: algebraic objects whose \"size\" measure is compared to L'(E,0) in Beilinson's conjecture.\n- Mahler measure: a logarithmic height-type quantity of a polynomial, here truncated as a series.\n- Modular symbols: finite combinatorial data from modular forms used to compute L-values.\n- Congruence modulo a prime p: equality of remainders after dividing by p.\n- Ordinary vs supersingular primes: two classes of primes with different reduction behaviour for E.\n- Conjectural: stated and tested numerically, not proven.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Beilinson's conjecture predicts that the regulator of an element of $K_2$ of an elliptic curve $E$ over $\\mathbb{Q}$ is a rational multiple of $L'(E,0)$, but it does not say which rational number. Boyd's conjecture $m(k+x+1/x+y+1/y)=r_k\\,L'(E_k,0)$ is the best known special case. We observe that $r_k$ modulo a prime $p$ is a ratio of two finite sums: a truncation of the series for the Mahler measure, which is a coefficient of a Frobenius difference of the polynomial, and a sum of modular symbols of $E_k$. This holds in all 2787 cases we tested, at ordinary and at supersingular primes, and it gives a prediction for $r_k$ by finite arithmetic. The same congruence describes the rational numbers attached to elliptic dilogarithms of torsion points of order 3 to 7, including 32 of the 36 relations in the tables of Bloch and Grayson. A first experiment suggests an analogue for curves of genus 2. All the congruences are conjectural.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.31141",
+   "title": "Growth of the Tate shafarevich group in split prime $\\mathbb{Z}_p$-extensions",
+   "url": "https://arxiv.org/abs/2612.31141",
+   "authors": [
+    "Debanjana Kundu",
+    "Katharina M\\\"uller"
+   ],
+   "label": "arXiv:2612.31141v1",
+   "primary_category": "math.NT",
+   "date": "2026-12-21",
+   "summary": {
+    "one_liner": "The paper studies how the p-primary Tate–Shafarevich groups of an elliptic curve grow in a non-cyclotomic Z_p-extension of an imaginary quadratic field, with one prime above p ramified and the other unramified, covering both ordinary and supersingular reduction and using signed Selmer groups and Coleman maps.",
+    "plain": "This is a research paper in pure number theory about elliptic curves, the smooth cubic curves whose rational points form a group. It asks how a certain finite-looking invariant (the Tate–Shafarevich group, which measures failure of a local-to-global principle for solving equations) behaves as you climb an infinite tower of number fields. The authors give growth formulas for this invariant in several settings, expressing the growth in terms of Iwasawa invariants (numbers that summarise the tower's behaviour) and a Mordell–Weil contribution (a term from the curve's rational points).",
+    "why": "Growth formulas of this kind are the central questions of Iwasawa theory, which links arithmetic of curves to analytic objects such as p-adic L-functions. The text does not show any wider consequences beyond this setting, so its significance beyond specialists is unclear.",
+    "background": "- Elliptic curve: a cubic curve over the rational numbers whose points form a group.\n- Prime p and p-primary part: looking only at the part of a finite or infinite group whose order is a power of p.\n- Tate–Shafarevich group: an arithmetic group measuring obstructions to a local-to-global principle for the curve; it is conjectured finite.\n- Imaginary quadratic field: a number field obtained by adjoining the square root of a negative integer to the rationals.\n- Z_p-extension: an infinite tower of number fields with Galois group the p-adic integers; \"cyclotomic\" refers to the special tower generated by roots of unity, which this paper excludes.\n- Ramified / unramified primes: whether a prime above p branches (ramifies) in the extension or stays unbranched.\n- Ordinary vs supersingular reduction: two classes of behaviour for the curve modulo p.\n- Selmer group, Coleman map, Iwasawa invariants (lambda, mu): standard tools for controlling these towers.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "We study the growth of the $p$-primary Tate--Shafarevich groups of an elliptic curve over a non-cyclotomic $\\mathbb Z_p$-extension of an imaginary quadratic field in which one prime above $p$ is ramified and the other is unramified. We treat both the ordinary and supersingular reduction cases. In the supersingular setting, we study signed Selmer groups and Coleman maps at the ramified prime with ordinary-style control at the unramified prime, obtaining growth formulas in the cotorsion, mixed, and non-cotorsion settings. Our results express the finite-layer growth in terms of signed/Grennberg Iwasawa invariants, together with the Mordell--Weil contribution.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.29223",
    "title": "Existence of an integral basis for Drinfeld modular forms of level $\\Gamma_0(\\mathfrak{n})$",
@@ -697,54 +740,6 @@
     "why": "Parity questions about ranks of rational points are central to arithmetic geometry, and the paper ties an algebraic pairing to local root numbers, a link that is of interest to specialists. The text does not indicate wider consequences beyond this setting, and the extension to prime order rational points, including the new case where the prime equals the characteristic, is presented as a technical advance."
    },
    "abstract": "Let $K$ be a global field of characteristic $2$ and $\\varphi\\colon E\\to E'$ the Verschiebung of an ordinary elliptic curve $E/K$ with a rational point of order $2$. We prove an explicit formula for the homogeneous-space Cassels--Tate pairing on $\\Sha(E/K)[\\varphi]$ as a sum of local Artin--Schreier symbols, show that it coincides with Kramer's descent pairing and, on $\\Sha(E/K)[\\varphi]$, with the pairing induced by Milne's flat duality, and deduce that it is non-degenerate on $\\Sha(E/K)[\\varphi]/\\hat\\varphi(\\Sha(E'/K)[2])$. For every ordinary elliptic curve $A/K$ we express the parity of $\\mathrm{rk}\\,A(K)+\\dim\\Sha(A/K)[2]$ by local terms (after Kramer), and identify these with local root numbers at places of semistable or potentially multiplicative reduction, and in further cases using curves with finite $\\Sha$. We determine $\\Sha$ in examples, and extend the formula to rational points of any prime order $\\ell$, the new case being $\\ell=\\operatorname{char}K$.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.25399",
-   "title": "Rational Elliptic Period Relations Across Realizations: Complex Lattices, Local p-adic Periods, and Drinfeld Modules",
-   "url": "https://arxiv.org/abs/2611.25399v1",
-   "authors": [
-    "Mohammadreza Mohajer"
-   ],
-   "label": "arXiv:2611.25399v1",
-   "primary_category": "math.NT",
-   "date": "2026-11-20",
-   "summary": {
-    "ai": true,
-    "background": "- Elliptic curve: a smooth cubic curve with a group law; its periods are integrals that encode its geometry.\n- p-adic numbers (Q_p) and C_p: number systems built from a prime p, with a different notion of closeness than the real numbers; C_p is the completed algebraic closure of Q_p.\n- Transcendence degree: the maximum number of algebraically independent quantities, i.e. how many values can be \"free\" with no polynomial relation among them.\n- de Rham comparison periods: numbers relating two cohomology theories (algebraic de Rham and étale/Betti-type) for the same curve; they live in Fontaine's ring B_dR.\n- Galois-stable line: a line of vectors fixed as a set by the symmetries of the field of definition.\n- Ordinary and CM curves: \"ordinary\" is a condition on the reduction mod p; \"CM\" (complex multiplication) means the curve has extra symmetries.\n- Katz's E_{2,p}: a p-adic modular form whose zeros are studied; the text uses its zeros as the special locus.\n- Drinfeld modules: an analogue of elliptic curves over function fields.",
-    "difficulty": "research-level",
-    "one_liner": "The paper determines the algebraic relations among the full de Rham comparison periods of elliptic curves over finite extensions of Q_p, works out the transcendence degree and the Tate matrix, and analyzes ordinary non-CM curves at zeros of Katz's E_{2,p}.",
-    "plain": "The paper studies a family of numbers attached to elliptic curves (smooth cubic curves) when they are viewed through p-adic numbers, a different way of measuring size from the usual real one. It asks which polynomial equations these numbers must satisfy and which ones they can be free of. The text reports that the answers depend on the curve's structure, and it singles out special points, the zeros of a known function called Katz's E_{2,p}, where a rational quasi-period appears.",
-    "why": "The results give exact counts of independent quantities and sharp bounds on the degrees of relations, which is the kind of precise statement specialists look for in transcendence theory. The text also mentions an analogue for Drinfeld modules and a conditional arithmetic consequence for Katz values, but I have not checked how these connect to wider open problems, so the broader significance is unclear from the text alone."
-   },
-   "abstract": "We determine the algebraic relations among full de Rham comparison periods of elliptic curves over finite extensions of $\\mathbb Q_p$. The connected local monodromy group gives the transcendence degree and an explicit affine linear relation ideal for the full matrix in Fontaine's field $B_{\\mathrm{dR}}$. After normalizing the holomorphic row and reducing to $\\mathbb C_p$, the transcendence degree drops by one and the normalized determinant supplies the additional relation. Every polynomial relation of degree at most $d$ is detected modulo $t^{d+1}$. For $d\\ge1$ this bound is sharp for each elliptic curve. A rational quasi-period row gives a Galois-stable Tate line. Together with an algebraic holomorphic period ratio it forces potential splitting, which identifies the exact ordinary CM obstruction. We compute the full Tate matrix. For ordinary non-CM curves with $p\\ge5$, the standard quasi-period row is rational precisely at a zero of Katz's $E_{2,p}$. Away from the zeros the two full ratios are algebraically independent. At the zeros, a nonzero quasi-period and the normalized holomorphic ratio have algebraically independent images in $\\mathbb C_p$. The complex question that motivates these results, the analogue for Drinfeld modules, and a conditional arithmetic consequence for Katz values complete the comparison.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.26597",
-   "title": "Equivariant iterated Eisenstein integrals for congruence subgroups of level 2",
-   "url": "https://arxiv.org/abs/2611.26597v1",
-   "authors": [
-    "Emiel Claasen",
-    "Mehregan Doroudiani",
-    "Claude Duhr",
-    "Axel Kleinschmidt",
-    "Franca Lippert",
-    "Oliver Schlotterer",
-    "Yoann Sohnle"
-   ],
-   "label": "arXiv:2611.26597v1",
-   "primary_category": "hep-th",
-   "date": "2026-11-20",
-   "summary": {
-    "ai": true,
-    "background": "- Modular forms: functions on the upper half-plane that transform in a controlled way under a group of symmetries (here Γ(2) and Γ_0(2), subgroups of level 2).\n- Eisenstein series: a standard family of modular forms; iterated Eisenstein integrals are repeated antiderivatives of them.\n- Multiple zeta values: special real numbers defined by nested sums; cyclotomic versions involve roots of unity, and level 2 uses the simplest such case.\n- Non-holomorphic: not complex-differentiable everywhere, involving complex conjugates.\n- Single-valued polylogarithms: multi-valued functions adjusted so they have no ambiguity when going around loops.\n- Lie algebra / Lie group: algebraic structures describing continuous symmetries; the paper works with generating series valued in such groups.",
-    "difficulty": "research-level",
-    "one_liner": "The paper constructs non-holomorphic \"equivariant\" iterated Eisenstein integrals for the level-2 congruence subgroups Γ(2) and Γ_0(2), built from level-2 cyclotomic multiple zeta values, and determines the Lie-bracket relations of the associated zeta generators.",
-    "plain": "The paper studies a family of special functions tied to symmetries of a geometric space (the upper half-plane, with rules for how its transformations act). Ordinary Eisenstein series behave well under these symmetries, but their antiderivatives do not, and the paper repairs this by adding correction terms built from certain special numbers and their complex conjugates. The construction is done for two specific symmetry groups of \"level 2\", and the result is checked by restricting to a particular weight, where it recovers known single-valued multiple polylogarithms.",
-    "why": "It extends Brown's known construction for the full modular group SL_2(Z) to smaller symmetry groups of level 2, which is a natural step in a long-running line of work on how modular forms and multiple zeta values fit together. The text does not claim wider applications, so its reach beyond this area is unclear from the abstract alone."
-   },
-   "abstract": "The modular properties of holomorphic Eisenstein series for $\\mathrm{SL}_2(\\mathbb{Z})$ and its congruence subgroups do not carry over to their primitives. Instead, the transformation of iterated Eisenstein integrals under congruence subgroups of level $N$ introduces inhomogeneous terms comprising (among others) cyclotomic multiple zeta values of level $N$. We combine iterated Eisenstein integrals for the congruence subgroups of level $N=2$ of arbitrary iteration depth with their complex conjugates and (single-valued) level-2 cyclotomic multiple zeta values such that they define non-holomorphic modular forms. Our construction of these so-called equivariant iterated Eisenstein integrals for $Γ(2)$ and $Γ_0(2)$ proceeds at the level of generating series that take values in an infinite-dimensional (pro-unipotent) Lie group and closely follow Brown's analogous construction in the $\\mathrm{SL}_2(\\mathbb{Z})$ case. The required insertions of cyclotomic multiple zeta values are controlled by zeta generators for level 2 that normalise the corresponding (pro-nilpotent) Lie algebra of the generating series and whose Lie-bracket relations we determine systematically. Upon restriction to Eisenstein series of modular weight~2, we recover single-valued multiple polylogarithms on the genus 0 modular curve $Γ(2)\\backslash \\mathbb{H}$.",
    "source": "arxiv"
   }
  ]

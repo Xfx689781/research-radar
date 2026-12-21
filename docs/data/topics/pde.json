@@ -1,7 +1,53 @@
 {
  "slug": "pde",
- "updated": "2026-12-20",
+ "updated": "2026-12-21",
  "papers": [
+  {
+   "uid": "arxiv:2612.29919",
+   "title": "Non-even $L^p$ Christoffel-Minkowski problem for $1<p<k+1$",
+   "url": "https://arxiv.org/abs/2612.29919",
+   "authors": [
+    "Shanwei Ding",
+    "Guanghan Li",
+    "Denghui Wu",
+    "Deping Ye"
+   ],
+   "label": "arXiv:2612.29919v1",
+   "primary_category": "math.AP",
+   "date": "2026-12-21",
+   "summary": {
+    "one_liner": "The paper proves solvability of the non-even L^p Christoffel-Minkowski problem for the k-th L^p surface area measure when 1<p<k+1, using degree theory and an approximation argument, and obtains a weak solution to a related fully nonlinear PDE.",
+    "plain": "The paper studies a geometry question: given a rule that assigns a size (a measure) to directions around a convex shape, can one find a convex body whose surface has exactly that size distribution? It handles the harder case where the prescribed distribution is not symmetric under flipping directions. The authors prove existence of solutions under a structural convexity condition, building them by a topological counting argument and then taking limits.",
+    "why": "This is a known open case in the L^p Minkowski-type theory of convex bodies, so settling a range of it is a genuine advance within that field. The link to fully nonlinear PDEs is a connection to broader analysis, though the text does not show wider applications, and I am not certain how far the methods extend beyond the stated range.",
+    "background": "- Convex body: a solid shape with no dents, such as a ball, cube or polytope.\n- Surface area measure: a way of spreading a shape's surface over the directions it faces (unit normal vectors on a sphere).\n- Christoffel-Minkowski problem: asks which direction-size distributions arise as the surface measure of some convex body.\n- L^p version: generalizes the classical case using an exponent p, with p=1 giving the usual theory.\n- k-th surface area measure: a family of measures indexed by k, built from elementary symmetric functions of curvature-like quantities.\n- Even vs. non-even: \"even\" means symmetric under x to -x; the non-even case is harder and is the focus here.\n- Fully nonlinear PDE: a partial differential equation where the highest derivatives enter non-linearly; a weak solution is one satisfied in an averaged sense.\n- Degree theory: a topological tool that guarantees a solution exists by counting how a map wraps around a region.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "This paper studies the unsolved non-even $L^p$ Christoffel--Minkowski problem associated with the $k$-th $L^p$ surface area measure for $1<p<k+1$. We first obtain smooth solutions to certain dual Christoffel--Minkowski type problems by degree theory. We then use an approximation argument to establish the solvability of this problem under a structural convexity condition for $1<p<k+1$, where the prescribed measure is not assumed to be even. Our approach yields a weak solution to a fully nonlinear partial differential equation associated with the $k$-th elementary symmetric function. Moreover, a structural condition satisfied by the densities of uniformly controlled convex bodies for sufficiently large $p$ is derived as well.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.30110",
+   "title": "Nonlocal viscous Hamilton-Jacobi equations with state-dependent measures on abstract spaces: Lipschitz regularity and comparison principles",
+   "url": "https://arxiv.org/abs/2612.30110",
+   "authors": [
+    "Andrea Davini",
+    "Hitoshi Ishii"
+   ],
+   "label": "arXiv:2612.30110v1",
+   "primary_category": "math.AP",
+   "date": "2026-12-21",
+   "summary": {
+    "one_liner": "The paper proves comparison principles, existence and uniqueness, and discount-independent Lipschitz estimates for nonlocal, possibly degenerate viscous Hamilton-Jacobi equations with superlinear gradient dependence and state-dependent jump measures on abstract measurable spaces, on the torus and then on the whole space.",
+    "plain": "This is a mathematical study of a type of equation that describes optimal control problems where a process can both drift smoothly and make sudden jumps, with the size and likelihood of jumps depending on location. The authors show that such equations are well-behaved in the sense that solutions are unique (under the stated conditions) and do not become arbitrarily steep as a discount factor changes. The results cover a periodic setting (the torus) and, under an extra condition on large jumps, the whole space.",
+    "why": "Equations of this kind arise in stochastic control and in models where jumps are part of a random process, so the regularity and uniqueness results give a rigorous footing for those models. The text does not discuss specific applications, so the wider connections are a reasonable expectation rather than something the paper establishes here.",
+    "background": "- Hamilton-Jacobi equation: a nonlinear PDE that gives the value (best achievable cost) of a control problem as a function of position.\n- Viscous / second-order term: a diffusion (random noise) term that smooths solutions.\n- Degenerate: the diffusion may vanish in some directions or places.\n- Superlinear coercivity: the Hamiltonian grows faster than linearly in the gradient, so steep slopes are penalized.\n- Nonlocal integro-differential operator (Lévy-Itô type): a term that depends on values at distant points, representing random jumps.\n- Comparison principle: if one function is a sub-solution and another a super-solution, the first stays below the second.\n- Discount factor: a parameter weighting future costs; Lipschitz estimates bound how fast solutions can change in space.\n- Torus: space with periodic boundary conditions; whole space: no boundary, with bounded uniformly continuous solutions.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "We study a class of nonlocal, possibly degenerate second-order Hamilton-Jacobi equations, with a Hamiltonian which is superlinearly coercive in the gradient variable and an integro-differential operator of L\\'evy-It\\^o type, in which both the jump function and the measures depend on the space variable, and the measures are defined on an abstract measurable space. The assumptions on the nonlocal term are formulated in integral form and allow for measures with infinite mass. When the equation is posed on the $d$-dimensional torus, we establish a comparison principle, existence and uniqueness of solutions in the discounted case, and Lipschitz estimates which are independent of the discount factor. Under an additional condition on the measure of the set of large jumps, the comparison principle, the existence and uniqueness result and the Lipschitz regularity of bounded uniformly continuous solutions are extended to equations posed in the whole space.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.28401",
    "title": "Regularity and classification for a two-phase quasilinear Bernoulli free boundary problem",
@@ -703,49 +749,6 @@
     "why": "Free boundary problems of this type model situations where a process turns off or saturates once a quantity reaches zero, so the sharp growth and non-degeneracy bounds describe how the solution behaves at that switching edge. The text does not describe specific applications, so any wider connection is uncertain; the work is mainly a technical contribution to the theory of fully nonlinear equations."
    },
    "abstract": "We study the fully nonlinear degenerate parabolic free boundary problem $$|Du|^\\kappa F(D^2u)-u_t=u^{\\gamma-1} \\qquad \\textrm{in} \\quad \\{u>0\\},$$ where $\\kappa>0$, $0<\\gamma<1$, and $F$ is a convex or concave uniformly elliptic operator with $F(0)=0$. We establish the existence of a nonnegative viscosity solution with prescribed continuous nonnegative boundary data and prove its optimal upper growth along the free boundary, together with matching non-degeneracy estimates in parabolic cylinders adapted to the scaling. Our approach combines a weak Bernstein estimate with barrier arguments to obtain local compactness and boundary attainment. To obtain the optimal growth rate, we further use persistence of positivity for limits with vanishing absorption coefficients to identify the homogeneous equation across the zero set, and then combine the optimal spatial regularity estimate of \\cite{LLYZ25} with an iteration argument.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.26580",
-   "title": "Existence and Uniqueness of Mild Solutions to Rough Stochastic Partial Differential Equations driven by Fractional Brownian Motion with Hurst Index $H > 1/4$",
-   "url": "https://arxiv.org/abs/2611.26580v1",
-   "authors": [
-    "Maksim Vaskouski",
-    "Maksim Firsau"
-   ],
-   "label": "arXiv:2611.26580v1",
-   "primary_category": "math.PR",
-   "date": "2026-11-20",
-   "summary": {
-    "ai": true,
-    "background": "- Partial differential equation: an equation relating a function of space and time to its rates of change.\n- Stochastic (random) forcing: a term in the equation that is driven by randomness.\n- Brownian motion: the random jittery path of a particle; fractional Brownian motion generalises it with a memory parameter.\n- Hurst index H: a number in (0,1) controlling how rough the noise path is; larger H means smoother paths.\n- Mild solution: a solution written through an integral formula involving the equation's semigroup (the operator that propagates the system forward in time), rather than requiring classical derivatives.\n- Existence and uniqueness: showing a solution exists and that only one such solution exists.\n- Cauchy problem: the equation together with an initial condition at time zero.",
-    "difficulty": "research-level",
-    "one_liner": "The paper proves existence and uniqueness of mild solutions to a stochastic partial differential equation driven by fractional Brownian motion with Hurst index H > 1/4.",
-    "plain": "The paper studies equations that describe how a quantity changes over space and time when it is also pushed around by random noise. The noise here is a special kind of random motion (fractional Brownian motion) whose smoothness is set by a number called the Hurst index. The authors show that, when that index is above 1/4, the Cauchy problem (an equation with a given starting state) has one well-defined solution in the mild sense.",
-    "why": "Noise with memory, like fractional Brownian motion, appears in models of physics, finance and networks, where ordinary random noise is too simple. The text itself is short and gives only the main statement, so its wider impact is not clear from it alone."
-   },
-   "abstract": "In this paper we prove a theorem on the unique solvability of the Cauchy problem for a stochastic partial differential equation driven by the fractional Brownian motion with Hurst index $H>\\frac{1}{4}$.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.25345",
-   "title": "On the regularity of stationary solutions to free boundary problems",
-   "url": "https://arxiv.org/abs/2611.25345v1",
-   "authors": [
-    "Daniel Restrepo"
-   ],
-   "label": "arXiv:2611.25345v1",
-   "primary_category": "math.AP",
-   "date": "2026-11-20",
-   "summary": {
-    "ai": true,
-    "background": "- Partial differential equation (PDE): an equation relating a function to its rates of change in space.\n- Free boundary problem: a problem where the region where the solution is nonzero (or the interface between regions) is itself unknown and must be solved for.\n- Stationary solution: a configuration that does not change under small allowed deformations, as in an energy-minimizing state.\n- Hölder continuity: a measure of smoothness weaker than differentiability; the exponent indicates how regular the function is.\n- Lipschitz continuity: a stronger smoothness condition meaning the function's slope is bounded.\n- Harmonic function: a function whose Laplacian is zero, the basic smooth \"balanced\" function in PDE theory.\n- Two-phase vs one-phase problem: whether the setting has two competing states or one state against a background of zero.",
-    "difficulty": "research-level",
-    "one_liner": "The paper sharpens regularity results for Hölder continuous stationary solutions of free boundary problems that are harmonic off their zero set, obtaining sqrt(log)-Lipschitz estimates for a class with a generalized phase variable (including the two-phase problem) and full Lipschitz regularity in the one-phase case, which lets the initial Lipschitz assumption in Kriventsov–Weiss's variational class be weakened to any positive Hölder exponent.",
-    "plain": "This is a mathematical note about \"free boundary problems,\" where a solution to an equation has to be found together with the unknown edge that separates two regions (for example, a boundary between two phases of a material). The author asks how smooth such solutions must be when they are stationary, meaning they are balanced against small deformations of the shape. The text reports that the smoothness can be improved: the solutions are shown to be Lipschitz, which means they cannot change too steeply, up to a mild logarithmic correction in the two-phase case, and fully Lipschitz in the one-phase case.",
-    "why": "Regularity results like these decide whether the boundary between regions is well behaved enough for further analysis, so they matter for the theory of such problems. The text itself only states the improvement over an earlier assumption from Kriventsov and Weiss; it does not claim wider applications, and I have not checked how it fits into the broader literature."
-   },
-   "abstract": "In this note, we improve the regularity of Hölder continuous stationary solutions with respect to inner variations which are harmonic outside their zero set. We obtain a $\\sqrt{\\log}$-Lipschitz estimate for a class of solutions allowing a generalized phase variable and including the two-phase problem. In the case of the one-phase problem, we can improve to Lipschitz regularity. In particular, we show that the initial Lipschitz assumption in the class of variational solutions considered by Kriventsov and Weiss can be replaced by any positive Hölder exponent",
    "source": "arxiv"
   }
  ]

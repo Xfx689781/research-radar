@@ -1,7 +1,51 @@
 {
  "slug": "quantitative-finance",
- "updated": "2026-12-20",
+ "updated": "2026-12-21",
  "papers": [
+  {
+   "uid": "arxiv:2612.30892",
+   "title": "Beyond regulatory VaR: The impact of internal ES on portfolio selection",
+   "url": "https://arxiv.org/abs/2612.30892",
+   "authors": [
+    "Jascha Alexander",
+    "Christian Laudag\\'e",
+    "J\\\"orn Sass"
+   ],
+   "label": "arXiv:2612.30892v1",
+   "primary_category": "q-fin.MF",
+   "date": "2026-12-21",
+   "summary": {
+    "one_liner": "The paper studies one-period mean-risk portfolio selection where the risk measure adjusts for both a regulatory VaR constraint and an internal Expected Shortfall measure, covering existence of optimal portfolios, discontinuity of Pareto-optimal sets under scalarization, and a Solvency II-inspired case study.",
+    "plain": "Insurers face two kinds of risk rules: a regulator's measure (Value-at-Risk) and a company's own internal measure (Expected Shortfall). Standard portfolio models usually use only one of these, so this paper builds a model that uses both at once. It shows when a best portfolio exists, notes that the set of best choices can jump suddenly as the investor's risk tolerance changes, and tests the idea in a case study loosely based on the European insurance rules (Solvency II).",
+    "why": "Insurers must satisfy regulatory capital rules while also managing risk with their own models, so a framework that respects both is practically relevant. The sensitivity result suggests a reason to prefer the mean-risk formulation when risk aversion is uncertain, though the text does not establish broader implications beyond the case study.",
+    "background": "- Portfolio selection: choosing asset weights to balance expected return against a measure of risk.\n- Value-at-Risk (VaR): the loss level not exceeded with a given high probability.\n- Expected Shortfall (ES): the average loss in the worst cases beyond the VaR level; it is more sensitive to tail losses.\n- Mean-risk model: optimizing expected return minus a weighted risk term, where the weight reflects risk aversion.\n- Scalarization: combining several objectives into one weighted objective to find trade-off (Pareto-optimal) portfolios.\n- Solvency II: the European Union's regulatory framework for insurer capital requirements.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Risk management is subject to both regulatory and internal requirements. For insurers, Value-at-Risk (VaR) is required by regulation, while Expected Shortfall (ES) is widely used internally. Standard one-period mean-risk portfolio selection, however, typically incorporates only one of these risk measures. We address this mismatch by studying portfolio selection with adjusted risk measures that incorporate VaR and ES simultaneously. First, we establish economically intuitive conditions ensuring the existence of optimal portfolios. Second, we show that the set of Pareto-optimal portfolios obtained by scalarization can change discontinuously as the risk aversion parameter varies. This sensitivity favors the mean-risk formulation when the investor's risk aversion is uncertain. Finally, a case study inspired by Solvency II shows that using an adjusted risk measure can substantially reduce the probability of certain losses at the cost of higher capital reserves. Our empirical findings also suggest that incorporating an additional internal model can help mitigate the risk of underestimating capital reserves during a period of crisis.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.31083",
+   "title": "Model-free barrier hedges under daily execution and finite strikes",
+   "url": "https://arxiv.org/abs/2612.31083",
+   "authors": [
+    "Wanyu Zhang"
+   ],
+   "label": "arXiv:2612.31083v1",
+   "primary_category": "q-fin.PR",
+   "date": "2026-12-21",
+   "summary": {
+    "one_liner": "Measures how much finite listed strikes and once-a-day rebalancing cost model-free barrier hedges built from vanilla option quotes, using twelve Chinese exchange-traded option chains and pre-frozen confirmatory tests.",
+    "plain": "The paper looks at how to protect against a price moving past a set level (a \"barrier\") using only the prices of standard options that are traded on an exchange. Real option markets list only a limited set of strike prices and a hedge can only be adjusted once per day, so the authors measure what those limits cost. They test this on twelve Chinese option chains.",
+    "why": "It tests whether theoretical, model-free hedging bounds still hold up on real, discrete market data, which matters for anyone pricing or hedging barrier-type risk. The text reports specific findings, but it does not say how they bear on wider practice beyond these chains.",
+    "background": "- A barrier option pays off only if the price touches a set level before expiry.\n- A \"model-free\" bound uses observed option prices to limit a payoff's value without assuming a specific price model.\n- A superhedge is a portfolio of options guaranteed to cover the payoff.\n- A one-touch pays a fixed amount if the barrier is touched; a double-no-touch pays if the price stays between two levels.\n- Strikes are the fixed prices at which listed options can be exercised; a chain is the set of options at all strikes and expiries.\n- Black-Scholes delta hedging is a standard hedge that assumes a specific model with continuous trading.\n- Volatility skew is the pattern where implied volatility differs across strikes; pricing it means accounting for that pattern.\n- Repaired chains are option price data cleaned for errors; raw settlement chains are unadjusted exchange prices.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Model-free bounds price a barrier event from quoted vanilla options alone, but a listed chain quotes finitely many strikes, and on daily data a hedge trades once a day. This paper measures that cost on twelve Chinese exchange-traded option chains, with every confirmatory comparison frozen before it ran. The executed one-touch superhedge loses nothing on the median touched episode and about a fifth of its premium in the tail, whose timing part is no larger than daily execution of a continuous model produces. Charged the same premium, a Black-Scholes delta hedge cannot be told apart from it; charged its own, lower, model price it has the thicker tail, and that advantage does not survive a benchmark that prices the skew. On the finite-strike double-no-touch bounds the grid premise holds on most cells, and the two upper bounds nest on every repaired chain but not on raw settlement chains.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.28139",
    "title": "Calibrating Local Rough Volatility Models: A Lifted Optimal-Transport Formulation Solved by Neural Operators",
@@ -710,50 +754,6 @@
     "why": "Risk sharing is a basic idea in insurance and finance, and the usual argument that diversification helps assumes finite averages. This work points to a specific setting where that assumption fails, which matters for pricing and regulating heavy-tailed risks; the text itself does not go beyond the stated results, so wider practical impact is unclear."
    },
    "abstract": "Risk sharing is usually viewed as beneficial for risk-averse agents facing independent risks with finite means, but this situation can be reversed for infinite-mean losses. In this paper, we explore the effects of risk sharing for positively dependent infinite-mean losses using background risk models. Under both linear and conditional mean risk sharing, we show that risk sharing of infinite-mean losses can increase the risk in the sense of usual stochastic order. Our results cover classical multivariate loss distributions, including the Pareto-Clayton and the Fr\\'echet-Gumbel models. For linear risk sharing, we further derive stochastic dominance relations between diversified portfolios, including those with Pareto marginals coupled by convex mixtures of commonly used Archimedean copulas. For conditional mean risk sharing, we additionally discuss peakedness and stochastic order relations for stable distributions. Consequently, under the stated conditions, retaining the original risk or a less diversified portfolio is preferred under every law-invariant monotone risk measure that is well defined for infinite-mean models.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.25344",
-   "title": "Quantum Calibration of Local-Volatility Surfaces from Sparse Option Quotes",
-   "url": "https://arxiv.org/abs/2611.25344v1",
-   "authors": [
-    "Kentaro Hoshisashi"
-   ],
-   "label": "arXiv:2611.25344v1",
-   "primary_category": "q-fin.CP",
-   "date": "2026-11-20",
-   "summary": {
-    "ai": true,
-    "background": "- Option: a contract whose price depends on future stock price and a strike level; option quotes at several strikes and maturities are the data.\n- Implied volatility smile/skew: the pattern in which option-implied volatility varies with strike; a model must reproduce it.\n- Local-volatility model (Dupire): a model where volatility is a function of asset price and time, fitted so it matches observed option prices.\n- Calibration (inverse problem): finding model parameters that reproduce observed prices; it needs many repeated pricing solves.\n- Pricing equation: a partial differential equation whose solution gives option values; its evolution can be simulated as a quantum Hamiltonian process.\n- Quantum circuit and measurement: a quantum computer's outputs are random samples; the sample frequencies estimate the objective value, so precision depends on how many samples are taken.\n- Logical gate simulator: software that simulates an idealised quantum circuit, not run on noisy hardware.",
-    "difficulty": "research-level",
-    "one_liner": "A hybrid quantum-classical calibration of Dupire local-volatility surfaces from sparse option quotes, using positive-coefficient parametrisation, linear combinations of Hamiltonian simulations for pricing evolution, and measurement-based objective values fed to a classical optimiser, evaluated in a logical gate simulator against classical solvers and alternative surface models.",
-    "plain": "Traders infer a hidden \"volatility\" map from the prices of options (contracts that bet on future stock prices) that are only available at a few strikes and expiry dates. This paper tries to do that fitting step with a quantum computer, alternating between a quantum circuit that prices options and a classical optimiser that adjusts the map. The text reports a simulated version on synthetic multi-maturity data, plus a small circuit experiment that tests the full measured loop.",
-    "why": "Calibration must re-price options many times as parameters change, so it is a plausible candidate for quantum speed-up, which makes the cost analysis (gate counts and sampling budgets) relevant to whether that is practical. The text does not establish any quantum advantage, and the evidence is limited to simulation and a small circuit experiment."
-   },
-   "abstract": "Calibrating a volatility surface from sparse option prices requires repeated solutions of a pricing equation as the volatility parameters change. We implement a hybrid quantum and classical method for this inverse problem using the Dupire local-volatility model. A positive coefficient representation specifies the local variance, and linear combinations of Hamiltonian simulations approximate the associated pricing evolution. The circuit propagates through successive maturity intervals and evaluates discrepancies at the observed strikes. Measurement counts provide the objective values used by a classical optimiser to update the volatility coefficients. We implement this calibration cycle in a logical gate simulator and assess it alongside classical pricing solvers and alternative surface models. Multiple-maturity synthetic examples illustrate the reconstruction of smiles and skews, while a separate small circuit experiment tests the complete measured calibration. The comparisons quantify the effects of model flexibility, pricing approximation and measurement precision. Recorded gate counts and sampling budgets identify the main computational costs of the implementation.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.26673",
-   "title": "Error analysis for the numerical approximation of the quantile hedging problem",
-   "url": "https://arxiv.org/abs/2611.26673v1",
-   "authors": [
-    "Cyril Bénézet",
-    "Cyril Nefzaoui-Blanchard",
-    "Sergio Pulido"
-   ],
-   "label": "arXiv:2611.26673v1",
-   "primary_category": "q-fin.CP",
-   "date": "2026-11-20",
-   "summary": {
-    "ai": true,
-    "background": "- Hedging: trading an asset to offset the risk of a derivative payoff.\n- Quantile hedging: choosing a strategy that maximises the probability of covering the payoff for a given budget, instead of covering it always.\n- Markovian diffusion: a random process whose future depends only on its current state, moving continuously like a jittery price path.\n- Stochastic control: choosing actions over time to optimise an expected outcome, solved via dynamic programming.\n- Complete market: every payoff can be replicated exactly by trading, so prices are unique.\n- Error exponent: how fast the numerical error shrinks as the time step or grid gets finer (error ~ step^exponent).\n- Neural-network controls: using a neural network to represent the trading rule.\n- Local-volatility model: a price model where volatility depends on the asset price and time.",
-    "difficulty": "research-level",
-    "one_liner": "The paper gives error bounds for numerical schemes that solve quantile hedging in complete linear Markovian diffusion markets, treating the hedge probability as a controlled state variable constrained to [0,1], with a neural-network implementation and a state-dependent control bound to reduce projection bias.",
-    "plain": "The paper looks at how to compute a trading strategy that tries to cover a financial payoff with a chosen probability, rather than always covering it fully. The authors turn this into a control problem with a probability value that must stay between 0 and 1, and they prove how accurate their numerical approximations are. They also build a neural-network version, find that forcing the probability back into [0,1] at grid points introduces a pricing bias, and reduce that bias with a state-dependent bound.",
-    "why": "Quantile hedging is a standard way to trade off hedging cost against the chance of success, so precise error rates for its numerical solution matter for pricing tools. The text reports exponents close to 1/8 with state constraints and close to 1/4 for bounded controls, which it compares with an earlier result; I cannot judge from the text alone how much these rates improve practice."
-   },
-   "abstract": "We analyse numerical approximations of quantile hedging in complete linear markets with Markovian diffusion dynamics. The problem is formulated as stochastic control for an augmented state $(X,P)$, where the probability martingale $P$ is constrained to $[0,1]$ and controlled through an unbounded volatility coefficient. We combine control truncation with piecewise-constant policy time-stepping (PCPT), stopping controls continuously upon boundary hitting to preserve the state constraint. Using one-step dynamic programming principles and regularisation, we derive a generator inequality and explicit value-function error bounds. Under standard coefficient regularity and a Lipschitz payoff, optimising the truncation and regularisation parameters yields an error exponent arbitrarily close to $1/8$ from below, uniformly in the probability variable. For controls bounded from the outset, we obtain exponents arbitrarily close to $1/4$ from below, approaching the exponent established by Jakobsen, Picarelli and Reisinger without state constraints. We also implement a fully discrete scheme with neural-network controls. Grid-time projection onto $[0,1]$ introduces a martingale defect and a pricing bias. We quantify this bias in a toy problem and mitigate it using a state-dependent control bound. Experiments in Black--Scholes and Lipschitz local-volatility models illustrate the correction and the decrease in pricing errors under grid refinement.",
    "source": "arxiv"
   }
  ]

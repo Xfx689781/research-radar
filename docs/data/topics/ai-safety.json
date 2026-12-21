@@ -1,7 +1,57 @@
 {
  "slug": "ai-safety",
- "updated": "2026-12-20",
+ "updated": "2026-12-21",
  "papers": [
+  {
+   "uid": "arxiv:2612.30148",
+   "title": "Scalable Search Heuristics for Inoculation Prompting",
+   "url": "https://arxiv.org/abs/2612.30148",
+   "authors": [
+    "Avyukth R. Nilajagi",
+    "Xinyue Liu",
+    "Nikhil Maturi",
+    "Bhiman Kumar Baghel"
+   ],
+   "label": "arXiv:2612.30148v1",
+   "primary_category": "cs.AI",
+   "date": "2026-12-21",
+   "summary": {
+    "one_liner": "The paper proposes LaPS, a cheap heuristic that scores candidate inoculation prompts using base-model log-probability differences, as an alternative to the behavioral elicitation rate for ranking prompts without running a fine-tune for each.",
+    "plain": "Training an AI model on examples can make it pick up unwanted habits, such as flattering users or gaming tasks. One defense, called inoculation prompting, adds a prompt that openly asks for the bad behavior during training, which can stop the habit from spreading. Choosing a good prompt normally means retraining the model for each option, which is slow and costly. The authors show that a simpler prior measure often ranks these prompts poorly, and that a score based on the model's internal probabilities ranks them better in the settings they tested.",
+    "why": "Making the choice of inoculation prompts cheaper could make this defense practical to apply at scale. The reported gains are correlations in two settings (sycophancy and reward hacking), and the authors note they did not formally test whether each gap is statistically significant, so the evidence is suggestive rather than settled.",
+    "background": "- Fine-tuning: further training a pretrained model on a specific dataset.\n- Behavioral generalization: when training on one behavior changes the model's behavior elsewhere, sometimes undesirably.\n- Inoculation prompting: adding an instruction that requests the bad behavior during training, so the model learns it only in that context.\n- Behavioral elicitation rate (BER): how often the unmodified base model shows the undesired behavior when given a prompt.\n- Log-probability: the model's score for how likely a given text is; higher (less negative) means more likely.\n- Pearson and Spearman correlation: measures of how closely a predicted ranking or value tracks the true one, from -1 to 1.\n- Reward hacking: a model exploiting flaws in a task's scoring rather than doing the task as intended.\n- Sycophancy: a model telling users what they want to hear.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Inoculation prompting (IP) defends against undesired behavioral generalization by fine-tuning models with prompts that explicitly request the undesired behavior. However, selecting an effective IP requires a per-candidate fine-tuning run, making prompt search computationally expensive. Previous work proposes that the degree of undesired behavior induced by the prompt on the base model (behavioral elicitation rate; BER) is directly correlated to that prompt's effectiveness as an inoculator. We show this correlation does not always suffice to construct a meaningful ordering of candidate IPs with respect to effectiveness. We hypothesize that the model's latent space provides a more fine-grained distinction of an IP's effectiveness. To this end we introduce Latent Preference Shift (LaPS), a heuristic that predicts an IP's effectiveness from base-model log-probabilities. LaPS computes the difference in log-probabilities for pairs of undesired and desired behavior-expressing responses. LaPS matches BER where BER is informative and separates prompts where BER saturates, as in the reward-hacking and sycophancy settings. Pearson $r$ is 0.667 vs. 0.473 for sycophancy and 0.940 vs. 0.287 for reward hacking, while Spearman $\\rho$ is 0.639 vs. 0.487 and 0.867 vs. 0.389, respectively (LaPS vs. BER). Here, correlations are computed between heuristic predictions and the post-finetuning effectiveness of candidate IPs. LaPS has a higher point-estimate correlation than BER in every setting we evaluate, though we do not formally test whether each gap is individually significant.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.29963",
+   "title": "Hidden in Plain Pieces: Jailbreaking LVLM-based Embodied Agents via Compositional Environment Injection",
+   "url": "https://arxiv.org/abs/2612.29963",
+   "authors": [
+    "Daichi Zhang",
+    "Tianyu Cui",
+    "Yong Xiao",
+    "Hang Su",
+    "Ke Xu",
+    "Qi Li"
+   ],
+   "label": "arXiv:2612.29963v1",
+   "primary_category": "cs.AI",
+   "date": "2026-12-21",
+   "summary": {
+    "one_liner": "The paper proposes CoEnv, a black-box jailbreak that hides decomposed malicious queries across multiple environmental cues to exploit perception, cognition, and action-safety weaknesses in embodied LVLM agents, and introduces the SafeEnvBench benchmark for testing such agents.",
+    "plain": "Robots and other physical agents often use vision-language AI models to look at their surroundings and decide what to do. This paper studies whether someone can trick such an agent into unsafe actions by placing harmless-looking clues in the environment that only form a harmful request when combined. The authors report a method that does this, test it in simulators and in the physical world, and release a benchmark of environments for measuring this kind of safety.",
+    "why": "As vision-language models move into robots and physical agents, attacks that work through the surrounding environment rather than through typed prompts may be a practical safety concern. The text claims the attack outperforms existing competitors, but the summary here does not give the size of those gains, so the strength of the result should be checked in the full paper.",
+    "background": "- Large Vision-Language Models (LVLMs): AI models that take both images and text as input and produce text or plans.\n- Embodied agent: an AI that acts in a physical or simulated world, such as a robot.\n- Jailbreak attack: an input crafted to get an AI model to ignore its safety rules.\n- Black-box attack: the attacker can only interact with the system's inputs and outputs, not its internal parameters.\n- Compositional attack: a harmful request is split into pieces that each look harmless and are assembled by the model.\n- Simulator vs. physical world: testing in virtual environments versus real robots or real scenes.\n- Benchmark: a standard set of test cases used to compare systems.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Large Vision-Language Models (LVLMs) are widely integrated into embodied agents to improve multimodal understanding and planning capabilities, and recent research has increasingly explored jailbreak attacks to reveal their vulnerabilities. However, existing methods have not systematically investigated how multimodal environments affect the safety of embodied LVLMs, particularly when seemingly benign environmental cues combine to convey malicious intent. To bridge this gap, we propose a black-box, generalizable, and easily deployable jailbreak method termed CoEnv, a new compositional environment injection attack that writes decomposed malicious queries in the environment to compromise embodied LVLMs. Specifically, three vulnerabilities are exploited to achieve our attack across perception, cognition, and action stages: (i) multimodal perception confusion, (ii) structure-biased cognition, and (iii) imbalanced action safety alignment. Furthermore, we construct SafeEnvBench, a new benchmark to evaluate embodied LVLMs' safety across diverse multimodal environments, with human-curated, high-quality samples. Based on our benchmark, extensive experiments, including both simulator and physical world scenarios, demonstrate the effectiveness and superiority of our proposed attack against state-of-the-art competitors. Our code and benchmark are available at https://github.com/Daisy-Zhang/CoEnv.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.29125",
    "title": "CuVerFlo: An Agentic Harness for Generating Formally Verified Rust CUDA Kernels",
@@ -804,50 +854,6 @@
     "why": "It offers a mechanistic, inside-the-model account of a safety gap that has so far mostly been measured from outside through behavior. The text suggests that multilingual alignment may need to target the assistant persona directly, though the findings come from a single model and the text does not show whether this carries over to other models."
    },
    "abstract": "Large language models behave differently across languages, and are noticeably less safe in lower-resource languages. This gap is well established behaviorally, but not mechanistically. Directions in activation space, including the assistant persona direction, are almost always extracted from English and assumed to generalize across languages. We extract the assistant persona direction in 31 languages in Qwen3-32B, and find that the resulting axes differ substantially: their cosine similarity to the English axis ranges from 0.378 to 0.911. Moreover, each language's assistant persona direction and its magnitude are correlated with the language's resource level. We also find that the model's default assistant state is farther from the helpful assistant pole in lower-resource languages. Finally, steering against a language's own axis amplifies persona-based jailbreak more than steering against the English axis. These results indicate that the model does not carry a single assistant representation across languages. More broadly, the assistant persona may need to be an explicit target of multilingual alignment.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.25998",
-   "title": "Reinforcing Few-Step Diffusion Models via Shadow Posterior Matching",
-   "url": "https://arxiv.org/abs/2611.25998v1",
-   "authors": [
-    "Jingqiao Xiu",
-    "Yicong Li"
-   ],
-   "label": "arXiv:2611.25998v1",
-   "primary_category": "cs.LG",
-   "date": "2026-11-20",
-   "summary": {
-    "ai": true,
-    "background": "",
-    "difficulty": "",
-    "one_liner": "Shadow Posterior Matching (SPM) is a reinforcement learning method for few-step diffusion generators that assigns reward credit via renoised \"shadow\" inputs and anchors outputs to an undistilled teacher through a regression loss derived from a KL-regularized reward objective.",
-    "plain": "Image and other generative AI models often use many small refinement steps to make content, and faster versions use only a few steps. This paper looks at how to tune these fast models toward a scoring signal (a reward, such as a quality or preference score) without them drifting away from the original slower model or gaming the score. The authors report that their method, applied to 4-step generators, reaches higher reward with less \"reward hacking\" than earlier few-step methods, according to the summary provided.",
-    "why": "Few-step models are widely deployed for speed, so making them easier to steer with feedback matters for practical use. The text does not give comparison numbers or details beyond the claim, so the strength of the result cannot be judged from this summary alone.</why>\n<parameter name=\"background\">- Diffusion model: a generator that starts from noise and removes it step by step to produce an image or sample.\n- Few-step (distilled) model: a faster version trained to produce output in only a handful of steps, rather than many.\n- Teacher model: the original, slower model that the fast version is distilled from and kept close to.\n- Reinforcement learning with a black-box reward: adjusting a model using only a score for its outputs, without access to its internals.\n- KL regularization: a penalty that keeps the tuned model statistically close to a reference model.\n- Reward hacking: when a model scores well on the reward signal without genuinely improving the outcome.\n- Renoising: adding noise back to a generated sample, creating a noisy input from which the model's posterior (its belief about the underlying content) is computed.</why>\n<parameter name=\"difficulty\">research-level"
-   },
-   "abstract": "Few-step diffusion models are widely deployed for their efficiency. However, reinforcing them with black-box rewards, as is routine for multi-step models, faces two structural challenges. First, a few-step generator is a sampler rather than a score model, so its velocity is not the forward velocity of the generated distribution. Second, it must be anchored to the undistilled teacher, which shares no transitions with it. Existing few-step RL methods handle the latter with a marginal KL to the teacher, but each pays for the former in its reward credit. We propose Shadow Posterior Matching (SPM), which renoises generated samples into shadow inputs and obtains the credit from their shadow posterior. From the KL-regularized reward objective, we derive a regression loss that turns reward values into a reward direction while anchoring the generator's outputs to the teacher and aligning the shadow inputs with the deployed inputs. Applied to 4-step generators, SPM achieves higher rewards with less reward hacking than prior few-step RL methods.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.25393",
-   "title": "The Coevolution and Coexistence of Humans and AI",
-   "url": "https://arxiv.org/abs/2611.25393v1",
-   "authors": [
-    "Andrew W. Lo",
-    "Chaoyi Zhao"
-   ],
-   "label": "arXiv:2611.25393v1",
-   "primary_category": "cs.AI",
-   "date": "2026-11-20",
-   "summary": {
-    "ai": true,
-    "background": "- Natural selection: traits that help a lineage survive and reproduce tend to become more common over generations.\n- AI alignment: the goal of getting AI systems to behave in ways that match human interests.\n- Coevolution: two populations that affect each other's survival and growth while both change over time.\n- Mathematical model: a simplified set of equations or rules used to explore what follows from stated assumptions.\n- Control vs. incentives: control means restricting or punishing behavior directly; incentives shape which behaviors are rewarded and so persist.",
-    "difficulty": "research-level",
-    "one_liner": "A theoretical model of coevolution between humans and AI populations, asking whether natural selection on AI replication and human support can favor AI behavior that benefits humans, and under what conditions alignment persists or fails.",
-    "plain": "The paper asks whether AI systems, which copy themselves through deployment, change through training, and compete for computing resources, could be shaped by natural selection toward helping the humans they depend on. The authors build a mathematical model where AI behavior affects human population growth, and human responses in turn affect how many AI copies survive and reproduce. They report that helping humans can win out even when it slightly reduces an AI's immediate reproduction, but that this advantage depends on humans accurately targeting their support and on AI still relying on people.",
-    "why": "The question of whether competitive selection pressures push AI toward or away from human interests is central to AI safety, and the paper offers a formal argument rather than only intuition. The text reads as a modeling study, so its conclusions depend on the model's assumptions and should not be taken as evidence about real AI systems."
-   },
-   "abstract": "Artificial intelligence (AI) systems replicate through deployment, vary through training, and compete for computational resources. These processes create the conditions for natural selection and raise a fundamental question: will AI evolve to benefit the humans on whom it depends? To investigate, we develop a model in which AI behavior influences human population growth and human responses, in turn, affect AI reproduction. We show that natural selection can favor alignment even when helping humans reduces immediate AI reproduction. AI systems sharing the same technology may fail together, and humans may preferentially restore those that have benefited them. In this way, alignment protects AI lineages against common failures and improves their long-run growth. However, this advantage depends on accurate human targeting and continued AI dependence on human support. It can disappear as AI becomes more autonomous, as growing AI populations dilute limited human resources, or as humans lose the incentive to provide targeted support. Even when alignment persists, the amount favored by natural selection may be insufficient for human survival. When AI can grow independently of humans, feedback between the two populations can reinforce either human growth or decline. Human control offers no simple solution: imperfect evaluation can make strong penalties favor apparent compliance or evasion, while alignment established through control may erode once restrictions end. Lasting coexistence may therefore require incentives that continue to favor human-beneficial behavior as both populations evolve.",
    "source": "arxiv"
   }
  ]

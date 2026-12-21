@@ -1,7 +1,53 @@
 {
  "slug": "climate-earth",
- "updated": "2026-12-20",
+ "updated": "2026-12-21",
  "papers": [
+  {
+   "uid": "arxiv:2612.30599",
+   "title": "Representational Similarity Across AI Weather Models",
+   "url": "https://arxiv.org/abs/2612.30599",
+   "authors": [
+    "Kirsten I. Tempest",
+    "Matthias Beylich",
+    "Luis Peralt",
+    "George C. Craig"
+   ],
+   "label": "arXiv:2612.30599v1",
+   "primary_category": "physics.ao-ph",
+   "date": "2026-12-21",
+   "summary": {
+    "one_liner": "This paper compares the internal representations of six AI weather forecasting models using multiple similarity metrics (including CKA and orthogonal Procrustes) against a null calibration that preserves large-scale climate structure.",
+    "plain": "AI weather forecasters are trained separately but can all predict the weather well. This paper asks whether they build similar internal \"pictures\" of the atmosphere, by comparing the hidden numerical patterns inside six such models. The authors find partial overlap that is strongest among models from the same family and mostly absent in untrained versions, suggesting the similarity comes from training.",
+    "why": "Knowing whether independently built forecasting models converge on similar internal representations bears on how much they can be trusted, compared, or combined. The text reports the findings and a calibration method for comparison, but it does not show what practical consequences follow, so that link remains open.",
+    "background": "- AI weather models: neural networks trained on past atmospheric data to forecast future weather, here as alternatives to traditional Numerical Weather Prediction (physics-based simulation).\n- Internal representations: the numerical patterns a network builds inside its layers while processing data.\n- Similarity metrics: CKA (centred kernel alignment) and orthogonal Procrustes measure how alike two sets of internal patterns are, with a score near zero meaning little similarity.\n- Null calibration: a baseline built to remove the effect of predictable large-scale patterns (such as latitude and seasons) so that only weather-system-level similarity is measured.\n- Processor depth: the stacked layers in the core of a model; comparing across them shows how representations change from input to output.\n- Synoptic weather systems: storms and fronts spanning roughly days and hundreds to thousands of kilometres.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "AI weather models produce skilful forecasts competitive with traditional Numerical Weather Prediction, but it remains unclear whether these independently developed models learn similar internal representations. We investigate representational similarity across six AI weather models, which comprise three variants of WeatherNext 1 Graph (GraphCast), AIFS-CRPS, Aurora and ArchesWeather, using five similarity metrics which include CKA and orthogonal Procrustes. Spatial and temporal variability in the atmosphere is often dominated by climatological latitude and seasonal variations that obscure the effects of synoptic weather systems. To account for this, we construct a null calibration of the metrics that preserves the large-scale structure, making the metrics more responsive to similarity in the representation of weather systems. We find non-zero calibrated similarity between all model pairs, strongest and most consistent within the GraphCast family, while rankings among the other models depend on the metric and spatial data used. In contrast, calibrated similarity between untrained versions of the models is low for nearly all pairs, indicating that the similarity is predominantly acquired through training. Global CKA relationships remain stable throughout the year, whereas regional comparisons show greater seasonal variability, particularly in the midlatitudes. We also assessed representational similarity across processor depth in individual models. GraphCast and AIFS-CRPS representations evolve relatively smoothly, whereas Aurora and ArchesWeather change more strongly due to processor-layer boundaries. Together, these results suggest partially shared representations of atmospheric states, whose organisation and construction differ across models, and demonstrate the importance of calibrated, multi-metric analysis.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.31133",
+   "title": "An Evaluation of Hot and Dry Compound Extremes in AI Climate Models",
+   "url": "https://arxiv.org/abs/2612.31133",
+   "authors": [
+    "Ashley E. Dwyer",
+    "Elizabeth A. Barnes"
+   ],
+   "label": "arXiv:2612.31133v1",
+   "primary_category": "physics.ao-ph",
+   "date": "2026-12-21",
+   "summary": {
+    "one_liner": "This paper evaluates how well five AI climate models, part of the first AI Model Intercomparison Project (AIMIP), simulate the monthly frequency of co-occurring hot and dry extremes, comparing raw and bias-corrected outputs against observations and a subset of dynamical models from AMIP.",
+    "plain": "Hot and dry conditions that happen together in the same place can hurt crops, ecosystems, and people more than either alone. The authors tested whether five newer AI-based climate models can reproduce how often these combined events occur month to month, using about 45 years of observational data for comparison. They found that the raw AI outputs matched observed frequencies better than a subset of traditional physics-based models, largely because the AI models had smaller average biases, and that both groups agreed well with observations after a simple bias correction.",
+    "why": "It is a first check of whether AI climate models, which are much cheaper to run than traditional ones, can be trusted for a risky kind of extreme event. The authors describe the results as somewhat promising, and note the models still struggle with seasonal timing in some regions, so further work is needed before they could serve as a substitute or complement to physics-based models.",
+    "background": "- Compound extreme: two or more hazards (here heat and dryness) occurring together, which can compound their impacts.\n- Climate model: a computer simulation of the atmosphere and climate. Dynamical models solve physics equations; AI models learn patterns from data and are typically much faster to run.\n- Model intercomparison project: a shared experiment where many research groups run their models under common conditions so results can be compared.\n- Bias and bias correction: a systematic offset between model output and observations, and a simple statistical adjustment to remove it.\n- Covariance between temperature and precipitation: how the two tend to rise or fall together; realistic covariance means the models capture this linked behavior.\n- Scope: the paper uses monthly averages and five AI models, so it does not address daily or sub-monthly extremes.",
+    "difficulty": "intermediate",
+    "ai": true
+   },
+   "abstract": "Hot and dry extremes that occur at the same time, in the same place, have long garnered attention due to their potential to significantly impact the environment, agriculture, and human health. Here, we provide a first look at their simulation in five AI climate models, as part of the first AI Model Intercomparison Project (AIMIP). We evaluate the simulated monthly frequencies in their raw form compared to observational products over the last 45 years, as well as after applying a simple bias correction. When analyzing raw frequencies, the AIMIP models better agree with observed frequencies compared to a subset of dynamical models from the Atmospheric Model Intercomparison Project due to reduced mean biases in the AI models. When bias corrected, both sets of models largely agree with observational frequencies. The AI models demonstrate realistic covariances between temperature and precipitation, despite never being directly trained to optimize cross-variable relationships. Overall, these results present a somewhat promising view of current AI climate models' ability to simulate monthly-mean hot and dry compound extremes even though the models struggle with seasonality in some regions. Further improvement of extremes in AI climate models could prove the models' applicability as an alternative or complement to dynamical models to reproduce compound events.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.27690",
    "title": "Improving AI forecasts through bias correction: Application to heatwaves",
@@ -789,53 +835,6 @@
     "why": "Better reconstruction of how far and how fast landslides travel could help hazard assessment where monitoring is thin. The text reports a spatial correlation of 0.843 against observed deposits, compared with 0.853 for the calibrated simulator, so it is close to but not better than the simulator; its practical value in real field settings is not shown in the text."
    },
    "abstract": "Reconstructing the spatiotemporal evolution of landslide runout from limited observations is a central challenge in geohazard assessment: transient flow dynamics are rarely observed directly, and available data are often confined to post-event deposits or brief monitoring windows. We apply LAPIS-SHRED (LAtent Phase Inference from Short time sequence using SHallow REcurrent Decoders) to reconstruct runout events near Mount St. Helens, USA. Trained on physics-based simulation ensembles, the framework supports both backward reconstruction from single frame and forward prediction from short initial window across different runout regimes. Using 32 sensor observations from a single timepoint, LAPIS-SHRED recovers complete runout trajectories with NRMSE below 5.8%, robust across varying observational and training conditions. Validation against observed deposits yields spatial correlation of r = 0.843 against the calibrated simulator's r = 0.853. These results suggest that latent-space temporal inference offers a viable pathway for spatiotemporal landslide reconstruction under extreme observational constraints typical of field settings.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.25829",
-   "title": "Multi-scale dynamics of deep convective self-aggregation. Part II: scale-by-scale budget and mesoscale self-similarity",
-   "url": "https://arxiv.org/abs/2611.25829v1",
-   "authors": [
-    "Lorenzo Silvestri",
-    "Paolina Bongioannini Cerlini",
-    "Andrea Cimarelli"
-   ],
-   "label": "arXiv:2611.25829v1",
-   "primary_category": "physics.ao-ph",
-   "date": "2026-11-20",
-   "summary": {
-    "ai": true,
-    "background": "- Deep convection: tall thunderstorm-type clouds driven by rising warm, moist air.\n- Self-aggregation: moist convective regions clustering into large dry and moist areas without an external cause.\n- Frozen moist static energy (FMSE): a combined measure of heat and moisture in air, used to track energy in the atmosphere.\n- Structure function and Yaglom equation: statistical tools that measure how much a quantity differs between two points separated by a distance r, and how energy is transferred across scales.\n- Energy cascade: the transfer of energy between scales of motion; an inverse cascade moves energy from small to large scales.\n- Power law (r^(6/5), r^(2/5)): a relationship where a quantity scales as a fixed power of distance.\n- Boundary layer: the lowest part of the atmosphere, in contact with the surface.\n- Part I: the companion paper analysing the same phenomenon in physical space rather than scale space.",
-    "difficulty": "research-level",
-    "one_liner": "A scale-by-scale (Yaglom-equation) energy budget of deep convective self-aggregation, finding an inverse energy cascade sustained by boundary-layer production with self-similar power-law scalings of frozen moist static energy and horizontal velocity increments at mesoscales of roughly 100-250 km.",
-    "plain": "Tropical storm clouds often bunch together into moist clusters instead of spreading evenly, a process called self-aggregation. This paper, the second of a two-part study, looks at how that clustering is distributed across different sizes of the atmosphere, from small patches to large regions. It reports that energy appears to move from small scales toward larger mesoscale circulations (about 100-250 km), with the energy-related variance following a simple power law in distance.",
-    "why": "Self-aggregation of convection affects how clouds, humidity and rainfall are organised in the tropics, which matters for climate and weather models. The text does not say how directly these scaling laws would change those models, so the practical reach is uncertain."
-   },
-   "abstract": "This work investigates deep convective self-aggregation in the space of scales, extending the physical-space analysis of Part I. We introduce a novel theoretical framework by examining and deriving a generalized Yaglom equation for the second-order structure function $\\langle δh_f^{\\prime 2} \\rangle$, the scale-dependent variance of Frozen Moist Static Energy (FMSE). Self-aggregation is found to be sustained by an inverse energy cascade driven by boundary-layer production and mediated by mesoscale circulations with horizontal scales $r \\sim$(100-250 km). The inverse cascade of energy is found to be realized through a series of shallow and mid-level mesoscale circulations which behave in a self-similar way. Accordingly, the scale-energy variance exhibits an extraordinary collapse across all atmospheric layers onto a robust self-similar power law, $\\langle δh_f^{\\prime 2} \\rangle \\sim r^{6/5}$. In contrast, horizontal velocity increments show a degree of self-similarity ($\\langle δu_r^{\\prime 2} \\rangle \\sim r^{2/5}$) that retains a residual height dependence. Interestingly, the FMSE scaling breaks down at elevations lower than 750 m and at small local scales below 100 km, allowing us to identify the boundary layer top as a scale-dependent dividing layer where the strong stratification filters the interactions between the surface and free-troposphere, so that small scale dynamics of the low and high atmospheric layers are decoupled while those at large mesoscale are coupled. The derived scaling laws are also used to quantify the moisture-convection feedback via scale-dependent correlation coefficients that show that vertical transport strengthens with scale ($ρ_{mc\\perp} \\sim r^{2/5}$), while horizontal convergence weakens at the exact inverse rate ($ρ_{mc\\parallel} \\sim r^{-2/5}$).",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.26095",
-   "title": "Approximate Adjoint Models for Memory and Compute-Efficient Online Learning of Hybrid Models",
-   "url": "https://arxiv.org/abs/2611.26095v1",
-   "authors": [
-    "Emilio González-Zamora",
-    "Pierre Tandeo",
-    "Laurent Debreu",
-    "Said Ouala"
-   ],
-   "label": "arXiv:2611.26095v1",
-   "primary_category": "cs.LG",
-   "date": "2026-11-20",
-   "summary": {
-    "ai": true,
-    "background": "- Hybrid model: a physics-based simulation with some parts replaced or corrected by a neural network.\n- Online learning / calibration: adjusting model parameters while the simulation runs, using errors that build up along the trajectory.\n- Gradient: the direction in which to nudge parameters to reduce error.\n- Adjoint method and backpropagation through time (BPTT): standard ways to compute these gradients by running the calculation backward through time; their memory cost grows with the length of the training window.\n- Truncated BPTT: a cheaper shortcut that cuts the backward pass into pieces, which biases the gradient and drops long-range effects.\n- Automatic differentiation: software that computes exact derivatives of a program.\n- Lorenz-63 and quasi-geostrophic models: simplified chaotic systems used as testbeds for atmosphere and ocean dynamics.",
-    "difficulty": "research-level",
-    "one_liner": "The paper proposes approximate adjoint gradient methods (Zero-order and Pullback Reuse) that keep the full-trajectory adjoint recurrence but compute exact pullbacks only at sparse anchor states, to cut memory and runtime when online-training hybrid physics-plus-neural models on geophysical systems.",
-    "plain": "Scientists often tune computer models of weather and ocean flow by checking how far the simulation drifts from observations and adjusting it as it runs. Computing the correction signal exactly for long runs needs a lot of memory and time. This paper proposes cheaper approximations that keep the overall bookkeeping intact but only do the expensive exact calculation at a few checkpoints, and tests them on three test systems.",
-    "why": "Training hybrid models over longer and finer simulations is a stated bottleneck for realistic geophysical work, so cheaper gradients could matter for that. The text reports peak memory cuts of up to tenfold and runtime cuts of up to fourfold, with comparable accuracy, but these are the authors' results on three test systems and their wider applicability is not shown here."
-   },
-   "abstract": "Differentiable programming enables online calibration of numerical models by minimizing errors accumulated along simulated trajectories. This includes estimating physical parameters and training neural sub-models in hybrid configurations. Gradients are typically computed using adjoint methods, or backpropagation through time (BPTT), whose computational and memory costs grow with the length of the training window. This limits the duration and resolution of hybrid-model training, a major bottleneck for realistic geophysical applications. Approaches like truncated BPTT reduces memory use by discarding sensitivities across truncation boundaries, introducing gradient bias and neglecting long-range dependencies. We propose a class of gradient approximation methods that preserve the adjoint recurrence over the full trajectory while approximating only the pullback operators within it. Exact pullbacks are computed by automatic differentiation at sparse anchor states only. Between anchors, sensitivities propagate either through the identity (Zero-order) or through a reused, frozen pullback (Pullback Reuse). This approximation makes the parameter pullback constant within each chunk, allowing the gradient sum to factorize so that a single evaluation per chunk replaces one per time step. We evaluate both on three systems of increasing complexity, an incomplete Lorenz-63 model, a large-eddy closure for two-dimensional quasi-geostrophic turbulence, and bias correction in a multilayer quasi-geostrophic ocean model. Peak memory falls by up to an order of magnitude and runtime up to fourfold, with Pullback Reuse staying closest to the exact gradient direction. In all three cases, approximate gradients support hybrid-model training at comparable accuracy, showing that effective online learning does not require exact gradients.",
    "source": "arxiv"
   }
  ]

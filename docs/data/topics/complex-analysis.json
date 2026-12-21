@@ -1,7 +1,50 @@
 {
  "slug": "complex-analysis",
- "updated": "2026-12-20",
+ "updated": "2026-12-21",
  "papers": [
+  {
+   "uid": "arxiv:2612.30510",
+   "title": "A Four-Point Characterization of Holomorphic Functions",
+   "url": "https://arxiv.org/abs/2612.30510",
+   "authors": [
+    "Ao Xiao"
+   ],
+   "label": "arXiv:2612.30510v1",
+   "primary_category": "math.CV",
+   "date": "2026-12-21",
+   "summary": {
+    "one_liner": "The paper gives a four-point-style characterization of holomorphic (complex-differentiable) functions on plane domains, using difference quotients to the vertices of acute triangles whose orthocenter is the base point, and shows the conditions imply a local affine approximation and the Cauchy-Riemann equation in the distributional sense.",
+    "plain": "The paper asks how little you need to know about a complex-valued function to be sure it is \"holomorphic\", meaning smooth in the complex-number sense that makes it behave well under differentiation. Instead of requiring the usual limit of slopes, it looks at slopes measured toward the corners of small triangles built around each point and asks only that these slopes agree in the limit. The author(s) show that this weaker-looking condition still forces the function to be holomorphic.",
+    "why": "It sharpens a classical question about when a function is holomorphic, showing that no single difference quotient needs a limit. The text does not say how it compares with other known characterizations, so its wider significance is uncertain from this abstract alone.",
+    "background": "- Holomorphic function: a complex-valued function with a complex derivative at every point, the central object of complex analysis.\n- Plane domain: an open connected set in the complex plane.\n- Difference quotient: (f(z) - f(a)) / (z - a), the slope of f between two points; its limit defines the derivative.\n- Orthocenter: the point where the altitudes of a triangle meet; here the triangle is built so this point is the base point a.\n- Barycentric coordinates: weights that express a point as a weighted average of a triangle's vertices.\n- Distributional sense: a way of making sense of derivatives for functions that are not smooth, via integration against test functions.\n- The Cauchy-Riemann equation (dbar f = 0) is the condition that characterizes holomorphy among smooth-enough functions.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "We prove that a continuous function $f$ on a plane domain is holomorphic if, at each point $a$, the three complex difference quotients from $a$ to the vertices of an acute triangle with orthocenter $a$ agree asymptotically as the triangle contracts about $a$. No individual quotient is assumed to have a finite limit. The triangle may depend on $a$, and the convergence is pointwise. More generally, holomorphy follows from $L_t f(a)=O_a(t)$ and $B_t f(a)=o_a(t)$ as $t\\to 0$, where the operators are weighted sums of increments determined by the barycentric coordinates of the orthocenter. The proof combines geometric cancellation identities, a local oscillation estimate and a blow-up argument to obtain local holomorphic affine approximation with error $O(r)$ on disks of radius $r$. This estimate leads to $\\bar\\partial f=0$ in the sense of distributions. We also obtain a characterization using only vertex values at two successive scales.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.29832",
+   "title": "Extension sets and Ando sets in the tridisk",
+   "url": "https://arxiv.org/abs/2612.29832",
+   "authors": [
+    "Lukasz Kosinski",
+    "John E. McCarthy"
+   ],
+   "label": "arXiv:2612.29832v1",
+   "primary_category": "math.CV",
+   "date": "2026-12-21",
+   "summary": {
+    "one_liner": "The paper shows that a specific surface K in the tridisk (defined by x+y+z = xy+yz+zx) has the complete norm-preserving extension property and satisfies a matrix-valued analogue of Ando's inequality for commuting strict contractions.",
+    "plain": "The paper studies a curved surface sitting inside a three-dimensional region made of three disks, the \"tridisk\". It asks whether functions defined on that surface can be stretched back out to the whole region without their largest size growing. The authors prove that they can, including for matrix-valued functions, and they also prove a related inequality for triples of matrices that satisfy the surface's equation.",
+    "why": "Extension results of this kind help show when a function's maximum size on a small set controls its size everywhere, which matters for operator theory and function theory in several variables. The text does not say what applications it has beyond this area, so its wider significance is unclear from the excerpt alone.",
+    "background": "- Holomorphic function: a complex-valued function that is smooth in the complex sense, the main object of complex analysis.\n- Tridisk: the set of triples of complex numbers, each with absolute value at most 1 (a product of three unit disks).\n- Supremum norm: the largest absolute value a function takes on a set; \"norm-preserving\" means extension does not increase this maximum.\n- Matrix-valued function: a function whose outputs are matrices rather than single numbers; \"complete\" means the property holds for all matrix sizes.\n- Commuting strict contraction: a set of matrices whose products can be taken in either order and whose size is strictly less than 1 in operator norm.\n- Ando inequality: a classical bound comparing the norm of a polynomial applied to commuting contractions with its norm on a special set; the paper proves an analogue for the surface K.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Let $\\mathcal K$ be the surface in the tridisk defined by $x+y+z=xy+yz+zx$. We prove that $\\K$ has the complete norm-preserving extension property: every bounded matrix-valued holomorphic function on $\\mathcal K$ extends to the tridisk without increasing its supremum norm. We also prove an analogue of the complete Ando inequality: if a commuting triple of strict contractions $T$ satisfies the equation defining $\\mathcal K$, then for every matrix-valued polynomial $Q$ we have $\\| Q(T)\\| \\le \\| Q \\|_{\\mathcal K}$.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.28084",
    "title": "The Riesz conjugate function problem for quasiconformal mappings",
@@ -703,53 +746,6 @@
     "why": "It settles a structural question about the boundaries of these dynamical systems for a whole family of maps by reducing them to one known case. Its wider relevance is mainly to specialists in complex dynamics; the text does not claim applications beyond that field."
    },
    "abstract": "We study the Newton maps of $\\sin z$, $\\cos z$, $\\sinh z$, and $\\cosh z$, each of which is transcendental meromorphic and has infinitely many unbounded immediate attracting basins. We first verify directly that, for the cosine Newton map $N_{\\cos}(z) = z + \\cot z$, the half-planes $\\{\\pm \\operatorname{Im} z > M\\}$ are repelling petals at infinity for every $M \\ge 2$. These explicit petals allow us to apply the tame-basin criterion of Bara\\'nski, Fagella, Jarque, and Karpi\\'nska and obtain local connectivity of the spherical boundary of each immediate basin of $N_{\\cos}$. We also show that the Newton map of $Ae^{\\lambda z} + Be^{-\\lambda z}$, where $AB\\lambda \\neq 0$, is affinely conjugate to the sine Newton map $N_{\\sin}(z) = z - \\tan z$. The published local-connectivity theorem for $J(N_{\\sin})$ therefore applies to this entire family, including the cosine and the two hyperbolic Newton maps. We describe the invariant lines and basin geometry of the four maps and illustrate the corresponding dynamical planes numerically.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.25948",
-   "title": "On the solution of a question for meromorphic functions sharing three values IM and a fourth value CM in the complex plane",
-   "url": "https://arxiv.org/abs/2611.25948v1",
-   "authors": [
-    "Xiao-Min Li",
-    "Jun Wang",
-    "Hong-Xun Yi"
-   ],
-   "label": "arXiv:2611.25948v1",
-   "primary_category": "math.CV",
-   "date": "2026-11-20",
-   "summary": {
-    "ai": true,
-    "background": "- Meromorphic function: a function of a complex variable that is analytic except for isolated poles (points where it blows up).\n- Sharing a value: f and g both take a given value a at the same points.\n- CM (counting multiplicity) versus IM (ignoring multiplicity): CM also requires the same order of contact at those points.\n- Infinity as a value: the point where a function has a pole, treated as a value in the extended complex plane.\n- Nevanlinna theory: the study of how often meromorphic functions take given values, from 1926 onward.\n- Gundersen's question (1992): whether sharing three values IM and a fourth CM forces sharing all four CM.\n- Only the abstract-level statement is given here; the proof details are not in the text provided.",
-    "difficulty": "research-level",
-    "one_liner": "The paper settles Gundersen's long-standing question (1992) on meromorphic functions sharing three values IM and a fourth CM, by proving that when f and g share three finite values IM and infinity CM, they also share the three finite values CM.",
-    "plain": "The paper concerns pairs of functions defined on the complex numbers that take the same values at the same points. Two functions \"share\" a value if they hit it at the same places, either with multiplicity counted (CM) or ignoring multiplicity (IM). The author proves that a known open question, whether sharing three values loosely and a fourth value tightly forces tight sharing of all four, has a positive answer in the case described.",
-    "why": "This question had been open since 1992 and sits at the core of Nevanlinna's value distribution theory, a classical area of mathematics. The text itself does not discuss applications beyond this theory, so its wider significance is uncertain to me."
-   },
-   "abstract": "In 1926, Nevanlinna (Acta Math. {\\bf 48} (1926), no. 3-4, 367-391) proved that if two distinct and non-constant meromorphic functions $f$ and $g$ share $a_1,$ $a_2,$ $a_3,$ $a_4$ CM in the complex plane, where $a_1,$ $a_2,$ $a_3,$ $a_4$ are four distinct complex values in the extended complex plane, then $f$ is a Möbius transformation of $g$, two of the shared values, say $a_1$ and $a_2$, are Picard exceptional values, and the cross ratio $\\left(a_1, a_2, a_3, a_4\\right)=-1.$ Later on, Gundersen (Trans. Amer. Math. Soc. {\\bf 277} (1983), no. 2, 545-567. Correction: {\\bf 304} (1987), 847-850) proved that if two non-constant meromorphic functions share two values CM and share two other values IM, then the functions share all four values CM. In 1992, Gundersen (Complex Var. Elliptic Equ. {\\bf 20} (1992), no. 1-4, 99-106) proposed the following famous question: if two non-constant meromorphic functions share three distinct values IM and share a fourth value CM, then do the functions necessarily share all four values CM? This question is a long-standing question in the studies of the Nevanlinna's value distribution theory of meromorphic functions, and has not been completely resolved by now. In this paper, we completely resolve the question, and prove that if two distinct and non-constant meromorphic functions $f$ and $g$ share $a_1,$ $a_2,$ $a_3$ IM and $\\infty$ CM, where $a_1,$ $a_2,$ $a_3$ are three distinct and finite complex values in the complex plane, then $f$ and $g$ also share $a_1,$ $a_2,$ $a_3$ CM.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.26240",
-   "title": "Matrix-point interpolation for positive real odd functions in one and several variables",
-   "url": "https://arxiv.org/abs/2611.26240v1",
-   "authors": [
-    "Sanne ter Horst",
-    "Alma van der Merwe",
-    "Victor Vinnikov",
-    "Hugo J. Woerdeman"
-   ],
-   "label": "arXiv:2611.26240v1",
-   "primary_category": "math.FA",
-   "date": "2026-11-20",
-   "summary": {
-    "ai": true,
-    "background": "- Complex analysis: functions of a complex variable, defined on the complex plane.\n- Right half-plane: the set of complex numbers with positive real part.\n- Positive real function: a function whose values have nonnegative real part on the half-plane; these model passive physical or electrical systems.\n- Interpolation: finding a function that takes prescribed values at prescribed points.\n- Matrix-valued function: outputs are grids of numbers rather than single numbers.\n- Pole at infinity: a point where the function's size grows without bound as the input goes to infinity.\n- Noncommutative multivariable setting: several inputs whose order of multiplication matters, as with matrices.",
-    "difficulty": "research-level",
-    "one_liner": "The paper studies matrix-point interpolation for positive real matrix-valued functions on the right half-plane, in both single-variable and noncommutative multivariable settings, with attention to when a pole at infinity can or must occur.",
-    "plain": "The paper looks at a problem of finding a smooth function with prescribed values at given points, where the function's outputs are grids of numbers (matrices) and the function must stay \"positive\" on a half of the complex plane. The authors analyse when the solution may or must blow up at infinity in the one-variable case. In the multivariable case, where the structure at infinity is more complicated, they restrict to solutions that do not blow up there.",
-    "why": "Problems of this kind arise in systems and control theory and in operator theory, where positive real functions describe passive systems. The text says the results also yield numerical algorithms for computing a solution, but it does not give details of those algorithms or their performance, so the practical reach is unclear from this text alone."
-   },
-   "abstract": "We study the single matrix point interpolation problem for positive real matrix valued functions on the right half-plane, both in the single variable setting and in the noncommutative multivariable setting. In the single variable case, a careful analysis is done for when the solution may or must have a pole at infinity. In the multivariable setting, as the pole structure at infinity can be more complicated, we focus on the case when there is no pole at infinity. The results also yield numerical algorithms for finding a solution.",
    "source": "arxiv"
   }
  ]

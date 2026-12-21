@@ -1,7 +1,50 @@
 {
  "slug": "theory-of-computation",
- "updated": "2026-12-20",
+ "updated": "2026-12-21",
  "papers": [
+  {
+   "uid": "arxiv:2612.31242",
+   "title": "A near-linear $(1+\\epsilon)$-approximation for MVC in Congest",
+   "url": "https://arxiv.org/abs/2612.31242",
+   "authors": [
+    "Keren Censor-Hillel"
+   ],
+   "label": "arXiv:2612.31242v1",
+   "primary_category": "cs.DS",
+   "date": "2026-12-21",
+   "summary": {
+    "one_liner": "A deterministic (1+ε)-approximation for minimum vertex cover in the CONGEST model running in O(n log n/ε) rounds, improving on the near-quadratic lower bound known for exact or near-exact solutions.",
+    "plain": "The paper studies how to find a small set of \"cover\" nodes in a network, where every link has at least one endpoint in the set, when each node only talks to its neighbours. Computers in the network must solve this together, passing short messages in rounds. The authors give a method that gets within a factor of (1+ε) of the best possible cover size and finishes in roughly n log n / ε rounds, where n is the number of nodes.",
+    "why": "Earlier work showed that getting exact or near-exact covers needs roughly n² rounds in this model, while fast methods only gave a factor-2 answer. This result shows that for any approximation strictly between 1 and 2, the near-quadratic cost can be avoided, which sharpens our understanding of the limits of distributed computing. The text does not discuss practical applications.",
+    "background": "- Vertex cover: a set of nodes touching every edge in a graph; we want the smallest such set.\n- Approximation factor (1+ε): a solution at most (1+ε) times the optimal size; smaller ε means closer to optimal.\n- CONGEST model: a distributed setting where nodes exchange only small messages (about O(log n) bits) per round with neighbours; the cost is counted in rounds.\n- Round complexity: the number of communication steps needed; Õ(n²) is near-quadratic in the number of nodes.\n- Deterministic: the algorithm does not rely on random choices.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Finding a minimum vertex cover in the distributed Congest model requires $\\tilde{\\Omega}(n^2)$ rounds [Abboud, Censor-Hillel, Khoury and Paz, TALG 2021]. Fast algorithms are known for a $2$-approximation. For constant approximation factors strictly below $2$, it was unclear whether a near-quadratic number of rounds is necessary. We give a deterministic $(1+\\varepsilon)$-approximation algorithm for minimum vertex cover in Congest that runs in $O(n\\log(n)/\\varepsilon)$ rounds, going below a near-quadratic complexity for any constant approximation factor strictly between $1$ and $2$.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.30809",
+   "title": "The Primal Pathwidth ETH",
+   "url": "https://arxiv.org/abs/2612.30809",
+   "authors": [
+    "Michael Lampis",
+    "Manolis Vasilakis"
+   ],
+   "label": "arXiv:2612.30809v1",
+   "primary_category": "cs.CC",
+   "date": "2026-12-21",
+   "summary": {
+    "one_liner": "The paper proposes the pw-ETH, a hypothesis that 3-SAT needs roughly 2^pw time (pw = pathwidth), and shows it is equivalent to XNLP not being contained in FPT, with many parameterized lower bounds tied to it.",
+    "plain": "Computer scientists often prove that certain problems cannot be solved faster than some time limit, but these proofs rest on unproven assumptions. This paper proposes a new assumption, tied to how \"thin\" or linear a problem's structure is, and argues it is a sound foundation for such limits. It shows this assumption is equivalent to a known statement about a complexity class called XNLP, and that many well-known problems inherit the same limits.",
+    "why": "A recent claimed counterexample to the Exponential Time Hypothesis hurt the field, so the authors argue for building lower bounds on assumptions that are more carefully chosen. Whether the pw-ETH becomes a standard foundation depends on how the community views its plausibility, which the text does not settle.",
+    "background": "- Exponential Time Hypothesis (ETH): the belief that 3-SAT (a standard logic puzzle problem) cannot be solved in subexponential time in its size.\n- Pathwidth: a measure of how \"linear\" or path-like a graph's structure is; lower values mean simpler dynamic programming over it.\n- Parameterized complexity: studies running times in terms of a secondary parameter (such as pathwidth) as well as input size.\n- FPT: problems solvable in time f(k)·poly(n) for parameter k.\n- W-hierarchy and W[SAT]: a hierarchy of problems believed harder than FPT; collapsing them to FPT would be a major surprise.\n- XNLP: a class of parameterized problems that can be solved by nondeterministic machines using limited memory in a parameter-dependent way.\n- Lower bound: a proof that no algorithm can beat a given running time, under an assumption.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "The recently claimed falsification of the Exponential Time Hypothesis (ETH) has been particularly devastating for parameterized complexity. Taking this lesson to heart, we posit that it is important to not only verify which lower bounds can be recovered from surviving hypotheses, but also to focus on a program that will classify lower bounds into equivalence classes of increasing solidity. In this vein, we put forward as a building block the pw-ETH, which is the hypothesis that 3-SAT cannot be solved in time $2^{o(pw)} n^{O(1)}$. Our thesis is that this is the \"correct\" hypothesis for lower bounds involving dynamic programming over a linear structure. This intuition closely links the pw-ETH to the class XNLP. More strongly, we show that the pw-ETH is equivalent to the hypothesis that XNLP is not contained in FPT. We therefore establish that in order to falsify the pw-ETH one would need to collapse W[SAT], and with it all the W-hierarchy, to FPT. By reusing previous reductions from the XNLP literature and previous work on the strong variant of the pw-ETH, we show that lower bounds for numerous fundamental problems in parameterized complexity are in fact equivalent to the pw-ETH.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.27990",
    "title": "Superconstant Recourse Lower Bounds for Dynamic Edge Orientation",
@@ -719,49 +762,6 @@
     "why": "The result gives a provable limit on a common preprocessing trade-off: fewer variables help evaluation, but the formula can grow sharply. The lower bound is described as the first unconditional one for this kind of compilation, and the circuit-complexity link is said to be of possible future interest; the text does not show further practical consequences."
    },
    "abstract": "A crucial property of bounded-variable fragments of first-order logic is that they can be evaluated in polynomial time. It is therefore a useful preprocessing step to rewrite, if possible, a first-order query to a logically equivalent one with a minimum number of variables. However, it may occur that reducing the number of variables causes an increase in formula size. We investigate this trade-off for the existential-positive fragment of first-order queries, where variable minimisation is decidable in general. In particular, we study the blow-up in the formula size when compiling existential-positive queries to the bounded variable fragment of positive first-order logic. While the increase of the formula size is always at most exponential, we identify situations (based on the signature and the number of variables) where only a polynomial blow-up is needed. In all other cases, we show that an exponential lower bound on the formula size of the compiled formula that matches the general upper bound. This exponential lower bound is unconditional, and is the first unconditional lower bound for formula size with respect to the studied compilation; it is proved via establishing a novel interface with circuit complexity which may be of future interest.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.26080",
-   "title": "Running-Time Lower Bounds under FPT $\\neq$ W[1]",
-   "url": "https://arxiv.org/abs/2611.26080v1",
-   "authors": [
-    "Hendrik Molter"
-   ],
-   "label": "arXiv:2611.26080v1",
-   "primary_category": "cs.DS",
-   "date": "2026-11-20",
-   "summary": {
-    "ai": true,
-    "background": "- Running-time lower bound: a proof that no algorithm for a problem can run faster than a given function of input size, under some assumption.\n- Clique: a set of nodes in a network where every pair is directly connected; deciding whether a clique of a given size exists is a classic hard problem.\n- Exponential Time Hypothesis (ETH): a belief that certain problems cannot be solved in subexponential time (time growing slower than any exponential).\n- Parameterized complexity: studies problems where one input quantity (the parameter) is kept small; FPT (fixed-parameter tractable) means solvable in time f(parameter) times a polynomial in input size.\n- W[1]: a harder-looking class of parameterized problems; FPT ≠ W[1] is the belief that these are not the same, i.e., W[1]-hard problems have no FPT algorithm.\n- Reduction: a method of transforming one problem into another so that a fast solver for the second yields a fast solver for the first.\n- Deterministic algorithm: one that always follows the same steps, with no random choices.",
-    "difficulty": "research-level",
-    "one_liner": "The paper asks how much of the quantitative running-time lower bounds usually derived from the Exponential Time Hypothesis can instead be obtained from the weaker assumption FPT ≠ W[1], via reductions from clique with few-bit encodings, yielding twelve bounds for deterministic algorithms on graph, string, and integer feasibility problems.",
-    "plain": "Computer scientists often prove that certain problems cannot be solved faster than some speed limit, and they base these limits on a widely believed conjecture called the Exponential Time Hypothesis. This paper asks how many of those speed limits can still be proved using a different, more basic assumption, namely that a certain class of \"parameterized\" problems is not efficiently solvable. The authors do this by converting a search for a group of mutually connected nodes in a network into instances of other problems, and report twelve such lower bounds.",
-    "why": "It matters because it tests how far a standard family of hardness results can be carried under a different, arguably less specific assumption, which affects how confidently researchers can claim certain problems are hard. The text does not say how these results compare with the strength of the original conjecture-based bounds beyond the stated similarity in exponents, so the broader significance is uncertain."
-   },
-   "abstract": "We revisit running-time lower bounds historically based on the Exponential Time Hypothesis. Our case study asks how much of their quantitative content can be recovered under the assumption FPT $\\neq$ W[1]. The reductions encode the choice of a clique in few bits and control the target parameter in terms of that encoding. This makes a sufficiently fast algorithm for the target problem yield a fixed-parameter algorithm for deciding whether a graph has a clique of the requested size. We obtain twelve lower bounds for deterministic algorithms across graph, string, and integer feasibility problems, including bounds that hold under structural restrictions. In several cases the same function of the parameter appears in the exponent as in the historical bound, with the additional requirement that the cutoff for any prescribed saving in the exponent be computable.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.26188",
-   "title": "Approximation Algorithms for Asymmetric Multi-Path TSP",
-   "url": "https://arxiv.org/abs/2611.26188v1",
-   "authors": [
-    "Manuel Christalla",
-    "Vera Traub"
-   ],
-   "label": "arXiv:2611.26188v1",
-   "primary_category": "cs.DS",
-   "date": "2026-11-20",
-   "summary": {
-    "ai": true,
-    "background": "- Traveling Salesperson Problem (TSP): find the shortest tour visiting every point.\n- Asymmetric: distances depend on direction (going A to B may cost differently than B to A), like one-way streets.\n- Approximation algorithm: a fast method that guarantees a answer within a known factor of the best possible, rather than the exact optimum.\n- NP-hard: a class of problems believed to have no fast exact solution in general.\n- O(k)-approximation: the cost is at most a constant times k (the number of walks) times the optimum.\n- Bicriteria approximation: the solution may use slightly more walks or budget than allowed, in exchange for a better cost guarantee.\n- Multi-depot: all walks start and end at the same depot.",
-    "difficulty": "research-level",
-    "one_liner": "The paper gives approximation algorithms for Asymmetric Multi-Path TSP, where k walks with fixed start and end points must jointly cover all vertices of a directed graph, minimizing total length, including an O(k)-approximation in time n^{O(k)} that answers an open question of Friggstad [2013].",
-    "plain": "This paper studies a route-planning puzzle: several travelers each have a set starting point and ending point, and together they must visit every location while keeping the total distance as short as possible. The one-way-street version of this problem is hard to solve exactly, and no good approximation is possible in general. The authors give methods that come within a factor proportional to the number of travelers, and they get stronger results for special cases where all travelers share starting and ending points.",
-    "why": "It settles an open question posed by Friggstad in 2013 and gives improved constant-factor results for related routing problems such as vehicle routing with regret bounds and unit-weight Path ATSP. The text does not say how these results compare with other recent work, so their wider significance is uncertain."
-   },
-   "abstract": "Asymmetric Multi-Path TSP is the generalization of the Asymmetric Traveling Salesperson Problem where we are looking for $k$ walks, each with prescribed start $s_i$ and prescribed end $t_i$, such that every vertex is visited by at least one of the walks. The objective is to minimize the total length of all walks. In general, it is NP-hard to find any approximation for this problem in polynomial time (even if the approximation factor is allowed to depend on the number of vertices). We show that one can obtain an $O(k)$-approximation in time $n^{O(k)}$, answering an open question by Friggstad [2013]. For the special case where all tour start vertices $s_i$ are identical and all end vertices $t_i$ are identical, we obtain an $O(k)$-approximation in polynomial time, as well as an $(O(\\frac{1}ε), 1+ε)$-bicriteria approximation. For the multi-depot setting, where $s_i =t_i$ for all $i$, we obtain a constant-factor approximation in polynomial time. Finally, our results imply improved constant-factor approximation algorithms for Asymmetric Regret-Bounded Vehicle Routing and unit-weight Path ATSP.",
    "source": "arxiv"
   }
  ]

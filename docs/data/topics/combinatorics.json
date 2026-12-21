@@ -1,7 +1,52 @@
 {
  "slug": "combinatorics",
- "updated": "2026-12-20",
+ "updated": "2026-12-21",
  "papers": [
+  {
+   "uid": "arxiv:2612.29970",
+   "title": "The middle-level graphs are the only finite regular partial cubes with girth 6",
+   "url": "https://arxiv.org/abs/2612.29970",
+   "authors": [
+    "Zhaoman Huang",
+    "Yan-Ting Xie",
+    "Shou-Jun Xu"
+   ],
+   "label": "arXiv:2612.29970v1",
+   "primary_category": "math.CO",
+   "date": "2026-12-21",
+   "summary": {
+    "one_liner": "The paper proves that all convex cycles in finite regular partial cubes of girth 6 are 6-cycles, which establishes that the middle-level graphs are the only finite regular partial cubes with girth 6, strengthening a conjecture of Marc about vertex-transitive ones.",
+    "plain": "This paper is about a class of networks called partial cubes, which can be drawn inside a higher-dimensional cube without distorting distances. The question is which such networks have a certain local shape: the shortest cycles (girth 6) and a uniform pattern in how every point connects to its neighbours (regularity). The authors show that, under these conditions, the only networks that fit are the middle-level graphs, a specific family.",
+    "why": "It settles a case of a conjecture by Marc, which was stated for the narrower vertex-transitive class, by showing the stronger regular version holds. The text does not discuss applications beyond the graph-theory classification itself.",
+    "background": "- Graph: a set of points (vertices) joined by links (edges).\n- Regular graph: every vertex has the same number of neighbours.\n- Vertex-transitive: any vertex can be mapped onto any other by a symmetry of the graph.\n- Girth: length of the shortest cycle in a graph; girth 6 means the shortest loop has six edges.\n- Partial cube: a graph that embeds isometrically in a hypercube, so graph distances match distances in the cube.\n- Convex cycle: a cycle whose shortest paths between its vertices stay on the cycle.\n- Middle-level graph: a graph built from the subsets of a set at two adjacent middle sizes, joined when one contains the other.\n- Conjecture: a proposed statement not yet proven, here due to T. Marc (2017).",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Partial cubes are graphs that admit an isometric embedding into a hypercube, and their convex cycle structure plays a crucial role in characterizing their properties. Marc conjectured (T. Marc, J. Graph Theory 86 (2017), 406--421) that the middle-level graphs are the only finite vertex-transitive partial cubes with girth \\(6\\). In this paper, by proving that all convex cycles of finite regular partial cubes with girth \\(6\\) are \\(6\\)-cycles, we establish a stronger regularity result: the middle-level graphs are the only finite regular partial cubes with girth \\(6\\).",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.30619",
+   "title": "A sharp sufficient condition for completely independent spanning trees",
+   "url": "https://arxiv.org/abs/2612.30619",
+   "authors": [
+    "Guoyan Ao",
+    "Xia Hong"
+   ],
+   "label": "arXiv:2612.30619v1",
+   "primary_category": "math.CO",
+   "date": "2026-12-21",
+   "summary": {
+    "one_liner": "The paper gives a sharp edge-count sufficient condition, via Araki's CIST-partition characterization, guaranteeing that a graph of order n ≥ 10k+1 with minimum degree at least k has k completely independent spanning trees.",
+    "plain": "The paper is about when a network (a graph of points joined by lines) contains several spanning trees, which are tree-shaped subnetworks that reach every point, and that are \"completely independent,\" meaning they share no connecting lines and no interior points. The authors show that if a network with enough points has at least a certain number of lines, roughly all lines of a near-complete network minus two points plus a small extra amount, then it is guaranteed to contain the required number of such trees. They also state that this line-count bound cannot be lowered.</plain>\n<parameter name=\"why\">Earlier work showed that high connectivity alone does not guarantee these trees, so the paper looks for simple structural conditions that do. Such results may matter for designing fault-tolerant communication networks, though the text itself does not discuss applications.</why>\n<parameter name=\"background\">- Graph: points (vertices) joined by lines (edges); e(G) counts the lines, n counts the points.\n- Spanning tree: a subgraph that connects all points with no cycles.\n- Completely independent spanning trees: several spanning trees that share no edges and no internal vertices.\n- k-connected: removing fewer than k points cannot disconnect the graph.\n- Minimum degree δ(G) ≥ k: every point has at least k lines attached.\n- Araki's theorem: a graph has k such trees exactly when its vertices can be split into a special partition (a \"CIST-partition\").\n- Binomial coefficient C(n-2, 2): the number of lines in a complete graph on n-2 points.\n- Sharpness: the bound cannot be weakened, shown by examples in the paper.</background>\n<parameter name=\"difficulty\">research-level",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": true
+   },
+   "abstract": "P\\'eterfalvi [Discrete Math. 312 (2012) 808-810] showed that, for every integer $k\\ge2$, there exists a $k$-connected graph that does not contain two completely independent spanning trees. This result motivates further research to find structural conditions that guarantee the existence of completely independent spanning trees. Araki [J. Graph Theory 77 (2014) 171-179] proved that a connected graph contains $k$ completely independent spanning trees if and only if it has a $k$ CIST-partition. In this paper, using Araki's theorem, we prove that a connected graph $G$ of order $n\\ge10k+1$ with minimum degree $\\delta(G)\\ge k$ contains $k$ completely independent spanning trees if $e(G)\\ge\\binom{n-2}{2}+2k$, where $k\\ge2$ is an integer. The bound on $e(G)$ is sharp.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.27872",
    "title": "Correspondence colourings of dense random graphs",
@@ -713,51 +758,6 @@
     "why": "Extremal questions like this show how a structural condition limits how dense a network can be, which is the core of Turán-type graph theory. The authors say the proof method, which links neighborhood inequalities to the complement of the graph, may carry over to other Turán-type problems, but the text does not show how far that reaches."
    },
    "abstract": "The binding number of a graph, introduced by Woodall [J. Combin. Theory, Ser. B, 1973], is a central topic in structural and extremal graph theory. Recently, Chen et al. introduced the $k$-th binding number $\\beta^k(G)$. Anderson [J. Combin. Theory, Ser. B, 1971] proved that every graph $G$ of even order with $\\beta^1(G)\\ge\\frac43$ contains a perfect matching, and that the bound $\\frac43$ is best possible. For $k\\ge2$, Chen et al. proved that $\\beta^k(G)\\ge1$ guarantees a $k$-factor whenever $kn$ is even, and that the bound $1$ is best possible. The above facts reveal a fundamental distinction between the higher-order binding number and the classical binding number. This distinction makes extremal problems for graphs with bounded $k$-th binding number particularly intriguing. For positive integers $n,$ $k$ and $r$, we in this paper determine the maximum size and spectral radius among all graphs $G$ of order $n$ satisfying $\\beta^k(G)<r$, and characterize the corresponding extremal graphs, respectively. In particular, when $k=1$, our results imply the corresponding extremal results of Fan and Lin [Electron. J. Combin., 2024] and Liu, Chen and Fan [Electron. J. Combin., 2026]. Our proofs develop a structural framework that relates higher-order neighborhood inequalities to the structure of the complements of graphs. This framework may provide an approach to Tur\\'{a}n-type problem involving the $k$-th binding number, and the approach may be of independent interest.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.25893",
-   "title": "A very robust Ramsey theorem for hypergraph matchings",
-   "url": "https://arxiv.org/abs/2611.25893v1",
-   "authors": [
-    "Peter Keevash",
-    "Peleg Michaeli"
-   ],
-   "label": "arXiv:2611.25893v1",
-   "primary_category": "math.CO",
-   "date": "2026-11-20",
-   "summary": {
-    "ai": true,
-    "background": "- Ramsey theory: guarantees that sufficiently large structures contain a monochromatic pattern under any colouring.\n- Hypergraph: like a graph, but each link (edge) can join any number r of vertices; r-uniform means every link has exactly r vertices.\n- Matching: a set of links with no shared vertices; size t means t disjoint links.\n- Q-colour Ramsey number: the threshold size needed so that any q-colouring forces a monochromatic object.\n- Sublinear connector: a hypergraph with no large, balanced r-partite \"hole\" (a big missing block of links) at linear scale.\n- LP duality and fractional cover weights: a linear-programming tool that assigns weights to vertices to bound matchings.\n- Kahn's matching theorem: a probabilistic result about when random hypergraphs contain near-perfect matchings.\n- The authors previously proved the graph case (r=2) using Gallai–Edmonds structure theory, which does not generalise to hypergraphs.",
-    "difficulty": "research-level",
-    "one_liner": "The paper extends the Alon–Frankl–Lovász exact formula for multicolour Ramsey numbers of matchings in r-uniform hypergraphs from complete hypergraphs to any sublinear connector on at least AFL_r(t)+o(n) vertices, using clustering via LP-duality cover weights and a random-sampling argument built on Kahn's matching theorem.",
-    "plain": "Ramsey theory asks how large a structure must be before any colouring of its connections is forced to contain a monochromatic pattern. This paper studies the case where you colour the connections of a hypergraph (a network where links can join more than two items) and ask for a large set of disjoint links all in one colour. The authors show that the known exact size threshold still works when the network is only required to be fairly well mixed, with no large lopsided gaps, rather than complete.",
-    "why": "It sharpens a classical exact result by showing it holds under a much weaker structural condition, which indicates the threshold is robust rather than an artefact of complete networks. The text does not state wider applications, so the connection to other areas is not established here."
-   },
-   "abstract": "A fundamental result in Ramsey theory due to Alon, Frankl and Lovász gives an exact formula for the $q$-colour Ramsey numbers of matchings in $r$-uniform hypergraphs: if $n\\ge\\mathsf{AFL}_r(\\mathbf{t})=(r-1)\\|\\mathbf{t}\\|_\\infty+1+\\sum_{j=1}^q(t_j-1)$ then in any $q$-edge-colouring of $K^r_n$ there is some colour $j$ with a matching of size $t_j$. We show that a very weak quasirandomness assumption suffices for this Ramsey property: we can replace $K^r_n$ by any $r$-graph $H$ on at least $\\mathsf{AFL}_r(\\mathbf{t})+o(n)$ vertices that is a sublinear connector, meaning that it has no balanced $r$-partite holes of linear size. This generalises the result for $r=2$ (ordinary graphs) that we proved previously using a compression algorithm based on Gallai-Edmonds decompositions. This structure theory is unavailable in the hypergraph setting, so we combine two other proof methods, namely (a) simultaneous optimisation in all colours by clustering vertices using fractional cover weights from LP duality, and (b) local-to-global structure via random sampling and Kahn's matching theorem.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.25516",
-   "title": "Rational Designs and Prouhet--Tarry--Escott Problems",
-   "url": "https://arxiv.org/abs/2611.25516v1",
-   "authors": [
-    "Ryutaro Misawa",
-    "Masanori Sawa",
-    "Filip Špiranec"
-   ],
-   "label": "arXiv:2611.25516v1",
-   "primary_category": "math.CO",
-   "date": "2026-11-20",
-   "summary": {
-    "ai": true,
-    "background": "",
-    "difficulty": "",
-    "one_liner": "The paper proves existence of rational designs (weighted point sets with rational coordinates that average polynomials exactly, in the sense of spherical designs) on spheres, classical groups, Grassmannians and ellipsoids, introduces a group-character generalization of the Prouhet–Tarry–Escott problem, and determines minimum sizes of rational spherical designs on the circle and a 5-design on the 2-sphere.",
-    "plain": "The paper asks whether certain evenly-spread sets of points on curved shapes, such as circles, spheres and ellipsoids, can be chosen with rational (fraction-valued) coordinates while still averaging test functions exactly. The authors show such sets exist for a broad range of these shapes and every strength they consider. They also pin down the smallest possible number of points for some small cases, for example 2304 points for strength 4 on the circle and 192 points for strength 5 on the 2-sphere.</plain>\n<parameter name=\"why>Rational versions of these designs are a natural number-theoretic counterpart to classical design theory, and the paper claims to resolve several open questions (Bannai's problem, a problem of Cui–Xia–Xiang, Xiang's conjecture, Thuswaldner–Ziegler, Mahabaduge). The text does not say how these results are used outside pure mathematics, so their wider significance is unclear from this text alone.</plain>\n<parameter name=\"background\">- Spherical t-design: a finite point set on a sphere whose average of every polynomial of degree at most t equals its average over the whole sphere; \"strength\" means t.\n- Rational design: a design whose points (and weights) have rational coordinates.\n- Prouhet–Tarry–Escott problem: find two different multisets of integers with equal sums of powers up to some degree; a classical problem in number theory.\n- Characters of an abelian group: basic symmetry-measuring functions; the paper's generalized problem is phrased with a finite set of them.\n- Grassmannian: the space of k-dimensional subspaces of n-dimensional space; orthogonal and unitary groups are the symmetry groups of real and complex inner-product spaces.\n- Positive-definite quadratic form: a formula defining an ellipsoid-type shape whose values are positive except at the origin.</background>\n<parameter name=\"difficulty\">research-level",
-    "why": ""
-   },
-   "abstract": "For every strength, we prove the existence of rational designs on spheres, orthogonal and unitary groups, real and complex Grassmannians, and ellipsoids that are defined by positive-definite quadratic forms with rational coefficients and have a rational point. This answers Bannai's Problem for these spaces, solves the problem of Cui--Xia--Xiang on rational spherical $4$-designs on the unit circle, and proves Xiang's conjecture in the stronger form of existence in every dimension. To this end, we introduce the $(G,\\mathcal{S})$-Prouhet--Tarry--Escott problem for an abelian group $G$ and a finite set of characters $\\mathcal{S}$ and develop its existence and minimality theory. We also prove a general theorem transforming integer-weighted rational designs into equi-weighted designs on distinct rational points. On the unit circle $\\mathbb{S}^1$, we determine the minimum sizes of rational spherical designs of strengths $4,5,6,7$ and show that they are respectively $2304,4608,9216,9216$. We also show that the minimum size of a rational spherical $5$-design on $\\mathbb{S}^2$ is $192$. We further apply our framework to prove a conjecture of Thuswaldner--Ziegler on sums of distinct units and to answer Mahabaduge's problem on convex equilateral lattice polygons affirmatively.",
    "source": "arxiv"
   }
  ]

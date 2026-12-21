@@ -1,7 +1,52 @@
 {
  "slug": "representation-theory",
- "updated": "2026-12-20",
+ "updated": "2026-12-21",
  "papers": [
+  {
+   "uid": "arxiv:2612.30873",
+   "title": "Tensor ideal approximation theory in tensor extriangulated categories",
+   "url": "https://arxiv.org/abs/2612.30873",
+   "authors": [
+    "Yilong Zheng",
+    "Peiyu Zhang",
+    "Yingying Guo"
+   ],
+   "label": "arXiv:2612.30873v1",
+   "primary_category": "math.CT",
+   "date": "2026-12-21",
+   "summary": {
+    "one_liner": "The paper builds a theory of tensor ideals of morphisms and tensor ideal approximation (precovers, special precovers, and complete cotorsion pairs) inside tensor extriangulated categories, and proves analogues of Salce's Lemma and Christensen's Lemma there.",
+    "plain": "This is abstract algebra work on a general setting where objects can be \"multiplied\" (tensored) and short exact-style sequences are tracked. The authors study special collections of maps that behave well under this multiplication, and they ask how far one can approximate objects by nicer ones. The text reports that these approximation properties survive when you tensor with any object, and that two classical lemmas about approximation carry over to this setting.",
+    "why": "Approximation by precovers and cotorsion pairs is a standard tool for organizing objects in homological algebra, so extending it to tensor-compatible settings is a natural generalization. The abstract does not show applications beyond this framework, so its wider reach is unclear from the text alone.",
+    "background": "- Category: a collection of objects and structure-preserving maps between them.\n- Tensor product: a way of combining two objects into a third, generalizing things like multiplying vector spaces or modules.\n- Ideal of morphisms: a class of maps closed under composition with arbitrary maps, analogous to an ideal in a ring.\n- Extriangulated category: a generalization of settings with short exact sequences (as in module categories), where triangles play the role of exact sequences.\n- Precover: for an object, a map from a chosen class of \"nice\" objects that every map from such an object factors through; approximation in this sense.\n- Cotorsion pair: a pair of classes of objects that are mutually orthogonal in a precise sense and let one approximate objects from both sides.\n- Salce's Lemma and Christensen's Lemma: classical results relating approximations and orthogonality in module and triangulated settings.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "In this paper, we develop tensor ideal approximation theory in tensor extriangulated categories. We introduce tensor ideals of morphisms and investigate their basic properties, and establish that precovers and special precovers are preserved under tensoring with arbitrary objects. Furthermore, we introduce complete tensor ideal cotorsion pairs and prove that Salce's Lemma and Christensen's Lemma hold in a tensor extriangulated category.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.30013",
+   "title": "Classification of integrable representations for extended affine Lie algebras coordinated by quantum tori",
+   "url": "https://arxiv.org/abs/2612.30013",
+   "authors": [
+    "Xin Huang",
+    "Ruling Zhou"
+   ],
+   "label": "arXiv:2612.30013v1",
+   "primary_category": "math.RT",
+   "date": "2026-12-21",
+   "summary": {
+    "one_liner": "Classifies irreducible integrable modules with finite-dimensional weight spaces and trivial central action for nullity-2 extended affine Lie algebras of type A coordinated by irrational quantum tori.",
+    "plain": "This paper is about a family of symmetry structures in pure mathematics, called extended affine Lie algebras, which are built from a basic symmetry pattern plus extra \"loop\" directions. The authors sort out which of their simplest building blocks (the \"representations\", meaning ways the symmetries can act on vector spaces) have a particular tame behavior, in the case where the coordinates come from an irrational quantum torus. The text given is only the abstract, so the specific list of resulting representations is not shown here.",
+    "why": "The work completes a classification for a specific class of algebras, which is the kind of result that narrows a long-open question in representation theory. Its connection to wider areas such as mathematical physics is not stated in the text, so I cannot say more with confidence.",
+    "background": "- Lie algebra: a mathematical structure describing continuous symmetries, such as rotations.\n- Affine and extended affine Lie algebras: infinite-dimensional relatives of finite symmetry algebras, built by adding loop-like coordinates; \"nullity\" measures how many such extra directions there are.\n- Quantum torus: a noncommutative version of a grid of coordinates, where the order of multiplication matters; \"irrational\" refers to a parameter that is not a root of unity.\n- Representation (module): a way of letting the algebra act on a vector space; \"irreducible\" means it has no smaller invariant piece.\n- Integrable with finite-dimensional weight spaces: a technical tameness condition on how the symmetry actions decompose.\n- Classification: a complete list of all objects of a given kind.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "In this paper, we classify irreducible integrable modules with finite-dimensional weight spaces and trivial central action for nullity $2$ extended affine Lie algebras of type $A$ coordinated by irrational quantum tori.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.28636",
    "title": "Elliptic GKLO homomorphism: unshifted case",
@@ -700,51 +745,6 @@
     "why": "The text says the result is a step needed to complete Moeglin–Waldspurger's stabilization of the twisted trace formula, and that it makes the endoscopic classification for classical groups unconditional. Its wider significance rests on those downstream consequences, which I have not checked and which the text only asserts."
    },
    "abstract": "In this work, we prove the Weighted Fundamental Lemma for Lie algebras for general (quasi-split) unramified $G$. The strategy is to adapt the proof of Chaudouard--Laumon from the split case. In particular, we define the notion of a $\\xi$-stable Higgs bundle for a quasi-split reductive group scheme $G$ on a curve, and prove that the stack of such form a proper, finite-type Deligne--Mumford stack over the Hitchin base when $G$ has anisotropic center. We then adapt the global cohomological theorem of Chaudouard--Laumon to the quasi-split setting, and perform the required Frobenius-point count to obtain an identity of adelic orbital integrals. A local-to-global argument deduces the WFL for Lie algebras. In the last chapter, we perform a parallel reduction to deduce Waldspurger's nonstandard WFL from a global version which follows from the same geometric theory. Our work implies the Twisted Weighted Fundamental Lemma in good characteristic, which completes Moeglin--Waldspurger's stabilization of the twisted Arthur--Selberg trace formula. We therefore render unconditional the endoscopic classification for classical groups and an array of downstream consequences in automorphic theory.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.25676",
-   "title": "On quasi-triangular Hopf algebras of square-free dimensions",
-   "url": "https://arxiv.org/abs/2611.25676v1",
-   "authors": [
-    "Jiacheng Bao",
-    "Zhiqiang Yu",
-    "Ying Zheng"
-   ],
-   "label": "arXiv:2611.25676v1",
-   "primary_category": "math.QA",
-   "date": "2026-11-20",
-   "summary": {
-    "ai": true,
-    "background": "- Hopf algebra: an algebraic object that generalizes symmetry groups, with a way to multiply and to split elements.\n- Quasi-triangular: carries an extra structure (an R-matrix) that gives a consistent way to swap tensor factors, which is the \"braiding.\"\n- Semisimple: decomposes cleanly into simple building blocks, with no tricky nilpotent parts.\n- Cocommutative: the splitting operation does not depend on the order of factors, which is the signature of a group.\n- Tensor category and fiber functor: a category of representations with a way to multiply objects; a fiber functor identifies it with vector spaces, which is what makes it a group's representations.\n- Frobenius–Perron dimension: a generalized notion of size for such categories.\n- Square-free: an integer not divisible by any square greater than 1 (e.g. 6, 30 but not 12).",
-    "difficulty": "research-level",
-    "one_liner": "The paper proves that a quasi-triangular Hopf algebra over the complex numbers whose dimension is square-free is semisimple and cocommutative, and hence that a corresponding braided finite tensor category with a fiber functor comes from a finite group.",
-    "plain": "This is a pure-mathematics note about a family of algebraic structures that describe symmetries, specifically those whose size (dimension) is not divisible by any perfect square other than 1. The author shows that, for these structures, a certain \"braided\" refinement collapses to the simplest case: the structure behaves like the symmetries of an ordinary finite group. The text itself is short and gives only the main statement, not the detailed argument.",
-    "why": "It strengthens the classification picture for finite tensor categories by showing that a extra braiding condition forces a square-free-dimensional case to be group-like. Its broader significance is unclear from the abstract alone, and I have not checked how it relates to other classification results."
-   },
-   "abstract": "Let $H$ be a quasi-triangular Hopf algebra of sqaure-free dimension over $\\mathbb{C}$. In this note, we show that $H$ is semisimple and cocommutative. Equivalently, a braided finite tensor category $\\mathcal{C}$ of square-free Frobenius--Perron dimension with a fiber functor is tensor equivalent to the representation category of a finite group.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.26505",
-   "title": "Super quantum groups of divided powers à la Lusztig",
-   "url": "https://arxiv.org/abs/2611.26505v1",
-   "authors": [
-    "Iván Angiono",
-    "Cristian Vay"
-   ],
-   "label": "arXiv:2611.26505v1",
-   "primary_category": "math.QA",
-   "date": "2026-11-20",
-   "summary": {
-    "ai": true,
-    "background": "- Lie algebra: a mathematical structure describing continuous symmetries, such as rotations.\n- Lie superalgebra: a generalization where some components are \"odd\" and anticommute, used in physics for supersymmetry.\n- Quantum group: a deformed version of a symmetry structure, depending on a parameter q, often at a root of unity.\n- Divided powers: a way of building integral forms (versions defined over the integers) of algebras, avoiding division.\n- PBW basis: a Poincaré–Birkhoff–Witt basis, an ordered set of building blocks spanning the algebra.\n- Root system and Weyl groupoid: combinatorial data encoding symmetries of a Lie-type structure.\n- Nichols algebra: a graded algebra arising from braided vector spaces, used to build quantum groups.\n- Frobenius morphism: a map in characteristic-type settings whose kernel and cokernel are smaller, simpler pieces of the structure.",
-    "difficulty": "research-level",
-    "one_liner": "The paper constructs super analogues of Lusztig's quantum groups of divided powers, with PBW-type bases indexed by super-type root systems, Lusztig isomorphisms realizing the Weyl groupoid, and a Frobenius-type morphism relating a small quantum group (a Drinfeld double of a finite-dimensional Nichols algebra) and the enveloping algebra of a semisimple Lie algebra.",
-    "plain": "This is a piece of abstract algebra about \"quantum\" versions of symmetry structures, the kind that describe how systems can be transformed while keeping track of their internal rules. The authors build a new family of such structures that behaves like objects built from \"super\" symmetries, which mix ordinary and sign-flipping (odd) components. They show these objects have organized bases and symmetry-like maps, and they relate them to a smaller finite version and to a classical Lie algebra via a Frobenius-type map.",
-    "why": "The work extends Lusztig's divided-power quantum groups, a central framework in representation theory, to the super setting, where the usual Lie-algebra tools need modification. The connections it draws between finite-dimensional quantum objects and classical Lie algebras are the kind of link that matters in this area, but the text alone does not show how far these results reach beyond the authors' framework."
-   },
-   "abstract": "We construct super analogues of the quantum groups of divided powers introduced by Lusztig. We call them super analogues because the Lie-theoretical data governing their structure is comparable to that of contragredient Lie superalgebras. Indeed, we show that they admit PBW-type bases parametrized by root systems of super type, and that they also have Lusztig isomorphisms giving a representation of the corresponding Weyl groupoids. Moreover, we prove that our super objects are equipped with a Frobenius-type morphism whose kernel is the Drinfeld double of a finite-dimensional Nichols algebra of super type, a super analogue of Lusztig's small quantum group, and whose cokernel is the enveloping algebra of the semisimple Lie algebra determined by the Cartan roots of the Nichols algebra. We carry out our construction within the framework of Nichols algebras of diagonal type, specifically, those whose braiding is obtained by specializing at a root of unity. This allows us to consider a divided power integral form inside a large quantum group of De Concini--Kac--Procesi type and then, via specialization, obtain our desired object.",
    "source": "arxiv"
   }
  ]

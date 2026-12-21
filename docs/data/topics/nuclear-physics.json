@@ -1,7 +1,51 @@
 {
  "slug": "nuclear-physics",
- "updated": "2026-12-20",
+ "updated": "2026-12-21",
  "papers": [
+  {
+   "uid": "arxiv:2612.31166",
+   "title": "Impact of Individual Astrophysical Constraints on Bayesian Inference of Bosonic Dark Matter in Neutron Stars",
+   "url": "https://arxiv.org/abs/2612.31166",
+   "authors": [
+    "Davood Rafiei Karkevandi",
+    "Alexander Ayriyan"
+   ],
+   "label": "arXiv:2612.31166v1",
+   "primary_category": "astro-ph.HE",
+   "date": "2026-12-21",
+   "summary": {
+    "one_liner": "A Bayesian study of how individual astrophysical constraints (four NICER mass-radius measurements and the GW170817 tidal-deformability bound) shape inferred properties of self-interacting bosonic dark matter in neutron stars, and how that dark matter affects inferred nuclear symmetry-energy parameters L_sym and Q_sat.",
+    "plain": "The paper asks whether dark matter could be hiding inside neutron stars, and how the choice of observational data changes the answer. The authors re-run a statistical analysis over a set of candidate models of neutron-star matter, testing each observation separately. They report that the inferred boson mass is fairly consistent across two NICER analyses except for one pulsar, and that the inferred dark-matter fraction depends strongly on the data source.",
+    "why": "Neutron stars are one of the few places where dark matter's effects might show up indirectly, so how robust such inferences are matters for the search. The text does not say how these results compare with other searches, and the findings are model-dependent, so they should be read as conditional on the assumed framework.",
+    "background": "- Neutron star: an extremely dense stellar remnant, roughly 1.4 Sun masses packed into a city-sized sphere.\n- Mass-radius measurement: NICER is an X-ray telescope that measures how big and how massive a neutron star is; the Amsterdam and Maryland/Illinois groups analyze the same kind of data with different methods.\n- Tidal deformability: how much a neutron star is squeezed by a companion's gravity, measured through gravitational waves (GW170817, a merger of two neutron stars).\n- Bayesian inference: a method that updates probabilities for model parameters given observed data.\n- Bosonic dark matter: a hypothetical particle type (bosons) that could gather inside stars and alter their structure.\n- Symmetry-energy slope L_sym and skewness Q_sat: parameters describing how nuclear matter's energy changes with neutron-to-proton balance and density; they set how neutron stars respond to pressure.\n- Equation of state (EOS): the rule relating pressure to density inside a star.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "We investigate how individual astrophysical constraints shape the inferred properties of self-interacting bosonic dark matter (DM) in neutron stars and how DM affects the inference of the nuclear symmetry-energy slope $L_{\\rm sym}$ and skewness parameter $Q_{\\rm sat}$. Extending our previous Bayesian analysis over a set of covariant density-functional equations of state (EOSs), we separately examine four NICER pulsar mass--radius measurements from the Amsterdam and Maryland/Illinois analyses and the GW170817 tidal-deformability constraint. The inferred boson mass shows generally similar trends between the two NICER analyses, except for PSR J0437$-$4715. The combined boson-mass posteriors peak at 300--330 MeV, while the self-interaction coupling remains broadly distributed. The inferred DM mass fraction exhibits pronounced source and dataset dependence, particularly for PSR J0437$-$4715. Including DM shifts the combined $Q_{\\rm sat}$ posteriors toward nonnegative values, with PSR J0740+6620 yielding the largest individual reduction in $p(Q_{\\rm sat}<0)$ in both NICER analyses. For $L_{\\rm sym}$, DM also reduces the posterior probability of its lowest sampled value for all individual constraints, most notably for GW170817, whereas the opposite trend emerges only in the combined Amsterdam analysis.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.31218",
+   "title": "Modelling collisional energy loss of light and heavy quarks in the QGP",
+   "url": "https://arxiv.org/abs/2612.31218",
+   "authors": [
+    "Josef Bobek",
+    "Iurii Karpenko"
+   ],
+   "label": "arXiv:2612.31218v1",
+   "primary_category": "nucl-th",
+   "date": "2026-12-21",
+   "summary": {
+    "one_liner": "A Monte Carlo framework for collisional energy loss of gluons, light and heavy quarks in the quark-gluon plasma, interleaved with a space-time parton shower, benchmarked against ATLAS inclusive-jet and CMS/ALICE-type D0-tagged and b-jet nuclear modification factors in Pb+Pb collisions at 5.02 TeV.",
+    "plain": "Particles produced in heavy-ion collisions at the LHC pass through a very hot soup of quarks and gluons, and they lose energy along the way. This paper builds a computer simulation that models the gentle, many-small-kicks part of that energy loss for gluons, light quarks and heavy quarks. The authors report that this collisional mechanism alone, with a specific cutoff choice and without tracking the struck medium particles, matches measured suppression of jet rates over a wide range of jet energies, as well as the suppression seen for D0-tagged jets and the b-jet to inclusive-jet ratio.",
+    "why": "Jet quenching is one of the main probes of the quark-gluon plasma, and the paper argues that collisional energy loss can account for a large share of observed suppression, which bears on how much of that suppression needs radiative (gluon-emission) explanations. Whether this conclusion holds depends on the regulator choice and modelling assumptions, which the summary text does not let me assess in detail.",
+    "background": "- Quark-gluon plasma (QGP): a short-lived state of matter at extreme temperature, formed in heavy-ion collisions such as lead-lead at the LHC.\n- Jet quenching: high-energy sprays of particles lose energy in the plasma, so fewer jets appear than expected; this is measured as the nuclear modification factor (ratio of yields in Pb+Pb to scaled proton-proton yields).\n- Collisional vs radiative energy loss: collisional loss comes from many small momentum transfers with medium particles; radiative loss comes from emitting gluons.\n- Heavy-quark tagging: charm (D0 mesons) and bottom (b-jets) quarks are used to test whether mass changes energy loss.\n- Monte Carlo simulation: random sampling of individual scattering events to build up averages.\n- Infrared regulator: a cutoff for very soft momentum exchanges, needed because those diverge in the theory.\n- Hard-thermal-loop (HTL): a standard approximate theory of how hot plasma particles affect fast partons.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "We develop and benchmark a Monte Carlo procedure for the collisional energy loss of gluons, light quarks, and heavy quarks in the quark-gluon plasma. All leading-order $2\\to2$ QCD processes, including flavour conversion and heavy-quark pair production, are sampled on the fly from regularised matrix elements, incorporating the exact kinematics of the thermal masses of the plasma partons, along with Bose enhancement and Pauli blocking factors. The scatterings are interleaved, time step by time step, with a transverse-momentum-ordered final-state shower evolved in space-time, and the struck medium partons can be followed as recoils. For a parton in a static medium, we quantify how the transverse-momentum broadening, the energy loss, and the transport coefficient $\\hat q$ depend on the infrared regulator, the masses of medium partons, and the energy and mass of the parton. In Pb+Pb collisions at $\\sqrt{s_{\\rm NN}}=5.02$~TeV, collisional energy loss alone, with a regulator matched to the hard-thermal-loop (HTL) energy loss and without recoils, reproduces the nuclear modification factor of inclusive jets measured by ATLAS in a broad transverse momentum range $p_{\\rm T}^{\\rm jet}=100$--800~GeV. The same scenario agrees, within the experimental uncertainties, with the measured nuclear modification factor of D$^0$-tagged jets and with the ratio of the $b$-jet to the inclusive-jet nuclear modification factor. The fragmentation function at high $z$ follows the energy loss through the migration of jets between fixed $p_{\\rm T}^{\\rm jet}$ intervals, and the recoil partons fill the deficit of soft particles inside the jets.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.27411",
    "title": "Simulation of $^6$Be, $^8$He and $^{18}$O in Noisy Digital Quantum Hardware",
@@ -737,53 +781,6 @@
     "why": "Neutron-star tides and radii are measurable from gravitational-wave and X-ray observations, so linking them to laboratory nuclear constraints is a concrete way to test models of ultra-dense matter. The text does not show how robust these estimates are beyond the four equation-of-state families it uses, so the size of the effect should be treated as provisional."
    },
    "abstract": "Neutron-star cores retain structural freedom beyond the constraints supplied by nuclear measurements. We quantify this freedom through an observable-dependent variance ceiling and identify radius--Love compensation as a mechanism suppressing nuclear constraints on tides. Across four data-conditioned equation-of-state families, a pulsar radius measured to 0.3 km paired with a binary tide measured to 10\\% removes 44--68\\% of the current logarithmic Love-number variance. The framework connects laboratory precision and complementary stellar measurements to core structure.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.25913",
-   "title": "Nucleon Short-Range Correlations and Supersoft Nuclear Symmetry Energy: Compatibility with Massive Neutron Stars and GW170817",
-   "url": "https://arxiv.org/abs/2611.25913v1",
-   "authors": [
-    "Hai-Xiang Zhu",
-    "Bao-Jun Cai",
-    "Yu-Gang Ma"
-   ],
-   "label": "arXiv:2611.25913v1",
-   "primary_category": "nucl-th",
-   "date": "2026-11-20",
-   "summary": {
-    "ai": true,
-    "background": "- Neutron stars: extremely dense stellar remnants; their size and mass depend on the equation of state (pressure versus density).\n- Massive neutron stars need a stiff equation of state; GW170817 (a neutron-star merger observed in gravitational waves) constrains the tidal deformability, favoring softer matter at intermediate density.\n- Symmetry energy: the extra energy per nucleon when neutrons outnumber protons; its density dependence is summarized by the curvature parameter K_sym.\n- Free Fermi gas: the simple baseline model in which nucleons fill momentum states up to a sharp edge.\n- Short-range correlations (SRCs): pairs of nucleons close together that briefly carry high momentum, producing a high-momentum tail beyond the Fermi edge.\n- Nonlinear Walecka model: a standard relativistic mean-field model of nuclear matter with meson exchange.\n- Tidal deformability: how easily a neutron star is stretched by a companion's gravity, measured in the merger signal.",
-    "difficulty": "research-level",
-    "one_liner": "Using the nonlinear Walecka model, this paper shows that a high-momentum tail in nucleon momentum distributions from short-range correlations can make the nuclear symmetry energy turn over and decrease at high density, while keeping neutron stars massive and tidal deformabilities consistent with GW170817.",
-    "plain": "Neutron stars must be stiff enough to support about twice the Sun's mass, yet the gravitational-wave event GW170817 suggests they are not too squishy at intermediate densities. This paper asks whether the energy cost of making neutron-rich matter (the symmetry energy) can drop at high density while both constraints still hold. The authors find that short-range pairs of nucleons, which give a high-momentum tail to how nucleons are distributed, can produce this behavior without adding new free parameters.",
-    "why": "It links a microscopic feature of nuclei (short-range correlations) to macroscopic observations of neutron stars and gravitational waves, which is a useful bridge between the two fields. The text reports model-based results only, so how strongly they hold for real matter depends on the chosen parameter sets and the assumed momentum distribution, which the abstract alone does not settle."
-   },
-   "abstract": "Massive neutron stars (NSs) require a sufficiently stiff core equation of state (EOS), while the relatively small tidal deformability inferred from GW170817 favors softer nuclear matter at intermediate densities. Given the importance of the nuclear symmetry energy in neutron-rich matter, an intriguing question arises: Can the symmetry energy become supersoft at high densities while remaining compatible with these seemingly competing constraints? Within the nonlinear Walecka framework, we demonstrate that nucleon short-range correlations (SRCs), manifested as a high-momentum tail (HMT) in the nucleon momentum distribution, can accommodate such behavior without introducing additional interaction parameters. We derive for the first time analytical expressions for the symmetry energy curvature $K_{\\rm{sym}}$ for both free Fermi gas (FFG) and HMT momentum distributions. Using model parameter sets that reproduce empirical nuclear matter properties around saturation density, we find that SRC-HMT yields substantially more negative $K_{\\rm{sym}}$ than the FFG case, allowing the symmetry energy to reach a maximum at low supra-saturation densities and subsequently decrease while the total pressure remains sufficient to support massive NSs. The resulting EOSs also predict smaller NS radii and tidal deformabilities consistent with GW170817. These results connect the microscopic nucleon momentum distribution with the density dependence of the symmetry energy and macroscopic NS properties.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.26558",
-   "title": "u3lib: An AI-Ready Computational Framework for U(3) Symmetry Algebra, Wigner Coupling, and Racah Recoupling Coefficients",
-   "url": "https://arxiv.org/abs/2611.26558v1",
-   "authors": [
-    "Daniel Langr",
-    "Phong Dang",
-    "Tomas Dytrych",
-    "Michela Negro"
-   ],
-   "label": "arXiv:2611.26558v1",
-   "primary_category": "nucl-th",
-   "date": "2026-11-20",
-   "summary": {
-    "ai": true,
-    "background": "",
-    "difficulty": "",
-    "one_liner": "u3lib is a C++ library (with Python bindings) for U(3)/SU(3) representation-theory calculations in nuclear structure, computing Wigner and Racah recoupling coefficients via the 2024 Dang et al. procedure and handling Gelfand-Tsetlin and SU(3)⊃SO(3) bases, generators, and tensor-product decompositions.",
-    "plain": "This paper describes a software toolkit for doing a specific kind of symmetry bookkeeping used in nuclear physics, where the arrangement of protons and neutrons is described by groups of mathematical transformations. The authors built a library that calculates the numerical coefficients needed to combine and regroup these symmetry states, using a recently proposed method that avoids some long formulas that are error-prone to compute. The library also includes an option for an AI assistant to call its routines from plain-language requests.</plain>\n<parameter name=\"why\">Calculations of this kind sit underneath models of atomic nuclei, so a reliable, documented tool can save researchers effort and reduce mistakes. The text does not report any new physical results or benchmark comparisons, so its practical value depends on how well the code performs, which the description alone does not show.</why>\n<parameter name=\"background\">- Symmetry groups: U(3) and SU(3) are families of mathematical rotations that describe how nuclear states can be organized.\n- Representation theory: a way of labeling and classifying these symmetry states (irreducible representations, or \"irreps\").\n- Wigner and Racah coefficients: numerical factors used when combining angular momenta or regrouping quantum states; they appear in many quantum calculations.\n- Gelfand-Tsetlin basis: a standard labeling scheme for SU(3) states; the physical SU(3)⊃SO(3) basis is another labeling tied to rotational angular momentum.\n- Casimir invariants: quantities that label an irrep and stay constant within it.\n- Python bindings: a wrapper that lets code written in C++ be called from Python.</background>\n<parameter name=\"difficulty\">research-level",
-    "why": ""
-   },
-   "abstract": "u3lib is a C++ library for U(3)/SU(3) representation-theory calculations in nuclear structure and related applications. It evaluates Wigner coupling and Racah recoupling coefficients using the procedure proposed in 2024 by Dang et al., which avoids the binomial coefficients and alternating sums used in earlier formulations. The library also provides irreducible representations (irreps), dimensions, Casimir invariants, conjugation, and tensor-product decompositions with outer multiplicities. It supports the canonical Gelfand-Tsetlin basis and the physical SU(3) $\\supset$ SO(3) basis, including inner multiplicities and the transformation between the two bases. Generator routines return matrix elements in the canonical basis and reduced matrix elements in the physical basis. Python bindings mirror the C++ API. Domain skills supplied with the repository allow an AI assistant with code-execution access to call these routines from natural-language requests.",
    "source": "arxiv"
   }
  ]

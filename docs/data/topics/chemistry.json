@@ -1,7 +1,75 @@
 {
  "slug": "chemistry",
- "updated": "2026-12-20",
+ "updated": "2026-12-21",
  "papers": [
+  {
+   "uid": "arxiv:2612.30509",
+   "title": "Agentic quantum chemistry for predicting ultrafast molecular observables",
+   "url": "https://arxiv.org/abs/2612.30509",
+   "authors": [
+    "Federico Vismarra",
+    "Antonio Pic\\'on",
+    "Sebastian Mai",
+    "Marc Alias-Rodriguez",
+    "David Cesar",
+    "Leticia Gonz\\'alez",
+    "Hans Jakob W\\\"orner",
+    "James P. Cryan"
+   ],
+   "label": "arXiv:2612.30509v1",
+   "primary_category": "physics.chem-ph",
+   "date": "2026-12-21",
+   "summary": {
+    "one_liner": "The paper presents AUQChem, a reusable set of agent-guided \"skill\" workflows that let an AI agent chain quantum chemistry codes and HPC runs to predict ultrafast experimental observables across four challenges.",
+    "plain": "The paper describes a way to use an AI agent, supervised by a researcher, to predict what a very fast molecular experiment will measure. Ultrafast experiments watch molecules change on timescales of femtoseconds, and predicting their results needs several kinds of simulation chained together. The authors report that the agent combined existing chemistry programs, filled in missing theory pieces, and checked its predictions against other calculations and experimental data.",
+    "why": "Predicting ultrafast experiments is a demanding test of how well theoretical models describe molecules, and tools that make such workflows easier to share could help theorists and experimentalists work together. The text does not show how widely the approach will be adopted or how accurate it is in general, so its long-term value is uncertain.",
+    "background": "- Ultrafast experiments probe molecules on femtosecond (one millionth of a billionth of a second) timescales, often with X-ray pulses.\n- Electronic-structure calculations compute how electrons are arranged in a molecule; molecular dynamics simulates how atoms move over time.\n- Photoemission means knocking electrons out of a material or molecule with light and measuring their energies.\n- Nonlinear X-ray spectroscopy uses intense pulses to reveal interactions that simple measurements miss.\n- Electronic coherence is a quantum phase relationship between electronic states that can persist briefly.\n- An AI agent here is a language-model system that runs software tools in sequence; \"skills\" are reusable instruction sets for specific tasks.\n- High-performance computing (HPC) clusters are large shared computers used for heavy calculations.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Predicting the outcome of an ultrafast molecular experiment provides one of the most stringent benchmarks for modern quantum mechanical models. Such predictions often require combining electronic-structure calculations, molecular dynamics and a theoretical description of the measurement. Here we introduce Agentic Ultrafast Quantum Chemistry (AUQChem), a reusable skill tree that we developed to guide an artificial intelligence agent in predicting ultrafast experimental observables. Under researcher supervision, the agent uses these skills to combine specialized quantum chemistry programs, execute calculations on high-performance computing clusters and translate the results into predicted experimental signals. Across four challenges, the agent connected specialized simulation programs, implemented missing theoretical components and tested the resulting observables against independent calculations and experimental measurements. The workflows recovered features of molecular fragmentation and electronic coherence and generated predictions for photoemission, nonlinear X-ray spectroscopy and ultrafast charge transfer in solution. By making advanced computational methods easier to share and adapt, this approach could accelerate the exchange between theory and experiment and guide the design of new ultrafast molecular experiments.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.30060",
+   "title": "Tracking Competing Pathways in Ultrafast Isomerization of a Molecular Cation with Time-Resolved X-ray Spectroscopy",
+   "url": "https://arxiv.org/abs/2612.30060",
+   "authors": [
+    "Cameron Brady",
+    "Alen Binu Abraham",
+    "Aaron C. Laforge",
+    "Stefano M. Cavaletto",
+    "Emily Thierstein",
+    "Sandra Beauvarlet",
+    "John T. Walters",
+    "Kurtis Borne",
+    "Razib Obaid",
+    "Mathew Britton",
+    "Erik Isele",
+    "Jun Wang",
+    "Vyacheslav Leshchenko",
+    "Xiang Li",
+    "Amanda Shackelford",
+    "James P. Cryan",
+    "Sergio Diaz-Tendero",
+    "Taran Driver",
+    "Fernando Martin",
+    "Nora Berrah"
+   ],
+   "label": "arXiv:2612.30060v1",
+   "primary_category": "physics.chem-ph",
+   "date": "2026-12-21",
+   "summary": {
+    "one_liner": "Time-resolved x-ray absorption and photoelectron spectroscopy at an x-ray free-electron laser, combined with ab initio molecular dynamics and multireference calculations, tracks competing isomerization pathways of the acetonitrile cation, with x-ray absorption reported as more sensitive to structure than photoelectron spectroscopy.",
+    "plain": "Molecules can rearrange their atoms into different shapes (isomers) within a few hundred femtoseconds, a time too short to watch directly, and different shapes often look the same to standard probes. This study used very short X-ray flashes from a free-electron laser to follow an acetonitrile ion as it rearranges, and compared the measurements with computer simulations. The authors report seeing a hydrogen move from one atom to another, a brief triangle-shaped intermediate, and indirect evidence that the carbon and nitrogen swap places.",
+    "why": "Being able to tell apart rearrangement routes that look identical to other probes matters for understanding how light-driven reactions unfold in molecules. The text says the approach is more sensitive to structure than X-ray photoelectron spectroscopy, and presents this as a route to studying ultrafast structural change in molecular ions more broadly; the wider scope beyond this one molecule is the authors' claim and is not tested in the text.",
+    "background": "- Isomers: molecules with the same atoms arranged in different structures.\n- Cation: a molecule that has lost an electron, so it carries a positive charge.\n- Femtosecond: one millionth of a billionth of a second; the timescale of chemical bond motion.\n- X-ray free-electron laser: a machine producing extremely brief, intense X-ray pulses, used as a \"camera flash\" for molecular motion.\n- X-ray absorption spectroscopy: measures which X-ray energies a specific element's atoms absorb, revealing local chemical environment.\n- X-ray photoelectron spectroscopy: measures energies of electrons knocked out by X-rays, probing electron structure.\n- Ab initio molecular dynamics: simulating atomic motion from first-principles quantum calculations.\n- Multireference calculations: quantum chemistry methods suited to molecules whose electronic states are strongly mixed.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Photoinduced ultrafast structural rearrangements in molecular systems remain difficult to observe because transient isomers often evolve on femtosecond timescales with identical spectral signatures. Here, we combine time-resolved x-ray absorption and photoelectron spectroscopy using an x-ray free-electron laser with ab initio molecular dynamics and multireference electronic structure calculations to follow the isomerization dynamics of the acetonitrile cation directly. The measurements resolve signatures of the complex rearrangement pathways of acetonitrile, including single-hydrogen migration and a transient triangular structure within the first few hundred femtoseconds, as well as implicit evidence of a structure where the carbon and nitrogen have swapped positions. Comparison with theory enables the assignment of the observed spectral features to specific isomers. This work demonstrates the unique ability of element-specific x-ray absorption, which was found to provide substantially greater sensitivity to molecular structure than x-ray photoelectron spectroscopy for distinguishing competing isomerization pathways. These results establish time-resolved x-ray absorption spectroscopy as a powerful probe of ultrafast structural dynamics in molecular cations.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.28632",
    "title": "High-resolution rovibrational structure of 3-ring polycyclic aromatic hydrocarbons in the long-wave mid-infrared: Acenaphthene, acenaphthylene, and fluorene",
@@ -764,62 +832,6 @@
     "why": "Understanding how sequence and length tune a helix's electronic energy levels is relevant to designing peptide-based materials for bio-electronic interfaces, biosensors and electron-transfer systems. The text itself frames these as possible applications; it does not show any device built or tested, so the practical link remains speculative."
    },
    "abstract": "Helical polypeptides combine the chemical tunability of synthetic macromolecules with the highly ordered backbone architecture of natural proteins. Here, density-functional tight-binding calculations are used to determine how chain length and sequence chemistry govern the dipolar and electronic properties of three $\\alpha$-helical polypeptide families: polyalanine [AAAAA]$_n$, leucine-modified [AAAAL]$_n$, and cysteine-capped, lysine-containing C[AAAAK]$_n$. Increasing chain length produces systematic shifts and splitting of the molecular orbital levels together with an approximately additive increase in the molecular dipole. Analysis of the C[AAAAK]$_3$ helix shows that aligned backbone carbonyl groups provide the dominant contribution to the macro dipole, whose growing electrostatic potential is consistent with an intrinsic Stark-like contribution to the length-dependent orbital-energy evolution. Side-chain and terminal modifications introduce localized perturbations to frontier electronic states while preserving this global backbone-driven trend. Residue-resolved frontier levels additionally form a staircase-like energy landscape along the helical scaffold: individual peptide units retain large local HOMO-LUMO gaps of approximately 5 eV, whereas spatially proximate hydrogen-bonded residues exhibit smaller inter-residue energy separations. Application of external electrostatic fields modifies the frontier-level separation in a direction-dependent manner and induces structural distortions predominantly near the flexible termini, while the helical core remains comparatively robust. By establishing these fundamental sequence-structure-property relationships, this work provides a foundational blueprint for the rational design of peptide-based biomacromolecules tailored for next-generation bio-electronic interfaces, biosensors, and artificial electron-transfer systems.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.25851",
-   "title": "Witnessing Molecular Conformation via Optical Cycling Centers",
-   "url": "https://arxiv.org/abs/2611.25851v1",
-   "authors": [
-    "Guo-Zhu Zhu",
-    "Taras Khvorost",
-    "Haowen Zhou",
-    "Guanming Lao",
-    "Claire E. Dickerson",
-    "Cecilia Chang",
-    "Ryan Choi",
-    "Wesley C. Campbell",
-    "Anastassia N. Alexandrova",
-    "Eric R. Hudson"
-   ],
-   "label": "arXiv:2611.25851v1",
-   "primary_category": "physics.chem-ph",
-   "date": "2026-11-20",
-   "summary": {
-    "ai": true,
-    "background": "- Conformer: different 3D shapes of the same molecule that interconvert by rotation around a bond; here, the twist of the OH group.\n- Radical: a molecule with an unpaired electron, here a calcium-oxygen unit attached to a benzene-based ring.\n- Optical cycling center (OCC): a metal-containing unit that can be excited by light and emit it back many times with little loss to other states, allowing repeated readout.\n- Laser-induced fluorescence: exciting molecules with a laser and recording the light they emit.\n- Vibrational branching fraction: the share of emitted light that returns the molecule to its original vibrational (internal motion) level; higher values mean fewer leaks.\n- Buffer-gas cell: a cold chamber filled with inert gas used to cool molecules before measurement.\n- Torsional barrier: the energy hill a molecule must cross to twist from one conformer to the other.",
-    "difficulty": "research-level",
-    "one_liner": "Cold CaO-tagged 3-hydroxyphenoxide radicals in a buffer-gas cell are shown to have resolvable anti and syn conformers whose laser-induced fluorescence is conformer-specific, with diagonal vibrational branching of 0.91-0.93 supporting optical cycling.",
-    "plain": "This paper studies a molecule that has a flexible hydroxyl (OH) group that can twist into two shapes, called conformers. The authors attach a calcium-oxygen unit to it, cool the molecules very cold in a gas-filled chamber, and shine laser light on them. Each twisted shape glows in its own way when excited, so the glow tells you which shape the molecule had.",
-    "why": "The work shows that a metal-containing tag can act as a built-in, site-specific light reporter of molecular shape, which could help in tracking how molecules change shape over time. Its broader relevance to single-molecule readout is suggested by the authors but has not been tested in this text."
-   },
-   "abstract": "Molecular conformation plays a central role in determining molecular properties and dynamics. Here, we report the production and conformer-resolved spectroscopy of cold calcium 3-hydroxyphenoxide radical (CaOC$_6$H$_4$-3-OH) in a cryogenic buffer-gas cell. Internal rotation of the hydroxyl group gives rise to distinct $anti$- and $syn$-conformers. The CaO moiety acts as an optical cycling center (OCC), enabling the $\\widetilde A - \\widetilde X$ and $\\widetilde B - \\widetilde X$ transitions of both conformers to be resolved by laser-induced fluorescence spectroscopy. Dispersed fluorescence measurements reveal diagonal vibrational branching fractions of 0.91-0.93, indicating favorable optical cycling characteristics. Following excitation of off-diagonal vibronic transitions near the calculated torsional barrier in the $\\widetilde A$ state, the emission remains predominantly conformer specific, indicating that conformational identity is largely preserved over the excited-state fluorescence lifetime. These results demonstrate that a metal-centered OCC can serve as an intrinsic, site-specific optical reporter of molecular conformation, providing a foundation for repetitive optical readout and studies of conformational dynamics at the single-molecule level.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.26233",
-   "title": "Triplet adiabatic potential energy surfaces for the O($^3$P) + C$_2$(X$^1Σ_g^+$, a$^3Π_u$) reaction and quasiclassical trajectory dynamics",
-   "url": "https://arxiv.org/abs/2611.26233v1",
-   "authors": [
-    "A. Veselinova-Marinova",
-    "S. Gómez-Carrasco",
-    "L. González-Sánchez",
-    "A. Zanchet",
-    "P. G. Jambrina",
-    "C. Sanz-Sanz"
-   ],
-   "label": "arXiv:2611.26233v1",
-   "primary_category": "physics.chem-ph",
-   "date": "2026-11-20",
-   "summary": {
-    "ai": true,
-    "background": "- Potential energy surface (PES): a map of how the energy of a set of atoms changes with their positions; reactions proceed across it.\n- Adiabatic surface: an energy surface for one electronic state, assuming electrons adjust instantly as nuclei move.\n- Triplet state: an electronic configuration with two unpaired electron spins; O(3P) and C(3P) are ground-state atoms of this kind.\n- C2 states: X 1Σg+ (singlet ground state) and a 3Πu (lower triplet state); their small energy gap lets them mix.\n- Zero-point energy: the minimum vibrational energy a molecule keeps even at absolute zero.\n- ab initio / icMRCI+Q: quantum-chemistry calculations done from first principles, without fitted experimental data.\n- Quasiclassical trajectory (QCT): simulation that follows atoms along classical paths with quantum-derived starting conditions, used to estimate reaction cross sections.\n- Cross section: an effective target area describing how likely a reaction is at a given collision energy.\n- Analytical fit: a mathematical formula reproducing the computed energies; RMS deviation measures the average fit error.",
-    "difficulty": "research-level",
-    "one_liner": "Three global triplet adiabatic potential energy surfaces are computed at the icMRCI+Q/aug-cc-pVTZ level for O(3P) + C2 reacting to CO + C(3P), with quasiclassical trajectory dynamics showing reactivity differences between surfaces and between the two C2 electronic states.",
-    "plain": "The paper studies a chemical reaction in which an oxygen atom collides with a C2 molecule and forms carbon monoxide plus a carbon atom. Reactions like this matter in flames, the atmosphere and interstellar space. The authors built three detailed maps of the energy landscape the atoms move across, then ran simulated collisions on them to estimate how often the reaction happens.",
-    "why": "The text reports that the two low-lying states of C2 mix because their energy gap is smaller than the zero-point energy, which gives a double-well shape in the reactant region, and that the surfaces differ strongly in shape. Such surface maps are the input for combustion and astrochemical models, so the work may be useful there, though the text does not itself test any model."
-   },
-   "abstract": "We present three global adiabatic potential energy surfaces (PESs) for the O($^3$P) + C$_2$(X $^1Σ_g^+$, a $^3Π_u$) to CO(X$^1Σ^+$) + C($^3$P) reaction, computed at the icMRCI+Q/aug-cc-pVTZ level. This reaction is relevant to combustion chemistry, atmospheric processes, and astrochemistry. Since the energy difference between the $^1Σ_g^+$ and $^3Π_u$ states of C$_2$ is smaller than the zero-point energy, both states mix upon interaction with the approaching O atom. Consequently, the PESs exhibit a double-well topography in the reactant valley. Beyond this feature, the three PESs display markedly different topographies. The 1 $^3A''$ PES features a deep minimum 7.16 eV below the O + C$_2$ entrance channel. In contrast, the 2 $^3A''$ and 1 $^3A'$ surfaces possess shallower collinear wells ($\\approx$ 5.7 eV) and strong angular anisotropy arising from avoided crossings with higher-lying triplet states. The analytical fits reproduce the \\textit{ab initio} data with root-mean-square (RMS) deviations of 0.022--0.028 eV over an energy interval exceeding 13 eV. Quasiclassical trajectory (QCT) calculations reveal higher reactivity on the barrierless $1\\,^3A''$ surface compared to the $2\\,^3A''$ PES, where an angle-dependent entrance barrier reduces the cross sections. Furthermore, cross sections for reactions initiated from C$_2$(X $^1Σ_g^+$) and C$_2$(a $^3Π_u$) are remarkably similar for the three PESs, regardless of the initial rovibrational state.",
    "source": "arxiv"
   }
  ]

@@ -1,7 +1,56 @@
 {
  "slug": "biology",
- "updated": "2026-12-20",
+ "updated": "2026-12-21",
  "papers": [
+  {
+   "uid": "biorxiv:10.64898/2026.12.15.774350",
+   "title": "iCow enables an atlas of genome-scale metabolic models across bovine tissues and cell types",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.15.774350v1",
+   "authors": [
+    "Keshk, O.",
+    "Vayena, E.",
+    "Masid, M.",
+    "Kazuma, M.",
+    "Hatzimanikatis, V."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.12.15.774350 v1",
+   "primary_category": "systems biology",
+   "date": "2026-12-21",
+   "summary": {
+    "one_liner": "The paper presents iCow, a curated genome-scale metabolic reconstruction of Bos taurus (cattle), and an atlas of 60 tissue and cell-type models derived from it using transcriptomic data.",
+    "plain": "Researchers built a detailed computer map of the chemical reactions cattle cells can carry out, then tailored that map to 60 different cattle tissues and cell types using gene activity data. The goal is to understand what each tissue can do with nutrients, which could help improve how cattle use their feed. The text reports that the tissue models keep their assigned core functions and share a common set of metabolic genes, while differing in which pathways they retain.",
+    "why": "Better understanding of how individual tissues use nutrients could support work on cattle feed efficiency and farm animal productivity. The text does not describe any experimental validation against real animals, so its practical value is best seen as a set of testable hypotheses rather than established results.",
+    "background": "- Genome-scale metabolic model: a computer model listing every known biochemical reaction an organism's genes can support, used to predict what cells can make or consume.\n- Reconstruction: the curated, quality-checked version of such a model, built from genome annotation and biochemical knowledge.\n- Transcriptomic data: measurements of which genes are active in a sample; used to switch reactions on or off for a specific tissue.\n- Tissue-specific model: a version of the general model adjusted to reflect one tissue or cell type.\n- Atlas: here, a collection of such tissue-specific models covering many tissues.\n- Bos taurus: domestic cattle.",
+    "difficulty": "intermediate",
+    "ai": true
+   },
+   "abstract": "Improving nutrient use in cattle requires understanding the metabolic capabilities of individual tissues. Here, we present iCow, a curated genome-scale reconstruction of Bos taurus metabolism that integrates genomic evidence with mammalian biochemical knowledge. We refined the reconstruction to support essential cellular functions and integrated it with transcriptomic data to generate an atlas of 60 tissue and cell models. These models preserve their assigned functions and share a core of metabolic genes, while differing in retained pathway content across tissue contexts. Together, iCow and its atlas provide a framework for investigating tissue-associated metabolic dependencies and developing testable hypotheses about how nutrient availability and genetic perturbations could affect bovine metabolism.",
+   "source": "biorxiv"
+  },
+  {
+   "uid": "biorxiv:10.64898/2026.12.16.774672",
+   "title": "Learning cellular state dynamics through structured perturbation operators",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.16.774672v1",
+   "authors": [
+    "Parker, B. J.",
+    "Liu, L.",
+    "Liu, Y.",
+    "Wen, J."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.12.16.774672 v1",
+   "primary_category": "bioinformatics",
+   "date": "2026-12-21",
+   "summary": {
+    "one_liner": "scAion learns each genetic perturbation as a reusable operator that separately modifies RNA synthesis-like and degradation-like terms in a neural differential equation model of single-cell state dynamics, trained on independently sampled cell populations via optimal transport.",
+    "plain": "Scientists often knock genes down or up in developing cells and then watch how the cells change over time. This paper describes a computer model, scAion, that treats each such intervention as a reusable rule for how it alters the rates at which RNA is made and broken down. The authors report that rules fitted on early stages of development can predict later cell states from earlier starting populations without refitting, in simulations and three developmental systems.",
+    "why": "Predicting how cells respond to an intervention over time, and separating production from removal of RNA, could help interpret perturbation screens. The text does not show how well this works in practice beyond the reported simulations and three systems, and the link to specific biological processes is described as depending on which RNA measurements are available.",
+    "background": "- Single-cell RNA sequencing: measures gene activity in many individual cells, usually as a snapshot.\n- Perturbation screen: experiments that switch genes on or off and observe the effect.\n- RNA synthesis and degradation: the rates at which cells make and break down RNA; together they set RNA levels.\n- Neural ODE / neural differential equation: a neural network that learns how a state changes continuously over time.\n- Optimal transport: a mathematical way to match one cloud of data points to another, used here to link cell populations sampled at different times.\n- Metabolic RNA labelling: experiments that tag newly made RNA, giving direct information about synthesis and degradation.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Time-resolved single-cell perturbation screens record how cellular responses to genetic interventions unfold during development, yet few computational models represent how an individual intervention changes the dynamics that drive cellular state change. Here we introduce scAion, a biologically structured neural differential equation framework that learns each perturbation as an explicit, reusable operator on shared cellular dynamics. Each operator modifies separate synthesis-like and degradation-like contributions in a state- and time-dependent manner and is learned from independently sampled cell populations using optimal transport. We show theoretically that intervention information strictly reduces the minimum achievable prediction error whenever intervention-specific responses differ, and in controlled simulations, component-resolved operators outperform alternative neural ODE formulations when interventions alter both production and removal. Across three developmental systems, operators fitted on early transitions predict later responses from progressively earlier populations without refitting, outperforming existing neural differential-equation methods over extended spans. These operators encode reproducible, intervention-specific directions of change, enabling interventions to be compared at matched cellular states and linked to developmental programs. In simulated regulatory networks, the separate components improve discrimination of synthesis from degradation mechanisms beyond expression and net dynamics, while their correspondence to individual biological processes depends on the RNA measurements available. Extensions to transcriptional recovery after signal withdrawal and to metabolic RNA labelling show how biological knowledge and direct molecular measurements can be built into learned dynamics to improve early temporal prediction. scAion thus establishes perturbation operators as a general framework for predicting how cellular responses develop and interrogating the regulatory dynamics through which interventions act.",
+   "source": "biorxiv"
+  },
   {
    "uid": "biorxiv:10.64898/2026.12.12.773499",
    "title": "Gene Regulatory Network Simulations and Benchmarking with GeneSPIDER2",
@@ -13,12 +62,12 @@
    "primary_category": "bioinformatics",
    "date": "2026-12-20",
    "summary": {
-    "one_liner": "This protocol describes GeneSPIDER2, a MATLAB toolbox for simulating synthetic gene regulatory networks and bulk or single-cell expression data, running GRN inference methods on them, and benchmarking the results against known ground-truth networks.",
-    "plain": "Cells control their activity through networks of genes that switch one another on and off, and scientists often try to reconstruct these networks from measured gene activity. This paper is a step-by-step guide to a software toolkit that creates fake but realistic gene networks and fake measurement data, so that reconstruction methods can be tested where the correct answer is known. The text says the full workflow takes about 2-4 hours for networks of 50-100 genes and can scale to thousands of genes with enough computing power.",
-    "why": "Reliable ways to check how well network-reconstruction methods work are needed before their results on real biological data can be trusted. The text does not report new findings or comparative results, so its value is as a practical reference for researchers who want to run such tests.",
+    "ai": true,
     "background": "- Gene regulatory network (GRN): a map of which genes influence which other genes.\n- Gene expression data: measurements of how active each gene is, here in bulk (averaged over many cells) or single-cell form.\n- Inference: estimating the network from the measurements, a hard problem with many possible answers.\n- Benchmarking: testing a method on data where the true network is known, to measure its accuracy.\n- Ground truth: the known, correct network used as the answer key in simulations.\n- Perturbation: a deliberate change to a gene or system (such as a knockout) used to see how the network responds.\n- MATLAB: a commercial programming environment widely used in engineering and science.",
     "difficulty": "intermediate",
-    "ai": true
+    "one_liner": "This protocol describes GeneSPIDER2, a MATLAB toolbox for simulating synthetic gene regulatory networks and bulk or single-cell expression data, running GRN inference methods on them, and benchmarking the results against known ground-truth networks.",
+    "plain": "Cells control their activity through networks of genes that switch one another on and off, and scientists often try to reconstruct these networks from measured gene activity. This paper is a step-by-step guide to a software toolkit that creates fake but realistic gene networks and fake measurement data, so that reconstruction methods can be tested where the correct answer is known. The text says the full workflow takes about 2-4 hours for networks of 50-100 genes and can scale to thousands of genes with enough computing power.",
+    "why": "Reliable ways to check how well network-reconstruction methods work are needed before their results on real biological data can be trusted. The text does not report new findings or comparative results, so its value is as a practical reference for researchers who want to run such tests."
    },
    "abstract": "Gene regulatory networks (GRNs) represent the complex interactions between genes and their regulatory elements, forming the foundation of cellular function and behavior. Accurate inference of GRNs from gene expression data is a central challenge in systems biology, requiring robust computational methods and rigorous benchmarking approaches. GeneSPIDER2 (Generation and Simulation Package for Informative Data ExploRation, version 2) is a comprehensive MATLAB toolbox designed for GRN simulation, inference, and benchmarking with controlled network and data properties. This protocol provides a detailed guide for using GeneSPIDER2 to generate synthetic gene regulatory networks with realistic topological properties, simulate both bulk and single-cell gene expression data under various perturbation conditions, infer GRNs using multiple computational methods, and benchmark inference performance against ground truth networks. The protocol covers the theoretical foundations of GRN modeling, including the mathematical framework for network stability and data simulation, and practical implementation steps for working with both synthetic and experimental data. This comprehensive approach enables researchers to evaluate GRN inference methods under controlled conditions, understand the impact of network and data properties on inference accuracy, and apply these methods to real biological datasets. The entire workflow can be completed in approximately 2-4 hours for small networks (50-100 genes) and scales to large-scale networks (thousands of genes) with appropriate computational resources.",
    "source": "biorxiv"
@@ -37,12 +86,12 @@
    "primary_category": "biophysics",
    "date": "2026-12-20",
    "summary": {
-    "one_liner": "The paper presents a framework that decomposes nanopore ion-current traces into noise, baseline, and event components, reconstructs them from compact representations, and generates augmented synthetic traces with known component-level ground truth.",
-    "plain": "Nanopores are tiny holes that detect molecules by measuring how an electrical current through them changes when something passes through. Training machine-learning tools on these signals needs lots of labelled examples, which are slow and costly to collect, and the raw recordings are very large. This paper describes a way to break each recording into its parts, rebuild it from a compact description, and generate new, realistic versions of it.",
-    "why": "Reliable training data is a bottleneck for applying machine learning to nanopore sensing, so a method that makes realistic, labelled synthetic traces and cuts storage needs could be useful. The text reports fidelity checks and a storage reduction of over 99% in a conservative worst-case example, but it does not show how well the synthetic data improves downstream models, so the practical value is not yet established.",
+    "ai": true,
     "background": "- Nanopore sensing: measuring an ion current through a nanoscale pore; molecules passing through cause characteristic current dips called events.\n- Ion-current time series: a recording of current over time, containing a baseline, noise, and event blips.\n- Supervised machine learning: training models on labelled examples; performance depends on how much and how varied the data is.\n- Fractional model: a statistical model of noise whose memory is not simply short-range; here it is used to describe the noise.\n- Shape vectors: a small set of representative event shapes that can be combined to approximate many events.\n- Data augmentation: creating extra synthetic training examples from existing ones.\n- Sampling rate (megahertz): the number of measurements per second; higher rates produce very large files.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The paper presents a framework that decomposes nanopore ion-current traces into noise, baseline, and event components, reconstructs them from compact representations, and generates augmented synthetic traces with known component-level ground truth.",
+    "plain": "Nanopores are tiny holes that detect molecules by measuring how an electrical current through them changes when something passes through. Training machine-learning tools on these signals needs lots of labelled examples, which are slow and costly to collect, and the raw recordings are very large. This paper describes a way to break each recording into its parts, rebuild it from a compact description, and generate new, realistic versions of it.",
+    "why": "Reliable training data is a bottleneck for applying machine learning to nanopore sensing, so a method that makes realistic, labelled synthetic traces and cuts storage needs could be useful. The text reports fidelity checks and a storage reduction of over 99% in a conservative worst-case example, but it does not show how well the synthetic data improves downstream models, so the practical value is not yet established."
    },
    "abstract": "Nanopore sensing produces large and complex ion-current time series, with their distinct components utilised across different scientific contexts. Supervised machine learning approaches require large and representative training datasets, as model performance depends strongly on the quantity and diversity of the available data. Acquiring such datasets experimentally is time-consuming, costly, and often challenging, while the adoption of megahertz sampling rates increases storage demands and the resulting recordings lack known component-level ground truth. To address these limitations, we develop a framework for reconstructing and augmenting complete nanopore traces through their constituent components. Across diverse experimental conditions, we demonstrate the operational invertibility of the composite fractional model through high-fidelity noise reconstructions, with independent stochastic realisations providing inherent augmentation, before using these reconstructions to isolate individual baseline contributions. We then show that event populations can be reconstructed using small numbers of representative shape vectors to the point of diminishing returns in reconstruction loss. Subsequent probabilistic modelling of scaling features enables realistic event augmentation, with the resulting populations preserving the characteristic event shapes and scaling-feature distributions of the original populations. Combining these components yields full-trace reconstructions and augmentations that exhibit high fidelity across multi-domain evaluations, while their compact representation reduces storage requirements by more than 99% in a conservative worst-case example. To facilitate adoption, we provide an open-source Python package implementing the generalised and validated pipeline. Overall, the complete framework enables the generation of realistic datasets derived from experimental traces, with known component-level ground truth and quantified fidelity to their source traces, directly supporting machine learning and signal processing applications.",
    "source": "biorxiv"
@@ -1562,56 +1611,6 @@
     "why": "Chemical probing data are far more abundant than full structure annotations, so using them could widen the set of RNAs for which sequence-only structure prediction is practical, including RNA families with few known structures. The text does not say how large the gains are or how far they transfer beyond the tested datasets, so the practical reach remains to be judged."
    },
    "abstract": "Training RNA secondary structure predictors is limited by scarce reference annotations, even as chemical probing produces abundant nucleotide-level measurements. These measurements inform pairing states without identifying base-pairing partners. Here we extend MXfold2, which combines neural and thermodynamic folding scores, to learn from probing profiles and predict RNA secondary structures from sequence alone. We introduce three training objectives. One learns from probing-assisted target structures. The other two use implicit maximum-likelihood estimation to pass surrogate gradients from reactivity-ranking and likelihood losses through discrete folding. Simulations, RNAgym measurements and external structural tests show improved chemical agreement and gains in exact base-pair prediction when chemical supervision is combined with structural pretraining and replay. Probing profiles can thus broaden the range of RNAs that inform sequence-only structure prediction, including RNA populations with few complete structure annotations.",
-   "source": "biorxiv"
-  },
-  {
-   "uid": "biorxiv:10.64898/2026.11.17.767212",
-   "title": "Breadth over Depth: Predictor-Agnostic Consensus for Improved Antibody--Antigen Structure Prediction",
-   "url": "https://www.biorxiv.org/content/10.64898/2026.11.17.767212v1",
-   "authors": [
-    "Ullanat, V.",
-    "Gupta, A.",
-    "Li, R.",
-    "Amengual-Rigo, P.",
-    "Furtmann, N.",
-    "Bryson, B. D.",
-    "Berger, B."
-   ],
-   "label": "bioRxiv doi:10.64898/2026.11.17.767212 v1",
-   "primary_category": "bioinformatics",
-   "date": "2026-11-20",
-   "summary": {
-    "ai": true,
-    "background": "- Protein structure prediction: AI tools that predict a molecule's 3D shape from its amino acid sequence.\n- Antibody-antigen complex: an antibody bound to the molecule it targets (the antigen).\n- Co-folding predictor: a model that predicts the shapes of several molecules together, such as an antibody and its target.\n- Confidence score: a number a predictor outputs to rate its own answer; the paper's method avoids relying on it.\n- DockQ and Success@1: a quality score for how well a predicted binding pose matches the real one, and the share of cases where the top-ranked answer is good enough (DockQ at least 0.49 for medium quality).\n- Consensus and sampling: generating many candidate structures and picking those that agree with one another, versus generating many from one model.\n- GPU time: the computing cost measured on graphics processors.",
-    "difficulty": "research-level",
-    "one_liner": "AbPoolRank is a confidence-free, predictor-agnostic selector that picks the best antibody-antigen complex structure from a mixed pool of outputs from several co-folding predictors, reaching 58.0% medium-or-better Success@1 on 103 post-2021 SAbDab2 complexes and beating deep sampling of any single predictor (26-52%).",
-    "plain": "Antibodies are immune proteins that stick to a target molecule, and predicting the 3D shape of the antibody bound to its target is useful for drug design. This paper argues that instead of running one AI structure predictor many times and trusting its own confidence score, it is better to collect a small set of answers from several different predictors and use a separate scoring method to pick the best one. On 103 recent antibody-target complexes, the mixed pool of 15 structures picked correctly more often than any single predictor sampled 100 times, and it also used less computing time.",
-    "why": "Choosing the right answer from many AI predictions is a practical bottleneck in structure prediction, and the paper reports both better accuracy and lower compute cost. The text reports results only on the benchmark described; how well it transfers to real drug-discovery workflows is not shown here."
-   },
-   "abstract": "Antibody-antigen structure prediction commonly relies on sampling a single co-folding predictor deeply and selecting its highest-confidence output using model-specific confidence scores. We introduce AbPoolRank, a predictor-agnostic structural selector that ranks mixed pools using cross-pose agreement, within-source reproducibility and interface geometry, without native confidence, predictor identities or predictor-specific parameters. On 103 cluster-disjoint, post-2021 antibody-antigen complexes from SAbDab2, three structures each from Boltz-2, Promera, Protenix-v2, ESMFold2-Fast and OpenDDE form a 15-structure pool that reaches 58.0% medium-or-better Success@1 (DockQ [&ge;] 0.49), exceeding confidence-based selection from every individual predictor sampled 100 times (26-52%). Existing ranking methods did not rescue deep single-predictor sampling or surpass our selector on mixed pools, with no method exceeding 51.5% on 100 structures from one co-folder and AbPoolRank matching the strongest single-structure methods while significantly outperforming consensus methods. AbPoolRank trained without one predictor lost at most 3.0 percentage points, and the frozen model accepted full MSA-conditioned ESMFold2, a sixth predictor absent from method development, without retraining or loss of accuracy. Diversification also improved the accuracy-compute frontier, with the 15-structure pool using 1.8-fold less aggregate GPU time than the most accurate single-predictor setting in our compute benchmark and 3.3-fold less than sampling that predictor 100 times. Together, these results show that shallow sampling across complementary co-folders, coupled with a confidence-free selector, provides an accurate and computationally efficient inference strategy for antibody-antigen structure prediction.",
-   "source": "biorxiv"
-  },
-  {
-   "uid": "biorxiv:10.64898/2026.11.18.767590",
-   "title": "Localizing Unsampled Regions in Partially Sampled Pathogen Phylogenies Using Machine Learning",
-   "url": "https://www.biorxiv.org/content/10.64898/2026.11.18.767590v1",
-   "authors": [
-    "Khodaei, M.",
-    "Hupert, N.",
-    "RoyChoudhury, A."
-   ],
-   "label": "bioRxiv doi:10.64898/2026.11.18.767590 v1",
-   "primary_category": "bioinformatics",
-   "date": "2026-11-20",
-   "summary": {
-    "ai": true,
-    "background": "- A phylogeny is a tree diagram showing how sampled genomes are related by descent; tips are the sampled sequences and branches are the lineages connecting them.\n- The most recent common ancestor (MRCA) of a group is the earliest point on the tree from which all members of that group descend.\n- Machine learning here means a model trained on example trees to predict which branches lead toward missing data.\n- Beam search is a method that keeps a small set of the most promising paths while exploring a tree, rather than checking every path.\n- Simulated phylogenies are computer-generated trees where the true answer is known, so the method can be scored against it.\n- Sampling gaps are common because not every infection is sequenced, so the observed tree can misrepresent the full outbreak.",
-    "difficulty": "research-level",
-    "one_liner": "A machine learning and beam-search method that infers, from an observed pathogen phylogeny alone, which branches lead toward unsampled regions and estimates the most recent common ancestor of each missing region, evaluated on simulated and introduced-missingness SARS-CoV-2 trees.",
-    "plain": "Genetic family trees of viruses are built from the genomes that labs have actually sequenced, but many infections are never sequenced, so some virus lineages may be missing or underrepresented. This paper describes a computer method that looks only at the tree that was built and tries to point to where those gaps are, without seeing any sequences from the missing cases. On 5,000 simulated trees with deliberately removed tips, the best of its candidate locations recovered on average about 90% of the deleted tips.",
-    "why": "Knowing where sampling is thin could guide where public health teams collect more samples during outbreaks, which matters for spotting new variants. The text reports results only on simulated trees and one SARS-CoV-2 tree with artificially introduced gaps, so its real-world usefulness is not yet shown."
-   },
-   "abstract": "Motivation: Pathogen phylogenies are useful for monitoring the evolution of pathogens and for detecting new variants, as it provides information that can aid public health decisions and outbreak response. Since not all infections are sequenced, certain pathogen lineages may be missing or only poorly represented in reconstructed phylogenies. Identifying these gaps could help to determine where additional data collection is required. Results: We developed a computational method to locate regions of missing samples from the observed tree alone, without sequences from those samples. A machine learning model predicts which branches lead toward the missing region. Beam search then identifies three representative paths and estimates a candidate most recent common ancestor (MRCA) of the missing region for each path. We tested this framework on 5,000 simulated phylogenies where we controlled which tips were deleted. On an independent test set, the best candidate recovered an average of 89.9% of deleted tips, increasing to 90.7% when all three candidates were combined. Predicted and true MRCAs lay on the same ancestral-descendant lineage in 91.3% of cases. We further evaluated the approach on an empirical SARS-CoV-2 phylogeny with introduced missingness. By identifying potentially underrepresented lineages, this framework could help real-time identification of missing infections and improve outbreak response.",
    "source": "biorxiv"
   }
  ]

@@ -1,7 +1,56 @@
 {
  "slug": "materials-science",
- "updated": "2026-12-20",
+ "updated": "2026-12-21",
  "papers": [
+  {
+   "uid": "arxiv:2612.29738",
+   "title": "Imperfections by Design: The DMX Database of Defect Physics & Chemistry in Monolayer 2D Materials",
+   "url": "https://arxiv.org/abs/2612.29738",
+   "authors": [
+    "Addis Fuhr",
+    "Panchapakesan Ganesh",
+    "Paul R. C. Kent",
+    "Massimiliano Lupo Pasini",
+    "Bobby G. Sumpter"
+   ],
+   "label": "arXiv:2612.29738v1",
+   "primary_category": "cond-mat.mtrl-sci",
+   "date": "2026-12-21",
+   "summary": {
+    "one_liner": "The DMX database catalogs roughly 600 defect configurations (vacancies, antisites, interstitials, adatoms, dopants) across about 60 semiconducting, metallic, and half-metallic monolayer MX2 hosts, using DFT, hybrid-functional spin-resolved electronic structure, and spin-orbit coupled DFT.",
+    "plain": "Two-dimensional materials are sheets only one atom thick, and tiny flaws in their atomic arrangement can change how they conduct electricity, how they respond to magnetism, or how well they work in devices. This paper presents a large, organized collection of computer-simulated flaws across about 60 such sheets, including flaws where foreign atoms are added, which earlier collections mostly left out. The authors report that many trends match simple chemical intuition, but the spread of results within each type of flaw is wide and depends on the host material, so intuition does not always hold.",
+    "why": "Defects are a central factor in whether 2D materials are useful for electronics, sensors, or magnetic devices, so a systematic dataset could help identify where simple rules work and test predictive models. The text describes it as a testbed for such models; its practical impact beyond the database itself is not shown in the excerpt.",
+    "background": "- 2D materials: crystals only one atomic layer thick; MX2 means a metal atom (M) sandwiched with two chalcogen atoms (X, such as sulfur or selenium).\n- Defects: missing atoms (vacancies), swapped atoms (antisites), extra atoms squeezed in (interstitials), and foreign atoms sitting on the surface (adatoms) or substituted in (dopants).\n- Density-functional theory (DFT): a quantum-mechanical computer method for estimating a material's atomic structure, energy, and electronic behavior.\n- Hybrid functional and spin-orbit coupling: more refined DFT settings used for accurate band gaps, magnetic states, and magnetic anisotropy (preferred direction of magnetization).\n- Chemical potential: a measure of how readily atoms exchange with their surroundings, which affects whether a defect forms.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Atomic defects in two-dimensional materials can create new functionality or degrade performance in conventional applications. These changes depend on the host chemistry, local coordination, and defect configuration, an interplay that only a dataset spanning these variables systematically can capture. We therefore present the Defects in MX2 (DMX) database, comprising roughly 600 defective configurations derived from approximately 60 semiconducting, metallic, and half-metallic monolayer hosts. In addition to intrinsic defects (vacancies, antisites, interstitials), it includes extrinsic defects (adatoms, dopants), which existing defect databases largely omit. DMX combines semilocal density-functional theory (DFT) for structure, energetics, and chemical bonding; hybrid-functional spin-resolved electronic structure; and spin-orbit coupled DFT for magnetic anisotropy. DMX yields chemical-potential-dependent defect stability, defect-induced changes in electronic character and magnetic anisotropy, and distinct charge-redistribution responses describing chemical bonding. Many trends follow from physical and chemical intuition. Yet, broad distributions within each defect class reveal strong dependence on host chemistry and phase. DMX therefore maps where intuition holds and where it does not, providing both mechanistic insight and a quantitative testbed for predictive models.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.29862",
+   "title": "A machine-learned potential for charged defects in chalcogenide semiconductors",
+   "url": "https://arxiv.org/abs/2612.29862",
+   "authors": [
+    "Md Habibur Rahman",
+    "Yi Yang",
+    "Brian DeCost",
+    "Arun Mannodi-Kanakkithodi"
+   ],
+   "label": "arXiv:2612.29862v1",
+   "primary_category": "cond-mat.mtrl-sci",
+   "date": "2026-12-21",
+   "summary": {
+    "one_liner": "DefectNet is a charge-aware machine-learned interatomic potential, fine-tuned from the TECE foundation model on DFT data for charged point defects in II-VI, I-III-VI2 and I2-II-IV-VI4 chalcogenide semiconductors, used to predict defect energetics and screen defects in CdSe-Te and Cd-Zn-Te alloys.",
+    "plain": "Solar-cell materials contain tiny flaws in their crystal lattice that carry an electric charge, and these flaws strongly affect how well the material turns light into electricity. Calculating them with quantum-physics simulations is slow, so the authors trained a faster machine-learning model on about 16,000 such flaw calculations. The model reproduces the reference results closely enough to screen many candidate flaws quickly, and the authors suggest it could guide which few cases to check with full simulations or lab experiments.",
+    "why": "Charged defects control doping and carrier recombination in chalcogenide solar absorbers, so a faster way to screen them could reduce expensive computation before lab work. The text reports agreement with one reference method (PBEsol GGA) only; its use as a practical screening tool for real devices is a proposal the text has not demonstrated experimentally.",
+    "background": "- Point defect: a missing, displaced, or extra atom in a crystal, which can carry an electric charge.\n- Chalcogenide semiconductor: a material built from group 16 elements (such as Te, Se, S) combined with metals; CdTe and CdSe are examples used in thin-film solar cells.\n- Density functional theory (DFT): a quantum-mechanical simulation method that predicts material energies, accurate but computationally costly.\n- Interatomic potential: a fast mathematical model of forces between atoms, here learned from DFT data by machine learning.\n- Foundation model: a large pretrained model that is adapted (fine-tuned) to a specific task.\n- Formation energy and charge transition level: energies that indicate how easily a defect forms and at which charge state it is stable.\n- Vacancy migration barrier: the energy needed for an atom to hop into an empty lattice site, relevant to how defects move.\n- PBEsol GGA: a specific approximation within DFT used as the reference here.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Charged point defects control doping and carrier recombination in chalcogenide solar absorbers, but density functional theory (DFT) calculations of their many charge states and configurations are expensive. Here, we present DefectNet, a charge-aware machine-learned interatomic potential fine-tuned from the TECE foundation model on a DFT library of 7,184 bulk structures of II-VI, I-III-VI$_2$, and I$_2$-II-IV-VI$_4$ chalcogenide semiconductors, and a total of 15,853 defect charge states. One set of weights takes the total charge through a charge embedding and a charge-equilibration head, and the level of theory through six output heads. Starting from rattled structures, DefectNet relaxations reproduce the defect formation energies and charge transition levels of the PBEsol generalized gradient approximation (GGA) with root-mean-square errors of 0.34 eV and 0.22 eV and vacancy migration energy barriers with an error of 0.08 eV. The same model yields configuration-coordinate diagrams and charge-resolved phonons of a Bi defect complex in CdSe$_{0.06}$Te$_{0.94}$ and screens 76 defect types involving 101,580 relaxations across CdSe$_x$Te$_{1-x}$ and Cd$_{1-y}$Zn$_y$Te alloys. DefectNet could be used to reduce the number of DFT calculations by screening all candidate defects first, followed by targeted DFT and targeted experiments on the dopants, alloy compositions, and annealing conditions that it selects.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.27353",
    "title": "Disorder-induced altermagnetism in quantum paramagnets",
@@ -880,58 +929,6 @@
     "why": "Crystal growth method can change the measured electrical properties of a material, so this comparison helps researchers pick suitable samples for spintronics work, which aims to use electron spin in devices. The text does not report device results, so its link to practical applications is only a suggestion."
    },
    "abstract": "CrSb is a metallic altermagnet exhibiting large momentum-dependent spin splitting and antifer- romagnetic ordering well above room temperature. Although its electronic and magnetotransport properties have attracted considerable attention, a systematic comparison of crystals prepared us- ing different growth methods remains limited. Here we investigate the structural, magnetic, and anisotropic transport properties of CrSb single crystals grown by Sb(self)-flux, Bi flux, and chem- ical vapor transport (CVT). Each of these growth reveals distinct crystal morphologies. Magne- tization measurements exhibit broadly consistent antiferromagnetic responses, with an additional low-temperature contribution observed in Bi-flux-grown crystals. All samples display metallic resis- tivity and positive, nonsaturating magnetoresistance up to 9 T. Sb-flux- and CVT-grown crystals exhibit comparable residual resistivity ratios and magnetoresistance, whereas Bi-flux-grown crys- tals show enhanced residual resistivity and a substantially reduced magnetoresistance, consistent with stronger carrier scattering. Hall measurements reveal a pronounced dependence on the field- current configuration, including nonlinear field dependence and opposite Hall polarities for different crystallographic orientations. These results establish the reproducibility of anisotropic magneto- transport across distinct growth routes while highlighting the sensitivity of carrier scattering to crystal-growth conditions. Our findings provide a comparative framework for selecting CrSb single crystals for orientation-dependent transport and spintronic investigations.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.26186",
-   "title": "Reward misalignment as an opportunity for materials discovery",
-   "url": "https://arxiv.org/abs/2611.26186v1",
-   "authors": [
-    "Ryotaro Okabe",
-    "Shoki Kishida",
-    "Abhijatmedhi Chotrattanapituk",
-    "Dominic Bollettieri",
-    "Takuya Isogawa",
-    "Yongqiang Cheng",
-    "Mingda Li",
-    "Masaki Adachi"
-   ],
-   "label": "arXiv:2611.26186v1",
-   "primary_category": "cond-mat.mtrl-sci",
-   "date": "2026-11-20",
-   "summary": {
-    "ai": true,
-    "background": "- Electronic flat band: an energy band that is nearly horizontal, so electrons in it have very similar energies regardless of their momentum; such bands are of interest for strongly correlated electronic behavior.\n- Bandwidth score: a single number summarizing how spread out a band is; a smaller number means flatter.\n- Reward misalignment: when the score an AI system is optimized for does not match what people actually want.\n- Pairwise comparison: asking an expert which of two options they prefer, then inferring a overall preference scale from many such choices.\n- Crystal diffusion model: a generative model that proposes atomic crystal structures by iteratively refining random arrangements.\n- Synthesizability and phonon properties: whether a material can plausibly be made, and how its atoms vibrate, both mentioned as extensions.",
-    "difficulty": "research-level",
-    "one_liner": "The paper argues that disagreements between a fixed numerical reward and expert judgment can point to promising materials, using electronic flat bands as the test case and learning expert preferences to steer a crystal diffusion model.",
-    "plain": "Computer models that design new materials are usually scored by a fixed rule, and this paper asks what happens when that rule disagrees with human experts. The authors ask experts to compare pairs of candidate materials, learn their preferences from those comparisons, and use them to guide a generative model. They report that experts mostly agree with the numerical score on the flattest electronic bands but disagree systematically elsewhere, and that the learned preferences favor some reported compounds with partially flat bands that the score would have discarded.",
-    "why": "It reframes a mismatch between AI objectives and expert judgment as a possible source of new candidates rather than only a failure, which may matter for AI-guided materials search. The text does not show that the flagged materials have been synthesized or validated beyond the stated comparisons, so the practical payoff is still unclear."
-   },
-   "abstract": "Reward misalignment is usually regarded as a failure of artificial intelligence. In materials discovery with generative AI models, however, disagreement between predefined rewards and expert judgment may reveal materials that the rewards overlook. We investigate this possibility using electronic flat bands as a prime example. Experts mostly agree with a numerical bandwidth score, but their disagreements are systematic and cannot be explained by an estimated 5% rate of mistaken labels. We learn the experts' preferences from pairwise comparisons and use them to guide a crystal diffusion model. The learned preferences and numerical score agree on the flattest bands but diverge elsewhere. For example, the preferences favor KCo2As2 and CoGa, reported compounds with partially flat bands that the score would discard. The framework also extends to synthesizability and phonon properties. Our findings suggest that reward misalignment can expose opportunities for materials discovery beyond what fixed rewards are designed to find.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.25779",
-   "title": "Intelligent Imaging of Thermal Transport in Nanostructures",
-   "url": "https://arxiv.org/abs/2611.25779v1",
-   "authors": [
-    "Xin Qian",
-    "Te-Huan Liu",
-    "Xiaobo Li",
-    "Ronggui Yang"
-   ],
-   "label": "arXiv:2611.25779v1",
-   "primary_category": "cond-mat.mtrl-sci",
-   "date": "2026-11-20",
-   "summary": {
-    "ai": true,
-    "background": "- Thermoreflectance: a non-contact optical method that uses a laser pulse to heat a surface and a second beam to detect small changes in reflected light, revealing how fast heat spreads.\n- Thermal conductivity: how readily a material conducts heat.\n- Interface conductance: how easily heat passes across a boundary between two materials; a bottleneck in many devices.\n- Specific heat: how much heat a material stores per unit of temperature change.\n- Wide-field vs. scanning imaging: capturing a whole area at once versus building a map point by point.\n- Subsurface characterization: probing structure beneath the surface without cutting or destroying the sample.\n- Machine learning / AI-agentic design: algorithms that learn from data, and systems that propose and run experiments with limited human direction.",
-    "difficulty": "research-level",
-    "one_liner": "A review of how artificial intelligence is being applied to pump-probe thermoreflectance imaging for mapping thermal properties, interfacial heat transport, and subsurface structure in nanoscale materials and devices.",
-    "plain": "This is a review article about using artificial intelligence to make heat-flow measurements of very small materials and electronic devices faster and more informative. The authors describe recent work that uses AI to process large volumes of thermal images, to visualize how heat crosses boundaries between materials, and to look beneath surfaces without damaging them. They also outline possible next steps, such as mapping which heat-carrying vibrations dominate, building three-dimensional property maps, and using AI to plan experiments.",
-    "why": "As devices and materials shrink and become more varied internally, heat behaves differently at local defects and interfaces, so fast, accurate thermal mapping matters for electronics and materials design. The text is a general overview and does not report new experimental results, so its practical impact is best judged by the specific studies it surveys."
-   },
-   "abstract": "The ability to measure thermal properties and visualize heat transport processes with high spatial resolution is becoming increasingly important for materials discovery, next-generation electronics, and advanced manufacturing. As critical dimensions and architectures of novel materials and high performance electronics shrink and become more heterogeneous, thermal transport is no longer governed by bulk material properties alone, but by local variations in microstructure, such as interfaces and defects, while the operating conditions can also play a role. With the development of non-contact pump-probe thermoreflectance techniques, specific heat, thermal conductivity, and interface conductance can be mapped either through wide-field thermos-reflectance images or by scanning technique. However, key challenges remain such as the balance between imaging throughput and measurement accuracy, the extraction of multiple parameters with high confidence, and non-intrusive subsurface characterization, etc. This Review highlights recent advancements in artificial intelligence (AI)-assistance in high-throughput data processing, visualizing interfacial thermal transport, and nonintrusive subsurface analysis, and offers outlooks for future research directions such as spectral mapping of heat carriers, three-dimensional property mapping, and AI-agentic experimental designs. We anticipate this Review will motivate future efforts in combining AI with experimental techniques to achieve unprecedented capabilities for thermal characterization of nanoscale materials and device characterization, facilitating materials discovery and electronics revolution.",
    "source": "arxiv"
   }
  ]

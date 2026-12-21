@@ -1,7 +1,61 @@
 {
  "slug": "financial-markets",
- "updated": "2026-12-20",
+ "updated": "2026-12-21",
  "papers": [
+  {
+   "uid": "arxiv:2612.30973",
+   "title": "A Kyle-Back mean-field model with a large population of insiders",
+   "url": "https://arxiv.org/abs/2612.30973",
+   "authors": [
+    "Pierpaolo Armilio",
+    "Luciano Campi",
+    "Umut \\c{C}etin"
+   ],
+   "label": "arXiv:2612.30973v1",
+   "primary_category": "q-fin.MF",
+   "date": "2026-12-21",
+   "summary": {
+    "one_liner": "A continuous-time Kyle-Back model with a large number of insiders with correlated Gaussian signals and quadratic trading costs, solved via a mean-field equilibrium reduced to a two-dimensional ODE system, with finite-N approximation bounds and numerics comparing against Back-Cao-Willard (2000).",
+    "plain": "The paper studies how an asset price forms when many insiders, each holding a private and partly overlapping hint about the asset's true value, trade against noisy uninformed demand. The authors use filtering (a method for updating estimates as new data arrives) to build an idealised \"mean-field\" version with infinitely many traders, where each trader reacts to the average market rather than to each rival. They then show that this idealised equilibrium is a good approximation of the game with a large but finite number of insiders.",
+    "why": "Models of insider trading and price discovery are central to market microstructure, and this work gives explicit, checkable approximation guarantees for a large-insider game rather than only a limiting picture. It is a theoretical contribution; the text does not indicate direct practical application, and its numerical comparison with the 2000 Back-Cao-Willard model is the main link to earlier work.",
+    "background": "- Kyle-type models: a strategic informed trader hides information in order flow, and a market maker sets prices from aggregate orders.\n- Continuous-time models: trading and price evolve over a time interval rather than in discrete rounds.\n- Mean-field equilibrium: each player responds to the aggregate behaviour of many others, and the limit of very many players is used as an approximation.\n- Epsilon-Nash equilibrium: a strategy profile in which no player can gain more than a small amount ε by deviating.\n- Kalman-Bucy filtering: a standard method for estimating a hidden, evolving quantity from noisy observations in continuous time.\n- Volterra functional: a linear rule where the current price depends on the whole past history of order flow, weighted by a kernel.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "In this paper, we study a continuous-time Kyle-Back model with a large number $N$ of insiders, who receive correlated private Gaussian signals and face quadratic trading costs. The demand from noise traders includes a common component related to the asset's fundamental value. By using Kalman-Bucy filtering techniques, we construct a mean-field equilibrium by reducing the problem to a two-dimensional system of ordinary differential equations. At equilibrium, the optimal trading strategy is linear in both the private signal and the price, whereas the pricing rule takes the form of a linear Volterra functional of the aggregate order flow. Furthermore, at maturity, the mean-field price converges, revealing the limiting fundamental value. Moving to the finite-player game, we show that, for sufficiently large $N$, the induced strategy profile constitutes an $\\varepsilon_N$-Nash equilibrium with respect to the identified pricing rule, and that the price induced by the limiting pricing rule is $\\delta_N$-rational with $\\varepsilon_N + \\delta_N \\to 0$ as $N \\to \\infty$. Convergence rates for the pair $(\\varepsilon_N,\\delta_N)$ have also been derived. When the signals are perfectly correlated, the rate for $\\varepsilon_N$ can be improved. Finally, we provide some numerics, focusing especially on market depth, residual uncertainty, trading intensity and insider's profit, and we compare our findings to the Back-Cao-Willard model (2000).",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.31123",
+   "title": "A scalable architecture for learning economic world models",
+   "url": "https://arxiv.org/abs/2612.31123",
+   "authors": [
+    "Arnau Quera-Bofarull",
+    "Sebastian Towers",
+    "Sophia Davies",
+    "Maarten Scholl",
+    "Jos\\'e Moran",
+    "Fran\\c{c}ois Lafond",
+    "Luca Mungo",
+    "Anton Pichler",
+    "Dan Eichelsdoerfer",
+    "Eric Beinhocker",
+    "J. Doyne Farmer"
+   ],
+   "label": "arXiv:2612.31123v1",
+   "primary_category": "cs.AI",
+   "date": "2026-12-21",
+   "summary": {
+    "one_liner": "This paper proposes a five-part architecture (ontology, perception layer, mechanism library, simulators, and inference engines) with three feedback loops for building scalable economic world models trained on simulated economies, and reports early progress applying it to electricity markets.",
+    "plain": "The paper argues that economic forecasts have barely improved in fifty years and proposes a blueprint for building computer models of the economy that can be improved automatically with more computing power. The design combines a shared vocabulary for economic actors, real-world data links, reusable building blocks such as market-clearing rules, and machine-learning systems trained on simulated economies. The authors say they have started applying it to electricity markets, and they sketch how it might eventually cover the whole global economy.",
+    "why": "Better economic prediction and policy testing would matter for public policy and financial decisions, so the goal is worth attention. The text is a proposal with early progress only, and it gives no quantitative results in the excerpt, so whether the architecture works at scale is not yet shown.",
+    "background": "- A \"world model\" here means a computer simulation of how economic actors and markets interact, which can be used to predict outcomes and test decisions.\n- \"Market clearing\" is the process by which prices adjust so that supply and demand balance.\n- An \"ontology\" is a structured, shared set of definitions for the types of things in a system and how they relate.\n- \"Inference\" means estimating hidden quantities (such as unobserved conditions) from observed data.\n- \"Simulation-based\" learning trains models on artificial data generated by running the simulator many times.\n- \"Meta-learning\" here means automatically searching over changes to the model's structure, not just its parameters.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "The economy is an evolving self-organized complex adaptive system for which improvements in prediction and control would enable better public policy, business, and financial decisions. Despite this, the accuracy of macroeconomic forecasts has hardly improved in the last fifty years. While the AI revolution has led to breakthroughs in many other domains, this has not yet happened in economics. This paper discusses the challenges in applying machine learning and inference to economic phenomena and then proposes a methodology for constructing economic world models that can potentially make learning and model development scalable with computation. Our architecture has five elements: (1) an ontology expressing prior knowledge in a shared language for economic entities and interactions; (2) a perception layer connecting the ontology to real-world measurements; (3) a mechanism library with building blocks such as market clearing algorithms and behavioral models; (4) simulators constructed by composing elements in the library; (5) inference engines trained on simulations to infer hidden states and predict outcomes under alternative decisions. It also has three functional feedback loops: a control loop, a learning loop to improve models within a given family, and a meta-learning loop to guide and evaluate computational search over structural model revisions. Together, these elements couple learning from simulated economies with an evidence-grounded search for better models. We discuss our progress in applying this architecture to electricity markets and sketch how this approach could create a comprehensive model of the global economy.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.27852",
    "title": "Beyond Numerical Accuracy: Assessing the Temporal Resolution of LLM Recall in Government Bond Yields",
@@ -744,48 +798,6 @@
     "why": "It suggests that a broad social attitude, trust, may shape how people form beliefs about risky, highly skewed investments, linking finance to social capital research. The text does not show how far the result generalizes beyond US states and the chosen proxies, so it should be read as evidence of an association rather than a settled cause."
    },
    "abstract": "We examine whether social trust shapes the pricing of lottery-like stocks by influencing investors' beliefs regarding optimistic information associated with extreme future payoffs. We argue that higher social trust reduces investors' skepticism toward optimistic information associated with extreme future payoffs, increasing demand for lottery-type stocks and leading to overpricing and lower subsequent returns. Using a sample of 8,875 firms across 49 US states over the period 1996-2018 and MAX as a proxy for lottery-like characteristics, we show that the MAX effect is concentrated in regions with relatively high trust and is weak or absent in regions with relatively low trust. We further find that this trust conditioning is stronger in regions with lower education or income levels, consistent with social trust playing a relatively more important role when investors have more limited access to private information. The results are robust to alternative lottery proxies and a range of robustness checks. Our findings identify social trust as a novel determinant of the pricing of lottery-like stocks and provide evidence that social capital may amplify belief-driven mispricing in assets with highly skewed payoffs.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.25762",
-   "title": "Trading Before a Committed Rebalance",
-   "url": "https://arxiv.org/abs/2611.25762v1",
-   "authors": [
-    "Khizar Qureshi"
-   ],
-   "label": "arXiv:2611.25762v1",
-   "primary_category": "q-fin.TR",
-   "date": "2026-11-20",
-   "summary": {
-    "ai": true,
-    "background": "- Price impact: a large trade moves the price against the trader placing it.\n- Transient impact: the price pressure fades after the trade rather than being permanent.\n- Uniform-price auction: all units in a batch clear at one common price.\n- Bayesian game: players update beliefs from signals and choose strategies knowing others do the same.\n- Equilibrium: a set of strategies where no player gains by changing unilaterally.\n- Value of information: how much a public signal changes expected cost.\n- Posterior mean: the best updated estimate of an unknown quantity after seeing a signal.\n- Lognormal: a skewed distribution often used for positive quantities such as costs.\n- ETF: exchange-traded fund, a fund whose shares trade on an exchange through the day.",
-    "difficulty": "research-level",
-    "one_liner": "A Bayesian game-theoretic model of an institution's forced portfolio rebalance, where traders choose whether to pre-position inventory, studying how public forecasts change execution cost and when information helps or hurts.",
-    "plain": "The paper looks at a large investor that must complete a big portfolio trade, while other traders can choose whether to get ready for it in advance and profit from its price impact. It asks whether public forecasts about the size or direction of that trade make the investor's cost higher or lower. The authors find that more information usually lowers cost, but optional participation by traders can reverse that in some settings.",
-    "why": "The result matters for how markets react to public information about forced trades, a question relevant to index rebalancing and ETF trading. The text does not show how well the model matches real institutional costs, since it says activation and cost parameters are not identified from the data used."
-   },
-   "abstract": "An institution must complete a portfolio adjustment, but traders who prepare inventory for it can choose whether to participate. We study how public forecasts affect the institution's cost in a Bayesian execution game with optional activation, transient impact, and uniform-price terminal completion. The curvature of equilibrium cost as a function of the posterior target mean determines the value of information. In the scalar model, information benefits every fixed participation roster. Optional supply can reverse this ranking at entry, at full participation, and in a smooth interior with lognormal activation costs. For centered scalar targets, information weakly lowers cost relative to no information, strictly when the posterior mean is nonzero with positive probability. Centered Gaussian precision gains are always beneficial. An exact symmetric finite-population equilibrium identifies how information resolution and individual strategic size interact near entry. A portfolio extension gives a matrix criterion for the fixed-roster ranking, which can fail under general cross-impact. Even with isotropic execution, shared activation allows equally accurate signals about target magnitude and composition to have opposite execution values under one unchanged prior. Intraday ETF price data is used to characterize target uncertainty and trading conditions without identifying activation or institutional costs.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.26466",
-   "title": "Bond yield dynamics: a multi-country multi-horizon string model",
-   "url": "https://arxiv.org/abs/2611.26466v1",
-   "authors": [
-    "Paul Ruelloux"
-   ],
-   "label": "arXiv:2611.26466v1",
-   "primary_category": "q-fin.ST",
-   "date": "2026-11-20",
-   "summary": {
-    "ai": true,
-    "background": "- Bond yield: the interest rate a government bond pays, expressed as an annual percentage.\n- Maturity: how many years until a bond is repaid; the yields across maturities form a \"yield curve.\"\n- Forward rate curve: the implied future interest rates for each future date, from which yields can be derived.\n- Correlation matrix: a table of how strongly pairs of series (here, yield changes for different countries and maturities) move together, from -1 to +1.\n- Realized yield changes: the actual observed day-to-day (or intraday) changes in yields, as opposed to modeled ones.\n- Idiosyncratic time scale: a country-specific parameter describing how the model's notion of elapsed time depends on the calendar date.\n- Calibration and reconstruction error: fitting model parameters to data, then measuring the average gap between model output and actual data (here 1.7%).\n- Euro-zone: the group of European Union countries using the euro.",
-    "difficulty": "research-level",
-    "one_liner": "The paper extends a string model of forward rate curves to government bond yields across countries, using per-country time scales to reproduce asymmetric cross-country yield correlations at daily and intra-day frequencies.",
-    "plain": "The paper studies how interest rates on government bonds from different countries move together over time. The authors observed that the correlations between countries' yield changes depend on maturity in a lopsided way, and they built a model in which each country gets its own \"clock\" for how time between future dates is perceived. Calibrated on bonds from nine euro-zone countries, the model reproduces these cross-country patterns with a typical reconstruction error of 1.7%.",
-    "why": "Government bond yields underpin borrowing costs and pricing across the economy, so a compact model of how whole yield curves co-move across countries could be useful for risk and pricing work. The text does not show how it compares with other models or whether it performs well out of sample, so its practical value is unclear from this summary alone."
-   },
-   "abstract": "This article extends the forward rate curve model of Baaquie and Bouchaud (2004) and Le Coz and Bouchaud (2024) to the multi-country setting of government bond markets. Cross-country blocks of correlation matrices of realized yield changes are found to display significant asymmetry between maturities. In the framework of the proposed model, this amounts to give to each country an idiosyncratic time scale. Each time scale describes how the perceived time between future dates depends on the dates themselves. The differences between these time scales structure the interactions between curves and reproduce the characteristic asymmetry of cross-country correlation matrices. The proposed model captures the full set of cross-curve correlations simultaneously at both daily and intra-day frequencies. When calibrated on government bonds issued by nine countries of the euro-zone, the typical reconstruction error is 1.7%.",
    "source": "arxiv"
   }
  ]

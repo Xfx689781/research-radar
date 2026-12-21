@@ -1,7 +1,105 @@
 {
  "slug": "cosmology",
- "updated": "2026-12-20",
+ "updated": "2026-12-21",
  "papers": [
+  {
+   "uid": "arxiv:2612.29716",
+   "title": "How BBN, the CMB and PTAs can constrain the QCD epoch in the early Universe",
+   "url": "https://arxiv.org/abs/2612.29716",
+   "authors": [
+    "Osvaldo Ferreira"
+   ],
+   "label": "arXiv:2612.29716v1",
+   "primary_category": "hep-ph",
+   "date": "2026-12-21",
+   "summary": {
+    "one_liner": "The paper proposes a framework that turns Big Bang nucleosynthesis and CMB bounds on lepton flavor asymmetries into constraints on the equation of state of the QCD epoch, and assesses whether NANOGrav 15-year and future PTA data could tighten them.",
+    "plain": "The early Universe passed through a phase when quarks and gluons were turning into protons and neutrons, and how pressure relates to energy density during that phase depends on hard-to-measure imbalances between types of leptons (such as electrons, muons and neutrinos). This paper links existing limits on those imbalances from light-element abundances and the cosmic microwave background to limits on that pressure-energy relationship. It reports that, for imbalances up to a few hundredths, the key ratio stays within 0.03 of its no-imbalance value.",
+    "why": "Pinning down the state of the early Universe's QCD epoch matters for cosmology, since it affects how the Universe expanded and cooled at that time. The text says pulsar timing arrays might add constraints if the NANOGrav signal has a cosmological origin, but this depends on assumptions the abstract itself flags as uncertain, so the scope of the result is still open.",
+    "background": "- Big Bang nucleosynthesis (BBN): the formation of light elements like helium and deuterium in the first minutes; their abundances constrain early-Universe conditions.\n- Cosmic microwave background (CMB): the afterglow light of the early Universe; its measurements constrain the same asymmetries.\n- QCD epoch: a period, around microseconds after the Big Bang, when quarks and gluons formed hadrons.\n- Equation of state w = p/ε: the ratio of pressure to energy density; it controls how the Universe expands.\n- Lepton flavor asymmetry: a surplus of one lepton type (electron, muon, tau neutrino) over its antiparticle.\n- Pulsar timing arrays (PTAs) and NANOGrav: networks of pulsars whose timing reveals a low-frequency gravitational-wave background; SKA is a planned radio telescope array.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "A full determination of the equation of state (EoS) of the quantum chromodynamics (QCD) epoch of the early Universe requires a combined effort of theory and observations, since it depends on poorly known lepton flavor asymmetries. Studies of the EoS and observational constraints on these asymmetries have so far progressed independently. In this work, we present a framework to bridge them and turn the bounds that Big Bang nucleosynthesis (BBN) and the cosmic microwave background (CMB) place on these asymmetries into constraints on the EoS. We show that for asymmetries up to a few times $10^{-2}$, where the BBN and CMB bounds are available, the EoS parameter $w=p/\\varepsilon$ stays within 0.03 of its value without asymmetries. Moreover, if the signal in the NANOGrav 15-year dataset originated from a causal source in the early Universe, pulsar timing arrays (PTAs) may provide additional constraints. Our results suggest that the NANOGrav 15-year data weakly disfavor large electron--muon splittings, and that an SKA-era array could strengthen this result if the cosmological and astrophysical signals can be separated and the pulsar noise is well known. As neutrino transport calculations and PTA data improve, this framework can turn them into increasingly precise constraints on the QCD epoch.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.29519",
+   "title": "Spectrotomographic Weak Lensing of redMaPPer Galaxy Clusters",
+   "url": "https://arxiv.org/abs/2612.29519",
+   "authors": [
+    "D. Yushchenko",
+    "J. Myles",
+    "A. Amon",
+    "S. Bocquet",
+    "D. Gruen",
+    "S. Fu",
+    "M. Kluge",
+    "E. Bulbul",
+    "J. U. Lange",
+    "Y. Zhang",
+    "J. Aguilar",
+    "S. Ahlen",
+    "S. BenZvi",
+    "F. Beutler",
+    "D. Bianchi",
+    "D. Brooks",
+    "A. Carnero Rosell",
+    "T. Claybaugh",
+    "A. de la Macorra",
+    "J. E. Forero-Romero",
+    "E. Gaztanaga",
+    "Satya Gontcho A Gontcho",
+    "G. Gutierrez",
+    "K. Honscheid",
+    "M. Ishak",
+    "J. Jimenez",
+    "T. Karim",
+    "D. Kirkby",
+    "A. Kremin",
+    "O. Lahav",
+    "A. Lambert",
+    "M. Landriau",
+    "L. Le Guillou",
+    "A. Leauthaud",
+    "M. E. Levi",
+    "M. Manera",
+    "A. Meisner",
+    "R. Miquel",
+    "J. Moustakas",
+    "S. Nadathur",
+    "E. Paillas",
+    "W. J. Percival",
+    "F. Prada",
+    "I. Perez-Rafols",
+    "C. Ravoux",
+    "G. Rossi",
+    "L. Samushia",
+    "E. Sanchez",
+    "C. Saulder",
+    "D. Schlegel",
+    "M. Schubnell",
+    "H. Seo",
+    "J. Silber",
+    "M. Siudek",
+    "G. Tarle",
+    "B. A. Weaver",
+    "R. Zhou"
+   ],
+   "label": "arXiv:2612.29519v1",
+   "primary_category": "astro-ph.CO",
+   "date": "2026-12-21",
+   "summary": {
+    "one_liner": "A stacked weak-lensing measurement of redMaPPer galaxy clusters using only spectroscopic source redshifts from DES Y3 shapes and DESI DR2, compared against conventional photometric weak lensing with an amplitude ratio of 1.00 ± 0.05.",
+    "plain": "Galaxy clusters bend the light of more distant galaxies, and astronomers use that faint distortion to map the mass in and around clusters. This paper repeats that measurement using only background galaxies whose distances were measured precisely with spectra, rather than estimated from their colors. The two versions of the measurement agree within about 5 percent overall.",
+    "why": "Distance errors and contamination by cluster members are known sources of systematic error in photometric lensing, which matters as cosmology analyses need ever tighter accuracy. The paper suggests combining wide imaging and spectroscopic surveys can test photometric calibration empirically, though the text does not show its effect on any specific cosmological result.",
+    "background": "- Weak gravitational lensing: background galaxies appear slightly distorted by the mass of foreground objects; averaging many shapes reveals the mass profile.\n- Excess surface density: the extra projected mass per unit area around a cluster, the quantity being measured.\n- Redshift: a measure of how far away a galaxy is, inferred from how its light is stretched. Spectroscopic redshifts come from detailed spectra and are precise; photometric redshifts are estimated from broad-band colors and are less certain.\n- redMaPPer: an algorithm that identifies galaxy clusters in imaging surveys.\n- Richness: a count-based proxy for how massive a cluster is.\n- Signal-to-noise ratio: how strong the measured signal is relative to its uncertainty (29 here vs 45 for the photometric version).\n- Dark Energy Survey (DES) and Dark Energy Spectroscopic Instrument (DESI): large sky surveys providing shapes/imaging and spectra respectively.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "We present a first detection of a stacked weak gravitational lensing measurement over a large sky area using source galaxies with exclusively spectroscopic redshifts. With shape measurements from the Dark Energy Survey Year 3 sample and spectroscopic redshifts from the Dark Energy Spectroscopic Instrument Data Release 2 for approximately 1.5 million source galaxies, we measure the excess surface density around redMaPPer galaxy clusters and groups with a signal-to-noise ratio of 29, compared to 45 for conventional photometric weak lensing. Spectrotomographic lensing eliminates two important sources of systematic uncertainty in photometric weak lensing: source photometric redshift errors and contamination by cluster members. We directly compare the two lensing measurements across a range of lens redshifts and richnesses without requiring representative spectroscopy of the photometric source sample. We find consistency between the measurements with an overall amplitude ratio of 1.00 +/- 0.05. Our results highlight the potential of combining wide-area imaging and spectroscopic surveys to obtain complementary weak lensing measurements and to empirically test photometric weak lensing calibration as the systematic requirements of cosmological analyses become increasingly stringent.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.27355",
    "title": "Coleman-Weinberg Dark Energy",
@@ -812,54 +910,6 @@
     "why": "It bears on whether the dark-energy models that currently fit DESI survey data are physically sound over the long term, a question that matters for the future of cosmology. The text does not show how strongly the proposed barrier would be supported by data, so its practical weight is still open."
    },
    "abstract": "Based on current observational data, there is a strong possibility that dark energy was in a phantom regime in the near past, and a transition from a phantom to a quintessential regime may have occurred. Since then, many scenarios compatible with the DESI data have been proposed. In particular, there exist several realistic models in the framework of $F(R)$ gravity. In this paper, we show that such realistic models of $F(R)$ gravity may produce an anti-gravity or ghost graviton in the future. The problem could be avoided by further changing the parameters and fine-tuning the initial conditions, but we propose to introduce a potential barrier of the scalar field for the small scalar curvature region, which prevents the Universe from evolving into the anti-gravity or having a ghost graviton region, without the fine-tuning of the initial conditions. We also discuss how this regime can be tested using peculiar velocity and kSZ effect probes.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.26460",
-   "title": "Breaking the background and linear degeneracies: Using nonlinear clustering to discriminate between dark energy models",
-   "url": "https://arxiv.org/abs/2611.26460v1",
-   "authors": [
-    "Yunhao Gao",
-    "Baojiu Li",
-    "Jie Wang",
-    "Carlton M. Baugh"
-   ],
-   "label": "arXiv:2611.26460v1",
-   "primary_category": "astro-ph.CO",
-   "date": "2026-11-20",
-   "summary": {
-    "ai": true,
-    "background": "- Dark energy: the unknown component thought to drive the accelerating expansion of the universe.\n- Equation of state w(a): the ratio of a dark energy's pressure to its density, which may change over cosmic time (a is the scale factor, a stand-in for time).\n- Sound speed squared: sets how quickly disturbances spread through a fluid; here it is a time-dependent quantity.\n- Linear vs. nonlinear perturbations: small density ripples grow in a simple way at first; once they become dense, the behaviour must be simulated in full.\n- Spherical collapse: a simplified model of a clump of matter contracting under its own gravity to form a halo.\n- Dark matter halo: a dense clump of dark matter in which galaxies and clusters form.",
-    "difficulty": "research-level",
-    "one_liner": "Shows that dark energy models with identical equation-of-state w(a) and effective sound speed can still differ in nonlinear spherical-collapse simulations of clustering dark energy, with the local sound speed identified as the main driver.",
-    "plain": "The paper asks whether the standard way of describing dark energy, a single number for how its pressure relates to its density plus a sound-speed value, fully pins down how dark energy behaves. Using a new fully nonlinear fluid framework, the authors simulate the collapse of large clumps of matter in two dark energy models that share those same two descriptors. They report that the dark energy density at the centre of cluster-sized halos can differ by up to 50% between the two models.",
-    "why": "If the result holds, small-scale structure such as galaxy clusters could carry information that large-scale measurements miss, which would be a new route to telling dark energy models apart. The text does not show observational tests, so the practical impact is still an open question."
-   },
-   "abstract": "We show that the traditional approach of parameterizing the background and linear-perturbation evolutions, through the equation-of-state parameter $w(a)$ and a time-dependent sound speed squared $\\bar{c}^2_s(a)$, does not fully specify the cosmological behavior of dark energy theories. Using a new, fully nonlinear fluid framework, we perform spherical-collapse simulations of two clustering dark energy models with identical $w(a)$ and $\\bar{c}^2_s(a)$, finding that their central dark-energy densities differ by up to 50\\% for cluster-sized dark matter halos. We identify the departure of the local sound speed from $\\bar{c}_s$ as the main driver of these differences. In contrast, all other theory-specific quantities in the fluid equations can be described by their background values to a very good approximation. The results demonstrate that nonlinear structure formation encodes critical additional information about the underlying dark energy theory, opening an avenue for discriminating between models using observables on small scales.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.26461",
-   "title": "Splitting the action: A fully nonlinear fluid method for clustering dark energy",
-   "url": "https://arxiv.org/abs/2611.26461v1",
-   "authors": [
-    "Yunhao Gao",
-    "Baojiu Li",
-    "Jie Wang",
-    "Carlton M. Baugh"
-   ],
-   "label": "arXiv:2611.26461v1",
-   "primary_category": "astro-ph.CO",
-   "date": "2026-11-20",
-   "summary": {
-    "ai": true,
-    "background": "- Dark energy: a hypothesized component causing the universe's accelerated expansion; its \"perturbations\" are small local density variations.\n- k-essence: a class of dark-energy theories where the energy depends on the kinetic term of a scalar field; the \"sound speed\" sets how quickly pressure perturbations propagate.\n- Clustering: whether dark energy gathers into lumps like dark matter, rather than staying smooth.\n- Nonlinear regime: when density contrasts are large, so linear approximations break down (e.g., inside collapsing halos).\n- Spherical collapse: a simplified model of a uniform spherical overdensity collapsing under gravity, used as a test case.\n- Action: a quantity from which field equations are derived; splitting it means separating the kinetic and potential contributions.\n- Fluid method / SPH: ways of simulating matter as a fluid, either on grids or with particles.",
-    "difficulty": "research-level",
-    "one_liner": "The paper introduces a fully nonlinear fluid method, built by splitting the dark-energy action into kinetic and potential parts, and uses spherical-collapse simulations of two k-essence models to study dark-energy clustering around dark-matter halos.",
-    "plain": "Dark energy is the unknown component thought to drive the accelerating expansion of the universe, and some versions of it may clump together under gravity like matter does. Existing computer methods for modeling this clumping rely on approximations whose accuracy in the strongly nonlinear regime is unclear. The authors propose a new way to write the equations of dark energy as a fluid, and test it on simplified spherical collapses of two example models.",
-    "why": "Simulating how dark energy clusters on small scales matters for interpreting future cosmological surveys, but the text only shows a proof-of-concept on spherical collapse, not full 3D cosmological results. The authors frame it as groundwork for later particle-based (SPH) simulations, which the text does not demonstrate."
-   },
-   "abstract": "While the background evolution of dark energy is relatively straightforward to model, its perturbations, especially on nonlinear scales, generally require significantly more sophisticated treatment. Existing simulation methods for clustering dark energy --- a large class of interesting theories which are until now not well studied --- usually rely on grid-based solvers and perturbatively derived equations, whose validity in the nonlinear regime remains unknown. In this paper, we introduce a novel fluid method based on splitting the dark energy action into two parts: a kinetic part and a potential part. The resulting fluid equations are fully nonlinear and not reliant on simplifying approximations, making them suitable to describe the small-scale evolution of clustering dark energy theories, such as $k$-essence models with small sound speeds. We demonstrate the numerical implementation of this framework through spherical-collapse simulations of two representative $k$-essence models, evolving dark matter and dark energy simultaneously. The simulations are able to follow the development of dark-energy density perturbations throughout halo collapse, to $\\mathcal{O}(\\textrm{1}-10)$. By investigating their dependence on the dark-energy sound speed and dark-matter halo mass, we illustrate how dark-energy clustering responds to variations in the competing effects of pressure support and gravitational pull. These results demonstrate the applicability of this new framework to study nonlinear dark-energy clustering across a range of physical conditions, providing the foundation for its future extension to fully three-dimensional cosmological simulations through particle-based algorithms such as smooth particle hydrodynamics (SPH).",
    "source": "arxiv"
   }
  ]

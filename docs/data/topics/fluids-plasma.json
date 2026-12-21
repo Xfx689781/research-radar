@@ -1,7 +1,57 @@
 {
  "slug": "fluids-plasma",
- "updated": "2026-12-20",
+ "updated": "2026-12-21",
  "papers": [
+  {
+   "uid": "arxiv:2612.30965",
+   "title": "Impact of profile effects on yield ratios from shock driven DT$^{3}$He-gas-filled inertial confinement fusion implosions",
+   "url": "https://arxiv.org/abs/2612.30965",
+   "authors": [
+    "Maria Gatu Johnson",
+    "Brian Appelbe",
+    "Chad Forrest",
+    "Neel Kabadi",
+    "Charles Yeamans",
+    "Alex Zylstra",
+    "Johan Frenje"
+   ],
+   "label": "arXiv:2612.30965v1",
+   "primary_category": "physics.plasm-ph",
+   "date": "2026-12-21",
+   "summary": {
+    "one_liner": "A 1D radiation-hydrodynamic study with the HYADES code assesses how spatial and temporal variations in ion temperature and density bias nuclear yield ratios from shock-driven DT-3He gas-filled inertial confinement fusion implosions, and tests a simple correction model against OMEGA data.",
+    "plain": "Fusion experiments squeeze a small capsule of fuel, and the fuel is not equally hot or dense everywhere or at every moment. This paper asks how that unevenness skews the ratio of different fusion reaction yields, which matters when those ratios are used to look for other effects or to measure unknown reaction rates. The authors ran a set of computer simulations, found the skew is larger when the two reactions respond to temperature in very different ways, and tested a simple correction that worked well except for one case.",
+    "why": "Yield ratios are used to probe physics that is hard to see directly, including effects relevant to future fusion power plants and to nuclear astrophysics. The text says the comparison with OMEGA laser data suggests effects beyond hydrodynamic profiles are also present, so the correction does not explain everything; the wider implications are the authors' framing and beyond what this brief can verify.",
+    "background": "- Inertial confinement fusion (ICF): compressing a tiny fuel capsule with lasers so its nuclei fuse.\n- Fusion yield: the number of fusion reactions counted in an implosion.\n- Reactivity: how likely a given pair of nuclei is to fuse at a given temperature; it changes strongly with temperature.\n- Ion temperature (T_ion) and density profiles: how these vary in space and time inside the hot fuel, not just their averages.\n- Yield ratio: the ratio of two reaction yields (here DT, DD-type and D3He reactions) used as a diagnostic.\n- HYADES: a 1D radiation-hydrodynamics simulation code.\n- OMEGA: a laser facility at the University of Rochester used for ICF experiments.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Hydrodynamic profile effects represent the impact of spatially and temporally varying implosion ion temperature (T$_{ion}$) and density on nuclear reaction yields from an inertial confinement fusion (ICF) implosion. If the ratio of reactivities of two reactions is a strong function of T$_{ion}$, then one reaction will be weighted towards spatial/temporal regions of the implosion with higher T$_{ion}$ than the other. This will significantly affect attempts to infer impact of non-hydrodynamic effects and/or an unknown reactivity relative to a known reactivity from yield ratios measured from ICF implosions, both of which represent research directions of interest in the ICF field. In this paper, the impact of hydrodynamic profile effects on yield ratios from shock-driven DT$^{3}$He-gas-filled implosions is assessed by interrogating a set of 1D radiation-hydrodynamic simulations using the code HYADES. The effect is expected to be larger for pairs of reactions with rapidly vs slowly varying reactivity ratio with T$_{ion}$; this is consistently observed. A simple model for correcting for profile effects based on measured data is developed and tested, and found to perform well for all but the D$^3$He-to-DT yield ratio for the implosion with the largest HYADES-simulated T$_{ion}$ variance. Comparison to data from DT$^{3}$He-gas-filled implosions at the OMEGA laser suggests that more than hydrodynamic profiles effects are at play in these implosions. This work defines a path forward for efforts to deduce impact of non-hydrodynamic effects from ICF implosions, relevant for scaling toward inertial fusion energy, as well as for efforts to use the ICF platform to measure nuclear astrophysics-relevant unknown reactivities relative to those of well-known reference reactions.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.30550",
+   "title": "Dispersion analysis of linearly well-balanced finite-volume schemes for the 2D rotating shallow water equations on the sphere",
+   "url": "https://arxiv.org/abs/2612.30550",
+   "authors": [
+    "A. Gonz\\'alez",
+    "M. J. Castro",
+    "J. Mac\\'ias"
+   ],
+   "label": "arXiv:2612.30550v1",
+   "primary_category": "math.NA",
+   "date": "2026-12-21",
+   "summary": {
+    "one_liner": "The paper analyzes the linear dispersion properties of second-order asymptotically well-balanced finite-volume schemes for the 2D rotating nonlinear shallow water equations on the sphere, and introduces a new first-order scheme for the same setting.",
+    "plain": "This paper is about computer methods for simulating large-scale flows of air and water on a rotating Earth, such as the weather and ocean motions that drive large waves. The authors study how accurately several numerical schemes carry waves through a simulation over time, and they add a new simpler scheme. They also apply the schemes to a real meteotsunami, a tsunami-like sea wave caused by air-pressure changes.",
+    "why": "Simulations of large-scale ocean and atmosphere flows need to keep a near-balance between rotation and pressure over long runs, and the text reports that preserving at least a polynomial form of this balance matters for accurate long-term results. The meteotsunami application suggests relevance to coastal hazard forecasting, though the text does not report how well the forecasts compared with observations.",
+    "background": "- Shallow water equations: a standard simplified model of a thin layer of fluid, used for oceans and atmosphere.\n- Rotating frame and Coriolis force: the apparent force from Earth's spin that bends flows.\n- Geostrophic balance: the near-equilibrium in which the Coriolis force cancels the pressure gradient in large-scale flows.\n- Rossby number: a ratio measuring how strongly rotation affects a flow; a small value means the flow is close to geostrophic balance.\n- Finite-volume scheme: a numerical method that tracks the amount of fluid in small cells and moves it between neighboring cells.\n- Well-balanced scheme: a numerical method designed to keep an equilibrium state steady rather than letting small errors grow.\n- Dispersion analysis: checking how wave speed depends on wavelength in the numerical method, to see whether waves are distorted.\n- Meteotsunami: a tsunami-like sea wave generated by atmospheric pressure disturbances rather than earthquakes.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Large-scale geophysical flows are primarily governed by geostrophic equilibrium, a balance between the Coriolis force and the pressure gradient. This balance underpins the geostrophic model, which provides an effective description of large-scale atmospheric and oceanic dynamics. This work extends a previous study, in which second- and third-order asymptotically well-balanced finite-volume schemes were developed for the two-dimensional rotating nonlinear shallow water equations in spherical coordinates. These schemes are designed to preserve high-order approximations of geostrophic equilibrium in the low-Rossby-number limit. Here, we investigate the linear dispersion properties of the second-order schemes and introduce a new first-order scheme that was not considered in the previous study. Numerical experiments assess the dispersive behavior of the schemes and highlight the importance of preserving at least a polynomial representation of geostrophic equilibrium to ensure accurate long-term simulations. Finally, we apply the proposed schemes to the simulation of a real meteotsunami event, using atmospheric forcing data and realistic topobathymetry.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.28228",
    "title": "Gyrokinetics in an inhomogeneous solar wind",
@@ -764,55 +814,6 @@
     "why": "Faster, mesh-free simulations could make patient-specific blood-flow modeling more practical in clinics and support \"digital twin\" models of a patient. The reported results are on 2D test cases and one geometry with synthetic data, and the authors themselves note open issues such as residual bias in local pressure and untested robustness to noisy clinical data, so the practical value is not yet established."
    },
    "abstract": "Cardiovascular fluid dynamics modeling relies heavily on mesh-based numerical methods such as Computational Fluid Dynamics (CFD). While accurate, these methods entail significant computational costs and complex meshing workflows that limit their translation to clinical practice. Physics-Informed Neural Networks (PINNs) are a promising meshless alternative that embeds the governing equations directly into neural network training. In this work, we propose a PINN framework for pulsatile blood flow in patient-specific geometries with dynamic lumped-parameter Windkessel (RCR) outlet conditions representing distal vascular impedance. Coupling the Windkessel ODE to a 3D network raises two difficulties: the ODE alone does not fix the pressure level, and the local pressure variations that drive the flow are orders of magnitude smaller than the basal pressure imposed by the outlet. We address them by decomposing pressure into a time-dependent basal part and a spatially varying part, an initial condition and gauge for the Windkessel equation, a global mass-balance constraint, and a periodic Fourier embedding of time. Validated on 2D canonical channels (steady and pulsatile, with and without RCR outlet), the framework is then applied to a patient-specific right pulmonary artery, reproducing outlet flow, mean pressure, and the velocity and dynamic pressure fields with errors on the order of the data resolution. Finally, we solve the inverse problem of identifying the three Windkessel parameters of the outlet from synthetic data, recovering them with errors of about 0.3% from deliberately wrong initial values. Residual biases in the local pressure field and the need to test robustness to noisy clinical data remain open, but the results support PINNs as complementary tools for meshless hemodynamics and patient-specific digital twins.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.25750",
-   "title": "Scattering by Small Ice Crystals in Turbulence: From Orientation Statistics to Retrieval Biases",
-   "url": "https://arxiv.org/abs/2611.25750v1",
-   "authors": [
-    "Himanshu Mishra",
-    "Mohd. Meraj Khan",
-    "T. Narayana Rao",
-    "Anubhab Roy"
-   ],
-   "label": "arXiv:2611.25750v1",
-   "primary_category": "physics.flu-dyn",
-   "date": "2026-11-20",
-   "summary": {
-    "ai": true,
-    "background": "- Ice crystals in clouds are small, non-spherical particles; their shape and orientation change how they scatter light and radio waves.\n- Polarimetric radar sends and receives waves with different polarizations; differential reflectivity and specific differential phase are standard measures of particle shape and alignment.\n- Lidar is a laser-based instrument; depolarization and lidar ratio describe how particles change light's polarization and how strongly they backscatter.\n- \"Ice water content\" is the mass of ice per volume of air, a key quantity retrieved from these measurements.\n- Rayleigh, Rayleigh–Gans, T-matrix and specular scattering are approximations of varying accuracy for particles of different sizes relative to the wavelength.\n- Orientation is described by Legendre moments, which are averages of a tilt-dependent function; turbulence enters the scattering only through these averages.\n- Turbulent dissipation rate measures how fast turbulent energy is lost as heat in the air.",
-    "difficulty": "research-level",
-    "one_liner": "A closed-form orientation distribution for small settling ice spheroids, combined with several scattering approximations, shows how turbulence-driven tilt changes polarimetric radar, lidar and radiometer signals and the retrievals built on them.",
-    "plain": "Ice crystals falling through clouds tilt in a way that depends on how turbulent the air is, but many radar and lidar retrievals assume the crystals are randomly oriented or lying flat. This paper models how the tilt is set by turbulence and fluid drag, then works out how that tilt changes what the instruments measure. It reports that assuming perfectly flat crystals can bias estimates of ice water content low, and that a combined radar measurement limits this bias to 25% for the single crystal size studied.",
-    "why": "Retrievals of ice in clouds from satellites and ground radars feed weather and climate models, so a systematic bias from wrong orientation assumptions matters. The exploratory EarthCARE lidar analysis hints at a link to crystal growth near -11 °C, but the text presents this as tentative, and the paper notes that some tilt widths need larger crystals than the model is valid for."
-   },
-   "abstract": "Ice-cloud retrievals from polarimetric radar, lidar and submillimeter radiometry commonly assume random orientation, horizontal alignment or a prescribed flutter angle. We link the orientation dynamics of ice crystals to their scattering. Fluid-inertial torque turns small settling crystals broadside on, and turbulent velocity gradients turn them away, so their orientation depends on the dissipation rate. We combine a closed-form orientation distribution for overdamped spheroids, including rotational diffusion and turbulence intermittency, with orientation-averaged Rayleigh, Rayleigh--Gans, T-matrix and specular scattering. Turbulence enters the scattering only through the Legendre moments of the orientation distribution. In the Rayleigh regime the specific differential phase follows crystal alignment, so assuming perfectly horizontal crystals biases ice-water-content retrievals low. Combining the specific differential phase with differential reflectivity limits this bias to $25\\%$ for a single size of the shapes studied. For size distributions that span the alignment transition the bound can fail, because the two observables weight sizes differently. Depolarization adds sensitivity to higher-order moments and to intermittency. At finite size the second orientation moment mainly controls the scattering cross sections and the asymmetry parameter, and for optically soft crystals its contribution vanishes $54.7^\\circ$ from the vertical. Specular returns from partly aligned plates should persist for lidars pointed $3^\\circ$ from nadir. An exploratory analysis of EarthCARE lidar data finds a weakly depolarizing, low-lidar-ratio signature most frequent near $-11^\\circ$C, where plates grow. Degree-scale tilt widths inferred from glints and lidar require larger crystals, near or beyond the validity range of the model.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.25686",
-   "title": "Energy transfers in decaying three-dimensional Hall-magnetohydrodynamics turbulence: Dependence on the Ion-Inertial Length and the Magnetic Prandtl Number",
-   "url": "https://arxiv.org/abs/2611.25686v1",
-   "authors": [
-    "Pratik Patel",
-    "Sharad K. Yadav",
-    "Akanksha Gupta",
-    "Hideaki Miura",
-    "Rahul Pandit"
-   ],
-   "label": "arXiv:2611.25686v1",
-   "primary_category": "physics.plasm-ph",
-   "date": "2026-11-20",
-   "summary": {
-    "ai": true,
-    "background": "- Turbulence: chaotic, swirling motion across many sizes of eddies; energy typically flows from large to small scales.\n- Magnetohydrodynamics (MHD): a model treating an electrically conducting fluid or plasma as a fluid coupled to magnetic fields.\n- Hall term: an extra correction in Hall-MHD that matters when ions and electrons decouple at small scales; it is governed by the ion-inertial length d_i, a characteristic length scale.\n- Magnetic Prandtl number Pr_m: the ratio of how fast momentum diffuses to how fast magnetic fields diffuse; it sets the relative size of viscous and magnetic dissipation.\n- Shell-to-shell decomposition: a way of splitting the flow into wavenumber bands (\"shells\") to measure transfers between scales.\n- Pseudospectral direct numerical simulation (DNS): solving the governing equations numerically on a grid without turbulence modelling.\n- Decaying turbulence: turbulence with no forcing, so its energy declines over time.",
-    "difficulty": "research-level",
-    "one_liner": "A set of 3D pseudospectral simulations of decaying Hall-MHD turbulence maps how kinetic and magnetic energy move between length scales, varying initial spectra, the ion-inertial length d_i, and the magnetic Prandtl number Pr_m.",
-    "plain": "This paper studies how energy moves between big and small swirling structures in a conducting fluid or plasma that carries magnetic fields, where the flow is slowly losing energy over time. The authors ran many detailed computer simulations and tracked energy passing between fluid motion and magnetic fields at different scales. They report that energy usually cascades from large scales to small ones locally, while exchanges between fluid motion and magnetic energy tend to be forward but spread across scales, and that the Hall term can push magnetic energy in either direction.",
-    "why": "Energy transfer across scales is central to how turbulent plasmas heat up and dissipate, which matters for space and astrophysical plasmas and for laboratory fusion. The text does not establish how these results apply to any specific observed system, so the connection to real plasmas should be treated as a possibility rather than a demonstrated result."
-   },
-   "abstract": "We present a systematic study of energy transfers in three-dimensional (3D) decaying Hall-magnetohydrodynamics (HMHD) turbulence. Our study has been designed to investigate the dependence of these transfers on initial energy spectra, the ion-inertial length $d_{i}$, and the magnetic Prandtl number $Pr_{m}$. Using shell-to-shell decomposition, we compute the energy transfer rates for (a) kinetic-to-kinetic, (b) magnetic-to-magnetic, (c) kinetic-to-magnetic, and (d) magnetic-to-kinetic interactions by carrying out extensive pseudospectral direct numerical simulations (DNSs) of 3D HMHD and its MHD counterpart. Furthermore, we examine the magnetic-to-magnetic and current-density-to-magnetic energy transfers arising from the Hall term in this framework. Energy transfers between like fields -- namely, kinetic-to-kinetic and magnetic-to-magnetic -- are predominantly local and forward in direction, cascading energy from large to small length scales. This behavior is consistent with a self-similar flow structure in the inertial range. Cross-field transfers, between kinetic and magnetic energy, are found to be forward but non-local in character. At low and high $Pr_{m}$, the transfers become local, and the nonlinear energy transfer is significantly suppressed. Moreover, we observe that the Hall term drives both inverse and forward transfers of magnetic energy, associated with local and non-local transfer, respectively.",
    "source": "arxiv"
   }
  ]

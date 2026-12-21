@@ -1,7 +1,53 @@
 {
  "slug": "interpretability",
- "updated": "2026-12-20",
+ "updated": "2026-12-21",
  "papers": [
+  {
+   "uid": "arxiv:2612.31107",
+   "title": "SAE-Locked LoRA: Edit-Specific Sparse-Feature Gradient Routing for Low-Interference Knowledge Editing",
+   "url": "https://arxiv.org/abs/2612.31107",
+   "authors": [
+    "Rifat Rafiuddin",
+    "Faria Zarin Subah"
+   ],
+   "label": "arXiv:2612.31107v1",
+   "primary_category": "cs.AI",
+   "date": "2026-12-21",
+   "summary": {
+    "one_liner": "Proposes SAE-Locked LoRA, which restricts LoRA knowledge-edit gradients to a fixed, edit-selected set of sparse autoencoder latents while preservation gradients use a separate unmasked pass, and reports gains in locality and sequential-edit retention on CounterFact and ReCoE.",
+    "plain": "Language models sometimes need a single fact changed without disturbing everything else they know. This paper tries to make that kind of edit more targeted: it first finds a small set of internal \"features\" that the edit mainly relies on, and then confines the training update to those features. According to the text, this kept the requested edit working about as well as standard LoRA while causing much less collateral change to unrelated behavior.",
+    "why": "Unwanted side effects are a central obstacle to editing models after training, and the paper reports measured improvements in locality, drift, and retention across 100 sequential edits. The text also states cross-backbone and bypass-path tests that delimit where the routing mechanism applies, so the scope is partly stated by the authors; whether the gains hold beyond the reported benchmarks is not established by this text.",
+    "background": "- Knowledge editing: changing one specific fact in a trained model (e.g., a capital city) without retraining it.\n- LoRA (low-rank adaptation): a cheap way to fine-tune a model by training a small add-on set of weights.\n- Sparse autoencoder (SAE): a tool that re-expresses a model's internal activity as a larger set of mostly-inactive \"features,\" which can be easier to interpret.\n- Gradient routing: steering which internal components a training signal is allowed to update.\n- Locality and KL drift: measures of whether unrelated behavior stays unchanged after an edit (higher locality and lower KL drift are better).\n- CounterFact, ReCoE, MEMIT: standard editing benchmarks and a prior editing method used as a comparison.\n- Sequential edits: applying many edits one after another and checking whether earlier ones survive.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Knowledge edits should change a requested behavior without perturbing unrelated behavior, yet a low-rank adapter can alter broad internal directions despite updating few parameters. We introduce SAE-Locked LoRA, which uses a frozen sparse autoencoder as an edit-specific coordinate system for LoRA optimization. Normalized edit-loss gradients select the smallest bounded latent set covering a target attribution mass; only the edit gradient is routed through this fixed set, while preservation gradients use a separate unmasked pass. On CounterFact, the method retains comparable success to vanilla LoRA (99.6 versus 99.8), improves locality (89.5 versus 63.7), and reduces KL drift (0.16 versus 0.65). Under an objective-matched comparison it gains 7.5 locality points over PCA (95% CI [6.7, 8.3]). It reaches 49.8 exact match and 28.5 micro correct_flip on matched ReCoE and retains 91.8% success after 100 sequential edits, versus 18.2% for MEMIT and 8.4% for vanilla LoRA. Cross-backbone and bypass-path tests support the routing mechanism while delimiting its architectural scope.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.29802",
+   "title": "Safety Fragility Is a Routing Problem: The Attention Bottleneck Between Harm Detection and Refusal",
+   "url": "https://arxiv.org/abs/2612.29802",
+   "authors": [
+    "Thong Bach",
+    "Dung Nguyen",
+    "Thao Minh Le",
+    "Truyen Tran"
+   ],
+   "label": "arXiv:2612.29802v1",
+   "primary_category": "cs.LG",
+   "date": "2026-12-21",
+   "summary": {
+    "one_liner": "The paper argues that two existing explanations of why language-model safety refusals are fragile (a single residual-stream direction or a few attention heads, and a narrow basin in weight space) describe one mechanism: a small set of attention heads, called the gate, that routes a harm signal to refusal, and it tests this with causal interventions and noise-injected fine-tuning.",
+    "plain": "Aligned AI chatbots usually refuse harmful requests, but that refusal can be easily broken. This paper argues that the weak point is not the model's ability to recognize harm or to produce a refusal, but the handoff in between: a small group of internal components passes the \"this is harmful\" signal along. The authors report that this group matters causally, that ranking components by how much they contribute to refusal picks the wrong ones, and that training the model to rely less on this group reduces the fragility, at the cost of refusing more harmless requests.",
+    "why": "If the fragility of safety training traces to a small, identifiable set of components, that could guide both how models are audited and how safety training is done. The text reports results on three model families, but it is a single paper's claims and I have not checked how well they generalize beyond the models it tests.",
+    "background": "- Aligned language model: a chatbot further trained to follow instructions and refuse harmful ones.\n- Refusal fragility: safety behavior that can be undone by small changes, such as further fine-tuning.\n- Residual stream: the running internal representation that each layer of a transformer reads from and writes to.\n- Attention head: a sub-unit of a transformer layer that decides which earlier tokens to draw information from; models have many of them.\n- Chat-template tokens: fixed formatting tokens (such as role markers) wrapped around the user's message.\n- Causal test vs. attribution: attribution scores how much a component pushes the output in a direction; a causal test checks whether the output changes when that component is disabled or perturbed.\n- Weight-space basin: a region of model parameters where behavior stays good; fine-tuning can drift out of it.\n- Over-refusal: refusing benign requests that look superficially similar to harmful ones.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Aligned language models refuse harmful requests most of the time, yet that refusal is remarkably fragile. Two lines of research explain the fragility in ways that do not fit together: one localizes safety in a single residual-stream direction or a few attention heads, the other confines it to a narrow basin in weight space that fine-tuning drifts out of. We show that they describe different components of one mechanism. We decompose safety into detection of harm, routing of that signal through attention, and emission of a refusal. Detection and action are stable under weight perturbation. What breaks is the routing: a small, non-redundant set of attention heads, which we call the gate, on which safety depends causally. Causal tests show that the gate reads a harm-specific signal at the chat-template tokens after the user's message and relays it to the layers that decide to refuse. Direct feature attribution, a common way to rank heads, misranks this set in all three model families we test. Its top head is never causally necessary, because attribution scores how much a head writes toward refusal rather than whether the output depends on it. The bottleneck also explains the basin geometry that prior work observes without a cause: safety is narrow along the gate heads' weights because small perturbations there sever the link between two otherwise stable representations. If fragility comes from depending on a few heads, training the model to stop depending on them should remove that narrow direction. Noise-injected fine-tuning on the gate removes the dependence and widens the basin along that direction, at a cost in over-refusal. The same training on the top-attribution head leaves both unchanged, because that head is redundant.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.27328",
    "title": "Concept Erasure Is a Finite-Sample Problem: The In-Sample Illusion, and Sparse Autoencoders as a Label-Efficient Prior",
@@ -754,61 +800,6 @@
     "why": "Being able to ask a model what it has learned, and trust the answer, could help people audit models for hidden or concealed behaviors, which matters for safety. The text reports gains in accuracy and robustness but gives limited detail on size or scale of those gains, so its practical impact is not yet clear."
    },
    "abstract": "As the capabilities of large language models keep improving, traditional mechanistic interpretability methods struggle to keep pace. In contrast, trainable introspection methods emerge as a promising alternative; they repurpose the model itself as a self-diagnostic tool, trained to verbalize what it has learned during finetuning in natural language. While training on datasets of finetuned experts achieves encouraging results, it currently lacks robustness and generalization. Building on the data augmentation framework of MiXup, we introduce WaXup, a method that augments the introspection training set through linear interpolation in the weight space. This is motivated by the linear mode connectivity property: weight averaged experts interpolate the behaviors of the initial experts. We evaluate WaXup on three benchmarks: hidden-behavior models, a meta-dataset of real-world NLP tasks and AuditBench, a challenging alignment auditing suite of models adversarially trained to conceal their behaviors. WaXup improves the accuracy of generated descriptions as well as robustness to various distribution shifts. We hope to improve the reliability of trainable introspection methods towards better and safer models.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.25870",
-   "title": "X Hedging: towards an eXplainable artificial intelligence option Hedging framework",
-   "url": "https://arxiv.org/abs/2611.25870v1",
-   "authors": [
-    "Bjørn André Aaslund",
-    "Johannes Berge",
-    "Ayoub Haida",
-    "Ying Ni",
-    "Rita Pimentel"
-   ],
-   "label": "arXiv:2611.25870v1",
-   "primary_category": "cs.LG",
-   "date": "2026-11-20",
-   "summary": {
-    "ai": true,
-    "background": "- Hedging: taking offsetting positions so that losses in one investment are cushioned by gains in another.\n- Option: a contract giving the right to buy or sell an asset at a set price later.\n- Deep Hedging: an existing approach that uses neural networks (layered mathematical models learned from data) to pick hedging actions.\n- Tree ensemble / LightGBM: many simple decision trees combined; often easier to inspect than neural networks.\n- Reinforcement-learning style: learning a strategy by trying actions and adjusting based on outcomes.\n- Explainability: how well a person can understand why a model made a choice.",
-    "difficulty": "intermediate",
-    "one_liner": "The paper proposes X Hedging, which replaces the neural networks in Deep Hedging with LightGBM tree ensembles trained sequentially in random orders to learn option hedging policies.",
-    "plain": "The paper is about how banks and traders protect (\"hedge\") themselves against losses on financial options, a task often handled by neural-network models that are hard to interpret and need lots of data. The authors swap those networks for a different kind of model built from many small decision trees, and report that it performs comparably in their controlled experiments. They also report it is faster to compute, more robust when data is scarce, and easier for users to understand.",
-    "why": "As more automated decision systems are used in finance, there is interest in models whose reasoning people can inspect, and this paper offers one concrete option. The text supports only controlled experiments, so how well the result carries over to real markets is not shown here."
-   },
-   "abstract": "We propose X Hedging, an alternative to the Deep Hedging framework that addresses computational and explainability limitations of neural-network-based hedging strategies. Deep Hedging leverages neural networks to learn flexible hedging policies but relies on opaque models and typically requires large training datasets, which can complicate interpretation and limit its effectiveness in data-constrained settings. X Hedging takes a step toward addressing these limitations by replacing neural networks with tree ensemble methods, specifically LightGBM, to estimate hedging strategies. This design provides a computationally efficient alternative while preserving strong hedging performance and moving toward more user-centered explainability. To integrate LightGBM into a reinforcement-learning-style hedging framework, we introduce an optimization approach that sequentially trains tree-ensemble models while introducing stochasticity through random training orders. In controlled experiments, X Hedging achieves performance comparable to Deep Hedging while offering greater user-centered explainability, improved computational efficiency, and substantially higher robustness when training data are limited. The numerical results demonstrate that tree-ensemble methods provide an effective computational alternative to neural networks for data-driven dynamic hedging.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.25894",
-   "title": "Explainable AI for Solar PV Power Forecasting: From Model Selection to Trustworthy, Reproducible Deployment",
-   "url": "https://arxiv.org/abs/2611.25894v1",
-   "authors": [
-    "Nuzhat Khan",
-    "Muhammad Paend Bakht",
-    "Ab Al-Hadi Ab Rahman",
-    "Fabiano Pallonetto",
-    "Amy Fahy",
-    "Mohamed Khalafalla Hassan",
-    "Paul Stynes",
-    "Muhammad Anique Aslam",
-    "Terence O Donnell",
-    "Mohammad Riadh"
-   ],
-   "label": "arXiv:2611.25894v1",
-   "primary_category": "cs.AI",
-   "date": "2026-11-20",
-   "summary": {
-    "ai": true,
-    "background": "- Solar PV forecasting: predicting a plant's power output from weather data, often a day ahead.\n- Numerical weather prediction (NWP): computer weather forecasts on a grid; here, cells 4 km across.\n- nRMSE: root mean square error divided by installed capacity, so errors are comparable across plants.\n- Smart persistence: a simple baseline that assumes tomorrow looks like today at the same time, adjusted for clear-sky output.\n- Random vs. time-based validation: shuffled splits can leak information from the future and look too good.\n- SHAP: a method that scores how much each input feature pushes a prediction up or down.\n- Conformal calibration: a statistical adjustment that makes stated prediction intervals match observed coverage (here, 80% nominal coverage rose from 64.5% to 81.7%).\n- Edge hardware: small local devices running models instead of cloud servers.",
-    "difficulty": "intermediate",
-    "one_liner": "A review plus a reproducible workflow that pairs automated model search with explainable AI (SHAP attributions and conformal prediction intervals) for one-day-ahead solar PV power forecasting, tested on a 16.32 kWp plant in Porto, Portugal.",
-    "plain": "This paper is about predicting how much electricity a small rooftop-scale solar plant will produce the next day, using machine learning models fed with weather forecasts. The authors review the main kinds of models used for this and then test a step-by-step workflow on one openly available dataset. They report that the choice of input features mattered much more than the choice among strong algorithms, and that their prediction intervals only became reliable after a calibration step.",
-    "why": "Solar forecasts feed into grid planning and electricity trading, so trustworthy error estimates matter, and the paper's emphasis on comparable benchmarks and honest validation addresses a real problem in the field. The results come from a single small plant and one dataset, so they show what happened there rather than a general rule."
-   },
-   "abstract": "Machine learning (ML) is now a standard tool for forecasting the output of solar photovoltaic (PV) plants, yet published accuracy figures are often hard to compare and harder to trust. Many studies validate with random splits, report no reference forecast, and present feature attributions without saying what they can and cannot show. This paper reviews the main families of ML methods for PV power forecasting and resource assessment, from tree ensembles to deep and foundation models, and sets out a reproducible workflow that combines automated model search with explainable AI. The workflow is then tested on an openly available dataset: a 16.32 kWp plant in Porto, Portugal, forecast one day ahead from a 4 km numerical weather prediction grid. Over a full test year, the best models reach a normalised root mean square error (nRMSE) of 11.6% of installed capacity, about half the error of smart persistence. The choice of input features changed accuracy far more than the choice among strong algorithms, and shuffled cross-validation was mildly optimistic. After conformal calibration, the nominal 80% prediction intervals covered 81.7% of observations, against 64.5% before. SHAP rankings stayed stable when the model was retrained on different periods but shifted when correlated inputs were removed, so attributions should be read as properties of a model rather than of the plant. The paper closes with practical lessons and open problems, including deployment on edge hardware and the effect of a changing climate.",
    "source": "arxiv"
   }
  ]

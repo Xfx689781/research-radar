@@ -1,7 +1,59 @@
 {
  "slug": "game-theory",
- "updated": "2026-12-20",
+ "updated": "2026-12-21",
  "papers": [
+  {
+   "uid": "arxiv:2612.31115",
+   "title": "Procedural 3D Alien Skeleton Design and an Exploratory Evolutionary Game-Theory Model",
+   "url": "https://arxiv.org/abs/2612.31115",
+   "authors": [
+    "Ismail Kazmi",
+    "The Anh Han"
+   ],
+   "label": "arXiv:2612.31115v1",
+   "primary_category": "cs.ET",
+   "date": "2026-12-21",
+   "summary": {
+    "one_liner": "A prototype pairing an interactive procedural tool for generating 3D alien creature skeletons with a separate, exploratory evolutionary game-theory model of competition for resources, with the model explicitly not used to validate biological plausibility.",
+    "plain": "This paper describes a computer prototype that helps digital artists create and tweak 3D skeletons for imaginary creatures, using rules that generate body parts automatically instead of modelling each one by hand. It also includes a simple simulation of creatures competing for food in a made-up environment. The authors say the simulation only illustrates how competition could be represented and does not test whether the creatures could really work biologically.",
+    "why": "It is a modest, early-stage tool aimed at creative workflows in animation and games, and the text offers only preliminary feedback. Its link to game theory is illustrative rather than a new result, so it mainly matters to people building creature-design tools.",
+    "background": "- Procedural modelling: generating 3D shapes by following rules and parameters rather than sculpting each piece by hand.\n- 3D skeleton (rig): the internal framework of bones that a digital character is built around and animated with.\n- Evolutionary game theory: a mathematical framework where strategies spread or die out depending on how well they do against others in a population.\n- Resource competition: the idea that organisms or agents compete for limited food or space, which shapes which traits survive.\n- The text gives little detail on methods, evaluation, or specific results, so the summary is necessarily limited.",
+    "difficulty": "introductory",
+    "ai": true
+   },
+   "abstract": "This paper presents a prototype with two components: a procedural modelling tool for generating and manipulating diverse 3D creature skeletons, and a separate Evolutionary Game Theory (EGT) model that simulates competition for resources in a user-defined environment. The tool provides artists with an interactive way to explore and modify creature designs, while procedural generation reduces the need to model each body feature manually. The EGT model illustrates how competition and resource consumption can be represented in a simplified survival scenario. It is not used to validate the biological or functional plausibility of the generated creatures. We describe the prototype, report preliminary feedback and results, and discuss its limitations and directions for future work.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.31168",
+   "title": "AI Negotiators on eBay: Market Data versus General Intelligence",
+   "url": "https://arxiv.org/abs/2612.31168",
+   "authors": [
+    "Matt Backus",
+    "Dirk Bergemann",
+    "Soheil Ghili",
+    "Jianliang He",
+    "Xinyang Hu",
+    "Ralvi Isufaj",
+    "Nitzan Mekel-Bobrov",
+    "Alex Nus",
+    "Bruce Wen",
+    "Zhuoran Yang"
+   ],
+   "label": "arXiv:2612.31168v1",
+   "primary_category": "econ.GN",
+   "date": "2026-12-21",
+   "summary": {
+    "one_liner": "The paper builds AI negotiators on eBay's Best Offer market by fine-tuning a language model on millions of real negotiations, uses that model as a simulated market to test frontier LLMs and a small RL-trained negotiator, and argues that a market's private data can give a specialized agent an edge over general-purpose models.",
+    "plain": "The paper asks how well AI systems can haggle in a real online marketplace, compared with the people who trade there. The authors first train a language model to imitate how eBay buyers and sellers bargain, then use that imitation as a practice market. They report that large general-purpose AI models beat the human traders they faced, and that a much smaller model trained on the market's data did better still when selling, mainly by holding firm on price for longer rather than closing more deals.",
+    "why": "It bears on how AI agents will act in real economic markets and on whether data owned by a platform, rather than raw model scale, becomes the source of advantage. The claims about cheap, widespread AI negotiation and rents from private data are the authors' forecasts and are not tested directly by the text shown.",
+    "background": "- Best Offer: eBay's system where buyers make price offers that sellers can accept, reject, or counter.\n- Reservation price: the lowest price a seller will accept (or highest a buyer will pay), which is hidden from the other side.\n- Large language model (LLM): a general-purpose AI text system; \"frontier\" means the most capable current ones.\n- Fine-tuning: further training a model on specific data so it imitates that data.\n- Reinforcement learning (RL): training by trial and reward, here rewarding better deals.\n- Held-out data: examples kept back from training to test whether the model generalizes.\n- Rents: extra profit above what competition would normally leave.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "We build AI negotiators for a real market, eBay's Best Offer platform, and measure them against the humans who trade there. Using millions of negotiations, we first fine-tune a language model to reproduce how buyers and sellers bargain and what they write. This clone of the market matches held-out negotiations closely and serves as our laboratory: in it we bound traders' unobserved reservation prices, put frontier large language models (LLMs) in the place of human traders, and train a small negotiator of our own by reinforcement learning. Frontier LLMs out-negotiate the human traders they face. Yet a four-billion-parameter model trained against the clone improves, as a seller, on both frontier play and the human sellers. Its edge is knowledge of the market, which it turns into better prices, not more deals: it opens firm and concedes later, a strategy human sellers do not follow and the real negotiations show to pay. Good AI negotiation is thus likely to be cheap and widespread, and a market's private data are likely to earn rents in the agentic economy that general intelligence does not compete away.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.29275",
    "title": "Balanced Fair Division",
@@ -773,48 +825,6 @@
     "why": "Losses from DeFi exploits are large and can cascade through composable protocols, so how much capital to hold and where is a practical design question. The idea of treating junior capital as a core design constraint may be useful for protocol designers, though the results rest on the authors' model and assumptions, which the summary text does not fully spell out."
    },
    "abstract": "Securing hundreds of billions of dollars in decentralized finance (DeFi) requires both cryptographically secured collateral and economic capital to absorb losses that collateral alone cannot cover. Composability makes both the amount and location of this protection matter: Kelp's nearly \\$300 million April 2026 bridge exploit showed how an attacker could borrow against stolen assets across lending markets. We study how to allocate junior capital that absorbs losses before users incur losses in lending protocols. The main object we study is a tripartite graph that records user assets, their covered liabilities, and the junior capital permitted to pay them. Cuts in this graph determine what protection is missing, while a static security game on the graph defines how much such protection should cost. We call this cost the adversarial default premium (ADP), which can be viewed as the excess cost of insurance in composable financial systems. We then study the joint cost of funding loans and protecting their creditors via this insurance. In a tripartite graph with $N$ borrowers and $M$ lenders, we show that existing systems such as Aave and Morpho have an insurance cost that is $Θ(N)$. Under mild assumptions, we show that the optimal graph has an insurance cost that is $Θ(\\sqrt{N})$ with small constants. We apply our model to numerous 2026 DeFi cyber attacks and estimate ADP and the performance of optimized graphs. We find practical capital cost savings of up to 34.5% for our optimized design versus designs that resemble Aave and Morpho. Our results suggest that new lending protocols can improve capital efficiency by treating junior capital as a first-class constraint in protocol design.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.25757",
-   "title": "Uniqueness, Proximity, and Scaling in Atomic Splittable Polymatroid Congestion Games",
-   "url": "https://arxiv.org/abs/2611.25757v1",
-   "authors": [
-    "Tobias Harks"
-   ],
-   "label": "arXiv:2611.25757v1",
-   "primary_category": "cs.GT",
-   "date": "2026-11-20",
-   "summary": {
-    "ai": true,
-    "background": "- Congestion game: players choose resources; each resource's cost rises with the number of users.\n- Equilibrium: a split where no player can lower its own cost by changing its choice alone.\n- Splittable demand: a player can divide its demand across several resources rather than picking one.\n- Atomic: each player is a single, non-negligible participant, not a tiny crowd member.\n- Polymatroid: a combinatorial structure generalizing capacity limits on sets of resources, defined by a rank function.\n- Affine latency: a cost that rises linearly with load (a constant plus slope times load); positive slope means cost increases with load.\n- Submodular function minimization: a standard polynomial-time optimization tool over these structures.\n- Polynomial time: the running time grows at most as a polynomial in the input size.",
-    "difficulty": "research-level",
-    "one_liner": "The paper gives a polynomial-time exact algorithm for equilibria in atomic splittable polymatroid congestion games with affine latencies, via integer-packet approximations and proximity arguments built on an Oki–Schwarcz multiple-exchange theorem, and proves equilibrium uniqueness for arbitrary real polymatroid ranks with convex, strictly increasing latencies.",
-    "plain": "The paper studies a model where several players share a network of resources and each splits its demand across them, with congestion making each resource slower as more load lands on it. The authors show how to compute the stable split (the equilibrium) exactly and efficiently, by first solving a version where demand moves in fixed-size chunks and then shrinking the chunks step by step. They also prove that, under broad conditions, this stable state is the only one.",
-    "why": "Equilibrium computation in congestion-type games matters for traffic, network routing, and resource sharing, where it is useful to know both that a stable outcome can be found and that it is unique. The uniqueness result is stated as resolving a previously open problem, though the text alone does not show how widely that problem was discussed. Connections beyond this specialist setting are not established in the text."
-   },
-   "abstract": "We give a polynomial-time algorithm for exact equilibrium computation in atomic splittable polymatroid congestion games with integral ranks and rational player-specific affine latencies with positive slopes. The algorithm first computes equilibria of associated integer-splittable games, in which demands are allocated in multiples of a common packet size. For arbitrary polymatroid bases, no polynomial-time algorithm for these discrete equilibria was previously known. We provide such an algorithm and use progressively finer packets to recover the continuous equilibrium exactly. Our proof uses the multiple-exchange theorem of Oki and Schwarcz (2025) to obtain two exchange matchings that yield equilibrium proximity under changes of packet sizes and ranks, independently of cost coefficients. We then bound the matching deficiency caused by rank changes and construct compatible submodular rank roundings. Together these give a polynomial-time packet-halving algorithm using polynomially many submodular-function minimizations and exact rational arithmetic. The analysis rests on a uniqueness theorem of independent interest: for arbitrary real polymatroid ranks and continuously differentiable, strictly increasing, convex latencies, we prove uniqueness of equilibria, resolving a previously open problem.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.25892",
-   "title": "Closing Gaps in Temporal Fair Division for Chores",
-   "url": "https://arxiv.org/abs/2611.25892v1",
-   "authors": [
-    "Nicholas Teh"
-   ],
-   "label": "arXiv:2611.25892v1",
-   "primary_category": "cs.GT",
-   "date": "2026-11-20",
-   "summary": {
-    "ai": true,
-    "background": "- Indivisible chores: tasks that cannot be split and that each agent dislikes doing (each has a cost to each agent).\n- Envy-freeness up to one chore (EF1): no agent would prefer another's bundle after removing one task from that bundle.\n- Temporal fairness: the fairness condition must hold after every prefix of arrivals, not just at the end, and assignments are fixed once made.\n- NP-hardness / NP-completeness: a standard notion from computational complexity meaning no known efficient algorithm is expected; \"unless P = NP\" is the usual caveat.\n- Approximation and FPTAS: an algorithm that gets within a guaranteed factor of the best answer; an FPTAS does so in time polynomial in the input and in 1/error for fixed parameters.\n- Social cost: the total cost all agents incur under an allocation.",
-    "difficulty": "research-level",
-    "one_liner": "The paper settles open questions on temporal EF1 fairness for indivisible chores: it shows such allocations need not exist for three or more agents, that deciding their existence is NP-complete, and that minimizing social cost under TEF1 is hard to approximate, while an FPTAS exists for the optimal temporal EF1 factor.",
-    "plain": "The paper studies how to split up unpleasant tasks (chores) among several people when the tasks arrive in a fixed order and cannot be reassigned. It asks whether a split exists where nobody ever feels they have a clearly worse share, up to the removal of one task, at every point in time. The authors show that for three or more people such splits sometimes do not exist, that checking whether one exists is computationally hard, and how this interacts with the total cost of the tasks.",
-    "why": "This settles a question that an earlier paper left open and conjectured, so it matters for anyone designing fair task-sharing rules over time. The link to social cost is a concrete trade-off: a small loosening of the fairness requirement permits efficient computation, which may be relevant to practical scheduling or allocation systems, though the text itself does not discuss applications."
-   },
-   "abstract": "We study the fair division of indivisible chores that must be assigned in a prescribed order. The complete instance is known in advance, but assignments cannot be changed. Temporal envy-freeness up to one chore (TEF1) requires envy-freeness up to one chore after every arrival. For goods, TEF1 allocations need not exist, and deciding whether one exists is NP-hard. For chores, Elkind et al. (AAMAS 2025) showed that TEF1 allocations exist for two agents, but left open whether they always exist, conjecturing that they do not, and whether deciding their existence is hard. We resolve both questions, confirming the conjecture in a strong form: for every $n\\ge3$ and every finite factor, some $n$-agent instance admits no allocation satisfying TEF1 even up to that factor. This holds even when all agents have the same multiset of individual chore costs, with nine chores sufficing for three agents. Deciding TEF1 existence is NP-complete for every fixed $n\\ge3$, even when all costs lie within a factor $1+2^{-m}$ of one another, where $m$ is the number of chores. Instances without TEF1 allocations exist arbitrarily close to the uniform cost matrix with $O(n\\log n)$ chores, and just nineteen for three agents. We then relate fairness to social cost. Even when a TEF1 allocation is supplied, minimizing social cost subject to TEF1 admits no polynomial-time approximation within any factor polynomial in the number of chores unless P$=$NP, already for three agents with strictly positive normalized costs. In contrast, for every fixed number of agents, we give an FPTAS for the optimal temporal EF1 factor, the smallest factor up to which TEF1 can be satisfied, whose output has social cost no larger than that of the cheapest allocation attaining this factor. Thus a slight relaxation of fairness permits a social-cost guarantee that, unless P$=$NP, no polynomial-time algorithm can provide under exact TEF1.",
    "source": "arxiv"
   }
  ]

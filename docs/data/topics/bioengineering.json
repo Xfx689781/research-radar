@@ -1,7 +1,55 @@
 {
  "slug": "bioengineering",
- "updated": "2026-12-20",
+ "updated": "2026-12-21",
  "papers": [
+  {
+   "uid": "biorxiv:10.64898/2026.12.17.774826",
+   "title": "Programmable Color and Optical Function in Engineered Living Materials",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.17.774826v1",
+   "authors": [
+    "Blanch Asensio, M.",
+    "Munoz-Guamuro, G.",
+    "Muhovic, B.",
+    "Duong, C. N.",
+    "Weber, W."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.12.17.774826 v1",
+   "primary_category": "synthetic biology",
+   "date": "2026-12-21",
+   "summary": {
+    "one_liner": "MOSAIC is a platform in which engineered E. coli bacteria co-produce structural protein fibers and fluorescent proteins, using single or fused fluorophores and defined strain co-cultures, to make living materials with 30 programmable colors and additional optical functions.",
+    "plain": "Most manufactured objects get their color from added dyes, pigments, or coatings. This paper describes a way to have bacteria make both the material's structure and its color while they grow, so the color is set by their genetic instructions. The authors report that the approach yields 30 distinct colors and can also support energy transfer between fluorescent molecules, light emission when paired with glowing bacteria, and a smartphone-readable QR-code sensor that responds to a target substance.",
+    "why": "It suggests that color could be built into a living material through its genetics rather than added afterward, which may matter for lower-impact manufacturing and for materials that sense their surroundings. The text does not report how durable, scalable, or practical these materials are, so their real-world potential is uncertain.",
+    "background": "- Engineered Living Materials (ELMs): materials built with living cells, here bacteria, that grow and assemble the material themselves.\n- Fluorescent proteins: proteins that absorb light at one wavelength and re-emit it at another, producing color or glow; they are encoded in DNA like any other protein.\n- Fused fluorescent proteins: two proteins joined into one chain, which can change how they absorb and emit light.\n- Energy transfer between fluorophores: one glowing molecule passes its excitation energy to a nearby one, shifting the color observed.\n- Co-culture: growing two or more bacterial strains together, here at set ratios, to mix their outputs.\n- Biosensing with QR codes: a readout in which a sensing response changes a printed-style code that a phone camera can decode.",
+    "difficulty": "intermediate",
+    "ai": true
+   },
+   "abstract": "Nearly every manufactured object is colored, yet almost none produces its own color. Instead, color is introduced through dyes, pigments, or coatings, often at substantial environmental cost. Living organisms work differently, generating optical properties from genetically encoded molecules assembled as they grow. Engineered Living Materials (ELMs) could, in principle, do the same, but existing approaches have limited color diversity, lack direct genetic coupling between material assembly and coloration, and primarily rely on optical absorption or scattering. This work introduces MOSAIC (Multicolor Optics and Structure Assembled In Cells), a platform in which a genetic program in Escherichia coli co-produces the protein fibers that build the material and the fluorescent proteins that color it. Through single and fused fluorescent proteins, combined with strain co-cultures at defined ratios, MOSAIC generates 30 distinct colors. Beyond coloration, these materials support energy transfer between fluorophores, autonomous multicolor light emission when combined with bioluminescent bacteria, and analyte-responsive, smartphone-readable QR-code-based biosensing. Together, these capabilities establish color as a programmable property of ELMs, creating opportunities to integrate optical functions with other genetically encoded material properties.",
+   "source": "biorxiv"
+  },
+  {
+   "uid": "biorxiv:10.64898/2026.12.17.774963",
+   "title": "miRNA-Mediated Expression Control Calibrates Developmental Regulator Based Regeneration",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.17.774963v1",
+   "authors": [
+    "Nasti, R.",
+    "Shao, M.",
+    "Thomson, J. G."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.12.17.774963 v1",
+   "primary_category": "synthetic biology",
+   "date": "2026-12-21",
+   "summary": {
+    "one_liner": "The paper reports encoding miRNA396 target sequences into developmental regulator gene cassettes so that the plant's own microRNA machinery limits their expression, reducing defects and increasing regenerated shoots in Nicotiana benthamiana and citrus.",
+    "plain": "Getting new plant tissue to regenerate from cells is a major bottleneck when engineering crops. Adding genes that drive regeneration can help, but if they stay switched on all the time they can cause developmental defects in the plant. The authors add short sequences to these genes that a natural small RNA (miRNA396) recognizes, so the plant's own machinery dials down their activity, and they report that this reduced defects while increasing shoot regeneration in tobacco relative Nicotiana benthamiana and in citrus.",
+    "why": "Regeneration is a practical barrier to producing transgenic plants, and the approach needs only small changes to recognition sequences rather than re-optimizing promoters or excision systems for each species. The text supports this only as a demonstration in two plant species; how well it transfers to other crops is not shown here.",
+    "background": "- Plant transformation: inserting new genes into plant cells and growing them into whole plants.\n- Developmental regulator genes: genes that steer cells toward forming shoots or other organs; they can boost regeneration but cause defects when always on.\n- microRNA (miRNA): short RNA molecules that bind matching messenger RNA sequences and reduce their production; miRNA396 is one such molecule in plants.\n- Target sequences: short stretches added to a gene that a specific microRNA recognizes, so the gene's output is lowered.\n- Promoters, inducible systems and recombinase excision: existing ways to control when genes switch on or are removed; the paper says these must be tuned for each species.\n- Nicotiana benthamiana: a tobacco relative widely used as a lab model plant; citrus is a woody fruit crop.",
+    "difficulty": "intermediate",
+    "ai": true
+   },
+   "abstract": "Plant transformation remains heavily bottlenecked by tissue regeneration inefficiencies. While the use of developmental regulatory gene cassettes has been shown to improve regeneration, when constitutively expressed they can cause developmental defects. Existing remedies such as the use of inducible or tissue-specific promoters, or recombinase-mediated excision are effective but must be optimized in every new species. To resolve this problem, cassettes with encoded miRNA396 target sequences leverage the native transcript regulation machinery for expression control. This system for controlled developmental gene expression successfully suppressed phenotypic defects while boosting regenerated shoot production in both Nicotiana benthamiana and citrus. By only requiring short recognition sequence changes, these encoded miRNA targets thus present a more adaptable method to control expression of developmental regulatory genes.",
+   "source": "biorxiv"
+  },
   {
    "uid": "biorxiv:10.64898/2026.12.18.775146",
    "title": "A framework for exploiting evolutionary regulatory sequence diversity for large-scale synthetic biology.",
@@ -19,12 +67,12 @@
    "primary_category": "synthetic biology",
    "date": "2026-12-20",
    "summary": {
-    "one_liner": "A computational framework that screens regulatory DNA sequences (promoters and 3'UTRs) from evolutionarily diverse species against five design criteria, used to build and characterise a diverse parts library for Saccharomyces cerevisiae (baker's yeast).",
-    "plain": "Engineered genetic circuits often use a small set of on/off switches and control elements that were tested one at a time, and they can behave unpredictably when many are combined. This paper describes a method for finding a wide, varied set of these DNA control elements in related species of yeast-like organisms, filtered so they do not clash with the host or with each other. The authors built a library of 225 promoters and 226 3'UTRs for yeast, tested them, and reported that the resulting gene expression levels spanned about three orders of magnitude.",
-    "why": "Genetic designs that are larger and more complex tend to become unstable, so a more varied parts library may help make multi-gene pathways more reliable. The text reports improved genetic stability in multi-gene pathways built from the more diverse toolkit, but the scope of that test is not described in the summary, so the broader applicability is not yet established.",
+    "ai": true,
     "background": "- Promoters are DNA regions that switch on gene expression; 3'UTRs are regions after a gene that affect how much its message is produced and how long it lasts.\n- Synthetic biology assembles these parts into designed genetic circuits or pathways, often in yeast as a host organism.\n- Orthologues are the matching versions of a gene in different species.\n- Homology means sequence similarity; repetitive or highly similar sequences can cause constructs to recombine or break during assembly or propagation.\n- Genetic stability means a construct keeps working as designed over many cell generations rather than mutating or being lost.\n- Unsupervised clustering groups similar items without labelled examples, used here to pick a varied subset.",
     "difficulty": "intermediate",
-    "ai": true
+    "one_liner": "A computational framework that screens regulatory DNA sequences (promoters and 3'UTRs) from evolutionarily diverse species against five design criteria, used to build and characterise a diverse parts library for Saccharomyces cerevisiae (baker's yeast).",
+    "plain": "Engineered genetic circuits often use a small set of on/off switches and control elements that were tested one at a time, and they can behave unpredictably when many are combined. This paper describes a method for finding a wide, varied set of these DNA control elements in related species of yeast-like organisms, filtered so they do not clash with the host or with each other. The authors built a library of 225 promoters and 226 3'UTRs for yeast, tested them, and reported that the resulting gene expression levels spanned about three orders of magnitude.",
+    "why": "Genetic designs that are larger and more complex tend to become unstable, so a more varied parts library may help make multi-gene pathways more reliable. The text reports improved genetic stability in multi-gene pathways built from the more diverse toolkit, but the scope of that test is not described in the summary, so the broader applicability is not yet established."
    },
    "abstract": "In synthetic biology, DNA toolkits commonly rely on regulatory parts characterised in isolation. As designs increase in complexity and size, emergent properties between these parts and their context can arise that compromise the assembly, integrity and long-term stability of constructs. To address this, we developed a hierarchical framework for identifying regulatory sequences across evolutionarily divergent species, that selects candidates against five criteria simultaneously: functional diversity, unintended context-dependent activity, homology to the host genome, sequence repetition and homology within the library, and compatibility with existing DNA assembly methods. Using this framework we generated a highly sequence-diverse collection of promoters and 3'UTRs for Saccharomyces cerevisiae. From this collection, unsupervised clustering-based sampling selected a diversified subset of 225 promoters and 226 3'UTRs for characterisation. Gene expression from these parts spanned three orders of magnitude and both mirrored and extended beyond the distributions of their endogenous orthologues. We additionally provide over 6,000 sequences meeting the same design criteria. We further demonstrate the use of the diverse characterised parts in combinatorial multi-gene pathways, showing improved genetic stability over constructs derived from less diverse toolkits. The framework developed here provides a generalisable approach for generating regulatory sequence libraries for stable, large-scale synthetic genetic designs.",
    "source": "biorxiv"
@@ -53,12 +101,12 @@
    "primary_category": "bioengineering",
    "date": "2026-12-20",
    "summary": {
-    "one_liner": "Computationally designed miniproteins that bind alpha-synuclein, a disordered protein tied to Parkinson's disease, and inhibit its aggregation into fibrils, using beta-strand augmentation on a biologically informed template.",
-    "plain": "Parkinson's disease is linked to a protein called alpha-synuclein clumping into fibrils, a process that is hard to target because the protein has no fixed shape. The researchers used computer-based protein design to build small binding proteins modeled on a region of alpha-synuclein, then screened and refined them. The best candidates bound the protein in the nanomolar range, stayed stable at high temperatures, and slowed both spontaneous clumping and growth from seeds.",
-    "why": "Targeting disordered proteins like alpha-synuclein is a long-standing difficulty, so a designed binder that blocks fibril growth is a useful proof of concept. The work is still at the laboratory stage, with no animal or cell-based disease testing described in the text, so its relevance to treatment is uncertain.",
+    "ai": true,
     "background": "- Alpha-synuclein: a brain protein that normally helps regulate synaptic vesicles; in disease it misfolds and aggregates into amyloid fibrils.\n- Intrinsically disordered protein: a protein without a stable 3D shape, which makes it hard to target with drugs.\n- De novo protein design: building new proteins from scratch with computer tools rather than modifying natural ones.\n- Miniprotein: a small, single-domain engineered protein.\n- Beta-strand / beta-hairpin: common flat, sheet-like structural elements in proteins.\n- KD (dissociation constant): a measure of binding strength; lower means tighter binding. Nanomolar means billionths of a mole per litre.\n- Biolayer interferometry, FIDA, NMR, CD: lab methods for measuring binding, structure and stability.\n- Fc fusion: attaching a protein to an antibody tail region to extend its use or detection.\n- Seeded growth: adding existing fibril fragments to speed up aggregation, used to test inhibitors.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "Computationally designed miniproteins that bind alpha-synuclein, a disordered protein tied to Parkinson's disease, and inhibit its aggregation into fibrils, using beta-strand augmentation on a biologically informed template.",
+    "plain": "Parkinson's disease is linked to a protein called alpha-synuclein clumping into fibrils, a process that is hard to target because the protein has no fixed shape. The researchers used computer-based protein design to build small binding proteins modeled on a region of alpha-synuclein, then screened and refined them. The best candidates bound the protein in the nanomolar range, stayed stable at high temperatures, and slowed both spontaneous clumping and growth from seeds.",
+    "why": "Targeting disordered proteins like alpha-synuclein is a long-standing difficulty, so a designed binder that blocks fibril growth is a useful proof of concept. The work is still at the laboratory stage, with no animal or cell-based disease testing described in the text, so its relevance to treatment is uncertain."
    },
    "abstract": "De novo protein design enables programmable molecular recognition, yet intrinsically disordered proteins (IDPs) remain challenging targets because they lack well-defined structural interfaces. -synuclein (Syn), a protein involved in synaptic vesicle regulation, undergoes pathological aggregation into amyloid fibrils associated with Parkinson's disease and related synucleinopathies. Selective stabilization of local conformational states offers a potential strategy for modulating amyloid assembly. Here, we use {beta}-strand augmentation as a design principle and the Syn segment encompassing the AS69-bound {beta}-hairpin core as a biologically informed template to generate miniproteins that inhibit fibril formation. Combining generative protein design with rapid cell-free expression and biolayer interferometry (BLI), we identified BB-6, a single-domain miniprotein with a dissociation constant (KD) of 60.1 nM for full-length Syn, from an initial panel of 24 designs. Flow-induced dispersion analysis (FIDA) independently supported recognition of full-length monomeric Syn in solution, yielding an apparent KD of 31 nM. Subsequent phage-display screening of 1,000 computationally designed miniproteins expanded the sequence and predicted scaffold diversity of the binder panel. Selected fragment crystallizable (Fc) fusions exhibited apparent single-digit nanomolar binding affinities. BB-6 and HS-31 retained nanomolar binding to the familial Parkinson's disease-associated A53T and E46K variants. Chemical protein footprinting and residue-resolved nuclear magnetic resonance (NMR) measurements supported recognition of the intended Syn region, while circular dichroism (CD) revealed binding-associated gains in ordered secondary structure. BB-6 exhibited low nonspecific binding in a baculovirus-particle enzyme-linked immunosorbent assay (BVP ELISA) in both His-tagged and Fc-fused formats. HS-31 displayed an apparent melting temperature of 76 {degrees}C, and BB-6 remained incompletely unfolded at 90 {degrees}C. Both miniproteins inhibited spontaneous aggregation at substoichiometric concentrations, reduced elongation-dominated seeded growth by more than 90% at equimolar concentrations relative to Syn monomer. Together, these findings demonstrate that biologically informed conformational templates, generative protein design and experimental optimization enable the engineering of high-affinity, thermally robust miniproteins that modulate the assembly of IDPs, providing a framework for targeting pathological protein aggregation.",
    "source": "biorxiv"
@@ -1633,66 +1681,6 @@
     "why": "Controlling how long a bone-healing protein stays where it is put could reduce side effects of current treatments, and the design lets binding density be tuned separately from gel stiffness. The text reports animal results only, so whether this helps patients remains open."
    },
    "abstract": "Bone morphogenetic protein-2 (BMP-2) is a potent osteoinductive growth factor; however, its burst release from clinical collagen sponge carriers can cause inflammation and ectopic bone formation. Alternative delivery vehicles slow BMP-2 protein release through increased crosslinking density, which stiffens the polymer network and can restrict cell infiltration required for bone formation. Here, we introduce a BMP-2 delivery system in which a hyaluronic acid (HA) hydrogel containing BMP-2-specific affibodies is formed within clinically used collagen sponges to retain BMP-2 through protein-material affinity interactions rather than physical entrapment. We developed a maleimide functionalized, hydrazone crosslinked HA hydrogel such that affibody conjugation is chemically orthogonal to network formation, allowing affibody density to be varied independently of crosslinking density. Forming this hydrogel within a collagen sponge produced composite scaffolds with improved surgical handling and BMP-2 retention. Moreover, in vitro, composite scaffolds exhibited minimal swelling while retaining more BMP-2 than the collagen sponge alone. In vivo, composite scaffolds conjugated with BMP-2-specific affibodies improved ectopic mineralization in a BMP-2 dose-dependent manner. In a critically sized femoral defect, composite scaffolds with and without affibodies significantly increased bone volume relative to the collagen sponge. Thus, this composite scaffold effectively integrates the clinically used collagen sponge with a tunable HA hydrogel and BMP-2-specific affibodies to improve BMP-2-mediated bone regeneration and expand the use of naturally derived biomaterials for bone healing.",
-   "source": "biorxiv"
-  },
-  {
-   "uid": "biorxiv:10.64898/2026.11.17.767439",
-   "title": "Quantification of cannabidiolic acid in Cannabis sativa using a two-component allosteric protein biosensor",
-   "url": "https://www.biorxiv.org/content/10.64898/2026.11.17.767439v1",
-   "authors": [
-    "Guo, Z.",
-    "Luna-Flores, C.",
-    "Thomson, R. E. S.",
-    "Turland, C.",
-    "Grolman, D.",
-    "Alexandrov, K.",
-    "Behrendorff, J. B."
-   ],
-   "label": "bioRxiv doi:10.64898/2026.11.17.767439 v1",
-   "primary_category": "synthetic biology",
-   "date": "2026-11-20",
-   "summary": {
-    "ai": true,
-    "background": "- CBD is a medicinal compound from Cannabis sativa; CBDA is the acid form the plant makes first and that converts to CBD.\n- A biosensor is a molecule or system that signals when it binds a target, here via a color change.\n- Nanobodies are small antibody fragments that can be engineered to bind specific molecules.\n- Beta-lactamase is an enzyme; in this design, two halves of it are brought together by the ligand so that the enzyme works again and produces a color in a simple assay.\n- KD (dissociation constant) measures binding strength; lower nanomolar values mean tighter binding.\n- LCMS (liquid chromatography–mass spectrometry) is the standard lab method used as the reference here.\n- Limit of detection is the smallest amount reliably measured.",
-    "difficulty": "research-level",
-    "one_liner": "A two-component, beta-lactamase-based protein biosensor built from engineered nanobodies is reported that detects cannabidiolic acid (CBDA) selectively, with a single mutation shifting specificity away from CBD and read out by a simple colorimetric assay.",
-    "plain": "Cannabis growers and quality-control labs need to know how much CBDA, the precursor of the medicinal compound CBD, is in a plant, but the usual measurements need lab equipment. This paper describes a protein-based sensor that binds CBDA and produces a color change, and the authors tested it on crude plant extracts. Their results matched the standard lab method (LCMS) in 95.6% of cases.",
-    "why": "A cheap, field-deployable test for CBDA could help with crop valuation, harvest timing and quality checks. The text reports the validation only on crude extracts from CBDA-producing biomass, so its performance in real field or industrial settings is not shown here."
-   },
-   "abstract": "Cannabidiol (CBD) is an important medicinal cannabinoid which accumulates in the Cannabis sativa plant as the precursor cannabidiolic acid (CBDA). Measurement of CBDA levels is important for crop valuation, harvest optimisation, and quality control. However, its quantification typically requires laboratory-based analytical methods that are not readily deployable at the point of need. Here, we report the development of an engineered protein biosensor for selective CBDA detection based on chemically induced dimerization of engineered nanobody domains. Here a cannabidiol-responsive nanobody pair was incorporated into a two-component beta-lactamase-based biosensor architecture, such that ligand binding ultimately results in reconstitution of beta-lactamase activity quantified in a simple colorimetric assay. The resulting sensor displayed high affinity for CBD (KD = 1.9 +/- 0.2 nM) and CBDA (KD = 32 +/- 4 nM). Structure analysis informed a single substitution mutation of ligand-binding nanobody to shift its selectivity in favour of CBDA. This minimal modification inverted sensor specificity, generating a CBDA-selective biosensor that showed no detectable activation either by CBD or the immediate biosynthetic precursor, cannabigerolic acid (CBGA). The engineered sensor exhibited nanomolar affinity for CBDA (KD = 21 +/- 2.4 nM), an 8.4-fold dynamic range, and a limit of detection of 0.5 nM. Sensor performance was validated using crude extracts from CBDA-producing biomass and achieved 95.6% agreement with LCMS-based quantification.",
-   "source": "biorxiv"
-  },
-  {
-   "uid": "biorxiv:10.64898/2026.11.17.767272",
-   "title": "Biochemical selection on conserved glycans yield a cross-species AAV capsid for efficient panretinal intravitreal delivery",
-   "url": "https://www.biorxiv.org/content/10.64898/2026.11.17.767272v1",
-   "authors": [
-    "Wang, J.-H.",
-    "Cui, M.",
-    "Zhao, W.",
-    "Giguere, D.",
-    "Yang, Y.",
-    "Su, Q.",
-    "He, R.",
-    "Xie, J.",
-    "Xie, Q.",
-    "Ke, X.",
-    "Seddon, J. M.",
-    "Punzo, C.",
-    "Gao, G."
-   ],
-   "label": "bioRxiv doi:10.64898/2026.11.17.767272 v1",
-   "primary_category": "bioengineering",
-   "date": "2026-11-20",
-   "summary": {
-    "ai": true,
-    "background": "- AAV (adeno-associated virus): a small, non-disease-causing virus widely used as a gene delivery vehicle; its outer shell (capsid) determines which cells it enters.\n- Retina: the light-sensing tissue at the back of the eye; photoreceptors are the cells that detect light.\n- Intravitreal vs. subretinal injection: injection into the eye's vitreous gel is simpler and reaches more of the retina, but the inner retinal layers block many vectors; subretinal injection is surgically riskier and treats only part of the retina.\n- Glycans: chains of sugar molecules on cell surfaces that viruses often use as docking points. Heparan sulfate (HS) and N-acetylglucosamine (GlcNAc) are two such sugars.\n- Directed evolution / in vitro selection: generating many capsid variants and picking those that perform best, here guided by receptor binding.\n- rd10 mice: a mouse model of inherited retinal degeneration. Laser-induced choroidal neovascularization: an experimental model of abnormal blood vessel growth under the retina.",
-    "difficulty": "research-level",
-    "one_liner": "A paper describing CReST, a receptor-guided in vitro selection method that yielded the AAV2.IvtB capsid, which transduces retina more efficiently after intravitreal injection across mice and pigs by engaging terminal GlcNAc on photoreceptors while attenuating heparan sulfate binding.",
-    "plain": "Gene therapy vectors (harmless viral shells used to carry genes) usually have to be injected under the retina, a surgery that reaches only part of it. This paper looks for a version that can be injected into the eye's gel-filled center instead and still reach the light-sensing cells across the whole retina. The authors mapped sugar-based molecules in the retinas of seven mammals and used those shared features to guide a lab selection method, producing a vector that worked better in mice and pigs.",
-    "why": "The reported gains are measured in mice and pigs and include partial rescue of photoreceptors in a mouse degeneration model and reduced laser-induced blood vessel growth, so they are preliminary and not yet tested in patients. If the approach holds up, it could make retinal gene therapy simpler to deliver, but the text does not show clinical safety or efficacy."
-   },
-   "abstract": "Inherited retinal diseases are leading candidates for gene therapy, but photoreceptor-directed adeno-associated virus (AAV) vectors still require subretinal injection, which treats only part of the retina and carries surgical risk. Intravitreal delivery is simple and panretinal, yet inner-retinal barriers block most capsids, and capsids selected in one species rarely translate. Mapping retinal glycans across seven mammals, we found heparan sulfate (HS) marking the inner limiting membrane and terminal N-acetylglucosamine (GlcNAc) enriched on photoreceptor segments. These invariants defined a two-part design principle, attenuated HS binding with strong terminal GlcNAc engagement, implemented as a sequential in vitro selection, Conserved Receptor-Selection Technology (CReST). Its lead GlcNAc-selected capsid, AAV2.IvtB, increased retinal transgene expression 6.5-fold over AAV2.7m8 in mice and photoreceptor transduction 2.5-fold in pigs, acting through terminal GlcNAc engagement. It partially preserved photoreceptors in rd10 mice and suppressed laser-induced choroidal neovascularization. CReST is a receptor-guided, animal-free route to capsids with a defined, conserved mechanism.",
    "source": "biorxiv"
   }
  ]

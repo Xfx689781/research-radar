@@ -1,7 +1,51 @@
 {
  "slug": "condensed-matter",
- "updated": "2026-12-20",
+ "updated": "2026-12-21",
  "papers": [
+  {
+   "uid": "arxiv:2612.29923",
+   "title": "Hall Effects by Parametric Driving",
+   "url": "https://arxiv.org/abs/2612.29923",
+   "authors": [
+    "Hiroki Yoshida",
+    "Takehito Yokoyama"
+   ],
+   "label": "arXiv:2612.29923v1",
+   "primary_category": "cond-mat.mes-hall",
+   "date": "2026-12-21",
+   "summary": {
+    "one_liner": "Theoretical paper predicting that slowly varying (parametric) driving of a crystal's Hamiltonian induces Hall conductivity beyond the instantaneous anomalous Hall effect, with three extra drive-induced terms given as parameter-space line integrals, computed via semiclassical wave-packet and Boltzmann transport theory.",
+    "plain": "This paper looks at how the sideways (Hall) flow of electric current in a material can be produced by periodically changing, or \"driving,\" the physical parameters that govern its electrons, such as a vibration of the crystal lattice or a precessing spin. The authors report three extra contributions to this effect beyond the usual one present at each instant. They say these contributions reverse sign when the direction of the driving cycle is reversed, and that in systems with a certain instantaneous time-reversal symmetry only one of them survives. They illustrate this with model calculations for driving by axial phonons and by spin precession.",
+    "why": "It offers a theoretical route to controlling Hall transport by periodic driving, which may be relevant to light- or vibration-controlled electronic devices. The text is theory only, with model calculations and no experimental comparison, so its practical relevance is not established here.",
+    "background": "- Hall effect: a current flowing sideways when a material is subject to a transverse field or magnetic-like effect; the Hall conductivity measures its strength.\n- Anomalous Hall effect: a Hall response in magnetic or spin-orbit-coupled materials that arises from the electrons' band structure even without an external magnetic field.\n- Parametric drive: periodically varying a parameter of the system's Hamiltonian (its energy rule), e.g., via lattice vibrations or spin precession.\n- Parameter space: the abstract space of values those driven parameters can take; the cycle traces a loop in it.\n- Berry curvature and quantum metric: geometric quantities defined on the space of electron states that govern anomalous transport and distances between states.\n- Semiclassical wave-packet theory and Boltzmann transport: standard approximate frameworks for electron motion in crystals and for how currents relax over time.\n- Time-reversal symmetry: the property that a system looks the same when time runs backward; it constrains which Hall terms can appear.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "We theoretically predict Hall effects induced by a slow parametric drive of the system Hamiltonian. Using the semiclassical wave-packet theory and the Boltzmann transport theory in the relaxation-time approximation, we find three drive-induced contributions to the Hall conductivity in addition to the instantaneous anomalous Hall effect. Their cycle averages are given by line integrals in parameter space and reverse their sign when the handedness of the parametric driving is reversed. In systems with instantaneous time-reversal symmetry, only the contribution from the Christoffel symbols of the mixed-space quantum metric can survive. We demonstrate these features through model calculations for systems driven by axial phonons and spin precession.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.29500",
+   "title": "Mixed-state quantum topological order without topological entanglement",
+   "url": "https://arxiv.org/abs/2612.29500",
+   "authors": [
+    "Mircea Bejan",
+    "Curt von Keyserlingk"
+   ],
+   "label": "arXiv:2612.29500v1",
+   "primary_category": "quant-ph",
+   "date": "2026-12-21",
+   "summary": {
+    "one_liner": "The paper shows that three proposed entanglement-based markers of mixed-state topological order (topological entanglement of formation, co(QCMI), and topological squashed entanglement) all vanish for a class of 2D systems with strong self-anomalous fermionic one-form symmetries, including the fermion-decohered toric code, even though these systems have long-range entanglement.",
+    "plain": "Quantum systems in a ground state can hold a special kind of long-range entanglement, which is a form of hidden connection across the whole system. When the system is mixed with noise or its environment, researchers have proposed measures to detect this connection, but those measures are hard to compute. This paper shows that three such measures give zero for a certain class of noisy two-dimensional quantum systems, even though those systems do have this long-range connection.",
+    "why": "It suggests that existing tools for spotting topological order in noisy quantum states can miss a genuinely topological phase, which matters for how such phases are classified and diagnosed. The authors frame it as a reason to look for new entanglement diagnostics; the text does not go further than that.",
+    "background": "- Topological order: a phase of matter whose key features depend on global shape and are robust to local disturbances, not on local order patterns.\n- Entanglement: quantum correlations between parts of a system; von Neumann entropy is a standard measure of how much two parts are entangled.\n- Long-range entanglement: entanglement that cannot be removed by local operations, a hallmark of ground-state topological order.\n- Mixed state: a state with noise or environmental coupling, described statistically rather than as a pure quantum state.\n- Topological entanglement entropy: a combination of entropies that detects long-range entanglement in pure ground states, but is not reliable for mixed states.\n- Toric code: a standard model of 2D topological order; the fermion-decohered version studied here is noisy in a way that affects fermions.\n- One-form symmetry: a generalized symmetry acting on extended objects (lines) rather than on single points; \"self-anomalous\" refers to a specific anomaly structure.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Topological entanglement entropy (TEE) is an example of a topological entanglement marker: A combination of subsystem von Neumann entropies constructed to capture an aspect of long-range entanglement (LRE), and to vanish when it is absent. TEE captures the LRE of many ground state topological phases, but it does not reliably diagnose LRE for mixed states. To this end, topological entanglement of formation, the so-called co(QCMI), and topological squashed entanglement are three markers proposed to quantify mixed-state topological order; however, an optimization problem in their definitions makes their calculation a formidable task. Here, we show that all three of these measures are zero for a class of provably LRE mixed-state topological orders, specifically 2D systems with strong self-anomalous (fermionic) one-form symmetries, including the recently introduced fermion-decohered toric code. These results highlight that previously proposed topological entanglement markers fail to diagnose an intrinsically-mixed topological phase, opening the door for exploring new entanglement diagnostics.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.27740",
    "title": "Light-induced manipulation of oxygen hybridization in cuprates",
@@ -832,59 +876,6 @@
     "why": "It gives a rigorous way to transfer known results for simple non-interacting systems to interacting ones over finite times, which matters for understanding how quantum information spreads. The text does not indicate direct experimental or applied consequences, and its link to the numerical work by Bippus et al. is described only as a counterpart, not as a confirmation."
    },
    "abstract": "Lieb-Robinson bounds (LRBs) have become a standard tool for perturbative results in quantum many-body physics, including gap stability and many-body adiabatic theory. Here, we use LRBs to locally approximate weakly interacting many-body dynamics with one-body dynamics on large, perturbative time scales. This allows us to use one-body transport results to establish the expected many-body transport behavior on finite time scales in the following two illustrative settings: (i) We prove quantum diffusion, as quantified by a certain operator spreading diagnostic, in weakly interacting and weakly disordered Fermi systems in dimensions $D\\geq2$ on large finite time scales based on the non-interacting diffusion result of Black, Drogin, and Hern\\'andez [arXiv:2506.06468]. (ii) We show for Fermi-Hubbard models with initially low spin-down density, that all local multi-time spin-up correlation functions are approximated by their free counterparts. In particular, we obtain an OTOC (out-of-time-ordered correlator) counterpart to the patterns of short-time entanglement related to lattice path counts observed numerically by Bippus et al. [Phys. Rev. B 113, 035152 (2026)].",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.26604",
-   "title": "Scalable Simulation of Strongly Correlated Fermions with Neural Gaussian Tensor Networks",
-   "url": "https://arxiv.org/abs/2611.26604v1",
-   "authors": [
-    "Runze Chi",
-    "Ao Chen",
-    "Garnet Kin-Lic Chan"
-   ],
-   "label": "arXiv:2611.26604v1",
-   "primary_category": "cond-mat.str-el",
-   "date": "2026-11-20",
-   "summary": {
-    "ai": true,
-    "background": "- Hubbard model: a simple lattice model of electrons that hop between sites and repel each other when two share a site; U is the repulsion and t the hopping strength.\n- Strongly correlated electrons: electrons whose interactions are too strong for simple single-particle pictures to work.\n- Hole doping: removing some electrons from a half-filled system, here 1/8 of the expected filling.\n- Variational energy: an upper bound on the ground-state energy from a trial quantum state; lower is better.\n- Tensor networks (PEPS): a way of compressing a many-particle quantum state into a grid of small linked arrays; contraction cost is the computing effort needed to evaluate it.\n- Gaussian states: quantum states whose correlations follow simple pairing rules, easy to compute with but limited in expressiveness.\n- Neural network quantum states: using a neural network as a trial wavefunction optimized numerically.",
-    "difficulty": "research-level",
-    "one_liner": "The paper introduces neural-network Gaussian projected entangled-pair states (NN-GPEPS), a tensor-network ansatz with exact contraction cost O(N^{3/2}) on 2D lattices, and applies it to the Hubbard model at U/t=8 and 1/8 hole doping on lattices up to 1024 sites.",
-    "plain": "Physicists want to predict how many interacting electrons behave inside a material, but exact calculations blow up quickly as the system grows. This paper proposes a new mathematical form for describing the electrons' quantum state that mixes neural networks with a simpler \"Gaussian\" building block. The authors report that it gives low-energy estimates on grids of up to 1024 sites for a standard model of electrons (the Hubbard model).",
-    "why": "Strongly correlated electrons underlie phenomena such as high-temperature superconductivity, which is why accurate simulations matter, though the text itself does not make that link. The reported scaling and the large system sizes suggest the method may be practical where many existing approaches struggle, but the text does not compare costs or accuracy against specific alternatives in enough detail to judge its importance."
-   },
-   "abstract": "Accurate simulations of strongly correlated electrons remain a central challenge in computational physics. We introduce neural-network Gaussian projected entangled-pair states (NN-GPEPS), which exploit the locally-entangled subspace of Gaussian states to give an architecture more compatible with modern neural networks and an exact contraction cost of $O(N^{3/2})$ on two-dimensional lattices. For the Hubbard model at $U/t=8$ and $1/8$ hole doping, we obtain state-of-the-art variational energies in large lattices of up to 1024 sites. These results demonstrate an accurate approach to strongly correlated fermions by connecting neural networks with Gaussian tensor networks.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.26016",
-   "title": "Topology-Enabled Self-Verification of Quantum Hall Resistance Standards",
-   "url": "https://arxiv.org/abs/2611.26016v1",
-   "authors": [
-    "DaVonne Henry",
-    "Dominick S. Scaletta",
-    "Tamar M. Padwa",
-    "Heather M. Hill",
-    "Gretchen B. Ferguson",
-    "Evelyn E. Hopkins",
-    "Mattias Kruskopf",
-    "Dean G. Jarrett",
-    "David B. Newell",
-    "Albert F. Rigosi"
-   ],
-   "label": "arXiv:2611.26016v1",
-   "primary_category": "cond-mat.mes-hall",
-   "date": "2026-11-20",
-   "summary": {
-    "ai": true,
-    "background": "- Quantum Hall effect: in a two-dimensional electron system at low temperature and strong magnetic field, resistance takes exact, universally reproducible values set by fundamental constants.\n- Resistance array standard: many quantum Hall elements wired together to reach resistance values useful for calibration.\n- Quantization breakdown: a localized failure where the exact quantized value stops holding inside part of the device.\n- Edge states: conducting channels along the device boundary that carry current without loss; verifying them directly is the conventional check the paper aims to avoid.\n- Cn symmetry: a design with n-fold rotational symmetry, which the proposed criterion relies on.\n- Outer terminal measurements: electrical readings taken only at the device's external contacts.",
-    "difficulty": "research-level",
-    "one_liner": "The paper proposes a statistical reliability criterion, the Symmetric Precision Quantization Reliability (SPQR) criterion, that aims to verify quantum Hall array resistance standards using only outer-terminal measurements of Cn-symmetric device designs.",
-    "plain": "Quantum Hall devices are used as very precise electrical resistance references, and larger arrays of them are harder to check for hidden faults where the quantized behavior breaks down inside the device. This paper describes a mathematical framework that aims to give statistical assurance of such faults being unlikely by measuring only at the outer terminals, rather than relying on checking the edge-state currents directly.",
-    "why": "Precision resistance standards underpin electrical measurement, so a way to validate large arrays without invasive checks could matter for metrology. The text also suggests possible uses in quantum computing and semiconductor testing, but it does not show results for those areas, so that connection remains unverified."
-   },
-   "abstract": "The scaling of multi-element quantized Hall array resistance standards necessitates rigorous validation that internal quantization has not broken down without relying on the verification of dissipationless edge state transport. One proposed solution is to use a Symmetric Precision Quantization Reliability criterion, a mathematical framework that statistically assures such validation strictly through outer terminal measurements of Cn-symmetric designs. This criterion essentially bounds the likelihood of hidden localized defects arising from quantum Hall breakdown and has potential uses in quantum computing and semiconductor testing but is presented in the context of its application toward quantum electrical standards.",
    "source": "arxiv"
   }
  ]

@@ -1,7 +1,60 @@
 {
  "slug": "biological-physics",
- "updated": "2026-12-20",
+ "updated": "2026-12-21",
  "papers": [
+  {
+   "uid": "arxiv:2612.30713",
+   "title": "Quantifying the role of tissue compliance in intrathecal drug transport using fluid-structure interaction simulations",
+   "url": "https://arxiv.org/abs/2612.30713",
+   "authors": [
+    "Deshik Reddy Putluru",
+    "Zhuogen Li",
+    "Hector Gomez"
+   ],
+   "label": "arXiv:2612.30713v1",
+   "primary_category": "physics.med-ph",
+   "date": "2026-12-21",
+   "summary": {
+    "one_liner": "Fluid-structure interaction simulations of a subject-specific full-length human spinal canal compare intrathecal drug transport with rigid-wall simulations, quantifying how tissue compliance changes injection-phase bulk CSF motion and post-injection drug distribution.",
+    "plain": "Some drugs are injected into the fluid that surrounds the spinal cord, to reach the brain and spinal tissue. This paper asks how much the flexible walls of the spinal canal matter for where that drug ends up. The authors built a computer model of a whole human spinal canal that lets the fluid and the surrounding tissue push and deform each other, and compared it with a version where the walls cannot move.",
+    "why": "Intrathecal drugs are used to treat central nervous system disorders, and the text says direct injection does not guarantee enough drug reaches the target. The result that ignoring wall flexibility changes predicted drug distribution suggests that rigid-wall models may be misleading for dosing and injection planning, though the text itself does not show clinical consequences.",
+    "background": "- Cerebrospinal fluid (CSF): clear fluid that bathes the brain and spinal cord, inside the subarachnoid space.\n- Intrathecal delivery: injecting a drug into this fluid, usually via a needle in the lower back.\n- Compliance: how easily a structure stretches or deforms under pressure; a compliant wall can expand to absorb injected volume.\n- Rigid-wall model: a simulation in which the canal walls are fixed and do not move.\n- Fluid-structure interaction (FSI): simulating a fluid and a deformable solid together, so each affects the other.\n- Subject-specific model: geometry built from one person's anatomy, here a full-length spinal canal with nerve roots and a closed lower end.\n- Computational fluid simulation: numerically solving the equations of fluid flow and drug transport on a computer mesh.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Intrathecal drug delivery is widely used to treat central nervous system disorders by administering therapeutics directly into the cerebrospinal fluid (CSF). However, direct administration does not guarantee sufficient exposure at the target site. Drug redistribution depends on CSF dynamics, spinal anatomy, injection conditions, and the compliance of the tissues surrounding the subarachnoid space. Computational models allow us to investigate the contributions of different physical mechanisms to intrathecal drug transport. However, most existing models either assume rigid walls or prescribe wall motion from imaging data, rather than predicting tissue deformation through coupled CSF-tissue interactions. Here, we model intrathecal drug transport using fluid-structure interaction (FSI) simulations of a full-length, subject-specific human spinal canal with anatomically resolved nerve roots and a closed caudal end. To evaluate the effects of compliance, we compare the drug transport predictions from FSI simulations with those from rigid-wall simulations. During injection, the absence of a volume accommodation mechanism in rigid-wall simulations causes significant bulk CSF motion and drug transport. After injection, tissue compliance affects drug transport predictions with effects that depend on the injection location and tissue stiffness. These results demonstrate that accounting for tissue compliance is essential for realistic predictions of intrathecal drug distribution.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.31184",
+   "title": "A random matrix theory of cellular memory",
+   "url": "https://arxiv.org/abs/2612.31184",
+   "authors": [
+    "Andrea Cavagna",
+    "Alessandro Corsi",
+    "Giuseppe Giannicola",
+    "Irene Giardina",
+    "Tom\\'as S. Grigera",
+    "Stefania Melillo",
+    "Biagio Palmisano",
+    "Leonardo Parisi",
+    "Mara Riminucci",
+    "Francesco Saverio Rotondi"
+   ],
+   "label": "arXiv:2612.31184v1",
+   "primary_category": "physics.bio-ph",
+   "date": "2026-12-21",
+   "summary": {
+    "one_liner": "Using deep lineage tracking of primary human bone marrow stromal cells, the authors argue that the long-known \"kin paradox\" in cell-cycle timing correlations follows from irreversibility in high-dimensional random-matrix dynamics, and they use the sister-grandmother correlation gap to estimate an inheritance entropy production rate of nearly one bit per division.",
+    "plain": "Cells pass on many regulatory molecules from mother to daughter, and the exact strengths of these links are too numerous to know. This paper asks whether you can predict how cell timing runs in families without knowing those links, and it reports that a simple statistical model built from a few broad traits fits the measured family correlations closely. The authors also use the gap between sister and grandmother correlations to estimate how much information is effectively lost or scrambled per cell division.",
+    "why": "It offers a way to explain a puzzle about cell-lineage memory that has been observed for about seventy years, using a parameter-free prediction that the text says holds across several cell types. Its link to a measurable entropy production rate could matter for thinking about how irreversibility shows up in biology, but the text alone does not establish how far the approach generalizes beyond the systems tested.",
+    "background": "- Cell-cycle time: how long a cell takes to divide; lineage studies compare timings across mother, daughter, and later descendants.\n- Kin paradox: correlations in timing are much stronger between sisters (same generation) than between a cell and its grandmother or cousins, which seemed puzzling.\n- Random-matrix theory: a way to model systems with many interacting parts by using random couplings with statistical properties, instead of exact values.\n- Irreversibility and entropy production: a measure of how far a process runs in one direction; here it is expressed in bits per division.\n- Sister-grandmother correlation gap: the difference between these two correlation values, which the authors use to infer the entropy rate.\n- Primary cells: cells taken directly from human tissue rather than from immortalized cell lines.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Cellular memory is determined by the transmission of thousands of regulatory factors from mother to daughter, each of them potentially influencing the others, making the complexity of the problem staggering. But do we actually need to know the values of all these couplings to predict cellular memory? A seventy-year-old anomaly in cell lineages suggests that we may not: cell-cycle time correlations within the same generation are far stronger than those between different generations, a paradox consistently observed in a vast array of systems, pointing to a cellular memory largely indifferent to the specific values of the inheritance couplings. Here, by tracking lineages of primary human bone marrow stromal cells to unprecedented depth and precision, we show that the kin paradox is a very general consequence of irreversibility in high dimension, thus justifying a random-matrix theory of cell-state memory. The theory reproduces the correlation data remarkably well, requiring no knowledge of the actual couplings, but only a few biological traits: weak self-talk, strong and directional cross-talk. It also yields a parameter-free prediction---cousins are just sisters squared---which we find satisfied across very diverse cell types. Finally, we demonstrate that the experimental sister--grandmother correlation gap gives a direct measure of the entropy production rate of inheritance, nearly one bit per division in primary bone marrow stromal cells.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.27614",
    "title": "Tuning crista membrane spontaneous curvature through cardiolipin protonation",
@@ -693,30 +746,6 @@
     "why": "The result suggests that counting how many receptors a cell has may miss what matters for sticking, and that receptor activity may be the better measure. The text also reports that the same approach, using active-receptor counts, tracks changes in sickle cell disease under hydroxyurea treatment, and that stiffening the membrane may keep cells trapped at the spleen's narrow slits; how far these links hold beyond the reported model is not established here."
    },
    "abstract": "Red blood cells (RBCs) in Gaucher disease (GD) adhere abnormally to vessel walls and carry more Lutheran/basal cell adhesion molecule (Lu/BCAM), a laminin receptor. Whether receptor abundance sets this adhesion is untested. We simulated RBCs carrying stochastic Lu/BCAM-laminin bonds, calibrated a population on control donors, and predicted GD adhesion from the 1.3-fold receptor rise. On laminin and endothelium the data exceed the prediction 1.6- to 1.7-fold. Matching them requires 2.4- and 4.6-fold more binding-competent receptors, compatible with the estimated 5.7-fold rise in phosphorylated receptors. Neither a stiffer membrane nor higher bond affinity removes the shortfall at high shear stress. In sickle cell disease, given active-receptor counts, the model predicts the fall in adhesion under hydroxyurea within 1.4-fold, while total receptors rise. Adhesion likely follows receptor state more than abundance. Stiffening instead retains cells at a splenic slit.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.25520",
-   "title": "Multi-Illumination Spectral Reflectance Reconstruction: A method for hyperspectral imaging using digital photography",
-   "url": "https://arxiv.org/abs/2611.25520v1",
-   "authors": [
-    "Robert Heyck",
-    "Vincent Gillaspy",
-    "Stephen J. Hagen",
-    "BingKan Xue"
-   ],
-   "label": "arXiv:2611.25520v1",
-   "primary_category": "physics.bio-ph",
-   "date": "2026-11-20",
-   "summary": {
-    "ai": true,
-    "background": "- Spectral reflectance: the fraction of each wavelength of light a surface bounces back; it describes color objectively.\n- Hyperspectral imaging: capturing reflectance at many wavelengths for each point of an image, rather than just red, green and blue.\n- Digital cameras record only three broad color channels per pixel, so much spectral detail is lost.\n- Spectrometer probes measure detail at one small spot at a time, so they are slow for whole surfaces.\n- Illuminant: a light source with a known spectrum; using several known lights gives the method more information to work with.\n- Regularization: a mathematical constraint that favors smooth spectra, helping the solution stay realistic when data are limited.\n- Visual system: different animals perceive the same reflectance differently, which the method is said to help infer.",
-    "difficulty": "intermediate",
-    "one_liner": "A method that reconstructs spatially resolved spectral reflectance from several digital photographs taken under different known illuminants, using a pixel-error minimization with a smoothness regularizer on the spectrum.",
-    "plain": "Scientists studying animal or plant coloration often need to know exactly what colors a surface reflects, not just how it looks to a camera. This paper describes a way to get that detailed color information across an entire sample by taking several ordinary digital photos of it under different known lights and combining them mathematically. The authors report that the approach was accurate on existing reflectance datasets and on their own photos taken in a custom photo box.",
-    "why": "Objective color measurement matters for studies of how colorful patterns look to different animal visual systems, and a low-cost camera-based method could make such measurements easier. The text does not give a comparison against other methods in detail, so its advantage over existing tools is claimed by the authors rather than shown in the summary here."
-   },
-   "abstract": "Quantitative measurement of complex coloration patterns is essential for many biological studies and practical applications. Although color perception depends on the observer's visual system, an objective characterization is possible by measuring the spectral reflectance across the sample surface. Traditional methods for measuring spectral reflectance are either limited in spatial resolution, as with spectrometer probes, or limited in spectral detail, as with digital cameras. We present a method for reconstructing spatially resolved spectral reflectance of samples from multiple images taken under different illuminants with known spectral irradiance. Using an optimization scheme that minimizes pixel-value error while regularizing for the smoothness of the reflectance spectrum, our method generates high-resolution hyperspectral images. We tested our method using both existing spectral reflectance datasets and original multi-illumination images taken in a custom photo-box, demonstrating high accuracy and simple implementation of the method, as well as the ability to infer how samples are perceived by different visual systems. Our method can be a useful tool for objective quantification of complex visual patterns in color-related biological research and imaging applications.",
    "source": "arxiv"
   }
  ]

@@ -1,7 +1,60 @@
 {
  "slug": "particle-physics",
- "updated": "2026-12-20",
+ "updated": "2026-12-21",
  "papers": [
+  {
+   "uid": "arxiv:2612.31329",
+   "title": "Searching for Ultralight Dark Matter with Pulsar Timing Correlations as a Smoking Gun",
+   "url": "https://arxiv.org/abs/2612.31329",
+   "authors": [
+    "Yonghao Liu",
+    "Boris Goncharov",
+    "Tao Liu",
+    "Jing Ren",
+    "Zu-Cheng Chen",
+    "Shi Dai",
+    "Qing-Guo Huang",
+    "Ximeng Li",
+    "Jun-Chen Wang",
+    "Yu-Mei Wu"
+   ],
+   "label": "arXiv:2612.31329v1",
+   "primary_category": "astro-ph.CO",
+   "date": "2026-12-21",
+   "summary": {
+    "one_liner": "A first dedicated search for auto- and cross-correlations in pulsar timing induced by ultralight axion-like dark matter, applied to the third data release of the Parkes Pulsar Timing Array, finding no evidence of such correlations and setting limits on the dark matter fraction at low masses.",
+    "plain": "The paper looks for a faint, hypothetical signal of a very light form of dark matter in precise timing measurements of pulsars, which are rapidly spinning stellar remnants that send out very regular radio pulses. The idea is that this dark matter would behave like a wave spanning the whole sky, so it would make the timing errors of different pulsars move together in a specific pattern. The authors tested their method on simulated data and then on real Parkes data, found no such pattern, and used that absence to set limits on how much of the local dark matter this type could make up.",
+    "why": "Ultralight dark matter is a candidate that could explain dark matter without the heavier particles searched for so far, so setting limits on it is a direct test of that idea. The authors frame pulsar correlations as a way to tell a real dark matter signal apart from ordinary timing noise, which is the main reason the method is of interest; the text does not indicate how it compares with other searches.",
+    "background": "- Dark matter: unseen matter that makes up most of the mass of galaxies, detected only through gravity.\n- Axion-like dark matter: a hypothetical very light particle; at very low mass it behaves like a coherent wave rather than separate particles.\n- Pulsar: a rotating neutron star that emits regular radio pulses, so its arrival times can be measured very precisely.\n- Pulsar timing array: a network of many pulsars timed over years to look for tiny shared shifts in their arrival times.\n- Cross-correlation: a statistic measuring whether timing residuals of two pulsars vary together, depending on their sky separation.\n- Credibility interval (95%): a range that, under the stated statistical model, contains the true value with 95% probability.\n- Mock analysis: testing a method on simulated data with a known answer before applying it to real data.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "We present the first dedicated search for pulsar auto- and cross-correlations induced by ultralight axion-like dark matter (ALDM) in timing, using the third data release of the Parkes Pulsar Timing Array (PTA) program. Pulsar correlations capture the spatial and temporal coherence of the macroscopic ALDM wave field, offering a powerful diagnostic to separate genuine signals from noise. We validate our new methodology with mock analysis. For the Parkes data, we find no evidence of ALDM correlations and establish limits which begin to exclude ALDM as the entirety of the local dark matter at 95% credibility for the low mass regime.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.30895",
+   "title": "Search for dark matter gamma-ray line-like and box-like spectral features in the Milky Way halo using 17 Years of Fermi-LAT data",
+   "url": "https://arxiv.org/abs/2612.30895",
+   "authors": [
+    "M. Giliberti (on behalf of the Fermi-LAT Collaboration)",
+    "F. Loparco (on behalf of the Fermi-LAT Collaboration)",
+    "M. N. Mazziotta (on behalf of the Fermi-LAT Collaboration)"
+   ],
+   "label": "arXiv:2612.30895v1",
+   "primary_category": "astro-ph.HE",
+   "date": "2026-12-21",
+   "summary": {
+    "one_liner": "A search of 17 years of Fermi-LAT gamma-ray data for line-like and box-like spectral features from dark matter annihilation or decay in the Milky Way halo, reporting no significant signal and setting limits on cross sections and decay lifetimes.",
+    "plain": "Dark matter is thought to make up most of the matter in galaxies but has never been directly seen. This paper looks for a telltale sign: if dark matter particles destroy or decay into gamma rays, they could leave a sharp bump or a flat-topped bump in the gamma-ray energy spectrum. The authors used 17 years of data from the Fermi Large Area Telescope and found no significant bump, so they instead set upper limits on how often such events could happen.",
+    "why": "The limits are presented as the strongest from Fermi-LAT so far for monochromatic gamma rays, and the box-like search is described as the first of its kind from this instrument, which is why it matters for dark matter searches. The text does not say whether any of these limits rule out specific dark matter models beyond the thermal-relic benchmark, so the broader implications are uncertain.",
+    "background": "- Dark matter: invisible matter inferred from its gravitational effects; its particle nature is unknown.\n- Annihilation vs. decay: two particles meeting and destroying each other, versus one particle breaking down on its own.\n- Gamma rays: the highest-energy form of light; a spectrum shows how many photons arrive at each energy.\n- Line-like feature: a narrow peak at one specific energy, expected if dark matter makes gamma rays of a fixed energy.\n- Box-like feature: a flat-topped bump over a range of energies, produced when dark matter decays into particles that then emit gamma rays.\n- Thermal relic cross section: the annihilation rate (about 10^-26 cm^3/s) expected if dark matter was produced in the early universe and froze out; a common benchmark.\n- Fermi-LAT: NASA's Fermi Large Area Telescope, a space-based gamma-ray detector.\n- Energy dispersion: the blurring in measured energy caused by the detector's limited precision.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "We search for dark matter gamma-ray line-like and box-like spectral features in the Milky Way halo using 17 years of Fermi-LAT data in the energy range 1 GeV--1 TeV. Our likelihood analysis combines improved background modeling, control-region constraints on systematic uncertainties, and a detailed treatment of energy dispersion, substantially enhancing sensitivity to weak spectral features. No significant signal is found. We obtain the strongest Fermi-LAT constraints to date on dark matter annihilation or decay into monochromatic gamma rays, improving previous limits by up to two orders of magnitude below 10 GeV. We constrain annihilation cross sections down to $10^{-31}$ cm$^{3}$/s, well below the canonical thermal-relic value over a broad mass range, and dark matter decay lifetimes up to $10^{30}$ s. We also derive the first Fermi-LAT constraints on box-like features from the Milky Way halo, probing annihilation cross sections below the thermal-relic benchmark.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.27388",
    "title": "Neutrino masses from inelastic dark matter in light of LZ",
@@ -740,50 +793,6 @@
     "why": "Computing this kind of inclusive quantity directly from the underlying theory is hard, so a method that reproduces both the resonance peak and the broad high-energy behavior is of interest to lattice QCD and hadron physics. The text does not establish how this compares with other lattice approaches, and its claimed applications to other channels and decay rates are stated as potential only."
    },
    "abstract": "We investigate resonance properties and inclusive spectral behavior through Bayesian reconstruction of the $R$-ratio from Euclidean lattice correlators near the physical pion mass. Without additional Gaussian smearing, the reconstructed spectrum already captures the smooth high-energy behavior observed in experiment. Direct integration of the $\\rho$ peak determines $f_\\rho$ with approximately $1\\%$ statistical precision and close agreement with the experimental reference, providing access to resonance properties without resolving individual finite-volume levels. With a common Gaussian width of $\\sigma=0.6$~GeV, the lattice and experimental $R$-ratios show good overall agreement over $0.25$--$2.50$~GeV. Comparisons among ensembles with spatial extents up to approximately $10$~fm demonstrate that finite-volume effects can be controlled across these complementary observables. These results demonstrate a unified framework for studying resonance and inclusive physics from lattice QCD, with potential applications to other hadronic channels, inclusive decay rates, and hadronic tensors.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.25359",
-   "title": "Dark Matter Model Implications of a Candidate Sub-halo Near the Sun, and the Data Needed to Discriminate Among Them",
-   "url": "https://arxiv.org/abs/2611.25359v1",
-   "authors": [
-    "Stefano Profumo",
-    "Sukanya Chakrabarti"
-   ],
-   "label": "arXiv:2611.25359v1",
-   "primary_category": "astro-ph.GA",
-   "date": "2026-11-20",
-   "summary": {
-    "ai": true,
-    "background": "- Dark matter: unseen matter that is inferred from its gravity; its particle identity is unknown.\n- Sub-halo: a smaller, dense clump of dark matter within a larger dark matter halo.\n- Pulsar timing: precise tracking of the regular pulses from spinning neutron stars; tiny unexpected drifts can reveal nearby gravity.\n- Acceleration measured outside the tidal radius: the data only sense the total pull from outside the object, so the interior structure cannot be read off.\n- Candidate models named in the text: ultralight wave dark matter, warm dark matter, self-interacting dark matter, primordial black holes, and others.\n- LUX-ZEPLIN: an underground detector searching for dark matter particles by their recoils.\n- Cusp vs. core: whether density rises sharply toward the centre or stays flat.",
-    "difficulty": "research-level",
-    "one_liner": "A theory-organized survey of what a candidate dark matter sub-halo near the Sun, inferred from pulsar-timing accelerations, would imply for dark matter models, and which future measurements could tell those models apart.",
-    "plain": "Timing signals from distant pulsars (rapidly spinning dead stars) seem to be nudged by a hidden concentration of mass near the Sun, which could be a clump of dark matter. The paper goes through many candidate dark matter types and asks what each would predict for that clump. It then lists four kinds of new observations that could tell the candidates apart, since the current data cannot.",
-    "why": "If a dark matter clump is really this close to Earth, it would be a rare direct handle on what dark matter is made of, which is an open question in physics. The text is a framework and does not establish that the clump exists, so its value depends on whether the pulsar-timing signal holds up."
-   },
-   "abstract": "Pulsar-timing accelerations point to a localized mass concentration near the Sun, consistent with a dark matter sub-halo. We work out what such an object implies for the nature of dark matter, organizing the implications by their observable effect: suppression or enhancement of structure formation, internal structure and survival after formation, and emission or scattering by the constituents. We discuss ultralight wave dark matter, thermal and nonthermal warm dark matter, dark acoustic oscillations and dark matter-baryon scattering, elastic and inelastic self-interactions, invisible decays with recoil, primordial black holes, indirect detection, and a possible connection to the LUX-ZEPLIN high-energy recoil candidate. We then ask what new data would discriminate among these models. The existing accelerations are measured outside the tidal radius, where they are blind to the interior mass distribution, to the object's velocity, and to the sub-halo population. We identify four routes that lift these degeneracies: accelerations measured inside the halo, which separate point-mass, cuspy, and cored profiles; lensing and accretion, which test whether the mass is compact; the morphology of annihilation or decay emission, which probes the inner profile; and a search for a comoving stellar population, which tests whether the object is dark and measures its velocity. We also contrast this program with pulsar-timing-array searches for transiting dark matter substructure, which probe vastly lighter objects through a different observable.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.25812",
-   "title": "Direct simulation Monte Carlo for dark matter production and phase-space evolution",
-   "url": "https://arxiv.org/abs/2611.25812v1",
-   "authors": [
-    "Felix Kahlhoefer",
-    "Ann Cathrin Wesener"
-   ],
-   "label": "arXiv:2611.25812v1",
-   "primary_category": "hep-ph",
-   "date": "2026-11-20",
-   "summary": {
-    "ai": true,
-    "background": "- Dark matter: unseen matter that makes up most of the mass of galaxies; its origin is studied through its early-universe history.\n- Freeze-out: the point when particles stop interacting enough to keep up with the cooling universe, fixing how many remain.\n- Boltzmann equations: equations that track how many particles exist and how their energies are spread out over time.\n- Phase space: the combined description of where particles are and how fast they move; here, the distribution of momenta.\n- Thermal equilibrium: a state where particles share a common temperature-set energy spread; out-of-equilibrium means this does not hold.\n- Monte Carlo method: estimating results by simulating many random events and averaging them.\n- Bimodal distribution: a distribution with two distinct peaks.",
-    "difficulty": "research-level",
-    "one_liner": "The paper introduces Direct Simulation Monte Carlo, a particle-based stochastic method, to solve phase-space Boltzmann equations for dark matter production, freeze-out, decays, and scattering without a fixed momentum grid or thermally averaged cross sections.",
-    "plain": "The paper looks at how dark matter particles could have been produced in the hot early universe and how their speeds and energies evolved afterwards. Instead of tracking the full distribution of particle energies on a fixed grid, the authors simulate a large group of individual particles that collide and change at random according to probabilities. They test the method on a scenario with two production steps, which gives a two-peaked energy distribution, and show how it handles scattering and particle-number changes.",
-    "why": "Dark matter abundance and its speed distribution affect how structure forms in the universe, so more flexible tools for these calculations matter. The text presents the method as a general approach for out-of-equilibrium cases, but it does not report a broader comparison with existing solvers, so its practical advantage is not established here."
-   },
-   "abstract": "To study the early-universe production of dark matter particles beyond thermal equilibrium often requires solving several coupled Boltzmann equations at the phase-space level. We present a new method to address this challenge using Direct Simulation Monte Carlo (DSMC) based on stochastic interactions of an ensemble of particles. We implement and validate efficient algorithms to describe freeze-out, decays, elastic scattering and number-changing processes within the dark sector. These algorithms do not require a discretisation of momentum space on a pre-defined grid and do not rely on approximations such as thermally averaged cross sections. As illustrative example, we consider a scenario with two-step dark matter production, leading to a bimodal phase-space distribution, and consider the subsequent evolution under elastic and number-changing processes. We show that DSMC is a flexible approach to explore out-of-equilibrium processes and solve Boltzmann equations at the phase-space level in order to predict the abundance of dark matter particles and their effect on structure formation.",
    "source": "arxiv"
   }
  ]

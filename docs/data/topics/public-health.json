@@ -1,7 +1,65 @@
 {
  "slug": "public-health",
- "updated": "2026-12-20",
+ "updated": "2026-12-21",
  "papers": [
+  {
+   "uid": "medrxiv:10.64898/2026.12.18.26370907",
+   "title": "Potential Clinical and Economic Consequences of Removing Colorectal Cancer Screening from Medicare Advantage Star Ratings",
+   "url": "https://www.medrxiv.org/content/10.64898/2026.12.18.26370907v1",
+   "authors": [
+    "Fendrick, A. M.",
+    "Imperiale, T. F.",
+    "Vahdat, V.",
+    "Estes, C.",
+    "Kisiel, J. B.",
+    "Limburg, P. J."
+   ],
+   "label": "medRxiv doi:10.64898/2026.12.18.26370907 v1",
+   "primary_category": "health economics",
+   "date": "2026-12-21",
+   "summary": {
+    "one_liner": "A microsimulation study estimating the lifetime clinical and cost effects of a 1% relative drop in colorectal cancer screening participation among 35.2 million Medicare Advantage enrollees, motivated by a proposal to drop CRC screening from Medicare Advantage Star Ratings.",
+    "plain": "The US health insurer program Medicare Advantage uses a set of quality scores, called Star Ratings, that partly reward how many members get colon cancer screening. The government has proposed removing that measure, and this paper models what could happen if fewer people got screened as a result. The authors project that a small, sustained 1% drop in screening would lead to about 2.6% more colorectal cancer cases, 3.0% more deaths, and $1.57 billion in extra treatment costs over the lifetime of this population.",
+    "why": "The Star Ratings affect payments and plan behavior, so removing a measure could change how many people are screened, and the paper puts rough numbers on that possibility. The results are model projections built on assumptions, not observed outcomes, and the text does not show how much screening would actually fall if the measure were removed.",
+    "background": "- Medicare Advantage: privately run health plans that the US government pays to cover Medicare beneficiaries.\n- Star Ratings: 1-to-5 quality scores for these plans; they influence bonus payments and enrollment.\n- Colorectal cancer (CRC) screening: tests such as colonoscopy that find cancer early or prevent it, so fewer cases and deaths follow.\n- Microsimulation: a computer model that simulates individual people over their lifetimes to estimate outcomes under different scenarios.\n- Relative reduction: a 1% relative drop means participation falls by 1% of its current level (for example, 60% becoming 59.4%), not by 1 percentage point.\n- Public comment: the period when the public can submit feedback on a proposed federal rule.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "The Centers for Medicare & Medicaid Services (CMS) has proposed removing colorectal cancer (CRC) screening from Medicare Advantage Star Ratings. Evidence from other quality programs suggests that performance can decline once financial incentives are withdrawn. We used the CRC-AIM microsimulation model to estimate the lifetime clinical and economic effects of reduced screening participation in a population the size of current Medicare Advantage enrollment (35.2 million). A sustained 1% relative reduction in screening participation was projected to result in 2.6% more CRC cases, 3.0% more CRC deaths, and $1.57 billion in additional treatment expenditures. Removing the measure could slow recent progress in CRC incidence and mortality. These findings may inform public comment on the proposed rule.",
+   "source": "medrxiv"
+  },
+  {
+   "uid": "medrxiv:10.64898/2026.12.18.26370753",
+   "title": "Costs of a treatment decision algorithm-based approach for paediatric tuberculosis in Mozambique and Zambia",
+   "url": "https://www.medrxiv.org/content/10.64898/2026.12.18.26370753v1",
+   "authors": [
+    "Lesa, C.",
+    "Manjate, J. N.",
+    "Morton, K.",
+    "Mafirakureva, N.",
+    "Nhassengo, P.",
+    "Mubanga, A.",
+    "Jose, B.",
+    "Chabala, C.",
+    "Marcy, O.",
+    "Khosa, C.",
+    "Dodd, P.",
+    "d'Elbee, M."
+   ],
+   "label": "medRxiv doi:10.64898/2026.12.18.26370753 v1",
+   "primary_category": "health economics",
+   "date": "2026-12-21",
+   "summary": {
+    "one_liner": "A cost study of a treatment decision algorithm (TDA), with and without a short tuberculosis treatment regimen, for children with presumptive TB across 57 facilities in 8 districts in Mozambique and Zambia, using ingredient-based and time-and-motion costing in 2026 US dollars.",
+    "plain": "Children who may have tuberculosis are hard to diagnose, so health workers need a step-by-step decision guide for deciding who to treat. This study, part of the Decide-TB trial, estimated what it costs to deliver child TB care using that guide, with and without a shorter treatment course, in clinics across two southern African countries. The authors found that the cost per child treated was roughly similar with the guide, and somewhat lower when a short regimen was also used; most of the money came from outside donors, mainly for drugs.",
+    "why": "Decisions about how to scale up child TB care depend on whether new diagnostic and treatment guidance is affordable, so this cost data speaks directly to national rollout planning. The text reports only the cost ranges and funding shares; it does not show health outcomes or cost-effectiveness, so it cannot say whether the approach is good value overall.",
+    "background": "- Tuberculosis (TB) is a bacterial infection, mainly of the lungs, that is treated with several months of antibiotics.\n- Children, especially under 10, are harder to diagnose because they often cannot produce sputum samples for standard tests.\n- A treatment decision algorithm (TDA) is a structured flowchart that helps clinicians decide whether to start TB treatment based on symptoms and tests.\n- A short-treatment regimen (STR) is a shorter course of TB drugs, used here for children with non-severe disease.\n- The World Health Organization conditionally recommended TDAs for children with presumptive TB in 2022.\n- Costing methods: \"ingredient-based\" means adding up each input (drugs, staff time, supplies); \"time-and-motion\" means timing how long staff spend on each task.\n- \"Cost per child treated\" is the total spending divided by children treated; \"external funding\" means money from donors rather than national budgets.",
+    "difficulty": "intermediate",
+    "ai": true
+   },
+   "abstract": "ABSTRACT Background Treatment decision algorithms (TDA) have been conditionally recommended by the World Health Organization since 2022 for children <10 years with presumptive tuberculosis. Evidence on costs and cost-effectiveness of TDAs remains limited. We assessed costs of implementing a comprehensive TDA-based approach, including short-treatment regimen (STR) for children with non-severe tuberculosis, at decentralised healthcare levels in Mozambique and Zambia. Methods As part of the Decide-TB trial (NCT06593080), we collected data in 57 facilities delivering child TB services in 8 districts across both countries. Unit costs were estimated in 2026 US dollars using an ingredient-based costing methodology incorporating a time-and-motion study, and disaggregated by funding source. Results Across all healthcare levels, for Mozambique and Zambia respectively, cost per child treated for TB ranged between US$113.78-US$138.53 and US$121.39-US$153.15 in the standard-of care, US$119.09-US$142.93 and US$122.04-US$148.26 with TDAs, US$103.40-US$126.99 and US$107.02-US$132.21 with both TDAs and STR. Funding sources were largely external, accounting for 76%-90% of total cost per child treated for TB, driven by drug costs, followed by medical supplies. Conclusion Routine use of TDAs may not substantially increase cost per child treated for tuberculosis. Heavy reliance on external funding should be accounted for in financial planning to integrate TDAs in national scale-up strategies.",
+   "source": "medrxiv"
+  },
   {
    "uid": "medrxiv:10.64898/2026.12.14.26370493",
    "title": "Progress Towards Sustainable Development Goal 3 in Ghana: Analysis of Maternal, Neonatal and Child Health Indicators, 2019-2023",
@@ -17,12 +75,12 @@
    "primary_category": "public and global health",
    "date": "2026-12-20",
    "summary": {
-    "one_liner": "A descriptive analysis of Ghana's 2019–2023 routine health-ministry data on maternal, newborn, under-5, malaria, midwife-density and stunting indicators, benchmarked against WHO targets and SDG 3 thresholds, with a focus on regional inequality.",
-    "plain": "This paper looks at whether Ghana is making progress on the United Nations goal of better health for mothers, newborns and young children. The authors used the government's own yearly health reports from 2019 to 2023 and compared national and regional figures against international targets. They found that national averages often hid large differences between regions, and that some regions moved in the opposite direction from the country as a whole.",
-    "why": "It shows how a single national average can look like steady progress while some regions lag or get worse, which matters for any goal that promises to \"leave no one behind.\" The paper is descriptive and relies on routine government reports, so its conclusions about cause are limited; it mainly points to where monitoring should be improved.",
+    "ai": true,
     "background": "- SDG 3 is the UN Sustainable Development Goal for good health and well-being, with targets to 2030.\n- Maternal mortality: deaths of women during pregnancy or childbirth, counted per 100,000 live births.\n- Neonatal and under-5 mortality: deaths of newborns (first 28 days) and children under five, per 1,000 live births.\n- Skilled birth attendance: share of births assisted by trained health workers; WHO's aspirational target is 90%.\n- Case-fatality: the share of people with a disease who die from it.\n- Stunting: being too short for one's age due to chronic undernutrition.\n- Regional disaggregation: splitting national figures by region to see differences; Ghana created six new regions during this period, which complicates comparisons over time.\n- Routine reporting: data collected through ordinary administrative health systems rather than dedicated surveys.",
     "difficulty": "intermediate",
-    "ai": true
+    "one_liner": "A descriptive analysis of Ghana's 2019–2023 routine health-ministry data on maternal, newborn, under-5, malaria, midwife-density and stunting indicators, benchmarked against WHO targets and SDG 3 thresholds, with a focus on regional inequality.",
+    "plain": "This paper looks at whether Ghana is making progress on the United Nations goal of better health for mothers, newborns and young children. The authors used the government's own yearly health reports from 2019 to 2023 and compared national and regional figures against international targets. They found that national averages often hid large differences between regions, and that some regions moved in the opposite direction from the country as a whole.",
+    "why": "It shows how a single national average can look like steady progress while some regions lag or get worse, which matters for any goal that promises to \"leave no one behind.\" The paper is descriptive and relies on routine government reports, so its conclusions about cause are limited; it mainly points to where monitoring should be improved."
    },
    "abstract": "The reduction of maternal, adolescent, and child mortality remains one of the most closely watched markers of health system performance worldwide, and it sits at the centre of Sustainable Development Goal (SDG) 3. This study compared institutional maternal, neonatal, and under-5 mortality; skilled birth attendance; malaria case-fatality; midwifery density; and childhood stunting, sourced from Ghana's Ministry of Health Holistic Assessment Reports, against WHO benchmarks and SDG 3.1/3.2 thresholds. Skilled birth attendance rose from 61.7% to a 2021 peak of 66.5% before declining to 64.2% by 2023, with no region approaching WHO's 90% target. Institutional maternal mortality showed no consistent decline (96.8[-&gt;]89.2 per 100,000 live births), remaining far above the SDG 3.1 threshold of < 70, though twelve of sixteen regions improved. Neonatal mortality declined fairly consistently (6.62[-&gt;]4.94 per 1,000 live births) with narrowing regional dispersion by 2023, whereas under-5 mortality showed no net national improvement and persistently high regional inequality. Malaria case-fatality roughly halved nationally, yet regional dispersion more than doubled, with one region deteriorating sharply against the broader trend. Midwife density appeared to more than double from 2019 to 2021, though this coincided with the first disaggregated reporting of six newly created regions, complicating causal interpretation. Stunting declined most consistently of all indicators (>50% reduction) without narrowing regional inequality. Across nearly every indicator, national aggregates masked substantial and often divergent regional trajectories, with Greater Accra and Ashanti recurrently underperforming despite concentrated health infrastructure, while several newly created regions showed data limitations affecting interpretation. These findings suggest Ghana's aggregate progress toward SDG 3 obscures persistent, indicator-specific regional inequities that routine national reporting, as currently structured, is not structured to capture. This underscores the need for disaggregated, equity-focused monitoring frameworks to achieve the SDG's \"leave no one behind\" principle by 2030.",
    "source": "medrxiv"
@@ -54,12 +112,12 @@
    "primary_category": "public and global health",
    "date": "2026-12-20",
    "summary": {
-    "one_liner": "A cross-sectional analysis of 10,709 adults aged 40+ in Nepal, Peru and Uganda finds that spirometry-confirmed COPD, mostly undiagnosed, raises estimated multimorbidity prevalence and is linked to lower EQ-5D health-status scores.",
-    "plain": "Chronic obstructive pulmonary disease (COPD) is a lung disease that often goes unrecognised in poorer countries. This study used breathing tests in adults over 40 in Nepal, Peru and Uganda to find people with COPD, and compared them with what people reported about their own health. Most people with COPD on the breathing test had never been told they had it, and counting them raised the share of people with several long-term conditions.",
-    "why": "Health surveys that rely on what people say about their diagnoses may miss a common lung disease, which can distort how common multiple long-term conditions appear and how much they affect quality of life. The findings suggest better lung testing could matter for planning care in low- and middle-income countries, though the text does not show what interventions would follow.",
+    "ai": true,
     "background": "- COPD: a long-term lung disease causing breathlessness, usually linked to smoking or smoke exposure, including indoor cooking smoke.\n- Spirometry: a breathing test that measures how much air a person can blow out and how fast; a post-bronchodilator version is taken after an inhaled medicine that opens airways, and is used to confirm COPD.\n- Multimorbidity: having two or more long-term conditions at once, such as diabetes, arthritis, or high blood pressure.\n- Undiagnosed COPD: confirmed by the breathing test but never reported by the person as a diagnosis.\n- EQ-5D: a standard questionnaire scoring self-rated health and quality of life.\n- Cross-sectional: data collected at a single point in time, so it shows association, not cause.\n- Global south: a loose term for lower- and middle-income regions.",
     "difficulty": "intermediate",
-    "ai": true
+    "one_liner": "A cross-sectional analysis of 10,709 adults aged 40+ in Nepal, Peru and Uganda finds that spirometry-confirmed COPD, mostly undiagnosed, raises estimated multimorbidity prevalence and is linked to lower EQ-5D health-status scores.",
+    "plain": "Chronic obstructive pulmonary disease (COPD) is a lung disease that often goes unrecognised in poorer countries. This study used breathing tests in adults over 40 in Nepal, Peru and Uganda to find people with COPD, and compared them with what people reported about their own health. Most people with COPD on the breathing test had never been told they had it, and counting them raised the share of people with several long-term conditions.",
+    "why": "Health surveys that rely on what people say about their diagnoses may miss a common lung disease, which can distort how common multiple long-term conditions appear and how much they affect quality of life. The findings suggest better lung testing could matter for planning care in low- and middle-income countries, though the text does not show what interventions would follow."
    },
    "abstract": "IntroductionChronic obstructive pulmonary disease (COPD) often remains undiagnosed in the global south. Studies relying on self-reported COPD therefore likely underestimate the prevalence of multimorbidity and obscure the impact of COPD. We set out to estimate the prevalence and cooccurrence of other long-term conditions with COPD, quantify how incorporating spirometry-defined COPD alters multimorbidity prevalence, and examine associations between undiagnosed COPD and health-status. MethodsWe conducted a cross-sectional analysis of 10,709 adults aged [&ge;]40 years from Nepal, Peru and Uganda. Long-term conditions were self-reported, with multimorbidity defined as [&ge;]2 conditions. COPD was defined using quality-assured post-bronchodilator spirometry. Undiagnosed COPD was defined as spirometry-confirmed COPD without self-report. We report prevalence estimates and associations with health status examined using regression models. ResultsThe prevalence of multimorbidity based on self-reported long-term conditions was 6.9%(95%CI6.4-7.3). Among participants with spirometry-defined COPD(n=995), 95% had no prior diagnosis and were classified as having undiagnosed COPD. Replacing self-reported COPD with spirometry-defined COPD increased the prevalence of multimorbidity to 8.4%(95%CI7.8-8.9). Participants with undiagnosed COPD compared to those without COPD had lower EQ-5D scores overall, including among those with co-occurring arthritis, diabetes, and hypertension (p<0.05). Incorporating spirometry-defined COPD increased the prevalence of respiratory comorbidity across cardiometabolic conditions. ConclusionsUndiagnosed COPD alters multimorbidity estimates and is embedded within cardiometabolic disease in global south populations. Reliance on self-reported COPD underestimates both the prevalence of multimorbidity and the impact of COPD on quality of life. Improved detection of COPD is important for accurately characterising and managing multimorbidity in resource-constrained settings.",
    "source": "medrxiv"
@@ -1520,52 +1578,6 @@
     "why": "The study suggests that crowdfunding records can show gaps in what public healthcare covers for a specific patient group. The authors report that smaller funding targets were linked to success, while the links for city residence and inhaler purchases were only slightly above the threshold of statistical significance, so these should be treated as tentative."
    },
    "abstract": "Medical crowdfunding allows for funding for needs not covered by the local healthcare system. We aimed to characterize the crowdfunding campaigns for the needs of Polish individuals with cystic fibrosis (CF). In our study, we analyzed data from a leading medical crowdfunding webpage in Poland, focusing on campaigns for individual medical needs initiated between 2009 and 2017. We characterized the features of individuals with CF and the declared goals for which the funds from the online campaigns were intended. Of all 2,656 campaigns, 96 (3.6%) were related to individuals with CF. Approximately two-thirds of these campaigns reached their target amount. Individuals with CF primarily raised funds to cover treatment costs, medical equipment, and entertainment. The successful collection had a significantly lower financial target than unsuccessful campaigns. If the receivers were living in a city or fundraising to gather funds for an inhaler, these were also associated with the campaign's success. However, these associations were slightly above the threshold of statistical significance. Crowdfunding campaigns can be an effective funding source for the needs of patients with CF that are not covered by the public healthcare system. Analyzing crowdfunding efforts for specific patient groups can help reveal their unmet health needs.",
-   "source": "medrxiv"
-  },
-  {
-   "uid": "medrxiv:10.64898/2026.11.16.26368245",
-   "title": "Does educational attainment change the association between meat intake and obesity? A case-study from urban Brazil.",
-   "url": "https://www.medrxiv.org/content/10.64898/2026.11.16.26368245v1",
-   "authors": [
-    "Laurentino, J.",
-    "Palmeira, P.",
-    "Levasseur, P."
-   ],
-   "label": "medRxiv doi:10.64898/2026.11.16.26368245 v1",
-   "primary_category": "health economics",
-   "date": "2026-11-20",
-   "summary": {
-    "ai": true,
-    "background": "- Cross-sectional survey: data collected from many households at one point in each year, showing associations rather than cause and effect.\n- Body mass index (BMI): a weight-to-height measure used to classify obesity.\n- Multivariate estimates: statistical models that adjust for other factors (such as age or income) at the same time.\n- Effect modification: when the link between two things (meat intake and obesity) differs depending on a third factor (education).\n- Meat substitution: what people eat instead of meat, here sweets and ready-to-eat meals.\n- Ultra-processed/ready-to-eat foods: packaged, convenience foods that are often high in fat, sugar, or salt.\n- Middle-income country: a nation with moderate average income but large gaps between rich and poor.",
-    "difficulty": "intermediate",
-    "one_liner": "A cross-sectional study of household surveys from 27 Brazilian state capitals (2018–2023) examining whether education level modifies the association between previous-day meat intake and BMI/obesity, with meat-substitution patterns as a possible explanation.",
-    "plain": "Brazil eats and produces a lot of meat, and some policymakers want to cut meat production and consumption for climate and health reasons. This study asks whether such cuts would help or hurt health across different groups, using yearly household surveys from Brazil's capital cities. The authors report that among better-educated people, not eating meat the day before was linked to lower body weight and obesity risk, while among less-educated people, eating meat was linked to lower weight gain, with meat more often replaced by sweets and ready-to-eat meals in that group.",
-    "why": "It bears on whether market or dietary regulation aimed at health and climate has uneven effects across income and education groups. The text is a single observational study, so its associations do not establish that meat causes lower obesity, and the authors' policy conclusion is a suggestion rather than a tested result."
-   },
-   "abstract": "Brazil is one of the higher meat producer and consumer worldwide. Recently, the sustainability of the meat market is questioned on regard to its high contribution to climate change and public health concerns such as obesity. Hence, further public policies are likely to regulate the meat market and simultaneously reduce meat production and consumption. However, in the context of middle-income countries marked by strong inequalities such as Brazil, the nutritional effect of such market regulation is uncertain. Indeed, one can hypothesize that meat intake plays a protective role against poor nutritious food intake and weight gain among underprivileged settings. To test this hypothesis, this study analyzes household cross-sectional yearly surveys collected from 2018 to 2023 in the 27 Brazilian State capitals. As expected, multivariate estimates show education-specific associations between meat intake and obesity. Among the most educated individuals, declaring not consuming any meat the previous day before the survey is associated with lower body mass index (BMI) and obesity risk, as observed in previous epidemiological studies. By contrast, declaring consuming meat the previous day before the survey appears to be protective against weight gain among poorly educated individuals. We also observe education-specific meat substitution behaviors that help explain these findings. In facts, meat is more likely to be replaced by sweets and ready-to-eat meals among poorly educated individuals compared to more educated ones. We conclude that, everything being equals, meat market regulation policy might worsen public health concerns for under-privileged individuals. Important investments in the education sector and anti-poverty programs are thus needed to limit the raise of nutritional inequalities.",
-   "source": "medrxiv"
-  },
-  {
-   "uid": "medrxiv:10.64898/2026.11.17.26368197",
-   "title": "Determinants of Tuberculosis Diagnosis Delays among Patients Attending Public Health Facility of Metekel Zone, Northwest Ethiopia, 2024 unmatched Case-Control Study",
-   "url": "https://www.medrxiv.org/content/10.64898/2026.11.17.26368197v1",
-   "authors": [
-    "Denat, A. T.",
-    "Burusso, A. B.",
-    "Yimenu, T. N."
-   ],
-   "label": "medRxiv doi:10.64898/2026.11.17.26368197 v1",
-   "primary_category": "public and global health",
-   "date": "2026-11-20",
-   "summary": {
-    "ai": true,
-    "background": "- Tuberculosis (TB): a bacterial infection, mainly of the lungs, that spreads through coughing and breathing.\n- Diagnosis delay: time between first symptoms and the start of proper TB diagnosis; the paper's exact cut-off for \"delay\" is not stated in the text provided.\n- Case-control study: compares people with an outcome (cases, here delayed diagnosis) with people without it (controls) and looks back at what differed between the groups.\n- Unmatched: cases and controls were chosen without pairing them on specific traits.\n- Logistic regression: a statistical method that estimates how strongly each factor is linked to the outcome; \"AOR\" (adjusted odds ratio) above 1 means higher odds of delay after accounting for other factors; the 95% CI gives the range of uncertainty.\n- Metekel Zone: an administrative area in Northwest Ethiopia.",
-    "difficulty": "intermediate",
-    "one_liner": "An unmatched case-control study of 210 tuberculosis patients in Metekel Zone, Northwest Ethiopia (2023 data collection), identifying factors associated with delayed TB diagnosis: longer travel distance, rural residence, prior visits to holy water or traditional medicine, and poor TB knowledge.",
-    "plain": "Tuberculosis (TB) is a lung infection that spreads through the air, and it is harder to control when people are diagnosed late. This study looked at 210 TB patients at public clinics in one zone of Ethiopia to find out what made diagnosis take longer. It found that living in a rural area, travelling more than 10 km to a health facility, going first to holy water or traditional healers, and having poor knowledge about TB were each linked with a longer delay.",
-    "why": "Diagnosis delay keeps TB spreading and raises the risk of severe illness and death, so knowing which barriers matter can guide local services. The study is a single small local survey, and its findings are associations rather than proof of cause, so they should be read as pointers for local action rather than settled results."
-   },
-   "abstract": "Background: Tuberculosis Diagnosis delays among tuberculosis patients can worsen infection transmission, disease severity, and mortality risk. Identifying factors influencing delays is crucial due to its persistence across healthcare levels and communities. The study identify determinants of tuberculosis diagnosis delay among patients attending public health facility of Metekel zone, Northwest Ethiopia:2023 Methods: An unmatched case-control study was conducted in Metekel zone health facilities from March to April 2023, involving 210 tuberculosis patients (103 cases, 107 controls) selected through systematic sampling. Data collected through structured questionnaires and STATA used for analysis, including bi-variable and multi-variable logistic regressions. Variables with p-value < 0.25 in bi-variable analysis were included in the final model after checking model fitness and multicollinearity. Results: Overall, 210 tuberculosis patients were included in the study. The following independent variables were associated diagnosis delay of tuberculosis: TB patients who travel greater than 10km (AOR: 2.941, (95 % CI: 1.509, 5.731); TB patients who are living at rural area (AOR: 4.135, 95 % CI :1.759, 9.723); TB patients who prior visit in holly-water and traditional medicine [AOR: 2.978, (95% CI: 1.292, 6.863); poor knowledge about TB [AOR: 2.826, (95% CI: 1.404, 5.687)]. Conclusion: Tuberculosis diagnosis delay is a major challenge to eliminate tuberculosis by breaking the chain of transmission. This study can be attributed to factors including place of residence being rural, poor knowledge about tuberculosis, non-health facility initial actions upon symptom onset, and far distance to health institutions. Recognizing these determinants helps in identifying and addressing barriers inhibiting early diagnosis, potentially improving healthcare access and promoting more timely diagnosis and treatment for tuberculosis patients.",
    "source": "medrxiv"
   }
  ]

@@ -1,7 +1,50 @@
 {
  "slug": "security-cryptography",
- "updated": "2026-12-20",
+ "updated": "2026-12-21",
  "papers": [
+  {
+   "uid": "arxiv:2612.30440",
+   "title": "Parallel Composition of Quantum Differential Privacy: The Role of Measurement Restrictions",
+   "url": "https://arxiv.org/abs/2612.30440",
+   "authors": [
+    "Ji Guan",
+    "Yecheng Qin"
+   ],
+   "label": "arXiv:2612.30440v1",
+   "primary_category": "quant-ph",
+   "date": "2026-12-21",
+   "summary": {
+    "one_liner": "The paper studies whether the classical parallel composition rule for differential privacy (the joint guarantee of independent mechanisms on disjoint data equals the weakest component) holds for quantum channels, using the full privacy profile and Aaronson-Rothblum neighboring states.",
+    "plain": "Differential privacy is a way of bounding how much a system's output can reveal about any single record in its data. This paper asks whether a familiar rule for combining such systems still works when the systems are quantum, where their inputs can be entangled and outputs can be measured jointly. The authors find that the rule holds for many restricted kinds of joint measurement, but fails for unrestricted global measurements, even for two copies of a simple noisy channel.",
+    "why": "Quantum analogues of privacy guarantees matter as quantum data processing develops, and the paper shows precisely which measurement restrictions keep the classical composition rule intact. The text gives explicit conditions (for example, a bound tied to pure-privacy factors, and the depolarizing-channel threshold p at least 2/3) but its broader significance for applications is not established in the text.",
+    "background": "- Differential privacy: a guarantee that outputs change only slightly when one record in the data changes, measured by parameters epsilon and delta.\n- Parallel composition: combining mechanisms on disjoint data; classically the overall guarantee is the weakest component's guarantee.\n- Quantum channel: a physical process mapping quantum states to quantum states; the depolarizing channel replaces a state with noise at rate p.\n- Entanglement: correlations between quantum systems that have no classical counterpart; entangled inputs can break naive composition.\n- Measurement classes: product (separate) measurements, LOCC (local operations with classical communication), separable and PPT measurements, and unrestricted global measurements.\n- Semidefinite programs: optimization problems over matrices, used here to compute the exact privacy profile.\n- Privacy profile: a curve capturing pure and approximate privacy together.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Parallel composition is a basic principle of classical differential privacy: mechanisms acting on disjoint parts of a dataset admit a joint guarantee that is exactly as strong as the weakest component. For quantum channels, independently acting components may receive entangled inputs, and their outputs may be read by collective measurements, so whether the classical maximum rule survives is not clear. We study this question under Aaronson and Rothblum's local-operation notion of neighboring states, a natural quantum extension of classical single-record adjacency, and use the full privacy profile, which captures pure and approximate quantum differential privacy at once. When the changed input register is a qubit, we characterize the profile exactly through semidefinite programs on two-dimensional subspaces of the unchanged registers, with dual certificates that verify privacy without searching over inputs. We prove that the entire profile obeys the maximum rule against product, LOCC, separable, and PPT measurements for arbitrary entangled inputs and with no privacy assumption. In particular, the composite is exactly as pure-private as its least private component. Against unrestricted global measurements, the rule fails even for two copies of the depolarizing channel with parameter $1/5$. We bound the loss by an explicit factor determined by the pure-privacy factors of the unchanged channels, and recover the maximum rule whenever these factors are at most $2$, which for depolarizing channels is exactly the entanglement-breaking regime $p\\geq2/3$. At $\\varepsilon=0$, the privacy profile is the dual of a quantum transport norm on states. We compute this dual via four-dimensional semidefinite programs, and the norm contracts under every tensor product of qubit channels by a coefficient we determine exactly, which sharpens a recent condition for noisy circuits to forget their input.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.30286",
+   "title": "How Informative Are Distribution-Based Decentralization Metrics? Certificates under Capping and Attribution Uncertainty",
+   "url": "https://arxiv.org/abs/2612.30286",
+   "authors": [
+    "Sebastian M\\\"uller"
+   ],
+   "label": "arXiv:2612.30286v1",
+   "primary_category": "cs.CR",
+   "date": "2026-12-21",
+   "summary": {
+    "one_liner": "The paper gives interval \"certificates\" for distribution-based blockchain decentralization metrics (such as HHI, Gini, and Shannon entropy) that account for capped observations of small holdings and uncertain mapping from addresses to controllers, via merge and shift models.",
+    "plain": "Measures of how decentralized a blockchain is are usually computed from how tokens or stake are spread across addresses. But addresses can be hidden or grouped unclearly, and small holdings are often left out of the data, so the true answer is uncertain. The authors compute the range of metric values that stay consistent with the data under stated assumptions, and show which conclusions survive that uncertainty.",
+    "why": "Comparisons of decentralization between chains or over time are often made from single numbers that depend on unrecorded or ambiguous data. The paper gives a way to check which of those comparisons the data actually support, and it illustrates this with Bitcoin and Ethereum data and with published measurements.",
+    "background": "- Blockchain \"stake\" or \"tokens\": the resources that give an address influence over the network.\n- Decentralization metric: a single number summarizing how concentrated those resources are (e.g., Herfindahl–Hirschman index, Gini coefficient, Shannon entropy).\n- Capping: only the largest holdings are visible, so the small ones are unknown.\n- Attribution: deciding which real controller (person or entity) is behind each address; one controller may use many addresses, and one address may hold for several controllers.\n- Interval: a range of possible values rather than one exact figure.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Blockchain decentralization is often assessed from the distribution of tokens or stake across addresses or validators. We call these recorded identifiers \\emph{labels} and the entities controlling their resources \\emph{controllers}. The records may omit small holdings, different labels may share a controller, and a single label may hold resources for multiple controllers. Which conclusions about decentralization remain valid despite these uncertainties? We report a \\emph{certificate}: an interval containing all metric values compatible with the observations and natural models on the controllers. Our bounds combine uncertainty from observing only the largest holdings (\\emph{capping}) with uncertainty about their controllers (\\emph{attribution}). \\emph{Merge} models labels with a common controller by combining their holdings. \\emph{Shift} also permits partial reassignment; both models bound the fraction of resource reassigned. We derive sharp intervals and conservative bounds for distribution-based decentralization metrics and illustrate their sensitivity to the assumptions about omitted holdings and controller attribution. For power-sum metrics, including the Herfindahl--Hirschman index, uncertainty due to capping vanishes as the omitted mass decreases, while Gini and Shannon entropy can retain wide intervals even with a small omitted mass. We illustrate the framework with Bitcoin and Ethereum data and revisit comparisons based on published blockchain measurements. These examples show how assumptions about omitted holdings and controller attribution determine which decentralization conclusions the data support.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.27818",
    "title": "FlexShark: Maliciously Secure Mixed-Bitwidth Transformer Inference with Efficient Modulus Conversion",
@@ -748,56 +791,6 @@
     "why": "Intrusion detection systems that are hard to interpret are harder for operators to trust and check, so pairing high accuracy with explanations speaks to a practical concern for connected devices and virtual platforms. The text does not show how these results hold up in real deployments, and the datasets are benchmarks, so real-world performance remains unclear."
    },
    "abstract": "The MoT virtual environment, called the Metaverse of Things (MoT), combines machine learning (ML) and Internet of Things (IoT) to offer significant business opportunities in various sectors such as entertainment, healthcare, and education. In addition to its benefits, the MoT poses risks to privacy and security through unauthorized access, which threatens trustworthiness. While traditional intrusion detection systems (IDS) exist to handle this challenge, they struggle with high-dimensional data and poor interpretability. To address this challenge, the research conducted a thorough analysis of different ML models and proposed the optimal model to secure the MoT environment. The research employed explainable artificial intelligence (XAI) to identify the most effective features that contributed to optimal model selection. The research presented an optimal framework combining ML and XAI to safeguard MoT networks from the most recent cyberthreats. The research used three advanced benchmark security datasets: ToN-IoT, CIC-IoT-2023, and BoT-IoT, to examine the XAI-based intrusion detection framework. The XAI-based intrusion detection framework achieved 99.83% accuracy on ToN-IoT and 96.45% on CIC-IoT-2023 using the XGBoost model. On the BoT-IoT dataset, the Random Forest (RF) and Extra Trees (ET) classifiers reached 99.99% accuracy. The Shapley Additive Explanations (SHAP) and Local Interpretable Model-Agnostic Explanations (LIME) techniques used for XAI further enhanced feature relevance and user confidence in the optimal model.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.25663",
-   "title": "Correctable Enrollment and One-Transaction Seed Proofs for Ethereum's Post-Quantum Transition",
-   "url": "https://arxiv.org/abs/2611.25663v1",
-   "authors": [
-    "Xin Jin",
-    "Maximillian Liao",
-    "Handong Chen",
-    "Yi Nancy Li",
-    "Junyu Liu"
-   ],
-   "label": "arXiv:2611.25663v1",
-   "primary_category": "cs.CR",
-   "date": "2026-11-20",
-   "summary": {
-    "ai": true,
-    "background": "- Public-key cryptography: a private key signs transactions; the matching public key is visible on-chain.\n- Shor's algorithm: a hypothetical quantum method that can derive a private key from a public key for elliptic-curve schemes like ECDSA.\n- Post-quantum / hash-based signatures: signature schemes believed to resist quantum attacks, relying on hash functions.\n- Zero-knowledge proof (STARK): a way to prove a statement, such as knowing a wallet's seed phrase, without revealing the phrase.\n- BIP-39 seed phrase: the list of words from which a crypto wallet derives its keys.\n- Mempool, block builder, and fee cap: the pool of pending transactions, the party that orders them into blocks, and the maximum fee a sender will pay.\n- Finalized checkpoint: a point in the chain that is treated as irreversible under Ethereum's consensus rules.",
-    "difficulty": "research-level",
-    "one_liner": "A proposed Ethereum migration from elliptic-curve signatures to hash-based post-quantum keys, combining a correctable enrollment window, a zero-knowledge seed-phrase proof that binds each new key to a nonce and fee cap, and a validator switch at a finalized checkpoint, with a Go-Ethereum and Lean client implementation and simulation.",
-    "plain": "Ethereum accounts are secured by signatures that a future quantum computer running Shor's algorithm could use to recover private keys from public keys already on the chain. This paper proposes a way to move every account to quantum-resistant keys before that happens, without waiting for thefts to appear. Owners first register a new key using their existing signature, can correct it later by proving they hold their wallet's recovery phrase without revealing it, and unregistered accounts can still be recovered that way.",
-    "why": "Ethereum holds a large amount of value, and the paper argues that a quiet quantum machine could already be a threat, so a migration plan that does not depend on visible theft is the relevant question. The reported results are simulation and prototype numbers (proof size about 190 KB, median generation 111 s on a laptop, a simulated 29.4-day migration if enrollment happens before retirement); whether these hold on the real network is not established by the text."
-   },
-   "abstract": "A quantum computer running Shor's algorithm can extract the private key of every Ethereum account whose public key is published, and accounts exposed by their own transactions hold 54.6% of execution-layer ETH. As the first such machine may stay secret, a migration cannot wait for visible thefts, and once keys are extractable, legacy signatures no longer tell owners from attackers. We design a migration in which owners enroll post-quantum keys cheaply with their existing signatures before ECDSA is retired at a scheduled time, while a zero-knowledge proof of the wallet's BIP-39 seed can correct any such enrollment until a common deadline afterward; an account nobody enrolled stays frozen and recoverable by seed proof without a deadline. Each proof binds the new key, a nonce and a fee cap, so neither a paying sponsor nor a reordering block builder can redirect or replay it. Validators switch to hash-based keys first, at a finalized checkpoint and under a stated bound on the attacker's voting power. We prove the account guarantees under explicit assumptions, model-check the rules, and implement the design in go-ethereum and a Lean consensus client. A three-layer recursive hash-based STARK yields a seed proof of about 190 KB that fits one transaction, verifies in 38 ms and takes a median of 111 s to generate on a laptop; four proofs aggregate into one. In a ten-node simulation with mainnet-derived accounts and fee demand, block space rather than proving sets the duration: the 4.45 million accounts with at least 0.1 ETH would migrate in 29.4 days if all enroll before ECDSA is retired and in 235 days if all recover after it in batches of four. In a mass enrollment, an enrollment waits a median of 19.1 minutes in the public mempool, longer than published estimates for a fast quantum computer to extract its key, so owners with a seed and an unexposed key should migrate by seed proof.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.25664",
-   "title": "GPU-Accelerated Secure Inference for Drug--Target Interaction Prediction",
-   "url": "https://arxiv.org/abs/2611.25664v1",
-   "authors": [
-    "Sikha Pentyala",
-    "Steven Golob",
-    "Daniil Filienko",
-    "Ming-Chun Kao",
-    "Martine De Cock"
-   ],
-   "label": "arXiv:2611.25664v1",
-   "primary_category": "cs.CR",
-   "date": "2026-11-20",
-   "summary": {
-    "ai": true,
-    "background": "- Drug-target interaction (DTI): predicting whether and how strongly a drug molecule binds a protein target.\n- Secure multiparty computation (MPC): a way for several parties to compute a result on combined data while keeping each party's input hidden.\n- Secret sharing: splitting a value into random-looking pieces held by different servers so that no single piece reveals it.\n- Additive secret sharing: a simple splitting scheme where pieces add up to the secret; cheap for linear operations such as matrix multiplication.\n- Function secret sharing: a more specialized technique for computing non-linear functions (such as comparisons) on shared values with less communication.\n- Non-linear operations: steps like comparisons and activation functions; they are the main communication bottleneck in secure inference.\n- GPU and CUDA kernel: a graphics processor used for parallel computing; a custom CUDA kernel is hand-written code run on it.\n- iDASH: an annual biomedical privacy and security competition.",
-    "difficulty": "research-level",
-    "one_liner": "A GPU-accelerated two-party secure inference system for drug-target interaction prediction, combining an MPC-friendly model (SlimDTA) with additive and function secret sharing and a custom CUDA comparison kernel, submitted to Track III of the iDASH 2026 competition.",
-    "plain": "Drug companies want to use AI to screen candidate drugs for how well they bind to targets, but the candidate molecules are valuable secrets. This paper describes a way to run such a prediction so that two cooperating servers compute the answer without either one seeing the drug. The authors report that their system won first place in the competition, runs in under 10 milliseconds per prediction on average, and matches the ordinary (unprotected) model's output to within 0.02%.",
-    "why": "Private AI predictions that are fast enough to use in practice could let companies share or screen sensitive compounds without exposing them. The text reports a competition result and speed figures, but it does not show how the approach would perform outside this benchmark setup."
-   },
-   "abstract": "Deep learning models that predict drug--target interactions (DTI) can speed up drug discovery, but the candidate drugs they score are valuable intellectual property that their owners cannot reveal. Secure multiparty computation (MPC) lets two servers compute a prediction on a secret-shared drug, without either server learning the drug. However, secure inference of deep models is slow. Non-linear operations require communication between the servers, and MPC arithmetic does not map naturally to GPUs. In this paper, we present our solution to Track~III of the iDASH 2026 privacy and security competition, which asked for fast two-party secure DTI inference on GPUs. Our solution is built on the co-design of MPC-friendly models and MPC protocols. On the model side, we design SlimDTA, a DTI model that reduces the operations on the secret drug, and in particular the non-linear operations that require communication. On the protocol side, we build a GPU framework that evaluates the linear layers with additive secret sharing and the non-linear layers with function secret sharing, including a custom CUDA kernel for the comparisons. Our solution won first place in the competition, at under 10,ms per prediction on average, and its secure predictions match the plaintext model to within 0.02%.",
    "source": "arxiv"
   }
  ]

@@ -1,7 +1,50 @@
 {
  "slug": "dynamical-systems",
- "updated": "2026-12-20",
+ "updated": "2026-12-21",
  "papers": [
+  {
+   "uid": "arxiv:2612.30108",
+   "title": "The r-neutralized entropy formula for endomorphisms",
+   "url": "https://arxiv.org/abs/2612.30108",
+   "authors": [
+    "Yupeng Zhu"
+   ],
+   "label": "arXiv:2612.30108v1",
+   "primary_category": "math.DS",
+   "date": "2026-12-21",
+   "summary": {
+    "one_liner": "The paper proves an r-neutralized entropy formula for C^2 endomorphisms, first for invariant measures of expanding maps and then for hyperbolic invariant measures of general non-degenerate endomorphisms, extending a Dong–Qiao result from diffeomorphisms to the non-invertible case.",
+    "plain": "The paper studies how randomness and local geometry are measured for smooth maps that cannot be run backwards, such as expanding maps. It shows that, for typical points under certain invariant measures, a quantity called the r-neutralized local entropy equals the local metric entropy plus r times the pointwise dimension. The authors prove this first for expanding maps and then for a broader class of hyperbolic measures, using a local product structure that holds up to subexponential error.",
+    "why": "The result carries an earlier formula for invertible systems (diffeomorphisms) over to maps that are not invertible, which is a natural step in the entropy-and-dimension theory of smooth dynamics. The text does not say what applications it may have beyond this extension, so its wider significance is unclear from the abstract alone.",
+    "background": "- Dynamical system: a rule that repeatedly applies a map to points of a space; an endomorphism is a smooth map that may not be invertible.\n- Invariant measure: a way of assigning weights to sets of points that the map preserves over time.\n- Metric entropy: a number measuring how quickly the dynamics mix up or create information about nearby orbits.\n- Pointwise dimension: a local measure of how the invariant measure's mass scales with the size of a small ball around a point.\n- Hyperbolicity: expansion in some directions and contraction in others, which makes orbits locally predictable.\n- Bowen balls: small sets defined by closeness of orbits over a time window, used to measure local complexity.\n- Local product structure: the property that nearby points can be locally split into pieces in complementary directions.\n- Non-degenerate endomorphism: a non-invertible map satisfying a technical regularity condition stated in the source.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "In this paper, we establish the $r$-neutralized entropy formulas for $C^{2}$ endomorphisms. In the first part, we prove the formula for invariant measures of expanding endomorphisms. In the second part, we extend the result to hyperbolic invariant measures of general non-degenerate endomorphisms by proving a subexponential local product structure with respect to $r$-neutralized Bowen balls. More precisely, we show that the $r$-neutralized local entropy coincides almost everywhere with the sum of the local metric entropy and $r$ times the pointwise dimension. Our results extend the $r$-neutralized entropy formula for diffeomorphisms established by Dong and Qiao to the non-invertible setting.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.29873",
+   "title": "Some Relations between Intermediate Dimensions and Intermediate Topological Entropies",
+   "url": "https://arxiv.org/abs/2612.29873",
+   "authors": [
+    "Yujun Ju",
+    "Yu Liu"
+   ],
+   "label": "arXiv:2612.29873v1",
+   "primary_category": "math.DS",
+   "date": "2026-12-21",
+   "summary": {
+    "one_liner": "The paper relates intermediate dimensions to intermediate topological entropies for Lipschitz or locally expanding maps on compact metric spaces, transfers known intermediate-dimension examples into intermediate-entropy examples, and proves continuity inequalities for intermediate entropies.",
+    "plain": "The paper studies how two ways of measuring complexity, one geometric (how a fractal set's size scales at different levels of detail) and one dynamical (how quickly a repeated map spreads out orbits), are connected. Using known geometric examples, the authors build new examples of the dynamical measure. They also show that this dynamical measure cannot jump too sharply as its parameter changes.",
+    "why": "It extends a recent family of intermediate measures, which interpolate between two standard notions, to dynamical systems, giving concrete nontrivial examples. The text does not claim wider impact, and its significance beyond this specialist setting is unclear from the excerpt alone.",
+    "background": "- Topological entropy: a standard measure of how fast orbits of a map become distinguishable over time; higher means more complex dynamics.\n- Compact metric space: a bounded, closed set with a notion of distance, such as a fractal set.\n- Lipschitz and locally expanding maps: maps that do not stretch distances too wildly (Lipschitz) and that spread nearby points apart (locally expanding).\n- Intermediate dimensions: a family of fractal dimensions indexed by a parameter between 0 and 1 that interpolates between two standard dimensions (Falconer et al., 2020).\n- Intermediate topological entropies: the dynamical analogue, indexed the same way, with lower and upper versions and a continuity bound in the parameter, stated in terms of the classical entropy h_top(f).",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "This paper investigates the relations between intermediate dimensions and intermediate topological entropies for dynamical systems generated by Lipschitz or locally expanding maps on compact metric spaces. Based on these relations, we use known examples of intermediate dimensions from Falconer et al. (Math Z 296:813-830, 2020) to obtain nontrivial examples of intermediate topological entropy. Furthermore, we establish continuity inequalities for intermediate topological entropies, analogous to the corresponding inequalities for intermediate dimensions, showing that for $0 < \\theta < \\phi \\le 1$, $\\underline{h}_\\phi(f,Z) \\le \\frac{\\theta}{\\phi}\\underline{h}_\\theta(f,Z)+(1-\\frac{\\theta}{\\phi})h_{\\mathrm{top}}(f)$ and $\\overline{h}_\\phi(f,Z) \\le \\frac{\\theta}{\\phi}\\overline{h}_\\theta(f,Z)+(1-\\frac{\\theta}{\\phi})h_{\\mathrm{top}}(f)$, where $h_{\\mathrm{top}}(f)$ denotes the classical topological entropy of $f$ on $X$.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.27407",
    "title": "Kernelized Koopman Representation Geometry Governs Transient Amplification in Neural Dynamical Systems",
@@ -715,51 +758,6 @@
     "why": "Ergodicity, the property that a system's time averages match its space averages, is a central question in dynamics, and this work addresses it for systems that are not uniformly hyperbolic, where such results are harder. The abstract says the technique, which combines KAM theory with geometric measure theory and introduces a new geometric source of \"semi-local\" ergodicity, may apply to more general settings, but how far it extends is not stated here."
    },
    "abstract": "We consider the direct product of two symplectomorphisms, one of which exhibits a basic set and the other one acts on a compact surface and has a non-degenerate elliptic equilibrium. Under a local domination condition we show that a typical real-analytic perturbation of this system displays a large normally hyperbolic lamination on which the natural invariant measure is ergodic. The proof, which introduces a novel geometric source of semi-local ergodicity, combines tools ranging from KAM theory to geometric measure theory and is robust enough to be of interest in more general configurations.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.26205",
-   "title": "Convergence of the Most Probable Transition Paths in Multiscale Systems",
-   "url": "https://arxiv.org/abs/2611.26205v1",
-   "authors": [
-    "Qiqi Lian",
-    "Shanqi Liu",
-    "Jinqiao Duan"
-   ],
-   "label": "arXiv:2611.26205v1",
-   "primary_category": "math.DS",
-   "date": "2026-11-20",
-   "summary": {
-    "ai": true,
-    "background": "- Stochastic differential equations: dynamics driven by random noise.\n- Multiscale systems: parts of the system evolve at very different speeds.\n- Averaging principle: replacing fast fluctuations by their average effect to get a simpler slow equation.\n- Most probable transition path: the route a noisy system is most likely to take between two states, found by minimizing an action or cost.\n- Onsager-Machlup functional: the cost function whose minimizer gives that most likely path.\n- Euler-Lagrange equations: the differential equations a minimizing path must satisfy.\n- Γ-convergence and equi-coercivity: tools from calculus of variations for showing that minimizers of a family of functions converge to a limit minimizer.\n- Cameron-Martin space H¹ and L² norms: function spaces describing smooth paths and average-square size of functions.",
-    "difficulty": "research-level",
-    "one_liner": "The paper proves that most probable transition paths of multiscale stochastic systems converge to those of an averaged system, using Euler-Lagrange equations in the sup-norm and Γ-convergence of Onsager-Machlup functionals with equi-coercivity, yielding convergence of minima and minimizers (weakly in the Cameron-Martin space H¹, hence strongly in L²).",
-    "plain": "Random systems that move on two speeds, a fast jittery one and a slow overall one, often have a most likely route between two states. This paper asks whether that route for the full system settles down to the route of a simpler averaged system as the speed gap grows. The authors show it does, using two approaches: one based on the equations that describe the most likely path, and one based on minimizing a cost function.",
-    "why": "Knowing when a complicated noisy system can be replaced by a simpler averaged model makes it easier to predict rare transitions, such as a chemical reaction or a climate tipping event. The text does not discuss specific applications, so any link to those is an inference rather than a claim of the paper."
-   },
-   "abstract": "This paper is devoted to study the convergence behavior of the most probable transition paths in a class of multiscale stochastic dynamical systems. First, based on Euler-Lagrange equations, we establish proximity and convergence results in the space of continuous functions endowed with the supremum norm. These results compare the most probable paths of the multiscale system with those of averaged system derived from the averaging principle. Next, we utilize a variational framework and analyze the Onsager-Machlup functionals using $Γ$-convergence. Together with the equi-coercivity of the functional family, we prove the convergence of both their minima and minimizers. Specifically, we show weak convergence of the minimizers in the Cameron-Martin space $H^1$, which implies their strong convergence in $L^2$.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.26463",
-   "title": "Neural Conditional Gaussian Model: Efficient Data Assimilation with Sequential Uncertainty Quantification for Nonlinear Dynamics",
-   "url": "https://arxiv.org/abs/2611.26463v1",
-   "authors": [
-    "Chuanqi Chen",
-    "Nan Chen"
-   ],
-   "label": "arXiv:2611.26463v1",
-   "primary_category": "cs.LG",
-   "date": "2026-11-20",
-   "summary": {
-    "ai": true,
-    "background": "- Data assimilation: combining a model's prediction with incoming noisy observations to update the best estimate of a system's current state.\n- Hidden (latent) state: quantities that drive a system but are not directly measured.\n- Nonlinear filtering: estimation methods for systems where the relationships are not straight-line; these can be expensive to run repeatedly.\n- Conditional Gaussian structure: a model in which, given some variables, the remaining ones follow a bell-shaped (Gaussian) distribution, so updates can be computed exactly with formulas.\n- Encoder-decoder: a neural network that compresses data into a simpler internal representation and then reconstructs it in the original form.\n- Uncertainty quantification: stating not just an estimate but how confident or spread-out it is.\n- Negative log-likelihood: a training score that rewards predictions that are both accurate and appropriately confident.",
-    "difficulty": "research-level",
-    "one_liner": "The paper proposes Neural CGM, a learned latent-space dynamical model whose latent dynamics follow a conditional Gaussian structure, enabling closed-form sequential data assimilation with uncertainty propagated to physical-space posterior statistics via a Gaussian decoder trained with a Gaussian negative log-likelihood.</one_liner>\n<parameter name=\"plain\">The paper addresses how to keep track of a system's hidden state and how uncertain that estimate is, when we only see partial, noisy measurements of a nonlinear system. The authors build a neural network that maps the hidden physical state into a simpler latent space where the update step can be computed in closed form, then map back to physical variables with uncertainty included. According to the text, this gives accurate estimates and forecasts on benchmark systems while cutting the online cost of assimilation compared with conventional nonlinear methods.",
-    "plain": "",
-    "why": "Data assimilation is used in weather forecasting and similar fields, where repeated state updates are costly, so a cheaper method with explicit uncertainty could be useful there. The text reports only benchmark experiments, so how well it transfers to real, large-scale systems is not established here."
-   },
-   "abstract": "Data assimilation (DA) in partially observed nonlinear systems requires repeated estimation of both hidden states and their uncertainty. Conventional nonlinear filtering can be computationally expensive and often relies on an explicit dynamical model. In this paper, we develop the Neural Conditional Gaussian Model (Neural CGM), a data-driven dynamical model that maps unobserved physical states into a learned latent space, where the dynamics of the latent states follow a conditional Gaussian structure. This structure allows closed-form DA updates in the latent space, while nonlinear encoder-decoder mappings retain the flexibility needed to represent complex dynamics in physical space. A key feature of Neural CGM is its treatment of uncertainty in DA. The latent posterior mean and covariance are mapped to the physical variables through a Gaussian decoder that combines local moment propagation with learned nonlinear corrections. The resulting physical-space posterior statistics depend on the sequentially updated latent distribution rather than on a separate post-processing estimate. The same statistics enter a Gaussian negative log-likelihood during training, so both the posterior mean and uncertainty affect the learned model. Because Neural CGM learns the dynamical model itself, it can also be used for state forecasting and simulation without explicit knowledge of the governing equations. Numerical experiments on benchmark nonlinear dynamical systems show accurate state estimation and forecasting while substantially reducing online assimilation cost relative to conventional nonlinear DA methods. Neural CGM is therefore suited to repeated state estimation, uncertainty quantification, and prediction from partial observations.",
    "source": "arxiv"
   }
  ]

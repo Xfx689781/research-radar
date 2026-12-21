@@ -1,7 +1,59 @@
 {
  "slug": "genetics-genomics",
- "updated": "2026-12-20",
+ "updated": "2026-12-21",
  "papers": [
+  {
+   "uid": "biorxiv:10.64898/2026.12.17.774975",
+   "title": "A scalable Bayesian structural equation modeling framework for joint gene regulatory network reconstruction and eQTL mapping",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.17.774975v1",
+   "authors": [
+    "Poulsen, B.",
+    "Lopez-Carbonell, D.",
+    "Karaman, E."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.12.17.774975 v1",
+   "primary_category": "genomics",
+   "date": "2026-12-21",
+   "summary": {
+    "one_liner": "A Bayesian structural equation modeling method, implemented in the GRN.jl software, jointly infers gene regulatory networks and maps expression quantitative trait loci (eQTL), and is benchmarked against the ssemQr alternative in simulations and real data.",
+    "plain": "Genes influence each other, and DNA variants near genes can change how strongly they are switched on. This paper presents a statistical method and software tool, GRN.jl, that estimates both the web of gene-to-gene influences and the DNA locations linked to gene activity in one analysis. In simulations, the authors report it reconstructed gene-to-gene relationships more accurately than a leading alternative and performed comparably at finding eQTLs, while running about 14 times slower in median time (the text gives this as GRN.jl relative to ssemQr, a ratio that needs care in reading).",
+    "why": "Understanding how DNA variation shifts gene activity can point to candidate genes for drug development or for breeding decisions in animals and plants. The authors also report that on real data GRN.jl finds eQTLs similar to a classical genome-wide association approach but is more conservative, which they suggest may mean more reliable results; whether this holds beyond the datasets tested is not shown in the text.",
+    "background": "- Gene regulatory network: a map of which genes affect the activity of other genes.\n- eQTL (expression quantitative trait locus): a DNA location whose genetic variants are associated with how much a gene is expressed.\n- Structural equation model: a statistical framework that describes chains of cause-and-effect relationships among measured variables.\n- Bayesian method: an approach that combines prior assumptions with data to estimate uncertainty in results.\n- Genome-wide association study (GWAS): a scan of the whole genome for DNA variants linked to a trait.\n- Benchmarking: comparing a new method against an established one on the same test problems.\n- The text is an abstract-level summary; details of the model, datasets, and accuracy metrics are not given.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "A detailed understanding of how genetic variation at the DNA level translates into phenotypic variations at complex traits may help identifying novel genes that are targets for drug development in human medicine, or are targets for selection decisions in animals and plants. Network inference methods arise naturally to reveal complex relationships among the genes gene regulatory networks, as well as between genes and DNA segments. In this study, using simulations and real data, we propose a Bayesian graphical method based on structural equation models, and introduce the associated software tool, GRN.jl, for simultaneous gene regulatory network inference and eQTL mapping at scale. We compared the accuracy and time use with those for the state-of-the-art alternative, ssemQr, and found that GRN.jl was better at reconstructing the gene regulatory network for gene-gene effects, and competitive for finding eQTL. Meanwhile, the median computation times of GRN.jl relative to those of ssemQr was approximately 14-fold. We also showed using real data that GRN.jl finds eQTL similar to the classical genome-wide association approach for gene expressions, while being more conservative, which may mean more reliable results.",
+   "source": "biorxiv"
+  },
+  {
+   "uid": "biorxiv:10.64898/2026.12.13.772809",
+   "title": "Landscape genomics applied to local breeds: disentangling population structure and environmental effects in the search for adaptive loci.",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.13.772809v1",
+   "authors": [
+    "Kroger, C.",
+    "Rouger, R.",
+    "Sourdioux, M.",
+    "Tixier-Boichard, M.",
+    "N'Goran Etienne, L.",
+    "Valentine, Y.-G. C.",
+    "Amaral, A.",
+    "Zerjal, T.",
+    "RESTOUX, G."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.12.13.772809 v1",
+   "primary_category": "genetics",
+   "date": "2026-12-21",
+   "summary": {
+    "one_liner": "This paper proposes and tests a workflow that uses one consistent model of population structure across three landscape genomic methods (LFMM, pRDA, gradient forest) to find genotype-climate associations in 25 local chicken breeds genotyped at 45,212 SNPs.",
+    "plain": "Scientists want to find which parts of an animal's DNA help it cope with its local climate, but in local breeds that have been bred apart for a long time, shared family ancestry can look like climate effects. This study compares ways of accounting for that family structure in 455 chickens from 25 local breeds, and uses the chosen approach to flag 66 candidate genes. The authors report that the candidates point to processes such as energy metabolism, calcium signaling and neurotransmitter release, which may be relevant to climate adaptation.",
+    "why": "Local breeds are important genetic resources for adapting livestock to climate change, and separating true environmental signals from ancestry is a known difficulty in this field. The workflow aims to make results from different methods comparable, though the text does not show how well the candidate genes hold up in independent data or in biology.",
+    "background": "- Landscape genomics: linking genetic variation across individuals to the environments where they live (here, climate).\n- SNP: a single-letter difference in DNA at a specific position; 45,212 SNPs were genotyped.\n- Population structure: genetic differences caused by ancestry and breeding history, which can mimic environmental effects.\n- PCA, ancestry coefficients, latent factors: different mathematical summaries of population structure.\n- LFMM, pRDA, gradient forest: three statistical methods that test for genotype-environment associations.\n- Variance partitioning: splitting how much of genetic variation is explained by climate versus structure.\n- Candidate genes: genes flagged as possibly involved in adaptation, not yet confirmed as causal.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Landscape genomics aims to identify genomic loci associated with environmental conditions. However, its application to local breeds remains challenging because their strong population structure and restricted geographical distributions can impact genotype-environment associations, complicating the identification of candidate adaptive loci. In this study, we address these methodological challenges using a dataset of 455 individuals from 25 local chicken breeds genotyped for 45,212 SNPs. Comparison with three representations of population structure, based on PCA, ancestry coefficients and latent factors, revealed that latent factors captured similar patterns of population structure, while exhibiting weaker correlations with climatic variables. Using population-based permutation to assess model significance and variance partitioning to disentangle the contributions of population structure and climate to genomic variation, we identified an appropriate level of population structure to account for in landscape genomic models. We further implemented a workflow in which the same representation of population structure was used across three landscape genomic approaches: latent factor mixed models (LFMM), partial redundancy analysis (pRDA) and gradient forest (GF), allowing for appropriate comparisons among methods. Using the proposed framework, we identified 66 candidate genes supported by at least two of the three landscape genomic approaches, including several genes involved in energy metabolism, calcium signaling and neurotransmitter release, highlighting biological processes potentially relevant to climatic adaptation. Overall, the proposed workflow provides a methodological framework for improving the robustness of genotype-environmental associations in genetically differentiated populations with restricted geographical distribution, facilitating the investigation of the genetic basis of climatic adaptation in local breeds.",
+   "source": "biorxiv"
+  },
   {
    "uid": "biorxiv:10.64898/2026.12.18.775295",
    "title": "Allele-resolved maps of imprinted gene regulation in the hypothalamus test the kinship theory across mammals",
@@ -17,12 +69,12 @@
    "primary_category": "genomics",
    "date": "2026-12-20",
    "summary": {
-    "one_liner": "Allele-resolved H3K27ac PLAC-seq contact maps and allelic RNA-seq in hypothalamus of reciprocal hybrid mice test whether imprinted-gene regulatory elements show signatures of relaxed parental conflict predicted by kinship theory, including across mammal lineages.",
-    "plain": "Some genes are switched on from only one parent's copy, a pattern called genomic imprinting. A leading explanation says this arose from a tug-of-war between mother and father genes over how much the offspring should take from the mother, and predicts the tug-of-war should weaken in species where parents share care and are monogamous. The authors mapped which distant DNA regions physically contact imprinted genes in the mouse hypothalamus, a brain region, and checked whether those contacts favour one parental copy.",
-    "why": "It tests a long-standing evolutionary theory with molecular data from the brain, rather than only from placenta and growth. The text reports that the regulatory elements show no detectable signature of relaxed conflict, which bears on that theory, though the study's scope (mouse brain, a set of mammal lineages) limits how far the conclusion reaches.",
+    "ai": true,
     "background": "- Genomic imprinting: for certain genes, only the copy inherited from one parent is active.\n- Kinship theory: an evolutionary idea that imprinting reflects conflict between maternally and paternally inherited genes over offspring investment.\n- Promoter and distal regulatory elements: a gene's switch-like DNA regions, including distant ones that loop in to touch the gene's start site.\n- PLAC-seq / H3K27ac: lab methods that map which DNA regions physically contact each other and mark active regions.\n- Allele-resolved: distinguishing the copy from mother versus father, here using reciprocal hybrid mice.\n- Conserved, accelerated elements: DNA segments that are stable across species but evolve faster in certain lineages; used to look for selection changes.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "Allele-resolved H3K27ac PLAC-seq contact maps and allelic RNA-seq in hypothalamus of reciprocal hybrid mice test whether imprinted-gene regulatory elements show signatures of relaxed parental conflict predicted by kinship theory, including across mammal lineages.",
+    "plain": "Some genes are switched on from only one parent's copy, a pattern called genomic imprinting. A leading explanation says this arose from a tug-of-war between mother and father genes over how much the offspring should take from the mother, and predicts the tug-of-war should weaken in species where parents share care and are monogamous. The authors mapped which distant DNA regions physically contact imprinted genes in the mouse hypothalamus, a brain region, and checked whether those contacts favour one parental copy.",
+    "why": "It tests a long-standing evolutionary theory with molecular data from the brain, rather than only from placenta and growth. The text reports that the regulatory elements show no detectable signature of relaxed conflict, which bears on that theory, though the study's scope (mouse brain, a set of mammal lineages) limits how far the conclusion reaches."
    },
    "abstract": "Kinship theory proposes that genomic imprinting evolved from conflict between maternally and paternally inherited genes over maternal investment, and predicts that genetic monogamy and paternal care, which align the parents' interests, relax selection on imprinted genes. This prediction is largely untested, because imprinting has been measured in few mammals and the brain regulatory elements of imprinted genes are largely unmapped. Here we built allele-resolved maps of promoter contacts (H3K27ac PLAC-seq) from the hypothalamus of reciprocal hybrid mice alongside allelic RNA-seq. The maps link 1,673 distal regions to 145 imprinted genes and identify 790 contacts at 77 of them that favour one parental allele, 84% toward the expressed allele. Contacts favoured the expressed parental allele for 108 of 145 imprinted genes (74%), and genes with significant parental contact bias were almost all imprinted (72% versus 0.5% of other genes). Such bias was largely confined to known imprinted domains, apart from one new candidate, Col22a1. Across mammals, conserved elements accelerated in lineages with genetic monogamy, paternal care or pair bonds were not concentrated at imprinted-gene contacts, even in the lineages with the strongest evidence for these traits. These regulatory elements therefore carry no detectable signature of relaxed parental conflict.",
    "source": "biorxiv"
@@ -76,12 +128,12 @@
    "primary_category": "genomics",
    "date": "2026-12-20",
    "summary": {
-    "one_liner": "Chicken-dGTEx maps how genetic variants control gene expression across 16 tissues at three postnatal stages in commercial broilers, with a single-nucleus atlas and links to metabolite and complex-trait GWAS.",
-    "plain": "Scientists studied how inherited DNA differences change the activity of genes in chickens, and whether those effects change as the birds grow. They built a large dataset from 942 commercial broiler chickens, sampling 16 body tissues at days 1, 20 and 40 after hatching, plus a map of about 862,000 individual cells. The authors report that the genetic effects on gene activity vary strongly by tissue, sex and age.",
-    "why": "Commercial chicken breeding has changed quickly through selection, so a resource that links early-life gene regulation to traits later in life may help breeders and researchers. The text also suggests some findings may bear on how gene regulation is conserved across vertebrates, though the strength of that comparison is not described in detail here.",
+    "ai": true,
     "background": "- Gene expression: how much a gene is switched on, measured here by RNA sequencing.\n- Genetic regulation (eQTL-type effects): DNA variants that change how strongly nearby genes are expressed.\n- Whole-genome sequencing: reading the full genome of each animal so variants can be matched to expression data.\n- Single-nucleus transcriptomics: measuring gene activity in individual cell nuclei to identify cell types.\n- GWAS (genome-wide association study): finding genetic variants statistically linked to a trait, such as metabolite levels or growth.\n- Artificial selection: breeding animals for chosen traits, here modern broilers compared with indigenous chickens.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "Chicken-dGTEx maps how genetic variants control gene expression across 16 tissues at three postnatal stages in commercial broilers, with a single-nucleus atlas and links to metabolite and complex-trait GWAS.",
+    "plain": "Scientists studied how inherited DNA differences change the activity of genes in chickens, and whether those effects change as the birds grow. They built a large dataset from 942 commercial broiler chickens, sampling 16 body tissues at days 1, 20 and 40 after hatching, plus a map of about 862,000 individual cells. The authors report that the genetic effects on gene activity vary strongly by tissue, sex and age.",
+    "why": "Commercial chicken breeding has changed quickly through selection, so a resource that links early-life gene regulation to traits later in life may help breeders and researchers. The text also suggests some findings may bear on how gene regulation is conserved across vertebrates, though the strength of that comparison is not described in detail here."
    },
    "abstract": "How the regulatory effects of genomic variants shift across development to influence complex and adaptive traits remains poorly understood. Here, we present Chicken developmental Genotype-Tissue Expression (Chicken-dGTEx) project, an integrative resource comprising 14,659 RNA-seq datasets and matched whole-genome sequencing from 942 commercial broilers across 16 primary tissues, three postnatal stages (days 1, 20, and 40), and balanced sexes, complemented by a single-nucleus transcriptomic atlas of 861,863 nuclei spanning 84 cell types. We uncover extensive developmental dynamics in genetic regulation of gene expression characterized by pronounced tissue, and sex specificity. Integrating these regulatory effects with genome-wide associations for 1,496 metabolites and 60 complex traits links early developmental regulation to phenotypic variation later in life. Comparisons with indigenous chicken populations further implicate development-dependent regulatory variants in the effects of intensive artificial selection during modern broiler breeding, while cross-species analyses suggest conserved vertebrate regulatory mechanisms. Together, Chicken-dGTEx provides a valuable resource for investigating developmental genetic regulation, complex traits, and artificial selection, and comparative biology.",
    "source": "biorxiv"
@@ -1644,54 +1696,6 @@
     "why": "Lp(a) is a known, hard-to-treat cardiovascular risk factor, so a more accurate genetic picture could inform risk prediction and future drug targets, though the text does not itself address clinical use. The finding that a mostly single-gene trait also has a large polygenic component may matter for how complex traits are studied more generally."
    },
    "abstract": "High levels of lipoprotein(a) (Lp(a)) increase risk of cardiovascular diseases. Lp(a) concentration is primarily determined (>80%) by genetic variation at LPA, particularly by its large, size-polymorphic kringle IV-2 (KIV-2) repeat. However, because variation of the KIV-2 repeat is difficult to measure, the precise ways that genetic variants at LPA and other loci determine Lp(a) levels have been unclear, especially in individuals of non-European ancestry. Here, we developed new computational techniques to accurately genotype KIV-2 variation in whole-genome-sequenced population cohorts. Applying these methods to UK Biobank (n=490,414) and All of Us (n=245,394) provided insights into the genetic determinants of Lp(a) and the mutational dynamics of the KIV-2 repeat, which we found expands or contracts intra-allelically once every [~]500 generations. Variation in Lp(a) levels among people of all genetic ancestries was accurately predicted by a single, transferable genetic model capturing cis-epistatic effects of KIV-2 length and protein-altering polymorphisms in LPA. Controlling for predicted effects of LPA alleles revealed an additional, highly polygenic contribution to Lp(a) variation: LPA-adjusted Lp(a) levels associated with genetic variation at over 300 loci (P<5x10-8), much like other blood lipids. These results elucidate the genetic architecture and mutational origins of Lp(a) variation, showing how detailed characterization of a largely monogenic trait can provide surprising insights for complex trait genetics.",
-   "source": "biorxiv"
-  },
-  {
-   "uid": "biorxiv:10.64898/2026.11.18.767536",
-   "title": "Generation of a Public Dataset for Etiological Subtyping with the Genomic Cluster Engine",
-   "url": "https://www.biorxiv.org/content/10.64898/2026.11.18.767536v1",
-   "authors": [
-    "Kubica, J.",
-    "Moldes, M.",
-    "Busby, B."
-   ],
-   "label": "bioRxiv doi:10.64898/2026.11.18.767536 v1",
-   "primary_category": "genomics",
-   "date": "2026-11-20",
-   "summary": {
-    "ai": true,
-    "background": "- Genome: the full set of DNA instructions in a person.\n- Variant: a difference in DNA sequence between people.\n- Haplotype: the set of variants inherited together on one copy of a chromosome.\n- Haploblock: a long stretch of DNA passed down largely intact between generations, because recombination (the shuffling of chromosomes during reproduction) rarely breaks it up.\n- Phased: sequence data where variants are assigned to the correct chromosome copy.\n- Hash: a fixed-length code computed from data, used here to make comparisons fast.\n- Penetrance: how often a genetic variant actually produces its associated trait or disease.\n- 1000 Genomes Project: a public catalogue of genomes from people across many populations.",
-    "difficulty": "research-level",
-    "one_liner": "This paper describes an optimized run of the Genomic Cluster Engine, a hash-based method that groups people by phased haploblock sequences, applied to 2,548 1000 Genomes individuals across 26 populations, and releases the resulting public dataset of haploblock boundaries, sequences, clusters and genomic hashes.",
-    "plain": "Genetic diseases are usually defined by their symptoms rather than by the specific gene variants behind them, and the surrounding DNA can change how a variant behaves. This paper reports on a computing pipeline that summarizes each stretch of inherited DNA as a compact code and groups people with similar stretches together. The authors ran it on 2,548 people from 26 populations in the 1000 Genomes Project and made the resulting data freely available.",
-    "why": "The main contribution is a public, reusable resource rather than a new biological finding, and the text does not report results from disease studies. It may be useful for researchers studying how a variant's effect depends on the genetic background it sits in, though the text does not show this being done yet."
-   },
-   "abstract": "Motivation: Genetic diseases are complex phenomena that are currently defined by their clinical symptoms, rather than by the combinations of variants that give rise to them. Incomplete penetrance and phenotypic variability indicate that the genomic background contributes to the effect of variants. Recent advancements in genomics have produced vast amounts of data and created new opportunities to study genetic diversity across human populations. Much of this variation is inherited as recombination-defined contiguous segments, called haploblocks. We previously introduced a novel methodology for genomic hash encoding, the Genomic Cluster Engine, which groups individuals into clusters using phased haploblock sequences. By encoding each haploblock sequence as a compact hash, the characterization of genomic backgrounds, the subtyping of etiologies and the inference of local ancestry become fast and scalable. Results: We have optimized the Genomic Cluster Engine pipeline for large genomic datasets through parallelization and improved memory management. We applied our pipeline to 2,548 individuals across 26 populations from the 1000 Genomes Project and produced a dataset of haploblock-based genomic hashes for the resulting clusters. The genomic hashes and clusters can be used for investigating variant effects in the context of their haplotype backgrounds or for genotype-phenotype association studies. This comprehensive dataset is now publicly available, providing a valuable resource for both academic and industry researchers worldwide. Availability: The haploblock boundaries, sequences, clusters and genomic hashes for the 1000 Genomes Project are available under the CC0 license at https://data.haploblocks.org and on the Registry of Open Data on AWS https://registry.opendata.aws.",
-   "source": "biorxiv"
-  },
-  {
-   "uid": "biorxiv:10.64898/2026.11.18.767695",
-   "title": "Site-Specific and Diet-Dependent Genetic Architecture of Trabecular Bone in Male BXD Recombinant Inbred Mice",
-   "url": "https://www.biorxiv.org/content/10.64898/2026.11.18.767695v1",
-   "authors": [
-    "Chanpaisaeng, K.",
-    "Reyes-Fernandez, P.",
-    "Dilkes, B.",
-    "Quinlan, V.",
-    "Fleet, J. C."
-   ],
-   "label": "bioRxiv doi:10.64898/2026.11.18.767695 v1",
-   "primary_category": "genetics",
-   "date": "2026-11-20",
-   "summary": {
-    "ai": true,
-    "background": "- Trabecular bone: the spongy, porous inner part of bone, whose struts and spacing (microarchitecture) affect strength.\n- Micro-computed tomography (micro-CT): X-ray imaging that builds 3D pictures of bone structure at very fine scale.\n- BXD recombinant inbred lines: a fixed panel of mouse strains derived from crossing two parent strains, so each line has a stable, shared mix of their genes; this lets researchers link genetic regions to traits across repeated measurements.\n- QTL (quantitative trait locus): a chromosome region statistically associated with variation in a measurable trait.\n- Composite interval mapping: a statistical method for locating QTL while accounting for nearby QTL.\n- Expression QTL (eQTL): a genetic region that influences how much a nearby gene is switched on, used to narrow down candidate genes.\n- Response to calcium restriction (RCR): how much a bone trait changes when dietary calcium is lowered, computed per phenotype.",
-    "difficulty": "research-level",
-    "one_liner": "In 51 BXD recombinant inbred mouse lines fed adequate or low dietary calcium, the authors mapped 127 QTL across 61 loci for L5 vertebral trabecular bone microarchitecture and its response to calcium restriction, finding little overlap with femoral QTL and strong diet dependence.",
-    "plain": "This study asks how genes and diet together shape the internal lattice of spongy bone in the lower back bones of mice, which relates to how easily vertebrae can fracture. Male mice from 51 related inbred strains were raised on normal or low-calcium food, their vertebrae were scanned in 3D, and the chromosome regions linked to each bone trait were mapped. The authors report that most of these regions differed from those previously found in the thigh bone, differed between the two diets, and that the response to low calcium had its own genetic pattern.",
-    "why": "Vertebral fractures are a major concern in bone disease, and the text suggests that genetic studies done in one bone may not carry over to another or to different diets. The paper identifies candidate genes at several high-priority loci, but the text does not show whether these hold up in humans, so the link to clinical bone health remains unestablished."
-   },
-   "abstract": "Vertebral fracture risk is influenced by trabecular bone (Tb) microarchitecture, a phenotype that is regulated by genetic and environmental factors. We examined the genetic architecture of Tb microarchitecture in the fifth lumbar vertebra (L5) and its modification by dietary calcium (Ca). Male mice from 51 BXD recombinant inbred lines were fed adequate (0.5%) or low (0.25%) Ca diets from 4 to 12 weeks of age. Micro-computed tomography (CT) was used to assess seven L5 Tb phenotypes, and the response to Ca restriction (RCR) was calculated for each phenotype. Quantitative trait loci (QTL) were identified by composite interval mapping and compared with previously reported femoral Tb QTL from the same mice. Genetic background significantly influenced all L5 phenotypes and their responses to Ca restriction. We identified 127 QTL distributed across 61 loci. First, very few L5 QTL overlapped those previously identified in the femur, providing strong evidence for skeletal site-specific genetic regulation of Tb microarchitecture. Second, QTL detection was strongly dependent on dietary Ca, with only 4 of 33 loci identified under adequate Ca intake also detected under low Ca intake. Third, QTL controlling the RCR were largely distinct from those controlling L5 phenotypes under either dietary condition. Many loci affected multiple phenotypes, suggesting shared genetic regulation of Tb characteristics. Integration of genetic variation, expression QTL, and existing functional evidence identified plausible candidate genes at several high-priority loci. Together, these findings demonstrate that genetic regulation of Tb microarchitecture is both skeletal site-specific and diet-dependent, and that adaptation to dietary Ca restriction has a distinct genetic component.",
    "source": "biorxiv"
   }
  ]

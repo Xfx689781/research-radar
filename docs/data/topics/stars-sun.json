@@ -1,7 +1,55 @@
 {
  "slug": "stars-sun",
- "updated": "2026-12-20",
+ "updated": "2026-12-21",
  "papers": [
+  {
+   "uid": "arxiv:2612.31177",
+   "title": "Multi-modal Ensemble Machine Learning Frameworks for High-Energy Solar Energetic Particle Event Classification",
+   "url": "https://arxiv.org/abs/2612.31177",
+   "authors": [
+    "Geetha Punukollu",
+    "Kangwoo Yi",
+    "Qin Li",
+    "Haodi Jiang",
+    "Haimin Wang",
+    "Bo Shen"
+   ],
+   "label": "arXiv:2612.31177v1",
+   "primary_category": "astro-ph.SR",
+   "date": "2026-12-21",
+   "summary": {
+    "one_liner": "The paper extends an end-to-end ensemble machine learning framework to classify roughly 100 MeV solar energetic particle events, combining tabular, time-series, and polygon data, and reports that a multi-modal ensemble outperforms single-modality models (mean accuracy 86.48%, mean TSS 0.73 versus 83.71% and 0.67).",
+    "plain": "Bursts of very fast, high-energy particles from the Sun can damage satellites, electronics, and equipment used by astronauts, so forecasting them matters. This study trains several machine learning models on different kinds of solar data, such as numbers in tables, readings over time, and shapes drawn on maps of the Sun, and then combines them into one ensemble. The authors report that the combined model predicted these events more accurately than the best model using only one type of data.",
+    "why": "Better forecasts of dangerous particle storms could help protect spacecraft and crews, which is a practical concern for space weather services. The text reports measured gains from combining data types and tuning the pipeline, but it does not show how well the approach would perform on new events or in operational use.",
+    "background": "- Solar energetic particle (SEP) events: sudden streams of charged particles accelerated by the Sun, sometimes by solar flares or shock waves from coronal mass ejections.\n- 100 MeV: a measure of particle energy; these are the higher-energy events that are harder to forecast.\n- Machine learning classification: training a program on past labeled examples to sort new cases into categories (event or no event here).\n- Ensemble model: a combination of several models whose predictions are merged to improve results.\n- Multi-modal data: information arriving in different formats (tables, time series, spatial shapes).\n- Accuracy: the share of predictions that are correct.\n- TSS (True Skill Statistic): a score for event forecasts that balances detecting real events against false alarms; ranges from -1 to 1, with 0 meaning no skill beyond chance.\n- Space weather: changes in the space environment driven by the Sun that can affect technology and people in space.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "High-energy solar energetic particle (SEP) events pose substantial risks to space exploration infrastructure. Accurately predicting SEP events remains a challenge in space weather forecasting. In this work, we extended an end-to-end ensemble machine learning framework to predict approximately 100 MeV SEP events, using several optimization methods to improve the model's predictive performance. In our framework, we used a multi-modal data approach, including tabular, time series, and polygon data. Using these datasets, we conducted a comprehensive study across individual models and the final ensemble model. The best ensemble model achieved a mean accuracy of 86.48% and a mean TSS of 0.73, while the best model using a single data modality achieved a mean accuracy of 83.71% and a mean TSS of 0.67. This study provides a comparison of classification models based on distinct solar data modalities to demonstrate how utilizing end-to-end ensemble machine learning frameworks leads to measurable improvements in the accuracy of detecting solar energetic particle events. These findings show the importance of optimization in end-to-end ensemble learning pipelines and reinforce the value of multi-modal data integration for advancing space weather prediction.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.31119",
+   "title": "Tachocline origin of the solar dynamo challenged by Rossby-mode helioseismology",
+   "url": "https://arxiv.org/abs/2612.31119",
+   "authors": [
+    "Suprabha Mukhopadhyay",
+    "Laurent Gizon"
+   ],
+   "label": "arXiv:2612.31119v1",
+   "primary_category": "astro-ph.SR",
+   "date": "2026-12-21",
+   "summary": {
+    "one_liner": "Using solar Rossby-mode oscillations and their changes over the solar cycle, the authors test simplified dynamo models and find that a kilogauss toroidal (east-west wrapped) magnetic field spread through most of the convection zone at solar maximum fits the data, while fields confined to the tachocline or to the near-surface layers are disfavoured.",
+    "plain": "The Sun's magnetic field is produced by a dynamo, but scientists do not yet know which layer of the Sun's interior does the work. This paper uses faint wave-like motions in the Sun, called Rossby modes, which shift in frequency as the magnetic field changes over the solar cycle. Comparing those shifts with simplified models, the authors find that a strong magnetic field spread through most of the outer convection zone at solar maximum matches both the wave data and surface magnetic observations, while fields squeezed into a thin boundary layer or only near the surface do not.",
+    "why": "Locating where the solar dynamo operates is a long-standing open question in solar physics, and it bears on how the Sun's activity cycle is generated. The text presents this as a constraint from observations rather than a settled answer, and its conclusions rest on simplified dynamo models.",
+    "background": "- Dynamo: a process in which moving, electrically conducting fluid generates and sustains a magnetic field; the Sun's dynamo drives the roughly 11-year activity cycle.\n- Convection zone: the outer ~30% of the Sun, where hot plasma churns up and down.\n- Tachocline: a thin shear layer at the base of the convection zone, where the rotation rate changes sharply; a leading candidate site for the dynamo.\n- Helioseismology: studying the Sun's interior by timing its natural oscillations, much as seismology probes Earth.\n- Acoustic vs Rossby modes: acoustic (sound-wave) modes are used to map internal rotation; Rossby modes are slower, global waves sensitive to magnetic fields.\n- Toroidal field: a magnetic field wrapped around the Sun in east-west loops.\n- Gauss / kilogauss: units of magnetic field strength; one kilogauss is about 1000 times Earth's surface field at the magnet-sized scale of sunspots, though the solar interior field is a different context.\n- Solar maximum: the peak of the activity cycle, with the most sunspots.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "The Sun's global magnetic field is generated by a dynamo, but a fundamental question remains unanswered: where in the solar interior does the dynamo operate? We use global Rossby modes and their solar-cycle variations to detect and constrain the Sun's internal magnetic field during solar activity maximum. After accounting for the variation in internal rotation measured by acoustic-mode helioseismology, we interpret the residual Rossby-mode frequency shifts as due to the effect of a buried toroidal magnetic field. Using a magnetohydrodynamic eigenvalue solver, we test several simplified dynamo models against observations. We find that a kilogauss toroidal magnetic field distributed throughout the bulk of the convection zone at solar maximum is consistent with both Rossby-mode and surface magnetic-field observations. The observations disfavour toroidal fields confined to the tachocline, below 0.75 Rsun, or confined to the near-surface layers, above 0.95 Rsun.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.28167",
    "title": "Stellar Spin--Orbit Misalignments are More Common in Long-Period and High-Eccentricity Binaries: Results from Kepler Red Giant Asteroseismology and Gaia DR4",
@@ -942,55 +990,6 @@
     "why": "Solar activity is the closest case we can study in detail, and the authors suggest these results may help interpret activity on other stars that cannot be imaged directly. That link is stated as a belief in the text, not demonstrated here, so it should be read as a stated expectation rather than a proven result."
    },
    "abstract": "Ultraviolet observations of the Sun have revolutionized our understanding of the structure and dynamics of the solar atmosphere. From the chromosphere all the way to the corona, there are ubiquitous jets due to magnetic reconnection and associated with type III radio bursts. Sporadic flares occur in the corona, representing an inevitable breakup of magnetic energy accumulation as new magnetic flux continues to pump into the solar atmosphere, which is further shuffled by solar surface motions. Once large-scale eruptions occur, magnetized plasmas are expelled out into the interplanetary space, leaving globally propagating waves and the following dimmings. The waves can be utilized to diagnose the coronal magnetic field which cannot be measured directly, and the dimmings can be used to estimate the ejected mass of eruptions and magnetic connectivity. Extreme ultraviolet spectroscopic observations provide information on the fractionation of different chemical elements, in particular those elements with low first ionization potential. Thanks to the high spatial resolution of solar observations, all these results are believed to shed light on our understanding of the activity on other stars which cannot be imaged.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.25306",
-   "title": "Sherlock 'Chrones: The Curious Case of NGC 6791 and Asteroseismic Targets Therein Reveals Mixing Length Dependence on Evolutionary Stage",
-   "url": "https://arxiv.org/abs/2611.25306v1",
-   "authors": [
-    "Eliza Frankel",
-    "Meridith Joyce",
-    "Jamie Tayar",
-    "Ily Rubio",
-    "Christian I. Johnson"
-   ],
-   "label": "arXiv:2611.25306v1",
-   "primary_category": "astro-ph.SR",
-   "date": "2026-11-20",
-   "summary": {
-    "ai": true,
-    "background": "- Isochrone: a theoretical curve showing where stars of one age and composition sit on a brightness-versus-colour diagram.\n- Star cluster: a group of stars born together, so they share an age and starting composition; useful as a test bed.\n- Mixing length (alpha_MLT): a tunable parameter in 1D stellar models describing how far rising hot gas travels in convection, expressed relative to the Sun's value.\n- Convection: heat transport by churning motion of gas inside a star, which simple models can only approximate.\n- Asteroseismology: studying stars by their vibrations, which gives precise measurements of their interiors and surface gravity (log g).\n- Main sequence turn-off and red giant branch: the bend where stars leave the main sequence and the later phase of swollen, cooler giant stars.\n- Metal-rich vs metal-poor: astronomers' term for stars with more or fewer elements heavier than helium.",
-    "difficulty": "research-level",
-    "one_liner": "Custom stellar isochrones with varying convective mixing length are fitted to the old open cluster NGC 6791 and globular cluster M92, finding the best-fit mixing length drops steadily along the evolutionary sequence, which challenges single-valued mixing-length calibrations.",
-    "plain": "This paper looks at groups of stars that all formed at the same time, using them as test cases for models of how stars age. The authors compared model tracks that use different values of a setting describing how hot gas churns inside stars, for an old open cluster (NGC 6791) and an old globular cluster (M92). They found the best-fitting setting changes as stars move from the turn-off point to the upper red giant branch, rather than staying constant.",
-    "why": "Most stellar models assume one fixed convection setting, calibrated on the Sun, and this work suggests that assumption may be too rigid, which could affect ages and properties derived from clusters. The text says the trend is consistent with predictions from more detailed 3D convection simulations, but the broader implications are not tested in the text."
-   },
-   "abstract": "As single-aged populations containing stars spanning a range of masses but otherwise with similar properties, star clusters provide valuable testbeds for stellar evolution theory. The old, metal-rich, open cluster NGC 6791 is well studied, but the availability of asteroseismic observations of individual cluster members allows for a more in-depth analysis. Driven by mounting evidence that the solar assumption for convection used in almost all 1D stellar models is not adequate, and in light of the increased precision provided by modern data and asteroseismic constraints, we built and compared custom isochrones with varying values of the convective mixing length, $α_\\text{MLT}$, to two clusters with well-determined ages: NGC 6791 and the well-studied, metal-poor globular cluster M92. For both clusters, we found that the best-fitting mixing length parameter decreases monotonically as a function of evolutionary phase, finding values between $0.98-1.10α_{\\odot}$ for NGC 6791 and $1.16-1.21α_{\\odot}$ for M92. In NGC 6791, this corresponds to an 18% decrease in the best fitting mixing length between the main sequence turn-off and upper end of the red giant branch. The degree of variation found within this one object is therefore comparable to variation across the literature in $α_\\text{MLT}$ fits for other non-solar targets, calling single-valued $α_\\text{MLT}$ fits to clusters into question. It is also consistent with $\\log g$-$α_\\text{MLT}$ trends predicted by higher-fidelity, 3D convection analyses. Our results therefore illustrate the need for more flexibility in our treatment of the mixing length in isochrones to properly model clusters.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.25310",
-   "title": "3D Binary Evolution of a Merging Binary Black Hole Progenitor",
-   "url": "https://arxiv.org/abs/2611.25310v1",
-   "authors": [
-    "David Dickson",
-    "Pablo Marchant",
-    "Jon Sundqvist",
-    "Mattias Fabry"
-   ],
-   "label": "arXiv:2611.25310v1",
-   "primary_category": "astro-ph.SR",
-   "date": "2026-11-20",
-   "summary": {
-    "ai": true,
-    "background": "- Binary star: two stars orbiting each other; one can pull gas off the other through mass transfer.\n- Black hole merger: two compact remnants spiral together and emit gravitational waves, ripples in spacetime.\n- Case A/B/C mass transfer: labels for when in its life the donor star overflows its boundary (Case B means after core hydrogen runs out, during shell burning).\n- Roche lobe and Lagrange points: the teardrop-shaped region around each star where gravity is dominated by that star; L2 and L3 are points outside it where gas can escape.\n- Hydrodynamics: computer modeling of how fluids (here, stellar gas) flow and push.\n- Metallicity: the fraction of elements heavier than helium in a star; low metallicity stars lose less mass to winds.\n- MESA: a widely used open-source 1D stellar evolution code.\n- Equipotential/hydrostatic equilibrium: the gas is assumed to sit in balance under gravity and pressure.",
-    "difficulty": "research-level",
-    "one_liner": "A 3D hydrodynamics model, coupled to the MESA stellar evolution code via the shellular approximation and time-incremented multiscale evolution, follows mass transfer in a likely merging binary black hole progenitor (30 Msun donor, 9.3 Msun black hole, low metallicity) through two Case B mass-transfer phases and compares it with the 1D Kolb & Ritter (1990) prescription.",
-    "plain": "This paper looks at a pair of stars in which a massive star is slowly feeding gas onto a black hole that orbits it. Such pairs are thought to be the ancestors of black hole mergers that send gravitational waves through space. The authors simulated this exchange in full 3D, alternating between a stellar evolution model and a fluid-flow model, from the end of the star's main life until its core runs out of carbon.",
-    "why": "Mass transfer between stars is a key step in making merging black hole pairs, but simpler 1D models have to approximate it. The text reports that the 3D run matched a standard 1D prescription closely except at one stage, that the gas did not spill past the outer balance point (L3) as 1D models predicted, and that merger timing was not significantly changed. The authors also suggest the outflows could matter for X-ray observations, though the text does not show that directly."
-   },
-   "abstract": "Mass transfer is a highly dynamical 3D process that spans evolutionary timescales in binary stars. It is key to the production of gravitational waves through formation of binary black holes and other double compact objects. We integrate global 3D hydrodynamics into stellar evolutionary modeling to resolve mass transfer across nuclear timescales. We employ the shellular approximation in the stellar evolution code MESA to map a 3D spatial structure by equipotential shells in the Roche geometry to maintain hydrostatic equilibrium across tidally-distorted surfaces. We employ the method of time-incremented multiscale evolution to alternate between stellar evolution and 3D hydrodynamics to span large timescales with dynamical feedback. We employ this framework to examine a likely merging binary black hole progenitor system of a low-metallicity 30Msol donor star and 9.3Msol black hole from the end of the main sequence to core Carbon depletion. We modeled two complete mass transfer phases in 3D while self-consistently accounting for stellar evolution. These comprised a thermal-timescale early Case B phase and a nuclear-timescale late Case B phase. The prescription of Kolb & Ritter (1990) closely predicted the results of 3D evolution, except at the end of the first phase of mass transfer; our 3D model remained well-contained by the outer Lagrange point, despite 1D predictions of substantial L3 overflow during this stage. We find incorporating 3D hydrodynamics during Case B mass transfer did not significantly impact expected merger times. Our model never overflowed L3 as predicted by 1D prescriptions. L2/L3 outflows formed even while underflowing those equipotentials. Our model suggests these outflows can be neglected for the evolution of similar systems, but were dense enough to potentially impact X-ray observations.",
    "source": "arxiv"
   }
  ]

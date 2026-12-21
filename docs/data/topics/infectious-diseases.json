@@ -1,7 +1,35 @@
 {
  "slug": "infectious-diseases",
- "updated": "2026-12-20",
+ "updated": "2026-12-21",
  "papers": [
+  {
+   "uid": "medrxiv:10.64898/2026.12.18.26370898",
+   "title": "Implications of illness-induced changes in social contacts for transmission modeling and non-pharmaceutical intervention effectiveness: A case study of rotavirus",
+   "url": "https://www.medrxiv.org/content/10.64898/2026.12.18.26370898v1",
+   "authors": [
+    "Chen, D.",
+    "Shapiro, A.",
+    "Ibiebele, J.",
+    "Donald, J.",
+    "Schmidt, M. A.",
+    "Jenness, S.",
+    "Lopman, B. A.",
+    "Shioda, K."
+   ],
+   "label": "medRxiv doi:10.64898/2026.12.18.26370898 v1",
+   "primary_category": "infectious diseases",
+   "date": "2026-12-21",
+   "summary": {
+    "one_liner": "Using SickMix survey data on social contacts of people with acute infections, this paper compares a rotavirus transmission model that lets contacts change during illness against one that assumes constant contacts, and examines how this affects transmissibility estimates and the modeled effect of isolation and infectiousness-reduction interventions.",
+    "plain": "Sick people often change how much they go out and mix with others, but many disease models assume their contacts stay the same. This paper tests what happens to the model's answers when illness-related changes in contacts are included, using rotavirus, a common stomach virus that hospitalizes young children, as the example. The authors found that the model accounting for these changes estimated each contact as about 17% more likely to pass on infection, and it predicted that some measures, such as isolating only sick children, would help less than the simpler model suggested.",
+    "why": "Infection-control planning, such as deciding whether isolating sick people is worth it, depends on these models, so a fixed-contact assumption could lead to overestimating how well some measures work. The text supports this for rotavirus only; whether the pattern holds for other infections is not shown here.",
+    "background": "- Transmission model: a mathematical simulation of how an infection spreads through a population.\n- Transmissibility (per-contact): the chance that one contact between an infected and a susceptible person leads to infection.\n- Non-pharmaceutical intervention (NPI): measures that do not involve drugs or vaccines, such as isolating sick people or quarantining contacts.\n- Rotavirus: a virus causing severe diarrhea and vomiting, mainly in young children.\n- Confidence interval (CI): a range of values that the true estimate is likely to fall within, given the data.\n- Behavior-dynamic vs. behavior-naive model: the first lets contact patterns change during illness; the second assumes they stay constant.\n- Hospitalization rates: how often cases requiring hospital admission occur, used here to fit the models.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Social contacts made by infectious individuals may change substantially over the course of illness, yet transmission models for acute infections often assume constant contact patterns. We examined how incorporating illness-related changes in social contacts influences estimates of transmission parameters and non-pharmaceutical intervention (NPI) effectiveness, using rotavirus as an illustrative example. We used data from SickMix, a prospective longitudinal survey that collected social contact data from individuals of all ages with acute infection in the United States from 2024 to 2025. We developed two mechanistic transmission models: a \"behavior-dynamic\" model incorporating temporal changes in social contacts among symptomatic individuals and a \"behavior-naive\" model assuming constant social contact patterns. We fitted both models to rotavirus gastroenteritis hospitalization rates among children under five years of age in the United States. The estimated per-contact transmissibility was 17% higher in the behavior-dynamic model (0.0270; 95% confidence interval [CI]: 0.0247, 0.0299) than in the behavior-naive model (0.0230; 95% CI: 0.0208, 0.0254). Quarantine and isolation of symptomatic and asymptomatic infected children yielded similar reductions in hospitalizations among children under five years of age in both models (33.9% vs. 33.5% in the behavior-naive and behavior-dynamic models, respectively). In contrast, isolation of symptomatic children alone (21.5% vs. 18.8%) and a hypothetical 50% reduction in infectiousness among symptomatic individuals of all ages (51.5% vs. 45.5%) yielded greater estimated reductions in the behavior-naive model. Transmission models that do not account for illness-related reductions in social contacts may underestimate per-contact transmissibility and overestimate the effectiveness of certain NPIs.",
+   "source": "medrxiv"
+  },
   {
    "uid": "medrxiv:10.64898/2026.12.18.26369356",
    "title": "Communicating genomic data to microbiological and public health specialists: a customisable clinical genome report and its application to Klebsiella pneumoniae",
@@ -19,12 +47,12 @@
    "primary_category": "infectious diseases",
    "date": "2026-12-20",
    "summary": {
-    "one_liner": "This paper describes customisable clinical and technical genome reports, generated automatically from bacterial whole genome sequence data, tailored for clinicians, infection control and public health staff, and applied to Klebsiella pneumoniae within the KlebNET surveillance platform.",
-    "plain": "Labs can now read the full genetic code of bacteria, but that code is hard for doctors and public health workers to use. This paper describes a way to turn genetic results into short, automatic reports written for different readers: one page for clinicians, a section for infection control and public health staff, and a detailed version for genomics experts. The authors built these for Klebsiella bacteria, which can cause hard-to-treat infections, and made the underlying code freely available.",
-    "why": "Genome sequencing only helps patient care and disease tracking if the results reach non-specialists in a usable form. The paper offers one concrete, open-source approach to that translation step, which may matter for hospitals and surveillance networks more broadly. The text reports user survey and focus group input, but does not measure whether the reports change clinical decisions or outcomes, so its practical impact is still unshown.",
+    "ai": true,
     "background": "- Whole genome sequencing (WGS): reading the complete DNA of a bacterium to identify its type, resistance genes and relatedness to other samples.\n- Klebsiella pneumoniae: a bacterium that causes pneumonia, bloodstream and urinary infections, often in hospitals, and can resist many antibiotics.\n- Genomic surveillance: tracking pathogens across hospitals and countries using their genetic data.\n- BIGSdb: a database platform for storing and analysing bacterial genome data.\n- Bioinformatic tools: software programs (here Kleborate, Kaptive, PlasmidFinder) that extract specific information such as resistance genes, capsule types and plasmids from raw genome data.\n- Focus group testing: showing draft materials to target users and collecting their feedback.",
     "difficulty": "intermediate",
-    "ai": true
+    "one_liner": "This paper describes customisable clinical and technical genome reports, generated automatically from bacterial whole genome sequence data, tailored for clinicians, infection control and public health staff, and applied to Klebsiella pneumoniae within the KlebNET surveillance platform.",
+    "plain": "Labs can now read the full genetic code of bacteria, but that code is hard for doctors and public health workers to use. This paper describes a way to turn genetic results into short, automatic reports written for different readers: one page for clinicians, a section for infection control and public health staff, and a detailed version for genomics experts. The authors built these for Klebsiella bacteria, which can cause hard-to-treat infections, and made the underlying code freely available.",
+    "why": "Genome sequencing only helps patient care and disease tracking if the results reach non-specialists in a usable form. The paper offers one concrete, open-source approach to that translation step, which may matter for hospitals and surveillance networks more broadly. The text reports user survey and focus group input, but does not measure whether the reports change clinical decisions or outcomes, so its practical impact is still unshown."
    },
    "abstract": "Background: The increasing availability of bacterial whole genome sequence (WGS) data necessitates methods to report clinically relevant information extracted from genomes for professionals not trained in handling or interpreting genomic data. We aimed to develop multi-level customized genome reports appropriate for target users with different clinical, microbiological or public health requirements. We devised a data structure/generic format for genome report generation; and implemented clinical and technical reports for Klebsiella species genomic data. Methods: As part of the KlebNET Genomic Surveillance Platform (GSP), we used an informal survey to database users to inform the development of genomic reports as part of service development (52 respondents from 31 countries). Based on the survey results, two single-genome reports, one clinical and one technical, were devised with tailored language and format, further refined through focus group testing (six sessions with clinicians, infection prevention and control teams, public health specialists from five countries, total 50 attendees). These reports were implemented for Klebsiella species using BIGSdb, code was generated to run bioinformatic tools (Kleborate, Kaptive and PlasmidFinder) and pull results into a report template to output as a PDF or html. Results: The clinical report is designed for clinical purposes or action, with Section 1 focussed on traditional microbiological characteristics (appropriate for clinicians), and Section 2 for epidemiological purposes (for infection control and public health practitioners). The technical report provides detail on genomic data and quality metrics (for genomics specialists). The reporting code/format are available as open-source code suitable for adaptation and integration in other bioinformatics platforms/pipelines and for any bacterial species. These report formats have been integrated into the BIGSdb platform for the Klebsiella pneumoniae Species Complex. Conclusion: We demonstrate how the complexity of genomic data can be made available in an automated and tailored manner to improve the clinical and public health impact of WGS for bacterial pathogens.",
    "source": "medrxiv"
@@ -1586,77 +1614,6 @@
     "why": "Diagnosing TB without sputum culture matters because many people who are ill cannot produce good sputum samples, and better non-sputum tests could help. The paper also shows that how the reference standard is chosen can change the picture, which is relevant to how any new diagnostic is judged."
    },
    "abstract": "Abstract Background: Culture-negative TB is a major diagnostic challenge, and the lack of a reliable reference standard hinders evaluation of non-sputum diagnostic tests. We compared composite reference criteria and Bayesian latent class analysis to examine how different culture-negative TB definitions affect disease classification and evaluations of two non-sputum biomarkers: urine lipoarabinomannan (uLAM) and host transcriptional response signatures (HRS). Methods: Urine and blood samples from 112 sputum culture-negative and 55 culture-positive symptomatic adults evaluated for tuberculosis from South Africa, Uganda, and Kenya, alongside 17 controls with other respiratory conditions, were analyzed using uLAM and HRS assays. Sensitivity and specificity were estimated for each assay based on three reference criteria: composite microbiological, composite clinical, and a latent class model. Results: Positive classification proportions were 0.29 (32/112) and 0.46 (51/112) for the composite criteria and 0.20 (22/112) for the latent class model, with the Bayesian model estimating a prevalence of 0.31 (95%CrI 0.11-0.64). Sensitivity and specificity for uLAM ranged from 0.06-0.13 and 0.92-0.96, respectively. Sensitivity and specificity for HRS ranged from 0.47-0.78 and 0.56-0.69, respectively. uLAM results were significantly associated with microbiological positivity (OR=5.38, 95%CI=1.63-13.02). Conclusion: Three distinct reference frameworks identified different individuals as having culture-negative TB while producing index assay sensitivity and specificity estimates with overlapping confidence and credible intervals, leading to similar conclusions regarding biomarker utility. This supports the use of complementary reference approaches to assess robustness to disease classification uncertainty in heterogeneous conditions such as culture-negative TB.",
-   "source": "medrxiv"
-  },
-  {
-   "uid": "medrxiv:10.64898/2026.11.16.26368138",
-   "title": "Upper respiratory microbiome and host immune signatures associated with SARS-CoV-2 susceptibility and illness in a human challenge model",
-   "url": "https://www.medrxiv.org/content/10.64898/2026.11.16.26368138v1",
-   "authors": [
-    "Hurst, J. H.",
-    "Wanchai, V.",
-    "Shi, P.",
-    "Nookaew, I.",
-    "Swain-Lenz, D.",
-    "Rowlette, L.-L.",
-    "Cleaton, S.",
-    "Arnold, J.",
-    "Kim, S. Y.",
-    "Hite, C.",
-    "Kay, K. L.",
-    "Catchpole, A.",
-    "Kalinova, M.",
-    "Killingley, B.",
-    "Mann, A.",
-    "Wagstaffe, H. R.",
-    "Chiu, C.",
-    "Kelly, M. S."
-   ],
-   "label": "medRxiv doi:10.64898/2026.11.16.26368138 v1",
-   "primary_category": "infectious diseases",
-   "date": "2026-11-20",
-   "summary": {
-    "ai": true,
-    "background": "- Upper respiratory tract: the nose and throat, where many respiratory viruses first enter the body.\n- Microbiome: the community of bacteria and other microbes that normally live on body surfaces.\n- Human challenge model: a study where volunteers are intentionally infected under controlled conditions, which allows timing of exposure to be known.\n- Gene expression: measurement of which genes are switched on in tissue samples, used here as a readout of immune activity.\n- Interferon and neutrophil responses: parts of the immune system's early alarm and first-responder activity against viruses and bacteria.\n- Corynebacterium, Staphylococcus, Dolosigranulum: genera of common bacteria found in the nose; S. aureus is a species that can cause infections.\n- Viral load: the amount of virus measured in a sample.",
-    "difficulty": "research-level",
-    "one_liner": "In a first-in-human SARS-CoV-2 challenge study of 34 healthy young adults (18 infected), baseline nasal and throat microbiome composition and host gene expression were linked to infection susceptibility, symptoms, and viral load.",
-    "plain": "Researchers looked at why some people catch COVID-19 and others do not, even when exposed to the same virus. In a study where healthy volunteers were deliberately given the virus, they compared the bacteria living in the nose and throat, and the nose's immune activity, before the virus was given. People who later became infected differed modestly in both.",
-    "why": "The paper suggests that the mix of bacteria in the nose and the local immune state before exposure may relate to who gets infected and how sick they get. These are associations from a small study, so they point toward possible mechanisms rather than establishing cause."
-   },
-   "abstract": "The upper respiratory tract (URT) microbiome modulates the local mucosal immune environment, with potential implications for respiratory viral infection susceptibility and outcomes. We leveraged a first-in-human SARS-CoV-2 challenge study in 34 healthy young adults, 18 of whom became infected, to characterize host gene expression and microbiome composition and dynamics in nasal and throat samples collected before viral inoculation and over the subsequent 14 days. Compared with participants who remained uninfected, participants who became infected had elevated baseline nasal expression of gene modules related to interferon, innate inflammatory, and neutrophil responses, as well as a delayed transcriptional response to viral challenge. Baseline nasal microbiome composition differed modestly by subsequent infection status, with lower relative abundances of Corynebacterium accolens and higher abundances of Dolosigranulum pigrum and Staphylococcus aureus among participants who became infected. Integrated analyses of microbiome and host gene expression data identified coordinated networks of microbiome features and host immune modules that distinguished infected from uninfected participants, including prior to inoculation. Notably, immune modules associated with infection susceptibility were positively correlated with S. aureus abundance and negatively correlated with the abundances of common nasal commensals, Corynebacterium spp. and Staphylococcus epidermidis, linking altered nasal microbiome community structure with the heightened inflammatory state associated with infection susceptibility. Symptom burden and viral load were similarly linked to distinct networks of microbiome and host gene expression features within nasal samples. Taken together, these findings highlight potential microbiome-host interactions within the nasal mucosa that may contribute to differences in respiratory viral infection outcomes.",
-   "source": "medrxiv"
-  },
-  {
-   "uid": "medrxiv:10.64898/2026.11.17.26368293",
-   "title": "Long-term transmission chains fueling the drug-resistant tuberculosis burden in Southern Brazil",
-   "url": "https://www.medrxiv.org/content/10.64898/2026.11.17.26368293v1",
-   "authors": [
-    "Soares, T. d. S.",
-    "Pivato, A. F.",
-    "Frosi, F.",
-    "Pavanelo, D. B.",
-    "Godinho, F.",
-    "Minghelli, S.",
-    "de David, S.",
-    "Bello, G. L.",
-    "Walter, K.",
-    "Perdigao, J.",
-    "Ramis, I.",
-    "da Silva, P. E. A.",
-    "Salvato, R. S."
-   ],
-   "label": "medRxiv doi:10.64898/2026.11.17.26368293 v1",
-   "primary_category": "infectious diseases",
-   "date": "2026-11-20",
-   "summary": {
-    "ai": true,
-    "background": "- Tuberculosis (TB) is caused by Mycobacterium tuberculosis, a bacterium spread through the air.\n- Drug-resistant TB does not respond to some or all standard drugs; rifampicin is a key first-line drug.\n- Whole-genome sequencing reads the bacterium's full genetic code, allowing researchers to tell whether cases are closely related.\n- A \"5-SNP threshold\" means genomes differing by five or fewer single-letter genetic changes are grouped as likely linked.\n- Drug susceptibility testing comes in two types: genotypic (detecting resistance genes) and phenotypic (growing bacteria with drugs in the lab).\n- \"Acquired\" resistance develops during treatment; \"transmitted\" resistance is caught from another person.",
-    "difficulty": "research-level",
-    "one_liner": "Whole-genome sequencing of 33 new drug-resistant TB isolates plus 267 historical genomes from Rio Grande do Sul, Brazil, indicates that transmission between people, including in prisons and communities, drives most rifampicin resistance in the region.",
-    "plain": "This paper looks at drug-resistant tuberculosis, a lung infection that resists standard antibiotics, in the Brazilian state of Rio Grande do Sul. The researchers sequenced the bacteria's genomes from recent patients and compared them with older samples to trace how the infection spreads. They found that most resistance came from the disease passing from person to person, rather than from patients becoming resistant during treatment.",
-    "why": "Tracing transmission chains tells public health teams where to focus case finding, resistance testing and contact tracing, including in prisons. The study covers one region over a limited period, so its findings may not apply directly elsewhere."
-   },
-   "abstract": "Background Tuberculosis (TB) remains a leading infectious cause of death, with drug-resistant TB (DR-TB) challenging disease control. Brazil has a high TB burden, and Rio Grande do Sul state reports persistently high incidence and drug-resistance rates. The drivers shaping the regional DR-TB burden remain poorly characterised. Methods We conducted genomic surveillance of confirmed DR-TB cases in Rio Grande do Sul, Brazil, from January 2023 to September 2024. Clinical isolates underwent genotypic (gDST) and phenotypic drug susceptibility testing (pDST) and whole-genome sequencing (WGS). We analyzed 33 newly sequenced genomes and 267 historical Mycobacterium tuberculosis genomes collected in 2011-2019 to characterize resistance, transmission, and spatiotemporal patterns and estimate the contributions of transmitted and acquired rifampicin resistance. Findings Molecular testing detected rifampicin resistance missed by pDST, including borderline rpoB mutations in 18.2% and emerging resistance-associated variants in 3% of the 33 analyzed isolates. Conversely, pDST detected baseline bedaquiline resistance missed by WGS in one newly diagnosed case. Among 300 genomes, 181 (60.3%) clustered into 32 genomic clusters at a 5-SNP threshold, including 12 with long-term circulation and several spanning prisons and communities. Sublineage frequencies remained stable over time, whereas we observed marked geographic structuring and localized clonal expansion. Among 178 rifampicin-resistant isolates, transmission accounted for an estimated 79.2-88.2% of resistance, corresponding to 11.8-20.8% of cases arising through de novo acquisition during treatment. Interpretation Our findings identify active transmission as the main driver of rifampicin-resistant TB in Rio Grande do Sul, with long-term transmission chains extending across both incarcerated and community settings. These results underscore the urgent need to strengthen timely TB case detection and resistance testing, enhance contact investigations, and implement targeted interventions aiming to interrupt persistent transmission chains.",
    "source": "medrxiv"
   }
  ]

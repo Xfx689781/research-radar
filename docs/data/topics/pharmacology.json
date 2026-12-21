@@ -1,6 +1,6 @@
 {
  "slug": "pharmacology",
- "updated": "2026-12-20",
+ "updated": "2026-12-21",
  "papers": [
   {
    "uid": "biorxiv:10.64898/2026.12.11.772815",
@@ -714,35 +714,6 @@
     "why": "Barrier measurements like this are used in drug testing and bioassays, so knowing where the noise comes from helps decide how results should be compared and analyzed. The text suggests the methods could be applied to other TEER measurements, though its scope is a single case study."
    },
    "abstract": "Trans-epithelial/endothelial electrical resistance (TEER) measurements are a key nondestructive measurement of the barrier integrity of cells grown on inserts. To support the use of TEER measurements in bioassays, we have evaluated the sources of variability in a case study involving a chamber-based TEER system to assess a gut co-culture model. Data from 23 separate experiments, each lasting 22 d, were evaluated. Multiple lines of evidence suggested minimal variability within a run, a period during which several plates were analyzed sequentially. In contrast, run-to-run variability was substantially larger, even when two runs were performed several hours apart on the same day. Bayesian analysis of both KCl and blank insert data revealed that run-to-run variability was among the largest sources of variability, with relative uncertainty values of 3 % to 6 % of the mean value. Correlational analysis investigated whether deviations of KCl or blank insert TEER values within a run compared to long-term median values were correlated with deviations of the biculture gut model values within that same run from their long-term median values. Unexpectedly, the KCl values were not correlated, while the blank insert values had a weak correlation. We also evaluated the information gained from different control measurements. The findings from this study can influence how statistical analyses are performed on TEER results and can inform the design of robust TEER methods. For example, the approaches described here can be used to characterize variability within and among runs in TEER measurements for other methods.",
-   "source": "biorxiv"
-  },
-  {
-   "uid": "biorxiv:10.64898/2026.11.18.767627",
-   "title": "Lipid nanoparticle-delivered Cas13b ribonucleoproteins targeting survivin overcome gemcitabine resistance in pancreatic cancer",
-   "url": "https://www.biorxiv.org/content/10.64898/2026.11.18.767627v1",
-   "authors": [
-    "Castano-Esteban, D.",
-    "Lopez-Valls, M.",
-    "Santos, M.",
-    "Recuero, E.",
-    "Martin-Vallejo, L.",
-    "Pardo, D.",
-    "Luciani, P.",
-    "Somoza, A.",
-    "Sot, B."
-   ],
-   "label": "bioRxiv doi:10.64898/2026.11.18.767627 v1",
-   "primary_category": "pharmacology and toxicology",
-   "date": "2026-11-20",
-   "summary": {
-    "ai": true,
-    "background": "- Gemcitabine: a standard chemotherapy drug for pancreatic cancer; tumor cells can become resistant to it.\n- Survivin (BIRC5): a protein that blocks programmed cell death (apoptosis); it is often overexpressed in pancreatic tumors.\n- RNA silencing: reducing how much of a specific protein a cell makes by destroying its messenger RNA.\n- Cas13b: a bacterial enzyme that can be guided to cut specific RNA molecules; \"ribonucleoprotein\" (RNP) means the enzyme is delivered pre-bound to its guide RNA.\n- Lipid nanoparticles (LNPs): tiny fat-based carriers that deliver molecules into cells; ionizable lipids help them load and release cargo.\n- Xenograft: human cancer cells grown as tumors in mice, used to test treatments before human trials.\n- Encapsulation efficiency: the share of the cargo that is successfully packed inside the particles.",
-    "difficulty": "research-level",
-    "one_liner": "Preassembled Cas13b ribonucleoproteins delivered in ionizable lipid nanoparticles silence BIRC5 (survivin) RNA transiently in pancreatic cancer cells and, in a PANC-1 xenograft model, combine with gemcitabine to slow tumor growth.",
-    "plain": "Pancreatic cancer is very hard to treat, partly because tumors stop responding to the chemotherapy drug gemcitabine. This study packaged a molecular \"scissors\" protein complex (Cas13b, which cuts a specific messenger RNA) inside fatty nanoparticles, then used it to switch down a survival gene called survivin. In lab cells and in mice with pancreatic tumors, switching down survivin together with gemcitabine slowed tumor growth more than either alone, according to the authors.",
-    "why": "Gemcitabine resistance is a central problem in pancreatic cancer, and the paper offers a proof-of-concept way to pair an RNA-targeting tool with chemotherapy. Because the silencing is meant to be transient, it may suit safer, temporary treatments, but the text is a single preclinical study in one xenograft model, so clinical relevance is unproven."
-   },
-   "abstract": "Pancreatic ductal adenocarcinoma (PDAC) remains one of the deadliest cancers, largely due to its poor response to chemotherapy and the development of drug resistance. Survivin (BIRC5), an inhibitor of apoptosis frequently overexpressed in PDAC, contributes to tumor cell survival and gemcitabine resistance, making it an attractive therapeutic target. Here, we developed a lipid nanoparticle (LNP)-based platform for the delivery of preassembled spCas13b ribonucleoproteins (RNPs) to achieve transient and sequence-specific RNA silencing in pancreatic cancer cells. We optimized ionizable lipid formulations for Cas13b RNP encapsulation and identified a formulation achieving approximately 80% encapsulation efficiency, with sustained colloidal stability and gene-silencing activity during seven days of storage at 4{degrees}C. LNP-delivered Cas13b RNPs efficiently silenced endogenous BIRC5 in three pancreatic cancer cell lines, reducing survivin protein levels and inducing apoptosis. In gemcitabine-resistant PANC-1 cells, BIRC5 silencing synergistically enhanced the cytotoxic effect of gemcitabine in vitro. This therapeutic combination was further evaluated in a PANC-1 xenograft model, where only the combined administration of BIRC5-targeting Cas13b RNP-LNPs and gemcitabine significantly inhibited tumor growth, without apparent systemic toxicity. Intratumoral administration also restricted nanoparticle distribution to the injected tumors. These findings establish LNP-mediated delivery of Cas13b RNPs as a new strategy for transient RNA-targeted therapy and provide proof of concept for combining survivin silencing by Cas13b with chemotherapy to address gemcitabine resistance in pancreatic cancer.",
    "source": "biorxiv"
   }
  ]

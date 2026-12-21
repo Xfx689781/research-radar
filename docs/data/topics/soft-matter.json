@@ -1,7 +1,57 @@
 {
  "slug": "soft-matter",
- "updated": "2026-12-20",
+ "updated": "2026-12-21",
  "papers": [
+  {
+   "uid": "arxiv:2612.30507",
+   "title": "Tangentially driven polymer segment as a passive extruded chain",
+   "url": "https://arxiv.org/abs/2612.30507",
+   "authors": [
+    "Ehsan Irani"
+   ],
+   "label": "arXiv:2612.30507v1",
+   "primary_category": "cond-mat.soft",
+   "date": "2026-12-21",
+   "summary": {
+    "one_liner": "In simulations of overdamped, inextensible polymers, a segment under a uniform tangential drive that only slides monomers along the contour nonetheless compacts when passive polymer lies ahead of it, with size scaling sub-ideal in length and identical on rings and open chains; the authors attribute this to a passive chain extruded at the sliding rate faster than it relaxes, with an osmotic-pressure estimate of size.</one_liner>\n<parameter name=\"plain\">The paper studies a simplified model of a long, floppy polymer chain in which a stretch of the chain is pushed along its own length at a steady rate, without any force pulling it sideways. The authors report that, in simulations, this pushed stretch still bunches up into a compact shape when unpushed chain lies ahead of it. They explain this by treating the stretch as a passive chain fed out faster than it can relax, and they suggest a rough estimate of its size from osmotic pressure.",
+    "plain": "",
+    "why": "The result is a non-obvious way that motion alone, with no attractive forces, can produce compaction, which may bear on how active or driven polymers such as chromatin loop extrusion or motor-driven filaments organize. The text does not establish any such connection, so this link is speculative and should be checked against the full paper.",
+    "background": "- A polymer is a chain of linked units; \"overdamped\" means friction dominates, so the chain moves without inertia.\n- \"Inextensible\" means the chain cannot stretch; its contour length is fixed.\n- A \"tangential drive\" pushes each unit along the chain's own direction, sliding material rather than pulling the ends apart.\n- An \"ideal chain\" is a random-walk model with no interactions between units; its size grows as the square root of its length.\n- \"Scaling\" describes how size grows with length (for example, as a power of length).\n- \"Relaxation\" is the time a chain takes to return to a random shape after being disturbed.\n- \"Osmotic pressure\" is the push that crowded particles exert; here it is used as a rough size estimate.\n- A \"ring\" is a closed loop of chain, compared against an open chain with two ends.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "A uniform tangential drive only slides the interior of an overdamped, inextensible polymer along its contour. Yet in simulations a driven segment with passive polymer ahead is compact. Its size grows with length more slowly than an ideal chain's and is the same on a ring as on an open chain. We show that the polymer ahead holds the leading junction, where the segment forms as a passive chain extruded faster than it relaxes. An undriven chain fed at the sliding rate builds much the same segment, and its osmotic pressure gives an estimate of the size once the path of the junction is known.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.31180",
+   "title": "Walking and Running on Yielding and Fluidizing Ground",
+   "url": "https://arxiv.org/abs/2612.31180",
+   "authors": [
+    "Feifei Qian",
+    "Tingnan Zhang",
+    "Chen Li",
+    "Pierangelo Masarati",
+    "Aaron M. Hoover",
+    "Paul Birkmeyer",
+    "Andrew Pullin",
+    "Ronald S. Fearing",
+    "Daniel I. Goldman"
+   ],
+   "label": "arXiv:2612.31180v1",
+   "primary_category": "physics.bio-ph",
+   "date": "2026-12-21",
+   "summary": {
+    "one_liner": "A small legged robot's speed and gait on loose glass beads are studied with high-speed imaging, a coupled multi-body and discrete element (granular) simulation, and parameter sweeps, showing a shift from quasi-static walking to inertia-driven running as stride frequency rises.",
+    "plain": "Researchers built a small, light robot that can run across a bed of tightly packed glass beads, a surface that gives way under its feet, at up to about 5 body lengths per second. They filmed the robot and ran a computer model that simulates both the robot and the individual grains. At low stepping rates the legs push the sand aside and it firms up under them; at high rates the robot instead exploits the way the grains briefly flow like a fluid.",
+    "why": "The work explains how small animals such as desert lizards move fast on loose ground, and it offers design and control ideas for robots on soft terrain. The text does not show how far the findings extend beyond this robot and this granular material, so the wider connections remain open.",
+    "background": "- Granular material: a collection of solid particles (here 3 mm glass beads) that can act like a solid under some loads and like a flowing fluid under others.\n- Duty factor: the fraction of each stride a foot spends on the ground; below 0.5 means there is a brief airborne phase, i.e., running rather than walking.\n- Stride frequency: how many steps per second the robot takes.\n- Discrete element method (DEM): a simulation technique that tracks each grain's motion and contacts individually.\n- Multi-body simulation: a model of connected rigid parts (body and legs) moving under forces.\n- Quasi-static: motion slow enough that inertia is negligible, so forces are balanced at each instant.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "We study the detailed locomotor mechanics of a small, lightweight robot (DynaRoACH, 10 cm, 25 g) which can move on a granular substrate of closely packed 3 mm diameter glass particles at speeds up to 50 cm/s (5 body length/s), approaching the performance of small, high-performing, desert-dwelling lizards. To reveal how the robot achieves this high performance, we use high speed imaging to capture kinematics, and develop a numerical multi-body simulation of the robot coupled to an experimentally validated discrete element method (DEM) simulation of the granular media. Average forward speeds measured in both experiment and simulation agreed well, and increased non-linearly with stride frequency, reflecting a change in the mode of propulsion. At low frequencies, the robot used a quasi-static \"rotary walking\" mode, in which the granular material yielded as the legs penetrated and then solidified once vertical force balance was achieved. At high frequencies, duty factor decreased below 0.5 and aerial phases occurred. The propulsion mechanism was qualitatively different: the robot ran rapidly by utilizing the speed-dependent fluid-like inertial response of the material. We also used our simulation tool to vary substrate parameters that were inconvenient to vary in experiment (e.g., granular particle friction) to test performance and reveal limits of stability of the robot. Using small robots as physical models, our study reveals a mechanism by which small animals can achieve high performance on granular substrates, which in return advances the design and control of small robots in deformable terrains.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.28110",
    "title": "Quantitative and Parameter-Free Prediction of Virus Diffusion in a Crowded Polymer Solution",
@@ -791,53 +841,6 @@
     "why": "It separates two ideas that are often linked: localized deformation and permanent damage. The energy-based model and interface treatment may be useful for understanding phase-boundary behavior in other soft, ordered polymer networks, though the text alone does not establish how broadly this applies."
    },
    "abstract": "Strain localization is often associated with plastic flow and permanent deformation. Here we show that a tensile neck in a crosslinked nematic network can undergo nearly complete recovery through reverse phase-boundary motion, leaving little residual deformation. In a monodomain liquid crystal elastomer stretched perpendicular to its initial director, this recovery occurs during an isothermal loading-unloading cycle. Digital image correlation resolves the process as the retreat of interfaces separating low- and high-stretch regions, where the high-stretch domain shrinks while previously necked material thickens, despite substantial mechanical hysteresis. Within the recoverable-necking regime, increasing temperature lowers the loading plateau stress but raises the unloading plateau stress. A nonconvex constitutive description provides an energetic basis for the coexistence of the two stretch states, while gradient regularization accounts for the finite width of their interfaces through an equilibrium reference profile. These results identify the spatial mechanism of neck recovery and distinguish recoverable strain localization from mechanical reversibility in an orientationally ordered polymer network.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.25959",
-   "title": "Soft biological and bio-inspired materials",
-   "url": "https://arxiv.org/abs/2611.25959v1",
-   "authors": [
-    "Livio Nicola Carenza",
-    "Giuseppe Negro",
-    "Adriano Tiribocchi"
-   ],
-   "label": "arXiv:2611.25959v1",
-   "primary_category": "cond-mat.soft",
-   "date": "2026-11-20",
-   "summary": {
-    "ai": true,
-    "background": "- Active matter: systems whose parts consume energy to move on their own, unlike passive materials such as water or rubber.\n- Liquid crystals: materials whose building blocks share a preferred direction, like the molecules in an LCD screen; \"orientational symmetry\" refers to this alignment.\n- Topological defects: points or lines where the alignment pattern cannot be smoothly continued, similar to a knot or a vortex in a fluid.\n- Active turbulence: chaotic, swirling flow driven by energy input at small scales rather than by a push from outside.\n- Confinement: restricting a system to a certain shape or space, such as cells inside a tissue or a droplet in a container.\n- Apoptosis: programmed cell death; morphogenesis: the process by which an organism's body takes shape.",
-    "difficulty": "research-level",
-    "one_liner": "A review of continuum modeling of active matter in soft biological and bio-inspired materials, centred on active liquid crystal theory, topological defects, active turbulence, and confinement effects in tissues and morphogenesis.",
-    "plain": "This is a review article about how materials that are alive, or copy living systems, behave when they keep consuming their own internal energy to move and organise themselves. It surveys mathematical models, mainly one called active liquid crystal theory, that describe these systems. It also covers swirling chaotic flow known as active turbulence, and how confining shapes can influence processes such as cell death in tissue and the development of animal body shapes.",
-    "why": "The text suggests possible links to healthcare, robotics, energy and environmental uses, but it does not give specific applications or results, so these links are broad aims rather than demonstrated outcomes. It is mainly useful as an overview of modeling approaches for living and bio-inspired active matter."
-   },
-   "abstract": "Soft biological materials are a fascinating kind of matter characterized by the unique ability of consuming internal energy to perform complex tasks to preserve the life of the single organism or a whole community. Moreover, biologically inspired materials able to mimic specific features of biological systems can be exploited to design novel materials with vast potential applications in areas ranging from healthcare and robotics to energy and environmental sustainability. In this review, we focus on the modeling approaches used to capture the dynamics of this peculiar kind of active matter, starting from the observation of orientational symmetries and reviewing the basis of the so-called active liquid crystal theory, a celebrated model that was successfully used to interpret and investigate a number of different phenomena occurring in both biological and artificial realizations. We review the role of topological defects in biological systems and discuss the complex phenomenon of active turbulence, a chaotic dynamical regime observed in a variety of different realizations of systems of both biological and synthetic origin. Finally, we discuss how geometrical and topological confinement can also play an important role in many biological processes, from cellular apoptosis in epithelial tissue, to animal morphogenesis.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.25528",
-   "title": "Topological trapping of active tracers in branched ring polymer matrices",
-   "url": "https://arxiv.org/abs/2611.25528v1",
-   "authors": [
-    "Rahul Bag",
-    "Baburao Simma",
-    "Vrinda Garg",
-    "Surya K. Ghosh"
-   ],
-   "label": "arXiv:2611.25528v1",
-   "primary_category": "cond-mat.soft",
-   "date": "2026-11-20",
-   "summary": {
-    "ai": true,
-    "background": "- Tracer: a small particle followed to measure how a medium moves it.\n- Passive vs active tracer: passive ones are only pushed around by thermal jiggling; active ones have their own propulsion, like a swimming microbe.\n- Subdiffusion: motion that slows down over time, getting stuck more than random wandering would predict.\n- Packing fraction: the share of space filled by the polymer material; here the study holds it fixed.\n- Ring polymer: a closed loop of linked units; branched rings have side arms attached to the loop.\n- Langevin dynamics: a simulation method that models particle motion with friction and random kicks.\n- Weak ergodicity breaking: a particle's long-run average depends on its starting situation, so it does not explore the whole space evenly.\n- Leptokurtic displacement: most steps are short but occasional long jumps occur, giving heavy-tailed statistics.\n- Intermediate scattering function: a measure of how long a pattern of particle positions persists at a given length scale.",
-    "difficulty": "research-level",
-    "one_liner": "Langevin dynamics simulations show that self-propelled tracers are trapped and driven into long-time subdiffusion by branched ring polymer matrices, with stiffness and connectivity mattering more than packing density, while passive tracers are largely unaffected.",
-    "plain": "This study asks how the tangled shape of large molecules affects the movement of tiny particles that swim or move on their own, such as cells or motile microbes moving through a crowded gel. The researchers used computer simulations of branched ring-shaped polymers and compared them with a mixture of unlinked linear rings at the same density. They found that ordinary passive particles hardly notice the difference, but self-propelled ones get trapped much more in the branched network, especially when the polymer chains are stiff.",
-    "why": "The results suggest that how polymers are connected and how stiff they are can matter more than how crowded the space is, which may be relevant to how cells and active particles move through biological tissue or synthetic materials. The text is a simulation study, so its relevance to real biological systems is suggested by the authors' motivation rather than shown directly."
-   },
-   "abstract": "Branched macromolecular architectures are ubiquitous in living systems and synthetic polymeric systems, create topologically complex media that strongly influence tracer dynamics beyond simple packing fraction-driven crowding effects. Motivated by biological systems such as amoebae, astrocytes, cytoskeletal assemblies, and cyclic bottlebrushes, we investigate active and passive tracer transport in polymeric environments of topologically distinct architectures. Here, using Langevin dynamics simulations, we focus on how polymer topology alters diffusion behavior in a branched-ring polymeric (BRP) environment. To isolate the role of intramolecular topology from monomer density, we specifically benchmark the BRP dynamics against an unlinked linear-ring polymer mixture (LRM). In general, we find that while passive tracers are largely unaffected by the polymer connectivity and bending rigidity, the self-propelled active tracers strongly distinguish between the two architectures. Increasing chain rigidity facilitates active diffusion in the unlinked LRM but strongly restricts mobility in the BRP matrix, driving a transition to pronounced long-time subdiffusion that becomes more prominent with propulsion strength. Different physical observables reveal that interconnected topological cages are formed in the stiff limit, leading to transient weak ergodicity breaking and leptokurtic displacement statistics. Further, the self-intermediate scattering function confirms that the short-range dynamics remain unaltered by the matrix connectivity, while relaxation at large spatial length scales is governed by the topological caging. Finally, varying the branch length and number, we identified an optimal branch architecture that maximizes active trapping. Our results establish that macromolecular connectivity and stiffness dominate the active transport even in the system of identical packing fraction.",
    "source": "arxiv"
   }
  ]

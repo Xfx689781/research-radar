@@ -1,7 +1,50 @@
 {
  "slug": "differential-geometry",
- "updated": "2026-12-20",
+ "updated": "2026-12-21",
  "papers": [
+  {
+   "uid": "arxiv:2612.30976",
+   "title": "Presenting a simple proof of the KLS theorem via the moment map",
+   "url": "https://arxiv.org/abs/2612.30976",
+   "authors": [
+    "Emanuel Milman"
+   ],
+   "label": "arXiv:2612.30976v1",
+   "primary_category": "math.FA",
+   "date": "2026-12-21",
+   "summary": {
+    "one_liner": "A short proof of the KLS theorem (a geometric inequality about convex bodies, related to the Kannan–Lovász–Simonovits conjecture) obtained via a moment map method, using Bochner identities and L² arguments applied to symmetric matrix fields rather than vector fields.",
+    "plain": "This paper is about a known mathematical result concerning how evenly the volume of a convex shape is spread out. The author gives a shorter argument for it, and says the key step was found with the help of an AI system (ChatGPT) after prompting. The central idea is to work with grids of numbers (symmetric matrices) at each point, rather than single arrows, so that each direction's contribution can be separated out.",
+    "why": "A simpler proof of an established theorem can make the result easier to check and to extend to related problems. The text itself does not say how far the method reaches beyond this theorem, so its wider significance is unclear from this brief.",
+    "background": "- KLS theorem: a result in convex geometry about how the volume of a convex body is distributed, tied to the Kannan–Lovász–Simonovits conjecture.\n- Convex body: a solid shape with no dents, where any two points inside can be joined by a straight line that stays inside.\n- Moment map method: a technique that uses a function's gradient and integrals over the shape to derive inequalities.\n- Bochner identities: integration-by-parts formulas from differential geometry relating derivatives of a function to curvature-type terms.\n- L² argument: bounding quantities by their average squared size over the space.\n- Stein kernel: a matrix-valued object associated with a probability distribution, used to measure how far it is from a Gaussian.\n- Symmetric matrix field: a grid of numbers, symmetric across its diagonal, assigned to each point of a space.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "We present a short proof of the KLS Theorem using the moment map method, found by ChatGPT-6.3 after being prompted by the author. The proof only involves Bochner identities and $L^2$ arguments. The main idea is that in order to isolate the contribution of the Stein kernel separately in every direction, one has to apply the usual technique to symmetric matrix fields instead of just vector fields.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.31319",
+   "title": "Fisher Information, the Quantum Geometric Tensor, and the Geometry of Pure States",
+   "url": "https://arxiv.org/abs/2612.31319",
+   "authors": [
+    "V. Lenzotti",
+    "R. Fioresi"
+   ],
+   "label": "arXiv:2612.31319v1",
+   "primary_category": "quant-ph",
+   "date": "2026-12-21",
+   "summary": {
+    "one_liner": "A self-contained expository tour linking classical and quantum Fisher information, the quantum geometric tensor for pure-state families (real part as quantum metric, imaginary part tied to Berry curvature), and its connection to the Fubini–Study metric and Kähler geometry.",
+    "plain": "This is a tutorial-style paper about the geometry behind how well we can tell quantum states apart and estimate their settings from measurements. It starts from a familiar statistical measure of information and builds up to a geometric object for quantum states, illustrated with a spin-one-half particle in a magnetic field. The text describes its aim as explanatory rather than reporting a new discovery.",
+    "why": "It gathers several related ideas (estimation limits, distinguishability, Berry curvature, Kähler geometry) into one account that ties their mathematics to their physical meaning. Its value is mainly pedagogical; the provided text does not claim new results.",
+    "background": "- Fisher information: a measure of how much data reveals about an unknown parameter, and how sharply it can be estimated.\n- Quantum state: the mathematical description of a physical system, with pure states being the fully specified ones.\n- Quantum measurement: measuring a quantum system changes it and yields probabilistic outcomes.\n- Metric: a rule for measuring distances on a curved space; a Riemannian metric generalises this to curved manifolds.\n- Berry curvature: a geometric quantity describing phase accumulated as a quantum state is transported around a loop in parameter space.\n- Fubini–Study metric: the natural distance on the space of pure quantum states.\n- Kähler geometry: a structure combining a metric, a symplectic form and a complex structure; the imaginary part of the quantum geometric tensor fits into this picture.",
+    "difficulty": "intermediate",
+    "ai": true
+   },
+   "abstract": "This paper offers a quick introduction to the geometry underlying quantum information. We begin with the classical Fisher information matrix and its role in parameter estimation, then explain how quantum measurements lead to the quantum Fisher information and the quantum Cram\\'er--Rao bound. We next study the quantum geometric tensor for families of pure states, showing how its real part defines the quantum metric while its imaginary part is related to the Berry curvature. These ideas are illustrated by a spin-\\(\\tfrac12\\) particle in a magnetic field. Finally, we discuss the relation between the quantum geometric tensor, the Fubini--Study metric, and K\\\"ahler geometry. Our aim is to provide a self-contained account that connects the mathematical structures of quantum information geometry with their physical meaning in measurement and state distinguishability.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.28094",
    "title": "Bi-Lipschitz heat coordinates and $L^1$-curvature estimates for Ricci flows",

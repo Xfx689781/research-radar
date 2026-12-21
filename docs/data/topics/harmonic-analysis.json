@@ -1,7 +1,52 @@
 {
  "slug": "harmonic-analysis",
- "updated": "2026-12-20",
+ "updated": "2026-12-21",
  "papers": [
+  {
+   "uid": "arxiv:2612.30098",
+   "title": "Sharp $L^p$ Bounds for Planar Singular Integrals under the Grafakos--Stefanov Condition",
+   "url": "https://arxiv.org/abs/2612.30098",
+   "authors": [
+    "Jiecheng Chen",
+    "Dashan Fan",
+    "Weitao Hu",
+    "Shaolei Ru"
+   ],
+   "label": "arXiv:2612.30098v1",
+   "primary_category": "math.CA",
+   "date": "2026-12-21",
+   "summary": {
+    "one_liner": "The paper determines, for each smoothness order 1+α of the Grafakos–Stefanov condition, the full range of exponents p for which planar homogeneous convolution singular integrals are L^p bounded, with sharpness shown by a single real even kernel.",
+    "plain": "The paper studies a class of averaging operators in the plane that act on functions by a special kind of weighted sum, and asks for which sizes of function spaces (the exponent p) these operators are guaranteed to behave well. It states a precise answer depending on a smoothness parameter α, with a special case at α = 1/3 where the range is (4/3, 4). It also shows that outside that range the behavior can fail, using one example kernel for each α.",
+    "why": "The result gives an exact boundary rather than a rough estimate, which is what makes it sharp, and it refines a known smoothness condition in harmonic analysis. The text does not discuss applications beyond this area, so any wider connections are unclear from the text alone.",
+    "background": "- Singular integral: an operator that averages a function against a kernel with a singularity at the origin, a basic tool in analysis.\n- L^p boundedness: the operator keeps functions in the space of p-th power integrable functions, controlled by a size bound.\n- Exponent p: a number describing the function space; larger or smaller p correspond to different integrability requirements.\n- Homogeneous kernel: one whose scaling under dilation is fixed, so it looks the same at all zoom levels.\n- Grafakos–Stefanov condition: a smoothness requirement on the kernel's Fourier transform of order 1+α.\n- Restricted weak type: a weaker size estimate used to show that a boundedness claim fails at a given exponent.\n- Fourier series: writing a function as a sum of waves; the paper uses one-sided versions.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "We determine the exponents $p$ for which the Grafakos-Stefanov condition of order $1+\\alpha$ guarantees $L^p$ boundedness of homogeneous convolution singular integrals in the plane. The upper endpoint is $2(1+\\alpha)/(1-\\alpha)$ for $0<\\alpha<1/3$ and $3(1+\\alpha)$ for $\\alpha>1/3$. In both cases the interval includes this endpoint and its conjugate. At $\\alpha=1/3$ the interval is $(4/3,4)$. For each $\\alpha$ a single real even kernel bounded from below gives failure of restricted weak type at every excluded exponent. We prove the positive estimates by combining one-sided Fourier series with summation over angular scales. A lattice construction accounts for the exceptional behavior at $\\alpha=1/3$.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.31254",
+   "title": "Dimension one is exceptional for the periodic Schr\\\"odinger maximal function",
+   "url": "https://arxiv.org/abs/2612.31254",
+   "authors": [
+    "Ciprian Demeter"
+   ],
+   "label": "arXiv:2612.31254v1",
+   "primary_category": "math.CA",
+   "date": "2026-12-21",
+   "summary": {
+    "one_liner": "The paper shows that in dimension one the periodic Schrödinger maximal exponent 1/3 can be improved for p<6, using a refined graph-and-number-theory counting method that considers triples rather than pairs of vertices.",
+    "plain": "The paper studies how far a wave-like solution of a periodic Schrödinger equation (a standard model of quantum waves in a repeating lattice) can be made to settle down to its starting value at points approaching in time. The authors show that in the simplest case of one spatial dimension, a known sharpness limit of 1/3 can be beaten for a range of exponents, unlike in higher dimensions where the earlier limit was shown to be sharp. They get this by counting shared neighbours among groups of three points instead of two, in a way the text describes as simple.",
+    "why": "The result matters because it says dimension one behaves differently from higher dimensions, where the corresponding exponent was recently proved sharp. The text does not say how this affects broader questions in analysis or applications, so the wider significance is unclear from the text alone.",
+    "background": "- Schrödinger operator: the differential operator governing quantum wave evolution; here the potential is periodic (repeats in space).\n- Maximal function: the supremum over time of a solution; estimates bound how its size depends on the input's integrability exponent p.\n- Exponent d/(d+2) and 1/3: critical thresholds in the estimates, for dimension d and dimension one respectively.\n- Sharpness: an exponent is sharp if no better bound can hold in the stated range.\n- Graph theory and counting: the method counts joint neighbours of lattice points, which relates to number-theoretic counting of integer solutions.\n- L^4 exponent 5/16: a further known threshold the authors mention improving.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "We identify a striking phenomenon in the hierarchy of periodic Schr\\\"odinger operators. It has been recently proved that for $d\\ge2$ the exponent $d/(d+2)$ in the periodic Schr\\\"odinger maximal estimate is sharp throughout the range $1\\le p\\le 2(d+2)/d$. We prove that in dimension one the corresponding exponent $1/3$ can be improved as soon as $p<6$. The argument refines our earlier method that relies on graph theory and elementary number theory. In particular, we flesh out the suggestion we made there to pass from pairs to triples of vertices when counting joint neighbors. We have obtained a few further improvements on the $L^4$ exponent $5/16$ along the same lines. For the sake of clarity we give here a simple argument that breaks the $1/3$ barrier.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.27935",
    "title": "Failure of weak type $(1,1)$ for singular integrals with odd spherical $H^1$ kernels",
@@ -709,50 +754,6 @@
     "why": "The text is only a one-sentence abstract, so its importance cannot be judged from it alone. Results of this kind matter to researchers in algebra, dynamics and computer algebra, since they settle whether a class of questions can be answered by computation at all."
    },
    "abstract": "We give an affirmative solution to the Ritt problem.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.26265",
-   "title": "Oscillatory integral operators of arbitrary signature: beyond the universal estimates",
-   "url": "https://arxiv.org/abs/2611.26265v1",
-   "authors": [
-    "Fernando Ballesta-Yagüe",
-    "Jonathan Hickman",
-    "Hrit Roy"
-   ],
-   "label": "arXiv:2611.26265v1",
-   "primary_category": "math.CA",
-   "date": "2026-11-20",
-   "summary": {
-    "ai": true,
-    "background": "- Oscillatory integral operator: an integral whose kernel is a fast-oscillating exponential e^{i·phase}, used to measure how smoothing or spreading a function occurs.\n- L^p bounds: statements that the operator keeps a function's size measured in the L^p norm within a constant factor, for a given exponent p.\n- Signature of a phase: an integer-valued summary of the curvature of the phase function (how many directions curve positively versus negatively).\n- Hörmander class: a standard family of phase functions with controlled smoothness and nondegeneracy assumptions.\n- Fourier restriction conjecture: a central open problem asking how the Fourier transform of a function restricted to a curved surface behaves; Wang–Wu's recent work is a major advance on it.\n- Universal range: the set of exponents p for which the estimate holds regardless of the particular phase, given its signature.",
-    "difficulty": "research-level",
-    "one_liner": "The paper proves L^p-to-L^p and sharp L^p-to-L^q bounds for Hörmander oscillatory integral operators on R^n, with constants that depend on the signature of the phase, under a non-compression hypothesis, in odd dimensions, using techniques from Wang–Wu's work on the Fourier restriction conjecture.",
-    "plain": "This paper studies a family of averaging operators that weight a function by a rapidly wiggling phase, a standard object in harmonic analysis. The authors ask how well these operators behave when the wiggling is described by a \"signature,\" a count of how the phase curves in different directions. They show that, under a mild condition on the phase, some estimates can be pushed beyond the best previously known general range, but only in odd dimensions.",
-    "why": "Sharp bounds for oscillatory integrals feed into questions about Fourier restriction and related wave and dispersive equations, so improvements in this area matter to specialists. The text does not show wider applications, so beyond the specialist setting its reach is uncertain."
-   },
-   "abstract": "We consider Hörmander oscillatory integral operators on $\\mathbb{R}^n$. In particular, we are interested in proving bounds with dependence on the signature of the phase. The sharp universal range of $L^p\\to L^p$ estimates was obtained for any given signature by the second author and Iliopoulou. Under the mild non-compression hypotheses on the phase introduced in Chen et al., we prove $L^p\\to L^p$ estimates that go beyond this universal range in odd dimensions. We also obtain the sharp universal range of $L^p\\to L^q$ estimates for odd $n$. The techniques are based on the breakthrough work of Wang--Wu on the Fourier restriction conjecture.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.25622",
-   "title": "Collineations of the diamond lattice in a Hilbert space",
-   "url": "https://arxiv.org/abs/2611.25622v1",
-   "authors": [
-    "Janko Bračič"
-   ],
-   "label": "arXiv:2611.25622v1",
-   "primary_category": "math.FA",
-   "date": "2026-11-20",
-   "summary": {
-    "ai": true,
-    "background": "- Hilbert space: a complete space of vectors with inner products, generalizing ordinary geometry to infinite dimensions.\n- Closed subspace: a linear slice of the space that is closed under limits.\n- Orthogonal projection: the operator that drops a vector perpendicularly onto a subspace.\n- Algebraic complement: a subspace that together with another subspace spans the whole space with no overlap, without requiring perpendicularity.\n- Compact operator: a map that is \"nearly finite-dimensional\" in the sense that it turns bounded sets into nearly compact sets.\n- Involution: an operator that equals its own inverse when applied twice.\n- Lattice of subspaces and collineations: the diamond lattice is the four-element structure {0, M, N, whole space}; collineations are its structure-preserving maps.",
-    "difficulty": "research-level",
-    "one_liner": "Characterizes when two non-trivial closed subspaces M and N of a separable Hilbert space, with trivial intersection and dense sum, can be swapped by an invertible operator (which can be taken to be an involution), in terms of a common algebraic complement and compactness conditions on projections.",
-    "plain": "This paper is about pairs of \"flat slices\" (subspaces) inside an infinite-dimensional space of functions or vectors, and whether a single reversible transformation can swap them. The author gives a precise test for when such a swap exists. The test asks whether the two slices share a common way of being completed to the whole space, or equivalently checks certain compactness conditions on how the slices are projected.",
-    "why": "The result settles exactly when a symmetric swap of two subspaces is possible, and it shows the group of symmetries of this small lattice of subspaces is always complemented. It is a structural statement in operator theory; the text does not indicate applications beyond this area."
-   },
-   "abstract": "Let $\\mathscr{M}$ and $\\mathscr{N}$ be non-trivial closed subspaces of a separable Hilbert space $\\mathscr{H}$ such that $\\mathscr{M}\\cap\\mathscr{N}=\\{0\\}$ and $\\mathscr{M}+\\mathscr{N}$ is dense in $\\mathscr{H}$. We characterize when there exists an invertible operator on $\\mathscr{H}$ which maps $\\mathscr{M}$ onto $\\mathscr{N}$ and $\\mathscr{N}$ onto $\\mathscr{M}$. We prove that such an operator exists if and only if $\\mathscr{M}$ and $\\mathscr{N}$ have a common algebraic complement. This happens if and only if either neither of the operators $(I-P)Q$ and $(I-Q)P$ is compact, or $P-Q$ is compact and $\\dim(\\mathscr{M}\\cap\\mathscr{N}^\\perp)=\\dim(\\mathscr{M}^\\perp\\cap\\mathscr{N})$, where $P$ and $Q$ are the orthogonal projections onto $\\mathscr{M}$ and $\\mathscr{N}$. Moreover, the operator can be chosen to be an involution. Consequently, the group of collineations of the diamond lattice $\\{\\{0\\},\\mathscr{M},\\mathscr{N},\\mathscr{H}\\}$ which fix $\\mathscr{M}$ and $\\mathscr{N}$ is always complemented in the group of all its collineations.",
    "source": "arxiv"
   }
  ]

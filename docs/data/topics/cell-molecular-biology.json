@@ -1,7 +1,73 @@
 {
  "slug": "cell-molecular-biology",
- "updated": "2026-12-20",
+ "updated": "2026-12-21",
  "papers": [
+  {
+   "uid": "biorxiv:10.64898/2026.12.13.773719",
+   "title": "Single nucleus RNA sequencing distinguishes early cell types and expression patterns in the fetal cattle horn bud",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.13.773719v1",
+   "authors": [
+    "Calamari, Z. T.",
+    "Kuchinad, O.",
+    "Son, M.",
+    "Stevens, L. E.",
+    "Becker, G.",
+    "Khilji, S.",
+    "Olagunju, T.",
+    "Schaub, D.",
+    "Shira, K.",
+    "Stegemiller, M.",
+    "Murdoch, B."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.12.13.773719 v1",
+   "primary_category": "developmental biology",
+   "date": "2026-12-21",
+   "summary": {
+    "one_liner": "Single-nucleus RNA sequencing of a 70-day fetal cattle horn bud maps early cell types and shows expression of RXFP2 and bone-related genes, with no excess of previously proposed horn genes.",
+    "plain": "Cattle, goats and related animals can grow horns, which are dangerous to handle and are often removed in ways that raise animal welfare concerns. This study looked at the very early horn tissue of a cattle fetus, about 70 days after conception, to see which cell types are present and which genes are active in them.",
+    "why": "Most earlier horn work focused on horns after birth, so this snapshot of the fetal stage adds context for where horn development starts. It may help show how candidate horn genes could act, though the text does not establish a direct link to horn control methods.",
+    "background": "- Bovids: the family of hoofed, even-toed mammals that includes cattle, goats and antelopes.\n- Horn bud: the early fetal tissue that later develops into a horn.\n- Single-nucleus RNA sequencing: a method that reads which genes are active inside individual cell nuclei, sorting cells by their gene activity.\n- Gene expression: how strongly a gene is switched on in a cell.\n- RXFP2: a gene previously linked to horn formation in cattle and other bovids.\n- Dehorning: physical removal of horns, which is the practice the genetic work aims to make unnecessary.",
+    "difficulty": "intermediate",
+    "ai": true
+   },
+   "abstract": "The genetic mechanisms of horn formation in bovids, the family of even-toed hoofed mammals including cattle, goats, and antelopes, are still unknown. Horns are dangerous to farmworkers and other animals, and they are often removed by physical means that may cause animal welfare concerns, necessitating the development of better genetic controls for preventing horn growth. Much research focuses on postnatal horn formation, rather than the crucial fetal developmental stages when horns initially differentiate from other cranial tissues. We performed single-nucleus RNA sequencing on a fetal cattle horn bud at 70 days post conception to identify cell types and expression patterns of early horn development. We found extensive expression of RXFP2, a gene often linked to horn formation, in horn bud nuclei, as well as genes related to bone formation; however, the horn bud at this stage did not tend to express greater-than-average proportions of genes linked to horn formation in previous research. This research provides important context for early stages of horn development through nucleus-level gene expression, allowing greater understanding of how putative horn genes may influence horn formation.",
+   "source": "biorxiv"
+  },
+  {
+   "uid": "biorxiv:10.64898/2026.12.17.774880",
+   "title": "Satellite cells promote recovery from ACL injury induced muscle atrophy",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.17.774880v1",
+   "authors": [
+    "Thomas, N. T.",
+    "Brightwell, C. R.",
+    "Latham, C. M.",
+    "Keeble, A. R.",
+    "Gonzalez-Velez, S.",
+    "Weiss, H. C.",
+    "Marshall, E.",
+    "O'Daniel, M. G.",
+    "Scheitzach, C.",
+    "Wagers, M.",
+    "Fillman, C.",
+    "Stone, A. V.",
+    "Wen, Y.",
+    "Noehren, B.",
+    "Fry, C. S."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.12.17.774880 v1",
+   "primary_category": "cell biology",
+   "date": "2026-12-21",
+   "summary": {
+    "one_liner": "In a mouse model of anterior cruciate ligament (ACL) injury, inducible depletion of Pax7-lineage satellite cells prolonged muscle atrophy and altered expression of genes for myofibril assembly, sarcoplasmic reticulum, and ion transport, with little evidence of satellite-cell-derived myonuclei accrual.",
+    "plain": "A knee ligament injury causes the thigh muscle to shrink and stay smaller for a long time, and people with such injuries often have fewer of the muscle's stem-like repair cells. This study asked whether losing those repair cells is a cause of the shrinkage or just goes along with it. In mice that were genetically engineered so their satellite cells could be removed, the researchers found that removing these cells made the muscle stay atrophied longer after injury.",
+    "why": "It tests a causal question that clinical observations alone cannot answer, and it links satellite cells to muscle size recovery after joint injury. The text does not establish the mechanism, and the trajectory analysis that suggests a role for neuromuscular junction support is an inference from gene expression patterns rather than a direct demonstration.",
+    "background": "- Satellite cells (SCs): quiet stem-like cells sitting along muscle fibers that can repair and add to muscle.\n- Pax7: a gene marking satellite cells; the Cre system used here lets researchers target those cells genetically.\n- Diphtheria toxin A (DTA), via Rosa26: a toxin switched on to kill the targeted cells, creating a depletion model.\n- Myonuclei: nuclei inside muscle fibers, which generally support fiber size; SC-derived myonuclei means nuclei contributed by satellite cells.\n- Atrophy: loss of muscle size, here after ACL injury and disuse.\n- Single-nucleus RNA sequencing and trajectory inference: methods that read gene activity in individual nuclei and order them along a presumed path of change.\n- Neuromuscular junction: the contact point where a nerve signals a muscle fiber.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Anterior cruciate ligament (ACL) injury triggers profound and persistent muscle atrophy. Clinical reports identify a concomitant reduction in the pool of satellite cells (SCs). To determine whether the loss of SCs is causative or correlative to muscle atrophy, mice with inducible SC depletion (Pax7Cre/+:Rosa26DTA/+) underwent unilateral ACL injury. We quantified SC abundance, SC-derived myonuclei, atrophy, and gene expression at bulk tissue and single nucleus resolution during a time-course of recovery. We found SC depletion prolongs atrophy after injury and disrupts the expression of genes involved with myofibril assembly, sarcoplasmic reticulum function, and ion transport when compared to SC replete mice despite minimal evidence for SC-derived myonuclear accrual. Trajectory inference suggests SCs may adopt a terminal transcriptional state to support neuromuscular junction myonuclei. These results support a regulatory role for satellite cells in the recovery of muscle size after injury.",
+   "source": "biorxiv"
+  },
   {
    "uid": "biorxiv:10.64898/2026.12.17.774738",
    "title": "A divergent TATA box-binding protein is essential for protein coding gene transcription in Toxoplasma gondii",
@@ -18,12 +84,12 @@
    "primary_category": "molecular biology",
    "date": "2026-12-20",
    "summary": {
-    "one_liner": "In the parasite Toxoplasma gondii, three divergent TATA-box-binding protein homologs are reported, with knockdown of TgTBP1 halting replication and broadly reducing expression of nuclear protein-coding genes, while TgTBP3 is predicted to lack DNA-binding ability.",
-    "plain": "Toxoplasma is a parasite that can infect many animals, including people, and survive in them for life. This study looks at how the parasite switches its genes on, focusing on a protein that normally helps position the cell's gene-reading machinery at the start of genes. The researchers found the parasite has three versions of this protein, and when they reduced one of them, TgTBP1, the parasite stopped dividing quickly and many genes became less active.",
-    "why": "Toxoplasma does not appear to use the classic TATA-box signal that most eukaryotes use to start gene reading, so this work touches on a basic gap in how these parasites control their genes. It may matter for understanding parasite survival and for future drug targets, though the text does not test either point directly.",
+    "ai": true,
     "background": "- Gene transcription: the first step of gene expression, where a cell copies a gene's DNA into RNA.\n- Promoter: the DNA region just before a gene where the copying machinery binds to start work.\n- TATA box: a short DNA sequence that many organisms use as a landing signal for transcription; Toxoplasma lacks it.\n- TATA-binding protein (TBP): a protein that recognizes and helps assemble the transcription machinery at promoters.\n- Nucleosome: a spool of DNA wrapped around proteins; the +1 nucleosome sits just downstream of the start site.\n- Knockdown: reducing a gene's output, here in an inducible way, to see what happens when the protein is lacking.\n- Endodyogeny: the parasite's internal budding mode of division, producing two daughter cells inside the mother.\n- Apicomplexan: a group of single-celled parasites that includes Toxoplasma and malaria parasites.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "In the parasite Toxoplasma gondii, three divergent TATA-box-binding protein homologs are reported, with knockdown of TgTBP1 halting replication and broadly reducing expression of nuclear protein-coding genes, while TgTBP3 is predicted to lack DNA-binding ability.",
+    "plain": "Toxoplasma is a parasite that can infect many animals, including people, and survive in them for life. This study looks at how the parasite switches its genes on, focusing on a protein that normally helps position the cell's gene-reading machinery at the start of genes. The researchers found the parasite has three versions of this protein, and when they reduced one of them, TgTBP1, the parasite stopped dividing quickly and many genes became less active.",
+    "why": "Toxoplasma does not appear to use the classic TATA-box signal that most eukaryotes use to start gene reading, so this work touches on a basic gap in how these parasites control their genes. It may matter for understanding parasite survival and for future drug targets, though the text does not test either point directly."
    },
    "abstract": "Toxoplasma gondii is a globally prevalent apicomplexan parasite capable of establishing lifelong infection in a broad range of hosts. Persistence and maintenance of infection of the parasite is highly dependent on dynamic regulation of gene expression between developmental stages. While significant advances have been made in understanding how epigenetic and DNA-binding transcriptional regulators modulate gene expression in Toxoplasma, the mechanisms governing transcriptional initiation remain poorly defined. Unlike canonical eukaryotic systems, Toxoplasma lacks classical promoter elements such as the TATA box, with transcriptional start sites embedded within the +1 nucleosome, raising fundamental questions about how basal transcription machinery recognizes promoters and recruits RNA Polymerases. Here, we report that Toxoplasma encodes three essential TATA-Binding Protein (TBP) homologs, TgTBP1-TgTBP3, each exhibiting divergent structural features, including a TBP-like protein (TgTBP3) predicted to lack DNA binding capability. Inducible knockdown of one of these homologs, TgTBP1, results in rapid cessation of parasite replication, severe defects in endodyogeny, and rapid widespread transcriptional dysregulation, demonstrated by significant downregulation of nuclear-encoded protein coding genes. Together, these findings establish TgTBP1 as the sole TBP regulator of protein-coding gene expression in Toxoplasma and highlight a critical gap in our understanding of transcriptional initiation in apicomplexan parasites.",
    "source": "biorxiv"
@@ -48,12 +114,12 @@
    "primary_category": "developmental biology",
    "date": "2026-12-20",
    "summary": {
-    "one_liner": "Using human iPSC-derived endoderm and a statistical design-of-experiments approach, the authors report that discrete low levels of BMP signaling in the early foregut set up later lung competence, while stronger BMP inhibition shifts patterning toward anterior pharyngeal pouch fates.",
-    "plain": "The paper asks how the developing gut tube, the embryonic tissue that later becomes organs like the lungs and throat structures, decides which organ it will become. Researchers grew human stem cells into gut-like tissue while varying the strength of signals such as BMP and TGF-beta, using a structured statistical plan to test combinations. They found that small, specific amounts of BMP signaling early on were needed for the tissue to later form lung, and that blocking BMP more strongly pushed it toward front-of-the-throat structures instead.",
-    "why": "It shows that the dose of a single signal, not just its presence, can determine which organ a tissue later becomes, which may help make lab-grown lung and airway tissue more realistic. The text also says the dose-dependent pattern was seen in frog, mouse, and human models, but the summary here relies only on the abstract, so the strength of that cross-species evidence is not something I can judge.",
+    "ai": true,
     "background": "- Endoderm: the innermost embryonic cell layer that forms the gut tube and its organs, including the lungs.\n- Foregut: the front part of the gut tube; it gives rise to the lungs, esophagus, and pharyngeal (throat) pouches.\n- BMP and TGF-beta: signaling proteins that cells use to receive instructions from neighboring cells; they act in graded amounts.\n- Signaling gradient / dose-dependence: the idea that the same signal can produce different outcomes depending on how much of it a cell receives.\n- Induced pluripotent stem cells (iPSCs): adult cells reprogrammed to an embryonic-like state, which can be guided to form many cell types in a dish.\n- Design of experiment (DOE): a statistical method for testing several factors and their combinations efficiently.\n- Competence: the ability of a tissue to respond to later signals and form a particular organ.\n- Xenopus: a frog species widely used in developmental biology studies.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "Using human iPSC-derived endoderm and a statistical design-of-experiments approach, the authors report that discrete low levels of BMP signaling in the early foregut set up later lung competence, while stronger BMP inhibition shifts patterning toward anterior pharyngeal pouch fates.",
+    "plain": "The paper asks how the developing gut tube, the embryonic tissue that later becomes organs like the lungs and throat structures, decides which organ it will become. Researchers grew human stem cells into gut-like tissue while varying the strength of signals such as BMP and TGF-beta, using a structured statistical plan to test combinations. They found that small, specific amounts of BMP signaling early on were needed for the tissue to later form lung, and that blocking BMP more strongly pushed it toward front-of-the-throat structures instead.",
+    "why": "It shows that the dose of a single signal, not just its presence, can determine which organ a tissue later becomes, which may help make lab-grown lung and airway tissue more realistic. The text also says the dose-dependent pattern was seen in frog, mouse, and human models, but the summary here relies only on the abstract, so the strength of that cross-species evidence is not something I can judge."
    },
    "abstract": "Growth factor-mediated tissue interactions and gradients pattern the endoderm to induce cell type- and location-specific lineage commitment in the developing gut tube. During early foregut patterning, tightly controlled dynamic, temporal and spatial regulation of evolutionarily conserved signaling pathways such as BMP, Wnt, FGF, and RA is essential in specifying unique organ domains. The directed differentiation of pluripotent stem cells (PSCs) has proven to be a useful model to elucidate the signaling required for proper endoderm patterning. Here we leverage this approach using human induced pluripotent stem cells (hiPSCs) paired with the systematic statistical methodology of multifactorial design of experiment (DOE) to investigate the roles of BMP and TGF-{beta} signaling on early foregut patterning. We find that discrete low levels of BMP signaling in the early foregut are critical for subsequent lung competence and that increasing BMP inhibition patterns the foregut towards more anterior pharyngeal pouch organ domains at the expense of lung. Precise levels of BMP signaling during early foregut patterning dictate later organ competence across Xenopus, murine, and human models of endoderm development. This data highlights the importance of dose-dependent effects of signaling pathways on cell fate decisions and demonstrates how precise modulation of signals increases the developmental relevance of iPSC directed differentiations.",
    "source": "biorxiv"
@@ -1749,58 +1815,6 @@
     "why": "A lab model of the vitreous could help study how this tissue forms and how it fails, and may eventually inform repair strategies for eye diseases. The text reports that the organoids carried a disease-linked gene mutation and reproduced features of a patient condition, but whether this translates to treatment is not shown in the text, so its clinical reach remains uncertain."
    },
    "abstract": "The vitreous, the largest intraocular tissue, provides a transparent light path and maintains the intraocular homeostasis. The reconstitution of the vitreous in vitro or in vivo remains an unsolved biomedical challenge. Here, we discovered a common feature, the \"growth edge\", constituted primarily of fibroblasts and their secreted proteins in human and mouse vitreous development. By leveraging the transforming growth factor beta signaling, we then generated centimeter-scale vitreous-like organoids (VOs) through stepwise differentiation from human pluripotent stem cells (hPSCs). The VOs exhibited striking similarity to human vitreous in terms of physical transparency, vitreoretinal interface, molecular composition, biological profiles and regenerative transplantability. Lines of evidence supported that fibroblasts are the key cell hub for vitreous development. Finally, VOs with a transthyretin (TTR) mutation recapitulated the vitreous phenotypes of human patients with vitreous amyloidosis. Together, vitreous organoid technology opens avenues for future studies of human vitreous development, disease modeling, and regenerative therapeutics for a broad spectrum of human vitreoretinal diseases.",
-   "source": "biorxiv"
-  },
-  {
-   "uid": "biorxiv:10.64898/2026.11.17.767246",
-   "title": "Modelling Maternal-to-Zygotic Transition Dynamics to Identify Common Gene Expression Baselines in Zebrafish Development.",
-   "url": "https://www.biorxiv.org/content/10.64898/2026.11.17.767246v1",
-   "authors": [
-    "grosse Holthaus, M.",
-    "Michaelis, P.",
-    "Schunck, F.",
-    "Focks, A."
-   ],
-   "label": "bioRxiv doi:10.64898/2026.11.17.767246 v1",
-   "primary_category": "molecular biology",
-   "date": "2026-11-20",
-   "summary": {
-    "ai": true,
-    "background": "- Maternal-to-zygotic transition: early embryos rely on RNA and proteins deposited by the mother until their own genome switches on (zygotic genome activation).\n- RNA-seq: a method that counts how much of each gene's RNA is present in a sample, used here over a time course.\n- ODE (ordinary differential equation) model: a set of equations describing how quantities such as RNA levels change over time, with parameters fitted to data.\n- Clustering: sorting genes into groups with similar behaviour; fuzzy c-means allows a gene to partly belong to several groups.\n- Poly(A) enrichment: a lab step that selects messenger RNA by its tail; it can bias which transcripts are measured.\n- hpf: hours post fertilization, a standard embryo age unit.",
-    "difficulty": "research-level",
-    "one_liner": "A semi-mechanistic ODE model of zebrafish maternal-to-zygotic transition is fitted to time-course RNA-seq data, and its inferred parameters are used with fuzzy c-means clustering to group genes by shared expression baselines, compared against a shape-based smooth-trajectory clustering.",
-    "plain": "Early zebrafish embryos first run on molecules supplied by the egg, then switch to making their own genetic instructions. This paper builds a mathematical model of that handover and fits it to measurements of gene activity in zebrafish from early stages up to 120 hours after fertilization. The authors then group genes by patterns the model predicts, and compare these groups with groups formed from the plain shape of each gene's activity curve.",
-    "why": "The authors report that grouping genes by model parameters gives clusters linked to the timing of zygotic genome activation, which they describe as more precise than shape-only grouping. The paper also reports that the data carry technical bias from the poly(A) enrichment step, a caveat that matters for anyone interpreting such time-course sequencing data. The text does not say how large or general these gains are."
-   },
-   "abstract": "We propose a semi-mechanistic ODE-based transcription model for zebrafish embryogenesis that captures common baseline expression dynamics by integrating the maternal-to-zygotic transition mechanism. We fitted this model to a time-course RNA-seq dataset of D. rerio spanning early developmental stages until 120 hpf. Using the inferred model parameters, we identified common gene expression pattern using fuzzy c-means clustering and compared these with clusters stemming from a shape-based approach using smooth trajectories. We show that the ODE-parameter-based approach improves to biological interpretability by linking clusters to underlying regulatory mechanism, such as the timing of zygotic genome activation, thereby generating more precise expression clusters. However, the results also revealed technical biases of the time-course data, originating from the poly(A) enrichment step.",
-   "source": "biorxiv"
-  },
-  {
-   "uid": "biorxiv:10.64898/2026.11.17.766015",
-   "title": "Mechanical canalization of chiral gut morphogenesis",
-   "url": "https://www.biorxiv.org/content/10.64898/2026.11.17.766015v1",
-   "authors": [
-    "Romeo, N.",
-    "Anto, C.",
-    "Strok, A.",
-    "Hendricks, E. L.",
-    "Tamarina, N. A.",
-    "Fee, A.",
-    "Brauns, F.",
-    "Mitchell, N. P."
-   ],
-   "label": "bioRxiv doi:10.64898/2026.11.17.766015 v1",
-   "primary_category": "developmental biology",
-   "date": "2026-11-20",
-   "summary": {
-    "ai": true,
-    "background": "- Chirality (handedness): an object that cannot be superimposed on its mirror image, like a left vs. right hand.\n- Left-right asymmetry: normally, body organs are patterned to one side by specific genes; here the authors say no known asymmetric gene expression is involved in the gut.\n- Myosin 1C: a motor protein that helps cells generate and shape mechanical force.\n- Epithelium: a sheet of tightly joined cells that lines organs and tubes.\n- Longitudinal muscle: muscle fibers running along the length of the gut, built by migrating cells.\n- Buckling instability: the tendency of a stretched tube or rod to bend sideways under compression, like a bent straw pressed at its ends.\n- Light-sheet imaging: a microscopy method that illuminates a thin slice of a living sample to image it over time with little damage.",
-    "difficulty": "research-level",
-    "one_liner": "In the embryonic Drosophila midgut, handedness is set by Myosin 1C in the neighboring hindgut epithelium, relayed through longitudinal muscle precursors, and then amplified into a stereotyped coil by buckling and confinement during elongation.",
-    "plain": "Many organs in animal bodies are not symmetrical, and they twist into a consistent left-handed or right-handed shape. This paper studies the fruit fly embryo's gut, which coils into a looped shape with alternating handedness, even though no known left-right genes are switched on in it. The authors used multi-angle microscopy, 3D shape measurements, and physical models to trace the handedness back to a nearby organ, the hindgut, where the protein Myosin 1C is expressed.",
-    "why": "It shows how a tiny, early bias passed between neighboring tissues can be turned into a reliable large-scale body shape by physical forces alone. The text does not discuss implications beyond fly development, so any link to vertebrate left-right patterning or human organ malformations would be speculative."
-   },
-   "abstract": "Chiral organs such as the gut develop complex, stereotyped shapes, despite variability in the molecular and cellular processes that build them. How cell activity specifies tissue-scale handedness and reproducibly shapes whole organs remains unclear. Here, we use the embryonic Drosophila midgut to understand how a symmetric tubular organ reliably coils into a complex loop of alternating handedness, without any known left-right asymmetric gene expression.Through multi-view light-sheet imaging, 3D geometric analysis, and physical modeling, we show that midgut handedness is specified by epithelial cells in a neighboring organ, relayed across all three germ layers, and finally amplified and canalized by the mechanics of confined gut elongation. Myosin 1C expression in the hindgut epithelium controls midgut handedness up to hundreds of microns away, transmitting chiral bias to the midgut through migratory cells that form the longitudinal muscle. As the midgut elongates, a buckling instability then amplifies early left-right asymmetric constrictions, and confinement funnels the organ into a stereotyped coil. Tissue mechanics thus canalizes organ shape into one of two chiral forms, selected by an inter-organ cellular relay.",
    "source": "biorxiv"
   }
  ]

@@ -1,7 +1,55 @@
 {
  "slug": "embodied-ai",
- "updated": "2026-12-20",
+ "updated": "2026-12-21",
  "papers": [
+  {
+   "uid": "arxiv:2612.29612",
+   "title": "Action-coordinate world models for precise control from offline data",
+   "url": "https://arxiv.org/abs/2612.29612",
+   "authors": [
+    "Tobias Schm\\\"ahling",
+    "Edgar Wolf",
+    "Tobias Windisch"
+   ],
+   "label": "arXiv:2612.29612v1",
+   "primary_category": "cs.LG",
+   "date": "2026-12-21",
+   "summary": {
+    "one_liner": "The paper proposes \"action-coordinate\" latent representations, in which actions act linearly and the target sits at the origin, and a world-model architecture built on them, aimed at precise object placement from offline visual data.",
+    "plain": "Robots and AI agents often learn a model of how the world responds to their actions, then plan with it. This paper looks at tasks that need very precise placement of objects, whose positions are hidden and which get pushed around by some unseen context. The authors build a different internal representation, where actions simply add up in a linear way and the goal sits at a fixed reference point, so planning becomes more direct.",
+    "why": "Precise manipulation is a hard, practical gap for learned world models, and the paper argues that a good prediction score does not guarantee a usable plan. The text reports that the approach beats planner-based and gradient-based world models on challenging high-fidelity visual benchmarks, though the details of those benchmarks are not given in the summary, so the strength of that result is hard to judge from this text alone.",
+    "background": "- World model: a learned model that predicts how the environment changes after an action, used to plan ahead.\n- Offline data: a fixed log of past experience, with no new interaction during learning.\n- Latent representation: a compressed internal encoding of observations (here, images) that the model works in.\n- Linear action effect: the idea that applying actions combines in a simple additive way in the chosen representation.\n- Closed-form policy: a control rule given by an explicit formula rather than found by search or optimization.\n- Planner-based vs. gradient-based planning: two common ways of choosing actions with a learned model, by searching over candidate plans or by optimizing actions through the model's gradients.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "World models are trained to predict and then used to plan. Where the task demands precision, the two objectives come apart: a model that fits its observations can still leave the planner without a route to the target. We study tasks in which objects have to be placed precisely to maximize a signal, although their positions are never observed directly and a context both displaces them and distorts every movement. For them, we introduce action-coordinates, latent representations in which actions act linearly and the target sits at the origin, and build a world model architecture on top of them that moves structure from the planner into the representation. Our theory gives conditions under which action-coordinates exist, the structure they impose, and when they can be learned from high-dimensional observations, together with a closed-form policy and conditions under which it is optimal. On challenging benchmarks of high-fidelity, visually observed tasks, action-coordinate world models outperform planner-based and gradient-based world models and confirm the assumptions of our theory.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.30207",
+   "title": "Dexterous In-Hand Reorientation via Proprioceptive World Action Model",
+   "url": "https://arxiv.org/abs/2612.30207",
+   "authors": [
+    "Zitong Feng",
+    "Jiayi Chen",
+    "Jiangran Lyu",
+    "Li Yi",
+    "He Wang"
+   ],
+   "label": "arXiv:2612.30207v1",
+   "primary_category": "cs.RO",
+   "date": "2026-12-21",
+   "summary": {
+    "one_liner": "PWAM is a proprioception-only world action model that jointly predicts object rotation and hand-joint motion, letting a single goal-conditioned policy reorient objects about x, y, and z axes on a 22-DoF five-finger hand in simulation and the real world.",
+    "plain": "The paper looks at how a robot hand can turn an object held in its palm to a commanded orientation without cameras or touch sensors, relying only on its own joint sensing. The authors propose a model that learns how the robot's actions and the object's motion affect each other, and uses that to estimate the object's orientation and choose the next move. One policy handles rotations about all three axes, and the authors report it works on several objects in simulation and on a real Sharpa hand.",
+    "why": "Vision-based pose tracking can fail under changing light, occlusion, or symmetric objects, so a method that works from joint sensing alone may be a useful alternative or complement for real dexterous manipulation. The text does not give quantitative results or comparisons, so its practical strength relative to vision-based methods is not established here.",
+    "background": "- In-hand reorientation: rotating an object within the hand to a target orientation without putting it down.\n- Proprioception: the robot's sense of its own body, such as joint angles and motor feedback, as opposed to external cameras or touch.\n- Degrees of freedom (DoF): independent joints or motions the hand can control; 22 DoF here means many coordinated joints.\n- World model: a learned model that predicts how the environment will change in response to actions.\n- Goal-conditioned policy: a controller that takes a target (here, a commanded rotation) as input.\n- Closed-loop control: the robot continually adjusts its actions based on feedback.\n- Sim-to-real: training in simulation and transferring the learned behavior to a physical robot.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Dexterous in-hand reorientation requires coordinated manipulation under complex hand-object interactions and accurate estimation of object orientation. Reorientation about different commanded rotation axes further increases the complexity of dexterous manipulation. Meanwhile, obtaining reliable object poses remains challenging in real-world scenarios. Vision-based pose estimation approaches are vulnerable to variations in illumination, object occlusions, and ambiguities caused by highly symmetric objects, limiting their robustness for dexterous manipulation. To address these challenges, we propose a Proprioceptive World Action Model (PWAM), which learns the interaction dynamics between robot actions and object motions and estimates object orientation from proprioceptive observations without external visual or tactile sensing. By coupling action generation with predictive modeling of object rotation and hand-joint motion, PWAM enables closed-loop reorientation using only proprioceptive information, allowing challenging palm-down reorientation to be learned with a relatively simple training framework. Furthermore, a single goal-conditioned policy performs reorientation about all three commanded rotation axes ($x$, $y$, and $z$), without requiring axis-specific policies or additional hierarchical control structures. Experiments on a 22-DoF, five-finger Sharpa hand demonstrate effective reorientation across diverse objects and commanded rotation axes in both simulation and real-world settings. The proposed approach demonstrates adaptation to unseen objects and varying interaction conditions, highlighting the potential of predictive world modeling for proprioceptive dexterous manipulation.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.28344",
    "title": "GrimoDex: How Far Can Robot-Use Agents Reach in Cross-Embodiment Dexterous Manipulation?",
@@ -910,55 +958,6 @@
     "why": "Estimating a robot's posture from a camera, without extra sensors, could support monitoring, motion analysis, and robot learning. The text reports strong results on its own benchmark and on the DHRP-H1 benchmark, including zero-shot transfer to real-world data, but the abstract gives no comparison numbers, so its practical impact is not yet clear."
    },
    "abstract": "As humanoid robots increasingly enter real-world environments, recovering their 3D whole-body pose from monocular imagery is becoming increasingly important for external state perception, motion analysis, and robot learning. However, Humanoid Robot Pose Estimation (HRPE) lies at the intersection of conventional Robot Pose Estimation (RPE) and Human Pose Estimation (HPE), while not being fully addressed by either paradigm: RPE primarily focuses on non-humanoid robots, particularly fixed-base manipulators, whereas HPE is built upon human-specific skeletal topologies, body models, and motion priors. Despite recent progress in humanoid 2D keypoint detection and HPE adaptation, humanoid-native 3D pose recovery remains insufficiently studied, and a dedicated benchmark with suitable training data and evaluation protocols is still lacking. To address this gap, we introduce Humanoids, a benchmark for monocular 3D humanoid robot pose estimation, and propose HumanoidPose, a framework for this task. Humanoids provides synthetic 3D supervision across diverse humanoid embodiments, manually annotated real-world 2D data, and real-world RGB sequences paired with robot states for 3D evaluation on a physical Roban humanoid. HumanoidPose combines human-inspired visual perception with robot articulation modeling and explicit kinematic grounding. Experiments on Humanoids and the DHRP-H1 benchmark demonstrate strong performance in articulation recovery and 3D pose estimation, including zero-shot transfer to real-world 2D and 3D evaluation. Ablation studies further show the contribution of robot-native articulation modeling and explicit kinematic grounding. The dataset and code will be publicly released to support future research in the community.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.25980",
-   "title": "Learning What Actions Change: Action Effect Matching for Dynamics-Faithful World Models",
-   "url": "https://arxiv.org/abs/2611.25980v1",
-   "authors": [
-    "John Won",
-    "Yonghoon Dong",
-    "Jinwoo Shin"
-   ],
-   "label": "arXiv:2611.25980v1",
-   "primary_category": "cs.RO",
-   "date": "2026-11-20",
-   "summary": {
-    "ai": true,
-    "background": "- World model: a learned model that predicts future observations (here, video frames) given actions.\n- Policy: the rule a robot uses to choose actions from what it sees.\n- Teleoperation: a human controlling a robot remotely, used here to collect training data.\n- Action perturbation: small changes added to actions to see how outcomes shift.\n- Pearson correlation: a score from -1 to 1 for how closely two sets of numbers move together; here it compares success rates in simulation and on the real robot.\n- FVD (Fréchet Video Distance): a score for how close generated videos are to real ones; lower is better.\n- Model-based planning: choosing actions by simulating their outcomes with a model first.\n- Benchmarks named: OGBench (simulation), DROID and ALOHA-2 (real robot setups).",
-    "difficulty": "research-level",
-    "one_liner": "AFFECT is an auxiliary training objective that teaches action-conditioned video world models to respond to small, temporally correlated action perturbations the way real recorded outcomes do, improving rollout fidelity on OGBench, DROID and ALOHA-2.",
-    "plain": "Robot \"world models\" are systems that predict what a camera will see after a robot takes an action, so the action can be tested without running it on hardware. This paper points out that these models can look realistic while still missing how a slightly different action changes the outcome. The authors add a training objective that adds noise to a robot policy's actions, then teaches the model to react to that noise the way real recorded videos do.",
-    "why": "Reliable predictions of small action differences matter for judging robot policies without running them and for planning. The text reports that on DROID, the correlation between simulated and real policy success rates rose from 0.47 to 0.79, and that planning with these models improved task success by up to 8.3%; the wider significance beyond these benchmarks is not established by the text."
-   },
-   "abstract": "World models aim to predict environment dynamics under actions, enabling the prediction of action consequences without executing them in the real world. Yet despite producing increasingly realistic videos, current world models often fail to capture how small action changes affect future observations. This limits their use in tasks such as robotic policy evaluation and model-based planning, where nearly identical actions can lead to qualitatively different outcomes. To address this, we propose AFFECT, an auxiliary training objective for learning the distribution of visual changes induced by action perturbations. Specifically, we inject temporally correlated noise into the actions of a policy trained on task-agnostic human teleoperation. We then train the world model so that its generated videos respond to this noise as the recorded videos do, without requiring repeated executions from the same initial state. Across OGBench simulation and real-world DROID and ALOHA-2 setups, AFFECT makes world-model rollouts more faithful to real outcomes. On DROID, the Pearson correlation between policy success rates in the world model and on the real robot rises from 0.47 to 0.79, alongside up to 23% lower FVD. These gains carry over to planning, where selecting actions with AFFECT-trained world models improves task success by up to 8.3%.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.25336",
-   "title": "MoRE: Mixture-of-Experts for Multi-Physics Robotic World Models",
-   "url": "https://arxiv.org/abs/2611.25336v1",
-   "authors": [
-    "Ziyu Zhu",
-    "Shaowei Liu",
-    "Albert J. Zhai",
-    "Henry Che",
-    "Wei-Chiu Ma",
-    "Shenlong Wang"
-   ],
-   "label": "arXiv:2611.25336v1",
-   "primary_category": "cs.RO",
-   "date": "2026-11-20",
-   "summary": {
-    "ai": true,
-    "background": "- World model: a learned model that predicts how a scene will change in response to an action.\n- Mixture of experts: a design where several sub-networks each handle a subset of cases, and a gating step chooses or weights them.\n- Rigid, deformable, prehensile dynamics: motion of solid objects that keep their shape, soft objects that bend or deform, and objects being grasped or held.\n- Model Predictive Control (MPC): a planning method that repeatedly predicts outcomes of candidate actions and picks the best one, then replans.\n- Sim-to-real: training partly on simulated data and testing on physical robots.",
-    "difficulty": "research-level",
-    "one_liner": "MoRE is a 3D robotic world model that routes predictions through a mixture of motion experts specialized for rigid, deformable, and prehensile (grasping) dynamics, and is used with model predictive control for manipulation.",
-    "plain": "Robots need to predict how objects will move when they push, squeeze, or grab them, and those physical behaviors differ a lot from one case to another. This paper proposes MoRE, a single predictive model that splits these interactions into three kinds of physical behavior and hands each to a specialized sub-model. The authors report that this improves prediction accuracy across these cases and gives better results when the model is used to plan robot actions on real hardware.",
-    "why": "Predicting object motion is a core step for robots that plan their own actions, so better predictions across varied materials could matter for manipulation. The text does not say how large the gains are or how it compares with other methods beyond the stated improvements, so its wider significance is unclear."
-   },
-   "abstract": "A robotic world model should predict how objects evolve under robot actions and physical dynamics. While recent 3D world models have shown strong predictive capabilities, they still struggle with the heterogeneous dynamics arising from diverse object interactions. To address this in a unified framework, we decompose robotic interactions into distinct physical regimes and assign each to a specialized motion expert. We introduce MoRE, a 3D world model with a mixture of motion experts organized around rigid, deformable, and prehensile dynamics. This design enables a single model to capture diverse physical behaviors while preserving regime-specific priors. Trained on mixed simulation and real-world data, MoRE integrates with Model Predictive Control (MPC) to support diverse manipulation tasks. Experiments show that MoRE improves prediction accuracy across physics regimes, leading to stronger real-world MPC performance. Code, data, and project website are available at https://alwaysleepy.github.io/MoRE-WM-site/.",
    "source": "arxiv"
   }
  ]

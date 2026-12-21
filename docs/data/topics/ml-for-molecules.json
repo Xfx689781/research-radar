@@ -1,7 +1,60 @@
 {
  "slug": "ml-for-molecules",
- "updated": "2026-12-20",
+ "updated": "2026-12-21",
  "papers": [
+  {
+   "uid": "arxiv:2612.30432",
+   "title": "Machine learning interatomic potentials for electrochemistry: Merging GRACE with ACKS2 charge equilibration",
+   "url": "https://arxiv.org/abs/2612.30432",
+   "authors": [
+    "Linus C. Erhard",
+    "Johannes Sch\\\"{o}rghuber",
+    "Liangzhao Huang",
+    "Yury Lysogorskiy",
+    "Aleix Comas-Vives",
+    "Ralf Drautz",
+    "Georg K. H. Madsen"
+   ],
+   "label": "arXiv:2612.30432v1",
+   "primary_category": "physics.chem-ph",
+   "date": "2026-12-21",
+   "summary": {
+    "one_liner": "The paper couples the GRACE machine-learning interatomic potential with the ACKS2 charge-equilibration scheme so that learned models can capture charge transfer, long-range electrostatics and electrode voltage effects in electrified metal-water and ion-solution systems.",
+    "plain": "Computer models that predict how atoms move are fast when they use machine learning, but they usually leave out how electric charge shifts between atoms and how electrodes held at a set voltage behave. This paper adds a charge-sharing step to such a model and trains it on quantum calculations of atoms placed in fixed electric fields. The authors report that the model tells metal and insulator responses apart, and they apply it to water between two copper electrodes and to iron ions dissolved in water.",
+    "why": "Electrochemistry, such as batteries, corrosion and electrode reactions, depends on charge at interfaces, and simulations that run long enough to match experiments are hard to build. The text says the model gives separate energy surfaces for Fe2+ and Fe3+, which allows a reorganization energy to be estimated for their electron-exchange reaction, but its accuracy against experiment is not shown in the given text.",
+    "background": "- Interatomic potential: a formula that gives the energy of a set of atoms from their positions, so that forces and motion can be simulated without redoing quantum calculations each step.\n- Machine learning potential: such a formula whose parameters are fitted to quantum-mechanical (DFT) reference data.\n- Density functional theory (DFT): a standard quantum method for computing electron distributions and energies.\n- Charge equilibration: a fast way to estimate how charge redistributes among atoms in response to their surroundings and an applied voltage.\n- Electrochemical potential / electrode voltage: the energy level that sets how readily electrons move into or out of an electrode.\n- Reorganization energy: the energy cost of rearranging surrounding atoms and solvent when an electron transfers between ions.\n- Metal vs. dielectric response: metals let charge move freely, while insulators only polarize.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Simulating electrified systems on the required length and time scales to match experimental observations is a central challenge in atomistic modeling. Machine learning potentials are in principle able to reach these time scales; however, they typically fail to include the required physics in the form of charge transfer, long-range interactions, and different electrochemical potentials. In this work, we connect the graph atomic cluster expansion (GRACE) machine learning interatomic potential scheme with atom-condensed Kohn--Sham density functional theory approximated to second order (ACKS2), an advanced charge equilibration scheme. We train the model on density functional theory (DFT) calculations with fixed atom-centered external potentials, which can probe the electronic response of both metals and insulators. We show that the model is able to appropriately differentiate between metallic and dielectric response. Finally, we apply this model to two systems, electrified copper--water interfaces and solvated iron ions in water. In molecular dynamics simulations of a water film between two copper electrodes held at a fixed voltage, the model reproduces the characteristic response of the water in contact with the electrodes, which turns its hydrogen atoms toward the negative electrode and chemisorbs on the positive one. Moreover, since the model takes oxidation states as input, it provides separate diabatic potential energy surfaces for $\\mathrm{Fe}^{2+}$ and $\\mathrm{Fe}^{3+}$, which allows us to calculate the reorganization energy of the $\\mathrm{Fe}^{2+}$/$\\mathrm{Fe}^{3+}$ self-exchange reaction.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.30890",
+   "title": "A four-branch contrastive learning framework for metabolite identification from tandem mass spectra",
+   "url": "https://arxiv.org/abs/2612.30890",
+   "authors": [
+    "Manuel Ruiz-Botella",
+    "Jordi Capellades",
+    "Roger Gin\\'e",
+    "Oscar Yanes",
+    "Marta Sales-Pardo",
+    "Roger Guimer\\`a"
+   ],
+   "label": "arXiv:2612.30890v1",
+   "primary_category": "cs.LG",
+   "date": "2026-12-21",
+   "summary": {
+    "one_liner": "QuadCoMS is a four-branch contrastive learning model that aligns molecular structures and MS/MS spectra in a shared 512-dimensional space, reported to beat prior retrieval methods on the MassSpecGym formula-constrained benchmark.",
+    "plain": "Scientists often measure small molecules in a sample by breaking them into fragments and recording a fragmentation pattern (a mass spectrum), then need to work out which known chemical structure produced it. This paper presents a machine-learning model, QuadCoMS, that learns to match each spectrum to the right candidate structure from a list of possible molecules. The authors report that it ranks the correct answer higher than earlier methods on a standard test, and that it can pick the right isomer (molecules with the same formula but different arrangements) among up to 256 candidates.",
+    "why": "Identifying unknown molecules from mass spectra is a bottleneck in drug discovery, clinical biomarker work, and metabolic research, so better matching could speed these up. The authors also suggest the spectral embeddings could guide generative models that design new molecular structures, but this is only outlined in the text and not demonstrated here.",
+    "background": "- Tandem mass spectrometry (MS/MS): a method that fragments molecules and records the masses of the pieces, giving a spectrum.\n- Metabolite: a small molecule produced or consumed in living systems.\n- Isomers: different molecules sharing the same chemical formula.\n- Contrastive learning: training a model so matching pairs (here, spectrum and structure) get similar representations and mismatched pairs get dissimilar ones.\n- Embedding: a list of numbers (here 512) that represents an object in a way a computer can compare.\n- Recall@k: the fraction of cases where the correct answer appears in the model's top k guesses.\n- Modality gap: the systematic offset between embeddings from two different data types (spectra and molecules) in the same space.\n- Procrustes alignment: a rotation-and-scaling method for lining up two point clouds.\n- MassSpecGym: a public benchmark dataset for spectrum-to-structure identification.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Assigning chemical structures to metabolites measured by tandem mass spectrometry (MS/MS) is essential for drug discovery from natural samples, clinical biomarker identification, and the mapping of biochemical pathways. However, structure annotation remains difficult because a single molecular formula can correspond to hundreds of isomeric candidates, and fragmentation spectra provide only a partial view of the underlying molecule. Here we introduce QuadCoMS, a four-branch contrastive learning framework that aligns molecular and spectral representations within a shared 512-dimensional embedding space. Thanks to the joint alignment of four complementary representations and an inference-time asymmetric fusion mechanism, QuadCoMS outperforms prior retrieval methods on the standardized MassSpecGym formula-constrained benchmark, achieving Recall@1 of 25.9%, Recall@5 of 53.8%, and Recall@20 of 78.4% on the held-out test split. Furthermore, encoding spectra via a data-driven peak vocabulary rather than precursor-dependent subformulae eliminates the need for prior chemical formula annotations. Systematic analysis of the 512-dimensional latent space demonstrates that the cross-modal modality gap is a structured geometric displacement that collapses under deterministic Procrustes alignment. To illustrate the potential of the model, we show that QuadCoMS reliably recovers the correct isomer among up to 256 formula-matched candidates and outline how its continuous spectral embeddings provide a direct conditioning signal for de novo generative molecular graph models beyond fixed-database retrieval.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.28723",
    "title": "Towards more accurate transferable machine-learned interatomic potentials: chemistry-dependent errors in organic liquid thermodynamics",
@@ -888,56 +941,6 @@
     "why": "Making the boundary structure itself a design target could help engineers tailor metal properties, and the authors report generated structures that differ from the training examples. The text reports results for one boundary type in aluminum only, and the study does not show that the approach works for other materials or that the new structures are real metastable states, so its wider significance is still unclear."
    },
    "abstract": "Grain boundaries (GBs) govern many properties of polycrystalline materials, and inverse design would make the GB structure itself a design variable. Crystal generative models such as MatterGen operate on periodic cells, which contain two GBs. The cell energy defines a single GB only when the two are equivalent, but existing models do not enforce this equivalence. Building on MatterGen, we developed a symmetry-constrained diffusion model in which the two GBs are related by a symmetry operation: atoms near one GB are generated, and those near the other are reconstructed through a symmetry projection applied at every denoising step. We applied it to the $Σ5(210)[001]$ symmetric tilt GB in Al, conditioning generation on the GB energy from a machine-learning interatomic potential (MLIP). All 350 generated structures kept a geometrically equivalent GB pair after relaxation. Given a target GB energy, the model generated structures at that energy: for the three in-range targets with many nearby training structures, 44% to 70% fell within $\\pm 0.1$ J/m$^2$ of the target. Tracking weakened at higher energies and failed outside the training range. Of the 91 near-target structures, 90 matched no training structure under the adopted geometric criterion, indicating that the model can propose configurations near the target energy that are distinct from the training structures, a capability that could help identify unknown metastable GB structures observed in experiments. Building GB-pair equivalence into generation thus makes GB properties well-defined design targets, enabling inverse design of GB structures.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.26369",
-   "title": "From Benchmarks to the Bench: Preference, Correspondence and Selectivity in Bidirectional Drug-Target Screening",
-   "url": "https://arxiv.org/abs/2611.26369v1",
-   "authors": [
-    "Jiangjie Qiu",
-    "Chengrui Xu",
-    "Xiaonan Wang"
-   ],
-   "label": "arXiv:2611.26369v1",
-   "primary_category": "cs.LG",
-   "date": "2026-11-20",
-   "summary": {
-    "ai": true,
-    "background": "- Drug-target interaction (DTI) model: software that predicts how strongly a drug molecule will bind a protein.\n- Benchmark performance: a model's accuracy score on a fixed test dataset; it may not reflect real-world usefulness.\n- Top-10 overlap: how many of the 10 highest-ranked candidates two models share; low overlap means they disagree.\n- Kinases: a protein family often used as drug targets; inhibition measurements show whether a molecule blocks them.\n- Random seed: a starting number for training a model; changing it can yield a different model even with identical data and settings.\n- Bidirectional screening: asking both which proteins suit a given drug and which drugs suit a given protein.",
-    "difficulty": "intermediate",
-    "one_liner": "A bidirectional benchmark of 13 published drug-target interaction models on FDA-approved drugs and human proteins finds that their top-ranked recommendations often disagree sharply, and that some models' hit rates depend on matching, while retraining with different random seeds changes top-10 lists substantially.",
-    "plain": "Computer models are used to guess which drugs might act on which proteins, so that scientists know what to test in the lab. This paper compares 13 such released models on about 711 approved drugs and 614 human proteins, and asks whether their suggestions are consistent and useful. The authors found that the models often gave very different top-10 lists, and that some models found more active compounds against kinases (a family of proteins) than others, though not all of them held up when the drugs or targets were swapped.",
-    "why": "Drug-repurposing and target-finding pipelines depend on these rankings, and the paper suggests that good scores on standard benchmarks do not guarantee that the top picks are reliable for real lab decisions. The text is a preprint-style summary, so the scope of its conclusions is limited to the datasets and models it tested."
-   },
-   "abstract": "Identifying active molecules for known targets and potential targets for existing drugs is central to drug discovery and repurposing. Drug-target interaction (DTI) models can rank vast numbers of drug-target pairs, but limited experimental capacity restricts testing to a small number of candidates. We compared the bidirectional recommendations of 13 released systems across 711 molecular structures of FDA-approved drugs and 614 human proteins. For the same target or drug, pairs of models produced completely disjoint Top-10 molecule and protein lists in 77.8% and 70.1% of comparisons, respectively. Even where recommendations overlapped, agreement between some systems largely reflected recurring preferences for the same candidates. Published inhibition measurements for 79 molecules and 65 kinases revealed that some systems enriched active candidates, yet their hit yields changed little when recommendations were matched to different drugs or targets, whereas other systems lost substantially more hits. Some of the former systems also rarely ranked both molecules and kinases correctly when two drugs favoured different kinases. We further retrained the same architecture on the same data, with the training objective fixed and random seeds varied. Despite similar test performance, mean pairwise Top-10 overlap on a separate screening catalogue was about two candidates. Our study moves DTI model evaluation beyond benchmark performance to assess whether model predictions can guide meaningful experimental decisions in drug discovery and target identification.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.26765",
-   "title": "Pharos: Learning to Control Rare Events at Scale",
-   "url": "https://arxiv.org/abs/2611.26765v1",
-   "authors": [
-    "Jiajun He",
-    "Jacky Chen",
-    "Weiliang Luo",
-    "Heather Kulik",
-    "David R. Koes",
-    "Carles Domingo-Enrich",
-    "Yuanqi Du"
-   ],
-   "label": "arXiv:2611.26765v1",
-   "primary_category": "physics.chem-ph",
-   "date": "2026-11-20",
-   "summary": {
-    "ai": true,
-    "background": "- Rare event: a change that happens very infrequently relative to the time step of a simulation, such as a protein folding or a drug molecule binding.\n- Molecular dynamics: computer simulation of how atoms move under physical forces over time.\n- Transition rate / kinetics: how often an event occurs per unit time; the quantity this work aims to estimate accurately.\n- Stochastic optimal control: a mathematical framework for choosing how to steer a random process (here, a simulation) to reach a target at low cost.\n- Machine learning interatomic potential: a learned model that approximates the energy and forces between atoms, cheaper than quantum calculations but still costly to run.\n- Host-guest binding: one molecule (guest) fitting into a larger molecule (host), a standard test system for binding kinetics.",
-    "difficulty": "research-level",
-    "one_liner": "Pharos uses stochastic optimal control to learn both the probability of completing a rare molecular transition and how to bias simulations toward it, aiming for faster and quantitatively accurate rate estimates under physical dynamics.",
-    "plain": "The paper deals with rare events, such as a molecule changing shape or two molecules binding, which happen so seldom that ordinary computer simulations almost never see them. The authors built a method, called Pharos, that learns how to nudge a simulation toward these events while still estimating how often they happen. The abstract reports faster convergence on biomolecular test cases and applications to ion assembly, host-guest binding and chemical reactions, though the abstract gives only limited detail on these results.",
-    "why": "Estimating how fast rare events occur is a long-standing bottleneck in chemistry, biology and materials design, so a faster route to accurate rates would matter if it holds up. The abstract's claims of an order-of-magnitude speedup and use with a machine learning interatomic potential are reported by the authors and are not independently checked here; the stated goal of \"foundation models\" for rare events is an aspiration rather than a demonstrated result."
-   },
-   "abstract": "Rare events drive transformations across physics, chemistry and biology, yet predicting their mechanisms and rates remains a fundamental challenge. Here we introduce Pharos, a framework that learns to make rare transitions accessible while predicting how frequently they occur under physical dynamics. Through stochastic optimal control, Pharos jointly learns the probability of completing a transition and how to steer simulations toward it, allowing sampling and learning to improve one another. Across biomolecular benchmarks, Pharos learns accurate transition probabilities with order-of-magnitude gains in convergence speed over previous algorithms. It transfers across ion assembly systems in explicit solvent while maintaining accurate reaction rate predictions, scales to host-guest binding systems that span millisecond timescales, and enables chemical reaction studies with a computationally demanding machine learning interatomic potential. By combining efficient sampling, quantitative kinetics, and transferability, Pharos opens a route toward foundation models of rare event mechanisms and rates across molecular systems.",
    "source": "arxiv"
   }
  ]

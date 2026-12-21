@@ -1,7 +1,76 @@
 {
  "slug": "ecology-evolution",
- "updated": "2026-12-20",
+ "updated": "2026-12-21",
  "papers": [
+  {
+   "uid": "biorxiv:10.64898/2026.12.14.774044",
+   "title": "Structural phylogenies of aminoacyl-tRNA synthetases illuminate their ancestral properties",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.14.774044v1",
+   "authors": [
+    "Radakovic, A.",
+    "Thornton, J. W."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.12.14.774044 v1",
+   "primary_category": "evolutionary biology",
+   "date": "2026-12-21",
+   "summary": {
+    "one_liner": "The paper aligns the catalytic domains of both classes of aminoacyl-tRNA synthetases using 3Di structural characters instead of amino acid sequences, then infers maximum likelihood phylogenies and proposes plausible roots for each tree.",
+    "plain": "Aminoacyl-tRNA synthetases are ancient enzymes that attach the correct amino acid to its matching transfer RNA, which is how the genetic code is read. Their family tree has been hard to reconstruct because the proteins have diverged so much that their sequences barely line up. The authors compared the three-dimensional shapes of the proteins, encoded as structural letters, rather than their amino acid sequences, and used that to build family trees and suggest where they start.",
+    "why": "Knowing how these enzymes are related and where the family tree begins bears directly on how the genetic code itself evolved. The text presents the root placements as plausible rather than settled, and the idea that early protein enzymes appeared after ribozyme enzymes defined a code lacking certain amino acids is offered as speculation.",
+    "background": "- Genetic code: the rules mapping three-letter DNA/RNA codons to amino acids.\n- Aminoacyl-tRNA synthetases (aaRS): enzymes that load each amino acid onto its matching tRNA; they fall into two structural classes.\n- Phylogeny: a family tree of related sequences or structures; the \"root\" is the most ancient point.\n- Paralogs: genes that arose by duplication within the same genome, then diverged.\n- Sequence alignment: lining up residues across proteins so they can be compared; hard when sequences are very dissimilar.\n- 3Di structural characters: a encoding of protein 3D shape into a small alphabet of structural states, used here instead of amino acid letters.\n- Maximum likelihood: a statistical method that finds the tree most consistent with the data under an evolutionary model.\n- Ribozyme: RNA that acts as an enzyme; the text suggests RNA-based synthetases may have preceded protein ones.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Aminoacyl-tRNA synthetases (aaRS) are essential enzymes that define the genetic code. Resolving and rooting their phylogenetic relationships would clarify our understanding of the evolution of the code. aaRS phylogenetics has been hindered to date by very low sequence conservation, resulting in ambiguous alignments and conflicting topologies with low statistical support and very long branches between paralogs. Additionally, the genetic code may not have been complete during early aaRS evolution, potentially violating the assumptions of most phylogenetic models. Here, we sidestepped these barriers by using 3Di structural characters instead of amino acids for alignment and phylogenetic analysis of both classes of aaRS proteins. This approach enabled us to rapidly and accurately align the catalytic domains of both aaRS classes without elaborate or subjective alignment procedures. Inference of maximum likelihood phylogenies using the 3Di alignments yielded phylogenies that resolved most relationships with strong support and moderate branch lengths. By incorporating biophysical considerations that imply intrinsic polarity for some functional and structural characters, we provide plausible root(s) for both aaRS phylogenies. We speculate that the first protein aaRSs may have evolved at a time when ribozyme aaRSs defined a primordial genetic code that lacked aliphatic, uncharged amino acids, which were added when the first protein aaRSs evolved.",
+   "source": "biorxiv"
+  },
+  {
+   "uid": "biorxiv:10.64898/2026.12.15.774237",
+   "title": "From eDNA Observations to Essential Variables and Policy-Relevant Indicators for Marine Biodiversity Monitoring",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.15.774237v1",
+   "authors": [
+    "Junger, P. C.",
+    "Jensen, M. R.",
+    "Beatty, J. L.",
+    "Afonso, L.",
+    "Ventre, G.",
+    "Khim, L.",
+    "Boulanger, E.",
+    "Warwick-Dugdale, J.",
+    "Heynderickx, H.",
+    "Suominen, S.",
+    "Not, F.",
+    "Cunliffe, M. C.",
+    "Sousa-Pinto, I.",
+    "Correia, A. M.",
+    "Magalhaes, C.",
+    "Onoufriou, A. B.",
+    "Matejusova, I.",
+    "Bellardini, D.",
+    "Concetta Eliso, M.",
+    "D'Alelio, D.",
+    "Casotti, R.",
+    "Praebel, K.",
+    "Pade, N.",
+    "Formel, S.",
+    "Kumazawa Morais, D.",
+    "Zinger, L.",
+    "Bowler, C."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.12.15.774237 v1",
+   "primary_category": "ecology",
+   "date": "2026-12-21",
+   "summary": {
+    "one_liner": "This paper shows how environmental DNA (eDNA) survey data from four marine case studies can be converted into standardized GOOS BioEco Essential Ocean Variables and linked to Essential Biodiversity Variables and EU marine policy indicators.",
+    "plain": "Researchers want to monitor sea life using DNA that organisms shed into seawater, rather than only traditional net sampling and visual counts. This paper takes DNA data from three coastal time series (English Channel, Mediterranean, Arctic Norway) and one whale and dolphin survey off Portugal, and reformats it into standard data products that fit existing ocean monitoring and European policy frameworks. The authors report that the approach picked up seasonal plankton changes, harmful algae, fish variation over time, protected cetaceans, invasive species and threatened fish.",
+    "why": "Monitoring programmes under EU marine law need comparable, standardized data, and this paper tries to show a practical route for eDNA to feed into them. Whether it becomes routine depends on how well these case studies generalize, which the summary alone does not establish.",
+    "background": "- eDNA: genetic material (skin, mucus, waste, cells) shed by organisms and collected from water samples.\n- Metabarcoding: sequencing a standard DNA region from many species at once to identify what is present.\n- ddPCR (droplet digital PCR): a method that counts specific DNA targets precisely, here used for one species (European anchovy) as a proxy for abundance.\n- Essential Ocean Variables (EOVs) and Essential Biodiversity Variables (EBVs): agreed categories of measurements that ocean and biodiversity observing systems use so data can be compared.\n- Darwin Core: a shared standard vocabulary for describing biodiversity records so datasets can be combined.\n- EU frameworks: the Marine Strategy Framework Directive, Water Framework Directive and Habitats Directive set legal goals for marine environmental status; OSPAR is the North-East Atlantic regional sea convention with its own lists of invasive species.\n- IUCN Red List: the international inventory of species threatened with extinction.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Environmental DNA (eDNA)-based approaches can provide scalable, standardized tools for marine biodiversity monitoring, yet their integration into established observing and policy frameworks remains limited. Here, we demonstrate how eDNA datasets can be transformed into standardized observational products aligned with Global Ocean Observing System Biology and Ecosystems Essential Ocean Variables (GOOS BioEco EOVs), and examine their potential contributions to Essential Biodiversity Variables (EBVs) and policy-relevant indicators under the EU Marine Strategy Framework Directive (MSFD), Water Framework Directive (WFD), and EU Habitats Directive. Using four case studies - three coastal time-series spanning the Western English Channel, Mediterranean Sea, and Arctic Norwegian coast, and a cetacean survey from the Portuguese Atlantic coast - we generated multi-taxa eDNA-based BioEco EOVs covering phytoplankton, potentially harmful algae, fish, marine mammals, and invasive species, standardized using Darwin Core terms. These EOVs serve as standardized building blocks for EBVs, linking raw eDNA observations to policy-relevant biological indicators. Across case studies, eDNA metabarcoding captured seasonal phytoplankton dynamics and potentially harmful algal taxa relevant to eutrophication assessments. It also revealed temporal variation in fish diversity and community composition and detected cetacean species protected under the Habitats Directive. Targeted droplet digital PCR (ddPCR) assays quantified European anchovy eDNA, a molecular proxy for fish abundance, supporting regional indicator frameworks. Finally, eDNA data detected OSPAR-listed invasive species and multiple IUCN Red List fish species, demonstrating potential value in data-deficient areas. Altogether, these results demonstrate that eDNA-based EOVs offer a practical, harmonized pathway toward more comprehensive and efficient marine biodiversity monitoring aligned with European and international policy frameworks.",
+   "source": "biorxiv"
+  },
   {
    "uid": "biorxiv:10.64898/2026.12.15.771850",
    "title": "Delayed recovery of microscopic biodiversity compared to macroscopic biodiversity in restored seagrass meadow sediments",
@@ -24,12 +93,12 @@
    "primary_category": "ecology",
    "date": "2026-12-20",
    "summary": {
-    "one_liner": "Field study tracking how sediment prokaryotes and microbial eukaryotes versus macrofauna recover over 1-72 months after eelgrass (Zostera marina) transplantation in the German Baltic Sea, with a Swedish reference site.",
-    "plain": "Seagrass meadows are underwater grass beds that are shrinking worldwide, and restoration projects often replant them. This study followed replanted patches on the seafloor in the Baltic Sea and found that the grass and the visible animals living in the sediment came back fairly well, while the bacteria and other microbes in the mud lagged far behind. Even after six years at a reference site, the microbial communities still looked more like bare sand than like natural meadows.",
-    "why": "Restoration is usually judged by plants and large animals, so if the invisible microbial part of the seabed recovers much more slowly, projects may be declaring success too early for the functions those microbes support, such as nutrient cycling. The text suggests the slow step is the gradual buildup of organic matter and detritus, but this is an inference from the study, not a tested mechanism.",
+    "ai": true,
     "background": "- Seagrass: flowering marine plants that form meadows on soft seabeds and store carbon and shelter wildlife.\n- Transplanting shoots: replanting pieces of seagrass from a healthy donor meadow onto bare sediment.\n- Macrozoobenthos: larger animals living on or in the seafloor, such as worms, snails and crustaceans.\n- Prokaryotes and microbial eukaryotes: bacteria and archaea, plus single-celled organisms with nuclei; identified by sequencing their ribosomal RNA marker genes (16S and 18S).\n- Obligate anaerobes and methanogens: microbes that live without oxygen; methanogens produce methane.\n- Functional prediction: inferring what microbes likely do from which groups are present, not measuring their activity directly.\n- Sites were compared against both donor meadows and bare control sediments.",
     "difficulty": "intermediate",
-    "ai": true
+    "one_liner": "Field study tracking how sediment prokaryotes and microbial eukaryotes versus macrofauna recover over 1-72 months after eelgrass (Zostera marina) transplantation in the German Baltic Sea, with a Swedish reference site.",
+    "plain": "Seagrass meadows are underwater grass beds that are shrinking worldwide, and restoration projects often replant them. This study followed replanted patches on the seafloor in the Baltic Sea and found that the grass and the visible animals living in the sediment came back fairly well, while the bacteria and other microbes in the mud lagged far behind. Even after six years at a reference site, the microbial communities still looked more like bare sand than like natural meadows.",
+    "why": "Restoration is usually judged by plants and large animals, so if the invisible microbial part of the seabed recovers much more slowly, projects may be declaring success too early for the functions those microbes support, such as nutrient cycling. The text suggests the slow step is the gradual buildup of organic matter and detritus, but this is an inference from the study, not a tested mechanism."
    },
    "abstract": "Seagrass meadows are unique habitats and biodiversity hotspots, providing coastal protection and carbon sequestration potential worldwide. However, seagrass coverage is declining, and attempts to restore lost meadows have achieved variable results. A key goal of restoration efforts is the return of biodiversity and its associated ecosystem services. Microbial biodiversity, such as sediment bacteria, archaea and microbial eukaryotes, drive key ecosystem functions in nutrient transformation and biogeochemical cycles, yet are rarely considered in restoration projects, which have largely focused on macroscopic biodiversity. We followed the development of Zostera marina meadow sediment microbiota and macrozoobenthos composition 1-2, 3, 12, and 24 months after transplanting shoots at three newly planted and bare control sites in the German Baltic Sea. A reference restoration site on the Swedish West coast was additionally sampled for microbiota diversity 72 months after transplantation. Microbial community composition and diversity was assessed using 16S and 18S rRNA gene amplicon sequencing, further allowing prediction of microbial functional traits. Seagrass establishment was successful, but showed location-specific constrains. Sites reached shoot densities of 47% - 73% of donor meadow densities within 12-24 months. While macrozoobenthos richness and composition recovered up to 85% within 24 months, prokaryotic communities only recovered up to 28% in planted sediments and remained more similar to bare sediments than donor meadows; this pattern was corroborated even after 72 months at the Swedish site. Natural meadows featured higher abundances of clades comprising obligate anaerobe, potentially fermentative sugar-degrading heterotrophs and putative methanogens. This suggests that plant influence on sediment microbiota remains limited in a two- to six-year time frame despite dense seagrass establishment. Rather, microbial recovery is likely driven by the gradual accumulation of organic matter and detritus, suggesting that sediment microbial communities and their associated ecosystem functions may require longer recovery times than eelgrass shoot density and macrofaunal communities.",
    "source": "biorxiv"
@@ -47,12 +116,12 @@
    "primary_category": "evolutionary biology",
    "date": "2026-12-20",
    "summary": {
-    "one_liner": "PhyloHD is an alignment-free hyperdimensional-computing framework that builds phylogenetic trees from combined small-subunit rRNA, large-subunit rRNA and ribosomal protein data, and reports how vector size and architecture affect reconstruction quality.",
-    "plain": "Evolutionary family trees are usually built by lining up gene sequences from different organisms, which is hard to do when the data types differ. This paper tests a different approach: it turns ribosomal RNA and ribosomal protein data into very long random-looking vectors that can be combined and compared directly. The authors report that these trees broadly match trees from standard alignment methods, and that combining the components often gives a more consistent picture than any single one alone.",
-    "why": "It offers a way to jointly analyze different kinds of molecular data without marker-by-marker alignment, which could matter for building trees from more heterogeneous biological information. The text presents this as a proof of concept on ribosomal components; how well it generalizes to other data types is stated as a possibility, not shown.",
+    "ai": true,
     "background": "- Phylogenetic tree: a diagram of how organisms are related by descent from common ancestors.\n- Ribosome: the cell's protein-making machinery, built from RNA and proteins; its parts are found in all life, so they are used to compare organisms.\n- Multiple sequence alignment: lining up gene sequences position by position; standard step in most tree-building.\n- Alignment-free: comparing sequences without that lining-up step.\n- Hyperdimensional computing: representing data as very high-dimensional vectors (long lists of numbers) that can be added, combined and compared with simple operations.\n- Branch support / topology: how confident the tree's branching pattern is, and the overall shape of the branching.\n- Three domains of life: Bacteria, Archaea and Eukaryota.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "PhyloHD is an alignment-free hyperdimensional-computing framework that builds phylogenetic trees from combined small-subunit rRNA, large-subunit rRNA and ribosomal protein data, and reports how vector size and architecture affect reconstruction quality.",
+    "plain": "Evolutionary family trees are usually built by lining up gene sequences from different organisms, which is hard to do when the data types differ. This paper tests a different approach: it turns ribosomal RNA and ribosomal protein data into very long random-looking vectors that can be combined and compared directly. The authors report that these trees broadly match trees from standard alignment methods, and that combining the components often gives a more consistent picture than any single one alone.",
+    "why": "It offers a way to jointly analyze different kinds of molecular data without marker-by-marker alignment, which could matter for building trees from more heterogeneous biological information. The text presents this as a proof of concept on ribosomal components; how well it generalizes to other data types is stated as a possibility, not shown."
    },
    "abstract": "Phylogenetic trees describe evolutionary relationships between organisms and support research across biology. Most trees are inferred by aligning one or more molecular markers between organisms. Organisms, however, contain evolutionary information distributed across molecular components that differ in sequence type, structure and function, each differing in evolutionary speed and mode. Combining these components usually requires marker-specific preprocessing and a common correspondence among them, which limits the joint analysis of heterogeneous data. Hyperdimensional computing offers an alternative by representing different data types as high-dimensional vectors that can be combined and compared using a common set of operations. Whether this representation can preserve phylogenetic signal while integrating distinct molecular markers has remained unknown. Here we show that PhyloHD, an alignment-free framework based on hyperdimensional computing, reconstructs phylogenetic trees from unified representations of small-subunit rRNA, large-subunit rRNA and ribosomal proteins. Single-marker reconstructions closely reproduced the broad topology of alignment-based trees. Combining ribosomal components generally increased taxonomic congruence relative to individual components and alignment-based rRNA references, while integrated trees occupied interpretable positions relative to their component trees in phylogenetic tree space. Reconstruction quality and branch support increased with hypervector size, and differences among vector architectures were greatest at low dimensionality, consistent with their expected information capacity. Using this approach, we reconstruct, to our knowledge, the first-of-its-kind pan-ribosomal Tree of Life, recovering the three domains as distinct groups, an association between Archaea and Eukaryota, and monophyly in major bacterial phyla, in a three-domain topology. Because the shared representation is not restricted to ribosomal sequences, PhyloHD provides a route for incorporating other data types and levels of biological organization into system-level phylogenetics.",
    "source": "biorxiv"
@@ -1500,60 +1569,6 @@
     "why": "Predicting whether wild populations can keep pace with climate change depends on knowing which genetic variants matter and how they affect survival and reproduction. The paper links field-measured fitness to specific genome regions and suggests that some variants might help through evolutionary rescue or assisted migration, though the practical reach of these predictions for other species is not established in the text."
    },
    "abstract": "A central goal of evolutionary genetics is to determine how environmental pressures maintain adaptive genetic variation, and evaluate how this variation is encoded in the genome. We leveraged two powerful approaches to identify genomic regions associated with climatic adaptation, test the genetic basis of climatic adaptation, and predict genomic responses to novel climates: genome-wide association studies (GWAS) of climate niche parameters derived from demographic models and genome-environment associations (GEA) of climatic factors with 2,737,409 loci. The GWAS found 319 unique single nucleotide polymorphisms (SNPs) associated with climate niche parameters derived from demographic models using multi-year manipulative field experiments with Boechera stricta. The GEA detected 154 unique SNPs linked to climatic variation, with only one SNP found in both approaches. Local adaptation via adult survival arose primarily through conditional neutrality, as local alleles outperformed foreign alleles at only one end of the climatic gradient, rather than genetic trade-offs. Candidate genes near these loci were implicated in stress responses. Contrary to expectations, increasing temperatures and accelerating snowmelt timings did not augment the absolute fitness of low elevation genotypes. We found non-linear fitness functions for seedling recruitment at multiple SNPs detected via GWAS, with both conditional neutrality and genetic trade-offs evident in different portions of the climatic gradient. Local maladaptation arose exclusively in GEA SNPs. Our analyses revealed that the hot and dry conditions projected under climate change may rapidly exceed the tolerance of this species. However, we identified 47 SNPs at which evolutionary rescue or assisted migration could ameliorate the reduction in fitness under climate change.",
-   "source": "biorxiv"
-  },
-  {
-   "uid": "biorxiv:10.64898/2026.11.18.767549",
-   "title": "Social compensation changes predicted effects of individual loss in animal societies",
-   "url": "https://www.biorxiv.org/content/10.64898/2026.11.18.767549v1",
-   "authors": [
-    "Newman, E. F.",
-    "Abraham, A. D.",
-    "Sheldon, B.",
-    "Knowles, S. C. L.",
-    "Firth, J. A."
-   ],
-   "label": "bioRxiv doi:10.64898/2026.11.18.767549 v1",
-   "primary_category": "animal behavior and cognition",
-   "date": "2026-11-20",
-   "summary": {
-    "ai": true,
-    "background": "- Social network: a map of who interacts with whom, where animals are points and their associations are links.\n- Central vs. peripheral individuals: well-connected animals versus those with few links.\n- Simulation: testing \"what if\" scenarios on computer models built from observed networks, rather than in the field.\n- Compensation: remaining animals forming new social links to replace lost ones.\n- Network structure: measurable features of a map, such as how connected or clustered it is.",
-    "difficulty": "intermediate",
-    "one_liner": "Using 268 empirical animal social networks, the authors simulate removal of individuals and compensatory formation of new ties to show how compensation alters the structural effects of losing central, peripheral or random individuals.",
-    "plain": "Many animal populations are shrinking, and animals that remain may change who they associate with. This study used computer simulations on 268 real animal social networks to remove individuals and let the remaining animals form new social ties. It found that these new ties changed how much the network's structure was affected by losses, though the effects still depended on which individuals were removed.",
-    "why": "Population declines are widespread, and the way animals rebuild their social connections after losing companions could change how groups hold together. The abstract suggests this matters most when losses are concentrated in well-connected or otherwise socially patterned individuals, but the text does not show how well the simulated responses match what happens in real populations."
-   },
-   "abstract": "Animal populations globally are suffering significant declines; many species are social, and individuals are likely to adjust their social behaviour as they lose associates. Therefore, social networks may respond to population decline as individuals adjust their social connections in response to changing social environments. Our understanding of how individual responses to loss of their associates alters the structure of their social networks is rudimentary. To quantify how social responses to individual loss can alter network structure, we simulated individual loss and compensatory formation of new social ties across 268 empirical animal social networks. Compensation changed the structural effects of individual loss, though these effects often depended on which individuals were removed. Loss of central, peripheral or random individuals produced different network responses, while social compensation had similar effects regardless of compensation strategy. Together, these results suggest that compensatory social behaviour can reorganise social networks as populations decline, even if departing from the original structure. Accounting for these responses may improve predictions of how demographic change affects social structure, particularly when losses are socially patterned and without knowing the compensation strategy. Broadly, our findings highlight compensation as a potentially important process linking individual social behaviour to the reorganisation of animal societies.",
-   "source": "biorxiv"
-  },
-  {
-   "uid": "biorxiv:10.64898/2026.11.18.767529",
-   "title": "Within- and transgenerational plasticity evolve separately in a thermally adapted ectotherm",
-   "url": "https://www.biorxiv.org/content/10.64898/2026.11.18.767529v1",
-   "authors": [
-    "Stansfield, C.",
-    "Costa, A. P. B.",
-    "Brachmann, M. K.",
-    "Lawson-Duck, G.",
-    "Kristjansson, B.",
-    "Skulason, S.",
-    "Haldenby, S.",
-    "Lenzi, L.",
-    "Parsons, K."
-   ],
-   "label": "bioRxiv doi:10.64898/2026.11.18.767529 v1",
-   "primary_category": "evolutionary biology",
-   "date": "2026-11-20",
-   "summary": {
-    "ai": true,
-    "background": "- Phenotypic plasticity: one organism's ability to change its traits in response to environment, without a change in its genes.\n- Within-generation plasticity (WGP): change in traits from the conditions an individual itself experiences.\n- Transgenerational plasticity (TGP): change in offspring traits driven by the environment their parents experienced.\n- Epigenome and DNA methylation: chemical marks on DNA that influence gene activity without altering the DNA sequence; they can sometimes be inherited.\n- Genetic architecture: the set of genes and their interactions that underlie a trait.\n- F1 to F2 hybrid cross: breeding two genetically different populations, then breeding their offspring, to mix and sort their genetic variants.\n- Reduced representation bisulphite sequencing: a lab method that reads methylation marks across a subset of the genome.\n- Ectotherm: an animal whose body temperature depends largely on its surroundings, such as fish.",
-    "difficulty": "research-level",
-    "one_liner": "A split-temperature F1-to-F2 hybrid cross of Icelandic threespine stickleback from geothermally warmed and cooler sites, combined with morphometrics and reduced-representation bisulphite sequencing, examines how transgenerational and within-generation plasticity, genetics and DNA methylation jointly shape morphological variation.",
-    "plain": "Climate change pushes wild animals to cope with new temperatures, either by changing their genes over time or by adjusting how they develop within their own lifetime and across generations. This study used stickleback fish from Iceland, where some populations have lived in warm geothermal water for generations, and bred their offspring under different temperatures. The authors report that the genetic basis of changes that carry over from parents (transgenerational plasticity) and changes that occur within one generation appear to differ, and that DNA methylation, a chemical tag on DNA that can switch genes on or off, helps expose some genetic variation to selection.",
-    "why": "It bears on whether conservation forecasts of how species will respond to warming should account for parental effects and epigenetics, not just standing genetic variation. The text reports the findings without independent replication or wider context, so their generality beyond this system is not established."
-   },
-   "abstract": "Climate change is imposing strong selection pressures on many wild populations, forcing them to adapt or face extinction. Conservation biology attempts to predict evolutionary responses to inform management but is hampered by a poor understanding of how variation arises. For many populations, responses to warming may rely substantially upon phenotypic plasticity, with cues from parental and offspring environments shaping development. However, how information from the environment, the genome, and the epigenome interacts to produce phenotypic variation is poorly understood. We investigated these factors, and their interactions, by using Icelandic populations of threespine stickleback (Gasterosteus aculeatus) that have adapted to geothermal warming. Using a split-temperature F1 to F2 hybrid cross, a novel morphometric approach, and reduced representation bisulphite sequencing, we elucidated the genetic architecture of transgenerational plasticity (TGP), within-generation plasticity (WGP), and that of morphological and methylation variation. This revealed that TGP and WGP have distinct genetic architectures involving different biological functions. The genetic architecture of traits was strongly influenced by both the parental and offspring thermal environments, potentially exposing different genetic variation to selection. Finally, we showed that TGP is favoured by selection and driven by the exposure of allelic variation by methylation. Our results suggested that predicting climate change responses should move beyond assessments of standing genetic variation to understand how TGP, WGP and the environment interact. More broadly, these findings improve our understanding of the processes that generate variation during adaptive divergence.",
    "source": "biorxiv"
   }
  ]

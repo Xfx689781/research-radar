@@ -1,7 +1,68 @@
 {
  "slug": "immunology-microbiology",
- "updated": "2026-12-20",
+ "updated": "2026-12-21",
  "papers": [
+  {
+   "uid": "biorxiv:10.64898/2026.12.14.773957",
+   "title": "Siglecs in the Porcine Oviduct and Sialylated Ligands on Sperm: Roles in the Formation of an Immune-Quiescent Sperm Reservoir",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.14.773957v1",
+   "authors": [
+    "Molina, L. M.",
+    "Fan, H.-C.",
+    "Pepi, L.",
+    "Shajahan, A.",
+    "Doungkamchan, K.",
+    "Azadi, P.",
+    "McKim, D. B.",
+    "Antonson, A. M.",
+    "Miller, D."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.12.14.773957 v1",
+   "primary_category": "immunology",
+   "date": "2026-12-21",
+   "summary": {
+    "one_liner": "In pig reproduction, this study examines whether sialic acid sugar coatings on sperm interact with Siglec immune receptors in the oviduct to keep the oviduct's immune response quiet, using 3D oviduct cell spheroids and lectin and mass spectrometry profiling.",
+    "plain": "After mating, the female's womb mounts an immune attack that clears sperm, but the oviduct (the tube leading from the ovary to the womb) lets sperm survive and wait there without a strong inflammatory reaction. This paper asks whether sugar molecules on the sperm surface help explain that calm, using pig tissue. The authors found that native sperm sugars kept the oviduct cells relatively calm, while sperm with too little or too much of these sugars triggered inflammation-related genes.",
+    "why": "It offers a possible molecular explanation for how sperm avoid immune clearance while the female tract still guards against infection, a question relevant to fertility. The text does not show whether the same mechanism operates in other species or in people, so that link remains unclear.",
+    "background": "- Sialic acids: sugar molecules that often sit at the outer ends of cell-surface sugar chains (the glycocalyx, a sugary coating on cells).\n- Siglecs: immune-cell receptors that recognize sialic acids; those with inhibitory motifs (ITIMs) generally dampen immune activity.\n- Oviduct: the tube between ovary and womb where sperm are stored in pigs before fertilization.\n- Oviduct epithelial spheroids: small 3D clusters of lining cells grown in a dish to mimic the tissue.\n- Lectin profiling: using plant-derived proteins that bind specific sugar shapes to see where those sugars sit.\n- Cytokines IL1B, CXCL8, TNF: signaling molecules that drive inflammation; measured here as gene expression.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Following insemination, seminal fluid and sperm trigger a uterine immune response that facilitates sperm clearance. Conversely, sperm transit and storage within the oviduct activate greatly reduced phagocytic or inflammatory responses in the absence of disease. The oviduct thus maintains a distinct immunological microenvironment that fosters sperm survival while preserving the capacity to mount a defense against pathogens, although the mechanisms underlying this sperm-selective immune response remain poorly understood. This study investigates whether sialylated glycoconjugates on the porcine sperm glycocalyx modulate oviductal immunity through interactions with sialic acid-binding immunoglobulin-type lectins (Siglecs). We identified eight Siglecs expressed in the lower oviduct, including five possessing immunoreceptor tyrosine-based inhibitory motifs (Siglecs-2, -3, -5, -10, and -11). Mass spectrometry and lectin profiling revealed that sperm possess 2,3- and 2,6-linked sialic acids, with 2,3-linked sialic acids predominating, localized primarily to the acrosomal region of the sperm head. Using primary three-dimensional oviduct epithelial cell spheroids that recapitulate oviduct physiology in vitro, we evaluated whether sperm surface sialic acid content modulated the immune response of oviduct cells. While native sperm sialoglycans maintained relative immune quiescence, both hypo- and hyper-sialylation of the sperm surface disrupted this homeostatic balance, triggering an inflammatory response characterized by the upregulation of IL1B, CXCL8, and TNF. These findings indicate that the oviductal immune microenvironment is highly sensitive to the composition of the sperm glycocalyx, highlighting a model in which sperm sialoglycan-oviductal Siglec axis functions as an immune-regulatory checkpoint during sperm reservoir formation.",
+   "source": "biorxiv"
+  },
+  {
+   "uid": "biorxiv:10.64898/2026.12.18.775401",
+   "title": "Oral Microbiome Classification of Elevated Blood Pressure in Adolescents",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.18.775401v1",
+   "authors": [
+    "Alqaderi, H.",
+    "Alkandari, A.",
+    "Kochumon, S.",
+    "Malik, M.",
+    "Alkandari, S.",
+    "iqbal, R.",
+    "Alonaizi, H.",
+    "Alrashed, M.",
+    "Alowaisheer, N.",
+    "Alowaisheer, D.",
+    "Abutaleb, S.",
+    "Bujarrah, S."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.12.18.775401 v1",
+   "primary_category": "microbiology",
+   "date": "2026-12-21",
+   "summary": {
+    "one_liner": "A cross-sectional study of 150 adolescents testing whether saliva-derived oral microbiome profiles, alone or with blood metabolites, can classify elevated blood pressure, using cross-validated random forests.",
+    "plain": "Researchers asked whether the mix of bacteria in teenagers' mouths can help tell who has elevated blood pressure. They took saliva samples and blood measurements from 150 adolescents aged 11 to 21 and built prediction models. The mouth bacteria model performed modestly better than a model based on blood metabolites, and combining the two did not help further.",
+    "why": "Saliva sampling is non-invasive, so if oral bacteria carry a usable signal for blood pressure, it could support simple screening in young people. The effects here are modest and the sample is small, so this is an early signal rather than a proven test, and the link to blood pressure itself is not established by this study.",
+    "background": "- Blood pressure: the force of blood against artery walls; elevated levels in youth can foreshadow later heart and vessel disease.\n- Microbiome: the community of microorganisms living in a body site; here, the mouth (saliva).\n- Metabolites: small molecules measured in blood, produced by the body and its microbes.\n- Random forest: a machine-learning method that combines many decision trees to predict a category.\n- Cross-validation: testing a model on data it was not trained on, here repeated across five data splits to estimate accuracy.\n- AUC (area under the curve): a 0.5 score is chance and 1.0 is perfect discrimination; values near 0.7 are modest.\n- Alpha diversity: how many different species are in one sample; beta diversity: how much communities differ between people.\n- PERMANOVA R2: the share of variation in community makeup explained by a grouping; 0.036 means a small effect.\n- Confidence intervals overlap substantially between the two models, so the ranking is not firmly established.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Background: The human microbiome is associated with metabolic syndrome, of which elevated blood pressure is a key component. Although the relationship between the gut microbiome and hypertension has been extensively studied, the role of the oral microbiome remains less explored. Oral microbiome sampling offers a minimally invasive approach for research and testing. This study evaluates the ability of oral microbiome profiles to classify blood pressure status in adolescents. Methods: In a cross-sectional cohort of 150 adolescents aged 11-21 years (median age 16 years), oral microbiome profiles (417 species) and 323 blood metabolites were analyzed. Three regularized random-forest classifiers, oral microbiome, blood metabolites, and combined, each including age, sex, body mass index and diabetes status as covariates, were evaluated by stratified five-fold cross-validation with all preprocessing performed inside training folds. Performance was estimated from pooled out-of-fold predictions in metabolomics-eligible participants. Alpha and beta diversity were assessed in all 150 participants. Results: The oral microbiome classifier had the highest observed area under the curve (AUC 0.696, 95% CI 0.586-0.784), compared with 0.629 (95% CI 0.522-0.729) for the blood-metabolite comparator; combining both modalities did not improve discrimination (0.674, 0.564-0.768). Shannon diversity did not differ between groups (p = 0.092), whereas Bray-Curtis community composition did, with a small effect (PERMANOVA R2 = 0.036, p = 0.001). Porphyromonas catoniae ranked highest among microbial features. Conclusions: Saliva-derived microbial profiles classified blood pressure status above chance in adolescents and had a higher observed AUC than blood metabolites in this cohort.",
+   "source": "biorxiv"
+  },
   {
    "uid": "biorxiv:10.64898/2026.12.17.774659",
    "title": "De novo designed proteins can focus immune response to generate broadly neutralizing antibodies to β-Coronaviruses",
@@ -18,12 +79,12 @@
    "primary_category": "immunology",
    "date": "2026-12-20",
    "summary": {
-    "one_liner": "Computationally designed scaffold proteins displaying two conserved, transiently exposed epitopes in the SARS-CoV-2 spike S2 hinge region elicited cross-neutralizing antibodies in rabbits against several beta-coronaviruses in pseudovirus assays.",
-    "plain": "Current COVID vaccines mostly prompt the immune system to target the spike protein's outer regions, which mutate quickly, so new variants can slip past them. This paper describes designed mini-protein \"scaffolds\" that display a hidden, more stable part of the spike (the S2 hinge region) so the immune system is steered toward it. In rabbits, two of these designs produced antibodies that neutralized several SARS-CoV-2 variants and also SARS-CoV-1 and MERS-CoV in lab pseudovirus tests.</plain>\n<parameter name=\"why\">Vaccines that aim at conserved parts of a virus could help against future variants and related coronaviruses, which is the goal of pandemic preparedness. The authors also note that a stabilizing mutation used in current mRNA vaccines lies within one of these conserved epitopes and may reduce breadth, though how much this matters in practice is not established by the text.</plain>\n<parameter name=\"background\">- Spike protein: the protein on the coronavirus surface that binds and enters human cells; the S1 part binds the cell, the S2 part drives fusion.\n- Epitope: the specific patch on an antigen that an antibody recognizes.\n- Immunodominant: regions the immune system tends to respond to most, often the most variable ones.\n- Neutralizing antibody: an antibody that blocks a virus from infecting cells.\n- Pseudotyped lentiviral assay: a safe lab test using a harmless virus carrying a coronavirus spike on its surface to measure infection blocking.\n- Prefusion stabilization (2P, K986P/V987P): mutations that keep spike in its pre-fusion shape, used in mRNA vaccines.\n- De novo design: building proteins from scratch with computer tools rather than copying natural ones.\n- Results come from rabbit immunizations and lab pseudovirus tests only; no human data are reported in the text.</plain>\n<parameter name=\"difficulty\">research-level",
-    "why": "",
+    "ai": true,
     "background": "",
     "difficulty": "",
-    "ai": true
+    "one_liner": "Computationally designed scaffold proteins displaying two conserved, transiently exposed epitopes in the SARS-CoV-2 spike S2 hinge region elicited cross-neutralizing antibodies in rabbits against several beta-coronaviruses in pseudovirus assays.",
+    "plain": "Current COVID vaccines mostly prompt the immune system to target the spike protein's outer regions, which mutate quickly, so new variants can slip past them. This paper describes designed mini-protein \"scaffolds\" that display a hidden, more stable part of the spike (the S2 hinge region) so the immune system is steered toward it. In rabbits, two of these designs produced antibodies that neutralized several SARS-CoV-2 variants and also SARS-CoV-1 and MERS-CoV in lab pseudovirus tests.</plain>\n<parameter name=\"why\">Vaccines that aim at conserved parts of a virus could help against future variants and related coronaviruses, which is the goal of pandemic preparedness. The authors also note that a stabilizing mutation used in current mRNA vaccines lies within one of these conserved epitopes and may reduce breadth, though how much this matters in practice is not established by the text.</plain>\n<parameter name=\"background\">- Spike protein: the protein on the coronavirus surface that binds and enters human cells; the S1 part binds the cell, the S2 part drives fusion.\n- Epitope: the specific patch on an antigen that an antibody recognizes.\n- Immunodominant: regions the immune system tends to respond to most, often the most variable ones.\n- Neutralizing antibody: an antibody that blocks a virus from infecting cells.\n- Pseudotyped lentiviral assay: a safe lab test using a harmless virus carrying a coronavirus spike on its surface to measure infection blocking.\n- Prefusion stabilization (2P, K986P/V987P): mutations that keep spike in its pre-fusion shape, used in mRNA vaccines.\n- De novo design: building proteins from scratch with computer tools rather than copying natural ones.\n- Results come from rabbit immunizations and lab pseudovirus tests only; no human data are reported in the text.</plain>\n<parameter name=\"difficulty\">research-level",
+    "why": ""
    },
    "abstract": "The ongoing emergence of new viral strains underscores the need for pandemic preparedness and prevention. However, current SARS-CoV-2 vaccines generate immune responses largely toward immunodominant yet variable spike regions, limiting cross-variant breadth and allowing for antigenic escape. An alternative strategy is to redirect immune responses toward conserved, functionally important spike regions, enabling pan-{beta}-coronavirus protection. Toward this goal, we developed AI-Engineered Grafted Immunogen Scaffolds (AEGIS): de novo-designed proteins presenting native conformations of two functionally important, transiently accessible, discontiguous epitopes within the highly conserved S2 subunit hinge region. Rabbit immunizations with two designed constructs elicited broadly reactive antibodies that neutralized SARS-CoV-2 lineages, SARS-CoV-1 and MERS-CoV in pseudotyped lentiviral assays. Notably, prefusion-stabilizing 2P substitutions (K986P/V987P) used in mRNA vaccines map to one of these conserved epitopes, potentially diminishing antibody response breadth. These findings demonstrate that computationally designed, epitope-focused immunogens can redirect immune response towards conserved spike regions and elicit broad neutralization across divergent {beta}-coronaviruses.",
    "source": "biorxiv"
@@ -47,12 +108,12 @@
    "primary_category": "microbiology",
    "date": "2026-12-20",
    "summary": {
-    "one_liner": "A serum neutralization study of 17 US adults finds that an XFG-targeted mRNA COVID-19 booster raised neutralizing antibody titers against all tested dominant SARS-CoV-2 variants, with limited back-boosting against the ancestral strain, which suggests reduced ancestral immune imprinting.",
-    "plain": "This paper asks whether an updated COVID-19 mRNA vaccine aimed at the XFG version of the virus still helps the immune system fight the mix of virus variants circulating now. The researchers drew blood serum from 17 adults in the United States and measured how well its antibodies blocked many variants in the lab. They report that the booster raised blocking activity against all the variants tested, most strongly against the newer XFG-related and JN.1-family variants and less strongly against the more distant BA.3.2.2.",
-    "why": "Vaccine updates are chosen months before the virus mix shifts, so checking whether one target strain covers the variants in circulation matters for public health decisions. The finding that the booster did not mainly re-stimulate responses to the original strain may bear on \"immune imprinting,\" where early infection or vaccination history shapes later responses; the text does not establish how this translates to real-world protection.",
+    "ai": true,
     "background": "- mRNA vaccines teach cells to make a viral spike protein, prompting antibodies.\n- Serum neutralization assays measure how well antibodies in blood stop a virus from infecting cells in a lab dish; higher titers mean more blocking.\n- A \"geometric mean titer\" (GMT) is an average of such measurements on a multiplicative scale; \"fold-change\" is how much the level rose after the booster.\n- SARS-CoV-2 variants are named by lineage (e.g., XFG, JN.1, BA.3.2.2); \"sublineages\" are branches of these families.\n- \"Immune imprinting\" means that an immune system's first exposure shapes how it responds to later, different versions of the virus.\n- \"Back-boosting\" means a vaccine raising antibodies against an older strain the person was first exposed to.\n- The study is a small sample (17 adults) and reports lab measurements, not clinical outcomes.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "A serum neutralization study of 17 US adults finds that an XFG-targeted mRNA COVID-19 booster raised neutralizing antibody titers against all tested dominant SARS-CoV-2 variants, with limited back-boosting against the ancestral strain, which suggests reduced ancestral immune imprinting.",
+    "plain": "This paper asks whether an updated COVID-19 mRNA vaccine aimed at the XFG version of the virus still helps the immune system fight the mix of virus variants circulating now. The researchers drew blood serum from 17 adults in the United States and measured how well its antibodies blocked many variants in the lab. They report that the booster raised blocking activity against all the variants tested, most strongly against the newer XFG-related and JN.1-family variants and less strongly against the more distant BA.3.2.2.",
+    "why": "Vaccine updates are chosen months before the virus mix shifts, so checking whether one target strain covers the variants in circulation matters for public health decisions. The finding that the booster did not mainly re-stimulate responses to the original strain may bear on \"immune imprinting,\" where early infection or vaccination history shapes later responses; the text does not establish how this translates to real-world protection."
    },
    "abstract": "In August 2026, the U.S. Food and Drug Administration approved updated mRNA COVID-19 vaccines targeting the XFG strain of SARS-CoV-2, the sublineage that was most dominant several months prior (XFG MV). However, current reported human infections are now explained by a dynamic mixture of dominant SARS-CoV-2 variants, including XFG subvariants ST.1, SW.2.1, and TA.1; NB.1.8.1 sublineages, most notably PQ.16.1.1; the XFJ-derived subvariant RW.1.1; and the saltatory JN.1 subvariant PJ.2.1; all competing against earlier variants, including the highly divergent BA.3.2.2. It is essential to understand the extent to which XFG MVs boost immune responses against all currently dominant variants. Since immune imprinting shapes variant-specific immune responses against SARS-CoV-2, it is also important to determine how effectively XFG MVs mitigate ancestral imprinting. Here, we measured XFG-MV34 elicited neutralizing titers against all dominant circulating variants and historical variants, using serum samples collected from 17 adults in the United States. We found that XFG MV boosters elicited increased neutralizing titers against all tested variants, with substantial on-target boosts against all tested XFG subvariants and other JN.1 subvariants (fold-change range [7.7x, 15.3x], post-boost geometric mean titer (GMT) range [3,887, 12,385]) and more modestly against BA.3.2.2 (fold-change 2.8x, post-boost GMT 893). We observed limited back-boosting against the ancestral strain, suggesting that XFG MVs mitigate ancestral immune imprinting. Altogether, our findings show that a XFG MV booster elicits increased neutralizing antibodies against all currently circulating dominant SARS-CoV-2 variants.",
    "source": "biorxiv"
@@ -1925,76 +1986,6 @@
     "why": "A frozen, ready-to-use lung tissue model could allow more flexible and scalable testing of anti-fungal drugs and infection biology without repeated animal work. The text reports only one drug and a single readout, so its usefulness for other pathogens or drugs is not yet shown."
    },
    "abstract": "Precision-cut lung slices (PCLS) preserve native three-dimensional lung architecture and cellular complexity, providing a valuable ex vivo platform for studying pulmonary host-pathogen interactions. However, existing PCLS infection models typically introduce microorganisms into previously uninfected tissue, while fresh PCLS prepared from infected lungs have limited experimental flexibility and scalability. To our knowledge, cryopreserved PCLS generated from lungs with an established in vivo pulmonary infection have not been described. Herein, we evaluated cryopreserved PCLS from mice with established Pneumocystis murina pneumonia (PCP) as an ex vivo platform for infection and therapeutic studies. PCLS were prepared from dexamethasone-immunosuppressed mice with established PCP, rested for 24 h, cryopreserved in a novel freezing medium for 12 days in liquid nitrogen, rapidly thawed, recovered for 24 h, and treated with pentamidine for 72 h. Viability was assessed in uninfected and PCP-infected PCLS before and after cryopreservation. Although post-thaw viability decreased in both groups, substantial viability was still retained, allowing further experimentation. qPCR showed that cryopreservation did not alter expression of the type I and type II alveolar epithelial markers podoplanin (Pdpn) and surfactant protein C (Sftpc) in either group. Importantly, pentamidine significantly reduced Pneumocystis mitochondrial small subunit (mtSSU) rRNA levels in thawed PCP-infected PCLS, demonstrating suitability for anti-Pneumocystis drug testing. These findings establish the first cryopreserved ex vivo PCP model using infected mouse PCLS, preserving endogenous fungal burden and infection-associated host responses while enabling flexible, scalable studies of Pneumocystis biology, host-pathogen interactions, therapeutic efficacy, and potentially other pulmonary infections.",
-   "source": "biorxiv"
-  },
-  {
-   "uid": "biorxiv:10.64898/2026.11.17.767253",
-   "title": "EFFECT OF A LACTOBACILLUS POSTBIOTIC ON DIGESTIVE HEALTH IN DOGS RAISED IN CONDITIONS AT RISK OF GIARDIA DUODENALIS INFECTION",
-   "url": "https://www.biorxiv.org/content/10.64898/2026.11.17.767253v1",
-   "authors": [
-    "Eckhardt, E.",
-    "Andreu-Sanchez, S.",
-    "van den berg, M. A.",
-    "Boucard, A.-S.",
-    "Tamasi, B.",
-    "Klein, B.",
-    "Pagani, E.",
-    "Espuche, D.",
-    "Chevilot, A.",
-    "Kurtz, M.",
-    "Lagofun, B.",
-    "Deshuillers, P. L.",
-    "Le Roux, D.",
-    "Cochet-Faivre, N.",
-    "Polack, B.",
-    "Mammeri, M."
-   ],
-   "label": "bioRxiv doi:10.64898/2026.11.17.767253 v1",
-   "primary_category": "microbiology",
-   "date": "2026-11-20",
-   "summary": {
-    "ai": true,
-    "background": "- Giardia duodenalis: a single-celled intestinal parasite that causes diarrhea in dogs and other animals.\n- Metronidazole: an antibiotic/antiparasitic drug used to treat it; it can disturb beneficial gut bacteria.\n- Postbiotic: a preparation of substances made by bacteria (here, Lactobacillus fermentation), not live bacteria.\n- Randomized, blinded, placebo-controlled: dogs were assigned to groups by chance, and handlers or assessors did not know who got the real product versus filler.\n- Microbiome and shotgun metagenomics: sequencing all DNA in stool to identify which bacteria are present and which genes they carry.\n- Dysbiosis index: a score summarizing how far the gut bacterial community departs from a healthy profile.\n- Calprotectin and secretory IgA: stool markers of gut inflammation and local immune defense.",
-    "difficulty": "intermediate",
-    "one_liner": "A randomized, blinded, placebo-controlled trial in 30 naturally Giardia-infected Terrier dogs testing whether an adjunctive Lactobacillus-derived postbiotic (LBHF) alongside metronidazole improves parasite clearance, stool quality, and gut microbiome function.",
-    "plain": "Giardia is a microscopic gut parasite that causes diarrhea in dogs, and the usual antibiotic treatment, metronidazole, can further upset the gut's bacterial community. In this study, 30 infected dogs got metronidazole plus either a bacterial-derived supplement (LBHF) or a placebo filler for 21 days, and researchers tracked symptoms, parasite shedding, and gut bacteria over 45 days. The supplement group had lower parasite levels during treatment, firmer stools, and less odor, but other gut and blood markers did not differ.",
-    "why": "Giardia is common in dogs and treatment can be hard to get right, so a low-cost adjunct that speeds recovery would matter if it holds up. The paper only reports associations and says mechanistic studies are still needed, so the link between the observed microbiome changes and parasite clearance is unproven."
-   },
-   "abstract": "Giardia duodenalis infection is associated with diarrhea and dysbiosis in dogs, while metronidazole treatment can further disrupt the microbiota. We evaluated adjunctive LB fermentate HF (LBHF), a Lactobacillus-derived postbiotic, in a randomized, blinded, placebo-controlled study of 30 naturally infected dogs (Terriers). Animals received metronidazole (50 mg/kg/day) with LBHF (50 mg/kg/day) or microcrystalline cellulose placebo (70 mg/kg/day) for 21 days. Clinical outcomes, fecal biomarkers, canine dysbiosis index, and cyst shedding were monitored over 45 days. Fecal shotgun metagenomics was performed at baseline and day 45. After baseline covariate adjustment, LBHF was associated with significantly lower Giardia burdens during treatment, particularly at days 10 and 20, improved fecal consistency, and reduced odor. No significant effects were found for fecal calprotectin, secretory IgA, blood biomarkers of digestive function, or canine dysbiosis index. Overall microbiome turnover was similar between groups, but multivariate analyses identified distinct treatment-associated community trajectories. LBHF was associated with increased Bacteroidota representation and functional capacity for plant polysaccharide degradation, alongside depletion of gene sets involved in flagellar assembly, quorum sensing, biofilm formation, and epithelial-cell signaling. Baseline microbiome composition also predicted Giardia burden, highlighting an association between parasite load and bacterial community structure. Adjunctive LBHF supplementation was associated with faster resolution of canine giardiasis, improved fecal quality, and coordinated microbiome remodeling. Further mechanistic studies are needed to establish whether the observed microbiome functional changes contribute to parasite clearance and recovery of intestinal health.",
-   "source": "biorxiv"
-  },
-  {
-   "uid": "biorxiv:10.64898/2026.11.19.767798",
-   "title": "Not all plant-based diets are alike: intake of minimally processed plant foods is associated with gut microbial richness among vegetarians and vegans.",
-   "url": "https://www.biorxiv.org/content/10.64898/2026.11.19.767798v1",
-   "authors": [
-    "Mendez-Hurtado, A.",
-    "Coleto-Checa, D.",
-    "Alvarez, A.",
-    "Marcos-Pasero, H.",
-    "Calderon, A.",
-    "Maestri, A.",
-    "Perez-Cuervo, A.",
-    "Blanco-Rivero, A.",
-    "Lacruz-Pleguezuelos, B.",
-    "Cardenas-Roig, N.",
-    "Carrasco-Guijarro, L.",
-    "Martin-Segura, A.",
-    "Aguilar-Aguilar, E.",
-    "Marcos-Zambrano, L. J."
-   ],
-   "label": "bioRxiv doi:10.64898/2026.11.19.767798 v1",
-   "primary_category": "microbiology",
-   "date": "2026-11-20",
-   "summary": {
-    "ai": true,
-    "background": "- Gut microbiome: the community of bacteria and other microbes living in the intestine.\n- Species richness: how many different microbial species are present; higher is often, though not always, linked to better health.\n- Shotgun metagenomics: sequencing all the DNA in a stool sample to identify which microbes are present and roughly what they carry.\n- Cross-sectional study: data collected from many people at one time, so it shows correlation, not cause and effect.\n- Minimally processed plant foods: foods such as whole fruits, vegetables, legumes and grains that have been little altered from their natural state.\n- Standard deviation: a unit of spread in the data; the paper reports associations per one standard deviation increase in intake.\n- Lacto-ovo-vegetarian: a vegetarian who eats dairy and eggs but no meat or fish.",
-    "difficulty": "intermediate",
-    "one_liner": "A cross-sectional shotgun metagenomics study of 172 omnivorous, lacto-ovo-vegetarian and vegan adults finds that intake of minimally processed plant foods is positively associated with gut microbial species richness within the vegetarian and vegan group, but not among omnivores.",
-    "plain": "Diets labelled \"vegetarian\" or \"vegan\" describe only what people leave out, not what they eat or how much their food is processed. This study asked whether the amount of minimally processed plant food people eat relates to the variety of microbes in their gut. Among 172 adults, vegetarians and vegans had fewer gut species than omnivores, but within that group, those eating more minimally processed plant foods had more species.",
-    "why": "It suggests that a diet label alone may hide differences in gut microbes that matter for health, which could help explain mixed results on plant-based diets. The study is observational and cross-sectional, so it shows an association at one point in time and cannot establish that these foods cause the change."
-   },
-   "abstract": "Plant-based diets are usually defined by what they exclude, overlooking which plant foods are eaten and how processed they are. Here we examine whether this overlooked dimension is related to the gut microbiome. In a cross-sectional study of 172 omnivorous, lacto-ovo-vegetarian and vegan adults profiled by shotgun metagenomics, vegetarians and vegans harboured fewer gut species than omnivores. Within this group, however, each standard deviation increase in minimally processed plant-food intake was associated with 27 additional species (p = 0.001), independently of fibre intake, and richness in participants with the highest intake approached that of omnivores. No such association was seen among omnivores. Higher intake was also linked to more species previously associated with favourable cardiometabolic health and to better health-related quality of life. Dietary labels alone may therefore conceal meaningful variation in the gut microbiome, and characterising how plant foods are processed may help in understanding how plant-based diets relate to health.",
    "source": "biorxiv"
   }
  ]

@@ -1,7 +1,51 @@
 {
  "slug": "statistical-methods",
- "updated": "2026-12-20",
+ "updated": "2026-12-21",
  "papers": [
+  {
+   "uid": "arxiv:2612.31061",
+   "title": "Hamiltonian Monte Carlo for Bayesian Inference on Privatized Data",
+   "url": "https://arxiv.org/abs/2612.31061",
+   "authors": [
+    "Arin Chang",
+    "Jordan Awan",
+    "Vinayak Rao"
+   ],
+   "label": "arXiv:2612.31061v1",
+   "primary_category": "stat.CO",
+   "date": "2026-12-21",
+   "summary": {
+    "one_liner": "The paper proposes sampling the augmented posterior for Bayesian inference on privatized (differentially private) data with Hamiltonian Monte Carlo in Stan, rather than data-augmentation Gibbs samplers, and uses non-centered parameterizations to reduce posterior funnel geometry.",
+    "plain": "When data are released with privacy noise added to protect individuals, statisticians who want to fit a model must work backward to the hidden true data, which can make standard sampling methods slow to explore the possible answers. This paper argues that the difficulty depends on how the noise interacts with the way the model is parameterized, and that alternating updates between hidden data and model parameters mix poorly as noise grows. The authors instead sample both together with Hamiltonian Monte Carlo and report comparisons with Gibbs samplers across three simulation studies.",
+    "why": "Privacy-protected data releases are increasingly common, so reliable ways to do Bayesian inference on them matter for official statistics and research. The paper's main point, that parameterization choice can make a large difference to sampler performance, may also be relevant to other hierarchical models with latent variables; the text itself does not show how broadly it generalizes.",
+    "background": "- Bayesian inference: learning about unknown model parameters from data as a probability distribution, usually explored by random sampling.\n- Markov chain Monte Carlo (MCMC): a family of sampling algorithms that generate draws from a distribution by a chain of steps.\n- Gibbs sampler: an MCMC method that updates one group of variables at a time using their conditional distributions.\n- Data augmentation: treating the hidden true data as extra unknowns to be sampled alongside the parameters.\n- Differential privacy / privacy noise: releasing data with calibrated random noise so no individual's record can be pinned down.\n- Hamiltonian Monte Carlo (HMC): a sampler that uses gradient information to make longer, more efficient moves; implemented in the Stan software.\n- Centered vs. non-centered parameterization: two ways of writing a hierarchical model; the choice affects how easily samplers explore it.\n- Funnel geometry: a narrow-neck shape in the posterior that forces small step sizes and slows sampling.\n- Conjugacy: a property where conditional distributions have closed forms, which Gibbs samplers rely on.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Bayesian inference from privatized data is commonly carried out by data-augmentation Markov chain Monte Carlo (MCMC), which imputes the confidential data and alternates conditional Gibbs updates of the latent data and model parameters. We show that the difficulty of this target depends on how privacy noise interacts with the parameterization. As the noise grows, the release constrains the latent data less, and the augmented posterior inherits the strong parameter-data dependence of the underlying hierarchical model, causing alternating updates to mix poorly. We propose sampling the augmented posterior jointly with Hamiltonian Monte Carlo (HMC), implemented directly in Stan with the privacy mechanism entering as a likelihood term. In centered coordinates, this can result in a posterior funnel geometry that constrains the HMC step size. We show that non-centered parameterizations, which Gibbs samplers cannot exploit without losing conjugacy, remove much of this geometry. We compare HMC and Gibbs samplers in three simulation studies in a Gaussian location-scale model, hierarchical linear regression, and logistic regression via objective perturbation.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.29795",
+   "title": "Deep Splitting for the Filtering Equations of Regime-Switching Diffusions, with an Application to Power System State Estimation under Hidden Line Outages",
+   "url": "https://arxiv.org/abs/2612.29795",
+   "authors": [
+    "Tadashi Kikuchi"
+   ],
+   "label": "arXiv:2612.29795v1",
+   "primary_category": "eess.SY",
+   "date": "2026-12-21",
+   "summary": {
+    "one_liner": "The paper extends deep splitting, a neural-network method for Feynman–Kac expectations, to the coupled Fokker–Planck systems that arise when filtering a regime-switching diffusion observed in noise, and demonstrates the scheme on power-system state estimation under hidden line outages.",
+    "plain": "The paper tackles the problem of tracking a hidden, continuously changing quantity, such as the state of an electrical grid, when some of its operating modes (here, which transmission lines are out) cannot be observed directly and measurements are noisy and arrive at intervals. The authors turn the required calculation into a learned expectation computed by a neural network, one time step at a time, and use importance sampling to estimate the probabilities of each mode. The text reports that both phases of the recursion are non-expansive in relative error and that mass conservation gives an error check that needs no reference solution.",
+    "why": "It offers a way to handle filtering problems where the classical equations have no closed form, and it applies this to a concrete grid-monitoring setting. The text does not report numerical experiments or comparisons with other methods, so its practical performance remains to be judged from the full paper.",
+    "background": "- Filtering: estimating a hidden state over time from noisy observations.\n- Diffusion: a random process that evolves continuously, like a jittering path.\n- Regime-switching: the random process also jumps between a finite set of modes, governed by a hidden Markov chain.\n- Fokker–Planck equation: a partial differential equation describing how the probability distribution of the state changes over time.\n- Feynman–Kac formula: a way of writing the solution of such a PDE as an expectation over random paths.\n- Deep splitting: approximating these expectations step by step with a neural network.\n- Importance sampling: reweighting random samples to estimate quantities under a different distribution.\n- Power-system state estimation: inferring voltages and angles across a grid from measurements; line outages change the grid's topology.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Filtering a diffusion that is modulated by a hidden finite-state Markov chain and observed discretely in noise requires, between observations, the solution of a system of coupled Fokker--Planck equations, one per regime. The system has no closed form once the drift is nonlinear or the switching intensities depend on the state. This paper extends the deep splitting method to that system. The system is rewritten as a single Feynman--Kac expectation over a dual hybrid process whose chain has the transposed intensities, and the expectation is learned one time step at a time by a network with one log-density head per regime. The observation update requires no training, and the regime probabilities are obtained by importance sampling. Both phases of the recursion are shown to be non-expansive in the relative error of the densities, and the conservation of mass yields an error indicator that requires no reference solution. The scheme is specified for the state estimation of a power system whose topology is a hidden chain over line-outage states, with the stochastic structure-preserving swing dynamics and the line-failure rates of a kinetic Monte Carlo cascade model, and with phasor measurements.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.27417",
    "title": "Variational approximations for the normalised power prior",
@@ -734,53 +778,6 @@
     "why": "Detecting when relationships in a network change matters for fields that track communication, social ties, or political conflict over time. The text does not say how broadly the method will transfer beyond the benchmark simulations and the two applications shown."
    },
    "abstract": "We introduce a generalized Bayesian approach to multiple changepoint analysis in dynamic network data based on a multinomial log loss function and a prior distribution that imposes low-rank structure and sparsity on the model parameters. The method can detect local and global changes in network structure by incorporating information from both the full adjacency matrices and network summary statistics. Moreover, the proposed method is agnostic to the true data-generating process. From the generalized posterior distribution, we can make simultaneous inferences with meaningful uncertainty quantification about the locations of changepoints as well as deduce the network attributes and summary statistics that characterize them. For posterior simulation, we develop an efficient Gibbs sampler based on P\\'olya-Gamma data augmentation with a computational cost that grows linearly with the number of observed edges in the dynamic network. Simulations across several benchmark network models show that the proposed method is often more accurate and flexible than competitors. We demonstrate the practical value of the method through applications to an email communication network and an international conflict network.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.25464",
-   "title": "Faithful Generative Modeling for Censored Time-to-Event Data: From Distributional Fidelity to Statistical Inference",
-   "url": "https://arxiv.org/abs/2611.25464v1",
-   "authors": [
-    "Yin Liu",
-    "Shanshan Zhao",
-    "Didong Li"
-   ],
-   "label": "arXiv:2611.25464v1",
-   "primary_category": "stat.ME",
-   "date": "2026-11-20",
-   "summary": {
-    "ai": true,
-    "background": "- Time-to-event (survival) data: measurements of how long until something happens, such as relapse or death.\n- Censoring: some subjects are not followed until the event, so only a lower bound on their time is known.\n- Cox proportional hazards model: a standard regression model that relates covariates to the risk of an event over time.\n- Generative model: a method that learns a data distribution and produces new samples resembling it.\n- Distributional fidelity: how closely synthetic data follow the statistical pattern of real data.\n- Consistency and variance correction: an estimator is consistent if it converges to the true value with more data; variance correction adjusts estimated uncertainty so confidence statements are valid.",
-    "difficulty": "research-level",
-    "one_liner": "The paper proposes a two-stage generative model (TSGSurv) for synthetic censored time-to-event data, proves a distributional convergence rate for it, and studies when Cox proportional hazards inference on synthetic survival data is valid and how to correct it.",
-    "plain": "The paper is about creating artificial patient records that mimic real survival data, meaning how long until an event such as death or relapse happens, where some cases are only partly observed (censored). The authors build a two-step generator that produces observed times and covariates together, and they claim theoretical guarantees on how closely the fake data match the real distribution. They also show that standard statistical analysis run on synthetic data can be misleading, and they describe a variance correction and a distribution calibration step to recover valid conclusions about the original data.",
-    "why": "Synthetic patient data is increasingly used for data sharing, trial simulation and digital twins, so whether analyses on such data are trustworthy matters for medical research. The text does not say how the methods compare with existing approaches beyond the reported simulations and two real-data applications, so its practical reach is uncertain from the abstract alone."
-   },
-   "abstract": "Synthetic data has emerged as a powerful tool for data sharing, clinical trial simulation, and digital twin development, with growing applications in biomedical research and drug development. However, limited attention has been devoted to synthetic time-to-event data, which are central to clinical trials and survival analysis. In particular, theoretical guarantees for the distributional fidelity of synthetic survival data remain largely unexplored. More importantly, even when a generator achieves distributional fidelity, it remains unclear whether the downstream statistical analysis is reliable. To address these gaps, we propose a general two-stage generative framework for survival data (TSGSurv) that jointly generates observed times and covariates conditional on event status, and establish its distributional convergence rate. Focusing on the widely used Cox proportional hazards model, we establish conditions under which generator fidelity guarantees consistency of model coefficient estimates. We further characterize the limitations of naive inference based on synthetic data, and develop a variance correction and a distribution calibration procedure to recover valid inference of original data. We demonstrate the effectiveness of the proposed generative and inferential framework with extensive simulations and two real data applications.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.26426",
-   "title": "Exact Bayesian layers via characteristic functions",
-   "url": "https://arxiv.org/abs/2611.26426v1",
-   "authors": [
-    "William H. W. Thompson",
-    "Guillaume St-Onge",
-    "Laurent Hébert-Dufresne",
-    "Jean-Gabriel Young"
-   ],
-   "label": "arXiv:2611.26426v1",
-   "primary_category": "stat.ML",
-   "date": "2026-11-20",
-   "summary": {
-    "ai": true,
-    "background": "- Bayesian neural network: a neural network whose weights are uncertain, so predictions come with uncertainty estimates.\n- Variational inference: training by fitting a simpler approximate distribution, optimizing a score called the evidence lower bound (ELBO).\n- Monte Carlo sampling: estimating quantities by averaging many random draws; accurate but costly.\n- Sampling-free propagation: computing how uncertainty moves through a layer analytically instead of by drawing samples.\n- ReLU: a common layer function that outputs zero for negative inputs and the input itself otherwise.\n- Characteristic function: a mathematical transform that uniquely describes a probability distribution, similar in role to a fingerprint.\n- Likelihood: the assumed probability model for the observed data (e.g., Gaussian, Poisson, Gamma).\n- Calibration error: how far a model's stated confidence differs from how often it is actually right.",
-    "difficulty": "research-level",
-    "one_liner": "CF-Prop propagates characteristic functions through a Bayesian ReLU layer to get the exact output distribution without sampling, enabling a closed-form evidence lower bound for non-Gaussian likelihoods (CF-VI).",
-    "plain": "Bayesian neural networks give predictions with honest uncertainty, but estimating that uncertainty usually means running many random samples, which is slow. This paper proposes a way to track the full shape of the uncertainty through a network layer directly, without sampling, and to train with it even when the data are not bell-shaped, such as counts or heavy-tailed insurance claims.",
-    "why": "Many sampling-free methods assume the output uncertainty is Gaussian, which the authors note can be inaccurate in applied problems. The reported results (lowest calibration error on CIFAR-100, and better capture of tail uncertainty on an insurance claims dataset) suggest the approach may matter for applied uncertainty estimation, though the text alone does not show how broadly it generalizes."
-   },
-   "abstract": "Bayesian neural networks provide principled uncertainty estimates, but training them with Monte Carlo sampling can be expensive. Sampling-free variational inference algorithms make training Bayesian neural networks feasible, but existing approaches assume a Gaussian output distribution, which can be inaccurate in applied problems. Here, we introduce CF-Prop, an uncertainty propagation method that uses characteristic functions to compute the exact output distribution of a Bayesian ReLU layer, without any sampling, even in non-Gaussian settings. Because CF-Prop propagates characteristic functions, the evidence lower bound---the objective of variational training---can be computed in closed form for a broad class of likelihoods, including the Gaussian, Poisson, and Gamma. This allows to implement an efficient resulting variational inference algorithm, CF-VI. On CIFAR-100, CF-VI achieves the lowest calibration error of any tested method, improving on the next best method by about 35%. On a heavy-tailed insurance claim dataset, CF-VI accurately captures tail uncertainty that is severely underestimated by both other sampling-free methods and Monte Carlo methods.",
    "source": "arxiv"
   }
  ]

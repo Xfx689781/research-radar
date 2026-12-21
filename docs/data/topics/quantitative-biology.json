@@ -1,7 +1,55 @@
 {
  "slug": "quantitative-biology",
- "updated": "2026-12-20",
+ "updated": "2026-12-21",
  "papers": [
+  {
+   "uid": "arxiv:2612.29944",
+   "title": "MeCoGen: Mechanistically Conditioned Generative Forecasting of Single-Cell Dynamics",
+   "url": "https://arxiv.org/abs/2612.29944",
+   "authors": [
+    "Yuming Zeng",
+    "Wei Xie",
+    "Xiaojun Lian"
+   ],
+   "label": "arXiv:2612.29944v1",
+   "primary_category": "q-bio.GN",
+   "date": "2026-12-21",
+   "summary": {
+    "one_liner": "MeCoGen forecasts future single-cell gene expression profiles during iPSC differentiation and reprogramming by conditioning a generative model (discrete diffusion for gene occurrence plus conditional flow matching for expression magnitude) on future states predicted by a stochastic regulatory mechanistic model.",
+    "plain": "Cells change their gene activity over time as they develop or are reprogrammed, but experiments usually only give snapshots of different cells at different times, not the same cells followed over time. This paper proposes a hybrid method: a simple mechanistic model of a few core regulatory genes first predicts a rough future state of the cell population, and then a generative AI model uses that prediction to produce realistic gene-activity profiles for later times. The authors report that this approach beats recent forecasting baselines on three temporal datasets, and that the mechanistic guidance helps most for predictions far into the future.</plain>\n<parameter name=\"why\">Forecasting how cell populations will change beyond what has been observed could matter for studying development and reprogramming, but the text is limited to its own benchmarks and does not show how well the approach would work in practice or on other systems. Its central claim is that reliable future biological conditions are needed for long-range generative forecasts, which is a reasonable point to test further.</plain>\n<parameter name=\"background\">- Single-cell RNA sequencing measures which genes are active in each cell, but destroys the cell, so one usually gets unpaired snapshots of populations at different times.\n- iPSC differentiation: turning induced pluripotent stem cells into specialized cell types; cellular reprogramming: converting one cell type into another.\n- Gene expression data is sparse: many genes read as zero in any given cell, so the model separately handles whether a gene is on at all and how strongly it is expressed when on.\n- Discrete diffusion: a generative method that adds and removes noise on categorical (on/off) values.\n- Conditional flow matching: a generative method that learns to transform noise into data, guided by a condition.\n- Mechanistic model: a model built from known biological interactions (here, a stochastic model of core regulatory genes), as opposed to a purely data-driven one.",
+    "why": "",
+    "background": "",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Forecasting single-cell populations beyond the observed time horizon is challenging because cellular states and regulatory programs can transition into unseen regimes, particularly during iPSC differentiation, while observations are limited to heterogeneous, unpaired population snapshots. We identify a fundamental conditioning bottleneck: although modern generative models can represent complex transcriptional distributions, they require reliable future biological conditions for accurate long-horizon forecasting. To address this challenge, we introduce MeCoGen (Mechanistically Conditioned Generation), a mechanistic-data-driven hybrid framework for single-cell forecasting. MeCoGen uses a stochastic mechanistic model informed by core regulatory genes and interactions to predict a biologically structured future state capturing regulatory dynamics and developmental progression. This state conditions a generative model that synthesizes future high-dimensional transcriptomic profiles. To capture the sparse and stochastic nature of single-cell expression, the generator separately learns gene occurrence and expression magnitude using discrete diffusion and conditional flow matching, respectively. We evaluate MeCoGen on three temporal single-cell systems spanning differentiation and cellular reprogramming. MeCoGen consistently outperforms recent temporal forecasting baselines, while controlled conditioning experiments demonstrate that mechanistically predicted future states substantially improve long-horizon predictions over purely data-driven extrapolation. Ablation studies further demonstrate the importance of biologically grounded regulatory interactions and state-dependent developmental dynamics, as well as the complementary roles of occurrence and positive-expression magnitude modeling in preserving distributional and gene-wise fidelity.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.30660",
+   "title": "Assessing Predictive Reliability and Biological Consistency of Gene Imputation Methods in Spatial Transcriptomics",
+   "url": "https://arxiv.org/abs/2612.30660",
+   "authors": [
+    "Amit Kumar",
+    "Maninder Kaur",
+    "Sudeepta Mishra",
+    "Raghvendra Mall",
+    "Sukrit Gupta"
+   ],
+   "label": "arXiv:2612.30660v1",
+   "primary_category": "q-bio.GN",
+   "date": "2026-12-21",
+   "summary": {
+    "one_liner": "A benchmark of eight computational methods that predict unmeasured genes in imaging-based spatial transcriptomics data, using scRNA-seq references and five-fold gene-wise cross-validation across five paired datasets, assessing correlation, cell clustering, highly variable gene recovery, and pathway-level signal.",
+    "plain": "Imaging-based tissue assays can only measure a few hundred to a few thousand genes, while sequencing-based maps cover the whole transcriptome. This paper tests eight software tools that try to fill in the missing genes by borrowing patterns from single-cell reference data. It finds that no tool wins everywhere, that overall accuracy is modest, and that a tool can match numbers well yet still blur the cell groupings or pathway-level signals that matter biologically.",
+    "why": "Choosing a gene-prediction tool affects which biological conclusions a study can safely draw from a limited gene panel. The authors' point that good aggregate accuracy does not guarantee preserved cell structure or pathway signal is a useful caution, though the text does not show how these findings generalize beyond the five datasets tested.",
+    "background": "- Spatial transcriptomics: measuring gene activity at known locations within a tissue slice.\n- Imaging-based platforms (e.g., Xenium, STARmap, seqFISH) measure a predefined, limited panel of genes; sequencing-based ones (e.g., Visium) cover the whole transcriptome.\n- Single-cell RNA sequencing (scRNA-seq): a reference that measures gene activity in individual cells, used to guess missing genes in spatial data.\n- Gene imputation: predicting unmeasured gene values from what is measured.\n- Cross-validation: repeatedly holding out part of the data to test prediction on unseen genes.\n- Pearson/Spearman correlation: how closely predicted and true values move together (linear vs. rank-based).\n- Adjusted Rand Index: a score (0 to 1) for how well predicted data reproduce known cell groupings.\n- Pathway: a set of genes working together on a biological process.",
+    "difficulty": "intermediate",
+    "ai": true
+   },
+   "abstract": "Spatial transcriptomics (ST) maintains tissue architecture while also allowing spatially resolved gene expression profiling. Although sequencing-based ST platforms like Visium allow transcriptome-wide profiling, targeted imaging-based platforms, for example Xenium, usually measure a predefined panel consisting of a few hundred to a few thousand genes. Numerous computational methods have been proposed to predict unmeasured genes using single-cell RNA sequencing (scRNA-seq) reference data. However, their ability to recover biologically meaningful expression remains insufficiently characterized. We benchmark eight methods (gimVI, SpaGE, Tangram, stDiff, SpaIM, SpaGene, VISTA, and CASPER) on five paired ST-scRNA-seq datasets spanning mouse brain, human lung, colitis, and breast cancer, using five-fold gene-wise cross-validation. In addition to Pearson correlation coefficient (PCC), Spearman rank correlation coefficient (SRCC), and Mean Absolute Percentage Error (MAPE), we evaluate cell clustering, highly variable gene recovery, and pathway-level gene-wise SRCC. No single method performs best across all datasets or evaluation metrics. SpaGE, Tangram, SpaIM and CASPER achieve the highest correlations, although absolute accuracy is modest, with the best PCC ranging from 0.173 (STARmap, Tangram) to 0.403 (breast cancer, SpaGE). SpaIM and CASPER achieve the highest PCC on seqFISH and UC1_NI, respectively. VISTA best preserves cellular organization on the colitis (UC1_NI) and breast cancer datasets (Adjusted Rand Index 0.703 and 0.672, respectively), yet its pathway-level SRCC on STARmap remains below 0.09, whereas Tangram achieves 0.156-0.195. Our findings indicate that strong aggregate reconstruction does not ensure preservation of cellular structure or pathway-level signal. Therefore, method selection should be guided by the downstream biological question.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.28643",
    "title": "More molecules, less information?",
@@ -804,50 +852,6 @@
     "why": "It offers a normative explanation: a bias that looks like a quirk may follow from the goal of handling noisy input well, which links behaviour to a computational objective. Whether this explains the human brain, rather than just matching some data, is not settled by this text alone."
    },
    "abstract": "Human visual perception is dynamically shaped by the recent past, a phenomenon known as serial dependence. Mechanistic models show that a residual memory trace can generate this dependency, yet its functional purpose (why the visual system should carry information forward in time at all) remains debated. We tested the hypothesis that serial dependence emerges as a normative consequence of optimizing vision for robustness against sensory noise. We trained recurrent autoencoders (a CNN encoder, a ConvGRU memory module, and a CNN decoder) to reconstruct natural videos corrupted by Gaussian noise, with no objective referring to perceptual history. Models that used their temporal memory achieved lower reconstruction error than memory-free counterparts, and this advantage widened as training noise increased, indicating that integrating past context is an adaptive denoising strategy. Probing the trained models with Gabor and dot sequences, we found that memory gave rise to serial dependence spontaneously: an attractive bias toward previous orientations and a spatial \"continuity field\" toward recently seen locations, both strengthening with training noise. Across temporal delays, the model's serial dependence was strongest for the immediately preceding stimulus and decayed monotonically. This profile quantitatively matched human orientation judgments, including an independent public dataset, once a known response-autocorrelation confound was controlled: an apparent non-monotonicity in one dataset reflected this measurement artifact rather than a genuine model-human mismatch. These findings suggest that serial dependence need not be an idiosyncratic quirk but can arise as a byproduct of optimizing for noise robustness, offering a normative account of perceptual history-dependence that complements existing mechanistic explanations and links behavior to an underlying computational objective.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.25440",
-   "title": "Fractional Order or False Memory: Identifiability of Caputo SIR Models from Incidence Data",
-   "url": "https://arxiv.org/abs/2611.25440v1",
-   "authors": [
-    "Md Babul Hossain",
-    "Mohammad Shah Alam"
-   ],
-   "label": "arXiv:2611.25440v1",
-   "primary_category": "q-bio.PE",
-   "date": "2026-11-20",
-   "summary": {
-    "ai": true,
-    "background": "- SIR model: splits a population into susceptible, infectious and removed (recovered) groups, with transmission and removal rates.\n- Caputo fractional derivative: a generalization of ordinary rates of change, with an order alpha (1 means ordinary dynamics); values below 1 are often read as slow fading of past effects, or \"memory\".\n- Identifiability: whether the data can, in principle, distinguish between different parameter settings.\n- Kullback-Leibler divergence: a measure of how different two probability distributions are; near zero means hard to tell apart.\n- Poisson counts and overdispersion: standard models for case counts; overdispersion means the variance is larger than the Poisson model allows.\n- Plug-in forecast: a prediction that treats estimated parameters as exact, ignoring their uncertainty.",
-    "difficulty": "research-level",
-    "one_liner": "The paper asks whether the fractional order of a Caputo SIR epidemic model can be recovered from incidence data, showing it is weakly identifiable from early-phase data and that fitted orders can be confounded with transmission changes and overdispersion.",
-    "plain": "Researchers often read a better fit from a \"fractional\" epidemic model as proof that an outbreak has memory, meaning past infections affect later spread in a slow-fading way. This paper checks whether the memory setting (the order) can actually be pinned down from case counts. Using theory and simulations, it finds that early case data mostly reveal only two combinations of parameters, and that the order is recoverable only after the epidemic peak or after a large share of the population is infected.",
-    "why": "If a fitted memory parameter cannot be separated from other settings, claims of \"memory\" in outbreak data, and forecasts built on them, may be overconfident. The paper also reports that early COVID-19 data from Bangladesh and the United States fit orders from 0.6 to 1 about equally well, which bears on how such models should be interpreted; the wider impact beyond this setting is not assessed in the text."
-   },
-   "abstract": "When a fractional order improves the fit of an epidemic model, it is usually taken as evidence of memory. We ask whether the order of the Caputo susceptible-infectious-removed (SIR) model can actually be recovered from incidence data. If the transmission rate is allowed to vary freely in time, as in hybrid forecasting models, every admissible order, removal rate and initial count reproduces the data exactly. With constant transmission and exact data the order is identifiable in principle, but the dominant term of early linearized growth depends on only two parameter combinations: the growth rate r = (beta - gamma)^(1/alpha) and the amplitude beta*I0/alpha. What is left is transient, and it is limited. We prove that parameter sets sharing these two combinations give Poisson count distributions whose Kullback-Leibler divergence stays bounded no matter how long the linear phase is observed, and that the nonlinear model inherits this bound as the population grows. In simulations, wrong orders were rejected in at most 5% of replicates when the data ended two weeks or more before the epidemic peak, and in 95-100% once the peak was included; separation began only a few days before the peak. With mild overdispersion the order was identified only once about 60% of the population had been infected, and with stronger overdispersion not even then. Fits that the early data could not tell apart predicted peaks that differed by 75%, and plug-in forecasts that ignored parameter uncertainty were badly overconfident. Data generated without any memory produced fitted orders below one when transmission changed and when the fitted model was discretized in daily steps. In early COVID-19 data from Bangladesh and the United States, orders from 0.6 to 1 gave almost the same growth rate, whatever value we assumed for the removal rate.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.26792",
-   "title": "Infection Spreading and Stochastic Extinction in Finite Spatially Inhomogeneous Susceptible-Infected-Susceptible and Susceptible-Infected-Recovered Systems",
-   "url": "https://arxiv.org/abs/2611.26792v1",
-   "authors": [
-    "Sara Shabani",
-    "Uwe C. Täuber"
-   ],
-   "label": "arXiv:2611.26792v1",
-   "primary_category": "q-bio.PE",
-   "date": "2026-11-20",
-   "summary": {
-    "ai": true,
-    "background": "- Compartmental models: populations are split into susceptible, infected and recovered groups, with rules for moving between them.\n- SIS model: infected individuals return to susceptible after recovery, so the disease can persist indefinitely.\n- SIR model: recovery brings permanent immunity, so each outbreak eventually burns out.\n- Epidemic threshold: the transmission level above which infection can sustain itself in an infinite population.\n- Absorbing state: a condition from which the system cannot escape, here a disease-free population.\n- Stochastic extinction: chance fluctuations in a small population can kill off an infection even when it would persist in a large one.\n- Monte Carlo simulation: repeated random runs of a model used to estimate typical outcomes.\n- Spatial correlation: how strongly infection status at one site predicts status at another nearby site.",
-    "difficulty": "research-level",
-    "one_liner": "Monte Carlo study of stochastic extinction and invasion-driven reactivation in two diffusively coupled, spatially inhomogeneous 2D lattices running SIS and SIR epidemic dynamics.",
-    "plain": "This paper asks how a disease in a small, finite population can die out by chance, and how neighbouring areas can revive it. The authors ran computer simulations of two linked regions on a grid, each following a simple infection rule, either infected people can become susceptible again (SIS) or they recover with lasting immunity (SIR). They report that an incoming wave of infection can restart a dormant region and keep it active for a long time, provided the two regions stay coupled long enough.",
-    "why": "The work looks at how chance and spatial contact together decide whether an epidemic persists, which matters for small or patchy populations. The text does not show how directly the findings apply to real disease data, so any practical link should be treated as a hypothesis."
-   },
-   "abstract": "Demographic fluctuations can drive finite epidemic populations into an absorbing disease-free state even when the corresponding infinite system supports sustained activity. By means of Monte Carlo simulations, we investigate how spatial coupling of two distinct subsystems modifies stochastic extinction and epidemic spreading in susceptible-infectious-susceptible (SIS) and susceptible-infectious-recovered (SIR) models on inhomogeneous two-dimensional square lattices. For isolated SIS systems, extinction times exhibit approximate power-law scaling near the epidemic threshold even for small systems. Traversal times characterize the distinct propagation dynamics of SIS and SIR infection clusters. We consider diffusively coupled regions with different transmission characteristics in coupled SIS-SIS, SIR-SIS, and SIR-SIR configurations. Invading fronts can reactivate a vulnerable SIS region after its initial infection has disappeared and establish a long-lived active epidemic state. This stabilization can be induced by either a sustained SIS source or a single transient SIR epidemic wave. Spatial correlation measurements support a mechanism in which the invading activity generates an extended correlated infectious population, effectively providing favorable initial conditions for renewed epidemic spreading. Correlations develop particularly strongly parallel to the subsystem interfaces. Decoupling the regions after some elapsed period demonstrates that autonomous persistence requires sufficient coupling time beyond the first interface arrival for this correlated population to become established. Increasing system size delays invasion but enhances the probability of ultimate successful stabilization. In two coupled SIR regions, transmission can initiate a macroscopic secondary outbreak, while permanent immunity restricts both epidemics to transient activity.",
    "source": "arxiv"
   }
  ]

@@ -1,7 +1,52 @@
 {
  "slug": "operator-algebras",
- "updated": "2026-12-20",
+ "updated": "2026-12-21",
  "papers": [
+  {
+   "uid": "arxiv:2612.30990",
+   "title": "Approximate unitary equivalence of normal states",
+   "url": "https://arxiv.org/abs/2612.30990",
+   "authors": [
+    "Roberto Longo",
+    "Lauritz van Luijk",
+    "Alexander Stottmeister",
+    "Henrik Wilming"
+   ],
+   "label": "arXiv:2612.30990v1",
+   "primary_category": "math.OA",
+   "date": "2026-12-21",
+   "summary": {
+    "one_liner": "The paper strengthens the Connes–Størmer theorem on approximate equivalence of normal states of type III_1 factors, upgrading norm closeness to closeness in order, relative entropy and fidelity modulo inner automorphisms, with applications to a commutant formula for relative entropy and to entanglement embezzlement.",
+    "plain": "This paper is about comparing two \"states\" (ways of assigning probabilities to measurements) in a very abstract infinite-dimensional setting, where you may also rotate the system by allowed symmetries. The classical result says two such states can be made nearly identical in a strict norm sense by these rotations. The authors show a stronger form of closeness holds, and that several different ways of measuring closeness all agree in this setting.",
+    "why": "The text claims a stronger result than a known classical theorem and says the different notions of approximate equivalence coincide for any von Neumann algebra. It also links the work to a new formula for relative entropy and to whether entanglement embezzlement can succeed with high probability, so it may matter for quantum information, though the text does not say how far these applications reach.",
+    "background": "- Von Neumann algebra: an abstract algebra of operators, the mathematical model for quantum observables; a factor is one with trivial centre.\n- Type III_1: a particular, very non-classical kind of factor with no finite or semifinite trace structure.\n- Normal state: a probability-like assignment to observables that is continuous in a suitable sense; faithful means it assigns positive weight to every nonzero positive observable.\n- Inner automorphism: a symmetry (rotation) of the algebra given by conjugating with a unitary operator.\n- Approximate equivalence \"in order\": states are compared by their ordering of positive elements, a finer notion than norm closeness.\n- Relative entropy and fidelity: standard measures of distinguishability between two quantum states.\n- Modular operator: an operator built from a state that encodes its symmetry structure (Tomita–Takesaki theory).\n- Entanglement embezzlement: extracting an entangled state from a shared resource that is nearly unchanged in the process.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "A classical theorem by Connes and Stormer shows that, for every pair of normal states $\\varphi,\\psi$ of a factor $M$ of type III$_1$, $\\varphi$ is approximately equal to $\\psi$ in norm modulo inner automorphisms. We prove here a stronger result. Assuming for simplicity that $\\varphi$ and $\\psi$ are faithful, $\\varphi$ and $\\psi$ are approximately equal in order modulo inner automorphisms. This implies that $\\varphi$ and $\\psi$ are also approximately equal in relative entropy, and in fidelity, modulo inner automorphisms. Indeed, all these notions of approximate equivalence coincide for every pair of normal states of an arbitrary von Neumann algebra. Among various applications, we provide a new commutant supremum formula for the relative entropy where the modular operator, but not the relative modular operator, appears. Moreover, we show that if embezzlement of entanglement is possible up to vanishing norm error, then it is also possible exactly with arbitrarily high success probability.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.31007",
+   "title": "The descriptive set theory of C*-algebraic functors and the Kasparov product",
+   "url": "https://arxiv.org/abs/2612.31007",
+   "authors": [
+    "Austin Shiner"
+   ],
+   "label": "arXiv:2612.31007v1",
+   "primary_category": "math.OA",
+   "date": "2026-12-21",
+   "summary": {
+    "one_liner": "The paper introduces standard Borel parametrizations of categories and uses them to show that C*-algebraic functors, including the maximal tensor product and Cuntz's functor q, and the Kasparov product are Borel, giving a new proof that the UCT class is analytic.",
+    "plain": "This paper is about measuring how complicated the collection of certain mathematical objects is, specifically operator algebras (algebras of bounded operators, a kind of infinite-dimensional number system) and the operations between them. The authors set up a way to treat the whole family of such objects as a standard measurable space, so that the operations on them can be checked for \"well-behaved\" measurability. They show that several standard operations are of this well-behaved kind, including the Kasparov product, and use this to give a new proof that a certain class of algebras is analytic.",
+    "why": "The result connects descriptive set theory, which studies how definable sets of objects are structured, with the classification machinery of Kasparov's KK-theory, which is central to noncommutative topology. It is a technical contribution; the text does not say what wider applications it may have.",
+    "background": "- C*-algebra: a closed algebra of bounded operators on a Hilbert space, a central object in functional analysis and quantum physics.\n- Category and functor: a collection of objects with structure-preserving maps, and a rule that transforms one category into another.\n- Standard Borel space: a set with a measurable structure that is equivalent to the real line in its measure-theoretic properties.\n- Borel function: a function whose preimages of open sets are Borel sets, meaning measurable in a strong, constructive sense.\n- Analytic set: a set that is a continuous image of the irrationals, a basic notion in descriptive set theory.\n- Kasparov product and KK-theory: a pairing of operator-algebra invariants that generalizes index theory.\n- UCT (Universal Coefficient Theorem): a property relating K-theory invariants that holds for a large class of C*-algebras.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "We introduce a notion of a standard Borel parametrization of a category. We construct a standard Borel parametrization of the category of separable C*-algebras through the use of quotients of a universal C*-algebra. We prove that certain functors on the category of separable C*-algebras are Borel, including the maximal tensor product and the functor q introduced by Cuntz. Lastly, we construct a standard Borel parametrization of the Kasparov category, and in particular, prove that the Kasparov product is Borel in the quasihomomorphism picture. This provides a new proof that the class of separable C*-algebras satisfying the UCT is analytic.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.29318",
    "title": "Von Neumann algebras of limit groups and free complementation",
@@ -697,51 +742,6 @@
     "why": "It gives a precise graph-theoretic characterization of when a noncommutative geometric inequality is sharp, linking operator algebras to discrete geometry. The abstract alone does not show how broadly the result extends beyond word-length semigroups."
    },
    "abstract": "We give an operator-algebraic characterization of Cayley graphs that are partial cubes, that is, embed isometrically into a hypercube. More precisely, noncommutative versions of the Lichnerowicz inequality control the spectral gap of the generator of a quantum Markov semigroup by the constant in the complete $\\Gamma_2$-criterion of Junge and Zeng or the constant in the geometric Ricci criterion of Junge, LaRacuente and Li. We show that for word-length semigroups on group von Neumann algebras, equality in either of these inequalities occurs exactly when the Cayley graph is a partial cube.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.26479",
-   "title": "Spectral asymptotics for vector-valued magnetic Schrödinger operators",
-   "url": "https://arxiv.org/abs/2611.26479v1",
-   "authors": [
-    "Vincenzo Leone",
-    "Marianna Porfido",
-    "Abdelaziz Rhandi"
-   ],
-   "label": "arXiv:2611.26479v1",
-   "primary_category": "math.AP",
-   "date": "2026-11-20",
-   "summary": {
-    "ai": true,
-    "background": "",
-    "difficulty": "",
-    "one_liner": "The paper gives necessary and sufficient conditions for discrete spectrum, plus eigenvalue asymptotics and exponential eigenfunction decay, for matrix-valued magnetic Schrödinger operators whose electric potential is only assumed locally integrable and whose combined magnetic-curl and potential term satisfies a matrix reverse Hölder condition.</one_liner>\n<parameter name=\"plain\">The paper studies a standard model from quantum physics: a particle with several internal states that moves under a magnetic field and an electric potential. The question is when the allowed energy levels form a discrete list rather than a continuum, and how those levels and the associated wave functions behave. The text indicates the authors identify exact conditions for discreteness and study how the energy levels grow and how the wave functions decay at large distances.",
-    "plain": "",
-    "why": "Discreteness of the spectrum and the rate at which eigenvalues grow are basic questions for Schrödinger operators, and the setting (vector-valued, with only locally integrable potentials) is more general than the usual scalar, smooth case. The abstract does not say how the results compare with earlier work or what applications they have, so the wider significance is unclear from this text alone.</why>\n<parameter name=\"background\">- Schrödinger operator: the energy operator of quantum mechanics, here \"kinetic energy\" (the Laplacian) plus a potential.\n- Magnetic potential a: a vector field describing a magnetic field; the curl of a measures the field's strength and direction.\n- Matrix-valued (vector-valued) potential V: an m-by-m array of functions, so the particle has m internal states that can interact.\n- Spectrum and eigenvalues: the set of allowed energy levels; \"discrete\" means they form an isolated list that can be counted.\n- Eigenvalue asymptotics: how the counted energy levels grow as the level index increases.\n- Locally integrable (L^1_loc): functions whose integral is finite on bounded regions, allowing fairly rough potentials.\n- Reverse Hölder class: a technical regularity condition on how a function's averages behave across scales.\n- Exponential decay: wave functions fall off rapidly, like exp(-c|x|), far from the origin.</background>\n<parameter name=\"difficulty\">research-level"
-   },
-   "abstract": "We consider vector-valued magnetic Schrödinger operators $-Δ_{a} +V$ with magnetic potential ${a}\\in C^2(\\mathbb{R}^d;\\mathbb{R}^d)$ and electric potential $V$ given by a symmetric and positive semidefinite $m\\times m$ matrix-valued function whose entries belong to $L^1_{\\rm loc}(\\mathbb{R}^d)$. Assuming that $\\|\\operatorname{curl} {a}(\\cdot)\\|\\operatorname{Id}_{\\mathbb{R}^m} + V$ belongs to a certain matrix reverse Hölder class, we characterize necessary and sufficient conditions under which the spectrum of $-Δ_{a} +V$ is discrete, and study the eigenvalue asymptotics and exponential decay of eigenfunctions.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.26462",
-   "title": "Spectral isometries and invertibility preservers on Banach algebras",
-   "url": "https://arxiv.org/abs/2611.26462v1",
-   "authors": [
-    "Zakariae Aznay",
-    "Fadil Chabbabi"
-   ],
-   "label": "arXiv:2611.26462v1",
-   "primary_category": "math.FA",
-   "date": "2026-11-20",
-   "summary": {
-    "ai": true,
-    "background": "- Banach algebra: a complete normed space of operators (or functions) that can be multiplied, such as bounded operators on a Hilbert space.\n- Spectrum: the set of complex numbers λ for which (a − λ·1) is not invertible; it generalizes eigenvalues.\n- Spectral radius: the largest absolute value in the spectrum; a measure of the \"size\" of an element's powers.\n- Semisimple / unital: semisimple means no nonzero part is \"invisible\" to the spectrum; unital means the algebra has a multiplicative identity.\n- Jordan isomorphism: a bijection that preserves the symmetrized product ab+ba and squares, a weaker form of multiplicative preservation than a full algebra isomorphism.\n- Kaplansky's conjecture: a question on whether isometries between such algebras must be Jordan-type maps; the paper addresses a spectrum-preserving version.\n- Fredholm essential spectrum: a refined spectrum that ignores finite-dimensional perturbations, used in operator theory.",
-    "difficulty": "research-level",
-    "one_liner": "The paper proves that unital surjective complex-linear spectral isometries between unital semisimple Banach algebras are Jordan isomorphisms (answering a spectrum-preserving form of Kaplansky's conjecture), and characterizes surjective linear maps preserving invertibility, spectral inclusion, or spectral radius, with an application to Fredholm essential spectra.",
-    "plain": "This paper studies structure-preserving maps between algebras of operator-like objects, where the key question is whether a map that keeps each object's \"spectrum\" (the set of numbers that describe when it can be inverted or fails to be invertible) intact must respect the algebra's multiplication. The authors show that, under the stated conditions, such maps are essentially the familiar kind that respect products in a symmetrized way (Jordan isomorphisms). They also find that for certain maps, preserving invertibility in one direction already forces preserving it in both directions.",
-    "why": "It settles, in the spectrum-preserving setting, a long-standing question associated with Kaplansky's conjecture about isometries of operator algebras, so it is of interest to specialists in the area. The abstract does not say how the results are used beyond the stated application to Fredholm essential spectra, so their wider impact is unclear from the text alone."
-   },
-   "abstract": "We prove that every unital surjective complex-linear spectral isometry between complex unital semisimple Banach algebras is a Jordan isomorphism, thereby giving an affirmative answer to the spectrum-preserving form of Kaplansky's conjecture. We also characterize surjective complex-linear maps between arbitrary unital Banach algebras that preserve invertibility in either direction, satisfy either spectral inclusion, or preserve the spectral radius. In particular, for a complex-linear bijection between semisimple Banach algebras, preservation of invertibility in either direction implies preservation in both directions, and either spectral inclusion implies equality of spectra, even without assuming unitality. As an application, we study preservers of the Fredholm essential spectrum and essential spectral radius.",
    "source": "arxiv"
   }
  ]

@@ -1,7 +1,58 @@
 {
  "slug": "epidemiology",
- "updated": "2026-12-20",
+ "updated": "2026-12-21",
  "papers": [
+  {
+   "uid": "medrxiv:10.64898/2026.12.19.26370947",
+   "title": "Demographic distribution of reports in six spontaneous reporting pharmacovigilance databases in Phavig Analyzer: comparison with the general population and with drug users",
+   "url": "https://www.medrxiv.org/content/10.64898/2026.12.19.26370947v1",
+   "authors": [
+    "Wong, C.",
+    "Garcia Cantero, J.",
+    "Reguero, L.",
+    "Harris, D.",
+    "Rodriguez-Cabrera, F."
+   ],
+   "label": "medRxiv doi:10.64898/2026.12.19.26370947 v1",
+   "primary_category": "epidemiology",
+   "date": "2026-12-21",
+   "summary": {
+    "one_liner": "A comparison of age and sex distributions of adverse drug and vaccine event reports across six national spontaneous reporting databases, measured against general population sizes and, for four databases, drug-user counts.",
+    "plain": "Countries keep databases of side effects that people or doctors report after taking medicines or vaccines. This paper asks who ends up in those databases, comparing six of them (from Europe, the US, Canada, Brazil and Japan) with the size and age and sex makeup of each country's population. The main finding is that older adults file many more reports per person than younger people do, but when counted against how many people use each drug, they file fewer.",
+    "why": "Databases like these are increasingly pooled for safety analysis, so knowing that each one reflects its own population and healthcare system matters for fair comparisons. The text does not go further into how this should change safety conclusions in practice, so the wider implications are not established here.",
+    "background": "- Spontaneous reporting database: a system where doctors, patients or manufacturers voluntarily submit suspected side effects; it is not a controlled study.\n- Per-capita rate: number of reports divided by the population size in a group, allowing groups of different sizes to be compared.\n- Rate ratio (RRR): a comparison of two rates; a value above 1.0 means the group reports more than the reference group.\n- Drug-user denominator: the number of people actually taking a drug, used as the base when comparing reports for that drug.\n- Mantel-Haenszel rate ratio: a standard statistical method for combining rate comparisons across strata such as age groups.\n- Age- and sex-adjusted ratios: comparisons that account for differences in age and sex mix between groups.\n- Pharmacovigilance: the monitoring of medicine and vaccine safety after they reach the market.",
+    "difficulty": "intermediate",
+    "ai": true
+   },
+   "abstract": "Introduction Spontaneous reporting databases are increasingly pooled for analysis, yet each reflects the unique demographics and healthcare infrastructure of its underlying population. Objective To compare the age and sex distributions of adverse event reports across six spontaneous reporting databases against their corresponding general populations and drug-user cohorts. Methods We analysed domestic reports (2019-2025) from EudraVigilance (European Economic Area), FAERS, VAERS (United States), Canada Vigilance, VigiMed (Brazil), and JADER (Japan), harmonized using Phavig Analyzer. Reporting rate ratios (RRRs) were calculated to compare per-capita reporting rates in individuals aged >59, >79, and <1 year against the rest of the population (excluding vaccines, except in VAERS). Additionally, in four databases, reports for the 50 most frequently used drugs were compared against drug-user denominators using Mantel-Haenszel rate ratios. Results Across 13,255,217 reports, per-capita RRRs exceeded 1.0 in all databases for adults aged >59 years (range: 1.90 [VAERS] to 4.00 [JADER]) and >79 years (1.58 [VAERS] to 4.21 [VigiMed]). For infants (<1 year), RRRs were 0.37 in FAERS, 0.40 in Canada Vigilance, and 2.10 in VigiMed. When adjusted per drug user, median age-adjusted female-to-male ratios were 1.13-1.29 in EudraVigilance, FAERS, and Canada Vigilance, versus 0.91 in JADER. Median sex-adjusted older-to-younger ratios ranged from 0.59 (Canada Vigilance, >84 vs. 65-74 years) to 0.88 (JADER). Conclusions Older adults, who typically carry a higher disease burden and medication load, generated substantially more reports per inhabitant across all databases (varying up to 2.7-fold), yet yielded fewer reports per drug user. Consequently, cross-database comparisons should prioritize per-capita rates, stratify by age and sex, and incorporate drug-utilization denominators whenever available.",
+   "source": "medrxiv"
+  },
+  {
+   "uid": "medrxiv:10.64898/2026.12.18.26370685",
+   "title": "A Simple Method to Estimate the Infection Rate of a Disease in the General Population from Emergency Department Data",
+   "url": "https://www.medrxiv.org/content/10.64898/2026.12.18.26370685v1",
+   "authors": [
+    "Aronis, J. M.",
+    "Ye, Y.",
+    "Espino, J.",
+    "Michaels, M. G.",
+    "Hochheiser, H.",
+    "Cooper, G. F."
+   ],
+   "label": "medRxiv doi:10.64898/2026.12.18.26370685 v1",
+   "primary_category": "epidemiology",
+   "date": "2026-12-21",
+   "summary": {
+    "one_liner": "The paper proposes a low-cost way to estimate how common an infectious disease is in the general population by testing a random sample of emergency department trauma patients, with corrections for demographics and testing bias, and illustrates it with COVID-19 data.",
+    "plain": "Public health teams often need to know what share of people have an infection, but full population testing is expensive. This paper describes a cheaper approach: test a random group of people who come into a hospital emergency department for injuries, then mathematically adjust the results so they better reflect the whole population. The authors apply the method to COVID-19 data.",
+    "why": "Cheap, fast estimates of infection levels could help health officials track an outbreak when broad testing is limited. The summary does not give the accuracy of the estimates or how they compare with other methods, so its practical value is not yet established from this text alone.",
+    "background": "- Prevalence: the share of a population that currently has a disease at a given time.\n- Random sample: a group chosen so every person has an equal chance of being included, which helps results generalize.\n- Demographic adjustment: correcting for differences in age, sex, or other traits between the sample and the whole population.\n- Testing bias: the distortion that arises when the people who get tested differ from those who do not (for example, injured patients may not resemble the general public).\n- Emergency department (ED) data: records from hospital emergency rooms, often used as a window onto community health.",
+    "difficulty": "intermediate",
+    "ai": true
+   },
+   "abstract": "We present a simple, inexpensive method to estimate the prevalence of an infectious disease in the general population based on a random sample of trauma patients in a hospital emergency department. We show how to adjust for demographics and testing bias. Finally, we demonstrate the method using data from the recent COVID-19 pandemic.",
+   "source": "medrxiv"
+  },
   {
    "uid": "medrxiv:10.64898/2026.12.16.26370145",
    "title": "Impact of Botswana's 2-dose HPV vaccination program on HPV prevalence among women with HIV, 2023-2024",
@@ -24,12 +75,12 @@
    "primary_category": "epidemiology",
    "date": "2026-12-20",
    "summary": {
-    "one_liner": "Repeat cross-sectional comparison (2019-2020 vs 2023-2024) of HPV type prevalence among sexually experienced young women living with HIV aged 18-22 in Botswana, after a 2-dose quadrivalent HPV vaccine program for girls was introduced in 2015.",
-    "plain": "Botswana started giving girls aged 9 to 13 a two-dose HPV vaccine in 2015. This study compared how often the vaccine-targeted HPV types showed up in young women with HIV before and after the program, using vaginal swabs. The vaccine-type infections were about 80% less common in 2023-2024 than in 2019-2020 (7.4% vs 37.4%), while other HPV types stayed about the same.",
-    "why": "Early evidence that a school-based vaccine program is cutting the HPV types it targets in a group at higher risk of HPV infection and cervical cancer, which is relevant to planning vaccine programs in similar settings. The text does not report cervical cancer outcomes, so any link to fewer cancers is a projection the authors suggest, not something measured here.",
+    "ai": true,
     "background": "- HPV (human papillomavirus) is a common sexually transmitted virus; some types cause most cervical cancers.\n- The quadrivalent vaccine (4vHPV) targets four types: HPV 6, 11, 16 and 18.\n- Prevalence means the share of people in a group who test positive at a given time.\n- Prevalence ratio (aPR) compares prevalence between two periods; here it is adjusted for age, demographics and sexual behavior. A value of 0.20 means about one-fifth the prevalence.\n- Women with HIV (WLHIV) are split into those who acquired HIV after birth (non-perinatal) and those who had it from birth (perinatally acquired, WLHIV-PA).\n- Cross-sectional studies sample different people at each time point rather than following the same individuals.\n- Sample sizes are modest (175 women in 2023-2024, 265 in 2019-2020), and the text gives confidence intervals that are wide for the perinatal group.",
     "difficulty": "intermediate",
-    "ai": true
+    "one_liner": "Repeat cross-sectional comparison (2019-2020 vs 2023-2024) of HPV type prevalence among sexually experienced young women living with HIV aged 18-22 in Botswana, after a 2-dose quadrivalent HPV vaccine program for girls was introduced in 2015.",
+    "plain": "Botswana started giving girls aged 9 to 13 a two-dose HPV vaccine in 2015. This study compared how often the vaccine-targeted HPV types showed up in young women with HIV before and after the program, using vaginal swabs. The vaccine-type infections were about 80% less common in 2023-2024 than in 2019-2020 (7.4% vs 37.4%), while other HPV types stayed about the same.",
+    "why": "Early evidence that a school-based vaccine program is cutting the HPV types it targets in a group at higher risk of HPV infection and cervical cancer, which is relevant to planning vaccine programs in similar settings. The text does not report cervical cancer outcomes, so any link to fewer cancers is a projection the authors suggest, not something measured here."
    },
    "abstract": "In 2015, Botswana introduced 2-dose quadrivalent (4vHPV) human papillomavirus (HPV) vaccination for girls aged 9-13 years. We assessed HPV vaccine impact among sexually experienced women living with HIV (WLHIV) aged 18-22 years using repeat cross-sectional studies conducted in 2019-2020 and 2023-2024 (first vaccinated cohort). Participants self-reported demographic, vaccination, and behavioral characteristics. Vaccination was verified using school and health facility records for 2023-2024 participants. Self-collected vaginal swabs were tested for 28 HPV types. Prevalences of 4vHPV types (HPV6/11/16/18) and 24 non-4vHPV types in 2023-2024 (N=175) were compared to prevalences in 2019-2020 (N=265) using prevalence ratios adjusted for demographic and sexual behavior characteristics (aPR) among sexually experienced WLHIV with valid HPV typing results. In 2023-2024, 122 WLHIV had non-perinatally acquired HIV (WLHIV-nPA) and 53 had perinatally-acquired HIV (WLHIV-PA). The 2019-2020 study included 200 WLHIV-nPA and 65 WLHIV-PA. Most WLHIV (89.1%) in 2023-2024 had received >=1 HPV vaccine dose. 4vHPV-type prevalence was 80% lower in 2023-2024 than 2019-2020 (7.4% vs 37.4%; aPR [95% CI]: 0.20 [0.12, 0.36]) among WLHIV overall, 70% lower among WLHIV-nPA (9.8% vs 36.0%; aPR: 0.30 [0.16, 0.53]), and 96% lower among WLHIV-PA (1.9% vs. 41.5%; aPR: 0.04 [0.01, 0.32]). Non-4vHPV-type prevalence (range: 81.1%-86.9%) was comparable between 2023-2024 and 2019-2020 in each group (aPR range: 1.00-1.02). Our study demonstrates impact of Botswana's high-coverage, school-based 2-dose 4vHPV vaccination program on vaccine-type prevalence among young WLHIV, which could lead to reductions in cervical cancer in Botswana.",
    "source": "medrxiv"
@@ -51,12 +102,12 @@
    "primary_category": "epidemiology",
    "date": "2026-12-20",
    "summary": {
-    "one_liner": "A multi-stage psychometric evaluation of the CEBRACS questionnaire among 750 non-clinical college freshmen, testing its three-factor hierarchical structure, item calibration, gender invariance, classification accuracy, and a proposed 8-item short form for detecting early weight-conscious drinking risk.",
-    "plain": "Researchers looked at a questionnaire that measures eating behaviors some students use to offset calories from alcohol, and asked whether it can reliably flag students at early risk of drinking with weight concerns in mind. They tested it on 750 first-year students at eight U.S. universities and also built a shorter 8-item version. The reported results suggest the full questionnaire and the short form classify students about equally well, though the accuracy numbers are modest (AUCs of 0.57 to 0.68).</plain>\n<parameter name=\"why\">Short, validated screening tools could help universities identify students who may need support before problems develop, but the text is a single study with internal cross-validation only. Its practical value depends on replication in other samples; the text does not show outcomes such as later drinking or health harm.",
-    "why": "",
+    "ai": true,
     "background": "- Weight-conscious drinking (WCD): drinking alcohol while trying to control weight, for example by cutting food or compensating for calories.\n- CEBRACS: a self-report questionnaire measuring compensatory eating behaviors linked to alcohol use.\n- Confirmatory factor analysis (CFA): a statistical check of whether questionnaire items group into the subscales the designers intended; a second-order version tests a higher-level umbrella factor.\n- Rasch / rating scale model: a method for estimating how hard each item is to endorse, measured in \"logits\" (a log-odds scale centered near zero).\n- Gender invariance (Mantel-Haenszel tests): checks whether items work the same way for men and women.\n- ROC curve and AUC: measures how well a score separates people with and without a condition; 0.5 is chance and 1.0 is perfect.\n- DeLong test: a method for comparing two AUCs.\n- Cronbach-style consistency and \"floor compression\": floor compression means scores bunching at the low end, which can hide true cases.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "A multi-stage psychometric evaluation of the CEBRACS questionnaire among 750 non-clinical college freshmen, testing its three-factor hierarchical structure, item calibration, gender invariance, classification accuracy, and a proposed 8-item short form for detecting early weight-conscious drinking risk.",
+    "plain": "Researchers looked at a questionnaire that measures eating behaviors some students use to offset calories from alcohol, and asked whether it can reliably flag students at early risk of drinking with weight concerns in mind. They tested it on 750 first-year students at eight U.S. universities and also built a shorter 8-item version. The reported results suggest the full questionnaire and the short form classify students about equally well, though the accuracy numbers are modest (AUCs of 0.57 to 0.68).</plain>\n<parameter name=\"why\">Short, validated screening tools could help universities identify students who may need support before problems develop, but the text is a single study with internal cross-validation only. Its practical value depends on replication in other samples; the text does not show outcomes such as later drinking or health harm.",
+    "why": ""
    },
    "abstract": "This study conducted a multi-stage psychometric evaluation among non-clinical college freshmen across eight U.S. universities (N = 750) to assess the screening utility and short-form validation of the Compensatory Eating Behaviors in Response to Alcohol Consumption Scale (CEBRACS) for detecting early-stage weight-conscious drinking (WCD) risk. Expanding on the three-factor structure of Enea et al. (2026), a second-order confirmatory factor analysis (SO-CFA) confirmed a robust hierarchical multidimensional structure (CFI = .99; TLI = .99; RMSEA = .04). Item calibration via the rating scale model (RSM) yielded item difficulty estimates ranging from -1.27 to 1.80 logits, and RSM-adjusted Mantel-Haenszel tests confirmed gender invariance across all subscales. ROC analyses and DeLong tests revealed that CFA-weighted RSM scores yielded equivalent classification accuracy compared to raw sum scores across all subscales and the composite (ps > .05; AUCs = .57-.68). Internal cross-validation supported the development and initial validation of the CEBRACS-8 short-form, which achieved identical discriminatory capacity (AUC = .68), excellent consistency (t = .95), and high classification concordance ( = .84) with the composite. To optimize campus screening, this study developed the Temporal-Progressive Administrative Sequencing (TPAS) and Hierarchical Dual-Cutoff Screening-Triage Protocol (HDSTP) frameworks. Concomitantly, the adaptive item-sequencing of TPAS and sequential triage gating of HDSTP function synergistically to preserve screening sensitivity while mitigating the inflation of false-negative rates driven by floor compression. Together, the validated composite and CEBRACS-8 screening instruments provide a scalable blueprint for automated campus triage, capable of capturing early-stage WCD risk and guiding risk-tailored interventions for the non-clinical college population.",
    "source": "medrxiv"
@@ -1546,71 +1597,6 @@
     "why": "If routine blood counts carry a real signal, they could be used cheaply across whole populations to help flag pregnancies at higher risk, and they add support to the idea that maternal immune activation plays a role in autism. The text does not show that the counts cause autism, and most associations shrank in the sibling comparison, so the link is best treated as an association that needs confirmation."
    },
    "abstract": "Background: Maternal immune activation is a robust risk factor for autism spectrum disorder (ASD). Current evidence relies on specialized immunological markers not routinely measured, limiting population-level risk identification. We investigated the association between maternal white blood cell (WBC) counts, a ubiquitous component of routine prenatal care during pregnancy, and offspring ASD risk. Methods: We conducted a retrospective population-based cohort study of 303,234 singleton live births (51% male) between 2011 and 2021 from Clalit Health Services in Israel. Exposures were maternal total and differential WBC counts from routine testing during the 1st and 2nd trimesters. High and low exposures were defined as >97.5th and <2.5th percentiles, respectively. The primary outcome was clinical ASD diagnosis. Analyses included multivariable logistic regressions, matched-sibling analyses (n=2,894 discordant pairs), and chronicity analyses in multiparous mothers (n=72,102). Results: Among 303,234 children, 8,106 (2.7%) were diagnosed with ASD. Elevated maternal total WBC counts were associated with increased odds of ASD (adjusted odds ratio [aOR]=1.59; 95% CI, 1.43-1.75), with the strongest association in the 1st trimester (aOR=1.64; 95% CI, 1.45-1.85). Similar associations were seen with elevated neutrophils, lymphocytes, and monocytes. While most associations were attenuated in matched-sibling analyses, chronicity analysis revealed increased ASD odds in offspring of mothers with persistently elevated WBC counts across multiple pregnancies (aOR=1.49; 95% CI, 1.08-2.01). Conclusions: Persistently elevated maternal WBC counts across pregnancies are associated with increased offspring ASD risk. These routinely collected hematologic markers support the maternal immune activation hypothesis and may contribute to future prenatal risk assessment models.",
-   "source": "medrxiv"
-  },
-  {
-   "uid": "medrxiv:10.64898/2026.11.18.26368387",
-   "title": "Perinatal suicide risk factors: A network analysis",
-   "url": "https://www.medrxiv.org/content/10.64898/2026.11.18.26368387v1",
-   "authors": [
-    "Zivin, K.",
-    "Zhong, C.",
-    "Kahsay, E.",
-    "Johns, L.",
-    "Spring, E.",
-    "Courant, A.",
-    "Mezuk, B."
-   ],
-   "label": "medRxiv doi:10.64898/2026.11.18.26368387 v1",
-   "primary_category": "epidemiology",
-   "date": "2026-11-20",
-   "summary": {
-    "ai": true,
-    "background": "- Perinatal period: pregnancy and the first year after birth.\n- National Violent Death Reporting System: a US database of details gathered from death investigations and records.\n- Cross-sectional study: a snapshot of many cases at one point in the data, which cannot establish cause and effect.\n- Network analysis: a method that treats each factor as a point and each statistical association as a line, showing which factors cluster together.\n- Bridge centrality: how strongly a factor links otherwise separate clusters of factors.\n- Network stability: whether the map holds up when the data are slightly resampled. The paper reports the overall network as stable and the perinatal network as only modestly stable, which means its details deserve more caution.\n- Binary indicator: a yes-or-no record of whether a circumstance was present.",
-    "difficulty": "research-level",
-    "one_liner": "A cross-sectional psychometric network analysis of 2003–2023 National Violent Death Reporting System suicide decedents (N=20,217) comparing 18 binary life-circumstance indicators between perinatal and non-perinatal women, with attention to bridge centrality and network stability.",
-    "plain": "This paper looks at women who died by suicide while pregnant or within the first year after giving birth, a period that is a leading preventable cause of maternal death in the United States. Using death records from 2003 to 2023, the researchers mapped how 18 everyday circumstances, such as relationship problems, health issues, money troubles, and known suicide risk factors, tend to occur together. They then compared that map for perinatal deaths (1,297 cases) with the map for all other deaths (18,920 cases).",
-    "why": "Maternal suicide is a preventable cause of death, and the paper suggests that prevention for women of childbearing age should look beyond pregnancy itself to health, partner relationships, and finances. The findings describe associations in death records, not causes, so they point to where prevention might focus rather than proving what works."
-   },
-   "abstract": "Purpose Suicide during pregnancy or after birth (the perinatal period) represents a leading, preventable cause of United States maternal deaths. This study aimed to understand the complex relationship between perinatal status and life circumstances among perinatal suicide decedents in the United States and generate insights regarding suicide risk. Methods This cross-sectional study used decedent data from the 2003-2023 National Violent Death Reporting System suicide mortality registry (N=20,217). We applied psychometric network analysis using 18 binary life circumstances indicators representing four domains: relationships, health, socioeconomic status, and risk factors for suicide. We generated two networks for the overall sample and perinatal sample and assessed network structure, bridge centralities, and stability. Results The analytic sample included 1,297 perinatal and 18,920 non-perinatal decedents. The network of the overall sample was stable. Perinatal status did not appear at the center of the network but connected primarily with intimate partner problems. The network of the perinatal sample was modestly stable. Postpartum status was not at the center of the network but connected to depressed mood and mental health diagnoses. In both networks, depressed mood had the highest bridge betweenness, and there was a consistent link between physical health domains and socioeconomic domains. Conclusion Suicide prevention strategies targeting childbearing-aged women should incorporate factors beyond pregnancy, including physical health, intimate partner relationships, and socioeconomic challenges.",
-   "source": "medrxiv"
-  },
-  {
-   "uid": "medrxiv:10.64898/2026.11.17.26368306",
-   "title": "Moderate-to-vigorous physical activity, longitudinal blood pressure trajectories, and hypertension-related outcomes in older adults at high cardiovascular risk: a cohort study",
-   "url": "https://www.medrxiv.org/content/10.64898/2026.11.17.26368306v1",
-   "authors": [
-    "Fornara, E.",
-    "Hernandez, M. H.",
-    "Goday, A.",
-    "Camps-Vilaro, A.",
-    "Toledo, E.",
-    "Salas-Salvado, J.",
-    "Estruch, R.",
-    "Ros, E.",
-    "Cueto-Galan, R.",
-    "Fiol, M.",
-    "Lapetra, J.",
-    "Timiraos, J.",
-    "Serra-Majem, L.",
-    "Pinto, X.",
-    "Ruiz-Canela, M.",
-    "Vazquez-Lorente, H.",
-    "Fito, M.",
-    "Hernaez, A."
-   ],
-   "label": "medRxiv doi:10.64898/2026.11.17.26368306 v1",
-   "primary_category": "epidemiology",
-   "date": "2026-11-20",
-   "summary": {
-    "ai": true,
-    "background": "- PREDIMED was a large Spanish trial testing Mediterranean-style diets in people at high cardiovascular risk; this paper analyses its data.\n- Blood pressure is reported as two numbers: systolic (pressure when the heart beats) and diastolic (pressure between beats). High blood pressure here means above 140 or 90 mmHg.\n- Physical activity was self-reported with a questionnaire and summarised as MET-minutes per day (MET is a unit of activity intensity); over 100 MET-minutes/day was labelled \"adequate\".\n- Mixed-effects models track repeated measurements in each person over time; Cox models estimate the relative rate of an event (hazard ratio, HR) over follow-up. An HR below 1 means a lower rate of the event.\n- Observational cohort findings show association, not cause.",
-    "difficulty": "research-level",
-    "one_liner": "In a secondary analysis of the PREDIMED trial (5,254 adults aged 60-80 at high cardiovascular risk), higher moderate-to-vigorous leisure-time physical activity was not linked to clinically meaningful differences in blood pressure trajectories or new high blood pressure, but was associated with lower risk of starting antihypertensive drugs, with a possible sex difference.",
-    "plain": "This study asks whether being more physically active in your free time, such as brisk walking, cycling or sports at a moderate-to-vigorous effort, is linked to healthier blood pressure in older adults who already face high heart risk. The researchers followed over 5,000 people over time and tracked their blood pressure, new high blood pressure diagnoses, and when they began taking blood pressure medication. Activity did not change blood pressure readings in a meaningful way or the chance of new high blood pressure, but people who were more active were less likely to start blood pressure medicine.",
-    "why": "Starting blood pressure medication is a practical, clinically important event, so a link to activity suggests exercise may matter in day-to-day cardiovascular care. The sex difference was not clearly established (interaction p = 0.058), so it should be treated as a hint rather than a finding, and the study is observational, so it cannot prove activity caused the difference."
-   },
-   "abstract": "Background: We aimed to investigate the association between moderate-to-vigorous leisure-time physical activity (MVLTPA) and longitudinal trajectories of systolic (SBP) and diastolic (DBP) blood pressure, as well as the incidence of high blood pressure and antihypertensive drug initiation, in adults aged 60-80 years at high cardiovascular risk. Methods: In participants from the PREDIMED trial (61% women; 5,254 participants), MVLTPA was assessed using the Minnesota Leisure Time Physical Activity Questionnaire and expressed as cumulative average metabolic equivalent of task-minutes/day. SBP and DBP trajectories were modelled using mixed-effects models with cubic splines (>100 [adequate] vs <100 [insufficient] metabolic equivalent of task-minutes/day). First occurrence of high blood pressure (SBP >140 mmHg or DBP >90 mmHg) and antihypertensive drug initiation were assessed with Cox models (adequate vs insufficient, and continuous MVLTPA). Results: SBP and DBP declined with increasing age, with no clinically meaningful differences between MVLTPA groups. The association between adequate MVLTPA and incident high blood pressure was null (HR 1.11, 95% CI 0.94-1.32). However, adequate MVLTPA was associated with a 17% lower risk of antihypertensive drug initiation (HR 0.83, 95% CI 0.71-0.98). The association appeared stronger in women (HR 0.74, 95% CI 0.58-0.94) than in men (HR 0.98, 95% CI 0.78-1.22) (p-value for sex interaction = 0.058). A modest inverse linear dose-response association between MVLTPA and risk of antihypertensive drug initiation was also observed (per 25 metabolic equivalent of task-minutes/day: HR 0.99, 95% CI 0.97-1.00; p-value = 0.022). Conclusions: In older adults at high cardiovascular risk, MVLTPA was not associated with clinically meaningful differences in SBP or DBP trajectories or incident high blood pressure, but was associated with a lower risk of antihypertensive drug initiation. These findings support promoting habitual physical activity as part of cardiovascular risk management in older adults.",
    "source": "medrxiv"
   }
  ]

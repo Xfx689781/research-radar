@@ -1,7 +1,68 @@
 {
  "slug": "cancer-biology",
- "updated": "2026-12-20",
+ "updated": "2026-12-21",
  "papers": [
+  {
+   "uid": "biorxiv:10.64898/2026.12.18.775126",
+   "title": "Longitudinal cytogenetic and genomic profiling in newly diagnosed myelodysplastic syndrome",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.18.775126v1",
+   "authors": [
+    "Singh, V.",
+    "Klein, A. M.",
+    "Velu, P. D.",
+    "Arterburn, M.",
+    "Ramesh, R.",
+    "Balar, E.",
+    "Bowman, M.",
+    "Deihimi, S.",
+    "Belman, J.",
+    "Matthews, A.",
+    "Luger, S. M.",
+    "Carroll, M.",
+    "Morrissette, J. J.",
+    "Skuli, S. J.",
+    "Bowman, R. L."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.12.18.775126 v1",
+   "primary_category": "cancer biology",
+   "date": "2026-12-21",
+   "summary": {
+    "one_liner": "A longitudinal study of 76 patients with newly diagnosed myelodysplastic syndrome (MDS) that tracks serial cytogenetics and targeted sequencing of 57 myeloid genes, linking how mutation and chromosome changes accumulate over time to transformation into secondary acute myeloid leukemia (sAML).</one_liner>\n<parameter name=\"plain\">Myelodysplastic syndrome is a blood disorder that can turn into leukemia. This study followed 76 patients for up to 14 years, repeatedly checking their blood cells for new gene mutations and changes in chromosomes. The authors found that patients who gained new mutations during follow-up were much more likely to develop leukemia than those whose mutation count was high at the start.</plain>\n<parameter name=\"why\">Current risk scores for MDS rely mostly on genetic features measured at diagnosis, so tracking how the disease changes over time could help predict leukemia more accurately. The paper itself says the approach warrants prospective evaluation, and this small single-cohort study would need confirmation in larger groups before any change to clinical practice.",
+    "plain": "",
+    "why": "",
+    "background": "- Myelodysplastic syndrome (MDS): a group of bone marrow disorders in which blood cells develop abnormally; it can progress to acute myeloid leukemia.\n- Secondary AML (sAML): leukemia that arises from an earlier blood disorder such as MDS.\n- Somatic mutation: a change in a gene acquired in blood cells during life, not inherited.\n- Cytogenetics / karyotype: examining chromosomes under a microscope for large-scale changes, such as missing or extra chromosome pieces.\n- Complex karyotype and IPSS-R: markers of high disease risk; IPSS-R is a standard risk-scoring system for MDS.\n- DNMT3A and TP53: specific genes whose mutations are often studied in MDS; TP53 mutations are generally linked to worse outcomes.\n- Evolutionary trajectory: the pattern of how a patient's mutations and chromosome changes change over time.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Risk stratification in myelodysplastic syndromes (MDS) is heavily reliant on genomic features at diagnosis. However, the evolution of mutations and cytogenetic profiles and their correlation with leukemic transformation remain poorly understood. We longitudinally profiled 76 patients with MDS using serial cytogenetics and targeted sequencing of 57 myeloid genes, comprising 316 mutational and 387 cytogenetic events over up to 14 years of follow-up. Acquisition of new mutations during follow-up, but not baseline mutational burden, was associated with transformation to secondary acute myeloid leukemia (sAML; 69% vs 32%, p=0.004). Integration of mutational and cytogenetic changes defined four evolutionary trajectories: parallel (37%), mutation-only (30%), cytogenetic-only (13%), and stable (20%), with corresponding sAML rates of 71%, 61%, 50%, and 20%, respectively (p=0.011). Baseline DNMT3A mutations were associated with a stable evolutionary trajectory (p=0.047), with 50% of mutated patients showing minimal somatic or karyotypic evolution. In contrast, TP53 mutant patients were not enriched for any specific evolutionary trajectory despite significant associations with complex karyotype, high-risk IPSS-R, and shorter overall survival. Longitudinal acquisition of genomic alterations, rather than baseline mutational burden or individual mutation status, was associated with leukemic transformation in MDS. Integrating serial mutational and cytogenetic profiling may provide a more informative assessment of disease evolution and warrants prospective evaluation.",
+   "source": "biorxiv"
+  },
+  {
+   "uid": "biorxiv:10.64898/2026.12.15.774148",
+   "title": "P2X7R promotes solid tumor growth and immune evasion through PS externalization and macrophage polarization",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.15.774148v1",
+   "authors": [
+    "Pulica, R.",
+    "Aquib, A.",
+    "Gadiyar, V.",
+    "Kuzdowicz, V.",
+    "Lillo Gallardo, M.",
+    "Birge, R."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.12.15.774148 v1",
+   "primary_category": "cancer biology",
+   "date": "2026-12-21",
+   "summary": {
+    "one_liner": "In mouse breast (E0771) and colon (MC38) tumor models, knocking out the P2X7 ATP-gated ion channel on tumor cells reduced PS externalization, tumor growth and metastasis, and shifted tumor-associated macrophages toward an M1-like profile, with effects depending on host GM-CSF signaling.",
+    "plain": "Cancer cells can flip a fat molecule called phosphatidylserine (PS) from the inside of their outer membrane to the outside, where it acts as a signal that helps tumors hide from the immune system. This study looked at whether a receptor on tumor cells, P2X7, which responds to high levels of the energy molecule ATP outside cells, drives this flip in mice. Removing P2X7 from tumor cells slowed tumor growth and spread, and changed the immune cells around the tumor, though the authors note the effect depended on the mouse's own immune context.",
+    "why": "It proposes a new route by which tumors use ATP signaling to suppress immunity, which could make P2X7 or PS exposure a possible target for therapy. The text is a summary of mouse experiments only, so any relevance to human cancer is untested here.",
+    "background": "- Cell membranes normally keep phosphatidylserine on their inner face; exposure on the outside marks cells for removal and can dampen immune responses.\n- ATP is an energy molecule that cells release; at high outside levels, it signals through receptors such as P2X7, an ion channel that opens when ATP binds.\n- Scramblases are proteins that move lipids between the two membrane layers; the paper names Xk and TMEM16F.\n- Macrophages are immune cells; M1-like ones tend to attack threats, while M2-like ones tend to suppress immunity and support tumors.\n- GM-CSF is an immune signaling protein that helps shape macrophage behavior; knockout mice lack it.\n- Knockout (KO) means a gene has been deleted; the AZD9056 antagonist blocks P2X7 activity with a drug.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Phosphatidylserine (PS), an anionic phospholipid typically restricted to the inner leaflet of the plasma membrane, becomes externalized on cancer cells in the tumor microenvironment (TME), promoting immune evasion and tumor progression. Previous studies investigating scramblases TMEM16F and Xkr8 on tumor cells implicated both Ca2+- and caspase-mediated mechanisms in tumor PS externalization and immunosuppression. Purinergic receptor P2X7 (P2X7R), a non-selective ion channel activated by extracellular ATP, can externalize PS via scramblase Xk. Here, we show that E0771 breast cancer cells externalize PS in the presence of high-concentration extracellular ATP. Knockout (KO) of P2X7R in E0771 cells diminished ATP-mediated PS externalization, while TMEM16F KO did not, suggesting the ATP/P2X7R/Xk mechanism is Ca2+-mediated PS externalization-independent. P2X7R KO EO771 and MC38 tumors exhibited reduced growth and metastasis in C57BL/6J mice. This was also seen when EO771 tumors were treated with the P2X7R antagonist AZD9056. Immunodeficient NOD/SCID and Rag1 KO mice showed reduced tumor growth with EO771 P2X7R KO. Strikingly, the tumor-suppressive effect of P2X7R KO was reversed in GM-CSF KO mice, whereby P2X7R KO tumors grew larger than EO771 WT, suggesting that the contribution of tumor cell P2X7R to tumor progression is dependent on host immune context. Single-cell RNA sequencing and flow cytometry on EO771 tumors revealed an M1-like macrophage polarization in P2X7R KO tumors. Moreover, GM-CSF KO mice showed enhanced M2-like macrophage polarization in EO771 P2X7R KO tumors. Together, these results reveal a novel tumor-promoting mechanism where the ATP/P2X7R/Xk pathway externalizes PS on tumor cells and polarizes macrophages towards an immunosuppressive M2-like phenotype.",
+   "source": "biorxiv"
+  },
   {
    "uid": "biorxiv:10.64898/2026.12.12.773424",
    "title": "Organoid-learned inference of microenvironment states reveals niche-directed therapeutic vulnerabilities",
@@ -31,12 +92,12 @@
    "primary_category": "cancer biology",
    "date": "2026-12-20",
    "summary": {
-    "one_liner": "The paper builds patient-derived human bone marrow \"chimeroids\" to link blood-cancer cell gene activity to the surrounding niche, trains a model (OLiMPUS) to infer niche states from blood-cell transcription alone, and tests two niche-directed drug targets in myeloma and secondary AML.",
-    "plain": "Blood cancers grow inside bone marrow, and the surrounding tissue (\"niche\") can help them resist treatment, but routine patient tests rarely measure that tissue. The authors grew lab models of human bone marrow engrafted with patient cells, measured both the cancer cells and their surroundings, and built a model that estimates those surrounding states from the cancer cells' gene activity alone. They then tested two drug targets suggested by this approach, and report that blocking them slowed the growth of malignant cells in the lab.",
-    "why": "If the approach holds up, it could let researchers estimate tumour-surrounding signals in existing patient datasets that lack direct tissue measurements, which may point to treatable vulnerabilities. The text does not show clinical use, and the validation described is preclinical, so its translational value is still unclear.",
+    "ai": true,
     "background": "- Bone marrow niche: the supporting cells and signals around blood cells that can shape cancer behaviour and drug response.\n- Single-cell sequencing: measuring gene activity in individual cells, showing which genes are switched on.\n- Transcription: the copying of genes into RNA; gene activity levels are read as a proxy for what cells are doing.\n- Organoid / chimeroid: a lab-grown miniature tissue model; here, human bone marrow tissue engrafted with patient cells.\n- Myelofibrosis, secondary AML, multiple myeloma: blood cancers arising in bone marrow; the first two involve scarring and leukaemia respectively, the third is a plasma-cell cancer.\n- Imputation: estimating unmeasured quantities from related measured data.\n- Prostaglandin / COX-2 and activin signalling: chemical messaging pathways inflammation and tissue growth; the paper tests inhibitors of these.\n- Mast cells: immune cells involved in inflammation and tissue remodelling.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The paper builds patient-derived human bone marrow \"chimeroids\" to link blood-cancer cell gene activity to the surrounding niche, trains a model (OLiMPUS) to infer niche states from blood-cell transcription alone, and tests two niche-directed drug targets in myeloma and secondary AML.",
+    "plain": "Blood cancers grow inside bone marrow, and the surrounding tissue (\"niche\") can help them resist treatment, but routine patient tests rarely measure that tissue. The authors grew lab models of human bone marrow engrafted with patient cells, measured both the cancer cells and their surroundings, and built a model that estimates those surrounding states from the cancer cells' gene activity alone. They then tested two drug targets suggested by this approach, and report that blocking them slowed the growth of malignant cells in the lab.",
+    "why": "If the approach holds up, it could let researchers estimate tumour-surrounding signals in existing patient datasets that lack direct tissue measurements, which may point to treatable vulnerabilities. The text does not show clinical use, and the validation described is preclinical, so its translational value is still unclear."
    },
    "abstract": "The tumour microenvironment shapes cancer progression and therapeutic resistance yet remains poorly captured in conventional patient profiling. Here, we establish patient-engrafted human bone marrow chimeroids as an experimental reference linking haematopoietic transcription to disease-associated niche states. Paired single-cell sequencing across four blood cancers reveals distinct remodelling programmes, including divergent fibro-inflammatory responses in myelofibrosis and secondary acute myeloid leukaemia (sAML). We develop OLiMPUS (Organoid-Learned iMPUtation of niche States), a model that imputes experimentally defined niche programmes from haematopoietic transcription alone. In independent patient datasets lacking direct niche measurements, OLiMPUS recovers selected disease-associated programmes, including a mast-associated state across myeloma progression without directly sampled mast cells. We validate two niche-directed targets: cyclooxygenase-2/prostaglandin signalling in multiple myeloma and activin-associated signalling in sAML, demonstrating that pharmacological inhibition reduces malignant-cell growth. Together, we establish a framework to infer unmeasured niche states from organoid-learned relationships and functionally interrogate therapeutic vulnerabilities in a patient-relevant preclinical model.",
    "source": "biorxiv"
@@ -82,12 +143,12 @@
    "primary_category": "cancer biology",
    "date": "2026-12-20",
    "summary": {
-    "one_liner": "A multi-omic study of 148 gastrointestinal stromal tumor biopsies that links chromosomal instability and a loss-dominant, whole-genome-duplication-based progression model to worse outcomes and tyrosine kinase inhibitor exposure.",
-    "plain": "This paper looks at gastrointestinal stromal tumors, a rare cancer of the gut, and asks how their chromosomes change as the disease advances. The authors examined 148 tumor samples with linked clinical data and found many large-scale chromosome changes that were tied to poorer patient outcomes. They also report that tumors often lose chunks of genetic material and then double their whole genome, with further chromosome damage afterward, and that cells in lab experiments kept shuffling their chromosomes.",
-    "why": "Most gut-tumor research focuses on single gene mutations, so showing that ongoing chromosome instability also drives this cancer's evolution is a useful addition. The text does not show whether this would change treatment, and its relevance beyond this tumor type is not established.",
+    "ai": true,
     "background": "- Chromosomal instability (CIN): a tendency of cells to gain or lose whole chromosomes or chromosome pieces during division, which lets tumors evolve.\n- KIT / PDGFRA: growth-signal genes whose mutated proteins drive gastrointestinal stromal tumors; tumors depend on them.\n- Tyrosine kinase inhibitors (TKIs): drugs that block these overactive growth signals.\n- Loss of heterozygosity (LOH): losing one of the two copies of a chromosome region, leaving only one copy.\n- Whole genome duplication (WGD): the cell doubles its entire set of chromosomes at once.\n- Chromothripsis: a catastrophic event where one chromosome shatters and reassembles in a scrambled way.\n- Multi-omic: combining several layers of molecular data, such as DNA and RNA measurements.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "A multi-omic study of 148 gastrointestinal stromal tumor biopsies that links chromosomal instability and a loss-dominant, whole-genome-duplication-based progression model to worse outcomes and tyrosine kinase inhibitor exposure.",
+    "plain": "This paper looks at gastrointestinal stromal tumors, a rare cancer of the gut, and asks how their chromosomes change as the disease advances. The authors examined 148 tumor samples with linked clinical data and found many large-scale chromosome changes that were tied to poorer patient outcomes. They also report that tumors often lose chunks of genetic material and then double their whole genome, with further chromosome damage afterward, and that cells in lab experiments kept shuffling their chromosomes.",
+    "why": "Most gut-tumor research focuses on single gene mutations, so showing that ongoing chromosome instability also drives this cancer's evolution is a useful addition. The text does not show whether this would change treatment, and its relevance beyond this tumor type is not established."
    },
    "abstract": "Chromosomal instability (CIN) fuels cancer evolution, but its role in oncogene-driven tumors with relatively simple genomes remains poorly understood. Gastrointestinal stromal tumor (GIST) is defined by KIT or PDGFRA dependency, low mutational burden and relatively simple karyotypes. In a clinically annotated multi-omic cohort of 148 biopsies spanning the entire spectrum of GIST clinical evolution, we uncovered pervasive chromosomal alterations associated with impaired patient outcomes. Initial near-diploid tumors accumulated loss of heterozygosity (LOH) prior to whole genome duplication (WGD), which was followed by additional numerical and structural alterations, including chromothripsis, while preserving pre-WGD LOH architecture, resulting in a distinctive loss-dominant cytogenetic model of tumor progression. Single-cell clonal evolution experiments and mitotic phenotyping demonstrated ongoing CIN and rapid karyotypic diversification, while paired biopsies suggested CIN-mediated evolution under tyrosine kinase inhibitor exposure in a subset of cases. Together, these findings establish CIN as a complementary evolutionary force alongside KIT/PDGFRA dependence.",
    "source": "biorxiv"
@@ -1924,74 +1985,6 @@
     "why": "Bladder cancer immunotherapy does not work for everyone, so a candidate target that could be combined with PD-1 blockade is of interest. The metabolic and spatial links are mostly inferred from computer predictions and correlations, so they remain hypotheses that need direct experimental confirmation."
    },
    "abstract": "Spatially organized tumor-stromal interactions contribute to metabolic remodeling and immune suppression in bladder cancer (BLCA). Using spatial transcriptional programs to define single-cell states, we identified a niche comprising SPINK1-high epithelial cells (E2) and TPM2-high cancer-associated fibroblasts (CAFs) (C1). SPINK1 promoted tumor growth and myofibroblastic CAF programs, with EGFR and TGF-{beta} signaling implicated in tumor-CAF communication. Inferred metabolic reactions and spatial metabolite distributions supported a candidate circuit linking tumor-derived lactate to CAF oxidative metabolism and glutamine provision, followed by tumor glutamine utilization for reductive carboxylation and fatty acid synthesis. SPINK1 perturbation altered extracellular glutamine and lactate concentrations. Predicted chemokine interactions implicated C2/C3 CAFs in T cell recruitment, whereas the E2-C1 niche exhibited checkpoint and exhaustion-associated features. RHCG-positive tumor regions contained higher proportions of TOXCXCR4 cells among CD3 T cells, suggesting a possible association between ammonia handling and T cell dysfunction. In vivo, Spink1 loss attenuated tumor progression, increased cytotoxic CD8 T-cell infiltration, and enhanced tumor control during PD-1 blockade. These findings identify a spatially organized tumor-stromal niche associated with metabolic cooperation and immune restriction, supporting SPINK1 as a candidate therapeutic target in combination with immunotherapy.",
-   "source": "biorxiv"
-  },
-  {
-   "uid": "biorxiv:10.64898/2026.11.17.766938",
-   "title": "Glioblastoma exhibits bidirectional adaptation to treatment through JARID2-associated developmental plasticity",
-   "url": "https://www.biorxiv.org/content/10.64898/2026.11.17.766938v1",
-   "authors": [
-    "Thomas, M.",
-    "Wang, B.",
-    "Craghill, I.",
-    "Alghamdi, Y.",
-    "Al-Jabri, M.",
-    "GK, U.",
-    "Finetti, M.",
-    "Pollock, S.",
-    "Cearns, M. D.",
-    "Matthews, L.",
-    "Hughes, T. A.",
-    "Jenkinson, M. D.",
-    "Brodbelt, A. R.",
-    "Wade, M.",
-    "Jain, A. K.",
-    "Bulpitt, A.",
-    "Poulter, J.",
-    "Stead, L. F."
-   ],
-   "label": "bioRxiv doi:10.64898/2026.11.17.766938 v1",
-   "primary_category": "cancer biology",
-   "date": "2026-11-20",
-   "summary": {
-    "ai": true,
-    "background": "- Glioblastoma: the most common and aggressive primary brain tumour in adults; standard care is surgery, radiation and chemotherapy, and tumours usually recur.\n- Transcriptional reprogramming: a change in which genes a cell switches on or off, without changing the DNA sequence itself.\n- Bulk vs single-cell sequencing: bulk measures the average activity of a whole tumour sample; single-cell measures each cell separately.\n- Polycomb / JARID2: protein complexes that add chemical marks to chromatin (DNA packaged with proteins) to keep developmental genes silenced.\n- Bivalent chromatin: a mark combining both \"on\" and \"off\" signals at a gene promoter, often seen at developmental genes that are poised to be activated.\n- Tumour microenvironment: the non-cancer cells and tissue surrounding the tumour cells.\n- Abstract only: the text given is a short summary, so methods, sample sizes and statistics are not available to check.",
-    "difficulty": "research-level",
-    "one_liner": "Using longitudinal bulk and single-cell glioblastoma datasets, the authors define a JARID2 Binding Site (JBS) gene-expression axis that tracks how tumours shift from primary to recurrent states after standard chemoradiation, and link this shift to bivalent chromatin marks at neurodevelopmental genes.",
-    "plain": "Glioblastoma is an aggressive brain cancer that often returns after standard treatment, and the tumour's genetic activity changes in ways that are hard to predict from the first biopsy. This paper describes a scoring scheme, the JBS axis, based on a set of genes that positions tumours and individual cells along a line, and shows that recurrent tumours tend to move toward opposite ends of that line. The authors report that changes in the surrounding tumour environment shape this movement more than chemoradiation alone does.",
-    "why": "It offers a way to describe why treated glioblastoma can change in different directions, which matters because treatment choices may depend on that direction. The text suggests a link to Polycomb regulation (a system that keeps genes switched off during development) as a possible therapeutic target, but this is a proposal from the abstract and has not been tested in the text provided."
-   },
-   "abstract": "Glioblastoma (GBM) exhibits bidirectional transcriptional reprogramming following standard-of-care (SoC) treatment, yet the direction cannot be predicted from primary tumours. Using independent longitudinal bulk and single-cell datasets, we show that this response is captured by a framework, the JARID2 Binding Site (JBS) axis. Tumours and cells can be positioned along this axis according to expression of JBS genes, with responder subtypes defined by movement along the axis from primary to recurrent states. The JBS axis aligns with established GBM ecosystems and their constituent cell populations, and recurrent tumours polarise towards opposite ends. Changes in tumour microenvironment composition strongly influence this polarisation and drive adaptive transcriptional responses more profoundly than chemoradiation alone. Mechanistically, JBS genes are enriched for promoters marked by persistent bivalent chromatin and neurodevelopmental regulatory programmes. These findings suggest that JARID2-associated Polycomb regulation maintains a reservoir of developmental plasticity that enables treatment-driven ecosystem adaptation and represents a potential therapeutic vulnerability.",
-   "source": "biorxiv"
-  },
-  {
-   "uid": "biorxiv:10.64898/2026.11.18.767001",
-   "title": "Connexin43 drives mitochondrial biogenesis and organelle stress in BRAF-mutant melanoma cells",
-   "url": "https://www.biorxiv.org/content/10.64898/2026.11.18.767001v1",
-   "authors": [
-    "Guitian-Caamano, A.",
-    "Fernandez-Bejarano, E.",
-    "De Jesus-Sen, C.",
-    "Gonzalez-Perez, D.",
-    "Carpintero-Fernandez, P.",
-    "Calleja-Chucla, T.",
-    "Fernandez-Lozano, C.",
-    "Fonseca, E.",
-    "Gomez-Duran, A.",
-    "Mayan, M. D."
-   ],
-   "label": "bioRxiv doi:10.64898/2026.11.18.767001 v1",
-   "primary_category": "cancer biology",
-   "date": "2026-11-20",
-   "summary": {
-    "ai": true,
-    "background": "- BRAF is a gene whose mutation drives many melanomas; BRAF and MEK inhibitors are drugs that block its signalling pathway.\n- Connexin43 is a protein that forms channels between cells and was previously described here as acting as a tumour suppressor.\n- Mitochondria are the cell's energy-producing compartments; oxidative phosphorylation (OXPHOS) is their main energy-making chain, with complexes such as CI, CIV and CV as parts of it.\n- Reactive oxygen species (ROS) are chemically reactive oxygen molecules that can damage cells at high levels.\n- DRP1 is a protein that splits mitochondria into fragments; mTORC1 is a growth-signalling pathway that regulates cell metabolism.\n- The unfolded protein response is a cell stress program triggered when proteins fold improperly in the endoplasmic reticulum (ER).\n- Experiments are cell-culture studies; the text does not report animal or patient data.",
-    "difficulty": "research-level",
-    "one_liner": "In BRAF-mutant melanoma cells, raising the gap-junction protein connexin43 boosts mitochondrial biogenesis, oxidative phosphorylation and reactive oxygen species, while BRAF/MEK inhibitor treatment largely reverses these mitochondrial changes but not Cx43's sensitising effect.",
-    "plain": "Skin cancer cells with a common BRAF mutation often survive drug treatment by changing how their energy-producing structures, the mitochondria, work. This study looked at whether a protein called connexin43, which the same group had previously linked to better drug response, reshapes those mitochondria. The authors found that more connexin43 led to more mitochondria and more energy and oxidative stress, but that these changes were not what made the cells more responsive to the drugs.",
-    "why": "It suggests that mitochondrial stress and the mTORC1 signalling pathway could be possible targets for future cancer treatments, though the text only flags them for further investigation. It also shows that a link between a protein and drug response does not necessarily run through the mitochondria, which matters for interpreting such results."
-   },
-   "abstract": "Metabolic flexibility helps cancer cells survive targeted therapy, and BRAF-mutant melanoma rewires mitochondrial metabolism in response to BRAF/MEK inhibitors (BRAF/MEKi). We previously showed that connexin43 (Cx43) acts as a tumour suppressor in BRAF-mutant melanoma and enhances the response to BRAF/MEKi. Here, we investigated whether mitochondrial remodelling contributes to these effects. Cx43 upregulation promoted mitochondrial biogenesis including selective increase of CI and CV, enhanced oxidative phosphorylation (OXPHOS), and increased reactive oxygen species (ROS) production, alongside DRP1-associated mitochondrial fragmentation. Despite enhanced mitochondrial biogenesis and OXPHOS, Cx43 upregulation was associated with respiratory chain remodelling, characterised by loss of complex IV, increased ER and mitochondrial stress, and enhanced mTORC1-associated signalling. These changes were accompanied by an adaptive unfolded protein response that did not engage the pro-apoptotic ATF4-CHOP axis. Notably, BRAF/MEK inhibition largely attenuated the mitochondrial biogenesis phenotype and most of the stress markers associated with Cx43 upregulation, while promoting mitochondrial network elongation and markedly increasing mitochondrial ROS. Despite this impact, Cx43-expressing tumour cells retained higher membrane potential, ROS levels and survival under glucose-limiting conditions. Collectively, these findings reveal a dissociation between the mitochondrial effects of Cx43 and its enhancement of the response to BRAF/MEKi, highlighting the complexity of Cx43-mediated metabolic regulation in BRAF-mutant melanoma. By distinguishing mitochondrial remodelling from therapeutic sensitisation, this study provides new insights into the response to BRAF/MEK inhibition and highlights mTORC1-associated signalling and mitochondrial oxidative stress as potential therapeutic vulnerabilities for further investigation.",
    "source": "biorxiv"
   }
  ]

@@ -1,7 +1,75 @@
 {
  "slug": "large-language-models",
- "updated": "2026-12-20",
+ "updated": "2026-12-21",
  "papers": [
+  {
+   "uid": "arxiv:2612.30044",
+   "title": "How Well Can LLMs Translate Emergency Warnings? An Evaluation of Translation Quality Using Human Error Annotations",
+   "url": "https://arxiv.org/abs/2612.30044",
+   "authors": [
+    "Kemal Kurniawan",
+    "Hassan Ali",
+    "Ali Almutairi",
+    "Ghadir Alselwi",
+    "Umar Farooq",
+    "Yongwei Guo",
+    "David Y. Liu",
+    "Duke Nguyen",
+    "Quang Minh Phan",
+    "Devansh Rastogi",
+    "Muhammad Raheel Raza",
+    "Amrita Singh",
+    "Dipankar Srirag",
+    "Basem Suleiman",
+    "Dang-Khoa Tran",
+    "Haokai Zhao",
+    "Aditya Joshi",
+    "Rahat Masood",
+    "Gustavo Batista",
+    "Salil Kanhere"
+   ],
+   "label": "arXiv:2612.30044v1",
+   "primary_category": "cs.CL",
+   "date": "2026-12-21",
+   "summary": {
+    "one_liner": "The paper evaluates LLM translations of emergency warnings (CrisisText samples) using MQM human error annotations and meta-evaluates LLM-based translation metrics against those human judgments.",
+    "plain": "When a disaster or emergency happens, warnings often need to be translated quickly so more people can understand them. This paper checks how well large language models (AI chatbots and similar systems) translate such warnings. Human reviewers marked the errors in the translations, and the researchers used those marks to see which kinds of mistakes appear and whether automatic AI-based scoring tools agree with the human reviewers.",
+    "why": "Mistranslating a safety-critical detail in an emergency warning could affect what people do, so the reliability of AI translation here matters. The work also asks whether AI systems can be trusted to grade other AI translations, which is a growing practice in the field; the text does not show how widely these findings apply beyond its dataset.",
+    "background": "- Large language models (LLMs): AI systems trained on large amounts of text that can translate and write.\n- Machine translation (MT): automatic translation between languages.\n- MQM (Multidimensional Quality Metrics): a framework where human reviewers label and categorize each translation error.\n- LLM-as-a-judge: using an LLM to score the quality of another system's translations.\n- Meta-evaluation: checking how well an evaluation method agrees with human judgments.\n- Correlation: a measure of how closely two sets of scores move together; \"moderate\" means agreement is present but far from perfect.",
+    "difficulty": "intermediate",
+    "ai": true
+   },
+   "abstract": "LLMs' capabilities for emergency warning translation and their evaluation remain understudied. We annotate translations of CrisiText dataset samples using MQM, identify common error categories, and meta-evaluate LLM-based metrics. We show that despite their high-quality translations, LLMs still struggle with emergency-critical information. We also show that while LLM-as-a-judge correlates best with humans, the correlation remains moderate for judging individual translations. Our work highlights opportunities to improve LLM-based machine translation of emergency warnings.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.31031",
+   "title": "Language Model Adaptation for the French Defense Domain",
+   "url": "https://arxiv.org/abs/2612.31031",
+   "authors": [
+    "Isma\\\"el Rousseau",
+    "Claire Perroux",
+    "Pierre Adam",
+    "Thomas Girault",
+    "Lionel Delphin-Poulat",
+    "Morgan Veyret",
+    "Gw\\'enol\\'e Lecorv\\'e",
+    "G\\'eraldine Damnati"
+   ],
+   "label": "arXiv:2612.31031v1",
+   "primary_category": "cs.CL",
+   "date": "2026-12-21",
+   "summary": {
+    "one_liner": "The paper studies how to adapt large language models to the French defense domain and to French language, comparing continued pre-training, instruction fine-tuning, and their combination under a multi-part evaluation protocol.",
+    "plain": "Large language models are general-purpose AI text systems, and they often lack specialized knowledge of a field such as military and defense, or of a particular language. This paper, written for an evaluation challenge organized by AMIAD, looks at how to teach French defense knowledge to such models without breaking their ability to follow instructions. The authors report that instruction tuning alone is a strong baseline, while extra training on domain text adds factual knowledge but can hurt writing quality and instruction following unless followed by varied instruction tuning.",
+    "why": "Organizations in sensitive sectors often need AI tuned to their own domain and language, so the trade-off between knowledge gain, lost general skill, and cost is practically relevant. The finding that stronger base models are not necessarily easier to adapt is a modest but useful caution; the text does not show how well it generalizes beyond this setting.",
+    "background": "- Large language model (LLM): an AI system trained on huge amounts of text to generate and understand language.\n- Domain adaptation: further training a general model on specialized material (here, French defense texts) so it knows that field better.\n- Continued pre-training: extra training on raw domain text, in the same way the model first learned language.\n- Instruction fine-tuning: training on example questions paired with good answers so the model learns to follow requests.\n- Catastrophic forgetting: when new training erodes abilities the model already had.\n- Evaluation protocol: the set of tests used to measure knowledge, answer quality, and instruction following.",
+    "difficulty": "intermediate",
+    "ai": true
+   },
+   "abstract": "Adapting language models to domains is essential for real-world applications while preserving general language capabilities. In this work, initiated in the context of the EvalLLM2025 challenge organized by AMIAD, we address the double challenge of domain and language adaptation by adapting large language models for the French defense sector. We frame this setting as a practical trade-off between domain knowledge acquisition, preservation of instruction-following abilities, and adaptation cost. Our approach combines high-quality adaptation data, a multi-faceted evaluation protocol, and a straightforward pipeline mixing continued pre-training with instruction fine-tuning. Experiments show that instruction fine-tuning alone is a strong baseline, while continued pre-training can improve factual domain knowledge but may degrade generation quality and instruction following unless followed by sufficiently diverse instruction tuning. Contrastive experiments further suggest that stronger general-purpose base models are not necessarily easier to adapt. The models and releasable controlled datasets are available at https://huggingface.co/collections/Orange/french-defense-lms.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.27474",
    "title": "Tool Use and Reasoning are Key to Weight Space Programming with Open-Weight LLMs",

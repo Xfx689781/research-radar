@@ -1,7 +1,50 @@
 {
  "slug": "ai4math",
- "updated": "2026-12-20",
+ "updated": "2026-12-21",
  "papers": [
+  {
+   "uid": "arxiv:2612.30879",
+   "title": "Machine-Checked Polynomial Formal Verification: Tighter Adder Bounds with AI-Written Lean Proofs",
+   "url": "https://arxiv.org/abs/2612.30879",
+   "authors": [
+    "Luca M\\\"uller",
+    "Rolf Drechsler"
+   ],
+   "label": "arXiv:2612.30879v1",
+   "primary_category": "cs.LO",
+   "date": "2026-12-21",
+   "summary": {
+    "one_liner": "The paper machine-checks in Lean 4/Mathlib the polynomial-time verification bounds for RCA, CoSA and CLA adder circuits using BDDs, using an LLM agent to write proofs, and reports tighter bounds (O(n^3) instead of O(n^4) for Kogge-Stone and Ladner-Fischer, and a leading constant about 8.5x smaller for CoSA).",
+    "plain": "Chip designers check that circuits do what they should using formal verification, but how long that check takes can be hard to predict. This paper looks at a class of adder circuits where the checking time can be proven to grow only polynomially (a predictable, manageable rate) with the number of bits, and it re-proves those results with a computer proof checker so that no step relies on hand-written arguments alone.",
+    "why": "Earlier versions of these bounds depended on long pen-and-paper case analyses, some steps were left implicit, and none had been machine-checked for all widths. The work reports tighter bounds and points to a few implicit steps that matter, such as an operand order that affects the degree of the bound. It also shows an LLM agent writing proofs that a proof kernel then checks, though the text does not say how broadly this approach would generalize.",
+    "background": "- Formal verification: mathematically proving a circuit matches its specification, rather than testing it.\n- Adder circuits: hardware that adds binary numbers; RCA, CoSA, and CLA are different designs with different speed and size.\n- Binary Decision Diagrams (BDDs): a compact graph representation of Boolean functions; their size drives verification cost.\n- If-Then-Else (ITE): the basic operation used to build and combine BDDs.\n- Polynomial time: running time grows like a fixed power of input size (here, the number of bits n), so O(n^3) is better than O(n^4).\n- Big-O bounds and leading constants: the exponent sets the growth rate; the constant sets the multiplier.\n- Lean 4 and Mathlib: a proof assistant and its mathematics library, whose kernel automatically checks every proof.\n- Prefix networks (Kogge-Stone, Ladner-Fischer): parallel carry-computation structures inside fast adders.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Formal verification is a standard part of circuit design, but its runtime is unpredictable in the general case. Polynomial Formal Verification (PFV) addresses this problem by proving that the verification of a whole class of circuits takes polynomial time, e.g., with Binary Decision Diagrams (BDDs). However, these bounds rest on long pen-and-paper case analyses over BDD sizes, and none of them has been proved by machine for all input widths. In this work, we formalize the adder results of previous PFV work in Lean 4 and Mathlib. On a semantic model of BDD size and of the cost of If-Then-Else (ITE) calls, we prove exact BDD sizes, functional correctness and polynomial verification cost for the Ripple Carry Adder (RCA), the Conditional Sum Adder (CoSA) and the Carry Lookahead Adder (CLA) over any prefix network, for every width. A Large Language Model (LLM) agent writes the proofs under human guidance, and the Lean kernel checks all of them. The formalization yields tighter upper bounds, $O(n^3)$ instead of $O(n^4)$ for the Kogge-Stone and Ladner-Fischer networks and a leading constant about 8.5x smaller for the CoSA. It also identifies and closes steps that previously published proofs leave implicit, such as an XOR operand order on which the degree of the bound depends. Measurements on CUDD for widths up to 1024 bits are consistent with all proved bounds. All Lean proofs are made publicly available.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.30549",
+   "title": "What Survives the Proof? How Lean Proof Packaging Changes Premise Retrieval Scores",
+   "url": "https://arxiv.org/abs/2612.30549",
+   "authors": [
+    "Zehao Lin"
+   ],
+   "label": "arXiv:2612.30549v1",
+   "primary_category": "cs.LO",
+   "date": "2026-12-21",
+   "summary": {
+    "one_liner": "The paper shows that how a Lean proof is packaged (crediting an equivalence, both directions, or the underlying lemmas) changes premise-retrieval scores for BM25 and a frozen ReProver reranker over mathlib, and argues for reporting sensitivity to accepted proofs.",
+    "plain": "Computer-checked math libraries record which earlier results each proof relies on, and that record is used to score tools that search for useful results. This paper asks how much the bookkeeping choice matters: when a proof uses only one direction of a two-way statement, does the record credit the whole statement, both directions, or the smaller lemmas behind it? The authors rewrite such proofs to use the original component proofs, check each rewrite with Lean's kernel, and find that the chosen convention noticeably lowers measured retrieval scores.",
+    "why": "Benchmarks for AI math search are only as reliable as their labels, so a shift from about 22.6% to 15.1% Recall@5 from labeling alone is a concrete caution for comparing tools. The paper's suggestion to report sensitivity to accepted proofs and to log search decisions when they happen is a reasonable practice, though the text does not show how widely such changes would affect published results.",
+    "background": "- Lean: a proof assistant in which proofs are checked by a small trusted program called the kernel.\n- mathlib: Lean's large community library of formalized mathematics, split into modules.\n- Premise retrieval: given a statement, finding the earlier results a proof will need.\n- Recall@5: the fraction of needed results that appear among the top five suggestions.\n- BM25: a classic keyword-matching search method; ReProver is a learned retriever/reranker for Lean.\n- Projection / equivalence: a bundled result that packages several facts, e.g. \"A iff B\" with two directions.\n- Transitive references: results needed indirectly, through the lemmas that other lemmas depend on.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "When a Lean proof uses one direction of an equivalence, a dependency extractor may credit the equivalence itself, both directions, or the lemmas behind the chosen direction. How much does that choice matter to a retrieval score? We replace projections with their original component proofs and submit each rewrite to Lean's kernel. In a fixed sample of 1,834 mathlib modules, 2,090 of 2,573 rewritten consumers gain direct theorem references, while 927 lose transitive theorem references beyond the disappearing bundles. Holding rankings fixed, mean Recall@5 falls from 22.64% to 15.06% for a statement-based BM25 retriever on 2,093 paired queries. A frozen ReProver reranker on a smaller sample scores 21.56% and 12.04% on the same two label conventions. Much of the asymmetry is visible before reranking. We then vary the argument and the final reduction in two separate developments. In a logged proof of Ramanujan's series, six of 25 stage labels change while all other reachable declarations remain fixed. These results motivate reporting sensitivity to accepted proofs alongside retrieval scores and recording search decisions at the time they occur.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.28835",
    "title": "Optimal continual learning, revisited: a machine-checked audit of Optimal Continual Learning has Perfect Memory and is NP-hard, and what it means in practice",
@@ -750,55 +793,6 @@
     "why": "Reliability on harder, multi-step calculations is a practical concern for using AI in math and science, so a method that makes accuracy degrade more gently is relevant. The text does not report how large the effects are or how broadly they hold beyond the tested models, so its significance should be treated as provisional."
    },
    "abstract": "High accuracy on mathematical benchmarks does not establish whether reasoning remains reliable as problem complexity increases. We examine how executable symbolic representations change accuracy scaling in large language models compared with natural-language reasoning. To address this limitation, we introduce the GSM Arithmetic Benchmark (GSM-AB), a controlled benchmark that independently varies operand digit length and operation count to probe numerical scale and compositional complexity. We find that executable representations can improve accuracy and slow its decline as complexity increases. Lean reduces average sensitivity to operand digit length at every tested model size. By contrast, slower degradation with increasing operation count emerges at the larger model sizes. A Python program-of-thought (Python-PoT) control shows a similar operation-axis pattern, suggesting that this finding is not specific to Lean. These findings show that reasoning representation shapes arithmetic accuracy scaling and support executable symbolic representations for more reliable reasoning on complex arithmetic tasks.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.26172",
-   "title": "Budget Internalization: Fixed-Budget RLVR Trades Test-Time Scaling for In-Budget Accuracy",
-   "url": "https://arxiv.org/abs/2611.26172v1",
-   "authors": [
-    "Ilia Zavidnyi",
-    "Alexander Kovrigin",
-    "Arina Puchkova",
-    "Kirill Gelvan",
-    "Sergey Titov"
-   ],
-   "label": "arXiv:2611.26172v1",
-   "primary_category": "cs.LG",
-   "date": "2026-11-20",
-   "summary": {
-    "ai": true,
-    "background": "- Test-time scaling: a model gets better when allowed to produce more reasoning tokens (words or sub-word pieces) at inference.\n- RL with verifiable rewards (RLVR): training a model by rewarding answers that a checker can confirm as correct, such as math results.\n- Rollout cap: the maximum length of a generated attempt during training; attempts that run past it are cut off (truncated).\n- Base model: the model before the extra training step, used as the comparison point.\n- KL regularization: a penalty that keeps the trained model close to the base model's behavior.\n- SFT (supervised fine-tuning): training on fixed example outputs rather than on rewards.\n- In-budget vs. out-of-budget: accuracy at lengths the model was trained for versus longer lengths.",
-    "difficulty": "research-level",
-    "one_liner": "The paper reports \"budget internalization\": RL with verifiable rewards trained under a fixed rollout-length cap makes reasoning models accurate near that cap but leaves them worse than the base model at larger inference budgets, with ablations and SFT tests locating the cause in length-censored training rather than an RL-specific term.",
-    "plain": "Reasoning AI models often do better when they are allowed to write longer answers before responding. This paper studies what happens when a model is trained with a fixed maximum length, and finds that the cap changes the model itself: after training, it stays near that length and stops gaining from longer thinking, even ending up less accurate than the original model when given more room. The authors say this holds across several small models and across math, science and coding tasks.",
-    "why": "Length limits are a routine and practical choice in training, so if they quietly cap how well a model can scale its reasoning later, that matters for how these models are built and evaluated. The text suggests the effect comes from training on truncated examples rather than from reinforcement learning specifically, since supervised fine-tuning on artificially truncated traces reproduces it, though the broader implications are not spelled out."
-   },
-   "abstract": "Reasoning models often become more accurate when they can generate longer answers at test time. This behavior is known as test-time scaling. However, RL with verifiable rewards (RLVR) usually trains them with a fixed rollout cap. We find that this cap changes model behavior, not only training cost. After training, models use few additional tokens beyond the training budget. They outperform the base models near that budget, but their accuracy stops improving and falls below the base model at larger budgets. The rollout cap thus becomes a learned constraint, that limits model's test-time scaling. We call this effect budget internalization. We observe it across Qwen3.5-4B, Gemma4-E2B, and Nemotron-3-Nano-4B and two reasoning training tasks: mathematical reasoning and diverse, procedurally generated problems. This effect also transfers from math training to science and coding tasks. Training-objective level ablations on Qwen3.5-4B show that most changes recover little test-time scaling. Stronger KL regularization and lower training-data truncation preserve more scaling, but stronger KL reduces in-budget accuracy. Forcing an answer on truncated training rollouts largely removes budget internalization, but also removes most of the in-budget gain. SFT on artificially truncated traces reproduces budget internalization, whereas SFT on naturally short traces does not, which shows that the effect is not specific to RL. This result links budget internalization to length-censored post-training rather than to an RL-specific objective term. Thus, a rollout cap does not only control training cost. It can trade low-budget gains for lower performance when additional inference compute is available.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.25763",
-   "title": "Closing Performance Gap for Diffusion Language Models under Low Inference Budgets",
-   "url": "https://arxiv.org/abs/2611.25763v1",
-   "authors": [
-    "Hao Wu",
-    "Sipeng Chen",
-    "Jingwen Fu",
-    "Yuwang Wang"
-   ],
-   "label": "arXiv:2611.25763v1",
-   "primary_category": "cs.CL",
-   "date": "2026-11-20",
-   "summary": {
-    "ai": true,
-    "background": "- Autoregressive models generate one token (roughly a word piece) at a time; diffusion language models instead start from masked placeholders and fill or edit many positions in parallel over several steps.\n- An \"inference budget\" is the amount of computation spent per answer, here measured as the number of scheduled forward passes through the network.\n- \"Editable\" diffusion models can revise already-written tokens, not just fill blanks once.\n- Training-free means the method changes only how the existing model is run, not its weights.\n- MBPP and MBPP+ are Python programming benchmarks; \"pp\" means percentage points.\n- The paper's results are reported as average accuracy over six metrics across four budgets.",
-    "difficulty": "research-level",
-    "one_liner": "CaRR is a training-free add-on for an editable masked diffusion language model (ME-DLM) that uses updated-context refilling of committed tokens (TCR) and trajectory-based recovery of supported candidates (SCR) to improve answer quality under low inference budgets on code generation and math reasoning.",
-    "plain": "Language models that write text one word at a time are slow, so some newer models instead fill in many words at once over a few rounds of cleanup. This paper addresses the problem that these faster models lose quality when given only a few cleanup rounds. The authors propose CaRR, a method that reuses the model's existing editing passes without retraining: it reopens some already-chosen words so they can be refilled with more context, and it looks back through the editing history to recover good candidate answers when the final output fails a task's format requirements.",
-    "why": "The reported gains are largest when the compute budget is tightest, which matters for anyone wanting cheaper generation. The text reports results only on code generation and math reasoning benchmarks, with one example of a 7.44 percentage-point average gain at one-eighth of the full budget, so how far it generalizes is not established here."
-   },
-   "abstract": "Diffusion language models offer an architectural route to low-budget generation by updating multiple tokens in parallel, which can reduce the number of sequential decoding steps relative to token-by-token autoregressive decoding. However, realizing this advantage at low budgets is challenging, as generation quality often declines when the number of denoising and refinement steps is reduced. Editable diffusion models address this quality loss through post-draft refinement, but useful intermediate results may still be lost before final submission. We introduce CaRR (Commitment-aware Refinement and Recovery), a training-free framework which improves submission quality from a fixed editable checkpoint through updated-context refill and trajectory-based recovery within its existing forward schedule. Token Commitment Remasking (TCR) remasks selected native pure replacements and refills them on the next scheduled edit forward using the updated context. Submission Commitment Recovery (SCR) uses the resulting refinement trajectory to recover supported candidates when the final response does not satisfy task-specific output requirements. Both modules operate within the native mask/edit schedule without additional backbone forwards. Experiments on code generation and mathematical reasoning show consistent gains in average accuracy over native ME-DLM across four inference budgets, with the largest gains under tight budgets. At one-eighth of the full scheduled forward budget, CaRR improves the six-metric average accuracy by 7.44 pp, including gains of 11.37 and 10.05 on MBPP and MBPP+.",
    "source": "arxiv"
   }
  ]

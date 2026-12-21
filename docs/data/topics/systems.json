@@ -1,7 +1,57 @@
 {
  "slug": "systems",
- "updated": "2026-12-20",
+ "updated": "2026-12-21",
  "papers": [
+  {
+   "uid": "arxiv:2612.30287",
+   "title": "ML-Supported Graphical Continuous Monitoring System for Split Cloud Computing Infrastructure",
+   "url": "https://arxiv.org/abs/2612.30287",
+   "authors": [
+    "Ingo Friese",
+    "Thomas Markert",
+    "Mandy Galkow-Schneider",
+    "Sergiy Melnyk",
+    "Qiuheng Zhou",
+    "Hans D. Schotten"
+   ],
+   "label": "arXiv:2612.30287v1",
+   "primary_category": "cs.DC",
+   "date": "2026-12-21",
+   "summary": {
+    "one_liner": "The paper presents an ML-supported continuous monitoring service that collects infrastructure metrics regularly, renders them as graphs readable by humans and by an ML service, and discusses the graph features, metric collection challenges, and the ML model, for split computing in cloud environments.",
+    "plain": "Future mobile networks (6G) will split computing tasks across several cloud locations, so operators need an accurate picture of how those cloud systems are doing. This paper describes a monitoring service that regularly gathers system measurements and turns them into graphs that both people and a machine-learning component can read. The authors say this makes AI-driven decisions easier to trace back and check.",
+    "why": "Keeping track of split cloud infrastructure is a practical need as networks move toward 6G, and tying monitoring graphs to AI decisions may make those decisions easier to audit. The provided text is a short abstract, so it does not show how well the service performs, and its real-world impact is not yet clear.",
+    "background": "- Cloud computing: rented remote servers that run software for many users.\n- Split computing: dividing one computing task into parts that run on different machines, such as a device and a nearby server.\n- 6G: the planned sixth generation of mobile networks, still in research.\n- Metrics: routine measurements of a system, such as load, memory use, or delay.\n- Machine learning (ML): software that learns patterns from data to make predictions or decisions.\n- Traceability: the ability to see what data and reasoning led to a decision.\n- Activation maps: visual highlights showing which parts of an input most influenced a model's output (only briefly mentioned in the text).",
+    "difficulty": "intermediate",
+    "ai": true
+   },
+   "abstract": "6G network architectures will be characterized by new services and features such as split computing. This requires precise knowledge about the status of potential cloud environments. In this paper, we introduce a machine learning (ML)-supported continuous monitoring service that is essential for the operation of complex infrastructures. The service collects metrics on a regular basis and forms graphical representations that can be assessed by both humans and a ML-supported service. This increases the traceability of artificial intelligence (AI)-based decisions.The paper covers features of the graphical representation, challenges of metric data collection as well as details of the ML service and its model. Capabilities like historic data or activation maps are briefly introduced.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.30615",
+   "title": "Time-Varying Propagation Graph Construction for Semantic Model Dissemination",
+   "url": "https://arxiv.org/abs/2612.30615",
+   "authors": [
+    "Xiujuan Xu",
+    "Yifan Lyu",
+    "Guanghui Li",
+    "Zhehuan Zhao"
+   ],
+   "label": "arXiv:2612.30615v1",
+   "primary_category": "cs.NI",
+   "date": "2026-12-21",
+   "summary": {
+    "one_liner": "This review proposes a time-varying propagation graph (TVPG) that extends temporal and delay-tolerant network models with semantic compatibility, freshness, and receiver readiness for scheduling, relay choice, caching, and protocol adaptation of semantic model updates.",
+    "plain": "Future wireless networks may need to send pieces of AI models and new knowledge to many devices with spotty connections, and those pieces only help if the receiver can combine them before the task has changed. This review argues that standard network maps, which track only links, speed, and delay, miss what matters here. It combines ideas from several research areas into one graph-based framework for deciding what to send, which relay to use, and how to adapt the protocol.",
+    "why": "The text frames a real gap: connectivity-focused graphs do not capture whether a received model piece is usable in time. It may matter for edge AI and intelligent wireless systems, but the text is a conceptual integration without reported experiments, so its practical value is not yet shown.",
+    "background": "- Semantic communication: sending the meaning or task-relevant content of data, not raw bits.\n- Model slices: parts of an AI model sent separately to devices.\n- Time-varying / temporal graphs: network maps whose links appear and disappear over time.\n- Delay-tolerant networking: protocols for networks where end-to-end connections are often absent, so data is stored and forwarded.\n- Age of information: a measure of how stale the most recent received update is.\n- Cooperative caching: nearby nodes storing copies of content so others can fetch it locally.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Semantic-native wireless networks disseminate model slices and knowledge increments across heterogeneous nodes, intermittent links, and evolving tasks. Delivery is useful only when the receiver can merge the object and apply it before the task changes. Conventional graphs capture connectivity, capacity, and delay; semantic model dissemination also requires compatibility, freshness, and receiver readiness. This review integrates temporal networks, time-varying graphs, delay-tolerant networking, semantic communication, and age-of-information studies into a time-varying propagation graph (TVPG) for slice scheduling, relay choice, cooperative caching, and protocol adaptation.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.28095",
    "title": "6G NeXt - Joint Communication and Compute Mobile Network: Use Cases and Architecture",
@@ -857,64 +907,6 @@
     "why": "Keeping expensive AI accelerators busy is a practical concern for anyone running large models, and the paper suggests that the default \"start whatever is ready first\" policy used by frameworks leaves performance on the table. The gain reported (up to 13% end-to-end) comes from scheduling changes alone, which is a modest but practically relevant result; the text does not show how well it generalizes beyond the scenarios tested."
    },
    "abstract": "Concurrent kernel execution is a ubiquitous paradigm in artificial intelligence (AI) and machine learning (ML) across both training and inference. That said, concurrency causes potential slowdown as concurrent kernels contend for limited GPU resources (cores, caches, memory bandwidth), which are shared between these kernels rather than exclusively available to one, as in isolated execution. This raises an important research question: to what extent does concurrency slow down kernel execution and how can it be mitigated. To answer this question, our work presents two studies. First, we characterize concurrent kernel execution extensively for the first time, to our knowledge. We conduct not just performance analysis of concurrent kernels but also memory behavior under concurrency on state-of-the-art AMD Instinct MI300X GPUs designed for datacenter AI, using the AMD-internal millisecond sampler. Based on the observations, we share insights on the slowdown along two dimensions (memory vs. compute bound, large vs. small kernels) to inform future optimizations. Second, we put the derived insights to use, aiming to deliver higher performance via targeted, flexible overlap of ML operators. Frameworks today make the simple decision of early-first for concurrent kernels, which is suboptimal. Noticing the opportunity that ML dataflow has inherent flexibility in which operators can be overlapped and how hardware resources can be allocated, we deduce simple heuristics to tune both overlap anchors and resource allocation for concurrent kernels to improve performance. We evaluate our proposed contention-aware flexible execution (termed CAFEML) across a variety of ML scenarios (inference decode, inference prefill, training) and demonstrate a speedup of up to 13% end-to-end with simple scheduling changes and no kernel rewrites.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.25947",
-   "title": "Matching Architecture to Workload: Comparing RISC-V Parallel Accelerators for Energy-Efficient Embedded Computing",
-   "url": "https://arxiv.org/abs/2611.25947v1",
-   "authors": [
-    "Luca Colombo",
-    "Luigi Ghionda",
-    "Amirhossein Kiamarzi",
-    "Yvan Tortorella",
-    "Riccardo Giunti",
-    "Niccolò Giuliani",
-    "Samuele Colmi",
-    "Angelo Garofalo",
-    "Giuseppe Tagliavini",
-    "Davide Rossi"
-   ],
-   "label": "arXiv:2611.25947v1",
-   "primary_category": "cs.DC",
-   "date": "2026-11-20",
-   "summary": {
-    "ai": true,
-    "background": "- Embedded computing: processors built into everyday devices, where power use and chip area matter as much as speed.\n- Multicore: several processing cores working in parallel on one chip.\n- Vector processing: one instruction operates on a whole row of numbers at once, which suits regular, repetitive math.\n- Streaming access: the hardware fetches data in predictable sequences ahead of time, so the processor waits less for memory.\n- RISC-V: an open, free instruction set that anyone can build chips around.\n- PULP, Snitch, Spatz: three open-source RISC-V accelerator designs, each representing one of the execution models above.\n- 12 nm: a chip manufacturing process size, used here so the three designs are compared on equal footing.\n- Energy efficiency: how much useful work is done per unit of energy consumed.",
-    "difficulty": "research-level",
-    "one_liner": "A controlled comparison, all in 12 nm technology on a common benchmark suite, of three RISC-V parallel accelerator designs (PULP scalar multicore, Snitch streaming multicore, Spatz vector) for energy-efficient embedded workloads.",
-    "plain": "Small chips inside devices like sensors and wearables often need to do heavy number crunching while using very little power. This paper compares three different ways of organizing the processing cores on such chips, using open-source designs built on the same manufacturing technology and tested on the same set of benchmark programs. The authors find that no single design wins everywhere: one is best for regular, number-heavy tasks, another for tasks with little parallel work, and a third for irregular, control-heavy tasks.",
-    "why": "Choosing the right processor design for a given job can change both speed and battery use considerably, so these measured trade-offs are useful for anyone designing embedded hardware. The text reports peak gains but does not give the full benchmark breakdown, so the headline numbers should be read as best cases rather than typical results."
-   },
-   "abstract": "Embedded computing demands high performance and energy efficiency across workloads with widely different computational characteristics. Choosing the most suitable execution model therefore requires a quantitative understanding of how each model maps to different workload classes. In this paper, we compare three execution models for energy-efficient embedded computing: scalar multicore, stream ing multicore, and vector processing. We use three open-source RISC-V accelerators as representative implementations: the PULP Cluster, the Snitch Cluster, and Spatz, respectively. Their open-source hardware and software stacks enable a controlled comparison based on implementations in the same 12 nm technology and a common benchmark suite. Our results reveal that no single execution model performs best across all workload classes. Spatz delivers the greatest benefits for regular and highly vectorizable compute-intensive applications, achieving up to 4.29x higher performance and 5.17x greater energy efficiency than the other architectures. However, its effectiveness strongly depends on the availability of data-level parallelism and regular computation and memory-access patterns, making it the most sensitive to workload characteristics. The Snitch Cluster performs particularly well on applications with limited parallelism and streamable memory-access patterns, providing up to 5.53x higher performance and 1.45x greater energy efficiency. Conversely, the PULP Cluster is most effective on irregular and control-dominated applications, achieving improvements of up to 5.66x in performance and 2.80x in energy efficiency. Compared with Spatz, however, the greater flexibility offered by PULP and Snitch comes at a non-negligible cost in terms of both area and power.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.26517",
-   "title": "From Seed to BLOOM: Autonomously Growing a Better Out-of-Order Core",
-   "url": "https://arxiv.org/abs/2611.26517v1",
-   "authors": [
-    "Angela Cui",
-    "Ferran Hermida-Rivera",
-    "Jack Toubes",
-    "Jim Fang",
-    "Chengyi Lux Zhang",
-    "Borivoje Nikolić",
-    "Christopher W. Fletcher",
-    "Sagar Karandikar"
-   ],
-   "label": "arXiv:2611.26517v1",
-   "primary_category": "cs.AR",
-   "date": "2026-11-20",
-   "summary": {
-    "ai": true,
-    "background": "- Processor core: the central computing block of a CPU that executes instructions.\n- Out-of-order superscalar: a design that runs several instructions at once and reorders them to keep hardware busy.\n- BOOM: the Berkeley Out-of-Order Machine, an open-source processor design written in hardware description code.\n- RTL (register-transfer level): the code that describes what hardware does each clock cycle.\n- Synthesis and ASIC: converting that code into a physical chip layout; the reports give area and critical-path (maximum clock speed) estimates.\n- IPC (instructions per cycle): a measure of how much work a core completes per clock tick.\n- SkyWater 130nm: an older, open chip manufacturing process used for the evaluation.\n- SPEC CPU2017: a standard benchmark suite of real programs; wall-clock time combines IPC and clock frequency.\n- LLM agent: a language model that plans and carries out multi-step tasks with tools.",
-    "difficulty": "research-level",
-    "one_liner": "MiracleGro is an LLM-agent system that autonomously analyzes cycle-level RTL behavior and synthesis results of the open-source BOOM out-of-order RISC-V core, then implements architectural changes that the paper reports as improving IPC, clock frequency and wall-clock time on SPEC CPU2017 in SkyWater 130nm.",
-    "plain": "Designing a faster computer chip takes teams of experts many months of work. This paper describes an AI system that tries to do much of that work on its own: it looks at how a chip design behaves cycle by cycle and at synthesis reports, spots slow spots, and writes new hardware code to fix them. The authors report that the resulting modified processor ran a large standard benchmark suite about 2.34 times faster in wall-clock time than the original human-designed version.",
-    "why": "It is a concrete attempt to use frontier AI models for hardware design, a task that usually needs large engineering teams, so small research groups could potentially benefit. The text does not show how general the gains are beyond this one core, one process technology and one benchmark suite, so the wider impact remains to be seen."
-   },
-   "abstract": "Improving microprocessor performance while meeting ASIC implementation constraints like area and frequency is a complex and labor-intensive task that requires expertise across computer architecture, hardware design, and performance analysis and profiling. While large teams in industry can afford the engineering resources to target this problem across performance modeling, RTL design, and ASIC implementations, small teams of researchers and engineers cannot take on this huge engineering burden while keeping up with the pace of advancement in processor microarchitecture. Recent advancements in large language model (LLM) agents present a promising substrate to accelerate this traditionally human-intensive process. In this work, we build and evaluate MiracleGro, an agentic AI-based system that, without human intervention, analyzes cycle-level RTL behavior and synthesis results, identifies performance bottlenecks, and translates architectural ideas into RTL implementation in a leading open-source out-of-order superscalar application core, the Berkeley Out-of-Order Machine (BOOM). Taking into account cycle-exact performance, area, and critical path, MiracleGro automatically produces improved BOOM designs that drastically increase the human-optimized BOOM's performance on substantial workload suites such as SPEC CPU2017 with full reference inputs. MiracleGro achieves an 85% IPC speedup and a frequency improvement of 27% in SkyWater 130nm, resulting in a 2.34x wall-clock time speedup on the full SPEC CPU2017 intspeed benchmarks (30 trillion instructions). This result demonstrates the enormous opportunity to harness frontier models to improve state-of-the-art RTL-driven platforms for implementation-grounded microarchitecture research across hardware designs.",
    "source": "arxiv"
   }
  ]

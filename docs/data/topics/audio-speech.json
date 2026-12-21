@@ -1,7 +1,52 @@
 {
  "slug": "audio-speech",
- "updated": "2026-12-20",
+ "updated": "2026-12-21",
  "papers": [
+  {
+   "uid": "arxiv:2612.29967",
+   "title": "PromptDub: Multimodal Director Prompts for Expressive Dubbing Resynthesis",
+   "url": "https://arxiv.org/abs/2612.29967",
+   "authors": [
+    "Waris Quamer",
+    "Fanjie Kong"
+   ],
+   "label": "arXiv:2612.29967v1",
+   "primary_category": "eess.AS",
+   "date": "2026-12-21",
+   "summary": {
+    "one_liner": "PromptDub proposes a multimodal \"dubbing director\" that turns video, audio, and script into natural-language emotion directions for an LLM-based TTS model, and adds a DTW-based metric for frame-level emotion trajectory coherence on MELD-ST.",
+    "plain": "The paper addresses a common weakness of automatic dubbing: synthesized speech often does not follow how the emotion of a scene and actor's delivery changes over time. PromptDub has separate AI models look at the video and listen to the original audio, then an LLM combines their observations into short, editable written directions that guide a speech generator. The authors report that these directions improved how closely the emotion matched the original and how well the emotional changes lined up over time, as judged by a metric and by human listeners.",
+    "why": "Expressive dubbing is a practical problem for film, TV, and localization, and the approach of using readable, editable directions rather than fixed emotion labels could be useful for human dubbing workflows. The results come from a single benchmark (MELD-ST) and the text gives limited detail, so how well the gains generalize is uncertain.",
+    "background": "- Dubbing: replacing the spoken dialogue in a video with a translated or re-voiced track.\n- TTS (text-to-speech): software that generates spoken audio from text.\n- LLM-based TTS: a speech generator that is steered by instructions written in natural language.\n- Vision-language and audio-language models: AI models that interpret images/video and sound, respectively, and describe them in text.\n- Emotion similarity and trajectory: how close the emotion is overall, and how it changes moment to moment within an utterance.\n- DTW (dynamic time warping): a method for comparing two time sequences that may be stretched or shifted relative to each other.\n- ABX test: a listening test where people pick which of two samples better matches a reference (here, emotion and prosody alignment).\n- MELD-ST: a benchmark dataset of emotional dialogue clips from TV shows used for speech-translation/expressive speech work.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Expressive dubbing resynthesis requires speech that mirrors the emotional arc and delivery style of the original performance. Many expressive TTS systems use static emotion labels, text-only prompts, or utterance-level style cues that overlook the visual and acoustic context human dubbing artists naturally use. We introduce PromptDub, a multimodal dubbing-director pipeline that converts video, audio, and script into concise, human editable natural language directions for an LLM based TTS model. A vision language model captures scene dynamics and character affect; an audio language model extracts vocal delivery cues; and an LLM fuses both into structured director prompts encoding global affect and within-utterance emotional progression. We also introduce a DTW-based emotion trajectory metric for evaluating frame-level temporal emotional coherence in synthesized speech. On the MELD-ST benchmark, PromptDub improves global emotion similarity to 0.90 (vs. 0.87), reduces emotion-trajectory DTW distance by up to 54%, and is preferred in 91% of human ABX judgments for emotion and prosody alignment over strong expressive TTS baselines, without introducing a new acoustic or vocoder backbone.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.30088",
+   "title": "RAESep: Shaping Latent Representations for Language-Queried Target Sound Extraction",
+   "url": "https://arxiv.org/abs/2612.30088",
+   "authors": [
+    "Hao Ma",
+    "Xiao-Lei Zhang",
+    "Xuelong Li"
+   ],
+   "label": "arXiv:2612.30088v1",
+   "primary_category": "eess.AS",
+   "date": "2026-12-21",
+   "summary": {
+    "one_liner": "RAESep studies how the choice of audio representation affects language-queried target sound extraction, and proposes a constrained representation autoencoder with auxiliary semantic objectives paired with a flow-matching separator.",
+    "plain": "The task is to pull one specific sound out of a mixed-up recording, where the sound is named by a text description such as \"a dog barking.\" Most earlier work focused on the separation model itself; this paper looks at the audio representation the model works on. The authors found that certain self-supervised audio representations extract target sounds better than standard spectrograms, even though they reconstruct the original audio less faithfully, and they built a new encoder trained to keep meaningful sound and language information.",
+    "why": "It suggests that how audio is encoded can matter as much as the separator design for text-guided sound editing and extraction. Whether this carries over to other tasks or real-world audio is not established by the text provided.",
+    "background": "- Target sound extraction: isolating one sound from a mixture, here guided by a text query.\n- Audio representation: a compressed numerical form of sound, such as a spectrogram (a picture of frequency content over time) or a learned embedding.\n- Self-supervised model: a model trained on unlabeled audio to learn useful features without human labels.\n- Autoencoder: a model that compresses input into a smaller code and then reconstructs it.\n- Flow matching: a generative training method that learns to transform noise into a target signal.\n- Frame rate: how many time slices per second the representation uses; 12.5 Hz is a coarse rate.\n- Distillation and auxiliary objectives: extra training goals that push the model toward features from a teacher model, text alignment, or extraction accuracy.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Language-queried target sound extraction aims to recover the sound specified by a natural language query from an audio mixture. Most prior work has focused on separator design, leaving the role of audio representations less explored. We find that, under the same separator architecture, three representative self-supervised audio representations consistently outperform magnitude spectra in extraction despite higher reconstruction errors. To understand this discrepancy, we examine how well these representations capture sound events, align with natural language descriptions, and support target extraction with a lightweight separator. These findings motivate RAESep, which combines a constrained representation autoencoder (C-RAE) with a flow-matching separator. We train the C-RAE by augmenting reconstruction with three auxiliary objectives: audio feature distillation, caption alignment, and auxiliary target extraction. The resulting C-RAE encodes 32~kHz audio at a low frame rate of 12.5~Hz while preserving rich semantic cues for extraction. Together with the separator, RAESep substantially outperforms the purely acoustic autoencoder baseline and several existing methods across five datasets. Audio examples are available at https://aisaka0v0.github.io/RAESep_demo/.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.28142",
    "title": "Audio-NSP: Data-Centric Semi-Autoregressive Generation for Large Audio-Language Models",
@@ -826,57 +871,6 @@
     "why": "Handwriting-to-digital tools for music notation are a practical aid for teaching and scholarship, and the text notes that existing systems miss large symbols like phrase slurs and Schenkerian markings. The released dataset and conversion algorithm may be useful to others working on this niche, though the text does not report how well the system performs."
    },
    "abstract": "Music theory enables performers, composers, and listeners to engage more deeply with music. Schenkerian analysis (SchA) is a particularly illustrative and widely used approach for modeling tonal structure, organizing music into hierarchical layers of harmonic and voice-leading relationships. Despite its importance in pedagogy and scholarship, producing well-formatted Schenkerian graphs remains difficult. A typical workflow might involve writing the Schenkerian analysis on paper, and then manually, painstakingly, entering each symbol by hand into music software, exporting to vector graphics, and manually refining layouts in graphical editors. Existing optical music recognition (OMR) systems for handwritten common western music notation (CWMN) can be leveraged for their ability to recognize small-scale symbols common to those in SchA. However, CWMN OMR models generally fail to recognize large symbols such as phrase slurs, struggle with dense notation, and do not recognize Schenkerian analysis markings. Thus, these models do not extend well to digitizing SchA. This paper introduces a novel framework for optical music recognition of both CWMN and SchA. Our novel contributions include (1) an ensemble model in which each individual model follows a different image-cropping scheme for improved object detection, (2) a topological neural network architecture for notation assembly, where candidate hyperedges attend to one another and perform hierarchical message passing, (3) the first dataset of labeled handwritten SchAs, gathered with novel model integration to the OMR-annotation software, MuNG Studio, and (4) the first algorithm for converting semantic Schenkerian graphs into typeset format.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.26796",
-   "title": "Efficient Conversational Multi-Talker ASR with Predicted Speaker-Agnostic Activity Streams",
-   "url": "https://arxiv.org/abs/2611.26796v1",
-   "authors": [
-    "Xiluo He",
-    "Magdalena Rybicka",
-    "Laureano Moro-Velazquez",
-    "Jesús Villalba",
-    "Thomas Thebaud",
-    "Najim Dehak"
-   ],
-   "label": "arXiv:2611.26796v1",
-   "primary_category": "eess.AS",
-   "date": "2026-11-20",
-   "summary": {
-    "ai": true,
-    "background": "- Automatic speech recognition (ASR): software that turns audio into text.\n- Diarization: working out who spoke when in a recording.\n- Speaker activity: a frame-by-frame yes/no record of whether each speaker is talking.\n- Conditioning: feeding extra information (here, activity signals) into a model so it focuses on a particular target.\n- Word error rate (WER): the share of words transcribed wrongly; \"relative\" degradation means the change compared with the original error rate.\n- Permutation-invariant training: a way to train a model that outputs several labelled streams without caring about their order.\n- Speedup and efficiency: here, how much faster the system runs compared with a baseline.",
-    "difficulty": "research-level",
-    "one_liner": "The paper proposes merging multiple speakers' voice-activity timings into two speaker-agnostic streams, predicted directly from audio in one pass, to condition a single-speaker ASR model so that recognition cost no longer grows with the number of talkers.",
-    "plain": "Speech recognition systems that handle several people talking at once usually need to separate who is speaking when, then run a full recognition pass for each speaker, so the cost rises with the number of participants. This paper instead groups everyone's speaking times into just two anonymous streams, predicted directly from the audio in a single step, so the recognizer only runs twice regardless of how many people are present.",
-    "why": "Meetings and conversations often have many speakers, and a method whose cost stays flat as the group grows could make multi-talker transcription cheaper to run. The text reports speedups and small-to-moderate accuracy losses on two meeting corpora (AMI and ICSI), but it is a single preprint and its claims rest on those datasets."
-   },
-   "abstract": "Multi-talker automatic speech recognition (ASR) can be performed by conditioning a single-speaker recognizer on frame-level speaker activity. However, this approach requires a complete diarization pass to obtain the conditioning signals and one ASR pass per speaker, making both the frontend and recognition costs dependent on the number of speakers. We reduce these costs by using Heuristic Error Assignment Training (HEAT) to merge the activities of an arbitrary number of speakers into two speaker-agnostic streams. Conditioning on these streams limits recognition to two ASR passes regardless of the number of participants. Through an analysis of the resulting encoder representations, we show that under a stream-assignment heuristic suited to conversational speech, the recognizer represents a stream target much as it does a speaker target. Because the streams do not encode persistent speaker identities, we further replace the conventional sliding-window diarization and clustering frontend with a model that predicts both activity streams directly from the audio in a single pass. A combination of arrival-order and permutation-invariant training objectives over the two-stream powerset labels prevents the predictor from collapsing to identical streams. We also investigate post-hoc speaker attribution by matching decoded utterances to speaker activities within their assigned streams. Experiments on corpora with diverse conversational dynamics demonstrate a favorable efficiency--accuracy tradeoff. On AMI and ICSI, two-stream conditioning is respectively 44\\% and 87\\% faster than per-speaker conditioning using the same diarization frontend, with less than 2\\% relative WER degradation. Direct activity prediction increases these speedups to 79\\% and 132\\%, with relative WER degradations of 10\\% and 21\\%, respectively.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.25503",
-   "title": "Joint Language Modeling for In-the-Wild Speech-Scene Generation with Distinct Token Representations",
-   "url": "https://arxiv.org/abs/2611.25503v1",
-   "authors": [
-    "Semin Kim",
-    "Ju Yeon Kang",
-    "Sunghwan Ahn",
-    "Seonuk Kim",
-    "Nam Soo Kim"
-   ],
-   "label": "arXiv:2611.25503v1",
-   "primary_category": "eess.AS",
-   "date": "2026-11-20",
-   "summary": {
-    "ai": true,
-    "background": "- Speech-scene generation: producing a single audio clip containing intelligible speech plus ambient sounds (e.g., a street, a room).\n- Neural audio codec: a model that compresses audio into a short sequence of discrete tokens and can reconstruct sound from them.\n- Token stream: a sequence of these discrete codes; here, separate streams for speech and for environment.\n- Large language model (LLM): a model originally built for text that is here pretrained and repurposed to predict audio tokens.\n- Interleaved generation: producing the two token streams alternately within one shared sequence so each can inform the other.\n- In-the-wild audio: real recordings, as opposed to clean studio sources mixed together artificially.\n- Intelligibility: how easily the speech can be understood.",
-    "difficulty": "research-level",
-    "one_liner": "A large-language-model framework that generates speech and background environmental sound as two separate, time-aligned token streams, using a source-aware neural audio codec and training on in-the-wild mixed recordings rather than simulated mixtures.",
-    "plain": "This paper is about making computers produce a realistic sound scene in which someone is talking and the surrounding environment can be heard at the same time. The authors split the audio into two parallel streams, one for speech and one for the surroundings, and use a language model to generate both, guided by a text description of the scene and the words to be spoken. They report gains in speech clarity, fit to the scene description, and audio quality over earlier methods.",
-    "why": "Most earlier scene-generation work mixed separately recorded sounds together, which does not match how speech and surroundings actually co-occur in real recordings. Training on real mixed recordings may make such systems more practical for film, games, and assistive audio, though the text alone does not establish how far these gains extend beyond the reported experiments."
-   },
-   "abstract": "Speech-scene generation aims to synthesize intelligible target speech together with diverse environmental sounds as a coherent acoustic scene. The task is considered challenging in two respects. Speech and environmental audio differ substantially in their semantic and acoustic characteristics, yet existing approaches typically model the complete scene using a single mixed acoustic representation. At the same time, the two sounds are closely related in real-world speech scenes, whereas conventional approaches usually rely on simulated scenes mixed from independently recorded sources. We propose a large language model (LLM)-based framework for joint modeling of distinct speech and environment token streams. A source-aware neural audio codec extracts temporally aligned speech and environment tokens from mixed audio, and a pretrained LLM generates both token streams in an interleaved fashion conditioned on the natural-language scene description and speech content. This formulation preserves source-specific representations while modeling the token streams within a shared generative context. Since both streams are extracted directly from mixed recordings, the model can also be adapted to in-the-wild speech scenes without isolated sources. Our experimental results demonstrate that the proposed framework improves speech intelligibility, scene relevance, and audio quality over existing speech-scene generation techniques, with consistent gains from real-world adaptation. We further investigate the effects of distinct token representations and interleaved generation, and analyze whether the environmental sound remains stable while speech is active and how the two streams interact.",
    "source": "arxiv"
   }
  ]

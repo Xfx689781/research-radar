@@ -1,7 +1,49 @@
 {
  "slug": "exoplanets",
- "updated": "2026-12-20",
+ "updated": "2026-12-21",
  "papers": [
+  {
+   "uid": "arxiv:2612.29777",
+   "title": "Mitigating stellar activity to characterise Earth-Sized exoplanets",
+   "url": "https://arxiv.org/abs/2612.29777",
+   "authors": [
+    "Jos\\'e Rodrigues"
+   ],
+   "label": "arXiv:2612.29777v1",
+   "primary_category": "astro-ph.EP",
+   "date": "2026-12-21",
+   "summary": {
+    "one_liner": "A thesis presenting the FULMAR pipeline for finding small transiting planets in TESS light curves, its application to HD 23472 and TOI-469, and the ESPRESSO radial-velocity confirmation and interior modelling of the super-Earth TOI-512b, treating stellar activity as a signal to model rather than noise to remove.",
+    "plain": "Astronomers look for planets that pass in front of their stars, which dims the starlight slightly, and they weigh planets by how much they tug the star. The star's own changing brightness and surface activity can mimic or hide these signals, so this thesis builds a software tool to sort through the data and then uses it to confirm a super-Earth and check a second, doubtful candidate. The text reports that the tool found planets that standard pipelines had missed in two systems, and that the second candidate is not supported by the data.",
+    "why": "Earth-sized planets are the next big target for finding places that could be like home, but stellar noise is now the main obstacle rather than the instruments. The work is relevant to how planet mass and density are measured, which feeds models of how planets form, though the text gives no quantitative results beyond these qualitative outcomes.",
+    "background": "- Transiting planet: a planet that crosses in front of its star from our view, causing a small periodic dip in brightness.\n- Light curve: a record of a star's brightness over time, as collected by the TESS satellite.\n- Radial velocity: measuring how a star's light shifts slightly in colour as it wobbles under a planet's pull; gives the planet's mass.\n- Stellar activity: spots, flares and brightness changes on a star's surface that can imitate or mask planet signals.\n- Density and interior modelling: combining radius and mass gives density, which hints at whether a planet is rocky, watery or gas-rich.\n- Super-Earth: a planet larger than Earth but smaller than Neptune.\n- ESPRESSO: a high-precision spectrograph on the Very Large Telescope used for radial velocities.\n- Thesis summary: the text is an abstract-level overview; specific results and methods are not given in detail.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Understanding the formation and evolution of planetary systems is one of the central goals of exoplanet research, and the models are built on constraints drawn from observations. Exoplanets are typically characterised by measuring their radius through photometry, their mass through radial velocities, and then combining the two to infer their bulk density. Despite the spectacular gains in instrumental precision over the last decades, Earth-sized planets remain challenging to detect and to characterise. The main obstacle is no longer the instrument but the star. Signals of stellar origin, called stellar activity, reach amplitudes comparable to, or larger than, the signal induced by the planet we wish to measure. We therefore need to account for them to disentangle what comes from the star from what comes from the planet. This thesis addresses the detection and characterisation of small transiting planets. We present FULMAR, a pipeline developed to analyse TESS light curves, to detect and characterise transiting candidates, and to prioritise them for radial velocity follow-up. Applied to the systems HD 23472 and TOI-469, it recovered transiting planets that the standard pipelines had missed. We then combine TESS photometry with ESPRESSO radial velocities to confirm and characterise the super-Earth TOI-512b, to model its interior, and to show that a second reported candidate is not supported by the data. Throughout, we treat stellar activity not as a nuisance to be removed but as a signal to be understood, and we place this work in the context of the forthcoming facilities that are reshaping how stellar activity is modelled, and which will carry the field towards the detection of true Earth analogues.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.30821",
+   "title": "Three Kreutz comet candidates in recent Parker Solar Probe/WISPR encounters",
+   "url": "https://arxiv.org/abs/2612.30821",
+   "authors": [
+    "Giuseppe Conzo"
+   ],
+   "label": "arXiv:2612.30821v1",
+   "primary_category": "astro-ph.EP",
+   "date": "2026-12-21",
+   "summary": {
+    "one_liner": "A systematic search of public Parker Solar Probe WISPR images from Encounters 22-28 reports three unconfirmed Kreutz sungrazing comet candidates, with a backtest showing recovery of four of six known comets.",
+    "plain": "The paper looks for comets that skim very close to the Sun, using wide-angle camera images taken by NASA's Parker Solar Probe spacecraft. The authors ran a computer search through about 1,400 public image frames, checked the hits by eye, and found three new possible comets. They say these are candidates only, not confirmed discoveries, and official confirmation is still pending.</plain>\n<parameter name=\"why\">Sungrazing comets from the Kreutz family are a well-known group that breaks up near the Sun, so finding more of them helps track that family. The backtest and the geometric check against Earth-based reports are concrete ways to judge the candidates, though the work is not yet officially confirmed.</plain>\n<parameter name=\"background\">- Parker Solar Probe is a NASA spacecraft that flies very close to the Sun, and WISPR is one of its cameras.\n- A Kreutz sungrazer is a comet from a family whose orbits pass extremely close to the Sun, often within a few solar radii of the surface.\n- \"Encounter\" means one of the spacecraft's close passes by the Sun.\n- Shift-and-add stacking combines many faint image frames after shifting them to follow a moving object, which raises the signal above noise.\n- SNR (signal-to-noise ratio) measures how clearly a signal stands out from background noise; higher is more distinct.\n- Perihelion is a comet's closest point to the Sun on its orbit.\n- The Sungrazer list is a community catalogue that assigns official designations to such comets.",
+    "why": "",
+    "background": "",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "We report a systematic search for Kreutz sungrazing comets in public Parker Solar Probe/WISPR data from Encounters 22-28 (2024 December-2026 June), and three comet candidates found in Encounters 23, 26 and 28. The official Sungrazer list of Parker Solar Probe comets ends at PSP-0020 (2023 November), although official WISPR encounter summaries state that Kreutz sungrazers are visible in several recent encounters with identities still to be determined. We mined public WISPR inner-telescope Level-3 images with a shift-and-add detector using running differences, a Kreutz motion prior and complete visual vetting. On backtest windows with six known PSP comets it recovers four (67%), with 0-1 false tracks per encounter after vetting; it is sensitive to bright and medium Kreutz comets and does not exclude fainter objects. Scanning 1,438 frames and vetting 215 tracks, we find three candidates absent from the PSP-001-020 list: a bright, certain Kreutz comet on 2025 March 20 in Encounter 23 (stack SNR ~96); a faint plausible Kreutz comet on 2025 December 10 in Encounter 26 (stack SNR ~14); and a plausible Kreutz comet on 2026 June 4 in Encounter 28 (per-frame SNR rising to 13.5). For Encounter 28 we show geometrically that the candidate is distinct, with high confidence, from Kreutz comets reported from Earth on 2026 June 7-9: its elongation implies perihelion around June 5, whereas a June 7-9 perihelion comet would have been at or outside the WISPR inner-field edge on June 4. All three candidates were reported to Sungrazer on 2026 December 16; official confirmation is pending, no PSP designation is assigned, and no confirmed discovery is claimed. Complete measured positions are given.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.27699",
    "title": "Local Radiation Magnetohydrodynamic Simulations of the Innermost Protoplanetary Disk with Resistivity and Ambipolar Diffusion",
@@ -2551,50 +2593,6 @@
     "why": "The text reports that the fast posteriors, after reweighting by the likelihood, agree with converged Markov chains about as well as two independent chains agree with each other, which is a useful benchmark for speed-versus-accuracy claims. It suggests possible uses in real-time control of thin-film growth and patch-clamp experiments, following X-ray transients, and updating neutron-star equation-of-state constraints, but these applications are proposed in the text rather than demonstrated, and the broader significance is not yet established."
    },
    "abstract": "Across physics, from the orbits of imaged exoplanets and the matter inside neutron stars to thin films at synchrotrons and cortical neurons, conservation laws, interference, and compensating currents compress the posteriors of precise data into tiny, curved regions where Markov chains need minutes to days. We introduce PhyRSI (physics-guided recursive self-improvement), in which an AI agent coupled to the simulator writes and revises an amortized Bayesian inference algorithm for each field, scored by the importance weights of the exact likelihood because the true posterior is unknown. It evolves coordinates, symmetries, and factorizations matched to the physics: orbital elements at the best-measured epoch, Fresnel-normalized reflectivity with a chart for each of its multiple solutions, coordinates along which Na+ and K+ currents compensate, a shared neutron-star equation of state that factorizes a 32-dimensional joint analysis, and the time-rescaling symmetry of predator-prey dynamics. In six fields, networks trained once on simulations return 36 posteriors of real observations in seconds, reweighted by the likelihood and agreeing with converged Markov chains about as closely as two independent chains agree with each other. Such posteriors could steer synchrotron film growth and patch-clamp recordings as they run, follow X-ray transients while they are bright, update the dense-matter equation of state as neutron stars are added, and compare physical models across catalogs. Inference can thus be evolved and checked by the physics itself rather than designed by hand for each problem.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.25602",
-   "title": "Dependence of Dust Growth on Magnetic field Strength in Protoplanetary Disks",
-   "url": "https://arxiv.org/abs/2611.25602v1",
-   "authors": [
-    "Takashi Shimokawa",
-    "Masahiro Machida",
-    "Yoshihiro Kawasaki"
-   ],
-   "label": "arXiv:2611.25602v1",
-   "primary_category": "astro-ph.EP",
-   "date": "2026-11-20",
-   "summary": {
-    "ai": true,
-    "background": "- Protoplanetary disk: a rotating disk of gas and dust around a young star, where planets form.\n- Dust growth: tiny grains stick together (coagulation) or shatter on collisions (fragmentation).\n- Radial drift: gas pressure makes dust slowly spiral inward toward the star, capping how large grains can get.\n- Magnetorotational instability (MRI): a process in which a weakly magnetized, rotating gas becomes turbulent, which transports angular momentum and stirs dust.\n- Plasma beta: ratio of gas pressure to magnetic pressure; a smaller value means a stronger field relative to gas pressure.\n- Non-ideal magnetohydrodynamics: effects (ambipolar diffusion, Ohmic dissipation) by which weakly ionized gas lets magnetic fields drift or decay.\n- One-dimensional calculation: the model varies along only one coordinate (here, distance from the disk midplane or radius, as simplified in the model), not a full 3D simulation.",
-    "difficulty": "research-level",
-    "one_liner": "A one-dimensional study coupling dust coagulation and fragmentation with the evolution of a vertical magnetic field, including ambipolar diffusion and Ohmic dissipation, to test how magnetorotational-instability-driven turbulence sets dust growth in protoplanetary disks.",
-    "plain": "This paper looks at how the magnetic field inside a young, gas-and-dust disk around a newborn star affects how small dust grains clump into larger particles, the raw material for planets. The authors ran computer simulations in which the dust sizes and the magnetic field evolve together, and the turbulence the field stirs up is calculated from the field's own strength. They found that a stronger magnetic field (a lower \"plasma beta,\" a measure of how much gas pressure compares with magnetic pressure) makes the turbulence stronger, which helps dust grow in the regions where it is active.",
-    "why": "The result suggests that magnetic turbulence matters for dust growth mainly in the outer disk, while inward radial drift (dust spiraling toward the star) still limits the maximum grain size over most of the disk. This is relevant to understanding how planetary building blocks form, though the text describes only a one-dimensional model, so its broader applicability is uncertain."
-   },
-   "abstract": "We performed one-dimensional calculations to investigate how the magnetorotational instability (MRI) affects dust growth in protoplanetary disks. We simultaneously solved the evolution of the dust size distribution and the vertical magnetic field. The dust size distribution is evolved taking into ac- count coagulation and fragmentation. For the magnetic field evolution, we considered both ambipolar diffusion and Ohmic dissipation. The MRI-driven turbulent viscosity was estimated self-consistently from the local magnetic field strength and non-ideal magnetohydrodynamics diffusivities. We found that MRI-driven turbulence becomes stronger for smaller initial plasma beta, and the enhanced tur- bulence promotes dust growth in MRI-active regions. However, dust growth is ultimately limited by radial drift, and the dependence of dust size on the magnetic field strength is significant only in the outer regions of the disk. In other words, over most of the disk, radial drift remains the dominant factor controlling the maximum dust size, and the magnetic field strength plays only a minor role in determining the overall dust size distribution.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.26804",
-   "title": "The Effect of Dust Grain Growth and Stellar Metallicity on Gas Giant Planet Formation by Disk Instability",
-   "url": "https://arxiv.org/abs/2611.26804v1",
-   "authors": [
-    "Alan P. Boss"
-   ],
-   "label": "arXiv:2611.26804v1",
-   "primary_category": "astro-ph.EP",
-   "date": "2026-11-20",
-   "summary": {
-    "ai": true,
-    "background": "- Protoplanetary disk: a rotating disk of gas and dust around a young star, where planets form.\n- Gravitational instability: when a disk's self-gravity overcomes its internal pressure and forms dense clumps that can contract into planets.\n- Toomre criterion: a stability measure for rotating disks; lower values mean the disk is more prone to clumping.\n- Opacity: how strongly material blocks radiation; dust grains raise opacity, slowing cooling.\n- Grain growth: small dust particles clumping into larger ones, which changes opacity.\n- Metallicity: the fraction of elements heavier than helium in a star; solar metallicity is the Sun's value.\n- Jupiter mass (M_Jup) and astronomical unit (au): units for planet mass and orbital distance.",
-    "difficulty": "research-level",
-    "one_liner": "Three-dimensional radiative hydrodynamics simulations test how lower dust opacity (from grain growth or sub-solar metallicity) affects gas giant planet formation by gravitational fragmentation of protoplanetary disks around solar-mass stars.",
-    "plain": "This paper asks how giant planets can form quickly from the gas around a young star by the disk breaking into clumps under its own gravity. Such clumps need the gas to cool fast enough, and cooling depends on how much the tiny dust grains in the gas block heat from escaping. The authors ran computer simulations with standard dust opacity and with opacity reduced by factors of 10 and 100, and found that lower opacity produced more fragmentation, but all cases formed clumps of similar mass and distance.",
-    "why": "It links grain growth and star chemistry (metallicity) to whether disk instability can make giant planets, a question of how planets like those seen in exoplanet surveys form. The text suggests the effect may matter most around metal-rich stars, but this is a modelling study of early clump evolution only, so its broader implications remain uncertain."
-   },
-   "abstract": "The formation of gas giant planets by the gas disk gravitational instability (GDGI) mechanism depends sensitively on the thermodynamics of the protoplanetary disk gas: disk gas must be able to cool on orbital timescales for dense clumps to become gravitationally unstable and contract to form protoplanets. Since disk cooling is regulated by the opacity of the dust grains embedded in the gas, the properties of these dust grains are critical for the GDGI mechanism. Grain growth to larger sizes than assumed in traditional opacity models for solar metallicity, as well as protostars with sub-solar metallicity, should have lower opacity disks that are more conducive to planet formation by GDGI. Here we use a three dimensional radiative hydrodynamics and gravitation code to compute the evolution of the GDGI in $0.091 M_\\odot$ disks with varied initial minimum values (1.3 to 2.7) of the Toomre criterion orbiting solar-mass protostars. Three sets of eight models are computed: one with the standard opacity, and two more with the opacity reduced by arbitrary factors of 10 or 100. As expected, the reduced opacity models result in enhanced disk fragmentation by the GDGI and the production of more self-gravitating clumps than the standard opacity models. Nevertheless, all three opacities form similar self-gravitating clumps at this early phase of clump evolution, with masses of 0.2 to 0.7 $M_{Jup}$ and semimajor axes between 6 and 13 au. Significant dust grain growth should enhance the ability of the GDGI to form protoplanets around super-solar metallicity protostars.",
    "source": "arxiv"
   }
  ]

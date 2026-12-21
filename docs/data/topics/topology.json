@@ -1,7 +1,53 @@
 {
  "slug": "topology",
- "updated": "2026-12-20",
+ "updated": "2026-12-21",
  "papers": [
+  {
+   "uid": "arxiv:2612.31211",
+   "title": "Topology of spatiotemporal trajectories",
+   "url": "https://arxiv.org/abs/2612.31211",
+   "authors": [
+    "Katherine Benjamin",
+    "Oliver G\\\"afvert",
+    "Hamid Rahkooy",
+    "Silviana Amethyst",
+    "Heather A. Harrington"
+   ],
+   "label": "arXiv:2612.31211v1",
+   "primary_category": "math.AT",
+   "date": "2026-12-21",
+   "summary": {
+    "one_liner": "The paper extends persistent homology to a 3-parameter, spatiotemporal setting using sparse persistence landscapes built from minimal presentations and Gröbner bases, and extends it to forest clouds for branching trajectories.",
+    "plain": "Persistent homology is a method that describes the shape of a collection of points at many zoom levels. This paper adapts it so that it also captures how the shape changes over time, which matters for things like moving swarms of agents or developing embryos. The authors tested the approach on synthetic examples, on simulated swarm data used to infer model parameters, and on cell-tracking data from C. elegans embryos.",
+    "why": "Many real systems change shape over time, and static shape methods can miss that. The text reports better prediction than single-parameter persistent homology on simulated swarms and a demonstration on embryo data, though the text gives no broader claim about wider impact.",
+    "background": "- Homology: a mathematical way of counting holes and loops in a shape, such as the hollow inside a ball.\n- Persistent homology: tracks which holes appear and disappear as you grow or zoom into a point cloud, summarised over a range of scales.\n- Multi-parameter extension: adds a second or third dimension to that tracking, here one for time, so features are followed across both space and time.\n- Persistence landscapes: a compact numerical summary of persistence diagrams that can be fed into machine learning.\n- Gröbner bases and minimal presentations: tools from computational algebra used here to store the multi-parameter summary compactly.\n- Forest clouds: a structure introduced here to represent branching trajectories, such as cells dividing.\n- Agent-based model: a simulation in which many individual agents follow simple rules, here used to generate swarm data.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Persistent homology (PH) is a tool in topological data analysis which describes the shape of data sets at multiple scales. While PH has been hugely successful, its applications have typically focused on static spatial behavior of natural systems. For real world applicability, it is often essential for data analytic tools to capture, simultaneously, dynamic and spatial behavior. Here we leverage recent theoretical developments in computational algebra and topology to implement a 3-parameter extension to PH that provides a comprehensive fingerprint of spatiotemporal data sets. We develop a sparse representation of spatiotemporal persistence landscapes based on minimal presentations and Gr\\\"obner bases, and extend the framework to forest clouds to accommodate branching trajectories. We illustrate this fingerprint on a range of synthetic examples, showing that it distinguishes subtle temporal behaviors that remain invisible to static methods. We then show how the fingerprint can be used in a machine learning context, to infer parameters of simulated swarm data from an agent-based model, improving predictive performance compared to single-parameter PH. Finally, we demonstrate its utility on real-world data by capturing the emergence of a sphere-like void in cell-tracking data of C. elegans embryogenesis.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.29537",
+   "title": "Satellite knots with Seifert fibred $0$-surgery",
+   "url": "https://arxiv.org/abs/2612.29537",
+   "authors": [
+    "Patricia Sorya"
+   ],
+   "label": "arXiv:2612.29537v1",
+   "primary_category": "math.GT",
+   "date": "2026-12-21",
+   "summary": {
+    "one_liner": "The paper classifies which satellite knots in S^3 have a Seifert fibred 0-surgery, finding they are exactly connected sums of two torus knots T_{a,b} # T_{c,d} with ab + cd = 0, and notes that prime satellite knots never do.",
+    "plain": "The paper studies knots, which are closed loops tangled in three-dimensional space, and a way of cutting and regluing space along a knot called \"0-surgery.\" Some of these results are about when that result has a especially orderly structure, called Seifert fibred. The author finds that the only satellite knots (a particular tangled family built from smaller knots) with this property are pairs of torus knots joined together under a specific numerical condition.",
+    "why": "This is a precise classification result: it narrows down a family of knots to an explicit list, and it settles that prime satellite knots never qualify. It is of interest mainly to specialists in knot theory and 3-manifold topology, where such surgery questions are closely tied to the structure of the resulting spaces; the text does not say more about wider applications.",
+    "background": "- Knot: a closed loop embedded in ordinary three-dimensional space S^3.\n- Torus knot T_{a,b}: a knot that winds around the surface of a doughnut (torus) in a regular pattern, indexed by two integers.\n- Connected sum (#): a way of joining two knots into one knot by splicing them together.\n- Satellite knot: a knot built by embedding a pattern inside a solid doughnut around another knot; a non-satellite \"prime\" knot is one that cannot be built this way or split as a connected sum.\n- Surgery: cutting out a neighbourhood of a knot and gluing a solid torus back in a chosen way; 0-surgery is one specific choice, producing a 3-dimensional space.\n- Seifert fibred: a 3-dimensional space that can be decomposed into circles fibred over a surface, a highly structured type of space.\n- Generalized square knot: the connected sum T_{a,b} # T_{-a,b}, a named example in the statement.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "We determine which satellite knots in $S^3$ admit a Seifert fibred $0$-surgery. We show that these are exactly the connected sums $T_{a,b} \\# T_{c,d}$ of two torus knots with $ab + cd = 0$, a family that contains the generalized square knots $T_{a,b} \\# T_{-a,b}$. In particular, the $0$-surgery along a prime satellite knot is never Seifert fibred.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.27289",
    "title": "Bounding the Topological Loss of Subsampled Scalar Fields",
@@ -699,49 +745,6 @@
     "why": "The Freudenthal compactification is a standard tool in topology, so a cleaner definition that is proven equivalent to the usual ones can make it easier to teach and apply. The text does not indicate further connections beyond the metrization and characterization results it mentions."
    },
    "abstract": "In this note we give an alternative definition of the Freudenthal end-compactification of a non-compact manifold by defining ends to be the filters of open subsets with compact boundaries that have a base of connected subsets. We start by defining these notions and proving that the resulting compactification is equivalent to the Freudenthal compactification. In particular, we explicitly discuss the equivalence between our definitions and those from two different approaches: maximal binding families and inverse limits. After that, we give an example of a non-metrizable manifold, showing how these new definitions make it easier to identify ends and understand the topology of the end-compactification. We also prove a well-known metrization theorem, showing an application of our definition. Finally, we also give an alternative proof of the topological characterization of the Freudenthal compactification.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.25890",
-   "title": "An A $\\infty$ -algebra structure for enriched Morse complexes",
-   "url": "https://arxiv.org/abs/2611.25890v1",
-   "authors": [
-    "Jonathan Clivio",
-    "Robin Riegel"
-   ],
-   "label": "arXiv:2611.25890v1",
-   "primary_category": "math.AT",
-   "date": "2026-11-20",
-   "summary": {
-    "ai": true,
-    "background": "- Manifold: a space that locally looks like ordinary Euclidean space, such as a surface.\n- Free loop space: the space of all closed loops in a manifold.\n- Chains and homology: a way of assigning algebraic invariants to a space by counting cycles of shapes.\n- Morse homology: computing topology by studying critical points of a smooth function and the gradient paths between them.\n- Chas-Sullivan product: an existing multiplication on loop-space homology.\n- A-infinity algebra: a multiplication that is associative only up to coherent higher corrections.\n- Operad: a formal framework for collecting ways to combine inputs into outputs.\n- Moduli space: a space parametrizing families of geometric objects, here trees of gradient flow lines.",
-    "difficulty": "research-level",
-    "one_liner": "The paper builds a homotopy-coherent (A-infinity) product on Morse homology with DG coefficients that extends the Chas-Sullivan product on chains of the free loop space of a manifold, using an operad of moduli spaces of perturbed Morse gradient trees.",
-    "plain": "The paper is about a way of multiplying certain shapes-of-loops measurements in a manifold (a smooth curved space) so that the multiplication stays consistent up to a controlled set of higher-order adjustments. The authors do this with a tool called Morse theory, which studies a space by following the paths of a smooth \"height\" function, and they extend an existing multiplication known as the Chas-Sullivan product. The text says they build an operad (a bookkeeping structure for how many inputs combine into one output) from moduli spaces of Morse gradient trees.",
-    "why": "The Chas-Sullivan product is a known structure linking the topology of a space to the topology of its loop space, so a fuller, more consistent version may matter to researchers in algebraic topology and string topology. The abstract does not describe applications beyond this, so the wider significance is unclear from the text alone."
-   },
-   "abstract": "We construct a homotopy coherent product structure extending the Chas-Sullivan product on chains of the free loop space of a manifold. Our construction uses the framework of Morse homology with DG coefficients and perturbed Morse gradient trees. We define an operad given by moduli spaces of Morse gradient trees with a twisted differential. This Morse tree operad receives a map from a suspended A$\\infty$-operad and in turn acts on Morse homology with DG coefficients associated to a fibration over a manifold with a fibrewise monoidal structure.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.26151",
-   "title": "Power topologies and uniformities on bistochastic operators",
-   "url": "https://arxiv.org/abs/2611.26151v1",
-   "authors": [
-    "Alexandru Chirvasitu"
-   ],
-   "label": "arXiv:2611.26151v1",
-   "primary_category": "math.FA",
-   "date": "2026-11-20",
-   "summary": {
-    "ai": true,
-    "background": "- Bistochastic operator: a linear map that preserves total mass and maps non-negative functions to non-negative functions in both directions, a generalization of doubly stochastic matrices.\n- Koopman operator: an operator built from a measure-preserving transformation that acts on functions by composing them with the map; invertibility means the underlying process can be run backwards.\n- Topology (weak topology): a rule for when a sequence of operators counts as converging; \"polynomial\" refers to a variant that tests convergence against polynomial expressions.\n- Dense: every member of the larger set can be approximated arbitrarily closely by members of the subset.\n- Dense G-delta: a set that is a countable intersection of open sets and is dense; such sets are often regarded as \"large\" in Baire category sense.\n- Non-polynomial analogue: the earlier result by Brown, Vershik, Ryzhikov and Eisner, which the abstract cites as the version under the ordinary weak topology.",
-    "difficulty": "research-level",
-    "one_liner": "The paper shows that invertible Koopman operators from the interval probability space are dense in the bistochastic operators under the polynomial weak topology, extending a known non-polynomial result, and that the plain and polynomial weak topologies differ on bistochastic operators.",
-    "plain": "The paper studies a family of mathematical objects called bistochastic operators, which generalize how randomness and mixing move mass around a space. It asks how \"typical\" the reversible ones (those coming from invertible changes of the underlying random process on the unit interval) are within the whole family, when closeness is measured in a particular way. The authors find that these reversible examples are dense, meaning they can approximate any member of the family arbitrarily well, under this measure of closeness.",
-    "why": "Density results like this tell us which kinds of dynamical behaviour are generic rather than rare in a large space of operators. The paper also separates two closely related notions of convergence, which clarifies how much the choice of topology matters; its broader connections are not spelled out in the text."
-   },
-   "abstract": "We prove that the set of invertible Koopman operators attached to the usual interval probability space is dense (and hence dense $G_δ$) in the space of bistochastic operators in the polynomial weak topology. This extends the non-polynomial analogue (due to Brown/Vershik/Ryzhikov/Eisner). We also show that the plain and polynomial weak topologies are distinct on bistochastic operators, confirming the distinction between the two results.",
    "source": "arxiv"
   }
  ]
